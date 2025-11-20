@@ -1,0 +1,35 @@
+{
+  "number": "H1031",
+  "lemma": "בֵּית",
+  "translit": "Beth Choglah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:6",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "הַגְּבוּל֙ בֵּ֣ית  חָגְלָ֔ה   וְעָבַ֕ר מִצְּפ֖וֹן",
+      "kjvText": "went up to Bethhogla, and passed",
+      "highlightedWord": "to Bethhogla,"
+    },
+    {
+      "reference": "Joshua 18:19",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 19,
+      "hebrewText": "כֶּ֣תֶף בֵּית־  חָגְלָה֮   צָפוֹנָה֒ [וְהָיָה",
+      "kjvText": "to the side of Bethhoglah northward:",
+      "highlightedWord": "of Bethhoglah"
+    },
+    {
+      "reference": "Joshua 18:21",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 21,
+      "hebrewText": "יְרִיח֥וֹ וּבֵית־  חָגְלָ֖ה   וְעֵ֥מֶק קְצִֽיץ׃",
+      "kjvText": "were Jericho, and Bethhoglah, and the valley",
+      "highlightedWord": "and Bethhoglah,"
+    }
+  ]
+}

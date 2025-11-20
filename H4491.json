@@ -1,0 +1,26 @@
+{
+  "number": "H4491",
+  "lemma": "מִנְהָג",
+  "translit": "minhag",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Kings 9:20",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 20,
+      "hebrewText": "וְלֹֽא־ שָׁ֑ב  וְהַמִּנְהָ֗ג   כְּמִנְהַג֙ יֵה֣וּא",
+      "kjvText": "even unto them, and cometh not again: and the driving [is] like the driving",
+      "highlightedWord": "and the driving"
+    },
+    {
+      "reference": "2 Kings 9:20",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 20,
+      "hebrewText": "שָׁ֑ב וְהַמִּנְהָ֗ג  כְּמִנְהַג֙   יֵה֣וּא בֶן־",
+      "kjvText": "and the driving [is] like the driving of Jehu",
+      "highlightedWord": "[is] like the driving"
+    }
+  ]
+}

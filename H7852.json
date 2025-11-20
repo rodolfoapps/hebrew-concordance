@@ -1,0 +1,62 @@
+{
+  "number": "H7852",
+  "lemma": "שָׂטַם",
+  "translit": "satam",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Genesis 27:41",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 41,
+      "hebrewText": "וַיִּשְׂטֹ֤ם   עֵשָׂו֙ אֶֽת־",
+      "kjvText": "And Esau hated Jacob because",
+      "highlightedWord": "hated"
+    },
+    {
+      "reference": "Genesis 49:23",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 23,
+      "hebrewText": "וַֽיְמָרֲרֻ֖הוּ וָרֹ֑בּוּ  וַֽיִּשְׂטְמֻ֖הוּ   בַּעֲלֵ֥י חִצִּֽים׃",
+      "kjvText": "and shot [at him], and hated him:",
+      "highlightedWord": "[at him], and hated him:"
+    },
+    {
+      "reference": "Genesis 50:15",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 15,
+      "hebrewText": "וַיֹּ֣אמְר֔וּ ל֥וּ  יִשְׂטְמֵ֖נוּ   יוֹסֵ֑ף וְהָשֵׁ֤ב",
+      "kjvText": "will peradventure hate us, and will certainly",
+      "highlightedWord": "hate us,"
+    },
+    {
+      "reference": "Job 16:9",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 9,
+      "hebrewText": "אַפּ֤וֹ טָרַ֨ף ׀  וַֽיִּשְׂטְמֵ֗נִי   חָרַ֣ק עָלַ֣י",
+      "kjvText": "[me] in his wrath, who hateth me: he gnasheth",
+      "highlightedWord": "who hateth"
+    },
+    {
+      "reference": "Job 30:21",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 21,
+      "hebrewText": "בְּעֹ֖צֶם יָדְךָ֣  תִשְׂטְמֵֽנִי׃",
+      "kjvText": "hand thou opposest thyself against me.",
+      "highlightedWord": "thou opposest"
+    },
+    {
+      "reference": "Psalm 55:3",
+      "book": "Psalm",
+      "chapter": 55,
+      "verse": 3,
+      "hebrewText": "אָ֝֗וֶן וּבְאַ֥ף  יִשְׂטְמֽוּנִי׃",
+      "kjvText": "upon me, and in wrath they hate me.",
+      "highlightedWord": "they hate"
+    }
+  ]
+}

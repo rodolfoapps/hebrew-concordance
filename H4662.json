@@ -1,0 +1,44 @@
+{
+  "number": "H4662",
+  "lemma": "מִפְקָד",
+  "translit": "miphqad",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 24:9",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 9,
+      "hebrewText": "אֶת־ מִסְפַּ֥ר  מִפְקַד־   הָעָ֖ם אֶל־",
+      "kjvText": "the sum of the number of the people",
+      "highlightedWord": "of the number"
+    },
+    {
+      "reference": "1 Chronicles 21:5",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "אֶת־ מִסְפַּ֥ר  מִפְקַד־   הָעָ֖ם אֶל־",
+      "kjvText": "the sum of the number of the people",
+      "highlightedWord": "of the number"
+    },
+    {
+      "reference": "2 Chronicles 31:13",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 13,
+      "hebrewText": "וְשִׁמְעִ֣י אָחִ֔יו  בְּמִפְקַד֙   יְחִזְקִיָּ֣הוּ הַמֶּ֔לֶךְ",
+      "kjvText": "his brother, at the commandment of Hezekiah",
+      "highlightedWord": "at the commandment"
+    },
+    {
+      "reference": "Ezekiel 43:21",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 21,
+      "hebrewText": "הַֽחַטָּ֑את וּשְׂרָפוֹ֙  בְּמִפְקַ֣ד   הַבַּ֔יִת מִח֖וּץ",
+      "kjvText": "and he shall burn it in the appointed place of the house,",
+      "highlightedWord": "it in the appointed place"
+    }
+  ]
+}

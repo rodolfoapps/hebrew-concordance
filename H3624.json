@@ -1,0 +1,26 @@
+{
+  "number": "H3624",
+  "lemma": "כָּ֫לַח",
+  "translit": "kelach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 5:26",
+      "book": "Job",
+      "chapter": 5,
+      "verse": 26,
+      "hebrewText": "תָּב֣וֹא  בְכֶ֣לַח   אֱלֵי־ קָ֑בֶר",
+      "kjvText": "to [thy] grave in a full age, like as a shock of corn",
+      "highlightedWord": "in a full age,"
+    },
+    {
+      "reference": "Job 30:2",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 2,
+      "hebrewText": "עָ֝לֵ֗ימוֹ אָ֣בַד  כָּֽלַח׃",
+      "kjvText": "of their hands [profit] me, in whom old age was perished?",
+      "highlightedWord": "[profit] me, in whom old age"
+    }
+  ]
+}

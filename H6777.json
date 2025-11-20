@@ -1,0 +1,44 @@
+{
+  "number": "H6777",
+  "lemma": "צַמַּת",
+  "translit": "tsammah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Songs 4:1",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "יוֹנִ֔ים מִבַּ֖עַד  לְצַמָּתֵ֑ךְ   שַׂעְרֵךְ֙ כְּעֵ֣דֶר",
+      "kjvText": "within thy locks: thy hair",
+      "highlightedWord": "thy locks:"
+    },
+    {
+      "reference": "Songs 4:3",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "רַקָּתֵ֔ךְ מִבַּ֖עַד  לְצַמָּתֵֽךְ׃",
+      "kjvText": "of a pomegranate within thy locks.",
+      "highlightedWord": "thy locks."
+    },
+    {
+      "reference": "Songs 6:7",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "רַקָּתֵ֔ךְ מִבַּ֖עַד  לְצַמָּתֵֽךְ׃",
+      "kjvText": "[are] thy temples within thy locks.",
+      "highlightedWord": "thy locks."
+    },
+    {
+      "reference": "Isaiah 47:2",
+      "book": "Isaiah",
+      "chapter": 47,
+      "verse": 2,
+      "hebrewText": "קָ֑מַח גַּלִּ֨י  צַמָּתֵ֧ךְ   חֶשְׂפִּי־ שֹׁ֛בֶל",
+      "kjvText": "uncover thy locks, make bare",
+      "highlightedWord": "thy locks,"
+    }
+  ]
+}

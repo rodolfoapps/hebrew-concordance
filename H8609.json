@@ -1,0 +1,44 @@
+{
+  "number": "H8609",
+  "lemma": "תָּפַר",
+  "translit": "taphar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 3:7",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "עֵֽירֻמִּ֖ם הֵ֑ם  וַֽיִּתְפְּרוּ֙   עֲלֵ֣ה תְאֵנָ֔ה",
+      "kjvText": "leaves together, and made themselves",
+      "highlightedWord": "together,"
+    },
+    {
+      "reference": "Job 16:15",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 15,
+      "hebrewText": "שַׂ֣ק  תָּ֭פַרְתִּי   עֲלֵ֣י גִלְדִּ֑י",
+      "kjvText": "I have sewed sackcloth upon my skin,",
+      "highlightedWord": "I have sewed"
+    },
+    {
+      "reference": "Ecclesiastes 3:7",
+      "book": "Ecclesiastes",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "לִקְר֙וֹעַ֙ וְעֵ֣ת  לִתְפּ֔וֹר   עֵ֥ת לַחֲשׁ֖וֹת",
+      "kjvText": "and a time to sew; a time",
+      "highlightedWord": "to sew;"
+    },
+    {
+      "reference": "Ezekiel 13:18",
+      "book": "Ezekiel",
+      "chapter": 13,
+      "verse": 18,
+      "hebrewText": "יְהוִ֗ה הוֹי֩  לִֽמְתַפְּר֨וֹת   כְּסָת֜וֹת עַ֣ל ׀",
+      "kjvText": "Woe to the [women] that sew pillows",
+      "highlightedWord": "to the [women] that sew"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H8563",
+  "lemma": "תַּמְרוּר",
+  "translit": "tamrur",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 6:26",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 26,
+      "hebrewText": "לָ֔ךְ מִסְפַּ֖ד  תַּמְרוּרִ֑ים   כִּ֣י פִתְאֹ֔ם",
+      "kjvText": "[as for] an only son, most bitter lamentation:",
+      "highlightedWord": "most bitter"
+    },
+    {
+      "reference": "Jeremiah 31:15",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 15,
+      "hebrewText": "נְהִי֙ בְּכִ֣י  תַמְרוּרִ֔ים   רָחֵ֖ל מְבַכָּ֣ה",
+      "kjvText": "lamentation, [and] bitter weeping;",
+      "highlightedWord": "[and] bitter"
+    },
+    {
+      "reference": "Hosea 12:14",
+      "book": "Hosea",
+      "chapter": 12,
+      "verse": 14,
+      "hebrewText": "הִכְעִ֥יס אֶפְרַ֖יִם  תַּמְרוּרִ֑ים   וְדָמָיו֙ עָלָ֣יו",
+      "kjvText": "provoked [him] to anger most bitterly: therefore shall he leave",
+      "highlightedWord": "most bitterly:"
+    }
+  ]
+}

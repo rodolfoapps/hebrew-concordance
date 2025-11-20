@@ -1,0 +1,89 @@
+{
+  "number": "H5736",
+  "lemma": "עָדַף",
+  "translit": "adaph",
+  "totalOccurrences": 9,
+  "occurrences": [
+    {
+      "reference": "Exodus 16:18",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 18,
+      "hebrewText": "בָעֹ֔מֶר וְלֹ֤א  הֶעְדִּיף֙   הַמַּרְבֶּ֔ה וְהַמַּמְעִ֖יט",
+      "kjvText": "he that gathered much had nothing over, and he that gathered little",
+      "highlightedWord": "had nothing over,"
+    },
+    {
+      "reference": "Exodus 16:23",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 23,
+      "hebrewText": "וְאֵת֙ כָּל־  הָ֣עֹדֵ֔ף   הַנִּ֧יחוּ לָכֶ֛ם",
+      "kjvText": "and that which remaineth over lay up",
+      "highlightedWord": "remaineth over"
+    },
+    {
+      "reference": "Exodus 26:12",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 12,
+      "hebrewText": "וְסֶ֙רַח֙  הָעֹדֵ֔ף   בִּירִיעֹ֖ת הָאֹ֑הֶל",
+      "kjvText": "And the remnant that remaineth of the curtains",
+      "highlightedWord": "that remaineth"
+    },
+    {
+      "reference": "Exodus 26:12",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 12,
+      "hebrewText": "חֲצִ֤י הַיְרִיעָה֙  הָעֹדֶ֔פֶת   תִּסְרַ֕ח עַ֖ל",
+      "kjvText": "curtain that remaineth, shall hang",
+      "highlightedWord": "that remaineth,"
+    },
+    {
+      "reference": "Exodus 26:13",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 13,
+      "hebrewText": "וְהָאַמָּ֤ה מִזֶּה֙  בָּעֹדֵ֔ף   בְּאֹ֖רֶךְ יְרִיעֹ֣ת",
+      "kjvText": "and a cubit on the other side of that which remaineth in the length",
+      "highlightedWord": "on the other side of that which remaineth"
+    },
+    {
+      "reference": "Leviticus 25:27",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 27,
+      "hebrewText": "וְהֵשִׁיב֙ אֶת־  הָ֣עֹדֵ֔ף   לָאִ֖ישׁ אֲשֶׁ֣ר",
+      "kjvText": "thereof, and restore the overplus unto the man",
+      "highlightedWord": "the overplus"
+    },
+    {
+      "reference": "Numbers 3:46",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 46,
+      "hebrewText": "וְהַשִּׁבְעִ֖ים וְהַמָּאתָ֑יִם  הָעֹֽדְפִים֙   עַל־ הַלְוִיִּ֔ם",
+      "kjvText": "of Israel, which are more than",
+      "highlightedWord": "which are more"
+    },
+    {
+      "reference": "Numbers 3:48",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 48,
+      "hebrewText": "וּלְבָנָ֑יו פְּדוּיֵ֕י  הָעֹדְפִ֖ים   בָּהֶֽם׃",
+      "kjvText": "the money, wherewith the odd number of them is to be redeemed,",
+      "highlightedWord": "wherewith the odd number"
+    },
+    {
+      "reference": "Numbers 3:49",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 49,
+      "hebrewText": "הַפִּדְי֑וֹם מֵאֵת֙  הָעֹ֣דְפִ֔ים   עַ֖ל פְּדוּיֵ֥י",
+      "kjvText": "money of them that were over and above them that were redeemed",
+      "highlightedWord": "of them that were over"
+    }
+  ]
+}

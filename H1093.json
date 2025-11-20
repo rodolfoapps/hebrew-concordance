@@ -1,0 +1,35 @@
+{
+  "number": "H1093",
+  "lemma": "בְּלוֹ",
+  "translit": "belo",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:13",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "יִֽשְׁתַּכְלְל֑וּן מִנְדָּֽה־  בְל֤וֹ   וַהֲלָךְ֙ לָ֣א",
+      "kjvText": "toll, tribute, and custom,",
+      "highlightedWord": "tribute,"
+    },
+    {
+      "reference": "Ezra 4:20",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 20,
+      "hebrewText": "נַהֲרָ֑ה וּמִדָּ֥ה  בְל֛וֹ   וַהֲלָ֖ךְ מִתְיְהֵ֥ב",
+      "kjvText": "and toll, tribute, and custom,",
+      "highlightedWord": "tribute,"
+    },
+    {
+      "reference": "Ezra 7:24",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 24,
+      "hebrewText": "דְנָ֑ה מִנְדָּ֤ה  בְלוֹ֙   וַהֲלָ֔ךְ לָ֥א",
+      "kjvText": "toll, tribute, or custom,",
+      "highlightedWord": "tribute,"
+    }
+  ]
+}

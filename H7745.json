@@ -1,0 +1,44 @@
+{
+  "number": "H7745",
+  "lemma": "שׁוּחָה",
+  "translit": "shuchah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Proverbs 22:14",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 14,
+      "hebrewText": "שׁוּחָ֣ה   עֲ֭מֻקָּה פִּ֣י",
+      "kjvText": "[is] a deep pit: he that is abhorred",
+      "highlightedWord": "pit:"
+    },
+    {
+      "reference": "Proverbs 23:27",
+      "book": "Proverbs",
+      "chapter": 23,
+      "verse": 27,
+      "hebrewText": "כִּֽי־  שׁוּחָ֣ה   עֲמֻקָּ֣ה זוֹנָ֑ה",
+      "kjvText": "[is] a deep ditch; and a strange woman",
+      "highlightedWord": "ditch;"
+    },
+    {
+      "reference": "Jeremiah 2:6",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "בְּאֶ֨רֶץ עֲרָבָ֤ה  וְשׁוּחָה֙   בְּאֶ֙רֶץ֙ צִיָּ֣ה",
+      "kjvText": "of deserts and of pits, through a land",
+      "highlightedWord": "and of pits,"
+    },
+    {
+      "reference": "Jeremiah 18:20",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 20,
+      "hebrewText": "כִּֽי־ כָר֥וּ  שׁוּחָ֖ה   לְנַפְשִׁ֑י זְכֹ֣ר ׀",
+      "kjvText": "for they have digged a pit for my soul.",
+      "highlightedWord": "a pit"
+    }
+  ]
+}

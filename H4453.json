@@ -1,0 +1,26 @@
+{
+  "number": "H4453",
+  "lemma": "הַמֶּלְצַר",
+  "translit": "meltsar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 1:11",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "דָּנִיֵּ֖אל אֶל־  הַמֶּלְצַ֑ר   אֲשֶׁ֤ר מִנָּה֙",
+      "kjvText": "Daniel to Melzar, whom the prince",
+      "highlightedWord": "to Melzar,"
+    },
+    {
+      "reference": "Daniel 1:16",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "וַיְהִ֣י  הַמֶּלְצַ֗ר   נֹשֵׂא֙ אֶת־",
+      "kjvText": "Thus Melzar took away",
+      "highlightedWord": "Thus Melzar"
+    }
+  ]
+}

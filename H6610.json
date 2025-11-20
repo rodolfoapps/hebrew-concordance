@@ -1,0 +1,26 @@
+{
+  "number": "H6610",
+  "lemma": "פִּתְחוֹן",
+  "translit": "pithchon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 16:63",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 63,
+      "hebrewText": "לָּ֥ךְ עוֹד֙  פִּתְח֣וֹן   פֶּ֔ה מִפְּנֵ֖י",
+      "kjvText": "and be confounded, and never open thy mouth",
+      "highlightedWord": "and never open"
+    },
+    {
+      "reference": "Ezekiel 29:21",
+      "book": "Ezekiel",
+      "chapter": 29,
+      "verse": 21,
+      "hebrewText": "וּלְךָ֛ אֶתֵּ֥ן  פִּתְחֽוֹן־   פֶּ֖ה בְּתוֹכָ֑ם",
+      "kjvText": "and I will give thee the opening of the mouth",
+      "highlightedWord": "thee the opening"
+    }
+  ]
+}

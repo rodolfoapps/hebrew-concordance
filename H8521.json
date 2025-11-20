@@ -1,0 +1,26 @@
+{
+  "number": "H8521",
+  "lemma": "תֵּל",
+  "translit": "Tel Charsha",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:59",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 59,
+      "hebrewText": "מֶ֙לַח֙ תֵּ֣ל  חַרְשָׁ֔א   כְּר֥וּב אַדָּ֖ן",
+      "kjvText": "from Telmelah, Telharsa, Cherub,",
+      "highlightedWord": "Telharsa,"
+    },
+    {
+      "reference": "Nehemiah 7:61",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 61,
+      "hebrewText": "מֶ֙לַח֙ תֵּ֣ל  חַרְשָׁ֔א   כְּר֥וּב אַדּ֖וֹן",
+      "kjvText": "[also] from Telmelah, Telharesha, Cherub,",
+      "highlightedWord": "Telharesha,"
+    }
+  ]
+}

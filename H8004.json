@@ -1,0 +1,26 @@
+{
+  "number": "H8004",
+  "lemma": "שָׁלֵם",
+  "translit": "Shalem",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 14:18",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 18,
+      "hebrewText": "צֶ֙דֶק֙ מֶ֣לֶךְ  שָׁלֵ֔ם   הוֹצִ֖יא לֶ֣חֶם",
+      "kjvText": "king of Salem brought forth",
+      "highlightedWord": "of Salem"
+    },
+    {
+      "reference": "Psalm 76:2",
+      "book": "Psalm",
+      "chapter": 76,
+      "verse": 2,
+      "hebrewText": "וַיְהִ֣י  בְשָׁלֵ֣ם   סֻכּ֑וֹ וּמְע֖וֹנָת֣וֹ",
+      "kjvText": "In Salem also is his tabernacle,",
+      "highlightedWord": "In Salem"
+    }
+  ]
+}

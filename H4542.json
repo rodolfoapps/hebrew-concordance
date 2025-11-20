@@ -1,0 +1,44 @@
+{
+  "number": "H4542",
+  "lemma": "מִסְכֵּן",
+  "translit": "misken",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ecclesiastes 4:13",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "ט֛וֹב יֶ֥לֶד  מִסְכֵּ֖ן   וְחָכָ֑ם מִמֶּ֤לֶךְ",
+      "kjvText": "Better [is] a poor and a wise child",
+      "highlightedWord": "[is] a poor"
+    },
+    {
+      "reference": "Ecclesiastes 9:15",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "בָ֗הּ אִ֤ישׁ  מִסְכֵּן֙   חָכָ֔ם וּמִלַּט־",
+      "kjvText": "Now there was found in it a poor wise",
+      "highlightedWord": "in it a poor"
+    },
+    {
+      "reference": "Ecclesiastes 9:15",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "אֶת־ הָאִ֥ישׁ  הַמִּסְכֵּ֖ן   הַהֽוּא׃",
+      "kjvText": "remembered that same poor man.",
+      "highlightedWord": "that same poor"
+    },
+    {
+      "reference": "Ecclesiastes 9:16",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "מִגְּבוּרָ֑ה וְחָכְמַ֤ת  הַמִּסְכֵּן֙   בְּזוּיָ֔ה וּדְבָרָ֖יו",
+      "kjvText": "than strength: nevertheless the poor man's wisdom",
+      "highlightedWord": "nevertheless the poor man's"
+    }
+  ]
+}

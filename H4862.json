@@ -1,0 +1,26 @@
+{
+  "number": "H4862",
+  "lemma": "מִשְׁאֲלֹת",
+  "translit": "mishalah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 20:5",
+      "book": "Psalm",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "יְ֝הוָ֗ה כָּל־  מִשְׁאֲלוֹתֶֽיךָ׃",
+      "kjvText": "the LORD fulfil all thy petitions.",
+      "highlightedWord": "all thy petitions."
+    },
+    {
+      "reference": "Psalm 37:4",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 4,
+      "hebrewText": "וְיִֽתֶּן־ לְ֝ךָ֗  מִשְׁאֲלֹ֥ת   לִבֶּֽךָ׃",
+      "kjvText": "and he shall give thee the desires of thine heart.",
+      "highlightedWord": "thee the desires"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H0484",
+  "lemma": "אַלְמֻגִּים",
+  "translit": "almuggim",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 10:11",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "מֵאֹפִ֜יר עֲצֵ֧י  אַלְמֻגִּ֛ים   הַרְבֵּ֥ה מְאֹ֖ד",
+      "kjvText": "plenty of almug trees,",
+      "highlightedWord": "of almug"
+    },
+    {
+      "reference": "1 Kings 10:12",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "אֶת־ עֲצֵ֨י  הָאַלְמֻגִּ֜ים   מִסְעָ֤ד לְבֵית־",
+      "kjvText": "made of the almug trees",
+      "highlightedWord": "of the almug"
+    },
+    {
+      "reference": "1 Kings 10:12",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "כֵ֞ן עֲצֵ֤י  אַלְמֻגִּים֙   וְלֹ֣א נִרְאָ֔ה",
+      "kjvText": "there came no such almug trees,",
+      "highlightedWord": "no such almug"
+    }
+  ]
+}

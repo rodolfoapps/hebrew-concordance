@@ -1,0 +1,35 @@
+{
+  "number": "H0624",
+  "lemma": "אֲסֻפִּים",
+  "translit": "asoph",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 26:15",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 15,
+      "hebrewText": "וּלְבָנָ֖יו בֵּ֥ית  הָאֲסֻפִּֽים׃",
+      "kjvText": "and to his sons the house of Asuppim.",
+      "highlightedWord": "of Asuppim."
+    },
+    {
+      "reference": "1 Chronicles 26:17",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 17,
+      "hebrewText": "לַיּ֖וֹם אַרְבָּעָ֑ה  וְלָאֲסֻפִּ֖ים   שְׁנַ֥יִם שְׁנָֽיִם׃",
+      "kjvText": "a day, and toward Asuppim two",
+      "highlightedWord": "and toward Asuppim"
+    },
+    {
+      "reference": "Nehemiah 12:25",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 25,
+      "hebrewText": "שֽׁוֹעֲרִים֙ מִשְׁמָ֔ר  בַּאֲסֻפֵּ֖י   הַשְּׁעָרִֽים׃",
+      "kjvText": "the ward at the thresholds of the gates.",
+      "highlightedWord": "at the thresholds"
+    }
+  ]
+}

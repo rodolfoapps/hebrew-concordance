@@ -1,0 +1,386 @@
+{
+  "number": "H0914",
+  "lemma": "בָּדַל",
+  "translit": "badal",
+  "totalOccurrences": 42,
+  "occurrences": [
+    {
+      "reference": "Genesis 1:4",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "כִּי־ ט֑וֹב  וַיַּבְדֵּ֣ל   אֱלֹהִ֔ים בֵּ֥ין",
+      "kjvText": "and God divided the light",
+      "highlightedWord": "divided"
+    },
+    {
+      "reference": "Genesis 1:6",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "הַמָּ֑יִם וִיהִ֣י  מַבְדִּ֔יל   בֵּ֥ין מַ֖יִם",
+      "kjvText": "of the waters, and let it divide the waters",
+      "highlightedWord": "and let it divide"
+    },
+    {
+      "reference": "Genesis 1:7",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "אֶת־ הָרָקִיעַ֒  וַיַּבְדֵּ֗ל   בֵּ֤ין הַמַּ֙יִם֙",
+      "kjvText": "the firmament, and divided the waters",
+      "highlightedWord": "and divided"
+    },
+    {
+      "reference": "Genesis 1:14",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "בִּרְקִ֣יעַ הַשָּׁמַ֔יִם  לְהַבְדִּ֕יל   בֵּ֥ין הַיּ֖וֹם",
+      "kjvText": "of the heaven to divide the day",
+      "highlightedWord": "to divide"
+    },
+    {
+      "reference": "Genesis 1:18",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 18,
+      "hebrewText": "בַּיּ֣וֹם וּבַלַּ֔יְלָה  וּֽלֲהַבְדִּ֔יל   בֵּ֥ין הָא֖וֹר",
+      "kjvText": "and over the night, and to divide the light",
+      "highlightedWord": "and to divide"
+    },
+    {
+      "reference": "Exodus 26:33",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 33,
+      "hebrewText": "אֲר֣וֹן הָעֵד֑וּת  וְהִבְדִּילָ֤ה   הַפָּרֹ֙כֶת֙ לָכֶ֔ם",
+      "kjvText": "and the vail shall divide unto you between the holy",
+      "highlightedWord": "shall divide"
+    },
+    {
+      "reference": "Leviticus 1:17",
+      "book": "Leviticus",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "בִכְנָפָיו֮ לֹ֣א  יַבְדִּיל֒   וְהִקְטִ֨יר אֹת֤וֹ",
+      "kjvText": "it with the wings thereof, [but] shall not divide [it] asunder: and the priest",
+      "highlightedWord": "thereof, [but] shall not divide [it] asunder:"
+    },
+    {
+      "reference": "Leviticus 5:8",
+      "book": "Leviticus",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "עָרְפּ֖וֹ וְלֹ֥א  יַבְדִּֽיל׃",
+      "kjvText": "his neck, but shall not divide [it] asunder:",
+      "highlightedWord": "but shall not divide [it] asunder:"
+    },
+    {
+      "reference": "Leviticus 10:10",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "וּֽלֲהַבְדִּ֔יל   בֵּ֥ין הַקֹּ֖דֶשׁ",
+      "kjvText": "And that ye may put difference between holy",
+      "highlightedWord": "And that ye may put difference"
+    },
+    {
+      "reference": "Leviticus 11:47",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 47,
+      "hebrewText": "לְהַבְדִּ֕יל   בֵּ֥ין הַטָּמֵ֖א",
+      "kjvText": "To make a difference between the unclean",
+      "highlightedWord": "To make a difference"
+    },
+    {
+      "reference": "Leviticus 20:24",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 24,
+      "hebrewText": "אֱלֹֽהֵיכֶ֔ם אֲשֶׁר־  הִבְדַּ֥לְתִּי   אֶתְכֶ֖ם מִן־",
+      "kjvText": "your God, which have separated you from [other] people.",
+      "highlightedWord": "which have separated"
+    },
+    {
+      "reference": "Leviticus 20:25",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 25,
+      "hebrewText": "וְהִבְדַּלְתֶּ֞ם   בֵּֽין־ הַבְּהֵמָ֤ה",
+      "kjvText": "Ye shall therefore put difference between clean",
+      "highlightedWord": "Ye shall therefore put difference"
+    },
+    {
+      "reference": "Leviticus 20:25",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 25,
+      "hebrewText": "הָֽאֲדָמָ֔ה אֲשֶׁר־  הִבְדַּ֥לְתִּי   לָכֶ֖ם לְטַמֵּֽא׃",
+      "kjvText": "on the ground, which I have separated from you as unclean.",
+      "highlightedWord": "which I have separated"
+    },
+    {
+      "reference": "Leviticus 20:26",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 26,
+      "hebrewText": "אֲנִ֣י יְהוָ֑ה  וָאַבְדִּ֥ל   אֶתְכֶ֛ם מִן־",
+      "kjvText": "[am] holy, and have severed you from [other] people,",
+      "highlightedWord": "and have severed"
+    },
+    {
+      "reference": "Numbers 8:14",
+      "book": "Numbers",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "וְהִבְדַּלְתָּ֙   אֶת־ הַלְוִיִּ֔ם",
+      "kjvText": "Thus shalt thou separate the Levites",
+      "highlightedWord": "Thus shalt thou separate"
+    },
+    {
+      "reference": "Numbers 16:9",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 9,
+      "hebrewText": "מִכֶּ֗ם כִּֽי־  הִבְדִּיל֩   אֱלֹהֵ֨י יִשְׂרָאֵ֤ל",
+      "kjvText": "of Israel hath separated you from the congregation",
+      "highlightedWord": "hath separated"
+    },
+    {
+      "reference": "Numbers 16:21",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 21,
+      "hebrewText": "הִבָּ֣דְל֔וּ   מִתּ֖וֹךְ הָעֵדָ֣ה",
+      "kjvText": "Separate yourselves from among",
+      "highlightedWord": "Separate"
+    },
+    {
+      "reference": "Deuteronomy 4:41",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 41,
+      "hebrewText": "אָ֣ז  יַבְדִּ֤יל   מֹשֶׁה֙ שָׁלֹ֣שׁ",
+      "kjvText": "Then Moses severed three",
+      "highlightedWord": "severed"
+    },
+    {
+      "reference": "Deuteronomy 10:8",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "בָּעֵ֣ת הַהִ֗וא  הִבְדִּ֤יל   יְהוָה֙ אֶת־",
+      "kjvText": "the LORD separated the tribe",
+      "highlightedWord": "separated"
+    },
+    {
+      "reference": "Deuteronomy 19:2",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 2,
+      "hebrewText": "שָׁל֥וֹשׁ עָרִ֖ים  תַּבְדִּ֣יל   לָ֑ךְ בְּת֣וֹךְ",
+      "kjvText": "Thou shalt separate three cities",
+      "highlightedWord": "Thou shalt separate"
+    },
+    {
+      "reference": "Deuteronomy 19:7",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 7,
+      "hebrewText": "שָׁלֹ֥שׁ עָרִ֖ים  תַּבְדִּ֥יל   לָֽךְ׃ ס",
+      "kjvText": "thee, saying, Thou shalt separate three",
+      "highlightedWord": "Thou shalt separate"
+    },
+    {
+      "reference": "Deuteronomy 29:21",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 21,
+      "hebrewText": "וְהִבְדִּיל֤וֹ   יְהוָה֙ לְרָעָ֔ה",
+      "kjvText": "And the LORD shall separate him unto evil",
+      "highlightedWord": "shall separate"
+    },
+    {
+      "reference": "1 Kings 8:53",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 53,
+      "hebrewText": "כִּֽי־ אַתָּ֞ה  הִבְדַּלְתָּ֤ם   לְךָ֙ לְֽנַחֲלָ֔ה",
+      "kjvText": "For thou didst separate them from among all the people",
+      "highlightedWord": "For thou didst separate"
+    },
+    {
+      "reference": "1 Chronicles 12:9",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "וּמִן־ הַגָּדִ֡י  נִבְדְּל֣וּ   אֶל־ דָּוִיד֩",
+      "kjvText": "and Aaron was separated, that he should sanctify",
+      "highlightedWord": "was separated,"
+    },
+    {
+      "reference": "1 Chronicles 23:13",
+      "book": "1 Chronicles",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "אַהֲרֹ֣ן וּמֹשֶׁ֑ה  וַיִּבָּדֵ֣ל   אַהֲרֹ֡ן לְֽהַקְדִּישׁוֹ֩",
+      "kjvText": "and Aaron was separated, that he should sanctify",
+      "highlightedWord": "was separated,"
+    },
+    {
+      "reference": "1 Chronicles 25:1",
+      "book": "1 Chronicles",
+      "chapter": 25,
+      "verse": 1,
+      "hebrewText": "וַיַּבְדֵּ֣ל   דָּוִיד֩ וְשָׂרֵ֨י",
+      "kjvText": "of the host separated to the service",
+      "highlightedWord": "separated"
+    },
+    {
+      "reference": "2 Chronicles 25:10",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 10,
+      "hebrewText": "וַיַּבְדִּילֵ֣ם   אֲמַצְיָ֗הוּ לְהַגְּדוּד֙",
+      "kjvText": "Then Amaziah separated them, [to wit], the army",
+      "highlightedWord": "separated"
+    },
+    {
+      "reference": "Ezra 6:21",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 21,
+      "hebrewText": "מֵֽהַגּוֹלָ֔ה וְכֹ֗ל  הַנִּבְדָּ֛ל   מִטֻּמְאַ֥ת גּוֹיֵֽ־",
+      "kjvText": "out of captivity, and all such as had separated themselves unto them from the filthiness",
+      "highlightedWord": "and all such as had separated"
+    },
+    {
+      "reference": "Ezra 8:24",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 24,
+      "hebrewText": "וָאַבְדִּ֛ילָה   מִשָּׂרֵ֥י הַכֹּהֲנִ֖ים",
+      "kjvText": "Then I separated twelve of the chief",
+      "highlightedWord": "Then I separated"
+    },
+    {
+      "reference": "Ezra 9:1",
+      "book": "Ezra",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "לֵאמֹ֔ר לֹֽא־  נִבְדְּל֞וּ   הָעָ֤ם יִשְׂרָאֵל֙",
+      "kjvText": "and the Levites, have not separated themselves from the people",
+      "highlightedWord": "have not separated"
+    },
+    {
+      "reference": "Ezra 10:8",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "רְכוּשׁ֑וֹ וְה֥וּא  יִבָּדֵ֖ל   מִקְּהַ֥ל הַגּוֹלָֽה׃",
+      "kjvText": "should be forfeited, and himself separated from the congregation",
+      "highlightedWord": "and himself separated"
+    },
+    {
+      "reference": "Ezra 10:11",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "וַעֲשׂ֣וּ רְצוֹנ֑וֹ  וְהִבָּֽדְלוּ֙   מֵעַמֵּ֣י הָאָ֔רֶץ",
+      "kjvText": "his pleasure: and separate yourselves from the people",
+      "highlightedWord": "and separate"
+    },
+    {
+      "reference": "Ezra 10:16",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "בְּנֵ֣י הַגּוֹלָה֒  וַיִּבָּדְלוּ֩   עֶזְרָ֨א הַכֹּהֵ֜ן",
+      "kjvText": "and all of them by [their] names, were separated, and sat down",
+      "highlightedWord": "were separated,"
+    },
+    {
+      "reference": "Nehemiah 9:2",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "וַיִּבָּֽדְלוּ֙   זֶ֣רַע יִשְׂרָאֵ֔ל",
+      "kjvText": "of Israel separated themselves from all strangers,",
+      "highlightedWord": "separated"
+    },
+    {
+      "reference": "Nehemiah 10:28",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 28,
+      "hebrewText": "הַנְּתִינִ֗ים וְֽכָל־  הַנִּבְדָּ֞ל   מֵעַמֵּ֤י הָאֲרָצוֹת֙",
+      "kjvText": "the Nethinims, and all they that had separated themselves from the people",
+      "highlightedWord": "and all they that had separated"
+    },
+    {
+      "reference": "Nehemiah 13:3",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "אֶת־ הַתּוֹרָ֑ה  וַיַּבְדִּ֥ילוּ   כָל־ עֵ֖רֶב",
+      "kjvText": "the law, that they separated from Israel",
+      "highlightedWord": "that they separated"
+    },
+    {
+      "reference": "Isaiah 56:3",
+      "book": "Isaiah",
+      "chapter": 56,
+      "verse": 3,
+      "hebrewText": "יְהוָה֙ לֵאמֹ֔ר  הַבְדֵּ֧ל   יַבְדִּילַ֛נִי יְהוָ֖ה",
+      "kjvText": "The LORD hath utterly separated",
+      "highlightedWord": "hath utterly"
+    },
+    {
+      "reference": "Isaiah 56:3",
+      "book": "Isaiah",
+      "chapter": 56,
+      "verse": 3,
+      "hebrewText": "לֵאמֹ֔ר הַבְדֵּ֧ל  יַבְדִּילַ֛נִי   יְהוָ֖ה מֵעַ֣ל",
+      "kjvText": "hath utterly separated me from his people:",
+      "highlightedWord": "separated"
+    },
+    {
+      "reference": "Isaiah 59:2",
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 2,
+      "hebrewText": "עֲוֹנֹֽתֵיכֶם֙ הָי֣וּ  מַבְדִּלִ֔ים   בֵּינֵכֶ֕ם לְבֵ֖ין",
+      "kjvText": "But your iniquities have separated between",
+      "highlightedWord": "have separated"
+    },
+    {
+      "reference": "Ezekiel 22:26",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 26,
+      "hebrewText": "לְחֹל֙ לֹ֣א  הִבְדִּ֔ילוּ   וּבֵין־ הַטָּמֵ֥א",
+      "kjvText": "mine holy things: they have put no difference between the holy",
+      "highlightedWord": "they have put no difference"
+    },
+    {
+      "reference": "Ezekiel 39:14",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 14,
+      "hebrewText": "וְאַנְשֵׁ֨י תָמִ֤יד  יַבְדִּ֙ילוּ֙   עֹבְרִ֣ים בָּאָ֔רֶץ",
+      "kjvText": "And they shall sever out men",
+      "highlightedWord": "And they shall sever out"
+    },
+    {
+      "reference": "Ezekiel 42:20",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 20,
+      "hebrewText": "חֲמֵ֣שׁ מֵא֑וֹת  לְהַבְדִּ֕יל   בֵּ֥ין הַקֹּ֖דֶשׁ",
+      "kjvText": "broad, to make a separation between the sanctuary",
+      "highlightedWord": "to make a separation"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H7367",
+  "lemma": "רַחְצָה",
+  "translit": "rachtsah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Songs 4:2",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "שֶׁעָל֖וּ מִן־  הָרַחְצָ֑ה   שֶׁכֻּלָּם֙ מַתְאִימ֔וֹת",
+      "kjvText": "which came up from the washing; whereof every one bear twins,",
+      "highlightedWord": "from the washing;"
+    },
+    {
+      "reference": "Songs 6:6",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "שֶׁעָל֖וּ מִן־  הָרַחְצָ֑ה   שֶׁכֻּלָּם֙ מַתְאִימ֔וֹת",
+      "kjvText": "which go up from the washing, whereof every one beareth twins,",
+      "highlightedWord": "from the washing,"
+    }
+  ]
+}

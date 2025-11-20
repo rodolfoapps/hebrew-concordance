@@ -1,0 +1,26 @@
+{
+  "number": "H4651",
+  "lemma": "מַפַּל",
+  "translit": "mappal",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 41:23",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 23,
+      "hebrewText": "מַפְּלֵ֣י   בְשָׂר֣וֹ דָבֵ֑קוּ",
+      "kjvText": "The flakes of his flesh",
+      "highlightedWord": "The flakes"
+    },
+    {
+      "reference": "Amos 8:6",
+      "book": "Amos",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "בַּעֲב֣וּר נַעֲלָ֑יִם  וּמַפַּ֥ל   בַּ֖ר נַשְׁבִּֽיר׃",
+      "kjvText": "[yea], and sell the refuse of the wheat?",
+      "highlightedWord": "the refuse"
+    }
+  ]
+}

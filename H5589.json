@@ -1,0 +1,26 @@
+{
+  "number": "H5589",
+  "lemma": "סְעַפּוֹת",
+  "translit": "c'appah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 31:6",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 6,
+      "hebrewText": "בִּסְעַפֹּתָ֤יו   קִֽנְנוּ֙ כָּל־",
+      "kjvText": "made their nests in his boughs, and under his branches",
+      "highlightedWord": "in his boughs,"
+    },
+    {
+      "reference": "Ezekiel 31:8",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 8,
+      "hebrewText": "דָמוּ֙ אֶל־  סְעַפֹּתָ֔יו   וְעַרְמֹנִ֥ים לֹֽא־",
+      "kjvText": "were not like his boughs, and the chesnut trees",
+      "highlightedWord": "his boughs,"
+    }
+  ]
+}

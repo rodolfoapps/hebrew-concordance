@@ -1,0 +1,2708 @@
+{
+  "number": "H0430",
+  "lemma": "אֱלֹהִים",
+  "translit": "elohim",
+  "totalOccurrences": 2598,
+  "occurrences": [
+    {
+      "reference": "Genesis 1:1",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "בְּרֵאשִׁ֖ית בָּרָ֣א  אֱלֹהִ֑ים   אֵ֥ת הַשָּׁמַ֖יִם",
+      "kjvText": "In the beginningGod created the heaven",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 1:2",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "תְה֑וֹם וְר֣וּחַ  אֱלֹהִ֔ים   מְרַחֶ֖פֶת עַל־",
+      "kjvText": "And the Spirit of God moved",
+      "highlightedWord": "of God"
+    },
+    {
+      "reference": "Genesis 1:3",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "וַיֹּ֥אמֶר  אֱלֹהִ֖ים   יְהִ֣י א֑וֹר",
+      "kjvText": "And God said, Let there be",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:4",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "וַיַּ֧רְא  אֱלֹהִ֛ים   אֶת־ הָא֖וֹר",
+      "kjvText": "And God saw the light,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:4",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "ט֑וֹב וַיַּבְדֵּ֣ל  אֱלֹהִ֔ים   בֵּ֥ין הָא֖וֹר",
+      "kjvText": "[it was] good: and God divided",
+      "highlightedWord": "and God"
+    },
+    {
+      "reference": "Genesis 1:5",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "וַיִּקְרָ֨א  אֱלֹהִ֤ים ׀   לָאוֹר֙ י֔וֹם",
+      "kjvText": "And God called the light",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:6",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "וַיֹּ֣אמֶר  אֱלֹהִ֔ים   יְהִ֥י רָקִ֖יעַ",
+      "kjvText": "And God said, Let there be a firmament",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:7",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "וַיַּ֣עַשׂ  אֱלֹהִים֮   אֶת־ הָרָקִיעַ֒",
+      "kjvText": "And God made the firmament,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:8",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "וַיִּקְרָ֧א  אֱלֹהִ֛ים   לָֽרָקִ֖יעַ שָׁמָ֑יִם",
+      "kjvText": "And God called the firmament",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:9",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "וַיֹּ֣אמֶר  אֱלֹהִ֗ים   יִקָּו֨וּ הַמַּ֜יִם",
+      "kjvText": "And God said, Let the waters",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:10",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "וַיִּקְרָ֨א  אֱלֹהִ֤ים ׀   לַיַּבָּשָׁה֙ אֶ֔רֶץ",
+      "kjvText": "And God called the dry",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:10",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "יַמִּ֑ים וַיַּ֥רְא  אֱלֹהִ֖ים   כִּי־ טֽוֹב׃",
+      "kjvText": "he Seas: and God saw",
+      "highlightedWord": "and God"
+    },
+    {
+      "reference": "Genesis 1:11",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "וַיֹּ֣אמֶר  אֱלֹהִ֗ים   תַּֽדְשֵׁ֤א הָאָ֙רֶץ֙",
+      "kjvText": "And God said, Let the earth",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:12",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "לְמִינֵ֑הוּ וַיַּ֥רְא  אֱלֹהִ֖ים   כִּי־ טֽוֹב׃",
+      "kjvText": "[was] in itself, after his kind: and God saw",
+      "highlightedWord": "and God"
+    },
+    {
+      "reference": "Genesis 1:14",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "וַיֹּ֣אמֶר  אֱלֹהִ֗ים   יְהִ֤י מְאֹרֹת֙",
+      "kjvText": "And God said, Let there be lights",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:16",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "וַיַּ֣עַשׂ  אֱלֹהִ֔ים   אֶת־ שְׁנֵ֥י",
+      "kjvText": "And God made two",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:17",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "וַיִּתֵּ֥ן אֹתָ֛ם  אֱלֹהִ֖ים   בִּרְקִ֣יעַ הַשָּׁמָ֑יִם",
+      "kjvText": "And God set them in the firmament",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:18",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 18,
+      "hebrewText": "הַחֹ֑שֶׁךְ וַיַּ֥רְא  אֱלֹהִ֖ים   כִּי־ טֽוֹב׃",
+      "kjvText": "from the darkness: and God saw",
+      "highlightedWord": "and God"
+    },
+    {
+      "reference": "Genesis 1:20",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 20,
+      "hebrewText": "וַיֹּ֣אמֶר  אֱלֹהִ֔ים   יִשְׁרְצ֣וּ הַמַּ֔יִם",
+      "kjvText": "And God said, Let the waters",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:21",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 21,
+      "hebrewText": "וַיִּבְרָ֣א  אֱלֹהִ֔ים   אֶת־ הַתַּנִּינִ֖ם",
+      "kjvText": "And God created great",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:21",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 21,
+      "hebrewText": "לְמִינֵ֔הוּ וַיַּ֥רְא  אֱלֹהִ֖ים   כִּי־ טֽוֹב׃",
+      "kjvText": "after his kind: and God saw",
+      "highlightedWord": "and God"
+    },
+    {
+      "reference": "Genesis 1:22",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 22,
+      "hebrewText": "וַיְבָ֧רֶךְ אֹתָ֛ם  אֱלֹהִ֖ים   לֵאמֹ֑ר פְּר֣וּ",
+      "kjvText": "And God blessed them, saying,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:24",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 24,
+      "hebrewText": "וַיֹּ֣אמֶר  אֱלֹהִ֗ים   תּוֹצֵ֨א הָאָ֜רֶץ",
+      "kjvText": "And God said, Let the earth",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:25",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 25,
+      "hebrewText": "וַיַּ֣עַשׂ  אֱלֹהִים֩   אֶת־ חַיַּ֨ת",
+      "kjvText": "And God made the beast",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:25",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 25,
+      "hebrewText": "לְמִינֵ֑הוּ וַיַּ֥רְא  אֱלֹהִ֖ים   כִּי־ טֽוֹב׃",
+      "kjvText": "after his kind: and God saw",
+      "highlightedWord": "and God"
+    },
+    {
+      "reference": "Genesis 1:26",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 26,
+      "hebrewText": "וַיֹּ֣אמֶר  אֱלֹהִ֔ים   נַֽעֲשֶׂ֥ה אָדָ֛ם",
+      "kjvText": "And God said, Let us make",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:27",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 27,
+      "hebrewText": "וַיִּבְרָ֨א  אֱלֹהִ֤ים ׀   אֶת־ הָֽאָדָם֙",
+      "kjvText": "So God created man",
+      "highlightedWord": "So God"
+    },
+    {
+      "reference": "Genesis 1:27",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 27,
+      "hebrewText": "בְּצַלְמ֔וֹ בְּצֶ֥לֶם  אֱלֹהִ֖ים   בָּרָ֣א אֹת֑וֹ",
+      "kjvText": "in the image of God created",
+      "highlightedWord": "of God"
+    },
+    {
+      "reference": "Genesis 1:28",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 28,
+      "hebrewText": "וַיְבָ֣רֶךְ אֹתָם֮  אֱלֹהִים֒   וַיֹּ֨אמֶר לָהֶ֜ם",
+      "kjvText": "And God blessed them, and God",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:28",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 28,
+      "hebrewText": "וַיֹּ֨אמֶר לָהֶ֜ם  אֱלֹהִ֗ים   פְּר֥וּ וּרְב֛וּ",
+      "kjvText": "blessed them, and God said",
+      "highlightedWord": "them, and God"
+    },
+    {
+      "reference": "Genesis 1:29",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 29,
+      "hebrewText": "וַיֹּ֣אמֶר  אֱלֹהִ֗ים   הִנֵּה֩ נָתַ֨תִּי",
+      "kjvText": "And God said, Behold,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 1:31",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 31,
+      "hebrewText": "וַיַּ֤רְא  אֱלֹהִים֙   אֶת־ כָּל־",
+      "kjvText": "And God saw every thing that",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 2:2",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "וַיְכַ֤ל  אֱלֹהִים֙   בַּיּ֣וֹם הַשְּׁבִיעִ֔י",
+      "kjvText": "day God ended",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 2:3",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "וַיְבָ֤רֶךְ  אֱלֹהִים֙   אֶת־ י֣וֹם",
+      "kjvText": "And God blessed the seventh",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 2:3",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "אֲשֶׁר־ בָּרָ֥א  אֱלֹהִ֖ים   לַעֲשֽׂוֹת׃ פ",
+      "kjvText": "from all his work which God created",
+      "highlightedWord": "which God"
+    },
+    {
+      "reference": "Genesis 2:4",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "עֲשׂ֛וֹת יְהוָ֥ה  אֱלֹהִ֖ים   אֶ֥רֶץ וְשָׁמָֽיִם׃",
+      "kjvText": "that the LORD God made",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 2:5",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "הִמְטִ֜יר יְהוָ֤ה  אֱלֹהִים֙   עַל־ הָאָ֔רֶץ",
+      "kjvText": "the LORD God had not",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 2:7",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "וַיִּיצֶר֩ יְהוָ֨ה  אֱלֹהִ֜ים   אֶת־ הָֽאָדָ֗ם",
+      "kjvText": "And the LORD God formed man",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 2:8",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "וַיִּטַּ֞ע יְהוָ֧ה  אֱלֹהִ֛ים   גַּן־ בְעֵ֖דֶן",
+      "kjvText": "And the LORD God planted a garden",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 2:9",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "וַיַּצְמַ֞ח יְהוָ֤ה  אֱלֹהִים֙   מִן־ הָ֣אֲדָמָ֔ה",
+      "kjvText": "made the LORD God to grow every tree",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 2:15",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "וַיִּקַּ֛ח יְהוָ֥ה  אֱלֹהִ֖ים   אֶת־ הָֽאָדָ֑ם",
+      "kjvText": "And the LORD God took the man,",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 2:16",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "וַיְצַו֙ יְהוָ֣ה  אֱלֹהִ֔ים   עַל־ הָֽאָדָ֖ם",
+      "kjvText": "it.And the LORD God commanded the man,",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 2:18",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "וַיֹּ֙אמֶר֙ יְהוָ֣ה  אֱלֹהִ֔ים   לֹא־ ט֛וֹב",
+      "kjvText": "And the LORD God said,",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 2:19",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "וַיִּצֶר֩ יְהוָ֨ה  אֱלֹהִ֜ים   מִן־ הָֽאֲדָמָ֗ה",
+      "kjvText": "the LORD God formed",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 2:21",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "וַיַּפֵּל֩ יְהוָ֨ה  אֱלֹהִ֧ים ׀   תַּרְדֵּמָ֛ה עַל־",
+      "kjvText": "And the LORD God caused",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 2:22",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 22,
+      "hebrewText": "וַיִּבֶן֩ יְהוָ֨ה  אֱלֹהִ֧ים ׀   אֶֽת־ הַצֵּלָ֛ע",
+      "kjvText": "which the LORD God had taken",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 3:1",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "עָשָׂ֖ה יְהוָ֣ה  אֱלֹהִ֑ים   וַיֹּ֙אמֶר֙ אֶל־",
+      "kjvText": "which the LORD God had made.",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 3:1",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "כִּֽי־ אָמַ֣ר  אֱלֹהִ֔ים   לֹ֣א תֹֽאכְל֔וּ",
+      "kjvText": "Yea, hath God said,",
+      "highlightedWord": "hath God"
+    },
+    {
+      "reference": "Genesis 3:3",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "הַגָּן֒ אָמַ֣ר  אֱלֹהִ֗ים   לֹ֤א תֹֽאכְלוּ֙",
+      "kjvText": "of the garden, God hath said,",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 3:5",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "כִּ֚י יֹדֵ֣עַ  אֱלֹהִ֔ים   כִּ֗י בְּיוֹם֙",
+      "kjvText": "For God doth know that in the day",
+      "highlightedWord": "For God"
+    },
+    {
+      "reference": "Genesis 3:5",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "עֵֽינֵיכֶ֑ם וִהְיִיתֶם֙  כֵּֽאלֹהִ֔ים   יֹדְעֵ֖י ט֥וֹב",
+      "kjvText": "shall be opened, and ye shall be as gods, knowing",
+      "highlightedWord": "and ye shall be as gods,"
+    },
+    {
+      "reference": "Genesis 3:8",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "ק֨וֹל יְהוָ֧ה  אֱלֹהִ֛ים   מִתְהַלֵּ֥ךְ בַּגָּ֖ן",
+      "kjvText": "of the LORD God walking",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 3:8",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "מִפְּנֵי֙ יְהוָ֣ה  אֱלֹהִ֔ים   בְּת֖וֹךְ עֵ֥ץ",
+      "kjvText": "of the LORD God amongst",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 3:9",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "וַיִּקְרָ֛א יְהוָ֥ה  אֱלֹהִ֖ים   אֶל־ הָֽאָדָ֑ם",
+      "kjvText": "And the LORD God called unto Adam,",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 3:13",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "וַיֹּ֨אמֶר יְהוָ֧ה  אֱלֹהִ֛ים   לָאִשָּׁ֖ה מַה־",
+      "kjvText": "And the LORD God said unto the woman,",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 3:14",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "וַיֹּאמֶר֩ יְהֹוָ֨ה  אֱלֹהִ֥ים ׀   אֶֽל־ הַנָּחָשׁ֮",
+      "kjvText": "And the LORD God said",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 3:21",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 21,
+      "hebrewText": "וַיַּעַשׂ֩ יְהוָ֨ה  אֱלֹהִ֜ים   לְאָדָ֧ם וּלְאִשְׁתּ֛וֹ",
+      "kjvText": "did the LORD God make",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 3:22",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 22,
+      "hebrewText": "וַיֹּ֣אמֶר ׀ יְהוָ֣ה  אֱלֹהִ֗ים   הֵ֤ן הָֽאָדָם֙",
+      "kjvText": "And the LORD God said, Behold,",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 3:23",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 23,
+      "hebrewText": "וַֽיְשַׁלְּחֵ֛הוּ יְהוָ֥ה  אֱלֹהִ֖ים   מִגַּן־ עֵ֑דֶן",
+      "kjvText": "Therefore the LORD God sent him forth",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 4:25",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 25,
+      "hebrewText": "שָֽׁת־ לִ֤י  אֱלֹהִים֙   זֶ֣רַע אַחֵ֔ר",
+      "kjvText": "Seth: For God, [said she], hath appointed",
+      "highlightedWord": "For God,"
+    },
+    {
+      "reference": "Genesis 5:1",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "בְּי֗וֹם בְּרֹ֤א  אֱלֹהִים֙   אָדָ֔ם בִּדְמ֥וּת",
+      "kjvText": "In the day that God created",
+      "highlightedWord": "that God"
+    },
+    {
+      "reference": "Genesis 5:1",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "אָדָ֔ם בִּדְמ֥וּת  אֱלֹהִ֖ים   עָשָׂ֥ה אֹתֽוֹ׃",
+      "kjvText": "in the likeness of God made",
+      "highlightedWord": "of God"
+    },
+    {
+      "reference": "Genesis 5:22",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 22,
+      "hebrewText": "חֲנ֜וֹךְ אֶת־  הָֽאֱלֹהִ֗ים   אַֽחֲרֵי֙ הוֹלִיד֣וֹ",
+      "kjvText": "walked with God after he begat",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 5:24",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 24,
+      "hebrewText": "חֲנ֖וֹךְ אֶת־  הָֽאֱלֹהִ֑ים   וְאֵינֶ֕נּוּ כִּֽי־",
+      "kjvText": "walked with God: and he [was] not; for God",
+      "highlightedWord": "with God:"
+    },
+    {
+      "reference": "Genesis 5:24",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 24,
+      "hebrewText": "לָקַ֥ח אֹת֖וֹ  אֱלֹהִֽים׃   פ",
+      "kjvText": "with God: and he [was] not; for God took",
+      "highlightedWord": "and he [was] not; for God"
+    },
+    {
+      "reference": "Genesis 6:2",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "וַיִּרְא֤וּ בְנֵי־  הָֽאֱלֹהִים֙   אֶת־ בְּנ֣וֹת",
+      "kjvText": "That the sons of God saw",
+      "highlightedWord": "of God"
+    },
+    {
+      "reference": "Genesis 6:4",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "יָבֹ֜אוּ בְּנֵ֤י  הָֽאֱלֹהִים֙   אֶל־ בְּנ֣וֹת",
+      "kjvText": "the sons of God came in",
+      "highlightedWord": "of God"
+    },
+    {
+      "reference": "Genesis 6:9",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "בְּדֹֽרֹתָ֑יו אֶת־  הָֽאֱלֹהִ֖ים   הִֽתְהַלֶּךְ־ נֹֽחַ׃",
+      "kjvText": "[and] Noah walked with God.",
+      "highlightedWord": "with God."
+    },
+    {
+      "reference": "Genesis 6:11",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "הָאָ֖רֶץ לִפְנֵ֣י  הָֽאֱלֹהִ֑ים   וַתִּמָּלֵ֥א הָאָ֖רֶץ",
+      "kjvText": "before God, and the earth",
+      "highlightedWord": "God,"
+    },
+    {
+      "reference": "Genesis 6:12",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "וַיַּ֧רְא  אֱלֹהִ֛ים   אֶת־ הָאָ֖רֶץ",
+      "kjvText": "And God looked upon the earth,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 6:13",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "וַיֹּ֨אמֶר  אֱלֹהִ֜ים   לְנֹ֗חַ קֵ֤ץ",
+      "kjvText": "And God said unto Noah,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 6:22",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 22,
+      "hebrewText": "צִוָּ֥ה אֹת֛וֹ  אֱלֹהִ֖ים   כֵּ֥ן עָשָֽׂה׃",
+      "kjvText": "Noah; according to all that God commanded",
+      "highlightedWord": "according to all that God"
+    },
+    {
+      "reference": "Genesis 7:9",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "כַּֽאֲשֶׁ֛ר צִוָּ֥ה  אֱלֹהִ֖ים   אֶת־ נֹֽחַ׃",
+      "kjvText": "as God had commanded",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 7:16",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "צִוָּ֥ה אֹת֖וֹ  אֱלֹהִ֑ים   וַיִּסְגֹּ֥ר יְהוָ֖ה",
+      "kjvText": "of all flesh, as God had commanded",
+      "highlightedWord": "as God"
+    },
+    {
+      "reference": "Genesis 8:1",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 1,
+      "hebrewText": "וַיִּזְכֹּ֤ר  אֱלֹהִים֙   אֶת־ נֹ֔חַ",
+      "kjvText": "And God remembered Noah,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 8:1",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 1,
+      "hebrewText": "בַּתֵּבָ֑ה וַיַּעֲבֵ֨ר  אֱלֹהִ֥ים   ר֙וּחַ֙ עַל־",
+      "kjvText": "that [was] with him in the ark: and God made",
+      "highlightedWord": "and God"
+    },
+    {
+      "reference": "Genesis 8:15",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "וַיְדַבֵּ֥ר  אֱלֹהִ֖ים   אֶל־ נֹ֥חַ",
+      "kjvText": "And God spake unto Noah,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 9:1",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "וַיְבָ֣רֶךְ  אֱלֹהִ֔ים   אֶת־ נֹ֖חַ",
+      "kjvText": "And God blessed Noah",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 9:6",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 6,
+      "hebrewText": "כִּ֚י בְּצֶ֣לֶם  אֱלֹהִ֔ים   עָשָׂ֖ה אֶת־",
+      "kjvText": "for in the image of God made",
+      "highlightedWord": "of God"
+    },
+    {
+      "reference": "Genesis 9:8",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "וַיֹּ֤אמֶר  אֱלֹהִים֙   אֶל־ נֹ֔חַ",
+      "kjvText": "And God spake unto Noah,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 9:12",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 12,
+      "hebrewText": "וַיֹּ֣אמֶר  אֱלֹהִ֗ים   זֹ֤את אֽוֹת־",
+      "kjvText": "And God said, This [is] the token",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 9:16",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "עוֹלָ֔ם בֵּ֣ין  אֱלֹהִ֔ים   וּבֵין֙ כָּל־",
+      "kjvText": "covenant between God and every living",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 9:17",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "וַיֹּ֥אמֶר  אֱלֹהִ֖ים   אֶל־ נֹ֑חַ",
+      "kjvText": "And God said unto Noah,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 9:26",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 26,
+      "hebrewText": "בָּר֥וּךְ יְהֹוָ֖ה  אֱלֹ֣הֵי   שֵׁ֑ם וִיהִ֥י",
+      "kjvText": "[be] the LORD God of Shem;",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 9:27",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 27,
+      "hebrewText": "יַ֤פְתְּ  אֱלֹהִים֙   לְיֶ֔פֶת וְיִשְׁכֹּ֖ן",
+      "kjvText": "God shall enlarge Japheth,",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 17:3",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 3,
+      "hebrewText": "וַיְדַבֵּ֥ר אִתּ֛וֹ  אֱלֹהִ֖ים   לֵאמֹֽר׃",
+      "kjvText": "on his face: and God talked",
+      "highlightedWord": "and God"
+    },
+    {
+      "reference": "Genesis 17:7",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "לִהְי֤וֹת לְךָ֙  לֵֽאלֹהִ֔ים   וּֽלְזַרְעֲךָ֖ אַחֲרֶֽיךָ׃",
+      "kjvText": "covenant, to be a God unto thee, and to thy seed",
+      "highlightedWord": "to be a God"
+    },
+    {
+      "reference": "Genesis 17:8",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 8,
+      "hebrewText": "וְהָיִ֥יתִי לָהֶ֖ם  לֵאלֹהִֽים׃",
+      "kjvText": "possession; and I will be their God.",
+      "highlightedWord": "and I will be their God."
+    },
+    {
+      "reference": "Genesis 17:9",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 9,
+      "hebrewText": "וַיֹּ֤אמֶר  אֱלֹהִים֙   אֶל־ אַבְרָהָ֔ם",
+      "kjvText": "And God said unto Abraham,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 17:15",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 15,
+      "hebrewText": "וַיֹּ֤אמֶר  אֱלֹהִים֙   אֶל־ אַבְרָהָ֔ם",
+      "kjvText": "And God said unto Abraham,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 17:18",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 18,
+      "hebrewText": "אַבְרָהָ֖ם אֶל־  הָֽאֱלֹהִ֑ים   ל֥וּ יִשְׁמָעֵ֖אל",
+      "kjvText": "said unto God, O that",
+      "highlightedWord": "unto God,"
+    },
+    {
+      "reference": "Genesis 17:19",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 19,
+      "hebrewText": "וַיֹּ֣אמֶר  אֱלֹהִ֗ים   אֲבָל֙ שָׂרָ֣ה",
+      "kjvText": "And God said, Sarah",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 17:22",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 22,
+      "hebrewText": "אִתּ֑וֹ וַיַּ֣עַל  אֱלֹהִ֔ים   מֵעַ֖ל אַבְרָהָֽם׃",
+      "kjvText": "talking with him, and God went up",
+      "highlightedWord": "with him, and God"
+    },
+    {
+      "reference": "Genesis 17:23",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 23,
+      "hebrewText": "דִּבֶּ֥ר אִתּ֖וֹ  אֱלֹהִֽים׃",
+      "kjvText": "day, as God had said",
+      "highlightedWord": "as God"
+    },
+    {
+      "reference": "Genesis 19:29",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 29,
+      "hebrewText": "וַיְהִ֗י בְּשַׁחֵ֤ת  אֱלֹהִים֙   אֶת־ עָרֵ֣י",
+      "kjvText": "And it came to pass, when God destroyed",
+      "highlightedWord": "And it came to pass, when God"
+    },
+    {
+      "reference": "Genesis 19:29",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 29,
+      "hebrewText": "הַכִּכָּ֔ר וַיִּזְכֹּ֥ר  אֱלֹהִ֖ים   אֶת־ אַבְרָהָ֑ם",
+      "kjvText": "of the plain, that God remembered",
+      "highlightedWord": "that God"
+    },
+    {
+      "reference": "Genesis 20:3",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 3,
+      "hebrewText": "וַיָּבֹ֧א  אֱלֹהִ֛ים   אֶל־ אֲבִימֶ֖לֶךְ",
+      "kjvText": "But God came to Abimelech",
+      "highlightedWord": "But God"
+    },
+    {
+      "reference": "Genesis 20:6",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 6,
+      "hebrewText": "וַיֹּאמֶר֩ אֵלָ֨יו  הָֽאֱלֹהִ֜ים   בַּחֲלֹ֗ם גַּ֣ם",
+      "kjvText": "And God said unto him in a dream,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 20:11",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 11,
+      "hebrewText": "אֵין־ יִרְאַ֣ת  אֱלֹהִ֔ים   בַּמָּק֖וֹם הַזֶּ֑ה",
+      "kjvText": "the fear of God [is] not in this place;",
+      "highlightedWord": "of God"
+    },
+    {
+      "reference": "Genesis 20:13",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 13,
+      "hebrewText": "הִתְע֣וּ אֹתִ֗י  אֱלֹהִים֮   מִבֵּ֣ית אָבִי֒",
+      "kjvText": "And it came to pass, when God caused me to wander",
+      "highlightedWord": "And it came to pass, when God"
+    },
+    {
+      "reference": "Genesis 20:17",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 17,
+      "hebrewText": "אַבְרָהָ֖ם אֶל־  הָאֱלֹהִ֑ים   וַיִּרְפָּ֨א אֱלֹהִ֜ים",
+      "kjvText": "prayed unto God: and God",
+      "highlightedWord": "unto God:"
+    },
+    {
+      "reference": "Genesis 20:17",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 17,
+      "hebrewText": "הָאֱלֹהִ֑ים וַיִּרְפָּ֨א  אֱלֹהִ֜ים   אֶת־ אֲבִימֶ֧לֶךְ",
+      "kjvText": "unto God: and God healed",
+      "highlightedWord": "and God"
+    },
+    {
+      "reference": "Genesis 21:2",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 2,
+      "hebrewText": "דִּבֶּ֥ר אֹת֖וֹ  אֱלֹהִֽים׃",
+      "kjvText": "at the set time of which God had spoken",
+      "highlightedWord": "of which God"
+    },
+    {
+      "reference": "Genesis 21:4",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 4,
+      "hebrewText": "צִוָּ֥ה אֹת֖וֹ  אֱלֹהִֽים׃",
+      "kjvText": "days old, as God had commanded him.",
+      "highlightedWord": "as God"
+    },
+    {
+      "reference": "Genesis 21:6",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 6,
+      "hebrewText": "עָ֥שָׂה לִ֖י  אֱלֹהִ֑ים   כָּל־ הַשֹּׁמֵ֖עַ",
+      "kjvText": "said, God hath made",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 21:12",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 12,
+      "hebrewText": "וַיֹּ֨אמֶר  אֱלֹהִ֜ים   אֶל־ אַבְרָהָ֗ם",
+      "kjvText": "And God said unto Abraham,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 21:17",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 17,
+      "hebrewText": "וַיִּשְׁמַ֣ע  אֱלֹהִים֮   אֶת־ ק֣וֹל",
+      "kjvText": "And God heard the voice",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 21:17",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 17,
+      "hebrewText": "וַיִּקְרָא֩ מַלְאַ֨ךְ  אֱלֹהִ֤ים ׀   אֶל־ הָגָר֙",
+      "kjvText": "and the angel of God called",
+      "highlightedWord": "of God"
+    },
+    {
+      "reference": "Genesis 21:17",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 17,
+      "hebrewText": "כִּֽי־ שָׁמַ֧ע  אֱלֹהִ֛ים   אֶל־ ק֥וֹל",
+      "kjvText": "fear not; for God hath heard",
+      "highlightedWord": "not; for God"
+    },
+    {
+      "reference": "Genesis 21:19",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 19,
+      "hebrewText": "וַיִּפְקַ֤ח  אֱלֹהִים֙   אֶת־ עֵינֶ֔יהָ",
+      "kjvText": "And God opened her eyes,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 21:20",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 20,
+      "hebrewText": "וַיְהִ֧י  אֱלֹהִ֛ים   אֶת־ הַנַּ֖עַר",
+      "kjvText": "And God was with the lad; and he grew,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 21:22",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 22,
+      "hebrewText": "אַבְרָהָ֖ם לֵאמֹ֑ר  אֱלֹהִ֣ים   עִמְּךָ֔ בְּכֹ֥ל",
+      "kjvText": "saying, God [is] with thee in all that thou doest:",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 21:23",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 23,
+      "hebrewText": "הִשָּׁ֨בְעָה לִּ֤י  בֵֽאלֹהִים֙   הֵ֔נָּה אִם־",
+      "kjvText": "unto me here by God that thou wilt not deal falsely",
+      "highlightedWord": "by God"
+    },
+    {
+      "reference": "Genesis 22:1",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 1,
+      "hebrewText": "הַדְּבָרִ֣ים הָאֵ֔לֶּה  וְהָ֣אֱלֹהִ֔ים   נִסָּ֖ה אֶת־",
+      "kjvText": "these things, that God did tempt",
+      "highlightedWord": "that God"
+    },
+    {
+      "reference": "Genesis 22:3",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 3,
+      "hebrewText": "אָֽמַר־ ל֥וֹ  הָאֱלֹהִֽים׃",
+      "kjvText": "unto the place of which God had told",
+      "highlightedWord": "of which God"
+    },
+    {
+      "reference": "Genesis 22:8",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 8,
+      "hebrewText": "וַיֹּ֙אמֶר֙ אַבְרָהָ֔ם  אֱלֹהִ֞ים   יִרְאֶה־ לּ֥וֹ",
+      "kjvText": "My son, God will provide",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 22:9",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "אָֽמַר־ ל֣וֹ  הָאֱלֹהִים֒   וַיִּ֨בֶן שָׁ֤ם",
+      "kjvText": "to the place which God had told",
+      "highlightedWord": "which God"
+    },
+    {
+      "reference": "Genesis 22:12",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 12,
+      "hebrewText": "כִּֽי־ יְרֵ֤א  אֱלֹהִים֙   אַ֔תָּה וְלֹ֥א",
+      "kjvText": "that thou fearest God, seeing thou hast not",
+      "highlightedWord": "God,"
+    },
+    {
+      "reference": "Genesis 23:6",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 6,
+      "hebrewText": "אֲדֹנִ֗י נְשִׂ֨יא  אֱלֹהִ֤ים   אַתָּה֙ בְּתוֹכֵ֔נוּ",
+      "kjvText": "my lord: thou [art] a mighty prince",
+      "highlightedWord": "thou [art] a mighty"
+    },
+    {
+      "reference": "Genesis 24:3",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 3,
+      "hebrewText": "וְאַשְׁבִּ֣יעֲךָ֔ בַּֽיהוָה֙  אֱלֹהֵ֣י   הַשָּׁמַ֔יִם וֵֽאלֹהֵ֖י",
+      "kjvText": "by the LORD, the God of heaven,",
+      "highlightedWord": "the God"
+    },
+    {
+      "reference": "Genesis 24:3",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 3,
+      "hebrewText": "אֱלֹהֵ֣י הַשָּׁמַ֔יִם  וֵֽאלֹהֵ֖י   הָאָ֑רֶץ אֲשֶׁ֨ר",
+      "kjvText": "of heaven, and the God of the earth,",
+      "highlightedWord": "and the God"
+    },
+    {
+      "reference": "Genesis 24:7",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 7,
+      "hebrewText": "יְהוָ֣ה ׀  אֱלֹהֵ֣י   הַשָּׁמַ֗יִם אֲשֶׁ֨ר",
+      "kjvText": "The LORD God of heaven, which took me",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 24:12",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 12,
+      "hebrewText": "וַיֹּאמַ֓ר ׀ יְהוָ֗ה  אֱלֹהֵי֙   אֲדֹנִ֣י אַבְרָהָ֔ם",
+      "kjvText": "O LORD God of my master",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 24:27",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 27,
+      "hebrewText": "בָּר֤וּךְ יְהוָה֙  אֱלֹהֵי֙   אֲדֹנִ֣י אַבְרָהָ֔ם",
+      "kjvText": "[be] the LORD God of my master",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 24:42",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 42,
+      "hebrewText": "וָאֹמַ֗ר יְהוָה֙  אֱלֹהֵי֙   אֲדֹנִ֣י אַבְרָהָ֔ם",
+      "kjvText": "O LORD God of my master",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 24:48",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 48,
+      "hebrewText": "אֶת־ יְהוָה֙  אֱלֹהֵי֙   אֲדֹנִ֣י אַבְרָהָ֔ם",
+      "kjvText": "the LORD God of my master",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 25:11",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 11,
+      "hebrewText": "אַבְרָהָ֔ם וַיְבָ֥רֶךְ  אֱלֹהִ֖ים   אֶת־ יִצְחָ֣ק",
+      "kjvText": "of Abraham, that God blessed",
+      "highlightedWord": "that God"
+    },
+    {
+      "reference": "Genesis 26:24",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 24,
+      "hebrewText": "וַיֹּ֕אמֶר אָנֹכִ֕י  אֱלֹהֵ֖י   אַבְרָהָ֣ם אָבִ֑יךָ",
+      "kjvText": "and said, I [am] the God of Abraham",
+      "highlightedWord": "I [am] the God"
+    },
+    {
+      "reference": "Genesis 27:20",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 20,
+      "hebrewText": "הִקְרָ֛ה יְהוָ֥ה  אֱלֹהֶ֖יךָ   לְפָנָֽי׃",
+      "kjvText": "Because the LORD thy God brought",
+      "highlightedWord": "thy God"
+    },
+    {
+      "reference": "Genesis 27:28",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 28,
+      "hebrewText": "וְיִֽתֶּן־ לְךָ֙  הָאֱלֹהִ֔ים   מִטַּל֙ הַשָּׁמַ֔יִם",
+      "kjvText": "Therefore God give thee of the dew",
+      "highlightedWord": "Therefore God"
+    },
+    {
+      "reference": "Genesis 28:4",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 4,
+      "hebrewText": "אֲשֶׁר־ נָתַ֥ן  אֱלֹהִ֖ים   לְאַבְרָהָֽם׃",
+      "kjvText": "wherein thou art a stranger, which God gave",
+      "highlightedWord": "which God"
+    },
+    {
+      "reference": "Genesis 28:12",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 12,
+      "hebrewText": "וְהִנֵּה֙ מַלְאֲכֵ֣י  אֱלֹהִ֔ים   עֹלִ֥ים וְיֹרְדִ֖ים",
+      "kjvText": "and behold the angels of God ascending",
+      "highlightedWord": "of God"
+    },
+    {
+      "reference": "Genesis 28:13",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 13,
+      "hebrewText": "אֲנִ֣י יְהוָ֗ה  אֱלֹהֵי֙   אַבְרָהָ֣ם אָבִ֔יךָ",
+      "kjvText": "I [am] the LORD God of Abraham",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 28:13",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 13,
+      "hebrewText": "אַבְרָהָ֣ם אָבִ֔יךָ  וֵאלֹהֵ֖י   יִצְחָ֑ק הָאָ֗רֶץ",
+      "kjvText": "thy father, and the God of Isaac:",
+      "highlightedWord": "and the God"
+    },
+    {
+      "reference": "Genesis 28:17",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 17,
+      "hebrewText": "אִם־ בֵּ֣ית  אֱלֹהִ֔ים   וְזֶ֖ה שַׁ֥עַר",
+      "kjvText": "this [is] none other but the house of God, and this [is] the gate",
+      "highlightedWord": "of God,"
+    },
+    {
+      "reference": "Genesis 28:20",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 20,
+      "hebrewText": "אִם־ יִהְיֶ֨ה  אֱלֹהִ֜ים   עִמָּדִ֗י וּשְׁמָרַ֙נִי֙",
+      "kjvText": "saying, If God will be with me, and will keep me",
+      "highlightedWord": "If God"
+    },
+    {
+      "reference": "Genesis 28:21",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 21,
+      "hebrewText": "יְהוָ֛ה לִ֖י  לֵאלֹהִֽים׃",
+      "kjvText": "then shall the LORD be my God:",
+      "highlightedWord": "be my God:"
+    },
+    {
+      "reference": "Genesis 28:22",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 22,
+      "hebrewText": "יִהְיֶ֖ה בֵּ֣ית  אֱלֹהִ֑ים   וְכֹל֙ אֲשֶׁ֣ר",
+      "kjvText": "[for] a pillar, shall be God's house:",
+      "highlightedWord": "shall be God's"
+    },
+    {
+      "reference": "Genesis 30:2",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 2,
+      "hebrewText": "וַיֹּ֗אמֶר הֲתַ֤חַת  אֱלֹהִים֙   אָנֹ֔כִי אֲשֶׁר־",
+      "kjvText": "and he said, [Am] I in God's stead, who hath withheld",
+      "highlightedWord": "[Am] I in God's"
+    },
+    {
+      "reference": "Genesis 30:6",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 6,
+      "hebrewText": "רָחֵל֙ דָּנַ֣נִּי  אֱלֹהִ֔ים   וְגַם֙ שָׁמַ֣ע",
+      "kjvText": "said, God hath judged",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 30:8",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 8,
+      "hebrewText": "רָחֵ֗ל נַפְתּוּלֵ֨י  אֱלֹהִ֧ים ׀   נִפְתַּ֛לְתִּי עִם־",
+      "kjvText": "said, With great wrestlings",
+      "highlightedWord": "With great"
+    },
+    {
+      "reference": "Genesis 30:17",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 17,
+      "hebrewText": "וַיִּשְׁמַ֥ע  אֱלֹהִ֖ים   אֶל־ לֵאָ֑ה",
+      "kjvText": "And God hearkened unto Leah,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 30:18",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 18,
+      "hebrewText": "לֵאָ֗ה נָתַ֤ן  אֱלֹהִים֙   שְׂכָרִ֔י אֲשֶׁר־",
+      "kjvText": "said, God hath given",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 30:20",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 20,
+      "hebrewText": "לֵאָ֗ה זְבָדַ֨נִי  אֱלֹהִ֥ים ׀   אֹתִי֮ זֵ֣בֶד",
+      "kjvText": "said, God hath endued",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 30:22",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 22,
+      "hebrewText": "וַיִּזְכֹּ֥ר  אֱלֹהִ֖ים   אֶת־ רָחֵ֑ל",
+      "kjvText": "And God remembered Rachel,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 30:22",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 22,
+      "hebrewText": "וַיִּשְׁמַ֤ע אֵלֶ֙יהָ֙  אֱלֹהִ֔ים   וַיִּפְתַּ֖ח אֶת־",
+      "kjvText": "Rachel, and God hearkened",
+      "highlightedWord": "and God"
+    },
+    {
+      "reference": "Genesis 30:23",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 23,
+      "hebrewText": "וַתֹּ֕אמֶר אָסַ֥ף  אֱלֹהִ֖ים   אֶת־ חֶרְפָּתִֽי׃",
+      "kjvText": "and said, God hath taken away",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 31:5",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 5,
+      "hebrewText": "כִּתְמֹ֣ל שִׁלְשֹׁ֑ם  וֵֽאלֹהֵ֣י   אָבִ֔י הָיָ֖ה",
+      "kjvText": "before; but the God of my father",
+      "highlightedWord": "but the God"
+    },
+    {
+      "reference": "Genesis 31:7",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 7,
+      "hebrewText": "וְלֹֽא־ נְתָנ֣וֹ  אֱלֹהִ֔ים   לְהָרַ֖ע עִמָּדִֽי׃",
+      "kjvText": "times; but God suffered him",
+      "highlightedWord": "but God"
+    },
+    {
+      "reference": "Genesis 31:9",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 9,
+      "hebrewText": "וַיַּצֵּ֧ל  אֱלֹהִ֛ים   אֶת־ מִקְנֵ֥ה",
+      "kjvText": "Thus God hath taken away the cattle",
+      "highlightedWord": "Thus God"
+    },
+    {
+      "reference": "Genesis 31:11",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 11,
+      "hebrewText": "אֵלַ֜י מַלְאַ֧ךְ  הָאֱלֹהִ֛ים   בַּחֲל֖וֹם יַֽעֲקֹ֑ב",
+      "kjvText": "And the angel of God spake",
+      "highlightedWord": "of God"
+    },
+    {
+      "reference": "Genesis 31:16",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 16,
+      "hebrewText": "אֲשֶׁ֨ר הִצִּ֤יל  אֱלֹהִים֙   מֵֽאָבִ֔ינוּ לָ֥נוּ",
+      "kjvText": "For all the riches which God hath taken",
+      "highlightedWord": "which God"
+    },
+    {
+      "reference": "Genesis 31:16",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 16,
+      "hebrewText": "אֲשֶׁ֨ר אָמַ֧ר  אֱלֹהִ֛ים   אֵלֶ֖יךָ עֲשֵֽׂה׃",
+      "kjvText": "that [is] ours, and our children's: now then, whatsoever God hath said",
+      "highlightedWord": "now then, whatsoever God"
+    },
+    {
+      "reference": "Genesis 31:24",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 24,
+      "hebrewText": "וַיָּבֹ֧א  אֱלֹהִ֛ים   אֶל־ לָבָ֥ן",
+      "kjvText": "And God came to Laban",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 31:29",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 29,
+      "hebrewText": "עִמָּכֶ֖ם רָ֑ע  וֵֽאלֹהֵ֨י   אֲבִיכֶ֜ם אֶ֣מֶשׁ ׀",
+      "kjvText": "you hurt: but the God of your father",
+      "highlightedWord": "but the God"
+    },
+    {
+      "reference": "Genesis 31:30",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 30,
+      "hebrewText": "גָנַ֖בְתָּ אֶת־  אֱלֹהָֽי׃",
+      "kjvText": "[yet] wherefore hast thou stolen my gods?",
+      "highlightedWord": "my gods?"
+    },
+    {
+      "reference": "Genesis 31:32",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 32,
+      "hebrewText": "תִּמְצָ֣א אֶת־  אֱלֹהֶיךָ֮   לֹ֣א יִֽחְיֶה֒",
+      "kjvText": "thou findest thy gods, let him not live:",
+      "highlightedWord": "thy gods,"
+    },
+    {
+      "reference": "Genesis 31:42",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 42,
+      "hebrewText": "לוּלֵ֡י  אֱלֹהֵ֣י   אָבִי֩ אֱלֹהֵ֨י",
+      "kjvText": "Except the God of my father, the God",
+      "highlightedWord": "the God"
+    },
+    {
+      "reference": "Genesis 31:42",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 42,
+      "hebrewText": "אֱלֹהֵ֣י אָבִי֩  אֱלֹהֵ֨י   אַבְרָהָ֜ם וּפַ֤חַד",
+      "kjvText": "of my father, the God of Abraham,",
+      "highlightedWord": "the God"
+    },
+    {
+      "reference": "Genesis 31:42",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 42,
+      "hebrewText": "כַּפַּ֛י רָאָ֥ה  אֱלֹהִ֖ים   וַיּ֥וֹכַח אָֽמֶשׁ׃",
+      "kjvText": "now empty. God hath seen",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 31:50",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 50,
+      "hebrewText": "עִמָּ֑נוּ רְאֵ֕ה  אֱלֹהִ֥ים   עֵ֖ד בֵּינִ֥י",
+      "kjvText": "[is] with us; see, God [is] witness",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 31:53",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 53,
+      "hebrewText": "אֱלֹהֵ֨י   אַבְרָהָ֜ם וֵֽאלֹהֵ֤י",
+      "kjvText": "The God of Abraham, and the God",
+      "highlightedWord": "The God"
+    },
+    {
+      "reference": "Genesis 31:53",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 53,
+      "hebrewText": "אֱלֹהֵ֨י אַבְרָהָ֜ם  וֵֽאלֹהֵ֤י   נָחוֹר֙ יִשְׁפְּט֣וּ",
+      "kjvText": "of Abraham, and the God of Nahor,",
+      "highlightedWord": "and the God"
+    },
+    {
+      "reference": "Genesis 31:53",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 53,
+      "hebrewText": "יִשְׁפְּט֣וּ בֵינֵ֔ינוּ  אֱלֹהֵ֖י   אֲבִיהֶ֑ם וַיִּשָּׁבַ֣ע",
+      "kjvText": "of Nahor, the God of their father,",
+      "highlightedWord": "the God"
+    },
+    {
+      "reference": "Genesis 32:1",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 1,
+      "hebrewText": "ב֖וֹ מַלְאֲכֵ֥י  אֱלֹהִֽים׃",
+      "kjvText": "and the angels of God met",
+      "highlightedWord": "of God"
+    },
+    {
+      "reference": "Genesis 32:2",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 2,
+      "hebrewText": "רָאָ֔ם מַחֲנֵ֥ה  אֱלֹהִ֖ים   זֶ֑ה וַיִּקְרָ֛א",
+      "kjvText": "he said, This [is] God's host:",
+      "highlightedWord": "This [is] God's"
+    },
+    {
+      "reference": "Genesis 32:9",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 9,
+      "hebrewText": "וַיֹּאמֶר֮ יַעֲקֹב֒  אֱלֹהֵי֙   אָבִ֣י אַבְרָהָ֔ם",
+      "kjvText": "said, O God of my father",
+      "highlightedWord": "O God"
+    },
+    {
+      "reference": "Genesis 32:9",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 9,
+      "hebrewText": "אָבִ֣י אַבְרָהָ֔ם  וֵאלֹהֵ֖י   אָבִ֣י יִצְחָ֑ק",
+      "kjvText": "Abraham, and God of my father",
+      "highlightedWord": "and God"
+    },
+    {
+      "reference": "Genesis 32:28",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 28,
+      "hebrewText": "שָׂרִ֧יתָ עִם־  אֱלֹהִ֛ים   וְעִם־ אֲנָשִׁ֖ים",
+      "kjvText": "for as a prince hast thou power with God and with men,",
+      "highlightedWord": "with God"
+    },
+    {
+      "reference": "Genesis 32:30",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 30,
+      "hebrewText": "כִּֽי־ רָאִ֤יתִי  אֱלֹהִים֙   פָּנִ֣ים אֶל־",
+      "kjvText": "for I have seen God face",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 33:5",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 5,
+      "hebrewText": "אֲשֶׁר־ חָנַ֥ן  אֱלֹהִ֖ים   אֶת־ עַבְדֶּֽךָ׃",
+      "kjvText": "The children which God hath graciously given",
+      "highlightedWord": "which God"
+    },
+    {
+      "reference": "Genesis 33:10",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 10,
+      "hebrewText": "כִּרְאֹ֛ת פְּנֵ֥י  אֱלֹהִ֖ים   וַתִּרְצֵֽנִי׃",
+      "kjvText": "the face of God, and thou wast pleased with me.",
+      "highlightedWord": "of God,"
+    },
+    {
+      "reference": "Genesis 33:11",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 11,
+      "hebrewText": "כִּֽי־ חַנַּ֥נִי  אֱלֹהִ֖ים   וְכִ֣י יֶשׁ־",
+      "kjvText": "that is brought to thee; because God hath dealt graciously with me,",
+      "highlightedWord": "to thee; because God"
+    },
+    {
+      "reference": "Genesis 33:20",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 20,
+      "hebrewText": "ל֔וֹ אֵ֖ל  אֱלֹהֵ֥י   יִשְׂרָאֵֽל׃ ס",
+      "kjvText": "And God said unto Jacob,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 35:1",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 1,
+      "hebrewText": "וַיֹּ֤אמֶר  אֱלֹהִים֙   אֶֽל־ יַעֲקֹ֔ב",
+      "kjvText": "And God said unto Jacob,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 35:2",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 2,
+      "hebrewText": "הָסִ֜רוּ אֶת־  אֱלֹהֵ֤י   הַנֵּכָר֙ אֲשֶׁ֣ר",
+      "kjvText": "the strange gods that [are] among you,",
+      "highlightedWord": "gods"
+    },
+    {
+      "reference": "Genesis 35:4",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 4,
+      "hebrewText": "אֵ֣ת כָּל־  אֱלֹהֵ֤י   הַנֵּכָר֙ אֲשֶׁ֣ר",
+      "kjvText": "all the strange gods which [were] in their hand,",
+      "highlightedWord": "gods"
+    },
+    {
+      "reference": "Genesis 35:5",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 5,
+      "hebrewText": "וַיְהִ֣י ׀ חִתַּ֣ת  אֱלֹהִ֗ים   עַל־ הֶֽעָרִים֙",
+      "kjvText": "and the terror of God was upon the cities",
+      "highlightedWord": "of God"
+    },
+    {
+      "reference": "Genesis 35:7",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 7,
+      "hebrewText": "נִגְל֤וּ אֵלָיו֙  הָֽאֱלֹהִ֔ים   בְּבָרְח֖וֹ מִפְּנֵ֥י",
+      "kjvText": "Elbethel: because there God appeared",
+      "highlightedWord": "because there God"
+    },
+    {
+      "reference": "Genesis 35:9",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 9,
+      "hebrewText": "וַיֵּרָ֨א  אֱלֹהִ֤ים   אֶֽל־ יַעֲקֹב֙",
+      "kjvText": "And God appeared unto Jacob",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 35:10",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 10,
+      "hebrewText": "וַיֹּֽאמֶר־ ל֥וֹ  אֱלֹהִ֖ים   שִׁמְךָ֣ יַעֲקֹ֑ב",
+      "kjvText": "And God said unto him, Thy name",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 35:11",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 11,
+      "hebrewText": "וַיֹּאמֶר֩ ל֨וֹ  אֱלֹהִ֜ים   אֲנִ֨י אֵ֤ל",
+      "kjvText": "And God said unto him, I [am] God",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 35:13",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 13,
+      "hebrewText": "וַיַּ֥עַל מֵעָלָ֖יו  אֱלֹהִ֑ים   בַּמָּק֖וֹם אֲשֶׁר־",
+      "kjvText": "And God went up from him in the place",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 35:15",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 15,
+      "hebrewText": "אִתּ֥וֹ שָׁ֛ם  אֱלֹהִ֖ים   בֵּֽית־ אֵֽל׃",
+      "kjvText": "of the place where God spake",
+      "highlightedWord": "where God"
+    },
+    {
+      "reference": "Genesis 39:9",
+      "book": "Genesis",
+      "chapter": 39,
+      "verse": 9,
+      "hebrewText": "הַזֹּ֔את וְחָטָ֖אתִי  לֵֽאלֹהִֽים׃",
+      "kjvText": "wickedness, and sin against God?",
+      "highlightedWord": "against God?"
+    },
+    {
+      "reference": "Genesis 40:8",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 8,
+      "hebrewText": "יוֹסֵ֗ף הֲל֤וֹא  לֵֽאלֹהִים֙   פִּתְרֹנִ֔ים סַפְּרוּ־",
+      "kjvText": "unto them, [Do] not interpretations [belong] to God? tell me",
+      "highlightedWord": "[belong] to God?"
+    },
+    {
+      "reference": "Genesis 41:16",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 16,
+      "hebrewText": "לֵאמֹ֖ר בִּלְעָדָ֑י  אֱלֹהִ֕ים   יַעֲנֶ֖ה אֶת־",
+      "kjvText": "[It is] not in me: God shall give",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 41:25",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 25,
+      "hebrewText": "אֵ֣ת אֲשֶׁ֧ר  הָאֱלֹהִ֛ים   עֹשֶׂ֖ה הִגִּ֥יד",
+      "kjvText": "[is] one: God hath shewed",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 41:28",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 28,
+      "hebrewText": "פַּרְעֹ֑ה אֲשֶׁ֧ר  הָאֱלֹהִ֛ים   עֹשֶׂ֖ה הֶרְאָ֥ה",
+      "kjvText": "unto Pharaoh: What God [is] about to do",
+      "highlightedWord": "What God"
+    },
+    {
+      "reference": "Genesis 41:32",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 32,
+      "hebrewText": "הַדָּבָר֙ מֵעִ֣ם  הָאֱלֹהִ֔ים   וּמְמַהֵ֥ר הָאֱלֹהִ֖ים",
+      "kjvText": "by God, and God",
+      "highlightedWord": "God,"
+    },
+    {
+      "reference": "Genesis 41:32",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 32,
+      "hebrewText": "הָאֱלֹהִ֔ים וּמְמַהֵ֥ר  הָאֱלֹהִ֖ים   לַעֲשֹׂתֽוֹ׃",
+      "kjvText": "God, and God will shortly",
+      "highlightedWord": "and God"
+    },
+    {
+      "reference": "Genesis 41:38",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 38,
+      "hebrewText": "אֲשֶׁ֛ר ר֥וּחַ  אֱלֹהִ֖ים   בּֽוֹ׃",
+      "kjvText": "in whom the Spirit of God [is]?",
+      "highlightedWord": "of God"
+    },
+    {
+      "reference": "Genesis 41:39",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 39,
+      "hebrewText": "אַחֲרֵ֨י הוֹדִ֧יעַ  אֱלֹהִ֛ים   אוֹתְךָ֖ אֶת־",
+      "kjvText": "Forasmuch as God hath shewed",
+      "highlightedWord": "as God"
+    },
+    {
+      "reference": "Genesis 41:51",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 51,
+      "hebrewText": "כִּֽי־ נַשַּׁ֤נִי  אֱלֹהִים֙   אֶת־ כָּל־",
+      "kjvText": "Manasseh: For God, [said he], hath made me forget",
+      "highlightedWord": "For God,"
+    },
+    {
+      "reference": "Genesis 41:52",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 52,
+      "hebrewText": "כִּֽי־ הִפְרַ֥נִי  אֱלֹהִ֖ים   בְּאֶ֥רֶץ עָנְיִֽי׃",
+      "kjvText": "he Ephraim: For God hath caused me to be fruitful",
+      "highlightedWord": "For God"
+    },
+    {
+      "reference": "Genesis 42:18",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 18,
+      "hebrewText": "וִֽחְי֑וּ אֶת־  הָאֱלֹהִ֖ים   אֲנִ֥י יָרֵֽא׃",
+      "kjvText": "and live; [for] I fear God:",
+      "highlightedWord": "God:"
+    },
+    {
+      "reference": "Genesis 42:28",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 28,
+      "hebrewText": "זֹּ֛את עָשָׂ֥ה  אֱלֹהִ֖ים   לָֽנוּ׃",
+      "kjvText": "to another, What [is] this [that] God hath done",
+      "highlightedWord": "What [is] this [that] God"
+    },
+    {
+      "reference": "Genesis 43:23",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 23,
+      "hebrewText": "אַל־ תִּירָ֗אוּ  אֱלֹ֨הֵיכֶ֜ם   וֵֽאלֹהֵ֤י אֲבִיכֶם֙",
+      "kjvText": "[be] to you, fear not: your God, and the God",
+      "highlightedWord": "not: your God,"
+    },
+    {
+      "reference": "Genesis 43:23",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 23,
+      "hebrewText": "תִּירָ֗אוּ אֱלֹ֨הֵיכֶ֜ם  וֵֽאלֹהֵ֤י   אֲבִיכֶם֙ נָתַ֨ן",
+      "kjvText": "not: your God, and the God of your father,",
+      "highlightedWord": "and the God"
+    },
+    {
+      "reference": "Genesis 43:29",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 29,
+      "hebrewText": "אֵלָ֑י וַיֹּאמַ֕ר  אֱלֹהִ֥ים   יָחְנְךָ֖ בְּנִֽי׃",
+      "kjvText": "unto me? And he said, God be gracious",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 44:16",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 16,
+      "hebrewText": "וּמַה־ נִּצְטַדָּ֑ק  הָאֱלֹהִ֗ים   מָצָא֙ אֶת־",
+      "kjvText": "or how shall we clear ourselves? God hath found out",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 45:5",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 5,
+      "hebrewText": "לְמִֽחְיָ֔ה שְׁלָחַ֥נִי  אֱלֹהִ֖ים   לִפְנֵיכֶֽם׃",
+      "kjvText": "that ye sold me hither: for God did send",
+      "highlightedWord": "me hither: for God"
+    },
+    {
+      "reference": "Genesis 45:7",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 7,
+      "hebrewText": "וַיִּשְׁלָחֵ֤נִי  אֱלֹהִים֙   לִפְנֵיכֶ֔ם לָשׂ֥וּם",
+      "kjvText": "And God sent me before you",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 45:8",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 8,
+      "hebrewText": "הֵ֔נָּה כִּ֖י  הָאֱלֹהִ֑ים   וַיְשִׂימֵ֨נִֽי לְאָ֜ב",
+      "kjvText": "So now [it was] not you [that] sent me hither, but God: and he hath made",
+      "highlightedWord": "me hither, but God:"
+    },
+    {
+      "reference": "Genesis 45:9",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 9,
+      "hebrewText": "יוֹסֵ֔ף שָׂמַ֧נִי  אֱלֹהִ֛ים   לְאָד֖וֹן לְכָל־",
+      "kjvText": "thy son Joseph, God hath made me lord",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 46:1",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 1,
+      "hebrewText": "וַיִּזְבַּ֣ח זְבָחִ֔ים  לֵאלֹהֵ֖י   אָבִ֥יו יִצְחָֽק׃",
+      "kjvText": "sacrifices unto the God of his father",
+      "highlightedWord": "unto the God"
+    },
+    {
+      "reference": "Genesis 46:2",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 2,
+      "hebrewText": "וַיֹּ֨אמֶר  אֱלֹהִ֤ים ׀   לְיִשְׂרָאֵל֙ בְּמַרְאֹ֣ת",
+      "kjvText": "And God spake unto Israel",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Genesis 46:3",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 3,
+      "hebrewText": "אָנֹכִ֥י הָאֵ֖ל  אֱלֹהֵ֣י   אָבִ֑יךָ אַל־",
+      "kjvText": "I [am] God, the God of thy father:",
+      "highlightedWord": "the God"
+    },
+    {
+      "reference": "Genesis 48:9",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 9,
+      "hebrewText": "נָֽתַן־ לִ֥י  אֱלֹהִ֖ים   בָּזֶ֑ה וַיֹּאמַ֕ר",
+      "kjvText": "They [are] my sons, whom God hath given",
+      "highlightedWord": "whom God"
+    },
+    {
+      "reference": "Genesis 48:11",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 11,
+      "hebrewText": "הֶרְאָ֥ה אֹתִ֛י  אֱלֹהִ֖ים   גַּ֥ם אֶת־",
+      "kjvText": "thy face: and, lo, God hath shewed",
+      "highlightedWord": "and, lo, God"
+    },
+    {
+      "reference": "Genesis 48:15",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 15,
+      "hebrewText": "יוֹסֵ֖ף וַיֹּאמַ֑ר  הָֽאֱלֹהִ֡ים   אֲשֶׁר֩ הִתְהַלְּכ֨וּ",
+      "kjvText": "and said, God, before",
+      "highlightedWord": "God,"
+    },
+    {
+      "reference": "Genesis 48:15",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 15,
+      "hebrewText": "אַבְרָהָ֣ם וְיִצְחָ֔ק  הָֽאֱלֹהִים֙   הָרֹעֶ֣ה אֹתִ֔י",
+      "kjvText": "did walk, the God which fed",
+      "highlightedWord": "the God"
+    },
+    {
+      "reference": "Genesis 48:20",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 20,
+      "hebrewText": "לֵאמֹ֔ר יְשִֽׂמְךָ֣  אֱלֹהִ֔ים   כְּאֶפְרַ֖יִם וְכִמְנַשֶּׁ֑ה",
+      "kjvText": "saying, God make",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Genesis 48:21",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 21,
+      "hebrewText": "מֵ֑ת וְהָיָ֤ה  אֱלֹהִים֙   עִמָּכֶ֔ם וְהֵשִׁ֣יב",
+      "kjvText": "Behold, I die: but God shall be with you, and bring you again",
+      "highlightedWord": "but God"
+    },
+    {
+      "reference": "Genesis 50:17",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 17,
+      "hebrewText": "לְפֶ֥שַׁע עַבְדֵ֖י  אֱלֹהֵ֣י   אָבִ֑יךָ וַיֵּ֥בְךְּ",
+      "kjvText": "of the servants of the God of thy father.",
+      "highlightedWord": "of the God"
+    },
+    {
+      "reference": "Genesis 50:19",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 19,
+      "hebrewText": "כִּ֛י הֲתַ֥חַת  אֱלֹהִ֖ים   אָֽנִי׃",
+      "kjvText": "unto them, Fear not: for [am] I in the place of God?",
+      "highlightedWord": "not: for [am] I in the place of God?"
+    },
+    {
+      "reference": "Genesis 50:20",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 20,
+      "hebrewText": "עָלַ֖י רָעָ֑ה  אֱלֹהִים֙   חֲשָׁבָ֣הּ לְטֹבָ֔ה",
+      "kjvText": "evil against me; [but] God meant it",
+      "highlightedWord": "against me; [but] God"
+    },
+    {
+      "reference": "Genesis 50:24",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 24,
+      "hebrewText": "אָנֹכִ֖י מֵ֑ת  וֵֽאלֹהִ֞ים   פָּקֹ֧ד יִפְקֹ֣ד",
+      "kjvText": "I die: and God will surely",
+      "highlightedWord": "and God"
+    },
+    {
+      "reference": "Genesis 50:25",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 25,
+      "hebrewText": "פָּקֹ֨ד יִפְקֹ֤ד  אֱלֹהִים֙   אֶתְכֶ֔ם וְהַעֲלִתֶ֥ם",
+      "kjvText": "saying, God will surely",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Exodus 1:17",
+      "book": "Exodus",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "הַֽמְיַלְּדֹת֙ אֶת־  הָ֣אֱלֹהִ֔ים   וְלֹ֣א עָשׂ֔וּ",
+      "kjvText": "feared God, and did",
+      "highlightedWord": "God,"
+    },
+    {
+      "reference": "Exodus 1:20",
+      "book": "Exodus",
+      "chapter": 1,
+      "verse": 20,
+      "hebrewText": "וַיֵּ֥יטֶב  אֱלֹהִ֖ים   לַֽמְיַלְּדֹ֑ת וַיִּ֧רֶב",
+      "kjvText": "Therefore God dealt well",
+      "highlightedWord": "Therefore God"
+    },
+    {
+      "reference": "Exodus 1:21",
+      "book": "Exodus",
+      "chapter": 1,
+      "verse": 21,
+      "hebrewText": "הַֽמְיַלְּדֹ֖ת אֶת־  הָאֱלֹהִ֑ים   וַיַּ֥עַשׂ לָהֶ֖ם",
+      "kjvText": "feared God, that he made",
+      "highlightedWord": "God,"
+    },
+    {
+      "reference": "Exodus 2:23",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "שַׁוְעָתָ֛ם אֶל־  הָאֱלֹהִ֖ים   מִן־ הָעֲבֹדָֽה׃",
+      "kjvText": "came up unto God by reason of the bondage.",
+      "highlightedWord": "unto God"
+    },
+    {
+      "reference": "Exodus 2:24",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 24,
+      "hebrewText": "וַיִּשְׁמַ֥ע  אֱלֹהִ֖ים   אֶת־ נַאֲקָתָ֑ם",
+      "kjvText": "And God heard their groaning,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Exodus 2:24",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 24,
+      "hebrewText": "נַאֲקָתָ֑ם וַיִּזְכֹּ֤ר  אֱלֹהִים֙   אֶת־ בְּרִית֔וֹ",
+      "kjvText": "their groaning, and God remembered",
+      "highlightedWord": "and God"
+    },
+    {
+      "reference": "Exodus 2:25",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 25,
+      "hebrewText": "וַיַּ֥רְא  אֱלֹהִ֖ים   אֶת־ בְּנֵ֣י",
+      "kjvText": "And God looked upon the children",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Exodus 2:25",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 25,
+      "hebrewText": "יִשְׂרָאֵ֑ל וַיֵּ֖דַע  אֱלֹהִֽים׃   ס",
+      "kjvText": "of Israel, and God had respect",
+      "highlightedWord": "and God"
+    },
+    {
+      "reference": "Exodus 3:1",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "אֶל־ הַ֥ר  הָאֱלֹהִ֖ים   חֹרֵֽבָה׃",
+      "kjvText": "to the mountain of God, [even] to Horeb.",
+      "highlightedWord": "of God,"
+    },
+    {
+      "reference": "Exodus 3:4",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "וַיִּקְרָא֩ אֵלָ֨יו  אֱלֹהִ֜ים   מִתּ֣וֹךְ הַסְּנֶ֗ה",
+      "kjvText": "to see, God called",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Exodus 3:6",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "וַיֹּ֗אמֶר אָנֹכִי֙  אֱלֹהֵ֣י   אָבִ֔יךָ אֱלֹהֵ֧י",
+      "kjvText": "Moreover he said, I [am] the God of thy father,",
+      "highlightedWord": "I [am] the God"
+    },
+    {
+      "reference": "Exodus 3:6",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "אֱלֹהֵ֣י אָבִ֔יךָ  אֱלֹהֵ֧י   אַבְרָהָ֛ם אֱלֹהֵ֥י",
+      "kjvText": "of thy father, the God of Abraham,",
+      "highlightedWord": "the God"
+    },
+    {
+      "reference": "Exodus 3:6",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "אֱלֹהֵ֧י אַבְרָהָ֛ם  אֱלֹהֵ֥י   יִצְחָ֖ק וֵאלֹהֵ֣י",
+      "kjvText": "of Abraham, the God of Isaac,",
+      "highlightedWord": "the God"
+    },
+    {
+      "reference": "Exodus 3:6",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "אֱלֹהֵ֥י יִצְחָ֖ק  וֵאלֹהֵ֣י   יַעֲקֹ֑ב וַיַּסְתֵּ֤ר",
+      "kjvText": "of Isaac, and the God of Jacob.",
+      "highlightedWord": "and the God"
+    },
+    {
+      "reference": "Exodus 3:6",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "מֵהַבִּ֖יט אֶל־  הָאֱלֹהִֽים׃",
+      "kjvText": "for he was afraid to look upon God.",
+      "highlightedWord": "upon God."
+    },
+    {
+      "reference": "Exodus 3:11",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "מֹשֶׁה֙ אֶל־  הָ֣אֱלֹהִ֔ים   מִ֣י אָנֹ֔כִי",
+      "kjvText": "said unto God, Who [am] I, that I should go",
+      "highlightedWord": "unto God,"
+    },
+    {
+      "reference": "Exodus 3:12",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "תַּֽעַבְדוּן֙ אֶת־  הָ֣אֱלֹהִ֔ים   עַ֖ל הָהָ֥ר",
+      "kjvText": "ye shall serve God upon this mountain.",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Exodus 3:13",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "מֹשֶׁ֜ה אֶל־  הָֽאֱלֹהִ֗ים   הִנֵּ֨ה אָנֹכִ֣י",
+      "kjvText": "said unto God, Behold, [when] I come",
+      "highlightedWord": "unto God,"
+    },
+    {
+      "reference": "Exodus 3:13",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "וְאָמַרְתִּ֣י לָהֶ֔ם  אֱלֹהֵ֥י   אֲבוֹתֵיכֶ֖ם שְׁלָחַ֣נִי",
+      "kjvText": "and shall say unto them, The God of your fathers",
+      "highlightedWord": "unto them, The God"
+    },
+    {
+      "reference": "Exodus 3:14",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "וַיֹּ֤אמֶר  אֱלֹהִים֙   אֶל־ מֹשֶׁ֔ה",
+      "kjvText": "And God said unto Moses,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Exodus 3:15",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "וַיֹּאמֶר֩ ע֨וֹד  אֱלֹהִ֜ים   אֶל־ מֹשֶׁ֗ה",
+      "kjvText": "And God said moreover",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Exodus 3:15",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "יִשְׂרָאֵל֒ יְהוָ֞ה  אֱלֹהֵ֣י   אֲבֹתֵיכֶ֗ם אֱלֹהֵ֨י",
+      "kjvText": "The LORD God of your fathers,",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Exodus 3:15",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "אֱלֹהֵ֣י אֲבֹתֵיכֶ֗ם  אֱלֹהֵ֨י   אַבְרָהָ֜ם אֱלֹהֵ֥י",
+      "kjvText": "of your fathers, the God of Abraham,",
+      "highlightedWord": "the God"
+    },
+    {
+      "reference": "Exodus 3:15",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "אֱלֹהֵ֨י אַבְרָהָ֜ם  אֱלֹהֵ֥י   יִצְחָ֛ק וֵאלֹהֵ֥י",
+      "kjvText": "of Abraham, the God of Isaac,",
+      "highlightedWord": "the God"
+    },
+    {
+      "reference": "Exodus 3:15",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "אֱלֹהֵ֥י יִצְחָ֛ק  וֵאלֹהֵ֥י   יַעֲקֹ֖ב שְׁלָחַ֣נִי",
+      "kjvText": "of Isaac, and the God of Jacob,",
+      "highlightedWord": "and the God"
+    },
+    {
+      "reference": "Exodus 3:16",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "אֲלֵהֶם֙ יְהוָ֞ה  אֱלֹהֵ֤י   אֲבֹֽתֵיכֶם֙ נִרְאָ֣ה",
+      "kjvText": "unto them, The LORD God of your fathers,",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Exodus 3:16",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "נִרְאָ֣ה אֵלַ֔י  אֱלֹהֵ֧י   אַבְרָהָ֛ם יִצְחָ֥ק",
+      "kjvText": "of your fathers, the God of Abraham,",
+      "highlightedWord": "the God"
+    },
+    {
+      "reference": "Exodus 3:18",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "אֵלָיו֙ יְהוָ֞ה  אֱלֹהֵ֤י   הָֽעִבְרִיִּים֙ נִקְרָ֣ה",
+      "kjvText": "unto him, The LORD God of the Hebrews",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Exodus 3:18",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "וְנִזְבְּחָ֖ה לַֽיהוָ֥ה  אֱלֹהֵֽינוּ׃",
+      "kjvText": "to the LORD our God.",
+      "highlightedWord": "our God."
+    },
+    {
+      "reference": "Exodus 4:5",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "אֵלֶ֛יךָ יְהוָ֖ה  אֱלֹהֵ֣י   אֲבֹתָ֑ם אֱלֹהֵ֧י",
+      "kjvText": "that the LORD God of their fathers,",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Exodus 4:5",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "אֱלֹהֵ֣י אֲבֹתָ֑ם  אֱלֹהֵ֧י   אַבְרָהָ֛ם אֱלֹהֵ֥י",
+      "kjvText": "of their fathers, the God of Abraham,",
+      "highlightedWord": "the God"
+    },
+    {
+      "reference": "Exodus 4:5",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "אֱלֹהֵ֧י אַבְרָהָ֛ם  אֱלֹהֵ֥י   יִצְחָ֖ק וֵאלֹהֵ֥י",
+      "kjvText": "of Abraham, the God of Isaac,",
+      "highlightedWord": "the God"
+    },
+    {
+      "reference": "Exodus 4:5",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "אֱלֹהֵ֥י יִצְחָ֖ק  וֵאלֹהֵ֥י   יַעֲקֹֽב׃",
+      "kjvText": "of Isaac, and the God of Jacob,",
+      "highlightedWord": "and the God"
+    },
+    {
+      "reference": "Exodus 4:16",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "תִּֽהְיֶה־ לּ֥וֹ  לֵֽאלֹהִֽים׃",
+      "kjvText": "and he shall be, [even] he shall be to thee instead of a mouth, and thou shalt be to him instead of God.",
+      "highlightedWord": "and thou shalt be to him instead of God."
+    },
+    {
+      "reference": "Exodus 4:20",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 20,
+      "hebrewText": "אֶת־ מַטֵּ֥ה  הָאֱלֹהִ֖ים   בְּיָדֽוֹ׃",
+      "kjvText": "took the rod of God in his hand.",
+      "highlightedWord": "of God"
+    },
+    {
+      "reference": "Exodus 4:27",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 27,
+      "hebrewText": "וַֽיִּפְגְּשֵׁ֛הוּ בְּהַ֥ר  הָאֱלֹהִ֖ים   וַיִּשַּׁק־ לֽוֹ׃",
+      "kjvText": "him in the mount of God, and kissed",
+      "highlightedWord": "of God,"
+    },
+    {
+      "reference": "Exodus 5:1",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "אָמַ֤ר יְהוָה֙  אֱלֹהֵ֣י   יִשְׂרָאֵ֔ל שַׁלַּח֙",
+      "kjvText": "the LORD God of Israel,",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Exodus 5:3",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "וַיֹּ֣אמְר֔וּ  אֱלֹהֵ֥י   הָעִבְרִ֖ים נִקְרָ֣א",
+      "kjvText": "And they said, The God of the Hebrews",
+      "highlightedWord": "The God"
+    },
+    {
+      "reference": "Exodus 5:3",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "וְנִזְבְּחָה֙ לַֽיהוָ֣ה  אֱלֹהֵ֔ינוּ   פֶּ֨ן־ יִפְגָּעֵ֔נוּ",
+      "kjvText": "unto the LORD our God; lest he fall",
+      "highlightedWord": "our God;"
+    },
+    {
+      "reference": "Exodus 5:8",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "נֵלְכָ֖ה נִזְבְּחָ֥ה  לֵאלֹהֵֽינוּ׃",
+      "kjvText": "Let us go [and] sacrifice to our God.",
+      "highlightedWord": "to our God."
+    },
+    {
+      "reference": "Exodus 6:2",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "וַיְדַבֵּ֥ר  אֱלֹהִ֖ים   אֶל־ מֹשֶׁ֑ה",
+      "kjvText": "And God spake unto Moses,",
+      "highlightedWord": "And God"
+    },
+    {
+      "reference": "Exodus 6:7",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "וְהָיִ֥יתִי לָכֶ֖ם  לֵֽאלֹהִ֑ים   וִֽידַעְתֶּ֗ם כִּ֣י",
+      "kjvText": "you to me for a people, and I will be to you a God: and ye shall know",
+      "highlightedWord": "and I will be to you a God:"
+    },
+    {
+      "reference": "Exodus 6:7",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "אֲנִ֤י יְהוָה֙  אֱלֹ֣הֵיכֶ֔ם   הַמּוֹצִ֣יא אֶתְכֶ֔ם",
+      "kjvText": "that I [am] the LORD your God, which bringeth",
+      "highlightedWord": "your God,"
+    },
+    {
+      "reference": "Exodus 7:1",
+      "book": "Exodus",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "רְאֵ֛ה נְתַתִּ֥יךָ  אֱלֹהִ֖ים   לְפַרְעֹ֑ה וְאַהֲרֹ֥ן",
+      "kjvText": "I have made thee a god to Pharaoh:",
+      "highlightedWord": "thee a god"
+    },
+    {
+      "reference": "Exodus 7:16",
+      "book": "Exodus",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "אֵלָ֗יו יְהוָ֞ה  אֱלֹהֵ֤י   הָעִבְרִים֙ שְׁלָחַ֤נִי",
+      "kjvText": "unto him, The LORD God of the Hebrews",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Exodus 8:10",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "אֵ֖ין כַּיהוָ֥ה  אֱלֹהֵֽינוּ׃",
+      "kjvText": "that [there is] none like unto the LORD our God.",
+      "highlightedWord": "our God."
+    },
+    {
+      "reference": "Exodus 8:19",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 19,
+      "hebrewText": "פַּרְעֹ֔ה אֶצְבַּ֥ע  אֱלֹהִ֖ים   הִ֑וא וַיֶּחֱזַ֤ק",
+      "kjvText": "This [is] the finger of God: and Pharaoh's",
+      "highlightedWord": "of God:"
+    },
+    {
+      "reference": "Exodus 8:25",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 25,
+      "hebrewText": "לְכ֛וּ זִבְח֥וּ  לֵֽאלֹהֵיכֶ֖ם   בָּאָֽרֶץ׃",
+      "kjvText": "ye, sacrifice to your God in the land.",
+      "highlightedWord": "to your God"
+    },
+    {
+      "reference": "Exodus 8:26",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 26,
+      "hebrewText": "נִזְבַּ֖ח לַיהוָ֣ה  אֱלֹהֵ֑ינוּ   הֵ֣ן נִזְבַּ֞ח",
+      "kjvText": "to the LORD our God: lo, shall we sacrifice",
+      "highlightedWord": "our God:"
+    },
+    {
+      "reference": "Exodus 8:27",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 27,
+      "hebrewText": "וְזָבַ֙חְנוּ֙ לַֽיהוָ֣ה  אֱלֹהֵ֔ינוּ   כַּאֲשֶׁ֖ר יֹאמַ֥ר",
+      "kjvText": "to the LORD our God, as he shall command",
+      "highlightedWord": "our God,"
+    },
+    {
+      "reference": "Exodus 8:28",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 28,
+      "hebrewText": "וּזְבַחְתֶּ֞ם לַיהוָ֤ה  אֱלֹֽהֵיכֶם֙   בַּמִּדְבָּ֔ר רַ֛ק",
+      "kjvText": "to the LORD your God in the wilderness;",
+      "highlightedWord": "your God"
+    },
+    {
+      "reference": "Exodus 9:1",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "אָמַ֤ר יְהוָה֙  אֱלֹהֵ֣י   הָֽעִבְרִ֔ים שַׁלַּ֥ח",
+      "kjvText": "the LORD God of the Hebrews,",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Exodus 9:13",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 13,
+      "hebrewText": "אָמַ֤ר יְהוָה֙  אֱלֹהֵ֣י   הָֽעִבְרִ֔ים שַׁלַּ֥ח",
+      "kjvText": "the LORD God of the Hebrews,",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Exodus 9:28",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 28,
+      "hebrewText": "מִֽהְיֹ֛ת קֹלֹ֥ת  אֱלֹהִ֖ים   וּבָרָ֑ד וַאֲשַׁלְּחָ֣ה",
+      "kjvText": "(for [it is] enough) that there be no [more] mighty thunderings",
+      "highlightedWord": "that there be no [more] mighty"
+    },
+    {
+      "reference": "Exodus 9:30",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 30,
+      "hebrewText": "מִפְּנֵ֖י יְהוָ֥ה  אֱלֹהִֽים׃",
+      "kjvText": "the LORD God.",
+      "highlightedWord": "God."
+    },
+    {
+      "reference": "Exodus 10:3",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "אָמַ֤ר יְהוָה֙  אֱלֹהֵ֣י   הָֽעִבְרִ֔ים עַד־",
+      "kjvText": "the LORD God of the Hebrews,",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Exodus 10:7",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "אֶת־ יְהוָ֣ה  אֱלֹהֵיהֶ֑ם   הֲטֶ֣רֶם תֵּדַ֔ע",
+      "kjvText": "the LORD their God: knowest",
+      "highlightedWord": "their God:"
+    },
+    {
+      "reference": "Exodus 10:8",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "אֶת־ יְהוָ֣ה  אֱלֹהֵיכֶ֑ם   מִ֥י וָמִ֖י",
+      "kjvText": "the LORD your God: [but] who [are] they that shall go?",
+      "highlightedWord": "your God:"
+    },
+    {
+      "reference": "Exodus 10:16",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "חָטָ֛אתִי לַיהוָ֥ה  אֱלֹֽהֵיכֶ֖ם   וְלָכֶֽם׃",
+      "kjvText": "against the LORD your God, and against you.",
+      "highlightedWord": "your God,"
+    },
+    {
+      "reference": "Exodus 10:17",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 17,
+      "hebrewText": "וְהַעְתִּ֖ירוּ לַיהוָ֣ה  אֱלֹהֵיכֶ֑ם   וְיָסֵר֙ מֵֽעָלַ֔י",
+      "kjvText": "the LORD your God, that he may take away",
+      "highlightedWord": "your God,"
+    },
+    {
+      "reference": "Exodus 10:25",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 25,
+      "hebrewText": "וְעָשִׂ֖ינוּ לַיהוָ֥ה  אֱלֹהֵֽינוּ׃",
+      "kjvText": "unto the LORD our God.",
+      "highlightedWord": "our God."
+    },
+    {
+      "reference": "Exodus 10:26",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 26,
+      "hebrewText": "אֶת־ יְהוָ֣ה  אֱלֹהֵ֑ינוּ   וַאֲנַ֣חְנוּ לֹֽא־",
+      "kjvText": "the LORD our God; and we know",
+      "highlightedWord": "our God;"
+    },
+    {
+      "reference": "Exodus 12:12",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 12,
+      "hebrewText": "בְּהֵמָ֑ה וּבְכָל־  אֱלֹהֵ֥י   מִצְרַ֛יִם אֶֽעֱשֶׂ֥ה",
+      "kjvText": "and beast; and against all the gods of Egypt",
+      "highlightedWord": "and against all the gods"
+    },
+    {
+      "reference": "Exodus 13:17",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "וְלֹא־ נָחָ֣ם  אֱלֹהִ֗ים   דֶּ֚רֶךְ אֶ֣רֶץ",
+      "kjvText": "go, that God led",
+      "highlightedWord": "that God"
+    },
+    {
+      "reference": "Exodus 13:17",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "כִּ֣י ׀ אָמַ֣ר  אֱלֹהִ֗ים   פֶּֽן־ יִנָּחֵ֥ם",
+      "kjvText": "that [was] near; for God said,",
+      "highlightedWord": "for God"
+    },
+    {
+      "reference": "Exodus 13:18",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 18,
+      "hebrewText": "וַיַּסֵּ֨ב  אֱלֹהִ֧ים ׀   אֶת־ הָעָ֛ם",
+      "kjvText": "But God led the people",
+      "highlightedWord": "But God"
+    },
+    {
+      "reference": "Exodus 13:19",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 19,
+      "hebrewText": "פָּקֹ֨ד יִפְקֹ֤ד  אֱלֹהִים֙   אֶתְכֶ֔ם וְהַעֲלִיתֶ֧ם",
+      "kjvText": "saying, God will surely",
+      "highlightedWord": "God"
+    },
+    {
+      "reference": "Exodus 14:19",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "וַיִּסַּ֞ע מַלְאַ֣ךְ  הָאֱלֹהִ֗ים   הַהֹלֵךְ֙ לִפְנֵי֙",
+      "kjvText": "And the angel of God, which went",
+      "highlightedWord": "of God,"
+    },
+    {
+      "reference": "Exodus 15:2",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "אֵלִי֙ וְאַנְוֵ֔הוּ  אֱלֹהֵ֥י   אָבִ֖י וַאֲרֹמְמֶֽנְהוּ׃",
+      "kjvText": "my father's God, and I will exalt",
+      "highlightedWord": "God,"
+    },
+    {
+      "reference": "Exodus 15:26",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 26,
+      "hebrewText": "לְק֣וֹל ׀ יְהוָ֣ה  אֱלֹהֶ֗יךָ   וְהַיָּשָׁ֤ר בְּעֵינָיו֙",
+      "kjvText": "of the LORD thy God, and wilt do",
+      "highlightedWord": "thy God,"
+    },
+    {
+      "reference": "Exodus 16:12",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 12,
+      "hebrewText": "אֲנִ֥י יְהוָ֖ה  אֱלֹהֵיכֶֽם׃",
+      "kjvText": "that I [am] the LORD your God.",
+      "highlightedWord": "your God."
+    },
+    {
+      "reference": "Exodus 17:9",
+      "book": "Exodus",
+      "chapter": 17,
+      "verse": 9,
+      "hebrewText": "הַגִּבְעָ֔ה וּמַטֵּ֥ה  הָאֱלֹהִ֖ים   בְּיָדִֽי׃",
+      "kjvText": "with the rod of God in mine hand.",
+      "highlightedWord": "of God"
+    },
+    {
+      "reference": "Exodus 18:1",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 1,
+      "hebrewText": "אֲשֶׁ֨ר עָשָׂ֤ה  אֱלֹהִים֙   לְמֹשֶׁ֔ה וּלְיִשְׂרָאֵ֖ל",
+      "kjvText": "heard of all that God had done",
+      "highlightedWord": "of all that God"
+    },
+    {
+      "reference": "Exodus 18:4",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 4,
+      "hebrewText": "אֱלִיעֶ֑זֶר כִּֽי־  אֱלֹהֵ֤י   אָבִי֙ בְּעֶזְרִ֔י",
+      "kjvText": "[was] Eliezer; for the God of my father,",
+      "highlightedWord": "for the God"
+    },
+    {
+      "reference": "Exodus 18:5",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 5,
+      "hebrewText": "שָׁ֖ם הַ֥ר  הָאֱלֹהִֽים׃",
+      "kjvText": "where he encamped at the mount of God:",
+      "highlightedWord": "of God:"
+    },
+    {
+      "reference": "Exodus 18:11",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "יְהוָ֖ה מִכָּל־  הָאֱלֹהִ֑ים   כִּ֣י בַדָּבָ֔ר",
+      "kjvText": "[is] greater than all gods: for in the thing",
+      "highlightedWord": "than all gods:"
+    },
+    {
+      "reference": "Exodus 18:12",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 12,
+      "hebrewText": "עֹלָ֥ה וּזְבָחִ֖ים  לֵֽאלֹהִ֑ים   וַיָּבֹ֨א אַהֲרֹ֜ן",
+      "kjvText": "and sacrifices for God: and Aaron",
+      "highlightedWord": "for God:"
+    },
+    {
+      "reference": "Exodus 18:12",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 12,
+      "hebrewText": "מֹשֶׁ֖ה לִפְנֵ֥י  הָאֱלֹהִֽים׃",
+      "kjvText": "father in law before God.",
+      "highlightedWord": "God."
+    },
+    {
+      "reference": "Exodus 18:15",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 15,
+      "hebrewText": "הָעָ֖ם לִדְרֹ֥שׁ  אֱלֹהִֽים׃",
+      "kjvText": "come unto me to enquire of God:",
+      "highlightedWord": "of God:"
+    },
+    {
+      "reference": "Exodus 18:16",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "אֶת־ חֻקֵּ֥י  הָאֱלֹהִ֖ים   וְאֶת־ תּוֹרֹתָֽיו׃",
+      "kjvText": "the statutes of God, and his laws.",
+      "highlightedWord": "of God,"
+    },
+    {
+      "reference": "Exodus 18:19",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 19,
+      "hebrewText": "אִיעָ֣צְךָ֔ וִיהִ֥י  אֱלֹהִ֖ים   עִמָּ֑ךְ הֱיֵ֧ה",
+      "kjvText": "I will give thee counsel, and God shall be",
+      "highlightedWord": "and God"
+    }
+  ]
+}

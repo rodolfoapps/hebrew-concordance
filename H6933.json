@@ -1,0 +1,35 @@
+{
+  "number": "H6933",
+  "lemma": "קַדְמָיֵא",
+  "translit": "qadmay",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 7:4",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "קַדְמָיְתָ֣א   כְאַרְיֵ֔ה וְגַפִּ֥ין",
+      "kjvText": "The first [was] like a lion,",
+      "highlightedWord": "The first"
+    },
+    {
+      "reference": "Daniel 7:8",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "מִן־ קַרְנַיָּא֙  קַדְמָ֣יָתָ֔א   [אֶתְעֲקַרוּ כ]",
+      "kjvText": "of the first horns",
+      "highlightedWord": "the first"
+    },
+    {
+      "reference": "Daniel 7:24",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 24,
+      "hebrewText": "יִשְׁנֵא֙ מִן־  קַדְמָיֵ֔א   וּתְלָתָ֥ה מַלְכִ֖ין",
+      "kjvText": "from the first, and he shall subdue",
+      "highlightedWord": "the first,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H7492",
+  "lemma": "רָעַץ",
+  "translit": "raats",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 15:6",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "יְמִֽינְךָ֥ יְהוָ֖ה  תִּרְעַ֥ץ   אוֹיֵֽב׃",
+      "kjvText": "O LORD, hath dashed in pieces the enemy.",
+      "highlightedWord": "hath dashed in pieces"
+    },
+    {
+      "reference": "Judges 10:8",
+      "book": "Judges",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "וַֽיִּרְעֲצ֤וּ   וַיְרֹֽצְצוּ֙ אֶת־",
+      "kjvText": "And that year they vexed and oppressed",
+      "highlightedWord": "they vexed"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H2458",
+  "lemma": "חֶלְאָה",
+  "translit": "Chelah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 4:5",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "שְׁתֵּ֣י נָשִׁ֑ים  חֶלְאָ֖ה   וְנַעֲרָֽה׃",
+      "kjvText": "had two wives, Helah and Naarah.",
+      "highlightedWord": "Helah"
+    },
+    {
+      "reference": "1 Chronicles 4:7",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "וּבְנֵ֖י  חֶלְאָ֑ה   צֶ֥רֶת [יִצְחָר",
+      "kjvText": "And the sons of Helah [were], Zereth,",
+      "highlightedWord": "of Helah"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H0146",
+  "lemma": "אַדָּר",
+  "translit": "Addar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:3",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 3,
+      "hebrewText": "חֶצְרוֹן֙ וְעָלָ֣ה  אַדָּ֔רָה   וְנָסַ֖ב הַקַּרְקָֽעָה׃",
+      "kjvText": "and went up to Adar, and fetched a compass",
+      "highlightedWord": "to Adar,"
+    },
+    {
+      "reference": "1 Chronicles 8:3",
+      "book": "1 Chronicles",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "בָנִ֖ים לְבָ֑לַע  אַדָּ֥ר   וְגֵרָ֖א וַאֲבִיהֽוּד׃",
+      "kjvText": "of Bela were, Addar, and Gera,",
+      "highlightedWord": "were, Addar,"
+    }
+  ]
+}

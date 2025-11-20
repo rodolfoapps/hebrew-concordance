@@ -1,0 +1,35 @@
+{
+  "number": "H5267",
+  "lemma": "נְסַק",
+  "translit": "nesaq",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:22",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 22,
+      "hebrewText": "אִלֵּ֗ךְ דִּ֤י  הַסִּ֙קוּ֙   לְשַׁדְרַ֤ךְ מֵישַׁךְ֙",
+      "kjvText": "men that took up Shadrach,",
+      "highlightedWord": "that took up"
+    },
+    {
+      "reference": "Daniel 6:23",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 23,
+      "hebrewText": "וּלְדָ֣נִיֵּ֔אל אֲמַ֖ר  לְהַנְסָקָ֣ה   מִן־ גֻּבָּ֑א",
+      "kjvText": "Daniel up out of",
+      "highlightedWord": "up"
+    },
+    {
+      "reference": "Daniel 6:23",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 23,
+      "hebrewText": "מִן־ גֻּבָּ֑א  וְהֻסַּ֨ק   דָּנִיֵּ֜אל מִן־",
+      "kjvText": "So Daniel was taken up out of",
+      "highlightedWord": "was taken up"
+    }
+  ]
+}

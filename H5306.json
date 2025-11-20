@@ -1,0 +1,44 @@
+{
+  "number": "H5306",
+  "lemma": "נֹ֫פֶך",
+  "translit": "nophek",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 28:18",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 18,
+      "hebrewText": "וְהַטּ֖וּר הַשֵּׁנִ֑י  נֹ֥פֶךְ   סַפִּ֖יר וְיָהֲלֹֽם׃",
+      "kjvText": "row [shall be] an emerald, a sapphire,",
+      "highlightedWord": "[shall be] an emerald,"
+    },
+    {
+      "reference": "Exodus 39:11",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 11,
+      "hebrewText": "וְהַטּ֖וּר הַשֵּׁנִ֑י  נֹ֥פֶךְ   סַפִּ֖יר וְיָהֲלֹֽם׃",
+      "kjvText": "row, an emerald, a sapphire,",
+      "highlightedWord": "an emerald,"
+    },
+    {
+      "reference": "Ezekiel 27:16",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 16,
+      "hebrewText": "מֵרֹ֣ב מַעֲשָׂ֑יִךְ  בְּ֠נֹפֶךְ   אַרְגָּמָ֨ן וְרִקְמָ֤ה",
+      "kjvText": "in thy fairs with emeralds, purple,",
+      "highlightedWord": "with emeralds,"
+    },
+    {
+      "reference": "Ezekiel 28:13",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 13,
+      "hebrewText": "וְיָ֣שְׁפֵ֔ה סַפִּ֣יר  נֹ֔פֶךְ   וּבָרְקַ֖ת וְזָהָ֑ב",
+      "kjvText": "the sapphire, the emerald, and the carbuncle,",
+      "highlightedWord": "the emerald,"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H2564",
+  "lemma": "חֵמָר",
+  "translit": "chemar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 11:3",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "הַלְּבֵנָה֙ לְאָ֔בֶן  וְהַ֣חֵמָ֔ר   הָיָ֥ה לָהֶ֖ם",
+      "kjvText": "for stone, and slime had",
+      "highlightedWord": "and slime"
+    },
+    {
+      "reference": "Genesis 14:10",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 10,
+      "hebrewText": "בֶּֽאֱרֹ֤ת בֶּאֱרֹת֙  חֵמָ֔ר   וַיָּנֻ֛סוּ מֶֽלֶךְ־",
+      "kjvText": "and daubed it with slime and with pitch,",
+      "highlightedWord": "it with slime"
+    },
+    {
+      "reference": "Exodus 2:3",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "גֹּ֔מֶא וַתַּחְמְרָ֥ה  בַחֵמָ֖ר   וּבַזָּ֑פֶת וַתָּ֤שֶׂם",
+      "kjvText": "and daubed it with slime and with pitch,",
+      "highlightedWord": "it with slime"
+    }
+  ]
+}

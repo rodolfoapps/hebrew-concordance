@@ -1,0 +1,26 @@
+{
+  "number": "H6409",
+  "lemma": "פַּלְטִיאֵל",
+  "translit": "Paltiel",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 34:26",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 26,
+      "hebrewText": "יִשָׂשכָ֖ר נָשִׂ֑יא  פַּלְטִיאֵ֖ל   בֶּן־ עַזָּֽן׃",
+      "kjvText": "of Issachar, Paltiel the son",
+      "highlightedWord": "Paltiel"
+    },
+    {
+      "reference": "2 Samuel 3:15",
+      "book": "2 Samuel",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "אִ֑ישׁ מֵעִ֖ם  פַּלְטִיאֵ֥ל   בֶּן־ [לוּשׁ",
+      "kjvText": "her from [her] husband, [even] from Phaltiel the son",
+      "highlightedWord": "[even] from Phaltiel"
+    }
+  ]
+}

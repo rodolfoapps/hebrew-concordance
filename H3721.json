@@ -1,0 +1,53 @@
+{
+  "number": "H3721",
+  "lemma": "כָּפַף",
+  "translit": "kaphaph",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Psalm 57:6",
+      "book": "Psalm",
+      "chapter": 57,
+      "verse": 6,
+      "hebrewText": "הֵכִ֣ינוּ לִפְעָמַי֮  כָּפַ֪ף   נַ֫פְשִׁ֥י כָּר֣וּ",
+      "kjvText": "my soul is bowed down: they have digged",
+      "highlightedWord": "is bowed down:"
+    },
+    {
+      "reference": "Psalm 145:14",
+      "book": "Psalm",
+      "chapter": 145,
+      "verse": 14,
+      "hebrewText": "וְ֝זוֹקֵ֗ף לְכָל־  הַכְּפוּפִֽים׃",
+      "kjvText": "and raiseth up all [those that be] bowed down.",
+      "highlightedWord": "all [those that be] bowed down."
+    },
+    {
+      "reference": "Psalm 146:8",
+      "book": "Psalm",
+      "chapter": 146,
+      "verse": 8,
+      "hebrewText": "יְ֭הוָה זֹקֵ֣ף  כְּפוּפִ֑ים   יְ֝הוָ֗ה אֹהֵ֥ב",
+      "kjvText": "raiseth them that are bowed down: the LORD",
+      "highlightedWord": "them that are bowed down:"
+    },
+    {
+      "reference": "Isaiah 58:5",
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 5,
+      "hebrewText": "אָדָ֖ם נַפְשׁ֑וֹ  הֲלָכֹ֨ף   כְּאַגְמֹ֜ן רֹאשׁ֗וֹ",
+      "kjvText": "his soul? [is it] to bow down his head",
+      "highlightedWord": "[is it] to bow down"
+    },
+    {
+      "reference": "Micah 6:6",
+      "book": "Micah",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "אֲקַדֵּ֣ם יְהוָ֔ה  אִכַּ֖ף   לֵאלֹהֵ֣י מָר֑וֹם",
+      "kjvText": "the LORD, [and] bow myself before the high",
+      "highlightedWord": "[and] bow"
+    }
+  ]
+}

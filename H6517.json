@@ -1,0 +1,35 @@
+{
+  "number": "H6517",
+  "lemma": "פָּרוּר",
+  "translit": "parur",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Numbers 11:8",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "בַּמְּדֹכָ֔ה וּבִשְּׁלוּ֙  בַּפָּר֔וּר   וְעָשׂ֥וּ אֹת֖וֹ",
+      "kjvText": "and baked [it] in pans, and made",
+      "highlightedWord": "[it] in pans,"
+    },
+    {
+      "reference": "Judges 6:19",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 19,
+      "hebrewText": "וְהַמָּרַ֖ק שָׂ֣ם  בַּפָּר֑וּר   וַיּוֹצֵ֥א אֵלָ֛יו",
+      "kjvText": "the broth in a pot, and brought [it] out",
+      "highlightedWord": "in a pot,"
+    },
+    {
+      "reference": "1 Samuel 2:14",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "בַקַּלַּ֙חַת֙ א֣וֹ  בַפָּר֔וּר   כֹּ֚ל אֲשֶׁ֣ר",
+      "kjvText": "or caldron, or pot; all that the fleshhook",
+      "highlightedWord": "or pot;"
+    }
+  ]
+}

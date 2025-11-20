@@ -1,0 +1,35 @@
+{
+  "number": "H3156",
+  "lemma": "יִזְרַחְיָה",
+  "translit": "Yizrachyah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 7:3",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "וּבְנֵ֥י עֻזִּ֖י  יִֽזְרַֽחְיָ֑ה   וּבְנֵ֣י יִֽזְרַֽחְיָ֗ה",
+      "kjvText": "of Uzzi; Izrahiah: and the sons",
+      "highlightedWord": "Izrahiah:"
+    },
+    {
+      "reference": "1 Chronicles 7:3",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "יִֽזְרַֽחְיָ֑ה וּבְנֵ֣י  יִֽזְרַֽחְיָ֗ה   מִֽיכָאֵ֡ל וְ֠עֹבַדְיָה",
+      "kjvText": "and the sons of Izrahiah; Michael,",
+      "highlightedWord": "of Izrahiah;"
+    },
+    {
+      "reference": "Nehemiah 12:42",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 42,
+      "hebrewText": "וַיַּשְׁמִ֙יעוּ֙ הַמְשֹׁ֣רְרִ֔ים  וְיִֽזְרַחְיָ֖ה   הַפָּקִֽיד׃",
+      "kjvText": "sang loud, with Jezrahiah [their] overseer.",
+      "highlightedWord": "with Jezrahiah"
+    }
+  ]
+}

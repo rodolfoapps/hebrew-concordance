@@ -1,0 +1,26 @@
+{
+  "number": "H0708",
+  "lemma": "אָ֫רֶג",
+  "translit": "ereg",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 16:14",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 14,
+      "hebrewText": "אֶת־ הַיְתַ֥ד  הָאֶ֖רֶג   וְאֶת־ הַמַּסָּֽכֶת׃",
+      "kjvText": "with the pin of the beam, and with the web.",
+      "highlightedWord": "of the beam,"
+    },
+    {
+      "reference": "Job 7:6",
+      "book": "Job",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "קַ֭לּוּ מִנִּי־  אָ֑רֶג   וַ֝יִּכְל֗וּ בְּאֶ֣פֶס",
+      "kjvText": "are swifter than a weaver's shuttle, and are spent",
+      "highlightedWord": "than a weaver's shuttle,"
+    }
+  ]
+}

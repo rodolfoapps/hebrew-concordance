@@ -1,0 +1,71 @@
+{
+  "number": "H1921",
+  "lemma": "הָדַר",
+  "translit": "hadar",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Exodus 23:3",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 3,
+      "hebrewText": "וְדָ֕ל לֹ֥א  תֶהְדַּ֖ר   בְּרִיבֽוֹ׃ ס",
+      "kjvText": "Neither shalt thou countenance a poor",
+      "highlightedWord": "Neither shalt thou countenance"
+    },
+    {
+      "reference": "Leviticus 19:15",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 15,
+      "hebrewText": "דָ֔ל וְלֹ֥א  תֶהְדַּ֖ר   פְּנֵ֣י גָד֑וֹל",
+      "kjvText": "of the poor, nor honour the person",
+      "highlightedWord": "nor honour"
+    },
+    {
+      "reference": "Leviticus 19:32",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 32,
+      "hebrewText": "שֵׂיבָה֙ תָּק֔וּם  וְהָדַרְתָּ֖   פְּנֵ֣י זָקֵ֑ן",
+      "kjvText": "the hoary head, and honour the face",
+      "highlightedWord": "and honour"
+    },
+    {
+      "reference": "Proverbs 25:6",
+      "book": "Proverbs",
+      "chapter": 25,
+      "verse": 6,
+      "hebrewText": "אַל־  תִּתְהַדַּ֥ר   לִפְנֵי־ מֶ֑לֶךְ",
+      "kjvText": "Put not forth thyself in the presence",
+      "highlightedWord": "Put not forth"
+    },
+    {
+      "reference": "Isaiah 45:2",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 2,
+      "hebrewText": "לְפָנֶ֣יךָ אֵלֵ֔ךְ  וַהֲדוּרִ֖ים   [אֹושִׁר כ]",
+      "kjvText": "thee, and make the crooked places straight:",
+      "highlightedWord": "the crooked places"
+    },
+    {
+      "reference": "Isaiah 63:1",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 1,
+      "hebrewText": "מִבָּצְרָ֔ה זֶ֚ה  הָד֣וּר   בִּלְבוּשׁ֔וֹ צֹעֶ֖ה",
+      "kjvText": "from Bozrah? this [that is] glorious in his apparel,",
+      "highlightedWord": "this [that is] glorious"
+    },
+    {
+      "reference": "Lamentations 5:12",
+      "book": "Lamentations",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "זְקֵנִ֖ים לֹ֥א  נֶהְדָּֽרוּ׃",
+      "kjvText": "the faces of elders were not honoured.",
+      "highlightedWord": "were not honoured."
+    }
+  ]
+}

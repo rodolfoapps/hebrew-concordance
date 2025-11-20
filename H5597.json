@@ -1,0 +1,26 @@
+{
+  "number": "H5597",
+  "lemma": "סַפַּ֫חַת",
+  "translit": "sappachath",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 13:2",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "שְׂאֵ֤ת אֽוֹ־  סַפַּ֙חַת֙   א֣וֹ בַהֶ֔רֶת",
+      "kjvText": "a rising, a scab, or bright spot,",
+      "highlightedWord": "a scab,"
+    },
+    {
+      "reference": "Leviticus 14:56",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 56,
+      "hebrewText": "וְלַשְׂאֵ֥ת  וְלַסַּפַּ֖חַת   וְלַבֶּהָֽרֶת׃",
+      "kjvText": "And for a rising, and for a scab, and for a bright spot:",
+      "highlightedWord": "and for a scab,"
+    }
+  ]
+}

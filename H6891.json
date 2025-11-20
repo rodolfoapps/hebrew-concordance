@@ -1,0 +1,35 @@
+{
+  "number": "H6891",
+  "lemma": "צָרְתָן",
+  "translit": "Tsarethan",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Joshua 3:16",
+      "book": "Joshua",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "אֲשֶׁר֙ מִצַּ֣ד  צָֽרְתָ֔ן   וְהַיֹּרְדִ֗ים עַ֣ל",
+      "kjvText": "that [is] beside Zaretan: and those that came down",
+      "highlightedWord": "Zaretan:"
+    },
+    {
+      "reference": "1 Kings 4:12",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "אֲשֶׁר֩ אֵ֨צֶל  צָרְתַ֜נָה   מִתַּ֣חַת לְיִזְרְעֶ֗אל",
+      "kjvText": "which [is] by Zartanah beneath Jezreel,",
+      "highlightedWord": "Zartanah"
+    },
+    {
+      "reference": "1 Kings 7:46",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 46,
+      "hebrewText": "סֻכּ֖וֹת וּבֵ֥ין  צָרְתָֽן׃",
+      "kjvText": "ground between Succoth and Zarthan.",
+      "highlightedWord": "and Zarthan."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H4048",
+  "lemma": "מָגַר",
+  "translit": "magar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 89:44",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 44,
+      "hebrewText": "וְ֝כִסְא֗וֹ לָאָ֥רֶץ  מִגַּֽרְתָּה׃",
+      "kjvText": "his throne down to the ground.",
+      "highlightedWord": "down"
+    },
+    {
+      "reference": "Ezekiel 21:12",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 12,
+      "hebrewText": "נְשִׂיאֵ֣י יִשְׂרָאֵ֑ל  מְגוּרֵ֤י   אֶל־ חֶ֙רֶב֙",
+      "kjvText": "of Israel: terrors by reason of",
+      "highlightedWord": "terrors"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H2156",
+  "lemma": "זְמֹרֵי",
+  "translit": "zemorah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Numbers 13:23",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 23,
+      "hebrewText": "וַיִּכְרְת֨וּ מִשָּׁ֤ם  זְמוֹרָה֙   וְאֶשְׁכּ֤וֹל עֲנָבִים֙",
+      "kjvText": "and cut down from thence a branch with one",
+      "highlightedWord": "from thence a branch"
+    },
+    {
+      "reference": "Isaiah 17:10",
+      "book": "Isaiah",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "נִטְעֵ֣י נַעֲמָנִ֔ים  וּזְמֹ֥רַת   זָ֖ר תִּזְרָעֶֽנּוּ׃",
+      "kjvText": "and shalt set it with strange slips:",
+      "highlightedWord": "slips:"
+    },
+    {
+      "reference": "Ezekiel 8:17",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "שֹׁלְחִ֥ים אֶת־  הַזְּמוֹרָ֖ה   אֶל־ אַפָּֽם׃",
+      "kjvText": "and, lo, they put the branch to their nose.",
+      "highlightedWord": "the branch"
+    },
+    {
+      "reference": "Ezekiel 15:2",
+      "book": "Ezekiel",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "מִכָּל־ עֵ֑ץ  הַזְּמוֹרָ֕ה   אֲשֶׁ֥ר הָיָ֖ה",
+      "kjvText": "more than any tree, [or than] a branch which is among the trees",
+      "highlightedWord": "[or than] a branch"
+    },
+    {
+      "reference": "Nahum 2:2",
+      "book": "Nahum",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "בְקָקוּם֙ בֹּֽקְקִ֔ים  וּזְמֹרֵיהֶ֖ם   שִׁחֵֽתוּ׃",
+      "kjvText": "and marred their vine branches.",
+      "highlightedWord": "their vine branches."
+    }
+  ]
+}

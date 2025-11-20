@@ -1,0 +1,62 @@
+{
+  "number": "H0125",
+  "lemma": "אֲדַמְדָּם",
+  "translit": "adamdam",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Leviticus 13:19",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 19,
+      "hebrewText": "בַהֶ֖רֶת לְבָנָ֣ה  אֲדַמְדָּ֑מֶת   וְנִרְאָ֖ה אֶל־",
+      "kjvText": "white, and somewhat reddish, and it be shewed",
+      "highlightedWord": "and somewhat reddish,"
+    },
+    {
+      "reference": "Leviticus 13:24",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 24,
+      "hebrewText": "בַּהֶ֛רֶת לְבָנָ֥ה  אֲדַמְדֶּ֖מֶת   א֥וֹ לְבָנָֽה׃",
+      "kjvText": "bright spot, somewhat reddish, or white;",
+      "highlightedWord": "somewhat reddish,"
+    },
+    {
+      "reference": "Leviticus 13:42",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 42,
+      "hebrewText": "נֶ֖גַע לָבָ֣ן  אֲדַמְדָּ֑ם   צָרַ֤עַת פֹּרַ֙חַת֙",
+      "kjvText": "a white reddish sore;",
+      "highlightedWord": "reddish"
+    },
+    {
+      "reference": "Leviticus 13:43",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 43,
+      "hebrewText": "הַנֶּ֙גַע֙ לְבָנָ֣ה  אֲדַמְדֶּ֔מֶת   בְּקָרַחְתּ֖וֹ א֣וֹ",
+      "kjvText": "[be] white reddish in his bald head,",
+      "highlightedWord": "reddish"
+    },
+    {
+      "reference": "Leviticus 13:49",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 49,
+      "hebrewText": "יְרַקְרַ֣ק ׀ א֣וֹ  אֲדַמְדָּ֗ם   בַּבֶּגֶד֩ א֨וֹ",
+      "kjvText": "be greenish or reddish in the garment,",
+      "highlightedWord": "or reddish"
+    },
+    {
+      "reference": "Leviticus 14:37",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 37,
+      "hebrewText": "יְרַקְרַקֹּ֔ת א֖וֹ  אֲדַמְדַּמֹּ֑ת   וּמַרְאֵיהֶ֥ן שָׁפָ֖ל",
+      "kjvText": "greenish or reddish, which in sight",
+      "highlightedWord": "or reddish,"
+    }
+  ]
+}

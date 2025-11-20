@@ -1,0 +1,35 @@
+{
+  "number": "H6108",
+  "lemma": "עֹ֫צֶם",
+  "translit": "otsem",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 8:17",
+      "book": "Deuteronomy",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "בִּלְבָבֶ֑ךָ כֹּחִי֙  וְעֹ֣צֶם   יָדִ֔י עָ֥שָׂה",
+      "kjvText": "My power and the might of [mine] hand",
+      "highlightedWord": "and the might"
+    },
+    {
+      "reference": "Job 30:21",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 21,
+      "hebrewText": "לְאַכְזָ֣ר לִ֑י  בְּעֹ֖צֶם   יָדְךָ֣ תִשְׂטְמֵֽנִי׃",
+      "kjvText": "cruel to me: with thy strong hand",
+      "highlightedWord": "to me: with thy strong"
+    },
+    {
+      "reference": "Psalm 139:15",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 15,
+      "hebrewText": "לֹא־ נִכְחַ֥ד  עָצְמִ֗י   מִ֫מֶּ֥ךָּ אֲשֶׁר־",
+      "kjvText": "My substance was not hid",
+      "highlightedWord": "My substance"
+    }
+  ]
+}

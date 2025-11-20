@@ -1,0 +1,89 @@
+{
+  "number": "H5201",
+  "lemma": "נָטַר",
+  "translit": "natar",
+  "totalOccurrences": 9,
+  "occurrences": [
+    {
+      "reference": "Leviticus 19:18",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 18,
+      "hebrewText": "תִקֹּ֤ם וְלֹֽא־  תִטֹּר֙   אֶת־ בְּנֵ֣י",
+      "kjvText": "Thou shalt not avenge, nor bear any grudge against the children",
+      "highlightedWord": "nor bear any grudge"
+    },
+    {
+      "reference": "Psalm 103:9",
+      "book": "Psalm",
+      "chapter": 103,
+      "verse": 9,
+      "hebrewText": "וְלֹ֖א לְעוֹלָ֣ם  יִטּֽוֹר׃",
+      "kjvText": "chide: neither will he keep [his anger] for ever.",
+      "highlightedWord": "neither will he keep"
+    },
+    {
+      "reference": "Songs 1:6",
+      "book": "Songs",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "בִ֗י שָׂמֻ֙נִי֙  נֹטֵרָ֣ה   אֶת־ הַכְּרָמִ֔ים",
+      "kjvText": "with me; they made me the keeper of the vineyards;",
+      "highlightedWord": "me the keeper"
+    },
+    {
+      "reference": "Songs 1:6",
+      "book": "Songs",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "שֶׁלִּ֖י לֹ֥א  נָטָֽרְתִּי׃",
+      "kjvText": "[but] mine own vineyard have I not kept.",
+      "highlightedWord": "have I not kept."
+    },
+    {
+      "reference": "Songs 8:11",
+      "book": "Songs",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "אֶת־ הַכֶּ֖רֶם  לַנֹּטְרִ֑ים   אִ֛ישׁ יָבִ֥א",
+      "kjvText": "the vineyard unto keepers; every one",
+      "highlightedWord": "unto keepers;"
+    },
+    {
+      "reference": "Songs 8:12",
+      "book": "Songs",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "שְׁלֹמֹ֔ה וּמָאתַ֖יִם  לְנֹטְרִ֥ים   אֶת־ פִּרְיֽוֹ׃",
+      "kjvText": "[must have] a thousand, and those that keep the fruit",
+      "highlightedWord": "and those that keep"
+    },
+    {
+      "reference": "Jeremiah 3:5",
+      "book": "Jeremiah",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "הֲיִנְטֹ֣ר   לְעוֹלָ֔ם אִם־",
+      "kjvText": "Will he reserve [his anger] for ever?",
+      "highlightedWord": "Will he reserve"
+    },
+    {
+      "reference": "Jeremiah 3:12",
+      "book": "Jeremiah",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "יְהוָ֔ה לֹ֥א  אֶטּ֖וֹר   לְעוֹלָֽם׃",
+      "kjvText": "the LORD, [and] I will not keep [anger] for ever.",
+      "highlightedWord": "[and] I will not keep"
+    },
+    {
+      "reference": "Nahum 1:2",
+      "book": "Nahum",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "יְהוָה֙ לְצָרָ֔יו  וְנוֹטֵ֥ר   ה֖וּא לְאֹיְבָֽיו׃",
+      "kjvText": "on his adversaries, and he reserveth [wrath] for his enemies.",
+      "highlightedWord": "and he reserveth"
+    }
+  ]
+}

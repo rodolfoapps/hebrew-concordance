@@ -1,0 +1,26 @@
+{
+  "number": "H6374",
+  "lemma": "פִּיפִיּוֹת",
+  "translit": "piphiyyoth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 149:6",
+      "book": "Psalm",
+      "chapter": 149,
+      "verse": 6,
+      "hebrewText": "בִּגְרוֹנָ֑ם וְחֶ֖רֶב  פִּֽיפִיּ֣וֹת   בְּיָדָֽם׃",
+      "kjvText": "[be] in their mouth, and a twoedged sword",
+      "highlightedWord": "and a twoedged"
+    },
+    {
+      "reference": "Isaiah 41:15",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 15,
+      "hebrewText": "חָדָ֔שׁ בַּ֖עַל  פִּֽיפִיּ֑וֹת   תָּד֤וּשׁ הָרִים֙",
+      "kjvText": "instrument having teeth: thou shalt thresh",
+      "highlightedWord": "teeth:"
+    }
+  ]
+}

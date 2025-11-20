@@ -1,0 +1,26 @@
+{
+  "number": "H1450",
+  "lemma": "גְּדֵרוֹת",
+  "translit": "Gederoth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:41",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 41,
+      "hebrewText": "וּגְדֵר֕וֹת   בֵּית־ דָּג֥וֹן",
+      "kjvText": "And Gederoth, Bethdagon, and Naamah,",
+      "highlightedWord": "And Gederoth,"
+    },
+    {
+      "reference": "2 Chronicles 28:18",
+      "book": "2 Chronicles",
+      "chapter": 28,
+      "verse": 18,
+      "hebrewText": "אַיָּל֜וֹן וְאֶת־  הַגְּדֵר֗וֹת   וְאֶת־ שׂוֹכ֤וֹ",
+      "kjvText": "and Ajalon, and Gederoth, and Shocho",
+      "highlightedWord": "and Gederoth,"
+    }
+  ]
+}

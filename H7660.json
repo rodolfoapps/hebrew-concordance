@@ -1,0 +1,26 @@
+{
+  "number": "H7660",
+  "lemma": "שָׁבַץ",
+  "translit": "shabats",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 28:20",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 20,
+      "hebrewText": "וְשֹׁ֖הַם וְיָשְׁפֵ֑ה  מְשֻׁבָּצִ֥ים   זָהָ֛ב יִהְי֖וּ",
+      "kjvText": "and a jasper: they shall be set in gold",
+      "highlightedWord": "they shall be set"
+    },
+    {
+      "reference": "Exodus 28:39",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 39,
+      "hebrewText": "וְשִׁבַּצְתָּ֙   הַכְּתֹ֣נֶת שֵׁ֔שׁ",
+      "kjvText": "And thou shalt embroider the coat",
+      "highlightedWord": "And thou shalt embroider"
+    }
+  ]
+}

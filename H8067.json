@@ -1,0 +1,35 @@
+{
+  "number": "H8067",
+  "lemma": "שְׁמִינִית",
+  "translit": "sheminith",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 15:21",
+      "book": "1 Chronicles",
+      "chapter": 15,
+      "verse": 21,
+      "hebrewText": "בְּכִנֹּר֥וֹת עַל־  הַשְּׁמִינִ֖ית   לְנַצֵּֽחַ׃",
+      "kjvText": "with harps on the Sheminith to excel.",
+      "highlightedWord": "on the Sheminith"
+    },
+    {
+      "reference": "Psalm 6:1",
+      "book": "Psalm",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "בִּ֭נְגִינוֹת עַֽל־  הַשְּׁמִינִ֗ית   מִזְמ֥וֹר לְדָוִֽד׃",
+      "kjvText": "on Neginoth upon Sheminith, A Psalm",
+      "highlightedWord": "upon Sheminith,"
+    },
+    {
+      "reference": "Psalm 12:1",
+      "book": "Psalm",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֥חַ עַֽל־  הַשְּׁמִינִ֗ית   מִזְמ֥וֹר לְדָוִֽד׃",
+      "kjvText": "<upon Sheminith, A Psalm",
+      "highlightedWord": ""
+    }
+  ]
+}

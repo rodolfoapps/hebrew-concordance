@@ -1,0 +1,44 @@
+{
+  "number": "H3113",
+  "lemma": "יוֹיָקִים",
+  "translit": "Yoyaqim",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 12:10",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "הוֹלִ֣יד אֶת־  יֽוֹיָקִ֑ים   וְיֽוֹיָקִים֙ הוֹלִ֣יד",
+      "kjvText": "begat Joiakim, Joiakim",
+      "highlightedWord": "Joiakim,"
+    },
+    {
+      "reference": "Nehemiah 12:10",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "אֶת־ יֽוֹיָקִ֑ים  וְיֽוֹיָקִים֙   הוֹלִ֣יד אֶת־",
+      "kjvText": "Joiakim, Joiakim also begat",
+      "highlightedWord": "Joiakim"
+    },
+    {
+      "reference": "Nehemiah 12:12",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 12,
+      "hebrewText": "וּבִימֵי֙  יֽוֹיָקִ֔ים   הָי֥וּ כֹהֲנִ֖ים",
+      "kjvText": "And in the days of Joiakim were priests,",
+      "highlightedWord": "of Joiakim"
+    },
+    {
+      "reference": "Nehemiah 12:26",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 26,
+      "hebrewText": "אֵ֕לֶּה בִּימֵ֛י  יוֹיָקִ֥ים   בֶּן־ יֵשׁ֖וּעַ",
+      "kjvText": "These [were] in the days of Joiakim the son",
+      "highlightedWord": "of Joiakim"
+    }
+  ]
+}

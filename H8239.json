@@ -1,0 +1,53 @@
+{
+  "number": "H8239",
+  "lemma": "שָׁפַת",
+  "translit": "shaphath",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "2 Kings 4:38",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 38,
+      "hebrewText": "וַיֹּ֣אמֶר לְנַעֲר֗וֹ  שְׁפֹת֙   הַסִּ֣יר הַגְּדוֹלָ֔ה",
+      "kjvText": "unto his servant, Set on the great",
+      "highlightedWord": "Set"
+    },
+    {
+      "reference": "Psalm 22:15",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 15,
+      "hebrewText": "וְֽלַעֲפַר־ מָ֥וֶת  תִּשְׁפְּתֵֽנִי׃",
+      "kjvText": "to my jaws; and thou hast brought me into the dust",
+      "highlightedWord": "and thou hast brought"
+    },
+    {
+      "reference": "Isaiah 26:12",
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 12,
+      "hebrewText": "יְהוָ֕ה  תִּשְׁפֹּ֥ת   שָׁל֖וֹם לָ֑נוּ",
+      "kjvText": "LORD, thou wilt ordain peace",
+      "highlightedWord": "thou wilt ordain"
+    },
+    {
+      "reference": "Ezekiel 24:3",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 3,
+      "hebrewText": "אֲדֹנָ֣י יְהוִ֑ה  שְׁפֹ֤ת   הַסִּיר֙ שְׁפֹ֔ת",
+      "kjvText": "GOD; Set on a pot,",
+      "highlightedWord": "Set on"
+    },
+    {
+      "reference": "Ezekiel 24:3",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 3,
+      "hebrewText": "שְׁפֹ֤ת הַסִּיר֙  שְׁפֹ֔ת   וְגַם־ יְצֹ֥ק",
+      "kjvText": "a pot, set [it] on, and also pour",
+      "highlightedWord": "set [it] on,"
+    }
+  ]
+}

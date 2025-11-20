@@ -1,0 +1,35 @@
+{
+  "number": "H4788",
+  "lemma": "מָרוּד",
+  "translit": "marud",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 58:7",
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 7,
+      "hebrewText": "לַחְמֶ֔ךָ וַעֲנִיִּ֥ים  מְרוּדִ֖ים   תָּ֣בִיא בָ֑יִת",
+      "kjvText": "the poor that are cast out to thy house?",
+      "highlightedWord": "that are cast out"
+    },
+    {
+      "reference": "Lamentations 1:7",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "יְמֵ֤י עָנְיָהּ֙  וּמְרוּדֶ֔יהָ   כֹּ֚ל מַחֲמֻדֶ֔יהָ",
+      "kjvText": "of her affliction and of her miseries all her pleasant things",
+      "highlightedWord": "and of her miseries"
+    },
+    {
+      "reference": "Lamentations 3:19",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "זְכָר־ עָנְיִ֥י  וּמְרוּדִ֖י   לַעֲנָ֥ה וָרֹֽאשׁ׃",
+      "kjvText": "mine affliction and my misery, the wormwood",
+      "highlightedWord": "and my misery,"
+    }
+  ]
+}

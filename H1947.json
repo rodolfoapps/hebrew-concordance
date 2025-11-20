@@ -1,0 +1,44 @@
+{
+  "number": "H1947",
+  "lemma": "הוֹלֵלוֹת",
+  "translit": "holelah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ecclesiastes 1:17",
+      "book": "Ecclesiastes",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "חָכְמָ֔ה וְדַ֥עַת  הוֹלֵל֖וֹת   וְשִׂכְל֑וּת יָדַ֕עְתִּי",
+      "kjvText": "and to know madness and folly:",
+      "highlightedWord": "madness"
+    },
+    {
+      "reference": "Ecclesiastes 2:12",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "לִרְא֣וֹת חָכְמָ֔ה  וְהוֹלֵל֖וֹת   וְסִכְל֑וּת כִּ֣י ׀",
+      "kjvText": "wisdom, and madness, and folly:",
+      "highlightedWord": "and madness,"
+    },
+    {
+      "reference": "Ecclesiastes 7:25",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 25,
+      "hebrewText": "כֶּ֔סֶל וְהַסִּכְל֖וּת  הוֹלֵלֽוֹת׃",
+      "kjvText": "even of foolishness [and] madness:",
+      "highlightedWord": "[and] madness:"
+    },
+    {
+      "reference": "Ecclesiastes 9:3",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "מָלֵא־ רָ֨ע  וְהוֹלֵל֤וֹת   בִּלְבָבָם֙ בְּחַיֵּיהֶ֔ם",
+      "kjvText": "of evil, and madness [is] in their heart",
+      "highlightedWord": "and madness"
+    }
+  ]
+}

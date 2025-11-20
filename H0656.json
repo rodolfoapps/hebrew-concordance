@@ -1,0 +1,53 @@
+{
+  "number": "H0656",
+  "lemma": "אָפֵס",
+  "translit": "aphes",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 47:15",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 15,
+      "hebrewText": "נֶגְדֶּ֑ךָ כִּ֥י  אָפֵ֖ס   כָּֽסֶף׃",
+      "kjvText": "in thy presence? for the money faileth.",
+      "highlightedWord": "faileth."
+    },
+    {
+      "reference": "Genesis 47:16",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 16,
+      "hebrewText": "בְּמִקְנֵיכֶ֑ם אִם־  אָפֵ֖ס   כָּֽסֶף׃",
+      "kjvText": "you for your cattle, if money fail.",
+      "highlightedWord": "fail."
+    },
+    {
+      "reference": "Psalm 77:8",
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 8,
+      "hebrewText": "הֶאָפֵ֣ס   לָנֶ֣צַח חַסְדּ֑וֹ",
+      "kjvText": "Is his mercy clean gone for ever?",
+      "highlightedWord": "clean gone"
+    },
+    {
+      "reference": "Isaiah 16:4",
+      "book": "Isaiah",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "שׁוֹדֵ֑ד כִּֽי־  אָפֵ֤ס   הַמֵּץ֙ כָּ֣לָה",
+      "kjvText": "for the extortioner is at an end, the spoiler",
+      "highlightedWord": "is at an end,"
+    },
+    {
+      "reference": "Isaiah 29:20",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 20,
+      "hebrewText": "כִּֽי־  אָפֵ֥ס   עָרִ֖יץ וְכָ֣לָה",
+      "kjvText": "For the terrible one is brought to nought, and the scorner",
+      "highlightedWord": "is brought to nought,"
+    }
+  ]
+}

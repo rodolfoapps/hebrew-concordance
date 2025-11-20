@@ -1,0 +1,44 @@
+{
+  "number": "H4532",
+  "lemma": "מַסָּה",
+  "translit": "Massah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 17:7",
+      "book": "Exodus",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "שֵׁ֣ם הַמָּק֔וֹם  מַסָּ֖ה   וּמְרִיבָ֑ה עַל־",
+      "kjvText": "of the place Massah, and Meribah,",
+      "highlightedWord": "Massah,"
+    },
+    {
+      "reference": "Deuteronomy 6:16",
+      "book": "Deuteronomy",
+      "chapter": 6,
+      "verse": 16,
+      "hebrewText": "כַּאֲשֶׁ֥ר נִסִּיתֶ֖ם  בַּמַּסָּֽה׃",
+      "kjvText": "as ye tempted [him] in Massah.",
+      "highlightedWord": "[him] in Massah."
+    },
+    {
+      "reference": "Deuteronomy 9:22",
+      "book": "Deuteronomy",
+      "chapter": 9,
+      "verse": 22,
+      "hebrewText": "וּבְתַבְעֵרָה֙  וּבְמַסָּ֔ה   וּבְקִבְרֹ֖ת הַֽתַּאֲוָ֑ה",
+      "kjvText": "And at Taberah, and at Massah, and at Kibrothhattaavah,",
+      "highlightedWord": "and at Massah,"
+    },
+    {
+      "reference": "Deuteronomy 33:8",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 8,
+      "hebrewText": "אֲשֶׁ֤ר נִסִּיתוֹ֙  בְּמַסָּ֔ה   תְּרִיבֵ֖הוּ עַל־",
+      "kjvText": "whom thou didst prove at Massah, [and with] whom thou didst strive",
+      "highlightedWord": "at Massah,"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H5228",
+  "lemma": "נָכֹ֫חַ",
+  "translit": "nakoach",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 15:3",
+      "book": "2 Samuel",
+      "chapter": 15,
+      "verse": 3,
+      "hebrewText": "דְבָרֶ֖ךָ טוֹבִ֣ים  וּנְכֹחִ֑ים   וְשֹׁמֵ֥עַ אֵין־",
+      "kjvText": "[are] good and right; but [there is] no man [deputed] of the king",
+      "highlightedWord": "and right;"
+    },
+    {
+      "reference": "Proverbs 8:9",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "כֻּלָּ֣ם  נְ֭כֹחִים   לַמֵּבִ֑ין וִֽ֝ישָׁרִ֗ים",
+      "kjvText": "They [are] all plain to him that understandeth,",
+      "highlightedWord": "They [are] all plain"
+    },
+    {
+      "reference": "Proverbs 24:26",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 26,
+      "hebrewText": "מֵ֝שִׁ֗יב דְּבָרִ֥ים  נְכֹחִֽים׃",
+      "kjvText": "[his] lips that giveth a right answer.",
+      "highlightedWord": "a right"
+    },
+    {
+      "reference": "Isaiah 57:2",
+      "book": "Isaiah",
+      "chapter": 57,
+      "verse": 2,
+      "hebrewText": "מִשְׁכְּבוֹתָ֑ם הֹלֵ֖ךְ  נְכֹחֽוֹ׃",
+      "kjvText": "[each one] walking [in] his uprightness.",
+      "highlightedWord": "[in] his uprightness."
+    }
+  ]
+}

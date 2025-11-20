@@ -1,0 +1,35 @@
+{
+  "number": "H5209",
+  "lemma": "נִין",
+  "translit": "nin",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 21:23",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 23,
+      "hebrewText": "תִּשְׁקֹ֣ר לִ֔י  וּלְנִינִ֖י   וּלְנֶכְדִּ֑י כַּחֶ֜סֶד",
+      "kjvText": "that thou wilt not deal falsely with me, nor with my son, nor with my son's son:",
+      "highlightedWord": "with me, nor with my son,"
+    },
+    {
+      "reference": "Job 18:19",
+      "book": "Job",
+      "chapter": 18,
+      "verse": 19,
+      "hebrewText": "לֹ֘א  נִ֤ין   ל֣וֹ וְלֹא־",
+      "kjvText": "He shall neither have son nor nephew",
+      "highlightedWord": "He shall neither have son"
+    },
+    {
+      "reference": "Isaiah 14:22",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 22,
+      "hebrewText": "שֵׁ֥ם וּשְׁאָ֛ר  וְנִ֥ין   וָנֶ֖כֶד נְאֻם־",
+      "kjvText": "and remnant, and son, and nephew,",
+      "highlightedWord": "and son,"
+    }
+  ]
+}

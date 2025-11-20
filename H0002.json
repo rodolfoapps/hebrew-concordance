@@ -1,0 +1,89 @@
+{
+  "number": "H0002",
+  "lemma": "אַב",
+  "translit": "ab",
+  "totalOccurrences": 9,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:15",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "דָּכְרָ֨נַיָּ֜א דִּ֣י  אֲבָהָתָ֗ךְ   וּ֠תְהַשְׁכַּח בִּסְפַ֣ר",
+      "kjvText": "of the records of thy fathers: so shalt thou find",
+      "highlightedWord": "of thy fathers:"
+    },
+    {
+      "reference": "Ezra 5:12",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "דִּ֨י הַרְגִּ֤זוּ  אֲבָהֳתַ֙נָא֙   לֶאֱלָ֣הּ שְׁמַיָּ֔א",
+      "kjvText": "after that our fathers had provoked",
+      "highlightedWord": "that our fathers"
+    },
+    {
+      "reference": "Daniel 2:23",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "לָ֣ךְ ׀ אֱלָ֣הּ  אֲבָהָתִ֗י   מְהוֹדֵ֤א וּמְשַׁבַּח֙",
+      "kjvText": "thee, O thou God of my fathers, who hast given",
+      "highlightedWord": "of my fathers,"
+    },
+    {
+      "reference": "Daniel 5:2",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "הַנְפֵּק֙ נְבוּכַדְנֶצַּ֣ר  אֲב֔וּהִי   מִן־ הֵיכְלָ֖א",
+      "kjvText": "vessels which his father Nebuchadnezzar",
+      "highlightedWord": "which his father"
+    },
+    {
+      "reference": "Daniel 5:11",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "בֵּהּ֒ וּבְיוֹמֵ֣י  אֲב֗וּךְ   נַהִיר֧וּ וְשָׂכְלְתָנ֛וּ",
+      "kjvText": "and in the days of thy father light",
+      "highlightedWord": "of thy father"
+    },
+    {
+      "reference": "Daniel 5:11",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "וּמַלְכָּ֤א נְבֻֽכַדְנֶצַּר֙  אֲב֔וּךְ   רַ֧ב חַרְטֻמִּ֣ין",
+      "kjvText": "Nebuchadnezzar thy father, the king,",
+      "highlightedWord": "thy father,"
+    },
+    {
+      "reference": "Daniel 5:11",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "גָּזְרִ֔ין הֲקִימֵ֖הּ  אֲב֥וּךְ   מַלְכָּֽא׃",
+      "kjvText": "the king, [I say], thy father, made",
+      "highlightedWord": "[I say], thy father,"
+    },
+    {
+      "reference": "Daniel 5:13",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "הַיְתִ֛י מַלְכָּ֥א  אַ֖בִי   מִן־ יְהֽוּד׃",
+      "kjvText": "whom the king my father brought",
+      "highlightedWord": "my father"
+    },
+    {
+      "reference": "Daniel 5:18",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 18,
+      "hebrewText": "יְהַ֖ב לִנְבֻכַדְנֶצַּ֥ר  אֲבֽוּךְ׃",
+      "kjvText": "Nebuchadnezzar thy father a kingdom,",
+      "highlightedWord": "thy father"
+    }
+  ]
+}

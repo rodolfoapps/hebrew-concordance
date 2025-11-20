@@ -1,0 +1,26 @@
+{
+  "number": "H8373",
+  "lemma": "תָּאַב",
+  "translit": "taab or taeb",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 119:40",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 40,
+      "hebrewText": "הִ֭נֵּה  תָּאַ֣בְתִּי   לְפִקֻּדֶ֑יךָ בְּצִדְקָתְךָ֥",
+      "kjvText": "Behold, I have longed after thy precepts:",
+      "highlightedWord": "Behold, I have longed"
+    },
+    {
+      "reference": "Psalm 119:174",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 174,
+      "hebrewText": "תָּאַ֣בְתִּי   לִֽישׁוּעָתְךָ֣ יְהוָ֑ה",
+      "kjvText": "I have longed for thy salvation,",
+      "highlightedWord": "I have longed"
+    }
+  ]
+}

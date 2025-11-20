@@ -1,0 +1,26 @@
+{
+  "number": "H6796",
+  "lemma": "צְנִינִים",
+  "translit": "tsanin",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 33:55",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 55,
+      "hebrewText": "לְשִׂכִּים֙ בְּעֵ֣ינֵיכֶ֔ם  וְלִצְנִינִ֖ם   בְּצִדֵּיכֶ֑ם וְצָרֲר֣וּ",
+      "kjvText": "in your eyes, and thorns in your sides,",
+      "highlightedWord": "and thorns"
+    },
+    {
+      "reference": "Joshua 23:13",
+      "book": "Joshua",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "וּלְשֹׁטֵ֤ט בְּצִדֵּיכֶם֙  וְלִצְנִנִ֣ים   בְּעֵינֵיכֶ֔ם עַד־",
+      "kjvText": "in your sides, and thorns in your eyes,",
+      "highlightedWord": "and thorns"
+    }
+  ]
+}

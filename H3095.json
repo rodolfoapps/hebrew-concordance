@@ -1,0 +1,35 @@
+{
+  "number": "H3095",
+  "lemma": "יַהֲלֹם",
+  "translit": "yahalom",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 28:18",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 18,
+      "hebrewText": "נֹ֥פֶךְ סַפִּ֖יר  וְיָהֲלֹֽם׃",
+      "kjvText": "a sapphire, and a diamond.",
+      "highlightedWord": "and a diamond."
+    },
+    {
+      "reference": "Exodus 39:11",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 11,
+      "hebrewText": "נֹ֥פֶךְ סַפִּ֖יר  וְיָהֲלֹֽם׃",
+      "kjvText": "an emerald, a sapphire, and a diamond.",
+      "highlightedWord": "and a diamond."
+    },
+    {
+      "reference": "Ezekiel 28:13",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 13,
+      "hebrewText": "אֹ֣דֶם פִּטְדָ֞ה  וְיָהֲלֹ֗ם   תַּרְשִׁ֥ישׁ שֹׁ֙הַם֙",
+      "kjvText": "topaz, and the diamond, the beryl,",
+      "highlightedWord": "and the diamond,"
+    }
+  ]
+}

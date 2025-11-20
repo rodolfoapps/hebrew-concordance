@@ -1,0 +1,62 @@
+{
+  "number": "H6152",
+  "lemma": "עֲרָב",
+  "translit": "Arab",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "1 Kings 10:15",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "וְכָל־ מַלְכֵ֥י  הָעֶ֖רֶב   וּפַח֥וֹת הָאָֽרֶץ׃",
+      "kjvText": "And all the kings of Arabia and governors",
+      "highlightedWord": "of Arabia"
+    },
+    {
+      "reference": "2 Chronicles 9:14",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 14,
+      "hebrewText": "וְכָל־ מַלְכֵ֤י  עֲרַב֙   וּפַח֣וֹת הָאָ֔רֶץ",
+      "kjvText": "And all the kings of Arabia and governors",
+      "highlightedWord": "of Arabia"
+    },
+    {
+      "reference": "Isaiah 21:13",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 13,
+      "hebrewText": "מַשָּׂ֖א  בַּעְרָ֑ב   בַּיַּ֤עַר בַּעְרַב֙",
+      "kjvText": "The burden upon Arabia. In the forest",
+      "highlightedWord": "upon Arabia."
+    },
+    {
+      "reference": "Isaiah 21:13",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 13,
+      "hebrewText": "בַּעְרָ֑ב בַּיַּ֤עַר  בַּעְרַב֙   תָּלִ֔ינוּ אֹֽרְח֖וֹת",
+      "kjvText": "In the forest in Arabia shall ye lodge,",
+      "highlightedWord": "in Arabia"
+    },
+    {
+      "reference": "Jeremiah 25:24",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 24,
+      "hebrewText": "כָּל־ מַלְכֵ֣י  עֲרָ֑ב   וְאֵת֙ כָּל־",
+      "kjvText": "And all the kings of Arabia, and all the kings",
+      "highlightedWord": "of Arabia,"
+    },
+    {
+      "reference": "Ezekiel 27:21",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 21,
+      "hebrewText": "עֲרַב֙   וְכָל־ נְשִׂיאֵ֣י",
+      "kjvText": "Arabia, and all the princes of Kedar,",
+      "highlightedWord": "Arabia,"
+    }
+  ]
+}

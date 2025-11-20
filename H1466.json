@@ -1,0 +1,35 @@
+{
+  "number": "H1466",
+  "lemma": "גֵּוָה",
+  "translit": "gevah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 22:29",
+      "book": "Job",
+      "chapter": 22,
+      "verse": 29,
+      "hebrewText": "הִ֭שְׁפִּילוּ וַתֹּ֣אמֶר  גֵּוָ֑ה   וְשַׁ֖ח עֵינַ֣יִם",
+      "kjvText": "then thou shalt say, [There is] lifting up; and he shall save",
+      "highlightedWord": "[There is] lifting up;"
+    },
+    {
+      "reference": "Job 33:17",
+      "book": "Job",
+      "chapter": 33,
+      "verse": 17,
+      "hebrewText": "אָדָ֣ם מַעֲשֶׂ֑ה  וְגֵוָ֖ה   מִגֶּ֣בֶר יְכַסֶּֽה׃",
+      "kjvText": "and hide pride from man.",
+      "highlightedWord": "pride"
+    },
+    {
+      "reference": "Jeremiah 13:17",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "נַפְשִׁ֖י מִפְּנֵ֣י  גֵוָ֑ה   וְדָמֹ֨עַ תִּדְמַ֜ע",
+      "kjvText": "for [your] pride; and mine eye",
+      "highlightedWord": "[your] pride;"
+    }
+  ]
+}

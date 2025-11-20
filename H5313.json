@@ -1,0 +1,26 @@
+{
+  "number": "H5313",
+  "lemma": "נִפְקְתָא",
+  "translit": "niphqah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:4",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "אָ֣ע חֲדַ֑ת  וְנִ֨פְקְתָ֔א   מִן־ בֵּ֥ית",
+      "kjvText": "timber: and let the expenses be given",
+      "highlightedWord": "and let the expenses"
+    },
+    {
+      "reference": "Ezra 6:8",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "נַהֲרָ֔ה אָסְפַּ֗רְנָא  נִפְקְתָ֛א   תֶּהֱוֵ֧א מִֽתְיַהֲבָ֛א",
+      "kjvText": "the river, forthwith expenses be given",
+      "highlightedWord": "expenses"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "number": "H3790",
+  "lemma": "כְּתַב",
+  "translit": "kethab",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:8",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "וְשִׁמְשַׁי֙ סָֽפְרָ֔א  כְּתַ֛בוּ   אִגְּרָ֥ה חֲדָ֖ה",
+      "kjvText": "and Shimshai the scribe wrote a letter",
+      "highlightedWord": "wrote"
+    },
+    {
+      "reference": "Ezra 5:7",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "עֲל֑וֹהִי וְכִדְנָה֙  כְּתִ֣יב   בְּגַוֵּ֔הּ לְדָרְיָ֥וֶשׁ",
+      "kjvText": "him, wherein was written thus;",
+      "highlightedWord": "was written"
+    },
+    {
+      "reference": "Ezra 5:10",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "לְהוֹדָעוּתָ֑ךְ דִּ֛י  נִכְתֻּ֥ב   שֻׁם־ גֻּבְרַיָּ֖א",
+      "kjvText": "to certify thee, that we might write the names",
+      "highlightedWord": "thee, that we might write"
+    },
+    {
+      "reference": "Ezra 6:2",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "חֲדָ֑ה וְכֵן־  כְּתִ֥יב   בְּגַוַּ֖הּ דִּכְרוֹנָֽה׃",
+      "kjvText": "[was] a record thus written:",
+      "highlightedWord": "written:"
+    },
+    {
+      "reference": "Daniel 5:5",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "יַד־ אֱנָ֔שׁ  וְכָֽתְבָן֙   לָקֳבֵ֣ל נֶבְרַשְׁתָּ֔א",
+      "kjvText": "hand, and wrote over against",
+      "highlightedWord": "and wrote"
+    },
+    {
+      "reference": "Daniel 5:5",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "יְדָ֖ה דִּ֥י  כָתְבָֽה׃",
+      "kjvText": "the part of the hand that wrote.",
+      "highlightedWord": "that wrote."
+    },
+    {
+      "reference": "Daniel 6:25",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 25,
+      "hebrewText": "דָּרְיָ֣וֶשׁ מַלְכָּ֗א  כְּ֠תַב   לְֽכָל־ עַֽמְמַיָּ֞א",
+      "kjvText": "king Darius wrote unto all people,",
+      "highlightedWord": "wrote"
+    },
+    {
+      "reference": "Daniel 7:1",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "בֵּאדַ֙יִן֙ חֶלְמָ֣א  כְתַ֔ב   רֵ֥אשׁ מִלִּ֖ין",
+      "kjvText": "then he wrote the dream,",
+      "highlightedWord": "he wrote"
+    }
+  ]
+}

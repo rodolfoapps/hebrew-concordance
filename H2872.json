@@ -1,0 +1,26 @@
+{
+  "number": "H2872",
+  "lemma": "טַבּוּר",
+  "translit": "tabbur",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 9:37",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 37,
+      "hebrewText": "יֽוֹרְדִ֔ים מֵעִ֖ם  טַבּ֣וּר   הָאָ֑רֶץ וְרֹאשׁ־",
+      "kjvText": "down by the middle of the land,",
+      "highlightedWord": "by the middle"
+    },
+    {
+      "reference": "Ezekiel 38:12",
+      "book": "Ezekiel",
+      "chapter": 38,
+      "verse": 12,
+      "hebrewText": "יֹשְׁבֵ֖י עַל־  טַבּ֥וּר   הָאָֽרֶץ׃",
+      "kjvText": "that dwell in the midst of the land.",
+      "highlightedWord": "in the midst"
+    }
+  ]
+}

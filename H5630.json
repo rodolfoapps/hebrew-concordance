@@ -1,0 +1,26 @@
+{
+  "number": "H5630",
+  "lemma": "סִרְיֹן",
+  "translit": "siryon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 46:4",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 4,
+      "hebrewText": "הָֽרְמָחִ֔ים לִבְשׁ֖וּ  הַסִּרְיֹנֹֽת׃",
+      "kjvText": "[and] put on the brigandines.",
+      "highlightedWord": "the brigandines."
+    },
+    {
+      "reference": "Jeremiah 51:3",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 3,
+      "hebrewText": "וְאֶל־ יִתְעַ֖ל  בְּסִרְיֹנ֑וֹ   וְאַֽל־ תַּחְמְלוּ֙",
+      "kjvText": "and against [him that] lifteth himself up in his brigandine: and spare",
+      "highlightedWord": "in his brigandine:"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H8273",
+  "lemma": "שָׁרָב",
+  "translit": "sharab",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 35:7",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 7,
+      "hebrewText": "וְהָיָ֤ה  הַשָּׁרָב֙   לַאֲגַ֔ם וְצִמָּא֖וֹן",
+      "kjvText": "And the parched ground shall become a pool,",
+      "highlightedWord": "And the parched ground"
+    },
+    {
+      "reference": "Isaiah 49:10",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 10,
+      "hebrewText": "וְלֹא־ יַכֵּ֥ם  שָׁרָ֖ב   וָשָׁ֑מֶשׁ כִּי־",
+      "kjvText": "nor thirst; neither shall the heat nor sun",
+      "highlightedWord": "neither shall the heat"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H2571",
+  "lemma": "חֲמֻשִׁים",
+  "translit": "chamushim",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 13:18",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 18,
+      "hebrewText": "יַם־ ס֑וּף  וַחֲמֻשִׁ֛ים   עָל֥וּ בְנֵי־",
+      "kjvText": "went up harnessed out of the land",
+      "highlightedWord": "harnessed"
+    },
+    {
+      "reference": "Joshua 1:14",
+      "book": "Joshua",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "וְאַתֶּם֩ תַּעַבְר֨וּ  חֲמֻשִׁ֜ים   לִפְנֵ֣י אֲחֵיכֶ֗ם",
+      "kjvText": "your brethren armed, all the mighty",
+      "highlightedWord": "armed,"
+    },
+    {
+      "reference": "Joshua 4:12",
+      "book": "Joshua",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "שֵׁ֤בֶט הַֽמְנַשֶּׁה֙  חֲמֻשִׁ֔ים   לִפְנֵ֖י בְּנֵ֣י",
+      "kjvText": "passed over armed before",
+      "highlightedWord": "armed"
+    },
+    {
+      "reference": "Judges 7:11",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "אֶל־ קְצֵ֥ה  הַחֲמֻשִׁ֖ים   אֲשֶׁ֥ר בַּֽמַּחֲנֶֽה׃",
+      "kjvText": "unto the outside of the armed men that [were] in the host.",
+      "highlightedWord": "of the armed men"
+    }
+  ]
+}

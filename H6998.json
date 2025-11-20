@@ -1,0 +1,53 @@
+{
+  "number": "H6998",
+  "lemma": "קָטַף",
+  "translit": "qataph",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 23:25",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 25,
+      "hebrewText": "בְּקָמַ֣ת רֵעֶ֔ךָ  וְקָטַפְתָּ֥   מְלִילֹ֖ת בְּיָדֶ֑ךָ",
+      "kjvText": "of thy neighbour, then thou mayest pluck the ears",
+      "highlightedWord": "then thou mayest pluck"
+    },
+    {
+      "reference": "Job 8:12",
+      "book": "Job",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "בְ֭אִבּוֹ לֹ֣א  יִקָּטֵ֑ף   וְלִפְנֵ֖י כָל־",
+      "kjvText": "Whilst it [is] yet in his greenness, [and] not cut down, it withereth",
+      "highlightedWord": "[and] not cut down,"
+    },
+    {
+      "reference": "Job 30:4",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 4,
+      "hebrewText": "הַקֹּטְפִ֣ים   מַלּ֣וּחַ עֲלֵי־",
+      "kjvText": "Who cut up mallows by the bushes,",
+      "highlightedWord": "Who cut up"
+    },
+    {
+      "reference": "Ezekiel 17:4",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 4,
+      "hebrewText": "רֹ֥אשׁ יְנִֽיקוֹתָ֖יו  קָטָ֑ף   וַיְבִיאֵ֙הוּ֙ אֶל־",
+      "kjvText": "He cropped off the top",
+      "highlightedWord": "He cropped off"
+    },
+    {
+      "reference": "Ezekiel 17:22",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 22,
+      "hebrewText": "יֹֽנְקוֹתָיו֙ רַ֣ךְ  אֶקְטֹ֔ף   וְשָׁתַ֣לְתִּי אָ֔נִי",
+      "kjvText": "and will set [it]; I will crop off from the top",
+      "highlightedWord": "[it]; I will crop off"
+    }
+  ]
+}

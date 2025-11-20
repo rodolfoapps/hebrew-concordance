@@ -1,0 +1,62 @@
+{
+  "number": "H2485",
+  "lemma": "חָלִיל",
+  "translit": "chalil",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 10:5",
+      "book": "1 Samuel",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "נֵ֤בֶל וְתֹף֙  וְחָלִ֣יל   וְכִנּ֔וֹר וְהֵ֖מָּה",
+      "kjvText": "and a tabret, and a pipe, and a harp,",
+      "highlightedWord": "and a pipe,"
+    },
+    {
+      "reference": "1 Kings 1:40",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 40,
+      "hebrewText": "וְהָעָם֙ מְחַלְּלִ֣ים  בַּחֲלִלִ֔ים   וּשְׂמֵחִ֖ים שִׂמְחָ֣ה",
+      "kjvText": "piped with pipes, and rejoiced",
+      "highlightedWord": "with pipes,"
+    },
+    {
+      "reference": "Isaiah 5:12",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "וָנֶ֗בֶל תֹּ֧ף  וְחָלִ֛יל   וָיַ֖יִן מִשְׁתֵּיהֶ֑ם",
+      "kjvText": "the tabret, and pipe, and wine,",
+      "highlightedWord": "and pipe,"
+    },
+    {
+      "reference": "Isaiah 30:29",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 29,
+      "hebrewText": "לֵבָ֗ב כַּֽהוֹלֵךְ֙  בֶּֽחָלִ֔יל   לָב֥וֹא בְהַר־",
+      "kjvText": "as when one goeth with a pipe to come",
+      "highlightedWord": "with a pipe"
+    },
+    {
+      "reference": "Jeremiah 48:36",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 36,
+      "hebrewText": "לִבִּ֤י לְמוֹאָב֙  כַּחֲלִלִ֣ים   יֶהֱמֶ֔ה וְלִבִּי֙",
+      "kjvText": "for Moab like pipes, and mine heart",
+      "highlightedWord": "like pipes,"
+    },
+    {
+      "reference": "Jeremiah 48:36",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 36,
+      "hebrewText": "קִֽיר־ חֶ֔רֶשׂ  כַּחֲלִילִ֖ים   יֶהֱמֶ֑ה עַל־",
+      "kjvText": "shall sound like pipes for the men",
+      "highlightedWord": "like pipes"
+    }
+  ]
+}

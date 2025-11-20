@@ -1,0 +1,575 @@
+{
+  "number": "H3335",
+  "lemma": "יָצַר",
+  "translit": "yatsar",
+  "totalOccurrences": 63,
+  "occurrences": [
+    {
+      "reference": "Genesis 2:7",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "וַיִּיצֶר֩   יְהוָ֨ה אֱלֹהִ֜ים",
+      "kjvText": "God formed man",
+      "highlightedWord": "formed"
+    },
+    {
+      "reference": "Genesis 2:8",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "הָֽאָדָ֖ם אֲשֶׁ֥ר  יָצָֽר׃",
+      "kjvText": "the man whom he had formed.",
+      "highlightedWord": "he had formed."
+    },
+    {
+      "reference": "Genesis 2:19",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "וַיִּצֶר֩   יְהוָ֨ה אֱלֹהִ֜ים",
+      "kjvText": "God formed every beast",
+      "highlightedWord": "formed"
+    },
+    {
+      "reference": "Exodus 32:4",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 4,
+      "hebrewText": "וַיִּקַּ֣ח מִיָּדָ֗ם  וַיָּ֤צַר   אֹתוֹ֙ בַּחֶ֔רֶט",
+      "kjvText": "and basons, and earthen vessels,",
+      "highlightedWord": "and earthen"
+    },
+    {
+      "reference": "2 Samuel 17:28",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 28,
+      "hebrewText": "וְסַפּוֹת֙ וּכְלִ֣י  יוֹצֵ֔ר   וְחִטִּ֥ים וּשְׂעֹרִ֖ים",
+      "kjvText": "and basons, and earthen vessels,",
+      "highlightedWord": "and earthen"
+    },
+    {
+      "reference": "2 Kings 19:25",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 25,
+      "hebrewText": "לְמִ֥ימֵי קֶ֖דֶם  וִֽיצַרְתִּ֑יהָ   עַתָּ֣ה הֲבֵיאתִ֗יהָ",
+      "kjvText": "times that I have formed it? now have I brought",
+      "highlightedWord": "that I have formed"
+    },
+    {
+      "reference": "1 Chronicles 4:23",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "הֵ֚מָּה  הַיּ֣וֹצְרִ֔ים   וְיֹשְׁבֵ֥י נְטָעִ֖ים",
+      "kjvText": "These [were] the potters, and those that dwelt",
+      "highlightedWord": "These [were] the potters,"
+    },
+    {
+      "reference": "Psalm 2:9",
+      "book": "Psalm",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "בַּרְזֶ֑ל כִּכְלִ֖י  יוֹצֵ֣ר   תְּנַפְּצֵֽם׃",
+      "kjvText": "thou shalt dash them in pieces like a potter's vessel.",
+      "highlightedWord": "like a potter's"
+    },
+    {
+      "reference": "Psalm 33:15",
+      "book": "Psalm",
+      "chapter": 33,
+      "verse": 15,
+      "hebrewText": "הַיֹּצֵ֣ר   יַ֣חַד לִבָּ֑ם",
+      "kjvText": "He fashioneth their hearts alike;",
+      "highlightedWord": "He fashioneth"
+    },
+    {
+      "reference": "Psalm 74:17",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 17,
+      "hebrewText": "וָ֝חֹ֗רֶף אַתָּ֥ה  יְצַרְתָּם׃",
+      "kjvText": "of the earth: thou hast made summer",
+      "highlightedWord": "thou hast made"
+    },
+    {
+      "reference": "Psalm 94:9",
+      "book": "Psalm",
+      "chapter": 94,
+      "verse": 9,
+      "hebrewText": "יִשְׁמָ֑ע אִֽם־  יֹ֥צֵֽר   עַ֝֗יִן הֲלֹ֣א",
+      "kjvText": "shall he not hear? he that formed the eye,",
+      "highlightedWord": "he that formed"
+    },
+    {
+      "reference": "Psalm 94:20",
+      "book": "Psalm",
+      "chapter": 94,
+      "verse": 20,
+      "hebrewText": "כִּסֵּ֣א הַוּ֑וֹת  יֹצֵ֖ר   עָמָ֣ל עֲלֵי־",
+      "kjvText": "have fellowship with thee, which frameth mischief",
+      "highlightedWord": "with thee, which frameth"
+    },
+    {
+      "reference": "Psalm 95:5",
+      "book": "Psalm",
+      "chapter": 95,
+      "verse": 5,
+      "hebrewText": "וְ֝יַבֶּ֗שֶׁת יָדָ֥יו  יָצָֽרוּ׃",
+      "kjvText": "it: and his hands formed the dry",
+      "highlightedWord": "formed"
+    },
+    {
+      "reference": "Psalm 104:26",
+      "book": "Psalm",
+      "chapter": 104,
+      "verse": 26,
+      "hebrewText": "לִ֝וְיָתָ֗ן זֶֽה־  יָצַ֥רְתָּ   לְשַֽׂחֶק־ בּֽוֹ׃",
+      "kjvText": "[there is] that leviathan, [whom] thou hast made to play",
+      "highlightedWord": "[whom] thou hast made"
+    },
+    {
+      "reference": "Psalm 139:16",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 16,
+      "hebrewText": "יִכָּ֫תֵ֥בוּ יָמִ֥ים  יֻצָּ֑רוּ   [וְלֹא כ]",
+      "kjvText": "[which] in continuance were fashioned, when [as yet there was] none",
+      "highlightedWord": "were fashioned,"
+    },
+    {
+      "reference": "Isaiah 22:11",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 11,
+      "hebrewText": "אֶל־ עֹשֶׂ֔יהָ  וְיֹצְרָ֥הּ   מֵֽרָח֖וֹק לֹ֥א",
+      "kjvText": "thereof, neither had respect unto him that fashioned it long ago.",
+      "highlightedWord": "unto him that fashioned"
+    },
+    {
+      "reference": "Isaiah 27:11",
+      "book": "Isaiah",
+      "chapter": 27,
+      "verse": 11,
+      "hebrewText": "יְרַחֲמֶ֣נּוּ עֹשֵׂ֔הוּ  וְיֹצְר֖וֹ   לֹ֥א יְחֻנֶּֽנּוּ׃",
+      "kjvText": "them will not have mercy on them, and he that formed them will shew them no favour.",
+      "highlightedWord": "on them, and he that formed"
+    },
+    {
+      "reference": "Isaiah 29:16",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 16,
+      "hebrewText": "אִם־ כְּחֹ֥מֶר  הַיֹּצֵ֖ר   יֵֽחָשֵׁ֑ב כִּֽי־",
+      "kjvText": "shall be esteemed as the potter's clay:",
+      "highlightedWord": "as the potter's"
+    },
+    {
+      "reference": "Isaiah 29:16",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 16,
+      "hebrewText": "וְיֵ֛צֶר אָמַ֥ר  לְיוֹצְר֖וֹ   לֹ֥א הֵבִֽין׃",
+      "kjvText": "say of him that framed it, He had no understanding?",
+      "highlightedWord": "of him that framed"
+    },
+    {
+      "reference": "Isaiah 30:14",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 14,
+      "hebrewText": "כְּשֵׁ֨בֶר נֵ֧בֶל  יוֹצְרִ֛ים   כָּת֖וּת לֹ֣א",
+      "kjvText": "it as the breaking of the potters' vessel",
+      "highlightedWord": "of the potters'"
+    },
+    {
+      "reference": "Isaiah 37:26",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 26,
+      "hebrewText": "מִ֥ימֵי קֶ֖דֶם  וִיצַרְתִּ֑יהָ   עַתָּ֣ה הֲבֵאתִ֔יהָ",
+      "kjvText": "times, that I have formed it? now have I brought",
+      "highlightedWord": "that I have formed"
+    },
+    {
+      "reference": "Isaiah 41:25",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 25,
+      "hebrewText": "חֹ֔מֶר וּכְמ֥וֹ  יוֹצֵ֖ר   יִרְמָס־ טִֽיט׃",
+      "kjvText": "as [upon] morter, and as the potter treadeth",
+      "highlightedWord": "and as the potter"
+    },
+    {
+      "reference": "Isaiah 43:1",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 1,
+      "hebrewText": "בֹּרַאֲךָ֣ יַעֲקֹ֔ב  וְיֹצֶרְךָ֖   יִשְׂרָאֵ֑ל אַל־",
+      "kjvText": "thee, O Jacob, and he that formed thee, O Israel,",
+      "highlightedWord": "and he that formed"
+    },
+    {
+      "reference": "Isaiah 43:7",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 7,
+      "hebrewText": "וְלִכְבוֹדִ֖י בְּרָאתִ֑יו  יְצַרְתִּ֖יו   אַף־ עֲשִׂיתִֽיו׃",
+      "kjvText": "him for my glory, I have formed him; yea, I have made",
+      "highlightedWord": "I have formed"
+    },
+    {
+      "reference": "Isaiah 43:10",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 10,
+      "hebrewText": "לְפָנַי֙ לֹא־  נ֣וֹצַר   אֵ֔ל וְאַחֲרַ֖י",
+      "kjvText": "me there was no God formed, neither shall there be after",
+      "highlightedWord": "formed,"
+    },
+    {
+      "reference": "Isaiah 43:21",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 21,
+      "hebrewText": "עַם־ זוּ֙  יָצַ֣רְתִּי   לִ֔י תְּהִלָּתִ֖י",
+      "kjvText": "people have I formed for myself; they shall shew forth",
+      "highlightedWord": "have I formed"
+    },
+    {
+      "reference": "Isaiah 44:2",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 2,
+      "hebrewText": "יְהוָ֥ה עֹשֶׂ֛ךָ  וְיֹצֶרְךָ֥   מִבֶּ֖טֶן יַעְזְרֶ֑ךָּ",
+      "kjvText": "that made thee, and formed thee from the womb,",
+      "highlightedWord": "thee, and formed"
+    },
+    {
+      "reference": "Isaiah 44:9",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 9,
+      "hebrewText": "יֹֽצְרֵי־   פֶ֤סֶל כֻּלָּם֙",
+      "kjvText": "They that make a graven image",
+      "highlightedWord": "They that make"
+    },
+    {
+      "reference": "Isaiah 44:10",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 10,
+      "hebrewText": "מִֽי־  יָצַ֥ר   אֵ֖ל וּפֶ֣סֶל",
+      "kjvText": "Who hath formed a god, or molten",
+      "highlightedWord": "Who hath formed"
+    },
+    {
+      "reference": "Isaiah 44:12",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 12,
+      "hebrewText": "בַּפֶּחָ֔ם וּבַמַּקָּב֖וֹת  יִצְּרֵ֑הוּ   וַיִּפְעָלֵ֙הוּ֙ בִּזְר֣וֹעַ",
+      "kjvText": "in the coals, and fashioneth it with hammers,",
+      "highlightedWord": "and fashioneth"
+    },
+    {
+      "reference": "Isaiah 44:21",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 21,
+      "hebrewText": "עַבְדִּי־ אָ֑תָּה  יְצַרְתִּ֤יךָ   עֶֽבֶד־ לִי֙",
+      "kjvText": "for thou [art] my servant: I have formed thee; thou [art] my servant:",
+      "highlightedWord": "I have formed"
+    },
+    {
+      "reference": "Isaiah 44:24",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 24,
+      "hebrewText": "יְהוָה֙ גֹּאֲלֶ֔ךָ  וְיֹצֶרְךָ֖   מִבָּ֑טֶן אָנֹכִ֤י",
+      "kjvText": "thy redeemer, and he that formed thee from the womb,",
+      "highlightedWord": "and he that formed"
+    },
+    {
+      "reference": "Isaiah 45:7",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 7,
+      "hebrewText": "יוֹצֵ֥ר   אוֹר֙ וּבוֹרֵ֣א",
+      "kjvText": "I form the light, and create",
+      "highlightedWord": "I form"
+    },
+    {
+      "reference": "Isaiah 45:9",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 9,
+      "hebrewText": "רָ֚ב אֶת־  יֹ֣צְר֔וֹ   חֶ֖רֶשׂ אֶת־",
+      "kjvText": "unto him that striveth with his Maker! [Let] the potsherd",
+      "highlightedWord": "with his Maker!"
+    },
+    {
+      "reference": "Isaiah 45:9",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 9,
+      "hebrewText": "הֲיֹאמַ֨ר חֹ֤מֶר  לְיֹֽצְרוֹ֙   מַֽה־ תַּעֲשֶׂ֔ה",
+      "kjvText": "say to him that fashioneth it, What makest",
+      "highlightedWord": "to him that fashioneth"
+    },
+    {
+      "reference": "Isaiah 45:11",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 11,
+      "hebrewText": "קְד֥וֹשׁ יִשְׂרָאֵ֖ל  וְיֹצְר֑וֹ   הָאֹתִיּ֣וֹת שְׁאָל֔וּנִי",
+      "kjvText": "of Israel, and his Maker, Ask",
+      "highlightedWord": "and his Maker,"
+    },
+    {
+      "reference": "Isaiah 45:18",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 18,
+      "hebrewText": "ה֣וּא הָאֱלֹהִ֗ים  יֹצֵ֨ר   הָאָ֤רֶץ וְעֹשָׂהּ֙",
+      "kjvText": "God himself that formed the earth",
+      "highlightedWord": "himself that formed"
+    },
+    {
+      "reference": "Isaiah 45:18",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 18,
+      "hebrewText": "בְרָאָ֖הּ לָשֶׁ֣בֶת  יְצָרָ֑הּ   אֲנִ֥י יְהוָ֖ה",
+      "kjvText": "it not in vain, he formed it to be inhabited:",
+      "highlightedWord": "he formed"
+    },
+    {
+      "reference": "Isaiah 46:11",
+      "book": "Isaiah",
+      "chapter": 46,
+      "verse": 11,
+      "hebrewText": "אַף־ אֲבִיאֶ֔נָּה  יָצַ֖רְתִּי   אַף־ אֶעֱשֶֽׂנָּה׃",
+      "kjvText": "[it], I will also bring it to pass; I have purposed [it], I will also do",
+      "highlightedWord": "it to pass; I have purposed"
+    },
+    {
+      "reference": "Isaiah 49:5",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 5,
+      "hebrewText": "אָמַ֣ר יְהוָ֗ה  יֹצְרִ֤י   מִבֶּ֙טֶן֙ לְעֶ֣בֶד",
+      "kjvText": "the LORD that formed me from the womb",
+      "highlightedWord": "that formed"
+    },
+    {
+      "reference": "Isaiah 54:17",
+      "book": "Isaiah",
+      "chapter": 54,
+      "verse": 17,
+      "hebrewText": "כָּל־ כְּלִ֞י  יוּצַ֤ר   עָלַ֙יִךְ֙ לֹ֣א",
+      "kjvText": "No weapon that is formed against thee shall prosper;",
+      "highlightedWord": "that is formed"
+    },
+    {
+      "reference": "Isaiah 64:8",
+      "book": "Isaiah",
+      "chapter": 64,
+      "verse": 8,
+      "hebrewText": "הַחֹ֙מֶר֙ וְאַתָּ֣ה  יֹצְרֵ֔נוּ   וּמַעֲשֵׂ֥ה יָדְךָ֖",
+      "kjvText": "we [are] the clay, and thou our potter; and we all [are] the work",
+      "highlightedWord": "and thou our potter;"
+    },
+    {
+      "reference": "Jeremiah 1:5",
+      "book": "Jeremiah",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "[אֶצֹּורְךָ כ]  (אֶצָּרְךָ֤   ק) בַבֶּ֙טֶן֙",
+      "kjvText": "Before I formed thee in the belly",
+      "highlightedWord": "I formed"
+    },
+    {
+      "reference": "Jeremiah 10:16",
+      "book": "Jeremiah",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "יַעֲקֹ֗ב כִּֽי־  יוֹצֵ֤ר   הַכֹּל֙ ה֔וּא",
+      "kjvText": "of Jacob [is] not like them: for he [is] the former of all [things]; and Israel",
+      "highlightedWord": "[is] not like them: for he [is] the former"
+    },
+    {
+      "reference": "Jeremiah 18:2",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "וְיָרַדְתָּ֖ בֵּ֣ית  הַיּוֹצֵ֑ר   וְשָׁ֖מָּה אַשְׁמִֽיעֲךָ֥",
+      "kjvText": "and go down to the potter's house,",
+      "highlightedWord": "to the potter's"
+    },
+    {
+      "reference": "Jeremiah 18:3",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 3,
+      "hebrewText": "וָאֵרֵ֖ד בֵּ֣ית  הַיּוֹצֵ֑ר   [וְהִנֵּהוּ כ]",
+      "kjvText": "Then I went down to the potter's house,",
+      "highlightedWord": "to the potter's"
+    },
+    {
+      "reference": "Jeremiah 18:4",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 4,
+      "hebrewText": "בַּחֹ֖מֶר בְּיַ֣ד  הַיּוֹצֵ֑ר   וְשָׁ֗ב וַֽיַּעֲשֵׂ֙הוּ֙",
+      "kjvText": "in the hand of the potter: so he made",
+      "highlightedWord": "of the potter:"
+    },
+    {
+      "reference": "Jeremiah 18:4",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 4,
+      "hebrewText": "יָשַׁ֛ר בְּעֵינֵ֥י  הַיּוֹצֵ֖ר   לַעֲשֽׂוֹת׃ פ",
+      "kjvText": "good to the potter to make",
+      "highlightedWord": "to the potter"
+    },
+    {
+      "reference": "Jeremiah 18:6",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 6,
+      "hebrewText": "הֲכַיּוֹצֵ֨ר   הַזֶּ֜ה לֹא־",
+      "kjvText": "I do with you as this potter? saith",
+      "highlightedWord": "with you as this potter?"
+    },
+    {
+      "reference": "Jeremiah 18:6",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 6,
+      "hebrewText": "כַחֹ֙מֶר֙ בְּיַ֣ד  הַיּוֹצֵ֔ר   כֵּן־ אַתֶּ֥ם",
+      "kjvText": "Behold, as the clay [is] in the potter's hand,",
+      "highlightedWord": "[is] in the potter's"
+    },
+    {
+      "reference": "Jeremiah 18:11",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "הִנֵּ֨ה אָנֹכִ֜י  יוֹצֵ֤ר   עֲלֵיכֶם֙ רָעָ֔ה",
+      "kjvText": "the LORD; Behold, I frame evil",
+      "highlightedWord": "Behold, I frame"
+    },
+    {
+      "reference": "Jeremiah 19:1",
+      "book": "Jeremiah",
+      "chapter": 19,
+      "verse": 1,
+      "hebrewText": "וְקָנִ֥יתָ בַקְבֻּ֖ק  יוֹצֵ֣ר   חָ֑רֶשׂ וּמִזִּקְנֵ֣י",
+      "kjvText": "Go and get a potter's earthen bottle,",
+      "highlightedWord": "a potter's"
+    },
+    {
+      "reference": "Jeremiah 19:11",
+      "book": "Jeremiah",
+      "chapter": 19,
+      "verse": 11,
+      "hebrewText": "אֶת־ כְּלִ֣י  הַיּוֹצֵ֔ר   אֲשֶׁ֛ר לֹֽא־",
+      "kjvText": "as [one] breaketh a potter's vessel,",
+      "highlightedWord": "a potter's"
+    },
+    {
+      "reference": "Jeremiah 33:2",
+      "book": "Jeremiah",
+      "chapter": 33,
+      "verse": 2,
+      "hebrewText": "עֹשָׂ֑הּ יְהוָ֗ה  יוֹצֵ֥ר   אוֹתָ֛הּ לַהֲכִינָ֖הּ",
+      "kjvText": "thereof, the LORD that formed it, to establish",
+      "highlightedWord": "that formed"
+    },
+    {
+      "reference": "Jeremiah 51:19",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 19,
+      "hebrewText": "יַעֲק֗וֹב כִּֽי־  יוֹצֵ֤ר   הַכֹּל֙ ה֔וּא",
+      "kjvText": "of Jacob [is] not like them; for he [is] the former of all things: and [Israel is] the rod",
+      "highlightedWord": "[is] not like them; for he [is] the former"
+    },
+    {
+      "reference": "Lamentations 4:2",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "מַעֲשֵׂ֖ה יְדֵ֥י  יוֹצֵֽר׃   ס",
+      "kjvText": "the work of the hands of the potter!",
+      "highlightedWord": "of the potter!"
+    },
+    {
+      "reference": "Amos 4:13",
+      "book": "Amos",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "כִּ֡י הִנֵּה֩  יוֹצֵ֨ר   הָרִ֜ים וּבֹרֵ֣א",
+      "kjvText": "For, lo, he that formeth the mountains,",
+      "highlightedWord": "For, lo, he that formeth"
+    },
+    {
+      "reference": "Amos 7:1",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "יְהוִ֔ה וְהִנֵּה֙  יוֹצֵ֣ר   גֹּבַ֔י בִּתְחִלַּ֖ת",
+      "kjvText": "shewed unto me; and, behold, he formed grasshoppers",
+      "highlightedWord": "unto me; and, behold, he formed"
+    },
+    {
+      "reference": "Habakkuk 2:18",
+      "book": "Habakkuk",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "כִּ֣י בָטַ֞ח  יֹצֵ֤ר   יִצְרוֹ֙ עָלָ֔יו",
+      "kjvText": "the graven image that the maker thereof hath graven",
+      "highlightedWord": "that the maker"
+    },
+    {
+      "reference": "Habakkuk 2:18",
+      "book": "Habakkuk",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "בָטַ֞ח יֹצֵ֤ר  יִצְרוֹ֙   עָלָ֔יו לַעֲשׂ֖וֹת",
+      "kjvText": "of lies, that the maker of his work",
+      "highlightedWord": "that the maker"
+    },
+    {
+      "reference": "Zechariah 11:13",
+      "book": "Zechariah",
+      "chapter": 11,
+      "verse": 13,
+      "hebrewText": "הַשְׁלִיכֵ֙הוּ֙ אֶל־  הַיּוֹצֵ֔ר   אֶ֣דֶר הַיְקָ֔ר",
+      "kjvText": "unto me, Cast it unto the potter: a goodly",
+      "highlightedWord": "it unto the potter:"
+    },
+    {
+      "reference": "Zechariah 11:13",
+      "book": "Zechariah",
+      "chapter": 11,
+      "verse": 13,
+      "hebrewText": "יְהוָ֖ה אֶל־  הַיּוֹצֵֽר׃",
+      "kjvText": "and cast them to the potter in the house",
+      "highlightedWord": "them to the potter"
+    },
+    {
+      "reference": "Zechariah 12:1",
+      "book": "Zechariah",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "וְיֹסֵ֣ד אָ֔רֶץ  וְיֹצֵ֥ר   רֽוּחַ־ אָדָ֖ם",
+      "kjvText": "of the earth, and formeth the spirit",
+      "highlightedWord": "and formeth"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H2286",
+  "lemma": "חֲגָבָה",
+  "translit": "Chagaba'",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:45",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 45,
+      "hebrewText": "לְבָנָ֥ה בְנֵי־  חֲגָבָ֖ה   בְּנֵ֥י עַקּֽוּב׃",
+      "kjvText": "the children of Hagabah, the children",
+      "highlightedWord": "of Hagabah,"
+    },
+    {
+      "reference": "Nehemiah 7:48",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 48,
+      "hebrewText": "לְבָנָ֥ה בְנֵי־  חֲגָבָ֖ה   בְּנֵ֥י שַׁלְמָֽי׃",
+      "kjvText": "the children of Hagaba, the children",
+      "highlightedWord": "of Hagaba,"
+    }
+  ]
+}

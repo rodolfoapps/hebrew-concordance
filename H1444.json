@@ -1,0 +1,26 @@
+{
+  "number": "H1444",
+  "lemma": "גֶּ֫דֶר",
+  "translit": "geder",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 24:31",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 31,
+      "hebrewText": "פָנָ֣יו חֲרֻלִּ֑ים  וְגֶ֖דֶר   אֲבָנָ֣יו נֶהֱרָֽסָה׃",
+      "kjvText": "thereof, and the stone wall thereof was broken down.",
+      "highlightedWord": "wall"
+    },
+    {
+      "reference": "Ezekiel 42:10",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 10,
+      "hebrewText": "בְּרֹ֣חַב ׀  גֶּ֣דֶר   הֶחָצֵ֗ר דֶּ֧רֶךְ",
+      "kjvText": "[were] in the thickness of the wall of the court",
+      "highlightedWord": "of the wall"
+    }
+  ]
+}

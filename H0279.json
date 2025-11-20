@@ -1,0 +1,26 @@
+{
+  "number": "H0279",
+  "lemma": "אֲחִיאָם",
+  "translit": "Achiam",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 23:33",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 33,
+      "hebrewText": "שַׁמָּה֙ הַֽהֲרָרִ֔י  אֲחִיאָ֥ם   בֶּן־ שָׁרָ֖ר",
+      "kjvText": "the Hararite, Ahiam the son",
+      "highlightedWord": "Ahiam"
+    },
+    {
+      "reference": "1 Chronicles 11:35",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 35,
+      "hebrewText": "אֲחִיאָ֧ם   בֶּן־ שָׂכָ֛ר",
+      "kjvText": "Ahiam the son of Sacar",
+      "highlightedWord": "Ahiam"
+    }
+  ]
+}

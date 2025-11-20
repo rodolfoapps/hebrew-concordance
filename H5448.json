@@ -1,0 +1,35 @@
+{
+  "number": "H5448",
+  "lemma": "סֻבֳּלוֹ",
+  "translit": "sobel or subbal",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 9:4",
+      "book": "Isaiah",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "אֶת־ עֹ֣ל  סֻבֳּל֗וֹ   וְאֵת֙ מַטֵּ֣ה",
+      "kjvText": "the yoke of his burden, and the staff",
+      "highlightedWord": "of his burden,"
+    },
+    {
+      "reference": "Isaiah 10:27",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 27,
+      "hebrewText": "הַה֗וּא יָס֤וּר  סֻבֳּלוֹ֙   מֵעַ֣ל שִׁכְמֶ֔ךָ",
+      "kjvText": "And it shall come to pass in that day, [that] his burden shall be taken away",
+      "highlightedWord": "[that] his burden"
+    },
+    {
+      "reference": "Isaiah 14:25",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 25,
+      "hebrewText": "מֵֽעֲלֵיהֶם֙ עֻלּ֔וֹ  וְסֻ֨בֳּל֔וֹ   מֵעַ֥ל שִׁכְמ֖וֹ",
+      "kjvText": "depart from off them, and his burden depart",
+      "highlightedWord": "from off them, and his burden"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H5764",
+  "lemma": "עוּל",
+  "translit": "ul",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 24:9",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 9,
+      "hebrewText": "מִשֹּׁ֣ד יָת֑וֹם  וְֽעַל־   עָנִ֥י יַחְבֹּֽלוּ׃",
+      "kjvText": "forget her sucking child, that she should not have compassion",
+      "highlightedWord": "her sucking child,"
+    },
+    {
+      "reference": "Isaiah 49:15",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 15,
+      "hebrewText": "הֲתִשְׁכַּ֤ח אִשָּׁה֙  עוּלָ֔הּ   מֵרַחֵ֖ם בֶּן־",
+      "kjvText": "forget her sucking child, that she should not have compassion",
+      "highlightedWord": "her sucking child,"
+    },
+    {
+      "reference": "Isaiah 65:20",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 20,
+      "hebrewText": "מִשָּׁ֜ם ע֗וֹד  ע֤וּל   יָמִים֙ וְזָקֵ֔ן",
+      "kjvText": "There shall be no more thence an infant of days,",
+      "highlightedWord": "There shall be no more thence an infant"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H2489",
+  "lemma": "חֵלְכָה",
+  "translit": "chelekah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 10:8",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "נָקִ֑י עֵ֝ינָ֗יו  לְֽחֵלְכָ֥ה   יִצְפֹּֽנוּ׃",
+      "kjvText": "are privily set against the poor.",
+      "highlightedWord": "against the poor."
+    },
+    {
+      "reference": "Psalm 10:10",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "(חֵ֣יל ק)  (כָּאִֽים׃   ק)",
+      "kjvText": "[it] with thy hand: the poor committeth",
+      "highlightedWord": "the poor"
+    },
+    {
+      "reference": "Psalm 10:14",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "עָ֭לֶיךָ יַעֲזֹ֣ב  חֵלֶ֑כָה   יָ֝ת֗וֹם אַתָּ֤ה ׀",
+      "kjvText": "[it] with thy hand: the poor committeth",
+      "highlightedWord": "the poor"
+    }
+  ]
+}

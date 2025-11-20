@@ -1,0 +1,35 @@
+{
+  "number": "H6162",
+  "lemma": "עֲרָבוֹן",
+  "translit": "erabon",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 38:17",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 17,
+      "hebrewText": "אִם־ תִּתֵּ֥ן  עֵרָב֖וֹן   עַ֥ד שָׁלְחֶֽךָ׃",
+      "kjvText": "Wilt thou give [me] a pledge, till thou send",
+      "highlightedWord": "[me] a pledge,"
+    },
+    {
+      "reference": "Genesis 38:18",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 18,
+      "hebrewText": "וַיֹּ֗אמֶר מָ֣ה  הָֽעֵרָבוֹן֮   אֲשֶׁ֣ר אֶתֶּן־",
+      "kjvText": "What pledge shall I give",
+      "highlightedWord": "pledge"
+    },
+    {
+      "reference": "Genesis 38:20",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 20,
+      "hebrewText": "הָֽעֲדֻלָּמִ֔י לָקַ֥חַת  הָעֵרָב֖וֹן   מִיַּ֣ד הָאִשָּׁ֑ה",
+      "kjvText": "to receive [his] pledge from the woman's",
+      "highlightedWord": "[his] pledge"
+    }
+  ]
+}

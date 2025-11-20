@@ -1,0 +1,26 @@
+{
+  "number": "H1744",
+  "lemma": "דּוּכִיפַת",
+  "translit": "dukiphath",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:19",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 19,
+      "hebrewText": "לְמִינָ֑הּ וְאֶת־  הַדּוּכִיפַ֖ת   וְאֶת־ הָעֲטַלֵּֽף׃",
+      "kjvText": "after her kind, and the lapwing, and the bat.",
+      "highlightedWord": "and the lapwing,"
+    },
+    {
+      "reference": "Deuteronomy 14:18",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 18,
+      "hebrewText": "וְהָאֲנָפָ֖ה לְמִינָ֑הּ  וְהַדּוּכִיפַ֖ת   וְהָעֲטַלֵּֽף׃",
+      "kjvText": "after her kind, and the lapwing, and the bat.",
+      "highlightedWord": "and the lapwing,"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H1907",
+  "lemma": "הַדָּבָר",
+  "translit": "haddabar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:24",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 24,
+      "hebrewText": "עָנֵ֨ה וְאָמַ֜ר  לְהַדָּֽבְר֗וֹהִי   הֲלָא֩ גֻבְרִ֨ין",
+      "kjvText": "and said unto his counsellors, Did not",
+      "highlightedWord": "unto his counsellors,"
+    },
+    {
+      "reference": "Daniel 3:27",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 27,
+      "hebrewText": "סִגְנַיָּ֣א וּפַחֲוָתָא֮  וְהַדָּבְרֵ֣י   מַלְכָּא֒ חָזַ֣יִן",
+      "kjvText": "and the king's counsellors, being gathered together,",
+      "highlightedWord": "counsellors,"
+    },
+    {
+      "reference": "Daniel 4:36",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 36,
+      "hebrewText": "עֲלַ֔י וְלִ֕י  הַדָּֽבְרַ֥י   וְרַבְרְבָנַ֖י יְבַע֑וֹן",
+      "kjvText": "unto me; and my counsellors and my lords",
+      "highlightedWord": "and my counsellors"
+    },
+    {
+      "reference": "Daniel 6:7",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "סִגְנַיָּ֤א וַֽאֲחַשְׁדַּרְפְּנַיָּא֙  הַדָּֽבְרַיָּ֣א   וּפַחֲוָתָ֔א לְקַיָּמָ֤ה",
+      "kjvText": "and the princes, the counsellors, and the captains,",
+      "highlightedWord": "the counsellors,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H4064",
+  "lemma": "מַדְוֵה",
+  "translit": "madveh",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 7:15",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "חֹ֑לִי וְכָל־  מַדְוֵי֩   מִצְרַ֨יִם הָרָעִ֜ים",
+      "kjvText": "none of the evil diseases of Egypt,",
+      "highlightedWord": "diseases"
+    },
+    {
+      "reference": "Deuteronomy 28:60",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 60,
+      "hebrewText": "אֵ֚ת כָּל־  מַדְוֵ֣ה   מִצְרַ֔יִם אֲשֶׁ֥ר",
+      "kjvText": "Moreover he will bring upon thee all the diseases of Egypt,",
+      "highlightedWord": "upon thee all the diseases"
+    }
+  ]
+}

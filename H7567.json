@@ -1,0 +1,26 @@
+{
+  "number": "H7567",
+  "lemma": "רָשַׁשׁ",
+  "translit": "rashash",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 5:17",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "גַּפְנְךָ֖ וּתְאֵנָתֶ֑ךָ  יְרֹשֵׁ֞שׁ   עָרֵ֣י מִבְצָרֶ֗יךָ",
+      "kjvText": "and thy fig trees: they shall impoverish thy fenced",
+      "highlightedWord": "they shall impoverish"
+    },
+    {
+      "reference": "Malachi 1:4",
+      "book": "Malachi",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "תֹאמַ֨ר אֱד֜וֹם  רֻשַּׁ֗שְׁנוּ   וְנָשׁוּב֙ וְנִבְנֶ֣ה",
+      "kjvText": "saith, We are impoverished, but we will return",
+      "highlightedWord": "We are impoverished,"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H2302",
+  "lemma": "חָדָה",
+  "translit": "chadah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 18:9",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 9,
+      "hebrewText": "וַיִּ֣חַדְּ   יִתְר֔וֹ עַ֚ל",
+      "kjvText": "And Jethro rejoiced for all the goodness",
+      "highlightedWord": "rejoiced"
+    },
+    {
+      "reference": "Job 3:6",
+      "book": "Job",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "אֹ֥פֶל אַל־  יִ֭חַדְּ   בִּימֵ֣י שָׁנָ֑ה",
+      "kjvText": "seize upon it; let it not be joined unto the days",
+      "highlightedWord": "upon it; let it not be joined"
+    },
+    {
+      "reference": "Psalm 21:6",
+      "book": "Psalm",
+      "chapter": 21,
+      "verse": 6,
+      "hebrewText": "בְרָכ֣וֹת לָעַ֑ד  תְּחַדֵּ֥הוּ   בְ֝שִׂמְחָ֗ה אֶת־",
+      "kjvText": "for ever: thou hast made him exceeding glad",
+      "highlightedWord": "thou hast made"
+    }
+  ]
+}

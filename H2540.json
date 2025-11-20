@@ -1,0 +1,26 @@
+{
+  "number": "H2540",
+  "lemma": "חַמּוֹן",
+  "translit": "Chammon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 19:28",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 28,
+      "hebrewText": "וְעֶבְרֹ֥ן וּרְחֹ֖ב  וְחַמּ֣וֹן   וְקָנָ֑ה עַ֖ד",
+      "kjvText": "and Rehob, and Hammon, and Kanah,",
+      "highlightedWord": "and Hammon,"
+    },
+    {
+      "reference": "1 Chronicles 6:76",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 76,
+      "hebrewText": "מִגְרָשֶׁ֔יהָ וְאֶת־  חַמּ֖וֹן   וְאֶת־ מִגְרָשֶׁ֑יהָ",
+      "kjvText": "with her suburbs, and Hammon with her suburbs,",
+      "highlightedWord": "and Hammon"
+    }
+  ]
+}

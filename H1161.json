@@ -1,0 +1,26 @@
+{
+  "number": "H1161",
+  "lemma": "בִּעוּתִים",
+  "translit": "biuthim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 6:4",
+      "book": "Job",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "שֹׁתָ֣ה רוּחִ֑י  בִּעוּתֵ֖י   אֱל֣וֹהַּ יַֽעַרְכֽוּנִי׃",
+      "kjvText": "my spirit: the terrors of God",
+      "highlightedWord": "the terrors"
+    },
+    {
+      "reference": "Psalm 88:16",
+      "book": "Psalm",
+      "chapter": 88,
+      "verse": 16,
+      "hebrewText": "עָבְר֣וּ חֲרוֹנֶ֑יךָ  בִּ֝עוּתֶ֗יךָ   צִמְּתוּתֻֽנִי׃",
+      "kjvText": "goeth over me; thy terrors have cut me off.",
+      "highlightedWord": "me; thy terrors"
+    }
+  ]
+}

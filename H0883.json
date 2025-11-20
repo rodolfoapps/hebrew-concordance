@@ -1,0 +1,35 @@
+{
+  "number": "H0883",
+  "lemma": "בְּאֵר",
+  "translit": "Beer Lachay Roi",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 16:14",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 14,
+      "hebrewText": "בְּאֵ֥ר לַחַ֖י  רֹאִ֑י   הִנֵּ֥ה בֵין־",
+      "kjvText": "from the way of the well Lahairoi; for he dwelt",
+      "highlightedWord": "of the well Lahairoi;"
+    },
+    {
+      "reference": "Genesis 24:62",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 62,
+      "hebrewText": "בְּאֵ֥ר לַחַ֖י  רֹאִ֑י   וְה֥וּא יוֹשֵׁ֖ב",
+      "kjvText": "from the way of the well Lahairoi; for he dwelt",
+      "highlightedWord": "of the well Lahairoi;"
+    },
+    {
+      "reference": "Genesis 25:11",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 11,
+      "hebrewText": "בְּאֵ֥ר לַחַ֖י  רֹאִֽי׃   ס",
+      "kjvText": "dwelt by the well Lahairoi.",
+      "highlightedWord": "the well Lahairoi."
+    }
+  ]
+}

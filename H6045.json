@@ -1,0 +1,80 @@
+{
+  "number": "H6045",
+  "lemma": "עִנְיָן",
+  "translit": "inyan",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Ecclesiastes 1:13",
+      "book": "Ecclesiastes",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "הַשָּׁמָ֑יִם ה֣וּא ׀  עִנְיַ֣ן   רָ֗ע נָתַ֧ן",
+      "kjvText": "this sore travail hath God",
+      "highlightedWord": "travail"
+    },
+    {
+      "reference": "Ecclesiastes 2:23",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "מַכְאֹבִ֗ים וָכַ֙עַס֙  עִנְיָנ֔וֹ   גַּם־ בַּלַּ֖יְלָה",
+      "kjvText": "[are] sorrows, and his travail grief;",
+      "highlightedWord": "and his travail"
+    },
+    {
+      "reference": "Ecclesiastes 2:26",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 26,
+      "hebrewText": "וְלַחוֹטֶא֩ נָתַ֨ן  עִנְיָ֜ן   לֶאֱס֣וֹף וְלִכְנ֗וֹס",
+      "kjvText": "he giveth travail, to gather",
+      "highlightedWord": "travail,"
+    },
+    {
+      "reference": "Ecclesiastes 3:10",
+      "book": "Ecclesiastes",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "רָאִ֣יתִי אֶת־  הָֽעִנְיָ֗ן   אֲשֶׁ֨ר נָתַ֧ן",
+      "kjvText": "I have seen the travail, which God",
+      "highlightedWord": "the travail,"
+    },
+    {
+      "reference": "Ecclesiastes 4:8",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "זֶ֥ה הֶ֛בֶל  וְעִנְיַ֥ן   רָ֖ע הֽוּא׃",
+      "kjvText": "yea, it [is] a sore travail.",
+      "highlightedWord": "travail."
+    },
+    {
+      "reference": "Ecclesiastes 5:3",
+      "book": "Ecclesiastes",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "הַחֲל֖וֹם בְּרֹ֣ב  עִנְיָ֑ן   וְק֥וֹל כְּסִ֖יל",
+      "kjvText": "through the multitude of business; and a fool's",
+      "highlightedWord": "of business;"
+    },
+    {
+      "reference": "Ecclesiastes 5:14",
+      "book": "Ecclesiastes",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "הָעֹ֥שֶׁר הַה֖וּא  בְּעִנְיַ֣ן   רָ֑ע וְהוֹלִ֣יד",
+      "kjvText": "by evil travail: and he begetteth",
+      "highlightedWord": "travail:"
+    },
+    {
+      "reference": "Ecclesiastes 8:16",
+      "book": "Ecclesiastes",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "וְלִרְאוֹת֙ אֶת־  הָ֣עִנְיָ֔ן   אֲשֶׁ֥ר נַעֲשָׂ֖ה",
+      "kjvText": "and to see the business that is done",
+      "highlightedWord": "the business"
+    }
+  ]
+}

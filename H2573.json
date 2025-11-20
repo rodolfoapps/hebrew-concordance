@@ -1,0 +1,53 @@
+{
+  "number": "H2573",
+  "lemma": "חֵ֫מֶת",
+  "translit": "chemeth",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 21:14",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 14,
+      "hebrewText": "וַיִּֽקַּֽח־ לֶחֶם֩  וְחֵ֨מַת   מַ֜יִם וַיִּתֵּ֣ן",
+      "kjvText": "bread, and a bottle of water,",
+      "highlightedWord": "and a bottle"
+    },
+    {
+      "reference": "Genesis 21:15",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 15,
+      "hebrewText": "הַמַּ֖יִם מִן־  הַחֵ֑מֶת   וַתַּשְׁלֵ֣ךְ אֶת־",
+      "kjvText": "in the bottle, and she cast",
+      "highlightedWord": "the bottle,"
+    },
+    {
+      "reference": "Genesis 21:19",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 19,
+      "hebrewText": "וַתְּמַלֵּ֤א אֶת־  הַחֵ֙מֶת֙   מַ֔יִם וַתַּ֖שְׁקְ",
+      "kjvText": "and filled the bottle with water,",
+      "highlightedWord": "the bottle"
+    },
+    {
+      "reference": "Hosea 7:5",
+      "book": "Hosea",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "הֶחֱל֥וּ שָׂרִ֖ים  חֲמַ֣ת   מִיָּ֑יִן מָשַׁ֥ךְ",
+      "kjvText": "that puttest thy bottle to [him], and makest [him] drunken",
+      "highlightedWord": "thy bottle"
+    },
+    {
+      "reference": "Habakkuk 2:15",
+      "book": "Habakkuk",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "רֵעֵ֔הוּ מְסַפֵּ֥חַ  חֲמָתְךָ֖   וְאַ֣ף שַׁכֵּ֑ר",
+      "kjvText": "that puttest thy bottle to [him], and makest [him] drunken",
+      "highlightedWord": "thy bottle"
+    }
+  ]
+}

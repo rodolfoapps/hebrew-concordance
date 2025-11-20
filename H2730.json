@@ -1,0 +1,62 @@
+{
+  "number": "H2730",
+  "lemma": "חָרֵד",
+  "translit": "chared",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Judges 7:3",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "מִֽי־ יָרֵ֣א  וְחָרֵ֔ד   יָשֹׁ֥ב וְיִצְפֹּ֖ר",
+      "kjvText": "Whosoever [is] fearful and afraid, let him return",
+      "highlightedWord": "and afraid,"
+    },
+    {
+      "reference": "1 Samuel 4:13",
+      "book": "1 Samuel",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "הָיָ֤ה לִבּוֹ֙  חָרֵ֔ד   עַ֖ל אֲר֣וֹן",
+      "kjvText": "for his heart trembled for the ark",
+      "highlightedWord": "trembled"
+    },
+    {
+      "reference": "Ezra 9:4",
+      "book": "Ezra",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "יֵאָסְפ֗וּ כֹּ֤ל  חָרֵד֙   בְּדִבְרֵ֣י אֱלֹהֵֽי־",
+      "kjvText": "Then were assembled unto me every one that trembled at the words",
+      "highlightedWord": "unto me every one that trembled"
+    },
+    {
+      "reference": "Ezra 10:3",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "בַּעֲצַ֣ת אֲדֹנָ֔י  וְהַחֲרֵדִ֖ים   בְּמִצְוַ֣ת אֱלֹהֵ֑ינוּ",
+      "kjvText": "of my lord, and of those that tremble at the commandment",
+      "highlightedWord": "and of those that tremble"
+    },
+    {
+      "reference": "Isaiah 66:2",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 2,
+      "hebrewText": "וּנְכֵה־ ר֔וּחַ  וְחָרֵ֖ד   עַל־ דְּבָרִֽי׃",
+      "kjvText": "spirit, and trembleth at my word.",
+      "highlightedWord": "and trembleth"
+    },
+    {
+      "reference": "Isaiah 66:5",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 5,
+      "hebrewText": "דְּבַר־ יְהוָ֔ה  הַחֲרֵדִ֖ים   אֶל־ דְּבָר֑וֹ",
+      "kjvText": "of the LORD, ye that tremble at his word;",
+      "highlightedWord": "ye that tremble"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H0809",
+  "lemma": "אֲשִׁישֵׁי",
+  "translit": "ashishah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 6:19",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 19,
+      "hebrewText": "וְאֶשְׁפָּ֣ר אֶחָ֔ד  וַאֲשִׁישָׁ֖ה   אֶחָ֑ת וַיֵּ֥לֶךְ",
+      "kjvText": "and a good piece [of flesh], and a flagon [of wine]. So all the people",
+      "highlightedWord": "[of flesh], and a flagon"
+    },
+    {
+      "reference": "1 Chronicles 16:3",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 3,
+      "hebrewText": "לֶ֔חֶם וְאֶשְׁפָּ֖ר  וַאֲשִׁישָֽׁה׃",
+      "kjvText": "and a good piece of flesh, and a flagon [of wine].",
+      "highlightedWord": "and a flagon"
+    },
+    {
+      "reference": "Songs 2:5",
+      "book": "Songs",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "סַמְּכ֙וּנִי֙  בָּֽאֲשִׁישׁ֔וֹת   רַפְּד֖וּנִי בַּתַּפּוּחִ֑ים",
+      "kjvText": "Stay me with flagons, comfort",
+      "highlightedWord": "me with flagons,"
+    },
+    {
+      "reference": "Hosea 3:1",
+      "book": "Hosea",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "אֲחֵרִ֔ים וְאֹהֲבֵ֖י  אֲשִׁישֵׁ֥י   עֲנָבִֽים׃",
+      "kjvText": "gods, and love flagons of wine.",
+      "highlightedWord": "flagons"
+    }
+  ]
+}

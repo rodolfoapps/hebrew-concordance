@@ -1,0 +1,35 @@
+{
+  "number": "H5405",
+  "lemma": "נָשַׁת",
+  "translit": "nashath",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 19:5",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "וְנָהָ֖ר יֶחֱרַ֥ב  וְיָבֵֽשׁ׃",
+      "kjvText": "And the waters shall fail from the sea,",
+      "highlightedWord": "shall fail"
+    },
+    {
+      "reference": "Isaiah 41:17",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 17,
+      "hebrewText": "לְשׁוֹנָ֖ם בַּצָּמָ֣א  נָשָׁ֑תָּה   אֲנִ֤י יְהוָה֙",
+      "kjvText": "and [there is] none, [and] their tongue faileth for thirst,",
+      "highlightedWord": "faileth"
+    },
+    {
+      "reference": "Jeremiah 51:30",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 30,
+      "hebrewText": "יָֽשְׁבוּ֙ בַּמְּצָד֔וֹת  נָשְׁתָ֥ה   גְבוּרָתָ֖ם הָי֣וּ",
+      "kjvText": "their might hath failed; they became as women:",
+      "highlightedWord": "hath failed;"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "H8271",
+  "lemma": "שְׁרָא",
+  "translit": "shera",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:2",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "בַּר־ יֽוֹצָדָ֔ק  וְשָׁרִ֣יו   לְמִבְנֵ֔א בֵּ֥ית",
+      "kjvText": "of Jozadak, and began to build",
+      "highlightedWord": "and began"
+    },
+    {
+      "reference": "Daniel 2:22",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 22,
+      "hebrewText": "ק) עִמֵּ֥הּ  שְׁרֵֽא׃",
+      "kjvText": "and the light dwelleth with him.",
+      "highlightedWord": "dwelleth"
+    },
+    {
+      "reference": "Daniel 3:25",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 25,
+      "hebrewText": "גֻּבְרִ֣ין אַרְבְּעָ֗ה  שְׁרַ֙יִן֙   מַהְלְכִ֣ין בְּגֽוֹא־",
+      "kjvText": "four men loose, walking in the midst",
+      "highlightedWord": "loose,"
+    },
+    {
+      "reference": "Daniel 5:6",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "וְקִטְרֵ֤י חַרְצֵהּ֙  מִשְׁתָּרַ֔יִן   וְאַ֨רְכֻבָּתֵ֔הּ דָּ֥א",
+      "kjvText": "of his loins were loosed, and his knees",
+      "highlightedWord": "were loosed,"
+    },
+    {
+      "reference": "Daniel 5:12",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "וַֽאַֽחֲוָיַ֨ת אֲחִידָ֜ן  וּמְשָׁרֵ֣א   קִטְרִ֗ין הִשְׁתְּכַ֤חַת",
+      "kjvText": "of hard sentences, and dissolving of doubts,",
+      "highlightedWord": "and dissolving"
+    },
+    {
+      "reference": "Daniel 5:16",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "לְמִפְשַׁ֖ר וְקִטְרִ֣ין  לְמִשְׁרֵ֑א   כְּעַ֡ן הֵן֩",
+      "kjvText": "interpretations, and dissolve doubts:",
+      "highlightedWord": "and dissolve"
+    }
+  ]
+}

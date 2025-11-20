@@ -1,0 +1,26 @@
+{
+  "number": "H3180",
+  "lemma": "יַחְמוּר",
+  "translit": "yachmur",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 14:5",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 5,
+      "hebrewText": "אַיָּ֥ל וּצְבִ֖י  וְיַחְמ֑וּר   וְאַקּ֥וֹ וְדִישֹׁ֖ן",
+      "kjvText": "and the roebuck, and the fallow deer, and the wild goat,",
+      "highlightedWord": "and the fallow deer,"
+    },
+    {
+      "reference": "1 Kings 4:23",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "מֵֽאַיָּ֤ל וּצְבִי֙  וְיַחְמ֔וּר   וּבַרְבֻּרִ֖ים אֲבוּסִֽים׃",
+      "kjvText": "and roebucks, and fallowdeer, and fatted",
+      "highlightedWord": "and fallowdeer,"
+    }
+  ]
+}

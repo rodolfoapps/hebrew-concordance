@@ -1,0 +1,26 @@
+{
+  "number": "H5487",
+  "lemma": "סוּף",
+  "translit": "suph",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:44",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 44,
+      "hebrewText": "תִשְׁתְּבִ֑ק תַּדִּ֤ק  וְתָסֵיף֙   כָּל־ אִלֵּ֣ין",
+      "kjvText": "[but] it shall break in pieces and consume all",
+      "highlightedWord": "and consume"
+    },
+    {
+      "reference": "Daniel 4:33",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 33,
+      "hebrewText": "שַׁעֲתָ֗א מִלְּתָא֮  סָ֣פַת   עַל־ נְבוּכַדְנֶצַּר֒",
+      "kjvText": "was the thing fulfilled upon",
+      "highlightedWord": "fulfilled"
+    }
+  ]
+}

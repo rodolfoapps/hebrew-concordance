@@ -1,0 +1,701 @@
+{
+  "number": "H3444",
+  "lemma": "יְשׁוּעָה",
+  "translit": "yeshuah",
+  "totalOccurrences": 77,
+  "occurrences": [
+    {
+      "reference": "Genesis 49:18",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 18,
+      "hebrewText": "לִֽישׁוּעָתְךָ֖   קִוִּ֥יתִי יְהוָֽה׃",
+      "kjvText": "I have waited for thy salvation, O LORD.",
+      "highlightedWord": "thy salvation,"
+    },
+    {
+      "reference": "Exodus 14:13",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "וּרְאוּ֙ אֶת־  יְשׁוּעַ֣ת   יְהוָ֔ה אֲשֶׁר־",
+      "kjvText": "and see the salvation of the LORD,",
+      "highlightedWord": "the salvation"
+    },
+    {
+      "reference": "Exodus 15:2",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "וַֽיְהִי־ לִ֖י  לִֽישׁוּעָ֑ה   זֶ֤ה אֵלִי֙",
+      "kjvText": "and song, and he is become my salvation: he",
+      "highlightedWord": "and he is become my salvation:"
+    },
+    {
+      "reference": "Deuteronomy 32:15",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 15,
+      "hebrewText": "וַיְנַבֵּ֖ל צ֥וּר  יְשֻׁעָתֽוֹ׃",
+      "kjvText": "the Rock of his salvation.",
+      "highlightedWord": "of his salvation."
+    },
+    {
+      "reference": "1 Samuel 2:1",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "כִּ֥י שָׂמַ֖חְתִּי  בִּישׁוּעָתֶֽךָ׃",
+      "kjvText": "because I rejoice in thy salvation.",
+      "highlightedWord": "in thy salvation."
+    },
+    {
+      "reference": "1 Samuel 14:45",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 45,
+      "hebrewText": "אֲשֶׁ֣ר עָ֠שָׂה  הַיְשׁוּעָ֨ה   הַגְּדוֹלָ֣ה הַזֹּאת֮",
+      "kjvText": "this great salvation in Israel?",
+      "highlightedWord": "salvation"
+    },
+    {
+      "reference": "2 Samuel 22:51",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 51,
+      "hebrewText": "(מִגְדֹּ֖ול ק)  יְשׁוּע֣וֹת   מַלְכּ֑וֹ וְעֹֽשֶׂה־",
+      "kjvText": "[He is] the tower of salvation for his king:",
+      "highlightedWord": "of salvation"
+    },
+    {
+      "reference": "1 Chronicles 16:23",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 23,
+      "hebrewText": "אֶל־ י֖וֹם  יְשׁוּעָתֽוֹ׃",
+      "kjvText": "from day to day his salvation.",
+      "highlightedWord": "his salvation."
+    },
+    {
+      "reference": "2 Chronicles 20:17",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 17,
+      "hebrewText": "וּרְא֣וּ אֶת־  יְשׁוּעַת֩   יְהוָ֨ה עִמָּכֶ֜ם",
+      "kjvText": "ye [still], and see the salvation of the LORD",
+      "highlightedWord": "the salvation"
+    },
+    {
+      "reference": "Job 13:16",
+      "book": "Job",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "לִ֥י  לִֽישׁוּעָ֑ה   כִּי־ לֹ֥א",
+      "kjvText": "He also [shall be] my salvation: for an hypocrite",
+      "highlightedWord": "He also [shall be] my salvation:"
+    },
+    {
+      "reference": "Job 30:15",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 15,
+      "hebrewText": "וּ֝כְעָ֗ב עָבְרָ֥ה  יְשֻׁעָתִֽי׃",
+      "kjvText": "as the wind: and my welfare passeth away",
+      "highlightedWord": "and my welfare"
+    },
+    {
+      "reference": "Psalm 3:2",
+      "book": "Psalm",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "לְנַ֫פְשִׁ֥י אֵ֤ין  יְֽשׁוּעָ֓תָה   לּ֬וֹ בֵֽאלֹהִ֬ים",
+      "kjvText": "of my soul, [There is] no help for him in God.",
+      "highlightedWord": "[There is] no help"
+    },
+    {
+      "reference": "Psalm 3:8",
+      "book": "Psalm",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "לַיהוָ֥ה  הַיְשׁוּעָ֑ה   עַֽל־ עַמְּךָ֖",
+      "kjvText": "Salvation [belongeth] unto the LORD:",
+      "highlightedWord": "Salvation"
+    },
+    {
+      "reference": "Psalm 9:14",
+      "book": "Psalm",
+      "chapter": 9,
+      "verse": 14,
+      "hebrewText": "צִיּ֑וֹן אָ֝גִ֗ילָה  בִּישׁוּעָתֶֽךָ׃",
+      "kjvText": "I will rejoice in thy salvation.",
+      "highlightedWord": "in thy salvation."
+    },
+    {
+      "reference": "Psalm 13:5",
+      "book": "Psalm",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "יָ֤גֵ֥ל לִבִּ֗י  בִּֽישׁוּעָ֫תֶ֥ךָ",
+      "kjvText": "shall rejoice in thy salvation.",
+      "highlightedWord": "in thy salvation."
+    },
+    {
+      "reference": "Psalm 14:7",
+      "book": "Psalm",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "יִתֵּ֣ן מִצִּיּוֹן֮  יְשׁוּעַ֪ת   יִשְׂרָ֫אֵ֥ל בְּשׁ֣וּב",
+      "kjvText": "Oh that the salvation of Israel",
+      "highlightedWord": "the salvation"
+    },
+    {
+      "reference": "Psalm 18:50",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 50,
+      "hebrewText": "(מַגְדִּיל֮ ק)  יְשׁוּע֪וֹת   מַ֫לְכּ֥וֹ וְעֹ֤שֶׂה",
+      "kjvText": "Great deliverance giveth he to his king;",
+      "highlightedWord": "deliverance"
+    },
+    {
+      "reference": "Psalm 20:5",
+      "book": "Psalm",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "נְרַנְּנָ֤ה ׀  בִּ֘ישׁ֤וּעָתֶ֗ךָ   וּבְשֵֽׁם־ אֱלֹהֵ֥ינוּ",
+      "kjvText": "We will rejoice in thy salvation, and in the name",
+      "highlightedWord": "in thy salvation,"
+    },
+    {
+      "reference": "Psalm 21:1",
+      "book": "Psalm",
+      "chapter": 21,
+      "verse": 1,
+      "hebrewText": "יִשְׂמַח־ מֶ֑לֶךְ  וּ֝בִישׁ֥וּעָתְךָ֗   מַה־ יָּ֥גֶיל",
+      "kjvText": "O LORD; and in thy salvation how greatly",
+      "highlightedWord": "and in thy salvation"
+    },
+    {
+      "reference": "Psalm 21:5",
+      "book": "Psalm",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "גָּד֣וֹל כְּ֭בוֹדוֹ  בִּישׁוּעָתֶ֑ךָ   ה֥וֹד וְ֝הָדָר",
+      "kjvText": "[is] great in thy salvation: honour",
+      "highlightedWord": "in thy salvation:"
+    },
+    {
+      "reference": "Psalm 22:1",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 1,
+      "hebrewText": "עֲזַבְתָּ֑נִי רָח֥וֹק  מִֽ֝ישׁוּעָתִ֗י   דִּבְרֵ֥י שַׁאֲגָתִֽי׃",
+      "kjvText": "me? [why art thou so] far from helping me, [and from] the words",
+      "highlightedWord": "from helping"
+    },
+    {
+      "reference": "Psalm 28:8",
+      "book": "Psalm",
+      "chapter": 28,
+      "verse": 8,
+      "hebrewText": "לָ֑מוֹ וּמָ֘ע֤וֹז  יְשׁוּע֖וֹת   מְשִׁיח֣וֹ הֽוּא׃",
+      "kjvText": "[is] their strength, and he [is] the saving strength",
+      "highlightedWord": "and he [is] the saving"
+    },
+    {
+      "reference": "Psalm 35:3",
+      "book": "Psalm",
+      "chapter": 35,
+      "verse": 3,
+      "hebrewText": "אֱמֹ֥ר לְ֝נַפְשִׁ֗י  יְֽשֻׁעָתֵ֥ךְ   אָֽנִי׃",
+      "kjvText": "unto my soul, I [am] thy salvation.",
+      "highlightedWord": "I [am] thy salvation."
+    },
+    {
+      "reference": "Psalm 35:9",
+      "book": "Psalm",
+      "chapter": 35,
+      "verse": 9,
+      "hebrewText": "בַּיהוָ֑ה תָּ֝שִׂישׂ  בִּישׁוּעָתֽוֹ׃",
+      "kjvText": "it shall rejoice in his salvation.",
+      "highlightedWord": "in his salvation."
+    },
+    {
+      "reference": "Psalm 42:5",
+      "book": "Psalm",
+      "chapter": 42,
+      "verse": 5,
+      "hebrewText": "ע֥וֹד אוֹדֶ֗נּוּ  יְשׁוּע֥וֹת   פָּנָֽיו׃",
+      "kjvText": "for I shall yet praise him [for] the help of his countenance.",
+      "highlightedWord": "him [for] the help"
+    },
+    {
+      "reference": "Psalm 42:11",
+      "book": "Psalm",
+      "chapter": 42,
+      "verse": 11,
+      "hebrewText": "ע֣וֹד אוֹדֶ֑נּוּ  יְשׁוּעֹ֥ת   פָּ֝נַ֗י וֵֽאלֹהָֽי׃",
+      "kjvText": "for I shall yet praise him, [who is] the health of my countenance,",
+      "highlightedWord": "him, [who is] the health"
+    },
+    {
+      "reference": "Psalm 43:5",
+      "book": "Psalm",
+      "chapter": 43,
+      "verse": 5,
+      "hebrewText": "ע֣וֹד אוֹדֶ֑נּוּ  יְשׁוּעֹ֥ת   פָּ֝נַ֗י וֵֽאלֹהָֽי׃",
+      "kjvText": "for I shall yet praise him, [who is] the health of my countenance,",
+      "highlightedWord": "him, [who is] the health"
+    },
+    {
+      "reference": "Psalm 44:4",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 4,
+      "hebrewText": "אֱלֹהִ֑ים צַ֝וֵּ֗ה  יְשׁוּע֥וֹת   יַעֲקֹֽב׃",
+      "kjvText": "O God: command deliverances for Jacob.",
+      "highlightedWord": "deliverances"
+    },
+    {
+      "reference": "Psalm 53:6",
+      "book": "Psalm",
+      "chapter": 53,
+      "verse": 6,
+      "hebrewText": "יִתֵּ֣ן מִצִּיּוֹן֮  יְשֻׁע֪וֹת   יִשְׂרָ֫אֵ֥ל בְּשׁ֣וּב",
+      "kjvText": "Oh that the salvation of Israel",
+      "highlightedWord": "the salvation"
+    },
+    {
+      "reference": "Psalm 62:1",
+      "book": "Psalm",
+      "chapter": 62,
+      "verse": 1,
+      "hebrewText": "נַפְשִׁ֑י מִ֝מֶּ֗נּוּ  יְשׁוּעָתִֽי׃",
+      "kjvText": "upon God: from him [cometh] my salvation.",
+      "highlightedWord": "from him [cometh] my salvation."
+    },
+    {
+      "reference": "Psalm 62:2",
+      "book": "Psalm",
+      "chapter": 62,
+      "verse": 2,
+      "hebrewText": "ה֣וּא צ֭וּרִי  וִֽישׁוּעָתִ֑י   מִ֝שְׂגַּבִּ֗י לֹא־",
+      "kjvText": "He only [is] my rock and my salvation; [he is] my defence;",
+      "highlightedWord": "and my salvation;"
+    },
+    {
+      "reference": "Psalm 62:6",
+      "book": "Psalm",
+      "chapter": 62,
+      "verse": 6,
+      "hebrewText": "ה֣וּא צ֭וּרִי  וִֽישׁוּעָתִ֑י   מִ֝שְׂגַּבִּ֗י לֹ֣א",
+      "kjvText": "He only [is] my rock and my salvation: [he is] my defence;",
+      "highlightedWord": "and my salvation:"
+    },
+    {
+      "reference": "Psalm 67:2",
+      "book": "Psalm",
+      "chapter": 67,
+      "verse": 2,
+      "hebrewText": "בְּכָל־ גּ֝וֹיִ֗ם  יְשׁוּעָתֶֽךָ׃",
+      "kjvText": "upon earth, thy saving health among all nations.",
+      "highlightedWord": "thy saving health"
+    },
+    {
+      "reference": "Psalm 68:19",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 19,
+      "hebrewText": "לָ֗נוּ הָ֘אֵ֤ל  יְֽשׁוּעָתֵ֬נוּ   סֶֽלָה׃",
+      "kjvText": "us [with benefits, even] the God of our salvation. Selah.",
+      "highlightedWord": "of our salvation."
+    },
+    {
+      "reference": "Psalm 69:29",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 29,
+      "hebrewText": "עָנִ֣י וְכוֹאֵ֑ב  יְשׁוּעָתְךָ֖   אֱלֹהִ֣ים תְּשַׂגְּבֵֽנִי׃",
+      "kjvText": "and sorrowful: let thy salvation, O God,",
+      "highlightedWord": "let thy salvation,"
+    },
+    {
+      "reference": "Psalm 70:4",
+      "book": "Psalm",
+      "chapter": 70,
+      "verse": 4,
+      "hebrewText": "אֱלֹהִ֑ים אֹ֝הֲבֵ֗י  יְשׁוּעָתֶֽךָ׃",
+      "kjvText": "in thee: and let such as love thy salvation say",
+      "highlightedWord": "thy salvation"
+    },
+    {
+      "reference": "Psalm 74:12",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 12,
+      "hebrewText": "מִקֶּ֑דֶם פֹּעֵ֥ל  יְ֝שׁוּע֗וֹת   בְּקֶ֣רֶב הָאָֽרֶץ׃",
+      "kjvText": "working salvation in the midst",
+      "highlightedWord": "salvation"
+    },
+    {
+      "reference": "Psalm 78:22",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 22,
+      "hebrewText": "וְלֹ֥א בָ֝טְח֗וּ  בִּֽישׁוּעָתֽוֹ׃",
+      "kjvText": "and trusted not in his salvation:",
+      "highlightedWord": "not in his salvation:"
+    },
+    {
+      "reference": "Psalm 80:2",
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 2,
+      "hebrewText": "גְּבֽוּרָתֶ֑ךָ וּלְכָ֖ה  לִישֻׁעָ֣תָה   לָּֽנוּ׃",
+      "kjvText": "thy strength, and come [and] save us.",
+      "highlightedWord": "[and] save"
+    },
+    {
+      "reference": "Psalm 88:1",
+      "book": "Psalm",
+      "chapter": 88,
+      "verse": 1,
+      "hebrewText": "יְ֭הוָה אֱלֹהֵ֣י  יְשׁוּעָתִ֑י   יוֹם־ צָעַ֖קְתִּי",
+      "kjvText": "God of my salvation, I have cried",
+      "highlightedWord": "of my salvation,"
+    },
+    {
+      "reference": "Psalm 89:26",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 26,
+      "hebrewText": "אֵ֝לִ֗י וְצ֣וּר  יְשׁוּעָתִֽי׃",
+      "kjvText": "my God, and the rock of my salvation.",
+      "highlightedWord": "of my salvation."
+    },
+    {
+      "reference": "Psalm 91:16",
+      "book": "Psalm",
+      "chapter": 91,
+      "verse": 16,
+      "hebrewText": "אַשְׂבִּיעֵ֑הוּ וְ֝אַרְאֵ֗הוּ  בִּֽישׁוּעָתִֽי׃",
+      "kjvText": "him, and shew him my salvation.",
+      "highlightedWord": "him my salvation."
+    },
+    {
+      "reference": "Psalm 96:2",
+      "book": "Psalm",
+      "chapter": 96,
+      "verse": 2,
+      "hebrewText": "מִיּֽוֹם־ לְ֝י֗וֹם  יְשׁוּעָתֽוֹ׃",
+      "kjvText": "shew forth his salvation from day",
+      "highlightedWord": "his salvation"
+    },
+    {
+      "reference": "Psalm 98:2",
+      "book": "Psalm",
+      "chapter": 98,
+      "verse": 2,
+      "hebrewText": "הוֹדִ֣יעַ יְ֭הוָה  יְשׁוּעָת֑וֹ   לְעֵינֵ֥י הַ֝גּוֹיִ֗ם",
+      "kjvText": "hath made known his salvation: his righteousness",
+      "highlightedWord": "his salvation:"
+    },
+    {
+      "reference": "Psalm 98:3",
+      "book": "Psalm",
+      "chapter": 98,
+      "verse": 3,
+      "hebrewText": "אָ֑רֶץ אֵ֝֗ת  יְשׁוּעַ֥ת   אֱלֹהֵֽינוּ׃",
+      "kjvText": "have seen the salvation of our God.",
+      "highlightedWord": "the salvation"
+    },
+    {
+      "reference": "Psalm 106:4",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 4,
+      "hebrewText": "עַמֶּ֑ךָ פָּ֝קְדֵ֗נִי  בִּישׁוּעָתֶֽךָ׃",
+      "kjvText": "O visit me with thy salvation;",
+      "highlightedWord": "me with thy salvation;"
+    },
+    {
+      "reference": "Psalm 116:13",
+      "book": "Psalm",
+      "chapter": 116,
+      "verse": 13,
+      "hebrewText": "כּוֹס־  יְשׁוּע֥וֹת   אֶשָּׂ֑א וּבְשֵׁ֖ם",
+      "kjvText": "the cup of salvation, and call",
+      "highlightedWord": "of salvation,"
+    },
+    {
+      "reference": "Psalm 118:14",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 14,
+      "hebrewText": "וַֽיְהִי־ לִ֝֗י  לִֽישׁוּעָֽה׃",
+      "kjvText": "and song, and is become my salvation.",
+      "highlightedWord": "and is become my salvation."
+    },
+    {
+      "reference": "Psalm 118:15",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 15,
+      "hebrewText": "ק֤וֹל ׀ רִנָּ֬ה  וִֽישׁוּעָ֗ה   בְּאָהֳלֵ֥י צַדִּיקִ֑ים",
+      "kjvText": "of rejoicing and salvation [is] in the tabernacles",
+      "highlightedWord": "and salvation"
+    },
+    {
+      "reference": "Psalm 118:21",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 21,
+      "hebrewText": "וַתְּהִי־ לִ֝֗י  לִֽישׁוּעָֽה׃",
+      "kjvText": "thee: for thou hast heard me, and art become my salvation.",
+      "highlightedWord": "me, and art become my salvation."
+    },
+    {
+      "reference": "Psalm 119:123",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 123,
+      "hebrewText": "עֵ֭ינַי כָּל֣וּ  לִֽישׁוּעָתֶ֑ךָ   וּלְאִמְרַ֥ת צִדְקֶֽךָ׃",
+      "kjvText": "fail for thy salvation, and for the word",
+      "highlightedWord": "for thy salvation,"
+    },
+    {
+      "reference": "Psalm 119:155",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 155,
+      "hebrewText": "רָח֣וֹק מֵרְשָׁעִ֣ים  יְשׁוּעָ֑ה   כִּֽי־ חֻ֝קֶּיךָ",
+      "kjvText": "Salvation [is] far from the wicked:",
+      "highlightedWord": "Salvation"
+    },
+    {
+      "reference": "Psalm 119:166",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 166,
+      "hebrewText": "שִׂבַּ֣רְתִּי  לִֽישׁוּעָתְךָ֣   יְהוָ֑ה וּֽמִצְוֹתֶ֥יךָ",
+      "kjvText": "I have hoped for thy salvation, and done",
+      "highlightedWord": "for thy salvation,"
+    },
+    {
+      "reference": "Psalm 119:174",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 174,
+      "hebrewText": "תָּאַ֣בְתִּי  לִֽישׁוּעָתְךָ֣   יְהוָ֑ה וְ֝תֽוֹרָתְךָ֗",
+      "kjvText": "I have longed for thy salvation, O LORD;",
+      "highlightedWord": "for thy salvation,"
+    },
+    {
+      "reference": "Psalm 140:7",
+      "book": "Psalm",
+      "chapter": 140,
+      "verse": 7,
+      "hebrewText": "אֲ֭דֹנָי עֹ֣ז  יְשׁוּעָתִ֑י   סַכֹּ֥תָה לְ֝רֹאשִׁ֗י",
+      "kjvText": "the strength of my salvation, thou hast covered",
+      "highlightedWord": "of my salvation,"
+    },
+    {
+      "reference": "Psalm 149:4",
+      "book": "Psalm",
+      "chapter": 149,
+      "verse": 4,
+      "hebrewText": "יְפָאֵ֥ר עֲ֝נָוִ֗ים  בִּישׁוּעָֽה׃",
+      "kjvText": "the meek with salvation.",
+      "highlightedWord": "with salvation."
+    },
+    {
+      "reference": "Isaiah 12:2",
+      "book": "Isaiah",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "הִנֵּ֨ה אֵ֧ל  יְשׁוּעָתִ֛י   אֶבְטַ֖ח וְלֹ֣א",
+      "kjvText": "Behold, God [is] my salvation; I will trust,",
+      "highlightedWord": "[is] my salvation;"
+    },
+    {
+      "reference": "Isaiah 12:2",
+      "book": "Isaiah",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "וַֽיְהִי־ לִ֖י  לִֽישׁוּעָֽה׃",
+      "kjvText": "and [my] song; he also is become my salvation.",
+      "highlightedWord": "he also is become my salvation."
+    },
+    {
+      "reference": "Isaiah 12:3",
+      "book": "Isaiah",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "בְּשָׂשׂ֑וֹן מִמַּעַיְנֵ֖י  הַיְשׁוּעָֽה׃",
+      "kjvText": "water out of the wells of salvation.",
+      "highlightedWord": "of salvation."
+    },
+    {
+      "reference": "Isaiah 25:9",
+      "book": "Isaiah",
+      "chapter": 25,
+      "verse": 9,
+      "hebrewText": "נָגִ֥ילָה וְנִשְׂמְחָ֖ה  בִּישׁוּעָתֽוֹ׃",
+      "kjvText": "and rejoice in his salvation.",
+      "highlightedWord": "in his salvation."
+    },
+    {
+      "reference": "Isaiah 26:1",
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 1,
+      "hebrewText": "עָז־ לָ֔נוּ  יְשׁוּעָ֥ה   יָשִׁ֖ית חוֹמ֥וֹת",
+      "kjvText": "city; salvation will [God] appoint",
+      "highlightedWord": "salvation"
+    },
+    {
+      "reference": "Isaiah 26:18",
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 18,
+      "hebrewText": "יָלַ֣דְנוּ ר֑וּחַ  יְשׁוּעֹת֙   בַּל־ נַ֣עֲשֶׂה",
+      "kjvText": "we have not wrought any deliverance in the earth;",
+      "highlightedWord": "any deliverance"
+    },
+    {
+      "reference": "Isaiah 33:2",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 2,
+      "hebrewText": "לַבְּקָרִ֔ים אַף־  יְשׁוּעָתֵ֖נוּ   בְּעֵ֥ת צָרָֽה׃",
+      "kjvText": "every morning, our salvation also in the time",
+      "highlightedWord": "our salvation"
+    },
+    {
+      "reference": "Isaiah 33:6",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 6,
+      "hebrewText": "עִתֶּ֔יךָ חֹ֥סֶן  יְשׁוּעֹ֖ת   חָכְמַ֣ת וָדָ֑עַת",
+      "kjvText": "[and] strength of salvation: the fear",
+      "highlightedWord": "of salvation:"
+    },
+    {
+      "reference": "Isaiah 49:6",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 6,
+      "hebrewText": "גּוֹיִ֔ם לִֽהְי֥וֹת  יְשׁוּעָתִ֖י   עַד־ קְצֵ֥ה",
+      "kjvText": "to the Gentiles, that thou mayest be my salvation unto the end",
+      "highlightedWord": "that thou mayest be my salvation"
+    },
+    {
+      "reference": "Isaiah 49:8",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 8,
+      "hebrewText": "עֲנִיתִ֔יךָ וּבְי֥וֹם  יְשׁוּעָ֖ה   עֲזַרְתִּ֑יךָ וְאֶצָּרְךָ֗",
+      "kjvText": "thee, and in a day of salvation have I helped",
+      "highlightedWord": "of salvation"
+    },
+    {
+      "reference": "Isaiah 51:6",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 6,
+      "hebrewText": "כֵ֣ן יְמוּת֑וּן  וִישֽׁוּעָתִי֙   לְעוֹלָ֣ם תִּֽהְיֶ֔ה",
+      "kjvText": "manner: but my salvation shall be for ever,",
+      "highlightedWord": "but my salvation"
+    },
+    {
+      "reference": "Isaiah 51:8",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 8,
+      "hebrewText": "לְעוֹלָ֣ם תִּֽהְיֶ֔ה  וִישׁוּעָתִ֖י   לְד֥וֹר דּוֹרִֽים׃",
+      "kjvText": "shall be for ever, and my salvation from generation",
+      "highlightedWord": "and my salvation"
+    },
+    {
+      "reference": "Isaiah 52:7",
+      "book": "Isaiah",
+      "chapter": 52,
+      "verse": 7,
+      "hebrewText": "ט֖וֹב מַשְׁמִ֣יעַ  יְשׁוּעָ֑ה   אֹמֵ֥ר לְצִיּ֖וֹן",
+      "kjvText": "that publisheth salvation; that saith",
+      "highlightedWord": "salvation;"
+    },
+    {
+      "reference": "Isaiah 52:10",
+      "book": "Isaiah",
+      "chapter": 52,
+      "verse": 10,
+      "hebrewText": "אָ֔רֶץ אֵ֖ת  יְשׁוּעַ֥ת   אֱלֹהֵֽינוּ׃ ס",
+      "kjvText": "shall see the salvation of our God.",
+      "highlightedWord": "the salvation"
+    },
+    {
+      "reference": "Isaiah 56:1",
+      "book": "Isaiah",
+      "chapter": 56,
+      "verse": 1,
+      "hebrewText": "כִּֽי־ קְרוֹבָ֤ה  יְשֽׁוּעָתִי֙   לָב֔וֹא וְצִדְקָתִ֖י",
+      "kjvText": "justice: for my salvation [is] near",
+      "highlightedWord": "for my salvation"
+    },
+    {
+      "reference": "Isaiah 59:11",
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 11,
+      "hebrewText": "לַמִּשְׁפָּט֙ וָאַ֔יִן  לִֽישׁוּעָ֖ה   רָחֲקָ֥ה מִמֶּֽנּוּ׃",
+      "kjvText": "for judgment, but [there is] none; for salvation, [but] it is far off",
+      "highlightedWord": "but [there is] none; for salvation,"
+    },
+    {
+      "reference": "Isaiah 59:17",
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 17,
+      "hebrewText": "כַּשִּׁרְיָ֔ן וְכ֥וֹבַע  יְשׁוּעָ֖ה   בְּרֹאשׁ֑וֹ וַיִּלְבַּ֞שׁ",
+      "kjvText": "and an helmet of salvation upon his head;",
+      "highlightedWord": "of salvation"
+    },
+    {
+      "reference": "Isaiah 60:18",
+      "book": "Isaiah",
+      "chapter": 60,
+      "verse": 18,
+      "hebrewText": "בִּגְבוּלָ֑יִךְ וְקָרָ֤את  יְשׁוּעָה֙   חוֹמֹתַ֔יִךְ וּשְׁעָרַ֖יִךְ",
+      "kjvText": "thy walls Salvation, and thy gates",
+      "highlightedWord": "Salvation,"
+    },
+    {
+      "reference": "Isaiah 62:1",
+      "book": "Isaiah",
+      "chapter": 62,
+      "verse": 1,
+      "hebrewText": "כַנֹּ֙גַהּ֙ צִדְקָ֔הּ  וִישׁוּעָתָ֖הּ   כְּלַפִּ֥יד יִבְעָֽר׃",
+      "kjvText": "as brightness, and the salvation thereof as a lamp",
+      "highlightedWord": "and the salvation"
+    },
+    {
+      "reference": "Jonah 2:9",
+      "book": "Jonah",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "נָדַ֖רְתִּי אֲשַׁלֵּ֑מָה  יְשׁוּעָ֖תָה   לַיהוָֽה׃ ס",
+      "kjvText": "[that] that I have vowed. Salvation [is] of the LORD.",
+      "highlightedWord": "Salvation"
+    },
+    {
+      "reference": "Habakkuk 3:8",
+      "book": "Habakkuk",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "סוּסֶ֔יךָ מַרְכְּבֹתֶ֖יךָ  יְשׁוּעָֽה׃",
+      "kjvText": "[and] thy chariots of salvation?",
+      "highlightedWord": "of salvation?"
+    }
+  ]
+}

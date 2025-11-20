@@ -1,0 +1,71 @@
+{
+  "number": "H0007",
+  "lemma": "אֲבַד",
+  "translit": "abad",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 10:11",
+      "book": "Jeremiah",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "לָ֣א עֲבַ֑דוּ  יֵאבַ֧דוּ   מֵֽאַרְעָ֛א וּמִן־",
+      "kjvText": "and the earth, [even] they shall perish from the earth,",
+      "highlightedWord": "[even] they shall perish"
+    },
+    {
+      "reference": "Daniel 2:12",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "שַׂגִּ֑יא וַאֲמַר֙  לְה֣וֹבָדָ֔ה   לְכֹ֖ל חַכִּימֵ֥י",
+      "kjvText": "and commanded to destroy all",
+      "highlightedWord": "to destroy"
+    },
+    {
+      "reference": "Daniel 2:18",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "דִּ֣י לָ֤א  יְהֹֽבְדוּן֙   דָּנִיֵּ֣אל וְחַבְר֔וֹהִי",
+      "kjvText": "should not perish with",
+      "highlightedWord": "perish"
+    },
+    {
+      "reference": "Daniel 2:24",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 24,
+      "hebrewText": "מַנִּ֣י מַלְכָּ֔א  לְהוֹבָדָ֖ה   לְחַכִּימֵ֣י בָבֶ֑ל",
+      "kjvText": "had ordained to destroy the wise",
+      "highlightedWord": "to destroy"
+    },
+    {
+      "reference": "Daniel 2:24",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 24,
+      "hebrewText": "בָבֶל֙ אַל־  תְּהוֹבֵ֔ד   הַעֵ֙לְנִי֙ קֳדָ֣ם",
+      "kjvText": "thus unto him; Destroy not",
+      "highlightedWord": "unto him; Destroy"
+    },
+    {
+      "reference": "Daniel 7:11",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "קְטִילַ֤ת חֵֽיוְתָא֙  וְהוּבַ֣ד   גִּשְׁמַ֔הּ וִיהִיבַ֖ת",
+      "kjvText": "and his body destroyed, and given",
+      "highlightedWord": "destroyed,"
+    },
+    {
+      "reference": "Daniel 7:26",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 26,
+      "hebrewText": "יְהַעְדּ֔וֹן לְהַשְׁמָדָ֥ה  וּלְהוֹבָדָ֖ה   עַד־ סוֹפָֽא׃",
+      "kjvText": "to consume and to destroy [it] unto",
+      "highlightedWord": "and to destroy"
+    }
+  ]
+}

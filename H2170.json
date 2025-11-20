@@ -1,0 +1,44 @@
+{
+  "number": "H2170",
+  "lemma": "זְמָרָא",
+  "translit": "zemar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:5",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "וְכֹ֖ל זְנֵ֣י  זְמָרָ֑א   תִּפְּל֤וּן וְתִסְגְּדוּן֙",
+      "kjvText": "kinds of musick, ye fall down",
+      "highlightedWord": "of musick,"
+    },
+    {
+      "reference": "Daniel 3:7",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "וְכֹ֖ל זְנֵ֣י  זְמָרָ֑א   נָֽפְלִ֨ין כָּֽל־",
+      "kjvText": "kinds of musick, all",
+      "highlightedWord": "of musick,"
+    },
+    {
+      "reference": "Daniel 3:10",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "וְכֹ֖ל זְנֵ֣י  זְמָרָ֑א   יִפֵּ֥ל וְיִסְגֻּ֖ד",
+      "kjvText": "kinds of musick, shall fall down",
+      "highlightedWord": "of musick,"
+    },
+    {
+      "reference": "Daniel 3:15",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "וְכֹ֣ל ׀ זְנֵ֣י  זְמָרָ֗א   תִּפְּל֣וּן וְתִסְגְּדוּן֮",
+      "kjvText": "kinds of musick, ye fall down",
+      "highlightedWord": "of musick,"
+    }
+  ]
+}

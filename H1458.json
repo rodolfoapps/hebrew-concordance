@@ -1,0 +1,35 @@
+{
+  "number": "H1458",
+  "lemma": "גַּו",
+  "translit": "gav",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 14:9",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 9,
+      "hebrewText": "הִשְׁלַ֖כְתָּ אַחֲרֵ֥י  גַוֶּֽךָ׃   ס",
+      "kjvText": "and hast cast me behind thy back:",
+      "highlightedWord": "thy back:"
+    },
+    {
+      "reference": "Nehemiah 9:26",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 26,
+      "hebrewText": "תּוֹרָֽתְךָ֙ אַחֲרֵ֣י  גַוָּ֔ם   וְאֶת־ נְבִיאֶ֣יךָ",
+      "kjvText": "behind their backs, and slew",
+      "highlightedWord": "their backs,"
+    },
+    {
+      "reference": "Ezekiel 23:35",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 35,
+      "hebrewText": "אוֹתִ֖י אַחֲרֵ֣י  גַוֵּ֑ךְ   וְגַם־ אַ֛תְּ",
+      "kjvText": "me behind thy back, therefore bear",
+      "highlightedWord": "thy back,"
+    }
+  ]
+}

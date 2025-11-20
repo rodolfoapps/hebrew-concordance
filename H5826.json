@@ -1,0 +1,737 @@
+{
+  "number": "H5826",
+  "lemma": "עָזַר",
+  "translit": "azar",
+  "totalOccurrences": 81,
+  "occurrences": [
+    {
+      "reference": "Genesis 49:25",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 25,
+      "hebrewText": "מֵאֵ֨ל אָבִ֜יךָ  וְיַעְזְרֶ֗ךָּ   וְאֵ֤ת שַׁדַּי֙",
+      "kjvText": "of thy father, who shall help thee; and by",
+      "highlightedWord": "who shall help"
+    },
+    {
+      "reference": "Deuteronomy 32:38",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 38,
+      "hebrewText": "נְסִיכָ֑ם יָק֙וּמוּ֙  וְיַעְזְרֻכֶ֔ם   יְהִ֥י עֲלֵיכֶ֖ם",
+      "kjvText": "let them rise up and help you, [and] be your protection.",
+      "highlightedWord": "and help"
+    },
+    {
+      "reference": "Joshua 1:14",
+      "book": "Joshua",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "גִּבּוֹרֵ֣י הַחַ֔יִל  וַעֲזַרְתֶּ֖ם   אוֹתָֽם׃",
+      "kjvText": "men of valour, and help them;",
+      "highlightedWord": "and help"
+    },
+    {
+      "reference": "Joshua 10:4",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 4,
+      "hebrewText": "עֲלֽוּ־ אֵלַ֣י  וְעִזְרֻ֔נִי   וְנַכֶּ֖ה אֶת־",
+      "kjvText": "Come up unto me, and help me, that we may smite",
+      "highlightedWord": "unto me, and help"
+    },
+    {
+      "reference": "Joshua 10:6",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "וְהוֹשִׁ֤יעָה לָּ֙נוּ֙  וְעָזְרֵ֔נוּ   כִּ֚י נִקְבְּצ֣וּ",
+      "kjvText": "and save us, and help us: for all the kings",
+      "highlightedWord": "us, and help"
+    },
+    {
+      "reference": "Joshua 10:33",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 33,
+      "hebrewText": "מֶ֣לֶךְ גֶּ֔זֶר  לַעְזֹ֖ר   אֶת־ לָכִ֑ישׁ",
+      "kjvText": "came up to help Lachish;",
+      "highlightedWord": "to help"
+    },
+    {
+      "reference": "1 Samuel 7:12",
+      "book": "1 Samuel",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "עַד־ הֵ֖נָּה  עֲזָרָ֥נוּ   יְהוָֽה׃",
+      "kjvText": "Hitherto hath the LORD helped us.",
+      "highlightedWord": "helped"
+    },
+    {
+      "reference": "2 Samuel 8:5",
+      "book": "2 Samuel",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "אֲרַ֣ם דַּמֶּ֔שֶׂק  לַעְזֹ֕ר   לַהֲדַדְעֶ֖זֶר מֶ֣לֶךְ",
+      "kjvText": "came to succour Hadadezer",
+      "highlightedWord": "to succour"
+    },
+    {
+      "reference": "2 Samuel 18:3",
+      "book": "2 Samuel",
+      "chapter": 18,
+      "verse": 3,
+      "hebrewText": "[לַעְזִיר כ]  (לַעְזֹֽור׃   ק) ס",
+      "kjvText": "of us: therefore now [it is] better that thou succour us out of the city.",
+      "highlightedWord": "that thou succour"
+    },
+    {
+      "reference": "2 Samuel 21:17",
+      "book": "2 Samuel",
+      "chapter": 21,
+      "verse": 17,
+      "hebrewText": "וַיַּֽעֲזָר־   לוֹ֙ אֲבִישַׁ֣י",
+      "kjvText": "of Zeruiah succoured him, and smote",
+      "highlightedWord": "succoured"
+    },
+    {
+      "reference": "1 Kings 1:7",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "אֶבְיָתָ֣ר הַכֹּהֵ֑ן  וַֽיַּעְזְר֔וּ   אַחֲרֵ֖י אֲדֹנִיָּֽה׃",
+      "kjvText": "Adonijah helped [him].",
+      "highlightedWord": "helped"
+    },
+    {
+      "reference": "1 Kings 20:16",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 16,
+      "hebrewText": "וּשְׁנַ֥יִם מֶ֖לֶךְ  עֹזֵ֥ר   אֹתֽוֹ׃",
+      "kjvText": "and two kings that helped him.",
+      "highlightedWord": "that helped"
+    },
+    {
+      "reference": "2 Kings 14:26",
+      "book": "2 Kings",
+      "chapter": 14,
+      "verse": 26,
+      "hebrewText": "עָז֔וּב וְאֵ֥ין  עֹזֵ֖ר   לְיִשְׂרָאֵֽל׃",
+      "kjvText": "nor any left, nor any helper for Israel.",
+      "highlightedWord": "nor any helper"
+    },
+    {
+      "reference": "1 Chronicles 5:20",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 20,
+      "hebrewText": "וַיֵּעָזְר֣וּ   עֲלֵיהֶ֔ם וַיִּנָּתְנ֤וּ",
+      "kjvText": "And they were helped against them, and the Hagarites",
+      "highlightedWord": "And they were helped"
+    },
+    {
+      "reference": "1 Chronicles 12:1",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "וְהֵ֙מָּה֙ בַּגִּבּוֹרִ֔ים  עֹזְרֵ֖י   הַמִּלְחָמָֽה׃",
+      "kjvText": "and they [were] among the mighty men, helpers of the war.",
+      "highlightedWord": "helpers"
+    },
+    {
+      "reference": "1 Chronicles 12:18",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 18,
+      "hebrewText": "בָּאתֶ֤ם אֵלַי֙  לְעָזְרֵ֔נִי   יִֽהְיֶה־ לִּ֧י",
+      "kjvText": "[be] unto thee, and peace [be] to thine helpers; for thy God",
+      "highlightedWord": "[be] to thine helpers;"
+    },
+    {
+      "reference": "1 Chronicles 12:19",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 19,
+      "hebrewText": "לְךָ֗ וְשָׁלוֹם֙  לְעֹ֣זְרֶ֔ךָ   כִּ֥י עֲזָרְךָ֖",
+      "kjvText": "to battle: but they helped them not: for the lords",
+      "highlightedWord": "but they helped"
+    },
+    {
+      "reference": "1 Chronicles 12:19",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 19,
+      "hebrewText": "לְעֹ֣זְרֶ֔ךָ כִּ֥י  עֲזָרְךָ֖   אֱלֹהֶ֑יךָ וַיְקַבְּלֵ֣ם",
+      "kjvText": "to David to help him, until [it was] a great",
+      "highlightedWord": "to help"
+    },
+    {
+      "reference": "1 Chronicles 12:20",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 20,
+      "hebrewText": "שָׁא֛וּל לַמִּלְחָמָ֖ה  וְלֹ֣א   עֲזָרֻ֑ם כִּ֣י",
+      "kjvText": "to David to help him, until [it was] a great",
+      "highlightedWord": "to help"
+    },
+    {
+      "reference": "1 Chronicles 12:22",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 22,
+      "hebrewText": "וְהֵ֗מָּה  עָזְר֤וּ   עִם־ דָּוִיד֙",
+      "kjvText": "to David to help him, until [it was] a great",
+      "highlightedWord": "to help"
+    },
+    {
+      "reference": "1 Chronicles 12:23",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 23,
+      "hebrewText": "עַל־ דָּוִ֖יד  לְעָזְר֑וֹ   עַד־ לְמַחֲנֶ֥ה",
+      "kjvText": "And it came to pass, when God helped the Levites",
+      "highlightedWord": "helped"
+    },
+    {
+      "reference": "1 Chronicles 15:26",
+      "book": "1 Chronicles",
+      "chapter": 15,
+      "verse": 26,
+      "hebrewText": "וַֽיְהִי֙  בֶּעְזֹ֣ר   הָֽאֱלֹהִ֔ים אֶ֨ת־",
+      "kjvText": "And it came to pass, when God helped the Levites",
+      "highlightedWord": "helped"
+    },
+    {
+      "reference": "1 Chronicles 18:5",
+      "book": "1 Chronicles",
+      "chapter": 18,
+      "verse": 5,
+      "hebrewText": "אֲרַ֣ם דַּרְמֶ֔שֶׂק  לַעְז֕וֹר   לַהֲדַדְעֶ֖זֶר מֶ֣לֶךְ",
+      "kjvText": "came to help Hadarezer",
+      "highlightedWord": "to help"
+    },
+    {
+      "reference": "1 Chronicles 22:17",
+      "book": "1 Chronicles",
+      "chapter": 22,
+      "verse": 17,
+      "hebrewText": "שָׂרֵ֣י יִשְׂרָאֵ֔ל  לַעְזֹ֖ר   לִשְׁלֹמֹ֥ה בְנֽוֹ׃",
+      "kjvText": "of Israel to help Solomon",
+      "highlightedWord": "to help"
+    },
+    {
+      "reference": "2 Chronicles 14:11",
+      "book": "2 Chronicles",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "אֵֽין־ עִמְּךָ֤  לַעְזוֹר֙   בֵּ֥ין רַב֙",
+      "kjvText": "LORD, [it is] nothing with thee to help, whether",
+      "highlightedWord": "[it is] nothing with thee to help,"
+    },
+    {
+      "reference": "2 Chronicles 14:11",
+      "book": "2 Chronicles",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "לְאֵ֣ין כֹּ֔חַ  עָזְרֵ֜נוּ   יְהוָ֤ה אֱלֹהֵ֙ינוּ֙",
+      "kjvText": "or with them that have no power: help us, O LORD",
+      "highlightedWord": "help"
+    },
+    {
+      "reference": "2 Chronicles 18:31",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 31,
+      "hebrewText": "יְהֽוֹשָׁפָט֙ וַֽיהוָ֣ה  עֲזָר֔וֹ   וַיְסִיתֵ֥ם אֱלֹהִ֖ים",
+      "kjvText": "and the LORD helped him; and God",
+      "highlightedWord": "helped"
+    },
+    {
+      "reference": "2 Chronicles 19:2",
+      "book": "2 Chronicles",
+      "chapter": 19,
+      "verse": 2,
+      "hebrewText": "יְהוֹשָׁפָ֔ט הֲלָרָשָׁ֣ע  לַעְזֹ֔ר   וּלְשֹׂנְאֵ֥י יְהוָ֖ה",
+      "kjvText": "Jehoshaphat, Shouldest thou help the ungodly,",
+      "highlightedWord": "Shouldest thou help"
+    },
+    {
+      "reference": "2 Chronicles 20:23",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 23,
+      "hebrewText": "בְּיוֹשְׁבֵ֣י שֵׂעִ֔יר  עָזְר֥וּ   אִישׁ־ בְּרֵעֵ֖הוּ",
+      "kjvText": "every one helped to destroy",
+      "highlightedWord": "helped"
+    },
+    {
+      "reference": "2 Chronicles 25:8",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 8,
+      "hebrewText": "כֹּ֛חַ בֵּאלֹהִ֖ים  לַעְז֥וֹר   וּלְהַכְשִֽׁיל׃",
+      "kjvText": "hath power to help, and to cast down.",
+      "highlightedWord": "to help,"
+    },
+    {
+      "reference": "2 Chronicles 26:7",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 7,
+      "hebrewText": "וַיַּעְזְרֵ֨הוּ   הָֽאֱלֹהִ֜ים עַל־",
+      "kjvText": "And God helped him against the Philistines,",
+      "highlightedWord": "helped"
+    },
+    {
+      "reference": "2 Chronicles 26:13",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 13,
+      "hebrewText": "בְּכֹ֣חַ חָ֑יִל  לַעְזֹ֥ר   לַמֶּ֖לֶךְ עַל־",
+      "kjvText": "power, to help the king",
+      "highlightedWord": "to help"
+    },
+    {
+      "reference": "2 Chronicles 26:15",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 15,
+      "hebrewText": "כִּֽי־ הִפְלִ֥יא  לְהֵעָזֵ֖ר   עַ֥ד כִּֽי־",
+      "kjvText": "for he was marvellously helped, till",
+      "highlightedWord": "helped,"
+    },
+    {
+      "reference": "2 Chronicles 28:16",
+      "book": "2 Chronicles",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "מַלְכֵ֥י אַשּׁ֖וּר  לַעְזֹ֥ר   לֽוֹ׃",
+      "kjvText": "unto the kings of Assyria to help him.",
+      "highlightedWord": "to help"
+    },
+    {
+      "reference": "2 Chronicles 28:23",
+      "book": "2 Chronicles",
+      "chapter": 28,
+      "verse": 23,
+      "hebrewText": "אֲרָם֙ הֵ֚ם  מַעְזְרִ֣ים   אוֹתָ֔ם לָהֶ֥ם",
+      "kjvText": "of Syria help them, [therefore] will I sacrifice",
+      "highlightedWord": "help"
+    },
+    {
+      "reference": "2 Chronicles 28:23",
+      "book": "2 Chronicles",
+      "chapter": 28,
+      "verse": 23,
+      "hebrewText": "לָהֶ֥ם אֲזַבֵּ֖חַ  וְיַעְזְר֑וּנִי   וְהֵ֛ם הָֽיוּ־",
+      "kjvText": "them, [therefore] will I sacrifice to them, that they may help me. But they were the ruin",
+      "highlightedWord": "to them, that they may help"
+    },
+    {
+      "reference": "2 Chronicles 32:3",
+      "book": "2 Chronicles",
+      "chapter": 32,
+      "verse": 3,
+      "hebrewText": "מִח֣וּץ לָעִ֑יר  וַֽיַּעְזְרֽוּהוּ׃",
+      "kjvText": "the city: and they did help him.",
+      "highlightedWord": "and they did help"
+    },
+    {
+      "reference": "2 Chronicles 32:8",
+      "book": "2 Chronicles",
+      "chapter": 32,
+      "verse": 8,
+      "hebrewText": "יְהוָ֤ה אֱלֹהֵ֙ינוּ֙  לְעָזְרֵ֔נוּ   וּלְהִלָּחֵ֖ם מִלְחֲמֹתֵ֑נוּ",
+      "kjvText": "our God to help us, and to fight",
+      "highlightedWord": "to help"
+    },
+    {
+      "reference": "Ezra 8:22",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 22,
+      "hebrewText": "חַ֣יִל וּפָרָשִׁ֔ים  לְעָזְרֵ֥נוּ   מֵאוֹיֵ֖ב בַּדָּ֑רֶךְ",
+      "kjvText": "and horsemen to help us against the enemy",
+      "highlightedWord": "to help"
+    },
+    {
+      "reference": "Ezra 10:15",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "וְשַׁבְּתַ֥י הַלֵּוִ֖י  עֲזָרֻֽם׃",
+      "kjvText": "and Shabbethai the Levite helped them.",
+      "highlightedWord": "helped"
+    },
+    {
+      "reference": "Job 9:13",
+      "book": "Job",
+      "chapter": 9,
+      "verse": 13,
+      "hebrewText": "ק) שָׁ֝חֲח֗וּ  עֹ֣זְרֵי   רָֽהַב׃",
+      "kjvText": "the proud helpers do stoop",
+      "highlightedWord": "helpers"
+    },
+    {
+      "reference": "Job 26:2",
+      "book": "Job",
+      "chapter": 26,
+      "verse": 2,
+      "hebrewText": "מֶה־  עָזַ֥רְתָּ   לְלֹא־ כֹ֑חַ",
+      "kjvText": "How hast thou helped [him that is] without power?",
+      "highlightedWord": "How hast thou helped"
+    },
+    {
+      "reference": "Job 29:12",
+      "book": "Job",
+      "chapter": 29,
+      "verse": 12,
+      "hebrewText": "וְ֝יָת֗וֹם וְֽלֹא־  עֹזֵ֥ר   לֽוֹ׃",
+      "kjvText": "and the fatherless, and [him that had] none to help him.",
+      "highlightedWord": "and [him that had] none to help"
+    },
+    {
+      "reference": "Job 30:13",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 13,
+      "hebrewText": "יֹעִ֑ילוּ לֹ֖א  עֹזֵ֣ר   לָֽמוֹ׃",
+      "kjvText": "my calamity, they have no helper.",
+      "highlightedWord": "they have no helper."
+    },
+    {
+      "reference": "Psalm 10:14",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "אַתָּ֤ה ׀ הָיִ֬יתָ  עוֹזֵֽר׃",
+      "kjvText": "committeth himself unto thee; thou art the helper of the fatherless.",
+      "highlightedWord": "himself unto thee; thou art the helper"
+    },
+    {
+      "reference": "Psalm 22:11",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 11,
+      "hebrewText": "כִּי־ אֵ֥ין  עוֹזֵֽר׃",
+      "kjvText": "[is] near; for [there is] none to help.",
+      "highlightedWord": "for [there is] none to help."
+    },
+    {
+      "reference": "Psalm 28:7",
+      "book": "Psalm",
+      "chapter": 28,
+      "verse": 7,
+      "hebrewText": "בָטַ֥ח לִבִּ֗י  וְֽנֶ֫עֱזָ֥רְתִּי   וַיַּעֲלֹ֥ז לִבִּ֑י",
+      "kjvText": "trusted in him, and I am helped: therefore my heart",
+      "highlightedWord": "in him, and I am helped:"
+    },
+    {
+      "reference": "Psalm 30:10",
+      "book": "Psalm",
+      "chapter": 30,
+      "verse": 10,
+      "hebrewText": "יְ֝הוָה הֱ‍ֽיֵה־  עֹזֵ֥ר   לִֽי׃",
+      "kjvText": "upon me: LORD, be thou my helper.",
+      "highlightedWord": "be thou my helper."
+    },
+    {
+      "reference": "Psalm 37:40",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 40,
+      "hebrewText": "וַֽיַּעְזְרֵ֥ם   יְהוָ֗ה וַֽיְפַ֫לְּטֵ֥ם",
+      "kjvText": "And the LORD shall help them, and deliver",
+      "highlightedWord": "shall help"
+    },
+    {
+      "reference": "Psalm 46:5",
+      "book": "Psalm",
+      "chapter": 46,
+      "verse": 5,
+      "hebrewText": "בַּל־ תִּמּ֑וֹט  יַעְזְרֶ֥הָ   אֱ֝לֹהִ֗ים לִפְנ֥וֹת",
+      "kjvText": "God shall help her, [and that] right",
+      "highlightedWord": "shall help"
+    },
+    {
+      "reference": "Psalm 54:4",
+      "book": "Psalm",
+      "chapter": 54,
+      "verse": 4,
+      "hebrewText": "הִנֵּ֣ה אֱ֭לֹהִים  עֹזֵ֣ר   לִ֑י אֲ֝דֹנָ֗י",
+      "kjvText": "Behold, God [is] mine helper: the Lord",
+      "highlightedWord": "[is] mine helper:"
+    },
+    {
+      "reference": "Psalm 72:12",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 12,
+      "hebrewText": "וְ֝עָנִ֗י וְֽאֵין־  עֹזֵ֥ר   לֽוֹ׃",
+      "kjvText": "the poor also, and [him] that hath no helper.",
+      "highlightedWord": "also, and [him] that hath no helper."
+    },
+    {
+      "reference": "Psalm 79:9",
+      "book": "Psalm",
+      "chapter": 79,
+      "verse": 9,
+      "hebrewText": "עָזְרֵ֤נוּ ׀   אֱלֹ֘הֵ֤י יִשְׁעֵ֗נוּ",
+      "kjvText": "Help us, O God of our salvation,",
+      "highlightedWord": "Help"
+    },
+    {
+      "reference": "Psalm 86:17",
+      "book": "Psalm",
+      "chapter": 86,
+      "verse": 17,
+      "hebrewText": "אַתָּ֥ה יְ֝הוָ֗ה  עֲזַרְתַּ֥נִי   וְנִחַמְתָּֽנִי׃",
+      "kjvText": "because thou, LORD, hast holpen me, and comforted",
+      "highlightedWord": "hast holpen"
+    },
+    {
+      "reference": "Psalm 107:12",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 12,
+      "hebrewText": "כָּ֝שְׁל֗וּ וְאֵ֣ין  עֹזֵֽר׃",
+      "kjvText": "they fell down, and [there was] none to help.",
+      "highlightedWord": "and [there was] none to help."
+    },
+    {
+      "reference": "Psalm 109:26",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 26,
+      "hebrewText": "עָ֭זְרֵנִי   יְהוָ֣ה אֱלֹהָ֑י",
+      "kjvText": "Help me, O LORD my God:",
+      "highlightedWord": "Help"
+    },
+    {
+      "reference": "Psalm 118:7",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 7,
+      "hebrewText": "יְהוָ֣ה לִ֭י  בְּעֹזְרָ֑י   וַ֝אֲנִ֗י אֶרְאֶ֥ה",
+      "kjvText": "The LORD taketh my part with them that help me: therefore shall I see",
+      "highlightedWord": "taketh my part with them that help"
+    },
+    {
+      "reference": "Psalm 118:13",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 13,
+      "hebrewText": "לִנְפֹּ֑ל וַ֖יהוָ֣ה  עֲזָרָֽנִי׃",
+      "kjvText": "but the LORD helped me.",
+      "highlightedWord": "helped"
+    },
+    {
+      "reference": "Psalm 119:86",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 86,
+      "hebrewText": "שֶׁ֖קֶר רְדָפ֣וּנִי  עָזְרֵֽנִי׃",
+      "kjvText": "me wrongfully; help thou me.",
+      "highlightedWord": "help"
+    },
+    {
+      "reference": "Psalm 119:173",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 173,
+      "hebrewText": "תְּהִֽי־ יָדְךָ֥  לְעָזְרֵ֑נִי   כִּ֖י פִקּוּדֶ֣יךָ",
+      "kjvText": "Let thine hand help me; for I have chosen",
+      "highlightedWord": "help"
+    },
+    {
+      "reference": "Psalm 119:175",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 175,
+      "hebrewText": "וּֽתְהַֽלְלֶ֑ךָּ וּֽמִשְׁפָּטֶ֥ךָ  יַעֲזְרֻֽנִי׃",
+      "kjvText": "thee; and let thy judgments help me.",
+      "highlightedWord": "help"
+    },
+    {
+      "reference": "Isaiah 30:7",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 7,
+      "hebrewText": "הֶ֥בֶל וָרִ֖יק  יַעְזֹ֑רוּ   לָכֵן֙ קָרָ֣אתִי",
+      "kjvText": "For the Egyptians shall help in vain,",
+      "highlightedWord": "shall help"
+    },
+    {
+      "reference": "Isaiah 31:3",
+      "book": "Isaiah",
+      "chapter": 31,
+      "verse": 3,
+      "hebrewText": "יָד֗וֹ וְכָשַׁ֤ל  עוֹזֵר֙   וְנָפַ֣ל עָזֻ֔ר",
+      "kjvText": "his hand, both he that helpeth shall fall,",
+      "highlightedWord": "both he that helpeth"
+    },
+    {
+      "reference": "Isaiah 31:3",
+      "book": "Isaiah",
+      "chapter": 31,
+      "verse": 3,
+      "hebrewText": "עוֹזֵר֙ וְנָפַ֣ל  עָזֻ֔ר   וְיַחְדָּ֖ו כֻּלָּ֥ם",
+      "kjvText": "shall fall, and he that is holpen shall fall down,",
+      "highlightedWord": "and he that is holpen"
+    },
+    {
+      "reference": "Isaiah 41:6",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 6,
+      "hebrewText": "אֶת־ רֵעֵ֖הוּ  יַעְזֹ֑רוּ   וּלְאָחִ֖יו יֹאמַ֥ר",
+      "kjvText": "They helped every one his neighbour;",
+      "highlightedWord": "They helped"
+    },
+    {
+      "reference": "Isaiah 41:10",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 10,
+      "hebrewText": "אִמַּצְתִּ֙יךָ֙ אַף־  עֲזַרְתִּ֔יךָ   אַף־ תְּמַכְתִּ֖יךָ",
+      "kjvText": "I will strengthen thee; yea, I will help thee; yea, I will uphold",
+      "highlightedWord": "thee; yea, I will help"
+    },
+    {
+      "reference": "Isaiah 41:13",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 13,
+      "hebrewText": "תִּירָ֖א אֲנִ֥י  עֲזַרְתִּֽיךָ׃   ס",
+      "kjvText": "unto thee, Fear not; I will help thee.",
+      "highlightedWord": "not; I will help"
+    },
+    {
+      "reference": "Isaiah 41:14",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 14,
+      "hebrewText": "יִשְׂרָאֵ֑ל אֲנִ֤י  עֲזַרְתִּיךְ֙   נְאֻם־ יְהוָ֔ה",
+      "kjvText": "of Israel; I will help thee, saith",
+      "highlightedWord": "I will help"
+    },
+    {
+      "reference": "Isaiah 44:2",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 2,
+      "hebrewText": "וְיֹצֶרְךָ֥ מִבֶּ֖טֶן  יַעְזְרֶ֑ךָּ   אַל־ תִּירָא֙",
+      "kjvText": "thee from the womb, [which] will help thee; Fear",
+      "highlightedWord": "[which] will help"
+    },
+    {
+      "reference": "Isaiah 49:8",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 8,
+      "hebrewText": "וּבְי֥וֹם יְשׁוּעָ֖ה  עֲזַרְתִּ֑יךָ   וְאֶצָּרְךָ֗ וְאֶתֶּנְךָ֙",
+      "kjvText": "of salvation have I helped thee: and I will preserve",
+      "highlightedWord": "have I helped"
+    },
+    {
+      "reference": "Isaiah 50:7",
+      "book": "Isaiah",
+      "chapter": 50,
+      "verse": 7,
+      "hebrewText": "וַאדֹנָ֤י יְהוִה֙  יַֽעֲזָר־   לִ֔י עַל־",
+      "kjvText": "GOD will help me; therefore shall I not be confounded:",
+      "highlightedWord": "will help"
+    },
+    {
+      "reference": "Isaiah 50:9",
+      "book": "Isaiah",
+      "chapter": 50,
+      "verse": 9,
+      "hebrewText": "אֲדֹנָ֤י יְהוִה֙  יַֽעֲזָר־   לִ֔י מִי־",
+      "kjvText": "GOD will help me; who [is] he [that] shall condemn",
+      "highlightedWord": "will help"
+    },
+    {
+      "reference": "Isaiah 63:5",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 5,
+      "hebrewText": "וְאַבִּיט֙ וְאֵ֣ין  עֹזֵ֔ר   וְאֶשְׁתּוֹמֵ֖ם וְאֵ֣ין",
+      "kjvText": "And I looked, and [there was] none to help; and I wondered",
+      "highlightedWord": "and [there was] none to help;"
+    },
+    {
+      "reference": "Jeremiah 47:4",
+      "book": "Jeremiah",
+      "chapter": 47,
+      "verse": 4,
+      "hebrewText": "כֹּ֖ל שָׂרִ֣יד  עֹזֵ֑ר   כִּֽי־ שֹׁדֵ֤ד",
+      "kjvText": "and Zidon every helper that remaineth:",
+      "highlightedWord": "every helper"
+    },
+    {
+      "reference": "Lamentations 1:7",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "צָ֗ר וְאֵ֤ין  עוֹזֵר֙   לָ֔הּ רָא֣וּהָ",
+      "kjvText": "of the enemy, and none did help her: the adversaries",
+      "highlightedWord": "and none did help"
+    },
+    {
+      "reference": "Ezekiel 30:8",
+      "book": "Ezekiel",
+      "chapter": 30,
+      "verse": 8,
+      "hebrewText": "וְנִשְׁבְּר֖וּ כָּל־  עֹזְרֶֽיהָ׃",
+      "kjvText": "in Egypt, and [when] all her helpers shall be destroyed.",
+      "highlightedWord": "and [when] all her helpers"
+    },
+    {
+      "reference": "Ezekiel 32:21",
+      "book": "Ezekiel",
+      "chapter": 32,
+      "verse": 21,
+      "hebrewText": "שְׁא֖וֹל אֶת־  עֹֽזְרָ֑יו   יָֽרְד֛וּ שָׁכְב֥וּ",
+      "kjvText": "of hell with them that help him: they are gone down,",
+      "highlightedWord": "with them that help"
+    },
+    {
+      "reference": "Daniel 10:13",
+      "book": "Daniel",
+      "chapter": 10,
+      "verse": 13,
+      "hebrewText": "הָרִאשֹׁנִ֖ים בָּ֣א  לְעָזְרֵ֑נִי   וַאֲנִי֙ נוֹתַ֣רְתִּי",
+      "kjvText": "came to help me; and I remained",
+      "highlightedWord": "to help"
+    },
+    {
+      "reference": "Daniel 11:34",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 34,
+      "hebrewText": "וּבְהִכָּ֣שְׁלָ֔ם  יֵעָזְר֖וּ   עֵ֣זֶר מְעָ֑ט",
+      "kjvText": "Now when they shall fall, they shall be holpen with a little",
+      "highlightedWord": "they shall be holpen"
+    },
+    {
+      "reference": "Daniel 11:45",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 45,
+      "hebrewText": "קִצּ֔וֹ וְאֵ֥ין  עוֹזֵ֖ר   לֽוֹ׃",
+      "kjvText": "to his end, and none shall help him.",
+      "highlightedWord": "and none shall help"
+    },
+    {
+      "reference": "Zechariah 1:15",
+      "book": "Zechariah",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "מְּעָ֔ט וְהֵ֖מָּה  עָזְר֥וּ   לְרָעָֽה׃",
+      "kjvText": "displeased, and they helped forward the affliction.",
+      "highlightedWord": "and they helped"
+    }
+  ]
+}

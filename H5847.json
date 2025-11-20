@@ -1,0 +1,35 @@
+{
+  "number": "H5847",
+  "lemma": "עֲטַלֵּף",
+  "translit": "atalleph",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:19",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 19,
+      "hebrewText": "הַדּוּכִיפַ֖ת וְאֶת־  הָעֲטַלֵּֽף׃",
+      "kjvText": "and the lapwing, and the bat.",
+      "highlightedWord": "and the bat."
+    },
+    {
+      "reference": "Deuteronomy 14:18",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 18,
+      "hebrewText": "לְמִינָ֑הּ וְהַדּוּכִיפַ֖ת  וְהָעֲטַלֵּֽף׃",
+      "kjvText": "and the lapwing, and the bat.",
+      "highlightedWord": "and the bat."
+    },
+    {
+      "reference": "Isaiah 2:20",
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "לַחְפֹּ֥ר פֵּר֖וֹת  וְלָעֲטַלֵּפִֽים׃",
+      "kjvText": "to the moles and to the bats;",
+      "highlightedWord": "and to the bats;"
+    }
+  ]
+}

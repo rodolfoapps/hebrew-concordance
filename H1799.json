@@ -1,0 +1,35 @@
+{
+  "number": "H1799",
+  "lemma": "דִּכְרוֹנָה",
+  "translit": "dikrown",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:15",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "יְבַקַּר֩ בִּֽסְפַר־  דָּכְרָ֨נַיָּ֜א   דִּ֣י אֲבָהָתָ֗ךְ",
+      "kjvText": "may be made in the book of the records of thy fathers:",
+      "highlightedWord": "of the records"
+    },
+    {
+      "reference": "Ezra 4:15",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "וּ֠תְהַשְׁכַּח בִּסְפַ֣ר  דָּכְרָנַיָּא֮   וְתִנְדַּע֒ דִּי֩",
+      "kjvText": "in the book of the records, and know",
+      "highlightedWord": "of the records,"
+    },
+    {
+      "reference": "Ezra 6:2",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "כְּתִ֥יב בְּגַוַּ֖הּ  דִּכְרוֹנָֽה׃   פ",
+      "kjvText": "and therein [was] a record thus",
+      "highlightedWord": "[was] a record"
+    }
+  ]
+}

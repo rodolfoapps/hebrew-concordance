@@ -1,0 +1,26 @@
+{
+  "number": "H0557",
+  "lemma": "אַמְצִי",
+  "translit": "Amtsi",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 6:46",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 46,
+      "hebrewText": "בֶּן־  אַמְצִ֥י   בֶן־ בָּנִ֖י",
+      "kjvText": "The son of Amzi, the son of Bani,",
+      "highlightedWord": "of Amzi,"
+    },
+    {
+      "reference": "Nehemiah 11:12",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 12,
+      "hebrewText": "פְּלַלְיָה֙ בֶּן־  אַמְצִ֣י   בֶן־ זְכַרְיָ֔ה",
+      "kjvText": "the son of Amzi, the son",
+      "highlightedWord": "of Amzi,"
+    }
+  ]
+}

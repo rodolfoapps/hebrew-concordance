@@ -1,0 +1,35 @@
+{
+  "number": "H7294",
+  "lemma": "רַ֫הַב",
+  "translit": "Rahab",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 87:4",
+      "book": "Psalm",
+      "chapter": 87,
+      "verse": 4,
+      "hebrewText": "אַזְכִּ֤יר ׀  רַ֥הַב   וּבָבֶ֗ל לְֽיֹ֫דְעָ֥י",
+      "kjvText": "I will make mention of Rahab and Babylon",
+      "highlightedWord": "of Rahab"
+    },
+    {
+      "reference": "Psalm 89:10",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 10,
+      "hebrewText": "דִכִּ֣אתָ כֶחָלָ֣ל  רָ֑הַב   בִּזְר֥וֹעַ עֻ֝זְּךָ֗",
+      "kjvText": "Thou hast broken Rahab in pieces,",
+      "highlightedWord": "Rahab"
+    },
+    {
+      "reference": "Isaiah 51:9",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 9,
+      "hebrewText": "הִ֛יא הַמַּחְצֶ֥בֶת  רַ֖הַב   מְחוֹלֶ֥לֶת תַּנִּֽין׃",
+      "kjvText": "[Art] thou not it that hath cut Rahab, [and] wounded",
+      "highlightedWord": "Rahab,"
+    }
+  ]
+}

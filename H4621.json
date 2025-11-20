@@ -1,0 +1,26 @@
+{
+  "number": "H4621",
+  "lemma": "מַעֲצָד",
+  "translit": "maatsad",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 44:12",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 12,
+      "hebrewText": "חָרַ֤שׁ בַּרְזֶל֙  מַֽעֲצָ֔ד   וּפָעַל֙ בַּפֶּחָ֔ם",
+      "kjvText": "The smith with the tongs both worketh",
+      "highlightedWord": "with the tongs"
+    },
+    {
+      "reference": "Jeremiah 10:3",
+      "book": "Jeremiah",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "יְדֵ֥י־ חָרָ֖שׁ  בַּֽמַּעֲצָֽד׃",
+      "kjvText": "of the workman, with the axe.",
+      "highlightedWord": "with the axe."
+    }
+  ]
+}

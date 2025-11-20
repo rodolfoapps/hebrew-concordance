@@ -1,0 +1,26 @@
+{
+  "number": "H1592",
+  "lemma": "גְּנֻבַת",
+  "translit": "Genubath",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 11:20",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 20,
+      "hebrewText": "תַּחְפְּנֵ֗יס אֵ֚ת  גְּנֻבַ֣ת   בְּנ֔וֹ וַתִּגְמְלֵ֣הוּ",
+      "kjvText": "bare him Genubath his son,",
+      "highlightedWord": "him Genubath"
+    },
+    {
+      "reference": "1 Kings 11:20",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 20,
+      "hebrewText": "פַּרְעֹ֑ה וַיְהִ֤י  גְנֻבַת֙   בֵּ֣ית פַּרְעֹ֔ה",
+      "kjvText": "house: and Genubath was in Pharaoh's",
+      "highlightedWord": "and Genubath"
+    }
+  ]
+}

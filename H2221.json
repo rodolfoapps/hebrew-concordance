@@ -1,0 +1,26 @@
+{
+  "number": "H2221",
+  "lemma": "זֵר֫וּעַ",
+  "translit": "zerua",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:37",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 37,
+      "hebrewText": "כָּל־ זֶ֥רַע  זֵר֖וּעַ   אֲשֶׁ֣ר יִזָּרֵ֑עַ",
+      "kjvText": "fall upon any sowing seed",
+      "highlightedWord": "upon any sowing"
+    },
+    {
+      "reference": "Isaiah 61:11",
+      "book": "Isaiah",
+      "chapter": 61,
+      "verse": 11,
+      "hebrewText": "צִמְחָ֔הּ וּכְגַנָּ֖ה  זֵרוּעֶ֣יהָ   תַצְמִ֑יחַ כֵּ֣ן ׀",
+      "kjvText": "and as the garden causeth the things that are sown in it to spring forth;",
+      "highlightedWord": "causeth the things that are sown"
+    }
+  ]
+}

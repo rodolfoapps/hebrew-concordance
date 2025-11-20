@@ -1,0 +1,26 @@
+{
+  "number": "H8423",
+  "lemma": "תּוּבַל",
+  "translit": "Tubal Qayin",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 4:22",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 22,
+      "hebrewText": "אֶת־ תּ֣וּבַל  קַ֔יִן   לֹטֵ֕שׁ כָּל־",
+      "kjvText": "she also bare Tubalcain, an instructer",
+      "highlightedWord": "Tubalcain,"
+    },
+    {
+      "reference": "Genesis 4:22",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 22,
+      "hebrewText": "וַֽאֲח֥וֹת תּֽוּבַל־  קַ֖יִן   נַֽעֲמָֽה׃",
+      "kjvText": "and the sister of Tubalcain [was] Naamah.",
+      "highlightedWord": "of Tubalcain"
+    }
+  ]
+}

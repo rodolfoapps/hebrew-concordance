@@ -1,0 +1,44 @@
+{
+  "number": "H3229",
+  "lemma": "יִמְלָה",
+  "translit": "Yimla or Yimlah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Kings 22:8",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 8,
+      "hebrewText": "מִיכָ֖יְהוּ בֶּן־  יִמְלָ֑ה   וַיֹּ֙אמֶר֙ יְה֣וֹשָׁפָ֔ט",
+      "kjvText": "the son of Imlah, by whom we may enquire",
+      "highlightedWord": "of Imlah,"
+    },
+    {
+      "reference": "1 Kings 22:9",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "מִיכָ֥יְהוּ בֶן־  יִמְלָֽה׃",
+      "kjvText": "[hither] Micaiah the son of Imlah.",
+      "highlightedWord": "of Imlah."
+    },
+    {
+      "reference": "2 Chronicles 18:7",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "מִיכָ֣יְהוּ בֶן־  יִמְלָ֑א   וַיֹּ֙אמֶר֙ יְה֣וֹשָׁפָ֔ט",
+      "kjvText": "the son of Imla. And Jehoshaphat",
+      "highlightedWord": "of Imla."
+    },
+    {
+      "reference": "2 Chronicles 18:8",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 8,
+      "hebrewText": "ק) בֶן־  יִמְלָֽא׃",
+      "kjvText": "Micaiah the son of Imla.",
+      "highlightedWord": "of Imla."
+    }
+  ]
+}

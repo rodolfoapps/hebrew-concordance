@@ -1,0 +1,26 @@
+{
+  "number": "H5056",
+  "lemma": "נַגָּח",
+  "translit": "naggach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 21:29",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 29,
+      "hebrewText": "וְאִ֡ם שׁוֹר֩  נַגָּ֨ח   ה֜וּא מִתְּמֹ֣ל",
+      "kjvText": "But if the ox were wont to push with his horn in time past,",
+      "highlightedWord": "were wont to push with his horn"
+    },
+    {
+      "reference": "Exodus 21:36",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 36,
+      "hebrewText": "כִּ֠י שׁ֣וֹר  נַגָּ֥ח   הוּא֙ מִתְּמ֣וֹל",
+      "kjvText": "that the ox hath used to push in time past,",
+      "highlightedWord": "hath used to push"
+    }
+  ]
+}

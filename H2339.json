@@ -1,0 +1,71 @@
+{
+  "number": "H2339",
+  "lemma": "חוּט",
+  "translit": "chut",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Genesis 14:23",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 23,
+      "hebrewText": "אִם־  מִחוּט֙   וְעַ֣ד שְׂרֽוֹךְ־",
+      "kjvText": "That I will not [take] from a thread even to a shoelatchet,",
+      "highlightedWord": "[take] from a thread"
+    },
+    {
+      "reference": "Joshua 2:18",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "אֶת־ תִּקְוַ֡ת  חוּט֩   הַשָּׁנִ֨י הַזֶּ֜ה",
+      "kjvText": "of scarlet thread in the window",
+      "highlightedWord": "thread"
+    },
+    {
+      "reference": "Judges 16:12",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 12,
+      "hebrewText": "מֵעַ֥ל זְרֹעֹתָ֖יו  כַּחֽוּט׃",
+      "kjvText": "them from off his arms like a thread.",
+      "highlightedWord": "like a thread."
+    },
+    {
+      "reference": "1 Kings 7:15",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "הָעַמּ֣וּד הָאֶחָ֔ד  וְחוּט֙   שְׁתֵּים־ עֶשְׂרֵ֣ה",
+      "kjvText": "apiece: and a line of twelve",
+      "highlightedWord": "and a line"
+    },
+    {
+      "reference": "Ecclesiastes 4:12",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "יַעַמְד֣וּ נֶגְדּ֑וֹ  וְהַחוּט֙   הַֽמְשֻׁלָּ֔שׁ לֹ֥א",
+      "kjvText": "him; and a threefold cord is not quickly",
+      "highlightedWord": "cord"
+    },
+    {
+      "reference": "Songs 4:3",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "כְּח֤וּט   הַשָּׁנִי֙ שִׂפְתֹתַ֔יִךְ",
+      "kjvText": "Thy lips [are] like a thread of scarlet,",
+      "highlightedWord": "[are] like a thread"
+    },
+    {
+      "reference": "Jeremiah 52:21",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 21,
+      "hebrewText": "הָעַמֻּ֣ד הָאֶחָ֔ד  וְח֛וּט   שְׁתֵּים־ עֶשְׂרֵ֥ה",
+      "kjvText": "cubits; and a fillet of twelve",
+      "highlightedWord": "and a fillet"
+    }
+  ]
+}

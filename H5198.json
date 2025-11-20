@@ -1,0 +1,26 @@
+{
+  "number": "H5198",
+  "lemma": "נָטָף",
+  "translit": "nataph",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 30:34",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 34,
+      "hebrewText": "לְךָ֣ סַמִּ֗ים  נָטָ֤ף ׀   וּשְׁחֵ֙לֶת֙ וְחֶלְבְּנָ֔ה",
+      "kjvText": "unto thee sweet spices, stacte, and onycha,",
+      "highlightedWord": "stacte,"
+    },
+    {
+      "reference": "Job 36:27",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 27,
+      "hebrewText": "כִּ֭י יְגָרַ֣ע  נִטְפֵי־   מָ֑יִם יָזֹ֖קּוּ",
+      "kjvText": "For he maketh small the drops of water:",
+      "highlightedWord": "the drops"
+    }
+  ]
+}

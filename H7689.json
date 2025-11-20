@@ -1,0 +1,26 @@
+{
+  "number": "H7689",
+  "lemma": "שַׂגִּיא",
+  "translit": "saggi",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 36:26",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 26,
+      "hebrewText": "הֶן־ אֵ֣ל  שַׂ֭גִּיא   וְלֹ֣א נֵדָ֑ע",
+      "kjvText": "Behold, God [is] great, and we know",
+      "highlightedWord": "[is] great,"
+    },
+    {
+      "reference": "Job 37:23",
+      "book": "Job",
+      "chapter": 37,
+      "verse": 23,
+      "hebrewText": "לֹֽא־ מְ֭צָאנֻהוּ  שַׂגִּיא־   כֹ֑חַ וּמִשְׁפָּ֥ט",
+      "kjvText": "we cannot find him out: [he is] excellent in power,",
+      "highlightedWord": "[he is] excellent"
+    }
+  ]
+}

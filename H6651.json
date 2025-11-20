@@ -1,0 +1,71 @@
+{
+  "number": "H6651",
+  "lemma": "צָבַר",
+  "translit": "tsabar",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Genesis 41:35",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 35,
+      "hebrewText": "הַבָּאֹ֖ת הָאֵ֑לֶּה  וְיִצְבְּרוּ־   בָ֞ר תַּ֧חַת",
+      "kjvText": "that come, and lay up corn",
+      "highlightedWord": "and lay up"
+    },
+    {
+      "reference": "Genesis 41:49",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 49,
+      "hebrewText": "וַיִּצְבֹּ֨ר   יוֹסֵ֥ף בָּ֛ר",
+      "kjvText": "And Joseph gathered corn as the sand",
+      "highlightedWord": "gathered"
+    },
+    {
+      "reference": "Exodus 8:14",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "וַיִּצְבְּר֥וּ   אֹתָ֖ם חֳמָרִ֣ם",
+      "kjvText": "And they gathered them together upon heaps:",
+      "highlightedWord": "And they gathered them together"
+    },
+    {
+      "reference": "Job 27:16",
+      "book": "Job",
+      "chapter": 27,
+      "verse": 16,
+      "hebrewText": "אִם־  יִצְבֹּ֣ר   כֶּעָפָ֣ר כָּ֑סֶף",
+      "kjvText": "Though he heap up silver as the dust,",
+      "highlightedWord": "Though he heap up"
+    },
+    {
+      "reference": "Psalm 39:6",
+      "book": "Psalm",
+      "chapter": 39,
+      "verse": 6,
+      "hebrewText": "הֶ֥בֶל יֶהֱמָי֑וּן  יִ֝צְבֹּ֗ר   וְֽלֹא־ יֵדַ֥ע",
+      "kjvText": "in vain: he heapeth up [riches], and knoweth",
+      "highlightedWord": "he heapeth up"
+    },
+    {
+      "reference": "Habakkuk 1:10",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "מִבְצָ֣ר יִשְׂחָ֔ק  וַיִּצְבֹּ֥ר   עָפָ֖ר וַֽיִּלְכְּדָֽהּ׃",
+      "kjvText": "every strong hold; for they shall heap dust,",
+      "highlightedWord": "for they shall heap"
+    },
+    {
+      "reference": "Zechariah 9:3",
+      "book": "Zechariah",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "מָצ֖וֹר לָ֑הּ  וַתִּצְבָּר־   כֶּ֙סֶף֙ כֶּֽעָפָ֔ר",
+      "kjvText": "herself a strong hold, and heaped up silver",
+      "highlightedWord": "and heaped up"
+    }
+  ]
+}

@@ -1,0 +1,1457 @@
+{
+  "number": "H5608",
+  "lemma": "סָפַר",
+  "translit": "saphar",
+  "totalOccurrences": 161,
+  "occurrences": [
+    {
+      "reference": "Genesis 15:5",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "נָ֣א הַשָּׁמַ֗יְמָה  וּסְפֹר֙   הַכּ֣וֹכָבִ֔ים אִם־",
+      "kjvText": "now toward heaven, and tell the stars,",
+      "highlightedWord": "and tell"
+    },
+    {
+      "reference": "Genesis 15:5",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "אִם־ תּוּכַ֖ל  לִסְפֹּ֣ר   אֹתָ֑ם וַיֹּ֣אמֶר",
+      "kjvText": "if thou be able to number them: and he said",
+      "highlightedWord": "to number"
+    },
+    {
+      "reference": "Genesis 16:10",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 10,
+      "hebrewText": "זַרְעֵ֑ךְ וְלֹ֥א  יִסָּפֵ֖ר   מֵרֹֽב׃",
+      "kjvText": "exceedingly, that it shall not be numbered for multitude.",
+      "highlightedWord": "that it shall not be numbered"
+    },
+    {
+      "reference": "Genesis 24:66",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 66,
+      "hebrewText": "וַיְסַפֵּ֥ר   הָעֶ֖בֶד לְיִצְחָ֑ק",
+      "kjvText": "And the servant told Isaac all things",
+      "highlightedWord": "told"
+    },
+    {
+      "reference": "Genesis 29:13",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 13,
+      "hebrewText": "אֶל־ בֵּית֑וֹ  וַיְסַפֵּ֣ר   לְלָבָ֔ן אֵ֥ת",
+      "kjvText": "him to his house. And he told Laban",
+      "highlightedWord": "And he told"
+    },
+    {
+      "reference": "Genesis 32:12",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 12,
+      "hebrewText": "אֲשֶׁ֥ר לֹא־  יִסָּפֵ֖ר   מֵרֹֽב׃",
+      "kjvText": "of the sea, which cannot be numbered for multitude.",
+      "highlightedWord": "which cannot be numbered"
+    },
+    {
+      "reference": "Genesis 37:9",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 9,
+      "hebrewText": "חֲל֣וֹם אַחֵ֔ר  וַיְסַפֵּ֥ר   אֹת֖וֹ לְאֶחָ֑יו",
+      "kjvText": "dream, and told it his brethren,",
+      "highlightedWord": "and told"
+    },
+    {
+      "reference": "Genesis 37:10",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 10,
+      "hebrewText": "וַיְסַפֵּ֣ר   אֶל־ אָבִיו֮",
+      "kjvText": "And he told [it] to his father,",
+      "highlightedWord": "And he told"
+    },
+    {
+      "reference": "Genesis 40:8",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 8,
+      "hebrewText": "לֵֽאלֹהִים֙ פִּתְרֹנִ֔ים  סַפְּרוּ־   נָ֖א לִֽי׃",
+      "kjvText": "[belong] to God? tell me [them], I pray you.",
+      "highlightedWord": "tell me"
+    },
+    {
+      "reference": "Genesis 40:9",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 9,
+      "hebrewText": "וַיְסַפֵּ֧ר   שַֽׂר־ הַמַּשְׁקִ֛ים",
+      "kjvText": "butler told his dream",
+      "highlightedWord": "told"
+    },
+    {
+      "reference": "Genesis 41:8",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 8,
+      "hebrewText": "כָּל־ חֲכָמֶ֑יהָ  וַיְסַפֵּ֨ר   פַּרְעֹ֤ה לָהֶם֙",
+      "kjvText": "thereof: and Pharaoh told them his dream;",
+      "highlightedWord": "told"
+    },
+    {
+      "reference": "Genesis 41:12",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 12,
+      "hebrewText": "לְשַׂ֣ר הַטַּבָּחִ֔ים  וַנְּ֨סַפֶּר־   ל֔וֹ וַיִּפְתָּר־",
+      "kjvText": "of the guard; and we told him, and he interpreted",
+      "highlightedWord": "and we told"
+    },
+    {
+      "reference": "Genesis 41:49",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 49,
+      "hebrewText": "כִּי־ חָדַ֥ל  לִסְפֹּ֖ר   כִּי־ אֵ֥ין",
+      "kjvText": "until he left numbering; for [it was] without",
+      "highlightedWord": "numbering;"
+    },
+    {
+      "reference": "Exodus 9:16",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "כֹּחִ֑י וּלְמַ֛עַן  סַפֵּ֥ר   שְׁמִ֖י בְּכָל־",
+      "kjvText": "and that my name may be declared throughout all the earth.",
+      "highlightedWord": "may be declared"
+    },
+    {
+      "reference": "Exodus 10:2",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "וּלְמַ֡עַן  תְּסַפֵּר֩   בְּאָזְנֵ֨י בִנְךָ֜",
+      "kjvText": "And that thou mayest tell in the ears",
+      "highlightedWord": "And that thou mayest tell"
+    },
+    {
+      "reference": "Exodus 18:8",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 8,
+      "hebrewText": "וַיְסַפֵּ֤ר   מֹשֶׁה֙ לְחֹ֣תְנ֔וֹ",
+      "kjvText": "And Moses told his father in law",
+      "highlightedWord": "told"
+    },
+    {
+      "reference": "Exodus 24:3",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 3,
+      "hebrewText": "וַיָּבֹ֣א מֹשֶׁ֗ה  וַיְסַפֵּ֤ר   לָעָם֙ אֵ֚ת",
+      "kjvText": "came and told the people",
+      "highlightedWord": "and told"
+    },
+    {
+      "reference": "Leviticus 15:13",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 13,
+      "hebrewText": "הַזָּב֙ מִזּוֹב֔וֹ  וְסָ֨פַר   ל֜וֹ שִׁבְעַ֥ת",
+      "kjvText": "of his issue; then he shall number to himself seven",
+      "highlightedWord": "then he shall number"
+    },
+    {
+      "reference": "Leviticus 15:28",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 28,
+      "hebrewText": "טָהֲרָ֖ה מִזּוֹבָ֑הּ  וְסָ֥פְרָה   לָּ֛הּ שִׁבְעַ֥ת",
+      "kjvText": "of her issue, then she shall number to herself seven",
+      "highlightedWord": "then she shall number"
+    },
+    {
+      "reference": "Leviticus 23:15",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "וּסְפַרְתֶּ֤ם   לָכֶם֙ מִמָּחֳרַ֣ת",
+      "kjvText": "And ye shall count unto you from the morrow",
+      "highlightedWord": "And ye shall count"
+    },
+    {
+      "reference": "Leviticus 23:16",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 16,
+      "hebrewText": "הַשַּׁבָּת֙ הַשְּׁבִיעִ֔ת  תִּסְפְּר֖וּ   חֲמִשִּׁ֣ים י֑וֹם",
+      "kjvText": "sabbath shall ye number fifty",
+      "highlightedWord": "shall ye number"
+    },
+    {
+      "reference": "Leviticus 25:8",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 8,
+      "hebrewText": "וְסָפַרְתָּ֣   לְךָ֗ שֶׁ֚בַע",
+      "kjvText": "And thou shalt number seven sabbaths",
+      "highlightedWord": "And thou shalt number"
+    },
+    {
+      "reference": "Numbers 13:27",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 27,
+      "hebrewText": "וַיְסַפְּרוּ־   לוֹ֙ וַיֹּ֣אמְר֔וּ",
+      "kjvText": "And they told him, and said, We came",
+      "highlightedWord": "And they told"
+    },
+    {
+      "reference": "Deuteronomy 16:9",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 9,
+      "hebrewText": "שִׁבְעָ֥ה שָׁבֻעֹ֖ת  תִּסְפָּר־   לָ֑ךְ מֵהָחֵ֤ל",
+      "kjvText": "weeks shalt thou number unto thee: begin",
+      "highlightedWord": "shalt thou number"
+    },
+    {
+      "reference": "Deuteronomy 16:9",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 9,
+      "hebrewText": "בַּקָּמָ֔ה תָּחֵ֣ל  לִסְפֹּ֔ר   שִׁבְעָ֖ה שָׁבֻעֽוֹת׃",
+      "kjvText": "unto thee: begin to number the seven",
+      "highlightedWord": "to number"
+    },
+    {
+      "reference": "Joshua 2:23",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "בִּן־ נ֑וּן  וַיְסַ֨פְּרוּ־   ל֔וֹ אֵ֥ת",
+      "kjvText": "of Nun, and told him all [things] that befell",
+      "highlightedWord": "and told"
+    },
+    {
+      "reference": "Judges 5:14",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "מֹשְׁכִ֖ים בְּשֵׁ֥בֶט  סֹפֵֽר׃",
+      "kjvText": "the pen of the writer.",
+      "highlightedWord": "of the writer."
+    },
+    {
+      "reference": "Judges 6:13",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "נִפְלְאֹתָ֡יו אֲשֶׁר֩  סִפְּרוּ־   לָ֨נוּ אֲבוֹתֵ֜ינוּ",
+      "kjvText": "which our fathers told us of, saying,",
+      "highlightedWord": "told"
+    },
+    {
+      "reference": "Judges 7:13",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "וְהִ֨נֵּה־ אִ֔ישׁ  מְסַפֵּ֥ר   לְרֵעֵ֖הוּ חֲל֑וֹם",
+      "kjvText": "behold, [there was] a man that told a dream",
+      "highlightedWord": "that told"
+    },
+    {
+      "reference": "1 Samuel 11:5",
+      "book": "1 Samuel",
+      "chapter": 11,
+      "verse": 5,
+      "hebrewText": "כִּ֣י יִבְכּ֑וּ  וַיְסַ֨פְּרוּ־   ל֔וֹ אֶת־",
+      "kjvText": "that they weep? And they told him the tidings",
+      "highlightedWord": "And they told"
+    },
+    {
+      "reference": "2 Samuel 8:17",
+      "book": "2 Samuel",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "כֹּהֲנִ֑ים וּשְׂרָיָ֖ה  סוֹפֵֽר׃",
+      "kjvText": "and Seraiah [was] the scribe;",
+      "highlightedWord": "[was] the scribe;"
+    },
+    {
+      "reference": "2 Samuel 20:25",
+      "book": "2 Samuel",
+      "chapter": 20,
+      "verse": 25,
+      "hebrewText": "(וּשְׁוָ֖א ק)  סֹפֵ֑ר   וְצָד֥וֹק וְאֶבְיָתָ֖ר",
+      "kjvText": "And Sheva [was] scribe: and Zadok",
+      "highlightedWord": "[was] scribe:"
+    },
+    {
+      "reference": "2 Samuel 24:10",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "אַחֲרֵי־ כֵ֖ן  סָפַ֣ר   אֶת־ הָעָ֑ם",
+      "kjvText": "him after that he had numbered the people.",
+      "highlightedWord": "that he had numbered"
+    },
+    {
+      "reference": "1 Kings 3:8",
+      "book": "1 Kings",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "יִמָּנֶ֛ה וְלֹ֥א  יִסָּפֵ֖ר   מֵרֹֽב׃",
+      "kjvText": "that cannot be numbered nor counted for multitude.",
+      "highlightedWord": "nor counted"
+    },
+    {
+      "reference": "1 Kings 4:3",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "בְּנֵ֥י שִׁישָׁ֖א  סֹפְרִ֑ים   יְהוֹשָׁפָ֥ט בֶּן־",
+      "kjvText": "of Shisha, scribes; Jehoshaphat",
+      "highlightedWord": "scribes;"
+    },
+    {
+      "reference": "1 Kings 8:5",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "אֲשֶׁ֧ר לֹֽא־  יִסָּפְר֛וּ   וְלֹ֥א יִמָּנ֖וּ",
+      "kjvText": "and oxen, that could not be told nor numbered",
+      "highlightedWord": "that could not be told"
+    },
+    {
+      "reference": "1 Kings 13:11",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 11,
+      "hebrewText": "וַיָּב֣וֹא בְנ֡וֹ  וַיְסַפֶּר־   ל֣וֹ אֶת־",
+      "kjvText": "came and told him all the works",
+      "highlightedWord": "and told"
+    },
+    {
+      "reference": "1 Kings 13:11",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 11,
+      "hebrewText": "אֶל־ הַמֶּ֔לֶךְ  וַֽיְסַפְּר֖וּם   לַאֲבִיהֶֽם׃",
+      "kjvText": "unto the king, them they told also to their father.",
+      "highlightedWord": "them they told"
+    },
+    {
+      "reference": "2 Kings 8:4",
+      "book": "2 Kings",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "הָאֱלֹהִ֖ים לֵאמֹ֑ר  סַפְּרָה־   נָּ֣א לִ֔י",
+      "kjvText": "saying, Tell me, I pray thee, all the great things",
+      "highlightedWord": "Tell"
+    },
+    {
+      "reference": "2 Kings 8:5",
+      "book": "2 Kings",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "וַ֠יְהִי ה֥וּא  מְסַפֵּ֣ר   לַמֶּלֶךְ֮ אֵ֣ת",
+      "kjvText": "And it came to pass, as he was telling the king",
+      "highlightedWord": "And it came to pass, as he was telling"
+    },
+    {
+      "reference": "2 Kings 8:6",
+      "book": "2 Kings",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "הַמֶּ֛לֶךְ לָאִשָּׁ֖ה  וַתְּסַפֶּר־   ל֑וֹ וַיִּתֶּן־",
+      "kjvText": "the woman, she told him. So the king",
+      "highlightedWord": "she told"
+    },
+    {
+      "reference": "2 Kings 12:10",
+      "book": "2 Kings",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "בָּֽאָר֑וֹן וַיַּ֨עַל  סֹפֵ֤ר   הַמֶּ֙לֶךְ֙ וְהַכֹּהֵ֣ן",
+      "kjvText": "that the king's scribe and the high",
+      "highlightedWord": "scribe"
+    },
+    {
+      "reference": "2 Kings 18:18",
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 18,
+      "hebrewText": "הַבָּ֑יִת וְשֶׁבְנָה֙  הַסֹּפֵ֔ר   וְיוֹאָ֥ח בֶּן־",
+      "kjvText": "and Shebna the scribe, and Joah",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "2 Kings 18:37",
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 37,
+      "hebrewText": "הַ֠בַּיִת וְשֶׁבְנָ֨א  הַסֹּפֵ֜ר   וְיוֹאָ֨ח בֶּן־",
+      "kjvText": "and Shebna the scribe, and Joah",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "2 Kings 19:2",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 2,
+      "hebrewText": "הַבַּ֜יִת וְשֶׁבְנָ֣א  הַסֹּפֵ֗ר   וְאֵת֙ זִקְנֵ֣י",
+      "kjvText": "and Shebna the scribe, and the elders",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "2 Kings 22:3",
+      "book": "2 Kings",
+      "chapter": 22,
+      "verse": 3,
+      "hebrewText": "בֶן־ מְשֻׁלָּם֙  הַסֹּפֵ֔ר   בֵּ֥ית יְהוָ֖ה",
+      "kjvText": "of Meshullam, the scribe, to the house",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "2 Kings 22:8",
+      "book": "2 Kings",
+      "chapter": 22,
+      "verse": 8,
+      "hebrewText": "עַל־ שָׁפָ֣ן  הַסֹּפֵ֔ר   סֵ֧פֶר הַתּוֹרָ֛ה",
+      "kjvText": "unto Shaphan the scribe, I have found",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "2 Kings 22:9",
+      "book": "2 Kings",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "וַיָּבֹ֞א שָׁפָ֤ן  הַסֹּפֵר֙   אֶל־ הַמֶּ֔לֶךְ",
+      "kjvText": "And Shaphan the scribe came",
+      "highlightedWord": "the scribe"
+    },
+    {
+      "reference": "2 Kings 22:10",
+      "book": "2 Kings",
+      "chapter": 22,
+      "verse": 10,
+      "hebrewText": "וַיַּגֵּ֞ד שָׁפָ֤ן  הַסֹּפֵר֙   לַמֶּ֣לֶךְ לֵאמֹ֔ר",
+      "kjvText": "And Shaphan the scribe shewed",
+      "highlightedWord": "the scribe"
+    },
+    {
+      "reference": "2 Kings 22:12",
+      "book": "2 Kings",
+      "chapter": 22,
+      "verse": 12,
+      "hebrewText": "וְאֵ֣ת ׀ שָׁפָ֣ן  הַסֹּפֵ֗ר   וְאֵ֛ת עֲשָׂיָ֥ה",
+      "kjvText": "and Shaphan the scribe, and Asahiah",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "2 Kings 25:19",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 19,
+      "hebrewText": "בָעִ֔יר וְאֵ֗ת  הַסֹּפֵר֙   שַׂ֣ר הַצָּבָ֔א",
+      "kjvText": "and the principal scribe of the host,",
+      "highlightedWord": "scribe"
+    },
+    {
+      "reference": "1 Chronicles 2:55",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 55,
+      "hebrewText": "וּמִשְׁפְּח֤וֹת  סֹפְרִים֙   [יֹשְׁבוּ כ]",
+      "kjvText": "And the families of the scribes which dwelt",
+      "highlightedWord": "of the scribes"
+    },
+    {
+      "reference": "1 Chronicles 16:24",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 24,
+      "hebrewText": "סַפְּר֤וּ   בַגּוֹיִם֙ אֶת־",
+      "kjvText": "Declare his glory among the heathen;",
+      "highlightedWord": "Declare"
+    },
+    {
+      "reference": "1 Chronicles 18:16",
+      "book": "1 Chronicles",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "כֹּהֲנִ֑ים וְשַׁוְשָׁ֖א  סוֹפֵֽר׃",
+      "kjvText": "and Shavsha was scribe;",
+      "highlightedWord": "was scribe;"
+    },
+    {
+      "reference": "1 Chronicles 21:2",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 2,
+      "hebrewText": "הָעָ֔ם לְכ֗וּ  סִפְרוּ֙   אֶת־ יִשְׂרָאֵ֔ל",
+      "kjvText": "Go, number Israel",
+      "highlightedWord": "number"
+    },
+    {
+      "reference": "1 Chronicles 23:3",
+      "book": "1 Chronicles",
+      "chapter": 23,
+      "verse": 3,
+      "hebrewText": "וַיִּסָּֽפְרוּ֙   הַלְוִיִּ֔ם מִבֶּ֛ן",
+      "kjvText": "Now the Levites were numbered from the age",
+      "highlightedWord": "were numbered"
+    },
+    {
+      "reference": "1 Chronicles 24:6",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "בֶן־ נְתַנְאֵ֨ל  הַסּוֹפֵ֜ר   מִן־ הַלֵּוִ֗י",
+      "kjvText": "of Nethaneel the scribe, [one] of the Levites,",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "1 Chronicles 27:32",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 32,
+      "hebrewText": "אִישׁ־ מֵבִ֥ין  וְסוֹפֵ֖ר   ה֑וּא וִֽיחִיאֵ֥ל",
+      "kjvText": "man, and a scribe: and Jehiel",
+      "highlightedWord": "and a scribe:"
+    },
+    {
+      "reference": "2 Chronicles 2:2",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "וַיִּסְפֹּ֨ר   שְׁלֹמֹ֜ה שִׁבְעִ֥ים",
+      "kjvText": "And Solomon told out threescore and ten",
+      "highlightedWord": "told out"
+    },
+    {
+      "reference": "2 Chronicles 2:17",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "וַיִּסְפֹּ֣ר   שְׁלֹמֹ֗ה כָּל־",
+      "kjvText": "And Solomon numbered all the strangers",
+      "highlightedWord": "numbered"
+    },
+    {
+      "reference": "2 Chronicles 2:17",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "הַסְּפָ֔ר אֲשֶׁ֥ר  סְפָרָ֖ם   דָּוִ֣יד אָבִ֑יו",
+      "kjvText": "his father had numbered them; and they were found",
+      "highlightedWord": "had numbered"
+    },
+    {
+      "reference": "2 Chronicles 5:6",
+      "book": "2 Chronicles",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "אֲשֶׁ֧ר לֹֽא־  יִסָּפְר֛וּ   וְלֹ֥א יִמָּנ֖וּ",
+      "kjvText": "and oxen, which could not be told nor numbered",
+      "highlightedWord": "which could not be told"
+    },
+    {
+      "reference": "2 Chronicles 24:11",
+      "book": "2 Chronicles",
+      "chapter": 24,
+      "verse": 11,
+      "hebrewText": "הַכֶּ֗סֶף וּבָ֨א  סוֹפֵ֤ר   הַמֶּ֙לֶךְ֙ וּפְקִיד֙",
+      "kjvText": "the king's scribe and the high",
+      "highlightedWord": "scribe"
+    },
+    {
+      "reference": "2 Chronicles 26:11",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 11,
+      "hebrewText": "(יְעִיאֵ֣ל ק)  הַסּוֹפֵ֔ר   וּמַעֲשֵׂיָ֖הוּ הַשּׁוֹטֵ֑ר",
+      "kjvText": "of Jeiel the scribe and Maaseiah",
+      "highlightedWord": "the scribe"
+    },
+    {
+      "reference": "2 Chronicles 34:13",
+      "book": "2 Chronicles",
+      "chapter": 34,
+      "verse": 13,
+      "hebrewText": "וַעֲבוֹדָ֑ה וּמֵֽהַלְוִיִּ֔ם  סוֹפְרִ֥ים   וְשֹׁטְרִ֖ים וְשׁוֹעֲרִֽים׃",
+      "kjvText": "and of the Levites [there were] scribes, and officers,",
+      "highlightedWord": "[there were] scribes,"
+    },
+    {
+      "reference": "2 Chronicles 34:15",
+      "book": "2 Chronicles",
+      "chapter": 34,
+      "verse": 15,
+      "hebrewText": "אֶל־ שָׁפָ֣ן  הַסּוֹפֵ֔ר   סֵ֧פֶר הַתּוֹרָ֛ה",
+      "kjvText": "to Shaphan the scribe, I have found",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "2 Chronicles 34:18",
+      "book": "2 Chronicles",
+      "chapter": 34,
+      "verse": 18,
+      "hebrewText": "וַיַּגֵּ֞ד שָׁפָ֤ן  הַסּוֹפֵר֙   לַמֶּ֣לֶךְ לֵאמֹ֔ר",
+      "kjvText": "Then Shaphan the scribe told the king,",
+      "highlightedWord": "the scribe"
+    },
+    {
+      "reference": "2 Chronicles 34:20",
+      "book": "2 Chronicles",
+      "chapter": 34,
+      "verse": 20,
+      "hebrewText": "וְאֵ֣ת ׀ שָׁפָ֣ן  הַסּוֹפֵ֗ר   וְאֵ֛ת עֲשָׂיָ֥ה",
+      "kjvText": "and Shaphan the scribe, and Asaiah",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "Ezra 1:8",
+      "book": "Ezra",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "מִתְרְדָ֣ת הַגִּזְבָּ֑ר  וַֽיִּסְפְּרֵם֙   לְשֵׁשְׁבַּצַּ֔ר הַנָּשִׂ֖יא",
+      "kjvText": "the treasurer, and numbered them unto Sheshbazzar,",
+      "highlightedWord": "and numbered"
+    },
+    {
+      "reference": "Ezra 7:6",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "מִבָּבֶ֔ל וְהֽוּא־  סֹפֵ֤ר   מָהִיר֙ בְּתוֹרַ֣ת",
+      "kjvText": "and he [was] a ready scribe in the law",
+      "highlightedWord": "scribe"
+    },
+    {
+      "reference": "Ezra 7:11",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "לְעֶזְרָ֥א הַכֹּהֵ֖ן  הַסֹּפֵ֑ר   סֹפֵ֞ר דִּבְרֵ֧י",
+      "kjvText": "the priest, the scribe, [even] a scribe",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "Ezra 7:11",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "הַכֹּהֵ֖ן הַסֹּפֵ֑ר  סֹפֵ֞ר   דִּבְרֵ֧י מִצְוֹת־",
+      "kjvText": "the scribe, [even] a scribe of the words",
+      "highlightedWord": "[even] a scribe"
+    },
+    {
+      "reference": "Nehemiah 8:1",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 1,
+      "hebrewText": "וַיֹּֽאמְרוּ֙ לְעֶזְרָ֣א  הַסֹּפֵ֔ר   לְהָבִ֗יא אֶת־",
+      "kjvText": "unto Ezra the scribe to bring",
+      "highlightedWord": "the scribe"
+    },
+    {
+      "reference": "Nehemiah 8:4",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "וַֽיַּעֲמֹ֞ד עֶזְרָ֣א  הַסֹּפֵ֗ר   עַֽל־ מִגְדַּל־",
+      "kjvText": "And Ezra the scribe stood",
+      "highlightedWord": "the scribe"
+    },
+    {
+      "reference": "Nehemiah 8:9",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "וְעֶזְרָ֣א הַכֹּהֵ֣ן ׀  הַסֹּפֵ֡ר   וְהַלְוִיִּם֩ הַמְּבִינִ֨ים",
+      "kjvText": "the priest the scribe, and the Levites",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "Nehemiah 8:13",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "אֶל־ עֶזְרָ֖א  הַסֹּפֵ֑ר   וּלְהַשְׂכִּ֖יל אֶל־",
+      "kjvText": "unto Ezra the scribe, even to understand",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "Nehemiah 12:26",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 26,
+      "hebrewText": "וְעֶזְרָ֥א הַכֹּהֵ֖ן  הַסּוֹפֵֽר׃   פ",
+      "kjvText": "and of Ezra the priest, the scribe.",
+      "highlightedWord": "the scribe."
+    },
+    {
+      "reference": "Nehemiah 12:36",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 36,
+      "hebrewText": "הָאֱלֹהִ֑ים וְעֶזְרָ֥א  הַסּוֹפֵ֖ר   לִפְנֵיהֶֽם׃",
+      "kjvText": "and Ezra the scribe before",
+      "highlightedWord": "the scribe"
+    },
+    {
+      "reference": "Nehemiah 13:13",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 13,
+      "hebrewText": "הַכֹּהֵ֜ן וְצָד֣וֹק  הַסּוֹפֵ֗ר   וּפְדָיָה֙ מִן־",
+      "kjvText": "and Zadok the scribe, and of the Levites,",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "Esther 3:12",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "וַיִּקָּרְאוּ֩  סֹפְרֵ֨י   הַמֶּ֜לֶךְ בַּחֹ֣דֶשׁ",
+      "kjvText": "Then were the king's scribes called",
+      "highlightedWord": "scribes"
+    },
+    {
+      "reference": "Esther 5:11",
+      "book": "Esther",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "וַיְסַפֵּ֨ר   לָהֶ֥ם הָמָ֛ן",
+      "kjvText": "And Haman told them of the glory",
+      "highlightedWord": "told"
+    },
+    {
+      "reference": "Esther 6:13",
+      "book": "Esther",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "וַיְסַפֵּ֨ר   הָמָ֜ן לְזֶ֤רֶשׁ",
+      "kjvText": "And Haman told Zeresh his wife",
+      "highlightedWord": "told"
+    },
+    {
+      "reference": "Esther 8:9",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "וַיִּקָּרְא֣וּ  סֹפְרֵֽי־   הַמֶּ֣לֶךְ בָּֽעֵת־",
+      "kjvText": "Then were the king's scribes called",
+      "highlightedWord": "scribes"
+    },
+    {
+      "reference": "Job 12:8",
+      "book": "Job",
+      "chapter": 12,
+      "verse": 8,
+      "hebrewText": "לָאָ֣רֶץ וְתֹרֶ֑ךָּ  וִֽיסַפְּר֥וּ   לְ֝ךָ֗ דְּגֵ֣י",
+      "kjvText": "of the sea shall declare unto thee.",
+      "highlightedWord": "shall declare"
+    },
+    {
+      "reference": "Job 14:16",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 16,
+      "hebrewText": "עַ֭תָּה צְעָדַ֣י  תִּסְפּ֑וֹר   לֹֽא־ תִ֝שְׁמ֗וֹר",
+      "kjvText": "For now thou numberest my steps:",
+      "highlightedWord": "For now thou numberest"
+    },
+    {
+      "reference": "Job 15:17",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 17,
+      "hebrewText": "וְזֶֽה־ חָ֝זִ֗יתִי  וַאֲסַפֵּֽרָה׃",
+      "kjvText": "me; and that [which] I have seen I will declare;",
+      "highlightedWord": "I will declare;"
+    },
+    {
+      "reference": "Job 28:27",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 27,
+      "hebrewText": "אָ֣ז רָ֭אָהּ  וַֽיְסַפְּרָ֑הּ   הֱ֝כִינָ֗הּ וְגַם־",
+      "kjvText": "Then did he see it, and declare it; he prepared",
+      "highlightedWord": "it, and declare"
+    },
+    {
+      "reference": "Job 31:4",
+      "book": "Job",
+      "chapter": 31,
+      "verse": 4,
+      "hebrewText": "וְֽכָל־ צְעָדַ֥י  יִסְפּֽוֹר׃",
+      "kjvText": "my ways, and count all my steps?",
+      "highlightedWord": "and count"
+    },
+    {
+      "reference": "Job 37:20",
+      "book": "Job",
+      "chapter": 37,
+      "verse": 20,
+      "hebrewText": "הַֽיְסֻפַּר־   ל֭וֹ כִּ֣י",
+      "kjvText": "Shall it be told him that I speak?",
+      "highlightedWord": "Shall it be told"
+    },
+    {
+      "reference": "Job 38:37",
+      "book": "Job",
+      "chapter": 38,
+      "verse": 37,
+      "hebrewText": "מִֽי־  יְסַפֵּ֣ר   שְׁחָקִ֣ים בְּחָכְמָ֑ה",
+      "kjvText": "Who can number the clouds in wisdom?",
+      "highlightedWord": "Who can number"
+    },
+    {
+      "reference": "Job 39:2",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 2,
+      "hebrewText": "תִּסְפֹּ֣ר   יְרָחִ֣ים תְּמַלֶּ֑אנָה",
+      "kjvText": "Canst thou number the months",
+      "highlightedWord": "Canst thou number"
+    },
+    {
+      "reference": "Psalm 2:7",
+      "book": "Psalm",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "אֲסַפְּרָ֗ה   אֶֽ֫ל חֹ֥ק",
+      "kjvText": "I will declare the decree: the LORD",
+      "highlightedWord": "I will declare"
+    },
+    {
+      "reference": "Psalm 9:1",
+      "book": "Psalm",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "בְּכָל־ לִבִּ֑י  אֲ֝סַפְּרָ֗ה   כָּל־ נִפְלְאוֹתֶֽיךָ׃",
+      "kjvText": "with my whole heart; I will shew forth all thy marvellous works.",
+      "highlightedWord": "I will shew forth"
+    },
+    {
+      "reference": "Psalm 9:14",
+      "book": "Psalm",
+      "chapter": 9,
+      "verse": 14,
+      "hebrewText": "לְמַ֥עַן  אֲסַפְּרָ֗ה   כָּֽל־ תְּהִלָּ֫תֶ֥יךָ",
+      "kjvText": "That I may shew forth all thy praise",
+      "highlightedWord": "That I may shew forth"
+    },
+    {
+      "reference": "Psalm 19:1",
+      "book": "Psalm",
+      "chapter": 19,
+      "verse": 1,
+      "hebrewText": "לְדָוִֽד׃ הַשָּׁמַ֗יִם  מְֽסַפְּרִ֥ים   כְּבֽוֹד־ אֵ֑ל",
+      "kjvText": "The heavens declare the glory of God;",
+      "highlightedWord": "declare"
+    },
+    {
+      "reference": "Psalm 22:17",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 17,
+      "hebrewText": "אֲסַפֵּ֥ר   כָּל־ עַצְמוֹתָ֑י",
+      "kjvText": "I may tell all my bones: they look",
+      "highlightedWord": "I may tell"
+    },
+    {
+      "reference": "Psalm 22:22",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 22,
+      "hebrewText": "אֲסַפְּרָ֣ה   שִׁמְךָ֣ לְאֶחָ֑י",
+      "kjvText": "I will declare thy name",
+      "highlightedWord": "I will declare"
+    },
+    {
+      "reference": "Psalm 22:30",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 30,
+      "hebrewText": "זֶ֥רַע יַֽעַבְדֶ֑נּוּ  יְסֻפַּ֖ר   לַֽאדֹנָ֣י לַדּֽוֹר׃",
+      "kjvText": "shall serve him; it shall be accounted to the Lord",
+      "highlightedWord": "him; it shall be accounted"
+    },
+    {
+      "reference": "Psalm 26:7",
+      "book": "Psalm",
+      "chapter": 26,
+      "verse": 7,
+      "hebrewText": "בְּק֣וֹל תּוֹדָ֑ה  וּ֝לְסַפֵּ֗ר   כָּל־ נִפְלְאוֹתֶֽיךָ׃",
+      "kjvText": "of thanksgiving, and tell of all thy wondrous works.",
+      "highlightedWord": "and tell"
+    },
+    {
+      "reference": "Psalm 40:5",
+      "book": "Psalm",
+      "chapter": 40,
+      "verse": 5,
+      "hebrewText": "וַאֲדַבֵּ֑רָה עָ֝צְמ֗וּ  מִסַּפֵּֽר׃",
+      "kjvText": "[of them], they are more than can be numbered.",
+      "highlightedWord": "than can be numbered."
+    },
+    {
+      "reference": "Psalm 44:1",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 1,
+      "hebrewText": "שָׁמַ֗עְנוּ אֲבוֹתֵ֥ינוּ  סִפְּרוּ־   לָ֑נוּ פֹּ֥עַל",
+      "kjvText": "our fathers have told us, [what] work",
+      "highlightedWord": "have told"
+    },
+    {
+      "reference": "Psalm 45:1",
+      "book": "Psalm",
+      "chapter": 45,
+      "verse": 1,
+      "hebrewText": "לְ֝שׁוֹנִ֗י עֵ֤ט ׀  סוֹפֵ֬ר   מָהִֽיר׃",
+      "kjvText": "[is] the pen of a ready writer.",
+      "highlightedWord": "writer."
+    },
+    {
+      "reference": "Psalm 48:12",
+      "book": "Psalm",
+      "chapter": 48,
+      "verse": 12,
+      "hebrewText": "צִ֭יּוֹן וְהַקִּיפ֑וּהָ  סִ֝פְר֗וּ   מִגְדָּלֶֽיהָ׃",
+      "kjvText": "and go round about her: tell the towers",
+      "highlightedWord": "her: tell"
+    },
+    {
+      "reference": "Psalm 48:13",
+      "book": "Psalm",
+      "chapter": 48,
+      "verse": 13,
+      "hebrewText": "אַרְמְנוֹתֶ֑יהָ לְמַ֥עַן  תְּ֝סַפְּר֗וּ   לְד֣וֹר אַחֲרֽוֹן׃",
+      "kjvText": "her palaces; that ye may tell [it] to the generation",
+      "highlightedWord": "that ye may tell"
+    },
+    {
+      "reference": "Psalm 50:16",
+      "book": "Psalm",
+      "chapter": 50,
+      "verse": 16,
+      "hebrewText": "מַה־ לְּ֭ךָ  לְסַפֵּ֣ר   חֻקָּ֑י וַתִּשָּׂ֖א",
+      "kjvText": "saith, What hast thou to do to declare my statutes,",
+      "highlightedWord": "What hast thou to do to declare"
+    },
+    {
+      "reference": "Psalm 56:8",
+      "book": "Psalm",
+      "chapter": 56,
+      "verse": 8,
+      "hebrewText": "נֹדִי֮  סָפַ֪רְתָּ֫ה   אָ֥תָּה שִׂ֣ימָה",
+      "kjvText": "Thou tellest my wanderings: put",
+      "highlightedWord": "Thou tellest"
+    },
+    {
+      "reference": "Psalm 59:12",
+      "book": "Psalm",
+      "chapter": 59,
+      "verse": 12,
+      "hebrewText": "וּמֵאָלָ֖ה וּמִכַּ֣חַשׁ  יְסַפֵּֽרוּ׃",
+      "kjvText": "and lying [which] they speak.",
+      "highlightedWord": "[which] they speak."
+    },
+    {
+      "reference": "Psalm 64:5",
+      "book": "Psalm",
+      "chapter": 64,
+      "verse": 5,
+      "hebrewText": "דָּ֘בָ֤ר רָ֗ע  יְֽ֭סַפְּרוּ   לִטְמ֣וֹן מוֹקְשִׁ֑ים",
+      "kjvText": "matter: they commune of laying",
+      "highlightedWord": "they commune"
+    },
+    {
+      "reference": "Psalm 66:16",
+      "book": "Psalm",
+      "chapter": 66,
+      "verse": 16,
+      "hebrewText": "לְכֽוּ־ שִׁמְע֣וּ  וַ֭אֲסַפְּרָה   כָּל־ יִרְאֵ֣י",
+      "kjvText": "God, and I will declare what he hath done",
+      "highlightedWord": "and I will declare"
+    },
+    {
+      "reference": "Psalm 69:26",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 26,
+      "hebrewText": "מַכְא֖וֹב חֲלָלֶ֣יךָ  יְסַפֵּֽרוּ׃",
+      "kjvText": "[him] whom thou hast smitten; and they talk to the grief",
+      "highlightedWord": "and they talk"
+    },
+    {
+      "reference": "Psalm 71:15",
+      "book": "Psalm",
+      "chapter": 71,
+      "verse": 15,
+      "hebrewText": "פִּ֤י ׀  יְסַפֵּ֬ר   צִדְקָתֶ֗ךָ כָּל־",
+      "kjvText": "My mouth shall shew forth thy righteousness",
+      "highlightedWord": "shall shew forth"
+    },
+    {
+      "reference": "Psalm 73:15",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 15,
+      "hebrewText": "אִם־ אָ֭מַרְתִּי  אֲסַפְּרָ֥ה   כְמ֑וֹ הִנֵּ֤ה",
+      "kjvText": "If I say, I will speak thus;",
+      "highlightedWord": "I will speak"
+    },
+    {
+      "reference": "Psalm 73:28",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 28,
+      "hebrewText": "יְהֹוִ֣ה מַחְסִ֑י  לְ֝סַפֵּ֗ר   כָּל־ מַלְאֲכוֹתֶֽיךָ׃",
+      "kjvText": "GOD, that I may declare all thy works.",
+      "highlightedWord": "that I may declare"
+    },
+    {
+      "reference": "Psalm 75:1",
+      "book": "Psalm",
+      "chapter": 75,
+      "verse": 1,
+      "hebrewText": "וְקָר֣וֹב שְׁמֶ֑ךָ  סִ֝פְּר֗וּ   נִפְלְאוֹתֶֽיךָ׃",
+      "kjvText": "is near thy wondrous works declare.",
+      "highlightedWord": "declare."
+    },
+    {
+      "reference": "Psalm 78:3",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 3,
+      "hebrewText": "וַנֵּדָעֵ֑ם וַ֝אֲבוֹתֵ֗ינוּ  סִפְּרוּ־   לָֽנוּ׃",
+      "kjvText": "and our fathers have told us.",
+      "highlightedWord": "have told"
+    },
+    {
+      "reference": "Psalm 78:4",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 4,
+      "hebrewText": "לְד֥וֹר אַחֲר֗וֹן  מְֽ֭סַפְּרִים   תְּהִלּ֣וֹת יְהוָ֑ה",
+      "kjvText": "[them] from their children, shewing to the generation",
+      "highlightedWord": "shewing"
+    },
+    {
+      "reference": "Psalm 78:6",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 6,
+      "hebrewText": "יִוָּלֵ֑דוּ יָ֝קֻ֗מוּ  וִֽיסַפְּר֥וּ   לִבְנֵיהֶֽם׃",
+      "kjvText": "[who] should arise and declare [them] to their children:",
+      "highlightedWord": "and declare"
+    },
+    {
+      "reference": "Psalm 79:13",
+      "book": "Psalm",
+      "chapter": 79,
+      "verse": 13,
+      "hebrewText": "לְדֹ֥ר וָדֹ֑ר  נְ֝סַפֵּ֗ר   תְּהִלָּתֶֽךָ׃",
+      "kjvText": "for ever: we will shew forth thy praise",
+      "highlightedWord": "we will shew forth"
+    },
+    {
+      "reference": "Psalm 87:6",
+      "book": "Psalm",
+      "chapter": 87,
+      "verse": 6,
+      "hebrewText": "יְֽהוָ֗ה  יִ֭סְפֹּר   בִּכְת֣וֹב עַמִּ֑ים",
+      "kjvText": "The LORD shall count, when he writeth up",
+      "highlightedWord": "shall count,"
+    },
+    {
+      "reference": "Psalm 88:11",
+      "book": "Psalm",
+      "chapter": 88,
+      "verse": 11,
+      "hebrewText": "הַיְסֻפַּ֣ר   בַּקֶּ֣בֶר חַסְדֶּ֑ךָ",
+      "kjvText": "Shall thy lovingkindness be declared in the grave?",
+      "highlightedWord": "be declared"
+    },
+    {
+      "reference": "Psalm 96:3",
+      "book": "Psalm",
+      "chapter": 96,
+      "verse": 3,
+      "hebrewText": "סַפְּר֣וּ   בַגּוֹיִ֣ם כְּבוֹד֑וֹ",
+      "kjvText": "Declare his glory among the heathen,",
+      "highlightedWord": "Declare"
+    },
+    {
+      "reference": "Psalm 102:21",
+      "book": "Psalm",
+      "chapter": 102,
+      "verse": 21,
+      "hebrewText": "לְסַפֵּ֣ר   בְּ֭צִיּוֹן שֵׁ֣ם",
+      "kjvText": "To declare the name of the LORD",
+      "highlightedWord": "To declare"
+    },
+    {
+      "reference": "Psalm 107:22",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 22,
+      "hebrewText": "זִבְחֵ֣י תוֹדָ֑ה  וִֽיסַפְּר֖וּ   מַעֲשָׂ֣יו בְּרִנָּֽה׃",
+      "kjvText": "of thanksgiving, and declare his works",
+      "highlightedWord": "and declare"
+    },
+    {
+      "reference": "Psalm 118:17",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 17,
+      "hebrewText": "כִּי־ אֶֽחְיֶ֑ה  וַ֝אֲסַפֵּ֗ר   מַֽעֲשֵׂ֥י יָֽהּ׃",
+      "kjvText": "but live, and declare the works",
+      "highlightedWord": "and declare"
+    },
+    {
+      "reference": "Psalm 119:13",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 13,
+      "hebrewText": "בִּשְׂפָתַ֥י  סִפַּ֑רְתִּי   כֹּ֝֗ל מִשְׁפְּטֵי־",
+      "kjvText": "With my lips have I declared all the judgments",
+      "highlightedWord": "have I declared"
+    },
+    {
+      "reference": "Psalm 119:26",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 26,
+      "hebrewText": "דְּרָכַ֣י  סִ֭פַּרְתִּי   וַֽתַּעֲנֵ֗נִי לַמְּדֵ֥נִי",
+      "kjvText": "I have declared my ways,",
+      "highlightedWord": "I have declared"
+    },
+    {
+      "reference": "Psalm 139:18",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 18,
+      "hebrewText": "אֶ֭סְפְּרֵם   מֵח֣וֹל יִרְבּ֑וּן",
+      "kjvText": "[If] I should count them, they are more in number",
+      "highlightedWord": "[If] I should count"
+    },
+    {
+      "reference": "Psalm 145:6",
+      "book": "Psalm",
+      "chapter": 145,
+      "verse": 6,
+      "hebrewText": "(וּגְדוּלָּתְךָ֥ ק)  אֲסַפְּרֶֽנָּה׃",
+      "kjvText": "of thy terrible acts: and I will declare thy greatness.",
+      "highlightedWord": "and I will declare"
+    },
+    {
+      "reference": "Isaiah 22:10",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 10,
+      "hebrewText": "בָּתֵּ֥י יְרוּשָׁלִַ֖ם  סְפַרְתֶּ֑ם   וַתִּתְֿצוּ֙ הַבָּ֣תִּ֔ים",
+      "kjvText": "And ye have numbered the houses",
+      "highlightedWord": "And ye have numbered"
+    },
+    {
+      "reference": "Isaiah 33:18",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 18,
+      "hebrewText": "אֵימָ֑ה אַיֵּ֤ה  סֹפֵר֙   אַיֵּ֣ה שֹׁקֵ֔ל",
+      "kjvText": "terror. Where [is] the scribe? where [is] the receiver?",
+      "highlightedWord": "Where [is] the scribe?"
+    },
+    {
+      "reference": "Isaiah 33:18",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 18,
+      "hebrewText": "שֹׁקֵ֔ל אַיֵּ֖ה  סֹפֵ֥ר   אֶת־ הַמִּגְדָּלִֽים׃",
+      "kjvText": "where [is] the receiver? where [is] he that counted the towers?",
+      "highlightedWord": "where [is] he that counted"
+    },
+    {
+      "reference": "Isaiah 36:3",
+      "book": "Isaiah",
+      "chapter": 36,
+      "verse": 3,
+      "hebrewText": "הַבָּ֑יִת וְשֶׁבְנָא֙  הַסֹּפֵ֔ר   וְיוֹאָ֥ח בֶּן־",
+      "kjvText": "and Shebna the scribe, and Joah,",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "Isaiah 36:22",
+      "book": "Isaiah",
+      "chapter": 36,
+      "verse": 22,
+      "hebrewText": "הַ֠בַּיִת וְשֶׁבְנָ֨א  הַסּוֹפֵ֜ר   וְיוֹאָ֨ח בֶּן־",
+      "kjvText": "and Shebna the scribe, and Joah,",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "Isaiah 37:2",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 2,
+      "hebrewText": "וְאֵ֣ת ׀ שֶׁבְנָ֣א  הַסּוֹפֵ֗ר   וְאֵת֙ זִקְנֵ֣י",
+      "kjvText": "and Shebna the scribe, and the elders",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "Isaiah 43:21",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 21,
+      "hebrewText": "לִ֔י תְּהִלָּתִ֖י  יְסַפֵּֽרוּ׃   ס",
+      "kjvText": "have I formed for myself; they shall shew forth my praise.",
+      "highlightedWord": "for myself; they shall shew forth"
+    },
+    {
+      "reference": "Isaiah 43:26",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 26,
+      "hebrewText": "נִשָּׁפְטָ֖ה יָ֑חַד  סַפֵּ֥ר   אַתָּ֖ה לְמַ֥עַן",
+      "kjvText": "together: declare thou, that thou mayest be justified.",
+      "highlightedWord": "declare"
+    },
+    {
+      "reference": "Isaiah 52:15",
+      "book": "Isaiah",
+      "chapter": 52,
+      "verse": 15,
+      "hebrewText": "אֲשֶׁ֨ר לֹֽא־  סֻפַּ֤ר   לָהֶם֙ רָא֔וּ",
+      "kjvText": "their mouths at him: for [that] which had not been told them shall they see;",
+      "highlightedWord": "at him: for [that] which had not been told"
+    },
+    {
+      "reference": "Jeremiah 8:8",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "עֵ֖ט שֶׁ֥קֶר  סֹפְרִֽים׃",
+      "kjvText": "he [it]; the pen of the scribes [is] in vain.",
+      "highlightedWord": "of the scribes"
+    },
+    {
+      "reference": "Jeremiah 23:27",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 27,
+      "hebrewText": "בַּחֲל֣וֹמֹתָ֔ם אֲשֶׁ֥ר  יְסַפְּר֖וּ   אִ֣ישׁ לְרֵעֵ֑הוּ",
+      "kjvText": "by their dreams which they tell every man",
+      "highlightedWord": "which they tell"
+    },
+    {
+      "reference": "Jeremiah 23:28",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 28,
+      "hebrewText": "אִתּ֤וֹ חֲלוֹם֙  יְסַפֵּ֣ר   חֲל֔וֹם וַאֲשֶׁ֤ר",
+      "kjvText": "that hath a dream, let him tell a dream;",
+      "highlightedWord": "let him tell"
+    },
+    {
+      "reference": "Jeremiah 23:32",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 32,
+      "hebrewText": "נְאֻם־ יְהוָ֔ה  וַֽיְסַפְּרוּם֙   וַיַּתְע֣וּ אֶת־",
+      "kjvText": "the LORD, and do tell them, and cause my people",
+      "highlightedWord": "and do tell"
+    },
+    {
+      "reference": "Jeremiah 33:22",
+      "book": "Jeremiah",
+      "chapter": 33,
+      "verse": 22,
+      "hebrewText": "אֲשֶׁ֤ר לֹֽא־  יִסָּפֵר֙   צְבָ֣א הַשָּׁמַ֔יִם",
+      "kjvText": "of heaven cannot be numbered, neither the sand",
+      "highlightedWord": "cannot be numbered,"
+    },
+    {
+      "reference": "Jeremiah 36:10",
+      "book": "Jeremiah",
+      "chapter": 36,
+      "verse": 10,
+      "hebrewText": "בֶן־ שָׁפָ֨ן  הַסֹּפֵ֜ר   בֶּחָצֵ֣ר הָעֶלְי֗וֹן",
+      "kjvText": "of Shaphan the scribe, in the higher",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "Jeremiah 36:12",
+      "book": "Jeremiah",
+      "chapter": 36,
+      "verse": 12,
+      "hebrewText": "עַל־ לִשְׁכַּ֣ת  הַסֹּפֵ֔ר   וְהִ֨נֵּה־ שָׁ֔ם",
+      "kjvText": "house, into the scribe's chamber:",
+      "highlightedWord": "into the scribe's"
+    },
+    {
+      "reference": "Jeremiah 36:12",
+      "book": "Jeremiah",
+      "chapter": 36,
+      "verse": 12,
+      "hebrewText": "יֽוֹשְׁבִ֑ים אֱלִישָׁמָ֣ע  הַסֹּפֵ֡ר   וּדְלָיָ֣הוּ בֶן־",
+      "kjvText": "there, [even] Elishama the scribe, and Delaiah",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "Jeremiah 36:20",
+      "book": "Jeremiah",
+      "chapter": 36,
+      "verse": 20,
+      "hebrewText": "בְּלִשְׁכַּ֖ת אֱלִישָׁמָ֣ע  הַסֹּפֵ֑ר   וַיַּגִּ֙ידוּ֙ בְּאָזְנֵ֣י",
+      "kjvText": "of Elishama the scribe, and told",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "Jeremiah 36:21",
+      "book": "Jeremiah",
+      "chapter": 36,
+      "verse": 21,
+      "hebrewText": "מִלִּשְׁכַּ֖ת אֱלִישָׁמָ֣ע  הַסֹּפֵ֑ר   וַיִּקְרָאֶ֤הָ יְהוּדִי֙",
+      "kjvText": "it out of Elishama the scribe's chamber.",
+      "highlightedWord": "the scribe's"
+    },
+    {
+      "reference": "Jeremiah 36:23",
+      "book": "Jeremiah",
+      "chapter": 36,
+      "verse": 23,
+      "hebrewText": "יִֽקְרָעֶ֙הָ֙ בְּתַ֣עַר  הַסֹּפֵ֔ר   וְהַשְׁלֵ֕ךְ אֶל־",
+      "kjvText": "Baruch the scribe and Jeremiah",
+      "highlightedWord": "the scribe"
+    },
+    {
+      "reference": "Jeremiah 36:26",
+      "book": "Jeremiah",
+      "chapter": 36,
+      "verse": 26,
+      "hebrewText": "אֶת־ בָּר֣וּךְ  הַסֹּפֵ֔ר   וְאֵ֖ת יִרְמְיָ֣הוּ",
+      "kjvText": "Baruch the scribe and Jeremiah",
+      "highlightedWord": "the scribe"
+    },
+    {
+      "reference": "Jeremiah 36:32",
+      "book": "Jeremiah",
+      "chapter": 36,
+      "verse": 32,
+      "hebrewText": "בֶּן־ נֵרִיָּהוּ֮  הַסֹּפֵר֒   וַיִּכְתֹּ֤ב עָלֶ֙יהָ֙",
+      "kjvText": "it to Baruch the scribe, the son",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "Jeremiah 37:15",
+      "book": "Jeremiah",
+      "chapter": 37,
+      "verse": 15,
+      "hebrewText": "בֵּ֚ית יְהוֹנָתָ֣ן  הַסֹּפֵ֔ר   כִּֽי־ אֹת֥וֹ",
+      "kjvText": "of Jonathan the scribe: for they had made",
+      "highlightedWord": "the scribe:"
+    },
+    {
+      "reference": "Jeremiah 37:20",
+      "book": "Jeremiah",
+      "chapter": 37,
+      "verse": 20,
+      "hebrewText": "בֵּ֚ית יְהוֹנָתָ֣ן  הַסֹּפֵ֔ר   וְלֹ֥א אָמ֖וּת",
+      "kjvText": "of Jonathan the scribe, lest I die",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "Jeremiah 51:10",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 10,
+      "hebrewText": "צִדְקֹתֵ֑ינוּ בֹּ֚אוּ  וּנְסַפְּרָ֣ה   בְצִיּ֔וֹן אֶֽת־",
+      "kjvText": "come, and let us declare in Zion",
+      "highlightedWord": "and let us declare"
+    },
+    {
+      "reference": "Jeremiah 52:25",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 25,
+      "hebrewText": "בָעִ֔יר וְאֵ֗ת  סֹפֵר֙   שַׂ֣ר הַצָּבָ֔א",
+      "kjvText": "and the principal scribe of the host,",
+      "highlightedWord": "scribe"
+    },
+    {
+      "reference": "Ezekiel 9:2",
+      "book": "Ezekiel",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "בַּדִּ֔ים וְקֶ֥סֶת  הַסֹּפֵ֖ר   בְּמָתְנָ֑יו וַיָּבֹ֙אוּ֙",
+      "kjvText": "with linen, with a writer's inkhorn",
+      "highlightedWord": "with a writer's"
+    },
+    {
+      "reference": "Ezekiel 9:3",
+      "book": "Ezekiel",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "אֲשֶׁ֛ר קֶ֥סֶת  הַסֹּפֵ֖ר   בְּמָתְנָֽיו׃ ס",
+      "kjvText": "with linen, which [had] the writer's inkhorn",
+      "highlightedWord": "which [had] the writer's"
+    },
+    {
+      "reference": "Ezekiel 12:16",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "verse": 16,
+      "hebrewText": "וּמִדָּ֑בֶר לְמַ֨עַן  יְסַפְּר֜וּ   אֶת־ כָּל־",
+      "kjvText": "and from the pestilence; that they may declare all their abominations",
+      "highlightedWord": "that they may declare"
+    },
+    {
+      "reference": "Ezekiel 44:26",
+      "book": "Ezekiel",
+      "chapter": 44,
+      "verse": 26,
+      "hebrewText": "שִׁבְעַ֥ת יָמִ֖ים  יִסְפְּרוּ־   לֽוֹ׃",
+      "kjvText": "he is cleansed, they shall reckon unto him seven",
+      "highlightedWord": "they shall reckon"
+    },
+    {
+      "reference": "Hosea 1:10",
+      "book": "Hosea",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "יִמַּ֖ד וְלֹ֣א  יִסָּפֵ֑ר   וְֽ֠הָיָה בִּמְק֞וֹם",
+      "kjvText": "which cannot be measured nor numbered; and it shall come to pass, [that] in the place",
+      "highlightedWord": "nor numbered;"
+    },
+    {
+      "reference": "Joel 1:3",
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "עָלֶ֖יהָ לִבְנֵיכֶ֣ם  סַפֵּ֑רוּ   וּבְנֵיכֶם֙ לִבְנֵיהֶ֔ם",
+      "kjvText": "Tell ye your children",
+      "highlightedWord": "Tell"
+    },
+    {
+      "reference": "Habakkuk 1:5",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "תַאֲמִ֖ינוּ כִּ֥י  יְסֻפָּֽר׃",
+      "kjvText": "[which] ye will not believe, though it be told [you].",
+      "highlightedWord": "though it be told"
+    }
+  ]
+}

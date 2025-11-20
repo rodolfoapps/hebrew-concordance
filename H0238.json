@@ -1,0 +1,386 @@
+{
+  "number": "H0238",
+  "lemma": "הֶאֱזִין",
+  "translit": "azan",
+  "totalOccurrences": 42,
+  "occurrences": [
+    {
+      "reference": "Genesis 4:23",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "נְשֵׁ֣י לֶ֔מֶךְ  הַאְזֵ֖נָּה   אִמְרָתִ֑י כִּ֣י",
+      "kjvText": "of Lamech, hearken unto my speech:",
+      "highlightedWord": "hearken"
+    },
+    {
+      "reference": "Exodus 15:26",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 26,
+      "hebrewText": "בְּעֵינָיו֙ תַּעֲשֶׂ֔ה  וְהַֽאֲזַנְתָּ֙   לְמִצְוֹתָ֔יו וְשָׁמַרְתָּ֖",
+      "kjvText": "in his sight, and wilt give ear to his commandments,",
+      "highlightedWord": "and wilt give ear"
+    },
+    {
+      "reference": "Numbers 23:18",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 18,
+      "hebrewText": "בָּלָק֙ וּֽשֲׁמָ֔ע  הַאֲזִ֥ינָה   עָדַ֖י בְּנ֥וֹ",
+      "kjvText": "and hear; hearken unto me, thou son",
+      "highlightedWord": "hearken"
+    },
+    {
+      "reference": "Deuteronomy 1:45",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 45,
+      "hebrewText": "בְּקֹ֣לְכֶ֔ם וְלֹ֥א  הֶאֱזִ֖ין   אֲלֵיכֶֽם׃",
+      "kjvText": "to your voice, nor give ear unto you.",
+      "highlightedWord": "nor give ear"
+    },
+    {
+      "reference": "Deuteronomy 32:1",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 1,
+      "hebrewText": "הַאֲזִ֥ינוּ   הַשָּׁמַ֖יִם וַאֲדַבֵּ֑רָה",
+      "kjvText": "Give ear, O ye heavens,",
+      "highlightedWord": "Give ear,"
+    },
+    {
+      "reference": "Judges 5:3",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "שִׁמְע֣וּ מְלָכִ֔ים  הַאֲזִ֖ינוּ   רֹֽזְנִ֑ים אָֽנֹכִ֗י",
+      "kjvText": "O ye kings; give ear, O ye princes;",
+      "highlightedWord": "give ear,"
+    },
+    {
+      "reference": "2 Chronicles 24:19",
+      "book": "2 Chronicles",
+      "chapter": 24,
+      "verse": 19,
+      "hebrewText": "בָ֖ם וְלֹ֥א  הֶאֱזִֽינוּ׃   ס",
+      "kjvText": "and they testified against them: but they would not give ear.",
+      "highlightedWord": "against them: but they would not give ear."
+    },
+    {
+      "reference": "Nehemiah 9:30",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 30,
+      "hebrewText": "נְבִיאֶ֖יךָ וְלֹ֣א  הֶאֱזִ֑ינוּ   וַֽתִּתְּנֵ֔ם בְּיַ֖ד",
+      "kjvText": "thy prophets: yet would they not give ear: therefore gavest",
+      "highlightedWord": "yet would they not give ear:"
+    },
+    {
+      "reference": "Job 9:16",
+      "book": "Job",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "אַ֝אֲמִ֗ין כִּֽי־  יַאֲזִ֥ין   קוֹלִֽי׃",
+      "kjvText": "me; [yet] would I not believe that he had hearkened unto my voice.",
+      "highlightedWord": "that he had hearkened"
+    },
+    {
+      "reference": "Job 32:11",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 11,
+      "hebrewText": "הוֹחַ֨לְתִּי לְֽדִבְרֵיכֶ֗ם  אָ֭זִין   עַד־ תְּב֥וּנֹֽתֵיכֶ֑ם",
+      "kjvText": "for your words; I gave ear to your reasons,",
+      "highlightedWord": "I gave ear"
+    },
+    {
+      "reference": "Job 33:1",
+      "book": "Job",
+      "chapter": 33,
+      "verse": 1,
+      "hebrewText": "וְֽכָל־ דְּבָרַ֥י  הַאֲזִֽינָה׃",
+      "kjvText": "my speeches, and hearken to all my words.",
+      "highlightedWord": "and hearken"
+    },
+    {
+      "reference": "Job 34:2",
+      "book": "Job",
+      "chapter": 34,
+      "verse": 2,
+      "hebrewText": "מִלָּ֑י וְ֝יֹדְעִ֗ים  הַאֲזִ֥ינוּ   לִֽי׃",
+      "kjvText": "O ye wise [men]; and give ear unto me, ye that have knowledge.",
+      "highlightedWord": "[men]; and give ear"
+    },
+    {
+      "reference": "Job 34:16",
+      "book": "Job",
+      "chapter": 34,
+      "verse": 16,
+      "hebrewText": "שִׁמְעָה־ זֹּ֑את  הַ֝אֲזִ֗ינָה   לְק֣וֹל מִלָּֽי׃",
+      "kjvText": "hear this: hearken to the voice",
+      "highlightedWord": "this: hearken"
+    },
+    {
+      "reference": "Job 37:14",
+      "book": "Job",
+      "chapter": 37,
+      "verse": 14,
+      "hebrewText": "הַאֲזִ֣ינָה   זֹּ֣את אִיּ֑וֹב",
+      "kjvText": "Hearken unto this, O Job: stand still,",
+      "highlightedWord": "Hearken"
+    },
+    {
+      "reference": "Psalm 5:1",
+      "book": "Psalm",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "לְדָוִֽד׃ אֲמָרַ֖י  הַאֲזִ֥ינָה ׀   יְהוָ֗ה בִּ֣ינָה",
+      "kjvText": "Give ear to my words, O LORD,",
+      "highlightedWord": "Give ear"
+    },
+    {
+      "reference": "Psalm 17:1",
+      "book": "Psalm",
+      "chapter": 17,
+      "verse": 1,
+      "hebrewText": "הַקְשִׁ֥יבָה רִנָּתִ֗י  הַאֲזִ֥ינָה   תְפִלָּתִ֑י בְּ֝לֹ֗א",
+      "kjvText": "unto my cry, give ear unto my prayer,",
+      "highlightedWord": "give ear"
+    },
+    {
+      "reference": "Psalm 39:12",
+      "book": "Psalm",
+      "chapter": 39,
+      "verse": 12,
+      "hebrewText": "יְהוָ֡ה וְשַׁוְעָתִ֨י ׀  הַאֲזִינָה֮   אֶֽל־ דִּמְעָתִ֗י",
+      "kjvText": "O LORD, and give ear unto my cry;",
+      "highlightedWord": "and give ear"
+    },
+    {
+      "reference": "Psalm 49:1",
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 1,
+      "hebrewText": "כָּל־ הָֽעַמִּ֑ים  הַ֝אֲזִ֗ינוּ   כָּל־ יֹ֥שְׁבֵי",
+      "kjvText": "this, all [ye] people; give ear, all [ye] inhabitants",
+      "highlightedWord": "give ear,"
+    },
+    {
+      "reference": "Psalm 54:2",
+      "book": "Psalm",
+      "chapter": 54,
+      "verse": 2,
+      "hebrewText": "שְׁמַ֣ע תְּפִלָּתִ֑י  הַ֝אֲזִ֗ינָה   לְאִמְרֵי־ פִֽי׃",
+      "kjvText": "O God; give ear to the words",
+      "highlightedWord": "give ear"
+    },
+    {
+      "reference": "Psalm 55:1",
+      "book": "Psalm",
+      "chapter": 55,
+      "verse": 1,
+      "hebrewText": "מַשְׂכִּ֥יל לְדָוִֽד׃  הַאֲזִ֣ינָה   אֱ֭לֹהִים תְּפִלָּתִ֑י",
+      "kjvText": "Give ear to my prayer, O God;",
+      "highlightedWord": "Give ear"
+    },
+    {
+      "reference": "Psalm 77:1",
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 1,
+      "hebrewText": "אֶל־ אֱ֝לֹהִ֗ים  וְהַאֲזִ֥ין   אֵלָֽי׃",
+      "kjvText": "with my voice; and he gave ear unto me.",
+      "highlightedWord": "and he gave ear"
+    },
+    {
+      "reference": "Psalm 78:1",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 1,
+      "hebrewText": "מַשְׂכִּ֗יל לְאָ֫סָ֥ף  הַאֲזִ֣ינָה   עַ֭מִּי תּוֹרָתִ֑י",
+      "kjvText": "Give ear, O my people, [to] my law:",
+      "highlightedWord": "Give ear,"
+    },
+    {
+      "reference": "Psalm 80:1",
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 1,
+      "hebrewText": "רֹ֘עֵ֤ה יִשְׂרָאֵ֨ל ׀  הַאֲזִ֗ינָה   נֹהֵ֣ג כַּצֹּ֣אן",
+      "kjvText": "Give ear, O Shepherd of Israel,",
+      "highlightedWord": "Give ear,"
+    },
+    {
+      "reference": "Psalm 84:8",
+      "book": "Psalm",
+      "chapter": 84,
+      "verse": 8,
+      "hebrewText": "שִׁמְעָ֣ה תְפִלָּתִ֑י  הַאֲזִ֨ינָה   אֱלֹהֵ֖י יַעֲקֹ֣ב",
+      "kjvText": "my prayer: give ear, O God",
+      "highlightedWord": "give ear,"
+    },
+    {
+      "reference": "Psalm 86:6",
+      "book": "Psalm",
+      "chapter": 86,
+      "verse": 6,
+      "hebrewText": "הַאֲזִ֣ינָה   יְ֭הוָה תְּפִלָּתִ֑י",
+      "kjvText": "Give ear, O LORD, unto my prayer;",
+      "highlightedWord": "Give ear,"
+    },
+    {
+      "reference": "Psalm 135:17",
+      "book": "Psalm",
+      "chapter": 135,
+      "verse": 17,
+      "hebrewText": "לָ֭הֶם וְלֹ֣א  יַאֲזִ֑ינוּ   אַ֝֗ף אֵין־",
+      "kjvText": "They have ears, but they hear not; neither is there",
+      "highlightedWord": "but they hear"
+    },
+    {
+      "reference": "Psalm 140:6",
+      "book": "Psalm",
+      "chapter": 140,
+      "verse": 6,
+      "hebrewText": "אֵ֣לִי אָ֑תָּה  הַאֲזִ֥ינָה   יְ֝הוָ֗ה ק֣וֹל",
+      "kjvText": "Thou [art] my God: hear the voice",
+      "highlightedWord": "hear"
+    },
+    {
+      "reference": "Psalm 141:1",
+      "book": "Psalm",
+      "chapter": 141,
+      "verse": 1,
+      "hebrewText": "ח֣וּשָׁה לִּ֑י  הַאֲזִ֥ינָה   ק֝וֹלִ֗י בְּקָרְאִי־",
+      "kjvText": "unto thee: make haste unto me; give ear unto my voice,",
+      "highlightedWord": "unto me; give ear"
+    },
+    {
+      "reference": "Psalm 143:1",
+      "book": "Psalm",
+      "chapter": 143,
+      "verse": 1,
+      "hebrewText": "שְׁמַ֬ע תְּפִלָּתִ֗י  הַאֲזִ֥ינָה   אֶל־ תַּחֲנוּנַ֑י",
+      "kjvText": "O LORD, give ear to my supplications:",
+      "highlightedWord": "give ear"
+    },
+    {
+      "reference": "Proverbs 17:4",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 4,
+      "hebrewText": "אָ֑וֶן שֶׁ֥קֶר  מֵ֝זִין   עַל־ לְשׁ֥וֹן",
+      "kjvText": "[and] a liar giveth ear to a naughty",
+      "highlightedWord": "giveth ear"
+    },
+    {
+      "reference": "Ecclesiastes 12:9",
+      "book": "Ecclesiastes",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "אֶת־ הָעָ֔ם  וְאִזֵּ֣ן   וְחִקֵּ֔ר תִּקֵּ֖ן",
+      "kjvText": "O heavens, and give ear, O earth:",
+      "highlightedWord": "and give ear,"
+    },
+    {
+      "reference": "Isaiah 1:2",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "שִׁמְע֤וּ שָׁמַ֙יִם֙  וְהַאֲזִ֣ינִי   אֶ֔רֶץ כִּ֥י",
+      "kjvText": "O heavens, and give ear, O earth:",
+      "highlightedWord": "and give ear,"
+    },
+    {
+      "reference": "Isaiah 1:10",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "קְצִינֵ֣י סְדֹ֑ם  הַאֲזִ֛ינוּ   תּוֹרַ֥ת אֱלֹהֵ֖ינוּ",
+      "kjvText": "of Sodom; give ear unto the law",
+      "highlightedWord": "give ear"
+    },
+    {
+      "reference": "Isaiah 8:9",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "עַמִּים֙ וָחֹ֔תּוּ  וְהַֽאֲזִ֔ינוּ   כֹּ֖ל מֶרְחַקֵּי־",
+      "kjvText": "and ye shall be broken in pieces; and give ear, all",
+      "highlightedWord": "and give ear,"
+    },
+    {
+      "reference": "Isaiah 28:23",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 23,
+      "hebrewText": "הַאֲזִ֥ינוּ   וְשִׁמְע֖וּ קוֹלִ֑י",
+      "kjvText": "Give ye ear, and hear my voice;",
+      "highlightedWord": "Give ye ear,"
+    },
+    {
+      "reference": "Isaiah 32:9",
+      "book": "Isaiah",
+      "chapter": 32,
+      "verse": 9,
+      "hebrewText": "בָּנוֹת֙ בֹּֽטח֔וֹת  הַאְזֵ֖נָּה   אִמְרָתִֽי׃",
+      "kjvText": "daughters; give ear unto my speech.",
+      "highlightedWord": "give ear"
+    },
+    {
+      "reference": "Isaiah 42:23",
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 23,
+      "hebrewText": "מִ֥י בָכֶ֖ם  יַאֲזִ֣ין   זֹ֑את יַקְשִׁ֥ב",
+      "kjvText": "Who among you will give ear to this? [who] will hearken",
+      "highlightedWord": "Who among you will give ear"
+    },
+    {
+      "reference": "Isaiah 51:4",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 4,
+      "hebrewText": "וּלְאוּמִּ֖י אֵלַ֣י  הַאֲזִ֑ינוּ   כִּ֤י תוֹרָה֙",
+      "kjvText": "unto me, my people; and give ear unto me, O my nation:",
+      "highlightedWord": "and give ear"
+    },
+    {
+      "reference": "Isaiah 64:4",
+      "book": "Isaiah",
+      "chapter": 64,
+      "verse": 4,
+      "hebrewText": "שָׁמְע֖וּ לֹ֣א  הֶאֱזִ֑ינוּ   עַ֣יִן לֹֽא־",
+      "kjvText": "[men] have not heard, nor perceived by the ear, neither hath the eye",
+      "highlightedWord": "nor perceived by the ear,"
+    },
+    {
+      "reference": "Jeremiah 13:15",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 15,
+      "hebrewText": "שִׁמְע֥וּ  וְהַאֲזִ֖ינוּ   אַל־ תִּגְבָּ֑הוּ",
+      "kjvText": "Hear ye, and give ear; be not proud:",
+      "highlightedWord": "ye, and give ear;"
+    },
+    {
+      "reference": "Hosea 5:1",
+      "book": "Hosea",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "וּבֵ֤ית הַמֶּ֙לֶךְ֙  הַאֲזִ֔ינוּ   כִּ֥י לָכֶ֖ם",
+      "kjvText": "of Israel; and give ye ear, O house",
+      "highlightedWord": "and give ye ear,"
+    },
+    {
+      "reference": "Joel 1:2",
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "זֹאת֙ הַזְּקֵנִ֔ים  וְהַֽאֲזִ֔ינוּ   כֹּ֖ל יוֹשְׁבֵ֣י",
+      "kjvText": "this, ye old men, and give ear, all ye inhabitants",
+      "highlightedWord": "and give ear,"
+    }
+  ]
+}

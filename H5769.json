@@ -1,0 +1,2708 @@
+{
+  "number": "H5769",
+  "lemma": "עוֹלָם",
+  "translit": "olam or olam",
+  "totalOccurrences": 438,
+  "occurrences": [
+    {
+      "reference": "Genesis 3:22",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 22,
+      "hebrewText": "וְאָכַ֖ל וָחַ֥י  לְעֹלָֽם׃",
+      "kjvText": "and eat, and live for ever:",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Genesis 6:3",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "רוּחִ֤י בָֽאָדָם֙  לְעֹלָ֔ם   בְּשַׁגַּ֖ם ה֣וּא",
+      "kjvText": "My spirit shall not always strive",
+      "highlightedWord": "shall not always"
+    },
+    {
+      "reference": "Genesis 6:4",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "הַגִּבֹּרִ֛ים אֲשֶׁ֥ר  מֵעוֹלָ֖ם   אַנְשֵׁ֥י הַשֵּֽׁם׃",
+      "kjvText": "[became] mighty men which [were] of old, men",
+      "highlightedWord": "which [were] of old,"
+    },
+    {
+      "reference": "Genesis 9:12",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 12,
+      "hebrewText": "אִתְּכֶ֑ם לְדֹרֹ֖ת  עוֹלָֽם׃",
+      "kjvText": "creature that [is] with you, for perpetual generations:",
+      "highlightedWord": "that [is] with you, for perpetual"
+    },
+    {
+      "reference": "Genesis 9:16",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "לִזְכֹּר֙ בְּרִ֣ית  עוֹלָ֔ם   בֵּ֣ין אֱלֹהִ֔ים",
+      "kjvText": "that I may remember the everlasting covenant",
+      "highlightedWord": "the everlasting"
+    },
+    {
+      "reference": "Genesis 13:15",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 15,
+      "hebrewText": "וּֽלְזַרְעֲךָ֖ עַד־  עוֹלָֽם׃",
+      "kjvText": "and to thy seed for ever.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "Genesis 17:7",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "לְדֹרֹתָ֖ם לִבְרִ֣ית  עוֹלָ֑ם   לִהְי֤וֹת לְךָ֙",
+      "kjvText": "in their generations for an everlasting covenant,",
+      "highlightedWord": "for an everlasting"
+    },
+    {
+      "reference": "Genesis 17:8",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 8,
+      "hebrewText": "כְּנַ֔עַן לַאֲחֻזַּ֖ת  עוֹלָ֑ם   וְהָיִ֥יתִי לָהֶ֖ם",
+      "kjvText": "of Canaan, for an everlasting possession;",
+      "highlightedWord": "for an everlasting"
+    },
+    {
+      "reference": "Genesis 17:13",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 13,
+      "hebrewText": "בִּבְשַׂרְכֶ֖ם לִבְרִ֥ית  עוֹלָֽם׃",
+      "kjvText": "shall be in your flesh for an everlasting covenant.",
+      "highlightedWord": "for an everlasting"
+    },
+    {
+      "reference": "Genesis 17:19",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 19,
+      "hebrewText": "אִתּ֛וֹ לִבְרִ֥ית  עוֹלָ֖ם   לְזַרְע֥וֹ אַחֲרָֽיו׃",
+      "kjvText": "my covenant with him for an everlasting covenant,",
+      "highlightedWord": "with him for an everlasting"
+    },
+    {
+      "reference": "Genesis 21:33",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 33,
+      "hebrewText": "יְהוָ֖ה אֵ֥ל  עוֹלָֽם׃",
+      "kjvText": "of the LORD, the everlasting God.",
+      "highlightedWord": "the everlasting"
+    },
+    {
+      "reference": "Genesis 48:4",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 4,
+      "hebrewText": "אַחֲרֶ֖יךָ אֲחֻזַּ֥ת  עוֹלָֽם׃",
+      "kjvText": "after thee [for] an everlasting possession.",
+      "highlightedWord": "[for] an everlasting"
+    },
+    {
+      "reference": "Genesis 49:26",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 26,
+      "hebrewText": "תַּאֲוַ֖ת גִּבְעֹ֣ת  עוֹלָ֑ם   תִּֽהְיֶ֙ין֙ לְרֹ֣אשׁ",
+      "kjvText": "unto the utmost bound of the everlasting hills:",
+      "highlightedWord": "of the everlasting"
+    },
+    {
+      "reference": "Exodus 3:15",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "זֶה־ שְּׁמִ֣י  לְעֹלָ֔ם   וְזֶ֥ה זִכְרִ֖י",
+      "kjvText": "me unto you: this [is] my name for ever, and this [is] my memorial",
+      "highlightedWord": "for ever,"
+    },
+    {
+      "reference": "Exodus 12:14",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 14,
+      "hebrewText": "לְדֹרֹ֣תֵיכֶ֔ם חֻקַּ֥ת  עוֹלָ֖ם   תְּחָגֻּֽהוּ׃",
+      "kjvText": "by an ordinance for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "Exodus 12:17",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 17,
+      "hebrewText": "לְדֹרֹתֵיכֶ֖ם חֻקַּ֥ת  עוֹלָֽם׃",
+      "kjvText": "by an ordinance for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "Exodus 12:24",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 24,
+      "hebrewText": "וּלְבָנֶ֖יךָ עַד־  עוֹלָֽם׃",
+      "kjvText": "to thee and to thy sons for ever.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "Exodus 14:13",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "ע֖וֹד עַד־  עוֹלָֽם׃",
+      "kjvText": "them again no more for ever.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "Exodus 15:18",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 18,
+      "hebrewText": "יְהוָ֥ה ׀ יִמְלֹ֖ךְ  לְעֹלָ֥ם   וָעֶֽד׃",
+      "kjvText": "shall reign for ever and ever.",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Exodus 19:9",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 9,
+      "hebrewText": "בְּךָ֖ יַאֲמִ֣ינוּ  לְעוֹלָ֑ם   וַיַּגֵּ֥ד מֹשֶׁ֛ה",
+      "kjvText": "with thee, and believe thee for ever. And Moses",
+      "highlightedWord": "thee for ever."
+    },
+    {
+      "reference": "Exodus 21:6",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 6,
+      "hebrewText": "בַּמַּרְצֵ֔עַ וַעֲבָד֖וֹ  לְעֹלָֽם׃   ס",
+      "kjvText": "and he shall serve him for ever.",
+      "highlightedWord": "him for ever."
+    },
+    {
+      "reference": "Exodus 27:21",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 21,
+      "hebrewText": "יְהוָ֑ה חֻקַּ֤ת  עוֹלָם֙   לְדֹ֣רֹתָ֔ם מֵאֵ֖ת",
+      "kjvText": "[it shall be] a statute for ever unto their generations",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Exodus 28:43",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 43,
+      "hebrewText": "וָמֵ֑תוּ חֻקַּ֥ת  עוֹלָ֛ם   ל֖וֹ וּלְזַרְע֥וֹ",
+      "kjvText": "[it shall be] a statute for ever unto him and his seed",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Exodus 29:9",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 9,
+      "hebrewText": "כְּהֻנָּ֖ה לְחֻקַּ֣ת  עוֹלָ֑ם   וּמִלֵּאתָ֥ יַֽד־",
+      "kjvText": "on them: and the priest's office shall be theirs for a perpetual statute:",
+      "highlightedWord": "shall be theirs for a perpetual"
+    },
+    {
+      "reference": "Exodus 29:28",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 28,
+      "hebrewText": "וּלְבָנָ֜יו לְחָק־  עוֹלָ֗ם   מֵאֵת֙ בְּנֵ֣י",
+      "kjvText": "by a statute for ever from the children",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Exodus 30:21",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 21,
+      "hebrewText": "לָהֶ֧ם חָק־  עוֹלָ֛ם   ל֥וֹ וּלְזַרְע֖וֹ",
+      "kjvText": "not: and it shall be a statute for ever to them, [even] to him and to his seed",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Exodus 31:16",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 16,
+      "hebrewText": "לְדֹרֹתָ֖ם בְּרִ֥ית  עוֹלָֽם׃",
+      "kjvText": "throughout their generations, [for] a perpetual covenant.",
+      "highlightedWord": "[for] a perpetual"
+    },
+    {
+      "reference": "Exodus 31:17",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 17,
+      "hebrewText": "א֥וֹת הִ֖וא  לְעֹלָ֑ם   כִּי־ שֵׁ֣שֶׁת",
+      "kjvText": "of Israel for ever: for [in] six",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Exodus 32:13",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 13,
+      "hebrewText": "לְזַרְעֲכֶ֔ם וְנָחֲל֖וּ  לְעֹלָֽם׃",
+      "kjvText": "and they shall inherit [it] for ever.",
+      "highlightedWord": "[it] for ever."
+    },
+    {
+      "reference": "Exodus 40:15",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 15,
+      "hebrewText": "מָשְׁחָתָ֛ם לִכְהֻנַּ֥ת  עוֹלָ֖ם   לְדֹרֹתָֽם׃",
+      "kjvText": "for their anointing shall surely be an everlasting priesthood",
+      "highlightedWord": "shall surely be an everlasting"
+    },
+    {
+      "reference": "Leviticus 3:17",
+      "book": "Leviticus",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "חֻקַּ֤ת  עוֹלָם֙   לְדֹרֹ֣תֵיכֶ֔ם בְּכֹ֖ל",
+      "kjvText": "[It shall be] a perpetual statute",
+      "highlightedWord": "[It shall be] a perpetual"
+    },
+    {
+      "reference": "Leviticus 6:18",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 18,
+      "hebrewText": "יֹֽאכֲלֶ֔נָּה חָק־  עוֹלָם֙   לְדֹרֹ֣תֵיכֶ֔ם מֵאִשֵּׁ֖י",
+      "kjvText": "of it. [It shall be] a statute for ever in your generations",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Leviticus 6:22",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 22,
+      "hebrewText": "אֹתָ֑הּ חָק־  עוֹלָ֕ם   לַיהוָ֖ה כָּלִ֥יל",
+      "kjvText": "it: [it is] a statute for ever unto the LORD;",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Leviticus 7:34",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 34,
+      "hebrewText": "וּלְבָנָיו֙ לְחָק־  עוֹלָ֔ם   מֵאֵ֖ת בְּנֵ֥י",
+      "kjvText": "by a statute for ever from among the children",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Leviticus 7:36",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 36,
+      "hebrewText": "יִשְׂרָאֵ֑ל חֻקַּ֥ת  עוֹלָ֖ם   לְדֹרֹתָֽם׃",
+      "kjvText": "them, [by] a statute for ever throughout their generations.",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Leviticus 10:9",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "תָמֻ֑תוּ חֻקַּ֥ת  עוֹלָ֖ם   לְדֹרֹתֵיכֶֽם׃",
+      "kjvText": "[it shall be] a statute for ever throughout your generations:",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Leviticus 10:15",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "אִתְּךָ֙ לְחָק־  עוֹלָ֔ם   כַּאֲשֶׁ֖ר צִוָּ֥ה",
+      "kjvText": "with thee, by a statute for ever; as the LORD",
+      "highlightedWord": "for ever;"
+    },
+    {
+      "reference": "Leviticus 16:29",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 29,
+      "hebrewText": "לָכֶ֖ם לְחֻקַּ֣ת  עוֹלָ֑ם   בַּחֹ֣דֶשׁ הַ֠שְּׁבִיעִי",
+      "kjvText": "And [this] shall be a statute for ever unto you: [that] in the seventh",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Leviticus 16:31",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 31,
+      "hebrewText": "נַפְשֹׁתֵיכֶ֑ם חֻקַּ֖ת  עוֹלָֽם׃",
+      "kjvText": "your souls, by a statute for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "Leviticus 16:34",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 34,
+      "hebrewText": "לָכֶ֜ם לְחֻקַּ֣ת  עוֹלָ֗ם   לְכַפֵּ֞ר עַל־",
+      "kjvText": "And this shall be an everlasting statute",
+      "highlightedWord": "And this shall be an everlasting"
+    },
+    {
+      "reference": "Leviticus 17:7",
+      "book": "Leviticus",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "אַחֲרֵיהֶ֑ם חֻקַּ֥ת  עוֹלָ֛ם   תִּֽהְיֶה־ זֹּ֥את",
+      "kjvText": "This shall be a statute for ever unto them throughout their generations.",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Leviticus 23:14",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 14,
+      "hebrewText": "אֱלֹהֵיכֶ֑ם חֻקַּ֤ת  עוֹלָם֙   לְדֹרֹ֣תֵיכֶ֔ם בְּכֹ֖ל",
+      "kjvText": "[it shall be] a statute for ever throughout your generations",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Leviticus 23:21",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 21,
+      "hebrewText": "תַעֲשׂ֑וּ חֻקַּ֥ת  עוֹלָ֛ם   בְּכָל־ מוֹשְׁבֹ֥תֵיכֶ֖ם",
+      "kjvText": "[therein: it shall be] a statute for ever in all your dwellings",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Leviticus 23:31",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 31,
+      "hebrewText": "תַעֲשׂ֑וּ חֻקַּ֤ת  עוֹלָם֙   לְדֹרֹ֣תֵיכֶ֔ם בְּכֹ֖ל",
+      "kjvText": "[it shall be] a statute for ever throughout your generations",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Leviticus 23:41",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 41,
+      "hebrewText": "בַּשָּׁנָ֑ה חֻקַּ֤ת  עוֹלָם֙   לְדֹרֹ֣תֵיכֶ֔ם בַּחֹ֥דֶשׁ",
+      "kjvText": "[It shall be] a statute for ever in your generations:",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Leviticus 24:3",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 3,
+      "hebrewText": "תָּמִ֑יד חֻקַּ֥ת  עוֹלָ֖ם   לְדֹרֹֽתֵיכֶֽם׃",
+      "kjvText": "[it shall be] a statute for ever in your generations.",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Leviticus 24:8",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 8,
+      "hebrewText": "יִשְׂרָאֵ֖ל בְּרִ֥ית  עוֹלָֽם׃",
+      "kjvText": "of Israel by an everlasting covenant.",
+      "highlightedWord": "by an everlasting"
+    },
+    {
+      "reference": "Leviticus 24:9",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 9,
+      "hebrewText": "יְהוָ֖ה חָק־  עוֹלָֽם׃   ס",
+      "kjvText": "made by fire by a perpetual statute.",
+      "highlightedWord": "by a perpetual"
+    },
+    {
+      "reference": "Leviticus 25:32",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 32,
+      "hebrewText": "אֲחֻזָּתָ֑ם גְּאֻלַּ֥ת  עוֹלָ֖ם   תִּהְיֶ֥ה לַלְוִיִּֽם׃",
+      "kjvText": "may the Levites redeem at any time.",
+      "highlightedWord": "at any time."
+    },
+    {
+      "reference": "Leviticus 25:34",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 34,
+      "hebrewText": "כִּֽי־ אֲחֻזַּ֥ת  עוֹלָ֛ם   ה֖וּא לָהֶֽם׃",
+      "kjvText": "may not be sold; for it [is] their perpetual possession.",
+      "highlightedWord": "for it [is] their perpetual"
+    },
+    {
+      "reference": "Leviticus 25:46",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 46,
+      "hebrewText": "לָרֶ֣שֶׁת אֲחֻזָּ֔ה  לְעֹלָ֖ם   בָּהֶ֣ם תַּעֲבֹ֑דוּ",
+      "kjvText": "they shall be your bondmen for ever: but over your brethren",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Numbers 10:8",
+      "book": "Numbers",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "לָכֶ֛ם לְחֻקַּ֥ת  עוֹלָ֖ם   לְדֹרֹתֵיכֶֽם׃",
+      "kjvText": "and they shall be to you for an ordinance for ever throughout your generations.",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Numbers 15:15",
+      "book": "Numbers",
+      "chapter": 15,
+      "verse": 15,
+      "hebrewText": "הַגָּ֑ר חֻקַּ֤ת  עוֹלָם֙   לְדֹרֹ֣תֵיכֶ֔ם כָּכֶ֛ם",
+      "kjvText": "[with you], an ordinance for ever in your generations:",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Numbers 18:8",
+      "book": "Numbers",
+      "chapter": 18,
+      "verse": 8,
+      "hebrewText": "וּלְבָנֶ֖יךָ לְחָק־  עוֹלָֽם׃",
+      "kjvText": "by an ordinance for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "Numbers 18:11",
+      "book": "Numbers",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "אִתְּךָ֖ לְחָק־  עוֹלָ֑ם   כָּל־ טָה֥וֹר",
+      "kjvText": "with thee, by a statute for ever: every one that is clean",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Numbers 18:19",
+      "book": "Numbers",
+      "chapter": 18,
+      "verse": 19,
+      "hebrewText": "אִתְּךָ֖ לְחָק־  עוֹלָ֑ם   בְּרִית֩ מֶ֨לַח",
+      "kjvText": "with thee, by a statute for ever: it [is] a covenant",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Numbers 18:19",
+      "book": "Numbers",
+      "chapter": 18,
+      "verse": 19,
+      "hebrewText": "בְּרִית֩ מֶ֨לַח  עוֹלָ֥ם   הִוא֙ לִפְנֵ֣י",
+      "kjvText": "of salt for ever before",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Numbers 18:23",
+      "book": "Numbers",
+      "chapter": 18,
+      "verse": 23,
+      "hebrewText": "עֲוֹנָ֑ם חֻקַּ֤ת  עוֹלָם֙   לְדֹרֹ֣תֵיכֶ֔ם וּבְתוֹךְ֙",
+      "kjvText": "[it shall be] a statute for ever throughout your generations,",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Numbers 19:10",
+      "book": "Numbers",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "בְּתוֹכָ֖ם לְחֻקַּ֥ת  עוֹלָֽם׃",
+      "kjvText": "among them, for a statute for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "Numbers 19:21",
+      "book": "Numbers",
+      "chapter": 19,
+      "verse": 21,
+      "hebrewText": "לָּהֶ֖ם לְחֻקַּ֣ת  עוֹלָ֑ם   וּמַזֵּ֤ה מֵֽי־",
+      "kjvText": "And it shall be a perpetual statute",
+      "highlightedWord": "And it shall be a perpetual"
+    },
+    {
+      "reference": "Numbers 25:13",
+      "book": "Numbers",
+      "chapter": 25,
+      "verse": 13,
+      "hebrewText": "בְּרִ֖ית כְּהֻנַּ֣ת  עוֹלָ֑ם   תַּ֗חַת אֲשֶׁ֤ר",
+      "kjvText": "him, [even] the covenant of an everlasting priesthood;",
+      "highlightedWord": "of an everlasting"
+    },
+    {
+      "reference": "Deuteronomy 5:29",
+      "book": "Deuteronomy",
+      "chapter": 5,
+      "verse": 29,
+      "hebrewText": "לָהֶ֛ם וְלִבְנֵיהֶ֖ם  לְעֹלָֽם׃",
+      "kjvText": "with them, and with their children for ever!",
+      "highlightedWord": "for ever!"
+    },
+    {
+      "reference": "Deuteronomy 12:28",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 28,
+      "hebrewText": "אַחֲרֶ֙יךָ֙ עַד־  עוֹלָ֔ם   כִּ֤י תַעֲשֶׂה֙",
+      "kjvText": "thee for ever, when thou doest",
+      "highlightedWord": "ever,"
+    },
+    {
+      "reference": "Deuteronomy 13:16",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "וְהָיְתָה֙ תֵּ֣ל  עוֹלָ֔ם   לֹ֥א תִבָּנֶ֖ה",
+      "kjvText": "and it shall be an heap for ever; it shall not be built again.",
+      "highlightedWord": "for ever;"
+    },
+    {
+      "reference": "Deuteronomy 15:17",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 17,
+      "hebrewText": "לְךָ֖ עֶ֣בֶד  עוֹלָ֑ם   וְאַ֥ף לַאֲמָתְךָ֖",
+      "kjvText": "and he shall be thy servant for ever. And also unto thy maidservant",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "Deuteronomy 23:3",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 3,
+      "hebrewText": "יְהוָ֖ה עַד־  עוֹלָֽם׃",
+      "kjvText": "of the LORD for ever:",
+      "highlightedWord": "ever:"
+    },
+    {
+      "reference": "Deuteronomy 23:6",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 6,
+      "hebrewText": "כָּל־ יָמֶ֖יךָ  לְעוֹלָֽם׃   ס",
+      "kjvText": "all thy days for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "Deuteronomy 28:46",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 46,
+      "hebrewText": "וּֽבְזַרְעֲךָ֖ עַד־  עוֹלָֽם׃",
+      "kjvText": "and upon thy seed for ever.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "Deuteronomy 29:29",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 29,
+      "hebrewText": "וּׅלְׅבָׅנֵׅ֙יׅנׅוּׅ֙ עַד־  עוֹלָ֔ם   לַעֲשׂ֕וֹת אֶת־",
+      "kjvText": "for ever, that [we] may do",
+      "highlightedWord": "ever,"
+    },
+    {
+      "reference": "Deuteronomy 32:7",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 7,
+      "hebrewText": "זְכֹר֙ יְמ֣וֹת  עוֹלָ֔ם   בִּ֖ינוּ שְׁנ֣וֹת",
+      "kjvText": "the days of old, consider",
+      "highlightedWord": "of old,"
+    },
+    {
+      "reference": "Deuteronomy 32:40",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 40,
+      "hebrewText": "חַ֥י אָנֹכִ֖י  לְעֹלָֽם׃",
+      "kjvText": "and say, I live for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "Deuteronomy 33:15",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 15,
+      "hebrewText": "וּמִמֶּ֖גֶד גִּבְע֥וֹת  עוֹלָֽם׃",
+      "kjvText": "and for the precious things of the lasting hills,",
+      "highlightedWord": "of the lasting"
+    },
+    {
+      "reference": "Deuteronomy 33:27",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 27,
+      "hebrewText": "וּמִתַּ֖חַת זְרֹעֹ֣ת  עוֹלָ֑ם   וַיְגָ֧רֶשׁ מִפָּנֶ֛יךָ",
+      "kjvText": "[is thy] refuge, and underneath [are] the everlasting arms:",
+      "highlightedWord": "and underneath [are] the everlasting"
+    },
+    {
+      "reference": "Joshua 4:7",
+      "book": "Joshua",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "יִשְׂרָאֵ֖ל עַד־  עוֹלָֽם׃",
+      "kjvText": "of Israel for ever.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "Joshua 8:28",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 28,
+      "hebrewText": "וַיְשִׂימֶ֤הָ תֵּל־  עוֹלָם֙   שְׁמָמָ֔ה עַ֖ד",
+      "kjvText": "it an heap for ever, [even] a desolation",
+      "highlightedWord": "for ever,"
+    },
+    {
+      "reference": "Joshua 14:9",
+      "book": "Joshua",
+      "chapter": 14,
+      "verse": 9,
+      "hebrewText": "וּלְבָנֶ֖יךָ עַד־  עוֹלָ֑ם   כִּ֣י מִלֵּ֔אתָ",
+      "kjvText": "for ever, because thou hast wholly",
+      "highlightedWord": "ever,"
+    },
+    {
+      "reference": "Joshua 24:2",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 2,
+      "hebrewText": "יָשְׁב֤וּ אֲבֽוֹתֵיכֶם֙  מֵֽעוֹלָ֔ם   תֶּ֛רַח אֲבִ֥י",
+      "kjvText": "of the flood in old time, [even] Terah,",
+      "highlightedWord": "in old time,"
+    },
+    {
+      "reference": "Judges 2:1",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "בְּרִיתִ֛י אִתְּכֶ֖ם  לְעוֹלָֽם׃",
+      "kjvText": "and I said, I will never break",
+      "highlightedWord": "I will never"
+    },
+    {
+      "reference": "1 Samuel 1:22",
+      "book": "1 Samuel",
+      "chapter": 1,
+      "verse": 22,
+      "hebrewText": "שָׁ֖ם עַד־  עוֹלָֽם׃",
+      "kjvText": "and there abide for ever.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "1 Samuel 2:30",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 30,
+      "hebrewText": "לְפָנַ֖י עַד־  עוֹלָ֑ם   וְעַתָּ֤ה נְאֻם־",
+      "kjvText": "me for ever: but now the LORD",
+      "highlightedWord": "ever:"
+    },
+    {
+      "reference": "1 Samuel 3:13",
+      "book": "1 Samuel",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "בֵּית֖וֹ עַד־  עוֹלָ֑ם   בַּעֲוֹ֣ן אֲשֶׁר־",
+      "kjvText": "for ever for the iniquity",
+      "highlightedWord": "ever"
+    },
+    {
+      "reference": "1 Samuel 3:14",
+      "book": "1 Samuel",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "וּבְמִנְחָ֖ה עַד־  עוֹלָֽם׃",
+      "kjvText": "nor offering for ever.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "1 Samuel 13:13",
+      "book": "1 Samuel",
+      "chapter": 13,
+      "verse": 13,
+      "hebrewText": "יִשְׂרָאֵ֖ל עַד־  עוֹלָֽם׃",
+      "kjvText": "upon Israel for ever.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "1 Samuel 20:15",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 15,
+      "hebrewText": "בֵּיתִ֖י עַד־  עוֹלָ֑ם   וְלֹ֗א בְּהַכְרִ֤ת",
+      "kjvText": "for ever: no, not when the LORD",
+      "highlightedWord": "ever:"
+    },
+    {
+      "reference": "1 Samuel 20:23",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 23,
+      "hebrewText": "וּבֵינְךָ֖ עַד־  עוֹלָֽם׃   ס",
+      "kjvText": "[be] between thee and me for ever.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "1 Samuel 20:42",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 42,
+      "hebrewText": "זַרְעֲךָ֖ עַד־  עוֹלָֽם׃   פ",
+      "kjvText": "for ever. And he arose",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "1 Samuel 27:8",
+      "book": "1 Samuel",
+      "chapter": 27,
+      "verse": 8,
+      "hebrewText": "הָאָ֙רֶץ֙ אֲשֶׁ֣ר  מֵֽעוֹלָ֔ם   בּוֹאֲךָ֥ שׁ֖וּרָה",
+      "kjvText": "for those [nations were] of old the inhabitants",
+      "highlightedWord": "[nations were] of old"
+    },
+    {
+      "reference": "1 Samuel 27:12",
+      "book": "1 Samuel",
+      "chapter": 27,
+      "verse": 12,
+      "hebrewText": "לִ֖י לְעֶ֥בֶד  עוֹלָֽם׃   פ",
+      "kjvText": "him; therefore he shall be my servant for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "2 Samuel 3:28",
+      "book": "2 Samuel",
+      "chapter": 3,
+      "verse": 28,
+      "hebrewText": "יְהוָ֖ה עַד־  עוֹלָ֑ם   מִדְּמֵ֖י אַבְנֵ֥ר",
+      "kjvText": "for ever from the blood",
+      "highlightedWord": "ever"
+    },
+    {
+      "reference": "2 Samuel 7:13",
+      "book": "2 Samuel",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "מַמְלַכְתּ֖וֹ עַד־  עוֹלָֽם׃",
+      "kjvText": "of his kingdom for ever.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "2 Samuel 7:16",
+      "book": "2 Samuel",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "וּמַֽמְלַכְתְּךָ֛ עַד־  עוֹלָ֖ם   לְפָנֶ֑יךָ כִּֽסְאֲךָ֔",
+      "kjvText": "for ever before",
+      "highlightedWord": "ever"
+    },
+    {
+      "reference": "2 Samuel 7:16",
+      "book": "2 Samuel",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "נָכ֖וֹן עַד־  עוֹלָֽם׃",
+      "kjvText": "shall be established for ever.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "2 Samuel 7:24",
+      "book": "2 Samuel",
+      "chapter": 7,
+      "verse": 24,
+      "hebrewText": "לְעָ֖ם עַד־  עוֹלָ֑ם   וְאַתָּ֣ה יְהוָ֔ה",
+      "kjvText": "unto thee for ever: and thou, LORD,",
+      "highlightedWord": "ever:"
+    },
+    {
+      "reference": "2 Samuel 7:25",
+      "book": "2 Samuel",
+      "chapter": 7,
+      "verse": 25,
+      "hebrewText": "הָקֵ֖ם עַד־  עוֹלָ֑ם   וַעֲשֵׂ֖ה כַּאֲשֶׁ֥ר",
+      "kjvText": "[it] for ever, and do",
+      "highlightedWord": "ever,"
+    },
+    {
+      "reference": "2 Samuel 7:26",
+      "book": "2 Samuel",
+      "chapter": 7,
+      "verse": 26,
+      "hebrewText": "שִׁמְךָ֤ עַד־  עוֹלָם֙   לֵאמֹ֔ר יְהוָ֣ה",
+      "kjvText": "for ever, saying,",
+      "highlightedWord": "ever,"
+    },
+    {
+      "reference": "2 Samuel 7:29",
+      "book": "2 Samuel",
+      "chapter": 7,
+      "verse": 29,
+      "hebrewText": "עַבְדְּךָ֔ לִהְי֥וֹת  לְעוֹלָ֖ם   לְפָנֶ֑יךָ כִּֽי־",
+      "kjvText": "of thy servant, that it may continue for ever before",
+      "highlightedWord": "that it may continue for ever"
+    },
+    {
+      "reference": "2 Samuel 7:29",
+      "book": "2 Samuel",
+      "chapter": 7,
+      "verse": 29,
+      "hebrewText": "בֵּֽית־ עַבְדְּךָ֖  לְעוֹלָֽם׃   פ",
+      "kjvText": "of thy servant be blessed for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "2 Samuel 12:10",
+      "book": "2 Samuel",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "מִבֵּיתְךָ֖ עַד־  עוֹלָ֑ם   עֵ֚קֶב כִּ֣י",
+      "kjvText": "and to his seed for evermore.",
+      "highlightedWord": "evermore."
+    },
+    {
+      "reference": "2 Samuel 22:51",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 51,
+      "hebrewText": "וּלְזַרְע֖וֹ עַד־  עוֹלָֽם׃   פ",
+      "kjvText": "and to his seed for evermore.",
+      "highlightedWord": "evermore."
+    },
+    {
+      "reference": "2 Samuel 23:5",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 5,
+      "hebrewText": "כִּי֩ בְרִ֨ית  עוֹלָ֜ם   שָׂ֣ם לִ֗י",
+      "kjvText": "yet he hath made with me an everlasting covenant,",
+      "highlightedWord": "with me an everlasting"
+    },
+    {
+      "reference": "1 Kings 1:31",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 31,
+      "hebrewText": "הַמֶּ֥לֶךְ דָּוִ֖ד  לְעֹלָֽם׃   פ",
+      "kjvText": "David live for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "1 Kings 2:33",
+      "book": "1 Kings",
+      "chapter": 2,
+      "verse": 33,
+      "hebrewText": "וּבְרֹ֥אשׁ זַרְע֖וֹ  לְעֹלָ֑ם   וּלְדָוִ֡ד וּ֠לְזַרְעוֹ",
+      "kjvText": "of his seed for ever: but upon David,",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "1 Kings 2:33",
+      "book": "1 Kings",
+      "chapter": 2,
+      "verse": 33,
+      "hebrewText": "שָׁל֛וֹם עַד־  עוֹלָ֖ם   מֵעִ֥ם יְהוָֽה׃",
+      "kjvText": "for ever from the LORD.",
+      "highlightedWord": "ever"
+    },
+    {
+      "reference": "1 Kings 2:45",
+      "book": "1 Kings",
+      "chapter": 2,
+      "verse": 45,
+      "hebrewText": "יְהוָ֖ה עַד־  עוֹלָֽם׃",
+      "kjvText": "the LORD for ever.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "1 Kings 8:13",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "מָכ֥וֹן לְשִׁבְתְּךָ֖  עוֹלָמִֽים׃",
+      "kjvText": "for thee to abide in for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "1 Kings 9:3",
+      "book": "1 Kings",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "שָׁ֖ם עַד־  עוֹלָ֑ם   וְהָי֨וּ עֵינַ֧י",
+      "kjvText": "there for ever; and mine eyes",
+      "highlightedWord": "ever;"
+    },
+    {
+      "reference": "1 Kings 9:5",
+      "book": "1 Kings",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "עַל־ יִשְׂרָאֵ֖ל  לְעֹלָ֑ם   כַּאֲשֶׁ֣ר דִּבַּ֗רְתִּי",
+      "kjvText": "upon Israel for ever, as I promised",
+      "highlightedWord": "for ever,"
+    },
+    {
+      "reference": "1 Kings 10:9",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "אֶת־ יִשְׂרָאֵל֙  לְעֹלָ֔ם   וַיְשִֽׂימְךָ֣ לְמֶ֔לֶךְ",
+      "kjvText": "Israel for ever, therefore made",
+      "highlightedWord": "for ever,"
+    },
+    {
+      "reference": "2 Kings 5:27",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 27,
+      "hebrewText": "בְּךָ֔ וּֽבְזַרְעֲךָ  לְעוֹלָ֑ם   וַיֵּצֵ֥א מִלְּפָנָ֖יו",
+      "kjvText": "unto thee, and unto thy seed for ever. And he went out",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "2 Kings 21:7",
+      "book": "2 Kings",
+      "chapter": 21,
+      "verse": 7,
+      "hebrewText": "אֶת־ שְׁמִ֖י  לְעוֹלָֽם׃",
+      "kjvText": "will I put my name for ever:",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "1 Chronicles 15:2",
+      "book": "1 Chronicles",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "וּֽלְשָׁרְת֖וֹ עַד־  עוֹלָֽם׃   ס",
+      "kjvText": "and to minister unto him for ever.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "1 Chronicles 16:15",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 15,
+      "hebrewText": "זִכְר֤וּ  לְעוֹלָם֙   בְּרִית֔וֹ דָּבָ֥ר",
+      "kjvText": "Be ye mindful always of his covenant;",
+      "highlightedWord": "always"
+    },
+    {
+      "reference": "1 Chronicles 16:17",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 17,
+      "hebrewText": "לְיִשְׂרָאֵ֖ל בְּרִ֥ית  עוֹלָֽם׃",
+      "kjvText": "[and] to Israel [for] an everlasting covenant,",
+      "highlightedWord": "[for] an everlasting"
+    },
+    {
+      "reference": "1 Chronicles 16:34",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 34,
+      "hebrewText": "ט֔וֹב כִּ֥י  לְעוֹלָ֖ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "1 Chronicles 16:36",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 36,
+      "hebrewText": "יִשְׂרָאֵ֔ל מִן־  הָעוֹלָ֖ם   וְעַ֣ד הָעֹלָ֑ם",
+      "kjvText": "of Israel for ever and ever.",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "1 Chronicles 16:36",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 36,
+      "hebrewText": "הָעוֹלָ֖ם וְעַ֣ד  הָעֹלָ֑ם   וַיֹּאמְר֤וּ כָל־",
+      "kjvText": "for ever and ever. And all the people",
+      "highlightedWord": "and ever."
+    },
+    {
+      "reference": "1 Chronicles 16:41",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 41,
+      "hebrewText": "לַֽיהוָ֔ה כִּ֥י  לְעוֹלָ֖ם   חַסְדּֽוֹ׃",
+      "kjvText": "because his mercy [endureth] for ever;",
+      "highlightedWord": "[endureth] for ever;"
+    },
+    {
+      "reference": "1 Chronicles 17:12",
+      "book": "1 Chronicles",
+      "chapter": 17,
+      "verse": 12,
+      "hebrewText": "כִּסְא֖וֹ עַד־  עוֹלָֽם׃",
+      "kjvText": "his throne for ever.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "1 Chronicles 17:14",
+      "book": "1 Chronicles",
+      "chapter": 17,
+      "verse": 14,
+      "hebrewText": "וּבְמַלְכוּתִ֖י עַד־  הָעוֹלָ֑ם   וְכִסְא֕וֹ יִהְיֶ֥ה",
+      "kjvText": "and in my kingdom for ever: and his throne",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "1 Chronicles 17:14",
+      "book": "1 Chronicles",
+      "chapter": 17,
+      "verse": 14,
+      "hebrewText": "נָכ֖וֹן עַד־  עוֹלָֽם׃",
+      "kjvText": "shall be established for evermore.",
+      "highlightedWord": "evermore."
+    },
+    {
+      "reference": "1 Chronicles 17:22",
+      "book": "1 Chronicles",
+      "chapter": 17,
+      "verse": 22,
+      "hebrewText": "לְעָ֖ם עַד־  עוֹלָ֑ם   וְאַתָּ֣ה יְהוָ֔ה",
+      "kjvText": "for ever; and thou, LORD,",
+      "highlightedWord": "ever;"
+    },
+    {
+      "reference": "1 Chronicles 17:23",
+      "book": "1 Chronicles",
+      "chapter": 17,
+      "verse": 23,
+      "hebrewText": "יֵאָמֵ֖ן עַד־  עוֹלָ֑ם   וַעֲשֵׂ֖ה כַּאֲשֶׁ֥ר",
+      "kjvText": "for ever, and do",
+      "highlightedWord": "ever,"
+    },
+    {
+      "reference": "1 Chronicles 17:24",
+      "book": "1 Chronicles",
+      "chapter": 17,
+      "verse": 24,
+      "hebrewText": "שִׁמְךָ֤ עַד־  עוֹלָם֙   לֵאמֹ֔ר יְהוָ֤ה",
+      "kjvText": "for ever, saying,",
+      "highlightedWord": "ever,"
+    },
+    {
+      "reference": "1 Chronicles 17:27",
+      "book": "1 Chronicles",
+      "chapter": 17,
+      "verse": 27,
+      "hebrewText": "עַבְדְּךָ֔ לִהְי֥וֹת  לְעוֹלָ֖ם   לְפָנֶ֑יךָ כִּֽי־",
+      "kjvText": "that it may be before thee for ever: for thou blessest,",
+      "highlightedWord": "thee for ever:"
+    },
+    {
+      "reference": "1 Chronicles 17:27",
+      "book": "1 Chronicles",
+      "chapter": 17,
+      "verse": 27,
+      "hebrewText": "בֵּרַ֔כְתָּ וּמְבֹרָ֖ךְ  לְעוֹלָֽם׃   פ",
+      "kjvText": "and [it shall be] blessed for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "1 Chronicles 22:10",
+      "book": "1 Chronicles",
+      "chapter": 22,
+      "verse": 10,
+      "hebrewText": "יִשְׂרָאֵ֖ל עַד־  עוֹלָֽם׃",
+      "kjvText": "over Israel for ever.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "1 Chronicles 23:13",
+      "book": "1 Chronicles",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "וּבָנָיו֙ עַד־  עוֹלָ֔ם   לְהַקְטִיר֩ לִפְנֵ֨י",
+      "kjvText": "for ever, to burn incense",
+      "highlightedWord": "ever,"
+    },
+    {
+      "reference": "1 Chronicles 23:13",
+      "book": "1 Chronicles",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "בִּשְׁמ֖וֹ עַד־  עוֹלָֽם׃",
+      "kjvText": "in his name for ever.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "1 Chronicles 23:25",
+      "book": "1 Chronicles",
+      "chapter": 23,
+      "verse": 25,
+      "hebrewText": "בִּירוּשָׁלִַ֖ם עַד־  לְעוֹלָֽם׃",
+      "kjvText": "in Jerusalem for ever:",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "1 Chronicles 28:4",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 4,
+      "hebrewText": "עַל־ יִשְׂרָאֵל֙  לְעוֹלָ֔ם   כִּ֤י בִֽיהוּדָה֙",
+      "kjvText": "over Israel for ever: for he hath chosen",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "1 Chronicles 28:7",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 7,
+      "hebrewText": "מַלְכוּת֖וֹ עַד־  לְעוֹלָ֑ם   אִם־ יֶחֱזַ֗ק",
+      "kjvText": "his kingdom for ever, if he be constant",
+      "highlightedWord": "for ever,"
+    },
+    {
+      "reference": "1 Chronicles 28:8",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 8,
+      "hebrewText": "אַחֲרֵיכֶ֖ם עַד־  עוֹלָֽם׃   פ",
+      "kjvText": "after you for ever.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "1 Chronicles 29:10",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 10,
+      "hebrewText": "יִשְׂרָאֵ֣ל אָבִ֔ינוּ  מֵעוֹלָ֖ם   וְעַד־ עוֹלָֽם׃",
+      "kjvText": "our father, for ever and ever.",
+      "highlightedWord": "ever"
+    },
+    {
+      "reference": "1 Chronicles 29:10",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 10,
+      "hebrewText": "מֵעוֹלָ֖ם וְעַד־  עוֹלָֽם׃",
+      "kjvText": "for ever and ever.",
+      "highlightedWord": "and ever."
+    },
+    {
+      "reference": "1 Chronicles 29:18",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 18,
+      "hebrewText": "שֳׁמְרָה־ זֹּ֣את  לְעוֹלָ֔ם   לְיֵ֥צֶר מַחְשְׁב֖וֹת",
+      "kjvText": "keep this for ever in the imagination",
+      "highlightedWord": "this for ever"
+    },
+    {
+      "reference": "2 Chronicles 2:4",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "יְהוָ֣ה אֱלֹהֵ֑ינוּ  לְעוֹלָ֖ם   זֹ֥את עַל־",
+      "kjvText": "our God. This [is an ordinance] for ever to Israel.",
+      "highlightedWord": "This [is an ordinance] for ever"
+    },
+    {
+      "reference": "2 Chronicles 5:13",
+      "book": "2 Chronicles",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "ט֔וֹב כִּ֥י  לְעוֹלָ֖ם   חַסְדּ֑וֹ וְהַבַּ֛יִת",
+      "kjvText": "for his mercy [endureth] for ever: that [then] the house",
+      "highlightedWord": "[endureth] for ever:"
+    },
+    {
+      "reference": "2 Chronicles 6:2",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "וּמָכ֥וֹן לְשִׁבְתְּךָ֖  עוֹלָמִֽים׃",
+      "kjvText": "for thy dwelling for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "2 Chronicles 7:3",
+      "book": "2 Chronicles",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "ט֔וֹב כִּ֥י  לְעוֹלָ֖ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "2 Chronicles 7:6",
+      "book": "2 Chronicles",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "לַיהוָה֙ כִּֽי־  לְעוֹלָ֣ם   חַסְדּ֔וֹ בְּהַלֵּ֥ל",
+      "kjvText": "because his mercy [endureth] for ever, when David",
+      "highlightedWord": "[endureth] for ever,"
+    },
+    {
+      "reference": "2 Chronicles 7:16",
+      "book": "2 Chronicles",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "שָׁ֖ם עַד־  עוֹלָ֑ם   וְהָי֨וּ עֵינַ֧י",
+      "kjvText": "may be there for ever: and mine eyes",
+      "highlightedWord": "ever:"
+    },
+    {
+      "reference": "2 Chronicles 9:8",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "יִשְׂרָאֵל֙ לְהַעֲמִיד֣וֹ  לְעוֹלָ֔ם   וַיִּתֶּנְךָ֤ עֲלֵיהֶם֙",
+      "kjvText": "to establish them for ever, therefore made",
+      "highlightedWord": "them for ever,"
+    },
+    {
+      "reference": "2 Chronicles 13:5",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "עַל־ יִשְׂרָאֵ֖ל  לְעוֹלָ֑ם   ל֥וֹ וּלְבָנָ֖יו",
+      "kjvText": "to David for ever, [even] to him and to his sons",
+      "highlightedWord": "for ever,"
+    },
+    {
+      "reference": "2 Chronicles 20:7",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 7,
+      "hebrewText": "אַבְרָהָ֥ם אֹֽהַבְךָ֖  לְעוֹלָֽם׃",
+      "kjvText": "of Abraham thy friend for ever?",
+      "highlightedWord": "for ever?"
+    },
+    {
+      "reference": "2 Chronicles 20:21",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 21,
+      "hebrewText": "לַיהוָ֔ה כִּ֥י  לְעוֹלָ֖ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "2 Chronicles 30:8",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 8,
+      "hebrewText": "אֲשֶׁ֣ר הִקְדִּ֣ישׁ  לְעוֹלָ֔ם   וְעִבְדוּ֙ אֶת־",
+      "kjvText": "which he hath sanctified for ever: and serve",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "2 Chronicles 33:4",
+      "book": "2 Chronicles",
+      "chapter": 33,
+      "verse": 4,
+      "hebrewText": "יִֽהְיֶה־ שְּׁמִ֖י  לְעוֹלָֽם׃",
+      "kjvText": "shall my name be for ever.",
+      "highlightedWord": "be for ever."
+    },
+    {
+      "reference": "Ezra 3:11",
+      "book": "Ezra",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "ט֔וֹב כִּֽי־  לְעוֹלָ֥ם   חַסְדּ֖וֹ עַל־",
+      "kjvText": "for his mercy [endureth] for ever toward Israel.",
+      "highlightedWord": "[endureth] for ever"
+    },
+    {
+      "reference": "Ezra 9:12",
+      "book": "Ezra",
+      "chapter": 9,
+      "verse": 12,
+      "hebrewText": "וְטוֹבָתָ֖ם עַד־  עוֹלָ֑ם   לְמַ֣עַן תֶּחֶזְק֗וּ",
+      "kjvText": "for ever: that ye may be strong,",
+      "highlightedWord": "ever:"
+    },
+    {
+      "reference": "Ezra 9:12",
+      "book": "Ezra",
+      "chapter": 9,
+      "verse": 12,
+      "hebrewText": "לִבְנֵיכֶ֖ם עַד־  עוֹלָֽם׃",
+      "kjvText": "to your children for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "Nehemiah 2:3",
+      "book": "Nehemiah",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "לַמֶּ֔לֶךְ הַמֶּ֖לֶךְ  לְעוֹלָ֣ם   יִחְיֶ֑ה מַדּ֜וּעַ",
+      "kjvText": "live for ever: why should not my countenance",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Nehemiah 9:5",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "אֱלֹֽהֵיכֶ֔ם מִן־  הָעוֹלָ֖ם   עַד־ הָעוֹלָ֑ם",
+      "kjvText": "your God for ever and ever:",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Nehemiah 9:5",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "הָעוֹלָ֖ם עַד־  הָעוֹלָ֑ם   וִיבָֽרְכוּ֙ שֵׁ֣ם",
+      "kjvText": "for ever and ever: and blessed",
+      "highlightedWord": "and ever:"
+    },
+    {
+      "reference": "Nehemiah 13:1",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 1,
+      "hebrewText": "הָאֱלֹהִ֖ים עַד־  עוֹלָֽם׃",
+      "kjvText": "of God for ever;",
+      "highlightedWord": "ever;"
+    },
+    {
+      "reference": "Job 7:16",
+      "book": "Job",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "מָ֭אַסְתִּי לֹא־  לְעֹלָ֣ם   אֶֽחְיֶ֑ה חֲדַ֥ל",
+      "kjvText": "[it]; I would not live alway: let me alone;",
+      "highlightedWord": "alway:"
+    },
+    {
+      "reference": "Job 22:15",
+      "book": "Job",
+      "chapter": 22,
+      "verse": 15,
+      "hebrewText": "הַאֹ֣רַח  עוֹלָ֣ם   תִּשְׁמֹ֑ר אֲשֶׁ֖ר",
+      "kjvText": "Hast thou marked the old way",
+      "highlightedWord": "the old"
+    },
+    {
+      "reference": "Job 41:4",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 4,
+      "hebrewText": "תִּ֝קָּחֶ֗נּוּ לְעֶ֣בֶד  עוֹלָֽם׃",
+      "kjvText": "him for a servant for ever?",
+      "highlightedWord": "for ever?"
+    },
+    {
+      "reference": "Psalm 5:11",
+      "book": "Psalm",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "ח֪וֹסֵי בָ֡ךְ  לְעוֹלָ֣ם   יְ֭רַנֵּנוּ וְתָסֵ֣ךְ",
+      "kjvText": "in thee rejoice: let them ever shout for joy,",
+      "highlightedWord": "let them ever"
+    },
+    {
+      "reference": "Psalm 9:5",
+      "book": "Psalm",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "שְׁמָ֥ם מָ֝חִ֗יתָ  לְעוֹלָ֥ם   וָעֶֽד׃",
+      "kjvText": "their name for ever and ever.",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Psalm 9:7",
+      "book": "Psalm",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "וַֽ֭יהוָה  לְעוֹלָ֣ם   יֵשֵׁ֑ב כּוֹנֵ֖ן",
+      "kjvText": "shall endure for ever: he hath prepared",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Psalm 10:16",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "יְהוָ֣ה מֶ֭לֶךְ  עוֹלָ֣ם   וָעֶ֑ד אָבְד֥וּ",
+      "kjvText": "[is] King for ever and ever:",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Psalm 12:7",
+      "book": "Psalm",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "הַדּ֖וֹר ז֣וּ  לְעוֹלָֽם׃",
+      "kjvText": "them from this generation for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "Psalm 15:5",
+      "book": "Psalm",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "לֹ֖א יִמּ֣וֹט  לְעוֹלָֽם׃",
+      "kjvText": "He that doeth these [things] shall never be moved.",
+      "highlightedWord": "these [things] shall never"
+    },
+    {
+      "reference": "Psalm 18:50",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 50,
+      "hebrewText": "וּלְזַרְע֗וֹ עַד־  עוֹלָֽם׃",
+      "kjvText": "and to his seed for evermore.",
+      "highlightedWord": "evermore."
+    },
+    {
+      "reference": "Psalm 21:4",
+      "book": "Psalm",
+      "chapter": 21,
+      "verse": 4,
+      "hebrewText": "אֹ֥רֶךְ יָ֝מִ֗ים  עוֹלָ֥ם   וָעֶֽד׃",
+      "kjvText": "of days for ever and ever.",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Psalm 24:7",
+      "book": "Psalm",
+      "chapter": 24,
+      "verse": 7,
+      "hebrewText": "וְֽ֭הִנָּשְׂאוּ פִּתְחֵ֣י  עוֹלָ֑ם   וְ֝יָב֗וֹא מֶ֣לֶךְ",
+      "kjvText": "and be ye lift up, ye everlasting doors;",
+      "highlightedWord": "ye everlasting"
+    },
+    {
+      "reference": "Psalm 24:9",
+      "book": "Psalm",
+      "chapter": 24,
+      "verse": 9,
+      "hebrewText": "וּ֭שְׂאוּ פִּתְחֵ֣י  עוֹלָ֑ם   וְ֝יָבֹא מֶ֣לֶךְ",
+      "kjvText": "even lift [them] up, ye everlasting doors;",
+      "highlightedWord": "ye everlasting"
+    },
+    {
+      "reference": "Psalm 25:6",
+      "book": "Psalm",
+      "chapter": 25,
+      "verse": 6,
+      "hebrewText": "וַחֲסָדֶ֑יךָ כִּ֖י  מֵעוֹלָ֣ם   הֵֽמָּה׃",
+      "kjvText": "and thy lovingkindnesses; for they [have been] ever of old.",
+      "highlightedWord": "for they [have been] ever of old."
+    },
+    {
+      "reference": "Psalm 28:9",
+      "book": "Psalm",
+      "chapter": 28,
+      "verse": 9,
+      "hebrewText": "וְ֝נַשְּׂאֵ֗ם עַד־  הָעוֹלָֽם׃",
+      "kjvText": "them also, and lift them up for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "Psalm 29:10",
+      "book": "Psalm",
+      "chapter": 29,
+      "verse": 10,
+      "hebrewText": "יְ֝הוָ֗ה מֶ֣לֶךְ  לְעוֹלָֽם׃",
+      "kjvText": "sitteth King for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "Psalm 30:6",
+      "book": "Psalm",
+      "chapter": 30,
+      "verse": 6,
+      "hebrewText": "בַּל־ אֶמּ֥וֹט  לְעוֹלָֽם׃",
+      "kjvText": "I said, I shall never be moved.",
+      "highlightedWord": "I shall never"
+    },
+    {
+      "reference": "Psalm 30:12",
+      "book": "Psalm",
+      "chapter": 30,
+      "verse": 12,
+      "hebrewText": "יְהוָ֥ה אֱ֝לֹהַ֗י  לְעוֹלָ֥ם   אוֹדֶֽךָּ׃",
+      "kjvText": "I will give thanks unto thee for ever.",
+      "highlightedWord": "unto thee for ever."
+    },
+    {
+      "reference": "Psalm 31:1",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 1,
+      "hebrewText": "אַל־ אֵב֣וֹשָׁה  לְעוֹלָ֑ם   בְּצִדְקָתְךָ֥ פַלְּטֵֽנִי׃",
+      "kjvText": "standeth for ever, the thoughts",
+      "highlightedWord": "for ever,"
+    },
+    {
+      "reference": "Psalm 33:11",
+      "book": "Psalm",
+      "chapter": 33,
+      "verse": 11,
+      "hebrewText": "עֲצַ֣ת יְ֭הוָה  לְעוֹלָ֣ם   תַּעֲמֹ֑ד מַחְשְׁב֥וֹת",
+      "kjvText": "standeth for ever, the thoughts",
+      "highlightedWord": "for ever,"
+    },
+    {
+      "reference": "Psalm 37:18",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 18,
+      "hebrewText": "תְמִימִ֑ם וְ֝נַחֲלָתָ֗ם  לְעוֹלָ֥ם   תִּהְיֶֽה׃",
+      "kjvText": "and their inheritance shall be for ever.",
+      "highlightedWord": "shall be for ever."
+    },
+    {
+      "reference": "Psalm 37:27",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 27,
+      "hebrewText": "ט֗וֹב וּשְׁכֹ֥ן  לְעוֹלָֽם׃",
+      "kjvText": "good; and dwell for evermore.",
+      "highlightedWord": "for evermore."
+    },
+    {
+      "reference": "Psalm 37:28",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 28,
+      "hebrewText": "אֶת־ חֲ֭סִידָיו  לְעוֹלָ֣ם   נִשְׁמָ֑רוּ וְזֶ֖רַע",
+      "kjvText": "they are preserved for ever: but the seed",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Psalm 41:12",
+      "book": "Psalm",
+      "chapter": 41,
+      "verse": 12,
+      "hebrewText": "וַתַּצִּיבֵ֖נִי לְפָנֶ֣יךָ  לְעוֹלָֽם׃",
+      "kjvText": "me before thy face for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "Psalm 41:13",
+      "book": "Psalm",
+      "chapter": 41,
+      "verse": 13,
+      "hebrewText": "אֱלֹ֘הֵ֤י יִשְׂרָאֵ֗ל  מֵֽ֭הָעוֹלָם   וְעַ֥ד הָעוֹלָ֗ם",
+      "kjvText": "of Israel from everlasting, and to everlasting.",
+      "highlightedWord": "from everlasting,"
+    },
+    {
+      "reference": "Psalm 41:13",
+      "book": "Psalm",
+      "chapter": 41,
+      "verse": 13,
+      "hebrewText": "מֵֽ֭הָעוֹלָם וְעַ֥ד  הָעוֹלָ֗ם   אָ֘מֵ֥ן ׀ וְאָמֵֽן׃",
+      "kjvText": "from everlasting, and to everlasting. Amen,",
+      "highlightedWord": "and to everlasting."
+    },
+    {
+      "reference": "Psalm 44:8",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 8,
+      "hebrewText": "הַיּ֑וֹם וְשִׁמְךָ֓ ׀  לְעוֹלָ֖ם   נוֹדֶ֣ה סֶֽלָה׃",
+      "kjvText": "thy name for ever. Selah.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "Psalm 45:2",
+      "book": "Psalm",
+      "chapter": 45,
+      "verse": 2,
+      "hebrewText": "בֵּֽרַכְךָ֖ אֱלֹהִ֣ים  לְעוֹלָֽם׃",
+      "kjvText": "hath blessed thee for ever.",
+      "highlightedWord": "thee for ever."
+    },
+    {
+      "reference": "Psalm 45:6",
+      "book": "Psalm",
+      "chapter": 45,
+      "verse": 6,
+      "hebrewText": "כִּסְאֲךָ֣ אֱ֭לֹהִים  עוֹלָ֣ם   וָעֶ֑ד שֵׁ֥בֶט",
+      "kjvText": "O God, [is] for ever and ever:",
+      "highlightedWord": "[is] for ever"
+    },
+    {
+      "reference": "Psalm 45:17",
+      "book": "Psalm",
+      "chapter": 45,
+      "verse": 17,
+      "hebrewText": "עַמִּ֥ים יְ֝הוֹדֻ֗ךָ  לְעֹלָ֥ם   וָעֶֽד׃",
+      "kjvText": "praise thee for ever and ever.",
+      "highlightedWord": "thee for ever"
+    },
+    {
+      "reference": "Psalm 48:8",
+      "book": "Psalm",
+      "chapter": 48,
+      "verse": 8,
+      "hebrewText": "יְכוֹנְנֶ֖הָ עַד־  עוֹלָ֣ם   סֶֽלָה׃",
+      "kjvText": "will establish it for ever. Selah.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "Psalm 48:14",
+      "book": "Psalm",
+      "chapter": 48,
+      "verse": 14,
+      "hebrewText": "אֱלֹהִ֣ים אֱ֭לֹהֵינוּ  עוֹלָ֣ם   וָעֶ֑ד ה֖וּא",
+      "kjvText": "[is] our God for ever and ever:",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Psalm 49:8",
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 8,
+      "hebrewText": "נַפְשָׁ֗ם וְחָדַ֥ל  לְעוֹלָֽם׃",
+      "kjvText": "and it ceaseth for ever:)",
+      "highlightedWord": "for ever:)"
+    },
+    {
+      "reference": "Psalm 49:11",
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 11,
+      "hebrewText": "קִרְבָּ֤ם בָּתֵּ֨ימוֹ ׀  לְֽעוֹלָ֗ם   מִ֭שְׁכְּנֹתָם לְדֹ֣ר",
+      "kjvText": "thought [is, that] their houses [shall continue] for ever, [and] their dwelling",
+      "highlightedWord": "[shall continue] for ever,"
+    },
+    {
+      "reference": "Psalm 52:8",
+      "book": "Psalm",
+      "chapter": 52,
+      "verse": 8,
+      "hebrewText": "בְחֶֽסֶד־ אֱ֝לֹהִ֗ים  עוֹלָ֥ם   וָעֶֽד׃",
+      "kjvText": "in the mercy of God for ever and ever.",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Psalm 52:9",
+      "book": "Psalm",
+      "chapter": 52,
+      "verse": 9,
+      "hebrewText": "אוֹדְךָ֣  לְ֭עוֹלָם   כִּ֣י עָשִׂ֑יתָ",
+      "kjvText": "I will praise thee for ever, because thou hast done",
+      "highlightedWord": "thee for ever,"
+    },
+    {
+      "reference": "Psalm 55:22",
+      "book": "Psalm",
+      "chapter": 55,
+      "verse": 22,
+      "hebrewText": "לֹא־ יִתֵּ֖ן  לְעוֹלָ֥ם   מ֗וֹט לַצַּדִּֽיק׃",
+      "kjvText": "and he shall sustain thee: he shall never suffer",
+      "highlightedWord": "thee: he shall never"
+    },
+    {
+      "reference": "Psalm 61:4",
+      "book": "Psalm",
+      "chapter": 61,
+      "verse": 4,
+      "hebrewText": "אָג֣וּרָה בְ֭אָהָלְךָ  עוֹלָמִ֑ים   אֶֽחֱסֶ֨ה בְסֵ֖תֶר",
+      "kjvText": "in thy tabernacle for ever: I will trust",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Psalm 61:7",
+      "book": "Psalm",
+      "chapter": 61,
+      "verse": 7,
+      "hebrewText": "יֵשֵׁ֣ב  ע֭וֹלָם   לִפְנֵ֣י אֱלֹהִ֑ים",
+      "kjvText": "before God for ever: O prepare mercy",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Psalm 66:7",
+      "book": "Psalm",
+      "chapter": 66,
+      "verse": 7,
+      "hebrewText": "מֹ֘שֵׁ֤ל בִּגְבוּרָת֨וֹ ׀  עוֹלָ֗ם   עֵ֭ינָיו בַּגּוֹיִ֣ם",
+      "kjvText": "by his power for ever; his eyes",
+      "highlightedWord": "for ever;"
+    },
+    {
+      "reference": "Psalm 71:1",
+      "book": "Psalm",
+      "chapter": 71,
+      "verse": 1,
+      "hebrewText": "אַל־ אֵב֥וֹשָׁה  לְעוֹלָֽם׃",
+      "kjvText": "His name shall endure for ever: his name",
+      "highlightedWord": "shall endure for ever:"
+    },
+    {
+      "reference": "Psalm 72:17",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 17,
+      "hebrewText": "יְהִ֤י שְׁמ֨וֹ  לְֽעוֹלָ֗ם   לִפְנֵי־ שֶׁמֶשׁ֮",
+      "kjvText": "His name shall endure for ever: his name",
+      "highlightedWord": "shall endure for ever:"
+    },
+    {
+      "reference": "Psalm 72:19",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 19,
+      "hebrewText": "שֵׁ֥ם כְּבוֹד֗וֹ  לְע֫וֹלָ֥ם   וְיִמָּלֵ֣א כְ֭בוֹדוֹ",
+      "kjvText": "name for ever: and let the whole earth",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Psalm 73:12",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 12,
+      "hebrewText": "רְשָׁעִ֑ים וְשַׁלְוֵ֥י  ע֝וֹלָ֗ם   הִשְׂגּוּ־ חָֽיִל׃",
+      "kjvText": "who prosper in the world; they increase",
+      "highlightedWord": "in the world;"
+    },
+    {
+      "reference": "Psalm 73:26",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 26,
+      "hebrewText": "וְחֶלְקִ֗י אֱלֹהִ֥ים  לְעוֹלָֽם׃",
+      "kjvText": "of my heart, and my portion for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "Psalm 75:9",
+      "book": "Psalm",
+      "chapter": 75,
+      "verse": 9,
+      "hebrewText": "וַ֭אֲנִי אַגִּ֣יד  לְעֹלָ֑ם   אֲ֝זַמְּרָ֗ה לֵאלֹהֵ֥י",
+      "kjvText": "But I will declare for ever; I will sing praises",
+      "highlightedWord": "for ever;"
+    },
+    {
+      "reference": "Psalm 77:5",
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 5,
+      "hebrewText": "מִקֶּ֑דֶם שְׁ֝נ֗וֹת  עוֹלָמִֽים׃",
+      "kjvText": "of old, the years of ancient times.",
+      "highlightedWord": "of ancient times."
+    },
+    {
+      "reference": "Psalm 77:7",
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 7,
+      "hebrewText": "הַֽ֭לְעוֹלָמִים   יִזְנַ֥ח ׀ אֲדֹנָ֑י",
+      "kjvText": "cast off for ever? and will",
+      "highlightedWord": "for ever?"
+    },
+    {
+      "reference": "Psalm 78:66",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 66,
+      "hebrewText": "אָח֑וֹר חֶרְפַּ֥ת  ע֝וֹלָ֗ם   נָ֣תַן לָֽמוֹ׃",
+      "kjvText": "he put them to a perpetual reproach.",
+      "highlightedWord": "them to a perpetual"
+    },
+    {
+      "reference": "Psalm 78:69",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 69,
+      "hebrewText": "כְּ֝אֶ֗רֶץ יְסָדָ֥הּ  לְעוֹלָֽם׃",
+      "kjvText": "which he hath established for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "Psalm 79:13",
+      "book": "Psalm",
+      "chapter": 79,
+      "verse": 13,
+      "hebrewText": "נ֤וֹדֶ֥ה לְּךָ֗  לְע֫וֹלָ֥ם   לְדֹ֥ר וָדֹ֑ר",
+      "kjvText": "will give thee thanks for ever: we will shew forth",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Psalm 81:15",
+      "book": "Psalm",
+      "chapter": 81,
+      "verse": 15,
+      "hebrewText": "וִיהִ֖י עִתָּ֣ם  לְעוֹלָֽם׃",
+      "kjvText": "themselves unto him: but their time should have endured for ever.",
+      "highlightedWord": "should have endured for ever."
+    },
+    {
+      "reference": "Psalm 85:5",
+      "book": "Psalm",
+      "chapter": 85,
+      "verse": 5,
+      "hebrewText": "הַלְעוֹלָ֥ם   תֶּֽאֱנַף־ בָּ֑נוּ",
+      "kjvText": "Wilt thou be angry with us for ever? wilt thou draw out",
+      "highlightedWord": "with us for ever?"
+    },
+    {
+      "reference": "Psalm 86:12",
+      "book": "Psalm",
+      "chapter": 86,
+      "verse": 12,
+      "hebrewText": "וַאֲכַבְּדָ֖ה שִׁמְךָ֣  לְעוֹלָֽם׃",
+      "kjvText": "thy name for evermore.",
+      "highlightedWord": "for evermore."
+    },
+    {
+      "reference": "Psalm 89:1",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 1,
+      "hebrewText": "חַֽסְדֵ֣י יְ֭הוָה  עוֹלָ֣ם   אָשִׁ֑ירָה לְדֹ֥ר",
+      "kjvText": "of the LORD for ever: with my mouth",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Psalm 89:2",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 2,
+      "hebrewText": "כִּֽי־ אָמַ֗רְתִּי  ע֭וֹלָם   חֶ֣סֶד יִבָּנֶ֑ה",
+      "kjvText": "shall be built up for ever: thy faithfulness",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Psalm 89:4",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 4,
+      "hebrewText": "עַד־  ע֭וֹלָם   אָכִ֣ין זַרְעֶ֑ךָ",
+      "kjvText": "for ever, and build up",
+      "highlightedWord": "ever,"
+    },
+    {
+      "reference": "Psalm 89:28",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 28,
+      "hebrewText": "לְ֭עוֹלָ֗ם   [אֶשְׁמֹור־ כ]",
+      "kjvText": "will I keep for him for evermore, and my covenant",
+      "highlightedWord": "for him for evermore,"
+    },
+    {
+      "reference": "Psalm 89:36",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 36,
+      "hebrewText": "זַ֭רְעוֹ  לְעוֹלָ֣ם   יִהְיֶ֑ה וְכִסְא֖וֹ",
+      "kjvText": "His seed shall endure for ever, and his throne",
+      "highlightedWord": "shall endure for ever,"
+    },
+    {
+      "reference": "Psalm 89:37",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 37,
+      "hebrewText": "כְּ֭יָרֵחַ יִכּ֣וֹן  עוֹלָ֑ם   וְעֵ֥ד בַּ֝שַּׁ֗חַק",
+      "kjvText": "It shall be established for ever as the moon,",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Psalm 89:52",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 52,
+      "hebrewText": "בָּר֖וּךְ יְהוָ֥ה  לְ֝עוֹלָ֗ם   אָ֘מֵ֥ן ׀ וְאָמֵֽן׃",
+      "kjvText": "[be] the LORD for evermore. Amen,",
+      "highlightedWord": "for evermore."
+    },
+    {
+      "reference": "Psalm 90:2",
+      "book": "Psalm",
+      "chapter": 90,
+      "verse": 2,
+      "hebrewText": "אֶ֣רֶץ וְתֵבֵ֑ל  וּֽמֵעוֹלָ֥ם   עַד־ ע֝וֹלָ֗ם",
+      "kjvText": "and the world, even from everlasting to",
+      "highlightedWord": "even from everlasting"
+    },
+    {
+      "reference": "Psalm 90:2",
+      "book": "Psalm",
+      "chapter": 90,
+      "verse": 2,
+      "hebrewText": "וּֽמֵעוֹלָ֥ם עַד־  ע֝וֹלָ֗ם   אַתָּ֥ה אֵֽל׃",
+      "kjvText": "to everlasting, thou [art] God.",
+      "highlightedWord": "everlasting,"
+    },
+    {
+      "reference": "Psalm 92:8",
+      "book": "Psalm",
+      "chapter": 92,
+      "verse": 8,
+      "hebrewText": "וְאַתָּ֥ה מָר֗וֹם  לְעֹלָ֥ם   יְהוָֽה׃",
+      "kjvText": "[art most] high for evermore.",
+      "highlightedWord": "for evermore."
+    },
+    {
+      "reference": "Psalm 93:2",
+      "book": "Psalm",
+      "chapter": 93,
+      "verse": 2,
+      "hebrewText": "כִּסְאֲךָ֣ מֵאָ֑ז  מֵֽעוֹלָ֣ם   אָֽתָּה׃",
+      "kjvText": "of old: thou [art] from everlasting.",
+      "highlightedWord": "thou [art] from everlasting."
+    },
+    {
+      "reference": "Psalm 100:5",
+      "book": "Psalm",
+      "chapter": 100,
+      "verse": 5,
+      "hebrewText": "ט֣וֹב יְ֭הֹוָה  לְעוֹלָ֣ם   חַסְדּ֑וֹ וְעַד־",
+      "kjvText": "his mercy [is] everlasting; and his truth",
+      "highlightedWord": "[is] everlasting;"
+    },
+    {
+      "reference": "Psalm 102:12",
+      "book": "Psalm",
+      "chapter": 102,
+      "verse": 12,
+      "hebrewText": "וְאַתָּ֣ה יְ֭הוָה  לְעוֹלָ֣ם   תֵּשֵׁ֑ב וְ֝זִכְרְךָ֗",
+      "kjvText": "shalt endure for ever; and thy remembrance",
+      "highlightedWord": "for ever;"
+    },
+    {
+      "reference": "Psalm 103:9",
+      "book": "Psalm",
+      "chapter": 103,
+      "verse": 9,
+      "hebrewText": "יָרִ֑יב וְלֹ֖א  לְעוֹלָ֣ם   יִטּֽוֹר׃",
+      "kjvText": "neither will he keep [his anger] for ever.",
+      "highlightedWord": "[his anger] for ever."
+    },
+    {
+      "reference": "Psalm 103:17",
+      "book": "Psalm",
+      "chapter": 103,
+      "verse": 17,
+      "hebrewText": "וְחֶ֤סֶד יְהוָ֨ה ׀  מֵעוֹלָ֣ם   וְעַד־ ע֭וֹלָם",
+      "kjvText": "of the LORD [is] from everlasting to",
+      "highlightedWord": "[is] from everlasting"
+    },
+    {
+      "reference": "Psalm 103:17",
+      "book": "Psalm",
+      "chapter": 103,
+      "verse": 17,
+      "hebrewText": "מֵעוֹלָ֣ם וְעַד־  ע֭וֹלָם   עַל־ יְרֵאָ֑יו",
+      "kjvText": "to everlasting upon them that fear",
+      "highlightedWord": "everlasting"
+    },
+    {
+      "reference": "Psalm 104:5",
+      "book": "Psalm",
+      "chapter": 104,
+      "verse": 5,
+      "hebrewText": "בַּל־ תִּ֝מּ֗וֹט  עוֹלָ֥ם   וָעֶֽד׃",
+      "kjvText": "of the LORD shall endure for ever: the LORD",
+      "highlightedWord": "shall endure for ever:"
+    },
+    {
+      "reference": "Psalm 104:31",
+      "book": "Psalm",
+      "chapter": 104,
+      "verse": 31,
+      "hebrewText": "כְב֣וֹד יְהוָ֣ה  לְעוֹלָ֑ם   יִשְׂמַ֖ח יְהוָ֣ה",
+      "kjvText": "of the LORD shall endure for ever: the LORD",
+      "highlightedWord": "shall endure for ever:"
+    },
+    {
+      "reference": "Psalm 105:8",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 8,
+      "hebrewText": "זָכַ֣ר  לְעוֹלָ֣ם   בְּרִית֑וֹ דָּבָ֥ר",
+      "kjvText": "his covenant for ever, the word",
+      "highlightedWord": "for ever,"
+    },
+    {
+      "reference": "Psalm 105:10",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 10,
+      "hebrewText": "לְ֝יִשְׂרָאֵ֗ל בְּרִ֣ית  עוֹלָֽם׃",
+      "kjvText": "[and] to Israel [for] an everlasting covenant:",
+      "highlightedWord": "[for] an everlasting"
+    },
+    {
+      "reference": "Psalm 106:1",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 1,
+      "hebrewText": "ט֑וֹב כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 106:31",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 31,
+      "hebrewText": "וָ֝דֹ֗ר עַד־  עוֹלָֽם׃",
+      "kjvText": "generations for evermore.",
+      "highlightedWord": "evermore."
+    },
+    {
+      "reference": "Psalm 106:48",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 48,
+      "hebrewText": "יִשְׂרָאֵ֡ל מִן־  הָ֤עוֹלָ֨ם ׀   וְעַ֬ד הָעוֹלָ֗ם",
+      "kjvText": "of Israel from everlasting to everlasting:",
+      "highlightedWord": "from everlasting"
+    },
+    {
+      "reference": "Psalm 106:48",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 48,
+      "hebrewText": "הָ֤עוֹלָ֨ם ׀ וְעַ֬ד  הָעוֹלָ֗ם   וְאָמַ֖ר כָּל־",
+      "kjvText": "from everlasting to everlasting: and let all the people",
+      "highlightedWord": "to everlasting:"
+    },
+    {
+      "reference": "Psalm 107:1",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 1,
+      "hebrewText": "ט֑וֹב כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 110:4",
+      "book": "Psalm",
+      "chapter": 110,
+      "verse": 4,
+      "hebrewText": "אַתָּֽה־ כֹהֵ֥ן  לְעוֹלָ֑ם   עַל־ דִּ֝בְרָתִ֗י",
+      "kjvText": "Thou [art] a priest for ever after the order",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Psalm 111:5",
+      "book": "Psalm",
+      "chapter": 111,
+      "verse": 5,
+      "hebrewText": "לִֽירֵאָ֑יו יִזְכֹּ֖ר  לְעוֹלָ֣ם   בְּרִיתֽוֹ׃",
+      "kjvText": "unto them that fear him: he will ever be mindful",
+      "highlightedWord": "him: he will ever"
+    },
+    {
+      "reference": "Psalm 111:8",
+      "book": "Psalm",
+      "chapter": 111,
+      "verse": 8,
+      "hebrewText": "סְמוּכִ֣ים לָעַ֣ד  לְעוֹלָ֑ם   עֲ֝שׂוּיִ֗ם בֶּאֱמֶ֥ת",
+      "kjvText": "for ever and ever, [and are] done",
+      "highlightedWord": "and ever,"
+    },
+    {
+      "reference": "Psalm 111:9",
+      "book": "Psalm",
+      "chapter": 111,
+      "verse": 9,
+      "hebrewText": "לְעַמּ֗וֹ צִוָּֽה־  לְעוֹלָ֥ם   בְּרִית֑וֹ קָד֖וֹשׁ",
+      "kjvText": "his covenant for ever: holy",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Psalm 112:6",
+      "book": "Psalm",
+      "chapter": 112,
+      "verse": 6,
+      "hebrewText": "כִּֽי־  לְעוֹלָ֥ם   לֹא־ יִמּ֑וֹט",
+      "kjvText": "Surely he shall not be moved for ever: the righteous",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Psalm 112:6",
+      "book": "Psalm",
+      "chapter": 112,
+      "verse": 6,
+      "hebrewText": "יִמּ֑וֹט לְזֵ֥כֶר  ע֝וֹלָ֗ם   יִהְיֶ֥ה צַדִּֽיק׃",
+      "kjvText": "the righteous shall be in everlasting remembrance.",
+      "highlightedWord": "shall be in everlasting"
+    },
+    {
+      "reference": "Psalm 113:2",
+      "book": "Psalm",
+      "chapter": 113,
+      "verse": 2,
+      "hebrewText": "מֵֽ֝עַתָּ֗ה וְעַד־  עוֹלָֽם׃",
+      "kjvText": "from this time forth and for evermore.",
+      "highlightedWord": "evermore."
+    },
+    {
+      "reference": "Psalm 115:18",
+      "book": "Psalm",
+      "chapter": 115,
+      "verse": 18,
+      "hebrewText": "מֵֽעַתָּ֥ה וְעַד־  עוֹלָ֗ם   הַֽלְלוּ־ יָֽהּ׃",
+      "kjvText": "from this time forth and for evermore. Praise",
+      "highlightedWord": "evermore."
+    },
+    {
+      "reference": "Psalm 117:2",
+      "book": "Psalm",
+      "chapter": 117,
+      "verse": 2,
+      "hebrewText": "וֶֽאֱמֶת־ יְהוָ֥ה  לְעוֹלָ֗ם   הַֽלְלוּ־ יָֽהּ׃",
+      "kjvText": "of the LORD [endureth] for ever. Praise",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 118:1",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 1,
+      "hebrewText": "ט֑וֹב כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "because his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 118:2",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 2,
+      "hebrewText": "יִשְׂרָאֵ֑ל כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "that his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 118:3",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 3,
+      "hebrewText": "אַהֲרֹ֑ן כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "that his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 118:4",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 4,
+      "hebrewText": "יְהוָ֑ה כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "that his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 118:29",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 29,
+      "hebrewText": "ט֑וֹב כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 119:44",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 44,
+      "hebrewText": "תוֹרָתְךָ֥ תָמִ֗יד  לְעוֹלָ֥ם   וָעֶֽד׃",
+      "kjvText": "thy law continually for ever and ever.",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Psalm 119:52",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 52,
+      "hebrewText": "זָ֘כַ֤רְתִּי מִשְׁפָּטֶ֖יךָ  מֵעוֹלָ֥ם ׀   יְהוָ֗ה וָֽאֶתְנֶחָֽם׃",
+      "kjvText": "thy judgments of old, O LORD;",
+      "highlightedWord": "of old,"
+    },
+    {
+      "reference": "Psalm 119:89",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 89,
+      "hebrewText": "לְעוֹלָ֥ם   יְהוָ֑ה דְּ֝בָרְךָ֗",
+      "kjvText": "LAMED. For ever, O LORD, thy word",
+      "highlightedWord": "LAMED. For ever,"
+    },
+    {
+      "reference": "Psalm 119:93",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 93,
+      "hebrewText": "לְ֭עוֹלָם   לֹא־ אֶשְׁכַּ֣ח",
+      "kjvText": "I will never forget thy precepts:",
+      "highlightedWord": "I will never"
+    },
+    {
+      "reference": "Psalm 119:98",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 98,
+      "hebrewText": "מִצְוֹתֶ֑ךָ כִּ֖י  לְעוֹלָ֣ם   הִיא־ לִֽי׃",
+      "kjvText": "than mine enemies: for they [are] ever with me.",
+      "highlightedWord": "for they [are] ever"
+    },
+    {
+      "reference": "Psalm 119:111",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 111,
+      "hebrewText": "נָחַ֣לְתִּי עֵדְוֹתֶ֣יךָ  לְעוֹלָ֑ם   כִּֽי־ שְׂשׂ֖וֹן",
+      "kjvText": "have I taken as an heritage for ever: for they [are] the rejoicing",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Psalm 119:112",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 112,
+      "hebrewText": "לַעֲשׂ֥וֹת חֻקֶּ֗יךָ  לְעוֹלָ֥ם   עֵֽקֶב׃",
+      "kjvText": "thy statutes alway, [even unto] the end.",
+      "highlightedWord": "alway,"
+    },
+    {
+      "reference": "Psalm 119:142",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 142,
+      "hebrewText": "צִדְקָתְךָ֣ צֶ֣דֶק  לְעוֹלָ֑ם   וְֽתוֹרָתְךָ֥ אֱמֶֽת׃",
+      "kjvText": "Thy righteousness [is] an everlasting righteousness,",
+      "highlightedWord": "[is] an everlasting"
+    },
+    {
+      "reference": "Psalm 119:144",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 144,
+      "hebrewText": "צֶ֖דֶק עֵדְוֹתֶ֥יךָ  לְעוֹלָ֗ם   הֲבִינֵ֥נִי וְאֶחְיֶֽה׃",
+      "kjvText": "of thy testimonies [is] everlasting: give me understanding,",
+      "highlightedWord": "[is] everlasting:"
+    },
+    {
+      "reference": "Psalm 119:152",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 152,
+      "hebrewText": "מֵעֵדֹתֶ֑יךָ כִּ֖י  לְעוֹלָ֣ם   יְסַדְתָּֽם׃",
+      "kjvText": "that thou hast founded them for ever.",
+      "highlightedWord": "them for ever."
+    },
+    {
+      "reference": "Psalm 119:160",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 160,
+      "hebrewText": "דְּבָרְךָ֥ אֱמֶ֑ת  וּ֝לְעוֹלָ֗ם   כָּל־ מִשְׁפַּ֥ט",
+      "kjvText": "judgments [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 121:8",
+      "book": "Psalm",
+      "chapter": 121,
+      "verse": 8,
+      "hebrewText": "מֵֽ֝עַתָּ֗ה וְעַד־  עוֹלָֽם׃",
+      "kjvText": "from this time forth, and even for evermore.",
+      "highlightedWord": "evermore."
+    },
+    {
+      "reference": "Psalm 125:1",
+      "book": "Psalm",
+      "chapter": 125,
+      "verse": 1,
+      "hebrewText": "לֹא־ יִ֝מּ֗וֹט  לְעוֹלָ֥ם   יֵשֵֽׁב׃",
+      "kjvText": "[but] abideth for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "Psalm 125:2",
+      "book": "Psalm",
+      "chapter": 125,
+      "verse": 2,
+      "hebrewText": "מֵ֝עַתָּ֗ה וְעַד־  עוֹלָֽם׃",
+      "kjvText": "from henceforth even for ever.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "Psalm 131:3",
+      "book": "Psalm",
+      "chapter": 131,
+      "verse": 3,
+      "hebrewText": "מֵֽ֝עַתָּ֗ה וְעַד־  עוֹלָֽם׃",
+      "kjvText": "from henceforth and for ever.",
+      "highlightedWord": "ever."
+    },
+    {
+      "reference": "Psalm 133:3",
+      "book": "Psalm",
+      "chapter": 133,
+      "verse": 3,
+      "hebrewText": "חַ֝יִּ֗ים עַד־  הָעוֹלָֽם׃",
+      "kjvText": "[even] life for evermore.",
+      "highlightedWord": "for evermore."
+    },
+    {
+      "reference": "Psalm 135:13",
+      "book": "Psalm",
+      "chapter": 135,
+      "verse": 13,
+      "hebrewText": "יְ֭הוָה שִׁמְךָ֣  לְעוֹלָ֑ם   יְ֝הוָ֗ה זִכְרְךָ֥",
+      "kjvText": "O LORD, [endureth] for ever; [and] thy memorial,",
+      "highlightedWord": "[endureth] for ever;"
+    },
+    {
+      "reference": "Psalm 136:1",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 1,
+      "hebrewText": "ט֑וֹב כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 136:2",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 2,
+      "hebrewText": "הָאֱלֹהִ֑ים כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 136:3",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 3,
+      "hebrewText": "הָאֲדֹנִ֑ים כִּ֖י  לְעֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 136:4",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 4,
+      "hebrewText": "לְבַדּ֑וֹ כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 136:5",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 5,
+      "hebrewText": "בִּתְבוּנָ֑ה כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 136:6",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 6,
+      "hebrewText": "הַמָּ֑יִם כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 136:7",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 7,
+      "hebrewText": "גְּדֹלִ֑ים כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever:",
+      "highlightedWord": "[endureth] for ever:"
+    },
+    {
+      "reference": "Psalm 136:8",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 8,
+      "hebrewText": "בַּיּ֑וֹם כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever:",
+      "highlightedWord": "[endureth] for ever:"
+    },
+    {
+      "reference": "Psalm 136:9",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 9,
+      "hebrewText": "בַּלָּ֑יְלָה כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 136:10",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 10,
+      "hebrewText": "בִּבְכוֹרֵיהֶ֑ם כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever:",
+      "highlightedWord": "[endureth] for ever:"
+    },
+    {
+      "reference": "Psalm 136:11",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 11,
+      "hebrewText": "מִתּוֹכָ֑ם כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "them: for his mercy [endureth] for ever:",
+      "highlightedWord": "[endureth] for ever:"
+    },
+    {
+      "reference": "Psalm 136:12",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 12,
+      "hebrewText": "נְטוּיָ֑ה כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 136:13",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 13,
+      "hebrewText": "לִגְזָרִ֑ים כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever:",
+      "highlightedWord": "[endureth] for ever:"
+    },
+    {
+      "reference": "Psalm 136:14",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 14,
+      "hebrewText": "בְּתוֹכ֑וֹ כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "of it: for his mercy [endureth] for ever:",
+      "highlightedWord": "[endureth] for ever:"
+    },
+    {
+      "reference": "Psalm 136:15",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 15,
+      "hebrewText": "ס֑וּף כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 136:16",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 16,
+      "hebrewText": "בַּמִּדְבָּ֑ר כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 136:17",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 17,
+      "hebrewText": "גְּדֹלִ֑ים כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever:",
+      "highlightedWord": "[endureth] for ever:"
+    },
+    {
+      "reference": "Psalm 136:18",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 18,
+      "hebrewText": "אַדִּירִ֑ים כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever:",
+      "highlightedWord": "[endureth] for ever:"
+    },
+    {
+      "reference": "Psalm 136:19",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 19,
+      "hebrewText": "הָאֱמֹרִ֑י כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever:",
+      "highlightedWord": "[endureth] for ever:"
+    },
+    {
+      "reference": "Psalm 136:20",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 20,
+      "hebrewText": "הַבָּשָׁ֑ן כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever:",
+      "highlightedWord": "[endureth] for ever:"
+    },
+    {
+      "reference": "Psalm 136:21",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 21,
+      "hebrewText": "לְנַחֲלָ֑ה כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever:",
+      "highlightedWord": "[endureth] for ever:"
+    },
+    {
+      "reference": "Psalm 136:22",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 22,
+      "hebrewText": "עַבְדּ֑וֹ כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 136:23",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 23,
+      "hebrewText": "לָ֑נוּ כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever:",
+      "highlightedWord": "[endureth] for ever:"
+    },
+    {
+      "reference": "Psalm 136:24",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 24,
+      "hebrewText": "מִצָּרֵ֑ינוּ כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 136:25",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 25,
+      "hebrewText": "בָּשָׂ֑ר כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 136:26",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 26,
+      "hebrewText": "הַשָּׁמָ֑יִם כִּ֖י  לְעוֹלָ֣ם   חַסְדּֽוֹ׃",
+      "kjvText": "for his mercy [endureth] for ever.",
+      "highlightedWord": "[endureth] for ever."
+    },
+    {
+      "reference": "Psalm 138:8",
+      "book": "Psalm",
+      "chapter": 138,
+      "verse": 8,
+      "hebrewText": "יְ֭הוָה חַסְדְּךָ֣  לְעוֹלָ֑ם   מַעֲשֵׂ֖י יָדֶ֣יךָ",
+      "kjvText": "O LORD, [endureth] for ever: forsake",
+      "highlightedWord": "[endureth] for ever:"
+    },
+    {
+      "reference": "Psalm 139:24",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 24,
+      "hebrewText": "וּ֝נְחֵ֗נִי בְּדֶ֣רֶךְ  עוֹלָֽם׃",
+      "kjvText": "me in the way everlasting.",
+      "highlightedWord": "everlasting."
+    },
+    {
+      "reference": "Psalm 143:3",
+      "book": "Psalm",
+      "chapter": 143,
+      "verse": 3,
+      "hebrewText": "בְ֝מַחֲשַׁכִּ֗ים כְּמֵתֵ֥י  עוֹלָֽם׃",
+      "kjvText": "in darkness, as those that have been long dead.",
+      "highlightedWord": "as those that have been long"
+    },
+    {
+      "reference": "Psalm 145:1",
+      "book": "Psalm",
+      "chapter": 145,
+      "verse": 1,
+      "hebrewText": "וַאֲבָרֲכָ֥ה שִׁ֝מְךָ֗  לְעוֹלָ֥ם   וָעֶֽד׃",
+      "kjvText": "thy name for ever and ever.",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Psalm 145:2",
+      "book": "Psalm",
+      "chapter": 145,
+      "verse": 2,
+      "hebrewText": "וַאֲהַלְלָ֥ה שִׁ֝מְךָ֗  לְעוֹלָ֥ם   וָעֶֽד׃",
+      "kjvText": "thy name for ever and ever.",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Psalm 145:13",
+      "book": "Psalm",
+      "chapter": 145,
+      "verse": 13,
+      "hebrewText": "מַלְכ֥וּת כָּל־  עֹֽלָמִ֑ים   וּ֝מֶֽמְשֶׁלְתְּךָ֗ בְּכָל־",
+      "kjvText": "Thy kingdom [is] an everlasting kingdom,",
+      "highlightedWord": "[is] an everlasting"
+    },
+    {
+      "reference": "Psalm 145:21",
+      "book": "Psalm",
+      "chapter": 145,
+      "verse": 21,
+      "hebrewText": "שֵׁ֥ם קָדְשׁ֗וֹ  לְעוֹלָ֥ם   וָעֶֽד׃",
+      "kjvText": "his holy name for ever and ever.",
+      "highlightedWord": "for ever"
+    },
+    {
+      "reference": "Psalm 146:6",
+      "book": "Psalm",
+      "chapter": 146,
+      "verse": 6,
+      "hebrewText": "הַשֹּׁמֵ֖ר אֱמֶ֣ת  לְעוֹלָֽם׃",
+      "kjvText": "truth for ever:",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Psalm 146:10",
+      "book": "Psalm",
+      "chapter": 146,
+      "verse": 10,
+      "hebrewText": "יִמְלֹ֤ךְ יְהוָ֨ה ׀  לְעוֹלָ֗ם   אֱלֹהַ֣יִךְ צִ֭יּוֹן",
+      "kjvText": "shall reign for ever, [even] thy God,",
+      "highlightedWord": "for ever,"
+    },
+    {
+      "reference": "Psalm 148:6",
+      "book": "Psalm",
+      "chapter": 148,
+      "verse": 6,
+      "hebrewText": "וַיַּעֲמִידֵ֣ם לָעַ֣ד  לְעוֹלָ֑ם   חָק־ נָ֝תַ֗ן",
+      "kjvText": "them for ever and ever: he hath made",
+      "highlightedWord": "and ever:"
+    }
+  ]
+}

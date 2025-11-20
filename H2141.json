@@ -1,0 +1,44 @@
+{
+  "number": "H2141",
+  "lemma": "זָכַך",
+  "translit": "zakak",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Job 9:30",
+      "book": "Job",
+      "chapter": 9,
+      "verse": 30,
+      "hebrewText": "שָׁ֑לֶג ק)  וַ֝הֲזִכּ֗וֹתִי   בְּבֹ֣ר כַּפָּֽי׃",
+      "kjvText": "and make my hands never so clean;",
+      "highlightedWord": "so clean;"
+    },
+    {
+      "reference": "Job 15:15",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 15,
+      "hebrewText": "וְ֝שָׁמַ֗יִם לֹא־  זַכּ֥וּ   בְעֵינָֽיו׃",
+      "kjvText": "yea, the heavens are not clean in his sight.",
+      "highlightedWord": "are not clean"
+    },
+    {
+      "reference": "Job 25:5",
+      "book": "Job",
+      "chapter": 25,
+      "verse": 5,
+      "hebrewText": "וְ֝כוֹכָבִ֗ים לֹא־  זַכּ֥וּ   בְעֵינָֽיו׃",
+      "kjvText": "not; yea, the stars are not pure in his sight.",
+      "highlightedWord": "are not pure"
+    },
+    {
+      "reference": "Lamentations 4:7",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "זַכּ֤וּ   נְזִירֶ֙יהָ֙ מִשֶּׁ֔לֶג",
+      "kjvText": "Her Nazarites were purer than snow,",
+      "highlightedWord": "were purer"
+    }
+  ]
+}

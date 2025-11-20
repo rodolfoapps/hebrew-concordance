@@ -1,0 +1,35 @@
+{
+  "number": "H5874",
+  "lemma": "עֵין־דֹּאר;",
+  "translit": "En-dor or En Dor or En-dor",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Joshua 17:11",
+      "book": "Joshua",
+      "chapter": 17,
+      "verse": 11,
+      "hebrewText": "וְיֹשְׁבֵ֤י עֵֽין־  דֹּר֙   וּבְנֹתֶ֔יהָ וְיֹשְׁבֵ֤י",
+      "kjvText": "and the inhabitants of Endor and her towns,",
+      "highlightedWord": "of Endor"
+    },
+    {
+      "reference": "1 Samuel 28:7",
+      "book": "1 Samuel",
+      "chapter": 28,
+      "verse": 7,
+      "hebrewText": "א֖וֹב בְּעֵ֥ין  דּֽוֹר׃",
+      "kjvText": "that hath a familiar spirit at Endor.",
+      "highlightedWord": "at Endor."
+    },
+    {
+      "reference": "Psalm 83:10",
+      "book": "Psalm",
+      "chapter": 83,
+      "verse": 10,
+      "hebrewText": "נִשְׁמְד֥וּ בְֽעֵין־  דֹּ֑אר   הָ֥יוּ דֹּ֝֗מֶן",
+      "kjvText": "[Which] perished at Endor: they became [as] dung",
+      "highlightedWord": "at Endor:"
+    }
+  ]
+}

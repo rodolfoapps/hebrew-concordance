@@ -1,0 +1,53 @@
+{
+  "number": "H8382",
+  "lemma": "תָּאַם",
+  "translit": "taam",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 26:24",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 24,
+      "hebrewText": "וְיִֽהְי֣וּ  תֹֽאֲמִים֮   מִלְּמַטָּה֒ וְיַחְדָּ֗ו",
+      "kjvText": "And they shall be coupled together beneath,",
+      "highlightedWord": "And they shall be coupled"
+    },
+    {
+      "reference": "Exodus 36:29",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 29,
+      "hebrewText": "וְהָי֣וּ  תוֹאֲמִם֮   מִלְּמַטָּה֒ וְיַחְדָּ֗ו",
+      "kjvText": "And they were coupled beneath,",
+      "highlightedWord": "And they were coupled"
+    },
+    {
+      "reference": "Exodus 36:29",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 29,
+      "hebrewText": "וְיַחְדָּ֗ו יִהְי֤וּ  תַמִּים֙   אֶל־ רֹאשׁ֔וֹ",
+      "kjvText": "beneath, and coupled together",
+      "highlightedWord": "and coupled"
+    },
+    {
+      "reference": "Songs 4:2",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "הָרַחְצָ֑ה שֶׁכֻּלָּם֙  מַתְאִימ֔וֹת   וְשַׁכֻּלָ֖ה אֵ֥ין",
+      "kjvText": "from the washing; whereof every one bear twins, and none [is] barren",
+      "highlightedWord": "whereof every one bear twins,"
+    },
+    {
+      "reference": "Songs 6:6",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "הָרַחְצָ֑ה שֶׁכֻּלָּם֙  מַתְאִימ֔וֹת   וְשַׁכֻּלָ֖ה אֵ֥ין",
+      "kjvText": "from the washing, whereof every one beareth twins, and [there is] not one barren",
+      "highlightedWord": "whereof every one beareth twins,"
+    }
+  ]
+}

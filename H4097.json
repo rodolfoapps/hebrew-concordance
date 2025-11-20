@@ -1,0 +1,26 @@
+{
+  "number": "H4097",
+  "lemma": "מִדְרַשׁ",
+  "translit": "midrash",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 13:22",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 22,
+      "hebrewText": "וּדְבָרָ֑יו כְּתוּבִ֕ים  בְּמִדְרַ֖שׁ   הַנָּבִ֥יא עִדּֽוֹ׃",
+      "kjvText": "[are] written in the story of the prophet",
+      "highlightedWord": "in the story"
+    },
+    {
+      "reference": "2 Chronicles 24:27",
+      "book": "2 Chronicles",
+      "chapter": 24,
+      "verse": 27,
+      "hebrewText": "כְּתוּבִ֔ים עַל־  מִדְרַ֖שׁ   סֵ֣פֶר הַמְּלָכִ֑ים",
+      "kjvText": "behold, they [are] written in the story of the book",
+      "highlightedWord": "in the story"
+    }
+  ]
+}

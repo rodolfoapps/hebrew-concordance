@@ -1,0 +1,44 @@
+{
+  "number": "H7256",
+  "lemma": "רִבֵּעִים",
+  "translit": "ribbea",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 20:5",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "שִׁלֵּשִׁ֥ים וְעַל־  רִבֵּעִ֖ים   לְשֹׂנְאָֽ֑י׃",
+      "kjvText": "unto the third and fourth [generation] of them that hate",
+      "highlightedWord": "and fourth"
+    },
+    {
+      "reference": "Exodus 34:7",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 7,
+      "hebrewText": "שִׁלֵּשִׁ֖ים וְעַל־  רִבֵּעִֽים׃",
+      "kjvText": "children, unto the third and to the fourth [generation].",
+      "highlightedWord": "and to the fourth"
+    },
+    {
+      "reference": "Numbers 14:18",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 18,
+      "hebrewText": "שִׁלֵּשִׁ֖ים וְעַל־  רִבֵּעִֽים׃",
+      "kjvText": "unto the third and fourth [generation].",
+      "highlightedWord": "and fourth"
+    },
+    {
+      "reference": "Deuteronomy 5:9",
+      "book": "Deuteronomy",
+      "chapter": 5,
+      "verse": 9,
+      "hebrewText": "שִׁלֵּשִׁ֥ים וְעַל־  רִבֵּעִ֖ים   לְשֹׂנְאָֽ֑י׃",
+      "kjvText": "unto the third and fourth [generation] of them that hate",
+      "highlightedWord": "and fourth"
+    }
+  ]
+}

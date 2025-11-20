@@ -1,0 +1,44 @@
+{
+  "number": "H7958",
+  "lemma": "שְׂלָו",
+  "translit": "selav",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 16:13",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 13,
+      "hebrewText": "בָעֶ֔רֶב וַתַּ֣עַל  הַשְּׂלָ֔ו   וַתְּכַ֖ס אֶת־",
+      "kjvText": "And it came to pass, that at even the quails came up,",
+      "highlightedWord": "the quails"
+    },
+    {
+      "reference": "Numbers 11:31",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 31,
+      "hebrewText": "יְהוָ֗ה וַיָּ֣גָז  שַׂלְוִים֮   מִן־ הַיָּם֒",
+      "kjvText": "and brought quails from the sea,",
+      "highlightedWord": "quails"
+    },
+    {
+      "reference": "Numbers 11:32",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 32,
+      "hebrewText": "וַיַּֽאַסְפוּ֙ אֶת־  הַשְּׂלָ֔ו   הַמַּמְעִ֕יט אָסַ֖ף",
+      "kjvText": "and they gathered the quails: he that gathered least",
+      "highlightedWord": "the quails:"
+    },
+    {
+      "reference": "Psalm 105:40",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 40,
+      "hebrewText": "שָׁאַ֣ל וַיָּבֵ֣א  שְׂלָ֑ו   וְלֶ֥חֶם שָׁ֝מַ֗יִם",
+      "kjvText": "and he brought quails, and satisfied",
+      "highlightedWord": "quails,"
+    }
+  ]
+}

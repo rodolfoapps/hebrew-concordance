@@ -1,0 +1,26 @@
+{
+  "number": "H5581",
+  "lemma": "סִסְמָי",
+  "translit": "Sismay",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 2:40",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 40,
+      "hebrewText": "הֹלִ֣יד אֶת־  סִֽסְמָ֔י   וְסִסְמַ֖י הֹלִ֥יד",
+      "kjvText": "begat Sisamai, and Sisamai",
+      "highlightedWord": "Sisamai,"
+    },
+    {
+      "reference": "1 Chronicles 2:40",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 40,
+      "hebrewText": "אֶת־ סִֽסְמָ֔י  וְסִסְמַ֖י   הֹלִ֥יד אֶת־",
+      "kjvText": "Sisamai, and Sisamai begat",
+      "highlightedWord": "and Sisamai"
+    }
+  ]
+}

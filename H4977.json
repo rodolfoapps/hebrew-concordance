@@ -1,0 +1,35 @@
+{
+  "number": "H4977",
+  "lemma": "מַתָּן",
+  "translit": "Mattan",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Kings 11:18",
+      "book": "2 Kings",
+      "chapter": 11,
+      "verse": 18,
+      "hebrewText": "הֵיטֵ֔ב וְאֵ֗ת  מַתָּן֙   כֹּהֵ֣ן הַבַּ֔עַל",
+      "kjvText": "and slew Mattan the priest",
+      "highlightedWord": "Mattan"
+    },
+    {
+      "reference": "2 Chronicles 23:17",
+      "book": "2 Chronicles",
+      "chapter": 23,
+      "verse": 17,
+      "hebrewText": "שִׁבֵּ֑רוּ וְאֵ֗ת  מַתָּן֙   כֹּהֵ֣ן הַבַּ֔עַל",
+      "kjvText": "and slew Mattan the priest",
+      "highlightedWord": "Mattan"
+    },
+    {
+      "reference": "Jeremiah 38:1",
+      "book": "Jeremiah",
+      "chapter": 38,
+      "verse": 1,
+      "hebrewText": "שְׁפַטְיָ֣ה בֶן־  מַתָּ֗ן   וּגְדַלְיָ֙הוּ֙ בֶּן־",
+      "kjvText": "the son of Mattan, and Gedaliah",
+      "highlightedWord": "of Mattan,"
+    }
+  ]
+}

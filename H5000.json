@@ -1,0 +1,89 @@
+{
+  "number": "H5000",
+  "lemma": "נָאוֶה",
+  "translit": "naveh",
+  "totalOccurrences": 10,
+  "occurrences": [
+    {
+      "reference": "Psalm 33:1",
+      "book": "Psalm",
+      "chapter": 33,
+      "verse": 1,
+      "hebrewText": "בַּֽיהוָ֑ה לַ֝יְשָׁרִ֗ים  נָאוָ֥ה   תְהִלָּֽה׃",
+      "kjvText": "[for] praise is comely for the upright.",
+      "highlightedWord": "is comely"
+    },
+    {
+      "reference": "Psalm 147:1",
+      "book": "Psalm",
+      "chapter": 147,
+      "verse": 1,
+      "hebrewText": "כִּֽי־ נָ֝עִים  נָאוָ֥ה   תְהִלָּֽה׃",
+      "kjvText": "[and] praise is comely.",
+      "highlightedWord": "is comely."
+    },
+    {
+      "reference": "Proverbs 17:7",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "לֹא־  נָאוָ֣ה   לְנָבָ֣ל שְׂפַת־",
+      "kjvText": "speech becometh not a fool:",
+      "highlightedWord": "becometh"
+    },
+    {
+      "reference": "Proverbs 19:10",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "לֹֽא־  נָאוֶ֣ה   לִכְסִ֣יל תַּעֲנ֑וּג",
+      "kjvText": "Delight is not seemly for a fool;",
+      "highlightedWord": "is not seemly"
+    },
+    {
+      "reference": "Proverbs 26:1",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 1,
+      "hebrewText": "כֵּ֤ן לֹא־  נָאוֶ֖ה   לִכְסִ֣יל כָּבֽוֹד׃",
+      "kjvText": "so honour is not seemly for a fool.",
+      "highlightedWord": "is not seemly"
+    },
+    {
+      "reference": "Songs 1:5",
+      "book": "Songs",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "שְׁחוֹרָ֤ה אֲנִי֙  וְֽנָאוָ֔ה   בְּנ֖וֹת יְרוּשָׁלִָ֑ם",
+      "kjvText": "I [am] black, but comely, O ye daughters",
+      "highlightedWord": "but comely,"
+    },
+    {
+      "reference": "Songs 2:14",
+      "book": "Songs",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "עָרֵ֖ב וּמַרְאֵ֥יךְ  נָאוֶֽה׃   ס",
+      "kjvText": "and thy countenance [is] comely.",
+      "highlightedWord": "[is] comely."
+    },
+    {
+      "reference": "Songs 4:3",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "שִׂפְתֹתַ֔יִךְ וּמִדְבָּרֵ֖יךְ  נָאוֶ֑ה   כְּפֶ֤לַח הָֽרִמּוֹן֙",
+      "kjvText": "and thy speech [is] comely: thy temples",
+      "highlightedWord": "[is] comely:"
+    },
+    {
+      "reference": "Songs 6:4",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "רַעְיָתִי֙ כְּתִרְצָ֔ה  נָאוָ֖ה   כִּירוּשָׁלִָ֑ם אֲיֻמָּ֖ה",
+      "kjvText": "as Tirzah, comely as Jerusalem,",
+      "highlightedWord": "comely"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H4301",
+  "lemma": "מַטְמוֹן",
+  "translit": "matmon or matmon or matmun",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 43:23",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 23,
+      "hebrewText": "נָתַ֨ן לָכֶ֤ם  מַטְמוֹן֙   בְּאַמְתְּחֹ֣תֵיכֶ֔ם כַּסְפְּכֶ֖ם",
+      "kjvText": "hath given you treasure in your sacks:",
+      "highlightedWord": "you treasure"
+    },
+    {
+      "reference": "Job 3:21",
+      "book": "Job",
+      "chapter": 3,
+      "verse": 21,
+      "hebrewText": "וְאֵינֶ֑נּוּ וַֽ֝יַּחְפְּרֻ֗הוּ  מִמַּטְמוֹנִֽים׃",
+      "kjvText": "but it [cometh] not; and dig for it more than for hid treasures;",
+      "highlightedWord": "for it more than for hid treasures;"
+    },
+    {
+      "reference": "Proverbs 2:4",
+      "book": "Proverbs",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "תְּבַקְשֶׁ֥נָּה כַכָּ֑סֶף  וְֽכַמַּטְמוֹנִ֥ים   תַּחְפְּשֶֽׂנָּה׃",
+      "kjvText": "and searchest for her as [for] hid treasures;",
+      "highlightedWord": "for her as [for] hid treasures;"
+    },
+    {
+      "reference": "Isaiah 45:3",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 3,
+      "hebrewText": "אוֹצְר֣וֹת חֹ֔שֶׁךְ  וּמַטְמֻנֵ֖י   מִסְתָּרִ֑ים לְמַ֣עַן",
+      "kjvText": "of darkness, and hidden riches of secret places,",
+      "highlightedWord": "and hidden riches"
+    },
+    {
+      "reference": "Jeremiah 41:8",
+      "book": "Jeremiah",
+      "chapter": 41,
+      "verse": 8,
+      "hebrewText": "יֶשׁ־ לָ֤נוּ  מַטְמֹנִים֙   בַּשָּׂדֶ֔ה חִטִּ֥ים",
+      "kjvText": "us not: for we have treasures in the field,",
+      "highlightedWord": "treasures"
+    }
+  ]
+}

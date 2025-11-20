@@ -1,0 +1,44 @@
+{
+  "number": "H8460",
+  "lemma": "תְּחוֹת",
+  "translit": "techoth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 10:11",
+      "book": "Jeremiah",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "מֵֽאַרְעָ֛א וּמִן־  תְּח֥וֹת   שְׁמַיָּ֖א אֵֽלֶּה׃",
+      "kjvText": "from the earth, and from under these",
+      "highlightedWord": "and from under"
+    },
+    {
+      "reference": "Daniel 4:12",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "לְכֹ֖לָּא־ בֵ֑הּ  תְּחֹת֜וֹהִי   תַּטְלֵ֣ל ׀ חֵיוַ֣ת",
+      "kjvText": "had shadow under it, and the fowls",
+      "highlightedWord": "under"
+    },
+    {
+      "reference": "Daniel 4:21",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 21,
+      "hebrewText": "לְכֹ֖לָּא־ בֵ֑הּ  תְּחֹת֗וֹהִי   תְּדוּר֙ חֵיוַ֣ת",
+      "kjvText": "for all; under which the beasts",
+      "highlightedWord": "under"
+    },
+    {
+      "reference": "Daniel 7:27",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 27,
+      "hebrewText": "דִּ֚י מַלְכְוָת֙  תְּח֣וֹת   כָּל־ שְׁמַיָּ֔א",
+      "kjvText": "of the kingdom under the whole",
+      "highlightedWord": "under"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H5822",
+  "lemma": "עָזְנִיָּה",
+  "translit": "ozniyyah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:13",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 13,
+      "hebrewText": "הַפֶּ֔רֶס וְאֵ֖ת  הָעָזְנִיָּֽה׃",
+      "kjvText": "and the ossifrage, and the ospray,",
+      "highlightedWord": "and the ospray,"
+    },
+    {
+      "reference": "Deuteronomy 14:12",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 12,
+      "hebrewText": "הַנֶּ֥שֶׁר וְהַפֶּ֖רֶס  וְהָֽעָזְנִיָּֽה׃",
+      "kjvText": "and the ossifrage, and the ospray,",
+      "highlightedWord": "and the ospray,"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H6740",
+  "lemma": "צָלָה",
+  "translit": "tsalah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 2:15",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "תְּנָ֣ה בָשָׂ֔ר  לִצְל֖וֹת   לַכֹּהֵ֑ן וְלֹֽא־",
+      "kjvText": "flesh to roast for the priest;",
+      "highlightedWord": "to roast"
+    },
+    {
+      "reference": "Isaiah 44:16",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 16,
+      "hebrewText": "בָּשָׂ֣ר יֹאכֵ֔ל  יִצְלֶ֥ה   צָלִ֖י וְיִשְׂבָּ֑ע",
+      "kjvText": "flesh; he roasteth roast,",
+      "highlightedWord": "he roasteth"
+    },
+    {
+      "reference": "Isaiah 44:19",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 19,
+      "hebrewText": "גֶּחָלָיו֙ לֶ֔חֶם  אֶצְלֶ֥ה   בָשָׂ֖ר וְאֹכֵ֑ל",
+      "kjvText": "upon the coals thereof; I have roasted flesh,",
+      "highlightedWord": "thereof; I have roasted"
+    }
+  ]
+}

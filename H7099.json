@@ -1,0 +1,44 @@
+{
+  "number": "H7099",
+  "lemma": "קַצְוֵי",
+  "translit": "qatsu",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 38:5",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 5,
+      "hebrewText": "טַבָּעֹ֛ת בְּאַרְבַּ֥ע  הַקְּצָוֹ֖ת   לְמִכְבַּ֣ר הַנְּחֹ֑שֶׁת",
+      "kjvText": "for the four ends of the grate",
+      "highlightedWord": "ends"
+    },
+    {
+      "reference": "Psalm 48:10",
+      "book": "Psalm",
+      "chapter": 48,
+      "verse": 10,
+      "hebrewText": "תְּ֭הִלָּתְךָ עַל־  קַצְוֵי־   אֶ֑רֶץ צֶ֝֗דֶק",
+      "kjvText": "so [is] thy praise unto the ends of the earth:",
+      "highlightedWord": "unto the ends"
+    },
+    {
+      "reference": "Psalm 65:5",
+      "book": "Psalm",
+      "chapter": 65,
+      "verse": 5,
+      "hebrewText": "מִבְטָ֥ח כָּל־  קַצְוֵי־   אֶ֝֗רֶץ וְיָ֣ם",
+      "kjvText": "[who art] the confidence of all the ends of the earth,",
+      "highlightedWord": "of all the ends"
+    },
+    {
+      "reference": "Isaiah 26:15",
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 15,
+      "hebrewText": "רִחַ֖קְתָּ כָּל־  קַצְוֵי־   אָֽרֶץ׃",
+      "kjvText": "thou hadst removed [it] far [unto] all the ends of the earth.",
+      "highlightedWord": "[unto] all the ends"
+    }
+  ]
+}

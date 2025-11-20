@@ -1,0 +1,35 @@
+{
+  "number": "H7811",
+  "lemma": "שָׂחָה",
+  "translit": "sachah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 6:6",
+      "book": "Psalm",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "יָגַ֤עְתִּי ׀ בְּֽאַנְחָתִ֗י  אַשְׂחֶ֣ה   בְכָל־ לַ֭יְלָה",
+      "kjvText": "make I my bed to swim; I water",
+      "highlightedWord": "to swim;"
+    },
+    {
+      "reference": "Isaiah 25:11",
+      "book": "Isaiah",
+      "chapter": 25,
+      "verse": 11,
+      "hebrewText": "כַּאֲשֶׁ֛ר יְפָרֵ֥שׂ  הַשֹּׂחֶ֖ה   לִשְׂח֑וֹת וְהִשְׁפִּיל֙",
+      "kjvText": "in the midst of them, as he that swimmeth spreadeth forth",
+      "highlightedWord": "of them, as he that swimmeth"
+    },
+    {
+      "reference": "Isaiah 25:11",
+      "book": "Isaiah",
+      "chapter": 25,
+      "verse": 11,
+      "hebrewText": "יְפָרֵ֥שׂ הַשֹּׂחֶ֖ה  לִשְׂח֑וֹת   וְהִשְׁפִּיל֙ גַּֽאֲוָת֔וֹ",
+      "kjvText": "spreadeth forth [his hands] to swim: and he shall bring down",
+      "highlightedWord": "[his hands] to swim:"
+    }
+  ]
+}

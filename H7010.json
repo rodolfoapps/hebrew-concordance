@@ -1,0 +1,26 @@
+{
+  "number": "H7010",
+  "lemma": "קְיָם",
+  "translit": "qeyam",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 6:7",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "וּפַחֲוָתָ֔א לְקַיָּמָ֤ה  קְיָם֙   מַלְכָּ֔א וּלְתַקָּפָ֖ה",
+      "kjvText": "a royal statute, and to make a firm",
+      "highlightedWord": "statute,"
+    },
+    {
+      "reference": "Daniel 6:15",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "כָל־ אֱסָ֥ר  וּקְיָ֛ם   דִּֽי־ מַלְכָּ֥א",
+      "kjvText": "decree nor statute which the king",
+      "highlightedWord": "nor statute"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H4956",
+  "lemma": "מִשְׂרְפוֹת",
+  "translit": "Misrephoth Mayim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 11:8",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "וְעַד֙ מִשְׂרְפ֣וֹת  מַ֔יִם   וְעַד־ בִּקְעַ֥ת",
+      "kjvText": "Zidon, and unto Misrephothmaim, and unto the valley",
+      "highlightedWord": "and unto Misrephothmaim,"
+    },
+    {
+      "reference": "Joshua 13:6",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "עַד־ מִשְׂרְפֹ֥ת  מַ֙יִם֙   כָּל־ צִ֣ידֹנִ֔ים",
+      "kjvText": "from Lebanon unto Misrephothmaim, [and] all the Sidonians,",
+      "highlightedWord": "unto Misrephothmaim,"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H0009",
+  "lemma": "אֲבֵדָה",
+  "translit": "abedah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 22:9",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "עַל־ כָּל־  אֲבֵדָ֗ה   אֲשֶׁ֤ר יֹאמַר֙",
+      "kjvText": "for raiment, [or] for any manner of lost thing, which [another] challengeth",
+      "highlightedWord": "[or] for any manner of lost thing,"
+    },
+    {
+      "reference": "Leviticus 6:3",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "אֽוֹ־ מָצָ֧א  אֲבֵדָ֛ה   וְכִ֥חֶשׁ בָּ֖הּ",
+      "kjvText": "Or have found that which was lost, and lieth",
+      "highlightedWord": "that which was lost,"
+    },
+    {
+      "reference": "Leviticus 6:4",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "א֥וֹ אֶת־  הָאֲבֵדָ֖ה   אֲשֶׁ֥ר מָצָֽא׃",
+      "kjvText": "him to keep, or the lost thing which he found,",
+      "highlightedWord": "or the lost thing"
+    },
+    {
+      "reference": "Deuteronomy 22:3",
+      "book": "Deuteronomy",
+      "chapter": 22,
+      "verse": 3,
+      "hebrewText": "תַּעֲשֶׂ֜ה לְכָל־  אֲבֵדַ֥ת   אָחִ֛יךָ אֲשֶׁר־",
+      "kjvText": "with his raiment; and with all lost thing of thy brother's,",
+      "highlightedWord": "and with all lost thing"
+    }
+  ]
+}

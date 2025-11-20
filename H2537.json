@@ -1,0 +1,35 @@
+{
+  "number": "H2537",
+  "lemma": "חֲמִיטַל",
+  "translit": "Chamutal",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Kings 23:31",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 31,
+      "hebrewText": "וְשֵׁ֣ם אִמּ֔וֹ  חֲמוּטַ֥ל   בַּֽת־ יִרְמְיָ֖הוּ",
+      "kjvText": "name [was] Hamutal, the daughter",
+      "highlightedWord": "[was] Hamutal,"
+    },
+    {
+      "reference": "2 Kings 24:18",
+      "book": "2 Kings",
+      "chapter": 24,
+      "verse": 18,
+      "hebrewText": "[חֲמִיטַל כ]  (חֲמוּטַ֥ל   ק) בַּֽת־",
+      "kjvText": "name [was] Hamutal, the daughter",
+      "highlightedWord": "[was] Hamutal,"
+    },
+    {
+      "reference": "Jeremiah 52:1",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 1,
+      "hebrewText": "[חֲמִיטַל כ]  (חֲמוּטַ֥ל   ק) בַּֽת־",
+      "kjvText": "name [was] Hamutal the daughter",
+      "highlightedWord": "[was] Hamutal"
+    }
+  ]
+}

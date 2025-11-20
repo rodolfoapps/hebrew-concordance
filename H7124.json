@@ -1,0 +1,26 @@
+{
+  "number": "H7124",
+  "lemma": "קֹרֵא",
+  "translit": "qore",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 26:20",
+      "book": "1 Samuel",
+      "chapter": 26,
+      "verse": 20,
+      "hebrewText": "כַּאֲשֶׁ֛ר יִרְדֹּ֥ף  הַקֹּרֵ֖א   בֶּהָרִֽים׃",
+      "kjvText": "as when one doth hunt a partridge in the mountains.",
+      "highlightedWord": "a partridge"
+    },
+    {
+      "reference": "Jeremiah 17:11",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 11,
+      "hebrewText": "קֹרֵ֤א   דָגַר֙ וְלֹ֣א",
+      "kjvText": "[As] the partridge sitteth",
+      "highlightedWord": "[As] the partridge"
+    }
+  ]
+}

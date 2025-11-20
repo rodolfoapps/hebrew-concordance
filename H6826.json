@@ -1,0 +1,53 @@
+{
+  "number": "H6826",
+  "lemma": "צִפּוּי",
+  "translit": "tsippuy",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 38:17",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 17,
+      "hebrewText": "וַחֲשׁוּקֵיהֶם֙ כֶּ֔סֶף  וְצִפּ֥וּי   רָאשֵׁיהֶ֖ם כָּ֑סֶף",
+      "kjvText": "[of] silver; and the overlaying of their chapiters",
+      "highlightedWord": "and the overlaying"
+    },
+    {
+      "reference": "Exodus 38:19",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 19,
+      "hebrewText": "וָוֵיהֶ֣ם כֶּ֔סֶף  וְצִפּ֧וּי   רָאשֵׁיהֶ֛ם וַחֲשֻׁקֵיהֶ֖ם",
+      "kjvText": "[of] silver, and the overlaying of their chapiters",
+      "highlightedWord": "and the overlaying"
+    },
+    {
+      "reference": "Numbers 16:38",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 38,
+      "hebrewText": "רִקֻּעֵ֤י פַחִים֙  צִפּ֣וּי   לַמִּזְבֵּ֔חַ כִּֽי־",
+      "kjvText": "plates [for] a covering of the altar:",
+      "highlightedWord": "[for] a covering"
+    },
+    {
+      "reference": "Numbers 16:39",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 39,
+      "hebrewText": "הַשְּׂרֻפִ֑ים וַֽיְרַקְּע֖וּם  צִפּ֥וּי   לַמִּזְבֵּֽחַ׃",
+      "kjvText": "and they were made broad [plates for] a covering of the altar:",
+      "highlightedWord": "[plates for] a covering"
+    },
+    {
+      "reference": "Isaiah 30:22",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 22,
+      "hebrewText": "וְטִמֵּאתֶ֗ם אֶת־  צִפּוּי֙   פְּסִילֵ֣י כַסְפֶּ֔ךָ",
+      "kjvText": "Ye shall defile also the covering of thy graven images",
+      "highlightedWord": "also the covering"
+    }
+  ]
+}

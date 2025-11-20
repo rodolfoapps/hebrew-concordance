@@ -1,0 +1,35 @@
+{
+  "number": "H4175",
+  "lemma": "מוֹרֶה",
+  "translit": "mowreh",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 84:6",
+      "book": "Psalm",
+      "chapter": 84,
+      "verse": 6,
+      "hebrewText": "בְּ֝רָכ֗וֹת יַעְטֶ֥ה  מוֹרֶֽה׃",
+      "kjvText": "it a well; the rain also filleth",
+      "highlightedWord": "the rain"
+    },
+    {
+      "reference": "Joel 2:23",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "לָכֶ֛ם אֶת־  הַמּוֹרֶ֖ה   לִצְדָקָ֑ה וַיּ֣וֹרֶד",
+      "kjvText": "for he hath given you the former rain moderately,",
+      "highlightedWord": "you the former rain"
+    },
+    {
+      "reference": "Joel 2:23",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "לָכֶ֗ם גֶּ֛שֶׁם  מוֹרֶ֥ה   וּמַלְק֖וֹשׁ בָּרִאשֽׁוֹן׃",
+      "kjvText": "for you the rain, the former rain, and the latter rain",
+      "highlightedWord": "the former rain,"
+    }
+  ]
+}

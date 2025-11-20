@@ -1,0 +1,26 @@
+{
+  "number": "H4482",
+  "lemma": "מִנִּים",
+  "translit": "men",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 45:8",
+      "book": "Psalm",
+      "chapter": 45,
+      "verse": 8,
+      "hebrewText": "הֵ֥יכְלֵי שֵׁ֝֗ן  מִנִּ֥י   שִׂמְּחֽוּךָ׃",
+      "kjvText": "palaces, whereby they have made thee glad.",
+      "highlightedWord": "whereby"
+    },
+    {
+      "reference": "Psalm 150:4",
+      "book": "Psalm",
+      "chapter": 150,
+      "verse": 4,
+      "hebrewText": "וּמָח֑וֹל הַֽ֝לְל֗וּהוּ  בְּמִנִּ֥ים   וְעוּגָֽב׃",
+      "kjvText": "praise him with stringed instruments and organs.",
+      "highlightedWord": "him with stringed instruments"
+    }
+  ]
+}

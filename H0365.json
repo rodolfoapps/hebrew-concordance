@@ -1,0 +1,35 @@
+{
+  "number": "H0365",
+  "lemma": "אַיֶּ֫לֶת",
+  "translit": "ayeleth",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 22:1",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 1,
+      "hebrewText": "לַ֭מְנַצֵּחַ עַל־  אַיֶּ֥לֶת   הַשַּׁ֗חַר מִזְמ֥וֹר",
+      "kjvText": "<upon Aijeleth Shahar,",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Proverbs 5:19",
+      "book": "Proverbs",
+      "chapter": 5,
+      "verse": 19,
+      "hebrewText": "אַיֶּ֥לֶת   אֲהָבִ֗ים וְֽיַעֲלַ֫ת־",
+      "kjvText": "[Let her be as] the loving hind and pleasant",
+      "highlightedWord": "hind"
+    },
+    {
+      "reference": "Jeremiah 14:5",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 5,
+      "hebrewText": "כִּ֤י גַם־  אַיֶּ֙לֶת֙   בַּשָּׂדֶ֔ה יָלְדָ֖ה",
+      "kjvText": "Yea, the hind also calved",
+      "highlightedWord": "Yea, the hind"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "H0362",
+  "lemma": "אֵילִם",
+  "translit": "Elim",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 15:27",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 27,
+      "hebrewText": "וַיָּבֹ֣אוּ  אֵילִ֔מָה   וְשָׁ֗ם שְׁתֵּ֥ים",
+      "kjvText": "And they came to Elim, where [were] twelve",
+      "highlightedWord": "to Elim,"
+    },
+    {
+      "reference": "Exodus 16:1",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "וַיִּסְעוּ֙  מֵֽאֵילִ֔ם   וַיָּבֹ֜אוּ כָּל־",
+      "kjvText": "And they took their journey from Elim, and all the congregation",
+      "highlightedWord": "from Elim,"
+    },
+    {
+      "reference": "Exodus 16:1",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "אֲשֶׁ֥ר בֵּין־  אֵילִ֖ם   וּבֵ֣ין סִינָ֑י",
+      "kjvText": "of Sin, which [is] between Elim and Sinai,",
+      "highlightedWord": "which [is] between Elim"
+    },
+    {
+      "reference": "Numbers 33:9",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 9,
+      "hebrewText": "מִמָּרָ֔ה וַיָּבֹ֖אוּ  אֵילִ֑מָה   וּ֠בְאֵילִם שְׁתֵּ֣ים",
+      "kjvText": "and came unto Elim: and in Elim",
+      "highlightedWord": "unto Elim:"
+    },
+    {
+      "reference": "Numbers 33:9",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 9,
+      "hebrewText": "וַיָּבֹ֖אוּ אֵילִ֑מָה  וּ֠בְאֵילִם   שְׁתֵּ֣ים עֶשְׂרֵ֞ה",
+      "kjvText": "unto Elim: and in Elim [were] twelve",
+      "highlightedWord": "and in Elim"
+    },
+    {
+      "reference": "Numbers 33:10",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 10,
+      "hebrewText": "וַיִּסְע֖וּ  מֵאֵילִ֑ם   וַֽיַּחֲנ֖וּ עַל־",
+      "kjvText": "And they removed from Elim, and encamped",
+      "highlightedWord": "from Elim,"
+    }
+  ]
+}

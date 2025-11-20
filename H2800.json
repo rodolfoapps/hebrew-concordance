@@ -1,0 +1,35 @@
+{
+  "number": "H2800",
+  "lemma": "חֲרֹ֫שֶׁת",
+  "translit": "Charosheth",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Judges 4:2",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "וְה֥וּא יוֹשֵׁ֖ב  בַּחֲרֹ֥שֶׁת   הַגּוֹיִֽם׃",
+      "kjvText": "which dwelt in Harosheth of the Gentiles.",
+      "highlightedWord": "in Harosheth"
+    },
+    {
+      "reference": "Judges 4:13",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "אֲשֶׁ֣ר אִתּ֑וֹ  מֵחֲרֹ֥שֶׁת   הַגּוֹיִ֖ם אֶל־",
+      "kjvText": "and all the people that [were] with him, from Harosheth of the Gentiles",
+      "highlightedWord": "that [were] with him, from Harosheth"
+    },
+    {
+      "reference": "Judges 4:16",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "הַֽמַּחֲנֶ֔ה עַ֖ד  חֲרֹ֣שֶׁת   הַגּוֹיִ֑ם וַיִּפֹּ֞ל",
+      "kjvText": "and after the host, unto Harosheth of the Gentiles:",
+      "highlightedWord": "unto Harosheth"
+    }
+  ]
+}

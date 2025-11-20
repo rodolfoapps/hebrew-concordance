@@ -1,0 +1,26 @@
+{
+  "number": "H7215",
+  "lemma": "רָאמוֹת",
+  "translit": "ramoth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 28:18",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 18,
+      "hebrewText": "רָאמ֣וֹת   וְ֭גָבִישׁ לֹ֣א",
+      "kjvText": "No mention shall be made of coral, or of pearls:",
+      "highlightedWord": "shall be made of coral,"
+    },
+    {
+      "reference": "Ezekiel 27:16",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 16,
+      "hebrewText": "וְרִקְמָ֤ה וּבוּץ֙  וְרָאמֹ֣ת   וְכַדְכֹּ֔ד נָתְנ֖וּ",
+      "kjvText": "and fine linen, and coral, and agate.",
+      "highlightedWord": "and coral,"
+    }
+  ]
+}

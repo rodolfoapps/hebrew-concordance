@@ -1,0 +1,62 @@
+{
+  "number": "H3465",
+  "lemma": "יָשָׁן",
+  "translit": "yashan",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Leviticus 25:22",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 22,
+      "hebrewText": "מִן־ הַתְּבוּאָ֣ה  יָשָׁ֑ן   עַ֣ד ׀ הַשָּׁנָ֣ה",
+      "kjvText": "and eat [yet] of old fruit",
+      "highlightedWord": "[yet] of old"
+    },
+    {
+      "reference": "Leviticus 25:22",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 22,
+      "hebrewText": "תְּב֣וּאָתָ֔הּ תֹּאכְל֖וּ  יָשָֽׁן׃",
+      "kjvText": "ye shall eat [of] the old [store].",
+      "highlightedWord": "[of] the old"
+    },
+    {
+      "reference": "Leviticus 26:10",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 10,
+      "hebrewText": "וַאֲכַלְתֶּ֥ם  יָשָׁ֖ן   נוֹשָׁ֑ן וְיָשָׁ֕ן",
+      "kjvText": "and bring forth the old because",
+      "highlightedWord": "the old"
+    },
+    {
+      "reference": "Nehemiah 3:6",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "וְאֵת֩ שַׁ֨עַר  הַיְשָׁנָ֜ה   הֶחֱזִ֗יקוּ יֽוֹיָדָע֙",
+      "kjvText": "Moreover the old gate repaired",
+      "highlightedWord": "Moreover the old"
+    },
+    {
+      "reference": "Songs 7:13",
+      "book": "Songs",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "חֲדָשִׁ֖ים גַּם־  יְשָׁנִ֑ים   דּוֹדִ֖י צָפַ֥נְתִּי",
+      "kjvText": "[fruits], new and old, [which] I have laid up",
+      "highlightedWord": "and old,"
+    },
+    {
+      "reference": "Isaiah 22:11",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 11,
+      "hebrewText": "לְמֵ֖י הַבְּרֵכָ֣ה  הַיְשָׁנָ֑ה   וְלֹ֤א הִבַּטְתֶּם֙",
+      "kjvText": "for the water of the old pool:",
+      "highlightedWord": "of the old"
+    }
+  ]
+}

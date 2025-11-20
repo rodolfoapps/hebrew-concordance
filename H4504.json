@@ -1,0 +1,26 @@
+{
+  "number": "H4504",
+  "lemma": "מִנְחָה",
+  "translit": "minchah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 7:17",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "דִּכְרִין֙ אִמְּרִ֔ין  וּמִנְחָתְה֖וֹן   וְנִסְכֵּיה֑וֹן וּתְקָרֵ֣ב",
+      "kjvText": "lambs, with their meat offerings and their drink offerings,",
+      "highlightedWord": "with their meat offerings"
+    },
+    {
+      "reference": "Daniel 2:46",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 46,
+      "hebrewText": "וּלְדָנִיֵּ֖אל סְגִ֑ד  וּמִנְחָה֙   וְנִ֣יחֹחִ֔ין אֲמַ֖ר",
+      "kjvText": "that they should offer an oblation and sweet odours",
+      "highlightedWord": "an oblation"
+    }
+  ]
+}

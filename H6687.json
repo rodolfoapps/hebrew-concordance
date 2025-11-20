@@ -1,0 +1,35 @@
+{
+  "number": "H6687",
+  "lemma": "צוּף",
+  "translit": "tsuph",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 11:4",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 4,
+      "hebrewText": "וּלְרִכְבּ֗וֹ אֲשֶׁ֨ר  הֵצִ֜יף   אֶת־ מֵ֤י",
+      "kjvText": "sea to overflow them",
+      "highlightedWord": "to overflow"
+    },
+    {
+      "reference": "2 Kings 6:6",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "וַיַּשְׁלֶךְ־ שָׁ֔מָּה  וַיָּ֖צֶף   הַבַּרְזֶֽל׃",
+      "kjvText": "[it] in thither; and the iron did swim.",
+      "highlightedWord": "did swim."
+    },
+    {
+      "reference": "Lamentations 3:54",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 54,
+      "hebrewText": "צָֽפוּ־   מַ֥יִם עַל־",
+      "kjvText": "Waters flowed over mine head;",
+      "highlightedWord": "flowed over"
+    }
+  ]
+}

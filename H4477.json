@@ -1,0 +1,26 @@
+{
+  "number": "H4477",
+  "lemma": "מַמְתַקִּים",
+  "translit": "mamthaqqim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 8:10",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "מַשְׁמַנִּ֜ים וּשְׁת֣וּ  מַֽמְתַקִּ֗ים   וְשִׁלְח֤וּ מָנוֹת֙",
+      "kjvText": "and drink the sweet, and send",
+      "highlightedWord": "the sweet,"
+    },
+    {
+      "reference": "Songs 5:16",
+      "book": "Songs",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "חִכּוֹ֙  מַֽמְתַקִּ֔ים   וְכֻלּ֖וֹ מַחֲמַדִּ֑ים",
+      "kjvText": "His mouth [is] most sweet: yea, he [is] altogether lovely.",
+      "highlightedWord": "[is] most sweet:"
+    }
+  ]
+}

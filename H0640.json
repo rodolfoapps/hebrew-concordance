@@ -1,0 +1,26 @@
+{
+  "number": "H0640",
+  "lemma": "אָפַד",
+  "translit": "aphad",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 29:5",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 5,
+      "hebrewText": "וְאֶת־ הַחֹ֑שֶׁן  וְאָפַדְתָּ֣   ל֔וֹ בְּחֵ֖שֶׁב",
+      "kjvText": "and the breastplate, and gird him with the curious girdle",
+      "highlightedWord": "and gird"
+    },
+    {
+      "reference": "Leviticus 8:7",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "בְּחֵ֙שֶׁב֙ הָֽאֵפֹ֔ד  וַיֶּאְפֹּ֥ד   ל֖וֹ בּֽוֹ׃",
+      "kjvText": "of the ephod, and bound [it] unto him therewith.",
+      "highlightedWord": "and bound"
+    }
+  ]
+}

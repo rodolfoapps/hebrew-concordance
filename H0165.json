@@ -1,0 +1,35 @@
+{
+  "number": "H0165",
+  "lemma": "אֱהִי",
+  "translit": "ehi",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Hosea 13:10",
+      "book": "Hosea",
+      "chapter": 13,
+      "verse": 10,
+      "hebrewText": "אֱהִ֤י   מַלְכְּךָ֙ אֵפ֔וֹא",
+      "kjvText": "I will be thy king: where",
+      "highlightedWord": "I will"
+    },
+    {
+      "reference": "Hosea 13:14",
+      "book": "Hosea",
+      "chapter": 13,
+      "verse": 14,
+      "hebrewText": "מִמָּ֖וֶת אֶגְאָלֵ֑ם  אֱהִ֨י   דְבָרֶיךָ֜ מָ֗וֶת",
+      "kjvText": "O death, I will be thy plagues;",
+      "highlightedWord": "I will"
+    },
+    {
+      "reference": "Hosea 13:14",
+      "book": "Hosea",
+      "chapter": 13,
+      "verse": 14,
+      "hebrewText": "דְבָרֶיךָ֜ מָ֗וֶת  אֱהִ֤י   קָֽטָבְךָ֙ שְׁא֔וֹל",
+      "kjvText": "O grave, I will be thy destruction:",
+      "highlightedWord": "I will"
+    }
+  ]
+}

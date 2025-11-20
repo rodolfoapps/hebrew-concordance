@@ -1,0 +1,26 @@
+{
+  "number": "H3295",
+  "lemma": "יַעְרַת",
+  "translit": "yarah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 14:27",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 27,
+      "hebrewText": "וַיִּטְבֹּ֥ל אוֹתָ֖הּ  בְּיַעְרַ֣ת   הַדְּבָ֑שׁ וַיָּ֤שֶׁב",
+      "kjvText": "and discovereth the forests: and in his temple",
+      "highlightedWord": "the forests:"
+    },
+    {
+      "reference": "Psalm 29:9",
+      "book": "Psalm",
+      "chapter": 29,
+      "verse": 9,
+      "hebrewText": "אַיָּלוֹת֮ וַֽיֶּחֱשֹׂ֪ף  יְעָ֫ר֥וֹת   וּבְהֵיכָל֑וֹ כֻּ֝לּ֗וֹ",
+      "kjvText": "and discovereth the forests: and in his temple",
+      "highlightedWord": "the forests:"
+    }
+  ]
+}

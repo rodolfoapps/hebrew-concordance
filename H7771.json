@@ -1,0 +1,35 @@
+{
+  "number": "H7771",
+  "lemma": "שׁ֫וֹעַ",
+  "translit": "showa'",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 34:19",
+      "book": "Job",
+      "chapter": 34,
+      "verse": 19,
+      "hebrewText": "וְלֹ֣א נִכַּר־  שׁ֭וֹעַ   לִפְנֵי־ דָ֑ל",
+      "kjvText": "nor regardeth the rich more than",
+      "highlightedWord": "the rich"
+    },
+    {
+      "reference": "Isaiah 22:5",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "מְקַרְקַ֥ר קִ֖ר  וְשׁ֥וֹעַ   אֶל־ הָהָֽר׃",
+      "kjvText": "down the walls, and of crying to the mountains.",
+      "highlightedWord": "and of crying"
+    },
+    {
+      "reference": "Isaiah 32:5",
+      "book": "Isaiah",
+      "chapter": 32,
+      "verse": 5,
+      "hebrewText": "לֹ֥א יֵֽאָמֵ֖ר  שֽׁוֹעַ׃",
+      "kjvText": "nor the churl said [to be] bountiful.",
+      "highlightedWord": "[to be] bountiful."
+    }
+  ]
+}

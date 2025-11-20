@@ -1,0 +1,35 @@
+{
+  "number": "H5357",
+  "lemma": "נְקִיק",
+  "translit": "naqiq",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 7:19",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "בְּנַחֲלֵ֣י הַבַּתּ֔וֹת  וּבִנְקִיקֵ֖י   הַסְּלָעִ֑ים וּבְכֹל֙",
+      "kjvText": "valleys, and in the holes of the rocks,",
+      "highlightedWord": "and in the holes"
+    },
+    {
+      "reference": "Jeremiah 13:4",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "וְטָמְנֵ֥הוּ שָׁ֖ם  בִּנְקִ֥יק   הַסָּֽלַע׃",
+      "kjvText": "and hide it there in a hole of the rock.",
+      "highlightedWord": "it there in a hole"
+    },
+    {
+      "reference": "Jeremiah 16:16",
+      "book": "Jeremiah",
+      "chapter": 16,
+      "verse": 16,
+      "hebrewText": "כָּל־ גִּבְעָ֔ה  וּמִנְּקִיקֵ֖י   הַסְּלָעִֽים׃",
+      "kjvText": "and from every hill, and out of the holes of the rocks.",
+      "highlightedWord": "and out of the holes"
+    }
+  ]
+}

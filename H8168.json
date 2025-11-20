@@ -1,0 +1,35 @@
+{
+  "number": "H8168",
+  "lemma": "שֹׁ֫עַל",
+  "translit": "shoal",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 20:10",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 10,
+      "hebrewText": "עֲפַ֣ר שֹׁמְר֔וֹן  לִשְׁעָלִ֕ים   לְכָל־ הָעָ֖ם",
+      "kjvText": "shall suffice for handfuls for all the people",
+      "highlightedWord": "for handfuls"
+    },
+    {
+      "reference": "Isaiah 40:12",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 12,
+      "hebrewText": "מִֽי־ מָדַ֨ד  בְּשָׁעֳל֜וֹ   מַ֗יִם וְשָׁמַ֙יִם֙",
+      "kjvText": "the waters in the hollow of his hand, and meted out",
+      "highlightedWord": "in the hollow of his hand,"
+    },
+    {
+      "reference": "Ezekiel 13:19",
+      "book": "Ezekiel",
+      "chapter": 13,
+      "verse": 19,
+      "hebrewText": "אֶל־ עַמִּ֗י  בְּשַׁעֲלֵ֣י   שְׂעֹרִים֮ וּבִפְת֣וֹתֵי",
+      "kjvText": "me among my people for handfuls of barley",
+      "highlightedWord": "for handfuls"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "H7236",
+  "lemma": "רְבָה",
+  "translit": "rebah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:48",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 48,
+      "hebrewText": "מַלְכָּ֜א לְדָנִיֵּ֣אל  רַבִּ֗י   וּמַתְּנָ֨ן רַבְרְבָ֤ן",
+      "kjvText": "Daniel a great man, and gave",
+      "highlightedWord": "a great man,"
+    },
+    {
+      "reference": "Daniel 4:11",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "רְבָ֥ה   אִֽילָנָ֖א וּתְקִ֑ף",
+      "kjvText": "The tree grew, and was strong,",
+      "highlightedWord": "grew,"
+    },
+    {
+      "reference": "Daniel 4:20",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 20,
+      "hebrewText": "חֲזַ֔יְתָ דִּ֥י  רְבָ֖ה   וּתְקִ֑ף וְרוּמֵהּ֙",
+      "kjvText": "that thou sawest, which grew, and was strong,",
+      "highlightedWord": "which grew,"
+    },
+    {
+      "reference": "Daniel 4:22",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 22,
+      "hebrewText": "מַלְכָּ֔א דִּ֥י  רְבַ֖ית   וּתְקֵ֑פְתְּ וּרְבוּתָ֤ךְ",
+      "kjvText": "O king, that art grown and become strong:",
+      "highlightedWord": "that art grown"
+    },
+    {
+      "reference": "Daniel 4:22",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 22,
+      "hebrewText": "וּתְקֵ֑פְתְּ וּרְבוּתָ֤ךְ  רְבָת֙   וּמְטָ֣ת לִשְׁמַיָּ֔א",
+      "kjvText": "for thy greatness is grown, and reacheth",
+      "highlightedWord": "is grown,"
+    },
+    {
+      "reference": "Daniel 4:33",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 33,
+      "hebrewText": "שַׂעְרֵ֛הּ כְּנִשְׁרִ֥ין  רְבָ֖ה   וְטִפְר֥וֹהִי כְצִפְּרִֽין׃",
+      "kjvText": "his hairs were grown like eagles'",
+      "highlightedWord": "were grown"
+    }
+  ]
+}

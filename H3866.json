@@ -1,0 +1,35 @@
+{
+  "number": "H3866",
+  "lemma": "לוּדִים",
+  "translit": "Ludim",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:13",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 13,
+      "hebrewText": "יָלַ֞ד אֶת־  לוּדִ֧ים   וְאֶת־ עֲנָמִ֛ים",
+      "kjvText": "begat Ludim, and Anamim,",
+      "highlightedWord": "Ludim,"
+    },
+    {
+      "reference": "1 Chronicles 1:11",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "[לוּדִיִּים כ]  (לוּדִ֧ים   ק) וְאֶת־",
+      "kjvText": "begat Ludim, and Anamim,",
+      "highlightedWord": "Ludim,"
+    },
+    {
+      "reference": "Jeremiah 46:9",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 9,
+      "hebrewText": "תֹּפְשֵׂ֣י מָגֵ֔ן  וְלוּדִ֕ים   תֹּפְשֵׂ֖י דֹּ֥רְכֵי",
+      "kjvText": "the shield; and the Lydians, that handle",
+      "highlightedWord": "and the Lydians,"
+    }
+  ]
+}

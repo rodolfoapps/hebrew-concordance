@@ -1,0 +1,35 @@
+{
+  "number": "H5220",
+  "lemma": "נֶ֫כֶד",
+  "translit": "neked",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 21:23",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 23,
+      "hebrewText": "לִ֔י וּלְנִינִ֖י  וּלְנֶכְדִּ֑י   כַּחֶ֜סֶד אֲשֶׁר־",
+      "kjvText": "with me, nor with my son, nor with my son's son: [but] according to the kindness",
+      "highlightedWord": "nor with my son's son:"
+    },
+    {
+      "reference": "Job 18:19",
+      "book": "Job",
+      "chapter": 18,
+      "verse": 19,
+      "hebrewText": "ל֣וֹ וְלֹא־  נֶ֣כֶד   בְּעַמּ֑וֹ וְאֵ֥ין",
+      "kjvText": "He shall neither have son nor nephew among his people,",
+      "highlightedWord": "nor nephew"
+    },
+    {
+      "reference": "Isaiah 14:22",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 22,
+      "hebrewText": "וּשְׁאָ֛ר וְנִ֥ין  וָנֶ֖כֶד   נְאֻם־ יְהוָֽה׃",
+      "kjvText": "and son, and nephew, saith",
+      "highlightedWord": "and nephew,"
+    }
+  ]
+}

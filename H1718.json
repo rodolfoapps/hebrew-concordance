@@ -1,0 +1,26 @@
+{
+  "number": "H1718",
+  "lemma": "דָּדָה",
+  "translit": "dadah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 42:4",
+      "book": "Psalm",
+      "chapter": 42,
+      "verse": 4,
+      "hebrewText": "אֶֽעֱבֹ֨ר ׀ בַּסָּךְ֮  אֶדַּדֵּ֗ם   עַד־ בֵּ֥ית",
+      "kjvText": "with the multitude, I went with them to the house",
+      "highlightedWord": "I went"
+    },
+    {
+      "reference": "Isaiah 38:15",
+      "book": "Isaiah",
+      "chapter": 38,
+      "verse": 15,
+      "hebrewText": "וְה֣וּא עָשָׂ֑ה  אֶדַּדֶּ֥ה   כָל־ שְׁנוֹתַ֖י",
+      "kjvText": "unto me, and himself hath done [it]: I shall go softly all my years",
+      "highlightedWord": "[it]: I shall go softly"
+    }
+  ]
+}

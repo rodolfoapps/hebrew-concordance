@@ -1,0 +1,44 @@
+{
+  "number": "H5748",
+  "lemma": "עוּגָב",
+  "translit": "uggab or uggab",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 4:21",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 21,
+      "hebrewText": "תֹּפֵ֥שׂ כִּנּ֖וֹר  וְעוּגָֽב׃",
+      "kjvText": "the harp and organ.",
+      "highlightedWord": "and organ."
+    },
+    {
+      "reference": "Job 21:12",
+      "book": "Job",
+      "chapter": 21,
+      "verse": 12,
+      "hebrewText": "וְ֝יִשְׂמְח֗וּ לְק֣וֹל  עוּגָֽב׃",
+      "kjvText": "and rejoice at the sound of the organ.",
+      "highlightedWord": "of the organ."
+    },
+    {
+      "reference": "Job 30:31",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 31,
+      "hebrewText": "לְ֭אֵבֶל כִּנֹּרִ֑י  וְ֝עֻגָבִ֗י   לְק֣וֹל בֹּכִֽים׃",
+      "kjvText": "also is [turned] to mourning, and my organ into the voice",
+      "highlightedWord": "and my organ"
+    },
+    {
+      "reference": "Psalm 150:4",
+      "book": "Psalm",
+      "chapter": 150,
+      "verse": 4,
+      "hebrewText": "הַֽ֝לְל֗וּהוּ בְּמִנִּ֥ים  וְעוּגָֽב׃",
+      "kjvText": "him with stringed instruments and organs.",
+      "highlightedWord": "and organs."
+    }
+  ]
+}

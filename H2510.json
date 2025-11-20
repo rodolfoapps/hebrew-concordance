@@ -1,0 +1,26 @@
+{
+  "number": "H2510",
+  "lemma": "חָלָק",
+  "translit": "Chalaq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 11:17",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "מִן־ הָהָ֤ר  הֶֽחָלָק֙   הָעוֹלֶ֣ה שֵׂעִ֔יר",
+      "kjvText": "[Even] from the mount Halak, that goeth up",
+      "highlightedWord": "Halak,"
+    },
+    {
+      "reference": "Joshua 12:7",
+      "book": "Joshua",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "וְעַד־ הָהָ֥ר  הֶחָלָ֖ק   הָעֹלֶ֣ה שֵׂעִ֑ירָה",
+      "kjvText": "even unto the mount Halak, that goeth up",
+      "highlightedWord": "Halak,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H7788",
+  "lemma": "שׁוּר",
+  "translit": "shur",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 57:9",
+      "book": "Isaiah",
+      "chapter": 57,
+      "verse": 9,
+      "hebrewText": "וַתָּשֻׁ֤רִי   לַמֶּ֙לֶךְ֙ בַּשֶּׁ֔מֶן",
+      "kjvText": "And thou wentest to the king",
+      "highlightedWord": "And thou wentest"
+    },
+    {
+      "reference": "Ezekiel 27:25",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 25,
+      "hebrewText": "אֳנִיּ֣וֹת תַּרְשִׁ֔ישׁ  שָׁרוֹתַ֖יִךְ   מַעֲרָבֵ֑ךְ וַתִּמָּלְאִ֧י",
+      "kjvText": "of Tarshish did sing of thee in thy market:",
+      "highlightedWord": "did sing"
+    }
+  ]
+}

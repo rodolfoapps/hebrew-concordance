@@ -1,0 +1,26 @@
+{
+  "number": "H8006",
+  "lemma": "שִׁלֵּם",
+  "translit": "Shillem",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:24",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 24,
+      "hebrewText": "וְגוּנִ֖י וְיֵ֥צֶר  וְשִׁלֵּֽם׃",
+      "kjvText": "and Guni, and Jezer, and Shillem.",
+      "highlightedWord": "and Shillem."
+    },
+    {
+      "reference": "Numbers 26:49",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 49,
+      "hebrewText": "מִשְׁפַּ֖חַת הַיִּצְרִ֑י  לְשִׁלֵּ֕ם   מִשְׁפַּ֖חַת הַשִּׁלֵּמִֽי׃",
+      "kjvText": "of the Jezerites: of Shillem, the family",
+      "highlightedWord": "of Shillem,"
+    }
+  ]
+}

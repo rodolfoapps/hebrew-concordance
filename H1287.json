@@ -1,0 +1,26 @@
+{
+  "number": "H1287",
+  "lemma": "בֹּרִית",
+  "translit": "borith",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 2:22",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 22,
+      "hebrewText": "וְתַרְבִּי־ לָ֖ךְ  בֹּרִ֑ית   נִכְתָּ֤ם עֲוֹנֵךְ֙",
+      "kjvText": "and take thee much soap, [yet] thine iniquity",
+      "highlightedWord": "soap,"
+    },
+    {
+      "reference": "Malachi 3:2",
+      "book": "Malachi",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "כְּאֵ֣שׁ מְצָרֵ֔ף  וּכְבֹרִ֖ית   מְכַבְּסִֽים׃",
+      "kjvText": "fire, and like fullers' soap:",
+      "highlightedWord": "soap:"
+    }
+  ]
+}

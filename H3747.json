@@ -1,0 +1,26 @@
+{
+  "number": "H3747",
+  "lemma": "כְּרִית",
+  "translit": "Kerith",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 17:3",
+      "book": "1 Kings",
+      "chapter": 17,
+      "verse": 3,
+      "hebrewText": "וְנִסְתַּרְתָּ֙ בְּנַ֣חַל  כְּרִ֔ית   אֲשֶׁ֖ר עַל־",
+      "kjvText": "thyself by the brook Cherith, that [is] before",
+      "highlightedWord": "Cherith,"
+    },
+    {
+      "reference": "1 Kings 17:5",
+      "book": "1 Kings",
+      "chapter": 17,
+      "verse": 5,
+      "hebrewText": "וַיֵּ֙שֶׁב֙ בְּנַ֣חַל  כְּרִ֔ית   אֲשֶׁ֖ר עַל־",
+      "kjvText": "by the brook Cherith, that [is] before",
+      "highlightedWord": "Cherith,"
+    }
+  ]
+}

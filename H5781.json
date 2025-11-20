@@ -1,0 +1,26 @@
+{
+  "number": "H5781",
+  "lemma": "עוּק",
+  "translit": "uq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Amos 2:13",
+      "book": "Amos",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "הִנֵּ֛ה אָנֹכִ֥י  מֵעִ֖יק   תַּחְתֵּיכֶ֑ם כַּאֲשֶׁ֤ר",
+      "kjvText": "Behold, I am pressed under you, as a cart",
+      "highlightedWord": "Behold, I am pressed"
+    },
+    {
+      "reference": "Amos 2:13",
+      "book": "Amos",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "תַּחְתֵּיכֶ֑ם כַּאֲשֶׁ֤ר  תָּעִיק֙   הָעֲגָלָ֔ה הַֽמְלֵאָ֥ה",
+      "kjvText": "under you, as a cart is pressed [that is] full",
+      "highlightedWord": "is pressed"
+    }
+  ]
+}

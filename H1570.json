@@ -1,0 +1,26 @@
+{
+  "number": "H1570",
+  "lemma": "גָּלַשׁ",
+  "translit": "galash",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Songs 4:1",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "כְּעֵ֣דֶר הָֽעִזִּ֔ים  שֶׁגָּלְשׁ֖וּ   מֵהַ֥ר גִּלְעָֽד׃",
+      "kjvText": "of goats, that appear from mount",
+      "highlightedWord": "that appear"
+    },
+    {
+      "reference": "Songs 6:5",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "כְּעֵ֣דֶר הָֽעִזִּ֔ים  שֶׁגָּלְשׁ֖וּ   מִן־ הַגִּלְעָֽד׃",
+      "kjvText": "of goats that appear from Gilead.",
+      "highlightedWord": "that appear"
+    }
+  ]
+}

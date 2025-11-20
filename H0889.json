@@ -1,0 +1,35 @@
+{
+  "number": "H0889",
+  "lemma": "בְּאֹשׁ",
+  "translit": "beosh",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 34:3",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 3,
+      "hebrewText": "וּפִגְרֵיהֶ֖ם יַעֲלֶ֣ה  בָאְשָׁ֑ם   וְנָמַ֥סּוּ הָרִ֖ים",
+      "kjvText": "also shall be cast out, and their stink shall come up",
+      "highlightedWord": "and their stink"
+    },
+    {
+      "reference": "Joel 2:20",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "הָאַֽחֲר֑וֹן וְעָלָ֣ה  בָאְשׁ֗וֹ   וְתַ֙עַל֙ צַחֲנָת֔וֹ",
+      "kjvText": "sea, and his stink shall come up,",
+      "highlightedWord": "and his stink"
+    },
+    {
+      "reference": "Amos 4:10",
+      "book": "Amos",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "סֽוּסֵיכֶ֑ם וָאַעֲלֶ֞ה  בְּאֹ֤שׁ   מַחֲנֵיכֶם֙ וּֽבְאַפְּכֶ֔ם",
+      "kjvText": "your horses; and I have made the stink of your camps",
+      "highlightedWord": "and I have made the stink"
+    }
+  ]
+}

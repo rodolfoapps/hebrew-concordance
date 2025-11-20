@@ -1,0 +1,62 @@
+{
+  "number": "H6540",
+  "lemma": "פָּרָס",
+  "translit": "Paras",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:24",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 24,
+      "hebrewText": "דָּרְיָ֥וֶשׁ מֶֽלֶךְ־  פָּרָֽס׃   פ",
+      "kjvText": "of Darius king of Persia.",
+      "highlightedWord": "of Persia."
+    },
+    {
+      "reference": "Ezra 6:14",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 14,
+      "hebrewText": "וְאַרְתַּחְשַׁ֖שְׂתְּא מֶ֥לֶךְ  פָּרָֽס׃",
+      "kjvText": "and Artaxerxes king of Persia.",
+      "highlightedWord": "of Persia."
+    },
+    {
+      "reference": "Daniel 5:28",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 28,
+      "hebrewText": "וִיהִיבַ֖ת לְמָדַ֥י  וּפָרָֽס׃",
+      "kjvText": "and given to the Medes and Persians.",
+      "highlightedWord": "and Persians."
+    },
+    {
+      "reference": "Daniel 6:8",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "כְּדָת־ מָדַ֥י  וּפָרַ֖ס   דִּי־ לָ֥א",
+      "kjvText": "of the Medes and Persians, which altereth",
+      "highlightedWord": "and Persians,"
+    },
+    {
+      "reference": "Daniel 6:12",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "כְּדָת־ מָדַ֥י  וּפָרַ֖ס   דִּי־ לָ֥א",
+      "kjvText": "of the Medes and Persians, which altereth",
+      "highlightedWord": "and Persians,"
+    },
+    {
+      "reference": "Daniel 6:15",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "דָת֙ לְמָדַ֣י  וּפָרַ֔ס   דִּֽי־ כָל־",
+      "kjvText": "of the Medes and Persians [is], That no",
+      "highlightedWord": "and Persians"
+    }
+  ]
+}

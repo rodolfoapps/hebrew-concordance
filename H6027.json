@@ -1,0 +1,26 @@
+{
+  "number": "H6027",
+  "lemma": "עֹ֫נֶג",
+  "translit": "oneg",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 13:22",
+      "book": "Isaiah",
+      "chapter": 13,
+      "verse": 22,
+      "hebrewText": "וְתַנִּ֖ים בְּהֵ֣יכְלֵי  עֹ֑נֶג   וְקָר֤וֹב לָבוֹא֙",
+      "kjvText": "and dragons in [their] pleasant palaces:",
+      "highlightedWord": "in [their] pleasant"
+    },
+    {
+      "reference": "Isaiah 58:13",
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 13,
+      "hebrewText": "וְקָרָ֨אתָ לַשַּׁבָּ֜ת  עֹ֗נֶג   לִקְד֤וֹשׁ יְהוָה֙",
+      "kjvText": "the sabbath a delight, the holy",
+      "highlightedWord": "a delight,"
+    }
+  ]
+}

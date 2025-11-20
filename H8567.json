@@ -1,0 +1,26 @@
+{
+  "number": "H8567",
+  "lemma": "תָּנָה",
+  "translit": "tanah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 5:11",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "מַשְׁאַבִּ֔ים שָׁ֤ם  יְתַנּוּ֙   צִדְק֣וֹת יְהוָ֔ה",
+      "kjvText": "in the places of drawing water, there shall they rehearse the righteous acts",
+      "highlightedWord": "there shall they rehearse"
+    },
+    {
+      "reference": "Judges 11:40",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 40,
+      "hebrewText": "בְּנ֣וֹת יִשְׂרָאֵ֔ל  לְתַנּ֕וֹת   לְבַת־ יִפְתָּ֖ח",
+      "kjvText": "yearly to lament the daughter",
+      "highlightedWord": "to lament"
+    }
+  ]
+}

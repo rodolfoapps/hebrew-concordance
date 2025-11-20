@@ -1,0 +1,26 @@
+{
+  "number": "H0736",
+  "lemma": "אֹרְחַת",
+  "translit": "orechah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 37:25",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 25,
+      "hebrewText": "וַיִּרְא֔וּ וְהִנֵּה֙  אֹרְחַ֣ת   יִשְׁמְעֵאלִ֔ים בָּאָ֖ה",
+      "kjvText": "and looked, and, behold, a company of Ishmeelites",
+      "highlightedWord": "and, behold, a company"
+    },
+    {
+      "reference": "Isaiah 21:13",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 13,
+      "hebrewText": "בַּעְרַב֙ תָּלִ֔ינוּ  אֹֽרְח֖וֹת   דְּדָנִֽים׃",
+      "kjvText": "shall ye lodge, O ye travelling companies of Dedanim.",
+      "highlightedWord": "O ye travelling companies"
+    }
+  ]
+}

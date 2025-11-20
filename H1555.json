@@ -1,0 +1,62 @@
+{
+  "number": "H1555",
+  "lemma": "גָּלְיָת",
+  "translit": "Golyath",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 17:4",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 4,
+      "hebrewText": "מִמַּחֲנ֣וֹת פְּלִשְׁתִּ֔ים  גָּלְיָ֥ת   שְׁמ֖וֹ מִגַּ֑ת",
+      "kjvText": "named Goliath, of Gath,",
+      "highlightedWord": "Goliath,"
+    },
+    {
+      "reference": "1 Samuel 17:23",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 23,
+      "hebrewText": "הַבֵּנַ֡יִם עוֹלֶ֞ה  גָּלְיָת֩   הַפְּלִשְׁתִּ֨י שְׁמ֤וֹ",
+      "kjvText": "of Gath, Goliath by name,",
+      "highlightedWord": "Goliath"
+    },
+    {
+      "reference": "1 Samuel 21:10",
+      "book": "1 Samuel",
+      "chapter": 21,
+      "verse": 10,
+      "hebrewText": "הַכֹּהֵ֗ן חֶרֶב֩  גָּלְיָ֨ת   הַפְּלִשְׁתִּ֜י אֲשֶׁר־",
+      "kjvText": "him the sword of Goliath the Philistine.",
+      "highlightedWord": "of Goliath"
+    },
+    {
+      "reference": "1 Samuel 22:10",
+      "book": "1 Samuel",
+      "chapter": 22,
+      "verse": 10,
+      "hebrewText": "וְאֵ֗ת חֶ֛רֶב  גָּלְיָ֥ת   הַפְּלִשְׁתִּ֖י נָ֥תַן",
+      "kjvText": "him the sword of Goliath the Philistine.",
+      "highlightedWord": "of Goliath"
+    },
+    {
+      "reference": "2 Samuel 21:19",
+      "book": "2 Samuel",
+      "chapter": 21,
+      "verse": 19,
+      "hebrewText": "הַלַּחְמִ֗י אֵ֚ת  גָּלְיָ֣ת   הַגִּתִּ֔י וְעֵ֣ץ",
+      "kjvText": "slew [the brother of] Goliath the Gittite,",
+      "highlightedWord": "[the brother of] Goliath"
+    },
+    {
+      "reference": "1 Chronicles 20:5",
+      "book": "1 Chronicles",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "לַחְמִי֙ אֲחִי֙  גָּלְיָ֣ת   הַגִּתִּ֔י וְעֵ֣ץ",
+      "kjvText": "the brother of Goliath the Gittite,",
+      "highlightedWord": "of Goliath"
+    }
+  ]
+}

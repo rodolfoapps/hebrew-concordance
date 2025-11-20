@@ -1,0 +1,35 @@
+{
+  "number": "H7695",
+  "lemma": "שֵׁגְלָת",
+  "translit": "shegal",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 5:2",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "מַלְכָּא֙ וְרַבְרְבָנ֔וֹהִי  שֵׁגְלָתֵ֖הּ   וּלְחֵנָתֵֽהּ׃",
+      "kjvText": "and his princes, his wives, and his concubines,",
+      "highlightedWord": "his wives,"
+    },
+    {
+      "reference": "Daniel 5:3",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "מַלְכָּא֙ וְרַבְרְבָנ֔וֹהִי  שֵׁגְלָתֵ֖הּ   וּלְחֵנָתֵֽהּ׃",
+      "kjvText": "and his princes, his wives, and his concubines,",
+      "highlightedWord": "his wives,"
+    },
+    {
+      "reference": "Daniel 5:23",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 23,
+      "hebrewText": "(וְרַבְרְבָנָ֜ךְ ק)  שֵֽׁגְלָתָ֣ךְ   וּלְחֵנָתָךְ֮ חַמְרָא֮",
+      "kjvText": "and thy lords, thy wives, and thy concubines,",
+      "highlightedWord": "thy wives,"
+    }
+  ]
+}

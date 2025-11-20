@@ -1,0 +1,26 @@
+{
+  "number": "H7330",
+  "lemma": "רָזָה",
+  "translit": "razeh",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 13:20",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 20,
+      "hebrewText": "הִ֜וא אִם־  רָזָ֗ה   הֲיֵֽשׁ־ בָּ֥הּ",
+      "kjvText": "[is], whether it [be] fat or lean, whether there be",
+      "highlightedWord": "or lean,"
+    },
+    {
+      "reference": "Ezekiel 34:20",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 20,
+      "hebrewText": "וּבֵ֥ין שֶׂ֖ה  רָזָֽה׃",
+      "kjvText": "cattle and between the lean cattle.",
+      "highlightedWord": "and between the lean"
+    }
+  ]
+}

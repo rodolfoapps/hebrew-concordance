@@ -1,0 +1,35 @@
+{
+  "number": "H8169",
+  "lemma": "שַׁעֲלַבִּין",
+  "translit": "Shaalbim",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Joshua 19:42",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 42,
+      "hebrewText": "וְשַֽׁעֲלַבִּ֥ין   וְאַיָּל֖וֹן וְיִתְלָֽה׃",
+      "kjvText": "And Shaalabbin, and Ajalon,",
+      "highlightedWord": "And Shaalabbin,"
+    },
+    {
+      "reference": "Judges 1:35",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 35,
+      "hebrewText": "חֶ֔רֶס בְּאַיָּל֖וֹן  וּבְשַֽׁעַלְבִ֑ים   וַתִּכְבַּד֙ יַ֣ד",
+      "kjvText": "in Aijalon, and in Shaalbim: yet the hand",
+      "highlightedWord": "and in Shaalbim:"
+    },
+    {
+      "reference": "1 Kings 4:9",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "דֶּ֛קֶר בְּמָקַ֥ץ  וּבְשַֽׁעַלְבִ֖ים   וּבֵ֣ית שָׁ֑מֶשׁ",
+      "kjvText": "in Makaz, and in Shaalbim, and Bethshemesh,",
+      "highlightedWord": "and in Shaalbim,"
+    }
+  ]
+}

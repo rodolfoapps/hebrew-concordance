@@ -1,0 +1,575 @@
+{
+  "number": "H3782",
+  "lemma": "כָּשַׁל",
+  "translit": "kashal",
+  "totalOccurrences": 63,
+  "occurrences": [
+    {
+      "reference": "Leviticus 26:37",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 37,
+      "hebrewText": "וְכָשְׁל֧וּ   אִישׁ־ בְּאָחִ֛יו",
+      "kjvText": "And they shall fall one upon another,",
+      "highlightedWord": "And they shall fall"
+    },
+    {
+      "reference": "1 Samuel 2:4",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "גִּבֹּרִ֖ים חַתִּ֑ים  וְנִכְשָׁלִ֖ים   אָ֥זְרוּ חָֽיִל׃",
+      "kjvText": "[are] broken, and they that stumbled are girded",
+      "highlightedWord": "and they that stumbled"
+    },
+    {
+      "reference": "2 Chronicles 25:8",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 8,
+      "hebrewText": "חֲזַ֣ק לַמִּלְחָמָ֑ה  יַכְשִֽׁילְךָ֤   הָֽאֱלֹהִים֙ לִפְנֵ֣י",
+      "kjvText": "God shall make thee fall before",
+      "highlightedWord": "shall make thee fall"
+    },
+    {
+      "reference": "2 Chronicles 25:8",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 8,
+      "hebrewText": "בֵּאלֹהִ֖ים לַעְז֥וֹר  וּלְהַכְשִֽׁיל׃",
+      "kjvText": "power to help, and to cast down.",
+      "highlightedWord": "and to cast down."
+    },
+    {
+      "reference": "2 Chronicles 28:15",
+      "book": "2 Chronicles",
+      "chapter": 28,
+      "verse": 15,
+      "hebrewText": "בַּחֲמֹרִים֙ לְכָל־  כּוֹשֵׁ֔ל   וַיְבִיא֛וּם יְרֵח֥וֹ",
+      "kjvText": "them, and carried all the feeble of them upon asses,",
+      "highlightedWord": "all the feeble"
+    },
+    {
+      "reference": "2 Chronicles 28:23",
+      "book": "2 Chronicles",
+      "chapter": 28,
+      "verse": 23,
+      "hebrewText": "הָֽיוּ־ ל֥וֹ  לְהַכְשִׁיל֖וֹ   וּלְכָל־ יִשְׂרָאֵֽל׃",
+      "kjvText": "to them, that they may help me. But they were the ruin of him, and of all Israel.",
+      "highlightedWord": "me. But they were the ruin"
+    },
+    {
+      "reference": "Nehemiah 4:10",
+      "book": "Nehemiah",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "וַיֹּ֣אמֶר יְהוּדָ֗ה  כָּשַׁל֙   כֹּ֣חַ הַסַּבָּ֔ל",
+      "kjvText": "of the bearers of burdens is decayed, and [there is] much",
+      "highlightedWord": "is decayed,"
+    },
+    {
+      "reference": "Job 4:4",
+      "book": "Job",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "כּ֭וֹשֵׁל   יְקִימ֣וּן מִלֶּ֑יךָ",
+      "kjvText": "have upholden him that was falling, and thou hast strengthened",
+      "highlightedWord": "him that was falling,"
+    },
+    {
+      "reference": "Psalm 9:3",
+      "book": "Psalm",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "אוֹיְבַ֥י אָח֑וֹר  יִכָּשְׁל֥וּ   וְ֝יֹאבְד֗וּ מִפָּנֶֽיךָ׃",
+      "kjvText": "back, they shall fall and perish",
+      "highlightedWord": "they shall fall"
+    },
+    {
+      "reference": "Psalm 27:2",
+      "book": "Psalm",
+      "chapter": 27,
+      "verse": 2,
+      "hebrewText": "לִ֑י הֵ֖מָּה  כָשְׁל֣וּ   וְנָפָֽלוּ׃",
+      "kjvText": "my flesh, they stumbled and fell.",
+      "highlightedWord": "they stumbled"
+    },
+    {
+      "reference": "Psalm 31:10",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 10,
+      "hebrewText": "וּשְׁנוֹתַ֪י בַּאֲנָ֫חָ֥ה  כָּשַׁ֣ל   בַּעֲוֹנִ֣י כֹחִ֑י",
+      "kjvText": "my strength faileth because of mine iniquity,",
+      "highlightedWord": "faileth"
+    },
+    {
+      "reference": "Psalm 64:8",
+      "book": "Psalm",
+      "chapter": 64,
+      "verse": 8,
+      "hebrewText": "וַיַּכְשִׁיל֣וּהוּ   עָלֵ֣ימוֹ לְשׁוֹנָ֑ם",
+      "kjvText": "So they shall make their own tongue to fall upon themselves: all that see",
+      "highlightedWord": "to fall"
+    },
+    {
+      "reference": "Psalm 105:37",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 37,
+      "hebrewText": "וְאֵ֖ין בִּשְׁבָטָ֣יו  כּוֹשֵֽׁל׃",
+      "kjvText": "and gold: and [there was] not one feeble [person] among their tribes.",
+      "highlightedWord": "and [there was] not one feeble"
+    },
+    {
+      "reference": "Psalm 107:12",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 12,
+      "hebrewText": "בֶּעָמָ֣ל לִבָּ֑ם  כָּ֝שְׁל֗וּ   וְאֵ֣ין עֹזֵֽר׃",
+      "kjvText": "with labour; they fell down, and [there was] none to help.",
+      "highlightedWord": "they fell down,"
+    },
+    {
+      "reference": "Psalm 109:24",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 24,
+      "hebrewText": "בִּ֭רְכַּי  כָּשְׁל֣וּ   מִצּ֑וֹם וּ֝בְשָׂרִ֗י",
+      "kjvText": "My knees are weak through fasting;",
+      "highlightedWord": "are weak"
+    },
+    {
+      "reference": "Proverbs 4:12",
+      "book": "Proverbs",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "תָּ֝ר֗וּץ לֹ֣א  תִכָּשֵֽׁל׃",
+      "kjvText": "and when thou runnest, thou shalt not stumble.",
+      "highlightedWord": "thou shalt not stumble."
+    },
+    {
+      "reference": "Proverbs 4:16",
+      "book": "Proverbs",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "[יִכְשֹׁולוּ כ]  (יַכְשִֽׁילוּ׃   ק)",
+      "kjvText": "is taken away, unless they cause [some] to fall",
+      "highlightedWord": "unless they cause [some] to fall"
+    },
+    {
+      "reference": "Proverbs 4:19",
+      "book": "Proverbs",
+      "chapter": 4,
+      "verse": 19,
+      "hebrewText": "יָ֝דְע֗וּ בַּמֶּ֥ה  יִכָּשֵֽׁלוּ׃   פ",
+      "kjvText": "they know not at what they stumble.",
+      "highlightedWord": "not at what they stumble."
+    },
+    {
+      "reference": "Proverbs 24:16",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 16,
+      "hebrewText": "וָקָ֑ם וּ֝רְשָׁעִ֗ים  יִכָּשְׁל֥וּ   בְרָעָֽה׃",
+      "kjvText": "but the wicked shall fall into mischief.",
+      "highlightedWord": "shall fall"
+    },
+    {
+      "reference": "Proverbs 24:17",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 17,
+      "hebrewText": "אַל־ תִּשְׂמָ֑ח  וּ֝בִכָּשְׁל֗וֹ   אַל־ יָגֵ֥ל",
+      "kjvText": "be glad when he stumbleth:",
+      "highlightedWord": "when he stumbleth:"
+    },
+    {
+      "reference": "Isaiah 3:8",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "כִּ֤י  כָשְׁלָה֙   יְר֣וּשָׁלִַ֔ם וִיהוּדָ֖ה",
+      "kjvText": "For Jerusalem is ruined, and Judah",
+      "highlightedWord": "is ruined,"
+    },
+    {
+      "reference": "Isaiah 5:27",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 27,
+      "hebrewText": "עָיֵ֤ף וְאֵין־  כּוֹשֵׁל֙   בּ֔וֹ לֹ֥א",
+      "kjvText": "None shall be weary nor stumble among them; none shall slumber",
+      "highlightedWord": "nor stumble"
+    },
+    {
+      "reference": "Isaiah 8:15",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "וְכָ֥שְׁלוּ   בָ֖ם רַבִּ֑ים",
+      "kjvText": "And many among them shall stumble, and fall,",
+      "highlightedWord": "among them shall stumble,"
+    },
+    {
+      "reference": "Isaiah 28:13",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 13,
+      "hebrewText": "לְמַ֨עַן יֵלְכ֜וּ  וְכָשְׁל֤וּ   אָחוֹר֙ וְנִשְׁבָּ֔רוּ",
+      "kjvText": "that they might go, and fall backward,",
+      "highlightedWord": "and fall"
+    },
+    {
+      "reference": "Isaiah 31:3",
+      "book": "Isaiah",
+      "chapter": 31,
+      "verse": 3,
+      "hebrewText": "יַטֶּ֣ה יָד֗וֹ  וְכָשַׁ֤ל   עוֹזֵר֙ וְנָפַ֣ל",
+      "kjvText": "both he that helpeth shall fall, and he that is holpen",
+      "highlightedWord": "shall fall,"
+    },
+    {
+      "reference": "Isaiah 35:3",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 3,
+      "hebrewText": "רָפ֑וֹת וּבִרְכַּ֥יִם  כֹּשְׁל֖וֹת   אַמֵּֽצוּ׃",
+      "kjvText": "hands, and confirm the feeble knees.",
+      "highlightedWord": "the feeble"
+    },
+    {
+      "reference": "Isaiah 40:30",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 30,
+      "hebrewText": "וְיִגָ֑עוּ וּבַחוּרִ֖ים  כָּשׁ֥וֹל   יִכָּשֵֽׁלוּ׃",
+      "kjvText": "and the young men shall utterly fall:",
+      "highlightedWord": "shall utterly"
+    },
+    {
+      "reference": "Isaiah 40:30",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 30,
+      "hebrewText": "וּבַחוּרִ֖ים כָּשׁ֥וֹל  יִכָּשֵֽׁלוּ׃",
+      "kjvText": "and the young men shall utterly fall:",
+      "highlightedWord": "fall:"
+    },
+    {
+      "reference": "Isaiah 59:10",
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 10,
+      "hebrewText": "עֵינַ֖יִם נְגַשֵּׁ֑שָׁה  כָּשַׁ֤לְנוּ   בַֽצָּהֳרַ֙יִם֙ כַּנֶּ֔שֶׁף",
+      "kjvText": "as if [we had] no eyes: we stumble at noonday",
+      "highlightedWord": "we stumble"
+    },
+    {
+      "reference": "Isaiah 59:14",
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 14,
+      "hebrewText": "תַּעֲמֹ֑ד כִּֽי־  כָשְׁלָ֤ה   בָֽרְחוֹב֙ אֱמֶ֔ת",
+      "kjvText": "for truth is fallen in the street,",
+      "highlightedWord": "is fallen"
+    },
+    {
+      "reference": "Isaiah 63:13",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 13,
+      "hebrewText": "בַּמִּדְבָּ֖ר לֹ֥א  יִכָּשֵֽׁלוּ׃",
+      "kjvText": "in the wilderness, [that] they should not stumble?",
+      "highlightedWord": "[that] they should not stumble?"
+    },
+    {
+      "reference": "Jeremiah 6:15",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "בְּעֵת־ פְּקַדְתִּ֥ים  יִכָּשְׁל֖וּ   אָמַ֥ר יְהוָֽה׃",
+      "kjvText": "[that] I visit them they shall be cast down, saith",
+      "highlightedWord": "them they shall be cast down,"
+    },
+    {
+      "reference": "Jeremiah 6:21",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 21,
+      "hebrewText": "הַזֶּ֖ה מִכְשֹׁלִ֑ים  וְכָ֣שְׁלוּ   בָ֠ם אָב֨וֹת",
+      "kjvText": "together shall fall upon them; the neighbour",
+      "highlightedWord": "shall fall"
+    },
+    {
+      "reference": "Jeremiah 8:12",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "בְּעֵ֧ת פְּקֻדָּתָ֛ם  יִכָּשְׁל֖וּ   אָמַ֥ר יְהוָֽה׃",
+      "kjvText": "of their visitation they shall be cast down, saith",
+      "highlightedWord": "they shall be cast down,"
+    },
+    {
+      "reference": "Jeremiah 18:15",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 15,
+      "hebrewText": "לַשָּׁ֣וְא יְקַטֵּ֑רוּ  וַיַּכְשִׁל֤וּם   בְּדַרְכֵיהֶם֙ שְׁבִילֵ֣י",
+      "kjvText": "to vanity, and they have caused them to stumble in their ways",
+      "highlightedWord": "and they have caused them to stumble"
+    },
+    {
+      "reference": "Jeremiah 18:23",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 23,
+      "hebrewText": "(וְיִהְי֤וּ ק)  מֻכְשָׁלִים֙   לְפָנֶ֔יךָ בְּעֵ֥ת",
+      "kjvText": "from thy sight, but let them be overthrown before",
+      "highlightedWord": "but let them be overthrown"
+    },
+    {
+      "reference": "Jeremiah 20:11",
+      "book": "Jeremiah",
+      "chapter": 20,
+      "verse": 11,
+      "hebrewText": "כֵּ֛ן רֹדְפַ֥י  יִכָּשְׁל֖וּ   וְלֹ֣א יֻכָ֑לוּ",
+      "kjvText": "therefore my persecutors shall stumble, and they shall not prevail:",
+      "highlightedWord": "shall stumble,"
+    },
+    {
+      "reference": "Jeremiah 31:9",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 9,
+      "hebrewText": "יָשָׁ֔ר לֹ֥א  יִכָּשְׁל֖וּ   בָּ֑הּ כִּֽי־",
+      "kjvText": "way, wherein they shall not stumble: for I am a father",
+      "highlightedWord": "wherein they shall not stumble:"
+    },
+    {
+      "reference": "Jeremiah 46:6",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 6,
+      "hebrewText": "נְהַר־ פְּרָ֔ת  כָּשְׁל֖וּ   וְנָפָֽלוּ׃",
+      "kjvText": "escape; they shall stumble, and fall",
+      "highlightedWord": "they shall stumble,"
+    },
+    {
+      "reference": "Jeremiah 46:12",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 12,
+      "hebrewText": "גִבּ֤וֹר בְּגִבּוֹר֙  כָּשָׁ֔לוּ   יַחְדָּ֖יו נָפְל֥וּ",
+      "kjvText": "for the mighty man hath stumbled against the mighty,",
+      "highlightedWord": "hath stumbled"
+    },
+    {
+      "reference": "Jeremiah 46:16",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 16,
+      "hebrewText": "הִרְבָּ֖ה  כּוֹשֵׁ֑ל   גַּם־ נָפַ֞ל",
+      "kjvText": "He made many to fall, yea, one",
+      "highlightedWord": "to fall,"
+    },
+    {
+      "reference": "Jeremiah 50:32",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 32,
+      "hebrewText": "וְכָשַׁ֤ל   זָדוֹן֙ וְנָפַ֔ל",
+      "kjvText": "And the most proud shall stumble and fall,",
+      "highlightedWord": "shall stumble"
+    },
+    {
+      "reference": "Lamentations 1:14",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "עַל־ צַוָּארִ֖י  הִכְשִׁ֣יל   כֹּחִ֑י נְתָנַ֣נִי",
+      "kjvText": "he hath made my strength to fall, the Lord",
+      "highlightedWord": "to fall,"
+    },
+    {
+      "reference": "Lamentations 5:13",
+      "book": "Lamentations",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "וּנְעָרִ֖ים בָּעֵ֥ץ  כָּשָֽׁלוּ׃",
+      "kjvText": "and the children fell under the wood.",
+      "highlightedWord": "fell"
+    },
+    {
+      "reference": "Ezekiel 33:12",
+      "book": "Ezekiel",
+      "chapter": 33,
+      "verse": 12,
+      "hebrewText": "הָֽרָשָׁע֙ לֹֽא־  יִכָּ֣שֶׁל   בָּ֔הּ בְּי֖וֹם",
+      "kjvText": "of the wicked, he shall not fall thereby in the day",
+      "highlightedWord": "he shall not fall"
+    },
+    {
+      "reference": "Ezekiel 36:14",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 14,
+      "hebrewText": "[תְכַשְּׁלִי־ כ]  (תְשַׁכְּלִי־   ע֑וֹד ק)",
+      "kjvText": "any more, neither shalt thou cause thy nations to fall any more, saith",
+      "highlightedWord": "to fall"
+    },
+    {
+      "reference": "Ezekiel 36:15",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 15,
+      "hebrewText": "ק) לֹא־  תַכְשִׁ֣לִי   ע֔וֹד נְאֻ֖ם",
+      "kjvText": "any more, neither shalt thou cause thy nations to fall any more, saith",
+      "highlightedWord": "to fall"
+    },
+    {
+      "reference": "Daniel 11:14",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 14,
+      "hebrewText": "לְהַעֲמִ֥יד חָז֖וֹן  וְנִכְשָֽׁלוּ׃",
+      "kjvText": "the vision; but they shall fall.",
+      "highlightedWord": "but they shall fall."
+    },
+    {
+      "reference": "Daniel 11:19",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 19,
+      "hebrewText": "לְמָעוּזֵּ֖י אַרְצ֑וֹ  וְנִכְשַׁ֥ל   וְנָפַ֖ל וְלֹ֥א",
+      "kjvText": "of his own land: but he shall stumble and fall,",
+      "highlightedWord": "but he shall stumble"
+    },
+    {
+      "reference": "Daniel 11:33",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 33,
+      "hebrewText": "יָבִ֖ינוּ לָֽרַבִּ֑ים  וְנִכְשְׁל֞וּ   בְּחֶ֧רֶב וּבְלֶהָבָ֛ה",
+      "kjvText": "many: yet they shall fall by the sword,",
+      "highlightedWord": "yet they shall fall"
+    },
+    {
+      "reference": "Daniel 11:34",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 34,
+      "hebrewText": "וּבְהִכָּ֣שְׁלָ֔ם   יֵעָזְר֖וּ עֵ֣זֶר",
+      "kjvText": "Now when they shall fall, they shall be holpen",
+      "highlightedWord": "Now when they shall fall,"
+    },
+    {
+      "reference": "Daniel 11:35",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 35,
+      "hebrewText": "וּמִן־ הַמַּשְׂכִּילִ֣ים  יִכָּֽשְׁל֗וּ   לִצְר֥וֹף בָּהֶ֛ם",
+      "kjvText": "And [some] of them of understanding shall fall, to try",
+      "highlightedWord": "shall fall,"
+    },
+    {
+      "reference": "Daniel 11:41",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 41,
+      "hebrewText": "הַצְּבִ֔י וְרַבּ֖וֹת  יִכָּשֵׁ֑לוּ   וְאֵ֙לֶּה֙ יִמָּלְט֣וּ",
+      "kjvText": "and many [countries] shall be overthrown: but these shall escape",
+      "highlightedWord": "[countries] shall be overthrown:"
+    },
+    {
+      "reference": "Hosea 4:5",
+      "book": "Hosea",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "וְכָשַׁלְתָּ֣   הַיּ֔וֹם וְכָשַׁ֧ל",
+      "kjvText": "Therefore shalt thou fall in the day,",
+      "highlightedWord": "Therefore shalt thou fall"
+    },
+    {
+      "reference": "Hosea 4:5",
+      "book": "Hosea",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "וְכָשַׁלְתָּ֣ הַיּ֔וֹם  וְכָשַׁ֧ל   גַּם־ נָבִ֛יא",
+      "kjvText": "and the prophet also shall fall with thee in the night,",
+      "highlightedWord": "also shall fall"
+    },
+    {
+      "reference": "Hosea 5:5",
+      "book": "Hosea",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "וְיִשְׂרָאֵ֣ל וְאֶפְרַ֗יִם  יִכָּֽשְׁלוּ֙   בַּעֲוֹנָ֔ם כָּשַׁ֥ל",
+      "kjvText": "and Ephraim fall in their iniquity;",
+      "highlightedWord": "fall"
+    },
+    {
+      "reference": "Hosea 5:5",
+      "book": "Hosea",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "יִכָּֽשְׁלוּ֙ בַּעֲוֹנָ֔ם  כָּשַׁ֥ל   גַּם־ יְהוּדָ֖ה",
+      "kjvText": "Judah also shall fall with them.",
+      "highlightedWord": "also shall fall"
+    },
+    {
+      "reference": "Hosea 14:1",
+      "book": "Hosea",
+      "chapter": 14,
+      "verse": 1,
+      "hebrewText": "אֱלֹהֶ֑יךָ כִּ֥י  כָשַׁ֖לְתָּ   בַּעֲוֹנֶֽךָ׃",
+      "kjvText": "thy God; for thou hast fallen by thine iniquity.",
+      "highlightedWord": "for thou hast fallen"
+    },
+    {
+      "reference": "Hosea 14:9",
+      "book": "Hosea",
+      "chapter": 14,
+      "verse": 9,
+      "hebrewText": "בָ֔ם וּפֹשְׁעִ֖ים  יִכָּ֥שְׁלוּ   בָֽם׃",
+      "kjvText": "in them: but the transgressors shall fall therein.",
+      "highlightedWord": "shall fall"
+    },
+    {
+      "reference": "Nahum 2:5",
+      "book": "Nahum",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "יִזְכֹּר֙ אַדִּירָ֔יו  יִכָּשְׁל֖וּ   [בַהֲלִכֹותָם כ]",
+      "kjvText": "his worthies: they shall stumble in their walk;",
+      "highlightedWord": "they shall stumble"
+    },
+    {
+      "reference": "Nahum 3:3",
+      "book": "Nahum",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "[יִכְשְׁלוּ כ]  (וְכָשְׁל֖וּ   ק) בִּגְוִיָּתָֽם׃",
+      "kjvText": "of [their] corpses; they stumble upon their corpses:",
+      "highlightedWord": "they stumble"
+    },
+    {
+      "reference": "Zechariah 12:8",
+      "book": "Zechariah",
+      "chapter": 12,
+      "verse": 8,
+      "hebrewText": "יְרוּשָׁלִַ֔ם וְהָיָ֞ה  הַנִּכְשָׁ֥ל   בָּהֶ֛ם בַּיּ֥וֹם",
+      "kjvText": "of Jerusalem; and he that is feeble among them at that day",
+      "highlightedWord": "and he that is feeble"
+    },
+    {
+      "reference": "Malachi 2:8",
+      "book": "Malachi",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "מִן־ הַדֶּ֔רֶךְ  הִכְשַׁלְתֶּ֥ם   רַבִּ֖ים בַּתּוֹרָ֑ה",
+      "kjvText": "ye have caused many to stumble at the law;",
+      "highlightedWord": "to stumble"
+    }
+  ]
+}

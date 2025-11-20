@@ -1,0 +1,44 @@
+{
+  "number": "H5756",
+  "lemma": "עוּז",
+  "translit": "uz",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 9:19",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 19,
+      "hebrewText": "וְעַתָּ֗ה שְׁלַ֤ח  הָעֵז֙   אֶֽת־ מִקְנְךָ֔",
+      "kjvText": "Send therefore now, [and] gather thy cattle,",
+      "highlightedWord": "therefore now, [and] gather"
+    },
+    {
+      "reference": "Isaiah 10:31",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 31,
+      "hebrewText": "יֹשְׁבֵ֥י הַגֵּבִ֖ים  הֵעִֽיזוּ׃",
+      "kjvText": "of Gebim gather themselves to flee.",
+      "highlightedWord": "gather themselves to flee."
+    },
+    {
+      "reference": "Jeremiah 4:6",
+      "book": "Jeremiah",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "נֵ֣ס צִיּ֔וֹנָה  הָעִ֖יזוּ   אַֽל־ תַּעֲמֹ֑דוּ",
+      "kjvText": "toward Zion: retire, stay",
+      "highlightedWord": "retire,"
+    },
+    {
+      "reference": "Jeremiah 6:1",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "הָעִ֣זוּ ׀   בְּנֵ֣י בִניָמִ֗ן",
+      "kjvText": "of Benjamin, gather yourselves to flee out of the midst",
+      "highlightedWord": "gather yourselves to flee"
+    }
+  ]
+}

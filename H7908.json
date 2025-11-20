@@ -1,0 +1,35 @@
+{
+  "number": "H7908",
+  "lemma": "שְׁכוֹל",
+  "translit": "shekol",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 35:12",
+      "book": "Psalm",
+      "chapter": 35,
+      "verse": 12,
+      "hebrewText": "תַּ֥חַת טוֹבָ֗ה  שְׁכ֣וֹל   לְנַפְשִֽׁי׃",
+      "kjvText": "for good [to] the spoiling of my soul.",
+      "highlightedWord": "[to] the spoiling"
+    },
+    {
+      "reference": "Isaiah 47:8",
+      "book": "Isaiah",
+      "chapter": 47,
+      "verse": 8,
+      "hebrewText": "וְלֹ֥א אֵדַ֖ע  שְׁכֽוֹל׃",
+      "kjvText": "neither shall I know the loss of children:",
+      "highlightedWord": "the loss of children:"
+    },
+    {
+      "reference": "Isaiah 47:9",
+      "book": "Isaiah",
+      "chapter": 47,
+      "verse": 9,
+      "hebrewText": "בְּי֥וֹם אֶחָ֖ד  שְׁכ֣וֹל   וְאַלְמֹ֑ן כְּתֻמָּם֙",
+      "kjvText": "day, the loss of children, and widowhood:",
+      "highlightedWord": "the loss of children,"
+    }
+  ]
+}

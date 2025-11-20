@@ -1,0 +1,26 @@
+{
+  "number": "H1114",
+  "lemma": "בִּלְשָׁן",
+  "translit": "Bilshan",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:2",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "רְֽעֵלָיָ֜ה מָרְדֳּכַ֥י  בִּלְשָׁ֛ן   מִסְפָּ֥ר בִּגְוַ֖י",
+      "kjvText": "Mordecai, Bilshan, Mispar,",
+      "highlightedWord": "Bilshan,"
+    },
+    {
+      "reference": "Nehemiah 7:7",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 7,
+      "hebrewText": "נַחֲמָ֜נִי מָרְדֳּכַ֥י  בִּלְשָׁ֛ן   מִסְפֶּ֥רֶת בִּגְוַ֖י",
+      "kjvText": "Mordecai, Bilshan, Mispereth,",
+      "highlightedWord": "Bilshan,"
+    }
+  ]
+}

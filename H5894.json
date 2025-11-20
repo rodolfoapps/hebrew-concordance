@@ -1,0 +1,35 @@
+{
+  "number": "H5894",
+  "lemma": "עִיר",
+  "translit": "ir",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:13",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "מִשְׁכְּבִ֑י וַאֲלוּ֙  עִ֣יר   וְקַדִּ֔ישׁ מִן־",
+      "kjvText": "and, behold, a watcher and an holy one",
+      "highlightedWord": "a watcher"
+    },
+    {
+      "reference": "Daniel 4:17",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "בִּגְזֵרַ֤ת  עִירִין֙   פִּתְגָמָ֔א וּמֵאמַ֥ר",
+      "kjvText": "[is] by the decree of the watchers, and the demand",
+      "highlightedWord": "of the watchers,"
+    },
+    {
+      "reference": "Daniel 4:23",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "חֲזָ֣ה מַלְכָּ֡א  עִ֣יר   וְקַדִּ֣ישׁ נָחִ֣ת ׀",
+      "kjvText": "saw a watcher and an holy one",
+      "highlightedWord": "a watcher"
+    }
+  ]
+}

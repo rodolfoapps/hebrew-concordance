@@ -1,0 +1,26 @@
+{
+  "number": "H4008",
+  "lemma": "מִבְטָאשַׁבס",
+  "translit": "mibta",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 30:6",
+      "book": "Numbers",
+      "chapter": 30,
+      "verse": 6,
+      "hebrewText": "עָלֶ֑יהָ א֚וֹ  מִבְטָ֣א   שְׂפָתֶ֔יהָ אֲשֶׁ֥ר",
+      "kjvText": "when she vowed, or uttered ought out of her lips,",
+      "highlightedWord": "or uttered"
+    },
+    {
+      "reference": "Numbers 30:8",
+      "book": "Numbers",
+      "chapter": 30,
+      "verse": 8,
+      "hebrewText": "עָלֶ֔יהָ וְאֵת֙  מִבְטָ֣א   שְׂפָתֶ֔יהָ אֲשֶׁ֥ר",
+      "kjvText": "[it]; then he shall make her vow which she vowed, and that which she uttered with her lips,",
+      "highlightedWord": "and that which she uttered"
+    }
+  ]
+}

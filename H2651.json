@@ -1,0 +1,62 @@
+{
+  "number": "H2651",
+  "lemma": "חָפְנַ֫יִם",
+  "translit": "chophen",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 9:8",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "לָכֶם֙ מְלֹ֣א  חָפְנֵיכֶ֔ם   פִּ֖יחַ כִּבְשָׁ֑ן",
+      "kjvText": "the LORD, and his hands full",
+      "highlightedWord": "and his hands"
+    },
+    {
+      "reference": "Leviticus 16:12",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 12,
+      "hebrewText": "יְהוָ֔ה וּמְלֹ֣א  חָפְנָ֔יו   קְטֹ֥רֶת סַמִּ֖ים",
+      "kjvText": "the LORD, and his hands full",
+      "highlightedWord": "and his hands"
+    },
+    {
+      "reference": "Proverbs 30:4",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 4,
+      "hebrewText": "אָֽסַף־ ר֨וּחַ ׀  בְּחָפְנָ֡יו   מִ֤י צָֽרַר־",
+      "kjvText": "the wind in his fists? who hath bound",
+      "highlightedWord": "in his fists?"
+    },
+    {
+      "reference": "Ecclesiastes 4:6",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "נָ֑חַת מִמְּלֹ֥א  חָפְנַ֛יִם   עָמָ֖ל וּרְע֥וּת",
+      "kjvText": "[with] quietness, than both the hands full",
+      "highlightedWord": "than both the hands"
+    },
+    {
+      "reference": "Ezekiel 10:2",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "לַכְּר֗וּב וּמַלֵּ֨א  חָפְנֶ֤יךָ   גַֽחֲלֵי־ אֵשׁ֙",
+      "kjvText": "and fill thine hand with coals",
+      "highlightedWord": "thine hand"
+    },
+    {
+      "reference": "Ezekiel 10:7",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "וַיִּתֵּ֔ן אֶל־  חָפְנֵ֖י   לְבֻ֣שׁ הַבַּדִּ֑ים",
+      "kjvText": "[thereof], and put [it] into the hands of [him that was] clothed",
+      "highlightedWord": "[it] into the hands"
+    }
+  ]
+}

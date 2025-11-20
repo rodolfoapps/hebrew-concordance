@@ -1,0 +1,35 @@
+{
+  "number": "H2130",
+  "lemma": "זִיפִים",
+  "translit": "Ziphi",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 23:19",
+      "book": "1 Samuel",
+      "chapter": 23,
+      "verse": 19,
+      "hebrewText": "וַיַּעֲל֤וּ  זִפִים֙   אֶל־ שָׁא֔וּל",
+      "kjvText": "Then came up the Ziphites to Saul",
+      "highlightedWord": "the Ziphites"
+    },
+    {
+      "reference": "1 Samuel 26:1",
+      "book": "1 Samuel",
+      "chapter": 26,
+      "verse": 1,
+      "hebrewText": "וַיָּבֹ֤אוּ  הַזִּפִים֙   אֶל־ שָׁא֔וּל",
+      "kjvText": "And the Ziphites came unto Saul",
+      "highlightedWord": "And the Ziphites"
+    },
+    {
+      "reference": "Psalm 54:1",
+      "book": "Psalm",
+      "chapter": 54,
+      "verse": 1,
+      "hebrewText": "לְדָוִֽד׃ בְּב֣וֹא  הַ֭זִּיפִים   וַיֹּאמְר֣וּ לְשָׁא֑וּל",
+      "kjvText": "[A Psalm] of David, when the Ziphims came",
+      "highlightedWord": "when the Ziphims"
+    }
+  ]
+}

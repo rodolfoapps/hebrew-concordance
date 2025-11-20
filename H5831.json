@@ -1,0 +1,35 @@
+{
+  "number": "H5831",
+  "lemma": "עֶזְרָא",
+  "translit": "Ezra",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 7:12",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "מֶ֖לֶךְ מַלְכַיָּ֑א  לְעֶזְרָ֣א   כָ֠הֲנָא סָפַ֨ר",
+      "kjvText": "of kings, unto Ezra the priest,",
+      "highlightedWord": "unto Ezra"
+    },
+    {
+      "reference": "Ezra 7:21",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 21,
+      "hebrewText": "דִּ֣י יִ֠שְׁאֲלֶנְכוֹן  עֶזְרָ֨א   כָהֲנָ֜ה סָפַ֤ר",
+      "kjvText": "the river, that whatsoever Ezra the priest,",
+      "highlightedWord": "that whatsoever Ezra"
+    },
+    {
+      "reference": "Ezra 7:25",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 25,
+      "hebrewText": "וְאַ֣נְתְּ  עֶזְרָ֗א   כְּחָכְמַ֨ת אֱלָהָ֤ךְ",
+      "kjvText": "And thou, Ezra, after the wisdom",
+      "highlightedWord": "Ezra,"
+    }
+  ]
+}

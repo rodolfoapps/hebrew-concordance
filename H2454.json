@@ -1,0 +1,53 @@
+{
+  "number": "H2454",
+  "lemma": "חָכְמוֹת",
+  "translit": "chokmoth",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Psalm 49:3",
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 3,
+      "hebrewText": "פִּ֭י יְדַבֵּ֣ר  חָכְמ֑וֹת   וְהָג֖וּת לִבִּ֣י",
+      "kjvText": "shall speak of wisdom; and the meditation",
+      "highlightedWord": "of wisdom;"
+    },
+    {
+      "reference": "Proverbs 1:20",
+      "book": "Proverbs",
+      "chapter": 1,
+      "verse": 20,
+      "hebrewText": "חָ֭כְמוֹת   בַּח֣וּץ תָּרֹ֑נָּה",
+      "kjvText": "Wisdom crieth without;",
+      "highlightedWord": "Wisdom"
+    },
+    {
+      "reference": "Proverbs 9:1",
+      "book": "Proverbs",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "חָ֭כְמוֹת   בָּנְתָ֣ה בֵיתָ֑הּ",
+      "kjvText": "Wisdom hath builded her house,",
+      "highlightedWord": "Wisdom"
+    },
+    {
+      "reference": "Proverbs 14:1",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 1,
+      "hebrewText": "חַכְמ֣וֹת   נָ֭שִׁים בָּנְתָ֣ה",
+      "kjvText": "Every wise woman buildeth",
+      "highlightedWord": "Every wise"
+    },
+    {
+      "reference": "Proverbs 24:7",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 7,
+      "hebrewText": "רָאמ֣וֹת לֶֽאֱוִ֣יל  חָכְמ֑וֹת   בַּ֝שַּׁ֗עַר לֹ֣א",
+      "kjvText": "Wisdom [is] too high for a fool:",
+      "highlightedWord": "Wisdom"
+    }
+  ]
+}

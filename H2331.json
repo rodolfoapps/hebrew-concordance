@@ -1,0 +1,62 @@
+{
+  "number": "H2331",
+  "lemma": "חָוָה",
+  "translit": "chavah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Job 15:17",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 17,
+      "hebrewText": "אֲחַוְךָ֥   שְֽׁמַֽע־ לִ֑י",
+      "kjvText": "I will shew thee, hear",
+      "highlightedWord": "I will shew"
+    },
+    {
+      "reference": "Job 32:6",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 6,
+      "hebrewText": "זָחַ֥לְתִּי וָֽאִירָ֓א ׀  מֵחַוֹּ֖ת   דֵּעִ֣י אֶתְכֶֽם׃",
+      "kjvText": "and durst not shew you mine opinion.",
+      "highlightedWord": "not shew"
+    },
+    {
+      "reference": "Job 32:10",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 10,
+      "hebrewText": "שִׁמְעָה־ לִּ֑י  אֲחַוֶּ֖ה   דֵּעִ֣י אַף־",
+      "kjvText": "Hearken to me; I also will shew mine opinion.",
+      "highlightedWord": "to me; I also will shew"
+    },
+    {
+      "reference": "Job 32:17",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 17,
+      "hebrewText": "אֲנִ֣י חֶלְקִ֑י  אֲחַוֶּ֖ה   דֵעִ֣י אַף־",
+      "kjvText": "also my part, I also will shew mine opinion.",
+      "highlightedWord": "I also will shew"
+    },
+    {
+      "reference": "Job 36:2",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 2,
+      "hebrewText": "לִ֣י זְ֭עֵיר  וַאֲחַוֶּ֑ךָּ   כִּ֤י ע֖וֹד",
+      "kjvText": "me a little, and I will shew thee that [I have] yet to speak",
+      "highlightedWord": "and I will shew"
+    },
+    {
+      "reference": "Psalm 19:2",
+      "book": "Psalm",
+      "chapter": 19,
+      "verse": 2,
+      "hebrewText": "וְלַ֥יְלָה לְּ֝לַ֗יְלָה  יְחַוֶּה־   דָּֽעַת׃",
+      "kjvText": "unto night sheweth knowledge.",
+      "highlightedWord": "sheweth"
+    }
+  ]
+}

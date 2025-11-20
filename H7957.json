@@ -1,0 +1,35 @@
+{
+  "number": "H7957",
+  "lemma": "שַׁלְהֶ֫בֶת",
+  "translit": "shalhebeth",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 15:30",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 30,
+      "hebrewText": "יֹֽ֭נַקְתּוֹ תְּיַבֵּ֣שׁ  שַׁלְהָ֑בֶת   וְ֝יָס֗וּר בְּר֣וּחַ",
+      "kjvText": "out of darkness; the flame shall dry up",
+      "highlightedWord": "the flame"
+    },
+    {
+      "reference": "Songs 8:6",
+      "book": "Songs",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "רִשְׁפֵּ֕י אֵ֖שׁ  שַׁלְהֶ֥בֶתְיָֽה׃",
+      "kjvText": "of fire, [which hath a] most vehement flame.",
+      "highlightedWord": "[which hath a] most vehement flame."
+    },
+    {
+      "reference": "Ezekiel 20:47",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 47,
+      "hebrewText": "תִכְבֶּה֙ לַהֶ֣בֶת  שַׁלְהֶ֔בֶת   וְנִצְרְבוּ־ בָ֥הּ",
+      "kjvText": "the flaming flame shall not be quenched,",
+      "highlightedWord": "flame"
+    }
+  ]
+}

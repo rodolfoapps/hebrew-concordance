@@ -1,0 +1,44 @@
+{
+  "number": "H4237",
+  "lemma": "מֶחֱזָה",
+  "translit": "mechezah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Kings 7:4",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "שְׁלֹשָׁ֣ה טוּרִ֑ים  וּמֶחֱזָ֥ה   אֶל־ מֶחֱזָ֖ה",
+      "kjvText": "rows, and light [was] against light",
+      "highlightedWord": "and light"
+    },
+    {
+      "reference": "1 Kings 7:4",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "וּמֶחֱזָ֥ה אֶל־  מֶחֱזָ֖ה   שָׁלֹ֥שׁ פְּעָמִֽים׃",
+      "kjvText": "and light [was] against light [in] three",
+      "highlightedWord": "[was] against light"
+    },
+    {
+      "reference": "1 Kings 7:5",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "שָׁ֑קֶף וּמ֧וּל  מֶחֱזָ֛ה   אֶל־ מֶחֱזָ֖ה",
+      "kjvText": "with the windows: and light [was] against",
+      "highlightedWord": "and light"
+    },
+    {
+      "reference": "1 Kings 7:5",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "מֶחֱזָ֛ה אֶל־  מֶחֱזָ֖ה   שָׁלֹ֥שׁ פְּעָמִֽים׃",
+      "kjvText": "[was] against light [in] three",
+      "highlightedWord": "light"
+    }
+  ]
+}

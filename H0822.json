@@ -1,0 +1,26 @@
+{
+  "number": "H0822",
+  "lemma": "אֶשְׁנָב",
+  "translit": "eshnab",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 5:28",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 28,
+      "hebrewText": "סִֽיסְרָ֖א בְּעַ֣ד  הָֽאֶשְׁנָ֑ב   מַדּ֗וּעַ בֹּשֵׁ֤שׁ",
+      "kjvText": "and cried through the lattice, Why is his chariot",
+      "highlightedWord": "through the lattice,"
+    },
+    {
+      "reference": "Proverbs 7:6",
+      "book": "Proverbs",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "בֵּיתִ֑י בְּעַ֖ד  אֶשְׁנַבִּ֣י   נִשְׁקָֽפְתִּי׃",
+      "kjvText": "I looked through my casement,",
+      "highlightedWord": "through my casement,"
+    }
+  ]
+}

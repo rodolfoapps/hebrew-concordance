@@ -1,0 +1,53 @@
+{
+  "number": "H0907",
+  "lemma": "בַּדִּים",
+  "translit": "bad",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Job 11:3",
+      "book": "Job",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "בַּ֭דֶּיךָ   מְתִ֣ים יַחֲרִ֑ישׁו",
+      "kjvText": "Should thy lies make men",
+      "highlightedWord": "Should thy lies"
+    },
+    {
+      "reference": "Isaiah 16:6",
+      "book": "Isaiah",
+      "chapter": 16,
+      "verse": 6,
+      "hebrewText": "לֹא־ כֵ֥ן  בַּדָּֽיו׃   ס",
+      "kjvText": "and his wrath: [but] his lies [shall] not [be] so.",
+      "highlightedWord": "[but] his lies"
+    },
+    {
+      "reference": "Isaiah 44:25",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 25,
+      "hebrewText": "מֵפֵר֙ אֹת֣וֹת  בַּדִּ֔ים   וְקֹסְמִ֖ים יְהוֹלֵ֑ל",
+      "kjvText": "the tokens of the liars, and maketh diviners",
+      "highlightedWord": "of the liars,"
+    },
+    {
+      "reference": "Jeremiah 48:30",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 30,
+      "hebrewText": "וְלֹא־ כֵ֑ן  בַּדָּ֖יו   לֹא־ כֵ֥ן",
+      "kjvText": "the LORD; but [it shall] not [be] so; his lies shall not so effect",
+      "highlightedWord": "but [it shall] not [be] so; his lies"
+    },
+    {
+      "reference": "Jeremiah 50:36",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 36,
+      "hebrewText": "חֶ֥רֶב אֶל־  הַבַּדִּ֖ים   וְנֹאָ֑לוּ חֶ֥רֶב",
+      "kjvText": "A sword [is] upon the liars; and they shall dote:",
+      "highlightedWord": "[is] upon the liars;"
+    }
+  ]
+}

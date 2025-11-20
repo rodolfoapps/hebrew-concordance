@@ -1,0 +1,26 @@
+{
+  "number": "H2791",
+  "lemma": "חֶ֫רֶשׁ",
+  "translit": "cheresh",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 2:1",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "אֲנָשִׁ֤ים מְרַגְּלִים֙  חֶ֣רֶשׁ   לֵאמֹ֔ר לְכ֛וּ",
+      "kjvText": "men to spy secretly, saying, Go",
+      "highlightedWord": "secretly,"
+    },
+    {
+      "reference": "Nehemiah 11:35",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 35,
+      "hebrewText": "וְאוֹנ֖וֹ גֵּ֥י  הַחֲרָשִֽׁים׃",
+      "kjvText": "and Ono, the valley of craftsmen.",
+      "highlightedWord": "of craftsmen."
+    }
+  ]
+}

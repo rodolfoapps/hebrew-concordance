@@ -1,0 +1,80 @@
+{
+  "number": "H1893",
+  "lemma": "הָ֫בֶל",
+  "translit": "Hebel or Habel",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Genesis 4:2",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "אָחִ֖יו אֶת־  הָ֑בֶל   וַֽיְהִי־ הֶ֙בֶל֙",
+      "kjvText": "his brother Abel. And Abel",
+      "highlightedWord": "Abel."
+    },
+    {
+      "reference": "Genesis 4:2",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "הָ֑בֶל וַֽיְהִי־  הֶ֙בֶל֙   רֹ֣עֵה צֹ֔אן",
+      "kjvText": "Abel. And Abel was a keeper",
+      "highlightedWord": "And Abel"
+    },
+    {
+      "reference": "Genesis 4:4",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "וְהֶ֨בֶל   הֵבִ֥יא גַם־",
+      "kjvText": "And Abel, he also brought",
+      "highlightedWord": "And Abel,"
+    },
+    {
+      "reference": "Genesis 4:4",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "יְהוָ֔ה אֶל־  הֶ֖בֶל   וְאֶל־ מִנְחָתֽוֹ׃",
+      "kjvText": "had respect unto Abel and to his offering:",
+      "highlightedWord": "unto Abel"
+    },
+    {
+      "reference": "Genesis 4:8",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "קַ֖יִן אֶל־  הֶ֣בֶל   אָחִ֑יו וַֽיְהִי֙",
+      "kjvText": "with Abel his brother:",
+      "highlightedWord": "Abel"
+    },
+    {
+      "reference": "Genesis 4:8",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "קַ֛יִן אֶל־  הֶ֥בֶל   אָחִ֖יו וַיַּהַרְגֵֽהוּ׃",
+      "kjvText": "against Abel his brother,",
+      "highlightedWord": "Abel"
+    },
+    {
+      "reference": "Genesis 4:9",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "קַ֔יִן אֵ֖י  הֶ֣בֶל   אָחִ֑יךָ וַיֹּ֙אמֶר֙",
+      "kjvText": "Where [is] Abel thy brother?",
+      "highlightedWord": "[is] Abel"
+    },
+    {
+      "reference": "Genesis 4:25",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 25,
+      "hebrewText": "אַחֵ֔ר תַּ֣חַת  הֶ֔בֶל   כִּ֥י הֲרָג֖וֹ",
+      "kjvText": "seed instead of Abel, whom Cain",
+      "highlightedWord": "of Abel,"
+    }
+  ]
+}

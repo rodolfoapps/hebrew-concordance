@@ -1,0 +1,386 @@
+{
+  "number": "H1588",
+  "lemma": "גָּן",
+  "translit": "gan",
+  "totalOccurrences": 42,
+  "occurrences": [
+    {
+      "reference": "Genesis 2:8",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "יְהוָ֧ה אֱלֹהִ֛ים  גַּן־   בְעֵ֖דֶן מִקֶּ֑דֶם",
+      "kjvText": "God planted a garden eastward in Eden;",
+      "highlightedWord": "a garden"
+    },
+    {
+      "reference": "Genesis 2:9",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "הַֽחַיִּים֙ בְּת֣וֹךְ  הַגָּ֔ן   וְעֵ֕ץ הַדַּ֖עַת",
+      "kjvText": "also in the midst of the garden, and the tree",
+      "highlightedWord": "of the garden,"
+    },
+    {
+      "reference": "Genesis 2:10",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "לְהַשְׁק֖וֹת אֶת־  הַגָּ֑ן   וּמִשָּׁם֙ יִפָּרֵ֔ד",
+      "kjvText": "to water the garden; and from thence it was parted,",
+      "highlightedWord": "the garden;"
+    },
+    {
+      "reference": "Genesis 2:15",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "הָֽאָדָ֑ם וַיַּנִּחֵ֣הוּ  בְגַן־   עֵ֔דֶן לְעָבְדָ֖הּ",
+      "kjvText": "and put him into the garden of Eden",
+      "highlightedWord": "into the garden"
+    },
+    {
+      "reference": "Genesis 2:16",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "מִכֹּ֥ל עֵֽץ־  הַגָּ֖ן   אָכֹ֥ל תֹּאכֵֽל׃",
+      "kjvText": "Of every tree of the garden thou mayest freely",
+      "highlightedWord": "of the garden"
+    },
+    {
+      "reference": "Genesis 3:1",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "מִכֹּ֖ל עֵ֥ץ  הַגָּֽן׃",
+      "kjvText": "of every tree of the garden?",
+      "highlightedWord": "of the garden?"
+    },
+    {
+      "reference": "Genesis 3:2",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "מִפְּרִ֥י עֵֽץ־  הַגָּ֖ן   נֹאכֵֽל׃",
+      "kjvText": "of the trees of the garden:",
+      "highlightedWord": "of the garden:"
+    },
+    {
+      "reference": "Genesis 3:3",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "אֲשֶׁ֣ר בְּתוֹךְ־  הַגָּן֒   אָמַ֣ר אֱלֹהִ֗ים",
+      "kjvText": "which [is] in the midst of the garden, God",
+      "highlightedWord": "of the garden,"
+    },
+    {
+      "reference": "Genesis 3:8",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "אֱלֹהִ֛ים מִתְהַלֵּ֥ךְ  בַּגָּ֖ן   לְר֣וּחַ הַיּ֑וֹם",
+      "kjvText": "walking in the garden in the cool",
+      "highlightedWord": "in the garden"
+    },
+    {
+      "reference": "Genesis 3:8",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "בְּת֖וֹךְ עֵ֥ץ  הַגָּֽן׃",
+      "kjvText": "amongst the trees of the garden.",
+      "highlightedWord": "of the garden."
+    },
+    {
+      "reference": "Genesis 3:10",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "קֹלְךָ֥ שָׁמַ֖עְתִּי  בַּגָּ֑ן   וָאִירָ֛א כִּֽי־",
+      "kjvText": "thy voice in the garden, and I was afraid,",
+      "highlightedWord": "in the garden,"
+    },
+    {
+      "reference": "Genesis 3:23",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 23,
+      "hebrewText": "יְהוָ֥ה אֱלֹהִ֖ים  מִגַּן־   עֵ֑דֶן לַֽעֲבֹד֙",
+      "kjvText": "sent him forth from the garden of Eden,",
+      "highlightedWord": "from the garden"
+    },
+    {
+      "reference": "Genesis 3:24",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 24,
+      "hebrewText": "וַיַּשְׁכֵּן֩ מִקֶּ֨דֶם  לְגַן־   עֵ֜דֶן אֶת־",
+      "kjvText": "at the east of the garden of Eden",
+      "highlightedWord": "of the garden"
+    },
+    {
+      "reference": "Genesis 13:10",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 10,
+      "hebrewText": "וְאֶת־ עֲמֹרָ֔ה  כְּגַן־   יְהוָה֙ כְּאֶ֣רֶץ",
+      "kjvText": "and Gomorrah, [even] as the garden of the LORD,",
+      "highlightedWord": "[even] as the garden"
+    },
+    {
+      "reference": "Deuteronomy 11:10",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 10,
+      "hebrewText": "וְהִשְׁקִ֥יתָ בְרַגְלְךָ֖  כְּגַ֥ן   הַיָּרָֽק׃",
+      "kjvText": "[it] with thy foot, as a garden of herbs:",
+      "highlightedWord": "as a garden"
+    },
+    {
+      "reference": "1 Kings 21:2",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 2,
+      "hebrewText": "וִֽיהִי־ לִ֣י  לְגַן־   יָרָ֗ק כִּ֣י",
+      "kjvText": "me thy vineyard, that I may have it for a garden of herbs,",
+      "highlightedWord": "that I may have it for a garden"
+    },
+    {
+      "reference": "2 Kings 9:27",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 27,
+      "hebrewText": "דֶּ֖רֶךְ בֵּ֣ית  הַגָּ֑ן   וַיִּרְדֹּ֨ף אַחֲרָ֜יו",
+      "kjvText": "by the way of the garden house.",
+      "highlightedWord": "of the garden"
+    },
+    {
+      "reference": "2 Kings 21:18",
+      "book": "2 Kings",
+      "chapter": 21,
+      "verse": 18,
+      "hebrewText": "אֲבֹתָ֔יו וַיִּקָּבֵ֥ר  בְּגַן־   בֵּית֖וֹ בְּגַן־",
+      "kjvText": "and was buried in the garden of his own house,",
+      "highlightedWord": "in the garden"
+    },
+    {
+      "reference": "2 Kings 21:18",
+      "book": "2 Kings",
+      "chapter": 21,
+      "verse": 18,
+      "hebrewText": "בְּגַן־ בֵּית֖וֹ  בְּגַן־   עֻזָּ֑א וַיִּמְלֹ֛ךְ",
+      "kjvText": "of his own house, in the garden of Uzza:",
+      "highlightedWord": "in the garden"
+    },
+    {
+      "reference": "2 Kings 21:26",
+      "book": "2 Kings",
+      "chapter": 21,
+      "verse": 26,
+      "hebrewText": "אֹת֛וֹ בִּקְבֻרָת֖וֹ  בְּגַן־   עֻזָּ֑א וַיִּמְלֹ֛ךְ",
+      "kjvText": "in his sepulchre in the garden of Uzza:",
+      "highlightedWord": "in the garden"
+    },
+    {
+      "reference": "2 Kings 25:4",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 4,
+      "hebrewText": "אֲשֶׁר֙ עַל־  גַּ֣ן   הַמֶּ֔לֶךְ וְכַשְׂדִּ֥ים",
+      "kjvText": "which [is] by the king's garden: (now the Chaldees",
+      "highlightedWord": "garden:"
+    },
+    {
+      "reference": "Nehemiah 3:15",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "בְּרֵכַ֤ת הַשֶּׁ֙לַח֙  לְגַן־   הַמֶּ֔לֶךְ וְעַד־",
+      "kjvText": "by the king's garden, and unto the stairs",
+      "highlightedWord": "garden,"
+    },
+    {
+      "reference": "Songs 4:12",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "גַּ֥ן ׀   נָע֖וּל אֲחֹתִ֣י",
+      "kjvText": "A garden inclosed [is] my sister,",
+      "highlightedWord": "A garden"
+    },
+    {
+      "reference": "Songs 4:15",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "מַעְיַ֣ן  גַּנִּ֔ים   בְּאֵ֖ר מַ֣יִם",
+      "kjvText": "A fountain of gardens, a well",
+      "highlightedWord": "of gardens,"
+    },
+    {
+      "reference": "Songs 4:16",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "תֵימָ֔ן הָפִ֥יחִי  גַנִּ֖י   יִזְּל֣וּ בְשָׂמָ֑יו",
+      "kjvText": "blow upon my garden, [that] the spices",
+      "highlightedWord": "upon my garden,"
+    },
+    {
+      "reference": "Songs 4:16",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "יָבֹ֤א דוֹדִי֙  לְגַנּ֔וֹ   וְיֹאכַ֖ל פְּרִ֥י",
+      "kjvText": "come into his garden, and eat",
+      "highlightedWord": "into his garden,"
+    },
+    {
+      "reference": "Songs 5:1",
+      "book": "Songs",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "בָּ֣אתִי  לְגַנִּי֮   אֲחֹתִ֣י כַלָּה֒",
+      "kjvText": "I am come into my garden, my sister,",
+      "highlightedWord": "into my garden,"
+    },
+    {
+      "reference": "Songs 6:2",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "דּוֹדִי֙ יָרַ֣ד  לְגַנּ֔וֹ   לַעֲרוּג֖וֹת הַבֹּ֑שֶׂם",
+      "kjvText": "is gone down into his garden, to the beds",
+      "highlightedWord": "into his garden,"
+    },
+    {
+      "reference": "Songs 6:2",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "הַבֹּ֑שֶׂם לִרְעוֹת֙  בַּגַּנִּ֔ים   וְלִלְקֹ֖ט שֽׁוֹשַׁנִּֽים׃",
+      "kjvText": "to feed in the gardens, and to gather",
+      "highlightedWord": "in the gardens,"
+    },
+    {
+      "reference": "Songs 8:13",
+      "book": "Songs",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "הַיּוֹשֶׁ֣בֶת  בַּגַּנִּ֗ים   חֲבֵרִ֛ים מַקְשִׁיבִ֥ים",
+      "kjvText": "Thou that dwellest in the gardens, the companions",
+      "highlightedWord": "in the gardens,"
+    },
+    {
+      "reference": "Isaiah 51:3",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 3,
+      "hebrewText": "כְּעֵ֔דֶן וְעַרְבָתָ֖הּ  כְּגַן־   יְהוָ֑ה שָׂשׂ֤וֹן",
+      "kjvText": "and her desert like the garden of the LORD;",
+      "highlightedWord": "like the garden"
+    },
+    {
+      "reference": "Isaiah 58:11",
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 11,
+      "hebrewText": "יַחֲלִ֑יץ וְהָיִ֙יתָ֙  כְּגַ֣ן   רָוֶ֔ה וּכְמוֹצָ֣א",
+      "kjvText": "and thou shalt be like a watered garden, and like a spring",
+      "highlightedWord": "garden,"
+    },
+    {
+      "reference": "Jeremiah 31:12",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 12,
+      "hebrewText": "וְהָיְתָ֤ה נַפְשָׁם֙  כְּגַ֣ן   רָוֶ֔ה וְלֹא־",
+      "kjvText": "shall be as a watered garden; and they shall not sorrow",
+      "highlightedWord": "garden;"
+    },
+    {
+      "reference": "Jeremiah 39:4",
+      "book": "Jeremiah",
+      "chapter": 39,
+      "verse": 4,
+      "hebrewText": "הָעִיר֙ דֶּ֚רֶךְ  גַּ֣ן   הַמֶּ֔לֶךְ בְּשַׁ֖עַר",
+      "kjvText": "of the king's garden, by the gate",
+      "highlightedWord": "garden,"
+    },
+    {
+      "reference": "Jeremiah 52:7",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 7,
+      "hebrewText": "אֲשֶׁר֙ עַל־  גַּ֣ן   הַמֶּ֔לֶךְ וְכַשְׂדִּ֥ים",
+      "kjvText": "which [was] by the king's garden; (now the Chaldeans",
+      "highlightedWord": "garden;"
+    },
+    {
+      "reference": "Lamentations 2:6",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "וַיַּחְמֹ֤ס  כַּגַּן֙   שֻׂכּ֔וֹ שִׁחֵ֖ת",
+      "kjvText": "his tabernacle, as [if it were of] a garden: he hath destroyed",
+      "highlightedWord": "as [if it were of] a garden:"
+    },
+    {
+      "reference": "Ezekiel 28:13",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 13,
+      "hebrewText": "בְּעֵ֨דֶן  גַּן־   אֱלֹהִ֜ים הָיִ֗יתָ",
+      "kjvText": "Thou hast been in Eden the garden of God;",
+      "highlightedWord": "the garden"
+    },
+    {
+      "reference": "Ezekiel 31:8",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 8,
+      "hebrewText": "לֹֽא־ עֲמָמֻהוּ֮  בְּגַן־   אֱלֹהִים֒ בְּרוֹשִׁ֗ים",
+      "kjvText": "The cedars in the garden of God",
+      "highlightedWord": "in the garden"
+    },
+    {
+      "reference": "Ezekiel 31:8",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 8,
+      "hebrewText": "כָּל־ עֵץ֙  בְּגַן־   אֱלֹהִ֔ים לֹא־",
+      "kjvText": "nor any tree in the garden of God",
+      "highlightedWord": "in the garden"
+    },
+    {
+      "reference": "Ezekiel 31:9",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 9,
+      "hebrewText": "עֵ֔דֶן אֲשֶׁ֖ר  בְּגַ֥ן   הָאֱלֹהִֽים׃ ס",
+      "kjvText": "of Eden, that [were] in the garden of God,",
+      "highlightedWord": "that [were] in the garden"
+    },
+    {
+      "reference": "Ezekiel 36:35",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 35,
+      "hebrewText": "הַנְּשַׁמָּ֔ה הָיְתָ֖ה  כְּגַן־   עֵ֑דֶן וְהֶעָרִ֧ים",
+      "kjvText": "that was desolate is become like the garden of Eden;",
+      "highlightedWord": "is become like the garden"
+    },
+    {
+      "reference": "Joel 2:3",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "תְּלַהֵ֣ט לֶֽהָבָ֑ה  כְּגַן־   עֵ֨דֶן הָאָ֜רֶץ",
+      "kjvText": "the land [is] as the garden of Eden",
+      "highlightedWord": "[is] as the garden"
+    }
+  ]
+}

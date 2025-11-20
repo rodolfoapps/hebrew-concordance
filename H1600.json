@@ -1,0 +1,26 @@
+{
+  "number": "H1600",
+  "lemma": "גָּעָה",
+  "translit": "gaah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 6:12",
+      "book": "1 Samuel",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "הָלְכ֤וּ הָלֹךְ֙  וְגָע֔וֹ   וְלֹא־ סָ֖רוּ",
+      "kjvText": "the highway, lowing as they went,",
+      "highlightedWord": "lowing"
+    },
+    {
+      "reference": "Job 6:5",
+      "book": "Job",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "דֶ֑שֶׁא אִ֥ם  יִגְעֶה־   שּׁ֝֗וֹר עַל־",
+      "kjvText": "when he hath grass? or loweth the ox",
+      "highlightedWord": "or loweth"
+    }
+  ]
+}

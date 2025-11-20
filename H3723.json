@@ -1,0 +1,26 @@
+{
+  "number": "H3723",
+  "lemma": "כְּפַר",
+  "translit": "kaphar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 27:25",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 25,
+      "hebrewText": "בַּשָּׂדֶ֞ה בֶּעָרִ֤ים  וּבַכְּפָרִים֙   וּבַמִּגְדָּל֔וֹת יְהוֹנָתָ֖ן",
+      "kjvText": "in the cities, and in the villages, and in the castles,",
+      "highlightedWord": "and in the villages,"
+    },
+    {
+      "reference": "Songs 7:11",
+      "book": "Songs",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "הַשָּׂדֶ֔ה נָלִ֖ינָה  בַּכְּפָרִֽים׃",
+      "kjvText": "let us lodge in the villages.",
+      "highlightedWord": "in the villages."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H7692",
+  "lemma": "שִׁגָּיוֹן",
+  "translit": "Shiggayon or Shiggayonah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 7:1",
+      "book": "Psalm",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "שִׁגָּי֗וֹן   לְדָ֫וִ֥ד אֲשֶׁר־",
+      "kjvText": "< of David, which he sang",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Habakkuk 3:1",
+      "book": "Habakkuk",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "הַנָּבִ֑יא עַ֖ל  שִׁגְיֹנֽוֹת׃",
+      "kjvText": "the prophet upon Shigionoth.",
+      "highlightedWord": "upon Shigionoth."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H8624",
+  "lemma": "תַּקִּיפִין",
+  "translit": "taqqiph",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:20",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 20,
+      "hebrewText": "וּמַלְכִ֣ין  תַּקִּיפִ֗ין   הֲווֹ֙ עַל־",
+      "kjvText": "There have been mighty kings",
+      "highlightedWord": "mighty"
+    },
+    {
+      "reference": "Daniel 2:40",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 40,
+      "hebrewText": "ק) תֶּהֱוֵ֥א  תַקִּיפָ֖ה   כְּפַרְזְלָ֑א כָּל־",
+      "kjvText": "shall be strong as iron:",
+      "highlightedWord": "strong"
+    },
+    {
+      "reference": "Daniel 2:42",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 42,
+      "hebrewText": "מַלְכוּתָא֙ תֶּהֱוֵ֣ה  תַקִּיפָ֔ה   וּמִנַּ֖הּ תֶּהֱוֵ֥ה",
+      "kjvText": "partly strong, and partly",
+      "highlightedWord": "strong,"
+    },
+    {
+      "reference": "Daniel 4:3",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "וְתִמְה֖וֹהִי כְּמָ֣ה  תַקִּיפִ֑ין   מַלְכוּתֵהּ֙ מַלְכ֣וּת",
+      "kjvText": "and how mighty [are] his wonders!",
+      "highlightedWord": "mighty"
+    },
+    {
+      "reference": "Daniel 7:7",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 7,
+      "hebrewText": "דְּחִילָה֩ וְאֵֽימְתָנִ֨י  וְתַקִּיפָ֜א   יַתִּ֗ירָא וְשִׁנַּ֨יִן",
+      "kjvText": "and terrible, and strong exceedingly;",
+      "highlightedWord": "and strong"
+    }
+  ]
+}

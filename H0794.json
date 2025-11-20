@@ -1,0 +1,53 @@
+{
+  "number": "H0794",
+  "lemma": "אֲשֵׁדוֹת",
+  "translit": "ashedah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 3:17",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "הַמֶּ֔לַח תַּ֛חַת  אַשְׁדֹּ֥ת   הַפִּסְגָּ֖ה מִזְרָֽחָה׃",
+      "kjvText": "of the plain, under the springs of Pisgah.",
+      "highlightedWord": "under the springs"
+    },
+    {
+      "reference": "Deuteronomy 4:49",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 49,
+      "hebrewText": "הָעֲרָבָ֑ה תַּ֖חַת  אַשְׁדֹּ֥ת   הַפִּסְגָּֽה׃ פ",
+      "kjvText": "of the plain, under the springs of Pisgah.",
+      "highlightedWord": "under the springs"
+    },
+    {
+      "reference": "Joshua 10:40",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 40,
+      "hebrewText": "וְהַנֶּ֨גֶב וְהַשְּׁפֵלָ֜ה  וְהָאֲשֵׁד֗וֹת   וְאֵת֙ כָּל־",
+      "kjvText": "and of the vale, and of the springs, and all their kings:",
+      "highlightedWord": "and of the springs,"
+    },
+    {
+      "reference": "Joshua 12:3",
+      "book": "Joshua",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "וּמִ֨תֵּימָ֔ן תַּ֖חַת  אַשְׁדּ֥וֹת   הַפִּסְגָּֽה׃",
+      "kjvText": "and in the plains, and in the springs, and in the wilderness,",
+      "highlightedWord": "and in the springs,"
+    },
+    {
+      "reference": "Joshua 12:8",
+      "book": "Joshua",
+      "chapter": 12,
+      "verse": 8,
+      "hebrewText": "וּבַשְּׁפֵלָ֗ה וּבָֽעֲרָבָה֙  וּבָ֣אֲשֵׁד֔וֹת   וּבַמִּדְבָּ֖ר וּבַנֶּ֑גֶב",
+      "kjvText": "and in the plains, and in the springs, and in the wilderness,",
+      "highlightedWord": "and in the springs,"
+    }
+  ]
+}

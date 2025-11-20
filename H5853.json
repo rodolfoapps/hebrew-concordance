@@ -1,0 +1,26 @@
+{
+  "number": "H5853",
+  "lemma": "עַטְרוֹת",
+  "translit": "Atroth Addar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 16:5",
+      "book": "Joshua",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "מִזְרָ֔חָה עַטְר֣וֹת  אַדָּ֔ר   עַד־ בֵּ֥ית",
+      "kjvText": "on the east side was Atarothaddar, unto Bethhoron",
+      "highlightedWord": "was Atarothaddar,"
+    },
+    {
+      "reference": "Joshua 18:13",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 13,
+      "hebrewText": "הַגְּבוּל֙ עַטְר֣וֹת  אַדָּ֔ר   עַל־ הָהָ֕ר",
+      "kjvText": "descended to Atarothadar, near the hill",
+      "highlightedWord": "to Atarothadar,"
+    }
+  ]
+}

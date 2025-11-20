@@ -1,0 +1,62 @@
+{
+  "number": "H4302",
+  "lemma": "מַטָּע",
+  "translit": "matta",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Isaiah 60:21",
+      "book": "Isaiah",
+      "chapter": 60,
+      "verse": 21,
+      "hebrewText": "[מַטָּעֹו כ]  (מַטָּעַ֛י   ק) מַעֲשֵׂ֥ה",
+      "kjvText": "the branch of my planting, the work",
+      "highlightedWord": "of my planting,"
+    },
+    {
+      "reference": "Isaiah 61:3",
+      "book": "Isaiah",
+      "chapter": 61,
+      "verse": 3,
+      "hebrewText": "אֵילֵ֣י הַצֶּ֔דֶק  מַטַּ֥ע   יְהוָ֖ה לְהִתְפָּאֵֽר׃",
+      "kjvText": "of righteousness, the planting of the LORD,",
+      "highlightedWord": "the planting"
+    },
+    {
+      "reference": "Ezekiel 17:7",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "אוֹתָ֔הּ מֵעֲרֻג֖וֹת  מַטָּעָֽהּ׃",
+      "kjvText": "it by the furrows of her plantation.",
+      "highlightedWord": "of her plantation."
+    },
+    {
+      "reference": "Ezekiel 31:4",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 4,
+      "hebrewText": "הֹלֵךְ֙ סְבִיב֣וֹת  מַטָּעָ֔הּ   וְאֶת־ תְּעָלֹתֶ֣יהָ",
+      "kjvText": "round about his plants, and sent out",
+      "highlightedWord": "his plants,"
+    },
+    {
+      "reference": "Ezekiel 34:29",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 29,
+      "hebrewText": "וַהֲקִמֹתִ֥י לָהֶ֛ם  מַטָּ֖ע   לְשֵׁ֑ם וְלֹֽא־",
+      "kjvText": "And I will raise up for them a plant of renown,",
+      "highlightedWord": "for them a plant"
+    },
+    {
+      "reference": "Micah 1:6",
+      "book": "Micah",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "לְעִ֥י הַשָּׂדֶ֖ה  לְמַטָּ֣עֵי   כָ֑רֶם וְהִגַּרְתִּ֤י",
+      "kjvText": "of the field, [and] as plantings of a vineyard:",
+      "highlightedWord": "[and] as plantings"
+    }
+  ]
+}

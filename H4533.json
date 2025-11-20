@@ -1,0 +1,35 @@
+{
+  "number": "H4533",
+  "lemma": "מַסְוֶה",
+  "translit": "masveh",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 34:33",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 33,
+      "hebrewText": "עַל־ פָּנָ֖יו  מַסְוֶֽה׃",
+      "kjvText": "with them, he put a vail on his face.",
+      "highlightedWord": "a vail"
+    },
+    {
+      "reference": "Exodus 34:34",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 34,
+      "hebrewText": "יָסִ֥יר אֶת־  הַמַּסְוֶ֖ה   עַד־ צֵאת֑וֹ",
+      "kjvText": "with him, he took the vail off,",
+      "highlightedWord": "the vail"
+    },
+    {
+      "reference": "Exodus 34:35",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 35,
+      "hebrewText": "מֹשֶׁ֤ה אֶת־  הַמַּסְוֶה֙   עַל־ פָּנָ֔יו",
+      "kjvText": "put the vail upon his face",
+      "highlightedWord": "the vail"
+    }
+  ]
+}

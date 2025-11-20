@@ -1,0 +1,737 @@
+{
+  "number": "H7819",
+  "lemma": "שָׁחַט",
+  "translit": "shachat",
+  "totalOccurrences": 81,
+  "occurrences": [
+    {
+      "reference": "Genesis 22:10",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 10,
+      "hebrewText": "אֶת־ הַֽמַּאֲכֶ֑לֶת  לִשְׁחֹ֖ט   אֶת־ בְּנֽוֹ׃",
+      "kjvText": "and took the knife to slay his son.",
+      "highlightedWord": "to slay"
+    },
+    {
+      "reference": "Genesis 37:31",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 31,
+      "hebrewText": "כְּתֹ֣נֶת יוֹסֵ֑ף  וַֽיִּשְׁחֲטוּ֙   שְׂעִ֣יר עִזִּ֔ים",
+      "kjvText": "coat, and killed a kid",
+      "highlightedWord": "and killed"
+    },
+    {
+      "reference": "Exodus 12:6",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "לַחֹ֣דֶשׁ הַזֶּ֑ה  וְשָׁחֲט֣וּ   אֹת֗וֹ כֹּ֛ל",
+      "kjvText": "of Israel shall kill it in",
+      "highlightedWord": "shall kill"
+    },
+    {
+      "reference": "Exodus 12:21",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 21,
+      "hebrewText": "צֹ֛אן לְמִשְׁפְּחֹתֵיכֶ֖ם  וְשַׁחֲט֥וּ   הַפָּֽסַח׃",
+      "kjvText": "according to your families, and kill the passover.",
+      "highlightedWord": "and kill"
+    },
+    {
+      "reference": "Exodus 29:11",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 11,
+      "hebrewText": "וְשָׁחַטְתָּ֥   אֶת־ הַפָּ֖ר",
+      "kjvText": "And thou shalt kill the bullock before",
+      "highlightedWord": "And thou shalt kill"
+    },
+    {
+      "reference": "Exodus 29:16",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 16,
+      "hebrewText": "וְשָׁחַטְתָּ֖   אֶת־ הָאָ֑יִל",
+      "kjvText": "And thou shalt slay the ram,",
+      "highlightedWord": "And thou shalt slay"
+    },
+    {
+      "reference": "Exodus 29:20",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 20,
+      "hebrewText": "וְשָׁחַטְתָּ֣   אֶת־ הָאַ֗יִל",
+      "kjvText": "Then shalt thou kill the ram, and take",
+      "highlightedWord": "Then shalt thou kill"
+    },
+    {
+      "reference": "Exodus 34:25",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 25,
+      "hebrewText": "לֹֽא־  תִשְׁחַ֥ט   עַל־ חָמֵ֖ץ",
+      "kjvText": "Thou shalt not offer the blood",
+      "highlightedWord": "Thou shalt not offer"
+    },
+    {
+      "reference": "Leviticus 1:5",
+      "book": "Leviticus",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "וְשָׁחַ֛ט   אֶת־ בֶּ֥ן",
+      "kjvText": "And he shall kill the bullock before",
+      "highlightedWord": "And he shall kill"
+    },
+    {
+      "reference": "Leviticus 1:11",
+      "book": "Leviticus",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "וְשָׁחַ֨ט   אֹת֜וֹ עַ֣ל",
+      "kjvText": "And he shall kill it on the side",
+      "highlightedWord": "And he shall kill"
+    },
+    {
+      "reference": "Leviticus 3:2",
+      "book": "Leviticus",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "רֹ֣אשׁ קָרְבָּנ֔וֹ  וּשְׁחָט֕וֹ   פֶּ֖תַח אֹ֣הֶל",
+      "kjvText": "of his offering, and kill it [at] the door",
+      "highlightedWord": "and kill"
+    },
+    {
+      "reference": "Leviticus 3:8",
+      "book": "Leviticus",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "רֹ֣אשׁ קָרְבָּנ֔וֹ  וְשָׁחַ֣ט   אֹת֔וֹ לִפְנֵ֖י",
+      "kjvText": "of his offering, and kill it before",
+      "highlightedWord": "and kill"
+    },
+    {
+      "reference": "Leviticus 3:13",
+      "book": "Leviticus",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "עַל־ רֹאשׁ֔וֹ  וְשָׁחַ֣ט   אֹת֔וֹ לִפְנֵ֖י",
+      "kjvText": "upon the head of it, and kill it before",
+      "highlightedWord": "of it, and kill"
+    },
+    {
+      "reference": "Leviticus 4:4",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "רֹ֣אשׁ הַפָּ֔ר  וְשָׁחַ֥ט   אֶת־ הַפָּ֖ר",
+      "kjvText": "head, and kill the bullock",
+      "highlightedWord": "and kill"
+    },
+    {
+      "reference": "Leviticus 4:15",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "לִפְנֵ֣י יְהוָ֑ה  וְשָׁחַ֥ט   אֶת־ הַפָּ֖ר",
+      "kjvText": "and the bullock shall be killed before",
+      "highlightedWord": "shall be killed"
+    },
+    {
+      "reference": "Leviticus 4:24",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 24,
+      "hebrewText": "רֹ֣אשׁ הַשָּׂעִ֔יר  וְשָׁחַ֣ט   אֹת֔וֹ בִּמְק֛וֹם",
+      "kjvText": "of the goat, and kill it in the place",
+      "highlightedWord": "and kill"
+    },
+    {
+      "reference": "Leviticus 4:24",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 24,
+      "hebrewText": "בִּמְק֛וֹם אֲשֶׁר־  יִשְׁחַ֥ט   אֶת־ הָעֹלָ֖ה",
+      "kjvText": "it in the place where they kill the burnt offering",
+      "highlightedWord": "where they kill"
+    },
+    {
+      "reference": "Leviticus 4:29",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 29,
+      "hebrewText": "רֹ֣אשׁ הַֽחַטָּ֑את  וְשָׁחַט֙   אֶת־ הַ֣חַטָּ֔את",
+      "kjvText": "of the sin offering, and slay the sin offering",
+      "highlightedWord": "and slay"
+    },
+    {
+      "reference": "Leviticus 4:33",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 33,
+      "hebrewText": "רֹ֣אשׁ הַֽחַטָּ֑את  וְשָׁחַ֤ט   אֹתָהּ֙ לְחַטָּ֔את",
+      "kjvText": "of the sin offering, and slay it for a sin offering",
+      "highlightedWord": "and slay"
+    },
+    {
+      "reference": "Leviticus 4:33",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 33,
+      "hebrewText": "בִּמְק֕וֹם אֲשֶׁ֥ר  יִשְׁחַ֖ט   אֶת־ הָעֹלָֽה׃",
+      "kjvText": "in the place where they kill the burnt offering.",
+      "highlightedWord": "where they kill"
+    },
+    {
+      "reference": "Leviticus 6:25",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 25,
+      "hebrewText": "בִּמְק֡וֹם אֲשֶׁר֩  תִּשָּׁחֵ֨ט   הָעֹלָ֜ה תִּשָּׁחֵ֤ט",
+      "kjvText": "where the burnt offering is killed shall the sin offering",
+      "highlightedWord": "is killed"
+    },
+    {
+      "reference": "Leviticus 6:25",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 25,
+      "hebrewText": "תִּשָּׁחֵ֨ט הָעֹלָ֜ה  תִּשָּׁחֵ֤ט   הַֽחַטָּאת֙ לִפְנֵ֣י",
+      "kjvText": "shall the sin offering be killed before",
+      "highlightedWord": "be killed"
+    },
+    {
+      "reference": "Leviticus 7:2",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "בִּמְק֗וֹם אֲשֶׁ֤ר  יִשְׁחֲטוּ֙   אֶת־ הָ֣עֹלָ֔ה",
+      "kjvText": "In the place where they kill the burnt offering",
+      "highlightedWord": "where they kill"
+    },
+    {
+      "reference": "Leviticus 7:2",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "אֶת־ הָ֣עֹלָ֔ה  יִשְׁחֲט֖וּ   אֶת־ הָאָשָׁ֑ם",
+      "kjvText": "the burnt offering shall they kill the trespass offering:",
+      "highlightedWord": "shall they kill"
+    },
+    {
+      "reference": "Leviticus 8:15",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "וַיִּשְׁחָ֗ט   וַיִּקַּ֨ח מֹשֶׁ֤ה",
+      "kjvText": "And he slew [it]; and Moses took",
+      "highlightedWord": "And he slew"
+    },
+    {
+      "reference": "Leviticus 8:19",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 19,
+      "hebrewText": "וַיִּשְׁחָ֑ט   וַיִּזְרֹ֨ק מֹשֶׁ֧ה",
+      "kjvText": "And he killed [it]; and Moses",
+      "highlightedWord": "And he killed"
+    },
+    {
+      "reference": "Leviticus 8:23",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 23,
+      "hebrewText": "וַיִּשְׁחָ֓ט ׀   וַיִּקַּ֤ח מֹשֶׁה֙",
+      "kjvText": "And he slew [it]; and Moses took",
+      "highlightedWord": "And he slew"
+    },
+    {
+      "reference": "Leviticus 9:8",
+      "book": "Leviticus",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "אֶל־ הַמִּזְבֵּ֑חַ  וַיִּשְׁחַ֛ט   אֶת־ עֵ֥גֶל",
+      "kjvText": "unto the altar, and slew the calf",
+      "highlightedWord": "and slew"
+    },
+    {
+      "reference": "Leviticus 9:12",
+      "book": "Leviticus",
+      "chapter": 9,
+      "verse": 12,
+      "hebrewText": "וַיִּשְׁחַ֖ט   אֶת־ הָעֹלָ֑ה",
+      "kjvText": "And he slew the burnt offering;",
+      "highlightedWord": "And he slew"
+    },
+    {
+      "reference": "Leviticus 9:15",
+      "book": "Leviticus",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "אֲשֶׁ֣ר לָעָ֔ם  וַיִּשְׁחָטֵ֥הוּ   וַֽיְחַטְּאֵ֖הוּ כָּרִאשֽׁוֹן׃",
+      "kjvText": "for the people, and slew it, and offered it for sin,",
+      "highlightedWord": "and slew"
+    },
+    {
+      "reference": "Leviticus 9:18",
+      "book": "Leviticus",
+      "chapter": 9,
+      "verse": 18,
+      "hebrewText": "וַיִּשְׁחַ֤ט   אֶת־ הַשּׁוֹר֙",
+      "kjvText": "He slew also the bullock and the ram",
+      "highlightedWord": "He slew"
+    },
+    {
+      "reference": "Leviticus 14:5",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 5,
+      "hebrewText": "וְצִוָּה֙ הַכֹּהֵ֔ן  וְשָׁחַ֖ט   אֶת־ הַצִּפּ֣וֹר",
+      "kjvText": "of the birds be killed in an earthen",
+      "highlightedWord": "be killed"
+    },
+    {
+      "reference": "Leviticus 14:6",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 6,
+      "hebrewText": "בְּדַם֙ הַצִּפֹּ֣ר  הַשְּׁחֻטָ֔ה   עַ֖ל הַמַּ֥יִם",
+      "kjvText": "of the bird [that was] killed over the running",
+      "highlightedWord": "[that was] killed"
+    },
+    {
+      "reference": "Leviticus 14:13",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "וְשָׁחַ֣ט   אֶת־ הַכֶּ֗בֶשׂ",
+      "kjvText": "And he shall slay the lamb",
+      "highlightedWord": "And he shall slay"
+    },
+    {
+      "reference": "Leviticus 14:13",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "בִּ֠מְקוֹם אֲשֶׁ֨ר  יִשְׁחַ֧ט   אֶת־ הַֽחַטָּ֛את",
+      "kjvText": "in the place where he shall kill the sin offering",
+      "highlightedWord": "where he shall kill"
+    },
+    {
+      "reference": "Leviticus 14:19",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "מִטֻּמְאָת֑וֹ וְאַחַ֖ר  יִשְׁחַ֥ט   אֶת־ הָעֹלָֽה׃",
+      "kjvText": "and afterward he shall kill the burnt offering:",
+      "highlightedWord": "he shall kill"
+    },
+    {
+      "reference": "Leviticus 14:25",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 25,
+      "hebrewText": "וְשָׁחַט֮   אֶת־ כֶּ֣בֶשׂ",
+      "kjvText": "And he shall kill the lamb",
+      "highlightedWord": "And he shall kill"
+    },
+    {
+      "reference": "Leviticus 14:50",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 50,
+      "hebrewText": "וְשָׁחַ֖ט   אֶת־ הַצִּפֹּ֣ר",
+      "kjvText": "And he shall kill the one of the birds",
+      "highlightedWord": "And he shall kill"
+    },
+    {
+      "reference": "Leviticus 14:51",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 51,
+      "hebrewText": "בְּדַם֙ הַצִּפֹּ֣ר  הַשְּׁחוּטָ֔ה   וּבַמַּ֖יִם הַֽחַיִּ֑ים",
+      "kjvText": "them in the blood of the slain bird,",
+      "highlightedWord": "of the slain"
+    },
+    {
+      "reference": "Leviticus 16:11",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 11,
+      "hebrewText": "וּבְעַ֣ד בֵּית֑וֹ  וְשָׁחַ֛ט   אֶת־ פַּ֥ר",
+      "kjvText": "for himself, and for his house, and shall kill the bullock",
+      "highlightedWord": "and shall kill"
+    },
+    {
+      "reference": "Leviticus 16:15",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 15,
+      "hebrewText": "וְשָׁחַ֞ט   אֶת־ שְׂעִ֤יר",
+      "kjvText": "Then shall he kill the goat",
+      "highlightedWord": "Then shall he kill"
+    },
+    {
+      "reference": "Leviticus 17:3",
+      "book": "Leviticus",
+      "chapter": 17,
+      "verse": 3,
+      "hebrewText": "יִשְׂרָאֵ֔ל אֲשֶׁ֨ר  יִשְׁחַ֜ט   שׁ֥וֹר אוֹ־",
+      "kjvText": "of Israel, that killeth an ox,",
+      "highlightedWord": "that killeth"
+    },
+    {
+      "reference": "Leviticus 17:3",
+      "book": "Leviticus",
+      "chapter": 17,
+      "verse": 3,
+      "hebrewText": "א֚וֹ אֲשֶׁ֣ר  יִשְׁחַ֔ט   מִח֖וּץ לַֽמַּחֲנֶֽה׃",
+      "kjvText": "in the camp, or that killeth [it] out",
+      "highlightedWord": "or that killeth"
+    },
+    {
+      "reference": "Leviticus 22:28",
+      "book": "Leviticus",
+      "chapter": 22,
+      "verse": 28,
+      "hebrewText": "בְּנ֔וֹ לֹ֥א  תִשְׁחֲט֖וּ   בְּי֥וֹם אֶחָֽד׃",
+      "kjvText": "or ewe, ye shall not kill it and her young",
+      "highlightedWord": "ye shall not kill"
+    },
+    {
+      "reference": "Numbers 11:22",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 22,
+      "hebrewText": "הֲצֹ֧אן וּבָקָ֛ר  יִשָּׁחֵ֥ט   לָהֶ֖ם וּמָצָ֣א",
+      "kjvText": "and the herds be slain for them, to suffice",
+      "highlightedWord": "be slain"
+    },
+    {
+      "reference": "Numbers 14:16",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 16,
+      "hebrewText": "נִשְׁבַּ֣ע לָהֶ֑ם  וַיִּשְׁחָטֵ֖ם   בַּמִּדְבָּֽר׃",
+      "kjvText": "which he sware unto them, therefore he hath slain them in the wilderness.",
+      "highlightedWord": "unto them, therefore he hath slain"
+    },
+    {
+      "reference": "Numbers 19:3",
+      "book": "Numbers",
+      "chapter": 19,
+      "verse": 3,
+      "hebrewText": "מִח֣וּץ לַֽמַּחֲנֶ֔ה  וְשָׁחַ֥ט   אֹתָ֖הּ לְפָנָֽיו׃",
+      "kjvText": "the camp, and [one] shall slay her before",
+      "highlightedWord": "and [one] shall slay"
+    },
+    {
+      "reference": "Judges 12:6",
+      "book": "Judges",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "וַיֹּאחֲז֣וּ אוֹת֔וֹ  וַיִּשְׁחָט֖וּהוּ   אֶל־ מַעְבְּר֣וֹת",
+      "kjvText": "Then they took him, and slew him at the passages",
+      "highlightedWord": "him, and slew"
+    },
+    {
+      "reference": "1 Samuel 1:25",
+      "book": "1 Samuel",
+      "chapter": 1,
+      "verse": 25,
+      "hebrewText": "וַֽיִּשְׁחֲט֖וּ   אֶת־ הַפָּ֑ר",
+      "kjvText": "And they slew a bullock, and brought",
+      "highlightedWord": "And they slew"
+    },
+    {
+      "reference": "1 Samuel 14:32",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 32,
+      "hebrewText": "וּבְנֵ֥י בָקָ֖ר  וַיִּשְׁחֲטוּ־   אָ֑רְצָה וַיֹּ֥אכַל",
+      "kjvText": "and calves, and slew [them] on the ground:",
+      "highlightedWord": "and slew"
+    },
+    {
+      "reference": "1 Samuel 14:34",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 34,
+      "hebrewText": "וְאִ֣ישׁ שְׂיֵ֗הוּ  וּשְׁחַטְתֶּ֤ם   בָּזֶה֙ וַאֲכַלְתֶּ֔ם",
+      "kjvText": "his sheep, and slay [them] here, and eat;",
+      "highlightedWord": "and slay"
+    },
+    {
+      "reference": "1 Samuel 14:34",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 34,
+      "hebrewText": "בְיָד֛וֹ הַלַּ֖יְלָה  וַיִּשְׁחֲטוּ־   שָֽׁם׃",
+      "kjvText": "that night, and slew [them] there.",
+      "highlightedWord": "and slew"
+    },
+    {
+      "reference": "1 Kings 18:40",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 40,
+      "hebrewText": "נַ֣חַל קִישׁ֔וֹן  וַיִּשְׁחָטֵ֖ם   שָֽׁם׃",
+      "kjvText": "Kishon, and slew them there.",
+      "highlightedWord": "and slew"
+    },
+    {
+      "reference": "2 Kings 10:7",
+      "book": "2 Kings",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "בְּנֵ֣י הַמֶּ֔לֶךְ  וַֽיִּשְׁחֲט֖וּ   שִׁבְעִ֣ים אִ֑ישׁ",
+      "kjvText": "sons, and slew seventy",
+      "highlightedWord": "and slew"
+    },
+    {
+      "reference": "2 Kings 10:14",
+      "book": "2 Kings",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "וַֽיִּתְפְּשׂ֖וּם חַיִּ֑ים  וַֽיִּשְׁחָט֞וּם   אֶל־ בּ֣וֹר",
+      "kjvText": "them alive, and slew them at the pit",
+      "highlightedWord": "and slew"
+    },
+    {
+      "reference": "2 Kings 25:7",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 7,
+      "hebrewText": "בְּנֵי֙ צִדְקִיָּ֔הוּ  שָׁחֲט֖וּ   לְעֵינָ֑יו וְאֶת־",
+      "kjvText": "And they slew the sons of Zedekiah",
+      "highlightedWord": "And they slew"
+    },
+    {
+      "reference": "2 Chronicles 29:22",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 22,
+      "hebrewText": "וַֽיִּשְׁחֲטוּ֙   הַבָּקָ֔ר וַיְקַבְּל֤וּ",
+      "kjvText": "So they killed the bullocks,",
+      "highlightedWord": "So they killed"
+    },
+    {
+      "reference": "2 Chronicles 29:22",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 22,
+      "hebrewText": "וַֽיִּזְרְק֖וּ הַמִּזְבֵּ֑חָה  וַיִּשְׁחֲט֣וּ   הָאֵלִ֗ים וַיִּזְרְק֤וּ",
+      "kjvText": "[it] on the altar: likewise, when they had killed the rams,",
+      "highlightedWord": "likewise, when they had killed"
+    },
+    {
+      "reference": "2 Chronicles 29:22",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 22,
+      "hebrewText": "הַדָּם֙ הַמִּזְבֵּ֔חָה  וַֽיִּשְׁחֲטוּ֙   הַכְּבָשִׂ֔ים וַיִּזְרְק֥וּ",
+      "kjvText": "upon the altar: they killed also the lambs,",
+      "highlightedWord": "they killed"
+    },
+    {
+      "reference": "2 Chronicles 29:24",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 24,
+      "hebrewText": "וַיִּשְׁחָטוּם֙   הַכֹּ֣הֲנִ֔ים וַֽיְחַטְּא֤וּ",
+      "kjvText": "And the priests killed them, and they made reconciliation",
+      "highlightedWord": "killed"
+    },
+    {
+      "reference": "2 Chronicles 30:15",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 15,
+      "hebrewText": "וַיִּשְׁחֲט֣וּ   הַפֶּ֔סַח בְּאַרְבָּעָ֥ה",
+      "kjvText": "Then they killed the passover",
+      "highlightedWord": "Then they killed"
+    },
+    {
+      "reference": "2 Chronicles 35:1",
+      "book": "2 Chronicles",
+      "chapter": 35,
+      "verse": 1,
+      "hebrewText": "פֶּ֖סַח לַיהוָ֑ה  וַיִּשְׁחֲט֣וּ   הַפֶּ֔סַח בְּאַרְבָּעָ֥ה",
+      "kjvText": "in Jerusalem: and they killed the passover",
+      "highlightedWord": "and they killed"
+    },
+    {
+      "reference": "2 Chronicles 35:6",
+      "book": "2 Chronicles",
+      "chapter": 35,
+      "verse": 6,
+      "hebrewText": "וְשַׁחֲט֖וּ   הַפָּ֑סַח וְהִתְקַדְּשׁוּ֙",
+      "kjvText": "So kill the passover, and sanctify",
+      "highlightedWord": "So kill"
+    },
+    {
+      "reference": "2 Chronicles 35:11",
+      "book": "2 Chronicles",
+      "chapter": 35,
+      "verse": 11,
+      "hebrewText": "וַֽיִּשְׁחֲט֖וּ   הַפָּ֑סַח וַיִּזְרְק֤וּ",
+      "kjvText": "And they killed the passover,",
+      "highlightedWord": "And they killed"
+    },
+    {
+      "reference": "Ezra 6:20",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "כֻּלָּ֣ם טְהוֹרִ֑ים  וַיִּשְׁחֲט֤וּ   הַפֶּ֙סַח֙ לְכָל־",
+      "kjvText": "all of them [were] pure, and killed the passover",
+      "highlightedWord": "and killed"
+    },
+    {
+      "reference": "Isaiah 22:13",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 13,
+      "hebrewText": "הָרֹ֤ג ׀ בָּקָר֙  וְשָׁחֹ֣ט   צֹ֔אן אָכֹ֥ל",
+      "kjvText": "oxen, and killing sheep,",
+      "highlightedWord": "and killing"
+    },
+    {
+      "reference": "Isaiah 57:5",
+      "book": "Isaiah",
+      "chapter": 57,
+      "verse": 5,
+      "hebrewText": "עֵ֣ץ רַעֲנָ֑ן  שֹׁחֲטֵ֤י   הַיְלָדִים֙ בַּנְּחָלִ֔ים",
+      "kjvText": "tree, slaying the children",
+      "highlightedWord": "slaying"
+    },
+    {
+      "reference": "Isaiah 66:3",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 3,
+      "hebrewText": "שׁוֹחֵ֨ט   הַשּׁ֜וֹר מַכֵּה־",
+      "kjvText": "He that killeth an ox",
+      "highlightedWord": "He that killeth"
+    },
+    {
+      "reference": "Jeremiah 9:8",
+      "book": "Jeremiah",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "[שֹׁוחֵט כ]  (שָׁח֛וּט   ק) לְשׁוֹנָ֖ם",
+      "kjvText": "[is as] an arrow shot out; it speaketh",
+      "highlightedWord": "shot out;"
+    },
+    {
+      "reference": "Jeremiah 39:6",
+      "book": "Jeremiah",
+      "chapter": 39,
+      "verse": 6,
+      "hebrewText": "וַיִּשְׁחַט֩   מֶ֨לֶךְ בָּבֶ֜ל",
+      "kjvText": "of Babylon slew the sons",
+      "highlightedWord": "slew"
+    },
+    {
+      "reference": "Jeremiah 39:6",
+      "book": "Jeremiah",
+      "chapter": 39,
+      "verse": 6,
+      "hebrewText": "חֹרֵ֣י יְהוּדָ֔ה  שָׁחַ֖ט   מֶ֥לֶךְ בָּבֶֽל׃",
+      "kjvText": "of Babylon slew all the nobles",
+      "highlightedWord": "slew"
+    },
+    {
+      "reference": "Jeremiah 41:7",
+      "book": "Jeremiah",
+      "chapter": 41,
+      "verse": 7,
+      "hebrewText": "תּ֣וֹךְ הָעִ֑יר  וַיִּשְׁחָטֵ֞ם   יִשְׁמָעֵ֤אל בֶּן־",
+      "kjvText": "of Nethaniah slew them, [and cast them] into the midst",
+      "highlightedWord": "slew"
+    },
+    {
+      "reference": "Jeremiah 52:10",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 10,
+      "hebrewText": "וַיִּשְׁחַ֧ט   מֶֽלֶךְ־ בָּבֶ֛ל",
+      "kjvText": "of Babylon slew the sons",
+      "highlightedWord": "slew"
+    },
+    {
+      "reference": "Jeremiah 52:10",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 10,
+      "hebrewText": "שָׂרֵ֥י יְהוּדָ֖ה  שָׁחַ֥ט   בְּרִבְלָֽתָה׃",
+      "kjvText": "before his eyes: he slew also all the princes",
+      "highlightedWord": "he slew"
+    },
+    {
+      "reference": "Ezekiel 16:21",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 21,
+      "hebrewText": "וַֽתִּשְׁחֲטִ֖י   אֶת־ בָּנָ֑י",
+      "kjvText": "That thou hast slain my children,",
+      "highlightedWord": "That thou hast slain"
+    },
+    {
+      "reference": "Ezekiel 23:39",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 39,
+      "hebrewText": "וּֽבְשַׁחֲטָ֤ם   אֶת־ בְּנֵיהֶם֙",
+      "kjvText": "For when they had slain their children",
+      "highlightedWord": "For when they had slain"
+    },
+    {
+      "reference": "Ezekiel 40:39",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 39,
+      "hebrewText": "שֻׁלְחָנ֖וֹת מִפֹּ֑ה  לִשְׁח֤וֹט   אֲלֵיהֶם֙ הָעוֹלָ֔ה",
+      "kjvText": "on this side, and two tables on that side, to slay thereon the burnt offering",
+      "highlightedWord": "on that side, to slay"
+    },
+    {
+      "reference": "Ezekiel 40:41",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 41,
+      "hebrewText": "שֻׁלְחָנ֖וֹת אֲלֵיהֶ֥ם  יִשְׁחָֽטוּ׃",
+      "kjvText": "tables, whereupon they slew [their sacrifices].",
+      "highlightedWord": "whereupon they slew"
+    },
+    {
+      "reference": "Ezekiel 40:42",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 42,
+      "hebrewText": "הַכֵּלִים֙ אֲשֶׁ֨ר  יִשְׁחֲט֧וּ   אֶת־ הָעוֹלָ֛ה",
+      "kjvText": "the instruments wherewith they slew the burnt offering",
+      "highlightedWord": "wherewith they slew"
+    },
+    {
+      "reference": "Ezekiel 44:11",
+      "book": "Ezekiel",
+      "chapter": 44,
+      "verse": 11,
+      "hebrewText": "הַבָּ֑יִת הֵ֠מָּה  יִשְׁחֲט֨וּ   אֶת־ הָעֹלָ֤ה",
+      "kjvText": "to the house: they shall slay the burnt offering",
+      "highlightedWord": "they shall slay"
+    },
+    {
+      "reference": "Hosea 5:2",
+      "book": "Hosea",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "וְשַׁחֲטָ֥ה   שֵׂטִ֖ים הֶעְמִ֑יקוּ",
+      "kjvText": "are profound to make slaughter, though I [have been] a rebuker",
+      "highlightedWord": "to make slaughter,"
+    }
+  ]
+}

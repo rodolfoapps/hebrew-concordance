@@ -1,0 +1,62 @@
+{
+  "number": "H2535",
+  "lemma": "חַמָּה",
+  "translit": "chammah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Job 30:28",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 28,
+      "hebrewText": "הִ֭לַּכְתִּי בְּלֹ֣א  חַמָּ֑ה   קַ֖מְתִּי בַקָּהָ֣ל",
+      "kjvText": "mourning without the sun: I stood up,",
+      "highlightedWord": "without the sun:"
+    },
+    {
+      "reference": "Psalm 19:6",
+      "book": "Psalm",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "וְאֵ֥ין נִ֝סְתָּ֗ר  מֵֽחַמָּתוֹ׃",
+      "kjvText": "of it: and there is nothing hid from the heat thereof.",
+      "highlightedWord": "from the heat"
+    },
+    {
+      "reference": "Songs 6:10",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "כַלְּבָנָ֗ה בָּרָה֙  כַּֽחַמָּ֔ה   אֲיֻמָּ֖ה כַּנִּדְגָּלֽוֹת׃",
+      "kjvText": "clear as the sun, [and] terrible",
+      "highlightedWord": "as the sun,"
+    },
+    {
+      "reference": "Isaiah 24:23",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 23,
+      "hebrewText": "הַלְּבָנָ֔ה וּבוֹשָׁ֖ה  הַֽחַמָּ֑ה   כִּֽי־ מָלַ֞ךְ",
+      "kjvText": "shall be confounded, and the sun ashamed,",
+      "highlightedWord": "and the sun"
+    },
+    {
+      "reference": "Isaiah 30:26",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 26,
+      "hebrewText": "הַלְּבָנָה֙ כְּא֣וֹר  הַֽחַמָּ֔ה   וְא֤וֹר הַֽחַמָּה֙",
+      "kjvText": "shall be as the light of the sun, and the light",
+      "highlightedWord": "of the sun,"
+    },
+    {
+      "reference": "Isaiah 30:26",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 26,
+      "hebrewText": "הַֽחַמָּ֔ה וְא֤וֹר  הַֽחַמָּה֙   יִהְיֶ֣ה שִׁבְעָתַ֔יִם",
+      "kjvText": "and the light of the sun shall be sevenfold,",
+      "highlightedWord": "of the sun"
+    }
+  ]
+}

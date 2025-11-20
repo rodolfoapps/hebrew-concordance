@@ -1,0 +1,44 @@
+{
+  "number": "H5920",
+  "lemma": "עָל",
+  "translit": "al",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 23:1",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 1,
+      "hebrewText": "הַגֶּ֙בֶר֙ הֻ֣קַם  עָ֔ל   מְשִׁ֙יחַ֙ אֱלֹהֵ֣י",
+      "kjvText": "[who was] raised up on high, the anointed",
+      "highlightedWord": "on high,"
+    },
+    {
+      "reference": "Psalm 50:4",
+      "book": "Psalm",
+      "chapter": 50,
+      "verse": 4,
+      "hebrewText": "אֶל־ הַשָּׁמַ֣יִם  מֵעָ֑ל   וְאֶל־ הָ֝אָ֗רֶץ",
+      "kjvText": "to the heavens from above, and to the earth,",
+      "highlightedWord": "from above,"
+    },
+    {
+      "reference": "Hosea 7:16",
+      "book": "Hosea",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "יָשׁ֣וּבוּ ׀ לֹ֣א  עָ֗ל   הָיוּ֙ כְּקֶ֣שֶׁת",
+      "kjvText": "They return, [but] not to the most High: they are like a deceitful",
+      "highlightedWord": "[but] not to the most High:"
+    },
+    {
+      "reference": "Hosea 11:7",
+      "book": "Hosea",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "לִמְשֽׁוּבָתִ֑י וְאֶל־  עַל֙   יִקְרָאֻ֔הוּ יַ֖חַד",
+      "kjvText": "from me: though they called them to the most High, none at all",
+      "highlightedWord": "them to the most High,"
+    }
+  ]
+}

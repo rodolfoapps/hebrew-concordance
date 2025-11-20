@@ -1,0 +1,35 @@
+{
+  "number": "H6111",
+  "lemma": "עַצְמוֹן",
+  "translit": "Atsmon",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Numbers 34:4",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 4,
+      "hebrewText": "אַדָּ֖ר וְעָבַ֥ר  עַצְמֹֽנָה׃",
+      "kjvText": "to Hazaraddar, and pass on to Azmon:",
+      "highlightedWord": "to Azmon:"
+    },
+    {
+      "reference": "Numbers 34:5",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 5,
+      "hebrewText": "וְנָסַ֧ב הַגְּב֛וּל  מֵעַצְמ֖וֹן   נַ֣חְלָה מִצְרָ֑יִם",
+      "kjvText": "shall fetch a compass from Azmon unto the river",
+      "highlightedWord": "from Azmon"
+    },
+    {
+      "reference": "Joshua 15:4",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 4,
+      "hebrewText": "וְעָבַ֣ר  עַצְמ֗וֹנָה   וְיָצָא֙ נַ֣חַל",
+      "kjvText": "[From thence] it passed toward Azmon, and went out",
+      "highlightedWord": "toward Azmon,"
+    }
+  ]
+}

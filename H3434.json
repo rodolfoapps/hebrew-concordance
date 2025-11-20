@@ -1,0 +1,35 @@
+{
+  "number": "H3434",
+  "lemma": "יָשָׁבְעָם",
+  "translit": "Yashobam",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 11:11",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 11,
+      "hebrewText": "אֲשֶׁ֣ר לְדָוִ֑יד  יָשָׁבְעָ֣ם   בֶּן־ חַכְמוֹנִ֗י",
+      "kjvText": "whom David had; Jashobeam, an Hachmonite,",
+      "highlightedWord": "had; Jashobeam,"
+    },
+    {
+      "reference": "1 Chronicles 12:7",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "וַעֲזַרְאֵ֧ל וְיוֹעֶ֛זֶר  וְיָשָׁבְעָ֖ם   הַקָּרְחִֽים׃",
+      "kjvText": "month [was] Jashobeam the son",
+      "highlightedWord": "[was] Jashobeam"
+    },
+    {
+      "reference": "1 Chronicles 27:2",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 2,
+      "hebrewText": "לַחֹ֣דֶשׁ הָרִאשׁ֔וֹן  יָֽשָׁבְעָ֖ם   בֶּן־ זַבְדִּיאֵ֑ל",
+      "kjvText": "month [was] Jashobeam the son",
+      "highlightedWord": "[was] Jashobeam"
+    }
+  ]
+}

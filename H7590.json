@@ -1,0 +1,35 @@
+{
+  "number": "H7590",
+  "lemma": "שָׁאט",
+  "translit": "shat",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 16:57",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 57,
+      "hebrewText": "בְּנ֣וֹת פְּלִשְׁתִּ֑ים  הַשָּׁאט֥וֹת   אוֹתָ֖ךְ מִסָּבִֽיב׃",
+      "kjvText": "of the Philistines, which despise thee round about.",
+      "highlightedWord": "which despise"
+    },
+    {
+      "reference": "Ezekiel 28:24",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 24,
+      "hebrewText": "מִכֹּל֙ סְבִ֣יבֹתָ֔ם  הַשָּׁאטִ֖ים   אוֹתָ֑ם וְיָ֣דְע֔וּ",
+      "kjvText": "of all [that are] round about them, that despised them; and they shall know",
+      "highlightedWord": "them, that despised"
+    },
+    {
+      "reference": "Ezekiel 28:26",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 26,
+      "hebrewText": "שְׁפָטִ֗ים בְּכֹ֨ל  הַשָּׁאטִ֤ים   אֹתָם֙ מִסְּבִ֣יבוֹתָ֔ם",
+      "kjvText": "judgments upon all those that despise them round about",
+      "highlightedWord": "upon all those that despise"
+    }
+  ]
+}

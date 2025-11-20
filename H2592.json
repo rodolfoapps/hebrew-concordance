@@ -1,0 +1,26 @@
+{
+  "number": "H2592",
+  "lemma": "חַנִּיאֵל",
+  "translit": "Channiel",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 34:23",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 23,
+      "hebrewText": "מְנַשֶּׁ֖ה נָשִׂ֑יא  חַנִּיאֵ֖ל   בֶּן־ אֵפֹֽד׃",
+      "kjvText": "of Manasseh, Hanniel the son",
+      "highlightedWord": "Hanniel"
+    },
+    {
+      "reference": "1 Chronicles 7:39",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 39,
+      "hebrewText": "עֻלָּ֑א אָרַ֥ח  וְחַנִּיאֵ֖ל   וְרִצְיָֽא׃",
+      "kjvText": "of Ulla; Arah, and Haniel, and Rezia.",
+      "highlightedWord": "and Haniel,"
+    }
+  ]
+}

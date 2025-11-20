@@ -1,0 +1,26 @@
+{
+  "number": "H3886",
+  "lemma": "לָעַע",
+  "translit": "luwa'",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 6:3",
+      "book": "Job",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "כֵּ֝֗ן דְּבָרַ֥י  לָֽעוּ׃",
+      "kjvText": "therefore my words are swallowed up.",
+      "highlightedWord": "are swallowed up."
+    },
+    {
+      "reference": "Obadiah 1:16",
+      "book": "Obadiah",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "תָּמִ֑יד וְשָׁת֣וּ  וְלָע֔וּ   וְהָי֖וּ כְּל֥וֹא",
+      "kjvText": "yea, they shall drink, and they shall swallow down, and they shall be as though they had not",
+      "highlightedWord": "and they shall swallow down,"
+    }
+  ]
+}

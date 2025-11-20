@@ -1,0 +1,53 @@
+{
+  "number": "H2596",
+  "lemma": "חָנַך",
+  "translit": "chanak",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 20:5",
+      "book": "Deuteronomy",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "חָדָשׁ֙ וְלֹ֣א  חֲנָכ֔וֹ   יֵלֵ֖ךְ וְיָשֹׁ֣ב",
+      "kjvText": "house, and hath not dedicated it? let him go",
+      "highlightedWord": "and hath not dedicated"
+    },
+    {
+      "reference": "Deuteronomy 20:5",
+      "book": "Deuteronomy",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "וְאִ֥ישׁ אַחֵ֖ר  יַחְנְכֶֽנּוּ׃",
+      "kjvText": "and another man dedicate it.",
+      "highlightedWord": "dedicate"
+    },
+    {
+      "reference": "1 Kings 8:63",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 63,
+      "hebrewText": "וְעֶשְׂרִ֖ים אָ֑לֶף  וַֽיַּחְנְכוּ֙   אֶת־ בֵּ֣ית",
+      "kjvText": "of Israel dedicated the house",
+      "highlightedWord": "dedicated"
+    },
+    {
+      "reference": "2 Chronicles 7:5",
+      "book": "2 Chronicles",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "וְעֶשְׂרִ֖ים אָ֑לֶף  וַֽיַּחְנְכוּ֙   אֶת־ בֵּ֣ית",
+      "kjvText": "and all the people dedicated the house",
+      "highlightedWord": "dedicated"
+    },
+    {
+      "reference": "Proverbs 22:6",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "חֲנֹ֣ךְ   לַ֭נַּעַר עַל־",
+      "kjvText": "Train up a child in the way",
+      "highlightedWord": "Train up"
+    }
+  ]
+}

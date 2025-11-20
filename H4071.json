@@ -1,0 +1,26 @@
+{
+  "number": "H4071",
+  "lemma": "מְדוּרָה",
+  "translit": "medurah or medurah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 30:33",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 33,
+      "hebrewText": "הֶעְמִ֣יק הִרְחִ֑ב  מְדֻרָתָ֗הּ   אֵ֤שׁ וְעֵצִים֙",
+      "kjvText": "[and] large: the pile thereof [is] fire",
+      "highlightedWord": "the pile"
+    },
+    {
+      "reference": "Ezekiel 24:9",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 9,
+      "hebrewText": "אֲנִ֖י אַגְדִּ֥יל  הַמְּדוּרָֽה׃",
+      "kjvText": "city! I will even make the pile for fire great.",
+      "highlightedWord": "I will even make the pile"
+    }
+  ]
+}

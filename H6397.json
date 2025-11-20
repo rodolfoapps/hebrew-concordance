@@ -1,0 +1,35 @@
+{
+  "number": "H6397",
+  "lemma": "פְּלֹנִי",
+  "translit": "Peloni or Peloni",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 11:27",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 27,
+      "hebrewText": "הַהֲרוֹרִ֔י חֶ֖לֶץ  הַפְּלוֹנִֽי׃   ס",
+      "kjvText": "the Harorite, Helez the Pelonite,",
+      "highlightedWord": "the Pelonite,"
+    },
+    {
+      "reference": "1 Chronicles 11:36",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 36,
+      "hebrewText": "הַמְּכֵ֣רָתִ֔י אֲחִיָּ֖ה  הַפְּלֹנִֽי׃   ס",
+      "kjvText": "the Mecherathite, Ahijah the Pelonite,",
+      "highlightedWord": "the Pelonite,"
+    },
+    {
+      "reference": "1 Chronicles 27:10",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 10,
+      "hebrewText": "הַשְּׁבִיעִ֔י חֶ֥לֶץ  הַפְּלוֹנִ֖י   מִן־ בְּנֵ֣י",
+      "kjvText": "[was] Helez the Pelonite, of the children",
+      "highlightedWord": "the Pelonite,"
+    }
+  ]
+}

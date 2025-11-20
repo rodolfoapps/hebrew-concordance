@@ -1,0 +1,44 @@
+{
+  "number": "H7460",
+  "lemma": "רָעַד",
+  "translit": "raad",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 10:9",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "בֵּ֣ית הָאֱלֹהִ֔ים  מַרְעִידִ֥ים   עַל־ הַדָּבָ֖ר",
+      "kjvText": "of God, trembling because of [this] matter,",
+      "highlightedWord": "trembling"
+    },
+    {
+      "reference": "Job 4:14",
+      "book": "Job",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "פַּ֣חַד קְ֭רָאַנִי  וּרְעָדָ֑ה   וְרֹ֖ב עַצְמוֹתַ֣י",
+      "kjvText": "on the earth, and it trembleth: he toucheth",
+      "highlightedWord": "and it trembleth:"
+    },
+    {
+      "reference": "Psalm 104:32",
+      "book": "Psalm",
+      "chapter": 104,
+      "verse": 32,
+      "hebrewText": "הַמַּבִּ֣יט לָ֭אָרֶץ  וַתִּרְעָ֑ד   יִגַּ֖ע בֶּהָרִ֣ים",
+      "kjvText": "on the earth, and it trembleth: he toucheth",
+      "highlightedWord": "and it trembleth:"
+    },
+    {
+      "reference": "Daniel 10:11",
+      "book": "Daniel",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "הַזֶּ֖ה עָמַ֥דְתִּי  מַרְעִֽיד׃",
+      "kjvText": "this word unto me, I stood trembling.",
+      "highlightedWord": "trembling."
+    }
+  ]
+}

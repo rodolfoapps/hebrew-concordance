@@ -1,0 +1,26 @@
+{
+  "number": "H8386",
+  "lemma": "תַּאֲנִיָּה",
+  "translit": "taaniyyah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 29:2",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 2,
+      "hebrewText": "לַֽאֲרִיאֵ֑ל וְהָיְתָ֤ה  תַֽאֲנִיָּה֙   וַֽאֲנִיָּ֔ה וְהָ֥יְתָה",
+      "kjvText": "Ariel, and there shall be heaviness and sorrow:",
+      "highlightedWord": "and there shall be heaviness"
+    },
+    {
+      "reference": "Lamentations 2:5",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "בְּבַת־ יְהוּדָ֔ה  תַּאֲנִיָּ֖ה   וַאֲנִיָּֽה׃ ס",
+      "kjvText": "of Judah mourning and lamentation.",
+      "highlightedWord": "mourning"
+    }
+  ]
+}

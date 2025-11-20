@@ -1,0 +1,26 @@
+{
+  "number": "H3512",
+  "lemma": "כָּאָה",
+  "translit": "ka'ah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 13:22",
+      "book": "Ezekiel",
+      "chapter": 13,
+      "verse": 22,
+      "hebrewText": "יַ֣עַן  הַכְא֤וֹת   לֵב־ צַדִּיק֙",
+      "kjvText": "of the righteous sad, whom I have not made sad;",
+      "highlightedWord": "sad,"
+    },
+    {
+      "reference": "Daniel 11:30",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 30,
+      "hebrewText": "צִיִּ֤ים כִּתִּים֙  וְנִכְאָ֔ה   וְשָׁ֛ב וְזָעַ֥ם",
+      "kjvText": "shall come against him: therefore he shall be grieved, and return,",
+      "highlightedWord": "against him: therefore he shall be grieved,"
+    }
+  ]
+}

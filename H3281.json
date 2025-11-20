@@ -1,0 +1,44 @@
+{
+  "number": "H3281",
+  "lemma": "יַעְלָם",
+  "translit": "Yalam",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:5",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 5,
+      "hebrewText": "ק) וְאֶת־  יַעְלָ֖ם   וְאֶת־ קֹ֑רַח",
+      "kjvText": "Jeush, and Jaalam, and Korah:",
+      "highlightedWord": "and Jaalam,"
+    },
+    {
+      "reference": "Genesis 36:14",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 14,
+      "hebrewText": "ק) וְאֶת־  יַעְלָ֖ם   וְאֶת־ קֹֽרַח׃",
+      "kjvText": "to Esau Jeush, and Jaalam, and Korah.",
+      "highlightedWord": "and Jaalam,"
+    },
+    {
+      "reference": "Genesis 36:18",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 18,
+      "hebrewText": "יְע֛וּשׁ אַלּ֥וּף  יַעְלָ֖ם   אַלּ֣וּף קֹ֑רַח",
+      "kjvText": "Jeush, duke Jaalam, duke Korah:",
+      "highlightedWord": "Jaalam,"
+    },
+    {
+      "reference": "1 Chronicles 1:35",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 35,
+      "hebrewText": "רְעוּאֵ֥ל וִיע֖וּשׁ  וְיַעְלָ֥ם   וְקֹֽרַח׃ ס",
+      "kjvText": "and Jeush, and Jaalam, and Korah.",
+      "highlightedWord": "and Jaalam,"
+    }
+  ]
+}

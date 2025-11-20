@@ -1,0 +1,53 @@
+{
+  "number": "H4971",
+  "lemma": "מַתְכֹּ֫נֶת",
+  "translit": "mathkoneth or mathkuneth",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 5:8",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "וְאֶת־  מַתְכֹּ֨נֶת   הַלְּבֵנִ֜ים אֲשֶׁ֣ר",
+      "kjvText": "And the tale of the bricks,",
+      "highlightedWord": "And the tale"
+    },
+    {
+      "reference": "Exodus 30:32",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 32,
+      "hebrewText": "לֹ֣א יִיסָ֔ךְ  וּבְמַ֨תְכֻּנְתּ֔וֹ   לֹ֥א תַעֲשׂ֖וּ",
+      "kjvText": "neither shall ye make [any other] like it, after the composition of it: it [is] holy,",
+      "highlightedWord": "[any other] like it, after the composition"
+    },
+    {
+      "reference": "Exodus 30:37",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 37,
+      "hebrewText": "אֲשֶׁ֣ר תַּעֲשֶׂ֔ה  בְּמַ֨תְכֻּנְתָּ֔הּ   לֹ֥א תַעֲשׂ֖וּ",
+      "kjvText": "ye shall not make to yourselves according to the composition thereof: it shall be unto thee holy",
+      "highlightedWord": "to yourselves according to the composition"
+    },
+    {
+      "reference": "2 Chronicles 24:13",
+      "book": "2 Chronicles",
+      "chapter": 24,
+      "verse": 13,
+      "hebrewText": "הָֽאֱלֹהִ֛ים עַל־  מַתְכֻּנְתּ֖וֹ   וַֽיְאַמְּצֻֽהוּ׃",
+      "kjvText": "of God in his state, and strengthened",
+      "highlightedWord": "in his state,"
+    },
+    {
+      "reference": "Ezekiel 45:11",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 11,
+      "hebrewText": "הַחֹ֖מֶר יִהְיֶ֥ה  מַתְכֻּנְתּֽוֹ׃",
+      "kjvText": "of an homer: the measure thereof shall be after the homer.",
+      "highlightedWord": "the measure"
+    }
+  ]
+}

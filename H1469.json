@@ -1,0 +1,26 @@
+{
+  "number": "H1469",
+  "lemma": "גּוֹזָל",
+  "translit": "gozal",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 15:9",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 9,
+      "hebrewText": "מְשֻׁלָּ֑שׁ וְתֹ֖ר  וְגוֹזָֽל׃",
+      "kjvText": "and a turtledove, and a young pigeon.",
+      "highlightedWord": "and a young pigeon."
+    },
+    {
+      "reference": "Deuteronomy 32:11",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 11,
+      "hebrewText": "קִנּ֔וֹ עַל־  גּוֹזָלָ֖יו   יְרַחֵ֑ף יִפְרֹ֤שׂ",
+      "kjvText": "fluttereth over her young, spreadeth abroad",
+      "highlightedWord": "over her young,"
+    }
+  ]
+}

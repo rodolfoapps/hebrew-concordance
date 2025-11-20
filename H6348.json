@@ -1,0 +1,26 @@
+{
+  "number": "H6348",
+  "lemma": "פָּחַז",
+  "translit": "pachaz",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 9:4",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "אֲנָשִׁ֤ים רֵיקִים֙  וּפֹ֣חֲזִ֔ים   וַיֵּלְכ֖וּ אַחֲרָֽיו׃",
+      "kjvText": "vain and light persons,",
+      "highlightedWord": "and light"
+    },
+    {
+      "reference": "Zephaniah 3:4",
+      "book": "Zephaniah",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "נְבִיאֶ֙יהָ֙  פֹּֽחֲזִ֔ים   אַנְשֵׁ֖י בֹּֽגְד֑וֹת",
+      "kjvText": "Her prophets [are] light [and] treacherous",
+      "highlightedWord": "[are] light"
+    }
+  ]
+}

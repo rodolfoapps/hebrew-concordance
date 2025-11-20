@@ -1,0 +1,35 @@
+{
+  "number": "H6725",
+  "lemma": "צִיּוּן",
+  "translit": "tsiyyun",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Kings 23:17",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 17,
+      "hebrewText": "וַיֹּ֕אמֶר מָ֚ה  הַצִּיּ֣וּן   הַלָּ֔ז אֲשֶׁ֖ר",
+      "kjvText": "Then he said, What title [is] that",
+      "highlightedWord": "What title"
+    },
+    {
+      "reference": "Jeremiah 31:21",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 21,
+      "hebrewText": "הַצִּ֧יבִי לָ֣ךְ  צִיֻּנִ֗ים   שִׂ֤מִי לָךְ֙",
+      "kjvText": "Set thee up waymarks, make",
+      "highlightedWord": "waymarks,"
+    },
+    {
+      "reference": "Ezekiel 39:15",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 15,
+      "hebrewText": "וּבָנָ֥ה אֶצְל֖וֹ  צִיּ֑וּן   עַ֣ד קָבְר֤וּ",
+      "kjvText": "then shall he set up a sign by",
+      "highlightedWord": "a sign"
+    }
+  ]
+}

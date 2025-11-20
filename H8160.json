@@ -1,0 +1,53 @@
+{
+  "number": "H8160",
+  "lemma": "שָׁעָה",
+  "translit": "shaah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:6",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "וְיִסְגֻּ֑ד בַּהּ־  שַׁעֲתָ֣א   יִתְרְמֵ֔א לְגֽוֹא־",
+      "kjvText": "and worshippeth shall the same hour be cast",
+      "highlightedWord": "shall the same hour"
+    },
+    {
+      "reference": "Daniel 3:15",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "תִסְגְּד֔וּן בַּהּ־  שַׁעֲתָ֣ה   תִתְרְמ֔וֹן לְגֽוֹא־",
+      "kjvText": "ye shall be cast the same hour into the midst",
+      "highlightedWord": "the same hour"
+    },
+    {
+      "reference": "Daniel 4:19",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 19,
+      "hebrewText": "בֵּלְטְשַׁאצַּ֗ר אֶשְׁתּוֹמַם֙  כְּשָׁעָ֣ה   חֲדָ֔ה וְרַעְיֹנֹ֖הִי",
+      "kjvText": "for one hour, and his thoughts",
+      "highlightedWord": "hour,"
+    },
+    {
+      "reference": "Daniel 4:33",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 33,
+      "hebrewText": "בַּהּ־  שַׁעֲתָ֗א   מִלְּתָא֮ סָ֣פַת",
+      "kjvText": "The same hour was the thing fulfilled",
+      "highlightedWord": "The same hour"
+    },
+    {
+      "reference": "Daniel 5:5",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "בַּהּ־  שַׁעֲתָ֗ה   [נְפַקוּ כ]",
+      "kjvText": "In the same hour came forth fingers",
+      "highlightedWord": "In the same hour"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H5014",
+  "lemma": "נָבַב",
+  "translit": "nabab",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 27:8",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 8,
+      "hebrewText": "נְב֥וּב   לֻחֹ֖ת תַּעֲשֶׂ֣ה",
+      "kjvText": "Hollow with boards shalt thou make",
+      "highlightedWord": "Hollow"
+    },
+    {
+      "reference": "Exodus 38:7",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 7,
+      "hebrewText": "אֹת֖וֹ בָּהֶ֑ם  נְב֥וּב   לֻחֹ֖ת עָשָׂ֥ה",
+      "kjvText": "it withal; he made the altar hollow with boards.",
+      "highlightedWord": "the altar hollow"
+    },
+    {
+      "reference": "Job 11:12",
+      "book": "Job",
+      "chapter": 11,
+      "verse": 12,
+      "hebrewText": "וְאִ֣ישׁ  נָ֭בוּב   יִלָּבֵ֑ב וְעַ֥יִר",
+      "kjvText": "For vain man would be wise,",
+      "highlightedWord": "For vain"
+    },
+    {
+      "reference": "Jeremiah 52:21",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 21,
+      "hebrewText": "אַרְבַּ֥ע אַצְבָּע֖וֹת  נָבֽוּב׃",
+      "kjvText": "fingers: [it was] hollow.",
+      "highlightedWord": "[it was] hollow."
+    }
+  ]
+}

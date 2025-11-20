@@ -1,0 +1,683 @@
+{
+  "number": "H2654",
+  "lemma": "חָפֵץ",
+  "translit": "chaphets",
+  "totalOccurrences": 75,
+  "occurrences": [
+    {
+      "reference": "Genesis 34:19",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 19,
+      "hebrewText": "הַדָּבָ֔ר כִּ֥י  חָפֵ֖ץ   בְּבַֽת־ יַעֲקֹ֑ב",
+      "kjvText": "the thing, because he had delight in Jacob's",
+      "highlightedWord": "because he had delight"
+    },
+    {
+      "reference": "Numbers 14:8",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "אִם־  חָפֵ֥ץ   בָּ֙נוּ֙ יְהוָ֔ה",
+      "kjvText": "If the LORD delight in us, then he will bring",
+      "highlightedWord": "delight"
+    },
+    {
+      "reference": "Deuteronomy 21:14",
+      "book": "Deuteronomy",
+      "chapter": 21,
+      "verse": 14,
+      "hebrewText": "אִם־ לֹ֧א  חָפַ֣צְתָּ   בָּ֗הּ וְשִׁלַּחְתָּהּ֙",
+      "kjvText": "And it shall be, if thou have no delight in her, then thou shalt let her go",
+      "highlightedWord": "And it shall be, if thou have no delight"
+    },
+    {
+      "reference": "Deuteronomy 25:7",
+      "book": "Deuteronomy",
+      "chapter": 25,
+      "verse": 7,
+      "hebrewText": "וְאִם־ לֹ֤א  יַחְפֹּץ֙   הָאִ֔ישׁ לָקַ֖חַת",
+      "kjvText": "And if the man like not to take",
+      "highlightedWord": "like"
+    },
+    {
+      "reference": "Deuteronomy 25:8",
+      "book": "Deuteronomy",
+      "chapter": 25,
+      "verse": 8,
+      "hebrewText": "וְאָמַ֔ר לֹ֥א  חָפַ֖צְתִּי   לְקַחְתָּֽהּ׃",
+      "kjvText": "[to it], and say, I like not to take",
+      "highlightedWord": "I like"
+    },
+    {
+      "reference": "Judges 13:23",
+      "book": "Judges",
+      "chapter": 13,
+      "verse": 23,
+      "hebrewText": "אִשְׁתּ֗וֹ לוּ֩  חָפֵ֨ץ   יְהוָ֤ה לַהֲמִיתֵ֙נוּ֙",
+      "kjvText": "the LORD were pleased to kill",
+      "highlightedWord": "were pleased"
+    },
+    {
+      "reference": "Ruth 3:13",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "וְאִם־ לֹ֨א  יַחְפֹּ֧ץ   לְגָֽאֳלֵ֛ךְ וּגְאַלְתִּ֥יךְ",
+      "kjvText": "let him do the kinsman's part: but if he will not do the part of a kinsman",
+      "highlightedWord": "but if he will"
+    },
+    {
+      "reference": "1 Samuel 2:25",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 25,
+      "hebrewText": "אֲבִיהֶ֔ם כִּֽי־  חָפֵ֥ץ   יְהוָ֖ה לַהֲמִיתָֽם׃",
+      "kjvText": "because the LORD would slay",
+      "highlightedWord": "would"
+    },
+    {
+      "reference": "1 Samuel 18:22",
+      "book": "1 Samuel",
+      "chapter": 18,
+      "verse": 22,
+      "hebrewText": "לֵאמֹ֔ר הִנֵּ֨ה  חָפֵ֤ץ   בְּךָ֙ הַמֶּ֔לֶךְ",
+      "kjvText": "Behold, the king hath delight in thee, and all his servants",
+      "highlightedWord": "hath delight"
+    },
+    {
+      "reference": "1 Samuel 19:1",
+      "book": "1 Samuel",
+      "chapter": 19,
+      "verse": 1,
+      "hebrewText": "בֶּן־ שָׁא֔וּל  חָפֵ֥ץ   בְּדָוִ֖ד מְאֹֽד׃",
+      "kjvText": "But if he thus say, I have no delight in thee; behold, [here am] I, let him do",
+      "highlightedWord": "I have no delight"
+    },
+    {
+      "reference": "2 Samuel 15:26",
+      "book": "2 Samuel",
+      "chapter": 15,
+      "verse": 26,
+      "hebrewText": "יֹאמַ֔ר לֹ֥א  חָפַ֖צְתִּי   בָּ֑ךְ הִנְנִ֕י",
+      "kjvText": "But if he thus say, I have no delight in thee; behold, [here am] I, let him do",
+      "highlightedWord": "I have no delight"
+    },
+    {
+      "reference": "2 Samuel 20:11",
+      "book": "2 Samuel",
+      "chapter": 20,
+      "verse": 11,
+      "hebrewText": "מִי֩ אֲשֶׁ֨ר  חָפֵ֧ץ   בְּיוֹאָ֛ב וּמִ֥י",
+      "kjvText": "He that favoureth Joab,",
+      "highlightedWord": "that favoureth"
+    },
+    {
+      "reference": "2 Samuel 22:20",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 20,
+      "hebrewText": "יְחַלְּצֵ֖נִי כִּי־  חָ֥פֵֽץ   בִּֽי׃",
+      "kjvText": "he delivered me, because he delighted in me.",
+      "highlightedWord": "me, because he delighted"
+    },
+    {
+      "reference": "2 Samuel 24:3",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 3,
+      "hebrewText": "הַמֶּ֔לֶךְ לָ֥מָּה  חָפֵ֖ץ   בַּדָּבָ֥ר הַזֶּֽה׃",
+      "kjvText": "the king delight in this thing?",
+      "highlightedWord": "delight"
+    },
+    {
+      "reference": "1 Kings 9:1",
+      "book": "1 Kings",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "שְׁלֹמֹ֔ה אֲשֶׁ֥ר  חָפֵ֖ץ   לַעֲשֽׂוֹת׃ פ",
+      "kjvText": "desire which he was pleased to do,",
+      "highlightedWord": "which he was pleased"
+    },
+    {
+      "reference": "1 Kings 10:9",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "בָּר֔וּךְ אֲשֶׁר֙  חָפֵ֣ץ   בְּךָ֔ לְתִתְּךָ֖",
+      "kjvText": "thy God, which delighted in thee, to set",
+      "highlightedWord": "which delighted"
+    },
+    {
+      "reference": "2 Chronicles 9:8",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "בָּר֔וּךְ אֲשֶׁ֣ר ׀  חָפֵ֣ץ   בְּךָ֗ לְתִתְּךָ֤",
+      "kjvText": "thy God, which delighted in thee to set",
+      "highlightedWord": "which delighted"
+    },
+    {
+      "reference": "Esther 2:14",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "כִּ֣י אִם־  חָפֵ֥ץ   בָּ֛הּ הַמֶּ֖לֶךְ",
+      "kjvText": "no more, except the king delighted in her, and that she were called",
+      "highlightedWord": "delighted"
+    },
+    {
+      "reference": "Esther 6:6",
+      "book": "Esther",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "אֲשֶׁ֥ר הַמֶּ֖לֶךְ  חָפֵ֣ץ   בִּיקָר֑וֹ וַיֹּ֤אמֶר",
+      "kjvText": "whom the king delighteth to honour?",
+      "highlightedWord": "delighteth"
+    },
+    {
+      "reference": "Esther 6:6",
+      "book": "Esther",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "בְּלִבּ֔וֹ לְמִ֞י  יַחְפֹּ֥ץ   הַמֶּ֛לֶךְ לַעֲשׂ֥וֹת",
+      "kjvText": "To whom would the king delight to do",
+      "highlightedWord": "delight"
+    },
+    {
+      "reference": "Esther 6:7",
+      "book": "Esther",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "אֲשֶׁ֥ר הַמֶּ֖לֶךְ  חָפֵ֥ץ   בִּיקָרֽוֹ׃",
+      "kjvText": "whom the king delighteth to honour,",
+      "highlightedWord": "delighteth"
+    },
+    {
+      "reference": "Esther 6:9",
+      "book": "Esther",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "אֲשֶׁ֥ר הַמֶּ֖לֶךְ  חָפֵ֣ץ   בִּֽיקָר֑וֹ וְהִרְכִּיבֻ֤הוּ",
+      "kjvText": "[withal] whom the king delighteth to honour,",
+      "highlightedWord": "delighteth"
+    },
+    {
+      "reference": "Esther 6:9",
+      "book": "Esther",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "אֲשֶׁ֥ר הַמֶּ֖לֶךְ  חָפֵ֥ץ   בִּיקָרֽוֹ׃",
+      "kjvText": "whom the king delighteth to honour.",
+      "highlightedWord": "delighteth"
+    },
+    {
+      "reference": "Esther 6:11",
+      "book": "Esther",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "אֲשֶׁ֥ר הַמֶּ֖לֶךְ  חָפֵ֥ץ   בִּיקָרֽוֹ׃",
+      "kjvText": "whom the king delighteth to honour.",
+      "highlightedWord": "delighteth"
+    },
+    {
+      "reference": "Job 9:3",
+      "book": "Job",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "אִם־  יַ֭חְפֹּץ   לָרִ֣יב עִמּ֑וֹ",
+      "kjvText": "If he will contend",
+      "highlightedWord": "If he will"
+    },
+    {
+      "reference": "Job 13:3",
+      "book": "Job",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "אֶל־ אֵ֣ל  אֶחְפָּֽץ׃",
+      "kjvText": "to the Almighty, and I desire to reason",
+      "highlightedWord": "and I desire"
+    },
+    {
+      "reference": "Job 21:14",
+      "book": "Job",
+      "chapter": 21,
+      "verse": 14,
+      "hebrewText": "דְּ֝רָכֶ֗יךָ לֹ֣א  חָפָֽצְנוּ׃",
+      "kjvText": "Depart from us; for we desire not the knowledge",
+      "highlightedWord": "from us; for we desire"
+    },
+    {
+      "reference": "Job 33:32",
+      "book": "Job",
+      "chapter": 33,
+      "verse": 32,
+      "hebrewText": "דַּ֝בֵּ֗ר כִּֽי־  חָפַ֥צְתִּי   צַדְּקֶֽךָּ׃",
+      "kjvText": "me: speak, for I desire to justify",
+      "highlightedWord": "for I desire"
+    },
+    {
+      "reference": "Job 40:17",
+      "book": "Job",
+      "chapter": 40,
+      "verse": 17,
+      "hebrewText": "יַחְפֹּ֣ץ   זְנָב֣וֹ כְמוֹ־",
+      "kjvText": "He moveth his tail like a cedar:",
+      "highlightedWord": "He moveth"
+    },
+    {
+      "reference": "Psalm 18:19",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 19,
+      "hebrewText": "יְ֝חַלְּצֵ֗נִי כִּ֘י  חָ֥פֵֽץ   בִּֽי׃",
+      "kjvText": "he delivered me, because he delighted in me.",
+      "highlightedWord": "me, because he delighted"
+    },
+    {
+      "reference": "Psalm 22:8",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 8,
+      "hebrewText": "יַ֝צִּילֵ֗הוּ כִּ֘י  חָ֥פֵֽץ   בּֽוֹ׃",
+      "kjvText": "him: let him deliver him, seeing he delighted in him.",
+      "highlightedWord": "him, seeing he delighted"
+    },
+    {
+      "reference": "Psalm 37:23",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 23,
+      "hebrewText": "כּוֹנָ֗נוּ וְדַרְכּ֥וֹ  יֶחְפָּֽץ׃",
+      "kjvText": "by the LORD: and he delighteth in his way.",
+      "highlightedWord": "and he delighteth"
+    },
+    {
+      "reference": "Psalm 40:6",
+      "book": "Psalm",
+      "chapter": 40,
+      "verse": 6,
+      "hebrewText": "וּמִנְחָ֨ה ׀ לֹֽא־  חָפַ֗צְתָּ   אָ֭זְנַיִם כָּרִ֣יתָ",
+      "kjvText": "and offering thou didst not desire; mine ears",
+      "highlightedWord": "thou didst not desire;"
+    },
+    {
+      "reference": "Psalm 40:8",
+      "book": "Psalm",
+      "chapter": 40,
+      "verse": 8,
+      "hebrewText": "רְצוֹנְךָ֣ אֱלֹהַ֣י  חָפָ֑צְתִּי   וְ֝ת֥וֹרָתְךָ֗ בְּת֣וֹךְ",
+      "kjvText": "I delight to do thy will,",
+      "highlightedWord": "I delight"
+    },
+    {
+      "reference": "Psalm 41:11",
+      "book": "Psalm",
+      "chapter": 41,
+      "verse": 11,
+      "hebrewText": "יָ֭דַעְתִּי כִּֽי־  חָפַ֣צְתָּ   בִּ֑י כִּ֤י",
+      "kjvText": "By this I know that thou favourest me, because mine enemy",
+      "highlightedWord": "that thou favourest"
+    },
+    {
+      "reference": "Psalm 51:6",
+      "book": "Psalm",
+      "chapter": 51,
+      "verse": 6,
+      "hebrewText": "הֵן־ אֱ֭מֶת  חָפַ֣צְתָּ   בַטֻּח֑וֹת וּ֝בְסָתֻ֗ם",
+      "kjvText": "Behold, thou desirest truth",
+      "highlightedWord": "Behold, thou desirest"
+    },
+    {
+      "reference": "Psalm 51:16",
+      "book": "Psalm",
+      "chapter": 51,
+      "verse": 16,
+      "hebrewText": "כִּ֤י ׀ לֹא־  תַחְפֹּ֣ץ   זֶ֣בַח וְאֶתֵּ֑נָה",
+      "kjvText": "For thou desirest not sacrifice;",
+      "highlightedWord": "For thou desirest"
+    },
+    {
+      "reference": "Psalm 51:19",
+      "book": "Psalm",
+      "chapter": 51,
+      "verse": 19,
+      "hebrewText": "אָ֤ז  תַּחְפֹּ֣ץ   זִבְחֵי־ צֶ֭דֶק",
+      "kjvText": "Then shalt thou be pleased with the sacrifices",
+      "highlightedWord": "Then shalt thou be pleased"
+    },
+    {
+      "reference": "Psalm 68:30",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 30,
+      "hebrewText": "עַ֝מִּ֗ים קְרָב֥וֹת  יֶחְפָּֽצוּ׃",
+      "kjvText": "thou the people [that] delight in war.",
+      "highlightedWord": "[that] delight"
+    },
+    {
+      "reference": "Psalm 73:25",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 25,
+      "hebrewText": "וְ֝עִמְּךָ֗ לֹא־  חָפַ֥צְתִּי   בָאָֽרֶץ׃",
+      "kjvText": "[but thee]? and [there is] none upon earth [that] I desire beside thee.",
+      "highlightedWord": "[that] I desire"
+    },
+    {
+      "reference": "Psalm 109:17",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 17,
+      "hebrewText": "וַתְּבוֹאֵ֑הוּ וְֽלֹא־  חָפֵ֥ץ   בִּ֝בְרָכָ֗ה וַתִּרְחַ֥ק",
+      "kjvText": "so let it come unto him: as he delighted not in blessing,",
+      "highlightedWord": "unto him: as he delighted"
+    },
+    {
+      "reference": "Psalm 112:1",
+      "book": "Psalm",
+      "chapter": 112,
+      "verse": 1,
+      "hebrewText": "יְהוָ֑ה בְּ֝מִצְוֹתָ֗יו  חָפֵ֥ץ   מְאֹֽד׃",
+      "kjvText": "the LORD, [that] delighteth greatly",
+      "highlightedWord": "[that] delighteth"
+    },
+    {
+      "reference": "Psalm 115:3",
+      "book": "Psalm",
+      "chapter": 115,
+      "verse": 3,
+      "hebrewText": "כֹּ֭ל אֲשֶׁר־  חָפֵ֣ץ   עָשָֽׂה׃",
+      "kjvText": "he hath done whatsoever he hath pleased.",
+      "highlightedWord": "whatsoever he hath pleased."
+    },
+    {
+      "reference": "Psalm 119:35",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 35,
+      "hebrewText": "כִּי־ ב֥וֹ  חָפָֽצְתִּי׃",
+      "kjvText": "of thy commandments; for therein do I delight.",
+      "highlightedWord": "for therein do I delight."
+    },
+    {
+      "reference": "Psalm 135:6",
+      "book": "Psalm",
+      "chapter": 135,
+      "verse": 6,
+      "hebrewText": "כֹּ֤ל אֲשֶׁר־  חָפֵ֥ץ   יְהוָ֗ה עָ֫שָׂ֥ה",
+      "kjvText": "Whatsoever the LORD pleased, [that] did",
+      "highlightedWord": "pleased,"
+    },
+    {
+      "reference": "Psalm 147:10",
+      "book": "Psalm",
+      "chapter": 147,
+      "verse": 10,
+      "hebrewText": "בִגְבוּרַ֣ת הַסּ֣וּס  יֶחְפָּ֑ץ   לֹֽא־ בְשׁוֹקֵ֖י",
+      "kjvText": "He delighteth not in the strength",
+      "highlightedWord": "He delighteth"
+    },
+    {
+      "reference": "Proverbs 18:2",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "לֹֽא־  יַחְפֹּ֣ץ   כְּ֭סִיל בִּתְבוּנָ֑ה",
+      "kjvText": "A fool hath no delight in understanding,",
+      "highlightedWord": "hath no delight"
+    },
+    {
+      "reference": "Proverbs 21:1",
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 1,
+      "hebrewText": "כָּל־ אֲשֶׁ֖ר  יַחְפֹּ֣ץ   יַטֶּֽנּוּ׃ כָּֽל־",
+      "kjvText": "he turneth it whithersoever he will.",
+      "highlightedWord": "it whithersoever he will."
+    },
+    {
+      "reference": "Ecclesiastes 8:3",
+      "book": "Ecclesiastes",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "כָּל־ אֲשֶׁ֥ר  יַחְפֹּ֖ץ   יַעֲשֶֽׂה׃",
+      "kjvText": "for he doeth whatsoever pleaseth him.",
+      "highlightedWord": "whatsoever pleaseth"
+    },
+    {
+      "reference": "Songs 2:7",
+      "book": "Songs",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "הָאַהֲבָ֖ה עַ֥ד  שֶׁתֶּחְפָּֽץ׃   ס",
+      "kjvText": "nor awake [my] love, till he please.",
+      "highlightedWord": "till he please."
+    },
+    {
+      "reference": "Songs 3:5",
+      "book": "Songs",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "הָאַהֲבָ֖ה עַ֥ד  שֶׁתֶּחְפָּֽץ׃   ס",
+      "kjvText": "nor awake [my] love, till he please.",
+      "highlightedWord": "till he please."
+    },
+    {
+      "reference": "Songs 8:4",
+      "book": "Songs",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "הָאַהֲבָ֖ה עַ֥ד  שֶׁתֶּחְפָּֽץ׃   ס",
+      "kjvText": "nor awake [my] love, until he please.",
+      "highlightedWord": "until he please."
+    },
+    {
+      "reference": "Isaiah 1:11",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "וְעַתּוּדִ֖ים לֹ֥א  חָפָֽצְתִּי׃",
+      "kjvText": "of fed beasts; and I delight not in the blood",
+      "highlightedWord": "and I delight"
+    },
+    {
+      "reference": "Isaiah 13:17",
+      "book": "Isaiah",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "וְזָהָ֖ב לֹ֥א  יַחְפְּצוּ־   בֽוֹ׃",
+      "kjvText": "and [as for] gold, they shall not delight in it.",
+      "highlightedWord": "they shall not delight"
+    },
+    {
+      "reference": "Isaiah 42:21",
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 21,
+      "hebrewText": "יְהוָ֥ה  חָפֵ֖ץ   לְמַ֣עַן צִדְק֑וֹ",
+      "kjvText": "The LORD is well pleased for his righteousness'",
+      "highlightedWord": "is well pleased"
+    },
+    {
+      "reference": "Isaiah 53:10",
+      "book": "Isaiah",
+      "chapter": 53,
+      "verse": 10,
+      "hebrewText": "וַיהוָ֞ה  חָפֵ֤ץ   דַּכְּאוֹ֙ הֶֽחֱלִ֔י",
+      "kjvText": "Yet it pleased the LORD to bruise",
+      "highlightedWord": "Yet it pleased"
+    },
+    {
+      "reference": "Isaiah 55:11",
+      "book": "Isaiah",
+      "chapter": 55,
+      "verse": 11,
+      "hebrewText": "אֶת־ אֲשֶׁ֣ר  חָפַ֔צְתִּי   וְהִצְלִ֖יחַ אֲשֶׁ֥ר",
+      "kjvText": "but it shall accomplish that which I please, and it shall prosper",
+      "highlightedWord": "that which I please,"
+    },
+    {
+      "reference": "Isaiah 56:4",
+      "book": "Isaiah",
+      "chapter": 56,
+      "verse": 4,
+      "hebrewText": "וּבָֽחֲר֖וּ בַּאֲשֶׁ֣ר  חָפָ֑צְתִּי   וּמַחֲזִיקִ֖ים בִּבְרִיתִֽי׃",
+      "kjvText": "and choose [the things] that please me, and take hold",
+      "highlightedWord": "[the things] that please"
+    },
+    {
+      "reference": "Isaiah 58:2",
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 2,
+      "hebrewText": "וְדַ֥עַת דְּרָכַ֖י  יֶחְפָּצ֑וּן   כְּג֞וֹי אֲשֶׁר־",
+      "kjvText": "me daily, and delight to know",
+      "highlightedWord": "and delight"
+    },
+    {
+      "reference": "Isaiah 58:2",
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 2,
+      "hebrewText": "קִרְבַ֥ת אֱלֹהִ֖ים  יֶחְפָּצֽוּן׃",
+      "kjvText": "of justice; they take delight in approaching",
+      "highlightedWord": "they take delight"
+    },
+    {
+      "reference": "Isaiah 62:4",
+      "book": "Isaiah",
+      "chapter": 62,
+      "verse": 4,
+      "hebrewText": "בְּעוּלָ֑ה כִּֽי־  חָפֵ֤ץ   יְהוָה֙ בָּ֔ךְ",
+      "kjvText": "for the LORD delighteth in thee, and thy land",
+      "highlightedWord": "delighteth"
+    },
+    {
+      "reference": "Isaiah 65:12",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 12,
+      "hebrewText": "וּבַאֲשֶׁ֥ר לֹֽא־  חָפַ֖צְתִּי   בְּחַרְתֶּֽם׃ פ",
+      "kjvText": "and did choose [that] wherein I delighted not.",
+      "highlightedWord": "[that] wherein I delighted"
+    },
+    {
+      "reference": "Isaiah 66:3",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 3,
+      "hebrewText": "וּבְשִׁקּוּצֵיהֶ֖ם נַפְשָׁ֥ם  חָפֵֽצָה׃",
+      "kjvText": "and their soul delighteth in their abominations.",
+      "highlightedWord": "delighteth"
+    },
+    {
+      "reference": "Isaiah 66:4",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 4,
+      "hebrewText": "וּבַאֲשֶׁ֥ר לֹֽא־  חָפַ֖צְתִּי   בָּחָֽרוּ׃ ס",
+      "kjvText": "and chose [that] in which I delighted not.",
+      "highlightedWord": "[that] in which I delighted"
+    },
+    {
+      "reference": "Jeremiah 6:10",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "לְחֶרְפָּ֖ה לֹ֥א  יַחְפְּצוּ־   בֽוֹ׃",
+      "kjvText": "is unto them a reproach; they have no delight in it.",
+      "highlightedWord": "they have no delight"
+    },
+    {
+      "reference": "Jeremiah 9:24",
+      "book": "Jeremiah",
+      "chapter": 9,
+      "verse": 24,
+      "hebrewText": "כִּֽי־ בְאֵ֥לֶּה  חָפַ֖צְתִּי   נְאֻם־ יְהוָֽה׃",
+      "kjvText": "in the earth: for in these [things] I delight, saith",
+      "highlightedWord": "for in these [things] I delight,"
+    },
+    {
+      "reference": "Jeremiah 42:22",
+      "book": "Jeremiah",
+      "chapter": 42,
+      "verse": 22,
+      "hebrewText": "בַּמָּקוֹם֙ אֲשֶׁ֣ר  חֲפַצְתֶּ֔ם   לָב֖וֹא לָג֥וּר",
+      "kjvText": "in the place whither ye desire to go",
+      "highlightedWord": "whither ye desire"
+    },
+    {
+      "reference": "Ezekiel 18:23",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "verse": 23,
+      "hebrewText": "הֶחָפֹ֤ץ   אֶחְפֹּץ֙ מ֣וֹת",
+      "kjvText": "Have I any pleasure at all",
+      "highlightedWord": "Have I any pleasure"
+    },
+    {
+      "reference": "Ezekiel 18:23",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "verse": 23,
+      "hebrewText": "הֶחָפֹ֤ץ  אֶחְפֹּץ֙   מ֣וֹת רָשָׁ֔ע",
+      "kjvText": "Have I any pleasure at all that the wicked",
+      "highlightedWord": "at all"
+    },
+    {
+      "reference": "Ezekiel 18:32",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "verse": 32,
+      "hebrewText": "כִּ֣י לֹ֤א  אֶחְפֹּץ֙   בְּמ֣וֹת הַמֵּ֔ת",
+      "kjvText": "For I have no pleasure in the death",
+      "highlightedWord": "For I have no pleasure"
+    },
+    {
+      "reference": "Ezekiel 33:11",
+      "book": "Ezekiel",
+      "chapter": 33,
+      "verse": 11,
+      "hebrewText": "יְהוִ֗ה אִם־  אֶחְפֹּץ֙   בְּמ֣וֹת הָרָשָׁ֔ע",
+      "kjvText": "GOD, I have no pleasure in the death",
+      "highlightedWord": "I have no pleasure"
+    },
+    {
+      "reference": "Hosea 6:6",
+      "book": "Hosea",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "כִּ֛י חֶ֥סֶד  חָפַ֖צְתִּי   וְלֹא־ זָ֑בַח",
+      "kjvText": "For I desired mercy,",
+      "highlightedWord": "For I desired"
+    },
+    {
+      "reference": "Jonah 1:14",
+      "book": "Jonah",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "יְהוָ֔ה כַּאֲשֶׁ֥ר  חָפַ֖צְתָּ   עָשִֽׂיתָ׃",
+      "kjvText": "hast done as it pleased thee.",
+      "highlightedWord": "as it pleased"
+    },
+    {
+      "reference": "Micah 7:18",
+      "book": "Micah",
+      "chapter": 7,
+      "verse": 18,
+      "hebrewText": "אַפּ֔וֹ כִּֽי־  חָפֵ֥ץ   חֶ֖סֶד הֽוּא׃",
+      "kjvText": "for ever, because he delighteth [in] mercy.",
+      "highlightedWord": "because he delighteth"
+    },
+    {
+      "reference": "Malachi 2:17",
+      "book": "Malachi",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "וּבָהֶם֙ ה֣וּא  חָפֵ֔ץ   א֥וֹ אַיֵּ֖ה",
+      "kjvText": "of the LORD, and he delighteth in them; or, Where [is] the God",
+      "highlightedWord": "and he delighteth"
+    }
+  ]
+}

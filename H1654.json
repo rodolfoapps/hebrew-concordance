@@ -1,0 +1,44 @@
+{
+  "number": "H1654",
+  "lemma": "גֶּ֫שֶׁם",
+  "translit": "Geshem or Gashmu",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 2:19",
+      "book": "Nehemiah",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "הָעֶ֣בֶד הָֽעַמּוֹנִ֗י  וְגֶ֙שֶׁם֙   הָֽעַרְבִ֔י וַיַּלְעִ֣גוּ",
+      "kjvText": "the Ammonite, and Geshem the Arabian,",
+      "highlightedWord": "and Geshem"
+    },
+    {
+      "reference": "Nehemiah 6:1",
+      "book": "Nehemiah",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "לְסַנְבַלַּ֣ט וְ֠טוֹבִיָּה  וּלְגֶ֨שֶׁם   הָֽעַרְבִ֜י וּלְיֶ֣תֶר",
+      "kjvText": "and Tobiah, and Geshem the Arabian,",
+      "highlightedWord": "and Geshem"
+    },
+    {
+      "reference": "Nehemiah 6:2",
+      "book": "Nehemiah",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "וַיִּשְׁלַ֨ח סַנְבַלַּ֤ט  וְגֶ֙שֶׁם֙   אֵלַ֣י לֵאמֹ֔ר",
+      "kjvText": "That Sanballat and Geshem sent",
+      "highlightedWord": "and Geshem"
+    },
+    {
+      "reference": "Nehemiah 6:6",
+      "book": "Nehemiah",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "בַּגּוֹיִ֤ם נִשְׁמָע֙  וְגַשְׁמ֣וּ   אֹמֵ֔ר אַתָּ֤ה",
+      "kjvText": "among the heathen, and Gashmu saith",
+      "highlightedWord": "and Gashmu"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H4448",
+  "lemma": "מָלַל",
+  "translit": "malal",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 21:7",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 7,
+      "hebrewText": "וַתֹּ֗אמֶר מִ֤י  מִלֵּל֙   לְאַבְרָהָ֔ם הֵינִ֥יקָה",
+      "kjvText": "And she said, Who would have said unto Abraham,",
+      "highlightedWord": "Who would have said"
+    },
+    {
+      "reference": "Job 8:2",
+      "book": "Job",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "עַד־ אָ֥ן  תְּמַלֶּל־   אֵ֑לֶּה וְר֥וּחַ",
+      "kjvText": "long wilt thou speak these [things]? and [how long shall] the words",
+      "highlightedWord": "wilt thou speak"
+    },
+    {
+      "reference": "Job 33:3",
+      "book": "Job",
+      "chapter": 33,
+      "verse": 3,
+      "hebrewText": "שְׂ֝פָתַ֗י בָּר֥וּר  מִלֵּֽלוּ׃",
+      "kjvText": "and my lips shall utter knowledge",
+      "highlightedWord": "shall utter"
+    },
+    {
+      "reference": "Psalm 106:2",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 2,
+      "hebrewText": "מִ֗י  יְ֭מַלֵּל   גְּבוּר֣וֹת יְהוָ֑ה",
+      "kjvText": "Who can utter the mighty acts",
+      "highlightedWord": "Who can utter"
+    },
+    {
+      "reference": "Proverbs 6:13",
+      "book": "Proverbs",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "קֹרֵ֣ץ בְּ֭עֵינָיו  מֹלֵ֣ל   בְּרַגְלָ֑ו מֹ֝רֶ֗ה",
+      "kjvText": "with his eyes, he speaketh with his feet,",
+      "highlightedWord": "he speaketh"
+    }
+  ]
+}

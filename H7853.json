@@ -1,0 +1,62 @@
+{
+  "number": "H7853",
+  "lemma": "שָׂטַן",
+  "translit": "satan",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Psalm 38:20",
+      "book": "Psalm",
+      "chapter": 38,
+      "verse": 20,
+      "hebrewText": "תַּ֣חַת טוֹבָ֑ה  יִ֝שְׂטְנ֗וּנִי   תַּ֣חַת [רְדֹופִי־",
+      "kjvText": "for good are mine adversaries; because I follow",
+      "highlightedWord": "are mine adversaries;"
+    },
+    {
+      "reference": "Psalm 71:13",
+      "book": "Psalm",
+      "chapter": 71,
+      "verse": 13,
+      "hebrewText": "יֵבֹ֣שׁוּ יִכְלוּ֮  שֹׂטְנֵ֪י   נַ֫פְשִׁ֥י יַֽעֲט֣וּ",
+      "kjvText": "[and] consumed that are adversaries to my soul;",
+      "highlightedWord": "that are adversaries"
+    },
+    {
+      "reference": "Psalm 109:4",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 4,
+      "hebrewText": "תַּֽחַת־ אַהֲבָתִ֥י  יִשְׂטְנ֗וּנִי   וַאֲנִ֥י תְפִלָּֽה׃",
+      "kjvText": "For my love they are my adversaries: but I [give myself unto] prayer.",
+      "highlightedWord": "they are my adversaries:"
+    },
+    {
+      "reference": "Psalm 109:20",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 20,
+      "hebrewText": "זֹ֤את פְּעֻלַּ֣ת  שֹׂ֭טְנַי   מֵאֵ֣ת יְהוָ֑ה",
+      "kjvText": "[Let] this [be] the reward of mine adversaries from the LORD,",
+      "highlightedWord": "of mine adversaries"
+    },
+    {
+      "reference": "Psalm 109:29",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 29,
+      "hebrewText": "יִלְבְּשׁ֣וּ  שׂוֹטְנַ֣י   כְּלִמָּ֑ה וְיַעֲט֖וּ",
+      "kjvText": "Let mine adversaries be clothed",
+      "highlightedWord": "Let mine adversaries"
+    },
+    {
+      "reference": "Zechariah 3:1",
+      "book": "Zechariah",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "עַל־ יְמִינ֖וֹ  לְשִׂטְנֽוֹ׃",
+      "kjvText": "at his right hand to resist him.",
+      "highlightedWord": "to resist"
+    }
+  ]
+}

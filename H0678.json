@@ -1,0 +1,26 @@
+{
+  "number": "H0678",
+  "lemma": "אֲצִילֵי",
+  "translit": "atsil",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 24:11",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 11,
+      "hebrewText": "וְאֶל־  אֲצִילֵי֙   בְּנֵ֣י יִשְׂרָאֵ֔ל",
+      "kjvText": "And upon the nobles of the children",
+      "highlightedWord": "And upon the nobles"
+    },
+    {
+      "reference": "Isaiah 41:9",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 9,
+      "hebrewText": "מִקְצ֣וֹת הָאָ֔רֶץ  וּמֵאֲצִילֶ֖יהָ   קְרָאתִ֑יךָ וָאֹ֤מַר",
+      "kjvText": "and called thee from the chief men thereof, and said",
+      "highlightedWord": "thee from the chief men"
+    }
+  ]
+}

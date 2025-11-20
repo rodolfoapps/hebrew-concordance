@@ -1,0 +1,53 @@
+{
+  "number": "H0091",
+  "lemma": "אֲגָגִי",
+  "translit": "Agagi",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Esther 3:1",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "בֶּֽן־ הַמְּדָ֛תָא  הָאֲגָגִ֖י   וַֽיְנַשְּׂאֵ֑הוּ וַיָּ֙שֶׂם֙",
+      "kjvText": "of Hammedatha the Agagite, and advanced",
+      "highlightedWord": "the Agagite,"
+    },
+    {
+      "reference": "Esther 3:10",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "בֶּֽן־ הַמְּדָ֛תָא  הָאֲגָגִ֖י   צֹרֵ֥ר הַיְּהוּדִֽים׃",
+      "kjvText": "of Hammedatha the Agagite, the Jews'",
+      "highlightedWord": "the Agagite,"
+    },
+    {
+      "reference": "Esther 8:3",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "רָעַת֙ הָמָ֣ן  הָֽאֲגָגִ֔י   וְאֵת֙ מַֽחֲשַׁבְתּ֔וֹ",
+      "kjvText": "of Haman the Agagite, and his device",
+      "highlightedWord": "the Agagite,"
+    },
+    {
+      "reference": "Esther 8:5",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "בֶּֽן־ הַמְּדָ֙תָא֙  הָאֲגָגִ֔י   אֲשֶׁ֣ר כָּתַ֗ב",
+      "kjvText": "of Hammedatha the Agagite, which he wrote",
+      "highlightedWord": "the Agagite,"
+    },
+    {
+      "reference": "Esther 9:24",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 24,
+      "hebrewText": "בֶּֽן־ הַמְּדָ֜תָא  הָֽאֲגָגִ֗י   צֹרֵר֙ כָּל־",
+      "kjvText": "of Hammedatha, the Agagite, the enemy",
+      "highlightedWord": "the Agagite,"
+    }
+  ]
+}

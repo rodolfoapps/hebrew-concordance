@@ -1,0 +1,53 @@
+{
+  "number": "H5456",
+  "lemma": "סָגַד",
+  "translit": "sagad",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Isaiah 44:15",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 15,
+      "hebrewText": "עָשָׂ֥הוּ פֶ֖סֶל  וַיִּסְגָּד־   לָֽמוֹ׃",
+      "kjvText": "it a graven image, and falleth down thereto.",
+      "highlightedWord": "and falleth down"
+    },
+    {
+      "reference": "Isaiah 44:17",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 17,
+      "hebrewText": "[יִסְגֹּוד־ כ]  (יִסְגָּד־   ל֤וֹ ק)",
+      "kjvText": "[even] his graven image: he falleth down unto it, and worshippeth",
+      "highlightedWord": "he falleth down"
+    },
+    {
+      "reference": "Isaiah 44:17",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 17,
+      "hebrewText": "כ] (יִסְגָּד־  ל֤וֹ   ק) וְיִשְׁתַּ֙חוּ֙",
+      "kjvText": "[even] his graven image: he falleth down unto it, and worshippeth",
+      "highlightedWord": "he falleth down"
+    },
+    {
+      "reference": "Isaiah 44:19",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 19,
+      "hebrewText": "לְב֥וּל עֵ֖ץ  אֶסְגּֽוֹד׃",
+      "kjvText": "thereof an abomination? shall I fall down to the stock",
+      "highlightedWord": "shall I fall down"
+    },
+    {
+      "reference": "Isaiah 46:6",
+      "book": "Isaiah",
+      "chapter": 46,
+      "verse": 6,
+      "hebrewText": "וְיַעֲשֵׂ֣הוּ אֵ֔ל  יִסְגְּד֖וּ   אַף־ יִֽשְׁתַּחֲוּֽוּ׃",
+      "kjvText": "it a god: they fall down, yea, they worship.",
+      "highlightedWord": "they fall down,"
+    }
+  ]
+}

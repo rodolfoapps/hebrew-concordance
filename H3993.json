@@ -1,0 +1,53 @@
+{
+  "number": "H3993",
+  "lemma": "מַאְרָב",
+  "translit": "maarab",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Joshua 8:9",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "וַיֵּֽלְכוּ֙ אֶל־  הַמַּאְרָ֔ב   וַיֵּשְׁב֗וּ בֵּ֧ין",
+      "kjvText": "and they went to lie in ambush, and abode",
+      "highlightedWord": "to lie in ambush,"
+    },
+    {
+      "reference": "Judges 9:35",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 35,
+      "hebrewText": "אִתּ֖וֹ מִן־  הַמַּאְרָֽב׃",
+      "kjvText": "and the people that [were] with him, from lying in wait.",
+      "highlightedWord": "that [were] with him, from lying in wait."
+    },
+    {
+      "reference": "2 Chronicles 13:13",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 13,
+      "hebrewText": "הֵסֵב֙ אֶת־  הַמַּאְרָ֔ב   לָב֖וֹא מֵֽאַחֲרֵיהֶ֑ם",
+      "kjvText": "But Jeroboam caused an ambushment to come",
+      "highlightedWord": "caused an ambushment"
+    },
+    {
+      "reference": "2 Chronicles 13:13",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 13,
+      "hebrewText": "לִפְנֵ֣י יְהוּדָ֔ה  וְהַמַּאְרָ֖ב   מֵאַחֲרֵיהֶֽם׃",
+      "kjvText": "Judah, and the ambushment [was] behind",
+      "highlightedWord": "and the ambushment"
+    },
+    {
+      "reference": "Psalm 10:8",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "יֵשֵׁ֤ב ׀  בְּמַאְרַ֬ב   חֲצֵרִ֗ים בַּֽ֭מִּסְתָּרִים",
+      "kjvText": "He sitteth in the lurking places of the villages:",
+      "highlightedWord": "in the lurking places"
+    }
+  ]
+}

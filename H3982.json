@@ -1,0 +1,35 @@
+{
+  "number": "H3982",
+  "lemma": "מַאֲמַר",
+  "translit": "maamar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Esther 1:15",
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "עָשְׂתָ֗ה אֶֽת־  מַאֲמַר֙   הַמֶּ֣לֶךְ אֲחַשְׁוֵר֔וֹשׁ",
+      "kjvText": "because she hath not performed the commandment of the king",
+      "highlightedWord": "the commandment"
+    },
+    {
+      "reference": "Esther 2:20",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "מָרְדֳּכָ֑י וְאֶת־  מַאֲמַ֤ר   מָרְדֳּכַי֙ אֶסְתֵּ֣ר",
+      "kjvText": "did the commandment of Mordecai,",
+      "highlightedWord": "the commandment"
+    },
+    {
+      "reference": "Esther 9:32",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 32,
+      "hebrewText": "וּמַאֲמַ֣ר   אֶסְתֵּ֔ר קִיַּ֕ם",
+      "kjvText": "And the decree of Esther confirmed",
+      "highlightedWord": "And the decree"
+    }
+  ]
+}

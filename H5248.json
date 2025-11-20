@@ -1,0 +1,44 @@
+{
+  "number": "H5248",
+  "lemma": "נִמְרוֹד",
+  "translit": "Nimrod or Nimrod",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:8",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "יָלַ֣ד אֶת־  נִמְרֹ֑ד   ה֣וּא הֵחֵ֔ל",
+      "kjvText": "And Cush begat Nimrod: he began to be",
+      "highlightedWord": "Nimrod:"
+    },
+    {
+      "reference": "Genesis 10:9",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "כֵּן֙ יֵֽאָמַ֔ר  כְּנִמְרֹ֛ד   גִּבּ֥וֹר צַ֖יִד",
+      "kjvText": "it is said, Even as Nimrod the mighty",
+      "highlightedWord": "Even as Nimrod"
+    },
+    {
+      "reference": "1 Chronicles 1:10",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "יָלַ֣ד אֶת־  נִמְר֑וֹד   ה֣וּא הֵחֵ֔ל",
+      "kjvText": "begat Nimrod: he began",
+      "highlightedWord": "Nimrod:"
+    },
+    {
+      "reference": "Micah 5:6",
+      "book": "Micah",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "וְאֶת־ אֶ֥רֶץ  נִמְרֹ֖ד   בִּפְתָחֶ֑יהָ וְהִצִּיל֙",
+      "kjvText": "and the land of Nimrod in the entrances",
+      "highlightedWord": "of Nimrod"
+    }
+  ]
+}

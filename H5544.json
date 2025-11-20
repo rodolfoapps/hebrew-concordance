@@ -1,0 +1,26 @@
+{
+  "number": "H5544",
+  "lemma": "סַלּוֹנִים",
+  "translit": "sillon or sallon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 2:6",
+      "book": "Ezekiel",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "כִּ֣י סָרָבִ֤ים  וְסַלּוֹנִים֙   אוֹתָ֔ךְ וְאֶל־",
+      "kjvText": "though briers and thorns [be] with thee, and thou dost dwell",
+      "highlightedWord": "and thorns"
+    },
+    {
+      "reference": "Ezekiel 28:24",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 24,
+      "hebrewText": "לְבֵ֣ית יִשְׂרָאֵ֗ל  סִלּ֤וֹן   מַמְאִיר֙ וְק֣וֹץ",
+      "kjvText": "And there shall be no more a pricking brier unto the house",
+      "highlightedWord": "brier"
+    }
+  ]
+}

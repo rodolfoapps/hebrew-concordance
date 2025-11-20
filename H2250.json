@@ -1,0 +1,71 @@
+{
+  "number": "H2250",
+  "lemma": "חַבּוּרָה",
+  "translit": "chabburah or chabburah or chaburah",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Genesis 4:23",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "לְפִצְעִ֔י וְיֶ֖לֶד  לְחַבֻּרָתִֽי׃",
+      "kjvText": "and a young man to my hurt.",
+      "highlightedWord": "to my hurt."
+    },
+    {
+      "reference": "Exodus 21:25",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 25,
+      "hebrewText": "תַּ֣חַת פָּ֑צַע  חַבּוּרָ֕ה   תַּ֖חַת חַבּוּרָֽה׃",
+      "kjvText": "wound for wound, stripe for stripe.",
+      "highlightedWord": "stripe"
+    },
+    {
+      "reference": "Exodus 21:25",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 25,
+      "hebrewText": "חַבּוּרָ֕ה תַּ֖חַת  חַבּוּרָֽה׃   ס",
+      "kjvText": "for wound, stripe for stripe.",
+      "highlightedWord": "for stripe."
+    },
+    {
+      "reference": "Psalm 38:5",
+      "book": "Psalm",
+      "chapter": 38,
+      "verse": 5,
+      "hebrewText": "הִבְאִ֣ישׁוּ נָ֭מַקּוּ  חַבּוּרֹתָ֑י   מִ֝פְּנֵ֗י אִוַּלְתִּֽי׃",
+      "kjvText": "My wounds stink [and] are corrupt",
+      "highlightedWord": "My wounds"
+    },
+    {
+      "reference": "Proverbs 20:30",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 30,
+      "hebrewText": "חַבֻּר֣וֹת   פֶּ֭צַע [תַּמְרִיק",
+      "kjvText": "The blueness of a wound cleanseth",
+      "highlightedWord": "The blueness"
+    },
+    {
+      "reference": "Isaiah 1:6",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "מְתֹ֔ם פֶּ֥צַע  וְחַבּוּרָ֖ה   וּמַכָּ֣ה טְרִיָּ֑ה",
+      "kjvText": "in it; [but] wounds, and bruises, and putrifying",
+      "highlightedWord": "and bruises,"
+    },
+    {
+      "reference": "Isaiah 53:5",
+      "book": "Isaiah",
+      "chapter": 53,
+      "verse": 5,
+      "hebrewText": "שְׁלוֹמֵ֙נוּ֙ עָלָ֔יו  וּבַחֲבֻרָת֖וֹ   נִרְפָּא־ לָֽנוּ׃",
+      "kjvText": "of our peace [was] upon him; and with his stripes we are healed.",
+      "highlightedWord": "[was] upon him; and with his stripes"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H1716",
+  "lemma": "דָּגַר",
+  "translit": "dagar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 34:15",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 15,
+      "hebrewText": "וַתְּמַלֵּ֔ט וּבָקְעָ֖ה  וְדָגְרָ֣ה   בְצִלָּ֑הּ אַךְ־",
+      "kjvText": "and hatch, and gather under her shadow:",
+      "highlightedWord": "and gather"
+    },
+    {
+      "reference": "Jeremiah 17:11",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 11,
+      "hebrewText": "קֹרֵ֤א  דָגַר֙   וְלֹ֣א יָלָ֔ד",
+      "kjvText": "[As] the partridge sitteth [on eggs], and hatcheth",
+      "highlightedWord": "sitteth"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "number": "H2864",
+  "lemma": "חָתַר",
+  "translit": "chathar",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Job 24:16",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 16,
+      "hebrewText": "חָתַ֥ר   בַּחֹ֗שֶׁךְ בָּ֫תִּ֥ים",
+      "kjvText": "In the dark they dig through houses,",
+      "highlightedWord": "they dig through"
+    },
+    {
+      "reference": "Ezekiel 8:8",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "בֶּן־ אָדָ֖ם  חֲתָר־   נָ֣א בַקִּ֑יר",
+      "kjvText": "of man, dig now in the wall:",
+      "highlightedWord": "dig"
+    },
+    {
+      "reference": "Ezekiel 8:8",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "נָ֣א בַקִּ֑יר  וָאֶחְתֹּ֣ר   בַּקִּ֔יר וְהִנֵּ֖ה",
+      "kjvText": "now in the wall: and when I had digged in the wall,",
+      "highlightedWord": "and when I had digged"
+    },
+    {
+      "reference": "Ezekiel 12:5",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "לְעֵינֵיהֶ֖ם  חֲתָר־   לְךָ֣ בַקִּ֑יר",
+      "kjvText": "Dig thou through the wall",
+      "highlightedWord": "Dig"
+    },
+    {
+      "reference": "Ezekiel 12:7",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "יוֹמָ֔ם וּבָעֶ֛רֶב  חָתַֽרְתִּי־   לִ֥י בַקִּ֖יר",
+      "kjvText": "and in the even I digged through the wall",
+      "highlightedWord": "I digged"
+    },
+    {
+      "reference": "Ezekiel 12:12",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "verse": 12,
+      "hebrewText": "וְיֵצֵ֔א בַּקִּ֥יר  יַחְתְּר֖וּ   לְה֣וֹצִיא ב֑וֹ",
+      "kjvText": "and shall go forth: they shall dig through the wall",
+      "highlightedWord": "they shall dig"
+    },
+    {
+      "reference": "Amos 9:2",
+      "book": "Amos",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "אִם־  יַחְתְּר֣וּ   בִשְׁא֔וֹל מִשָּׁ֖ם",
+      "kjvText": "Though they dig into hell,",
+      "highlightedWord": "Though they dig"
+    },
+    {
+      "reference": "Jonah 1:13",
+      "book": "Jonah",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "וַיַּחְתְּר֣וּ   הָאֲנָשִׁ֗ים לְהָשִׁ֛יב",
+      "kjvText": "Nevertheless the men rowed hard to bring",
+      "highlightedWord": "rowed hard"
+    }
+  ]
+}

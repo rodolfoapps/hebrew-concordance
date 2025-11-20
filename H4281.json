@@ -1,0 +1,26 @@
+{
+  "number": "H4281",
+  "lemma": "מַחֲרֵשָׁה",
+  "translit": "machareshah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 13:20",
+      "book": "1 Samuel",
+      "chapter": 13,
+      "verse": 20,
+      "hebrewText": "קַרְדֻּמּ֔וֹ וְאֵ֖ת  מַחֲרֵשָׁתֽוֹ׃",
+      "kjvText": "and his axe, and his mattock.",
+      "highlightedWord": "and his mattock."
+    },
+    {
+      "reference": "1 Samuel 13:21",
+      "book": "1 Samuel",
+      "chapter": 13,
+      "verse": 21,
+      "hebrewText": "הַפְּצִ֣ירָה פִ֗ים  לַמַּֽחֲרֵשֹׁת֙   וְלָ֣אֵתִ֔ים וְלִשְׁלֹ֥שׁ",
+      "kjvText": "Yet they had a file for the mattocks, and for the coulters,",
+      "highlightedWord": "for the mattocks,"
+    }
+  ]
+}

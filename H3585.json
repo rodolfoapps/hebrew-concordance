@@ -1,0 +1,62 @@
+{
+  "number": "H3585",
+  "lemma": "כַּחֲשִׁי",
+  "translit": "kachash",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Job 16:8",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 8,
+      "hebrewText": "וַיָּ֥קָם בִּ֥י  כַ֝חֲשִׁ֗י   בְּפָנַ֥י יַעֲנֶֽה׃",
+      "kjvText": "[which] is a witness [against me]: and my leanness rising up",
+      "highlightedWord": "[against me]: and my leanness"
+    },
+    {
+      "reference": "Psalm 59:12",
+      "book": "Psalm",
+      "chapter": 59,
+      "verse": 12,
+      "hebrewText": "בִגְאוֹנָ֑ם וּמֵאָלָ֖ה  וּמִכַּ֣חַשׁ   יְסַפֵּֽרוּ׃",
+      "kjvText": "and for cursing and lying [which] they speak.",
+      "highlightedWord": "and lying"
+    },
+    {
+      "reference": "Hosea 7:3",
+      "book": "Hosea",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "יְשַׂמְּחוּ־ מֶ֑לֶךְ  וּבְכַחֲשֵׁיהֶ֖ם   שָׂרִֽים׃",
+      "kjvText": "and the princes with their lies.",
+      "highlightedWord": "with their lies."
+    },
+    {
+      "reference": "Hosea 10:13",
+      "book": "Hosea",
+      "chapter": 10,
+      "verse": 13,
+      "hebrewText": "אֲכַלְתֶּ֣ם פְּרִי־  כָ֑חַשׁ   כִּֽי־ בָטַ֥חְתָּ",
+      "kjvText": "the fruit of lies: because thou didst trust",
+      "highlightedWord": "of lies:"
+    },
+    {
+      "reference": "Hosea 11:12",
+      "book": "Hosea",
+      "chapter": 11,
+      "verse": 12,
+      "hebrewText": "סְבָבֻ֤נִי  בְכַ֙חַשׁ֙   אֶפְרַ֔יִם וּבְמִרְמָ֖ה",
+      "kjvText": "compasseth me about with lies, and the house",
+      "highlightedWord": "me about with lies,"
+    },
+    {
+      "reference": "Nahum 3:1",
+      "book": "Nahum",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "דָּמִ֑ים כֻּלָּ֗הּ  כַּ֤חַשׁ   פֶּ֙רֶק֙ מְלֵאָ֔ה",
+      "kjvText": "it [is] all full of lies [and] robbery;",
+      "highlightedWord": "of lies"
+    }
+  ]
+}

@@ -1,0 +1,710 @@
+{
+  "number": "H0738",
+  "lemma": "אֲרִי",
+  "translit": "ari",
+  "totalOccurrences": 78,
+  "occurrences": [
+    {
+      "reference": "Genesis 49:9",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 9,
+      "hebrewText": "גּ֤וּר  אַרְיֵה֙   יְהוּדָ֔ה מִטֶּ֖רֶף",
+      "kjvText": "Judah [is] a lion's whelp:",
+      "highlightedWord": "[is] a lion's"
+    },
+    {
+      "reference": "Genesis 49:9",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 9,
+      "hebrewText": "כָּרַ֨ע רָבַ֧ץ  כְּאַרְיֵ֛ה   וּכְלָבִ֖יא מִ֥י",
+      "kjvText": "he couched as a lion, and as an old lion;",
+      "highlightedWord": "as a lion,"
+    },
+    {
+      "reference": "Numbers 23:24",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 24,
+      "hebrewText": "כְּלָבִ֣יא יָק֔וּם  וְכַאֲרִ֖י   יִתְנַשָּׂ֑א לֹ֤א",
+      "kjvText": "and lift up himself as a young lion: he shall not lie down",
+      "highlightedWord": "himself as a young lion:"
+    },
+    {
+      "reference": "Numbers 24:9",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 9,
+      "hebrewText": "כָּרַ֨ע שָׁכַ֧ב  כַּאֲרִ֛י   וּכְלָבִ֖יא מִ֣י",
+      "kjvText": "he lay down as a lion, and as a great lion:",
+      "highlightedWord": "as a lion,"
+    },
+    {
+      "reference": "Deuteronomy 33:22",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 22,
+      "hebrewText": "דָּ֖ן גּ֣וּר  אַרְיֵ֑ה   יְזַנֵּ֖ק מִן־",
+      "kjvText": "Dan [is] a lion's whelp:",
+      "highlightedWord": "[is] a lion's"
+    },
+    {
+      "reference": "Judges 14:5",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 5,
+      "hebrewText": "וְהִנֵּה֙ כְּפִ֣יר  אֲרָי֔וֹת   שֹׁאֵ֖ג לִקְרָאתֽוֹ׃",
+      "kjvText": "and, behold, a young lion roared",
+      "highlightedWord": "lion"
+    },
+    {
+      "reference": "Judges 14:8",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "אֵ֖ת מַפֶּ֣לֶת  הָאַרְיֵ֑ה   וְהִנֵּ֨ה עֲדַ֧ת",
+      "kjvText": "the carcase of the lion: and, behold, [there was] a swarm",
+      "highlightedWord": "of the lion:"
+    },
+    {
+      "reference": "Judges 14:8",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "דְּבוֹרִ֛ים בִּגְוִיַּ֥ת  הָאַרְיֵ֖ה   וּדְבָֽשׁ׃",
+      "kjvText": "and honey in the carcase of the lion.",
+      "highlightedWord": "of the lion."
+    },
+    {
+      "reference": "Judges 14:9",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 9,
+      "hebrewText": "כִּ֛י מִגְּוִיַּ֥ת  הָאַרְיֵ֖ה   רָדָ֥ה הַדְּבָֽשׁ׃",
+      "kjvText": "out of the carcase of the lion.",
+      "highlightedWord": "of the lion."
+    },
+    {
+      "reference": "Judges 14:18",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 18,
+      "hebrewText": "וּמֶ֥ה עַ֖ז  מֵאֲרִ֑י   וַיֹּ֣אמֶר לָהֶ֔ם",
+      "kjvText": "and what [is] stronger than a lion? And he said",
+      "highlightedWord": "than a lion?"
+    },
+    {
+      "reference": "1 Samuel 17:34",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 34,
+      "hebrewText": "בַּצֹּ֑אן וּבָ֤א  הָֽאֲרִי֙   וְאֶת־ הַדּ֔וֹב",
+      "kjvText": "and there came a lion, and a bear,",
+      "highlightedWord": "a lion,"
+    },
+    {
+      "reference": "1 Samuel 17:36",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 36,
+      "hebrewText": "גַּ֧ם אֶֽת־  הָאֲרִ֛י   גַּם־ הַדּ֖וֹב",
+      "kjvText": "slew both the lion and the bear:",
+      "highlightedWord": "both the lion"
+    },
+    {
+      "reference": "1 Samuel 17:37",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 37,
+      "hebrewText": "הִצִּלַ֜נִי מִיַּ֤ד  הָֽאֲרִי֙   וּמִיַּ֣ד הַדֹּ֔ב",
+      "kjvText": "me out of the paw of the lion, and out of the paw",
+      "highlightedWord": "of the lion,"
+    },
+    {
+      "reference": "2 Samuel 1:23",
+      "book": "2 Samuel",
+      "chapter": 1,
+      "verse": 23,
+      "hebrewText": "מִנְּשָׁרִ֣ים קַ֔לּוּ  מֵאֲרָי֖וֹת   גָּבֵֽרוּ׃",
+      "kjvText": "they were stronger than lions.",
+      "highlightedWord": "than lions."
+    },
+    {
+      "reference": "2 Samuel 17:10",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "לִבּ֛וֹ כְּלֵ֥ב  הָאַרְיֵ֖ה   הִמֵּ֣ס יִמָּ֑ס",
+      "kjvText": "[is] as the heart of a lion, shall utterly",
+      "highlightedWord": "of a lion,"
+    },
+    {
+      "reference": "2 Samuel 23:20",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 20,
+      "hebrewText": "[הָאֲרִיַּה כ]  (הָאֲרִ֛י   ק) בְּת֥וֹךְ",
+      "kjvText": "also and slew a lion in the midst",
+      "highlightedWord": "a lion"
+    },
+    {
+      "reference": "1 Kings 7:29",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 29,
+      "hebrewText": "בֵּ֣ין הַשְׁלַבִּ֗ים  אֲרָי֤וֹת ׀   בָּקָר֙ וּכְרוּבִ֔ים",
+      "kjvText": "that [were] between the ledges [were] lions, oxen,",
+      "highlightedWord": "[were] lions,"
+    },
+    {
+      "reference": "1 Kings 7:29",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 29,
+      "hebrewText": "מִמָּ֑עַל וּמִתַּ֙חַת֙  לַאֲרָי֣וֹת   וְלַבָּקָ֔ר לֹי֖וֹת",
+      "kjvText": "above: and beneath the lions and oxen",
+      "highlightedWord": "and beneath the lions"
+    },
+    {
+      "reference": "1 Kings 7:36",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 36,
+      "hebrewText": "ק) כְּרוּבִ֖ים  אֲרָי֣וֹת   וְתִמֹרֹ֑ת כְּמַֽעַר־",
+      "kjvText": "cherubims, lions, and palm trees,",
+      "highlightedWord": "lions,"
+    },
+    {
+      "reference": "1 Kings 10:19",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 19,
+      "hebrewText": "הַשָּׁ֑בֶת וּשְׁנַ֣יִם  אֲרָי֔וֹת   עֹמְדִ֖ים אֵ֥צֶל",
+      "kjvText": "and two lions stood",
+      "highlightedWord": "lions"
+    },
+    {
+      "reference": "1 Kings 10:20",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 20,
+      "hebrewText": "וּשְׁנֵ֧ים עָשָׂ֣ר  אֲרָיִ֗ים   עֹמְדִ֥ים שָׁ֛ם",
+      "kjvText": "And twelve lions stood",
+      "highlightedWord": "lions"
+    },
+    {
+      "reference": "1 Kings 13:24",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 24,
+      "hebrewText": "וַיֵּ֕לֶךְ וַיִּמְצָאֵ֧הוּ  אַרְיֵ֛ה   בַּדֶּ֖רֶךְ וַיְמִיתֵ֑הוּ",
+      "kjvText": "And when he was gone, a lion met",
+      "highlightedWord": "a lion"
+    },
+    {
+      "reference": "1 Kings 13:24",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 24,
+      "hebrewText": "עֹמֵ֣ד אֶצְלָ֔הּ  וְהָ֣אַרְיֵ֔ה   עֹמֵ֖ד אֵ֥צֶל",
+      "kjvText": "by it, the lion also stood",
+      "highlightedWord": "it, the lion"
+    },
+    {
+      "reference": "1 Kings 13:25",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 25,
+      "hebrewText": "בַּדֶּ֔רֶךְ וְאֶת־  הָ֣אַרְיֵ֔ה   עֹמֵ֖ד אֵ֣צֶל",
+      "kjvText": "in the way, and the lion standing",
+      "highlightedWord": "and the lion"
+    },
+    {
+      "reference": "1 Kings 13:26",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 26,
+      "hebrewText": "וַיִּתְּנֵ֨הוּ יְהוָ֜ה  לָאַרְיֵ֗ה   וַֽיִּשְׁבְּרֵ֙הוּ֙ וַיְמִתֵ֔הוּ",
+      "kjvText": "hath delivered him unto the lion, which hath torn",
+      "highlightedWord": "him unto the lion,"
+    },
+    {
+      "reference": "1 Kings 13:28",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 28,
+      "hebrewText": "בַּדֶּ֔רֶךְ וַֽחֲמוֹר֙  וְהָ֣אַרְיֵ֔ה   עֹמְדִ֖ים אֵ֣צֶל",
+      "kjvText": "and the ass and the lion standing",
+      "highlightedWord": "and the lion"
+    },
+    {
+      "reference": "1 Kings 13:28",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 28,
+      "hebrewText": "לֹֽא־ אָכַ֤ל  הָֽאַרְיֵה֙   אֶת־ הַנְּבֵלָ֔ה",
+      "kjvText": "the carcase: the lion had not eaten",
+      "highlightedWord": "the lion"
+    },
+    {
+      "reference": "1 Kings 20:36",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 36,
+      "hebrewText": "מֵֽאִתִּ֔י וְהִכְּךָ֖  הָאַרְיֵ֑ה   וַיֵּ֙לֶךְ֙ מֵֽאֶצְל֔וֹ",
+      "kjvText": "behold, as soon as thou art departed from me, a lion shall slay",
+      "highlightedWord": "from me, a lion"
+    },
+    {
+      "reference": "1 Kings 20:36",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 36,
+      "hebrewText": "מֵֽאֶצְל֔וֹ וַיִּמְצָאֵ֥הוּ  הָאַרְיֵ֖ה   וַיַּכֵּֽהוּ׃",
+      "kjvText": "from him, a lion found",
+      "highlightedWord": "a lion"
+    },
+    {
+      "reference": "2 Kings 17:25",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 25,
+      "hebrewText": "בָּהֶם֙ אֶת־  הָ֣אֲרָי֔וֹת   וַיִּֽהְי֥וּ הֹרְגִ֖ים",
+      "kjvText": "sent lions among them, which slew",
+      "highlightedWord": "lions"
+    },
+    {
+      "reference": "2 Kings 17:26",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 26,
+      "hebrewText": "בָּ֣ם אֶת־  הָאֲרָי֗וֹת   וְהִנָּם֙ מְמִיתִ֣ים",
+      "kjvText": "therefore he hath sent lions among them, and, behold, they slay",
+      "highlightedWord": "lions"
+    },
+    {
+      "reference": "1 Chronicles 11:22",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 22,
+      "hebrewText": "וְהִכָּ֧ה אֶֽת־  הָאֲרִ֛י   בְּת֥וֹךְ הַבּ֖וֹר",
+      "kjvText": "and slew a lion in",
+      "highlightedWord": "a lion"
+    },
+    {
+      "reference": "2 Chronicles 9:18",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 18,
+      "hebrewText": "הַשָּׁ֑בֶת וּשְׁנַ֣יִם  אֲרָי֔וֹת   עֹמְדִ֖ים אֵ֥צֶל",
+      "kjvText": "place, and two lions standing by",
+      "highlightedWord": "lions"
+    },
+    {
+      "reference": "2 Chronicles 9:19",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 19,
+      "hebrewText": "וּשְׁנֵ֧ים עָשָׂ֣ר  אֲרָי֗וֹת   עֹמְדִ֥ים שָׁ֛ם",
+      "kjvText": "And twelve lions stood",
+      "highlightedWord": "lions"
+    },
+    {
+      "reference": "Job 4:10",
+      "book": "Job",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "שַׁאֲגַ֣ת  אַ֭רְיֵה   וְק֣וֹל שָׁ֑חַל",
+      "kjvText": "The roaring of the lion, and the voice",
+      "highlightedWord": "of the lion,"
+    },
+    {
+      "reference": "Psalm 7:2",
+      "book": "Psalm",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "פֶּן־ יִטְרֹ֣ף  כְּאַרְיֵ֣ה   נַפְשִׁ֑י פֹּ֝רֵ֗ק",
+      "kjvText": "my soul like a lion, rending [it] in pieces,",
+      "highlightedWord": "like a lion,"
+    },
+    {
+      "reference": "Psalm 10:9",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "יֶאֱרֹ֬ב בַּמִּסְתָּ֨ר ׀  כְּאַרְיֵ֬ה   בְסֻכֹּ֗ה יֶ֭אֱרֹב",
+      "kjvText": "secretly as a lion in his den:",
+      "highlightedWord": "as a lion"
+    },
+    {
+      "reference": "Psalm 17:12",
+      "book": "Psalm",
+      "chapter": 17,
+      "verse": 12,
+      "hebrewText": "דִּמְיֹנ֗וֹ  כְּ֭אַרְיֵה   יִכְס֣וֹף לִטְר֑וֹף",
+      "kjvText": "Like as a lion [that] is greedy",
+      "highlightedWord": "as a lion"
+    },
+    {
+      "reference": "Psalm 22:13",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 13,
+      "hebrewText": "עָלַ֣י פִּיהֶ֑ם  אַ֝רְיֵ֗ה   טֹרֵ֥ף וְשֹׁאֵֽג׃",
+      "kjvText": "[as] a ravening and a roaring lion.",
+      "highlightedWord": "lion."
+    },
+    {
+      "reference": "Psalm 22:21",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 21,
+      "hebrewText": "ה֭וֹשִׁיעֵנִי מִפִּ֣י  אַרְיֵ֑ה   וּמִקַּרְנֵ֖י רֵמִ֣ים",
+      "kjvText": "Save me from the lion's mouth:",
+      "highlightedWord": "me from the lion's"
+    },
+    {
+      "reference": "Proverbs 22:13",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 13,
+      "hebrewText": "אָמַ֣ר עָ֭צֵל  אֲרִ֣י   בַח֑וּץ בְּת֥וֹךְ",
+      "kjvText": "[man] saith, [There is] a lion without,",
+      "highlightedWord": "[There is] a lion"
+    },
+    {
+      "reference": "Proverbs 26:13",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 13,
+      "hebrewText": "שַׁ֣חַל בַּדָּ֑רֶךְ  אֲ֝רִ֗י   בֵּ֣ין הָרְחֹבֽוֹת׃",
+      "kjvText": "in the way; a lion [is] in the streets.",
+      "highlightedWord": "a lion"
+    },
+    {
+      "reference": "Proverbs 28:15",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 15,
+      "hebrewText": "אֲרִי־   נֹ֭הֵם וְדֹ֣ב",
+      "kjvText": "[As] a roaring lion, and a ranging",
+      "highlightedWord": "lion,"
+    },
+    {
+      "reference": "Ecclesiastes 9:4",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "ט֔וֹב מִן־  הָאַרְיֵ֖ה   הַמֵּֽת׃",
+      "kjvText": "is better than a dead lion.",
+      "highlightedWord": "lion."
+    },
+    {
+      "reference": "Songs 4:8",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "וְחֶרְמ֔וֹן מִמְּעֹנ֣וֹת  אֲרָי֔וֹת   מֵֽהַרְרֵ֖י נְמֵרִֽים׃",
+      "kjvText": "and Hermon, from the lions' dens,",
+      "highlightedWord": "from the lions'"
+    },
+    {
+      "reference": "Isaiah 11:7",
+      "book": "Isaiah",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "יִרְבְּצ֣וּ יַלְדֵיהֶ֑ן  וְאַרְיֵ֖ה   כַּבָּקָ֥ר יֹֽאכַל־",
+      "kjvText": "together: and the lion shall eat",
+      "highlightedWord": "and the lion"
+    },
+    {
+      "reference": "Isaiah 15:9",
+      "book": "Isaiah",
+      "chapter": 15,
+      "verse": 9,
+      "hebrewText": "לִפְלֵיטַ֤ת מוֹאָב֙  אַרְיֵ֔ה   וְלִשְׁאֵרִ֖ית אֲדָמָֽה׃",
+      "kjvText": "upon Dimon, lions upon him that escapeth",
+      "highlightedWord": "lions"
+    },
+    {
+      "reference": "Isaiah 21:8",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 8,
+      "hebrewText": "וַיִּקְרָ֖א  אַרְיֵ֑ה   עַל־ מִצְפֶּ֣ה ׀",
+      "kjvText": "And he cried, A lion: My lord, I stand",
+      "highlightedWord": "A lion:"
+    },
+    {
+      "reference": "Isaiah 31:4",
+      "book": "Isaiah",
+      "chapter": 31,
+      "verse": 4,
+      "hebrewText": "כַּאֲשֶׁ֣ר יֶהְגֶּה֩  הָאַרְיֵ֨ה   וְהַכְּפִ֜יר עַל־",
+      "kjvText": "spoken unto me, Like as the lion and the young lion",
+      "highlightedWord": "unto me, Like as the lion"
+    },
+    {
+      "reference": "Isaiah 35:9",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 9,
+      "hebrewText": "יִהְיֶ֨ה שָׁ֜ם  אַרְיֵ֗ה   וּפְרִ֤יץ חַיּוֹת֙",
+      "kjvText": "No lion shall be there, nor [any] ravenous",
+      "highlightedWord": "No lion"
+    },
+    {
+      "reference": "Isaiah 38:13",
+      "book": "Isaiah",
+      "chapter": 38,
+      "verse": 13,
+      "hebrewText": "עַד־ בֹּ֙קֶר֙  כָּֽאֲרִ֔י   כֵּ֥ן יְשַׁבֵּ֖ר",
+      "kjvText": "till morning, [that], as a lion, so will he break",
+      "highlightedWord": "[that], as a lion,"
+    },
+    {
+      "reference": "Isaiah 65:25",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 25,
+      "hebrewText": "יִרְע֣וּ כְאֶחָ֗ד  וְאַרְיֵה֙   כַּבָּקָ֣ר יֹֽאכַל־",
+      "kjvText": "together, and the lion shall eat",
+      "highlightedWord": "and the lion"
+    },
+    {
+      "reference": "Jeremiah 2:30",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 30,
+      "hebrewText": "חַרְבְּכֶ֛ם נְבִֽיאֵיכֶ֖ם  כְּאַרְיֵ֥ה   מַשְׁחִֽית׃",
+      "kjvText": "your prophets, like a destroying lion.",
+      "highlightedWord": "lion."
+    },
+    {
+      "reference": "Jeremiah 4:7",
+      "book": "Jeremiah",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "עָלָ֤ה  אַרְיֵה֙   מִֽסֻּבְּכ֔וֹ וּמַשְׁחִ֣ית",
+      "kjvText": "The lion is come up from his thicket,",
+      "highlightedWord": "The lion"
+    },
+    {
+      "reference": "Jeremiah 5:6",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "כֵּן֩ הִכָּ֨ם  אַרְיֵ֜ה   מִיַּ֗עַר זְאֵ֤ב",
+      "kjvText": "Wherefore a lion out of the forest",
+      "highlightedWord": "Wherefore a lion"
+    },
+    {
+      "reference": "Jeremiah 12:8",
+      "book": "Jeremiah",
+      "chapter": 12,
+      "verse": 8,
+      "hebrewText": "לִּ֥י נַחֲלָתִ֖י  כְּאַרְיֵ֣ה   בַיָּ֑עַר נָתְנָ֥ה",
+      "kjvText": "Mine heritage is unto me as a lion in the forest;",
+      "highlightedWord": "is unto me as a lion"
+    },
+    {
+      "reference": "Jeremiah 49:19",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 19,
+      "hebrewText": "הִ֠נֵּה  כְּאַרְיֵ֞ה   יַעֲלֶ֨ה מִגְּא֣וֹן",
+      "kjvText": "Behold, he shall come up like a lion from the swelling",
+      "highlightedWord": "like a lion"
+    },
+    {
+      "reference": "Jeremiah 50:17",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 17,
+      "hebrewText": "פְזוּרָ֛ה יִשְׂרָאֵ֖ל  אֲרָי֣וֹת   הִדִּ֑יחוּ הָרִאשׁ֤וֹן",
+      "kjvText": "sheep; the lions have driven [him] away:",
+      "highlightedWord": "the lions"
+    },
+    {
+      "reference": "Jeremiah 50:44",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 44,
+      "hebrewText": "הִ֠נֵּה  כְּאַרְיֵ֞ה   יַעֲלֶ֨ה מִגְּא֣וֹן",
+      "kjvText": "Behold, he shall come up like a lion from the swelling",
+      "highlightedWord": "like a lion"
+    },
+    {
+      "reference": "Jeremiah 51:38",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 38,
+      "hebrewText": "נָעֲר֖וּ כְּגוֹרֵ֥י  אֲרָיֽוֹת׃",
+      "kjvText": "they shall yell as lions' whelps.",
+      "highlightedWord": "as lions'"
+    },
+    {
+      "reference": "Lamentations 3:10",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "[אַרְיֵה כ]  (אֲרִ֖י   ק) בְּמִסְתָּרִֽים׃",
+      "kjvText": "lying in wait, [and as] a lion in secret places.",
+      "highlightedWord": "[and as] a lion"
+    },
+    {
+      "reference": "Ezekiel 1:10",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "אָדָם֒ וּפְנֵ֨י  אַרְיֵ֤ה   אֶל־ הַיָּמִין֙",
+      "kjvText": "and the face of a lion, on the right side:",
+      "highlightedWord": "of a lion,"
+    },
+    {
+      "reference": "Ezekiel 10:14",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "וְהַשְּׁלִישִׁי֙ פְּנֵ֣י  אַרְיֵ֔ה   וְהָרְבִיעִ֖י פְּנֵי־",
+      "kjvText": "the face of a lion, and the fourth",
+      "highlightedWord": "of a lion,"
+    },
+    {
+      "reference": "Ezekiel 19:2",
+      "book": "Ezekiel",
+      "chapter": 19,
+      "verse": 2,
+      "hebrewText": "לְבִיָּ֔א בֵּ֥ין  אֲרָי֖וֹת   רָבָ֑צָה בְּת֥וֹךְ",
+      "kjvText": "she lay down among lions, she nourished",
+      "highlightedWord": "among lions,"
+    },
+    {
+      "reference": "Ezekiel 19:6",
+      "book": "Ezekiel",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "וַיִּתְהַלֵּ֥ךְ בְּתוֹךְ־  אֲרָי֖וֹת   כְּפִ֣יר הָיָ֑ה",
+      "kjvText": "among the lions, he became a young lion,",
+      "highlightedWord": "the lions,"
+    },
+    {
+      "reference": "Ezekiel 22:25",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 25,
+      "hebrewText": "נְבִיאֶ֙יהָ֙ בְּתוֹכָ֔הּ  כַּאֲרִ֥י   שׁוֹאֵ֖ג טֹ֣רֵֽף",
+      "kjvText": "thereof, like a roaring lion ravening",
+      "highlightedWord": "lion"
+    },
+    {
+      "reference": "Hosea 11:10",
+      "book": "Hosea",
+      "chapter": 11,
+      "verse": 10,
+      "hebrewText": "יְהוָ֛ה יֵלְכ֖וּ  כְּאַרְיֵ֣ה   יִשְׁאָ֑ג כִּֽי־",
+      "kjvText": "he shall roar like a lion: when he shall roar,",
+      "highlightedWord": "like a lion:"
+    },
+    {
+      "reference": "Joel 1:6",
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "שִׁנָּיו֙ שִׁנֵּ֣י  אַרְיֵ֔ה   וּֽמְתַלְּע֥וֹת לָבִ֖יא",
+      "kjvText": "[are] the teeth of a lion, and he hath the cheek teeth",
+      "highlightedWord": "of a lion,"
+    },
+    {
+      "reference": "Amos 3:4",
+      "book": "Amos",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "הֲיִשְׁאַ֤ג  אַרְיֵה֙   בַּיַּ֔עַר וְטֶ֖רֶף",
+      "kjvText": "Will a lion roar in the forest,",
+      "highlightedWord": "Will a lion"
+    },
+    {
+      "reference": "Amos 3:8",
+      "book": "Amos",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "אַרְיֵ֥ה   שָׁאָ֖ג מִ֣י",
+      "kjvText": "The lion hath roared, who will not",
+      "highlightedWord": "The lion"
+    },
+    {
+      "reference": "Amos 3:12",
+      "book": "Amos",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "הָרֹעֶ֜ה מִפִּ֧י  הָאֲרִ֛י   שְׁתֵּ֥י כְרָעַ֖יִם",
+      "kjvText": "of the mouth of the lion two",
+      "highlightedWord": "of the lion"
+    },
+    {
+      "reference": "Amos 5:19",
+      "book": "Amos",
+      "chapter": 5,
+      "verse": 19,
+      "hebrewText": "אִישׁ֙ מִפְּנֵ֣י  הָאֲרִ֔י   וּפְגָע֖וֹ הַדֹּ֑ב",
+      "kjvText": "did flee from a lion, and a bear met",
+      "highlightedWord": "a lion,"
+    },
+    {
+      "reference": "Micah 5:8",
+      "book": "Micah",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "עַמִּ֣ים רַבִּ֔ים  כְּאַרְיֵה֙   בְּבַהֲמ֣וֹת יַ֔עַר",
+      "kjvText": "people as a lion among the beasts",
+      "highlightedWord": "as a lion"
+    },
+    {
+      "reference": "Nahum 2:11",
+      "book": "Nahum",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "אַיֵּה֙ מְע֣וֹן  אֲרָי֔וֹת   וּמִרְעֶ֥ה ה֖וּא",
+      "kjvText": "Where [is] the dwelling of the lions, and the feedingplace",
+      "highlightedWord": "of the lions,"
+    },
+    {
+      "reference": "Nahum 2:11",
+      "book": "Nahum",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "אֲשֶׁ֣ר הָלַךְ֩  אַרְיֵ֨ה   לָבִ֥יא שָׁ֛ם",
+      "kjvText": "of the young lions, where the lion, [even] the old lion,",
+      "highlightedWord": "where the lion,"
+    },
+    {
+      "reference": "Nahum 2:11",
+      "book": "Nahum",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "שָׁ֛ם גּ֥וּר  אַרְיֵ֖ה   וְאֵ֥ין מַחֲרִֽיד׃",
+      "kjvText": "walked, [and] the lion's whelp,",
+      "highlightedWord": "[and] the lion's"
+    },
+    {
+      "reference": "Nahum 2:12",
+      "book": "Nahum",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "אַרְיֵ֤ה   טֹרֵף֙ בְּדֵ֣י",
+      "kjvText": "The lion did tear in pieces enough",
+      "highlightedWord": "The lion"
+    },
+    {
+      "reference": "Zephaniah 3:3",
+      "book": "Zephaniah",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "שָׂרֶ֣יהָ בְקִרְבָּ֔הּ  אֲרָי֖וֹת   שֹֽׁאֲגִ֑ים שֹׁפְטֶ֙יהָ֙",
+      "kjvText": "her [are] roaring lions; her judges",
+      "highlightedWord": "lions;"
+    }
+  ]
+}

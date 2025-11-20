@@ -1,0 +1,26 @@
+{
+  "number": "H5390",
+  "lemma": "נְשִׁיקוֹת",
+  "translit": "neshiqah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 27:6",
+      "book": "Proverbs",
+      "chapter": 27,
+      "verse": 6,
+      "hebrewText": "אוֹהֵ֑ב וְ֝נַעְתָּר֗וֹת  נְשִׁיק֥וֹת   שׂוֹנֵֽא׃",
+      "kjvText": "of a friend; but the kisses of an enemy",
+      "highlightedWord": "but the kisses"
+    },
+    {
+      "reference": "Songs 1:2",
+      "book": "Songs",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "יִשָּׁקֵ֙נִי֙  מִנְּשִׁיק֣וֹת   פִּ֔יהוּ כִּֽי־",
+      "kjvText": "Let him kiss me with the kisses of his mouth:",
+      "highlightedWord": "me with the kisses"
+    }
+  ]
+}

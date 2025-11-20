@@ -1,0 +1,44 @@
+{
+  "number": "H1248",
+  "lemma": "בַּר",
+  "translit": "bar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 2:12",
+      "book": "Psalm",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "נַשְּׁקוּ־  בַ֡ר   פֶּן־ יֶאֱנַ֤ף ׀",
+      "kjvText": "Kiss the Son, lest he be angry,",
+      "highlightedWord": "the Son,"
+    },
+    {
+      "reference": "Proverbs 31:2",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 2,
+      "hebrewText": "מַה־  בְּ֭רִי   וּמַֽה־ בַּר־",
+      "kjvText": "What, my son? and what, the son",
+      "highlightedWord": "What, my son?"
+    },
+    {
+      "reference": "Proverbs 31:2",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 2,
+      "hebrewText": "בְּ֭רִי וּמַֽה־  בַּר־   בִּטְנִ֑י וּ֝מֶה",
+      "kjvText": "What, my son? and what, the son of my womb?",
+      "highlightedWord": "and what, the son"
+    },
+    {
+      "reference": "Proverbs 31:2",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 2,
+      "hebrewText": "בִּטְנִ֑י וּ֝מֶה  בַּר־   נְדָרָֽי׃",
+      "kjvText": "of my womb? and what, the son of my vows?",
+      "highlightedWord": "and what, the son"
+    }
+  ]
+}

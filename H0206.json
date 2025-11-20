@@ -1,0 +1,26 @@
+{
+  "number": "H0206",
+  "lemma": "אָ֫וֶן",
+  "translit": "Aven",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 30:17",
+      "book": "Ezekiel",
+      "chapter": 30,
+      "verse": 17,
+      "hebrewText": "בַּח֥וּרֵי  אָ֛וֶן   וּפִי־ בֶ֖סֶת",
+      "kjvText": "The young men of Aven and of Pibeseth",
+      "highlightedWord": "of Aven"
+    },
+    {
+      "reference": "Amos 1:5",
+      "book": "Amos",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "יוֹשֵׁב֙ מִבִּקְעַת־  אָ֔וֶן   וְתוֹמֵ֥ךְ שֵׁ֖בֶט",
+      "kjvText": "from the plain of Aven, and him that holdeth",
+      "highlightedWord": "of Aven,"
+    }
+  ]
+}

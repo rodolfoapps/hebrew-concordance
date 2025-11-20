@@ -1,0 +1,35 @@
+{
+  "number": "H0260",
+  "lemma": "אָ֫חוּ",
+  "translit": "achu",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 41:2",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 2,
+      "hebrewText": "בָּשָׂ֑ר וַתִּרְעֶ֖ינָה  בָּאָֽחוּ׃",
+      "kjvText": "and they fed in a meadow.",
+      "highlightedWord": "in a meadow."
+    },
+    {
+      "reference": "Genesis 41:18",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 18,
+      "hebrewText": "תֹּ֑אַר וַתִּרְעֶ֖ינָה  בָּאָֽחוּ׃",
+      "kjvText": "favoured; and they fed in a meadow:",
+      "highlightedWord": "in a meadow:"
+    },
+    {
+      "reference": "Job 8:11",
+      "book": "Job",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "בִצָּ֑ה יִשְׂגֶּה־  אָ֥חוּ   בְלִי־ מָֽיִם׃",
+      "kjvText": "can the flag grow",
+      "highlightedWord": "the flag"
+    }
+  ]
+}

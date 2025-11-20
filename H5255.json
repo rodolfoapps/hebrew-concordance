@@ -1,0 +1,44 @@
+{
+  "number": "H5255",
+  "lemma": "נָסַח",
+  "translit": "nasach",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 28:63",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 63,
+      "hebrewText": "וּלְהַשְׁמִ֣יד אֶתְכֶ֑ם  וְנִסַּחְתֶּם֙   מֵעַ֣ל הָֽאֲדָמָ֔ה",
+      "kjvText": "you, and to bring you to nought; and ye shall be plucked from off the land",
+      "highlightedWord": "and ye shall be plucked"
+    },
+    {
+      "reference": "Psalm 52:5",
+      "book": "Psalm",
+      "chapter": 52,
+      "verse": 5,
+      "hebrewText": "לָ֫נֶ֥צַח יַחְתְּךָ֣  וְיִסָּחֲךָ֣   מֵאֹ֑הֶל וְשֵֽׁרֶשְׁךָ֨",
+      "kjvText": "he shall take thee away, and pluck thee out of [thy] dwelling place,",
+      "highlightedWord": "and pluck thee out"
+    },
+    {
+      "reference": "Proverbs 2:22",
+      "book": "Proverbs",
+      "chapter": 2,
+      "verse": 22,
+      "hebrewText": "יִכָּרֵ֑תוּ וּ֝בוֹגְדִ֗ים  יִסְּח֥וּ   מִמֶּֽנָּה׃ פ",
+      "kjvText": "and the transgressors shall be rooted out of it.",
+      "highlightedWord": "shall be rooted out"
+    },
+    {
+      "reference": "Proverbs 15:25",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 25,
+      "hebrewText": "בֵּ֣ית גֵּ֭אִים  יִסַּ֥ח ׀   יְהוָ֑ה וְ֝יַצֵּ֗ב",
+      "kjvText": "The LORD will destroy the house",
+      "highlightedWord": "will destroy"
+    }
+  ]
+}

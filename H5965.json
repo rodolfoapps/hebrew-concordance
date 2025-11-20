@@ -1,0 +1,35 @@
+{
+  "number": "H5965",
+  "lemma": "עָלַס",
+  "translit": "alas",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 20:18",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 18,
+      "hebrewText": "תְּ֝מוּרָת֗וֹ וְלֹ֣א  יַעֲלֹֽס׃",
+      "kjvText": "[shall] the restitution [be], and he shall not rejoice [therein].",
+      "highlightedWord": "[be], and he shall not rejoice"
+    },
+    {
+      "reference": "Job 39:13",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 13,
+      "hebrewText": "כְּנַף־ רְנָנִ֥ים  נֶעֱלָ֑סָה   אִם־ אֶ֝בְרָ֗ה",
+      "kjvText": "wings unto the peacocks? or wings",
+      "highlightedWord": "unto the peacocks?"
+    },
+    {
+      "reference": "Proverbs 7:18",
+      "book": "Proverbs",
+      "chapter": 7,
+      "verse": 18,
+      "hebrewText": "עַד־ הַבֹּ֑קֶר  נִ֝תְעַלְּסָ֗ה   בָּאֳהָבִֽים׃",
+      "kjvText": "until the morning: let us solace ourselves with loves.",
+      "highlightedWord": "let us solace"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "H2255",
+  "lemma": "חֲבַל",
+  "translit": "chabal",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:12",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "יְדֵ֗הּ לְהַשְׁנָיָ֛ה  לְחַבָּלָ֛ה   בֵּית־ אֱלָהָ֥א",
+      "kjvText": "to alter [and] to destroy this",
+      "highlightedWord": "[and] to destroy"
+    },
+    {
+      "reference": "Daniel 2:44",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 44,
+      "hebrewText": "לְעָלְמִין֙ לָ֣א  תִתְחַבַּ֔ל   וּמַ֨לְכוּתָ֔ה לְעַ֥ם",
+      "kjvText": "which shall never be destroyed: and the kingdom",
+      "highlightedWord": "be destroyed:"
+    },
+    {
+      "reference": "Daniel 4:23",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "גֹּ֨דּוּ אִֽילָנָ֜א  וְחַבְּל֗וּהִי   בְּרַ֨ם עִקַּ֤ר",
+      "kjvText": "down, and destroy it; yet",
+      "highlightedWord": "and destroy"
+    },
+    {
+      "reference": "Daniel 6:22",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 22,
+      "hebrewText": "אַרְיָוָתָ֖א וְלָ֣א  חַבְּל֑וּנִי   כָּל־ קֳבֵ֗ל",
+      "kjvText": "that they have not hurt me: forasmuch as",
+      "highlightedWord": "hurt"
+    },
+    {
+      "reference": "Daniel 6:26",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 26,
+      "hebrewText": "דִּֽי־ לָ֣א  תִתְחַבַּ֔ל   וְשָׁלְטָנֵ֖הּ עַד־",
+      "kjvText": "[that] which shall not be destroyed, and his dominion",
+      "highlightedWord": "be destroyed,"
+    },
+    {
+      "reference": "Daniel 7:14",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 14,
+      "hebrewText": "דִּי־ לָ֥א  תִתְחַבַּֽל׃   פ",
+      "kjvText": "[that] which shall not be destroyed.",
+      "highlightedWord": "be destroyed."
+    }
+  ]
+}

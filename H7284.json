@@ -1,0 +1,35 @@
+{
+  "number": "H7284",
+  "lemma": "רְגַשׁ",
+  "translit": "regash",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 6:6",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "וַאֲחַשְׁדַּרְפְּנַיָּא֙ אִלֵּ֔ן  הַרְגִּ֖שׁוּ   עַל־ מַלְכָּ֑א",
+      "kjvText": "and princes assembled together to the king,",
+      "highlightedWord": "assembled together"
+    },
+    {
+      "reference": "Daniel 6:11",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "גֻּבְרַיָּ֤א אִלֵּךְ֙  הַרְגִּ֔שׁוּ   וְהַשְׁכַּ֖חוּ לְדָנִיֵּ֑אל",
+      "kjvText": "these men assembled, and found Daniel",
+      "highlightedWord": "assembled,"
+    },
+    {
+      "reference": "Daniel 6:15",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "גֻּבְרַיָּ֣א אִלֵּ֔ךְ  הַרְגִּ֖שׁוּ   עַל־ מַלְכָּ֑א",
+      "kjvText": "these men assembled unto the king,",
+      "highlightedWord": "assembled"
+    }
+  ]
+}

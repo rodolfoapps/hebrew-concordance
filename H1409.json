@@ -1,0 +1,26 @@
+{
+  "number": "H1409",
+  "lemma": "גָּד",
+  "translit": "gad",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 30:11",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 11,
+      "hebrewText": "(בָּ֣א ק)  (גָ֑ד   ק) וַתִּקְרָ֥א",
+      "kjvText": "said, A troop cometh:",
+      "highlightedWord": "A troop"
+    },
+    {
+      "reference": "Isaiah 65:11",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 11,
+      "hebrewText": "קָדְשִׁ֑י הַֽעֹרְכִ֤ים  לַגַּד֙   שֻׁלְחָ֔ן וְהַֽמְמַלְאִ֖ים",
+      "kjvText": "a table for that troop, and that furnish",
+      "highlightedWord": "for that troop,"
+    }
+  ]
+}

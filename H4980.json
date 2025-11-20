@@ -1,0 +1,26 @@
+{
+  "number": "H4980",
+  "lemma": "מַתָּנָה",
+  "translit": "Mattanah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 21:18",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 18,
+      "hebrewText": "בְּמִשְׁעֲנֹתָ֑ם וּמִמִּדְבָּ֖ר  מַתָּנָֽה׃",
+      "kjvText": "And from the wilderness [they went] to Mattanah:",
+      "highlightedWord": "[they went] to Mattanah:"
+    },
+    {
+      "reference": "Numbers 21:19",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 19,
+      "hebrewText": "וּמִמַּתָּנָ֖ה   נַחֲלִיאֵ֑ל וּמִנַּחֲלִיאֵ֖ל",
+      "kjvText": "And from Mattanah to Nahaliel:",
+      "highlightedWord": "And from Mattanah"
+    }
+  ]
+}

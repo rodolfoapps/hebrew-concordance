@@ -1,0 +1,26 @@
+{
+  "number": "H1175",
+  "lemma": "בְּעָלוֹת",
+  "translit": "Bealoth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:24",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 24,
+      "hebrewText": "זִ֥יף וָטֶ֖לֶם  וּבְעָלֽוֹת׃",
+      "kjvText": "Ziph, and Telem, and Bealoth,",
+      "highlightedWord": "and Bealoth,"
+    },
+    {
+      "reference": "1 Kings 4:16",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "חוּשָׁ֔י בְּאָשֵׁ֖ר  וּבְעָלֽוֹת׃   ס",
+      "kjvText": "of Hushai [was] in Asher and in Aloth:",
+      "highlightedWord": "and in Aloth:"
+    }
+  ]
+}

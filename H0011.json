@@ -1,0 +1,53 @@
+{
+  "number": "H0011",
+  "lemma": "אֲבַדּוֹן",
+  "translit": "abaddon",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Job 26:6",
+      "book": "Job",
+      "chapter": 26,
+      "verse": 6,
+      "hebrewText": "וְאֵ֥ין כְּ֝ס֗וּת  לָֽאֲבַדּֽוֹן׃",
+      "kjvText": "[is] naked before him, and destruction hath no covering.",
+      "highlightedWord": "before him, and destruction"
+    },
+    {
+      "reference": "Job 28:22",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 22,
+      "hebrewText": "אֲבַדּ֣וֹן   וָ֭מָוֶת אָ֣מְר֑וּ",
+      "kjvText": "Destruction and death say,",
+      "highlightedWord": "Destruction"
+    },
+    {
+      "reference": "Job 31:12",
+      "book": "Job",
+      "chapter": 31,
+      "verse": 12,
+      "hebrewText": "הִ֭יא עַד־  אֲבַדּ֣וֹן   תֹּאכֵ֑ל וּֽבְכָל־",
+      "kjvText": "[that] consumeth to destruction, and would root out",
+      "highlightedWord": "to destruction,"
+    },
+    {
+      "reference": "Psalm 88:11",
+      "book": "Psalm",
+      "chapter": 88,
+      "verse": 11,
+      "hebrewText": "חַסְדֶּ֑ךָ אֱ֝מֽוּנָתְךָ֗  בָּאֲבַדּֽוֹן׃",
+      "kjvText": "[or] thy faithfulness in destruction?",
+      "highlightedWord": "in destruction?"
+    },
+    {
+      "reference": "Proverbs 15:11",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 11,
+      "hebrewText": "שְׁא֣וֹל  וַ֭אֲבַדּוֹן   נֶ֣גֶד יְהוָ֑ה",
+      "kjvText": "Hell and destruction [are] before the LORD:",
+      "highlightedWord": "and destruction"
+    }
+  ]
+}

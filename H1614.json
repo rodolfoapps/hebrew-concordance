@@ -1,0 +1,71 @@
+{
+  "number": "H1614",
+  "lemma": "גָּפְרִית",
+  "translit": "gophrith",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Genesis 19:24",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 24,
+      "hebrewText": "וְעַל־ עֲמֹרָ֖ה  גָּפְרִ֣ית   וָאֵ֑שׁ מֵאֵ֥ת",
+      "kjvText": "and upon Gomorrah brimstone and fire",
+      "highlightedWord": "brimstone"
+    },
+    {
+      "reference": "Deuteronomy 29:23",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 23,
+      "hebrewText": "גָּפְרִ֣ית   וָמֶלַח֮ שְׂרֵפָ֣ה",
+      "kjvText": "[And that] the whole land thereof [is] brimstone, and salt,",
+      "highlightedWord": "thereof [is] brimstone,"
+    },
+    {
+      "reference": "Job 18:15",
+      "book": "Job",
+      "chapter": 18,
+      "verse": 15,
+      "hebrewText": "עַל־ נָוֵ֣הוּ  גָפְרִֽית׃",
+      "kjvText": "because [it is] none of his: brimstone shall be scattered",
+      "highlightedWord": "of his: brimstone"
+    },
+    {
+      "reference": "Psalm 11:6",
+      "book": "Psalm",
+      "chapter": 11,
+      "verse": 6,
+      "hebrewText": "פַּ֫חִ֥ים אֵ֣שׁ  וְ֭גָפְרִית   וְר֥וּחַ זִלְעָפ֗וֹת",
+      "kjvText": "fire and brimstone, and an horrible",
+      "highlightedWord": "and brimstone,"
+    },
+    {
+      "reference": "Isaiah 30:33",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 33,
+      "hebrewText": "יְהוָה֙ כְּנַ֣חַל  גָּפְרִ֔ית   בֹּעֲרָ֖ה בָּֽהּ׃",
+      "kjvText": "like a stream of brimstone, doth kindle",
+      "highlightedWord": "of brimstone,"
+    },
+    {
+      "reference": "Isaiah 34:9",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 9,
+      "hebrewText": "לְזֶ֔פֶת וַעֲפָרָ֖הּ  לְגָפְרִ֑ית   וְהָיְתָ֣ה אַרְצָ֔הּ",
+      "kjvText": "and the dust thereof into brimstone, and the land",
+      "highlightedWord": "thereof into brimstone,"
+    },
+    {
+      "reference": "Ezekiel 38:22",
+      "book": "Ezekiel",
+      "chapter": 38,
+      "verse": 22,
+      "hebrewText": "אֶלְגָּבִ֜ישׁ אֵ֣שׁ  וְגָפְרִ֗ית   אַמְטִ֤יר עָלָיו֙",
+      "kjvText": "fire, and brimstone.",
+      "highlightedWord": "and brimstone."
+    }
+  ]
+}

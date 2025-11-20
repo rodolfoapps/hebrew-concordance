@@ -1,0 +1,26 @@
+{
+  "number": "H1506",
+  "lemma": "גְּזָרִים",
+  "translit": "gezer",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 15:17",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 17,
+      "hebrewText": "עָבַ֔ר בֵּ֖ין  הַגְּזָרִ֥ים   הָאֵֽלֶּה׃",
+      "kjvText": "that passed between those pieces.",
+      "highlightedWord": "those pieces."
+    },
+    {
+      "reference": "Psalm 136:13",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 13,
+      "hebrewText": "יַם־ ס֭וּף  לִגְזָרִ֑ים   כִּ֖י לְעוֹלָ֣ם",
+      "kjvText": "sea into parts: for his mercy",
+      "highlightedWord": "into parts:"
+    }
+  ]
+}

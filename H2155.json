@@ -1,0 +1,35 @@
+{
+  "number": "H2155",
+  "lemma": "זִמָּה",
+  "translit": "Zimmah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 6:20",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "יַ֥חַת בְּנ֖וֹ  זִמָּ֥ה   בְנֽוֹ׃",
+      "kjvText": "Jahath his son, Zimmah his son,",
+      "highlightedWord": "Zimmah"
+    },
+    {
+      "reference": "1 Chronicles 6:42",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 42,
+      "hebrewText": "אֵיתָ֥ן בֶּן־  זִמָּ֖ה   בֶּן־ שִׁמְעִֽי׃",
+      "kjvText": "the son of Zimmah, the son",
+      "highlightedWord": "of Zimmah,"
+    },
+    {
+      "reference": "2 Chronicles 29:12",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 12,
+      "hebrewText": "יוֹאָח֙ בֶּן־  זִמָּ֔ה   וְעֵ֖דֶן בֶּן־",
+      "kjvText": "the son of Zimmah, and Eden",
+      "highlightedWord": "of Zimmah,"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H1098",
+  "lemma": "בְּלִיל",
+  "translit": "belil",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 6:5",
+      "book": "Job",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "שּׁ֝֗וֹר עַל־  בְּלִילֽוֹ׃",
+      "kjvText": "or loweth the ox over his fodder?",
+      "highlightedWord": "over his fodder?"
+    },
+    {
+      "reference": "Job 24:6",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "בַּ֭שָּׂדֶה  בְּלִיל֣וֹ   [יַקְצִירוּ כ]",
+      "kjvText": "They reap [every one] his corn in the field:",
+      "highlightedWord": "[every one] his corn"
+    },
+    {
+      "reference": "Isaiah 30:24",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 24,
+      "hebrewText": "עֹֽבְדֵי֙ הָֽאֲדָמָ֔ה  בְּלִ֥יל   חָמִ֖יץ יֹאכֵ֑לוּ",
+      "kjvText": "clean provender, which hath been winnowed",
+      "highlightedWord": "provender,"
+    }
+  ]
+}

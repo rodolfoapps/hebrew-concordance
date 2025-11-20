@@ -1,0 +1,35 @@
+{
+  "number": "H7061",
+  "lemma": "קָמַץ",
+  "translit": "qamats",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Leviticus 2:2",
+      "book": "Leviticus",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "אַהֲרֹן֮ הַכֹּהֲנִים֒  וְקָמַ֨ץ   מִשָּׁ֜ם מְלֹ֣א",
+      "kjvText": "the priests: and he shall take thereout",
+      "highlightedWord": "and he shall take"
+    },
+    {
+      "reference": "Leviticus 5:12",
+      "book": "Leviticus",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "אֶל־ הַכֹּהֵן֒  וְקָמַ֣ץ   הַכֹּהֵ֣ן ׀ מִ֠מֶּנָּה",
+      "kjvText": "and the priest shall take his handful",
+      "highlightedWord": "shall take"
+    },
+    {
+      "reference": "Numbers 5:26",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 26,
+      "hebrewText": "וְקָמַ֨ץ   הַכֹּהֵ֤ן מִן־",
+      "kjvText": "And the priest shall take an handful of the offering,",
+      "highlightedWord": "shall take an handful"
+    }
+  ]
+}

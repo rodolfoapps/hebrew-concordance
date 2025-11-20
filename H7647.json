@@ -1,0 +1,80 @@
+{
+  "number": "H7647",
+  "lemma": "שָׂבָע",
+  "translit": "saba",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Genesis 41:29",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 29,
+      "hebrewText": "שָׁנִ֖ים בָּא֑וֹת  שָׂבָ֥ע   גָּד֖וֹל בְּכָל־",
+      "kjvText": "of great plenty throughout all the land",
+      "highlightedWord": "plenty"
+    },
+    {
+      "reference": "Genesis 41:30",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 30,
+      "hebrewText": "וְנִשְׁכַּ֥ח כָּל־  הַשָּׂבָ֖ע   בְּאֶ֣רֶץ מִצְרָ֑יִם",
+      "kjvText": "of famine; and all the plenty shall be forgotten",
+      "highlightedWord": "and all the plenty"
+    },
+    {
+      "reference": "Genesis 41:31",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 31,
+      "hebrewText": "וְלֹֽא־ יִוָּדַ֤ע  הַשָּׂבָע֙   בָּאָ֔רֶץ מִפְּנֵ֛י",
+      "kjvText": "And the plenty shall not be known",
+      "highlightedWord": "And the plenty"
+    },
+    {
+      "reference": "Genesis 41:34",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 34,
+      "hebrewText": "בְּשֶׁ֖בַע שְׁנֵ֥י  הַשָּׂבָֽע׃",
+      "kjvText": "of Egypt in the seven plenteous years.",
+      "highlightedWord": "plenteous"
+    },
+    {
+      "reference": "Genesis 41:47",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 47,
+      "hebrewText": "בְּשֶׁ֖בַע שְׁנֵ֣י  הַשָּׂבָ֑ע   לִקְמָצִֽים׃",
+      "kjvText": "And in the seven plenteous years",
+      "highlightedWord": "plenteous"
+    },
+    {
+      "reference": "Genesis 41:53",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 53,
+      "hebrewText": "שֶׁ֖בַע שְׁנֵ֣י  הַשָּׂבָ֑ע   אֲשֶׁ֥ר הָיָ֖ה",
+      "kjvText": "years of plenteousness, that was in the land",
+      "highlightedWord": "of plenteousness,"
+    },
+    {
+      "reference": "Proverbs 3:10",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "וְיִמָּלְא֣וּ אֲסָמֶ֣יךָ  שָׂבָ֑ע   וְ֝תִיר֗וֹשׁ יְקָבֶ֥יךָ",
+      "kjvText": "be filled with plenty, and thy presses",
+      "highlightedWord": "with plenty,"
+    },
+    {
+      "reference": "Ecclesiastes 5:12",
+      "book": "Ecclesiastes",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "הַרְבֵּ֖ה יֹאכֵ֑ל  וְהַשָּׂבָע֙   לֶֽעָשִׁ֔יר אֵינֶ֛נּוּ",
+      "kjvText": "or much: but the abundance of the rich",
+      "highlightedWord": "but the abundance"
+    }
+  ]
+}

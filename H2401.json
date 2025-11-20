@@ -1,0 +1,80 @@
+{
+  "number": "H2401",
+  "lemma": "חֲטָאָה",
+  "translit": "chataah",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Genesis 20:9",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 9,
+      "hebrewText": "וְעַל־ מַמְלַכְתִּ֖י  חֲטָאָ֣ה   גְדֹלָ֑ה מַעֲשִׂים֙",
+      "kjvText": "a great sin? thou hast done",
+      "highlightedWord": "sin?"
+    },
+    {
+      "reference": "Exodus 32:21",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 21,
+      "hebrewText": "הֵבֵ֥אתָ עָלָ֖יו  חֲטָאָ֥ה   גְדֹלָֽה׃",
+      "kjvText": "so great a sin upon them?",
+      "highlightedWord": "a sin"
+    },
+    {
+      "reference": "Exodus 32:30",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 30,
+      "hebrewText": "אַתֶּ֥ם חֲטָאתֶ֖ם  חֲטָאָ֣ה   גְדֹלָ֑ה וְעַתָּה֙",
+      "kjvText": "a great sin: and now I will go up",
+      "highlightedWord": "sin:"
+    },
+    {
+      "reference": "Exodus 32:31",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 31,
+      "hebrewText": "הָעָ֤ם הַזֶּה֙  חֲטָאָ֣ה   גְדֹלָ֔ה וַיַּֽעֲשׂ֥וּ",
+      "kjvText": "a great sin, and have made",
+      "highlightedWord": "sin,"
+    },
+    {
+      "reference": "2 Kings 17:21",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 21,
+      "hebrewText": "יְהוָ֔ה וְהֶחֱטֵיאָ֖ם  חֲטָאָ֥ה   גְדוֹלָֽה׃",
+      "kjvText": "and made them sin a great sin.",
+      "highlightedWord": "sin."
+    },
+    {
+      "reference": "Psalm 32:1",
+      "book": "Psalm",
+      "chapter": 32,
+      "verse": 1,
+      "hebrewText": "פֶּ֗שַׁע כְּס֣וּי  חֲטָאָֽה׃",
+      "kjvText": "[is] forgiven, [whose] sin [is] covered.",
+      "highlightedWord": "[whose] sin"
+    },
+    {
+      "reference": "Psalm 40:6",
+      "book": "Psalm",
+      "chapter": 40,
+      "verse": 6,
+      "hebrewText": "לִּ֑י עוֹלָ֥ה  וַ֝חֲטָאָ֗ה   לֹ֣א שָׁאָֽלְתָּ׃",
+      "kjvText": "burnt offering and sin offering hast thou not required.",
+      "highlightedWord": "and sin offering"
+    },
+    {
+      "reference": "Psalm 109:7",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 7,
+      "hebrewText": "וּ֝תְפִלָּת֗וֹ תִּהְיֶ֥ה  לַֽחֲטָאָֽה׃",
+      "kjvText": "and let his prayer become sin.",
+      "highlightedWord": "become sin."
+    }
+  ]
+}

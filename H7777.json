@@ -1,0 +1,26 @@
+{
+  "number": "H7777",
+  "lemma": "שׁוּעָל",
+  "translit": "Shuw'al",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 13:17",
+      "book": "1 Samuel",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "אֶל־ אֶ֥רֶץ  שׁוּעָֽל׃",
+      "kjvText": "unto the land of Shual:",
+      "highlightedWord": "of Shual:"
+    },
+    {
+      "reference": "1 Chronicles 7:36",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 36,
+      "hebrewText": "ס֧וּחַ וְחַרְנֶ֛פֶר  וְשׁוּעָ֖ל   וּבֵרִ֥י וְיִמְרָֽה׃",
+      "kjvText": "and Harnepher, and Shual, and Beri,",
+      "highlightedWord": "and Shual,"
+    }
+  ]
+}

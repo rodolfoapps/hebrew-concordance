@@ -1,0 +1,35 @@
+{
+  "number": "H7702",
+  "lemma": "שָׂדַד",
+  "translit": "sadad",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 39:10",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 10,
+      "hebrewText": "עֲבֹת֑וֹ אִם־  יְשַׂדֵּ֖ד   עֲמָקִ֣ים אַחֲרֶֽיךָ׃",
+      "kjvText": "in the furrow? or will he harrow the valleys",
+      "highlightedWord": "or will he harrow"
+    },
+    {
+      "reference": "Isaiah 28:24",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 24,
+      "hebrewText": "לִזְרֹ֑עַ יְפַתַּ֥ח  וִֽישַׂדֵּ֖ד   אַדְמָתֽוֹ׃",
+      "kjvText": "doth he open and break the clods of his ground?",
+      "highlightedWord": "and break the clods"
+    },
+    {
+      "reference": "Hosea 10:11",
+      "book": "Hosea",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "יַחֲר֣וֹשׁ יְהוּדָ֔ה  יְשַׂדֶּד־   ל֖וֹ יַעֲקֹֽב׃",
+      "kjvText": "[and] Jacob shall break his clods.",
+      "highlightedWord": "shall break his clods."
+    }
+  ]
+}

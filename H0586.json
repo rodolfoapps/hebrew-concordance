@@ -1,0 +1,44 @@
+{
+  "number": "H0586",
+  "lemma": "אֲנַ֫חְנָא",
+  "translit": "anachna",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:16",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "מְהוֹדְעִ֤ין  אֲנַ֙חְנָה֙   לְמַלְכָּ֔א דִּ֠י",
+      "kjvText": "We certify the king",
+      "highlightedWord": "We"
+    },
+    {
+      "reference": "Ezra 5:11",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "הֲתִיב֣וּנָא לְמֵמַ֑ר  אֲנַ֣חְנָא   הִמּ֡וֹ עַבְדוֹהִי֩",
+      "kjvText": "us answer, saying, We are the servants",
+      "highlightedWord": "We"
+    },
+    {
+      "reference": "Daniel 3:16",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "לָֽא־ חַשְׁחִ֨ין  אֲנַ֧חְנָה   עַל־ דְּנָ֛ה",
+      "kjvText": "O Nebuchadnezzar, we [are] not",
+      "highlightedWord": "we"
+    },
+    {
+      "reference": "Daniel 3:17",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "אֱלָהַ֙נָא֙ דִּֽי־  אֲנַ֣חְנָא   פָֽלְחִ֔ין יָכִ֖ל",
+      "kjvText": "it be [so], our God whom we serve",
+      "highlightedWord": "whom we"
+    }
+  ]
+}

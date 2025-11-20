@@ -1,0 +1,26 @@
+{
+  "number": "H3183",
+  "lemma": "יַחְצְאֵל",
+  "translit": "Yachtseel",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:24",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 24,
+      "hebrewText": "וּבְנֵ֖י נַפְתָּלִ֑י  יַחְצְאֵ֥ל   וְגוּנִ֖י וְיֵ֥צֶר",
+      "kjvText": "of Naphtali; Jahzeel, and Guni,",
+      "highlightedWord": "Jahzeel,"
+    },
+    {
+      "reference": "Numbers 26:48",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 48,
+      "hebrewText": "נַפְתָּלִי֙ לְמִשְׁפְּחֹתָ֔ם  לְיַ֨חְצְאֵ֔ל   מִשְׁפַּ֖חַת הַיַּחְצְאֵלִ֑י",
+      "kjvText": "after their families: of Jahzeel, the family",
+      "highlightedWord": "of Jahzeel,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H3269",
+  "lemma": "יַעֲזִיָּ֫הוּ",
+  "translit": "Yaaziyyahu",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 24:26",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 26,
+      "hebrewText": "וּמוּשִׁ֔י בְּנֵ֖י  יַעֲזִיָּ֥הֽוּ   בְנֽוֹ׃",
+      "kjvText": "and Mushi: the sons of Jaaziah; Beno.",
+      "highlightedWord": "of Jaaziah;"
+    },
+    {
+      "reference": "1 Chronicles 24:27",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 27,
+      "hebrewText": "בְּנֵ֖י מְרָרִ֑י  לְיַֽעֲזִיָּ֣הֽוּ   בְנ֔וֹ וְשֹׁ֥הַם",
+      "kjvText": "of Merari by Jaaziah; Beno,",
+      "highlightedWord": "by Jaaziah;"
+    }
+  ]
+}

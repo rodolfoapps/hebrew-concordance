@@ -1,0 +1,26 @@
+{
+  "number": "H2525",
+  "lemma": "חָם",
+  "translit": "cham",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 9:12",
+      "book": "Joshua",
+      "chapter": 9,
+      "verse": 12,
+      "hebrewText": "זֶ֣ה ׀ לַחְמֵ֗נוּ  חָ֞ם   הִצְטַיַּ֤דְנוּ אֹתוֹ֙",
+      "kjvText": "This our bread we took hot [for] our provision",
+      "highlightedWord": "we took hot"
+    },
+    {
+      "reference": "Job 37:17",
+      "book": "Job",
+      "chapter": 37,
+      "verse": 17,
+      "hebrewText": "אֲשֶׁר־ בְּגָדֶ֥יךָ  חַמִּ֑ים   בְּהַשְׁקִ֥ט אֶ֝֗רֶץ",
+      "kjvText": "How thy garments [are] warm, when he quieteth",
+      "highlightedWord": "[are] warm,"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "number": "H2779",
+  "lemma": "חֹ֫רֶף",
+  "translit": "choreph",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Genesis 8:22",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 22,
+      "hebrewText": "וָחֹ֜ם וְקַ֧יִץ  וָחֹ֛רֶף   וְי֥וֹם וָלַ֖יְלָה",
+      "kjvText": "and summer and winter, and day",
+      "highlightedWord": "and winter,"
+    },
+    {
+      "reference": "Job 29:4",
+      "book": "Job",
+      "chapter": 29,
+      "verse": 4,
+      "hebrewText": "הָ֭יִיתִי בִּימֵ֣י  חָרְפִּ֑י   בְּס֥וֹד אֱ֝ל֗וֹהַּ",
+      "kjvText": "As I was in the days of my youth, when the secret",
+      "highlightedWord": "of my youth,"
+    },
+    {
+      "reference": "Psalm 74:17",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 17,
+      "hebrewText": "אָ֑רֶץ קַ֥יִץ  וָ֝חֹ֗רֶף   אַתָּ֥ה יְצַרְתָּם׃",
+      "kjvText": "thou hast made summer and winter.",
+      "highlightedWord": "and winter."
+    },
+    {
+      "reference": "Proverbs 20:4",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 4,
+      "hebrewText": "מֵ֭חֹרֶף   עָצֵ֣ל לֹא־",
+      "kjvText": "will not plow by reason of the cold; [therefore] shall he beg",
+      "highlightedWord": "by reason of the cold;"
+    },
+    {
+      "reference": "Jeremiah 36:22",
+      "book": "Jeremiah",
+      "chapter": 36,
+      "verse": 22,
+      "hebrewText": "יוֹשֵׁב֙ בֵּ֣ית  הַחֹ֔רֶף   בַּחֹ֖דֶשׁ הַתְּשִׁיעִ֑י",
+      "kjvText": "And I will smite the winter house",
+      "highlightedWord": "the winter"
+    },
+    {
+      "reference": "Amos 3:15",
+      "book": "Amos",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "וְהִכֵּיתִ֥י בֵית־  הַחֹ֖רֶף   עַל־ בֵּ֣ית",
+      "kjvText": "And I will smite the winter house",
+      "highlightedWord": "the winter"
+    },
+    {
+      "reference": "Zechariah 14:8",
+      "book": "Zechariah",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "הָאַחֲר֑וֹן בַּקַּ֥יִץ  וּבָחֹ֖רֶף   יִֽהְיֶֽה׃",
+      "kjvText": "in summer and in winter shall it be.",
+      "highlightedWord": "and in winter"
+    }
+  ]
+}

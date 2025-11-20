@@ -1,0 +1,35 @@
+{
+  "number": "H0523",
+  "lemma": "אֻמִּים",
+  "translit": "ummah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 25:16",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 16,
+      "hebrewText": "עָשָׂ֥ר נְשִׂיאִ֖ם  לְאֻמֹּתָֽם׃",
+      "kjvText": "princes according to their nations.",
+      "highlightedWord": "according to their nations."
+    },
+    {
+      "reference": "Numbers 25:15",
+      "book": "Numbers",
+      "chapter": 25,
+      "verse": 15,
+      "hebrewText": "צ֑וּר רֹ֣אשׁ  אֻמּ֥וֹת   בֵּֽית־ אָ֛ב",
+      "kjvText": "he [was] head over a people, [and] of a chief",
+      "highlightedWord": "over a people,"
+    },
+    {
+      "reference": "Psalm 117:1",
+      "book": "Psalm",
+      "chapter": 117,
+      "verse": 1,
+      "hebrewText": "שַׁ֝בְּח֗וּהוּ כָּל־  הָאֻמִּֽים׃",
+      "kjvText": "praise him, all ye people.",
+      "highlightedWord": "him, all ye people."
+    }
+  ]
+}

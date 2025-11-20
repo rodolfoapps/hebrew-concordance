@@ -1,0 +1,44 @@
+{
+  "number": "H8495",
+  "lemma": "תָּ֫יִשׁ",
+  "translit": "tayish",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 30:35",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 35,
+      "hebrewText": "הַה֨וּא אֶת־  הַתְּיָשִׁ֜ים   הָֽעֲקֻדִּ֣ים וְהַטְּלֻאִ֗ים",
+      "kjvText": "that day the he goats that were ringstraked",
+      "highlightedWord": "the he goats"
+    },
+    {
+      "reference": "Genesis 32:14",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 14,
+      "hebrewText": "עִזִּ֣ים מָאתַ֔יִם  וּתְיָשִׁ֖ים   עֶשְׂרִ֑ים רְחֵלִ֥ים",
+      "kjvText": "and twenty he goats, two hundred",
+      "highlightedWord": "he goats,"
+    },
+    {
+      "reference": "2 Chronicles 17:11",
+      "book": "2 Chronicles",
+      "chapter": 17,
+      "verse": 11,
+      "hebrewText": "וּשְׁבַ֣ע מֵא֔וֹת  וּתְיָשִׁ֕ים   שִׁבְעַ֥ת אֲלָפִ֖ים",
+      "kjvText": "and seven hundred he goats.",
+      "highlightedWord": "he goats."
+    },
+    {
+      "reference": "Proverbs 30:31",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 31,
+      "hebrewText": "מָתְנַ֣יִם אוֹ־  תָ֑יִשׁ   וּ֝מֶ֗לֶךְ אַלְק֥וּם",
+      "kjvText": "A greyhound; an he goat also;",
+      "highlightedWord": "an he goat"
+    }
+  ]
+}

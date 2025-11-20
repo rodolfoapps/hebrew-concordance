@@ -1,0 +1,53 @@
+{
+  "number": "H4867",
+  "lemma": "מִשְׁבָּר",
+  "translit": "mishbar",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 22:5",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "כִּ֥י אֲפָפֻ֖נִי  מִשְׁבְּרֵי־   מָ֑וֶת נַחֲלֵ֥י",
+      "kjvText": "When the waves of death compassed",
+      "highlightedWord": "When the waves"
+    },
+    {
+      "reference": "Psalm 42:7",
+      "book": "Psalm",
+      "chapter": 42,
+      "verse": 7,
+      "hebrewText": "צִנּוֹרֶ֑יךָ כָּֽל־  מִשְׁבָּרֶ֥יךָ   וְ֝גַלֶּ֗יךָ עָלַ֥י",
+      "kjvText": "of thy waterspouts: all thy waves and thy billows",
+      "highlightedWord": "all thy waves"
+    },
+    {
+      "reference": "Psalm 88:7",
+      "book": "Psalm",
+      "chapter": 88,
+      "verse": 7,
+      "hebrewText": "חֲמָתֶ֑ךָ וְכָל־  מִ֝שְׁבָּרֶ֗יךָ   עִנִּ֥יתָ סֶּֽלָה׃",
+      "kjvText": "upon me, and thou hast afflicted [me] with all thy waves. Selah.",
+      "highlightedWord": "[me] with all thy waves."
+    },
+    {
+      "reference": "Psalm 93:4",
+      "book": "Psalm",
+      "chapter": 93,
+      "verse": 4,
+      "hebrewText": "רַבִּ֗ים אַדִּירִ֣ים  מִשְׁבְּרֵי־   יָ֑ם אַדִּ֖יר",
+      "kjvText": "[yea, than] the mighty waves of the sea.",
+      "highlightedWord": "waves"
+    },
+    {
+      "reference": "Jonah 2:3",
+      "book": "Jonah",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "יְסֹבְבֵ֑נִי כָּל־  מִשְׁבָּרֶ֥יךָ   וְגַלֶּ֖יךָ עָלַ֥י",
+      "kjvText": "compassed me about: all thy billows and thy waves",
+      "highlightedWord": "me about: all thy billows"
+    }
+  ]
+}

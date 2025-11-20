@@ -1,0 +1,35 @@
+{
+  "number": "H1191",
+  "lemma": "בַּעֲלָת",
+  "translit": "Baalath",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Joshua 19:44",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 44,
+      "hebrewText": "וְאֶלְתְּקֵ֥ה וְגִבְּת֖וֹן  וּבַעֲלָֽת׃",
+      "kjvText": "and Gibbethon, and Baalath,",
+      "highlightedWord": "and Baalath,"
+    },
+    {
+      "reference": "1 Kings 9:18",
+      "book": "1 Kings",
+      "chapter": 9,
+      "verse": 18,
+      "hebrewText": "וְאֶֽת־  בַּעֲלָ֛ת   וְאֶת־ [תָּמָר",
+      "kjvText": "And Baalath, and Tadmor",
+      "highlightedWord": "And Baalath,"
+    },
+    {
+      "reference": "2 Chronicles 8:6",
+      "book": "2 Chronicles",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "וְאֶֽת־  בַּעֲלָ֗ת   וְאֵ֨ת כָּל־",
+      "kjvText": "And Baalath, and all the store cities",
+      "highlightedWord": "And Baalath,"
+    }
+  ]
+}

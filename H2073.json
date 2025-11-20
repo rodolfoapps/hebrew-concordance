@@ -1,0 +1,53 @@
+{
+  "number": "H2073",
+  "lemma": "זְבֻל",
+  "translit": "zebul or zebul",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "1 Kings 8:13",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "בָנִ֛יתִי בֵּ֥ית  זְבֻ֖ל   לָ֑ךְ מָכ֥וֹן",
+      "kjvText": "thee an house to dwell in, a settled place",
+      "highlightedWord": "to dwell in,"
+    },
+    {
+      "reference": "2 Chronicles 6:2",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "בָּנִ֥יתִי בֵית־  זְבֻ֖ל   לָ֑ךְ וּמָכ֥וֹן",
+      "kjvText": "an house of habitation for thee, and a place",
+      "highlightedWord": "of habitation"
+    },
+    {
+      "reference": "Psalm 49:14",
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 14,
+      "hebrewText": "לְבַלּ֥וֹת שְׁא֗וֹל  מִזְּבֻ֥ל   לֽוֹ׃",
+      "kjvText": "in the grave from their dwelling.",
+      "highlightedWord": "from their dwelling."
+    },
+    {
+      "reference": "Isaiah 63:15",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 15,
+      "hebrewText": "מִשָּׁמַ֙יִם֙ וּרְאֵ֔ה  מִזְּבֻ֥ל   קָדְשְׁךָ֖ וְתִפְאַרְתֶּ֑ךָ",
+      "kjvText": "and behold from the habitation of thy holiness",
+      "highlightedWord": "from the habitation"
+    },
+    {
+      "reference": "Habakkuk 3:11",
+      "book": "Habakkuk",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "יָרֵ֖חַ עָ֣מַד  זְבֻ֑לָה   לְא֤וֹר חִצֶּ֙יךָ֙",
+      "kjvText": "stood still in their habitation: at the light",
+      "highlightedWord": "in their habitation:"
+    }
+  ]
+}

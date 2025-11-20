@@ -1,0 +1,44 @@
+{
+  "number": "H6302",
+  "lemma": "פְּדוּיֵי",
+  "translit": "paduwy",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Numbers 3:46",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 46,
+      "hebrewText": "וְאֵת֙  פְּדוּיֵ֣י   הַשְּׁלֹשָׁ֔ה וְהַשִּׁבְעִ֖ים",
+      "kjvText": "And for those that are to be redeemed of the two hundred",
+      "highlightedWord": "And for those that are to be redeemed"
+    },
+    {
+      "reference": "Numbers 3:48",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 48,
+      "hebrewText": "לְאַהֲרֹ֖ן וּלְבָנָ֑יו  פְּדוּיֵ֕י   הָעֹדְפִ֖ים בָּהֶֽם׃",
+      "kjvText": "wherewith the odd number of them is to be redeemed, unto Aaron",
+      "highlightedWord": "of them is to be redeemed,"
+    },
+    {
+      "reference": "Numbers 3:49",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 49,
+      "hebrewText": "הָעֹ֣דְפִ֔ים עַ֖ל  פְּדוּיֵ֥י   הַלְוִיִּֽם׃",
+      "kjvText": "of them that were over and above them that were redeemed by the Levites:",
+      "highlightedWord": "and above them that were redeemed"
+    },
+    {
+      "reference": "Numbers 3:51",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 51,
+      "hebrewText": "אֶת־ כֶּ֧סֶף  הַפְּדֻיִ֛ם   לְאַהֲרֹ֥ן וּלְבָנָ֖יו",
+      "kjvText": "the money of them that were redeemed unto Aaron",
+      "highlightedWord": "of them that were redeemed"
+    }
+  ]
+}

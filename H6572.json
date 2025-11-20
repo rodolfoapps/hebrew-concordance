@@ -1,0 +1,44 @@
+{
+  "number": "H6572",
+  "lemma": "פַּרְשֶׁ֫גֶן",
+  "translit": "parshegen or pathshegen",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 7:11",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "וְזֶ֣ה ׀  פַּרְשֶׁ֣גֶן   הַֽנִּשְׁתְּוָ֗ן אֲשֶׁ֤ר",
+      "kjvText": "Now this [is] the copy of the letter",
+      "highlightedWord": "Now this [is] the copy"
+    },
+    {
+      "reference": "Esther 3:14",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "פַּתְשֶׁ֣גֶן   הַכְּתָ֗ב לְהִנָּ֤תֵֽן",
+      "kjvText": "The copy of the writing",
+      "highlightedWord": "The copy"
+    },
+    {
+      "reference": "Esther 4:8",
+      "book": "Esther",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "וְאֶת־  פַּתְשֶׁ֣גֶן   כְּתָֽב־ הַ֠דָּת",
+      "kjvText": "Also he gave him the copy of the writing",
+      "highlightedWord": "him the copy"
+    },
+    {
+      "reference": "Esther 8:13",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "פַּתְשֶׁ֣גֶן   הַכְּתָ֗ב לְהִנָּ֤תֵֽן",
+      "kjvText": "The copy of the writing",
+      "highlightedWord": "The copy"
+    }
+  ]
+}

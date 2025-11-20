@@ -1,0 +1,26 @@
+{
+  "number": "H5499",
+  "lemma": "סְחָבוֹת",
+  "translit": "sechabah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 38:11",
+      "book": "Jeremiah",
+      "chapter": 38,
+      "verse": 11,
+      "hebrewText": "[הַסְּחָבֹות כ]  (סְחָבֹ֔ות   ק) וּבְלוֹיֵ֖",
+      "kjvText": "thence old cast clouts and old",
+      "highlightedWord": "cast clouts"
+    },
+    {
+      "reference": "Jeremiah 38:12",
+      "book": "Jeremiah",
+      "chapter": 38,
+      "verse": 12,
+      "hebrewText": "נָ֠א בְּלוֹאֵ֨י  הַסְּחָב֤וֹת   וְהַמְּלָחִים֙ תַּ֚חַת",
+      "kjvText": "now [these] old cast clouts and rotten rags",
+      "highlightedWord": "cast clouts"
+    }
+  ]
+}

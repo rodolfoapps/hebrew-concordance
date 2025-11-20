@@ -1,0 +1,26 @@
+{
+  "number": "H3393",
+  "lemma": "יְרַח",
+  "translit": "yerach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:15",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "י֥וֹם תְּלָתָ֖ה  לִירַ֣ח   אֲדָ֑ר דִּי־",
+      "kjvText": "day of the month Adar,",
+      "highlightedWord": "of the month"
+    },
+    {
+      "reference": "Daniel 4:29",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 29,
+      "hebrewText": "לִקְצָ֥ת  יַרְחִ֖ין   תְּרֵֽי־ עֲשַׂ֑ר",
+      "kjvText": "of twelve months he walked",
+      "highlightedWord": "months"
+    }
+  ]
+}

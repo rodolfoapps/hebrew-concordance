@@ -1,0 +1,26 @@
+{
+  "number": "H4895",
+  "lemma": "מַשְׂטֵמָה",
+  "translit": "mastemah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Hosea 9:7",
+      "book": "Hosea",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "עֲוֹנְךָ֔ וְרַבָּ֖ה  מַשְׂטֵמָֽה׃",
+      "kjvText": "and the great hatred.",
+      "highlightedWord": "hatred."
+    },
+    {
+      "reference": "Hosea 9:8",
+      "book": "Hosea",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "כָּל־ דְּרָכָ֔יו  מַשְׂטֵמָ֖ה   בְּבֵ֥ית אֱלֹהָֽיו׃",
+      "kjvText": "in all his ways, [and] hatred in the house",
+      "highlightedWord": "[and] hatred"
+    }
+  ]
+}

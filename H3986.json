@@ -1,0 +1,44 @@
+{
+  "number": "H3986",
+  "lemma": "מָאֵן",
+  "translit": "maen",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 8:2",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "וְאִם־  מָאֵ֥ן   אַתָּ֖ה לְשַׁלֵּ֑חַ",
+      "kjvText": "And if thou refuse to let [them] go,",
+      "highlightedWord": "And if thou refuse"
+    },
+    {
+      "reference": "Exodus 9:2",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "כִּ֛י אִם־  מָאֵ֥ן   אַתָּ֖ה לְשַׁלֵּ֑חַ",
+      "kjvText": "For if thou refuse to let [them] go,",
+      "highlightedWord": "For if thou refuse"
+    },
+    {
+      "reference": "Exodus 10:4",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 4,
+      "hebrewText": "כִּ֛י אִם־  מָאֵ֥ן   אַתָּ֖ה לְשַׁלֵּ֣חַ",
+      "kjvText": "Else, if thou refuse to let my people",
+      "highlightedWord": "if thou refuse"
+    },
+    {
+      "reference": "Jeremiah 38:21",
+      "book": "Jeremiah",
+      "chapter": 38,
+      "verse": 21,
+      "hebrewText": "וְאִם־  מָאֵ֥ן   אַתָּ֖ה לָצֵ֑את",
+      "kjvText": "But if thou refuse to go forth,",
+      "highlightedWord": "But if thou refuse"
+    }
+  ]
+}

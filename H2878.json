@@ -1,0 +1,35 @@
+{
+  "number": "H2878",
+  "lemma": "טִבְחָה",
+  "translit": "tibchah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 25:11",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 11,
+      "hebrewText": "מֵימַ֔י וְאֵת֙  טִבְחָתִ֔י   אֲשֶׁ֥ר טָבַ֖חְתִּי",
+      "kjvText": "and my water, and my flesh that I have killed",
+      "highlightedWord": "and my flesh"
+    },
+    {
+      "reference": "Psalm 44:22",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 22,
+      "hebrewText": "נֶ֝חְשַׁ֗בְנוּ כְּצֹ֣אן  טִבְחָֽה׃",
+      "kjvText": "as sheep for the slaughter.",
+      "highlightedWord": "for the slaughter."
+    },
+    {
+      "reference": "Jeremiah 12:3",
+      "book": "Jeremiah",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "הַתִּקֵם֙ כְּצֹ֣אן  לְטִבְחָ֔ה   וְהַקְדִּשֵׁ֖ם לְי֥וֹם",
+      "kjvText": "like sheep for the slaughter, and prepare",
+      "highlightedWord": "for the slaughter,"
+    }
+  ]
+}

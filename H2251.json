@@ -1,0 +1,53 @@
+{
+  "number": "H2251",
+  "lemma": "חָבַט",
+  "translit": "chabat",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 24:20",
+      "book": "Deuteronomy",
+      "chapter": 24,
+      "verse": 20,
+      "hebrewText": "כִּ֤י  תַחְבֹּט֙   זֵֽיתְךָ֔ לֹ֥א",
+      "kjvText": "When thou beatest thine olive tree,",
+      "highlightedWord": "When thou beatest"
+    },
+    {
+      "reference": "Judges 6:11",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "וְגִדְע֣וֹן בְּנ֗וֹ  חֹבֵ֤ט   חִטִּים֙ בַּגַּ֔ת",
+      "kjvText": "Gideon threshed wheat",
+      "highlightedWord": "threshed"
+    },
+    {
+      "reference": "Ruth 2:17",
+      "book": "Ruth",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "עַד־ הָעָ֑רֶב  וַתַּחְבֹּט֙   אֵ֣ת אֲשֶׁר־",
+      "kjvText": "until even, and beat out that she had gleaned:",
+      "highlightedWord": "and beat out"
+    },
+    {
+      "reference": "Isaiah 27:12",
+      "book": "Isaiah",
+      "chapter": 27,
+      "verse": 12,
+      "hebrewText": "בַּיּ֣וֹם הַה֔וּא  יַחְבֹּ֧ט   יְהוָ֛ה מִשִּׁבֹּ֥לֶת",
+      "kjvText": "[that] the LORD shall beat off from the channel",
+      "highlightedWord": "shall beat off"
+    },
+    {
+      "reference": "Isaiah 28:27",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 27,
+      "hebrewText": "כִּ֧י בַמַּטֶּ֛ה  יֵחָ֥בֶט   קֶ֖צַח וְכַמֹּ֥ן",
+      "kjvText": "but the fitches are beaten out with a staff,",
+      "highlightedWord": "are beaten out"
+    }
+  ]
+}

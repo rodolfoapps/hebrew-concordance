@@ -1,0 +1,26 @@
+{
+  "number": "H4442",
+  "lemma": "מַלְכִּי־צֶ֫דֶק",
+  "translit": "Malki-tsedeq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 14:18",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 18,
+      "hebrewText": "וּמַלְכִּי־  צֶ֙דֶק֙   מֶ֣לֶךְ שָׁלֵ֔ם",
+      "kjvText": "And Melchizedek king of Salem",
+      "highlightedWord": "And Melchizedek"
+    },
+    {
+      "reference": "Psalm 110:4",
+      "book": "Psalm",
+      "chapter": 110,
+      "verse": 4,
+      "hebrewText": "דִּ֝בְרָתִ֗י מַלְכִּי־  צֶֽדֶק׃",
+      "kjvText": "after the order of Melchizedek.",
+      "highlightedWord": "of Melchizedek."
+    }
+  ]
+}

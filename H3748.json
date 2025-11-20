@@ -1,0 +1,44 @@
+{
+  "number": "H3748",
+  "lemma": "כְּרִיתוּת",
+  "translit": "kerithuth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 24:1",
+      "book": "Deuteronomy",
+      "chapter": 24,
+      "verse": 1,
+      "hebrewText": "לָ֜הּ סֵ֤פֶר  כְּרִיתֻת֙   וְנָתַ֣ן בְּיָדָ֔הּ",
+      "kjvText": "her a bill of divorcement, and give",
+      "highlightedWord": "of divorcement,"
+    },
+    {
+      "reference": "Deuteronomy 24:3",
+      "book": "Deuteronomy",
+      "chapter": 24,
+      "verse": 3,
+      "hebrewText": "לָ֜הּ סֵ֤פֶר  כְּרִיתֻת֙   וְנָתַ֣ן בְּיָדָ֔הּ",
+      "kjvText": "her a bill of divorcement, and giveth",
+      "highlightedWord": "of divorcement,"
+    },
+    {
+      "reference": "Isaiah 50:1",
+      "book": "Isaiah",
+      "chapter": 50,
+      "verse": 1,
+      "hebrewText": "זֶ֠ה סֵ֣פֶר  כְּרִית֤וּת   אִמְּכֶם֙ אֲשֶׁ֣ר",
+      "kjvText": "of your mother's divorcement, whom I have put away?",
+      "highlightedWord": "divorcement,"
+    },
+    {
+      "reference": "Jeremiah 3:8",
+      "book": "Jeremiah",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "אֶת־ סֵ֥פֶר  כְּרִיתֻתֶ֖יהָ   אֵלֶ֑יהָ וְלֹ֨א",
+      "kjvText": "her a bill of divorce; yet her treacherous",
+      "highlightedWord": "of divorce;"
+    }
+  ]
+}

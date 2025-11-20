@@ -1,0 +1,26 @@
+{
+  "number": "H7060",
+  "lemma": "קָמַל",
+  "translit": "qamel",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 19:6",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "קָנֶ֥ה וָס֖וּף  קָמֵֽלוּ׃",
+      "kjvText": "the reeds and flags shall wither.",
+      "highlightedWord": "shall wither."
+    },
+    {
+      "reference": "Isaiah 33:9",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 9,
+      "hebrewText": "הֶחְפִּ֥יר לְבָנ֖וֹן  קָמַ֑ל   הָיָ֤ה הַשָּׁרוֹן֙",
+      "kjvText": "is ashamed [and] hewn down: Sharon",
+      "highlightedWord": "[and] hewn down:"
+    }
+  ]
+}

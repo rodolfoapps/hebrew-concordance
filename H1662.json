@@ -1,0 +1,26 @@
+{
+  "number": "H1662",
+  "lemma": "גַּת־הַחֵ֫פֶר",
+  "translit": "Gath-hachepher",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 19:13",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 13,
+      "hebrewText": "מִזְרָ֔חָה גִּתָּ֥ה  חֵ֖פֶר   עִתָּ֣ה קָצִ֑ין",
+      "kjvText": "on the east to Gittahhepher, to Ittahkazin,",
+      "highlightedWord": "to Gittahhepher,"
+    },
+    {
+      "reference": "2 Kings 14:25",
+      "book": "2 Kings",
+      "chapter": 14,
+      "verse": 25,
+      "hebrewText": "אֲשֶׁ֖ר מִגַּ֥ת  הַחֵֽפֶר׃",
+      "kjvText": "the prophet, which [was] of Gathhepher.",
+      "highlightedWord": "which [was] of Gathhepher."
+    }
+  ]
+}

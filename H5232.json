@@ -1,0 +1,26 @@
+{
+  "number": "H5232",
+  "lemma": "נִכְסִין",
+  "translit": "nekas",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:8",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "אֱלָהָ֣א דֵ֑ךְ  וּמִנִּכְסֵ֣י   מַלְכָּ֗א דִּ֚י",
+      "kjvText": "that of the king's goods, [even] of",
+      "highlightedWord": "goods,"
+    },
+    {
+      "reference": "Ezra 7:26",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 26,
+      "hebrewText": "הֵן־ לַעֲנָ֥שׁ  נִכְסִ֖ין   וְלֶאֱסוּרִֽין׃ פ",
+      "kjvText": "to confiscation of goods, or to imprisonment.",
+      "highlightedWord": "of goods,"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H5443",
+  "lemma": "שַׂבְּכָא",
+  "translit": "sabbeka or sabbeka",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:5",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "(קַתְרֹ֨וס ק)  סַבְּכָ֤א   פְּסַנְתֵּרִין֙ סוּמְפֹּ֣נְיָ֔ה",
+      "kjvText": "harp, sackbut, psaltery,",
+      "highlightedWord": "sackbut,"
+    },
+    {
+      "reference": "Daniel 3:7",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "(קַתְרֹ֤וס ק)  שַׂבְּכָא֙   פְּסַנְטֵרִ֔ין וְכֹ֖ל",
+      "kjvText": "harp, sackbut, psaltery,",
+      "highlightedWord": "sackbut,"
+    },
+    {
+      "reference": "Daniel 3:10",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "(קַתְרֹ֨וס ק)  שַׂבְּכָ֤א   פְסַנְתֵּרִין֙ [וְסִיפֹּנְיָה",
+      "kjvText": "harp, sackbut, psaltery,",
+      "highlightedWord": "sackbut,"
+    },
+    {
+      "reference": "Daniel 3:15",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "(קַתְרֹ֣וס ק)  שַׂבְּכָ֡א   פְּסַנְתֵּרִין֩ וְסוּמְפֹּ֨נְיָ֜ה",
+      "kjvText": "harp, sackbut, psaltery,",
+      "highlightedWord": "sackbut,"
+    }
+  ]
+}

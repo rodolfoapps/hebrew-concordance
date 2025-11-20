@@ -1,0 +1,26 @@
+{
+  "number": "H3998",
+  "lemma": "מְבוּכָה",
+  "translit": "mebukah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 22:5",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "מְהוּמָ֨ה וּמְבוּסָ֜ה  וּמְבוּכָ֗ה   לַֽאדֹנָ֧י יְהוִ֛ה",
+      "kjvText": "and of treading down, and of perplexity by the Lord",
+      "highlightedWord": "and of perplexity"
+    },
+    {
+      "reference": "Micah 7:4",
+      "book": "Micah",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "עַתָּ֥ה תִהְיֶ֖ה  מְבוּכָתָֽם׃",
+      "kjvText": "cometh; now shall be their perplexity.",
+      "highlightedWord": "now shall be their perplexity."
+    }
+  ]
+}

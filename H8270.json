@@ -1,0 +1,26 @@
+{
+  "number": "H8270",
+  "lemma": "שֹׁר",
+  "translit": "shor",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 3:8",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "רִ֭פְאוּת תְּהִ֣י  לְשָׁרֶּ֑ךָ   וְ֝שִׁקּ֗וּי לְעַצְמוֹתֶֽיךָ׃",
+      "kjvText": "It shall be health to thy navel, and marrow",
+      "highlightedWord": "to thy navel,"
+    },
+    {
+      "reference": "Ezekiel 16:4",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "לֹֽא־ כָרַּ֣ת  שָׁרֵּ֔ךְ   וּבְמַ֥יִם לֹֽא־",
+      "kjvText": "thou wast born thy navel was not cut,",
+      "highlightedWord": "thy navel"
+    }
+  ]
+}

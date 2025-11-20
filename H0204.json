@@ -1,0 +1,35 @@
+{
+  "number": "H0204",
+  "lemma": "אֹן",
+  "translit": "On",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 41:45",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 45,
+      "hebrewText": "פֶ֛רַע כֹּהֵ֥ן  אֹ֖ן   לְאִשָּׁ֑ה וַיֵּצֵ֥א",
+      "kjvText": "priest of On. And Joseph",
+      "highlightedWord": "of On."
+    },
+    {
+      "reference": "Genesis 41:50",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 50,
+      "hebrewText": "פֶ֖רַע כֹּהֵ֥ן  אֽוֹן׃",
+      "kjvText": "priest of On bare",
+      "highlightedWord": "of On"
+    },
+    {
+      "reference": "Genesis 46:20",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 20,
+      "hebrewText": "פֶ֖רַע כֹּהֵ֣ן  אֹ֑ן   אֶת־ מְנַשֶּׁ֖ה",
+      "kjvText": "priest of On bare",
+      "highlightedWord": "of On"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H3032",
+  "lemma": "יָדַד",
+  "translit": "yadad",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Joel 3:3",
+      "book": "Joel",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "וְאֶל־ עַמִּ֖י  יַדּ֣וּ   גוֹרָ֑ל וַיִּתְּנ֤וּ",
+      "kjvText": "And they have cast lots for my people;",
+      "highlightedWord": "And they have cast"
+    },
+    {
+      "reference": "Obadiah 1:11",
+      "book": "Obadiah",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "וְעַל־ יְרוּשָׁלִַ֙ם֙  יַדּ֣וּ   גוֹרָ֔ל גַּם־",
+      "kjvText": "into his gates, and cast lots",
+      "highlightedWord": "and cast"
+    },
+    {
+      "reference": "Nahum 3:10",
+      "book": "Nahum",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "וְעַל־ נִכְבַּדֶּ֙יהָ֙  יַדּ֣וּ   גוֹרָ֔ל וְכָל־",
+      "kjvText": "of all the streets: and they cast lots",
+      "highlightedWord": "and they cast"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H1159",
+  "lemma": "בָּעוּ",
+  "translit": "bau",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 6:7",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "דִּֽי־ יִבְעֵ֣ה  בָ֠עוּ   מִן־ כָּל־",
+      "kjvText": "that whosoever shall ask a petition of",
+      "highlightedWord": "a petition"
+    },
+    {
+      "reference": "Daniel 6:13",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "בְּיוֹמָ֔א בָּעֵ֖א  בָּעוּתֵֽהּ׃",
+      "kjvText": "but maketh his petition three",
+      "highlightedWord": "his petition"
+    }
+  ]
+}

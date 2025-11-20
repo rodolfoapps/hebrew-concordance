@@ -1,0 +1,44 @@
+{
+  "number": "H2279",
+  "lemma": "חֹבָ֫רֶת",
+  "translit": "chobereth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 26:4",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 4,
+      "hebrewText": "הָאֶחָ֔ת מִקָּצָ֖ה  בַּחֹבָ֑רֶת   וְכֵ֤ן תַּעֲשֶׂה֙",
+      "kjvText": "from the selvedge in the coupling; and likewise shalt thou make",
+      "highlightedWord": "in the coupling;"
+    },
+    {
+      "reference": "Exodus 26:10",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 10,
+      "hebrewText": "הָֽאֶחָ֔ת הַקִּיצֹנָ֖ה  בַּחֹבָ֑רֶת   וַחֲמִשִּׁ֣ים לֻֽלָאֹ֗ת",
+      "kjvText": "[that is] outmost in the coupling, and fifty",
+      "highlightedWord": "in the coupling,"
+    },
+    {
+      "reference": "Exodus 26:10",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 10,
+      "hebrewText": "שְׂפַ֣ת הַיְרִיעָ֔ה  הַחֹבֶ֖רֶת   הַשֵּׁנִֽית׃",
+      "kjvText": "of the curtain which coupleth the second.",
+      "highlightedWord": "which coupleth"
+    },
+    {
+      "reference": "Exodus 36:17",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 17,
+      "hebrewText": "שְׂפַ֣ת הַיְרִיעָ֔ה  הַחֹבֶ֖רֶת   הַשֵּׁנִֽית׃",
+      "kjvText": "of the curtain which coupleth the second.",
+      "highlightedWord": "which coupleth"
+    }
+  ]
+}

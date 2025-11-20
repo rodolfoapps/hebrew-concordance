@@ -1,0 +1,62 @@
+{
+  "number": "H6620",
+  "lemma": "פָּ֫תֶן",
+  "translit": "pethen",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 32:33",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 33,
+      "hebrewText": "יֵינָ֑ם וְרֹ֥אשׁ  פְּתָנִ֖ים   אַכְזָֽר׃",
+      "kjvText": "and the cruel venom of asps.",
+      "highlightedWord": "of asps."
+    },
+    {
+      "reference": "Job 20:14",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 14,
+      "hebrewText": "נֶהְפָּ֑ךְ מְרוֹרַ֖ת  פְּתָנִ֣ים   בְּקִרְבּֽוֹ׃",
+      "kjvText": "[it is] the gall of asps within",
+      "highlightedWord": "of asps"
+    },
+    {
+      "reference": "Job 20:16",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 16,
+      "hebrewText": "רֹאשׁ־  פְּתָנִ֥ים   יִינָ֑ק תַּֽ֝הַרְגֵ֗הוּ",
+      "kjvText": "the poison of asps: the viper's",
+      "highlightedWord": "of asps:"
+    },
+    {
+      "reference": "Psalm 58:4",
+      "book": "Psalm",
+      "chapter": 58,
+      "verse": 4,
+      "hebrewText": "נָחָ֑שׁ כְּמוֹ־  פֶ֥תֶן   חֵ֝רֵ֗שׁ יַאְטֵ֥ם",
+      "kjvText": "[they are] like the deaf adder [that] stoppeth",
+      "highlightedWord": "adder"
+    },
+    {
+      "reference": "Psalm 91:13",
+      "book": "Psalm",
+      "chapter": 91,
+      "verse": 13,
+      "hebrewText": "עַל־ שַׁ֣חַל  וָפֶ֣תֶן   תִּדְרֹ֑ךְ תִּרְמֹ֖ס",
+      "kjvText": "upon the lion and adder: the young lion",
+      "highlightedWord": "and adder:"
+    },
+    {
+      "reference": "Isaiah 11:8",
+      "book": "Isaiah",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "עַל־ חֻ֣ר  פָּ֑תֶן   וְעַל֙ מְאוּרַ֣ת",
+      "kjvText": "on the hole of the asp, and the weaned child",
+      "highlightedWord": "of the asp,"
+    }
+  ]
+}

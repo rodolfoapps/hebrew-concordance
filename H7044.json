@@ -1,0 +1,26 @@
+{
+  "number": "H7044",
+  "lemma": "קָלָל",
+  "translit": "qalal",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 1:7",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "כְּעֵ֖ין נְחֹ֥שֶׁת  קָלָֽל׃",
+      "kjvText": "like the colour of burnished brass.",
+      "highlightedWord": "of burnished"
+    },
+    {
+      "reference": "Daniel 10:6",
+      "book": "Daniel",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "כְּעֵ֖ין נְחֹ֣שֶׁת  קָלָ֑ל   וְק֥וֹל דְּבָרָ֖יו",
+      "kjvText": "like in colour to polished brass,",
+      "highlightedWord": "to polished"
+    }
+  ]
+}

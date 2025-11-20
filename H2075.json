@@ -1,0 +1,35 @@
+{
+  "number": "H2075",
+  "lemma": "זְבוּלֹנִי",
+  "translit": "Zebuloni",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Numbers 26:27",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 27,
+      "hebrewText": "אֵ֛לֶּה מִשְׁפְּחֹ֥ת  הַזְּבוּלֹנִ֖י   לִפְקֻדֵיהֶ֑ם שִׁשִּׁ֥ים",
+      "kjvText": "These [are] the families of the Zebulunites according to those that were numbered",
+      "highlightedWord": "of the Zebulunites"
+    },
+    {
+      "reference": "Judges 12:11",
+      "book": "Judges",
+      "chapter": 12,
+      "verse": 11,
+      "hebrewText": "יִשְׂרָאֵ֔ל אֵיל֖וֹן  הַזְּבֽוּלֹנִ֑י   וַיִּשְׁפֹּ֥ט אֶת־",
+      "kjvText": "him Elon, a Zebulonite, judged",
+      "highlightedWord": "a Zebulonite,"
+    },
+    {
+      "reference": "Judges 12:12",
+      "book": "Judges",
+      "chapter": 12,
+      "verse": 12,
+      "hebrewText": "וַיָּ֖מָת אֵל֣וֹן  הַזְּבֽוּלֹנִ֑י   וַיִּקָּבֵ֥ר בְּאַיָּל֖וֹן",
+      "kjvText": "And Elon the Zebulonite died,",
+      "highlightedWord": "the Zebulonite"
+    }
+  ]
+}

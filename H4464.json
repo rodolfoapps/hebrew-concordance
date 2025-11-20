@@ -1,0 +1,26 @@
+{
+  "number": "H4464",
+  "lemma": "מַמְזֵר",
+  "translit": "mamzer",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 23:2",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 2,
+      "hebrewText": "לֹא־ יָבֹ֥א  מַמְזֵ֖ר   בִּקְהַ֣ל יְהוָ֑ה",
+      "kjvText": "A bastard shall not enter",
+      "highlightedWord": "A bastard"
+    },
+    {
+      "reference": "Zechariah 9:6",
+      "book": "Zechariah",
+      "chapter": 9,
+      "verse": 6,
+      "hebrewText": "וְיָשַׁ֥ב  מַמְזֵ֖ר   בְּאַשְׁדּ֑וֹד וְהִכְרַתִּ֖י",
+      "kjvText": "And a bastard shall dwell in Ashdod,",
+      "highlightedWord": "And a bastard"
+    }
+  ]
+}

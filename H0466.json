@@ -1,0 +1,26 @@
+{
+  "number": "H0466",
+  "lemma": "אֱלִיפְלֵ֫הוּ",
+  "translit": "Eliphelehu",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 15:18",
+      "book": "1 Chronicles",
+      "chapter": 15,
+      "verse": 18,
+      "hebrewText": "וּמַֽעֲשֵׂיָ֡הוּ וּמַתִּתְיָהוּ֩  וֶאֱלִ֨יפְלֵ֜הוּ   וּמִקְנֵיָ֨הוּ וְעֹבֵ֥ד",
+      "kjvText": "and Mattithiah, and Elipheleh, and Mikneiah,",
+      "highlightedWord": "and Elipheleh,"
+    },
+    {
+      "reference": "1 Chronicles 15:21",
+      "book": "1 Chronicles",
+      "chapter": 15,
+      "verse": 21,
+      "hebrewText": "וּמַתִּתְיָ֣הוּ  וֶאֱלִֽיפְלֵ֗הוּ   וּמִקְנֵיָ֙הוּ֙ וְעֹבֵ֣ד",
+      "kjvText": "And Mattithiah, and Elipheleh, and Mikneiah,",
+      "highlightedWord": "and Elipheleh,"
+    }
+  ]
+}

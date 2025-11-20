@@ -1,0 +1,26 @@
+{
+  "number": "H5366",
+  "lemma": "נִקְרַת",
+  "translit": "neqarah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 33:22",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 22,
+      "hebrewText": "כְּבֹדִ֔י וְשַׂמְתִּ֖יךָ  בְּנִקְרַ֣ת   הַצּ֑וּר וְשַׂכֹּתִ֥י",
+      "kjvText": "that I will put thee in a clift of the rock,",
+      "highlightedWord": "thee in a clift"
+    },
+    {
+      "reference": "Isaiah 2:21",
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "לָבוֹא֙  בְּנִקְר֣וֹת   הַצֻּרִ֔ים וּבִסְעִפֵ֖י",
+      "kjvText": "To go into the clefts of the rocks,",
+      "highlightedWord": "into the clefts"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H4703",
+  "lemma": "מִצְעָדִים",
+  "translit": "mitsad",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 37:23",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 23,
+      "hebrewText": "מֵ֭יְהוָה  מִֽצְעֲדֵי־   גֶ֥בֶר כּוֹנָ֗נוּ",
+      "kjvText": "The steps of a [good] man are ordered",
+      "highlightedWord": "The steps"
+    },
+    {
+      "reference": "Proverbs 20:24",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 24,
+      "hebrewText": "מֵיְהוָ֥ה  מִצְעֲדֵי־   גָ֑בֶר וְ֝אָדָ֗ם",
+      "kjvText": "Man's goings [are] of the LORD;",
+      "highlightedWord": "goings"
+    },
+    {
+      "reference": "Daniel 11:43",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 43,
+      "hebrewText": "וְלֻבִ֥ים וְכֻשִׁ֖ים  בְּמִצְעָדָֽיו׃",
+      "kjvText": "and the Ethiopians [shall be] at his steps.",
+      "highlightedWord": "[shall be] at his steps."
+    }
+  ]
+}

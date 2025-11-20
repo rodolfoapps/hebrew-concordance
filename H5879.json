@@ -1,0 +1,26 @@
+{
+  "number": "H5879",
+  "lemma": "עֵינַ֫יִם",
+  "translit": "Eynayim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 38:21",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 21,
+      "hebrewText": "הַקְּדֵשָׁ֛ה הִ֥וא  בָעֵינַ֖יִם   עַל־ הַדָּ֑רֶךְ",
+      "kjvText": "and Engannim, Tappuah, and Enam,",
+      "highlightedWord": "and Enam,"
+    },
+    {
+      "reference": "Joshua 15:34",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 34,
+      "hebrewText": "גַּנִּ֔ים תַּפּ֖וּחַ  וְהָעֵינָֽם׃",
+      "kjvText": "and Engannim, Tappuah, and Enam,",
+      "highlightedWord": "and Enam,"
+    }
+  ]
+}

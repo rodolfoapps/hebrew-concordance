@@ -1,0 +1,35 @@
+{
+  "number": "H0625",
+  "lemma": "אֹ֫סֶף",
+  "translit": "oseph",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 32:10",
+      "book": "Isaiah",
+      "chapter": 32,
+      "verse": 10,
+      "hebrewText": "כָּלָ֣ה בָצִ֔יר  אֹ֖סֶף   בְּלִ֥י יָבֽוֹא׃",
+      "kjvText": "shall fail, the gathering shall not come.",
+      "highlightedWord": "the gathering"
+    },
+    {
+      "reference": "Isaiah 33:4",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 4,
+      "hebrewText": "וְאֻסַּ֣ף שְׁלַלְכֶ֔ם  אֹ֖סֶף   הֶֽחָסִ֑יל כְּמַשַּׁ֥ק",
+      "kjvText": "shall be gathered [like] the gathering of the caterpiller:",
+      "highlightedWord": "[like] the gathering"
+    },
+    {
+      "reference": "Micah 7:1",
+      "book": "Micah",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "כִּ֤י הָיִ֙יתִי֙  כְּאָסְפֵּי־   קַ֔יִץ כְּעֹלְלֹ֖ת",
+      "kjvText": "Woe is me! for I am as when they have gathered the summer fruits,",
+      "highlightedWord": "is me! for I am as when they have gathered"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H5243",
+  "lemma": "נָמַל",
+  "translit": "namal",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 17:11",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 11,
+      "hebrewText": "וּנְמַלְתֶּ֕ם   אֵ֖ת בְּשַׂ֣ר",
+      "kjvText": "And ye shall circumcise the flesh",
+      "highlightedWord": "And ye shall circumcise"
+    },
+    {
+      "reference": "Job 14:2",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 2,
+      "hebrewText": "כְּצִ֣יץ יָ֭צָא  וַיִּמָּ֑ל   וַיִּבְרַ֥ח כַּ֝צֵּ֗ל",
+      "kjvText": "like a flower, and is cut down: he fleeth",
+      "highlightedWord": "and is cut down:"
+    },
+    {
+      "reference": "Job 18:16",
+      "book": "Job",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "יִבָ֑שׁוּ וּ֝מִמַּ֗עַל  יִמַּ֥ל   קְצִירֽוֹ׃",
+      "kjvText": "shall his branch be cut off.",
+      "highlightedWord": "be cut off."
+    },
+    {
+      "reference": "Job 24:24",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 24,
+      "hebrewText": "וּכְרֹ֖אשׁ שִׁבֹּ֣לֶת  יִמָּֽלוּ׃",
+      "kjvText": "of the way as all [other], and cut off as the tops",
+      "highlightedWord": "as all [other], and cut off"
+    },
+    {
+      "reference": "Psalm 37:2",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 2,
+      "hebrewText": "כֶ֭חָצִיר מְהֵרָ֣ה  יִמָּ֑לוּ   וּכְיֶ֥רֶק דֶּ֝֗שֶׁא",
+      "kjvText": "For they shall soon be cut down like the grass,",
+      "highlightedWord": "be cut down"
+    }
+  ]
+}

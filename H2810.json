@@ -1,0 +1,26 @@
+{
+  "number": "H2810",
+  "lemma": "חִשְּׁבֹנוֹת",
+  "translit": "chishshabon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 26:15",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 15,
+      "hebrewText": "וַיַּ֣עַשׂ ׀ בִּירוּשָׁלִַ֨ם  חִשְּׁבֹנ֜וֹת   מַחֲשֶׁ֣בֶת חוֹשֵׁ֗ב",
+      "kjvText": "in Jerusalem engines, invented",
+      "highlightedWord": "engines,"
+    },
+    {
+      "reference": "Ecclesiastes 7:29",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 29,
+      "hebrewText": "וְהֵ֥מָּה בִקְשׁ֖וּ  חִשְּׁבֹנ֥וֹת   רַבִּֽים׃",
+      "kjvText": "many inventions.",
+      "highlightedWord": "inventions."
+    }
+  ]
+}

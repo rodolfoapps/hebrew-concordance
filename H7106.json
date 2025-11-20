@@ -1,0 +1,26 @@
+{
+  "number": "H7106",
+  "lemma": "קָצַע",
+  "translit": "qatsa'",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 14:41",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 41,
+      "hebrewText": "וְאֶת־ הַבַּ֛יִת  יַקְצִ֥עַ   מִבַּ֖יִת סָבִ֑יב",
+      "kjvText": "And he shall cause the house to be scraped within",
+      "highlightedWord": "to be scraped"
+    },
+    {
+      "reference": "Ezekiel 46:22",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "verse": 22,
+      "hebrewText": "אַחַ֔ת לְאַרְבַּעְתָּ֖ם  מְׅהֻׅקְׅצָׅעֽׅוֹׅתׅ׃",
+      "kjvText": "these four corners [were] of one",
+      "highlightedWord": "corners"
+    }
+  ]
+}

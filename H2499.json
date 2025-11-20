@@ -1,0 +1,44 @@
+{
+  "number": "H2499",
+  "lemma": "חֲלַף",
+  "translit": "chalaph",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:16",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "וְשִׁבְעָ֥ה עִדָּנִ֖ין  יַחְלְפ֥וּן   עֲלֽוֹהִי׃",
+      "kjvText": "times pass over",
+      "highlightedWord": "pass"
+    },
+    {
+      "reference": "Daniel 4:23",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "שִׁבְעָ֥ה עִדָּנִ֖ין  יַחְלְפ֥וּן   עֲלֽוֹהִי׃",
+      "kjvText": "seven times pass over him;",
+      "highlightedWord": "pass"
+    },
+    {
+      "reference": "Daniel 4:25",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 25,
+      "hebrewText": "וְשִׁבְעָ֥ה עִדָּנִ֖ין  יַחְלְפ֣וּן   [עֲלַיִךְ כ]",
+      "kjvText": "times shall pass over",
+      "highlightedWord": "shall pass"
+    },
+    {
+      "reference": "Daniel 4:32",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 32,
+      "hebrewText": "וְשִׁבְעָ֥ה עִדָּנִ֖ין  יַחְלְפ֣וּן   [עֲלַיִךְ כ]",
+      "kjvText": "times shall pass over",
+      "highlightedWord": "shall pass"
+    }
+  ]
+}

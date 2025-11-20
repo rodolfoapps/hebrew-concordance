@@ -1,0 +1,44 @@
+{
+  "number": "H0393",
+  "lemma": "אַכְזָר",
+  "translit": "akzar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 32:33",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 33,
+      "hebrewText": "וְרֹ֥אשׁ פְּתָנִ֖ים  אַכְזָֽר׃",
+      "kjvText": "of dragons, and the cruel venom",
+      "highlightedWord": "and the cruel"
+    },
+    {
+      "reference": "Job 30:21",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 21,
+      "hebrewText": "תֵּהָפֵ֣ךְ  לְאַכְזָ֣ר   לִ֑י בְּעֹ֖צֶם",
+      "kjvText": "Thou art become cruel to me: with thy strong",
+      "highlightedWord": "cruel"
+    },
+    {
+      "reference": "Job 41:10",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 10,
+      "hebrewText": "לֹֽא־  אַ֭כְזָר   כִּ֣י יְעוּרֶ֑נּוּ",
+      "kjvText": "None [is so] fierce that dare stir him up:",
+      "highlightedWord": "None [is so] fierce"
+    },
+    {
+      "reference": "Lamentations 4:3",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "בַּת־ עַמִּ֣י  לְאַכְזָ֔ר   [כִּי כ]",
+      "kjvText": "of my people [is become] cruel, like the ostriches",
+      "highlightedWord": "[is become] cruel,"
+    }
+  ]
+}

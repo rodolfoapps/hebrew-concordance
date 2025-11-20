@@ -1,0 +1,665 @@
+{
+  "number": "H2781",
+  "lemma": "חֶרְפָּה",
+  "translit": "cherpah",
+  "totalOccurrences": 73,
+  "occurrences": [
+    {
+      "reference": "Genesis 30:23",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 23,
+      "hebrewText": "אֱלֹהִ֖ים אֶת־  חֶרְפָּתִֽי׃",
+      "kjvText": "God hath taken away my reproach:",
+      "highlightedWord": "my reproach:"
+    },
+    {
+      "reference": "Genesis 34:14",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 14,
+      "hebrewText": "עָרְלָ֑ה כִּֽי־  חֶרְפָּ֥ה   הִ֖וא לָֽנוּ׃",
+      "kjvText": "that is uncircumcised; for that [were] a reproach unto us:",
+      "highlightedWord": "for that [were] a reproach"
+    },
+    {
+      "reference": "Joshua 5:9",
+      "book": "Joshua",
+      "chapter": 5,
+      "verse": 9,
+      "hebrewText": "גַּלּ֛וֹתִי אֶת־  חֶרְפַּ֥ת   מִצְרַ֖יִם מֵעֲלֵיכֶ֑ם",
+      "kjvText": "have I rolled away the reproach of Egypt",
+      "highlightedWord": "the reproach"
+    },
+    {
+      "reference": "1 Samuel 11:2",
+      "book": "1 Samuel",
+      "chapter": 11,
+      "verse": 2,
+      "hebrewText": "יָמִ֑ין וְשַׂמְתִּ֥יהָ  חֶרְפָּ֖ה   עַל־ כָּל־",
+      "kjvText": "and lay it [for] a reproach upon all Israel.",
+      "highlightedWord": "it [for] a reproach"
+    },
+    {
+      "reference": "1 Samuel 17:26",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 26,
+      "hebrewText": "הַלָּ֔ז וְהֵסִ֥יר  חֶרְפָּ֖ה   מֵעַ֣ל יִשְׂרָאֵ֑ל",
+      "kjvText": "and taketh away the reproach from Israel?",
+      "highlightedWord": "the reproach"
+    },
+    {
+      "reference": "1 Samuel 25:39",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 39,
+      "hebrewText": "אֶת־ רִ֨יב  חֶרְפָּתִ֜י   מִיַּ֣ד נָבָ֗ל",
+      "kjvText": "the cause of my reproach from the hand",
+      "highlightedWord": "of my reproach"
+    },
+    {
+      "reference": "2 Samuel 13:13",
+      "book": "2 Samuel",
+      "chapter": 13,
+      "verse": 13,
+      "hebrewText": "אוֹלִיךְ֙ אֶת־  חֶרְפָּתִ֔י   וְאַתָּ֗ה תִּהְיֶ֛ה",
+      "kjvText": "And I, whither shall I cause my shame to go?",
+      "highlightedWord": "And I, whither shall I cause my shame"
+    },
+    {
+      "reference": "Nehemiah 1:3",
+      "book": "Nehemiah",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "בְּרָעָ֥ה גְדֹלָ֖ה  וּבְחֶרְפָּ֑ה   וְחוֹמַ֤ת יְרוּשָׁלִַ֙ם֙",
+      "kjvText": "affliction and reproach: the wall",
+      "highlightedWord": "and reproach:"
+    },
+    {
+      "reference": "Nehemiah 2:17",
+      "book": "Nehemiah",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "נִהְיֶ֥ה ע֖וֹד  חֶרְפָּֽה׃",
+      "kjvText": "of Jerusalem, that we be no more a reproach.",
+      "highlightedWord": "that we be no more a reproach."
+    },
+    {
+      "reference": "Nehemiah 4:4",
+      "book": "Nehemiah",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "בוּזָ֔ה וְהָשֵׁ֥ב  חֶרְפָּתָ֖ם   אֶל־ רֹאשָׁ֑ם",
+      "kjvText": "and turn their reproach upon their own head,",
+      "highlightedWord": "their reproach"
+    },
+    {
+      "reference": "Nehemiah 5:9",
+      "book": "Nehemiah",
+      "chapter": 5,
+      "verse": 9,
+      "hebrewText": "אֱלֹהֵ֙ינוּ֙ תֵּלֵ֔כוּ  מֵחֶרְפַּ֖ת   הַגּוֹיִ֥ם אוֹיְבֵֽינוּ׃",
+      "kjvText": "of our God because of the reproach of the heathen",
+      "highlightedWord": "because of the reproach"
+    },
+    {
+      "reference": "Job 16:10",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 10,
+      "hebrewText": "עָלַ֨י ׀ בְּפִיהֶ֗ם  בְּ֭חֶרְפָּה   הִכּ֣וּ לְחָיָ֑י",
+      "kjvText": "me upon the cheek reproachfully; they have gathered",
+      "highlightedWord": "reproachfully;"
+    },
+    {
+      "reference": "Job 19:5",
+      "book": "Job",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "וְתוֹכִ֥יחוּ עָ֝לַ֗י  חֶרְפָּתִּֽי׃",
+      "kjvText": "[yourselves] against me, and plead against me my reproach:",
+      "highlightedWord": "against me my reproach:"
+    },
+    {
+      "reference": "Psalm 15:3",
+      "book": "Psalm",
+      "chapter": 15,
+      "verse": 3,
+      "hebrewText": "לְרֵעֵ֣הוּ רָעָ֑ה  וְ֝חֶרְפָּ֗ה   לֹא־ נָשָׂ֥א",
+      "kjvText": "nor taketh up a reproach against his neighbour.",
+      "highlightedWord": "a reproach"
+    },
+    {
+      "reference": "Psalm 22:6",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "וְלֹא־ אִ֑ישׁ  חֶרְפַּ֥ת   אָ֝דָ֗ם וּבְז֥וּי",
+      "kjvText": "and no man; a reproach of men,",
+      "highlightedWord": "a reproach"
+    },
+    {
+      "reference": "Psalm 31:11",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 11,
+      "hebrewText": "צֹרְרַ֨י הָיִ֪יתִי  חֶרְפָּ֡ה   וְלִשֲׁכֵנַ֨י ׀ מְאֹד֮",
+      "kjvText": "I was a reproach among all mine enemies,",
+      "highlightedWord": "I was a reproach"
+    },
+    {
+      "reference": "Psalm 39:8",
+      "book": "Psalm",
+      "chapter": 39,
+      "verse": 8,
+      "hebrewText": "פְּשָׁעַ֥י הַצִּילֵ֑נִי  חֶרְפַּ֥ת   נָ֝בָ֗ל אַל־",
+      "kjvText": "make me not the reproach of the foolish.",
+      "highlightedWord": "me not the reproach"
+    },
+    {
+      "reference": "Psalm 44:13",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 13,
+      "hebrewText": "תְּשִׂימֵ֣נוּ  חֶ֭רְפָּה   לִשְׁכֵנֵ֑ינוּ לַ֥עַג",
+      "kjvText": "Thou makest us a reproach to our neighbours,",
+      "highlightedWord": "us a reproach"
+    },
+    {
+      "reference": "Psalm 69:7",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 7,
+      "hebrewText": "עָ֭לֶיךָ נָשָׂ֣אתִי  חֶרְפָּ֑ה   כִּסְּתָ֖ה כְלִמָּ֣ה",
+      "kjvText": "Because for thy sake I have borne reproach; shame",
+      "highlightedWord": "reproach;"
+    },
+    {
+      "reference": "Psalm 69:9",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 9,
+      "hebrewText": "בֵּיתְךָ֣ אֲכָלָ֑תְנִי  וְחֶרְפּ֥וֹת   ח֝וֹרְפֶ֗יךָ נָפְל֥וּ",
+      "kjvText": "hath eaten me up; and the reproaches of them that reproached",
+      "highlightedWord": "and the reproaches"
+    },
+    {
+      "reference": "Psalm 69:10",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 10,
+      "hebrewText": "נַפְשִׁ֑י וַתְּהִ֖י  לַחֲרָפ֣וֹת   לִֽי׃",
+      "kjvText": "with fasting, that was to my reproach.",
+      "highlightedWord": "that was to my reproach."
+    },
+    {
+      "reference": "Psalm 69:19",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 19,
+      "hebrewText": "אַתָּ֤ה יָדַ֗עְתָּ  חֶרְפָּתִ֣י   וּ֭בָשְׁתִּי וּכְלִמָּתִ֑י",
+      "kjvText": "Thou hast known my reproach, and my shame,",
+      "highlightedWord": "my reproach,"
+    },
+    {
+      "reference": "Psalm 69:20",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 20,
+      "hebrewText": "חֶרְפָּ֤ה ׀   שָֽׁבְרָ֥ה לִבִּ֗י",
+      "kjvText": "Reproach hath broken my heart;",
+      "highlightedWord": "Reproach"
+    },
+    {
+      "reference": "Psalm 71:13",
+      "book": "Psalm",
+      "chapter": 71,
+      "verse": 13,
+      "hebrewText": "נַ֫פְשִׁ֥י יַֽעֲט֣וּ  חֶ֭רְפָּה   וּכְלִמָּ֑ה מְ֝בַקְשֵׁ֗י",
+      "kjvText": "let them be covered [with] reproach and dishonour",
+      "highlightedWord": "[with] reproach"
+    },
+    {
+      "reference": "Psalm 74:22",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 22,
+      "hebrewText": "רִיבֶ֑ךָ זְכֹ֥ר  חֶרְפָּתְךָ֥   מִנִּי־ נָ֝בָ֗ל",
+      "kjvText": "how the foolish man reproacheth thee daily.",
+      "highlightedWord": "reproacheth"
+    },
+    {
+      "reference": "Psalm 78:66",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 66,
+      "hebrewText": "צָרָ֥יו אָח֑וֹר  חֶרְפַּ֥ת   ע֝וֹלָ֗ם נָ֣תַן",
+      "kjvText": "he put them to a perpetual reproach.",
+      "highlightedWord": "reproach."
+    },
+    {
+      "reference": "Psalm 79:4",
+      "book": "Psalm",
+      "chapter": 79,
+      "verse": 4,
+      "hebrewText": "הָיִ֣ינוּ  חֶ֭רְפָּה   לִשְׁכֵנֵ֑ינוּ לַ֥עַג",
+      "kjvText": "We are become a reproach to our neighbours,",
+      "highlightedWord": "We are become a reproach"
+    },
+    {
+      "reference": "Psalm 79:12",
+      "book": "Psalm",
+      "chapter": 79,
+      "verse": 12,
+      "hebrewText": "אֶל־ חֵיקָ֑ם  חֶרְפָּ֘תָ֤ם   אֲשֶׁ֖ר חֵרְפ֣וּךָ",
+      "kjvText": "into their bosom their reproach, wherewith they have reproached",
+      "highlightedWord": "their reproach,"
+    },
+    {
+      "reference": "Psalm 89:41",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 41,
+      "hebrewText": "דָ֑רֶךְ הָיָ֥ה  חֶ֝רְפָּ֗ה   לִשְׁכֵנָֽיו׃",
+      "kjvText": "spoil him: he is a reproach to his neighbours.",
+      "highlightedWord": "him: he is a reproach"
+    },
+    {
+      "reference": "Psalm 89:50",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 50,
+      "hebrewText": "זְכֹ֣ר אֲ֭דֹנָי  חֶרְפַּ֣ת   עֲבָדֶ֑יךָ שְׂאֵתִ֥י",
+      "kjvText": "Lord, the reproach of thy servants;",
+      "highlightedWord": "the reproach"
+    },
+    {
+      "reference": "Psalm 109:25",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 25,
+      "hebrewText": "וַאֲנִ֤י ׀ הָיִ֣יתִי  חֶרְפָּ֣ה   לָהֶ֑ם יִ֝רְא֗וּנִי",
+      "kjvText": "I became also a reproach unto them: [when] they looked",
+      "highlightedWord": "I became also a reproach"
+    },
+    {
+      "reference": "Psalm 119:22",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 22,
+      "hebrewText": "גַּ֣ל מֵֽ֭עָלַי  חֶרְפָּ֣ה   וָב֑וּז כִּ֖י",
+      "kjvText": "Remove from me reproach and contempt;",
+      "highlightedWord": "from me reproach"
+    },
+    {
+      "reference": "Psalm 119:39",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 39,
+      "hebrewText": "הַעֲבֵ֣ר  חֶ֭רְפָּתִי   אֲשֶׁ֣ר יָגֹ֑רְתִּי",
+      "kjvText": "Turn away my reproach which I fear:",
+      "highlightedWord": "my reproach"
+    },
+    {
+      "reference": "Proverbs 6:33",
+      "book": "Proverbs",
+      "chapter": 6,
+      "verse": 33,
+      "hebrewText": "וְקָל֥וֹן יִמְצָ֑א  וְ֝חֶרְפָּת֗וֹ   לֹ֣א תִמָּחֶֽה׃",
+      "kjvText": "shall he get; and his reproach shall not be wiped away.",
+      "highlightedWord": "and his reproach"
+    },
+    {
+      "reference": "Proverbs 18:3",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 3,
+      "hebrewText": "וְֽעִם־ קָל֥וֹן  חֶרְפָּֽה׃",
+      "kjvText": "and with ignominy reproach.",
+      "highlightedWord": "reproach."
+    },
+    {
+      "reference": "Isaiah 4:1",
+      "book": "Isaiah",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "עָלֵ֔ינוּ אֱסֹ֖ף  חֶרְפָּתֵֽנוּ׃   ס",
+      "kjvText": "to take away our reproach.",
+      "highlightedWord": "our reproach."
+    },
+    {
+      "reference": "Isaiah 25:8",
+      "book": "Isaiah",
+      "chapter": 25,
+      "verse": 8,
+      "hebrewText": "כָּל־ פָּנִ֑ים  וְחֶרְפַּ֣ת   עַמּ֗וֹ יָסִיר֙",
+      "kjvText": "from off all faces; and the rebuke of his people",
+      "highlightedWord": "and the rebuke"
+    },
+    {
+      "reference": "Isaiah 30:5",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 5,
+      "hebrewText": "לְבֹ֖שֶׁת וְגַם־  לְחֶרְפָּֽה׃   ס",
+      "kjvText": "but a shame, and also a reproach.",
+      "highlightedWord": "and also a reproach."
+    },
+    {
+      "reference": "Isaiah 47:3",
+      "book": "Isaiah",
+      "chapter": 47,
+      "verse": 3,
+      "hebrewText": "גַּ֥ם תֵּרָאֶ֖ה  חֶרְפָּתֵ֑ךְ   נָקָ֣ם אֶקָּ֔ח",
+      "kjvText": "shall be uncovered, yea, thy shame shall be seen:",
+      "highlightedWord": "yea, thy shame"
+    },
+    {
+      "reference": "Isaiah 51:7",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 7,
+      "hebrewText": "אַל־ תִּֽירְאוּ֙  חֶרְפַּ֣ת   אֱנ֔וֹשׁ וּמִגִּדֻּפֹתָ֖ם",
+      "kjvText": "fear ye not the reproach of men,",
+      "highlightedWord": "ye not the reproach"
+    },
+    {
+      "reference": "Isaiah 54:4",
+      "book": "Isaiah",
+      "chapter": 54,
+      "verse": 4,
+      "hebrewText": "עֲלוּמַ֙יִךְ֙ תִּשְׁכָּ֔חִי  וְחֶרְפַּ֥ת   אַלְמְנוּתַ֖יִךְ לֹ֥א",
+      "kjvText": "and shalt not remember the reproach of thy widowhood",
+      "highlightedWord": "the reproach"
+    },
+    {
+      "reference": "Jeremiah 6:10",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "הָיָ֥ה לָהֶ֛ם  לְחֶרְפָּ֖ה   לֹ֥א יַחְפְּצוּ־",
+      "kjvText": "of the LORD is unto them a reproach; they have no delight",
+      "highlightedWord": "is unto them a reproach;"
+    },
+    {
+      "reference": "Jeremiah 15:15",
+      "book": "Jeremiah",
+      "chapter": 15,
+      "verse": 15,
+      "hebrewText": "שְׂאֵתִ֥י עָלֶ֖יךָ  חֶרְפָּֽה׃",
+      "kjvText": "that for thy sake I have suffered rebuke.",
+      "highlightedWord": "rebuke."
+    },
+    {
+      "reference": "Jeremiah 20:8",
+      "book": "Jeremiah",
+      "chapter": 20,
+      "verse": 8,
+      "hebrewText": "יְהוָ֥ה לִ֛י  לְחֶרְפָּ֥ה   וּלְקֶ֖לֶס כָּל־",
+      "kjvText": "of the LORD was made a reproach unto me, and a derision,",
+      "highlightedWord": "was made a reproach"
+    },
+    {
+      "reference": "Jeremiah 23:40",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 40,
+      "hebrewText": "וְנָתַתִּ֥י עֲלֵיכֶ֖ם  חֶרְפַּ֣ת   עוֹלָ֑ם וּכְלִמּ֣וּת",
+      "kjvText": "an everlasting reproach upon you, and a perpetual",
+      "highlightedWord": "reproach"
+    },
+    {
+      "reference": "Jeremiah 24:9",
+      "book": "Jeremiah",
+      "chapter": 24,
+      "verse": 9,
+      "hebrewText": "מַמְלְכ֣וֹת הָאָ֑רֶץ  לְחֶרְפָּ֤ה   וּלְמָשָׁל֙ לִשְׁנִינָ֣ה",
+      "kjvText": "for [their] hurt, [to be] a reproach and a proverb,",
+      "highlightedWord": "[to be] a reproach"
+    },
+    {
+      "reference": "Jeremiah 29:18",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 18,
+      "hebrewText": "וּלְשַׁמָּה֙ וְלִשְׁרֵקָ֣ה  וּלְחֶרְפָּ֔ה   בְּכָל־ הַגּוֹיִ֖ם",
+      "kjvText": "and an hissing, and a reproach, among all the nations",
+      "highlightedWord": "and a reproach,"
+    },
+    {
+      "reference": "Jeremiah 31:19",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 19,
+      "hebrewText": "כִּ֥י נָשָׂ֖אתִי  חֶרְפַּ֥ת   נְעוּרָֽי׃",
+      "kjvText": "because I did bear the reproach of my youth.",
+      "highlightedWord": "the reproach"
+    },
+    {
+      "reference": "Jeremiah 42:18",
+      "book": "Jeremiah",
+      "chapter": 42,
+      "verse": 18,
+      "hebrewText": "וּלְשַׁמָּה֙ וְלִקְלָלָ֣ה  וּלְחֶרְפָּ֔ה   וְלֹֽא־ תִרְא֣וּ",
+      "kjvText": "and a curse, and a reproach; and ye shall see",
+      "highlightedWord": "and a reproach;"
+    },
+    {
+      "reference": "Jeremiah 44:8",
+      "book": "Jeremiah",
+      "chapter": 44,
+      "verse": 8,
+      "hebrewText": "הֱיֽוֹתְכֶם֙ לִקְלָלָ֣ה  וּלְחֶרְפָּ֔ה   בְּכֹ֖ל גּוֹיֵ֥י",
+      "kjvText": "and that ye might be a curse and a reproach among all the nations",
+      "highlightedWord": "and a reproach"
+    },
+    {
+      "reference": "Jeremiah 44:12",
+      "book": "Jeremiah",
+      "chapter": 44,
+      "verse": 12,
+      "hebrewText": "לְשַׁמָּ֔ה וְלִקְלָלָ֖ה  וּלְחֶרְפָּֽה׃",
+      "kjvText": "and a curse, and a reproach.",
+      "highlightedWord": "and a reproach."
+    },
+    {
+      "reference": "Jeremiah 49:13",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 13,
+      "hebrewText": "כִּֽי־ לְשַׁמָּ֧ה  לְחֶרְפָּ֛ה   לְחֹ֥רֶב וְלִקְלָלָ֖ה",
+      "kjvText": "shall become a desolation, a reproach, a waste,",
+      "highlightedWord": "a reproach,"
+    },
+    {
+      "reference": "Jeremiah 51:51",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 51,
+      "hebrewText": "כִּֽי־ שָׁמַ֣עְנוּ  חֶרְפָּ֔ה   כִּסְּתָ֥ה כְלִמָּ֖ה",
+      "kjvText": "because we have heard reproach: shame",
+      "highlightedWord": "reproach:"
+    },
+    {
+      "reference": "Lamentations 3:30",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 30,
+      "hebrewText": "לֶ֖חִי יִשְׂבַּ֥ע  בְּחֶרְפָּֽה׃   ס",
+      "kjvText": "him: he is filled full with reproach.",
+      "highlightedWord": "with reproach."
+    },
+    {
+      "reference": "Lamentations 3:61",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 61,
+      "hebrewText": "שָׁמַ֤עְתָּ  חֶרְפָּתָם֙   יְהוָ֔ה כָּל־",
+      "kjvText": "Thou hast heard their reproach, O LORD,",
+      "highlightedWord": "their reproach,"
+    },
+    {
+      "reference": "Lamentations 5:1",
+      "book": "Lamentations",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "וּרְאֵ֥ה אֶת־  חֶרְפָּתֵֽנוּ׃",
+      "kjvText": "and behold our reproach.",
+      "highlightedWord": "our reproach."
+    },
+    {
+      "reference": "Ezekiel 5:14",
+      "book": "Ezekiel",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "וְאֶתְּנֵךְ֙ לְחָרְבָּ֣ה  וּלְחֶרְפָּ֔ה   בַּגּוֹיִ֖ם אֲשֶׁ֣ר",
+      "kjvText": "thee waste, and a reproach among the nations",
+      "highlightedWord": "and a reproach"
+    },
+    {
+      "reference": "Ezekiel 5:15",
+      "book": "Ezekiel",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "וְֽהָ֨יְתָ֜ה  חֶרְפָּ֤ה   וּגְדוּפָה֙ מוּסָ֣ר",
+      "kjvText": "So it shall be a reproach and a taunt,",
+      "highlightedWord": "So it shall be a reproach"
+    },
+    {
+      "reference": "Ezekiel 16:57",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 57,
+      "hebrewText": "כְּמ֗וֹ עֵ֚ת  חֶרְפַּ֣ת   בְּנוֹת־ אֲרָ֔ם",
+      "kjvText": "as at the time of [thy] reproach of the daughters",
+      "highlightedWord": "of [thy] reproach"
+    },
+    {
+      "reference": "Ezekiel 21:28",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 28,
+      "hebrewText": "עַמּ֖וֹן וְאֶל־  חֶרְפָּתָ֑ם   וְאָמַרְתָּ֗ חֶ֣רֶב",
+      "kjvText": "concerning the Ammonites, and concerning their reproach; even say",
+      "highlightedWord": "and concerning their reproach;"
+    },
+    {
+      "reference": "Ezekiel 22:4",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 4,
+      "hebrewText": "כֵּ֗ן נְתַתִּ֤יךְ  חֶרְפָּה֙   לַגּוֹיִ֔ם וְקַלָּסָ֖ה",
+      "kjvText": "therefore have I made thee a reproach unto the heathen,",
+      "highlightedWord": "thee a reproach"
+    },
+    {
+      "reference": "Ezekiel 36:15",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 15,
+      "hebrewText": "כְּלִמַּ֣ת הַגּוֹיִ֔ם  וְחֶרְפַּ֥ת   עַמִּ֖ים לֹ֣א",
+      "kjvText": "any more, neither shalt thou bear the reproach of the people",
+      "highlightedWord": "the reproach"
+    },
+    {
+      "reference": "Ezekiel 36:30",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 30,
+      "hebrewText": "תִקְח֥וּ ע֛וֹד  חֶרְפַּ֥ת   רָעָ֖ב בַּגּוֹיִֽם׃",
+      "kjvText": "that ye shall receive no more reproach of famine",
+      "highlightedWord": "no more reproach"
+    },
+    {
+      "reference": "Daniel 9:16",
+      "book": "Daniel",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "יְרוּשָׁלִַ֧ם וְעַמְּךָ֛  לְחֶרְפָּ֖ה   לְכָל־ סְבִיבֹתֵֽינוּ׃",
+      "kjvText": "and thy people [are become] a reproach to all [that are] about",
+      "highlightedWord": "[are become] a reproach"
+    },
+    {
+      "reference": "Daniel 11:18",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 18,
+      "hebrewText": "וְהִשְׁבִּ֨ית קָצִ֤ין  חֶרְפָּתוֹ֙   ל֔וֹ בִּלְתִּ֥י",
+      "kjvText": "but a prince for his own behalf shall cause the reproach offered by him to cease;",
+      "highlightedWord": "for his own behalf shall cause the reproach"
+    },
+    {
+      "reference": "Daniel 11:18",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 18,
+      "hebrewText": "ל֔וֹ בִּלְתִּ֥י  חֶרְפָּת֖וֹ   יָשִׁ֥יב לֽוֹ׃",
+      "kjvText": "without his own reproach he shall cause [it] to turn",
+      "highlightedWord": "his own reproach"
+    },
+    {
+      "reference": "Daniel 12:2",
+      "book": "Daniel",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "עוֹלָ֔ם וְאֵ֥לֶּה  לַחֲרָפ֖וֹת   לְדִרְא֥וֹן עוֹלָֽם׃",
+      "kjvText": "life, and some to shame [and] everlasting",
+      "highlightedWord": "and some to shame"
+    },
+    {
+      "reference": "Hosea 12:14",
+      "book": "Hosea",
+      "chapter": 12,
+      "verse": 14,
+      "hebrewText": "עָלָ֣יו יִטּ֔וֹשׁ  וְחֶ֨רְפָּת֔וֹ   יָשִׁ֥יב ל֖וֹ",
+      "kjvText": "his blood upon him, and his reproach shall his Lord",
+      "highlightedWord": "upon him, and his reproach"
+    },
+    {
+      "reference": "Joel 2:17",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "תִּתֵּ֨ן נַחֲלָתְךָ֤  לְחֶרְפָּה֙   לִמְשָׁל־ בָּ֣ם",
+      "kjvText": "not thine heritage to reproach, that the heathen",
+      "highlightedWord": "to reproach,"
+    },
+    {
+      "reference": "Joel 2:19",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "אֶתְכֶ֥ם ע֛וֹד  חֶרְפָּ֖ה   בַּגּוֹיִֽם׃",
+      "kjvText": "therewith: and I will no more make you a reproach among the heathen:",
+      "highlightedWord": "you a reproach"
+    },
+    {
+      "reference": "Micah 6:16",
+      "book": "Micah",
+      "chapter": 6,
+      "verse": 16,
+      "hebrewText": "וְיֹשְׁבֶ֙יהָ֙ לִשְׁרֵקָ֔ה  וְחֶרְפַּ֥ת   עַמִּ֖י תִּשָּֽׂאוּ׃",
+      "kjvText": "therefore ye shall bear the reproach of my people.",
+      "highlightedWord": "the reproach"
+    },
+    {
+      "reference": "Zephaniah 2:8",
+      "book": "Zephaniah",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "שָׁמַ֙עְתִּי֙  חֶרְפַּ֣ת   מוֹאָ֔ב וְגִדּוּפֵ֖י",
+      "kjvText": "I have heard the reproach of Moab,",
+      "highlightedWord": "the reproach"
+    },
+    {
+      "reference": "Zephaniah 3:18",
+      "book": "Zephaniah",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "מַשְׂאֵ֥ת עָלֶ֖יהָ  חֶרְפָּֽה׃",
+      "kjvText": "for the solemn assembly, [who] are of thee, [to whom] the reproach of it [was] a burden.",
+      "highlightedWord": "[who] are of thee, [to whom] the reproach"
+    }
+  ]
+}

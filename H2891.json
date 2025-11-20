@@ -1,0 +1,863 @@
+{
+  "number": "H2891",
+  "lemma": "טָהֵר",
+  "translit": "taher",
+  "totalOccurrences": 95,
+  "occurrences": [
+    {
+      "reference": "Genesis 35:2",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 2,
+      "hebrewText": "אֲשֶׁ֣ר בְּתֹכְכֶ֔ם  וְהִֽטַּהֲר֔וּ   וְהַחֲלִ֖יפוּ שִׂמְלֹתֵיכֶֽם׃",
+      "kjvText": "that [are] among you, and be clean, and change",
+      "highlightedWord": "and be clean,"
+    },
+    {
+      "reference": "Leviticus 11:32",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 32,
+      "hebrewText": "עַד־ הָעֶ֖רֶב  וְטָהֵֽר׃",
+      "kjvText": "until the even; so it shall be cleansed.",
+      "highlightedWord": "so it shall be cleansed."
+    },
+    {
+      "reference": "Leviticus 12:7",
+      "book": "Leviticus",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "וְכִפֶּ֣ר עָלֶ֔יהָ  וְטָהֲרָ֖ה   מִמְּקֹ֣ר דָּמֶ֑יהָ",
+      "kjvText": "and make an atonement for her; and she shall be cleansed from the issue",
+      "highlightedWord": "for her; and she shall be cleansed"
+    },
+    {
+      "reference": "Leviticus 12:8",
+      "book": "Leviticus",
+      "chapter": 12,
+      "verse": 8,
+      "hebrewText": "עָלֶ֛יהָ הַכֹּהֵ֖ן  וְטָהֵֽרָה׃   פ",
+      "kjvText": "shall make an atonement for her, and she shall be clean.",
+      "highlightedWord": "for her, and she shall be clean."
+    },
+    {
+      "reference": "Leviticus 13:6",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "הַנֶּ֖גַע בָּע֑וֹר  וְטִהֲר֤וֹ   הַכֹּהֵן֙ מִסְפַּ֣חַת",
+      "kjvText": "the priest shall pronounce him clean: it [is but] a scab:",
+      "highlightedWord": "shall pronounce him clean:"
+    },
+    {
+      "reference": "Leviticus 13:6",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "וְכִבֶּ֥ס בְּגָדָ֖יו  וְטָהֵֽר׃",
+      "kjvText": "his clothes, and be clean.",
+      "highlightedWord": "and be clean."
+    },
+    {
+      "reference": "Leviticus 13:13",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 13,
+      "hebrewText": "כָּל־ בְּשָׂר֔וֹ  וְטִהַ֖ר   אֶת־ הַנָּ֑גַע",
+      "kjvText": "all his flesh, he shall pronounce [him] clean [that hath] the plague:",
+      "highlightedWord": "he shall pronounce [him] clean"
+    },
+    {
+      "reference": "Leviticus 13:17",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "הַנֶּ֖גַע לְלָבָ֑ן  וְטִהַ֧ר   הַכֹּהֵ֛ן אֶת־",
+      "kjvText": "then the priest shall pronounce [him] clean [that hath] the plague:",
+      "highlightedWord": "shall pronounce [him] clean"
+    },
+    {
+      "reference": "Leviticus 13:23",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 23,
+      "hebrewText": "הַשְּׁחִ֖ין הִ֑וא  וְטִהֲר֖וֹ   הַכֹּהֵֽן׃ ס",
+      "kjvText": "and the priest shall pronounce him clean.",
+      "highlightedWord": "shall pronounce him clean."
+    },
+    {
+      "reference": "Leviticus 13:28",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 28,
+      "hebrewText": "הַמִּכְוָ֖ה הִ֑וא  וְטִֽהֲרוֹ֙   הַכֹּהֵ֔ן כִּֽי־",
+      "kjvText": "and the priest shall pronounce him clean: for it [is] an inflammation",
+      "highlightedWord": "shall pronounce him clean:"
+    },
+    {
+      "reference": "Leviticus 13:34",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 34,
+      "hebrewText": "מִן־ הָע֑וֹר  וְטִהַ֤ר   אֹתוֹ֙ הַכֹּהֵ֔ן",
+      "kjvText": "then the priest shall pronounce him clean: and he shall wash",
+      "highlightedWord": "shall pronounce him clean:"
+    },
+    {
+      "reference": "Leviticus 13:34",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 34,
+      "hebrewText": "וְכִבֶּ֥ס בְּגָדָ֖יו  וְטָהֵֽר׃",
+      "kjvText": "his clothes, and be clean.",
+      "highlightedWord": "and be clean."
+    },
+    {
+      "reference": "Leviticus 13:37",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 37,
+      "hebrewText": "טָה֣וֹר ה֑וּא  וְטִהֲר֖וֹ   הַכֹּהֵֽן׃ ס",
+      "kjvText": "and the priest shall pronounce him clean.",
+      "highlightedWord": "shall pronounce him clean."
+    },
+    {
+      "reference": "Leviticus 13:58",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 58,
+      "hebrewText": "וְכֻבַּ֥ס שֵׁנִ֖ית  וְטָהֵֽר׃",
+      "kjvText": "the second time, and shall be clean.",
+      "highlightedWord": "time, and shall be clean."
+    },
+    {
+      "reference": "Leviticus 13:59",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 59,
+      "hebrewText": "כְּלִי־ ע֑וֹר  לְטַהֲר֖וֹ   א֥וֹ לְטַמְּאֽוֹ׃",
+      "kjvText": "of skins, to pronounce it clean, or to pronounce it unclean.",
+      "highlightedWord": "to pronounce it clean,"
+    },
+    {
+      "reference": "Leviticus 14:4",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "הַכֹּהֵ֔ן וְלָקַ֧ח  לַמִּטַּהֵ֛ר   שְׁתֵּֽי־ צִפֳּרִ֥ים",
+      "kjvText": "to take for him that is to be cleansed two",
+      "highlightedWord": "for him that is to be cleansed"
+    },
+    {
+      "reference": "Leviticus 14:7",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "וְהִזָּ֗ה עַ֧ל  הַמִּטַּהֵ֛ר   מִן־ הַצָּרַ֖עַת",
+      "kjvText": "And he shall sprinkle upon him that is to be cleansed from the leprosy",
+      "highlightedWord": "upon him that is to be cleansed"
+    },
+    {
+      "reference": "Leviticus 14:7",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "שֶׁ֣בַע פְּעָמִ֑ים  וְטִ֣הֲר֔וֹ   וְשִׁלַּ֛ח אֶת־",
+      "kjvText": "times, and shall pronounce him clean, and shall let the living",
+      "highlightedWord": "and shall pronounce him clean,"
+    },
+    {
+      "reference": "Leviticus 14:8",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "וְכִבֶּס֩  הַמִּטַּהֵ֨ר   אֶת־ בְּגָדָ֜יו",
+      "kjvText": "And he that is to be cleansed shall wash",
+      "highlightedWord": "And he that is to be cleansed"
+    },
+    {
+      "reference": "Leviticus 14:8",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "וְרָחַ֤ץ בַּמַּ֙יִם֙  וְטָהֵ֔ר   וְאַחַ֖ר יָב֣וֹא",
+      "kjvText": "himself in water, that he may be clean: and after",
+      "highlightedWord": "that he may be clean:"
+    },
+    {
+      "reference": "Leviticus 14:9",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 9,
+      "hebrewText": "בְּשָׂר֛וֹ בַּמַּ֖יִם  וְטָהֵֽר׃",
+      "kjvText": "in water, and he shall be clean.",
+      "highlightedWord": "and he shall be clean."
+    },
+    {
+      "reference": "Leviticus 14:11",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "וְהֶעֱמִ֞יד הַכֹּהֵ֣ן  הַֽמְטַהֵ֗ר   אֵ֛ת הָאִ֥ישׁ",
+      "kjvText": "And the priest that maketh [him] clean shall present",
+      "highlightedWord": "that maketh [him] clean"
+    },
+    {
+      "reference": "Leviticus 14:11",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "אֵ֛ת הָאִ֥ישׁ  הַמִּטַּהֵ֖ר   וְאֹתָ֑ם לִפְנֵ֣י",
+      "kjvText": "the man that is to be made clean, and those things, before",
+      "highlightedWord": "that is to be made clean,"
+    },
+    {
+      "reference": "Leviticus 14:14",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 14,
+      "hebrewText": "תְּנ֛וּךְ אֹ֥זֶן  הַמִּטַּהֵ֖ר   הַיְמָנִ֑ית וְעַל־",
+      "kjvText": "ear of him that is to be cleansed, and upon the thumb",
+      "highlightedWord": "of him that is to be cleansed,"
+    },
+    {
+      "reference": "Leviticus 14:17",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 17,
+      "hebrewText": "תְּנ֞וּךְ אֹ֤זֶן  הַמִּטַּהֵר֙   הַיְמָנִ֔ית וְעַל־",
+      "kjvText": "ear of him that is to be cleansed, and upon the thumb",
+      "highlightedWord": "of him that is to be cleansed,"
+    },
+    {
+      "reference": "Leviticus 14:18",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 18,
+      "hebrewText": "עַל־ רֹ֣אשׁ  הַמִּטַּהֵ֑ר   וְכִפֶּ֥ר עָלָ֛יו",
+      "kjvText": "upon the head of him that is to be cleansed: and the priest",
+      "highlightedWord": "of him that is to be cleansed:"
+    },
+    {
+      "reference": "Leviticus 14:19",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "וְכִפֶּ֕ר עַל־  הַמִּטַּהֵ֖ר   מִטֻּמְאָת֑וֹ וְאַחַ֖ר",
+      "kjvText": "and make an atonement for him that is to be cleansed from his uncleanness;",
+      "highlightedWord": "for him that is to be cleansed"
+    },
+    {
+      "reference": "Leviticus 14:20",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 20,
+      "hebrewText": "עָלָ֛יו הַכֹּהֵ֖ן  וְטָהֵֽר׃   ס",
+      "kjvText": "shall make an atonement for him, and he shall be clean.",
+      "highlightedWord": "for him, and he shall be clean."
+    },
+    {
+      "reference": "Leviticus 14:25",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 25,
+      "hebrewText": "תְּנ֥וּךְ אֹֽזֶן־  הַמִּטַּהֵ֖ר   הַיְמָנִ֑ית וְעַל־",
+      "kjvText": "ear of him that is to be cleansed, and upon the thumb",
+      "highlightedWord": "of him that is to be cleansed,"
+    },
+    {
+      "reference": "Leviticus 14:28",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 28,
+      "hebrewText": "תְּנ֞וּךְ אֹ֤זֶן  הַמִּטַּהֵר֙   הַיְמָנִ֔ית וְעַל־",
+      "kjvText": "ear of him that is to be cleansed, and upon the thumb",
+      "highlightedWord": "of him that is to be cleansed,"
+    },
+    {
+      "reference": "Leviticus 14:29",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 29,
+      "hebrewText": "עַל־ רֹ֣אשׁ  הַמִּטַּהֵ֑ר   לְכַפֵּ֥ר עָלָ֖יו",
+      "kjvText": "upon the head of him that is to be cleansed, to make an atonement",
+      "highlightedWord": "of him that is to be cleansed,"
+    },
+    {
+      "reference": "Leviticus 14:31",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 31,
+      "hebrewText": "הַכֹּהֵ֛ן עַ֥ל  הַמִּטַּהֵ֖ר   לִפְנֵ֥י יְהוָֽה׃",
+      "kjvText": "shall make an atonement for him that is to be cleansed before",
+      "highlightedWord": "for him that is to be cleansed"
+    },
+    {
+      "reference": "Leviticus 14:48",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 48,
+      "hebrewText": "אֶת־ הַבָּ֑יִת  וְטִהַ֤ר   הַכֹּהֵן֙ אֶת־",
+      "kjvText": "shall pronounce the house clean, because the plague",
+      "highlightedWord": "clean,"
+    },
+    {
+      "reference": "Leviticus 14:53",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 53,
+      "hebrewText": "עַל־ הַבַּ֖יִת  וְטָהֵֽר׃",
+      "kjvText": "for the house: and it shall be clean.",
+      "highlightedWord": "and it shall be clean."
+    },
+    {
+      "reference": "Leviticus 15:13",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 13,
+      "hebrewText": "וְכִֽי־  יִטְהַ֤ר   הַזָּב֙ מִזּוֹב֔וֹ",
+      "kjvText": "And when he that hath an issue is cleansed of his issue;",
+      "highlightedWord": "is cleansed"
+    },
+    {
+      "reference": "Leviticus 15:13",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 13,
+      "hebrewText": "בְּמַ֥יִם חַיִּ֖ים  וְטָהֵֽר׃",
+      "kjvText": "in running water, and shall be clean.",
+      "highlightedWord": "and shall be clean."
+    },
+    {
+      "reference": "Leviticus 15:28",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 28,
+      "hebrewText": "וְאִֽם־  טָהֲרָ֖ה   מִזּוֹבָ֑הּ וְסָ֥פְרָה",
+      "kjvText": "But if she be cleansed of her issue,",
+      "highlightedWord": "But if she be cleansed"
+    },
+    {
+      "reference": "Leviticus 15:28",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 28,
+      "hebrewText": "יָמִ֖ים וְאַחַ֥ר  תִּטְהָֽר׃",
+      "kjvText": "and after that she shall be clean.",
+      "highlightedWord": "that she shall be clean."
+    },
+    {
+      "reference": "Leviticus 16:19",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 19,
+      "hebrewText": "שֶׁ֣בַע פְּעָמִ֑ים  וְטִהֲר֣וֹ   וְקִדְּשׁ֔וֹ מִטֻּמְאֹ֖ת",
+      "kjvText": "times, and cleanse it, and hallow",
+      "highlightedWord": "and cleanse"
+    },
+    {
+      "reference": "Leviticus 16:30",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 30,
+      "hebrewText": "יְכַפֵּ֥ר עֲלֵיכֶ֖ם  לְטַהֵ֣ר   אֶתְכֶ֑ם מִכֹּל֙",
+      "kjvText": "shall [the priest] make an atonement for you, to cleanse you, [that] ye may be clean",
+      "highlightedWord": "for you, to cleanse"
+    },
+    {
+      "reference": "Leviticus 16:30",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 30,
+      "hebrewText": "לִפְנֵ֥י יְהוָ֖ה  תִּטְהָֽרוּ׃",
+      "kjvText": "for you, to cleanse you, [that] ye may be clean from all your sins",
+      "highlightedWord": "you, [that] ye may be clean"
+    },
+    {
+      "reference": "Leviticus 17:15",
+      "book": "Leviticus",
+      "chapter": 17,
+      "verse": 15,
+      "hebrewText": "עַד־ הָעֶ֖רֶב  וְטָהֵֽר׃",
+      "kjvText": "until the even: then shall he be clean.",
+      "highlightedWord": "then shall he be clean."
+    },
+    {
+      "reference": "Leviticus 22:4",
+      "book": "Leviticus",
+      "chapter": 22,
+      "verse": 4,
+      "hebrewText": "עַ֖ד אֲשֶׁ֣ר  יִטְהָ֑ר   וְהַנֹּגֵ֙עַ֙ בְּכָל־",
+      "kjvText": "of the holy things, until he be clean. And whoso toucheth",
+      "highlightedWord": "until he be clean."
+    },
+    {
+      "reference": "Leviticus 22:7",
+      "book": "Leviticus",
+      "chapter": 22,
+      "verse": 7,
+      "hebrewText": "וּבָ֥א הַשֶּׁ֖מֶשׁ  וְטָהֵ֑ר   וְאַחַר֙ יֹאכַ֣ל",
+      "kjvText": "is down, he shall be clean, and shall afterward",
+      "highlightedWord": "he shall be clean,"
+    },
+    {
+      "reference": "Numbers 8:6",
+      "book": "Numbers",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "בְּנֵ֣י יִשְׂרָאֵ֑ל  וְטִהַרְתָּ֖   אֹתָֽם׃",
+      "kjvText": "of Israel, and cleanse them.",
+      "highlightedWord": "and cleanse"
+    },
+    {
+      "reference": "Numbers 8:7",
+      "book": "Numbers",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "תַעֲשֶׂ֤ה לָהֶם֙  לְטַֽהֲרָ֔ם   הַזֵּ֥ה עֲלֵיהֶ֖ם",
+      "kjvText": "And thus shalt thou do unto them, to cleanse them: Sprinkle",
+      "highlightedWord": "unto them, to cleanse"
+    },
+    {
+      "reference": "Numbers 8:7",
+      "book": "Numbers",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "וְכִבְּס֥וּ בִגְדֵיהֶ֖ם  וְהִטֶּהָֽרוּ׃",
+      "kjvText": "their clothes, and [so] make themselves clean.",
+      "highlightedWord": "and [so] make themselves clean."
+    },
+    {
+      "reference": "Numbers 8:15",
+      "book": "Numbers",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "אֹ֣הֶל מוֹעֵ֑ד  וְטִֽהַרְתָּ֣   אֹתָ֔ם וְהֵנַפְתָּ֥",
+      "kjvText": "of the congregation: and thou shalt cleanse them, and offer",
+      "highlightedWord": "and thou shalt cleanse"
+    },
+    {
+      "reference": "Numbers 8:21",
+      "book": "Numbers",
+      "chapter": 8,
+      "verse": 21,
+      "hebrewText": "עֲלֵיהֶ֛ם אַהֲרֹ֖ן  לְטַהֲרָֽם׃",
+      "kjvText": "made an atonement for them to cleanse them.",
+      "highlightedWord": "for them to cleanse"
+    },
+    {
+      "reference": "Numbers 19:12",
+      "book": "Numbers",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "וּבַיּ֥וֹם הַשְּׁבִיעִ֖י  יִטְהָ֑ר   וְאִם־ לֹ֨א",
+      "kjvText": "day he shall be clean: but if he purify",
+      "highlightedWord": "he shall be clean:"
+    },
+    {
+      "reference": "Numbers 19:12",
+      "book": "Numbers",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "הַשְּׁבִיעִ֖י לֹ֥א  יִטְהָֽר׃",
+      "kjvText": "day he shall not be clean.",
+      "highlightedWord": "he shall not be clean."
+    },
+    {
+      "reference": "Numbers 19:19",
+      "book": "Numbers",
+      "chapter": 19,
+      "verse": 19,
+      "hebrewText": "וְרָחַ֥ץ בַּמַּ֖יִם  וְטָהֵ֥ר   בָּעָֽרֶב׃",
+      "kjvText": "himself in water, and shall be clean at even.",
+      "highlightedWord": "and shall be clean"
+    },
+    {
+      "reference": "Numbers 31:23",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 23,
+      "hebrewText": "תַּעֲבִ֤ירוּ בָאֵשׁ֙  וְטָהֵ֔ר   אַ֕ךְ בְּמֵ֥י",
+      "kjvText": "the fire, and it shall be clean: nevertheless it shall be purified",
+      "highlightedWord": "and it shall be clean:"
+    },
+    {
+      "reference": "Numbers 31:24",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 24,
+      "hebrewText": "בַּיּ֥וֹם הַשְּׁבִיעִ֖י  וּטְהַרְתֶּ֑ם   וְאַחַ֖ר תָּבֹ֥אוּ",
+      "kjvText": "day, and ye shall be clean, and afterward",
+      "highlightedWord": "and ye shall be clean,"
+    },
+    {
+      "reference": "Joshua 22:17",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 17,
+      "hebrewText": "אֲשֶׁ֤ר לֹֽא־  הִטַּהַ֙רְנוּ֙   מִמֶּ֔נּוּ עַ֖ד",
+      "kjvText": "too little for us, from which we are not cleansed until this day,",
+      "highlightedWord": "for us, from which we are not cleansed"
+    },
+    {
+      "reference": "2 Kings 5:10",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "בְּשָׂרְךָ֛ לְךָ֖  וּטְהָֽר׃",
+      "kjvText": "shall come again to thee, and thou shalt be clean.",
+      "highlightedWord": "to thee, and thou shalt be clean."
+    },
+    {
+      "reference": "2 Kings 5:12",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "אֶרְחַ֥ץ בָּהֶ֖ם  וְטָהָ֑רְתִּי   וַיִּ֖פֶן וַיֵּ֥לֶךְ",
+      "kjvText": "may I not wash in them, and be clean? So he turned",
+      "highlightedWord": "in them, and be clean?"
+    },
+    {
+      "reference": "2 Kings 5:13",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "אֵלֶ֖יךָ רְחַ֥ץ  וּטְהָֽר׃",
+      "kjvText": "to thee, Wash, and be clean?",
+      "highlightedWord": "and be clean?"
+    },
+    {
+      "reference": "2 Kings 5:14",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "נַ֥עַר קָטֹ֖ן  וַיִּטְהָֽר׃",
+      "kjvText": "of a little child, and he was clean.",
+      "highlightedWord": "and he was clean."
+    },
+    {
+      "reference": "2 Chronicles 29:15",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 15,
+      "hebrewText": "בְּדִבְרֵ֣י יְהוָ֑ה  לְטַהֵ֖ר   בֵּ֥ית יְהוָֽה׃",
+      "kjvText": "of the LORD, to cleanse the house",
+      "highlightedWord": "to cleanse"
+    },
+    {
+      "reference": "2 Chronicles 29:16",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 16,
+      "hebrewText": "בֵית־ יְהוָה֮  לְטַהֵר֒   וַיּוֹצִ֗יאוּ אֵ֤ת",
+      "kjvText": "of the LORD, to cleanse [it], and brought out",
+      "highlightedWord": "to cleanse"
+    },
+    {
+      "reference": "2 Chronicles 29:18",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 18,
+      "hebrewText": "הַמֶּ֔לֶךְ וַיֹּ֣אמְר֔וּ  טִהַ֖רְנוּ   אֶת־ כָּל־",
+      "kjvText": "and said, We have cleansed all the house",
+      "highlightedWord": "We have cleansed"
+    },
+    {
+      "reference": "2 Chronicles 30:18",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 18,
+      "hebrewText": "וּזְבֻלוּן֙ לֹ֣א  הִטֶּהָ֔רוּ   כִּֽי־ אָכְל֥וּ",
+      "kjvText": "had not cleansed themselves, yet did they eat",
+      "highlightedWord": "cleansed"
+    },
+    {
+      "reference": "2 Chronicles 34:3",
+      "book": "2 Chronicles",
+      "chapter": 34,
+      "verse": 3,
+      "hebrewText": "שָׁנָ֗ה הֵחֵל֙  לְטַהֵ֔ר   אֶת־ יְהוּדָה֙",
+      "kjvText": "he began to purge Judah",
+      "highlightedWord": "to purge"
+    },
+    {
+      "reference": "2 Chronicles 34:5",
+      "book": "2 Chronicles",
+      "chapter": 34,
+      "verse": 5,
+      "hebrewText": "(מִזְבְּחֹותָ֑ם ק)  וַיְטַהֵ֥ר   אֶת־ יְהוּדָ֖ה",
+      "kjvText": "upon their altars, and cleansed Judah",
+      "highlightedWord": "and cleansed"
+    },
+    {
+      "reference": "2 Chronicles 34:8",
+      "book": "2 Chronicles",
+      "chapter": 34,
+      "verse": 8,
+      "hebrewText": "עֶשְׂרֵה֙ לְמָלְכ֔וֹ  לְטַהֵ֥ר   הָאָ֖רֶץ וְהַבָּ֑יִת",
+      "kjvText": "of his reign, when he had purged the land,",
+      "highlightedWord": "when he had purged"
+    },
+    {
+      "reference": "Ezra 6:20",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "כִּ֣י  הִֽטַּהֲר֞וּ   הַכֹּהֲנִ֧ים וְהַלְוִיִּ֛ם",
+      "kjvText": "and the Levites were purified together,",
+      "highlightedWord": "were purified"
+    },
+    {
+      "reference": "Nehemiah 12:30",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 30,
+      "hebrewText": "וַיִּֽטַּהֲר֔וּ   הַכֹּהֲנִ֖ים וְהַלְוִיִּ֑ם",
+      "kjvText": "and the Levites purified themselves, and purified",
+      "highlightedWord": "purified"
+    },
+    {
+      "reference": "Nehemiah 12:30",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 30,
+      "hebrewText": "הַכֹּהֲנִ֖ים וְהַלְוִיִּ֑ם  וַֽיְטַהֲרוּ֙   אֶת־ הָעָ֔ם",
+      "kjvText": "purified themselves, and purified the people,",
+      "highlightedWord": "themselves, and purified"
+    },
+    {
+      "reference": "Nehemiah 13:9",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 9,
+      "hebrewText": "וָאֹ֣מְרָ֔ה  וַֽיְטַהֲר֖וּ   הַלְּשָׁכ֑וֹת וָאָשִׁ֣יבָה",
+      "kjvText": "Then I commanded, and they cleansed the chambers:",
+      "highlightedWord": "and they cleansed"
+    },
+    {
+      "reference": "Nehemiah 13:22",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 22,
+      "hebrewText": "אֲשֶׁ֨ר יִֽהְי֤וּ  מִֽטַּהֲרִים֙   וּבָאִים֙ שֹׁמְרִ֣ים",
+      "kjvText": "the Levites that they should cleanse themselves, and [that] they should come",
+      "highlightedWord": "that they should cleanse"
+    },
+    {
+      "reference": "Nehemiah 13:30",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 30,
+      "hebrewText": "וְטִֽהַרְתִּ֖ים   מִכָּל־ נֵכָ֑ר",
+      "kjvText": "Thus cleansed I them from all strangers,",
+      "highlightedWord": "Thus cleansed"
+    },
+    {
+      "reference": "Job 4:17",
+      "book": "Job",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "אִ֥ם מֵ֝עֹשֵׂ֗הוּ  יִטְהַר־   גָּֽבֶר׃",
+      "kjvText": "shall a man be more pure than his maker?",
+      "highlightedWord": "be more pure"
+    },
+    {
+      "reference": "Job 17:9",
+      "book": "Job",
+      "chapter": 17,
+      "verse": 9,
+      "hebrewText": "צַדִּ֣יק דַּרְכּ֑וֹ  וּֽטֳהָר־   יָ֝דַ֗יִם יֹסִ֥יף",
+      "kjvText": "passeth, and cleanseth them.",
+      "highlightedWord": "and cleanseth"
+    },
+    {
+      "reference": "Job 37:21",
+      "book": "Job",
+      "chapter": 37,
+      "verse": 21,
+      "hebrewText": "וְר֥וּחַ עָ֝בְרָ֗ה  וַֽתְּטַהֲרֵֽם׃",
+      "kjvText": "passeth, and cleanseth them.",
+      "highlightedWord": "and cleanseth"
+    },
+    {
+      "reference": "Psalm 51:2",
+      "book": "Psalm",
+      "chapter": 51,
+      "verse": 2,
+      "hebrewText": "מֵעֲוֹנִ֑י וּֽמֵחַטָּאתִ֥י  טַהֲרֵֽנִי׃",
+      "kjvText": "from mine iniquity, and cleanse me from my sin.",
+      "highlightedWord": "and cleanse"
+    },
+    {
+      "reference": "Psalm 51:7",
+      "book": "Psalm",
+      "chapter": 51,
+      "verse": 7,
+      "hebrewText": "תְּחַטְּאֵ֣נִי בְאֵז֣וֹב  וְאֶטְהָ֑ר   תְּ֝כַבְּסֵ֗נִי וּמִשֶּׁ֥לֶג",
+      "kjvText": "me with hyssop, and I shall be clean: wash",
+      "highlightedWord": "and I shall be clean:"
+    },
+    {
+      "reference": "Proverbs 20:9",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 9,
+      "hebrewText": "זִכִּ֣יתִי לִבִּ֑י  טָ֝הַ֗רְתִּי   מֵחַטָּאתִֽי׃",
+      "kjvText": "clean, I am pure from my sin?",
+      "highlightedWord": "I am pure"
+    },
+    {
+      "reference": "Isaiah 66:17",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 17,
+      "hebrewText": "הַמִּתְקַדְּשִׁ֨ים  וְהַמִּֽטַּהֲרִ֜ים   אֶל־ הַגַּנּ֗וֹת",
+      "kjvText": "They that sanctify themselves, and purify themselves in the gardens",
+      "highlightedWord": "themselves, and purify"
+    },
+    {
+      "reference": "Jeremiah 13:27",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 27,
+      "hebrewText": "יְר֣וּשָׁלִַ֔ם לֹ֣א  תִטְהֲרִ֔י   אַחֲרֵ֥י מָתַ֖י",
+      "kjvText": "unto thee, O Jerusalem! wilt thou not be made clean? when [shall it] once",
+      "highlightedWord": "wilt thou not be made clean?"
+    },
+    {
+      "reference": "Jeremiah 33:8",
+      "book": "Jeremiah",
+      "chapter": 33,
+      "verse": 8,
+      "hebrewText": "וְטִ֣הַרְתִּ֔ים   מִכָּל־ עֲוֹנָ֖ם",
+      "kjvText": "And I will cleanse them from all their iniquity,",
+      "highlightedWord": "And I will cleanse"
+    },
+    {
+      "reference": "Ezekiel 22:24",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 24,
+      "hebrewText": "אֶ֔רֶץ לֹ֥א  מְטֹהָרָ֖ה   הִ֑יא לֹ֥א",
+      "kjvText": "unto her, Thou [art] the land that is not cleansed, nor rained",
+      "highlightedWord": "that is not cleansed,"
+    },
+    {
+      "reference": "Ezekiel 24:13",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 13,
+      "hebrewText": "זִמָּ֑ה יַ֤עַן  טִֽהַרְתִּיךְ֙   וְלֹ֣א טָהַ֔רְתְּ",
+      "kjvText": "[is] lewdness: because I have purged thee, and thou wast not purged,",
+      "highlightedWord": "because I have purged"
+    },
+    {
+      "reference": "Ezekiel 24:13",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 13,
+      "hebrewText": "טִֽהַרְתִּיךְ֙ וְלֹ֣א  טָהַ֔רְתְּ   מִטֻּמְאָתֵךְ֙ לֹ֣א",
+      "kjvText": "because I have purged thee, and thou wast not purged, thou shalt not be purged",
+      "highlightedWord": "thee, and thou wast not purged,"
+    },
+    {
+      "reference": "Ezekiel 24:13",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 13,
+      "hebrewText": "מִטֻּמְאָתֵךְ֙ לֹ֣א  תִטְהֲרִי־   ע֔וֹד עַד־",
+      "kjvText": "thee, and thou wast not purged, thou shalt not be purged from thy filthiness",
+      "highlightedWord": "thou shalt not be purged"
+    },
+    {
+      "reference": "Ezekiel 36:25",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 25,
+      "hebrewText": "מַ֥יִם טְהוֹרִ֖ים  וּטְהַרְתֶּ֑ם   מִכֹּ֧ל טֻמְאוֹתֵיכֶ֛ם",
+      "kjvText": "water upon you, and ye shall be clean: from all your filthiness,",
+      "highlightedWord": "upon you, and ye shall be clean:"
+    },
+    {
+      "reference": "Ezekiel 36:25",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 25,
+      "hebrewText": "וּמִכָּל־ גִּלּ֥וּלֵיכֶ֖ם  אֲטַהֵ֥ר   אֶתְכֶֽם׃",
+      "kjvText": "and from all your idols, will I cleanse you.",
+      "highlightedWord": "will I cleanse"
+    },
+    {
+      "reference": "Ezekiel 36:33",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 33,
+      "hebrewText": "יְהוִ֔ה בְּיוֹם֙  טַהֲרִ֣י   אֶתְכֶ֔ם מִכֹּ֖ל",
+      "kjvText": "In the day that I shall have cleansed you from all your iniquities",
+      "highlightedWord": "that I shall have cleansed"
+    },
+    {
+      "reference": "Ezekiel 37:23",
+      "book": "Ezekiel",
+      "chapter": 37,
+      "verse": 23,
+      "hebrewText": "חָטְא֣וּ בָהֶ֔ם  וְטִהַרְתִּ֤י   אוֹתָם֙ וְהָיוּ־",
+      "kjvText": "wherein they have sinned, and will cleanse them: so shall they be my people,",
+      "highlightedWord": "and will cleanse"
+    },
+    {
+      "reference": "Ezekiel 39:12",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 12,
+      "hebrewText": "יִשְׂרָאֵ֔ל לְמַ֖עַן  טַהֵ֣ר   אֶת־ הָאָ֑רֶץ",
+      "kjvText": "be burying of them, that they may cleanse the land.",
+      "highlightedWord": "of them, that they may cleanse"
+    },
+    {
+      "reference": "Ezekiel 39:14",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 14,
+      "hebrewText": "פְּנֵ֥י הָאָ֖רֶץ  לְטַֽהֲרָ֑הּ   מִקְצֵ֥ה שִׁבְעָֽה־",
+      "kjvText": "of the earth, to cleanse it: after the end",
+      "highlightedWord": "to cleanse"
+    },
+    {
+      "reference": "Ezekiel 39:16",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 16,
+      "hebrewText": "עִ֛יר הֲמוֹנָ֖ה  וְטִהֲר֥וּ   הָאָֽרֶץ׃ ס",
+      "kjvText": "[shall be] Hamonah. Thus shall they cleanse the land.",
+      "highlightedWord": "Thus shall they cleanse"
+    },
+    {
+      "reference": "Ezekiel 43:26",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 26,
+      "hebrewText": "אֶת־ הַמִּזְבֵּ֔חַ  וְטִֽהֲר֖וּ   אֹת֑וֹ וּמִלְא֖וּ",
+      "kjvText": "the altar and purify it; and they shall consecrate themselves.",
+      "highlightedWord": "and purify"
+    },
+    {
+      "reference": "Malachi 3:3",
+      "book": "Malachi",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "וְיָשַׁ֨ב מְצָרֵ֤ף  וּמְטַהֵר֙   כֶּ֔סֶף וְטִהַ֤ר",
+      "kjvText": "[as] a refiner and purifier of silver:",
+      "highlightedWord": "and purifier"
+    },
+    {
+      "reference": "Malachi 3:3",
+      "book": "Malachi",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "וּמְטַהֵר֙ כֶּ֔סֶף  וְטִהַ֤ר   אֶת־ בְּנֵֽי־",
+      "kjvText": "of silver: and he shall purify the sons",
+      "highlightedWord": "and he shall purify"
+    }
+  ]
+}

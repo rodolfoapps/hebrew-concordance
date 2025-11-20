@@ -1,0 +1,35 @@
+{
+  "number": "H7534",
+  "lemma": "רַקּוֹת",
+  "translit": "raq",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 41:19",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 19,
+      "hebrewText": "תֹּ֛אַר מְאֹ֖ד  וְרַקּ֣וֹת   בָּשָׂ֑ר לֹֽא־",
+      "kjvText": "And the lean and the ill favoured kine",
+      "highlightedWord": "And the lean"
+    },
+    {
+      "reference": "Genesis 41:20",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 20,
+      "hebrewText": "וַתֹּאכַ֙לְנָה֙ הַפָּר֔וֹת  הָרַקּ֖וֹת   וְהָרָע֑וֹת אֵ֣ת",
+      "kjvText": "And the lean and the ill favoured kine",
+      "highlightedWord": "And the lean"
+    },
+    {
+      "reference": "Genesis 41:27",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 27,
+      "hebrewText": "וְשֶׁ֣בַע הַ֠פָּרוֹת  הָֽרַקּ֨וֹת   וְהָרָעֹ֜ת הָעֹלֹ֣ת",
+      "kjvText": "And the seven thin and ill favoured",
+      "highlightedWord": "thin"
+    }
+  ]
+}

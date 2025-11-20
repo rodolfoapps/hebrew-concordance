@@ -1,0 +1,53 @@
+{
+  "number": "H0321",
+  "lemma": "אָחֳרָן",
+  "translit": "ochoran",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:11",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "שָׁאֵל֙ יַקִּירָ֔ה  וְאָחֳרָן֙   לָ֣א אִיתַ֔י",
+      "kjvText": "none other that can shew",
+      "highlightedWord": "other"
+    },
+    {
+      "reference": "Daniel 2:44",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 44,
+      "hebrewText": "וּמַ֨לְכוּתָ֔ה לְעַ֥ם  אָחֳרָ֖ן   לָ֣א תִשְׁתְּבִ֑ק",
+      "kjvText": "be left to other people,",
+      "highlightedWord": "to other"
+    },
+    {
+      "reference": "Daniel 3:29",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 29,
+      "hebrewText": "אִיתַי֙ אֱלָ֣ה  אָחֳרָ֔ן   דִּֽי־ יִכֻּ֥ל",
+      "kjvText": "there is no other God that can",
+      "highlightedWord": "other"
+    },
+    {
+      "reference": "Daniel 5:17",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "לֶֽהֶוְיָ֔ן וּנְבָ֥זְבְּיָתָ֖ךְ  לְאָחֳרָ֣ן   הַ֑ב בְּרַ֗ם",
+      "kjvText": "thy rewards to another; yet",
+      "highlightedWord": "to another;"
+    },
+    {
+      "reference": "Daniel 7:24",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 24,
+      "hebrewText": "מַלְכִ֖ין יְקֻמ֑וּן  וְאָחֳרָ֞ן   יְק֣וּם אַחֲרֵיה֗וֹן",
+      "kjvText": "[that] shall arise: and another shall rise",
+      "highlightedWord": "and another"
+    }
+  ]
+}

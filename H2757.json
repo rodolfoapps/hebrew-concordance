@@ -1,0 +1,35 @@
+{
+  "number": "H2757",
+  "lemma": "חֲרִיצֵי",
+  "translit": "charits",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 17:18",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 18,
+      "hebrewText": "וְ֠אֵת עֲשֶׂ֜רֶת  חֲרִצֵ֤י   הֶֽחָלָב֙ הָאֵ֔לֶּה",
+      "kjvText": "[them] under saws, and under harrows of iron,",
+      "highlightedWord": "and under harrows"
+    },
+    {
+      "reference": "2 Samuel 12:31",
+      "book": "2 Samuel",
+      "chapter": 12,
+      "verse": 31,
+      "hebrewText": "וַיָּ֣שֶׂם בַּ֠מְּגֵרָה  וּבַחֲרִצֵ֨י   הַבַּרְזֶ֜ל וּֽבְמַגְזְרֹ֣ת",
+      "kjvText": "[them] under saws, and under harrows of iron,",
+      "highlightedWord": "and under harrows"
+    },
+    {
+      "reference": "1 Chronicles 20:3",
+      "book": "1 Chronicles",
+      "chapter": 20,
+      "verse": 3,
+      "hebrewText": "וַיָּ֨שַׂר בַּמְּגֵרָ֜ה  וּבַחֲרִיצֵ֤י   הַבַּרְזֶל֙ וּבַמְּגֵר֔וֹת",
+      "kjvText": "[them] with saws, and with harrows of iron,",
+      "highlightedWord": "and with harrows"
+    }
+  ]
+}

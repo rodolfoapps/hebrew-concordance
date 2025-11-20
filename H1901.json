@@ -1,0 +1,26 @@
+{
+  "number": "H1901",
+  "lemma": "הֲגִיג",
+  "translit": "hagig",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 5:1",
+      "book": "Psalm",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "יְהוָ֗ה בִּ֣ינָה  הֲגִֽיגִי׃",
+      "kjvText": "O LORD, consider my meditation.",
+      "highlightedWord": "my meditation."
+    },
+    {
+      "reference": "Psalm 39:3",
+      "book": "Psalm",
+      "chapter": 39,
+      "verse": 3,
+      "hebrewText": "לִבִּ֨י ׀ בְּקִרְבִּ֗י  בַּהֲגִיגִ֥י   תִבְעַר־ אֵ֑שׁ",
+      "kjvText": "within me, while I was musing the fire",
+      "highlightedWord": "me, while I was musing"
+    }
+  ]
+}

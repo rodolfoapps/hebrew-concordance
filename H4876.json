@@ -1,0 +1,26 @@
+{
+  "number": "H4876",
+  "lemma": "מַשּׁוּאוֹת",
+  "translit": "mashshuoth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 73:18",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 18,
+      "hebrewText": "לָ֑מוֹ הִ֝פַּלְתָּ֗ם  לְמַשּׁוּאֽוֹת׃",
+      "kjvText": "thou castedst them down into destruction.",
+      "highlightedWord": "into destruction."
+    },
+    {
+      "reference": "Psalm 74:3",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 3,
+      "hebrewText": "הָרִ֣ימָה פְ֭עָמֶיךָ  לְמַשֻּׁא֣וֹת   נֶ֑צַח כָּל־",
+      "kjvText": "unto the perpetual desolations; [even] all [that] the enemy",
+      "highlightedWord": "desolations;"
+    }
+  ]
+}

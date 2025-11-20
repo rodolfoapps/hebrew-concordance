@@ -1,0 +1,26 @@
+{
+  "number": "H7828",
+  "lemma": "שָׁ֫חַף",
+  "translit": "shachaph",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:16",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 16,
+      "hebrewText": "הַתַּחְמָ֖ס וְאֶת־  הַשָּׁ֑חַף   וְאֶת־ הַנֵּ֖ץ",
+      "kjvText": "and the night hawk, and the cuckow, and the hawk",
+      "highlightedWord": "and the cuckow,"
+    },
+    {
+      "reference": "Deuteronomy 14:15",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 15,
+      "hebrewText": "הַתַּחְמָ֖ס וְאֶת־  הַשָּׁ֑חַף   וְאֶת־ הַנֵּ֖ץ",
+      "kjvText": "and the night hawk, and the cuckow, and the hawk",
+      "highlightedWord": "and the cuckow,"
+    }
+  ]
+}

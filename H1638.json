@@ -1,0 +1,26 @@
+{
+  "number": "H1638",
+  "lemma": "גָּרַס",
+  "translit": "garas",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 119:20",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 20,
+      "hebrewText": "גָּרְסָ֣ה   נַפְשִׁ֣י לְתַאֲבָ֑ה",
+      "kjvText": "My soul breaketh for the longing",
+      "highlightedWord": "breaketh"
+    },
+    {
+      "reference": "Lamentations 3:16",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "וַיַּגְרֵ֤ס   בֶּֽחָצָץ֙ שִׁנָּ֔י",
+      "kjvText": "He hath also broken my teeth",
+      "highlightedWord": "He hath also broken"
+    }
+  ]
+}

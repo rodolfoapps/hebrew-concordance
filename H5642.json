@@ -1,0 +1,26 @@
+{
+  "number": "H5642",
+  "lemma": "סְתַר",
+  "translit": "cthar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:12",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "וּבַיְתָ֤ה דְנָה֙  סַתְרֵ֔הּ   וְעַמָּ֖ה הַגְלִ֥י",
+      "kjvText": "the Chaldean, who destroyed this",
+      "highlightedWord": "who destroyed"
+    },
+    {
+      "reference": "Daniel 2:22",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 22,
+      "hebrewText": "גָּלֵ֥א עַמִּיקָתָ֖א  וּמְסַתְּרָתָ֑א   יָדַע֙ מָ֣ה",
+      "kjvText": "the deep and secret things: he knoweth",
+      "highlightedWord": "and secret things:"
+    }
+  ]
+}

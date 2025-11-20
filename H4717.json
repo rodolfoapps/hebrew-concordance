@@ -1,0 +1,35 @@
+{
+  "number": "H4717",
+  "lemma": "מַקָּבוֹת",
+  "translit": "maqqebeth",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 6:7",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "מַסָּ֖ע נִבְנָ֑ה  וּמַקָּב֤וֹת   וְהַגַּרְזֶן֙ כָּל־",
+      "kjvText": "before it was brought thither: so that there was neither hammer nor axe",
+      "highlightedWord": "thither: so that there was neither hammer"
+    },
+    {
+      "reference": "Isaiah 44:12",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 12,
+      "hebrewText": "וּפָעַל֙ בַּפֶּחָ֔ם  וּבַמַּקָּב֖וֹת   יִצְּרֵ֑הוּ וַיִּפְעָלֵ֙הוּ֙",
+      "kjvText": "and fashioneth it with hammers, and worketh",
+      "highlightedWord": "it with hammers,"
+    },
+    {
+      "reference": "Jeremiah 10:4",
+      "book": "Jeremiah",
+      "chapter": 10,
+      "verse": 4,
+      "hebrewText": "יְיַפֵּ֑הוּ בְּמַסְמְר֧וֹת  וּבְמַקָּב֛וֹת   יְחַזְּק֖וּם וְל֥וֹא",
+      "kjvText": "it with nails and with hammers, that it move",
+      "highlightedWord": "and with hammers,"
+    }
+  ]
+}

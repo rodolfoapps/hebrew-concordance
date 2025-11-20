@@ -1,0 +1,44 @@
+{
+  "number": "H2258",
+  "lemma": "חֲבֹל",
+  "translit": "chabol",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 18:7",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "לֹ֣א יוֹנֶ֔ה  חֲבֹלָת֥וֹ   חוֹב֙ יָשִׁ֔יב",
+      "kjvText": "to the debtor his pledge, hath spoiled",
+      "highlightedWord": "his pledge,"
+    },
+    {
+      "reference": "Ezekiel 18:12",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "verse": 12,
+      "hebrewText": "גְּזֵל֣וֹת גָּזָ֔ל  חֲבֹ֖ל   לֹ֣א יָשִׁ֑יב",
+      "kjvText": "hath not restored the pledge, and hath lifted up",
+      "highlightedWord": "the pledge,"
+    },
+    {
+      "reference": "Ezekiel 18:16",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "לֹ֣א הוֹנָ֔ה  חֲבֹל֙   לֹ֣א חָבָ֔ל",
+      "kjvText": "hath not withholden the pledge, neither hath spoiled",
+      "highlightedWord": "the pledge,"
+    },
+    {
+      "reference": "Ezekiel 33:15",
+      "book": "Ezekiel",
+      "chapter": 33,
+      "verse": 15,
+      "hebrewText": "חֲבֹ֨ל   יָשִׁ֤יב רָשָׁע֙",
+      "kjvText": "restore the pledge, give again",
+      "highlightedWord": "the pledge,"
+    }
+  ]
+}

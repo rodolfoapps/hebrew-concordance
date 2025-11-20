@@ -1,0 +1,26 @@
+{
+  "number": "H7026",
+  "lemma": "קֵירֹס",
+  "translit": "Qeros or Qeros",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:44",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 44,
+      "hebrewText": "בְּנֵי־  קֵרֹ֥ס   בְּֽנֵי־ סִֽיעֲהָ֖א",
+      "kjvText": "The children of Keros, the children",
+      "highlightedWord": "of Keros,"
+    },
+    {
+      "reference": "Nehemiah 7:47",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 47,
+      "hebrewText": "בְּנֵי־  קֵירֹ֥ס   בְּנֵי־ סִיעָ֖א",
+      "kjvText": "The children of Keros, the children",
+      "highlightedWord": "of Keros,"
+    }
+  ]
+}

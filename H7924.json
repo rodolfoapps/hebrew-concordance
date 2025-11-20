@@ -1,0 +1,35 @@
+{
+  "number": "H7924",
+  "lemma": "שָׂכְלְתָנוּ",
+  "translit": "soklethanu",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 5:11",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "אֲב֗וּךְ נַהִיר֧וּ  וְשָׂכְלְתָנ֛וּ   וְחָכְמָ֥ה כְּחָכְמַת־",
+      "kjvText": "light and understanding and wisdom,",
+      "highlightedWord": "and understanding"
+    },
+    {
+      "reference": "Daniel 5:12",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "יַתִּירָ֡ה וּמַנְדַּ֡ע  וְשָׂכְלְתָנ֡וּ   מְפַשַּׁ֣ר חֶלְמִין֩",
+      "kjvText": "and knowledge, and understanding, interpreting",
+      "highlightedWord": "and understanding,"
+    },
+    {
+      "reference": "Daniel 5:14",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "בָּ֑ךְ וְנַהִיר֧וּ  וְשָׂכְלְתָנ֛וּ   וְחָכְמָ֥ה יַתִּירָ֖ה",
+      "kjvText": "and [that] light and understanding and excellent",
+      "highlightedWord": "and understanding"
+    }
+  ]
+}

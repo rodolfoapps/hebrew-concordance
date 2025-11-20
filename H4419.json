@@ -1,0 +1,44 @@
+{
+  "number": "H4419",
+  "lemma": "מַלָּחִים",
+  "translit": "mallach",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 27:9",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 9,
+      "hebrewText": "אֳנִיּ֨וֹת הַיָּ֤ם  וּמַלָּֽחֵיהֶם֙   הָ֣יוּ בָ֔ךְ",
+      "kjvText": "of the sea with their mariners were in thee to occupy",
+      "highlightedWord": "with their mariners"
+    },
+    {
+      "reference": "Ezekiel 27:27",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 27,
+      "hebrewText": "וְעִזְבוֹנַ֔יִךְ מַעֲרָבֵ֕ךְ  מַלָּחַ֖יִךְ   וְחֹבְלָ֑יִךְ מַחֲזִיקֵ֣י",
+      "kjvText": "thy merchandise, thy mariners, and thy pilots,",
+      "highlightedWord": "thy mariners,"
+    },
+    {
+      "reference": "Ezekiel 27:29",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 29,
+      "hebrewText": "תֹּפְשֵׂ֣י מָשׁ֔וֹט  מַלָּחִ֕ים   כֹּ֖ל חֹבְלֵ֣י",
+      "kjvText": "the oar, the mariners, [and] all the pilots",
+      "highlightedWord": "the mariners,"
+    },
+    {
+      "reference": "Jonah 1:5",
+      "book": "Jonah",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "וַיִּֽירְא֣וּ  הַמַּלָּחִ֗ים   וַֽיִּזְעֲקוּ֮ אִ֣ישׁ",
+      "kjvText": "Then the mariners were afraid,",
+      "highlightedWord": "Then the mariners"
+    }
+  ]
+}

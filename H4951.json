@@ -1,0 +1,26 @@
+{
+  "number": "H4951",
+  "lemma": "מִשְׂרָה",
+  "translit": "misrah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 9:6",
+      "book": "Isaiah",
+      "chapter": 9,
+      "verse": 6,
+      "hebrewText": "לָ֔נוּ וַתְּהִ֥י  הַמִּשְׂרָ֖ה   עַל־ שִׁכְמ֑וֹ",
+      "kjvText": "is given: and the government shall be upon his shoulder:",
+      "highlightedWord": "and the government"
+    },
+    {
+      "reference": "Isaiah 9:7",
+      "book": "Isaiah",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "(לְמַרְבֵּ֨ה ק)  הַמִּשְׂרָ֜ה   וּלְשָׁל֣וֹם אֵֽין־",
+      "kjvText": "Of the increase of [his] government and peace",
+      "highlightedWord": "of [his] government"
+    }
+  ]
+}

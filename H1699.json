@@ -1,0 +1,35 @@
+{
+  "number": "H1699",
+  "lemma": "דֹּ֫בֶר",
+  "translit": "dober",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 5:17",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "וְרָע֥וּ כְבָשִׂ֖ים  כְּדָבְרָ֑ם   וְחָרְב֥וֹת מֵחִ֖ים",
+      "kjvText": "feed after their manner, and the waste places",
+      "highlightedWord": "after their manner,"
+    },
+    {
+      "reference": "Jeremiah 5:13",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "יִֽהְי֣וּ לְר֔וּחַ  וְהַדִּבֵּ֖ר   אֵ֣ין בָּהֶ֑ם",
+      "kjvText": "in the midst of their fold: they shall make great noise",
+      "highlightedWord": "of their fold:"
+    },
+    {
+      "reference": "Micah 2:12",
+      "book": "Micah",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "כְּעֵ֙דֶר֙ בְּת֣וֹךְ  הַדָּֽבְר֔וֹ   תְּהִימֶ֖נָה מֵאָדָֽם׃",
+      "kjvText": "in the midst of their fold: they shall make great noise",
+      "highlightedWord": "of their fold:"
+    }
+  ]
+}

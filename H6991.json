@@ -1,0 +1,35 @@
+{
+  "number": "H6991",
+  "lemma": "קָטַל",
+  "translit": "qatal",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 13:15",
+      "book": "Job",
+      "chapter": 13,
+      "verse": 15,
+      "hebrewText": "הֵ֣ן  יִ֭קְטְלֵנִי   [לֹא כ]",
+      "kjvText": "Though he slay me, yet will I trust",
+      "highlightedWord": "he slay"
+    },
+    {
+      "reference": "Job 24:14",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 14,
+      "hebrewText": "יָ֘ק֤וּם רוֹצֵ֗חַ  יִֽקְטָל־   עָנִ֥י וְאֶבְי֑וֹן",
+      "kjvText": "with the light killeth the poor",
+      "highlightedWord": "killeth"
+    },
+    {
+      "reference": "Psalm 139:19",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 19,
+      "hebrewText": "אִם־  תִּקְטֹ֖ל   אֱל֥וֹהַּ ׀ רָשָׁ֑ע",
+      "kjvText": "Surely thou wilt slay the wicked,",
+      "highlightedWord": "Surely thou wilt slay"
+    }
+  ]
+}

@@ -1,0 +1,665 @@
+{
+  "number": "H3001",
+  "lemma": "יָבֵשׁ",
+  "translit": "yabesh",
+  "totalOccurrences": 73,
+  "occurrences": [
+    {
+      "reference": "Genesis 8:7",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "וָשׁ֔וֹב עַד־  יְבֹ֥שֶׁת   הַמַּ֖יִם מֵעַ֥ל",
+      "kjvText": "until the waters were dried up from off the earth.",
+      "highlightedWord": "were dried up"
+    },
+    {
+      "reference": "Genesis 8:14",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "י֖וֹם לַחֹ֑דֶשׁ  יָבְשָׁ֖ה   הָאָֽרֶץ׃ ס",
+      "kjvText": "of the month, was the earth dried.",
+      "highlightedWord": "dried."
+    },
+    {
+      "reference": "Joshua 2:10",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "אֵ֠ת אֲשֶׁר־  הוֹבִ֨ישׁ   יְהוָ֜ה אֶת־",
+      "kjvText": "how the LORD dried up the water",
+      "highlightedWord": "dried up"
+    },
+    {
+      "reference": "Joshua 4:23",
+      "book": "Joshua",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "אֲשֶׁר־  הוֹבִישׁ֩   יְהוָ֨ה אֱלֹהֵיכֶ֜ם",
+      "kjvText": "your God dried up the waters",
+      "highlightedWord": "dried up"
+    },
+    {
+      "reference": "Joshua 4:23",
+      "book": "Joshua",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "ס֛וּף אֲשֶׁר־  הוֹבִ֥ישׁ   מִפָּנֵ֖ינוּ עַד־",
+      "kjvText": "sea, which he dried up from before",
+      "highlightedWord": "which he dried up"
+    },
+    {
+      "reference": "Joshua 5:1",
+      "book": "Joshua",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "אֵ֠ת אֲשֶׁר־  הוֹבִ֨ישׁ   יְהוָ֜ה אֶת־",
+      "kjvText": "that the LORD had dried up the waters",
+      "highlightedWord": "had dried up"
+    },
+    {
+      "reference": "Joshua 9:5",
+      "book": "Joshua",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "לֶ֣חֶם צֵידָ֔ם  יָבֵ֖שׁ   הָיָ֥ה נִקֻּדִֽים׃",
+      "kjvText": "of their provision was dry [and] mouldy.",
+      "highlightedWord": "was dry"
+    },
+    {
+      "reference": "Joshua 9:12",
+      "book": "Joshua",
+      "chapter": 9,
+      "verse": 12,
+      "hebrewText": "וְעַתָּה֙ הִנֵּ֣ה  יָבֵ֔שׁ   וְהָיָ֖ה נִקֻּדִֽים׃",
+      "kjvText": "to go unto you; but now, behold, it is dry, and it is mouldy:",
+      "highlightedWord": "unto you; but now, behold, it is dry,"
+    },
+    {
+      "reference": "2 Samuel 19:5",
+      "book": "2 Samuel",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "הַבָּ֑יִת וַיֹּאמֶר֩  הֹבַ֨שְׁתָּ   הַיּ֜וֹם אֶת־",
+      "kjvText": "and said, Thou hast shamed this day",
+      "highlightedWord": "Thou hast shamed"
+    },
+    {
+      "reference": "1 Kings 13:4",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "לֵאמֹ֣ר ׀ תִּפְשֻׂ֑הוּ  וַתִּיבַ֤שׁ   יָדוֹ֙ אֲשֶׁ֣ר",
+      "kjvText": "which he put forth against him, dried up, so that he could",
+      "highlightedWord": "against him, dried up,"
+    },
+    {
+      "reference": "1 Kings 17:7",
+      "book": "1 Kings",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "מִקֵּ֥ץ יָמִ֖ים  וַיִּיבַ֣שׁ   הַנָּ֑חַל כִּ֛י",
+      "kjvText": "that the brook dried up, because there had been no rain",
+      "highlightedWord": "dried up,"
+    },
+    {
+      "reference": "Job 8:12",
+      "book": "Job",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "כָל־ חָצִ֣יר  יִיבָֽשׁ׃",
+      "kjvText": "[and] not cut down, it withereth before",
+      "highlightedWord": "it withereth"
+    },
+    {
+      "reference": "Job 12:15",
+      "book": "Job",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "יַעְצֹ֣ר בַּמַּ֣יִם  וְיִבָ֑שׁוּ   וִֽ֝ישַׁלְּחֵ֗ם וְיַ֖הַפְכוּ",
+      "kjvText": "the waters, and they dry up: also he sendeth them out,",
+      "highlightedWord": "and they dry up:"
+    },
+    {
+      "reference": "Job 14:11",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "וְ֝נָהָ֗ר יֶחֱרַ֥ב  וְיָבֵֽשׁ׃",
+      "kjvText": "and the flood decayeth and drieth up:",
+      "highlightedWord": "and drieth up:"
+    },
+    {
+      "reference": "Job 15:30",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 30,
+      "hebrewText": "חֹ֗שֶׁךְ יֹֽ֭נַקְתּוֹ  תְּיַבֵּ֣שׁ   שַׁלְהָ֑בֶת וְ֝יָס֗וּר",
+      "kjvText": "the flame shall dry up his branches,",
+      "highlightedWord": "shall dry up"
+    },
+    {
+      "reference": "Job 18:16",
+      "book": "Job",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "מִ֭תַּחַת שָֽׁרָשָׁ֣יו  יִבָ֑שׁוּ   וּ֝מִמַּ֗עַל יִמַּ֥ל",
+      "kjvText": "His roots shall be dried up beneath, and above",
+      "highlightedWord": "shall be dried up"
+    },
+    {
+      "reference": "Psalm 22:15",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 15,
+      "hebrewText": "יָ֘בֵ֤שׁ   כַּחֶ֨רֶשׂ ׀ כֹּחִ֗י",
+      "kjvText": "My strength is dried up like a potsherd;",
+      "highlightedWord": "is dried up"
+    },
+    {
+      "reference": "Psalm 74:15",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 15,
+      "hebrewText": "וָנָ֑חַל אַתָּ֥ה  ה֝וֹבַ֗שְׁתָּ   נַהֲר֥וֹת אֵיתָֽן׃",
+      "kjvText": "and the flood: thou driedst up mighty",
+      "highlightedWord": "thou driedst up"
+    },
+    {
+      "reference": "Psalm 90:6",
+      "book": "Psalm",
+      "chapter": 90,
+      "verse": 6,
+      "hebrewText": "לָ֝עֶ֗רֶב יְמוֹלֵ֥ל  וְיָבֵֽשׁ׃",
+      "kjvText": "it is cut down, and withereth.",
+      "highlightedWord": "and withereth."
+    },
+    {
+      "reference": "Psalm 102:4",
+      "book": "Psalm",
+      "chapter": 102,
+      "verse": 4,
+      "hebrewText": "הוּכָּֽה־ כָ֭עֵשֶׂב  וַיִּבַ֣שׁ   לִבִּ֑י כִּֽי־",
+      "kjvText": "is smitten, and withered like grass;",
+      "highlightedWord": "and withered"
+    },
+    {
+      "reference": "Psalm 102:11",
+      "book": "Psalm",
+      "chapter": 102,
+      "verse": 11,
+      "hebrewText": "וַ֝אֲנִ֗י כָּעֵ֥שֶׂב  אִיבָֽשׁ׃",
+      "kjvText": "that declineth; and I am withered like grass.",
+      "highlightedWord": "and I am withered"
+    },
+    {
+      "reference": "Psalm 129:6",
+      "book": "Psalm",
+      "chapter": 129,
+      "verse": 6,
+      "hebrewText": "שֶׁקַּדְמַ֖ת שָׁלַ֣ף  יָבֵֽשׁ׃",
+      "kjvText": "[upon] the housetops, which withereth afore",
+      "highlightedWord": "which withereth"
+    },
+    {
+      "reference": "Proverbs 17:22",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 22,
+      "hebrewText": "וְר֥וּחַ נְ֝כֵאָ֗ה  תְּיַבֶּשׁ־   גָּֽרֶם׃",
+      "kjvText": "but a broken spirit drieth the bones.",
+      "highlightedWord": "drieth"
+    },
+    {
+      "reference": "Isaiah 15:6",
+      "book": "Isaiah",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "יִֽהְי֑וּ כִּֽי־  יָבֵ֤שׁ   חָצִיר֙ כָּ֣לָה",
+      "kjvText": "for the hay is withered away, the grass",
+      "highlightedWord": "is withered away,"
+    },
+    {
+      "reference": "Isaiah 19:5",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "וְנִשְּׁתוּ־   מַ֖יִם מֵֽהַיָּ֑ם",
+      "kjvText": "shall be wasted and dried up.",
+      "highlightedWord": "and dried up."
+    },
+    {
+      "reference": "Isaiah 19:7",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 7,
+      "hebrewText": "מִזְרַ֣ע יְא֔וֹר  יִיבַ֥שׁ   נִדַּ֖ף וְאֵינֶֽנּוּ׃",
+      "kjvText": "by the brooks, shall wither, be driven away,",
+      "highlightedWord": "shall wither,"
+    },
+    {
+      "reference": "Isaiah 27:11",
+      "book": "Isaiah",
+      "chapter": 27,
+      "verse": 11,
+      "hebrewText": "בִּיבֹ֤שׁ   קְצִירָהּ֙ תִּשָּׁבַ֔רְנָה",
+      "kjvText": "When the boughs thereof are withered, they shall be broken off:",
+      "highlightedWord": "thereof are withered,"
+    },
+    {
+      "reference": "Isaiah 40:7",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 7,
+      "hebrewText": "יָבֵ֤שׁ   חָצִיר֙ נָ֣בֵֽל",
+      "kjvText": "The grass withereth, the flower",
+      "highlightedWord": "withereth,"
+    },
+    {
+      "reference": "Isaiah 40:8",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 8,
+      "hebrewText": "יָבֵ֥שׁ   חָצִ֖יר נָ֣בֵֽל",
+      "kjvText": "The grass withereth, the flower",
+      "highlightedWord": "withereth,"
+    },
+    {
+      "reference": "Isaiah 40:24",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 24,
+      "hebrewText": "נָשַׁ֤ף בָּהֶם֙  וַיִּבָ֔שׁוּ   וּסְעָרָ֖ה כַּקַּ֥שׁ",
+      "kjvText": "and he shall also blow upon them, and they shall wither, and the whirlwind",
+      "highlightedWord": "upon them, and they shall wither,"
+    },
+    {
+      "reference": "Isaiah 42:15",
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 15,
+      "hebrewText": "וְכָל־ עֶשְׂבָּ֖ם  אוֹבִ֑ישׁ   וְשַׂמְתִּ֤י נְהָרוֹת֙",
+      "kjvText": "and hills, and dry up all their herbs;",
+      "highlightedWord": "and dry up"
+    },
+    {
+      "reference": "Isaiah 42:15",
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 15,
+      "hebrewText": "לָֽאִיִּ֔ים וַאֲגַמִּ֖ים  אוֹבִֽישׁ׃",
+      "kjvText": "islands, and I will dry up the pools.",
+      "highlightedWord": "and I will dry up"
+    },
+    {
+      "reference": "Isaiah 44:27",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 27,
+      "hebrewText": "חֳרָ֑בִי וְנַהֲרֹתַ֖יִךְ  אוֹבִֽישׁ׃",
+      "kjvText": "Be dry, and I will dry up thy rivers:",
+      "highlightedWord": "and I will dry up"
+    },
+    {
+      "reference": "Jeremiah 6:15",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "הֹבִ֕ישׁוּ   כִּ֥י תוֹעֵבָ֖ה",
+      "kjvText": "Were they ashamed when they had committed",
+      "highlightedWord": "Were they ashamed"
+    },
+    {
+      "reference": "Jeremiah 8:12",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "הֹבִ֕שׁוּ   כִּ֥י תוֹעֵבָ֖ה",
+      "kjvText": "Were they ashamed when they had committed",
+      "highlightedWord": "Were they ashamed"
+    },
+    {
+      "reference": "Jeremiah 10:14",
+      "book": "Jeremiah",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "אָדָם֙ מִדַּ֔עַת  הֹבִ֥ישׁ   כָּל־ צוֹרֵ֖ף",
+      "kjvText": "every founder is confounded by the graven image:",
+      "highlightedWord": "is confounded"
+    },
+    {
+      "reference": "Jeremiah 12:4",
+      "book": "Jeremiah",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "כָּל־ הַשָּׂדֶ֖ה  יִיבָ֑שׁ   מֵרָעַ֣ת יֹֽשְׁבֵי־",
+      "kjvText": "of every field wither, for the wickedness",
+      "highlightedWord": "wither,"
+    },
+    {
+      "reference": "Jeremiah 23:10",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 10,
+      "hebrewText": "אָבְלָ֣ה הָאָ֔רֶץ  יָבְשׁ֖וּ   נְא֣וֹת מִדְבָּ֑ר",
+      "kjvText": "of the wilderness are dried up, and their course",
+      "highlightedWord": "are dried up,"
+    },
+    {
+      "reference": "Jeremiah 46:24",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 24,
+      "hebrewText": "הֹבִ֖ישָׁה   בַּת־ מִצְרָ֑יִם",
+      "kjvText": "of Egypt shall be confounded; she shall be delivered",
+      "highlightedWord": "shall be confounded;"
+    },
+    {
+      "reference": "Jeremiah 48:1",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 1,
+      "hebrewText": "כִּ֣י שֻׁדָּ֔דָה  הֹבִ֥ישָׁה   נִלְכְּדָ֖ה קִרְיָתָ֑יִם",
+      "kjvText": "Kiriathaim is confounded [and] taken:",
+      "highlightedWord": "is confounded"
+    },
+    {
+      "reference": "Jeremiah 48:1",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 1,
+      "hebrewText": "נִלְכְּדָ֖ה קִרְיָתָ֑יִם  הֹבִ֥ישָׁה   הַמִּשְׂגָּ֖ב וָחָֽתָּה׃",
+      "kjvText": "Misgab is confounded and dismayed.",
+      "highlightedWord": "is confounded"
+    },
+    {
+      "reference": "Jeremiah 48:20",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 20,
+      "hebrewText": "הֹבִ֥ישׁ   מוֹאָ֛ב כִּֽי־",
+      "kjvText": "Moab is confounded; for it is broken down:",
+      "highlightedWord": "is confounded;"
+    },
+    {
+      "reference": "Jeremiah 50:2",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 2,
+      "hebrewText": "נִלְכְּדָ֨ה בָבֶ֜ל  הֹבִ֥ישׁ   בֵּל֙ חַ֣ת",
+      "kjvText": "Bel is confounded, Merodach",
+      "highlightedWord": "is confounded,"
+    },
+    {
+      "reference": "Jeremiah 50:2",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 2,
+      "hebrewText": "חַ֣ת מְרֹדָ֔ךְ  הֹבִ֣ישׁוּ   עֲצַבֶּ֔יהָ חַ֖תּוּ",
+      "kjvText": "her idols are confounded, her images",
+      "highlightedWord": "are confounded,"
+    },
+    {
+      "reference": "Jeremiah 50:38",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 38,
+      "hebrewText": "אֶל־ מֵימֶ֖יהָ  וְיָבֵ֑שׁוּ   כִּ֣י אֶ֤רֶץ",
+      "kjvText": "[is] upon her waters; and they shall be dried up: for it [is] the land",
+      "highlightedWord": "and they shall be dried up:"
+    },
+    {
+      "reference": "Jeremiah 51:17",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 17,
+      "hebrewText": "אָדָם֙ מִדַּ֔עַת  הֹבִ֥ישׁ   כָּל־ צֹרֵ֖ף",
+      "kjvText": "every founder is confounded by the graven image:",
+      "highlightedWord": "is confounded"
+    },
+    {
+      "reference": "Jeremiah 51:36",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 36,
+      "hebrewText": "אֶת־ יַמָּ֔הּ  וְהֹבַשְׁתִּ֖י   אֶת־ מְקוֹרָֽהּ׃",
+      "kjvText": "her sea, and make her springs dry.",
+      "highlightedWord": "dry."
+    },
+    {
+      "reference": "Lamentations 4:8",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "עַל־ עַצְמָ֔ם  יָבֵ֖שׁ   הָיָ֥ה כָעֵֽץ׃",
+      "kjvText": "to their bones; it is withered, it is become like a stick.",
+      "highlightedWord": "it is withered,"
+    },
+    {
+      "reference": "Ezekiel 17:9",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 9,
+      "hebrewText": "פִּרְיָ֣הּ ׀ יְקוֹסֵ֣ס  וְיָבֵ֗שׁ   כָּל־ טַרְפֵּ֤י",
+      "kjvText": "the fruit thereof, that it wither? it shall wither",
+      "highlightedWord": "thereof, that it wither?"
+    },
+    {
+      "reference": "Ezekiel 17:9",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 9,
+      "hebrewText": "טַרְפֵּ֤י צִמְחָהּ֙  תִּיבָ֔שׁ   וְלֹֽא־ בִזְרֹ֤עַ",
+      "kjvText": "thereof, that it wither? it shall wither in all the leaves",
+      "highlightedWord": "it shall wither"
+    },
+    {
+      "reference": "Ezekiel 17:10",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "ר֤וּחַ הַקָּדִים֙  תִּיבַ֣שׁ   יָבֹ֔שׁ עַל־",
+      "kjvText": "shall it prosper? shall it not utterly wither,",
+      "highlightedWord": "shall it not utterly"
+    },
+    {
+      "reference": "Ezekiel 17:10",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "הַקָּדִים֙ תִּיבַ֣שׁ  יָבֹ֔שׁ   עַל־ עֲרֻגֹ֥ת",
+      "kjvText": "shall it not utterly wither, when the east",
+      "highlightedWord": "wither,"
+    },
+    {
+      "reference": "Ezekiel 17:10",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "עֲרֻגֹ֥ת צִמְחָ֖הּ  תִּיבָֽשׁ׃   פ",
+      "kjvText": "toucheth it? it shall wither in the furrows",
+      "highlightedWord": "it? it shall wither"
+    },
+    {
+      "reference": "Ezekiel 17:24",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 24,
+      "hebrewText": "עֵ֣ץ שָׁפָ֔ל  הוֹבַ֙שְׁתִּי֙   עֵ֣ץ לָ֔ח",
+      "kjvText": "tree, have dried up the green",
+      "highlightedWord": "have dried"
+    },
+    {
+      "reference": "Ezekiel 19:12",
+      "book": "Ezekiel",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "וְר֥וּחַ הַקָּדִ֖ים  הוֹבִ֣ישׁ   פִּרְיָ֑הּ הִתְפָּרְק֧וּ",
+      "kjvText": "wind dried up her fruit:",
+      "highlightedWord": "dried up"
+    },
+    {
+      "reference": "Ezekiel 19:12",
+      "book": "Ezekiel",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "פִּרְיָ֑הּ הִתְפָּרְק֧וּ  וְיָבֵ֛שׁוּ   מַטֵּ֥ה עֻזָּ֖הּ",
+      "kjvText": "were broken and withered; the fire",
+      "highlightedWord": "and withered;"
+    },
+    {
+      "reference": "Ezekiel 37:11",
+      "book": "Ezekiel",
+      "chapter": 37,
+      "verse": 11,
+      "hebrewText": "הִנֵּ֣ה אֹמְרִ֗ים  יָבְשׁ֧וּ   עַצְמוֹתֵ֛ינוּ וְאָבְדָ֥ה",
+      "kjvText": "Our bones are dried, and our hope",
+      "highlightedWord": "are dried,"
+    },
+    {
+      "reference": "Hosea 2:5",
+      "book": "Hosea",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "זָֽנְתָה֙ אִמָּ֔ם  הֹבִ֖ישָׁה   הֽוֹרָתָ֑ם כִּ֣י",
+      "kjvText": "she that conceived them hath done shamefully: for she said,",
+      "highlightedWord": "them hath done shamefully:"
+    },
+    {
+      "reference": "Hosea 9:16",
+      "book": "Hosea",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "אֶפְרַ֔יִם שָׁרְשָׁ֥ם  יָבֵ֖שׁ   פְּרִ֣י [בְלִי־",
+      "kjvText": "their root is dried up, they shall bear",
+      "highlightedWord": "is dried up,"
+    },
+    {
+      "reference": "Joel 1:10",
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "שֻׁדַּ֣ד דָּגָ֔ן  הוֹבִ֥ישׁ   תִּיר֖וֹשׁ אֻמְלַ֥ל",
+      "kjvText": "the new wine is dried up, the oil",
+      "highlightedWord": "is dried up,"
+    },
+    {
+      "reference": "Joel 1:12",
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "הַגֶּ֣פֶן  הוֹבִ֔ישָׁה   וְהַתְּאֵנָ֖ה אֻמְלָ֑לָה",
+      "kjvText": "The vine is dried up, and the fig tree",
+      "highlightedWord": "is dried up,"
+    },
+    {
+      "reference": "Joel 1:12",
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "עֲצֵ֤י הַשָּׂדֶה֙  יָבֵ֔שׁוּ   כִּֽי־ הֹבִ֥ישׁ",
+      "kjvText": "of the field, are withered: because joy",
+      "highlightedWord": "are withered:"
+    },
+    {
+      "reference": "Joel 1:12",
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "יָבֵ֔שׁוּ כִּֽי־  הֹבִ֥ישׁ   שָׂשׂ֖וֹן מִן־",
+      "kjvText": "because joy is withered away from the sons",
+      "highlightedWord": "is withered away"
+    },
+    {
+      "reference": "Joel 1:17",
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "מַמְּגֻר֑וֹת כִּ֥י  הֹבִ֖ישׁ   דָּגָֽן׃",
+      "kjvText": "for the corn is withered.",
+      "highlightedWord": "is withered."
+    },
+    {
+      "reference": "Joel 1:20",
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 20,
+      "hebrewText": "אֵלֶ֑יךָ כִּ֤י  יָֽבְשׁוּ֙   אֲפִ֣יקֵי מָ֔יִם",
+      "kjvText": "of waters are dried up, and the fire",
+      "highlightedWord": "are dried up,"
+    },
+    {
+      "reference": "Amos 1:2",
+      "book": "Amos",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "נְא֣וֹת הָרֹעִ֔ים  וְיָבֵ֖שׁ   רֹ֥אשׁ הַכַּרְמֶֽל׃",
+      "kjvText": "and the top of Carmel shall wither.",
+      "highlightedWord": "shall wither."
+    },
+    {
+      "reference": "Amos 4:7",
+      "book": "Amos",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "תַמְטִ֥יר עָלֶ֖יהָ  תִּיבָֽשׁ׃",
+      "kjvText": "whereupon it rained not withered.",
+      "highlightedWord": "not withered."
+    },
+    {
+      "reference": "Jonah 4:7",
+      "book": "Jonah",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "אֶת־ הַקִּֽיקָי֖וֹן  וַיִּיבָֽשׁ׃",
+      "kjvText": "the gourd that it withered.",
+      "highlightedWord": "that it withered."
+    },
+    {
+      "reference": "Nahum 1:4",
+      "book": "Nahum",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "גּוֹעֵ֤ר בַּיָּם֙  וַֽיַּבְּשֵׁ֔הוּ   וְכָל־ הַנְּהָר֖וֹת",
+      "kjvText": "and maketh it dry, and drieth up all the rivers:",
+      "highlightedWord": "and drieth up"
+    },
+    {
+      "reference": "Zechariah 10:5",
+      "book": "Zechariah",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "יְהוָ֖ה עִמָּ֑ם  וְהֹבִ֖ישׁוּ   רֹכְבֵ֥י סוּסִֽים׃",
+      "kjvText": "on horses shall be confounded.",
+      "highlightedWord": "shall be confounded."
+    },
+    {
+      "reference": "Zechariah 10:11",
+      "book": "Zechariah",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "בַיָּם֙ גַּלִּ֔ים  וְהֹבִ֕ישׁוּ   כֹּ֖ל מְצוּל֣וֹת",
+      "kjvText": "of the river shall dry up: and the pride",
+      "highlightedWord": "shall dry up:"
+    },
+    {
+      "reference": "Zechariah 11:17",
+      "book": "Zechariah",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "יְמִינ֑וֹ זְרֹעוֹ֙  יָב֣וֹשׁ   תִּיבָ֔שׁ וְעֵ֥ין",
+      "kjvText": "his arm shall be clean dried up,",
+      "highlightedWord": "shall be clean"
+    },
+    {
+      "reference": "Zechariah 11:17",
+      "book": "Zechariah",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "זְרֹעוֹ֙ יָב֣וֹשׁ  תִּיבָ֔שׁ   וְעֵ֥ין יְמִינ֖וֹ",
+      "kjvText": "shall be clean dried up, and his right",
+      "highlightedWord": "dried up,"
+    }
+  ]
+}

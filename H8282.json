@@ -1,0 +1,53 @@
+{
+  "number": "H8282",
+  "lemma": "שָׂרַת",
+  "translit": "sarah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Judges 5:29",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 29,
+      "hebrewText": "חַכְמ֥וֹת  שָׂרוֹתֶ֖יהָ   תַּעֲנֶ֑ינָּה אַף־",
+      "kjvText": "Her wise ladies answered",
+      "highlightedWord": "ladies"
+    },
+    {
+      "reference": "1 Kings 11:3",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "ל֣וֹ נָשִׁ֗ים  שָׂרוֹת֙   שְׁבַ֣ע מֵא֔וֹת",
+      "kjvText": "wives, princesses, and three",
+      "highlightedWord": "princesses,"
+    },
+    {
+      "reference": "Esther 1:18",
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 18,
+      "hebrewText": "הַזֶּ֜ה תֹּאמַ֣רְנָה ׀  שָׂר֣וֹת   פָּֽרַס־ וּמָדַ֗י",
+      "kjvText": "[Likewise] shall the ladies of Persia",
+      "highlightedWord": "[Likewise] shall the ladies"
+    },
+    {
+      "reference": "Isaiah 49:23",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 23,
+      "hebrewText": "מְלָכִ֜ים אֹֽמְנַ֗יִךְ  וְשָׂרֽוֹתֵיהֶם֙   מֵינִ֣יקֹתַ֔יִךְ אַפַּ֗יִם",
+      "kjvText": "shall be thy nursing fathers, and their queens thy nursing mothers:",
+      "highlightedWord": "and their queens"
+    },
+    {
+      "reference": "Lamentations 1:1",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "רַבָּ֣תִי בַגּוֹיִ֗ם  שָׂרָ֙תִי֙   בַּמְּדִינ֔וֹת הָיְתָ֖ה",
+      "kjvText": "among the nations, [and] princess among the provinces,",
+      "highlightedWord": "[and] princess"
+    }
+  ]
+}

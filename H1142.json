@@ -1,0 +1,26 @@
+{
+  "number": "H1142",
+  "lemma": "בְּנֵי",
+  "translit": "Bene Yaaqan",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 33:31",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 31,
+      "hebrewText": "וַֽיַּחֲנ֖וּ בִּבְנֵ֥י  יַעֲקָֽן׃",
+      "kjvText": "and pitched in Benejaakan.",
+      "highlightedWord": "in Benejaakan."
+    },
+    {
+      "reference": "Numbers 33:32",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 32,
+      "hebrewText": "וַיִּסְע֖וּ מִבְּנֵ֣י  יַעֲקָ֑ן   וַֽיַּחֲנ֖וּ בְּחֹ֥ר",
+      "kjvText": "And they removed from Benejaakan, and encamped",
+      "highlightedWord": "from Benejaakan,"
+    }
+  ]
+}

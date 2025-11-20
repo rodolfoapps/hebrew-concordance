@@ -1,0 +1,44 @@
+{
+  "number": "H7008",
+  "lemma": "קִיטוֹר",
+  "translit": "qitor or qitor",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 19:28",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 28,
+      "hebrewText": "וְהִנֵּ֤ה עָלָה֙  קִיטֹ֣ר   הָאָ֔רֶץ כְּקִיטֹ֖ר",
+      "kjvText": "and beheld, and, lo, the smoke of the country",
+      "highlightedWord": "and, lo, the smoke"
+    },
+    {
+      "reference": "Genesis 19:28",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 28,
+      "hebrewText": "קִיטֹ֣ר הָאָ֔רֶץ  כְּקִיטֹ֖ר   הַכִּבְשָֽׁן׃",
+      "kjvText": "went up as the smoke of a furnace.",
+      "highlightedWord": "as the smoke"
+    },
+    {
+      "reference": "Psalm 119:83",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 83,
+      "hebrewText": "הָ֭יִיתִי כְּנֹ֣אד  בְּקִיט֑וֹר   חֻ֝קֶּ֗יךָ לֹ֣א",
+      "kjvText": "For I am become like a bottle in the smoke; [yet] do I not forget",
+      "highlightedWord": "in the smoke;"
+    },
+    {
+      "reference": "Psalm 148:8",
+      "book": "Psalm",
+      "chapter": 148,
+      "verse": 8,
+      "hebrewText": "וּ֭בָרָד שֶׁ֣לֶג  וְקִיט֑וֹר   ר֥וּחַ סְ֝עָרָ֗ה",
+      "kjvText": "snow, and vapour; stormy",
+      "highlightedWord": "and vapour;"
+    }
+  ]
+}

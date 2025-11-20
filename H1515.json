@@ -1,0 +1,26 @@
+{
+  "number": "H1515",
+  "lemma": "גָּ֫חַר",
+  "translit": "Gachar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:47",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 47,
+      "hebrewText": "גִדֵּ֥ל בְּנֵי־  גַ֖חַר   בְּנֵ֥י רְאָיָֽה׃",
+      "kjvText": "the children of Gahar, the children",
+      "highlightedWord": "of Gahar,"
+    },
+    {
+      "reference": "Nehemiah 7:49",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 49,
+      "hebrewText": "גִדֵּ֖ל בְּנֵי־  גָֽחַר׃",
+      "kjvText": "of Giddel, the children of Gahar,",
+      "highlightedWord": "of Gahar,"
+    }
+  ]
+}

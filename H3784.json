@@ -1,0 +1,62 @@
+{
+  "number": "H3784",
+  "lemma": "כָּשַׁף",
+  "translit": "kashaph",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 7:11",
+      "book": "Exodus",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "פַּרְעֹ֔ה לַֽחֲכָמִ֖ים  וְלַֽמְכַשְּׁפִ֑ים   וַיַּֽעֲשׂ֨וּ גַם־",
+      "kjvText": "the wise men and the sorcerers: now the magicians",
+      "highlightedWord": "and the sorcerers:"
+    },
+    {
+      "reference": "Exodus 22:18",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 18,
+      "hebrewText": "מְכַשֵּׁפָ֖ה   לֹ֥א תְחַיֶּֽה׃",
+      "kjvText": "Thou shalt not suffer a witch to live.",
+      "highlightedWord": "Thou shalt not suffer a witch"
+    },
+    {
+      "reference": "Deuteronomy 18:10",
+      "book": "Deuteronomy",
+      "chapter": 18,
+      "verse": 10,
+      "hebrewText": "מְעוֹנֵ֥ן וּמְנַחֵ֖שׁ  וּמְכַשֵּֽׁף׃",
+      "kjvText": "or an enchanter, or a witch,",
+      "highlightedWord": "or a witch,"
+    },
+    {
+      "reference": "2 Chronicles 33:6",
+      "book": "2 Chronicles",
+      "chapter": 33,
+      "verse": 6,
+      "hebrewText": "וְעוֹנֵ֤ן וְנִחֵשׁ֙  וְֽכִשֵּׁ֔ף   וְעָ֥שָׂה א֖וֹב",
+      "kjvText": "and used enchantments, and used witchcraft, and dealt",
+      "highlightedWord": "and used witchcraft,"
+    },
+    {
+      "reference": "Daniel 2:2",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "לַֽחַרְטֻמִּ֜ים וְלָֽאַשָּׁפִ֗ים  וְלַֽמְכַשְּׁפִים֙   וְלַכַּשְׂדִּ֔ים לְהַגִּ֥יד",
+      "kjvText": "and the astrologers, and the sorcerers, and the Chaldeans,",
+      "highlightedWord": "and the sorcerers,"
+    },
+    {
+      "reference": "Malachi 3:5",
+      "book": "Malachi",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "עֵ֣ד מְמַהֵ֗ר  בַּֽמְכַשְּׁפִים֙   וּבַמְנָ֣אֲפִ֔ים וּבַנִּשְׁבָּעִ֖ים",
+      "kjvText": "witness against the sorcerers, and against the adulterers,",
+      "highlightedWord": "against the sorcerers,"
+    }
+  ]
+}

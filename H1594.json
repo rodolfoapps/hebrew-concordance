@@ -1,0 +1,44 @@
+{
+  "number": "H1594",
+  "lemma": "גִּנַּת",
+  "translit": "ginnah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Esther 1:5",
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "יָמִ֑ים בַּחֲצַ֕ר  גִּנַּ֥ת   בִּיתַ֖ן הַמֶּֽלֶךְ׃",
+      "kjvText": "in the court of the garden of the king's",
+      "highlightedWord": "of the garden"
+    },
+    {
+      "reference": "Esther 7:7",
+      "book": "Esther",
+      "chapter": 7,
+      "verse": 7,
+      "hebrewText": "הַיַּ֔יִן אֶל־  גִּנַּ֖ת   הַבִּיתָ֑ן וְהָמָ֣ן",
+      "kjvText": "[went] into the palace garden: and Haman",
+      "highlightedWord": "garden:"
+    },
+    {
+      "reference": "Esther 7:8",
+      "book": "Esther",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "וְהַמֶּ֡לֶךְ שָׁב֩  מִגִּנַּ֨ת   הַבִּיתָ֜ן אֶל־",
+      "kjvText": "out of the palace garden into the place",
+      "highlightedWord": "garden"
+    },
+    {
+      "reference": "Songs 6:11",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "אֶל־  גִּנַּ֤ת   אֱגוֹז֙ יָרַ֔דְתִּי",
+      "kjvText": "I went down into the garden of nuts",
+      "highlightedWord": "into the garden"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H1549",
+  "lemma": "גִּלָּיוֹן",
+  "translit": "gillayon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 3:23",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 23,
+      "hebrewText": "וְהַגִּלְיֹנִים֙   וְהַסְּדִינִ֔ים וְהַצְּנִיפ֖וֹת",
+      "kjvText": "The glasses, and the fine linen,",
+      "highlightedWord": "The glasses,"
+    },
+    {
+      "reference": "Isaiah 8:1",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 1,
+      "hebrewText": "קַח־ לְךָ֖  גִּלָּי֣וֹן   גָּד֑וֹל וּכְתֹ֤ב",
+      "kjvText": "thee a great roll, and write",
+      "highlightedWord": "roll,"
+    }
+  ]
+}

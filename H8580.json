@@ -1,0 +1,35 @@
+{
+  "number": "H8580",
+  "lemma": "תִּנְשָׁ֫מֶת",
+  "translit": "tinshemeth",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:18",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 18,
+      "hebrewText": "וְאֶת־  הַתִּנְשֶׁ֥מֶת   וְאֶת־ הַקָּאָ֖ת",
+      "kjvText": "And the swan, and the pelican,",
+      "highlightedWord": "And the swan,"
+    },
+    {
+      "reference": "Leviticus 11:30",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 30,
+      "hebrewText": "וְהַלְּטָאָ֑ה וְהַחֹ֖מֶט  וְהַתִּנְשָֽׁמֶת׃",
+      "kjvText": "and the snail, and the mole.",
+      "highlightedWord": "and the mole."
+    },
+    {
+      "reference": "Deuteronomy 14:16",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 16,
+      "hebrewText": "וְאֶת־ הַיַּנְשׁ֖וּף  וְהַתִּנְשָֽׁמֶת׃",
+      "kjvText": "and the great owl, and the swan,",
+      "highlightedWord": "and the swan,"
+    }
+  ]
+}

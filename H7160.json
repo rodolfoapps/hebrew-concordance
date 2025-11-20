@@ -1,0 +1,44 @@
+{
+  "number": "H7160",
+  "lemma": "קָרַן",
+  "translit": "qaran",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 34:29",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 29,
+      "hebrewText": "יָדַ֗ע כִּ֥י  קָרַ֛ן   ע֥וֹר פָּנָ֖יו",
+      "kjvText": "of his face shone while he talked",
+      "highlightedWord": "shone"
+    },
+    {
+      "reference": "Exodus 34:30",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 30,
+      "hebrewText": "מֹשֶׁ֔ה וְהִנֵּ֥ה  קָרַ֖ן   ע֣וֹר פָּנָ֑יו",
+      "kjvText": "of his face shone; and they were afraid",
+      "highlightedWord": "shone;"
+    },
+    {
+      "reference": "Exodus 34:35",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 35,
+      "hebrewText": "מֹשֶׁ֔ה כִּ֣י  קָרַ֔ן   ע֖וֹר פְּנֵ֣י",
+      "kjvText": "of Moses' face shone: and Moses put",
+      "highlightedWord": "shone:"
+    },
+    {
+      "reference": "Psalm 69:31",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 31,
+      "hebrewText": "מִשּׁ֥וֹר פָּ֗ר  מַקְרִ֥ן   מַפְרִֽיס׃",
+      "kjvText": "[or] bullock that hath horns and hoofs.",
+      "highlightedWord": "that hath horns"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H2366",
+  "lemma": "חוּשִׁים",
+  "translit": "Chuwshiym",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:23",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 23,
+      "hebrewText": "וּבְנֵי־ דָ֖ן  חֻשִֽׁים׃",
+      "kjvText": "And the sons of Dan; Hushim.",
+      "highlightedWord": "Hushim."
+    },
+    {
+      "reference": "1 Chronicles 7:12",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "בְּנֵ֣י עִ֔יר  חֻשִׁ֖ם   בְּנֵ֥י אַחֵֽר׃",
+      "kjvText": "of Ir, [and] Hushim, the sons",
+      "highlightedWord": "[and] Hushim,"
+    },
+    {
+      "reference": "1 Chronicles 8:8",
+      "book": "1 Chronicles",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "שִׁלְח֖וֹ אֹתָ֑ם  חוּשִׁ֥ים   וְאֶֽת־ בַּעֲרָ֖א",
+      "kjvText": "he had sent them away; Hushim and Baara",
+      "highlightedWord": "Hushim"
+    },
+    {
+      "reference": "1 Chronicles 8:11",
+      "book": "1 Chronicles",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "וּמֵחֻשִׁ֛ים   הוֹלִ֥יד אֶת־",
+      "kjvText": "And of Hushim he begat Abitub,",
+      "highlightedWord": "And of Hushim"
+    }
+  ]
+}

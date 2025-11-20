@@ -1,0 +1,26 @@
+{
+  "number": "H1999",
+  "lemma": "הֲמֻלָּה",
+  "translit": "hamullah or hamullah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 11:16",
+      "book": "Jeremiah",
+      "chapter": 11,
+      "verse": 16,
+      "hebrewText": "שְׁמֵ֑ךְ לְק֣וֹל ׀  הֲמוּלָּ֣ה   גְדֹלָ֗ה הִצִּ֥ית",
+      "kjvText": "of a great tumult he hath kindled",
+      "highlightedWord": "tumult"
+    },
+    {
+      "reference": "Ezekiel 1:24",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 24,
+      "hebrewText": "בְּלֶכְתָּ֔ם ק֥וֹל  הֲמֻלָּ֖ה   כְּק֣וֹל מַחֲנֶ֑ה",
+      "kjvText": "the voice of speech, as the noise",
+      "highlightedWord": "of speech,"
+    }
+  ]
+}

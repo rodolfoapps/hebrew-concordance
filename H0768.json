@@ -1,0 +1,26 @@
+{
+  "number": "H0768",
+  "lemma": "אַרְנֶ֫בֶת",
+  "translit": "arnebeth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:6",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 6,
+      "hebrewText": "וְאֶת־  הָאַרְנֶ֗בֶת   כִּֽי־ מַעֲלַ֤ת",
+      "kjvText": "And the hare, because he cheweth",
+      "highlightedWord": "And the hare,"
+    },
+    {
+      "reference": "Deuteronomy 14:7",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "הַ֠גָּמָל וְאֶת־  הָאַרְנֶ֨בֶת   וְאֶת־ הַשָּׁפָ֜ן",
+      "kjvText": "[as] the camel, and the hare, and the coney:",
+      "highlightedWord": "and the hare,"
+    }
+  ]
+}

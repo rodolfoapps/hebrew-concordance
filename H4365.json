@@ -1,0 +1,35 @@
+{
+  "number": "H4365",
+  "lemma": "מִכְמַרְתּוֹ",
+  "translit": "mikmereth",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 19:8",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 8,
+      "hebrewText": "חַכָּ֑ה וּפֹרְשֵׂ֥י  מִכְמֹ֛רֶת   עַל־ פְּנֵי־",
+      "kjvText": "and they that spread nets upon",
+      "highlightedWord": "nets"
+    },
+    {
+      "reference": "Habakkuk 1:15",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "בְחֶרְמ֔וֹ וְיַאַסְפֵ֖הוּ  בְּמִכְמַרְתּ֑וֹ   עַל־ כֵּ֖ן",
+      "kjvText": "and gather them in their drag: therefore they rejoice",
+      "highlightedWord": "them in their drag:"
+    },
+    {
+      "reference": "Habakkuk 1:16",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "לְחֶרְמ֔וֹ וִֽיקַטֵּ֖ר  לְמִכְמַרְתּ֑וֹ   כִּ֤י בָהֵ֙מָּה֙",
+      "kjvText": "and burn incense unto their drag; because by them",
+      "highlightedWord": "unto their drag;"
+    }
+  ]
+}

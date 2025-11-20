@@ -1,0 +1,26 @@
+{
+  "number": "H0666",
+  "lemma": "אֲפֵר",
+  "translit": "apher",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 20:38",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 38,
+      "hebrewText": "הַדָּ֑רֶךְ וַיִּתְחַפֵּ֥שׂ  בָּאֲפֵ֖ר   עַל־ עֵינָֽיו׃",
+      "kjvText": "and disguised himself with ashes upon his face.",
+      "highlightedWord": "himself with ashes"
+    },
+    {
+      "reference": "1 Kings 20:41",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 41,
+      "hebrewText": "וַיָּ֙סַר֙ אֶת־  הָ֣אֲפֵ֔ר   [מֵעַל כ]",
+      "kjvText": "And he hasted, and took the ashes away",
+      "highlightedWord": "and took the ashes"
+    }
+  ]
+}

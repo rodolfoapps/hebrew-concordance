@@ -1,0 +1,26 @@
+{
+  "number": "H5029",
+  "lemma": "נְבִיָּאה",
+  "translit": "nebi",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:2",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "[נְבִיאַיָּא כ]  (נְבִיַּיָּ֥א   ק) דִֽי־",
+      "kjvText": "and with them [were] the prophets of God",
+      "highlightedWord": "[were] the prophets"
+    },
+    {
+      "reference": "Ezra 6:14",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 14,
+      "hebrewText": "[נְבִיאָה כ]  (נְבִיָּ֔א   ק) וּזְכַרְיָ֖ה",
+      "kjvText": "of Haggai the prophet and Zechariah",
+      "highlightedWord": "the prophet"
+    }
+  ]
+}

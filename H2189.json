@@ -1,0 +1,26 @@
+{
+  "number": "H2189",
+  "lemma": "זַעֲוָה",
+  "translit": "zaavah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 28:25",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 25,
+      "hebrewText": "לְפָנָ֑יו וְהָיִ֣יתָ  לְזַעֲוָ֔ה   לְכֹ֖ל מַמְלְכ֥וֹת",
+      "kjvText": "before them: and shalt be removed into all the kingdoms",
+      "highlightedWord": "them: and shalt be removed"
+    },
+    {
+      "reference": "Ezekiel 23:46",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 46,
+      "hebrewText": "וְנָתֹ֥ן אֶתְהֶ֖ן  לְזַעֲוָ֥ה   וְלָבַֽז׃",
+      "kjvText": "upon them, and will give them to be removed and spoiled.",
+      "highlightedWord": "them to be removed"
+    }
+  ]
+}

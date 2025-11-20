@@ -1,0 +1,26 @@
+{
+  "number": "H7823",
+  "lemma": "סָחִישׁ",
+  "translit": "shachis or sachish",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Kings 19:29",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 29,
+      "hebrewText": "וּבַשָּׁנָ֥ה הַשֵּׁנִ֖ית  סָחִ֑ישׁ   וּבַשָּׁנָ֣ה הַשְּׁלִישִׁ֗ית",
+      "kjvText": "year that which springeth of the same; and in the third",
+      "highlightedWord": "that which springeth"
+    },
+    {
+      "reference": "Isaiah 37:30",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 30,
+      "hebrewText": "וּבַשָּׁנָ֥ה הַשֵּׁנִ֖ית  שָׁחִ֑יס   וּבַשָּׁנָ֣ה הַשְּׁלִישִׁ֗ית",
+      "kjvText": "year that which springeth of the same: and in the third",
+      "highlightedWord": "that which springeth"
+    }
+  ]
+}

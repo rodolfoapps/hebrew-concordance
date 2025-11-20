@@ -1,0 +1,26 @@
+{
+  "number": "H5208",
+  "lemma": "נִיחוֹחִין",
+  "translit": "nichoach or nichoach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:10",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "לֶהֱוֹ֧ן מְהַקְרְבִ֛ין  נִיחוֹחִ֖ין   לֶאֱלָ֣הּ שְׁמַיָּ֑א",
+      "kjvText": "That they may offer sacrifices of sweet savours unto the God",
+      "highlightedWord": "sacrifices of sweet savours"
+    },
+    {
+      "reference": "Daniel 2:46",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 46,
+      "hebrewText": "סְגִ֑ד וּמִנְחָה֙  וְנִ֣יחֹחִ֔ין   אֲמַ֖ר לְנַסָּ֥כָה",
+      "kjvText": "an oblation and sweet odours unto him.",
+      "highlightedWord": "and sweet odours"
+    }
+  ]
+}

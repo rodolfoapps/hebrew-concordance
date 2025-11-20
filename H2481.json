@@ -1,0 +1,26 @@
+{
+  "number": "H2481",
+  "lemma": "חֲלִי",
+  "translit": "chali",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 25:12",
+      "book": "Proverbs",
+      "chapter": 25,
+      "verse": 12,
+      "hebrewText": "נֶ֣זֶם זָ֭הָב  וַחֲלִי־   כָ֑תֶם מוֹכִ֥יחַ",
+      "kjvText": "of gold, and an ornament of fine gold,",
+      "highlightedWord": "and an ornament"
+    },
+    {
+      "reference": "Songs 7:1",
+      "book": "Songs",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "יְרֵכַ֔יִךְ כְּמ֣וֹ  חֲלָאִ֔ים   מַעֲשֵׂ֖ה יְדֵ֥י",
+      "kjvText": "of thy thighs [are] like jewels, the work",
+      "highlightedWord": "[are] like jewels,"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "H3420",
+  "lemma": "יֵרָקוֹן",
+  "translit": "yeraqon",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 28:22",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 22,
+      "hebrewText": "וּבַחֶ֔רֶב וּבַשִּׁדָּפ֖וֹן  וּבַיֵּרָק֑וֹן   וּרְדָפ֖וּךָ עַ֥ד",
+      "kjvText": "and with blasting, and with mildew; and they shall pursue",
+      "highlightedWord": "and with mildew;"
+    },
+    {
+      "reference": "1 Kings 8:37",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 37,
+      "hebrewText": "יִ֠הְיֶה שִׁדָּפ֨וֹן  יֵרָק֜וֹן   אַרְבֶּ֤ה חָסִיל֙",
+      "kjvText": "blasting, mildew, locust,",
+      "highlightedWord": "mildew,"
+    },
+    {
+      "reference": "2 Chronicles 6:28",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 28,
+      "hebrewText": "יִֽ֠הְיֶה שִׁדָּפ֨וֹן  וְיֵרָק֜וֹן   אַרְבֶּ֤ה וְחָסִיל֙",
+      "kjvText": "if there be blasting, or mildew, locusts,",
+      "highlightedWord": "or mildew,"
+    },
+    {
+      "reference": "Jeremiah 30:6",
+      "book": "Jeremiah",
+      "chapter": 30,
+      "verse": 6,
+      "hebrewText": "כָל־ פָּנִ֖ים  לְיֵרָקֽוֹן׃",
+      "kjvText": "are turned into paleness?",
+      "highlightedWord": "into paleness?"
+    },
+    {
+      "reference": "Amos 4:9",
+      "book": "Amos",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "אֶתְכֶם֮ בַּשִּׁדָּפ֣וֹן  וּבַיֵּרָקוֹן֒   הַרְבּ֨וֹת גַּנּוֹתֵיכֶ֧ם",
+      "kjvText": "you with blasting and mildew: when your gardens",
+      "highlightedWord": "and mildew:"
+    },
+    {
+      "reference": "Haggai 2:17",
+      "book": "Haggai",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "אֶתְכֶ֜ם בַּשִּׁדָּפ֤וֹן  וּבַיֵּֽרָקוֹן֙   וּבַבָּרָ֔ד אֵ֖ת",
+      "kjvText": "you with blasting and with mildew and with hail",
+      "highlightedWord": "and with mildew"
+    }
+  ]
+}

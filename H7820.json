@@ -1,0 +1,53 @@
+{
+  "number": "H7820",
+  "lemma": "שָׁחַט",
+  "translit": "shachat",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "1 Kings 10:16",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "צִנָּ֖ה זָהָ֣ב  שָׁח֑וּט   שֵׁשׁ־ מֵא֣וֹת",
+      "kjvText": "targets [of] beaten gold:",
+      "highlightedWord": "[of] beaten"
+    },
+    {
+      "reference": "1 Kings 10:17",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 17,
+      "hebrewText": "מָֽגִנִּים֙ זָהָ֣ב  שָׁח֔וּט   שְׁלֹ֤שֶׁת מָנִים֙",
+      "kjvText": "shields [of] beaten gold;",
+      "highlightedWord": "[of] beaten"
+    },
+    {
+      "reference": "2 Chronicles 9:15",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "צִנָּ֖ה זָהָ֣ב  שָׁח֑וּט   שֵׁ֤שׁ מֵאוֹת֙",
+      "kjvText": "targets [of] beaten gold:",
+      "highlightedWord": "[of] beaten"
+    },
+    {
+      "reference": "2 Chronicles 9:15",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "מֵאוֹת֙ זָהָ֣ב  שָׁח֔וּט   יַעֲלֶ֖ה עַל־",
+      "kjvText": "hundred [shekels] of beaten gold",
+      "highlightedWord": "[shekels] of beaten"
+    },
+    {
+      "reference": "2 Chronicles 9:16",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "מָֽגִנִּים֙ זָהָ֣ב  שָׁח֔וּט   שְׁלֹ֤שׁ מֵאוֹת֙",
+      "kjvText": "shields [made he of] beaten gold:",
+      "highlightedWord": "[made he of] beaten"
+    }
+  ]
+}

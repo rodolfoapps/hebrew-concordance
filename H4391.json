@@ -1,0 +1,26 @@
+{
+  "number": "H4391",
+  "lemma": "מְלָא",
+  "translit": "mela",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:35",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 35,
+      "hebrewText": "לְט֥וּר רַ֖ב  וּמְלָ֥ת   כָּל־ אַרְעָֽא׃",
+      "kjvText": "mountain, and filled the whole",
+      "highlightedWord": "and filled"
+    },
+    {
+      "reference": "Daniel 3:19",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "בֵּאדַ֨יִן נְבוּכַדְנֶצַּ֜ר  הִתְמְלִ֣י   חֱמָ֗א וּצְלֵ֤ם",
+      "kjvText": "was Nebuchadnezzar full of fury,",
+      "highlightedWord": "full"
+    }
+  ]
+}

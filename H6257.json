@@ -1,0 +1,26 @@
+{
+  "number": "H6257",
+  "lemma": "עָתַד",
+  "translit": "athod",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 15:28",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 28,
+      "hebrewText": "לָ֑מוֹ אֲשֶׁ֖ר  הִתְעַתְּד֣וּ   לְגַלִּֽים׃",
+      "kjvText": "which no man inhabiteth, which are ready to become heaps.",
+      "highlightedWord": "which are ready"
+    },
+    {
+      "reference": "Proverbs 24:27",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 27,
+      "hebrewText": "בַּח֨וּץ ׀ מְלַאכְתֶּ֗ךָ  וְעַתְּדָ֣הּ   בַּשָּׂדֶ֣ה לָ֑ךְ",
+      "kjvText": "without, and make it fit for thyself in the field;",
+      "highlightedWord": "and make it fit"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H2941",
+  "lemma": "טַ֫עַם",
+  "translit": "taam",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:21",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 21,
+      "hebrewText": "עַד־ מִנִּ֖י  טַעְמָ֥א   יִתְּשָֽׂם׃",
+      "kjvText": "until [another] commandment shall be given",
+      "highlightedWord": "[another] commandment"
+    },
+    {
+      "reference": "Ezra 5:5",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "הִמּ֔וֹ עַד־  טַעְמָ֖א   לְדָרְיָ֣וֶשׁ יְהָ֑ךְ",
+      "kjvText": "till the matter came",
+      "highlightedWord": "the matter"
+    },
+    {
+      "reference": "Ezra 6:14",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 14,
+      "hebrewText": "וְשַׁכְלִ֗לוּ מִן־  טַ֙עַם֙   אֱלָ֣הּ יִשְׂרָאֵ֔ל",
+      "kjvText": "[it], according to the commandment of the God",
+      "highlightedWord": "to the commandment"
+    },
+    {
+      "reference": "Ezra 7:23",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 23,
+      "hebrewText": "דִּ֗י מִן־  טַ֙עַם֙   אֱלָ֣הּ שְׁמַיָּ֔א",
+      "kjvText": "give accounts unto them, and the king",
+      "highlightedWord": "accounts"
+    },
+    {
+      "reference": "Daniel 6:2",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "יָהֲבִ֤ין לְהוֹן֙  טַעְמָ֔א   וּמַלְכָּ֖א לָֽא־",
+      "kjvText": "give accounts unto them, and the king",
+      "highlightedWord": "accounts"
+    }
+  ]
+}

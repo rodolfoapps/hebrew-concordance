@@ -1,0 +1,53 @@
+{
+  "number": "H6530",
+  "lemma": "פָּרִיץ",
+  "translit": "parits",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Psalm 17:4",
+      "book": "Psalm",
+      "chapter": 17,
+      "verse": 4,
+      "hebrewText": "שָׁ֝מַ֗רְתִּי אָרְח֥וֹת  פָּרִֽיץ׃",
+      "kjvText": "[me from] the paths of the destroyer.",
+      "highlightedWord": "of the destroyer."
+    },
+    {
+      "reference": "Isaiah 35:9",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 9,
+      "hebrewText": "שָׁ֜ם אַרְיֵ֗ה  וּפְרִ֤יץ   חַיּוֹת֙ בַּֽל־",
+      "kjvText": "No lion shall be there, nor [any] ravenous beast",
+      "highlightedWord": "shall be there, nor [any] ravenous"
+    },
+    {
+      "reference": "Jeremiah 7:11",
+      "book": "Jeremiah",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "הַמְעָרַ֣ת  פָּרִצִ֗ים   הָיָ֨ה הַבַּ֧יִת",
+      "kjvText": "become a den of robbers in your eyes?",
+      "highlightedWord": "of robbers"
+    },
+    {
+      "reference": "Ezekiel 7:22",
+      "book": "Ezekiel",
+      "chapter": 7,
+      "verse": 22,
+      "hebrewText": "וּבָאוּ־ בָ֥הּ  פָּרִיצִ֖ים   וְחִלְּלֽוּהָ׃ פ",
+      "kjvText": "my secret [place]: for the robbers shall enter",
+      "highlightedWord": "[place]: for the robbers"
+    },
+    {
+      "reference": "Ezekiel 18:10",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "verse": 10,
+      "hebrewText": "וְהוֹלִ֥יד בֵּן־  פָּרִ֖יץ   שֹׁפֵ֣ךְ דָּ֑ם",
+      "kjvText": "a son [that is] a robber, a shedder",
+      "highlightedWord": "[that is] a robber,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H5165",
+  "lemma": "נֶחָמַת",
+  "translit": "nechamah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 6:10",
+      "book": "Job",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "וּ֥תְהִי ע֨וֹד ׀  נֶ֘חָ֤מָתִ֗י   וַאֲסַלְּדָ֣ה בְ֭חִילָה",
+      "kjvText": "Then should I yet have comfort; yea, I would harden",
+      "highlightedWord": "Then should I yet have comfort;"
+    },
+    {
+      "reference": "Psalm 119:50",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 50,
+      "hebrewText": "זֹ֣את  נֶחָמָתִ֣י   בְעָנְיִ֑י כִּ֖י",
+      "kjvText": "This [is] my comfort in my affliction:",
+      "highlightedWord": "This [is] my comfort"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "number": "H2212",
+  "lemma": "זָקַק",
+  "translit": "zaqaq",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 28:18",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 18,
+      "hebrewText": "הַקְּטֹ֛רֶת זָהָ֥ב  מְזֻקָּ֖ק   בַּמִּשְׁקָ֑ל וּלְתַבְנִ֣ית",
+      "kjvText": "of incense refined gold",
+      "highlightedWord": "refined"
+    },
+    {
+      "reference": "1 Chronicles 29:4",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 4,
+      "hebrewText": "כִּכַּר־ כֶּ֙סֶף֙  מְזֻקָּ֔ק   לָט֖וּחַ קִיר֥וֹת",
+      "kjvText": "talents of refined silver,",
+      "highlightedWord": "of refined"
+    },
+    {
+      "reference": "Job 28:1",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 1,
+      "hebrewText": "וּ֝מָק֗וֹם לַזָּהָ֥ב  יָזֹֽקּוּ׃",
+      "kjvText": "for gold [where] they fine [it].",
+      "highlightedWord": "[where] they fine"
+    },
+    {
+      "reference": "Job 36:27",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 27,
+      "hebrewText": "נִטְפֵי־ מָ֑יִם  יָזֹ֖קּוּ   מָטָ֣ר לְאֵדֽוֹ׃",
+      "kjvText": "of water: they pour down rain",
+      "highlightedWord": "they pour down"
+    },
+    {
+      "reference": "Psalm 12:6",
+      "book": "Psalm",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "בַּעֲלִ֣יל לָאָ֑רֶץ  מְ֝זֻקָּ֗ק   שִׁבְעָתָֽיִם׃",
+      "kjvText": "of earth, purified seven times.",
+      "highlightedWord": "purified"
+    },
+    {
+      "reference": "Isaiah 25:6",
+      "book": "Isaiah",
+      "chapter": 25,
+      "verse": 6,
+      "hebrewText": "מְמֻ֣חָיִ֔ם שְׁמָרִ֖ים  מְזֻקָּקִֽים׃",
+      "kjvText": "of wines on the lees well refined.",
+      "highlightedWord": "well refined."
+    },
+    {
+      "reference": "Malachi 3:3",
+      "book": "Malachi",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "בְּנֵֽי־ לֵוִי֙  וְזִקַּ֣ק   אֹתָ֔ם כַּזָּהָ֖ב",
+      "kjvText": "of Levi, and purge them as gold",
+      "highlightedWord": "and purge"
+    }
+  ]
+}

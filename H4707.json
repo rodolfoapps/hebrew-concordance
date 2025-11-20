@@ -1,0 +1,26 @@
+{
+  "number": "H4707",
+  "lemma": "מִצְפֶּה",
+  "translit": "mitspeh",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 20:24",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 24,
+      "hebrewText": "בָּ֥א עַל־  הַמִּצְפֶּ֖ה   לַמִּדְבָּ֑ר וַיִּפְנוּ֙",
+      "kjvText": "came toward the watch tower in the wilderness,",
+      "highlightedWord": "toward the watch tower"
+    },
+    {
+      "reference": "Isaiah 21:8",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 8,
+      "hebrewText": "אַרְיֵ֑ה עַל־  מִצְפֶּ֣ה ׀   אֲדֹנָ֗י אָנֹכִ֞י",
+      "kjvText": "continually upon the watchtower in the daytime,",
+      "highlightedWord": "upon the watchtower"
+    }
+  ]
+}

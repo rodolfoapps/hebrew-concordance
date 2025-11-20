@@ -1,0 +1,35 @@
+{
+  "number": "H1733",
+  "lemma": "דּוֹדַת",
+  "translit": "dodah or dodah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 6:20",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "אֶת־ יוֹכֶ֤בֶד  דֹּֽדָתוֹ֙   ל֣וֹ לְאִשָּׁ֔ה",
+      "kjvText": "him Jochebed his father's sister to wife;",
+      "highlightedWord": "his father's sister"
+    },
+    {
+      "reference": "Leviticus 18:14",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 14,
+      "hebrewText": "לֹ֣א תִקְרָ֔ב  דֹּדָֽתְךָ֖   הִֽוא׃ ס",
+      "kjvText": "to his wife: she [is] thine aunt.",
+      "highlightedWord": "she [is] thine aunt."
+    },
+    {
+      "reference": "Leviticus 20:20",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 20,
+      "hebrewText": "יִשְׁכַּב֙ אֶת־  דֹּ֣דָת֔וֹ   עֶרְוַ֥ת דֹּד֖וֹ",
+      "kjvText": "shall lie with his uncle's wife, he hath uncovered",
+      "highlightedWord": "with his uncle's wife,"
+    }
+  ]
+}

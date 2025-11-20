@@ -1,0 +1,26 @@
+{
+  "number": "H5010",
+  "lemma": "נָאַר",
+  "translit": "naar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 89:39",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 39,
+      "hebrewText": "נֵ֭אַרְתָּה   בְּרִ֣ית עַבְדֶּ֑ךָ",
+      "kjvText": "Thou hast made void the covenant",
+      "highlightedWord": "Thou hast made void"
+    },
+    {
+      "reference": "Lamentations 2:7",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "אֲדֹנָ֤י ׀ מִזְבְּחוֹ֙  נִאֵ֣ר   מִקְדָּשׁ֔וֹ הִסְגִּיר֙",
+      "kjvText": "his altar, he hath abhorred his sanctuary,",
+      "highlightedWord": "he hath abhorred"
+    }
+  ]
+}

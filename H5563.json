@@ -1,0 +1,35 @@
+{
+  "number": "H5563",
+  "lemma": "סְמָדַר",
+  "translit": "semadar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Songs 2:13",
+      "book": "Songs",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "פַגֶּ֔יהָ וְהַגְּפָנִ֥ים ׀  סְמָדַ֖ר   נָ֣תְנוּ רֵ֑יחַ",
+      "kjvText": "and the vines [with] the tender grape give",
+      "highlightedWord": "[with] the tender grape"
+    },
+    {
+      "reference": "Songs 2:15",
+      "book": "Songs",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "כְּרָמִ֑ים וּכְרָמֵ֖ינוּ  סְמָדַֽר׃",
+      "kjvText": "for our vines [have] tender grapes.",
+      "highlightedWord": "[have] tender grapes."
+    },
+    {
+      "reference": "Songs 7:12",
+      "book": "Songs",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "הַגֶּ֙פֶן֙ פִּתַּ֣ח  הַסְּמָדַ֔ר   הֵנֵ֖צוּ הָרִמּוֹנִ֑ים",
+      "kjvText": "flourish, [whether] the tender grape appear,",
+      "highlightedWord": "[whether] the tender grape"
+    }
+  ]
+}

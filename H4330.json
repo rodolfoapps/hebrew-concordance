@@ -1,0 +1,35 @@
+{
+  "number": "H4330",
+  "lemma": "מִיץ",
+  "translit": "mits",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Proverbs 30:33",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 33,
+      "hebrewText": "כִּ֤י  מִ֪יץ   חָלָ֡ב י֘וֹצִ֤יא",
+      "kjvText": "Surely the churning of milk",
+      "highlightedWord": "Surely the churning"
+    },
+    {
+      "reference": "Proverbs 30:33",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 33,
+      "hebrewText": "י֘וֹצִ֤יא חֶמְאָ֗ה  וּֽמִיץ־   אַ֭ף י֣וֹצִיא",
+      "kjvText": "butter, and the wringing of the nose",
+      "highlightedWord": "and the wringing"
+    },
+    {
+      "reference": "Proverbs 30:33",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 33,
+      "hebrewText": "י֣וֹצִיא דָ֑ם  וּמִ֥יץ   אַ֝פַּ֗יִם י֣וֹצִיא",
+      "kjvText": "blood: so the forcing of wrath",
+      "highlightedWord": "so the forcing"
+    }
+  ]
+}

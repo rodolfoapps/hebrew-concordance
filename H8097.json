@@ -1,0 +1,26 @@
+{
+  "number": "H8097",
+  "lemma": "שִׁמְעִי",
+  "translit": "Shimi",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 3:21",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 21,
+      "hebrewText": "הַלִּבְנִ֔י וּמִשְׁפַּ֖חַת  הַשִּׁמְעִ֑י   אֵ֣לֶּה הֵ֔ם",
+      "kjvText": "and the family of the Shimites: these [are] the families",
+      "highlightedWord": "of the Shimites:"
+    },
+    {
+      "reference": "Zechariah 12:13",
+      "book": "Zechariah",
+      "chapter": 12,
+      "verse": 13,
+      "hebrewText": "לְבָ֑ד מִשְׁפַּ֤חַת  הַשִּׁמְעִי֙   לְבָ֔ד וּנְשֵׁיהֶ֖ם",
+      "kjvText": "apart; the family of Shimei apart, and their wives",
+      "highlightedWord": "of Shimei"
+    }
+  ]
+}

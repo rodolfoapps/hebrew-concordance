@@ -1,0 +1,71 @@
+{
+  "number": "H1210",
+  "lemma": "בָּצִיר",
+  "translit": "batsir",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Leviticus 26:5",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 5,
+      "hebrewText": "דַּ֙יִשׁ֙ אֶת־  בָּצִ֔יר   וּבָצִ֖יר יַשִּׂ֣יג",
+      "kjvText": "shall reach unto the vintage, and the vintage",
+      "highlightedWord": "unto the vintage,"
+    },
+    {
+      "reference": "Leviticus 26:5",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 5,
+      "hebrewText": "אֶת־ בָּצִ֔יר  וּבָצִ֖יר   יַשִּׂ֣יג אֶת־",
+      "kjvText": "unto the vintage, and the vintage shall reach",
+      "highlightedWord": "and the vintage"
+    },
+    {
+      "reference": "Judges 8:2",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "עֹלְל֥וֹת אֶפְרַ֖יִם  מִבְצִ֥יר   אֲבִיעֶֽזֶר׃",
+      "kjvText": "better than the vintage of Abiezer?",
+      "highlightedWord": "than the vintage"
+    },
+    {
+      "reference": "Isaiah 24:13",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 13,
+      "hebrewText": "אִם־ כָּלָ֥ה  בָצִֽיר׃",
+      "kjvText": "[and] as the gleaning grapes when the vintage is done.",
+      "highlightedWord": "when the vintage"
+    },
+    {
+      "reference": "Isaiah 32:10",
+      "book": "Isaiah",
+      "chapter": 32,
+      "verse": 10,
+      "hebrewText": "כִּ֚י כָּלָ֣ה  בָצִ֔יר   אֹ֖סֶף בְּלִ֥י",
+      "kjvText": "ye careless women: for the vintage shall fail,",
+      "highlightedWord": "for the vintage"
+    },
+    {
+      "reference": "Jeremiah 48:32",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 32,
+      "hebrewText": "קֵיצֵ֥ךְ וְעַל־  בְּצִירֵ֖ךְ   שֹׁדֵ֥ד נָפָֽל׃",
+      "kjvText": "upon thy summer fruits and upon thy vintage.",
+      "highlightedWord": "and upon thy vintage."
+    },
+    {
+      "reference": "Micah 7:1",
+      "book": "Micah",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "קַ֔יִץ כְּעֹלְלֹ֖ת  בָּצִ֑יר   אֵין־ אֶשְׁכּ֣וֹל",
+      "kjvText": "as the grapegleanings of the vintage: [there is] no cluster",
+      "highlightedWord": "of the vintage:"
+    }
+  ]
+}

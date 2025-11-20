@@ -1,0 +1,71 @@
+{
+  "number": "H1731",
+  "lemma": "דּוּד",
+  "translit": "dud",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 2:14",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "בַכִּיּ֜וֹר א֣וֹ  בַדּ֗וּד   א֤וֹ בַקַּלַּ֙חַת֙",
+      "kjvText": "[it] into the pan, or kettle, or caldron,",
+      "highlightedWord": "or kettle,"
+    },
+    {
+      "reference": "2 Kings 10:7",
+      "book": "2 Kings",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "אֶת־ רָֽאשֵׁיהֶם֙  בַּדּוּדִ֔ים   וַיִּשְׁלְח֥וּ אֵלָ֖יו",
+      "kjvText": "their heads in baskets, and sent",
+      "highlightedWord": "in baskets,"
+    },
+    {
+      "reference": "2 Chronicles 35:13",
+      "book": "2 Chronicles",
+      "chapter": 35,
+      "verse": 13,
+      "hebrewText": "בִּשְּׁל֗וּ בַּסִּיר֤וֹת  וּבַדְּוָדִים֙   וּבַצֵּ֣לָח֔וֹת וַיָּרִ֖יצוּ",
+      "kjvText": "they in pots, and in caldrons, and in pans,",
+      "highlightedWord": "and in caldrons,"
+    },
+    {
+      "reference": "Job 41:20",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 20,
+      "hebrewText": "יֵצֵ֣א עָשָׁ֑ן  כְּד֖וּד   נָפ֣וּחַ וְאַגְמֹֽן׃",
+      "kjvText": "as [out] of a seething pot or caldron.",
+      "highlightedWord": "pot"
+    },
+    {
+      "reference": "Psalm 81:6",
+      "book": "Psalm",
+      "chapter": 81,
+      "verse": 6,
+      "hebrewText": "שִׁכְמ֑וֹ כַּ֝פָּ֗יו  מִדּ֥וּד   תַּעֲבֹֽרְנָה׃",
+      "kjvText": "were delivered from the pots.",
+      "highlightedWord": "from the pots."
+    },
+    {
+      "reference": "Jeremiah 24:2",
+      "book": "Jeremiah",
+      "chapter": 24,
+      "verse": 2,
+      "hebrewText": "הַדּ֣וּד   אֶחָ֗ד תְּאֵנִים֙",
+      "kjvText": "One basket [had] very good",
+      "highlightedWord": "basket"
+    },
+    {
+      "reference": "Jeremiah 24:2",
+      "book": "Jeremiah",
+      "chapter": 24,
+      "verse": 2,
+      "hebrewText": "כִּתְאֵנֵ֖י הַבַּכֻּר֑וֹת  וְהַדּ֣וּד   אֶחָ֗ד תְּאֵנִים֙",
+      "kjvText": "and the other basket [had] very",
+      "highlightedWord": "basket"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H2687",
+  "lemma": "חָצָץ",
+  "translit": "chatsats",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 77:17",
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 17,
+      "hebrewText": "שְׁחָקִ֑ים אַף־  חֲ֝צָצֶ֗יךָ   יִתְהַלָּֽכוּ׃",
+      "kjvText": "a sound: thine arrows also went abroad.",
+      "highlightedWord": "thine arrows"
+    },
+    {
+      "reference": "Proverbs 20:17",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 17,
+      "hebrewText": "יִמָּֽלֵא־ פִ֥יהוּ  חָצָֽץ׃",
+      "kjvText": "his mouth shall be filled with gravel.",
+      "highlightedWord": "with gravel."
+    },
+    {
+      "reference": "Lamentations 3:16",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "וַיַּגְרֵ֤ס  בֶּֽחָצָץ֙   שִׁנָּ֔י הִכְפִּישַׁ֖נִי",
+      "kjvText": "my teeth with gravel stones, he hath covered",
+      "highlightedWord": "with gravel stones,"
+    }
+  ]
+}

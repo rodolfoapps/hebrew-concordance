@@ -1,0 +1,53 @@
+{
+  "number": "H4311",
+  "lemma": "מֵידְבָא",
+  "translit": "Medeba",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Numbers 21:30",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 30,
+      "hebrewText": "אֲשֶׁ֖רׅ עַד־  מֵֽידְבָֽא׃",
+      "kjvText": "even unto Nophah, which [reacheth] unto Medeba.",
+      "highlightedWord": "which [reacheth] unto Medeba."
+    },
+    {
+      "reference": "Joshua 13:9",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 9,
+      "hebrewText": "וְכָל־ הַמִּישֹׁ֥ר  מֵידְבָ֖א   עַד־ דִּיבֽוֹן׃",
+      "kjvText": "and all the plain of Medeba unto Dibon;",
+      "highlightedWord": "of Medeba"
+    },
+    {
+      "reference": "Joshua 13:16",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "הַמִּישֹׁ֖ר עַל־  מֵידְבָֽא׃",
+      "kjvText": "and all the plain by Medeba;",
+      "highlightedWord": "by Medeba;"
+    },
+    {
+      "reference": "1 Chronicles 19:7",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 7,
+      "hebrewText": "וַֽיַּחֲנ֖וּ לִפְנֵ֣י  מֵידְבָ֑א   וּבְנֵ֣י עַמּ֗וֹן",
+      "kjvText": "before Medeba. And the children",
+      "highlightedWord": "Medeba."
+    },
+    {
+      "reference": "Isaiah 15:2",
+      "book": "Isaiah",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "נְב֞וֹ וְעַ֤ל  מֵֽידְבָא֙   מוֹאָ֣ב יְיֵלִ֔יל",
+      "kjvText": "over Nebo, and over Medeba: on all their heads",
+      "highlightedWord": "and over Medeba:"
+    }
+  ]
+}

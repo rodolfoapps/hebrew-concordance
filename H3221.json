@@ -1,0 +1,26 @@
+{
+  "number": "H3221",
+  "lemma": "יַמָּא",
+  "translit": "yam",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 7:2",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "שְׁמַיָּ֔א מְגִיחָ֖ן  לְיַמָּ֥א   רַבָּֽא׃",
+      "kjvText": "strove upon the great sea.",
+      "highlightedWord": "sea."
+    },
+    {
+      "reference": "Daniel 7:3",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "סָלְקָ֖ן מִן־  יַמָּ֑א   שָׁנְיָ֖ן דָּ֥א",
+      "kjvText": "came up from the sea, diverse one",
+      "highlightedWord": "the sea,"
+    }
+  ]
+}

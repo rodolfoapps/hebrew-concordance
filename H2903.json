@@ -1,0 +1,35 @@
+{
+  "number": "H2903",
+  "lemma": "טוֹטָפֹת",
+  "translit": "totaphoth",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 13:16",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "עַל־ יָ֣דְכָ֔ה  וּלְטוֹטָפֹ֖ת   בֵּ֣ין עֵינֶ֑יךָ",
+      "kjvText": "upon thine hand, and for frontlets between thine eyes:",
+      "highlightedWord": "and for frontlets"
+    },
+    {
+      "reference": "Deuteronomy 6:8",
+      "book": "Deuteronomy",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "יָדֶ֑ךָ וְהָי֥וּ  לְטֹטָפֹ֖ת   בֵּ֥ין עֵינֶֽיךָ׃",
+      "kjvText": "upon thine hand, and they shall be as frontlets between thine eyes.",
+      "highlightedWord": "and they shall be as frontlets"
+    },
+    {
+      "reference": "Deuteronomy 11:18",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 18,
+      "hebrewText": "יֶדְכֶ֔ם וְהָי֥וּ  לְטוֹטָפֹ֖ת   בֵּ֥ין עֵינֵיכֶֽם׃",
+      "kjvText": "upon your hand, that they may be as frontlets between your eyes.",
+      "highlightedWord": "that they may be as frontlets"
+    }
+  ]
+}

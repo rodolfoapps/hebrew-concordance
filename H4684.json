@@ -1,0 +1,26 @@
+{
+  "number": "H4684",
+  "lemma": "מִצְהֲלוֹת",
+  "translit": "mitshalah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 8:16",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "סוּסָ֗יו מִקּוֹל֙  מִצְהֲל֣וֹת   אַבִּירָ֔יו רָעֲשָׁ֖ה",
+      "kjvText": "at the sound of the neighing of his strong ones;",
+      "highlightedWord": "of the neighing"
+    },
+    {
+      "reference": "Jeremiah 13:27",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 27,
+      "hebrewText": "נִֽאֻפַ֤יִךְ  וּמִצְהֲלוֹתַ֙יִךְ֙   זִמַּ֣ת זְנוּתֵ֔ךְ",
+      "kjvText": "thine adulteries, and thy neighings, the lewdness",
+      "highlightedWord": "and thy neighings,"
+    }
+  ]
+}

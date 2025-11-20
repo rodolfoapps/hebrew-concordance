@@ -1,0 +1,26 @@
+{
+  "number": "H5454",
+  "lemma": "סַבְתָּא",
+  "translit": "Sabta or Sabtah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:7",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "סְבָא֙ וַֽחֲוִילָ֔ה  וְסַבְתָּ֥ה   וְרַעְמָ֖ה וְסַבְתְּכָ֑א",
+      "kjvText": "and Havilah, and Sabtah, and Raamah,",
+      "highlightedWord": "and Sabtah,"
+    },
+    {
+      "reference": "1 Chronicles 1:9",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "סְבָא֙ וַחֲוִילָ֔ה  וְסַבְתָּ֥א   וְרַעְמָ֖א וְסַבְתְּכָ֑א",
+      "kjvText": "and Havilah, and Sabta, and Raamah,",
+      "highlightedWord": "and Sabta,"
+    }
+  ]
+}

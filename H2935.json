@@ -1,0 +1,44 @@
+{
+  "number": "H2935",
+  "lemma": "טֶ֫נֶא",
+  "translit": "tene",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 26:2",
+      "book": "Deuteronomy",
+      "chapter": 26,
+      "verse": 2,
+      "hebrewText": "לָ֖ךְ וְשַׂמְתָּ֣  בַטֶּ֑נֶא   וְהָֽלַכְתָּ֙ אֶל־",
+      "kjvText": "thee, and shalt put [it] in a basket, and shalt go",
+      "highlightedWord": "[it] in a basket,"
+    },
+    {
+      "reference": "Deuteronomy 26:4",
+      "book": "Deuteronomy",
+      "chapter": 26,
+      "verse": 4,
+      "hebrewText": "וְלָקַ֧ח הַכֹּהֵ֛ן  הַטֶּ֖נֶא   מִיָּדֶ֑ךָ וְהִ֨נִּיח֔וֹ",
+      "kjvText": "shall take the basket out of thine hand,",
+      "highlightedWord": "the basket"
+    },
+    {
+      "reference": "Deuteronomy 28:5",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 5,
+      "hebrewText": "בָּר֥וּךְ  טַנְאֲךָ֖   וּמִשְׁאַרְתֶּֽךָ׃",
+      "kjvText": "Blessed [shall be] thy basket and thy store.",
+      "highlightedWord": "[shall be] thy basket"
+    },
+    {
+      "reference": "Deuteronomy 28:17",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 17,
+      "hebrewText": "אָר֥וּר  טַנְאֲךָ֖   וּמִשְׁאַרְתֶּֽךָ׃",
+      "kjvText": "Cursed [shall be] thy basket and thy store.",
+      "highlightedWord": "[shall be] thy basket"
+    }
+  ]
+}

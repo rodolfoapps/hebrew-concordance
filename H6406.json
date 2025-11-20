@@ -1,0 +1,26 @@
+{
+  "number": "H6406",
+  "lemma": "פַּלְטִי",
+  "translit": "Palti",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 13:9",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 9,
+      "hebrewText": "לְמַטֵּ֣ה בִנְיָמִ֔ן  פַּלְטִ֖י   בֶּן־ רָפֽוּא׃",
+      "kjvText": "of Benjamin, Palti the son",
+      "highlightedWord": "Palti"
+    },
+    {
+      "reference": "1 Samuel 25:44",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 44,
+      "hebrewText": "אֵ֣שֶׁת דָּוִ֑ד  לְפַלְטִ֥י   בֶן־ לַ֖יִשׁ",
+      "kjvText": "wife, to Phalti the son",
+      "highlightedWord": "to Phalti"
+    }
+  ]
+}

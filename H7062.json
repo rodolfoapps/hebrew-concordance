@@ -1,0 +1,44 @@
+{
+  "number": "H7062",
+  "lemma": "קֹ֫מֶץ",
+  "translit": "qomets",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 41:47",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 47,
+      "hebrewText": "שְׁנֵ֣י הַשָּׂבָ֑ע  לִקְמָצִֽים׃",
+      "kjvText": "the earth brought forth by handfuls.",
+      "highlightedWord": "by handfuls."
+    },
+    {
+      "reference": "Leviticus 2:2",
+      "book": "Leviticus",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "מִשָּׁ֜ם מְלֹ֣א  קֻמְצ֗וֹ   מִסָּלְתָּהּ֙ וּמִשַּׁמְנָ֔הּ",
+      "kjvText": "And he shall take of it his handful, of the flour",
+      "highlightedWord": "of it his handful,"
+    },
+    {
+      "reference": "Leviticus 5:12",
+      "book": "Leviticus",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "מִ֠מֶּנָּה מְל֨וֹא  קֻמְצ֜וֹ   אֶת־ אַזְכָּרָתָה֙",
+      "kjvText": "And he shall take of it his handful, of the flour",
+      "highlightedWord": "of it his handful,"
+    },
+    {
+      "reference": "Leviticus 6:15",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "וְהֵרִ֨ים מִמֶּ֜נּוּ  בְּקֻמְצ֗וֹ   מִסֹּ֤לֶת הַמִּנְחָה֙",
+      "kjvText": "And he shall take of it his handful, of the flour",
+      "highlightedWord": "of it his handful,"
+    }
+  ]
+}

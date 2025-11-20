@@ -1,0 +1,35 @@
+{
+  "number": "H5189",
+  "lemma": "נְטִישׁוֹת",
+  "translit": "netishah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 18:5",
+      "book": "Isaiah",
+      "chapter": 18,
+      "verse": 5,
+      "hebrewText": "בַּמַּזְמֵר֔וֹת וְאֶת־  הַנְּטִישׁ֖וֹת   הֵסִ֥יר הֵתַֽז׃",
+      "kjvText": "[and] cut down the branches.",
+      "highlightedWord": "the branches."
+    },
+    {
+      "reference": "Jeremiah 5:10",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "תַּעֲשׂ֑וּ הָסִ֙ירוּ֙  נְטִ֣ישׁוֹתֶ֔יהָ   כִּ֛י ל֥וֹא",
+      "kjvText": "take away her battlements; for they [are] not the LORD'S.",
+      "highlightedWord": "her battlements;"
+    },
+    {
+      "reference": "Jeremiah 48:32",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 32,
+      "hebrewText": "הַגֶּ֣פֶן שִׂבְמָ֔ה  נְטִֽישֹׁתַ֙יִךְ֙   עָ֣בְרוּ יָ֔ם",
+      "kjvText": "of Jazer: thy plants are gone over",
+      "highlightedWord": "thy plants"
+    }
+  ]
+}

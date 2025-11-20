@@ -1,0 +1,35 @@
+{
+  "number": "H4206",
+  "lemma": "מְזִ֫יחַ",
+  "translit": "maziyach",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 12:21",
+      "book": "Job",
+      "chapter": 12,
+      "verse": 21,
+      "hebrewText": "עַל־ נְדִיבִ֑ים  וּמְזִ֖יחַ   אֲפִיקִ֣ים רִפָּֽה׃",
+      "kjvText": "and weakeneth the strength of the mighty.",
+      "highlightedWord": "the strength"
+    },
+    {
+      "reference": "Psalm 109:19",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 19,
+      "hebrewText": "כְּבֶ֣גֶד יַעְטֶ֑ה  וּ֝לְמֵ֗זַח   תָּמִ֥יד יַחְגְּרֶֽהָ׃",
+      "kjvText": "[which] covereth him, and for a girdle wherewith he is girded",
+      "highlightedWord": "him, and for a girdle"
+    },
+    {
+      "reference": "Isaiah 23:10",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 10,
+      "hebrewText": "תַּרְשִׁ֕ישׁ אֵ֖ין  מֵ֥זַח   עֽוֹד׃",
+      "kjvText": "of Tarshish: [there is] no more strength.",
+      "highlightedWord": "[there is] no more strength."
+    }
+  ]
+}

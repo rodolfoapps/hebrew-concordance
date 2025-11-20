@@ -1,0 +1,26 @@
+{
+  "number": "H5479",
+  "lemma": "סוֹטַי",
+  "translit": "Sotay",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:55",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 55,
+      "hebrewText": "שְׁלֹמֹ֑ה בְּנֵי־  סֹטַ֥י   בְּנֵי־ הַסֹּפֶ֖רֶת",
+      "kjvText": "the children of Sotai, the children",
+      "highlightedWord": "of Sotai,"
+    },
+    {
+      "reference": "Nehemiah 7:57",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 57,
+      "hebrewText": "שְׁלֹמֹ֑ה בְּנֵי־  סוֹטַ֥י   בְּנֵי־ סוֹפֶ֖רֶת",
+      "kjvText": "the children of Sotai, the children",
+      "highlightedWord": "of Sotai,"
+    }
+  ]
+}

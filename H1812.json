@@ -1,0 +1,26 @@
+{
+  "number": "H1812",
+  "lemma": "דֶּ֫לֶף",
+  "translit": "deleph",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 19:13",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 13,
+      "hebrewText": "בֵּ֣ן כְּסִ֑יל  וְדֶ֥לֶף   טֹ֝רֵ֗ד מִדְיְנֵ֥י",
+      "kjvText": "of a wife [are] a continual dropping.",
+      "highlightedWord": "dropping."
+    },
+    {
+      "reference": "Proverbs 27:15",
+      "book": "Proverbs",
+      "chapter": 27,
+      "verse": 15,
+      "hebrewText": "דֶּ֣לֶף   ט֭וֹרֵד בְּי֣וֹם",
+      "kjvText": "A continual dropping in a very rainy",
+      "highlightedWord": "dropping"
+    }
+  ]
+}

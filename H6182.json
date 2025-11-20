@@ -1,0 +1,44 @@
+{
+  "number": "H6182",
+  "lemma": "עֲרִיסֹת",
+  "translit": "arisah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Numbers 15:20",
+      "book": "Numbers",
+      "chapter": 15,
+      "verse": 20,
+      "hebrewText": "רֵאשִׁית֙  עֲרִסֹ֣תֵכֶ֔ם   חַלָּ֖ה תָּרִ֣ימוּ",
+      "kjvText": "of the first of your dough [for] an heave offering:",
+      "highlightedWord": "of your dough"
+    },
+    {
+      "reference": "Numbers 15:21",
+      "book": "Numbers",
+      "chapter": 15,
+      "verse": 21,
+      "hebrewText": "מֵרֵאשִׁית֙  עֲרִסֹ֣תֵיכֶ֔ם   תִּתְּנ֥וּ לַיהוָ֖ה",
+      "kjvText": "Of the first of your dough ye shall give",
+      "highlightedWord": "of your dough"
+    },
+    {
+      "reference": "Nehemiah 10:37",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 37,
+      "hebrewText": "וְאֶת־ רֵאשִׁ֣ית  עֲרִיסֹתֵ֣ינוּ   וּ֠תְרוּמֹתֵינוּ וּפְרִ֨י",
+      "kjvText": "the firstfruits of our dough, and our offerings,",
+      "highlightedWord": "of our dough,"
+    },
+    {
+      "reference": "Ezekiel 44:30",
+      "book": "Ezekiel",
+      "chapter": 44,
+      "verse": 30,
+      "hebrewText": "יִֽהְיֶ֑ה וְרֵאשִׁ֤ית  עֲרִסֽוֹתֵיכֶם֙   תִּתְּנ֣וּ לַכֹּהֵ֔ן",
+      "kjvText": "the first of your dough, that he may cause the blessing",
+      "highlightedWord": "of your dough,"
+    }
+  ]
+}

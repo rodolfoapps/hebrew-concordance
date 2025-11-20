@@ -1,0 +1,44 @@
+{
+  "number": "H5852",
+  "lemma": "עֲטָרוֹת",
+  "translit": "Ataroth or Ataroth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Numbers 32:3",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 3,
+      "hebrewText": "עֲטָר֤וֹת   וְדִיבֹן֙ וְיַעְזֵ֣ר",
+      "kjvText": "Ataroth, and Dibon, and Jazer,",
+      "highlightedWord": "Ataroth,"
+    },
+    {
+      "reference": "Numbers 32:34",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 34,
+      "hebrewText": "דִּיבֹ֖ן וְאֶת־  עֲטָרֹ֑ת   וְאֵ֖ת עֲרֹעֵֽר׃",
+      "kjvText": "built Dibon, and Ataroth, and Aroer,",
+      "highlightedWord": "and Ataroth,"
+    },
+    {
+      "reference": "Joshua 16:2",
+      "book": "Joshua",
+      "chapter": 16,
+      "verse": 2,
+      "hebrewText": "גְּב֥וּל הָאַרְכִּ֖י  עֲטָרֽוֹת׃",
+      "kjvText": "unto the borders of Archi to Ataroth,",
+      "highlightedWord": "to Ataroth,"
+    },
+    {
+      "reference": "Joshua 16:7",
+      "book": "Joshua",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "וְיָרַ֥ד מִיָּנ֖וֹחָה  עֲטָר֣וֹת   וְנַעֲרָ֑תָה וּפָגַע֙",
+      "kjvText": "from Janohah to Ataroth, and to Naarath,",
+      "highlightedWord": "to Ataroth,"
+    }
+  ]
+}

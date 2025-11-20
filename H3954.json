@@ -1,0 +1,26 @@
+{
+  "number": "H3954",
+  "lemma": "לָ֫קֶשׁ",
+  "translit": "leqesh",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Amos 7:1",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "בִּתְחִלַּ֖ת עֲל֣וֹת  הַלָּ֑קֶשׁ   וְהִ֨נֵּה־ לֶ֔קֶשׁ",
+      "kjvText": "of the shooting up of the latter growth; and, lo, [it was] the latter growth",
+      "highlightedWord": "of the latter growth;"
+    },
+    {
+      "reference": "Amos 7:1",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "הַלָּ֑קֶשׁ וְהִ֨נֵּה־  לֶ֔קֶשׁ   אַחַ֖ר גִּזֵּ֥י",
+      "kjvText": "of the latter growth; and, lo, [it was] the latter growth after",
+      "highlightedWord": "and, lo, [it was] the latter growth"
+    }
+  ]
+}

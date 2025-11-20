@@ -1,0 +1,53 @@
+{
+  "number": "H6398",
+  "lemma": "פָּלַח",
+  "translit": "palach",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "2 Kings 4:39",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 39,
+      "hebrewText": "בִגְד֑וֹ וַיָּבֹ֗א  וַיְפַלַּ֛ח   אֶל־ סִ֥יר",
+      "kjvText": "and came and shred [them] into the pot",
+      "highlightedWord": "and shred"
+    },
+    {
+      "reference": "Job 16:13",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 13,
+      "hebrewText": "עָלַ֨י ׀ רַבָּ֗יו  יְפַלַּ֣ח   כִּ֭לְיוֹתַי וְלֹ֣א",
+      "kjvText": "my reins asunder, and doth not spare;",
+      "highlightedWord": "asunder,"
+    },
+    {
+      "reference": "Job 39:3",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 3,
+      "hebrewText": "תִּ֭כְרַעְנָה יַלְדֵיהֶ֣ן  תְּפַלַּ֑חְנָה   חֶבְלֵיהֶ֥ם תְּשַׁלַּֽחְנָה׃",
+      "kjvText": "They bow themselves, they bring forth their young ones,",
+      "highlightedWord": "themselves, they bring forth"
+    },
+    {
+      "reference": "Psalm 141:7",
+      "book": "Psalm",
+      "chapter": 141,
+      "verse": 7,
+      "hebrewText": "כְּמ֤וֹ  פֹלֵ֣חַ   וּבֹקֵ֣עַ בָּאָ֑רֶץ",
+      "kjvText": "mouth, as when one cutteth and cleaveth",
+      "highlightedWord": "as when one cutteth"
+    },
+    {
+      "reference": "Proverbs 7:23",
+      "book": "Proverbs",
+      "chapter": 7,
+      "verse": 23,
+      "hebrewText": "עַ֤ד  יְפַלַּ֪ח   חֵ֡ץ כְּֽבֵד֗וֹ",
+      "kjvText": "Till a dart strike through his liver;",
+      "highlightedWord": "strike"
+    }
+  ]
+}

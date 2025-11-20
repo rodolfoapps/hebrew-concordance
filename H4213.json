@@ -1,0 +1,44 @@
+{
+  "number": "H4213",
+  "lemma": "מִזְעָר",
+  "translit": "mizar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Isaiah 10:25",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 25,
+      "hebrewText": "ע֖וֹד מְעַ֣ט  מִזְעָ֑ר   וְכָ֣לָה זַ֔עַם",
+      "kjvText": "For yet a very little while,",
+      "highlightedWord": "For yet a very"
+    },
+    {
+      "reference": "Isaiah 16:14",
+      "book": "Isaiah",
+      "chapter": 16,
+      "verse": 14,
+      "hebrewText": "וּשְׁאָ֥ר מְעַ֛ט  מִזְעָ֖ר   ל֥וֹא כַבִּֽיר׃",
+      "kjvText": "[shall be] very small [and] feeble.",
+      "highlightedWord": "small"
+    },
+    {
+      "reference": "Isaiah 24:6",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "וְנִשְׁאַ֥ר אֱנ֖וֹשׁ  מִזְעָֽר׃",
+      "kjvText": "are burned, and few men",
+      "highlightedWord": "and few"
+    },
+    {
+      "reference": "Isaiah 29:17",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 17,
+      "hebrewText": "עוֹד֙ מְעַ֣ט  מִזְעָ֔ר   וְשָׁ֥ב לְבָנ֖וֹן",
+      "kjvText": "[Is] it not yet a very little while,",
+      "highlightedWord": "[Is] it not yet a very"
+    }
+  ]
+}

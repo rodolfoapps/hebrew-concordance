@@ -1,0 +1,26 @@
+{
+  "number": "H4358",
+  "lemma": "מִכְלוֹל",
+  "translit": "miklol",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 23:12",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 12,
+      "hebrewText": "קְרֹבִים֙ לְבֻשֵׁ֣י  מִכְל֔וֹל   פָּרָשִׁ֖ים רֹכְבֵ֣י",
+      "kjvText": "clothed most gorgeously, horsemen",
+      "highlightedWord": "most gorgeously,"
+    },
+    {
+      "reference": "Ezekiel 38:4",
+      "book": "Ezekiel",
+      "chapter": 38,
+      "verse": 4,
+      "hebrewText": "וּפָרָשִׁ֗ים לְבֻשֵׁ֤י  מִכְלוֹל֙   כֻּלָּ֔ם קָהָ֥ל",
+      "kjvText": "all of them clothed with all sorts [of armour, even] a great",
+      "highlightedWord": "with all sorts"
+    }
+  ]
+}

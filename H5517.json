@@ -1,0 +1,26 @@
+{
+  "number": "H5517",
+  "lemma": "סִיעָא",
+  "translit": "Sia or Siaha",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:44",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 44,
+      "hebrewText": "קֵרֹ֥ס בְּֽנֵי־  סִֽיעֲהָ֖א   בְּנֵ֥י פָדֽוֹן׃",
+      "kjvText": "the children of Siaha, the children",
+      "highlightedWord": "of Siaha,"
+    },
+    {
+      "reference": "Nehemiah 7:47",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 47,
+      "hebrewText": "קֵירֹ֥ס בְּנֵי־  סִיעָ֖א   בְּנֵ֥י פָדֽוֹן׃",
+      "kjvText": "the children of Sia, the children",
+      "highlightedWord": "of Sia,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H5554",
+  "lemma": "סֶ֫לַע",
+  "translit": "Sela",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Kings 14:7",
+      "book": "2 Kings",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "וְתָפַ֥שׂ אֶת־  הַסֶּ֖לַע   בַּמִּלְחָמָ֑ה וַיִּקְרָ֤א",
+      "kjvText": "and took Selah by war,",
+      "highlightedWord": "Selah"
+    },
+    {
+      "reference": "Isaiah 16:1",
+      "book": "Isaiah",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "מֹשֵֽׁל־ אֶ֖רֶץ  מִסֶּ֣לַע   מִדְבָּ֑רָה אֶל־",
+      "kjvText": "of the land from Sela to the wilderness,",
+      "highlightedWord": "from Sela"
+    }
+  ]
+}

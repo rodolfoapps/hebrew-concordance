@@ -1,0 +1,53 @@
+{
+  "number": "H6893",
+  "lemma": "קָאָת",
+  "translit": "qaath or qaath",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:18",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 18,
+      "hebrewText": "הַתִּנְשֶׁ֥מֶת וְאֶת־  הַקָּאָ֖ת   וְאֶת־ הָרָחָֽם׃",
+      "kjvText": "And the swan, and the pelican, and the gier eagle,",
+      "highlightedWord": "and the pelican,"
+    },
+    {
+      "reference": "Deuteronomy 14:17",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 17,
+      "hebrewText": "וְהַקָּאָ֥ת   וְאֶֽת־ הָרָחָ֖מָה",
+      "kjvText": "And the pelican, and the gier eagle,",
+      "highlightedWord": "And the pelican,"
+    },
+    {
+      "reference": "Psalm 102:6",
+      "book": "Psalm",
+      "chapter": 102,
+      "verse": 6,
+      "hebrewText": "דָּ֭מִיתִי  לִקְאַ֣ת   מִדְבָּ֑ר הָ֝יִ֗יתִי",
+      "kjvText": "I am like a pelican of the wilderness:",
+      "highlightedWord": "a pelican"
+    },
+    {
+      "reference": "Isaiah 34:11",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 11,
+      "hebrewText": "וִירֵשׁ֙וּהָ֙  קָאַ֣ת   וְקִפּ֔וֹד וְיַנְשׁ֥וֹף",
+      "kjvText": "But the cormorant and the bittern",
+      "highlightedWord": "But the cormorant"
+    },
+    {
+      "reference": "Zephaniah 2:14",
+      "book": "Zephaniah",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "ג֔וֹי גַּם־  קָאַת֙   גַּם־ קִפֹּ֔ד",
+      "kjvText": "of the nations: both the cormorant and the bittern",
+      "highlightedWord": "both the cormorant"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H2304",
+  "lemma": "חֶדְוָה",
+  "translit": "chedvah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 16:27",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 27,
+      "hebrewText": "לְפָנָ֔יו עֹ֥ז  וְחֶדְוָ֖ה   בִּמְקֹמֽוֹ׃",
+      "kjvText": "strength and gladness [are] in his place.",
+      "highlightedWord": "and gladness"
+    },
+    {
+      "reference": "Nehemiah 8:10",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "תֵּ֣עָצֵ֔בוּ כִּֽי־  חֶדְוַ֥ת   יְהוָ֖ה הִ֥יא",
+      "kjvText": "neither be ye sorry; for the joy of the LORD",
+      "highlightedWord": "for the joy"
+    }
+  ]
+}

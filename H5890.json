@@ -1,0 +1,26 @@
+{
+  "number": "H5890",
+  "lemma": "עֵיפָה",
+  "translit": "ephah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 10:22",
+      "book": "Job",
+      "chapter": 10,
+      "verse": 22,
+      "hebrewText": "אֶ֤רֶץ  עֵיפָ֨תָה ׀   כְּמ֥וֹ אֹ֗פֶל",
+      "kjvText": "A land of darkness, as darkness",
+      "highlightedWord": "of darkness,"
+    },
+    {
+      "reference": "Amos 4:13",
+      "book": "Amos",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "עֹשֵׂ֥ה שַׁ֙חַר֙  עֵיפָ֔ה   וְדֹרֵ֖ךְ עַל־",
+      "kjvText": "the morning darkness, and treadeth",
+      "highlightedWord": "darkness,"
+    }
+  ]
+}

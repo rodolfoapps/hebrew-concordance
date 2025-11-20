@@ -1,0 +1,80 @@
+{
+  "number": "H3835",
+  "lemma": "לָבַן",
+  "translit": "laban",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Genesis 11:3",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "רֵעֵ֗הוּ הָ֚בָה  נִלְבְּנָ֣ה   לְבֵנִ֔ים וְנִשְׂרְפָ֖ה",
+      "kjvText": "Go to, let us make brick,",
+      "highlightedWord": "let us make"
+    },
+    {
+      "reference": "Exodus 5:7",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "תֶּ֧בֶן לָעָ֛ם  לִלְבֹּ֥ן   הַלְּבֵנִ֖ים כִּתְמ֣וֹל",
+      "kjvText": "straw to make brick,",
+      "highlightedWord": "to make"
+    },
+    {
+      "reference": "Exodus 5:14",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "כִלִּיתֶ֨ם חָקְכֶ֤ם  לִלְבֹּן֙   כִּתְמ֣וֹל שִׁלְשֹׁ֔ם",
+      "kjvText": "your task in making brick both yesterday",
+      "highlightedWord": "in making brick"
+    },
+    {
+      "reference": "Psalm 51:7",
+      "book": "Psalm",
+      "chapter": 51,
+      "verse": 7,
+      "hebrewText": "תְּ֝כַבְּסֵ֗נִי וּמִשֶּׁ֥לֶג  אַלְבִּֽין׃",
+      "kjvText": "wash me, and I shall be whiter than snow.",
+      "highlightedWord": "me, and I shall be whiter"
+    },
+    {
+      "reference": "Isaiah 1:18",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 18,
+      "hebrewText": "כַּשָּׁנִים֙ כַּשֶּׁ֣לֶג  יַלְבִּ֔ינוּ   אִם־ יַאְדִּ֥ימוּ",
+      "kjvText": "be as scarlet, they shall be as white as snow;",
+      "highlightedWord": "they shall be as white"
+    },
+    {
+      "reference": "Daniel 11:35",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 35,
+      "hebrewText": "בָּהֶ֛ם וּלְבָרֵ֥ר  וְלַלְבֵּ֖ן   עַד־ עֵ֣ת",
+      "kjvText": "them, and to purge, and to make [them] white, [even] to the time",
+      "highlightedWord": "and to make [them] white,"
+    },
+    {
+      "reference": "Daniel 12:10",
+      "book": "Daniel",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "יִ֠תְבָּֽרֲרוּ  וְיִֽתְלַבְּנ֤וּ   וְיִצָּֽרְפוּ֙ רַבִּ֔ים",
+      "kjvText": "shall be purified, and made white, and tried;",
+      "highlightedWord": "and made white,"
+    },
+    {
+      "reference": "Joel 1:7",
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "חֲשָׂפָהּ֙ וְהִשְׁלִ֔יךְ  הִלְבִּ֖ינוּ   שָׂרִיגֶֽיהָ׃",
+      "kjvText": "the branches thereof are made white.",
+      "highlightedWord": "thereof are made white."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "H1165",
+  "lemma": "בְּעִיר",
+  "translit": "beir",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Genesis 45:17",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 17,
+      "hebrewText": "טַֽעֲנוּ֙ אֶת־  בְּעִ֣ירְכֶ֔ם   וּלְכוּ־ בֹ֖אוּ",
+      "kjvText": "ye; lade your beasts, and go,",
+      "highlightedWord": "your beasts,"
+    },
+    {
+      "reference": "Exodus 22:5",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "[בְּעִירָה כ]  (בְּעִירֹ֔ו   ק) וּבִעֵ֖ר",
+      "kjvText": "and shall put in his beast, and shall feed",
+      "highlightedWord": "in his beast,"
+    },
+    {
+      "reference": "Numbers 20:4",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 4,
+      "hebrewText": "שָׁ֔ם אֲנַ֖חְנוּ  וּבְעִירֵֽנוּ׃",
+      "kjvText": "into this wilderness, that we and our cattle should die",
+      "highlightedWord": "that we and our cattle"
+    },
+    {
+      "reference": "Numbers 20:8",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 8,
+      "hebrewText": "הָעֵדָ֖ה וְאֶת־  בְּעִירָֽם׃",
+      "kjvText": "the congregation and their beasts drink.",
+      "highlightedWord": "and their beasts"
+    },
+    {
+      "reference": "Numbers 20:11",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 11,
+      "hebrewText": "וַתֵּ֥שְׁתְּ הָעֵדָ֖ה  וּבְעִירָֽם׃   ס",
+      "kjvText": "drank, and their beasts [also].",
+      "highlightedWord": "and their beasts"
+    },
+    {
+      "reference": "Psalm 78:48",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 48,
+      "hebrewText": "וַיַּסְגֵּ֣ר לַבָּרָ֣ד  בְּעִירָ֑ם   וּ֝מִקְנֵיהֶ֗ם לָרְשָׁפִֽים׃",
+      "kjvText": "He gave up their cattle also to the hail,",
+      "highlightedWord": "their cattle"
+    }
+  ]
+}

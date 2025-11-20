@@ -1,0 +1,746 @@
+{
+  "number": "H2145",
+  "lemma": "זָכָר",
+  "translit": "zakar",
+  "totalOccurrences": 82,
+  "occurrences": [
+    {
+      "reference": "Genesis 1:27",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 27,
+      "hebrewText": "בָּרָ֣א אֹת֑וֹ  זָכָ֥ר   וּנְקֵבָ֖ה בָּרָ֥א",
+      "kjvText": "created he him; male and female",
+      "highlightedWord": "he him; male"
+    },
+    {
+      "reference": "Genesis 5:2",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "זָכָ֥ר   וּנְקֵבָ֖ה בְּרָאָ֑ם",
+      "kjvText": "Male and female created",
+      "highlightedWord": "Male"
+    },
+    {
+      "reference": "Genesis 6:19",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 19,
+      "hebrewText": "לְהַחֲיֹ֣ת אִתָּ֑ךְ  זָכָ֥ר   וּנְקֵבָ֖ה יִֽהְיֽוּ׃",
+      "kjvText": "to keep [them] alive with thee; they shall be male and female.",
+      "highlightedWord": "with thee; they shall be male"
+    },
+    {
+      "reference": "Genesis 7:3",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "שִׁבְעָ֥ה שִׁבְעָ֖ה  זָכָ֣ר   וּנְקֵבָ֑ה לְחַיּ֥וֹת",
+      "kjvText": "by sevens, the male and the female;",
+      "highlightedWord": "the male"
+    },
+    {
+      "reference": "Genesis 7:9",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "אֶל־ הַתֵּבָ֖ה  זָכָ֣ר   וּנְקֵבָ֑ה כַּֽאֲשֶׁ֛ר",
+      "kjvText": "into the ark, the male and the female,",
+      "highlightedWord": "the male"
+    },
+    {
+      "reference": "Genesis 7:16",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "וְהַבָּאִ֗ים  זָכָ֨ר   וּנְקֵבָ֤ה מִכָּל־",
+      "kjvText": "went in male and female",
+      "highlightedWord": "male"
+    },
+    {
+      "reference": "Genesis 17:10",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "לָכֶ֖ם כָּל־  זָכָֽר׃",
+      "kjvText": "after thee; Every man child among you shall be circumcised.",
+      "highlightedWord": "Every man child"
+    },
+    {
+      "reference": "Genesis 17:12",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 12,
+      "hebrewText": "לָכֶ֛ם כָּל־  זָכָ֖ר   לְדֹרֹתֵיכֶ֑ם יְלִ֣יד",
+      "kjvText": "shall be circumcised among you, every man child in your generations,",
+      "highlightedWord": "among you, every man child"
+    },
+    {
+      "reference": "Genesis 17:14",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 14,
+      "hebrewText": "וְעָרֵ֣ל ׀  זָכָ֗ר   אֲשֶׁ֤ר לֹֽא־",
+      "kjvText": "And the uncircumcised man child whose",
+      "highlightedWord": "man child"
+    },
+    {
+      "reference": "Genesis 17:23",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 23,
+      "hebrewText": "כַּסְפּ֔וֹ כָּל־  זָכָ֕ר   בְּאַנְשֵׁ֖י בֵּ֣ית",
+      "kjvText": "with his money, every male among the men",
+      "highlightedWord": "every male"
+    },
+    {
+      "reference": "Genesis 34:15",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 15,
+      "hebrewText": "לָכֶ֖ם כָּל־  זָכָֽר׃",
+      "kjvText": "will we consent unto you: If ye will be as we [be], that every male of you be circumcised;",
+      "highlightedWord": "unto you: If ye will be as we [be], that every male"
+    },
+    {
+      "reference": "Genesis 34:22",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 22,
+      "hebrewText": "לָ֙נוּ֙ כָּל־  זָכָ֔ר   כַּאֲשֶׁ֖ר הֵ֥ם",
+      "kjvText": "people, if every male among us be circumcised,",
+      "highlightedWord": "if every male"
+    },
+    {
+      "reference": "Genesis 34:24",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 24,
+      "hebrewText": "וַיִּמֹּ֙לוּ֙ כָּל־  זָכָ֔ר   כָּל־ יֹצְאֵ֖י",
+      "kjvText": "of his city; and every male was circumcised,",
+      "highlightedWord": "and every male"
+    },
+    {
+      "reference": "Genesis 34:25",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 25,
+      "hebrewText": "וַיַּֽהַרְג֖וּ כָּל־  זָכָֽר׃",
+      "kjvText": "boldly, and slew all the males.",
+      "highlightedWord": "all the males."
+    },
+    {
+      "reference": "Exodus 12:5",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "שֶׂ֥ה תָמִ֛ים  זָכָ֥ר   בֶּן־ שָׁנָ֖ה",
+      "kjvText": "shall be without blemish, a male of the first",
+      "highlightedWord": "a male"
+    },
+    {
+      "reference": "Exodus 12:48",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 48,
+      "hebrewText": "ל֣וֹ כָל־  זָכָ֗ר   וְאָז֙ יִקְרַ֣ב",
+      "kjvText": "to the LORD, let all his males be circumcised,",
+      "highlightedWord": "let all his males"
+    },
+    {
+      "reference": "Exodus 13:12",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 12,
+      "hebrewText": "יִהְיֶ֥ה לְךָ֛  הַזְּכָרִ֖ים   לַיהוָֽה׃",
+      "kjvText": "of a beast which thou hast; the males [shall be] the LORD'S.",
+      "highlightedWord": "which thou hast; the males"
+    },
+    {
+      "reference": "Exodus 13:15",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 15,
+      "hebrewText": "פֶּ֤טֶר רֶ֙חֶם֙  הַזְּכָרִ֔ים   וְכָל־ בְּכ֥וֹר",
+      "kjvText": "the matrix, being males; but all the firstborn",
+      "highlightedWord": "being males;"
+    },
+    {
+      "reference": "Leviticus 1:3",
+      "book": "Leviticus",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "מִן־ הַבָּקָ֔ר  זָכָ֥ר   תָּמִ֖ים יַקְרִיבֶ֑נּוּ",
+      "kjvText": "let him offer a male without blemish:",
+      "highlightedWord": "a male"
+    },
+    {
+      "reference": "Leviticus 1:10",
+      "book": "Leviticus",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "הָעִזִּ֖ים לְעֹלָ֑ה  זָכָ֥ר   תָּמִ֖ים יַקְרִיבֶֽנּוּ׃",
+      "kjvText": "he shall bring it a male without blemish.",
+      "highlightedWord": "it a male"
+    },
+    {
+      "reference": "Leviticus 3:1",
+      "book": "Leviticus",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "מַקְרִ֔יב אִם־  זָכָר֙   אִם־ נְקֵבָ֔ה",
+      "kjvText": "[it] of the herd; whether [it be] a male or female,",
+      "highlightedWord": "whether [it be] a male"
+    },
+    {
+      "reference": "Leviticus 3:6",
+      "book": "Leviticus",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "שְׁלָמִ֖ים לַיהוָ֑ה  זָכָר֙   א֣וֹ נְקֵבָ֔ה",
+      "kjvText": "[be] of the flock; male or female,",
+      "highlightedWord": "male"
+    },
+    {
+      "reference": "Leviticus 4:23",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "שְׂעִ֥יר עִזִּ֖ים  זָכָ֥ר   תָּמִֽים׃",
+      "kjvText": "of the goats, a male without blemish:",
+      "highlightedWord": "a male"
+    },
+    {
+      "reference": "Leviticus 6:18",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 18,
+      "hebrewText": "כָּל־  זָכָ֞ר   בִּבְנֵ֤י אַהֲרֹן֙",
+      "kjvText": "All the males among the children",
+      "highlightedWord": "All the males"
+    },
+    {
+      "reference": "Leviticus 6:29",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 29,
+      "hebrewText": "כָּל־  זָכָ֥ר   בַּכֹּהֲנִ֖ים יֹאכַ֣ל",
+      "kjvText": "All the males among the priests",
+      "highlightedWord": "All the males"
+    },
+    {
+      "reference": "Leviticus 7:6",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "כָּל־  זָכָ֥ר   בַּכֹּהֲנִ֖ים יֹאכְלֶ֑נּוּ",
+      "kjvText": "Every male among the priests shall eat",
+      "highlightedWord": "Every male"
+    },
+    {
+      "reference": "Leviticus 12:2",
+      "book": "Leviticus",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "תַזְרִ֔יעַ וְיָלְדָ֖ה  זָכָ֑ר   וְטָֽמְאָה֙ שִׁבְעַ֣ת",
+      "kjvText": "and born a man child: then she shall be unclean",
+      "highlightedWord": "a man child:"
+    },
+    {
+      "reference": "Leviticus 12:7",
+      "book": "Leviticus",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "תּוֹרַת֙ הַיֹּלֶ֔דֶת  לַזָּכָ֖ר   א֥וֹ לַנְּקֵבָֽה׃",
+      "kjvText": "for her that hath born a male or a female.",
+      "highlightedWord": "a male"
+    },
+    {
+      "reference": "Leviticus 15:33",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 33,
+      "hebrewText": "אֶת־ זוֹב֔וֹ  לַזָּכָ֖ר   וְלַנְּקֵבָ֑ה וּלְאִ֕ישׁ",
+      "kjvText": "an issue, of the man, and of the woman,",
+      "highlightedWord": "of the man,"
+    },
+    {
+      "reference": "Leviticus 18:22",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 22,
+      "hebrewText": "וְאֶ֨ת־  זָכָ֔ר   לֹ֥א תִשְׁכַּ֖ב",
+      "kjvText": "Thou shalt not lie with mankind, as with",
+      "highlightedWord": "with mankind,"
+    },
+    {
+      "reference": "Leviticus 20:13",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 13,
+      "hebrewText": "יִשְׁכַּ֤ב אֶת־  זָכָר֙   מִשְׁכְּבֵ֣י אִשָּׁ֔ה",
+      "kjvText": "also lie with mankind, as he lieth",
+      "highlightedWord": "with mankind,"
+    },
+    {
+      "reference": "Leviticus 22:19",
+      "book": "Leviticus",
+      "chapter": 22,
+      "verse": 19,
+      "hebrewText": "לִֽרְצֹנְכֶ֑ם תָּמִ֣ים  זָכָ֔ר   בַּבָּקָ֕ר בַּכְּשָׂבִ֖ים",
+      "kjvText": "[Ye shall offer] at your own will a male without blemish,",
+      "highlightedWord": "a male"
+    },
+    {
+      "reference": "Leviticus 27:3",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 3,
+      "hebrewText": "וְהָיָ֤ה עֶרְכְּךָ֙  הַזָּכָ֔ר   מִבֶּן֙ עֶשְׂרִ֣ים",
+      "kjvText": "And thy estimation shall be of the male from twenty",
+      "highlightedWord": "shall be of the male"
+    },
+    {
+      "reference": "Leviticus 27:5",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 5,
+      "hebrewText": "וְהָיָ֧ה עֶרְכְּךָ֛  הַזָּכָ֖ר   עֶשְׂרִ֣ים שְׁקָלִ֑ים",
+      "kjvText": "then thy estimation shall be of the male twenty",
+      "highlightedWord": "shall be of the male"
+    },
+    {
+      "reference": "Leviticus 27:6",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 6,
+      "hebrewText": "וְהָיָ֤ה עֶרְכְּךָ֙  הַזָּכָ֔ר   חֲמִשָּׁ֥ה שְׁקָלִ֖ים",
+      "kjvText": "then thy estimation shall be of the male five",
+      "highlightedWord": "shall be of the male"
+    },
+    {
+      "reference": "Leviticus 27:7",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 7,
+      "hebrewText": "וָמַ֙עְלָה֙ אִם־  זָכָ֔ר   וְהָיָ֣ה עֶרְכְּךָ֔",
+      "kjvText": "and above; if [it be] a male, then thy estimation",
+      "highlightedWord": "if [it be] a male,"
+    },
+    {
+      "reference": "Numbers 1:2",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "שֵׁמ֔וֹת כָּל־  זָכָ֖ר   לְגֻלְגְּלֹתָֽם׃",
+      "kjvText": "of [their] names, every male by their polls;",
+      "highlightedWord": "every male"
+    },
+    {
+      "reference": "Numbers 1:20",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 20,
+      "hebrewText": "לְגֻלְגְּלֹתָ֔ם כָּל־  זָכָ֗ר   מִבֶּ֨ן עֶשְׂרִ֤ים",
+      "kjvText": "by their polls, every male from twenty",
+      "highlightedWord": "every male"
+    },
+    {
+      "reference": "Numbers 1:22",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 22,
+      "hebrewText": "לְגֻלְגְּלֹתָ֔ם כָּל־  זָכָ֗ר   מִבֶּ֨ן עֶשְׂרִ֤ים",
+      "kjvText": "by their polls, every male from twenty",
+      "highlightedWord": "every male"
+    },
+    {
+      "reference": "Numbers 3:15",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "לְמִשְׁפְּחֹתָ֑ם כָּל־  זָכָ֛ר   מִבֶּן־ חֹ֥דֶשׁ",
+      "kjvText": "by their families: every male from a month",
+      "highlightedWord": "every male"
+    },
+    {
+      "reference": "Numbers 3:22",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 22,
+      "hebrewText": "בְּמִסְפַּ֣ר כָּל־  זָכָ֔ר   מִבֶּן־ חֹ֖דֶשׁ",
+      "kjvText": "of them, according to the number of all the males, from a month",
+      "highlightedWord": "of all the males,"
+    },
+    {
+      "reference": "Numbers 3:28",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 28,
+      "hebrewText": "בְּמִסְפַּר֙ כָּל־  זָכָ֔ר   מִבֶּן־ חֹ֖דֶשׁ",
+      "kjvText": "In the number of all the males, from a month",
+      "highlightedWord": "of all the males,"
+    },
+    {
+      "reference": "Numbers 3:34",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 34,
+      "hebrewText": "בְּמִסְפַּ֣ר כָּל־  זָכָ֔ר   מִבֶּן־ חֹ֖דֶשׁ",
+      "kjvText": "of them, according to the number of all the males, from a month",
+      "highlightedWord": "of all the males,"
+    },
+    {
+      "reference": "Numbers 3:39",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 39,
+      "hebrewText": "לְמִשְׁפְּחֹתָ֑ם כָּל־  זָכָר֙   מִבֶּן־ חֹ֣דֶשׁ",
+      "kjvText": "throughout their families, all the males from a month",
+      "highlightedWord": "all the males"
+    },
+    {
+      "reference": "Numbers 3:40",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 40,
+      "hebrewText": "כָּל־ בְּכֹ֤ר  זָכָר֙   לִבְנֵ֣י יִשְׂרָאֵ֔ל",
+      "kjvText": "all the firstborn of the males of the children",
+      "highlightedWord": "of the males"
+    },
+    {
+      "reference": "Numbers 3:43",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 43,
+      "hebrewText": "כָל־ בְּכ֨וֹר  זָכָ֜ר   בְּמִסְפַּ֥ר שֵׁמ֛וֹת",
+      "kjvText": "And all the firstborn males by the number",
+      "highlightedWord": "males"
+    },
+    {
+      "reference": "Numbers 5:3",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "מִזָּכָ֤ר   עַד־ נְקֵבָה֙",
+      "kjvText": "Both male and female shall ye put out,",
+      "highlightedWord": "Both male"
+    },
+    {
+      "reference": "Numbers 18:10",
+      "book": "Numbers",
+      "chapter": 18,
+      "verse": 10,
+      "hebrewText": "תֹּאכֲלֶ֑נּוּ כָּל־  זָכָר֙   יֹאכַ֣ל אֹת֔וֹ",
+      "kjvText": "[place] shalt thou eat it; every male shall eat",
+      "highlightedWord": "it; every male"
+    },
+    {
+      "reference": "Numbers 26:62",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 62,
+      "hebrewText": "אֶ֔לֶף כָּל־  זָכָ֖ר   מִבֶּן־ חֹ֣דֶשׁ",
+      "kjvText": "thousand, all males from a month",
+      "highlightedWord": "all males"
+    },
+    {
+      "reference": "Numbers 31:7",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 7,
+      "hebrewText": "וַיַּֽהַרְג֖וּ כָּל־  זָכָֽר׃",
+      "kjvText": "Moses; and they slew all the males.",
+      "highlightedWord": "all the males."
+    },
+    {
+      "reference": "Numbers 31:17",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 17,
+      "hebrewText": "הִרְג֥וּ כָל־  זָכָ֖ר   בַּטָּ֑ף וְכָל־",
+      "kjvText": "Now therefore kill every male among the little ones,",
+      "highlightedWord": "every male"
+    },
+    {
+      "reference": "Numbers 31:17",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 17,
+      "hebrewText": "אִ֛ישׁ לְמִשְׁכַּ֥ב  זָכָ֖ר   הֲרֹֽגוּ׃",
+      "kjvText": "man by lying with him.",
+      "highlightedWord": "with him."
+    },
+    {
+      "reference": "Numbers 31:18",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 18,
+      "hebrewText": "יָדְע֖וּ מִשְׁכַּ֣ב  זָכָ֑ר   הַחֲי֖וּ לָכֶֽם׃",
+      "kjvText": "that have not known a man by lying",
+      "highlightedWord": "a man"
+    },
+    {
+      "reference": "Numbers 31:35",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 35,
+      "hebrewText": "יָדְע֖וּ מִשְׁכַּ֣ב  זָכָ֑ר   כָּל־ נֶ֕פֶשׁ",
+      "kjvText": "that had not known man by lying",
+      "highlightedWord": "man"
+    },
+    {
+      "reference": "Deuteronomy 4:16",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "סָ֑מֶל תַּבְנִ֥ית  זָכָ֖ר   א֥וֹ נְקֵבָֽה׃",
+      "kjvText": "the likeness of male or female,",
+      "highlightedWord": "of male"
+    },
+    {
+      "reference": "Deuteronomy 15:19",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 19,
+      "hebrewText": "בִּבְקָרְךָ֤ וּבְצֹֽאנְךָ֙  הַזָּכָ֔ר   תַּקְדִּ֖ישׁ לַיהוָ֣ה",
+      "kjvText": "All the firstling males that come",
+      "highlightedWord": "males"
+    },
+    {
+      "reference": "Joshua 5:4",
+      "book": "Joshua",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "הַיֹּצֵא֩ מִמִּצְרַ֨יִם  הַזְּכָרִ֜ים   כֹּ֣ל ׀ אַנְשֵׁ֣י",
+      "kjvText": "of Egypt, [that were] males, [even] all the men",
+      "highlightedWord": "[that were] males,"
+    },
+    {
+      "reference": "Joshua 17:2",
+      "book": "Joshua",
+      "chapter": 17,
+      "verse": 2,
+      "hebrewText": "בֶּן־ יוֹסֵ֛ף  הַזְּכָרִ֖ים   לְמִשְׁפְּחֹתָֽם׃",
+      "kjvText": "of Shemida: these [were] the male children",
+      "highlightedWord": "these [were] the male"
+    },
+    {
+      "reference": "Judges 21:11",
+      "book": "Judges",
+      "chapter": 21,
+      "verse": 11,
+      "hebrewText": "תַּעֲשׂ֑וּ כָּל־  זָכָ֗ר   וְכָל־ אִשָּׁ֛ה",
+      "kjvText": "Ye shall utterly destroy every male, and every woman",
+      "highlightedWord": "every male,"
+    },
+    {
+      "reference": "Judges 21:11",
+      "book": "Judges",
+      "chapter": 21,
+      "verse": 11,
+      "hebrewText": "יֹדַ֥עַת מִשְׁכַּב־  זָכָ֖ר   תַּחֲרִֽימוּ׃",
+      "kjvText": "by lying with any male: and they brought",
+      "highlightedWord": "with any male:"
+    },
+    {
+      "reference": "Judges 21:12",
+      "book": "Judges",
+      "chapter": 21,
+      "verse": 12,
+      "hebrewText": "אִ֖ישׁ לְמִשְׁכַּ֣ב  זָכָ֑ר   וַיָּבִ֨יאוּ אוֹתָ֤ם",
+      "kjvText": "by lying with any male: and they brought",
+      "highlightedWord": "with any male:"
+    },
+    {
+      "reference": "1 Kings 11:15",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 15,
+      "hebrewText": "וַיַּ֥ךְ כָּל־  זָכָ֖ר   בֶּאֱדֽוֹם׃",
+      "kjvText": "after he had smitten every male in Edom;",
+      "highlightedWord": "every male"
+    },
+    {
+      "reference": "1 Kings 11:16",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 16,
+      "hebrewText": "הִכְרִ֥ית כָּל־  זָכָ֖ר   בֶּאֱדֽוֹם׃",
+      "kjvText": "until he had cut off every male in Edom:)",
+      "highlightedWord": "every male"
+    },
+    {
+      "reference": "2 Chronicles 31:16",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 16,
+      "hebrewText": "מִלְּבַ֞ד הִתְיַחְשָׂ֣ם  לִזְכָרִ֗ים   מִבֶּ֨ן שָׁל֤וֹשׁ",
+      "kjvText": "Beside their genealogy of males, from three",
+      "highlightedWord": "of males,"
+    },
+    {
+      "reference": "2 Chronicles 31:19",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 19,
+      "hebrewText": "מָנ֗וֹת לְכָל־  זָכָר֙   בַּכֹּ֣הֲנִ֔ים וּלְכָל־",
+      "kjvText": "portions to all the males among the priests,",
+      "highlightedWord": "to all the males"
+    },
+    {
+      "reference": "Ezra 8:3",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "וְעִמּ֛וֹ הִתְיַחֵ֥שׂ  לִזְכָרִ֖ים   מֵאָ֥ה וַחֲמִשִּֽׁים׃",
+      "kjvText": "and with him were reckoned by genealogy of the males an hundred",
+      "highlightedWord": "of the males"
+    },
+    {
+      "reference": "Ezra 8:4",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "וְעִמּ֖וֹ מָאתַ֥יִם  הַזְּכָרִֽים׃   ס",
+      "kjvText": "and with him two hundred males.",
+      "highlightedWord": "males."
+    },
+    {
+      "reference": "Ezra 8:5",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "שְׁלֹ֥שׁ מֵא֖וֹת  הַזְּכָרִֽים׃   ס",
+      "kjvText": "and with him three hundred males.",
+      "highlightedWord": "males."
+    },
+    {
+      "reference": "Ezra 8:6",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "וְעִמּ֖וֹ חֲמִשִּׁ֥ים  הַזְּכָרִֽים׃   ס",
+      "kjvText": "of Jonathan, and with him fifty males.",
+      "highlightedWord": "males."
+    },
+    {
+      "reference": "Ezra 8:7",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "וְעִמּ֖וֹ שִׁבְעִ֥ים  הַזְּכָרִֽים׃   ס",
+      "kjvText": "and with him seventy males.",
+      "highlightedWord": "males."
+    },
+    {
+      "reference": "Ezra 8:8",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "וְעִמּ֖וֹ שְׁמֹנִ֥ים  הַזְּכָרִֽים׃   ס",
+      "kjvText": "and with him fourscore males.",
+      "highlightedWord": "males."
+    },
+    {
+      "reference": "Ezra 8:9",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "וּשְׁמֹנָ֥ה עָשָׂ֖ר  הַזְּכָרִֽים׃   ס",
+      "kjvText": "and eighteen males.",
+      "highlightedWord": "males."
+    },
+    {
+      "reference": "Ezra 8:10",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "מֵאָ֥ה וְשִׁשִּׁ֖ים  הַזְּכָרִֽים׃   ס",
+      "kjvText": "and threescore males.",
+      "highlightedWord": "males."
+    },
+    {
+      "reference": "Ezra 8:11",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "עֶשְׂרִ֥ים וּשְׁמֹנָ֖ה  הַזְּכָרִֽים׃   ס",
+      "kjvText": "and with him twenty and eight males.",
+      "highlightedWord": "males."
+    },
+    {
+      "reference": "Ezra 8:12",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "מֵאָ֥ה וַעֲשָׂרָ֖ה  הַזְּכָרִֽים׃   ס",
+      "kjvText": "and with him an hundred and ten males.",
+      "highlightedWord": "males."
+    },
+    {
+      "reference": "Ezra 8:13",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "וְעִמָּהֶ֖ם שִׁשִּׁ֥ים  הַזְּכָרִֽים׃   ס",
+      "kjvText": "and with them threescore males.",
+      "highlightedWord": "males."
+    },
+    {
+      "reference": "Ezra 8:14",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "וְעִמּ֖וֹ שִׁבְעִ֥ים  הַזְּכָרִֽים׃   פ",
+      "kjvText": "and with them seventy males.",
+      "highlightedWord": "males."
+    },
+    {
+      "reference": "Isaiah 66:7",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 7,
+      "hebrewText": "לָ֖הּ וְהִמְלִ֥יטָה  זָכָֽר׃",
+      "kjvText": "she was delivered of a man child.",
+      "highlightedWord": "of a man child."
+    },
+    {
+      "reference": "Jeremiah 20:15",
+      "book": "Jeremiah",
+      "chapter": 20,
+      "verse": 15,
+      "hebrewText": "לְךָ֖ בֵּ֣ן  זָכָ֑ר   שַׂמֵּ֖חַ שִׂמֳּחָֽהוּ׃",
+      "kjvText": "saying, A man child",
+      "highlightedWord": "A man"
+    },
+    {
+      "reference": "Jeremiah 30:6",
+      "book": "Jeremiah",
+      "chapter": 30,
+      "verse": 6,
+      "hebrewText": "אִם־ יֹלֵ֖ד  זָכָ֑ר   מַדּוּעַ֩ רָאִ֨יתִי",
+      "kjvText": "ye now, and see whether a man doth travail with child?",
+      "highlightedWord": "whether a man"
+    },
+    {
+      "reference": "Ezekiel 16:17",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 17,
+      "hebrewText": "לָ֖ךְ צַלְמֵ֣י  זָכָ֑ר   וַתִּזְנִי־ בָֽם׃",
+      "kjvText": "to thyself images of men, and didst commit whoredom",
+      "highlightedWord": "of men,"
+    },
+    {
+      "reference": "Malachi 1:14",
+      "book": "Malachi",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "וְיֵ֤שׁ בְּעֶדְרוֹ֙  זָכָ֔ר   וְנֹדֵ֛ר וְזֹבֵ֥חַ",
+      "kjvText": "hath in his flock a male, and voweth,",
+      "highlightedWord": "a male,"
+    }
+  ]
+}

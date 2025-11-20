@@ -1,0 +1,62 @@
+{
+  "number": "H3511",
+  "lemma": "כְּאֵב",
+  "translit": "keeb",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Job 2:13",
+      "book": "Job",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "כִּֽי־ גָדַ֥ל  הַכְּאֵ֖ב   מְאֹֽד׃",
+      "kjvText": "unto him: for they saw that [his] grief was very",
+      "highlightedWord": "that [his] grief"
+    },
+    {
+      "reference": "Job 16:6",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 6,
+      "hebrewText": "לֹא־ יֵחָשֵׂ֣ךְ  כְּאֵבִ֑י   וְ֝אַחְדְּלָ֗ה מַה־",
+      "kjvText": "Though I speak, my grief is not asswaged:",
+      "highlightedWord": "my grief"
+    },
+    {
+      "reference": "Psalm 39:2",
+      "book": "Psalm",
+      "chapter": 39,
+      "verse": 2,
+      "hebrewText": "הֶחֱשֵׁ֣יתִי מִטּ֑וֹב  וּכְאֵבִ֥י   נֶעְכָּֽר׃",
+      "kjvText": "[even] from good; and my sorrow was stirred.",
+      "highlightedWord": "and my sorrow"
+    },
+    {
+      "reference": "Isaiah 17:11",
+      "book": "Isaiah",
+      "chapter": 17,
+      "verse": 11,
+      "hebrewText": "בְּי֥וֹם נַחֲלָ֖ה  וּכְאֵ֥ב   אָנֽוּשׁ׃ ס",
+      "kjvText": "of grief and of desperate sorrow.",
+      "highlightedWord": "sorrow."
+    },
+    {
+      "reference": "Isaiah 65:14",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 14,
+      "hebrewText": "וְאַתֶּ֤ם תִּצְעֲקוּ֙  מִכְּאֵ֣ב   לֵ֔ב וּמִשֵּׁ֥בֶר",
+      "kjvText": "but ye shall cry for sorrow of heart,",
+      "highlightedWord": "for sorrow"
+    },
+    {
+      "reference": "Jeremiah 15:18",
+      "book": "Jeremiah",
+      "chapter": 15,
+      "verse": 18,
+      "hebrewText": "לָ֣מָּה הָיָ֤ה  כְאֵבִי֙   נֶ֔צַח וּמַכָּתִ֖י",
+      "kjvText": "Why is my pain perpetual, and my wound",
+      "highlightedWord": "Why is my pain"
+    }
+  ]
+}

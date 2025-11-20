@@ -1,0 +1,35 @@
+{
+  "number": "H7678",
+  "lemma": "שַׁבְּתַי",
+  "translit": "Shabbethay",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 10:15",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "זֹ֑את וּמְשֻׁלָּ֛ם  וְשַׁבְּתַ֥י   הַלֵּוִ֖י עֲזָרֻֽם׃",
+      "kjvText": "about this [matter]: and Meshullam and Shabbethai the Levite",
+      "highlightedWord": "and Shabbethai"
+    },
+    {
+      "reference": "Nehemiah 8:7",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "יָמִ֡ין עַקּ֡וּב  שַׁבְּתַ֣י ׀   הֽוֹדִיָּ֡ה מַעֲשֵׂיָ֡ה",
+      "kjvText": "Akkub, Shabbethai, Hodijah,",
+      "highlightedWord": "Shabbethai,"
+    },
+    {
+      "reference": "Nehemiah 11:16",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 16,
+      "hebrewText": "וְשַׁבְּתַ֨י   וְיוֹזָבָ֜ד עַל־",
+      "kjvText": "And Shabbethai and Jozabad,",
+      "highlightedWord": "And Shabbethai"
+    }
+  ]
+}

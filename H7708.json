@@ -1,0 +1,35 @@
+{
+  "number": "H7708",
+  "lemma": "שִׂדִּים",
+  "translit": "Siddim",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 14:3",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 3,
+      "hebrewText": "אֶל־ עֵ֖מֶק  הַשִּׂדִּ֑ים   ה֖וּא יָ֥ם",
+      "kjvText": "in the vale of Siddim, which",
+      "highlightedWord": "of Siddim,"
+    },
+    {
+      "reference": "Genesis 14:8",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "מִלְחָמָ֔ה בְּעֵ֖מֶק  הַשִּׂדִּֽים׃",
+      "kjvText": "with them in the vale of Siddim;",
+      "highlightedWord": "of Siddim;"
+    },
+    {
+      "reference": "Genesis 14:10",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 10,
+      "hebrewText": "וְעֵ֣מֶק  הַשִׂדִּ֗ים   בֶּֽאֱרֹ֤ת בֶּאֱרֹת֙",
+      "kjvText": "And the vale of Siddim [was full of]",
+      "highlightedWord": "of Siddim"
+    }
+  ]
+}

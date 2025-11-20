@@ -1,0 +1,53 @@
+{
+  "number": "H8510",
+  "lemma": "תֵּל",
+  "translit": "tel",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 13:16",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "אֱלֹהֶ֑יךָ וְהָיְתָה֙  תֵּ֣ל   עוֹלָ֔ם לֹ֥א",
+      "kjvText": "thy God: and it shall be an heap for ever;",
+      "highlightedWord": "and it shall be an heap"
+    },
+    {
+      "reference": "Joshua 8:28",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 28,
+      "hebrewText": "הָעָ֑י וַיְשִׂימֶ֤הָ  תֵּל־   עוֹלָם֙ שְׁמָמָ֔ה",
+      "kjvText": "and made it an heap for ever,",
+      "highlightedWord": "it an heap"
+    },
+    {
+      "reference": "Joshua 11:13",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 13,
+      "hebrewText": "הָעֹֽמְדוֹת֙ עַל־  תִּלָּ֔ם   לֹ֥א שְׂרָפָ֖ם",
+      "kjvText": "that stood still in their strength, Israel",
+      "highlightedWord": "still in their strength,"
+    },
+    {
+      "reference": "Jeremiah 30:18",
+      "book": "Jeremiah",
+      "chapter": 30,
+      "verse": 18,
+      "hebrewText": "עִיר֙ עַל־  תִּלָּ֔הּ   וְאַרְמ֖וֹן עַל־",
+      "kjvText": "shall be builded upon her own heap, and the palace",
+      "highlightedWord": "upon her own heap,"
+    },
+    {
+      "reference": "Jeremiah 49:2",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 2,
+      "hebrewText": "מִלְחָמָ֗ה וְהָֽיְתָה֙  לְתֵ֣ל   שְׁמָמָ֔ה וּבְנֹתֶ֖יהָ",
+      "kjvText": "and it shall be a desolate heap, and her daughters",
+      "highlightedWord": "heap,"
+    }
+  ]
+}

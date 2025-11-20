@@ -1,0 +1,35 @@
+{
+  "number": "H0181",
+  "lemma": "אוּד",
+  "translit": "ud",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 7:4",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "מִשְּׁנֵ֨י זַנְב֧וֹת  הָאוּדִ֛ים   הָעֲשֵׁנִ֖ים הָאֵ֑לֶּה",
+      "kjvText": "of these smoking firebrands, for the fierce",
+      "highlightedWord": "firebrands,"
+    },
+    {
+      "reference": "Amos 4:11",
+      "book": "Amos",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "עֲמֹרָ֔ה וַתִּהְי֕וּ  כְּא֖וּד   מֻצָּ֣ל מִשְּׂרֵפָ֑ה",
+      "kjvText": "and Gomorrah, and ye were as a firebrand plucked out",
+      "highlightedWord": "and ye were as a firebrand"
+    },
+    {
+      "reference": "Zechariah 3:2",
+      "book": "Zechariah",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "הֲל֧וֹא זֶ֦ה  א֖וּד   מֻצָּ֥ל מֵאֵֽשׁ׃",
+      "kjvText": "rebuke thee: [is] not this a brand plucked",
+      "highlightedWord": "thee: [is] not this a brand"
+    }
+  ]
+}

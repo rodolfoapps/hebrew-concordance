@@ -1,0 +1,26 @@
+{
+  "number": "H3749",
+  "lemma": "כַּרְכֹּב",
+  "translit": "karkob",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 27:5",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 5,
+      "hebrewText": "אֹתָ֗הּ תַּ֛חַת  כַּרְכֹּ֥ב   הַמִּזְבֵּ֖חַ מִלְּמָ֑טָּה",
+      "kjvText": "And thou shalt put it under the compass of the altar",
+      "highlightedWord": "it under the compass"
+    },
+    {
+      "reference": "Exodus 38:4",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 4,
+      "hebrewText": "נְחֹ֑שֶׁת תַּ֧חַת  כַּרְכֻּבּ֛וֹ   מִלְּמַ֖טָּה עַד־",
+      "kjvText": "of network under the compass thereof beneath",
+      "highlightedWord": "under the compass"
+    }
+  ]
+}

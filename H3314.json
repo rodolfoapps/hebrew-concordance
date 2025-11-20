@@ -1,0 +1,26 @@
+{
+  "number": "H3314",
+  "lemma": "יִפְעַת",
+  "translit": "yiphah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 28:7",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 7,
+      "hebrewText": "חָכְמָתֶ֔ךָ וְחִלְּל֖וּ  יִפְעָתֶֽךָ׃",
+      "kjvText": "and they shall defile thy brightness.",
+      "highlightedWord": "thy brightness."
+    },
+    {
+      "reference": "Ezekiel 28:17",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 17,
+      "hebrewText": "חָכְמָתְךָ֖ עַל־  יִפְעָתֶ֑ךָ   עַל־ אֶ֣רֶץ",
+      "kjvText": "by reason of thy brightness: I will cast",
+      "highlightedWord": "thy brightness:"
+    }
+  ]
+}

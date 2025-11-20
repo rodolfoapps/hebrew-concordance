@@ -1,0 +1,44 @@
+{
+  "number": "H2973",
+  "lemma": "יָאַל",
+  "translit": "yaal",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Numbers 12:11",
+      "book": "Numbers",
+      "chapter": 12,
+      "verse": 11,
+      "hebrewText": "חַטָּ֔את אֲשֶׁ֥ר  נוֹאַ֖לְנוּ   וַאֲשֶׁ֥ר חָטָֽאנוּ׃",
+      "kjvText": "not the sin upon us, wherein we have done foolishly, and wherein we have sinned.",
+      "highlightedWord": "upon us, wherein we have done foolishly,"
+    },
+    {
+      "reference": "Isaiah 19:13",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 13,
+      "hebrewText": "נֽוֹאֲלוּ֙   שָׂ֣רֵי צֹ֔עַן",
+      "kjvText": "of Zoan are become fools, the princes",
+      "highlightedWord": "are become fools,"
+    },
+    {
+      "reference": "Jeremiah 5:4",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "דַּלִּ֖ים הֵ֑ם  נוֹאֲל֕וּ   כִּ֣י לֹ֤א",
+      "kjvText": "Surely these [are] poor; they are foolish: for they know",
+      "highlightedWord": "they are foolish:"
+    },
+    {
+      "reference": "Jeremiah 50:36",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 36,
+      "hebrewText": "אֶל־ הַבַּדִּ֖ים  וְנֹאָ֑לוּ   חֶ֥רֶב אֶל־",
+      "kjvText": "[is] upon the liars; and they shall dote: a sword",
+      "highlightedWord": "and they shall dote:"
+    }
+  ]
+}

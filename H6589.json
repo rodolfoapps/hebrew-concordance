@@ -1,0 +1,26 @@
+{
+  "number": "H6589",
+  "lemma": "פָּשַׂק",
+  "translit": "pasaq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 13:3",
+      "book": "Proverbs",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "שֹׁמֵ֣ר נַפְשׁ֑וֹ  פֹּשֵׂ֥ק   שְׂ֝פָתָ֗יו מְחִתָּה־",
+      "kjvText": "his life: [but] he that openeth wide his lips",
+      "highlightedWord": "[but] he that openeth wide"
+    },
+    {
+      "reference": "Ezekiel 16:25",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 25,
+      "hebrewText": "אֶת־ יָפְיֵ֔ךְ  וַתְּפַשְּׂקִ֥י   אֶת־ רַגְלַ֖יִךְ",
+      "kjvText": "to be abhorred, and hast opened thy feet",
+      "highlightedWord": "and hast opened"
+    }
+  ]
+}

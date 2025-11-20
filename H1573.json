@@ -1,0 +1,44 @@
+{
+  "number": "H1573",
+  "lemma": "גֹּ֫מֶא",
+  "translit": "gome",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 2:3",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "לוֹ֙ תֵּ֣בַת  גֹּ֔מֶא   וַתַּחְמְרָ֥ה בַחֵמָ֖ר",
+      "kjvText": "for him an ark of bulrushes, and daubed",
+      "highlightedWord": "of bulrushes,"
+    },
+    {
+      "reference": "Job 8:11",
+      "book": "Job",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "הֲיִֽגְאֶה־  גֹּ֭מֶא   בְּלֹ֣א בִצָּ֑ה",
+      "kjvText": "Can the rush grow up without mire?",
+      "highlightedWord": "Can the rush"
+    },
+    {
+      "reference": "Isaiah 18:2",
+      "book": "Isaiah",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "צִירִ֗ים וּבִכְלֵי־  גֹמֶא֮   עַל־ פְּנֵי־",
+      "kjvText": "even in vessels of bulrushes upon",
+      "highlightedWord": "of bulrushes"
+    },
+    {
+      "reference": "Isaiah 35:7",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 7,
+      "hebrewText": "חָצִ֖יר לְקָנֶ֥ה  וָגֹֽמֶא׃",
+      "kjvText": "with reeds and rushes.",
+      "highlightedWord": "and rushes."
+    }
+  ]
+}

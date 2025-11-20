@@ -1,0 +1,26 @@
+{
+  "number": "H1153",
+  "lemma": "בֵּסָי",
+  "translit": "Besay",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:49",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 49,
+      "hebrewText": "פָסֵ֖חַ בְּנֵ֥י  בֵסָֽי׃",
+      "kjvText": "of Paseah, the children of Besai,",
+      "highlightedWord": "of Besai,"
+    },
+    {
+      "reference": "Nehemiah 7:52",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 52,
+      "hebrewText": "בְּנֵי־  בֵסַ֥י   בְּנֵי־ מְעוּנִ֖ים",
+      "kjvText": "The children of Besai, the children",
+      "highlightedWord": "of Besai,"
+    }
+  ]
+}

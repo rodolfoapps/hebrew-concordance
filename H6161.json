@@ -1,0 +1,26 @@
+{
+  "number": "H6161",
+  "lemma": "עֲרֻבַּת",
+  "translit": "arubbah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 17:18",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 18,
+      "hebrewText": "לְשָׁל֔וֹם וְאֶת־  עֲרֻבָּתָ֖ם   תִּקָּֽח׃",
+      "kjvText": "fare, and take their pledge.",
+      "highlightedWord": "their pledge."
+    },
+    {
+      "reference": "Proverbs 17:18",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 18,
+      "hebrewText": "כָּ֑ף עֹרֵ֥ב  עֲ֝רֻבָּ֗ה   לִפְנֵ֥י רֵעֵֽהוּ׃",
+      "kjvText": "[and] becometh surety in the presence",
+      "highlightedWord": "surety"
+    }
+  ]
+}

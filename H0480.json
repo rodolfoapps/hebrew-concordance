@@ -1,0 +1,26 @@
+{
+  "number": "H0480",
+  "lemma": "אַלְלַי",
+  "translit": "alelay",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 10:15",
+      "book": "Job",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "אִם־ רָשַׁ֡עְתִּי  אַלְלַ֬י   לִ֗י וְ֭צָדַקְתִּי",
+      "kjvText": "If I be wicked, woe unto me; and [if] I be righteous,",
+      "highlightedWord": "woe"
+    },
+    {
+      "reference": "Micah 7:1",
+      "book": "Micah",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "אַ֣לְלַי   לִ֗י כִּ֤י",
+      "kjvText": "Woe is me! for I am as when they have gathered",
+      "highlightedWord": "Woe"
+    }
+  ]
+}

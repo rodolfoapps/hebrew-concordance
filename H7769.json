@@ -1,0 +1,26 @@
+{
+  "number": "H7769",
+  "lemma": "שׁ֫וּעַ",
+  "translit": "shua",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 30:24",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 24,
+      "hebrewText": "בְּ֝פִיד֗וֹ לָהֶ֥ן  שֽׁוּעַ׃",
+      "kjvText": "to the grave, though they cry in his destruction.",
+      "highlightedWord": "though they cry"
+    },
+    {
+      "reference": "Job 36:19",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 19,
+      "hebrewText": "הֲיַעֲרֹ֣ךְ  שׁ֭וּעֲךָ   לֹ֣א בְצָ֑ר",
+      "kjvText": "Will he esteem thy riches? [no], not gold,",
+      "highlightedWord": "thy riches?"
+    }
+  ]
+}

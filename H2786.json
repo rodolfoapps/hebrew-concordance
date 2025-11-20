@@ -1,0 +1,53 @@
+{
+  "number": "H2786",
+  "lemma": "חָרַק",
+  "translit": "charaq",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Job 16:9",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 9,
+      "hebrewText": "טָרַ֨ף ׀ וַֽיִּשְׂטְמֵ֗נִי  חָרַ֣ק   עָלַ֣י בְּשִׁנָּ֑יו",
+      "kjvText": "who hateth me: he gnasheth upon me with his teeth;",
+      "highlightedWord": "me: he gnasheth"
+    },
+    {
+      "reference": "Psalm 35:16",
+      "book": "Psalm",
+      "chapter": 35,
+      "verse": 16,
+      "hebrewText": "לַעֲגֵ֣י מָע֑וֹג  חָרֹ֖ק   עָלַ֣י שִׁנֵּֽימוֹ׃",
+      "kjvText": "in feasts, they gnashed upon me with their teeth.",
+      "highlightedWord": "they gnashed"
+    },
+    {
+      "reference": "Psalm 37:12",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 12,
+      "hebrewText": "רָ֭שָׁע לַצַּדִּ֑יק  וְחֹרֵ֖ק   עָלָ֣יו שִׁנָּֽיו׃",
+      "kjvText": "against the just, and gnasheth upon him with his teeth.",
+      "highlightedWord": "and gnasheth"
+    },
+    {
+      "reference": "Psalm 112:10",
+      "book": "Psalm",
+      "chapter": 112,
+      "verse": 10,
+      "hebrewText": "וְכָעָ֗ס שִׁנָּ֣יו  יַחֲרֹ֣ק   וְנָמָ֑ס תַּאֲוַ֖ת",
+      "kjvText": "[it], and be grieved; he shall gnash with his teeth,",
+      "highlightedWord": "he shall gnash"
+    },
+    {
+      "reference": "Lamentations 2:16",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "א֣וֹיְבַ֔יִךְ שָֽׁרְקוּ֙  וַיַּֽחַרְקוּ־   שֵׁ֔ן אָמְר֖וּ",
+      "kjvText": "against thee: they hiss and gnash the teeth:",
+      "highlightedWord": "and gnash"
+    }
+  ]
+}

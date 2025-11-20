@@ -1,0 +1,35 @@
+{
+  "number": "H8562",
+  "lemma": "תַּמְרוּקִים",
+  "translit": "tamruq",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Esther 2:3",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "הַנָּשִׁ֑ים וְנָת֖וֹן  תַּמְרוּקֵיהֶֽן׃",
+      "kjvText": "of the women; and let their things for purification be given",
+      "highlightedWord": "and let their things for purification"
+    },
+    {
+      "reference": "Esther 2:9",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "וַ֠יְבַהֵל אֶת־  תַּמְרוּקֶ֤יהָ   וְאֶת־ מָנוֹתֶ֙הָ֙",
+      "kjvText": "gave her her things for purification, with such things as belonged",
+      "highlightedWord": "her her things for purification,"
+    },
+    {
+      "reference": "Esther 2:12",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "חֳדָשִׁים֙ בַּבְּשָׂמִ֔ים  וּבְתַמְרוּקֵ֖י   הַנָּשִֽׁים׃",
+      "kjvText": "with sweet odours, and with [other] things for the purifying of the women;)",
+      "highlightedWord": "and with [other] things for the purifying"
+    }
+  ]
+}

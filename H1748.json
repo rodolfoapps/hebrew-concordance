@@ -1,0 +1,35 @@
+{
+  "number": "H1748",
+  "lemma": "דּוּמָם",
+  "translit": "dumam",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 47:5",
+      "book": "Isaiah",
+      "chapter": 47,
+      "verse": 5,
+      "hebrewText": "שְׁבִ֥י  דוּמָ֛ם   וּבֹ֥אִי בַחֹ֖שֶׁךְ",
+      "kjvText": "Sit thou silent, and get",
+      "highlightedWord": "thou silent,"
+    },
+    {
+      "reference": "Lamentations 3:26",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 26,
+      "hebrewText": "ט֤וֹב וְיָחִיל֙  וְדוּמָ֔ם   לִתְשׁוּעַ֖ת יְהוָֽה׃",
+      "kjvText": "that [a man] should both hope and quietly wait for the salvation",
+      "highlightedWord": "and quietly wait"
+    },
+    {
+      "reference": "Habakkuk 2:19",
+      "book": "Habakkuk",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "ע֖וּרִי לְאֶ֣בֶן  דּוּמָ֑ם   ה֣וּא יוֹרֶ֔ה",
+      "kjvText": "Awake; to the dumb stone,",
+      "highlightedWord": "to the dumb"
+    }
+  ]
+}

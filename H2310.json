@@ -1,0 +1,35 @@
+{
+  "number": "H2310",
+  "lemma": "חָדֵל",
+  "translit": "chadel",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 39:4",
+      "book": "Psalm",
+      "chapter": 39,
+      "verse": 4,
+      "hebrewText": "אֵ֝דְעָ֗ה מֶה־  חָדֵ֥ל   אָֽנִי׃",
+      "kjvText": "what it [is; that] I may know how frail I [am].",
+      "highlightedWord": "how frail"
+    },
+    {
+      "reference": "Isaiah 53:3",
+      "book": "Isaiah",
+      "chapter": 53,
+      "verse": 3,
+      "hebrewText": "נִבְזֶה֙  וַחֲדַ֣ל   אִישִׁ֔ים אִ֥ישׁ",
+      "kjvText": "He is despised and rejected of men;",
+      "highlightedWord": "and rejected"
+    },
+    {
+      "reference": "Ezekiel 3:27",
+      "book": "Ezekiel",
+      "chapter": 3,
+      "verse": 27,
+      "hebrewText": "הַשֹּׁמֵ֤עַ ׀ יִשְׁמָע֙  וְהֶחָדֵ֣ל ׀   יֶחְדָּ֔ל כִּ֛י",
+      "kjvText": "let him hear; and he that forbeareth, let him forbear:",
+      "highlightedWord": "and he that forbeareth,"
+    }
+  ]
+}

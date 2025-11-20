@@ -1,0 +1,53 @@
+{
+  "number": "H7408",
+  "lemma": "רָכַשׁ",
+  "translit": "rakash",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 12:5",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "רְכוּשָׁם֙ אֲשֶׁ֣ר  רָכָ֔שׁוּ   וְאֶת־ הַנֶּ֖פֶשׁ",
+      "kjvText": "and all their substance that they had gathered, and the souls",
+      "highlightedWord": "that they had gathered,"
+    },
+    {
+      "reference": "Genesis 31:18",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 18,
+      "hebrewText": "רְכֻשׁוֹ֙ אֲשֶׁ֣ר  רָכָ֔שׁ   מִקְנֵה֙ קִנְיָנ֔וֹ",
+      "kjvText": "and all his goods which he had gotten, the cattle",
+      "highlightedWord": "which he had gotten,"
+    },
+    {
+      "reference": "Genesis 31:18",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 18,
+      "hebrewText": "קִנְיָנ֔וֹ אֲשֶׁ֥ר  רָכַ֖שׁ   בְּפַדַּ֣ן אֲרָ֑ם",
+      "kjvText": "of his getting, which he had gotten in Padanaram,",
+      "highlightedWord": "which he had gotten"
+    },
+    {
+      "reference": "Genesis 36:6",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 6,
+      "hebrewText": "קִנְיָנ֔וֹ אֲשֶׁ֥ר  רָכַ֖שׁ   בְּאֶ֣רֶץ כְּנָ֑עַן",
+      "kjvText": "and all his substance, which he had got in the land",
+      "highlightedWord": "which he had got"
+    },
+    {
+      "reference": "Genesis 46:6",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 6,
+      "hebrewText": "רְכוּשָׁם֙ אֲשֶׁ֤ר  רָֽכְשׁוּ֙   בְּאֶ֣רֶץ כְּנַ֔עַן",
+      "kjvText": "and their goods, which they had gotten in the land",
+      "highlightedWord": "which they had gotten"
+    }
+  ]
+}

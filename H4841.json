@@ -1,0 +1,26 @@
+{
+  "number": "H4841",
+  "lemma": "מֶרְקָחָה",
+  "translit": "merqachah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 41:31",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 31,
+      "hebrewText": "יָ֝֗ם יָשִׂ֥ים  כַּמֶּרְקָחָֽה׃",
+      "kjvText": "the sea like a pot of ointment.",
+      "highlightedWord": "like a pot of ointment."
+    },
+    {
+      "reference": "Ezekiel 24:10",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "הַבָּשָׂ֑ר וְהַרְקַח֙  הַמֶּרְקָחָ֔ה   וְהָעֲצָמ֖וֹת יֵחָֽרוּ׃",
+      "kjvText": "and spice it well, and let the bones",
+      "highlightedWord": "it well,"
+    }
+  ]
+}

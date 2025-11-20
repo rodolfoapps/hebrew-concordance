@@ -1,0 +1,26 @@
+{
+  "number": "H5624",
+  "lemma": "סֶ֫רֶד",
+  "translit": "Sered",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:14",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 14,
+      "hebrewText": "וּבְנֵ֖י זְבוּלֻ֑ן  סֶ֥רֶד   וְאֵל֖וֹן וְיַחְלְאֵֽל׃",
+      "kjvText": "of Zebulun; Sered, and Elon,",
+      "highlightedWord": "Sered,"
+    },
+    {
+      "reference": "Numbers 26:26",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 26,
+      "hebrewText": "זְבוּלֻן֮ לְמִשְׁפְּחֹתָם֒  לְסֶ֗רֶד   מִשְׁפַּ֙חַת֙ הַסַּרְדִּ֔י",
+      "kjvText": "after their families: of Sered, the family",
+      "highlightedWord": "of Sered,"
+    }
+  ]
+}

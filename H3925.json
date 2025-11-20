@@ -1,0 +1,782 @@
+{
+  "number": "H3925",
+  "lemma": "לָמַד",
+  "translit": "lamad",
+  "totalOccurrences": 86,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 4:1",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "אֲשֶׁ֧ר אָֽנֹכִ֛י  מְלַמֵּ֥ד   אֶתְכֶ֖ם לַעֲשׂ֑וֹת",
+      "kjvText": "and unto the judgments, which I teach you, for to do",
+      "highlightedWord": "which I teach"
+    },
+    {
+      "reference": "Deuteronomy 4:5",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "רְאֵ֣ה ׀  לִמַּ֣דְתִּי   אֶתְכֶ֗ם חֻקִּים֙",
+      "kjvText": "Behold, I have taught you statutes",
+      "highlightedWord": "I have taught"
+    },
+    {
+      "reference": "Deuteronomy 4:10",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "דְּבָרָ֑י אֲשֶׁ֨ר  יִלְמְד֜וּן   לְיִרְאָ֣ה אֹתִ֗י",
+      "kjvText": "my words, that they may learn to fear",
+      "highlightedWord": "that they may learn"
+    },
+    {
+      "reference": "Deuteronomy 4:10",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "וְאֶת־ בְּנֵיהֶ֖ם  יְלַמֵּדֽוּן׃",
+      "kjvText": "upon the earth, and [that] they may teach their children.",
+      "highlightedWord": "and [that] they may teach"
+    },
+    {
+      "reference": "Deuteronomy 4:14",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "בָּעֵ֣ת הַהִ֔וא  לְלַמֵּ֣ד   אֶתְכֶ֔ם חֻקִּ֖ים",
+      "kjvText": "me at that time to teach you statutes",
+      "highlightedWord": "to teach"
+    },
+    {
+      "reference": "Deuteronomy 5:1",
+      "book": "Deuteronomy",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "בְּאָזְנֵיכֶ֖ם הַיּ֑וֹם  וּלְמַדְתֶּ֣ם   אֹתָ֔ם וּשְׁמַרְתֶּ֖ם",
+      "kjvText": "this day, that ye may learn them, and keep,",
+      "highlightedWord": "that ye may learn"
+    },
+    {
+      "reference": "Deuteronomy 5:31",
+      "book": "Deuteronomy",
+      "chapter": 5,
+      "verse": 31,
+      "hebrewText": "וְהַמִּשְׁפָּטִ֖ים אֲשֶׁ֣ר  תְּלַמְּדֵ֑ם   וְעָשׂ֣וּ בָאָ֔רֶץ",
+      "kjvText": "and the judgments, which thou shalt teach them, that they may do",
+      "highlightedWord": "which thou shalt teach"
+    },
+    {
+      "reference": "Deuteronomy 6:1",
+      "book": "Deuteronomy",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "יְהוָ֥ה אֱלֹהֵיכֶ֖ם  לְלַמֵּ֣ד   אֶתְכֶ֑ם לַעֲשׂ֣וֹת",
+      "kjvText": "commanded to teach you, that ye might do",
+      "highlightedWord": "to teach"
+    },
+    {
+      "reference": "Deuteronomy 11:19",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 19,
+      "hebrewText": "וְלִמַּדְתֶּ֥ם   אֹתָ֛ם אֶת־",
+      "kjvText": "And ye shall teach them your children,",
+      "highlightedWord": "And ye shall teach"
+    },
+    {
+      "reference": "Deuteronomy 14:23",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 23,
+      "hebrewText": "וְצֹאנֶ֑ךָ לְמַ֣עַן  תִּלְמַ֗ד   לְיִרְאָ֛ה אֶת־",
+      "kjvText": "and of thy flocks; that thou mayest learn to fear",
+      "highlightedWord": "that thou mayest learn"
+    },
+    {
+      "reference": "Deuteronomy 17:19",
+      "book": "Deuteronomy",
+      "chapter": 17,
+      "verse": 19,
+      "hebrewText": "חַיָּ֑יו לְמַ֣עַן  יִלְמַ֗ד   לְיִרְאָה֙ אֶת־",
+      "kjvText": "of his life: that he may learn to fear",
+      "highlightedWord": "that he may learn"
+    },
+    {
+      "reference": "Deuteronomy 18:9",
+      "book": "Deuteronomy",
+      "chapter": 18,
+      "verse": 9,
+      "hebrewText": "לָ֑ךְ לֹֽא־  תִלְמַ֣ד   לַעֲשׂ֔וֹת כְּתוֹעֲבֹ֖ת",
+      "kjvText": "giveth thee, thou shalt not learn to do",
+      "highlightedWord": "thee, thou shalt not learn"
+    },
+    {
+      "reference": "Deuteronomy 20:18",
+      "book": "Deuteronomy",
+      "chapter": 20,
+      "verse": 18,
+      "hebrewText": "אֲשֶׁ֨ר לֹֽא־  יְלַמְּד֤וּ   אֶתְכֶם֙ לַעֲשׂ֔וֹת",
+      "kjvText": "That they teach you not to do",
+      "highlightedWord": "That they teach"
+    },
+    {
+      "reference": "Deuteronomy 31:12",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 12,
+      "hebrewText": "יִשְׁמְע֜וּ וּלְמַ֣עַן  יִלְמְד֗וּ   וְיָֽרְאוּ֙ אֶת־",
+      "kjvText": "that they may hear, and that they may learn, and fear",
+      "highlightedWord": "and that they may learn,"
+    },
+    {
+      "reference": "Deuteronomy 31:13",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 13,
+      "hebrewText": "יָדְע֗וּ יִשְׁמְעוּ֙  וְלָ֣מְד֔וּ   לְיִרְאָ֖ה אֶת־",
+      "kjvText": "[any thing], may hear, and learn to fear",
+      "highlightedWord": "and learn"
+    },
+    {
+      "reference": "Deuteronomy 31:19",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 19,
+      "hebrewText": "הַשִּׁירָ֣ה הַזֹּ֔את  וְלַמְּדָ֥הּ   אֶת־ בְּנֵי־",
+      "kjvText": "ye this song for you, and teach it the children",
+      "highlightedWord": "for you, and teach"
+    },
+    {
+      "reference": "Deuteronomy 31:22",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 22,
+      "hebrewText": "בַּיּ֣וֹם הַה֑וּא  וַֽיְלַמְּדָ֖הּ   אֶת־ בְּנֵ֥י",
+      "kjvText": "the same day, and taught it the children",
+      "highlightedWord": "and taught"
+    },
+    {
+      "reference": "Judges 3:2",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "בְּנֵֽי־ יִשְׂרָאֵ֔ל  לְלַמְּדָ֖ם   מִלְחָמָ֑ה רַ֥ק",
+      "kjvText": "might know, to teach them war,",
+      "highlightedWord": "to teach"
+    },
+    {
+      "reference": "2 Samuel 1:18",
+      "book": "2 Samuel",
+      "chapter": 1,
+      "verse": 18,
+      "hebrewText": "וַיֹּ֕אמֶר  לְלַמֵּ֥ד   בְּנֵֽי־ יְהוּדָ֖ה",
+      "kjvText": "(Also he bade them teach the children",
+      "highlightedWord": "them teach"
+    },
+    {
+      "reference": "2 Samuel 22:35",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 35,
+      "hebrewText": "מְלַמֵּ֥ד   יָדַ֖י לַמִּלְחָמָ֑ה",
+      "kjvText": "He teacheth my hands to war;",
+      "highlightedWord": "He teacheth"
+    },
+    {
+      "reference": "1 Chronicles 5:18",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 18,
+      "hebrewText": "וְדֹ֣רְכֵי קֶ֔שֶׁת  וּלְמוּדֵ֖י   מִלְחָמָ֑ה אַרְבָּעִ֨ים",
+      "kjvText": "with bow, and skilful in war,",
+      "highlightedWord": "and skilful"
+    },
+    {
+      "reference": "1 Chronicles 25:7",
+      "book": "1 Chronicles",
+      "chapter": 25,
+      "verse": 7,
+      "hebrewText": "עִם־ אֲחֵיהֶ֔ם  מְלֻמְּדֵי־   שִׁ֖יר לַיהוָ֑ה",
+      "kjvText": "of them, with their brethren that were instructed in the songs",
+      "highlightedWord": "that were instructed"
+    },
+    {
+      "reference": "2 Chronicles 17:7",
+      "book": "2 Chronicles",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "וְלִנְתַנְאֵ֖ל וּלְמִיכָיָ֑הוּ  לְלַמֵּ֖ד   בְּעָרֵ֥י יְהוּדָֽה׃",
+      "kjvText": "and to Michaiah, to teach in the cities",
+      "highlightedWord": "to teach"
+    },
+    {
+      "reference": "2 Chronicles 17:9",
+      "book": "2 Chronicles",
+      "chapter": 17,
+      "verse": 9,
+      "hebrewText": "וַֽיְלַמְּדוּ֙   בִּֽיהוּדָ֔ה וְעִ֨מָּהֶ֔ם",
+      "kjvText": "And they taught in Judah,",
+      "highlightedWord": "And they taught"
+    },
+    {
+      "reference": "2 Chronicles 17:9",
+      "book": "2 Chronicles",
+      "chapter": 17,
+      "verse": 9,
+      "hebrewText": "עָרֵ֣י יְהוּדָ֔ה  וַֽיְלַמְּד֖וּ   בָּעָֽם׃",
+      "kjvText": "of Judah, and taught the people.",
+      "highlightedWord": "and taught"
+    },
+    {
+      "reference": "Ezra 7:10",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "יְהוָ֖ה וְלַעֲשֹׂ֑ת  וּלְלַמֵּ֥ד   בְּיִשְׂרָאֵ֖ל חֹ֥ק",
+      "kjvText": "and to do [it], and to teach in Israel",
+      "highlightedWord": "[it], and to teach"
+    },
+    {
+      "reference": "Job 21:22",
+      "book": "Job",
+      "chapter": 21,
+      "verse": 22,
+      "hebrewText": "הַלְאֵ֥ל  יְלַמֶּד־   דָּ֑עַת וְ֝ה֗וּא",
+      "kjvText": "Shall [any] teach God knowledge?",
+      "highlightedWord": "Shall [any] teach"
+    },
+    {
+      "reference": "Psalm 18:34",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 34,
+      "hebrewText": "מְלַמֵּ֣ד   יָ֭דַי לַמִּלְחָמָ֑ה",
+      "kjvText": "He teacheth my hands to war,",
+      "highlightedWord": "He teacheth"
+    },
+    {
+      "reference": "Psalm 25:4",
+      "book": "Psalm",
+      "chapter": 25,
+      "verse": 4,
+      "hebrewText": "הוֹדִיעֵ֑נִי אֹ֖רְחוֹתֶ֣יךָ  לַמְּדֵֽנִי׃",
+      "kjvText": "O LORD; teach me thy paths.",
+      "highlightedWord": "teach"
+    },
+    {
+      "reference": "Psalm 25:5",
+      "book": "Psalm",
+      "chapter": 25,
+      "verse": 5,
+      "hebrewText": "הַדְרִ֘יכֵ֤נִי בַאֲמִתֶּ֨ךָ ׀  וְֽלַמְּדֵ֗נִי   כִּֽי־ אַ֭תָּה",
+      "kjvText": "me in thy truth, and teach me: for thou [art] the God",
+      "highlightedWord": "and teach"
+    },
+    {
+      "reference": "Psalm 25:9",
+      "book": "Psalm",
+      "chapter": 25,
+      "verse": 9,
+      "hebrewText": "עֲ֭נָוִים בַּמִּשְׁפָּ֑ט  וִֽילַמֵּ֖ד   עֲנָוִ֣ים דַּרְכּֽוֹ׃",
+      "kjvText": "and the meek will he teach his way.",
+      "highlightedWord": "will he teach"
+    },
+    {
+      "reference": "Psalm 34:11",
+      "book": "Psalm",
+      "chapter": 34,
+      "verse": 11,
+      "hebrewText": "יִֽרְאַ֥ת יְ֝הוָ֗ה  אֲלַמֶּדְכֶֽם׃",
+      "kjvText": "hearken unto me: I will teach you the fear",
+      "highlightedWord": "unto me: I will teach"
+    },
+    {
+      "reference": "Psalm 51:13",
+      "book": "Psalm",
+      "chapter": 51,
+      "verse": 13,
+      "hebrewText": "אֲלַמְּדָ֣ה   פֹשְׁעִ֣ים דְּרָכֶ֑יךָ",
+      "kjvText": "[Then] will I teach transgressors",
+      "highlightedWord": "[Then] will I teach"
+    },
+    {
+      "reference": "Psalm 60:1",
+      "book": "Psalm",
+      "chapter": 60,
+      "verse": 1,
+      "hebrewText": "מִכְתָּ֖ם לְדָוִ֣ד  לְלַמֵּֽד׃   בְּהַצּוֹת֨וֹ ׀ אֶ֥ת",
+      "kjvText": "of David, to teach; when he strove",
+      "highlightedWord": "to teach;"
+    },
+    {
+      "reference": "Psalm 71:17",
+      "book": "Psalm",
+      "chapter": 71,
+      "verse": 17,
+      "hebrewText": "אֱ‍ֽלֹהִ֗ים  לִמַּדְתַּ֥נִי   מִנְּעוּרָ֑י וְעַד־",
+      "kjvText": "O God, thou hast taught me from my youth:",
+      "highlightedWord": "thou hast taught"
+    },
+    {
+      "reference": "Psalm 94:10",
+      "book": "Psalm",
+      "chapter": 94,
+      "verse": 10,
+      "hebrewText": "הֲלֹ֣א יוֹכִ֑יחַ  הַֽמְלַמֵּ֖ד   אָדָ֣ם דָּֽעַת׃",
+      "kjvText": "shall not he correct? he that teacheth man",
+      "highlightedWord": "he that teacheth"
+    },
+    {
+      "reference": "Psalm 94:12",
+      "book": "Psalm",
+      "chapter": 94,
+      "verse": 12,
+      "hebrewText": "יָּ֑הּ וּֽמִתּוֹרָתְךָ֥  תְלַמְּדֶֽנּוּ׃",
+      "kjvText": "O LORD, and teachest him out of thy law;",
+      "highlightedWord": "and teachest"
+    },
+    {
+      "reference": "Psalm 106:35",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 35,
+      "hebrewText": "וַיִּתְעָרְב֥וּ בַגּוֹיִ֑ם  וַֽ֝יִּלְמְד֗וּ   מַֽעֲשֵׂיהֶֽם׃",
+      "kjvText": "among the heathen, and learned their works.",
+      "highlightedWord": "and learned"
+    },
+    {
+      "reference": "Psalm 119:7",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 7,
+      "hebrewText": "בְּיֹ֣שֶׁר לֵבָ֑ב  בְּ֝לָמְדִ֗י   מִשְׁפְּטֵ֥י צִדְקֶֽךָ׃",
+      "kjvText": "of heart, when I shall have learned thy righteous",
+      "highlightedWord": "when I shall have learned"
+    },
+    {
+      "reference": "Psalm 119:12",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 12,
+      "hebrewText": "אַתָּ֥ה יְהוָ֗ה  לַמְּדֵ֥נִי   חֻקֶּֽיךָ׃",
+      "kjvText": "[art] thou, O LORD: teach me thy statutes.",
+      "highlightedWord": "teach"
+    },
+    {
+      "reference": "Psalm 119:26",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 26,
+      "hebrewText": "סִ֭פַּרְתִּי וַֽתַּעֲנֵ֗נִי  לַמְּדֵ֥נִי   חֻקֶּֽיךָ׃",
+      "kjvText": "and thou heardest me: teach me thy statutes.",
+      "highlightedWord": "me: teach"
+    },
+    {
+      "reference": "Psalm 119:64",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 64,
+      "hebrewText": "הָאָ֗רֶץ חֻקֶּ֥יךָ  לַמְּדֵֽנִי׃",
+      "kjvText": "of thy mercy: teach me thy statutes.",
+      "highlightedWord": "teach"
+    },
+    {
+      "reference": "Psalm 119:66",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 66,
+      "hebrewText": "טַ֣עַם וָדַ֣עַת  לַמְּדֵ֑נִי   כִּ֖י בְמִצְוֹתֶ֣יךָ",
+      "kjvText": "Teach me good judgment",
+      "highlightedWord": "Teach"
+    },
+    {
+      "reference": "Psalm 119:68",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 68,
+      "hebrewText": "אַתָּ֥ה וּמֵטִ֗יב  לַמְּדֵ֥נִי   חֻקֶּֽיךָ׃",
+      "kjvText": "and doest good; teach me thy statutes.",
+      "highlightedWord": "teach"
+    },
+    {
+      "reference": "Psalm 119:71",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 71,
+      "hebrewText": "עֻנֵּ֑יתִי לְ֝מַ֗עַן  אֶלְמַ֥ד   חֻקֶּֽיךָ׃",
+      "kjvText": "for me that I have been afflicted; that I might learn thy statutes.",
+      "highlightedWord": "that I might learn"
+    },
+    {
+      "reference": "Psalm 119:73",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 73,
+      "hebrewText": "וַֽיְכוֹנְנ֑וּנִי הֲ֝בִינֵ֗נִי  וְאֶלְמְדָ֥ה   מִצְוֹתֶֽיךָ׃",
+      "kjvText": "me: give me understanding, that I may learn thy commandments.",
+      "highlightedWord": "that I may learn"
+    },
+    {
+      "reference": "Psalm 119:99",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 99,
+      "hebrewText": "מִכָּל־  מְלַמְּדַ֥י   הִשְׂכַּ֑לְתִּי כִּ֥י",
+      "kjvText": "I have more understanding than all my teachers: for thy testimonies",
+      "highlightedWord": "than all my teachers:"
+    },
+    {
+      "reference": "Psalm 119:108",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 108,
+      "hebrewText": "יְהוָ֑ה וּֽמִשְׁפָּטֶ֥יךָ  לַמְּדֵֽנִי׃",
+      "kjvText": "O LORD, and teach me thy judgments.",
+      "highlightedWord": "and teach"
+    },
+    {
+      "reference": "Psalm 119:124",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 124,
+      "hebrewText": "כְחַסְדֶּ֗ךָ וְחֻקֶּ֥יךָ  לַמְּדֵֽנִי׃",
+      "kjvText": "according unto thy mercy, and teach me thy statutes.",
+      "highlightedWord": "and teach"
+    },
+    {
+      "reference": "Psalm 119:135",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 135,
+      "hebrewText": "הָאֵ֣ר בְּעַבְדֶּ֑ךָ  וְ֝לַמְּדֵ֗נִי   אֶת־ חֻקֶּֽיךָ׃",
+      "kjvText": "upon thy servant; and teach me thy statutes.",
+      "highlightedWord": "and teach"
+    },
+    {
+      "reference": "Psalm 119:171",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 171,
+      "hebrewText": "תְּהִלָּ֑ה כִּ֖י  תְלַמְּדֵ֣נִי   חֻקֶּֽיךָ׃",
+      "kjvText": "praise, when thou hast taught me thy statutes.",
+      "highlightedWord": "when thou hast taught"
+    },
+    {
+      "reference": "Psalm 132:12",
+      "book": "Psalm",
+      "chapter": 132,
+      "verse": 12,
+      "hebrewText": "וְעֵדֹתִ֥י ז֗וֹ  אֲלַ֫מְּדֵ֥ם   גַּם־ בְּנֵיהֶ֥ם",
+      "kjvText": "that I shall teach them, their children",
+      "highlightedWord": "I shall teach"
+    },
+    {
+      "reference": "Psalm 143:10",
+      "book": "Psalm",
+      "chapter": 143,
+      "verse": 10,
+      "hebrewText": "לַמְּדֵ֤נִי ׀   לַֽעֲשׂ֣וֹת רְצוֹנֶךָ֮",
+      "kjvText": "Teach me to do thy will;",
+      "highlightedWord": "Teach"
+    },
+    {
+      "reference": "Psalm 144:1",
+      "book": "Psalm",
+      "chapter": 144,
+      "verse": 1,
+      "hebrewText": "יְהוָ֨ה ׀ צוּרִ֗י  הַֽמְלַמֵּ֣ד   יָדַ֣י לַקְרָ֑ב",
+      "kjvText": "my strength, which teacheth my hands",
+      "highlightedWord": "which teacheth"
+    },
+    {
+      "reference": "Proverbs 5:13",
+      "book": "Proverbs",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "בְּק֣וֹל מוֹרָ֑י  וְ֝לִֽמְלַמְּדַ֗י   לֹא־ הִטִּ֥יתִי",
+      "kjvText": "mine ear to them that instructed me!",
+      "highlightedWord": "to them that instructed"
+    },
+    {
+      "reference": "Proverbs 30:3",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 3,
+      "hebrewText": "וְלֹֽא־  לָמַ֥דְתִּי   חָכְמָ֑ה וְדַ֖עַת",
+      "kjvText": "I neither learned wisdom, nor have",
+      "highlightedWord": "I neither learned"
+    },
+    {
+      "reference": "Ecclesiastes 12:9",
+      "book": "Ecclesiastes",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "חָכָ֑ם ע֗וֹד  לִמַּד־   דַּ֙עַת֙ אֶת־",
+      "kjvText": "was wise, he still taught the people",
+      "highlightedWord": "he still taught"
+    },
+    {
+      "reference": "Songs 3:8",
+      "book": "Songs",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "אֲחֻ֣זֵי חֶ֔רֶב  מְלֻמְּדֵ֖י   מִלְחָמָ֑ה אִ֤ישׁ",
+      "kjvText": "swords, [being] expert in war:",
+      "highlightedWord": "[being] expert"
+    },
+    {
+      "reference": "Songs 8:2",
+      "book": "Songs",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "בֵּ֥ית אִמִּ֖י  תְּלַמְּדֵ֑נִי   אַשְׁקְךָ֙ מִיַּ֣יִן",
+      "kjvText": "house, [who] would instruct me: I would cause thee to drink",
+      "highlightedWord": "[who] would instruct"
+    },
+    {
+      "reference": "Isaiah 1:17",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "לִמְד֥וּ   הֵיטֵ֛ב דִּרְשׁ֥וּ",
+      "kjvText": "Learn to do well; seek",
+      "highlightedWord": "Learn"
+    },
+    {
+      "reference": "Isaiah 2:4",
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "חֶ֔רֶב וְלֹא־  יִלְמְד֥וּ   ע֖וֹד מִלְחָמָֽה׃",
+      "kjvText": "against nation, neither shall they learn war",
+      "highlightedWord": "neither shall they learn"
+    },
+    {
+      "reference": "Isaiah 26:9",
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 9,
+      "hebrewText": "לָאָ֔רֶץ צֶ֥דֶק  לָמְד֖וּ   יֹשְׁבֵ֥י תֵבֵֽל׃",
+      "kjvText": "of the world will learn righteousness.",
+      "highlightedWord": "will learn"
+    },
+    {
+      "reference": "Isaiah 26:10",
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 10,
+      "hebrewText": "רָשָׁע֙ בַּל־  לָמַ֣ד   צֶ֔דֶק בְּאֶ֥רֶץ",
+      "kjvText": "[yet] will he not learn righteousness:",
+      "highlightedWord": "learn"
+    },
+    {
+      "reference": "Isaiah 29:13",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 13,
+      "hebrewText": "מִצְוַ֥ת אֲנָשִׁ֖ים  מְלֻמָּדָֽה׃",
+      "kjvText": "from me, and their fear toward me is taught by the precept",
+      "highlightedWord": "toward me is taught"
+    },
+    {
+      "reference": "Isaiah 29:24",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 24,
+      "hebrewText": "בִּינָ֑ה וְרוֹגְנִ֖ים  יִלְמְדוּ־   לֶֽקַח׃",
+      "kjvText": "and they that murmured shall learn doctrine.",
+      "highlightedWord": "shall learn"
+    },
+    {
+      "reference": "Isaiah 40:14",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 14,
+      "hebrewText": "נוֹעָץ֙ וַיְבִינֵ֔הוּ  וַֽיְלַמְּדֵ֖הוּ   בְּאֹ֣רַח מִשְׁפָּ֑ט",
+      "kjvText": "and [who] instructed him, and taught him in the path",
+      "highlightedWord": "him, and taught"
+    },
+    {
+      "reference": "Isaiah 40:14",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 14,
+      "hebrewText": "בְּאֹ֣רַח מִשְׁפָּ֑ט  וַיְלַמְּדֵ֣הוּ   דַ֔עַת וְדֶ֥רֶךְ",
+      "kjvText": "of judgment, and taught him knowledge,",
+      "highlightedWord": "and taught"
+    },
+    {
+      "reference": "Isaiah 48:17",
+      "book": "Isaiah",
+      "chapter": 48,
+      "verse": 17,
+      "hebrewText": "יְהוָ֤ה אֱלֹהֶ֙יךָ֙  מְלַמֶּדְךָ֣   לְהוֹעִ֔יל מַדְרִֽיכֲךָ֖",
+      "kjvText": "thy God which teacheth thee to profit,",
+      "highlightedWord": "which teacheth"
+    },
+    {
+      "reference": "Jeremiah 2:33",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 33,
+      "hebrewText": "[לִמַּדְתִּי כ]  (לִמַּ֖דְתְּ   ק) אֶת־",
+      "kjvText": "love? therefore hast thou also taught the wicked ones",
+      "highlightedWord": "therefore hast thou also taught"
+    },
+    {
+      "reference": "Jeremiah 9:5",
+      "book": "Jeremiah",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "לֹ֣א יְדַבֵּ֑רוּ  לִמְּד֧וּ   לְשׁוֹנָ֛ם דַּבֶּר־",
+      "kjvText": "the truth: they have taught their tongue",
+      "highlightedWord": "they have taught"
+    },
+    {
+      "reference": "Jeremiah 9:14",
+      "book": "Jeremiah",
+      "chapter": 9,
+      "verse": 14,
+      "hebrewText": "הַבְּעָלִ֔ים אֲשֶׁ֥ר  לִמְּד֖וּם   אֲבוֹתָֽם׃ ס",
+      "kjvText": "which their fathers taught them:",
+      "highlightedWord": "taught"
+    },
+    {
+      "reference": "Jeremiah 9:20",
+      "book": "Jeremiah",
+      "chapter": 9,
+      "verse": 20,
+      "hebrewText": "דְּבַר־ פִּ֑יו  וְלַמֵּ֤דְנָה   בְנֽוֹתֵיכֶם֙ נֶ֔הִי",
+      "kjvText": "of his mouth, and teach your daughters",
+      "highlightedWord": "and teach"
+    },
+    {
+      "reference": "Jeremiah 10:2",
+      "book": "Jeremiah",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "הַגּוֹיִם֙ אַל־  תִּלְמָ֔דוּ   וּמֵאֹת֥וֹת הַשָּׁמַ֖יִם",
+      "kjvText": "the LORD, Learn not the way",
+      "highlightedWord": "Learn"
+    },
+    {
+      "reference": "Jeremiah 12:16",
+      "book": "Jeremiah",
+      "chapter": 12,
+      "verse": 16,
+      "hebrewText": "וְהָיָ֡ה אִם־  לָמֹ֣ד   יִלְמְדוּ֩ אֶת־",
+      "kjvText": "And it shall come to pass, if they will diligently learn",
+      "highlightedWord": "And it shall come to pass, if they will diligently"
+    },
+    {
+      "reference": "Jeremiah 12:16",
+      "book": "Jeremiah",
+      "chapter": 12,
+      "verse": 16,
+      "hebrewText": "אִם־ לָמֹ֣ד  יִלְמְדוּ֩   אֶת־ דַּֽרְכֵ֨י",
+      "kjvText": "And it shall come to pass, if they will diligently learn the ways",
+      "highlightedWord": "learn"
+    },
+    {
+      "reference": "Jeremiah 12:16",
+      "book": "Jeremiah",
+      "chapter": 12,
+      "verse": 16,
+      "hebrewText": "יְהוָ֔ה כַּאֲשֶׁ֤ר  לִמְּדוּ֙   אֶת־ עַמִּ֔י",
+      "kjvText": "liveth; as they taught my people",
+      "highlightedWord": "as they taught"
+    },
+    {
+      "reference": "Jeremiah 13:21",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 21,
+      "hebrewText": "עָלַ֔יִךְ וְ֠אַתְּ  לִמַּ֨דְתְּ   אֹתָ֥ם עָלַ֛יִךְ",
+      "kjvText": "when he shall punish thee? for thou hast taught them [to be] captains,",
+      "highlightedWord": "thee? for thou hast taught"
+    },
+    {
+      "reference": "Jeremiah 31:18",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 18,
+      "hebrewText": "כְּעֵ֖גֶל לֹ֣א  לֻמָּ֑ד   הֲשִׁיבֵ֣נִי וְאָשׁ֔וּבָה",
+      "kjvText": "And they shall teach no more every man",
+      "highlightedWord": "And they shall teach"
+    },
+    {
+      "reference": "Jeremiah 31:34",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 34,
+      "hebrewText": "וְלֹ֧א  יְלַמְּד֣וּ   ע֗וֹד אִ֣ישׁ",
+      "kjvText": "And they shall teach no more every man",
+      "highlightedWord": "And they shall teach"
+    },
+    {
+      "reference": "Jeremiah 32:33",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 33,
+      "hebrewText": "וְלֹ֣א פָנִ֑ים  וְלַמֵּ֤ד   אֹתָם֙ הַשְׁכֵּ֣ם",
+      "kjvText": "and not the face: though I taught them, rising up early",
+      "highlightedWord": "though I taught"
+    },
+    {
+      "reference": "Jeremiah 32:33",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 33,
+      "hebrewText": "אֹתָם֙ הַשְׁכֵּ֣ם  וְלַמֵּ֔ד   וְאֵינָ֥ם שֹׁמְעִ֖ים",
+      "kjvText": "them, rising up early and teaching [them], yet they have not hearkened",
+      "highlightedWord": "and teaching"
+    },
+    {
+      "reference": "Ezekiel 19:3",
+      "book": "Ezekiel",
+      "chapter": 19,
+      "verse": 3,
+      "hebrewText": "כְּפִ֣יר הָיָ֑ה  וַיִּלְמַ֥ד   לִטְרָף־ טֶ֖רֶף",
+      "kjvText": "it became a young lion, and it learned to catch",
+      "highlightedWord": "and it learned"
+    },
+    {
+      "reference": "Ezekiel 19:6",
+      "book": "Ezekiel",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "כְּפִ֣יר הָיָ֑ה  וַיִּלְמַ֥ד   לִטְרָף־ טֶ֖רֶף",
+      "kjvText": "he became a young lion, and learned to catch",
+      "highlightedWord": "and learned"
+    },
+    {
+      "reference": "Daniel 1:4",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "בְּהֵיכַ֣ל הַמֶּ֑לֶךְ  וּֽלֲלַמְּדָ֥ם   סֵ֖פֶר וּלְשׁ֥וֹן",
+      "kjvText": "palace, and whom they might teach the learning",
+      "highlightedWord": "and whom they might teach"
+    },
+    {
+      "reference": "Hosea 10:11",
+      "book": "Hosea",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "וְאֶפְרַ֜יִם עֶגְלָ֤ה  מְלֻמָּדָה֙   אֹהַ֣בְתִּי לָד֔וּשׁ",
+      "kjvText": "[is as] an heifer [that is] taught, [and] loveth",
+      "highlightedWord": "[that is] taught,"
+    },
+    {
+      "reference": "Micah 4:3",
+      "book": "Micah",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "חֶ֔רֶב וְלֹא־  יִלְמְד֥וּן   ע֖וֹד מִלְחָמָֽה׃",
+      "kjvText": "against nation, neither shall they learn war",
+      "highlightedWord": "neither shall they learn"
+    }
+  ]
+}

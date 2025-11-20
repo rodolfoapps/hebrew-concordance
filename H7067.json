@@ -1,0 +1,62 @@
+{
+  "number": "H7067",
+  "lemma": "קַנָּא",
+  "translit": "qanna",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 20:5",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "אֱלֹהֶ֙יךָ֙ אֵ֣ל  קַנָּ֔א   פֹּ֠קֵד עֲוֹ֨ן",
+      "kjvText": "thy God [am] a jealous God,",
+      "highlightedWord": "[am] a jealous"
+    },
+    {
+      "reference": "Exodus 34:14",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 14,
+      "hebrewText": "כִּ֤י יְהוָה֙  קַנָּ֣א   שְׁמ֔וֹ אֵ֥ל",
+      "kjvText": "whose name [is] Jealous, [is] a jealous",
+      "highlightedWord": "[is] Jealous,"
+    },
+    {
+      "reference": "Exodus 34:14",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 14,
+      "hebrewText": "שְׁמ֔וֹ אֵ֥ל  קַנָּ֖א   הֽוּא׃",
+      "kjvText": "[is] Jealous, [is] a jealous God:",
+      "highlightedWord": "[is] a jealous"
+    },
+    {
+      "reference": "Deuteronomy 4:24",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 24,
+      "hebrewText": "ה֑וּא אֵ֖ל  קַנָּֽא׃   פ",
+      "kjvText": "fire, [even] a jealous God.",
+      "highlightedWord": "[even] a jealous"
+    },
+    {
+      "reference": "Deuteronomy 5:9",
+      "book": "Deuteronomy",
+      "chapter": 5,
+      "verse": 9,
+      "hebrewText": "אֱלֹהֶ֙יךָ֙ אֵ֣ל  קַנָּ֔א   פֹּ֠קֵד עֲוֹ֨ן",
+      "kjvText": "thy God [am] a jealous God,",
+      "highlightedWord": "[am] a jealous"
+    },
+    {
+      "reference": "Deuteronomy 6:15",
+      "book": "Deuteronomy",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "כִּ֣י אֵ֥ל  קַנָּ֛א   יְהוָ֥ה אֱלֹהֶ֖יךָ",
+      "kjvText": "thy God [is] a jealous God",
+      "highlightedWord": "[is] a jealous"
+    }
+  ]
+}

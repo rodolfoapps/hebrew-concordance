@@ -1,0 +1,35 @@
+{
+  "number": "H3943",
+  "lemma": "לָפַת",
+  "translit": "laphath",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Judges 16:29",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 29,
+      "hebrewText": "וַיִּלְפֹּ֨ת   שִׁמְשׁ֜וֹן אֶת־",
+      "kjvText": "And Samson took hold of the two middle",
+      "highlightedWord": "took hold"
+    },
+    {
+      "reference": "Ruth 3:8",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "וַיֶּחֱרַ֥ד הָאִ֖ישׁ  וַיִּלָּפֵ֑ת   וְהִנֵּ֣ה אִשָּׁ֔ה",
+      "kjvText": "was afraid, and turned himself: and, behold, a woman",
+      "highlightedWord": "and turned"
+    },
+    {
+      "reference": "Job 6:18",
+      "book": "Job",
+      "chapter": 6,
+      "verse": 18,
+      "hebrewText": "יִ֭לָּ֣פְתוּ   אָרְח֣וֹת דַּרְכָּ֑ם",
+      "kjvText": "of their way are turned aside; they go",
+      "highlightedWord": "are turned aside;"
+    }
+  ]
+}

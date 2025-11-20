@@ -1,0 +1,26 @@
+{
+  "number": "H5933",
+  "lemma": "עַלְוָה",
+  "translit": "Alvah or Alyah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:40",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 40,
+      "hebrewText": "תִּמְנָ֛ע אַלּ֥וּף  עַֽלְוָ֖ה   אַלּ֥וּף יְתֵֽת׃",
+      "kjvText": "Timnah, duke Alvah, duke Jetheth,",
+      "highlightedWord": "Alvah,"
+    },
+    {
+      "reference": "1 Chronicles 1:51",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 51,
+      "hebrewText": "[עַלְיָה כ]  (עַֽלְוָ֖ה   ק) אַלּ֥וּף",
+      "kjvText": "Timnah, duke Aliah, duke Jetheth,",
+      "highlightedWord": "Aliah,"
+    }
+  ]
+}

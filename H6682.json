@@ -1,0 +1,44 @@
+{
+  "number": "H6682",
+  "lemma": "צְוָחָה",
+  "translit": "tsevachah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 144:14",
+      "book": "Psalm",
+      "chapter": 144,
+      "verse": 14,
+      "hebrewText": "יוֹצֵ֑את וְאֵ֥ין  צְ֝וָחָ֗ה   בִּרְחֹבֹתֵֽינוּ׃",
+      "kjvText": "nor going out; that [there be] no complaining in our streets.",
+      "highlightedWord": "that [there be] no complaining"
+    },
+    {
+      "reference": "Isaiah 24:11",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 11,
+      "hebrewText": "צְוָחָ֥ה   עַל־ הַיַּ֖יִן",
+      "kjvText": "[There is] a crying for wine",
+      "highlightedWord": "[There is] a crying"
+    },
+    {
+      "reference": "Jeremiah 14:2",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 2,
+      "hebrewText": "קָדְר֣וּ לָאָ֑רֶץ  וְצִוְחַ֥ת   יְרוּשָׁלִַ֖ם עָלָֽתָה׃",
+      "kjvText": "unto the ground; and the cry of Jerusalem",
+      "highlightedWord": "and the cry"
+    },
+    {
+      "reference": "Jeremiah 46:12",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 12,
+      "hebrewText": "גוֹיִם֙ קְלוֹנֵ֔ךְ  וְצִוְחָתֵ֖ךְ   מָלְאָ֣ה הָאָ֑רֶץ",
+      "kjvText": "of thy shame, and thy cry hath filled",
+      "highlightedWord": "and thy cry"
+    }
+  ]
+}

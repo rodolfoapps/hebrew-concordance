@@ -1,0 +1,35 @@
+{
+  "number": "H8128",
+  "lemma": "שֵׁן",
+  "translit": "shen",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 7:5",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "[שִׁנַּיַּהּ כ]  (שִׁנַּ֑הּ   ק) וְכֵן֙",
+      "kjvText": "of it between the teeth of it: and they said",
+      "highlightedWord": "the teeth"
+    },
+    {
+      "reference": "Daniel 7:7",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 7,
+      "hebrewText": "וְתַקִּיפָ֜א יַתִּ֗ירָא  וְשִׁנַּ֨יִן   דִּֽי־ פַרְזֶ֥ל",
+      "kjvText": "iron teeth: it devoured",
+      "highlightedWord": "teeth:"
+    },
+    {
+      "reference": "Daniel 7:19",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "[שִׁנַּיַּהּ כ]  (שִׁנַּ֤הּ   ק) דִּֽי־",
+      "kjvText": "dreadful, whose teeth [were of] iron,",
+      "highlightedWord": "whose teeth"
+    }
+  ]
+}

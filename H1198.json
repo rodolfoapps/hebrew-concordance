@@ -1,0 +1,44 @@
+{
+  "number": "H1198",
+  "lemma": "בָּ֫עַר",
+  "translit": "baar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 49:10",
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 10,
+      "hebrewText": "יַ֤חַד כְּסִ֣יל  וָבַ֣עַר   יֹאבֵ֑דוּ וְעָזְב֖וּ",
+      "kjvText": "the fool and the brutish person perish,",
+      "highlightedWord": "and the brutish person"
+    },
+    {
+      "reference": "Psalm 73:22",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 22,
+      "hebrewText": "וַאֲנִי־  בַ֭עַר   וְלֹ֣א אֵדָ֑ע",
+      "kjvText": "So foolish [was] I, and ignorant:",
+      "highlightedWord": "So foolish"
+    },
+    {
+      "reference": "Psalm 92:6",
+      "book": "Psalm",
+      "chapter": 92,
+      "verse": 6,
+      "hebrewText": "אִֽישׁ־  בַּ֭עַר   לֹ֣א יֵדָ֑ע",
+      "kjvText": "A brutish man knoweth",
+      "highlightedWord": "A brutish"
+    },
+    {
+      "reference": "Proverbs 30:2",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 2,
+      "hebrewText": "כִּ֤י  בַ֣עַר   אָנֹכִ֣י מֵאִ֑ישׁ",
+      "kjvText": "Surely I [am] more brutish than [any] man,",
+      "highlightedWord": "Surely I [am] more brutish"
+    }
+  ]
+}

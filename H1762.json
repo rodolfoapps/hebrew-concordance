@@ -1,0 +1,26 @@
+{
+  "number": "H1762",
+  "lemma": "דֶּ֫חִי",
+  "translit": "dechi",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 56:13",
+      "book": "Psalm",
+      "chapter": 56,
+      "verse": 13,
+      "hebrewText": "הֲלֹ֥א רַגְלַ֗י  מִ֫דֶּ֥חִי   לְ֭הִֽתְהַלֵּךְ לִפְנֵ֣י",
+      "kjvText": "[wilt] not [thou deliver] my feet from falling, that I may walk",
+      "highlightedWord": "from falling,"
+    },
+    {
+      "reference": "Psalm 116:8",
+      "book": "Psalm",
+      "chapter": 116,
+      "verse": 8,
+      "hebrewText": "אֶת־ רַגְלִ֥י  מִדֶּֽחִי׃",
+      "kjvText": "[and] my feet from falling.",
+      "highlightedWord": "from falling."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H3471",
+  "lemma": "יָשְׁפֵה",
+  "translit": "yashepheh",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 28:20",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 20,
+      "hebrewText": "תַּרְשִׁ֥ישׁ וְשֹׁ֖הַם  וְיָשְׁפֵ֑ה   מְשֻׁבָּצִ֥ים זָהָ֛ב",
+      "kjvText": "and an onyx, and a jasper: they shall be set",
+      "highlightedWord": "and a jasper:"
+    },
+    {
+      "reference": "Exodus 39:13",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 13,
+      "hebrewText": "תַּרְשִׁ֥ישׁ שֹׁ֖הַם  וְיָשְׁפֵ֑ה   מֽוּסַבֹּ֛ת מִשְׁבְּצ֥וֹת",
+      "kjvText": "an onyx, and a jasper: [they were] inclosed",
+      "highlightedWord": "and a jasper:"
+    },
+    {
+      "reference": "Ezekiel 28:13",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 13,
+      "hebrewText": "תַּרְשִׁ֥ישׁ שֹׁ֙הַם֙  וְיָ֣שְׁפֵ֔ה   סַפִּ֣יר נֹ֔פֶךְ",
+      "kjvText": "the onyx, and the jasper, the sapphire,",
+      "highlightedWord": "and the jasper,"
+    }
+  ]
+}

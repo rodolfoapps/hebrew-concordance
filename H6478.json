@@ -1,0 +1,26 @@
+{
+  "number": "H6478",
+  "lemma": "פָּצַל",
+  "translit": "patsal",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 30:37",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 37,
+      "hebrewText": "וְל֣וּז וְעֶרְמ֑וֹן  וַיְפַצֵּ֤ל   בָּהֵן֙ פְּצָל֣וֹת",
+      "kjvText": "and chesnut tree; and pilled white",
+      "highlightedWord": "and pilled"
+    },
+    {
+      "reference": "Genesis 30:38",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 38,
+      "hebrewText": "הַמַּקְלוֹת֙ אֲשֶׁ֣ר  פִּצֵּ֔ל   בָּרֳהָטִ֖ים בְּשִֽׁקֲת֣וֹת",
+      "kjvText": "the rods which he had pilled before",
+      "highlightedWord": "which he had pilled"
+    }
+  ]
+}

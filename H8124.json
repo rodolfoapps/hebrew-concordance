@@ -1,0 +1,44 @@
+{
+  "number": "H8124",
+  "lemma": "שִׁמְשַׁי",
+  "translit": "Shimshay",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:8",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "בְּעֵל־ טְעֵ֗ם  וְשִׁמְשַׁי֙   סָֽפְרָ֔א כְּתַ֛בוּ",
+      "kjvText": "the chancellor and Shimshai the scribe",
+      "highlightedWord": "and Shimshai"
+    },
+    {
+      "reference": "Ezra 4:9",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "בְּעֵל־ טְעֵ֗ם  וְשִׁמְשַׁי֙   סָֽפְרָ֔א וּשְׁאָ֖ר",
+      "kjvText": "the chancellor, and Shimshai the scribe,",
+      "highlightedWord": "and Shimshai"
+    },
+    {
+      "reference": "Ezra 4:17",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "בְּעֵל־ טְעֵם֙  וְשִׁמְשַׁ֣י   סָֽפְרָ֔א וּשְׁאָר֙",
+      "kjvText": "the chancellor, and [to] Shimshai the scribe,",
+      "highlightedWord": "and [to] Shimshai"
+    },
+    {
+      "reference": "Ezra 4:23",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "קֳדָם־ רְח֛וּם  וְשִׁמְשַׁ֥י   סָפְרָ֖א וּכְנָוָתְה֑וֹן",
+      "kjvText": "Rehum, and Shimshai the scribe,",
+      "highlightedWord": "and Shimshai"
+    }
+  ]
+}

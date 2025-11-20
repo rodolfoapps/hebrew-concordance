@@ -1,0 +1,35 @@
+{
+  "number": "H7710",
+  "lemma": "שָׁדַף",
+  "translit": "shadaph",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 41:6",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 6,
+      "hebrewText": "שִׁבֳּלִ֔ים דַּקּ֖וֹת  וּשְׁדוּפֹ֣ת   קָדִ֑ים צֹמְח֖וֹת",
+      "kjvText": "ears and blasted with the east wind",
+      "highlightedWord": "and blasted"
+    },
+    {
+      "reference": "Genesis 41:23",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 23,
+      "hebrewText": "צְנֻמ֥וֹת דַּקּ֖וֹת  שְׁדֻפ֣וֹת   קָדִ֑ים צֹמְח֖וֹת",
+      "kjvText": "thin, [and] blasted with the east wind,",
+      "highlightedWord": "[and] blasted"
+    },
+    {
+      "reference": "Genesis 41:27",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 27,
+      "hebrewText": "הַֽשִׁבֳּלִים֙ הָרֵק֔וֹת  שְׁדֻפ֖וֹת   הַקָּדִ֑ים יִהְי֕וּ",
+      "kjvText": "ears blasted with the east wind",
+      "highlightedWord": "blasted"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H7343",
+  "lemma": "רָחָב",
+  "translit": "Rachab",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Joshua 2:1",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "זוֹנָ֛ה וּשְׁמָ֥הּ  רָחָ֖ב   וַיִּשְׁכְּבוּ־ שָֽׁמָּה׃",
+      "kjvText": "house, named Rahab, and lodged there.",
+      "highlightedWord": "Rahab,"
+    },
+    {
+      "reference": "Joshua 2:3",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "יְרִיח֔וֹ אֶל־  רָחָ֖ב   לֵאמֹ֑ר ה֠וֹצִיאִי",
+      "kjvText": "sent unto Rahab, saying,",
+      "highlightedWord": "unto Rahab,"
+    },
+    {
+      "reference": "Joshua 6:17",
+      "book": "Joshua",
+      "chapter": 6,
+      "verse": 17,
+      "hebrewText": "לַֽיהוָ֑ה רַק֩  רָחָ֨ב   הַזּוֹנָ֜ה תִּֽחְיֶ֗ה",
+      "kjvText": "[even] it, and all that [are] therein, to the LORD: only Rahab the harlot",
+      "highlightedWord": "only Rahab"
+    },
+    {
+      "reference": "Joshua 6:23",
+      "book": "Joshua",
+      "chapter": 6,
+      "verse": 23,
+      "hebrewText": "וַיֹּצִ֡יאוּ אֶת־  רָ֠חָב   וְאֶת־ אָבִ֨יהָ",
+      "kjvText": "and brought out Rahab, and her father,",
+      "highlightedWord": "Rahab,"
+    },
+    {
+      "reference": "Joshua 6:25",
+      "book": "Joshua",
+      "chapter": 6,
+      "verse": 25,
+      "hebrewText": "וְֽאֶת־  רָחָ֣ב   הַ֠זּוֹנָה וְאֶת־",
+      "kjvText": "saved Rahab the harlot",
+      "highlightedWord": "Rahab"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H6978",
+  "lemma": "קַו־קָו",
+  "translit": "qavqav",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 18:2",
+      "book": "Isaiah",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "גּ֚וֹי קַו־  קָ֣ו   וּמְבוּסָ֔ה אֲשֶׁר־",
+      "kjvText": "a nation meted out and trodden down,",
+      "highlightedWord": "meted out"
+    },
+    {
+      "reference": "Isaiah 18:7",
+      "book": "Isaiah",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "גּ֣וֹי ׀ קַו־  קָ֣ו   וּמְבוּסָ֗ה אֲשֶׁ֨ר",
+      "kjvText": "a nation meted out and trodden under foot,",
+      "highlightedWord": "meted out"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H5442",
+  "lemma": "סְבַך",
+  "translit": "sebak",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 22:13",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 13,
+      "hebrewText": "אַחַ֕ר נֶאֱחַ֥ז  בַּסְּבַ֖ךְ   בְּקַרְנָ֑יו וַיֵּ֤לֶךְ",
+      "kjvText": "caught in a thicket by his horns:",
+      "highlightedWord": "in a thicket"
+    },
+    {
+      "reference": "Psalm 74:5",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 5,
+      "hebrewText": "כְּמֵבִ֣יא לְמָ֑עְלָה  בִּֽסֲבָךְ־   עֵ֝֗ץ קַרְדֻּמּֽוֹת׃",
+      "kjvText": "axes upon the thick trees.",
+      "highlightedWord": "upon the thick"
+    },
+    {
+      "reference": "Isaiah 9:18",
+      "book": "Isaiah",
+      "chapter": 9,
+      "verse": 18,
+      "hebrewText": "תֹּאכֵ֑ל וַתִּצַּת֙  בְּסִֽבְכֵ֣י   הַיַּ֔עַר וַיִּֽתְאַבְּכ֖וּ",
+      "kjvText": "and shall kindle in the thickets of the forest,",
+      "highlightedWord": "in the thickets"
+    },
+    {
+      "reference": "Isaiah 10:34",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 34,
+      "hebrewText": "וְנִקַּ֛ף  סִֽבְכֵ֥י   הַיַּ֖עַר בַּבַּרְזֶ֑ל",
+      "kjvText": "And he shall cut down the thickets of the forest",
+      "highlightedWord": "the thickets"
+    }
+  ]
+}

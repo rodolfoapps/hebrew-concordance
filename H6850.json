@@ -1,0 +1,44 @@
+{
+  "number": "H6850",
+  "lemma": "צָפַף",
+  "translit": "tsaphaph",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Isaiah 8:19",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 19,
+      "hebrewText": "וְאֶל־ הַיִּדְּעֹנִ֔ים  הַֽמְצַפְצְפִ֖ים   וְהַמַּהְגִּ֑ים הֲלוֹא־",
+      "kjvText": "and unto wizards that peep, and that mutter:",
+      "highlightedWord": "that peep,"
+    },
+    {
+      "reference": "Isaiah 10:14",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "וּפֹצֶ֥ה פֶ֖ה  וּמְצַפְצֵֽף׃",
+      "kjvText": "or opened the mouth, or peeped.",
+      "highlightedWord": "or peeped."
+    },
+    {
+      "reference": "Isaiah 29:4",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 4,
+      "hebrewText": "וּמֵעָפָ֖ר אִמְרָתֵ֥ךְ  תְּצַפְצֵֽף׃",
+      "kjvText": "and thy speech shall whisper out of the dust.",
+      "highlightedWord": "shall whisper"
+    },
+    {
+      "reference": "Isaiah 38:14",
+      "book": "Isaiah",
+      "chapter": 38,
+      "verse": 14,
+      "hebrewText": "עָגוּר֙ כֵּ֣ן  אֲצַפְצֵ֔ף   אֶהְגֶּ֖ה כַּיּוֹנָ֑ה",
+      "kjvText": "[or] a swallow, so did I chatter: I did mourn",
+      "highlightedWord": "so did I chatter:"
+    }
+  ]
+}

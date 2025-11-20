@@ -1,0 +1,44 @@
+{
+  "number": "H2846",
+  "lemma": "חָתָה",
+  "translit": "chathah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 52:5",
+      "book": "Psalm",
+      "chapter": 52,
+      "verse": 5,
+      "hebrewText": "יִתָּצְךָ֪ לָ֫נֶ֥צַח  יַחְתְּךָ֣   וְיִסָּחֲךָ֣ מֵאֹ֑הֶל",
+      "kjvText": "thee for ever, he shall take thee away, and pluck thee out",
+      "highlightedWord": "he shall take thee away,"
+    },
+    {
+      "reference": "Proverbs 6:27",
+      "book": "Proverbs",
+      "chapter": 6,
+      "verse": 27,
+      "hebrewText": "הֲיַחְתֶּ֤ה   אִ֓ישׁ אֵ֬שׁ",
+      "kjvText": "Can a man take fire in his bosom,",
+      "highlightedWord": "take"
+    },
+    {
+      "reference": "Proverbs 25:22",
+      "book": "Proverbs",
+      "chapter": 25,
+      "verse": 22,
+      "hebrewText": "גֶֽחָלִ֗ים אַ֭תָּה  חֹתֶ֣ה   עַל־ רֹאשׁ֑וֹ",
+      "kjvText": "For thou shalt heap coals of fire",
+      "highlightedWord": "For thou shalt heap"
+    },
+    {
+      "reference": "Isaiah 30:14",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 14,
+      "hebrewText": "בִמְכִתָּתוֹ֙ חֶ֔רֶשׂ  לַחְתּ֥וֹת   אֵשׁ֙ מִיָּק֔וּד",
+      "kjvText": "of it a sherd to take fire",
+      "highlightedWord": "to take"
+    }
+  ]
+}

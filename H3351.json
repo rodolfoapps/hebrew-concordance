@@ -1,0 +1,35 @@
+{
+  "number": "H3351",
+  "lemma": "יְקוּם",
+  "translit": "yequm",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 7:4",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "אֶֽת־ כָּל־  הַיְקוּם֙   אֲשֶׁ֣ר עָשִׂ֔יתִי",
+      "kjvText": "and every living substance that I have made",
+      "highlightedWord": "living substance"
+    },
+    {
+      "reference": "Genesis 7:23",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 23,
+      "hebrewText": "אֶֽת־ כָּל־  הַיְק֣וּם ׀   אֲשֶׁ֣ר ׀ עַל־",
+      "kjvText": "And every living substance was destroyed",
+      "highlightedWord": "And every living substance"
+    },
+    {
+      "reference": "Deuteronomy 11:6",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 6,
+      "hebrewText": "וְאֵ֤ת כָּל־  הַיְקוּם֙   אֲשֶׁ֣ר בְּרַגְלֵיהֶ֔ם",
+      "kjvText": "and their tents, and all the substance that [was] in their possession,",
+      "highlightedWord": "and all the substance"
+    }
+  ]
+}

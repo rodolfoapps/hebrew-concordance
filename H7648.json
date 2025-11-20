@@ -1,0 +1,80 @@
+{
+  "number": "H7648",
+  "lemma": "שֹׂ֫בַע",
+  "translit": "soba",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Exodus 16:3",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 3,
+      "hebrewText": "בְּאָכְלֵ֥נוּ לֶ֖חֶם  לָשֹׂ֑בַע   כִּֽי־ הוֹצֵאתֶ֤ם",
+      "kjvText": "bread to the full; for ye have brought us forth",
+      "highlightedWord": "to the full;"
+    },
+    {
+      "reference": "Leviticus 25:19",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 19,
+      "hebrewText": "פִּרְיָ֔הּ וַאֲכַלְתֶּ֖ם  לָשֹׂ֑בַע   וִֽישַׁבְתֶּ֥ם לָבֶ֖טַח",
+      "kjvText": "and ye shall eat your fill, and dwell",
+      "highlightedWord": "your fill,"
+    },
+    {
+      "reference": "Leviticus 26:5",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 5,
+      "hebrewText": "וַאֲכַלְתֶּ֤ם לַחְמְכֶם֙  לָשֹׂ֔בַע   וִֽישַׁבְתֶּ֥ם לָבֶ֖טַח",
+      "kjvText": "your bread to the full, and dwell",
+      "highlightedWord": "to the full,"
+    },
+    {
+      "reference": "Deuteronomy 23:24",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 24,
+      "hebrewText": "עֲנָבִ֛ים כְּנַפְשְׁךָ֖  שָׂבְעֶ֑ךָ   וְאֶֽל־ כֶּלְיְךָ֖",
+      "kjvText": "grapes thy fill at thine own pleasure;",
+      "highlightedWord": "thy fill"
+    },
+    {
+      "reference": "Ruth 2:18",
+      "book": "Ruth",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "אֲשֶׁר־ הוֹתִ֖רָה  מִשָּׂבְעָֽהּ׃",
+      "kjvText": "to her that she had reserved after she was sufficed.",
+      "highlightedWord": "after she was sufficed."
+    },
+    {
+      "reference": "Psalm 16:11",
+      "book": "Psalm",
+      "chapter": 16,
+      "verse": 11,
+      "hebrewText": "אֹ֤רַח חַ֫יִּ֥ים  שֹׂ֣בַע   שְׂ֭מָחוֹת אֶת־",
+      "kjvText": "in thy presence [is] fulness of joy;",
+      "highlightedWord": "[is] fulness"
+    },
+    {
+      "reference": "Psalm 78:25",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 25,
+      "hebrewText": "שָׁלַ֖ח לָהֶ֣ם  לָשֹֽׂבַע׃",
+      "kjvText": "he sent them meat to the full.",
+      "highlightedWord": "to the full."
+    },
+    {
+      "reference": "Proverbs 13:25",
+      "book": "Proverbs",
+      "chapter": 13,
+      "verse": 25,
+      "hebrewText": "צַדִּ֗יק אֹ֭כֵל  לְשֹׂ֣בַע   נַפְשׁ֑וֹ וּבֶ֖טֶן",
+      "kjvText": "eateth to the satisfying of his soul:",
+      "highlightedWord": "to the satisfying"
+    }
+  ]
+}

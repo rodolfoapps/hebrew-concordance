@@ -1,0 +1,26 @@
+{
+  "number": "H4730",
+  "lemma": "מִקְטֶ֫רֶת",
+  "translit": "miqtereth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 26:19",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 19,
+      "hebrewText": "עֻזִּיָּ֔הוּ וּבְיָד֥וֹ  מִקְטֶ֖רֶת   לְהַקְטִ֑יר וּבְזַעְפּ֣וֹ",
+      "kjvText": "was wroth, and [had] a censer in his hand",
+      "highlightedWord": "and [had] a censer"
+    },
+    {
+      "reference": "Ezekiel 8:11",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "לִפְנֵיהֶ֔ם וְאִ֥ישׁ  מִקְטַרְתּ֖וֹ   בְּיָד֑וֹ וַעֲתַ֥ר",
+      "kjvText": "with every man his censer in his hand;",
+      "highlightedWord": "his censer"
+    }
+  ]
+}

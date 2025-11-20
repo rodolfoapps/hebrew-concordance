@@ -1,0 +1,26 @@
+{
+  "number": "H8465",
+  "lemma": "תַּ֫חַן",
+  "translit": "Tachan",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 26:35",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 35,
+      "hebrewText": "מִשְׁפַּ֖חַת הַבַּכְרִ֑י  לְתַ֕חַן   מִשְׁפַּ֖חַת הַֽתַּחֲנִֽי׃",
+      "kjvText": "of the Bachrites: of Tahan, the family",
+      "highlightedWord": "of Tahan,"
+    },
+    {
+      "reference": "1 Chronicles 7:25",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 25,
+      "hebrewText": "וְתֶ֛לַח בְּנ֖וֹ  וְתַ֥חַן   בְּנֽוֹ׃",
+      "kjvText": "and Telah his son, and Tahan his son,",
+      "highlightedWord": "and Tahan"
+    }
+  ]
+}

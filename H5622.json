@@ -1,0 +1,26 @@
+{
+  "number": "H5622",
+  "lemma": "סַרְבָּל",
+  "translit": "sarbal",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:21",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 21,
+      "hebrewText": "אִלֵּ֗ךְ כְּפִ֙תוּ֙  בְּסַרְבָּלֵיהוֹן֙   [פַּטִּישֵׁיהֹון כ]",
+      "kjvText": "were bound in their coats, their hosen,",
+      "highlightedWord": "in their coats,"
+    },
+    {
+      "reference": "Daniel 3:27",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 27,
+      "hebrewText": "לָ֣א הִתְחָרַ֔ךְ  וְסָרְבָּלֵיה֖וֹן   לָ֣א שְׁנ֑וֹ",
+      "kjvText": "neither were their coats changed,",
+      "highlightedWord": "were their coats"
+    }
+  ]
+}

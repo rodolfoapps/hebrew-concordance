@@ -1,0 +1,44 @@
+{
+  "number": "H0088",
+  "lemma": "אֹבֹת",
+  "translit": "Oboth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Numbers 21:10",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 10,
+      "hebrewText": "יִשְׂרָאֵ֑ל וַֽיַּחֲנ֖וּ  בְּאֹבֹֽת׃",
+      "kjvText": "set forward, and pitched in Oboth.",
+      "highlightedWord": "in Oboth."
+    },
+    {
+      "reference": "Numbers 21:11",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 11,
+      "hebrewText": "וַיִּסְע֖וּ  מֵאֹבֹ֑ת   וַֽיַּחֲנ֞וּ בְּעִיֵּ֣י",
+      "kjvText": "And they journeyed from Oboth, and pitched",
+      "highlightedWord": "from Oboth,"
+    },
+    {
+      "reference": "Numbers 33:43",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 43,
+      "hebrewText": "מִפּוּנֹ֑ן וַֽיַּחֲנ֖וּ  בְּאֹבֹֽת׃",
+      "kjvText": "from Punon, and pitched in Oboth.",
+      "highlightedWord": "in Oboth."
+    },
+    {
+      "reference": "Numbers 33:44",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 44,
+      "hebrewText": "וַיִּסְע֖וּ  מֵאֹבֹ֑ת   וַֽיַּחֲנ֛וּ בְּעִיֵּ֥י",
+      "kjvText": "And they departed from Oboth, and pitched",
+      "highlightedWord": "from Oboth,"
+    }
+  ]
+}

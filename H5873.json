@@ -1,0 +1,35 @@
+{
+  "number": "H5873",
+  "lemma": "עֵין",
+  "translit": "En Gannim",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:34",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 34,
+      "hebrewText": "וְזָנ֙וֹחַ֙ וְעֵ֣ין  גַּנִּ֔ים   תַּפּ֖וּחַ וְהָעֵינָֽם׃",
+      "kjvText": "And Zanoah, and Engannim, Tappuah,",
+      "highlightedWord": "and Engannim,"
+    },
+    {
+      "reference": "Joshua 19:21",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 21,
+      "hebrewText": "וְרֶ֧מֶת וְעֵין־  גַּנִּ֛ים   וְעֵ֥ין חַדָּ֖ה",
+      "kjvText": "And Remeth, and Engannim, and Enhaddah,",
+      "highlightedWord": "and Engannim,"
+    },
+    {
+      "reference": "Joshua 21:29",
+      "book": "Joshua",
+      "chapter": 21,
+      "verse": 29,
+      "hebrewText": "אֶת־ עֵ֥ין  גַּנִּ֖ים   וְאֶת־ מִגְרָשֶׁ֑הָ",
+      "kjvText": "with her suburbs, Engannim with her suburbs;",
+      "highlightedWord": "Engannim"
+    }
+  ]
+}

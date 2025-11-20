@@ -1,0 +1,26 @@
+{
+  "number": "H6204",
+  "lemma": "עָרְפָּה",
+  "translit": "Orpah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ruth 1:4",
+      "book": "Ruth",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "שֵׁ֤ם הָֽאַחַת֙  עָרְפָּ֔ה   וְשֵׁ֥ם הַשֵּׁנִ֖ית",
+      "kjvText": "of the one [was] Orpah, and the name",
+      "highlightedWord": "[was] Orpah,"
+    },
+    {
+      "reference": "Ruth 1:14",
+      "book": "Ruth",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "ע֑וֹד וַתִּשַּׁ֤ק  עָרְפָּה֙   לַחֲמוֹתָ֔הּ וְר֖וּת",
+      "kjvText": "and wept again: and Orpah kissed",
+      "highlightedWord": "and Orpah"
+    }
+  ]
+}

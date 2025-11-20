@@ -1,0 +1,26 @@
+{
+  "number": "H5987",
+  "lemma": "עָמוֹק",
+  "translit": "Amoq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 12:7",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "סַלּ֣וּ  עָמ֔וֹק   חִלְקִיָּ֖ה יְדַֽעְיָ֑ה",
+      "kjvText": "Sallu, Amok, Hilkiah, Jedaiah.",
+      "highlightedWord": "Amok,"
+    },
+    {
+      "reference": "Nehemiah 12:20",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 20,
+      "hebrewText": "לְסַלַּ֥י קַלָּ֖י  לְעָמ֥וֹק   עֵֽבֶר׃",
+      "kjvText": "Of Sallai, Kallai; of Amok, Eber;",
+      "highlightedWord": "of Amok,"
+    }
+  ]
+}

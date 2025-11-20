@@ -1,0 +1,44 @@
+{
+  "number": "H6994",
+  "lemma": "קָטַן",
+  "translit": "qaton",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 32:10",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 10,
+      "hebrewText": "קָטֹ֜נְתִּי   מִכֹּ֤ל הַחֲסָדִים֙",
+      "kjvText": "I am not worthy of the least of all the mercies,",
+      "highlightedWord": "I am not worthy of the least"
+    },
+    {
+      "reference": "2 Samuel 7:19",
+      "book": "2 Samuel",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "וַתִּקְטַן֩   ע֨וֹד זֹ֤את",
+      "kjvText": "And this was yet a small thing in thy sight,",
+      "highlightedWord": "And this was yet a small thing"
+    },
+    {
+      "reference": "1 Chronicles 17:17",
+      "book": "1 Chronicles",
+      "chapter": 17,
+      "verse": 17,
+      "hebrewText": "וַתִּקְטַ֨ן   זֹ֤את בְּעֵינֶ֙יךָ֙",
+      "kjvText": "And [yet] this was a small thing in thine eyes,",
+      "highlightedWord": "And [yet] this was a small thing"
+    },
+    {
+      "reference": "Amos 8:5",
+      "book": "Amos",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "וְנִפְתְּחָה־ בָּ֑ר  לְהַקְטִ֤ין   אֵיפָה֙ וּלְהַגְדִּ֣יל",
+      "kjvText": "making the ephah small, and the shekel",
+      "highlightedWord": "small,"
+    }
+  ]
+}

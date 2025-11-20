@@ -1,0 +1,26 @@
+{
+  "number": "H7754",
+  "lemma": "שׂוֹך",
+  "translit": "sowk",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 9:48",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 48,
+      "hebrewText": "בְּיָד֗וֹ וַיִּכְרֹת֙  שׂוֹכַ֣ת   עֵצִ֔ים וַיִּ֨שָּׂאֶ֔הָ",
+      "kjvText": "and cut down a bough from the trees,",
+      "highlightedWord": "a bough"
+    },
+    {
+      "reference": "Judges 9:49",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 49,
+      "hebrewText": "הָעָ֜ם אִ֣ישׁ  שׂוֹכֹ֗ה   וַיֵּ֨לְכ֜וּ אַחֲרֵ֤י",
+      "kjvText": "every man his bough, and followed",
+      "highlightedWord": "his bough,"
+    }
+  ]
+}

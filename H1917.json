@@ -1,0 +1,26 @@
+{
+  "number": "H1917",
+  "lemma": "הַדָּמִין",
+  "translit": "haddam",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:5",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "חֶלְמָ֣א וּפִשְׁרֵ֔הּ  הַדָּמִין֙   תִּתְעַבְד֔וּן וּבָתֵּיכ֖וֹן",
+      "kjvText": "thereof, ye shall be cut in pieces, and your houses",
+      "highlightedWord": "in pieces,"
+    },
+    {
+      "reference": "Daniel 3:29",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 29,
+      "hebrewText": "וַעֲבֵ֣ד נְג֔וֹא  הַדָּמִ֣ין   יִתְעֲבֵ֔ד וּבַיְתֵ֖הּ",
+      "kjvText": "shall be cut in pieces, and their houses",
+      "highlightedWord": "in pieces,"
+    }
+  ]
+}

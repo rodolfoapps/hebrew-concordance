@@ -1,0 +1,26 @@
+{
+  "number": "H4166",
+  "lemma": "מֻצַקְתּוֹ",
+  "translit": "mutseqeth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 4:3",
+      "book": "2 Chronicles",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "הַבָּקָ֔ר יְצוּקִ֖ים  בְּמֻֽצַקְתּֽוֹ׃",
+      "kjvText": "of oxen [were] cast, when it was cast.",
+      "highlightedWord": "when it was cast."
+    },
+    {
+      "reference": "Zechariah 4:2",
+      "book": "Zechariah",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "שִׁבְעָ֤ה וְשִׁבְעָה֙  מֽוּצָק֔וֹת   לַנֵּר֖וֹת אֲשֶׁ֥ר",
+      "kjvText": "thereon, and seven pipes to the seven",
+      "highlightedWord": "pipes"
+    }
+  ]
+}

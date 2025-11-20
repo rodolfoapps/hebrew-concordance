@@ -1,0 +1,26 @@
+{
+  "number": "H7011",
+  "lemma": "קַיָּם",
+  "translit": "qayyam",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:26",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 26,
+      "hebrewText": "מַלְכוּתָ֖ךְ לָ֣ךְ  קַיָּמָ֑ה   מִן־ דִּ֣י",
+      "kjvText": "thy kingdom shall be sure unto thee, after",
+      "highlightedWord": "shall be sure"
+    },
+    {
+      "reference": "Daniel 6:26",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 26,
+      "hebrewText": "אֱלָהָ֣א חַיָּ֗א  וְקַיָּם֙   לְעָ֣לְמִ֔ין וּמַלְכוּתֵהּ֙",
+      "kjvText": "God, and stedfast for ever,",
+      "highlightedWord": "and stedfast"
+    }
+  ]
+}

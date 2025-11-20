@@ -1,0 +1,26 @@
+{
+  "number": "H2198",
+  "lemma": "זָעֵף",
+  "translit": "zaeph",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 20:43",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 43,
+      "hebrewText": "בֵּית֖וֹ סַ֣ר  וְזָעֵ֑ף   וַיָּבֹ֖א שֹׁמְרֽוֹנָה׃",
+      "kjvText": "heavy and displeased, and came",
+      "highlightedWord": "and displeased,"
+    },
+    {
+      "reference": "1 Kings 21:4",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 4,
+      "hebrewText": "בֵּית֜וֹ סַ֣ר  וְזָעֵ֗ף   עַל־ הַדָּבָר֙",
+      "kjvText": "heavy and displeased because of the word",
+      "highlightedWord": "and displeased"
+    }
+  ]
+}

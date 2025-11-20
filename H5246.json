@@ -1,0 +1,62 @@
+{
+  "number": "H5246",
+  "lemma": "נָמֵר",
+  "translit": "namer",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Songs 4:8",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "אֲרָי֔וֹת מֵֽהַרְרֵ֖י  נְמֵרִֽים׃",
+      "kjvText": "from the mountains of the leopards.",
+      "highlightedWord": "of the leopards."
+    },
+    {
+      "reference": "Isaiah 11:6",
+      "book": "Isaiah",
+      "chapter": 11,
+      "verse": 6,
+      "hebrewText": "עִם־ כֶּ֔בֶשׂ  וְנָמֵ֖ר   עִם־ גְּדִ֣י",
+      "kjvText": "with the lamb, and the leopard shall lie down",
+      "highlightedWord": "and the leopard"
+    },
+    {
+      "reference": "Jeremiah 5:6",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "עֲרָבוֹת֙ יְשָׁדְדֵ֔ם  נָמֵ֤ר   שֹׁקֵד֙ עַל־",
+      "kjvText": "shall spoil them, a leopard shall watch",
+      "highlightedWord": "them, a leopard"
+    },
+    {
+      "reference": "Jeremiah 13:23",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 23,
+      "hebrewText": "כּוּשִׁי֙ עוֹר֔וֹ  וְנָמֵ֖ר   חֲבַרְבֻּרֹתָ֑יו גַּם־",
+      "kjvText": "his skin, or the leopard his spots?",
+      "highlightedWord": "or the leopard"
+    },
+    {
+      "reference": "Hosea 13:7",
+      "book": "Hosea",
+      "chapter": 13,
+      "verse": 7,
+      "hebrewText": "כְּמוֹ־ שָׁ֑חַל  כְּנָמֵ֖ר   עַל־ דֶּ֥רֶךְ",
+      "kjvText": "Therefore I will be unto them as a lion: as a leopard by the way",
+      "highlightedWord": "as a leopard"
+    },
+    {
+      "reference": "Habakkuk 1:8",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "וְקַלּ֨וּ  מִנְּמֵרִ֜ים   סוּסָ֗יו וְחַדּוּ֙",
+      "kjvText": "also are swifter than the leopards, and are more fierce",
+      "highlightedWord": "than the leopards,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H2261",
+  "lemma": "חֲבַצֶּ֫לֶת",
+  "translit": "chabatstseleth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Songs 2:1",
+      "book": "Songs",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "אֲנִי֙  חֲבַצֶּ֣לֶת   הַשָּׁר֔וֹן שֽׁוֹשַׁנַּ֖ת",
+      "kjvText": "I [am] the rose of Sharon,",
+      "highlightedWord": "I [am] the rose"
+    },
+    {
+      "reference": "Isaiah 35:1",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 1,
+      "hebrewText": "עֲרָבָ֛ה וְתִפְרַ֖ח  כַּחֲבַצָּֽלֶת׃",
+      "kjvText": "and blossom as the rose.",
+      "highlightedWord": "as the rose."
+    }
+  ]
+}

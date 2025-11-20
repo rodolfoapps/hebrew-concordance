@@ -1,0 +1,62 @@
+{
+  "number": "H3599",
+  "lemma": "כִּיס",
+  "translit": "kis",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 25:13",
+      "book": "Deuteronomy",
+      "chapter": 25,
+      "verse": 13,
+      "hebrewText": "יִהְיֶ֥ה לְךָ֛  בְּכִֽיסְךָ֖   אֶ֣בֶן וָאָ֑בֶן",
+      "kjvText": "Thou shalt not have in thy bag divers weights,",
+      "highlightedWord": "Thou shalt not have in thy bag"
+    },
+    {
+      "reference": "Proverbs 1:14",
+      "book": "Proverbs",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "תַּפִּ֣יל בְּתוֹכֵ֑נוּ  כִּ֥יס   אֶ֝חָ֗ד יִהְיֶ֥ה",
+      "kjvText": "among us; let us all have one purse:",
+      "highlightedWord": "purse:"
+    },
+    {
+      "reference": "Proverbs 16:11",
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 11,
+      "hebrewText": "כָּל־ אַבְנֵי־  כִֽיס׃",
+      "kjvText": "all the weights of the bag [are] his work.",
+      "highlightedWord": "of the bag"
+    },
+    {
+      "reference": "Proverbs 23:31",
+      "book": "Proverbs",
+      "chapter": 23,
+      "verse": 31,
+      "hebrewText": "[בַּכִּיס כ]  (בַּכֹּ֣וס   ק) עֵינ֑וֹ",
+      "kjvText": "gold out of the bag, and weigh",
+      "highlightedWord": "out of the bag,"
+    },
+    {
+      "reference": "Isaiah 46:6",
+      "book": "Isaiah",
+      "chapter": 46,
+      "verse": 6,
+      "hebrewText": "הַזָּלִ֤ים זָהָב֙  מִכִּ֔יס   וְכֶ֖סֶף בַּקָּנֶ֣ה",
+      "kjvText": "gold out of the bag, and weigh",
+      "highlightedWord": "out of the bag,"
+    },
+    {
+      "reference": "Micah 6:11",
+      "book": "Micah",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "בְּמֹ֣אזְנֵי רֶ֑שַׁע  וּבְכִ֖יס   אַבְנֵ֥י מִרְמָֽה׃",
+      "kjvText": "balances, and with the bag of deceitful",
+      "highlightedWord": "and with the bag"
+    }
+  ]
+}

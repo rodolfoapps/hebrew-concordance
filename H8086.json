@@ -1,0 +1,89 @@
+{
+  "number": "H8086",
+  "lemma": "שְׁמַע",
+  "translit": "shema",
+  "totalOccurrences": 9,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:5",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "בְּעִדָּנָ֡א דִּֽי־  תִשְׁמְע֡וּן   קָ֣ל קַרְנָ֣א",
+      "kjvText": "[That] at what time ye hear the sound",
+      "highlightedWord": "ye hear"
+    },
+    {
+      "reference": "Daniel 3:7",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "זִמְנָ֡א כְּדִ֣י  שָֽׁמְעִ֣ין   כָּֽל־ עַמְמַיָּ֡א",
+      "kjvText": "the people heard the sound",
+      "highlightedWord": "heard"
+    },
+    {
+      "reference": "Daniel 3:10",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "אֱנָ֡שׁ דִּֽי־  יִשְׁמַ֡ע   קָ֣ל קַרְנָ֣א",
+      "kjvText": "man that shall hear the sound",
+      "highlightedWord": "that shall hear"
+    },
+    {
+      "reference": "Daniel 3:15",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "בְעִדָּנָ֡א דִּֽי־  תִשְׁמְע֡וּן   קָ֣ל קַרְנָ֣א",
+      "kjvText": "that at what time ye hear the sound",
+      "highlightedWord": "ye hear"
+    },
+    {
+      "reference": "Daniel 5:14",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "וְשִׁמְעֵ֣ת   [עֲלַיִךְ כ]",
+      "kjvText": "I have even heard of thee, that the spirit",
+      "highlightedWord": "I have even heard"
+    },
+    {
+      "reference": "Daniel 5:16",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "וַאֲנָה֙  שִׁמְעֵ֣ת   [עֲלַיִךְ כ]",
+      "kjvText": "And I have heard of thee,",
+      "highlightedWord": "have heard"
+    },
+    {
+      "reference": "Daniel 5:23",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 23,
+      "hebrewText": "חָזַ֧יִן וְלָא־  שָׁמְעִ֛ין   וְלָ֥א יָדְעִ֖ין",
+      "kjvText": "not, nor hear, nor know:",
+      "highlightedWord": "hear,"
+    },
+    {
+      "reference": "Daniel 6:14",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 14,
+      "hebrewText": "כְּדִ֧י מִלְּתָ֣א  שְׁמַ֗ע   שַׂגִּיא֙ בְּאֵ֣שׁ",
+      "kjvText": "the king, when he heard [these] words,",
+      "highlightedWord": "when he heard"
+    },
+    {
+      "reference": "Daniel 7:27",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 27,
+      "hebrewText": "לֵ֥הּ יִפְלְח֖וּן  וְיִֽשְׁתַּמְּעֽוּן׃",
+      "kjvText": "dominions shall serve and obey him.",
+      "highlightedWord": "and obey"
+    }
+  ]
+}

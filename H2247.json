@@ -1,0 +1,53 @@
+{
+  "number": "H2247",
+  "lemma": "חָבָה",
+  "translit": "chabah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Joshua 2:16",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "בָכֶ֖ם הָרֹדְפִ֑ים  וְנַחְבֵּתֶ֨ם   שָׁ֜מָּה שְׁלֹ֣שֶׁת",
+      "kjvText": "meet you; and hide yourselves there three",
+      "highlightedWord": "you; and hide"
+    },
+    {
+      "reference": "1 Kings 22:25",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 25,
+      "hebrewText": "חֶ֥דֶר בְּחֶ֖דֶר  לְהֵחָבֵֽה׃",
+      "kjvText": "into an inner chamber to hide thyself.",
+      "highlightedWord": "to hide"
+    },
+    {
+      "reference": "2 Kings 7:12",
+      "book": "2 Kings",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "מִן־ הַֽמַּחֲנֶה֙  לְהֵחָבֵ֤ה   [בְהַשָּׂדֶה כ]",
+      "kjvText": "of the camp to hide themselves in the field,",
+      "highlightedWord": "to hide"
+    },
+    {
+      "reference": "Isaiah 26:20",
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 20,
+      "hebrewText": "ק) בַּעֲדֶ֑ךָ  חֲבִ֥י   כִמְעַט־ רֶ֖גַע",
+      "kjvText": "thy doors about thee: hide thyself as it were for a little",
+      "highlightedWord": "about thee: hide"
+    },
+    {
+      "reference": "Jeremiah 49:10",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 10,
+      "hebrewText": "אֶת־ מִסְתָּרָ֔יו  וְנֶחְבָּ֖ה   לֹ֣א יוּכָ֑ל",
+      "kjvText": "and he shall not be able to hide himself: his seed",
+      "highlightedWord": "to hide"
+    }
+  ]
+}

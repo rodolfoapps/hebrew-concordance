@@ -1,0 +1,35 @@
+{
+  "number": "H3208",
+  "lemma": "יַלְדוּת",
+  "translit": "yalduth",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 110:3",
+      "book": "Psalm",
+      "chapter": 110,
+      "verse": 3,
+      "hebrewText": "לְ֝ךָ֗ טַ֣ל  יַלְדֻתֶֽיךָ׃",
+      "kjvText": "thou hast the dew of thy youth.",
+      "highlightedWord": "of thy youth."
+    },
+    {
+      "reference": "Ecclesiastes 11:9",
+      "book": "Ecclesiastes",
+      "chapter": 11,
+      "verse": 9,
+      "hebrewText": "שְׂמַ֧ח בָּח֣וּר  בְּיַלְדוּתֶ֗יךָ   וִֽיטִֽיבְךָ֤ לִבְּךָ֙",
+      "kjvText": "O young man, in thy youth; and let thy heart",
+      "highlightedWord": "in thy youth;"
+    },
+    {
+      "reference": "Ecclesiastes 11:10",
+      "book": "Ecclesiastes",
+      "chapter": 11,
+      "verse": 10,
+      "hebrewText": "מִבְּשָׂרֶ֑ךָ כִּֽי־  הַיַּלְד֥וּת   וְהַֽשַּׁחֲר֖וּת הָֽבֶל׃",
+      "kjvText": "from thy flesh: for childhood and youth",
+      "highlightedWord": "for childhood"
+    }
+  ]
+}

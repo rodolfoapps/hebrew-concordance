@@ -1,0 +1,44 @@
+{
+  "number": "H4070",
+  "lemma": "מְדוֹר",
+  "translit": "medor or medor or medar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:11",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "אֱלָהִ֔ין דִּ֚י  מְדָ֣רְה֔וֹן   עִם־ בִּשְׂרָ֖א",
+      "kjvText": "except the gods, whose dwelling is not",
+      "highlightedWord": "whose dwelling"
+    },
+    {
+      "reference": "Daniel 4:25",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 25,
+      "hebrewText": "בָּרָא֩ לֶהֱוֵ֨ה  מְדֹרָ֜ךְ   וְעִשְׂבָּ֥א כְתוֹרִ֣ין ׀",
+      "kjvText": "men, and thy dwelling shall be",
+      "highlightedWord": "and thy dwelling"
+    },
+    {
+      "reference": "Daniel 4:32",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 32,
+      "hebrewText": "חֵיוַ֧ת בָּרָ֣א  מְדֹרָ֗ךְ   עִשְׂבָּ֤א כְתוֹרִין֙",
+      "kjvText": "men, and thy dwelling [shall be] with",
+      "highlightedWord": "and thy dwelling"
+    },
+    {
+      "reference": "Daniel 5:21",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 21,
+      "hebrewText": "וְעִם־ עֲרָֽדַיָּא֙  מְדוֹרֵ֔הּ   עִשְׂבָּ֤א כְתוֹרִין֙",
+      "kjvText": "the beasts, and his dwelling [was] with the wild asses:",
+      "highlightedWord": "and his dwelling"
+    }
+  ]
+}

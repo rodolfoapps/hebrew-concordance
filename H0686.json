@@ -1,0 +1,53 @@
+{
+  "number": "H0686",
+  "lemma": "אָצַר",
+  "translit": "atsar",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "2 Kings 20:17",
+      "book": "2 Kings",
+      "chapter": 20,
+      "verse": 17,
+      "hebrewText": "בְּבֵיתֶ֗ךָ וַאֲשֶׁ֨ר  אָצְר֧וּ   אֲבֹתֶ֛יךָ עַד־",
+      "kjvText": "and that which thy fathers have laid up in store unto this day,",
+      "highlightedWord": "have laid up in store"
+    },
+    {
+      "reference": "Nehemiah 13:13",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 13,
+      "hebrewText": "וָאוֹצְרָ֣ה   עַל־ א֠וֹצָרוֹת",
+      "kjvText": "And I made treasurers over the treasuries,",
+      "highlightedWord": "And I made treasurers"
+    },
+    {
+      "reference": "Isaiah 23:18",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 18,
+      "hebrewText": "לַֽיהוָ֔ה לֹ֥א  יֵֽאָצֵ֖ר   וְלֹ֣א יֵֽחָסֵ֑ן",
+      "kjvText": "to the LORD: it shall not be treasured nor laid up;",
+      "highlightedWord": "it shall not be treasured"
+    },
+    {
+      "reference": "Isaiah 39:6",
+      "book": "Isaiah",
+      "chapter": 39,
+      "verse": 6,
+      "hebrewText": "בְּבֵיתֶ֗ךָ וַאֲשֶׁ֨ר  אָצְר֧וּ   אֲבֹתֶ֛יךָ עַד־",
+      "kjvText": "and [that] which thy fathers have laid up in store until this day,",
+      "highlightedWord": "have laid up in store"
+    },
+    {
+      "reference": "Amos 3:10",
+      "book": "Amos",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "נְאֻם־ יְהוָ֑ה  הָאֽוֹצְרִ֛ים   חָמָ֥ס וָשֹׁ֖ד",
+      "kjvText": "the LORD, who store up violence",
+      "highlightedWord": "who store"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H0028",
+  "lemma": "אֲבִידָע",
+  "translit": "Abida",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 25:4",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 4,
+      "hebrewText": "וָעֵ֙פֶר֙ וַחֲנֹ֔ךְ  וַאֲבִידָ֖ע   וְאֶלְדָּעָ֑ה כָּל־",
+      "kjvText": "and Hanoch, and Abida, and Eldaah.",
+      "highlightedWord": "and Abida,"
+    },
+    {
+      "reference": "1 Chronicles 1:33",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 33,
+      "hebrewText": "וָעֵ֙פֶר֙ וַחֲנ֔וֹךְ  וַאֲבִידָ֖ע   וְאֶלְדָּעָ֑ה כָּל־",
+      "kjvText": "and Henoch, and Abida, and Eldaah.",
+      "highlightedWord": "and Abida,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H1499",
+  "lemma": "גֵּ֫זֶל",
+  "translit": "gezel",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ecclesiastes 5:8",
+      "book": "Ecclesiastes",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "עֹ֣שֶׁק רָ֠שׁ  וְגֵ֨זֶל   מִשְׁפָּ֤ט וָצֶ֙דֶק֙",
+      "kjvText": "of the poor, and violent perverting of judgment",
+      "highlightedWord": "and violent"
+    },
+    {
+      "reference": "Ezekiel 18:18",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "verse": 18,
+      "hebrewText": "עֹ֗שֶׁק גָּזַל֙  גֵּ֣זֶל   אָ֔ח וַאֲשֶׁ֥ר",
+      "kjvText": "his brother by violence, and did",
+      "highlightedWord": "by violence,"
+    }
+  ]
+}

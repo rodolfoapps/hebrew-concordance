@@ -1,0 +1,89 @@
+{
+  "number": "H3344",
+  "lemma": "יָקַד",
+  "translit": "yaqad",
+  "totalOccurrences": 9,
+  "occurrences": [
+    {
+      "reference": "Leviticus 6:9",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "וְאֵ֥שׁ הַמִּזְבֵּ֖חַ  תּ֥וּקַד   בּֽוֹ׃",
+      "kjvText": "of the altar shall be burning in it.",
+      "highlightedWord": "shall be burning"
+    },
+    {
+      "reference": "Leviticus 6:12",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "עַל־ הַמִּזְבֵּ֤חַ  תּֽוּקַד־   בּוֹ֙ לֹ֣א",
+      "kjvText": "upon the altar shall be burning in it; it shall not be put out:",
+      "highlightedWord": "shall be burning"
+    },
+    {
+      "reference": "Leviticus 6:13",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "אֵ֗שׁ תָּמִ֛יד  תּוּקַ֥ד   עַל־ הַמִּזְבֵּ֖חַ",
+      "kjvText": "shall ever be burning upon the altar;",
+      "highlightedWord": "be burning"
+    },
+    {
+      "reference": "Deuteronomy 32:22",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 22,
+      "hebrewText": "קָדְחָ֣ה בְאַפִּ֔י  וַתִּיקַ֖ד   עַד־ שְׁא֣וֹל",
+      "kjvText": "in mine anger, and shall burn unto the lowest",
+      "highlightedWord": "and shall burn"
+    },
+    {
+      "reference": "Isaiah 10:16",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "וְתַ֧חַת כְּבֹד֛וֹ  יֵקַ֥ד   יְקֹ֖ד כִּיק֥וֹד",
+      "kjvText": "and under his glory he shall kindle a burning",
+      "highlightedWord": "he shall kindle"
+    },
+    {
+      "reference": "Isaiah 30:14",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 14,
+      "hebrewText": "לַחְתּ֥וֹת אֵשׁ֙  מִיָּק֔וּד   וְלַחְשֹׂ֥ף מַ֖יִם",
+      "kjvText": "fire from the hearth, or to take",
+      "highlightedWord": "from the hearth,"
+    },
+    {
+      "reference": "Isaiah 65:5",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 5,
+      "hebrewText": "בְּאַפִּ֔י אֵ֥שׁ  יֹקֶ֖דֶת   כָּל־ הַיּֽוֹם׃",
+      "kjvText": "a fire that burneth all the day.",
+      "highlightedWord": "that burneth"
+    },
+    {
+      "reference": "Jeremiah 15:14",
+      "book": "Jeremiah",
+      "chapter": 15,
+      "verse": 14,
+      "hebrewText": "בְאַפִּ֖י עֲלֵיכֶ֥ם  תּוּקָֽד׃   ס",
+      "kjvText": "in mine anger, [which] shall burn upon you.",
+      "highlightedWord": "[which] shall burn"
+    },
+    {
+      "reference": "Jeremiah 17:4",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 4,
+      "hebrewText": "עַד־ עוֹלָ֥ם  תּוּקָֽד׃   ס",
+      "kjvText": "in mine anger, [which] shall burn for",
+      "highlightedWord": "[which] shall burn"
+    }
+  ]
+}

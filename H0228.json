@@ -1,0 +1,35 @@
+{
+  "number": "H0228",
+  "lemma": "אֲזָא",
+  "translit": "aza",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:19",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "עָנֵ֤ה וְאָמַר֙  לְמֵזֵ֣א   לְאַתּוּנָ֔א חַ֨ד־",
+      "kjvText": "and commanded that they should heat the furnace",
+      "highlightedWord": "that they should heat"
+    },
+    {
+      "reference": "Daniel 3:19",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "דִּ֥י חֲזֵ֖ה  לְמֵזְיֵֽהּ׃",
+      "kjvText": "than it was wont to be heated.",
+      "highlightedWord": "to be heated."
+    },
+    {
+      "reference": "Daniel 3:22",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 22,
+      "hebrewText": "מַחְצְפָ֔ה וְאַתּוּנָ֖א  אֵזֵ֣ה   יַתִּ֑ירָא גֻּבְרַיָּ֣א",
+      "kjvText": "exceeding hot, the flame",
+      "highlightedWord": "hot,"
+    }
+  ]
+}

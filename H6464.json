@@ -1,0 +1,26 @@
+{
+  "number": "H6464",
+  "lemma": "פָּ֫עוּ",
+  "translit": "Pau or Pai",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:39",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 39,
+      "hebrewText": "וְשֵׁ֥ם עִיר֖וֹ  פָּ֑עוּ   וְשֵׁ֨ם אִשְׁתּ֤וֹ",
+      "kjvText": "of his city [was] Pau; and his wife's",
+      "highlightedWord": "[was] Pau;"
+    },
+    {
+      "reference": "1 Chronicles 1:50",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 50,
+      "hebrewText": "וְשֵׁ֥ם עִיר֖וֹ  פָּ֑עִי   וְשֵׁ֨ם אִשְׁתּ֤וֹ",
+      "kjvText": "of his city [was] Pai; and his wife's",
+      "highlightedWord": "[was] Pai;"
+    }
+  ]
+}

@@ -1,0 +1,1061 @@
+{
+  "number": "H3956",
+  "lemma": "לָשׁוֹן",
+  "translit": "lashon or lashon or leshonah",
+  "totalOccurrences": 117,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:5",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "בְּאַרְצֹתָ֔ם אִ֖ישׁ  לִלְשֹׁנ֑וֹ   לְמִשְׁפְּחֹתָ֖ם בְּגוֹיֵהֶֽם׃",
+      "kjvText": "every one after his tongue, after their families,",
+      "highlightedWord": "after his tongue,"
+    },
+    {
+      "reference": "Genesis 10:20",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 20,
+      "hebrewText": "חָ֔ם לְמִשְׁפְּחֹתָ֖ם  לִלְשֹֽׁנֹתָ֑ם   בְּאַרְצֹתָ֖ם בְּגוֹיֵהֶֽם׃",
+      "kjvText": "after their families, after their tongues, in their countries,",
+      "highlightedWord": "after their tongues,"
+    },
+    {
+      "reference": "Genesis 10:31",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 31,
+      "hebrewText": "שֵׁ֔ם לְמִשְׁפְּחֹתָ֖ם  לִלְשֹׁנֹתָ֑ם   בְּאַרְצֹתָ֖ם לְגוֹיֵהֶֽם׃",
+      "kjvText": "after their families, after their tongues, in their lands,",
+      "highlightedWord": "after their tongues,"
+    },
+    {
+      "reference": "Exodus 4:10",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "פֶּ֛ה וּכְבַ֥ד  לָשׁ֖וֹן   אָנֹֽכִי׃",
+      "kjvText": "of speech, and of a slow tongue.",
+      "highlightedWord": "tongue."
+    },
+    {
+      "reference": "Exodus 11:7",
+      "book": "Exodus",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "יֶֽחֱרַץ־ כֶּ֙לֶב֙  לְשֹׁנ֔וֹ   לְמֵאִ֖ישׁ וְעַד־",
+      "kjvText": "move his tongue, against man",
+      "highlightedWord": "his tongue,"
+    },
+    {
+      "reference": "Deuteronomy 28:49",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 49,
+      "hebrewText": "לֹא־ תִשְׁמַ֖ע  לְשֹׁנֽוֹ׃",
+      "kjvText": "a nation whose tongue thou shalt not understand;",
+      "highlightedWord": "whose tongue"
+    },
+    {
+      "reference": "Joshua 7:21",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 21,
+      "hebrewText": "שְׁקָלִ֣ים כֶּ֗סֶף  וּלְשׁ֨וֹן   זָהָ֤ב אֶחָד֙",
+      "kjvText": "and a wedge of gold",
+      "highlightedWord": "wedge"
+    },
+    {
+      "reference": "Joshua 7:24",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 24,
+      "hebrewText": "הָאַדֶּ֣רֶת וְֽאֶת־  לְשׁ֣וֹן   הַזָּהָ֡ב וְֽאֶת־",
+      "kjvText": "and the garment, and the wedge of gold,",
+      "highlightedWord": "and the wedge"
+    },
+    {
+      "reference": "Joshua 10:21",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 21,
+      "hebrewText": "לְאִ֖ישׁ אֶת־  לְשֹׁנֽוֹ׃",
+      "kjvText": "none moved his tongue against any",
+      "highlightedWord": "his tongue"
+    },
+    {
+      "reference": "Joshua 15:2",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "הַמֶּ֑לַח מִן־  הַלָּשֹׁ֖ן   הַפֹּנֶ֥ה נֶֽגְבָּה׃",
+      "kjvText": "sea, from the bay that looketh",
+      "highlightedWord": "from the bay"
+    },
+    {
+      "reference": "Joshua 15:5",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "לִפְאַ֤ת צָפ֙וֹנָה֙  מִלְּשׁ֣וֹן   הַיָּ֔ם מִקְצֵ֖ה",
+      "kjvText": "quarter [was] from the bay of the sea",
+      "highlightedWord": "[was] from the bay"
+    },
+    {
+      "reference": "Joshua 18:19",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 19,
+      "hebrewText": "הַגְּב֗וּל אֶל־  לְשׁ֤וֹן   יָם־ הַמֶּ֙לַח֙",
+      "kjvText": "were at the north bay of the salt",
+      "highlightedWord": "bay"
+    },
+    {
+      "reference": "Judges 7:5",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "אֲשֶׁר־ יָלֹק֩  בִּלְשׁוֹנ֨וֹ   מִן־ הַמַּ֜יִם",
+      "kjvText": "of the water with his tongue, as a dog",
+      "highlightedWord": "with his tongue,"
+    },
+    {
+      "reference": "2 Samuel 23:2",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 2,
+      "hebrewText": "וּמִלָּת֖וֹ עַל־  לְשׁוֹנִֽי׃",
+      "kjvText": "by me, and his word [was] in my tongue.",
+      "highlightedWord": "[was] in my tongue."
+    },
+    {
+      "reference": "Nehemiah 13:24",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 24,
+      "hebrewText": "לְדַבֵּ֣ר יְהוּדִ֑ית  וְכִלְשׁ֖וֹן   עַ֥ם וָעָֽם׃",
+      "kjvText": "in the Jews' language, but according to the language of each",
+      "highlightedWord": "but according to the language"
+    },
+    {
+      "reference": "Esther 1:22",
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 22,
+      "hebrewText": "עַ֥ם וָעָ֖ם  כִּלְשׁוֹנ֑וֹ   לִהְי֤וֹת כָּל־",
+      "kjvText": "thereof, and to every people after their language, that every man",
+      "highlightedWord": "after their language,"
+    },
+    {
+      "reference": "Esther 1:22",
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 22,
+      "hebrewText": "בְּבֵית֔וֹ וּמְדַבֵּ֖ר  כִּלְשׁ֥וֹן   עַמּֽוֹ׃ פ",
+      "kjvText": "and that [it] should be published according to the language of every people.",
+      "highlightedWord": "according to the language"
+    },
+    {
+      "reference": "Esther 3:12",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "וְעַ֥ם וָעָ֖ם  כִּלְשׁוֹנ֑וֹ   בְּשֵׁ֨ם הַמֶּ֤לֶךְ",
+      "kjvText": "thereof, and [to] every people after their language; in the name",
+      "highlightedWord": "after their language;"
+    },
+    {
+      "reference": "Esther 8:9",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "וְעַ֥ם וָעָ֖ם  כִּלְשֹׁנ֑וֹ   וְאֶ֨ל־ הַיְּהוּדִ֔ים",
+      "kjvText": "thereof, and unto every people after their language, and to the Jews",
+      "highlightedWord": "after their language,"
+    },
+    {
+      "reference": "Esther 8:9",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "הַיְּהוּדִ֔ים כִּכְתָבָ֖ם  וְכִלְשׁוֹנָֽם׃",
+      "kjvText": "according to their writing, and according to their language.",
+      "highlightedWord": "and according to their language."
+    },
+    {
+      "reference": "Job 5:21",
+      "book": "Job",
+      "chapter": 5,
+      "verse": 21,
+      "hebrewText": "בְּשׁ֣וֹט  לָ֭שׁוֹן   תֵּחָבֵ֑א וְֽלֹא־",
+      "kjvText": "from the scourge of the tongue: neither shalt thou be afraid",
+      "highlightedWord": "of the tongue:"
+    },
+    {
+      "reference": "Job 6:30",
+      "book": "Job",
+      "chapter": 6,
+      "verse": 30,
+      "hebrewText": "הֲיֵשׁ־  בִּלְשׁוֹנִ֥י   עַוְלָ֑ה אִם־",
+      "kjvText": "iniquity in my tongue? cannot my taste",
+      "highlightedWord": "in my tongue?"
+    },
+    {
+      "reference": "Job 15:5",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "פִ֑יךָ וְ֝תִבְחַ֗ר  לְשׁ֣וֹן   עֲרוּמִֽים׃",
+      "kjvText": "and thou choosest the tongue of the crafty.",
+      "highlightedWord": "the tongue"
+    },
+    {
+      "reference": "Job 20:12",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 12,
+      "hebrewText": "יַ֝כְחִידֶ֗נָּה תַּ֣חַת  לְשׁוֹנֽוֹ׃",
+      "kjvText": "[though] he hide it under his tongue;",
+      "highlightedWord": "it under his tongue;"
+    },
+    {
+      "reference": "Job 20:16",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 16,
+      "hebrewText": "יִינָ֑ק תַּֽ֝הַרְגֵ֗הוּ  לְשׁ֣וֹן   אֶפְעֶֽה׃",
+      "kjvText": "the viper's tongue shall slay",
+      "highlightedWord": "tongue"
+    },
+    {
+      "reference": "Job 27:4",
+      "book": "Job",
+      "chapter": 27,
+      "verse": 4,
+      "hebrewText": "שְׂפָתַ֣י עַוְלָ֑ה  וּ֝לְשׁוֹנִ֗י   אִם־ יֶהְגֶּ֥ה",
+      "kjvText": "wickedness, nor my tongue utter",
+      "highlightedWord": "nor my tongue"
+    },
+    {
+      "reference": "Job 29:10",
+      "book": "Job",
+      "chapter": 29,
+      "verse": 10,
+      "hebrewText": "נְגִידִ֥ים נֶחְבָּ֑אוּ  וּ֝לְשׁוֹנָ֗ם   לְחִכָּ֥ם דָּבֵֽקָה׃",
+      "kjvText": "their peace, and their tongue cleaved",
+      "highlightedWord": "and their tongue"
+    },
+    {
+      "reference": "Job 33:2",
+      "book": "Job",
+      "chapter": 33,
+      "verse": 2,
+      "hebrewText": "פִ֑י דִּבְּרָ֖ה  לְשׁוֹנִ֣י   בְחִכִּֽי׃",
+      "kjvText": "my mouth, my tongue hath spoken",
+      "highlightedWord": "my tongue"
+    },
+    {
+      "reference": "Job 41:1",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 1,
+      "hebrewText": "וּ֝בְחֶ֗בֶל תַּשְׁקִ֥יעַ  לְשֹׁנֽוֹ׃",
+      "kjvText": "with an hook? or his tongue with a cord",
+      "highlightedWord": "or his tongue"
+    },
+    {
+      "reference": "Psalm 5:9",
+      "book": "Psalm",
+      "chapter": 5,
+      "verse": 9,
+      "hebrewText": "פָּת֥וּחַ גְּרוֹנָ֑ם  לְ֝שׁוֹנָ֗ם   יַחֲלִֽיקוּן׃",
+      "kjvText": "they flatter with their tongue.",
+      "highlightedWord": "with their tongue."
+    },
+    {
+      "reference": "Psalm 10:7",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "וָתֹ֑ךְ תַּ֥חַת  לְ֝שׁוֹנ֗וֹ   עָמָ֥ל וָאָֽוֶן׃",
+      "kjvText": "and fraud: under his tongue [is] mischief",
+      "highlightedWord": "under his tongue"
+    },
+    {
+      "reference": "Psalm 12:3",
+      "book": "Psalm",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "שִׂפְתֵ֣י חֲלָק֑וֹת  לָ֝שׁ֗וֹן   מְדַבֶּ֥רֶת גְּדֹלֽוֹת׃",
+      "kjvText": "lips, [and] the tongue that speaketh",
+      "highlightedWord": "[and] the tongue"
+    },
+    {
+      "reference": "Psalm 12:4",
+      "book": "Psalm",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "אֲשֶׁ֤ר אָֽמְר֨וּ ׀  לִלְשֹׁנֵ֣נוּ   נַ֭גְבִּיר שְׂפָתֵ֣ינוּ",
+      "kjvText": "Who have said, With our tongue will we prevail;",
+      "highlightedWord": "With our tongue"
+    },
+    {
+      "reference": "Psalm 15:3",
+      "book": "Psalm",
+      "chapter": 15,
+      "verse": 3,
+      "hebrewText": "רָגַ֨ל ׀ עַל־  לְשֹׁנ֗וֹ   לֹא־ עָשָׂ֣ה",
+      "kjvText": "[He that] backbiteth not with his tongue, nor doeth",
+      "highlightedWord": "not with his tongue,"
+    },
+    {
+      "reference": "Psalm 22:15",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 15,
+      "hebrewText": "כַּחֶ֨רֶשׂ ׀ כֹּחִ֗י  וּ֭לְשׁוֹנִי   מֻדְבָּ֣ק מַלְקוֹחָ֑י",
+      "kjvText": "like a potsherd; and my tongue cleaveth",
+      "highlightedWord": "and my tongue"
+    },
+    {
+      "reference": "Psalm 31:20",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 20,
+      "hebrewText": "בְּסֻכָּ֗ה מֵרִ֥יב  לְשֹׁנֽוֹת׃",
+      "kjvText": "from the strife of tongues.",
+      "highlightedWord": "of tongues."
+    },
+    {
+      "reference": "Psalm 34:13",
+      "book": "Psalm",
+      "chapter": 34,
+      "verse": 13,
+      "hebrewText": "נְצֹ֣ר  לְשׁוֹנְךָ֣   מֵרָ֑ע וּ֝שְׂפָתֶ֗יךָ",
+      "kjvText": "Keep thy tongue from evil,",
+      "highlightedWord": "thy tongue"
+    },
+    {
+      "reference": "Psalm 35:28",
+      "book": "Psalm",
+      "chapter": 35,
+      "verse": 28,
+      "hebrewText": "וּ֭לְשׁוֹנִי   תֶּהְגֶּ֣ה צִדְקֶ֑ךָ",
+      "kjvText": "And my tongue shall speak",
+      "highlightedWord": "And my tongue"
+    },
+    {
+      "reference": "Psalm 37:30",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 30,
+      "hebrewText": "יֶהְגֶּ֣ה חָכְמָ֑ה  וּ֝לְשׁוֹנ֗וֹ   תְּדַבֵּ֥ר מִשְׁפָּֽט׃",
+      "kjvText": "wisdom, and his tongue talketh",
+      "highlightedWord": "and his tongue"
+    },
+    {
+      "reference": "Psalm 39:1",
+      "book": "Psalm",
+      "chapter": 39,
+      "verse": 1,
+      "hebrewText": "דְרָכַי֮ מֵחֲט֪וֹא  בִלְשׁ֫וֹנִ֥י   אֶשְׁמְרָ֥ה לְפִ֥י",
+      "kjvText": "that I sin not with my tongue: I will keep",
+      "highlightedWord": "not with my tongue:"
+    },
+    {
+      "reference": "Psalm 39:3",
+      "book": "Psalm",
+      "chapter": 39,
+      "verse": 3,
+      "hebrewText": "אֵ֑שׁ דִּ֝בַּ֗רְתִּי  בִּלְשֽׁוֹנִי׃",
+      "kjvText": "[then] spake I with my tongue,",
+      "highlightedWord": "I with my tongue,"
+    },
+    {
+      "reference": "Psalm 45:1",
+      "book": "Psalm",
+      "chapter": 45,
+      "verse": 1,
+      "hebrewText": "מַעֲשַׂ֣י לְמֶ֑לֶךְ  לְ֝שׁוֹנִ֗י   עֵ֤ט ׀ סוֹפֵ֬ר",
+      "kjvText": "touching the king: my tongue [is] the pen",
+      "highlightedWord": "my tongue"
+    },
+    {
+      "reference": "Psalm 50:19",
+      "book": "Psalm",
+      "chapter": 50,
+      "verse": 19,
+      "hebrewText": "שָׁלַ֣חְתָּ בְרָעָ֑ה  וּ֝לְשׁוֹנְךָ֗   תַּצְמִ֥יד מִרְמָֽה׃",
+      "kjvText": "to evil, and thy tongue frameth",
+      "highlightedWord": "and thy tongue"
+    },
+    {
+      "reference": "Psalm 51:14",
+      "book": "Psalm",
+      "chapter": 51,
+      "verse": 14,
+      "hebrewText": "תְּשׁוּעָתִ֑י תְּרַנֵּ֥ן  לְ֝שׁוֹנִ֗י   צִדְקָתֶֽךָ׃",
+      "kjvText": "of my salvation: [and] my tongue shall sing aloud",
+      "highlightedWord": "[and] my tongue"
+    },
+    {
+      "reference": "Psalm 52:2",
+      "book": "Psalm",
+      "chapter": 52,
+      "verse": 2,
+      "hebrewText": "הַ֭וּוֹת תַּחְשֹׁ֣ב  לְשׁוֹנֶ֑ךָ   כְּתַ֥עַר מְ֝לֻטָּ֗שׁ",
+      "kjvText": "Thy tongue deviseth mischiefs;",
+      "highlightedWord": "Thy tongue"
+    },
+    {
+      "reference": "Psalm 52:4",
+      "book": "Psalm",
+      "chapter": 52,
+      "verse": 4,
+      "hebrewText": "דִּבְרֵי־ בָ֗לַע  לְשׁ֣וֹן   מִרְמָֽה׃",
+      "kjvText": "words, O [thou] deceitful tongue.",
+      "highlightedWord": "tongue."
+    },
+    {
+      "reference": "Psalm 55:9",
+      "book": "Psalm",
+      "chapter": 55,
+      "verse": 9,
+      "hebrewText": "אֲ֭דֹנָי פַּלַּ֣ג  לְשׁוֹנָ֑ם   כִּֽי־ רָאִ֨יתִי",
+      "kjvText": "[and] divide their tongues: for I have seen",
+      "highlightedWord": "their tongues:"
+    },
+    {
+      "reference": "Psalm 57:4",
+      "book": "Psalm",
+      "chapter": 57,
+      "verse": 4,
+      "hebrewText": "חֲנִ֣ית וְחִצִּ֑ים  וּ֝לְשׁוֹנָ֗ם   חֶ֣רֶב חַדָּֽה׃",
+      "kjvText": "and arrows, and their tongue a sharp",
+      "highlightedWord": "and their tongue"
+    },
+    {
+      "reference": "Psalm 64:3",
+      "book": "Psalm",
+      "chapter": 64,
+      "verse": 3,
+      "hebrewText": "שָׁנְנ֣וּ כַחֶ֣רֶב  לְשׁוֹנָ֑ם   דָּרְכ֥וּ חִ֝צָּ֗ם",
+      "kjvText": "Who whet their tongue like a sword,",
+      "highlightedWord": "their tongue"
+    },
+    {
+      "reference": "Psalm 64:8",
+      "book": "Psalm",
+      "chapter": 64,
+      "verse": 8,
+      "hebrewText": "וַיַּכְשִׁיל֣וּהוּ עָלֵ֣ימוֹ  לְשׁוֹנָ֑ם   יִ֝תְנֹדֲד֗וּ כָּל־",
+      "kjvText": "So they shall make their own tongue to fall",
+      "highlightedWord": "So they shall make their own tongue"
+    },
+    {
+      "reference": "Psalm 66:17",
+      "book": "Psalm",
+      "chapter": 66,
+      "verse": 17,
+      "hebrewText": "וְ֝רוֹמַ֗ם תַּ֣חַת  לְשׁוֹנִֽי׃",
+      "kjvText": "and he was extolled with my tongue.",
+      "highlightedWord": "my tongue."
+    },
+    {
+      "reference": "Psalm 68:23",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 23,
+      "hebrewText": "רַגְלְךָ֗ בְּ֫דָ֥ם  לְשׁ֥וֹן   כְּלָבֶ֑יךָ מֵאֹיְבִ֥ים",
+      "kjvText": "of [thine] enemies, [and] the tongue of thy dogs",
+      "highlightedWord": "[and] the tongue"
+    },
+    {
+      "reference": "Psalm 71:24",
+      "book": "Psalm",
+      "chapter": 71,
+      "verse": 24,
+      "hebrewText": "גַּם־  לְשׁוֹנִ֗י   כָּל־ הַ֭יּוֹם",
+      "kjvText": "My tongue also shall talk",
+      "highlightedWord": "My tongue"
+    },
+    {
+      "reference": "Psalm 73:9",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 9,
+      "hebrewText": "בַשָּׁמַ֣יִם פִּיהֶ֑ם  וּ֝לְשׁוֹנָ֗ם   תִּֽהֲלַ֥ךְ בָּאָֽרֶץ׃",
+      "kjvText": "against the heavens, and their tongue walketh",
+      "highlightedWord": "and their tongue"
+    },
+    {
+      "reference": "Psalm 78:36",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 36,
+      "hebrewText": "וַיְפַתּ֥וּהוּ בְּפִיהֶ֑ם  וּ֝בִלְשׁוֹנָ֗ם   יְכַזְּבוּ־ לֽוֹ׃",
+      "kjvText": "and they lied unto him with their tongues.",
+      "highlightedWord": "unto him with their tongues."
+    },
+    {
+      "reference": "Psalm 109:2",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 2,
+      "hebrewText": "דִּבְּר֥וּ אִ֝תִּ֗י  לְשׁ֣וֹן   שָֽׁקֶר׃",
+      "kjvText": "against me with a lying tongue.",
+      "highlightedWord": "tongue."
+    },
+    {
+      "reference": "Psalm 119:172",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 172,
+      "hebrewText": "תַּ֣עַן  לְ֭שׁוֹנִי   אִמְרָתֶ֑ךָ כִּ֖י",
+      "kjvText": "My tongue shall speak of thy word:",
+      "highlightedWord": "My tongue"
+    },
+    {
+      "reference": "Psalm 120:2",
+      "book": "Psalm",
+      "chapter": 120,
+      "verse": 2,
+      "hebrewText": "מִשְּׂפַת־ שֶׁ֑קֶר  מִלָּשׁ֥וֹן   רְמִיָּֽה׃",
+      "kjvText": "lips, [and] from a deceitful tongue.",
+      "highlightedWord": "tongue."
+    },
+    {
+      "reference": "Psalm 120:3",
+      "book": "Psalm",
+      "chapter": 120,
+      "verse": 3,
+      "hebrewText": "יֹּסִ֥יף לָ֗ךְ  לָשׁ֥וֹן   רְמִיָּֽה׃",
+      "kjvText": "unto thee, thou false tongue?",
+      "highlightedWord": "tongue?"
+    },
+    {
+      "reference": "Psalm 126:2",
+      "book": "Psalm",
+      "chapter": 126,
+      "verse": 2,
+      "hebrewText": "שְׂח֡וֹק פִּינוּ֮  וּלְשׁוֹנֵ֪נוּ   רִ֫נָּ֥ה אָ֭ז",
+      "kjvText": "with laughter, and our tongue with singing:",
+      "highlightedWord": "and our tongue"
+    },
+    {
+      "reference": "Psalm 137:6",
+      "book": "Psalm",
+      "chapter": 137,
+      "verse": 6,
+      "hebrewText": "תִּדְבַּ֥ק־  לְשׁוֹנִ֨י ׀   לְחִכִּי֮ אִם־",
+      "kjvText": "If I do not remember thee, let my tongue cleave",
+      "highlightedWord": "thee, let my tongue"
+    },
+    {
+      "reference": "Psalm 139:4",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 4,
+      "hebrewText": "אֵ֣ין מִ֭לָּה  בִּלְשׁוֹנִ֑י   הֵ֥ן יְ֝הוָ֗ה",
+      "kjvText": "For [there is] not a word in my tongue, [but], lo, O LORD,",
+      "highlightedWord": "in my tongue,"
+    },
+    {
+      "reference": "Psalm 140:3",
+      "book": "Psalm",
+      "chapter": 140,
+      "verse": 3,
+      "hebrewText": "שָֽׁנֲנ֣וּ  לְשׁוֹנָם֮   כְּֽמוֹ־ נָ֫חָ֥שׁ",
+      "kjvText": "They have sharpened their tongues like a serpent;",
+      "highlightedWord": "their tongues"
+    },
+    {
+      "reference": "Psalm 140:11",
+      "book": "Psalm",
+      "chapter": 140,
+      "verse": 11,
+      "hebrewText": "אִ֥ישׁ  לָשׁוֹן֮   בַּל־ יִכּ֪וֹן",
+      "kjvText": "a lying tongue, and hands",
+      "highlightedWord": "tongue,"
+    },
+    {
+      "reference": "Proverbs 6:17",
+      "book": "Proverbs",
+      "chapter": 6,
+      "verse": 17,
+      "hebrewText": "עֵינַ֣יִם רָ֭מוֹת  לְשׁ֣וֹן   שָׁ֑קֶר וְ֝יָדַ֗יִם",
+      "kjvText": "a lying tongue, and hands",
+      "highlightedWord": "tongue,"
+    },
+    {
+      "reference": "Proverbs 6:24",
+      "book": "Proverbs",
+      "chapter": 6,
+      "verse": 24,
+      "hebrewText": "רָ֑ע מֵֽ֝חֶלְקַ֗ת  לָשׁ֥וֹן   נָכְרִיָּֽה׃",
+      "kjvText": "from the flattery of the tongue of a strange woman.",
+      "highlightedWord": "of the tongue"
+    },
+    {
+      "reference": "Proverbs 10:20",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 20,
+      "hebrewText": "כֶּ֣סֶף נִ֭בְחָר  לְשׁ֣וֹן   צַדִּ֑יק לֵ֖ב",
+      "kjvText": "The tongue of the just [is as] choice",
+      "highlightedWord": "The tongue"
+    },
+    {
+      "reference": "Proverbs 10:31",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 31,
+      "hebrewText": "יָנ֣וּב חָכְמָ֑ה  וּלְשׁ֥וֹן   תַּ֝הְפֻּכ֗וֹת תִּכָּרֵֽת׃",
+      "kjvText": "but the froward tongue shall be cut out.",
+      "highlightedWord": "tongue"
+    },
+    {
+      "reference": "Proverbs 12:18",
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 18,
+      "hebrewText": "כְּמַדְקְר֣וֹת חָ֑רֶב  וּלְשׁ֖וֹן   חֲכָמִ֣ים מַרְפֵּֽא׃",
+      "kjvText": "of a sword: but the tongue of the wise",
+      "highlightedWord": "but the tongue"
+    },
+    {
+      "reference": "Proverbs 12:19",
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 19,
+      "hebrewText": "וְעַד־ אַ֝רְגִּ֗יעָה  לְשׁ֣וֹן   שָֽׁקֶר׃",
+      "kjvText": "but a lying tongue [is] but for a moment.",
+      "highlightedWord": "tongue"
+    },
+    {
+      "reference": "Proverbs 15:2",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "לְשׁ֣וֹן   חֲ֭כָמִים תֵּיטִ֣יב",
+      "kjvText": "The tongue of the wise useth knowledge",
+      "highlightedWord": "The tongue"
+    },
+    {
+      "reference": "Proverbs 15:4",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 4,
+      "hebrewText": "מַרְפֵּ֣א  לָ֭שׁוֹן   עֵ֣ץ חַיִּ֑ים",
+      "kjvText": "A wholesome tongue [is] a tree",
+      "highlightedWord": "tongue"
+    },
+    {
+      "reference": "Proverbs 16:1",
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "וּ֝מֵיְהוָ֗ה מַעֲנֵ֥ה  לָשֽׁוֹן׃   כָּֽל־ דַּרְכֵי־",
+      "kjvText": "and the answer of the tongue, [is] from the LORD.",
+      "highlightedWord": "of the tongue,"
+    },
+    {
+      "reference": "Proverbs 17:4",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 4,
+      "hebrewText": "מֵ֝זִין עַל־  לְשׁ֥וֹן   הַוֹּֽת׃",
+      "kjvText": "giveth ear to a naughty tongue.",
+      "highlightedWord": "tongue."
+    },
+    {
+      "reference": "Proverbs 17:20",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 20,
+      "hebrewText": "ט֑וֹב וְנֶהְפָּ֥ךְ  בִּ֝לְשׁוֹנ֗וֹ   יִפּ֥וֹל בְּרָעָֽה׃",
+      "kjvText": "and he that hath a perverse tongue falleth",
+      "highlightedWord": "tongue"
+    },
+    {
+      "reference": "Proverbs 18:21",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 21,
+      "hebrewText": "וְ֭חַיִּים בְּיַד־  לָשׁ֑וֹן   וְ֝אֹהֲבֶ֗יהָ יֹאכַ֥ל",
+      "kjvText": "[are] in the power of the tongue: and they that love",
+      "highlightedWord": "of the tongue:"
+    },
+    {
+      "reference": "Proverbs 21:6",
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 6,
+      "hebrewText": "פֹּ֣עַל א֭וֹצָרוֹת  בִּלְשׁ֣וֹן   שָׁ֑קֶר הֶ֥בֶל",
+      "kjvText": "by a lying tongue [is] a vanity",
+      "highlightedWord": "tongue"
+    },
+    {
+      "reference": "Proverbs 21:23",
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 23,
+      "hebrewText": "שֹׁמֵ֣ר פִּ֭יו  וּלְשׁוֹנ֑וֹ   שֹׁמֵ֖ר מִצָּר֣וֹת",
+      "kjvText": "his mouth and his tongue keepeth",
+      "highlightedWord": "and his tongue"
+    },
+    {
+      "reference": "Proverbs 25:15",
+      "book": "Proverbs",
+      "chapter": 25,
+      "verse": 15,
+      "hebrewText": "יְפֻתֶּ֣ה קָצִ֑ין  וְלָשׁ֥וֹן   רַ֝כָּ֗ה תִּשְׁבָּר־",
+      "kjvText": "and a soft tongue breaketh",
+      "highlightedWord": "tongue"
+    },
+    {
+      "reference": "Proverbs 25:23",
+      "book": "Proverbs",
+      "chapter": 25,
+      "verse": 23,
+      "hebrewText": "וּפָנִ֥ים נִ֝זְעָמִ֗ים  לְשׁ֣וֹן   סָֽתֶר׃",
+      "kjvText": "countenance a backbiting tongue.",
+      "highlightedWord": "tongue."
+    },
+    {
+      "reference": "Proverbs 26:28",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 28,
+      "hebrewText": "לְֽשׁוֹן־   שֶׁ֭קֶר יִשְׂנָ֣א",
+      "kjvText": "A lying tongue hateth",
+      "highlightedWord": "tongue"
+    },
+    {
+      "reference": "Proverbs 28:23",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 23,
+      "hebrewText": "יִמְצָ֑א מִֽמַּחֲלִ֥יק  לָשֽׁוֹן׃",
+      "kjvText": "than he that flattereth with the tongue.",
+      "highlightedWord": "with the tongue."
+    },
+    {
+      "reference": "Proverbs 31:26",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 26,
+      "hebrewText": "חֶ֝֗סֶד עַל־  לְשׁוֹנָֽהּ׃",
+      "kjvText": "with wisdom; and in her tongue [is] the law",
+      "highlightedWord": "and in her tongue"
+    },
+    {
+      "reference": "Ecclesiastes 10:11",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "יִתְר֔וֹן לְבַ֖עַל  הַלָּשֽׁוֹן׃",
+      "kjvText": "and milk [are] under thy tongue; and the smell",
+      "highlightedWord": "[are] under thy tongue;"
+    },
+    {
+      "reference": "Songs 4:11",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "וְחָלָב֙ תַּ֣חַת  לְשׁוֹנֵ֔ךְ   וְרֵ֥יחַ שַׂלְמֹתַ֖יִךְ",
+      "kjvText": "and milk [are] under thy tongue; and the smell",
+      "highlightedWord": "[are] under thy tongue;"
+    },
+    {
+      "reference": "Isaiah 3:8",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "נָפָ֑ל כִּֽי־  לְשׁוֹנָ֤ם   וּמַֽעַלְלֵיהֶם֙ אֶל־",
+      "kjvText": "is fallen: because their tongue and their doings",
+      "highlightedWord": "because their tongue"
+    },
+    {
+      "reference": "Isaiah 5:24",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 24,
+      "hebrewText": "כֶּאֱכֹ֨ל קַ֜שׁ  לְשׁ֣וֹן   אֵ֗שׁ וַחֲשַׁ֤שׁ",
+      "kjvText": "shall utterly destroy the tongue of the Egyptian",
+      "highlightedWord": "the tongue"
+    },
+    {
+      "reference": "Isaiah 11:15",
+      "book": "Isaiah",
+      "chapter": 11,
+      "verse": 15,
+      "hebrewText": "יְהוָ֗ה אֵ֚ת  לְשׁ֣וֹן   יָם־ מִצְרַ֔יִם",
+      "kjvText": "shall utterly destroy the tongue of the Egyptian",
+      "highlightedWord": "the tongue"
+    },
+    {
+      "reference": "Isaiah 28:11",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 11,
+      "hebrewText": "בְּלַעֲגֵ֣י שָׂפָ֔ה  וּבְלָשׁ֖וֹן   אַחֶ֑רֶת יְדַבֵּ֖ר",
+      "kjvText": "and another tongue will he speak",
+      "highlightedWord": "tongue"
+    },
+    {
+      "reference": "Isaiah 30:27",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 27,
+      "hebrewText": "מָ֣לְאוּ זַ֔עַם  וּלְשׁוֹנ֖וֹ   כְּאֵ֥שׁ אֹכָֽלֶת׃",
+      "kjvText": "of indignation, and his tongue as a devouring",
+      "highlightedWord": "and his tongue"
+    },
+    {
+      "reference": "Isaiah 32:4",
+      "book": "Isaiah",
+      "chapter": 32,
+      "verse": 4,
+      "hebrewText": "יָבִ֣ין לָדָ֑עַת  וּלְשׁ֣וֹן   עִלְּגִ֔ים תְּמַהֵ֖ר",
+      "kjvText": "knowledge, and the tongue of the stammerers",
+      "highlightedWord": "and the tongue"
+    },
+    {
+      "reference": "Isaiah 33:19",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 19,
+      "hebrewText": "מִשְּׁמ֔וֹעַ נִלְעַ֥ג  לָשׁ֖וֹן   אֵ֥ין בִּינָֽה׃",
+      "kjvText": "of a stammering tongue, [that thou canst] not understand.",
+      "highlightedWord": "tongue,"
+    },
+    {
+      "reference": "Isaiah 35:6",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 6,
+      "hebrewText": "פִּסֵּ֔חַ וְתָרֹ֖ן  לְשׁ֣וֹן   אִלֵּ֑ם כִּֽי־",
+      "kjvText": "as an hart, and the tongue of the dumb",
+      "highlightedWord": "and the tongue"
+    },
+    {
+      "reference": "Isaiah 41:17",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 17,
+      "hebrewText": "מַ֙יִם֙ וָאַ֔יִן  לְשׁוֹנָ֖ם   בַּצָּמָ֣א נָשָׁ֑תָּה",
+      "kjvText": "water, and [there is] none, [and] their tongue faileth",
+      "highlightedWord": "and [there is] none, [and] their tongue"
+    },
+    {
+      "reference": "Isaiah 45:23",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 23,
+      "hebrewText": "תִּשָּׁבַ֖ע כָּל־  לָשֽׁוֹן׃",
+      "kjvText": "shall bow, every tongue shall swear.",
+      "highlightedWord": "every tongue"
+    },
+    {
+      "reference": "Isaiah 50:4",
+      "book": "Isaiah",
+      "chapter": 50,
+      "verse": 4,
+      "hebrewText": "נָ֤תַן לִי֙  לְשׁ֣וֹן   לִמּוּדִ֔ים לָדַ֛עַת",
+      "kjvText": "hath given me the tongue of the learned,",
+      "highlightedWord": "me the tongue"
+    },
+    {
+      "reference": "Isaiah 54:17",
+      "book": "Isaiah",
+      "chapter": 54,
+      "verse": 17,
+      "hebrewText": "יִצְלָ֔ח וְכָל־  לָשׁ֛וֹן   תָּֽקוּם־ אִתָּ֥ךְ",
+      "kjvText": "against thee shall prosper; and every tongue [that] shall rise",
+      "highlightedWord": "and every tongue"
+    },
+    {
+      "reference": "Isaiah 57:4",
+      "book": "Isaiah",
+      "chapter": 57,
+      "verse": 4,
+      "hebrewText": "פֶ֖ה תַּאֲרִ֣יכוּ  לָשׁ֑וֹן   הֲלֽוֹא־ אַתֶּ֥ם",
+      "kjvText": "[and] draw out the tongue? [are] ye not children",
+      "highlightedWord": "the tongue?"
+    },
+    {
+      "reference": "Isaiah 59:3",
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 3,
+      "hebrewText": "דִּבְּרוּ־ שֶׁ֔קֶר  לְשׁוֹנְכֶ֖ם   עַוְלָ֥ה תֶהְגֶּֽה׃",
+      "kjvText": "lies, your tongue hath muttered",
+      "highlightedWord": "your tongue"
+    },
+    {
+      "reference": "Isaiah 66:18",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 18,
+      "hebrewText": "כָּל־ הַגּוֹיִ֖ם  וְהַלְּשֹׁנ֑וֹת   וּבָ֖אוּ וְרָא֥וּ",
+      "kjvText": "all nations and tongues; and they shall come,",
+      "highlightedWord": "and tongues;"
+    },
+    {
+      "reference": "Jeremiah 5:15",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "לֹא־ תֵדַ֣ע  לְשֹׁנ֔וֹ   וְלֹ֥א תִשְׁמַ֖ע",
+      "kjvText": "a nation whose language thou knowest",
+      "highlightedWord": "whose language"
+    },
+    {
+      "reference": "Jeremiah 9:3",
+      "book": "Jeremiah",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "וַֽיַּדְרְכ֤וּ אֶת־  לְשׁוֹנָם֙   קַשְׁתָּ֣ם שֶׁ֔קֶר",
+      "kjvText": "And they bend their tongues [like] their bow",
+      "highlightedWord": "their tongues"
+    },
+    {
+      "reference": "Jeremiah 9:5",
+      "book": "Jeremiah",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "יְדַבֵּ֑רוּ לִמְּד֧וּ  לְשׁוֹנָ֛ם   דַּבֶּר־ שֶׁ֖קֶר",
+      "kjvText": "they have taught their tongue to speak",
+      "highlightedWord": "their tongue"
+    },
+    {
+      "reference": "Jeremiah 9:8",
+      "book": "Jeremiah",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "(שָׁח֛וּט ק)  לְשׁוֹנָ֖ם   מִרְמָ֣ה דִבֵּ֑ר",
+      "kjvText": "Their tongue [is as] an arrow",
+      "highlightedWord": "Their tongue"
+    },
+    {
+      "reference": "Jeremiah 18:18",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 18,
+      "hebrewText": "לְכוּ֙ וְנַכֵּ֣הוּ  בַלָּשׁ֔וֹן   וְאַל־ נַקְשִׁ֖יבָה",
+      "kjvText": "and let us smite him with the tongue, and let us not give heed",
+      "highlightedWord": "him with the tongue,"
+    },
+    {
+      "reference": "Jeremiah 23:31",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 31,
+      "hebrewText": "יְהוָ֑ה הַלֹּקְחִ֣ים  לְשׁוֹנָ֔ם   וַֽיִּנְאֲמ֖וּ נְאֻֽם׃",
+      "kjvText": "that use their tongues, and say,",
+      "highlightedWord": "their tongues,"
+    },
+    {
+      "reference": "Lamentations 4:4",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "דָּבַ֨ק  לְשׁ֥וֹן   יוֹנֵ֛ק אֶל־",
+      "kjvText": "The tongue of the sucking child",
+      "highlightedWord": "The tongue"
+    },
+    {
+      "reference": "Ezekiel 3:5",
+      "book": "Ezekiel",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "שָׂפָ֛ה וְכִבְדֵ֥י  לָשׁ֖וֹן   אַתָּ֣ה שָׁל֑וּחַ",
+      "kjvText": "and of an hard language, [but] to the house",
+      "highlightedWord": "language,"
+    },
+    {
+      "reference": "Ezekiel 3:6",
+      "book": "Ezekiel",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "שָׂפָה֙ וְכִבְדֵ֣י  לָשׁ֔וֹן   אֲשֶׁ֥ר לֹֽא־",
+      "kjvText": "and of an hard language, whose words",
+      "highlightedWord": "language,"
+    },
+    {
+      "reference": "Ezekiel 3:26",
+      "book": "Ezekiel",
+      "chapter": 3,
+      "verse": 26,
+      "hebrewText": "וּלְשֽׁוֹנְךָ֙   אַדְבִּ֣יק אֶל־",
+      "kjvText": "And I will make thy tongue cleave",
+      "highlightedWord": "And I will make thy tongue"
+    },
+    {
+      "reference": "Ezekiel 36:3",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 3,
+      "hebrewText": "עַל־ שְׂפַ֥ת  לָשׁ֖וֹן   וְדִבַּת־ עָֽם׃",
+      "kjvText": "in the lips of talkers, and [are] an infamy",
+      "highlightedWord": "of talkers,"
+    },
+    {
+      "reference": "Daniel 1:4",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "וּֽלֲלַמְּדָ֥ם סֵ֖פֶר  וּלְשׁ֥וֹן   כַּשְׂדִּֽים׃",
+      "kjvText": "the learning and the tongue of the Chaldeans.",
+      "highlightedWord": "and the tongue"
+    },
+    {
+      "reference": "Hosea 7:16",
+      "book": "Hosea",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "שָׂרֵיהֶ֖ם מִזַּ֣עַם  לְשׁוֹנָ֑ם   ז֥וֹ לַעְגָּ֖ם",
+      "kjvText": "for the rage of their tongue: this",
+      "highlightedWord": "of their tongue:"
+    },
+    {
+      "reference": "Micah 6:12",
+      "book": "Micah",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "דִּבְּרוּ־ שָׁ֑קֶר  וּלְשׁוֹנָ֖ם   רְמִיָּ֥ה בְּפִיהֶֽם׃",
+      "kjvText": "lies, and their tongue [is] deceitful",
+      "highlightedWord": "and their tongue"
+    },
+    {
+      "reference": "Zephaniah 3:13",
+      "book": "Zephaniah",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "יִמָּצֵ֥א בְּפִיהֶ֖ם  לְשׁ֣וֹן   תַּרְמִ֑ית כִּֽי־",
+      "kjvText": "neither shall a deceitful tongue be found",
+      "highlightedWord": "tongue"
+    },
+    {
+      "reference": "Zechariah 8:23",
+      "book": "Zechariah",
+      "chapter": 8,
+      "verse": 23,
+      "hebrewText": "אֲנָשִׁ֔ים מִכֹּ֖ל  לְשֹׁנ֣וֹת   הַגּוֹיִ֑ם וְֽהֶחֱזִ֡יקוּ",
+      "kjvText": "shall take hold out of all languages of the nations,",
+      "highlightedWord": "out of all languages"
+    },
+    {
+      "reference": "Zechariah 14:12",
+      "book": "Zechariah",
+      "chapter": 14,
+      "verse": 12,
+      "hebrewText": "תִּמַּ֣קְנָה בְחֹֽרֵיהֶ֔ן  וּלְשׁוֹנ֖וֹ   תִּמַּ֥ק בְּפִיהֶֽם׃",
+      "kjvText": "in their holes, and their tongue shall consume away",
+      "highlightedWord": "and their tongue"
+    }
+  ]
+}

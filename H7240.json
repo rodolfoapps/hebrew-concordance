@@ -1,0 +1,26 @@
+{
+  "number": "H7240",
+  "lemma": "רִבּוֹ",
+  "translit": "ribbo",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 7:10",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "ק) יְשַׁמְּשׁוּנֵּ֔הּ  וְרִבּ֥וֹ   [רַבְּוָן כ]",
+      "kjvText": "ministered unto him, and ten thousand times ten thousand",
+      "highlightedWord": "unto him, and ten thousand"
+    },
+    {
+      "reference": "Daniel 7:10",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "[רַבְּוָן כ]  (רִבְבָ֖ן   ק) קָֽדָמ֣וֹהִי",
+      "kjvText": "unto him, and ten thousand times ten thousand stood",
+      "highlightedWord": "times ten thousand"
+    }
+  ]
+}

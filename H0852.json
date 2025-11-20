@@ -1,0 +1,35 @@
+{
+  "number": "H0852",
+  "lemma": "אָתִין",
+  "translit": "ath",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:2",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "אָֽתַיָּא֙   וְתִמְהַיָּ֔א דִּ֚י",
+      "kjvText": "to shew the signs and wonders",
+      "highlightedWord": "the signs"
+    },
+    {
+      "reference": "Daniel 4:3",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "אָת֙וֹהִי֙   כְּמָ֣ה רַבְרְבִ֔ין",
+      "kjvText": "great [are] his signs! and how",
+      "highlightedWord": "[are] his signs!"
+    },
+    {
+      "reference": "Daniel 6:27",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 27,
+      "hebrewText": "וּמַצִּ֗ל וְעָבֵד֙  אָתִ֣ין   וְתִמְהִ֔ין בִּשְׁמַיָּ֖א",
+      "kjvText": "and he worketh signs and wonders",
+      "highlightedWord": "signs"
+    }
+  ]
+}

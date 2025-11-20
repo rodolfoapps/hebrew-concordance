@@ -1,0 +1,26 @@
+{
+  "number": "H6660",
+  "lemma": "צְדִיָּה",
+  "translit": "tsediyyah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 35:20",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 20,
+      "hebrewText": "הִשְׁלִ֥יךְ עָלָ֛יו  בִּצְדִיָּ֖ה   וַיָּמֹֽת׃",
+      "kjvText": "or hurl at him by laying of wait, that he die;",
+      "highlightedWord": "at him by laying of wait,"
+    },
+    {
+      "reference": "Numbers 35:22",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 22,
+      "hebrewText": "כְּלִ֖י בְּלֹ֥א  צְדִיָּֽה׃",
+      "kjvText": "upon him any thing without laying of wait,",
+      "highlightedWord": "without laying of wait,"
+    }
+  ]
+}

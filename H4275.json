@@ -1,0 +1,26 @@
+{
+  "number": "H4275",
+  "lemma": "מֶחֱצָה",
+  "translit": "mechetsah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 31:36",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 36,
+      "hebrewText": "וַתְּהִי֙  הַֽמֶּחֱצָ֔ה   חֵ֕לֶק הַיֹּצְאִ֖ים",
+      "kjvText": "And the half, [which was] the portion",
+      "highlightedWord": "And the half,"
+    },
+    {
+      "reference": "Numbers 31:43",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 43,
+      "hebrewText": "וַתְּהִ֛י  מֶחֱצַ֥ת   הָעֵדָ֖ה מִן־",
+      "kjvText": "(Now the half [that pertained unto] the congregation",
+      "highlightedWord": "(Now the half"
+    }
+  ]
+}

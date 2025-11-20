@@ -1,0 +1,44 @@
+{
+  "number": "H0602",
+  "lemma": "אָנַק",
+  "translit": "anaq",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 51:52",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 52,
+      "hebrewText": "וּבְכָל־ אַרְצָ֖הּ  יֶאֱנֹ֥ק   חָלָֽל׃",
+      "kjvText": "the wounded shall groan.",
+      "highlightedWord": "shall groan."
+    },
+    {
+      "reference": "Ezekiel 9:4",
+      "book": "Ezekiel",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "הָאֲנָשִׁ֗ים הַנֶּֽאֱנָחִים֙  וְהַנֶּ֣אֱנָקִ֔ים   עַ֚ל כָּל־",
+      "kjvText": "that sigh and that cry for all the abominations",
+      "highlightedWord": "and that cry"
+    },
+    {
+      "reference": "Ezekiel 24:17",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 17,
+      "hebrewText": "הֵאָנֵ֣ק ׀   דֹּ֗ם מֵתִים֙",
+      "kjvText": "Forbear to cry, make no mourning",
+      "highlightedWord": "to cry,"
+    },
+    {
+      "reference": "Ezekiel 26:15",
+      "book": "Ezekiel",
+      "chapter": 26,
+      "verse": 15,
+      "hebrewText": "מִקּ֣וֹל מַפַּלְתֵּ֗ךְ  בֶּאֱנֹ֨ק   חָלָ֜ל בֵּהָ֤רֵֽג",
+      "kjvText": "when the wounded cry, when the slaughter",
+      "highlightedWord": "cry,"
+    }
+  ]
+}

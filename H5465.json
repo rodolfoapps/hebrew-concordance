@@ -1,0 +1,26 @@
+{
+  "number": "H5465",
+  "lemma": "סַד",
+  "translit": "sad",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 13:27",
+      "book": "Job",
+      "chapter": 13,
+      "verse": 27,
+      "hebrewText": "וְתָ֘שֵׂ֤ם  בַּסַּ֨ד ׀   רַגְלַ֗י וְתִשְׁמ֥וֹר",
+      "kjvText": "my feet also in the stocks, and lookest narrowly",
+      "highlightedWord": "also in the stocks,"
+    },
+    {
+      "reference": "Job 33:11",
+      "book": "Job",
+      "chapter": 33,
+      "verse": 11,
+      "hebrewText": "יָשֵׂ֣ם  בַּסַּ֣ד   רַגְלָ֑י יִ֝שְׁמֹ֗ר",
+      "kjvText": "my feet in the stocks, he marketh",
+      "highlightedWord": "in the stocks,"
+    }
+  ]
+}

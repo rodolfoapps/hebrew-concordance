@@ -1,0 +1,44 @@
+{
+  "number": "H2299",
+  "lemma": "חַדָּה",
+  "translit": "chad",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 57:4",
+      "book": "Psalm",
+      "chapter": 57,
+      "verse": 4,
+      "hebrewText": "וּ֝לְשׁוֹנָ֗ם חֶ֣רֶב  חַדָּֽה׃",
+      "kjvText": "and their tongue a sharp sword.",
+      "highlightedWord": "a sharp"
+    },
+    {
+      "reference": "Proverbs 5:4",
+      "book": "Proverbs",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "מָרָ֣ה כַֽלַּעֲנָ֑ה  חַ֝דָּ֗ה   כְּחֶ֣רֶב פִּיּֽוֹת׃",
+      "kjvText": "as wormwood, sharp as a twoedged",
+      "highlightedWord": "sharp"
+    },
+    {
+      "reference": "Isaiah 49:2",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 2,
+      "hebrewText": "פִּי֙ כְּחֶ֣רֶב  חַדָּ֔ה   בְּצֵ֥ל יָד֖וֹ",
+      "kjvText": "my mouth like a sharp sword;",
+      "highlightedWord": "like a sharp"
+    },
+    {
+      "reference": "Ezekiel 5:1",
+      "book": "Ezekiel",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "לְךָ֣ ׀ חֶ֣רֶב  חַדָּ֗ה   תַּ֤עַר הַגַּלָּבִים֙",
+      "kjvText": "of man, take thee a sharp knife, take",
+      "highlightedWord": "thee a sharp"
+    }
+  ]
+}

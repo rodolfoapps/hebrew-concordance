@@ -1,0 +1,35 @@
+{
+  "number": "H5376",
+  "lemma": "נְשָׂא",
+  "translit": "nesa",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:19",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 19,
+      "hebrewText": "עַל־ מַלְכִ֖ין  מִֽתְנַשְּׂאָ֑ה   וּמְרַ֥ד וְאֶשְׁתַּדּ֖וּר",
+      "kjvText": "time hath made insurrection against",
+      "highlightedWord": "hath made insurrection"
+    },
+    {
+      "reference": "Ezra 5:15",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "ק) מָֽאנַיָּ֔א  שֵׂ֚א   אֵֽזֶל־ אֲחֵ֣ת",
+      "kjvText": "And said unto him, Take these vessels,",
+      "highlightedWord": "unto him, Take"
+    },
+    {
+      "reference": "Daniel 2:35",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 35,
+      "hebrewText": "אִדְּרֵי־ קַ֔יִט  וּנְשָׂ֤א   הִמּוֹן֙ רוּחָ֔א",
+      "kjvText": "carried them away, that no",
+      "highlightedWord": "away,"
+    }
+  ]
+}

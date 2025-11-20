@@ -1,0 +1,26 @@
+{
+  "number": "H0195",
+  "lemma": "אוּלָי",
+  "translit": "Ulay",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 8:2",
+      "book": "Daniel",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "עַל־ אוּבַ֥ל  אוּלָֽי׃",
+      "kjvText": "and I was by the river of Ulai.",
+      "highlightedWord": "of Ulai."
+    },
+    {
+      "reference": "Daniel 8:16",
+      "book": "Daniel",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "אָדָ֖ם בֵּ֣ין  אוּלָ֑י   וַיִּקְרָא֙ וַיֹּאמַ֔ר",
+      "kjvText": "voice between [the banks of] Ulai, which called,",
+      "highlightedWord": "between [the banks of] Ulai,"
+    }
+  ]
+}

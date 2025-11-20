@@ -1,0 +1,26 @@
+{
+  "number": "H6226",
+  "lemma": "עָשֵׁן",
+  "translit": "ashen",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 20:18",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 18,
+      "hebrewText": "וְאֶת־ הָהָ֖ר  עָשֵׁ֑ן   וַיַּ֤רְא הָעָם֙",
+      "kjvText": "and the mountain smoking: and when the people",
+      "highlightedWord": "smoking:"
+    },
+    {
+      "reference": "Isaiah 7:4",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "זַנְב֧וֹת הָאוּדִ֛ים  הָעֲשֵׁנִ֖ים   הָאֵ֑לֶּה בָּחֳרִי־",
+      "kjvText": "tails of these smoking firebrands,",
+      "highlightedWord": "of these smoking"
+    }
+  ]
+}

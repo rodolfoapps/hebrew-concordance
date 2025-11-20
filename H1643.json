@@ -1,0 +1,26 @@
+{
+  "number": "H1643",
+  "lemma": "גֶּ֫רֶשׂ",
+  "translit": "geres",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 2:14",
+      "book": "Leviticus",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "קָל֤וּי בָּאֵשׁ֙  גֶּ֣רֶשׂ   כַּרְמֶ֔ל תַּקְרִ֕יב",
+      "kjvText": "by the fire, [even] corn beaten out of full ears.",
+      "highlightedWord": "[even] corn beaten"
+    },
+    {
+      "reference": "Leviticus 2:16",
+      "book": "Leviticus",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "אֶת־ אַזְכָּרָתָ֗הּ  מִגִּרְשָׂהּ֙   וּמִשַּׁמְנָ֔הּ עַ֖ל",
+      "kjvText": "the memorial of it, [part] of the beaten corn thereof, and [part] of the oil",
+      "highlightedWord": "of it, [part] of the beaten corn"
+    }
+  ]
+}

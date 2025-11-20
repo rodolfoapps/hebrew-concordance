@@ -1,0 +1,35 @@
+{
+  "number": "H4556",
+  "lemma": "מִסְפַּ֫חַת",
+  "translit": "mispachath",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Leviticus 13:6",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "וְטִהֲר֤וֹ הַכֹּהֵן֙  מִסְפַּ֣חַת   הִ֔יא וְכִבֶּ֥ס",
+      "kjvText": "shall pronounce him clean: it [is but] a scab: and he shall wash",
+      "highlightedWord": "it [is but] a scab:"
+    },
+    {
+      "reference": "Leviticus 13:7",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 7,
+      "hebrewText": "פָּשֹׂ֨ה תִפְשֶׂ֤ה  הַמִּסְפַּ֙חַת֙   בָּע֔וֹר אַחֲרֵ֧י",
+      "kjvText": "But if the scab spread much abroad",
+      "highlightedWord": "But if the scab"
+    },
+    {
+      "reference": "Leviticus 13:8",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 8,
+      "hebrewText": "וְהִנֵּ֛ה פָּשְׂתָ֥ה  הַמִּסְפַּ֖חַת   בָּע֑וֹר וְטִמְּא֥וֹ",
+      "kjvText": "see that, behold, the scab spreadeth",
+      "highlightedWord": "that, behold, the scab"
+    }
+  ]
+}

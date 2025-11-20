@@ -1,0 +1,26 @@
+{
+  "number": "H3858",
+  "lemma": "לַ֫הַט",
+  "translit": "lahat",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 3:24",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 24,
+      "hebrewText": "הַכְּרֻבִ֗ים וְאֵ֨ת  לַ֤הַט   הַחֶ֙רֶב֙ הַמִּתְהַפֶּ֔כֶת",
+      "kjvText": "Cherubims, and a flaming sword",
+      "highlightedWord": "and a flaming"
+    },
+    {
+      "reference": "Exodus 7:11",
+      "book": "Exodus",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "חַרְטֻמֵּ֥י מִצְרַ֛יִם  בְּלַהֲטֵיהֶ֖ם   כֵּֽן׃",
+      "kjvText": "in like manner with their enchantments.",
+      "highlightedWord": "with their enchantments."
+    }
+  ]
+}

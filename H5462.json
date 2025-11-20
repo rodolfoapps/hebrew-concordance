@@ -1,0 +1,827 @@
+{
+  "number": "H5462",
+  "lemma": "סָגַר",
+  "translit": "sagar",
+  "totalOccurrences": 91,
+  "occurrences": [
+    {
+      "reference": "Genesis 2:21",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "אַחַת֙ מִצַּלְעֹתָ֔יו  וַיִּסְגֹּ֥ר   בָּשָׂ֖ר תַּחְתֶּֽנָּה׃",
+      "kjvText": "of his ribs, and closed up the flesh",
+      "highlightedWord": "and closed up"
+    },
+    {
+      "reference": "Genesis 7:16",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "אֹת֖וֹ אֱלֹהִ֑ים  וַיִּסְגֹּ֥ר   יְהוָ֖ה בַּֽעֲדֽוֹ׃",
+      "kjvText": "him: and the LORD shut him in.",
+      "highlightedWord": "shut him in."
+    },
+    {
+      "reference": "Genesis 19:6",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "הַפֶּ֑תְחָה וְהַדֶּ֖לֶת  סָגַ֥ר   אַחֲרָֽיו׃",
+      "kjvText": "at the door unto them, and shut the door",
+      "highlightedWord": "unto them, and shut"
+    },
+    {
+      "reference": "Genesis 19:10",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "וְאֶת־ הַדֶּ֖לֶת  סָגָֽרוּ׃",
+      "kjvText": "into the house to them, and shut to the door.",
+      "highlightedWord": "to them, and shut"
+    },
+    {
+      "reference": "Exodus 14:3",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 3,
+      "hebrewText": "הֵ֖ם בָּאָ֑רֶץ  סָגַ֥ר   עֲלֵיהֶ֖ם הַמִּדְבָּֽר׃",
+      "kjvText": "the wilderness hath shut them in.",
+      "highlightedWord": "hath shut them in."
+    },
+    {
+      "reference": "Leviticus 13:4",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "הָפַ֣ךְ לָבָ֑ן  וְהִסְגִּ֧יר   הַכֹּהֵ֛ן אֶת־",
+      "kjvText": "then the priest shall shut up [him that hath] the plague",
+      "highlightedWord": "shall shut"
+    },
+    {
+      "reference": "Leviticus 13:5",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "הַנֶּ֖גַע בָּע֑וֹר  וְהִסְגִּיר֧וֹ   הַכֹּהֵ֛ן שִׁבְעַ֥ת",
+      "kjvText": "then the priest shall shut him up seven",
+      "highlightedWord": "shall shut"
+    },
+    {
+      "reference": "Leviticus 13:11",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 11,
+      "hebrewText": "הַכֹּהֵ֑ן לֹ֣א  יַסְגִּרֶ֔נּוּ   כִּ֥י טָמֵ֖א",
+      "kjvText": "shall pronounce him unclean, and shall not shut him up: for he [is] unclean.",
+      "highlightedWord": "and shall not shut"
+    },
+    {
+      "reference": "Leviticus 13:21",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 21,
+      "hebrewText": "וְהִ֣יא כֵהָ֑ה  וְהִסְגִּיר֥וֹ   הַכֹּהֵ֖ן שִׁבְעַ֥ת",
+      "kjvText": "then the priest shall shut him up seven",
+      "highlightedWord": "shall shut"
+    },
+    {
+      "reference": "Leviticus 13:26",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 26,
+      "hebrewText": "וְהִ֣וא כֵהָ֑ה  וְהִסְגִּיר֥וֹ   הַכֹּהֵ֖ן שִׁבְעַ֥ת",
+      "kjvText": "then the priest shall shut him up seven",
+      "highlightedWord": "shall shut"
+    },
+    {
+      "reference": "Leviticus 13:31",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 31,
+      "hebrewText": "אֵ֣ין בּ֑וֹ  וְהִסְגִּ֧יר   הַכֹּהֵ֛ן אֶת־",
+      "kjvText": "in it; then the priest shall shut up [him that hath] the plague",
+      "highlightedWord": "shall shut"
+    },
+    {
+      "reference": "Leviticus 13:33",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 33,
+      "hebrewText": "לֹ֣א יְגַלֵּ֑חַ  וְהִסְגִּ֨יר   הַכֹּהֵ֧ן אֶת־",
+      "kjvText": "and the priest shall shut up [him that hath] the scall",
+      "highlightedWord": "shall shut"
+    },
+    {
+      "reference": "Leviticus 13:50",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 50,
+      "hebrewText": "אֶת־ הַנָּ֑גַע  וְהִסְגִּ֥יר   אֶת־ הַנֶּ֖גַע",
+      "kjvText": "upon the plague, and shut up [it that hath] the plague",
+      "highlightedWord": "and shut"
+    },
+    {
+      "reference": "Leviticus 13:54",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 54,
+      "hebrewText": "בּ֖וֹ הַנָּ֑גַע  וְהִסְגִּיר֥וֹ   שִׁבְעַת־ יָמִ֖ים",
+      "kjvText": "[the thing] wherein the plague [is], and he shall shut it up seven",
+      "highlightedWord": "[is], and he shall shut"
+    },
+    {
+      "reference": "Leviticus 14:38",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 38,
+      "hebrewText": "פֶּ֣תַח הַבָּ֑יִת  וְהִסְגִּ֥יר   אֶת־ הַבַּ֖יִת",
+      "kjvText": "of the house, and shut up the house",
+      "highlightedWord": "and shut"
+    },
+    {
+      "reference": "Leviticus 14:46",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 46,
+      "hebrewText": "כָּל־ יְמֵ֖י  הִסְגִּ֣יר   אֹת֑וֹ יִטְמָ֖א",
+      "kjvText": "all the while that it is shut up shall be unclean",
+      "highlightedWord": "that it is shut"
+    },
+    {
+      "reference": "Numbers 12:14",
+      "book": "Numbers",
+      "chapter": 12,
+      "verse": 14,
+      "hebrewText": "שִׁבְעַ֣ת יָמִ֑ים  תִּסָּגֵ֞ר   שִׁבְעַ֤ת יָמִים֙",
+      "kjvText": "days? let her be shut out",
+      "highlightedWord": "let her be shut"
+    },
+    {
+      "reference": "Numbers 12:15",
+      "book": "Numbers",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "וַתִּסָּגֵ֥ר   מִרְיָ֛ם מִח֥וּץ",
+      "kjvText": "And Miriam was shut out",
+      "highlightedWord": "was shut"
+    },
+    {
+      "reference": "Deuteronomy 23:15",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "לֹא־  תַסְגִּ֥יר   עֶ֖בֶד אֶל־",
+      "kjvText": "Thou shalt not deliver unto his master",
+      "highlightedWord": "Thou shalt not deliver"
+    },
+    {
+      "reference": "Deuteronomy 32:30",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 30,
+      "hebrewText": "מְכָרָ֔ם וַֽיהוָ֖ה  הִסְגִּירָֽם׃",
+      "kjvText": "them, and the LORD had shut them up?",
+      "highlightedWord": "had shut them up?"
+    },
+    {
+      "reference": "Joshua 2:5",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "וַיְהִ֨י הַשַּׁ֜עַר  לִסְגּ֗וֹר   בַּחֹ֙שֶׁךְ֙ וְהָאֲנָשִׁ֣ים",
+      "kjvText": "And it came to pass [about the time] of shutting of the gate,",
+      "highlightedWord": "And it came to pass [about the time] of shutting"
+    },
+    {
+      "reference": "Joshua 2:7",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "הַֽמַּעְבְּר֑וֹת וְהַשַּׁ֣עַר  סָגָ֔רוּ   אַחֲרֵ֕י כַּאֲשֶׁ֛ר",
+      "kjvText": "them were gone out, they shut the gate.",
+      "highlightedWord": "they shut"
+    },
+    {
+      "reference": "Joshua 6:1",
+      "book": "Joshua",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "וִֽירִיחוֹ֙  סֹגֶ֣רֶת   וּמְסֻגֶּ֔רֶת מִפְּנֵ֖י",
+      "kjvText": "Now Jericho was straitly shut up",
+      "highlightedWord": "was straitly"
+    },
+    {
+      "reference": "Joshua 6:1",
+      "book": "Joshua",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "וִֽירִיחוֹ֙ סֹגֶ֣רֶת  וּמְסֻגֶּ֔רֶת   מִפְּנֵ֖י בְּנֵ֣י",
+      "kjvText": "was straitly shut up because",
+      "highlightedWord": "shut up"
+    },
+    {
+      "reference": "Joshua 20:5",
+      "book": "Joshua",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "אַֽחֲרָ֔יו וְלֹֽא־  יַסְגִּ֥רוּ   אֶת־ הָרֹצֵ֖חַ",
+      "kjvText": "after him, then they shall not deliver the slayer",
+      "highlightedWord": "him, then they shall not deliver"
+    },
+    {
+      "reference": "Judges 3:22",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 22,
+      "hebrewText": "אַחַ֣ר הַלַּ֗הַב  וַיִּסְגֹּ֤ר   הַחֵ֙לֶב֙ בְּעַ֣ד",
+      "kjvText": "and the fat closed upon",
+      "highlightedWord": "closed"
+    },
+    {
+      "reference": "Judges 3:23",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 23,
+      "hebrewText": "אֵה֖וּד הַֽמִּסְדְּר֑וֹנָה  וַיִּסְגֹּ֞ר   דַּלְת֧וֹת הָעַלִיָּ֛ה",
+      "kjvText": "through the porch, and shut the doors",
+      "highlightedWord": "and shut"
+    },
+    {
+      "reference": "Judges 9:51",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 51,
+      "hebrewText": "בַּעֲלֵ֣י הָעִ֔יר  וַֽיִּסְגְּר֖וּ   בַּעֲדָ֑ם וַֽיַּעֲל֖וּ",
+      "kjvText": "of the city, and shut [it] to them, and gat them up",
+      "highlightedWord": "and shut"
+    },
+    {
+      "reference": "1 Samuel 1:5",
+      "book": "1 Samuel",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "אָהֵ֔ב וַֽיהוָ֖ה  סָגַ֥ר   רַחְמָֽהּ׃",
+      "kjvText": "but the LORD had shut up her womb.",
+      "highlightedWord": "had shut up"
+    },
+    {
+      "reference": "1 Samuel 1:6",
+      "book": "1 Samuel",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "הַרְּעִמָ֑הּ כִּֽי־  סָגַ֥ר   יְהוָ֖ה בְּעַ֥ד",
+      "kjvText": "because the LORD had shut up",
+      "highlightedWord": "had shut"
+    },
+    {
+      "reference": "1 Samuel 17:46",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 46,
+      "hebrewText": "הַיּ֣וֹם הַזֶּ֡ה  יְסַגֶּרְךָ֩   יְהוָ֨ה בְּיָדִ֜י",
+      "kjvText": "will the LORD deliver thee into mine hand;",
+      "highlightedWord": "deliver"
+    },
+    {
+      "reference": "1 Samuel 23:7",
+      "book": "1 Samuel",
+      "chapter": 23,
+      "verse": 7,
+      "hebrewText": "בְּיָדִ֔י כִּ֚י  נִסְגַּ֣ר   לָב֔וֹא בְּעִ֖יר",
+      "kjvText": "him into mine hand; for he is shut in, by entering",
+      "highlightedWord": "for he is shut in,"
+    },
+    {
+      "reference": "1 Samuel 23:11",
+      "book": "1 Samuel",
+      "chapter": 23,
+      "verse": 11,
+      "hebrewText": "הֲיַסְגִּרֻ֣נִי   בַעֲלֵי֩ קְעִילָ֨ה",
+      "kjvText": "of Keilah deliver me up into his hand?",
+      "highlightedWord": "deliver me up"
+    },
+    {
+      "reference": "1 Samuel 23:12",
+      "book": "1 Samuel",
+      "chapter": 23,
+      "verse": 12,
+      "hebrewText": "וַיֹּ֣אמֶר דָּוִ֔ד  הֲיַסְגִּ֜רוּ   בַּעֲלֵ֧י קְעִילָ֛ה",
+      "kjvText": "of Keilah deliver me and my men",
+      "highlightedWord": "deliver"
+    },
+    {
+      "reference": "1 Samuel 23:12",
+      "book": "1 Samuel",
+      "chapter": 23,
+      "verse": 12,
+      "hebrewText": "וַיֹּ֥אמֶר יְהוָ֖ה  יַסְגִּֽירוּ׃   ס",
+      "kjvText": "said, They will deliver [thee] up.",
+      "highlightedWord": "They will deliver [thee] up."
+    },
+    {
+      "reference": "1 Samuel 23:20",
+      "book": "1 Samuel",
+      "chapter": 23,
+      "verse": 20,
+      "hebrewText": "רֵ֑ד וְלָ֥נוּ  הַסְגִּיר֖וֹ   בְּיַ֥ד הַמֶּֽלֶךְ׃",
+      "kjvText": "to come down; and our part [shall be] to deliver him into the king's",
+      "highlightedWord": "and our part [shall be] to deliver"
+    },
+    {
+      "reference": "1 Samuel 24:18",
+      "book": "1 Samuel",
+      "chapter": 24,
+      "verse": 18,
+      "hebrewText": "אֵת֩ אֲשֶׁ֨ר  סִגְּרַ֧נִי   יְהוָ֛ה בְּיָדְךָ֖",
+      "kjvText": "with me: forasmuch as when the LORD had delivered me into thine hand,",
+      "highlightedWord": "had delivered"
+    },
+    {
+      "reference": "1 Samuel 26:8",
+      "book": "1 Samuel",
+      "chapter": 26,
+      "verse": 8,
+      "hebrewText": "אֶל־ דָּוִ֔ד  סִגַּ֨ר   אֱלֹהִ֥ים הַיּ֛וֹם",
+      "kjvText": "God hath delivered thine enemy",
+      "highlightedWord": "hath delivered"
+    },
+    {
+      "reference": "1 Samuel 30:15",
+      "book": "1 Samuel",
+      "chapter": 30,
+      "verse": 15,
+      "hebrewText": "תְּמִיתֵ֗נִי וְאִם־  תַּסְגִּרֵ֙נִי֙   בְּיַד־ אֲדֹנִ֔י",
+      "kjvText": "me, nor deliver me into the hands",
+      "highlightedWord": "deliver"
+    },
+    {
+      "reference": "2 Samuel 18:28",
+      "book": "2 Samuel",
+      "chapter": 18,
+      "verse": 28,
+      "hebrewText": "אֱלֹהֶ֔יךָ אֲשֶׁ֤ר  סִגַּר֙   אֶת־ הָ֣אֲנָשִׁ֔ים",
+      "kjvText": "thy God, which hath delivered up the men",
+      "highlightedWord": "which hath delivered up"
+    },
+    {
+      "reference": "1 Kings 6:20",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "וַיְצַפֵּ֖הוּ זָהָ֣ב  סָג֑וּר   וַיְצַ֥ף מִזְבֵּ֖חַ",
+      "kjvText": "thereof: and he overlaid it with pure gold;",
+      "highlightedWord": "it with pure"
+    },
+    {
+      "reference": "1 Kings 6:21",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 21,
+      "hebrewText": "מִפְּנִ֖ימָה זָהָ֣ב  סָג֑וּר   וַיְעַבֵּ֞ר [בְּרַתִּיקֹות",
+      "kjvText": "within with pure gold:",
+      "highlightedWord": "with pure"
+    },
+    {
+      "reference": "1 Kings 7:49",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 49,
+      "hebrewText": "הַדְּבִ֖יר זָהָ֣ב  סָג֑וּר   וְהַפֶּ֧רַח וְהַנֵּרֹ֛ת",
+      "kjvText": "And the candlesticks of pure gold,",
+      "highlightedWord": "of pure"
+    },
+    {
+      "reference": "1 Kings 7:50",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 50,
+      "hebrewText": "וְהַמַּחְתּ֖וֹת זָהָ֣ב  סָג֑וּר   וְהַפֹּת֡וֹת לְדַלְתוֹת֩",
+      "kjvText": "and the censers [of] pure gold;",
+      "highlightedWord": "[of] pure"
+    },
+    {
+      "reference": "1 Kings 10:21",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 21,
+      "hebrewText": "הַלְּבָנ֖וֹן זָהָ֣ב  סָג֑וּר   אֵ֣ין כֶּ֗סֶף",
+      "kjvText": "of Lebanon [were of] pure gold;",
+      "highlightedWord": "[were of] pure"
+    },
+    {
+      "reference": "1 Kings 11:27",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 27,
+      "hebrewText": "אֶת־ הַמִּלּ֔וֹא  סָגַ֕ר   אֶת־ פֶּ֕רֶץ",
+      "kjvText": "Millo, [and] repaired the breaches",
+      "highlightedWord": "[and] repaired"
+    },
+    {
+      "reference": "2 Kings 4:4",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "וּבָ֗את  וְסָגַ֤רְתְּ   הַדֶּ֙לֶת֙ בַּעֲדֵ֣ךְ",
+      "kjvText": "And when thou art come in, thou shalt shut the door",
+      "highlightedWord": "thou shalt shut"
+    },
+    {
+      "reference": "2 Kings 4:5",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "וַתֵּ֙לֶךְ֙ מֵֽאִתּ֔וֹ  וַתִּסְגֹּ֣ר   הַדֶּ֔לֶת בַּעֲדָ֖הּ",
+      "kjvText": "So she went from him, and shut the door",
+      "highlightedWord": "from him, and shut"
+    },
+    {
+      "reference": "2 Kings 4:21",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 21,
+      "hebrewText": "אִ֣ישׁ הָאֱלֹהִ֑ים  וַתִּסְגֹּ֥ר   בַּעֲד֖וֹ וַתֵּצֵֽא׃",
+      "kjvText": "of God, and shut [the door] upon him, and went out.",
+      "highlightedWord": "and shut"
+    },
+    {
+      "reference": "2 Kings 4:33",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 33,
+      "hebrewText": "וַיָּבֹ֕א  וַיִּסְגֹּ֥ר   הַדֶּ֖לֶת בְּעַ֣ד",
+      "kjvText": "He went in therefore, and shut the door",
+      "highlightedWord": "therefore, and shut"
+    },
+    {
+      "reference": "2 Kings 6:32",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 32,
+      "hebrewText": "כְּבֹ֣א הַמַּלְאָ֗ךְ  סִגְר֤וּ   הַדֶּ֙לֶת֙ וּלְחַצְתֶּ֤ם",
+      "kjvText": "cometh, shut the door,",
+      "highlightedWord": "shut"
+    },
+    {
+      "reference": "2 Chronicles 4:20",
+      "book": "2 Chronicles",
+      "chapter": 4,
+      "verse": 20,
+      "hebrewText": "הַדְּבִ֖יר זָהָ֥ב  סָגֽוּר׃",
+      "kjvText": "before the oracle, of pure gold;",
+      "highlightedWord": "of pure"
+    },
+    {
+      "reference": "2 Chronicles 4:22",
+      "book": "2 Chronicles",
+      "chapter": 4,
+      "verse": 22,
+      "hebrewText": "וְהַמַּחְתּ֖וֹת זָהָ֣ב  סָג֑וּר   וּפֶ֣תַח הַ֠בַּיִת",
+      "kjvText": "and the censers, [of] pure gold:",
+      "highlightedWord": "[of] pure"
+    },
+    {
+      "reference": "2 Chronicles 9:20",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 20,
+      "hebrewText": "הַלְּבָנ֖וֹן זָהָ֣ב  סָג֑וּר   אֵ֣ין כֶּ֗סֶף",
+      "kjvText": "of Lebanon [were of] pure gold:",
+      "highlightedWord": "[were of] pure"
+    },
+    {
+      "reference": "2 Chronicles 28:24",
+      "book": "2 Chronicles",
+      "chapter": 28,
+      "verse": 24,
+      "hebrewText": "בֵית־ הָֽאֱלֹהִ֔ים  וַיִּסְגֹּ֖ר   אֶת־ דַּלְת֣וֹת",
+      "kjvText": "of God, and shut up the doors",
+      "highlightedWord": "and shut up"
+    },
+    {
+      "reference": "2 Chronicles 29:7",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 7,
+      "hebrewText": "גַּ֣ם  סָֽגְר֞וּ   דַּלְת֣וֹת הָאוּלָ֗ם",
+      "kjvText": "Also they have shut up the doors",
+      "highlightedWord": "Also they have shut up"
+    },
+    {
+      "reference": "Nehemiah 6:10",
+      "book": "Nehemiah",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "תּ֣וֹךְ הַֽהֵיכָ֗ל  וְנִסְגְּרָה֙   דַּלְת֣וֹת הַהֵיכָ֔ל",
+      "kjvText": "the temple, and let us shut the doors",
+      "highlightedWord": "and let us shut"
+    },
+    {
+      "reference": "Nehemiah 13:19",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 19,
+      "hebrewText": "הַשַּׁבָּ֗ת וָאֹֽמְרָה֙  וַיִּסָּגְר֣וּ   הַדְּלָת֔וֹת וָאֹ֣מְרָ֔ה",
+      "kjvText": "that the gates should be shut, and charged",
+      "highlightedWord": "should be shut,"
+    },
+    {
+      "reference": "Job 3:10",
+      "book": "Job",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "כִּ֤י לֹ֣א  סָ֭גַר   דַּלְתֵ֣י בִטְנִ֑י",
+      "kjvText": "Because it shut not up the doors",
+      "highlightedWord": "Because it shut not up"
+    },
+    {
+      "reference": "Job 11:10",
+      "book": "Job",
+      "chapter": 11,
+      "verse": 10,
+      "hebrewText": "אִם־ יַחֲלֹ֥ף  וְיַסְגִּ֑יר   וְ֝יַקְהִ֗יל וּמִ֣י",
+      "kjvText": "If he cut off, and shut up, or gather together,",
+      "highlightedWord": "and shut up,"
+    },
+    {
+      "reference": "Job 12:14",
+      "book": "Job",
+      "chapter": 12,
+      "verse": 14,
+      "hebrewText": "וְלֹ֣א יִבָּנֶ֑ה  יִסְגֹּ֥ר   עַל־ אִ֝֗ישׁ",
+      "kjvText": "and it cannot be built again: he shutteth up a man,",
+      "highlightedWord": "he shutteth up"
+    },
+    {
+      "reference": "Job 16:11",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 11,
+      "hebrewText": "יַסְגִּירֵ֣נִי   אֵ֭ל אֶ֣ל",
+      "kjvText": "God hath delivered me to the ungodly,",
+      "highlightedWord": "hath delivered"
+    },
+    {
+      "reference": "Job 41:15",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 15,
+      "hebrewText": "אֲפִיקֵ֣י מָֽגִנִּ֑ים  סָ֝ג֗וּר   חוֹתָ֥ם צָֽר׃",
+      "kjvText": "[are his] pride, shut up together [as with] a close",
+      "highlightedWord": "shut up together"
+    },
+    {
+      "reference": "Psalm 17:10",
+      "book": "Psalm",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "חֶלְבָּ֥מוֹ  סָּגְר֑וּ   פִּ֝֗ימוֹ דִּבְּר֥וּ",
+      "kjvText": "They are inclosed in their own fat:",
+      "highlightedWord": "They are inclosed"
+    },
+    {
+      "reference": "Psalm 31:8",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 8,
+      "hebrewText": "וְלֹ֣א  הִ֭סְגַּרְתַּנִי   בְּיַד־ אוֹיֵ֑ב",
+      "kjvText": "And hast not shut me up into the hand",
+      "highlightedWord": "And hast not shut me up"
+    },
+    {
+      "reference": "Psalm 35:3",
+      "book": "Psalm",
+      "chapter": 35,
+      "verse": 3,
+      "hebrewText": "וְהָ֘רֵ֤ק חֲנִ֣ית  וּ֭סְגֹר   לִקְרַ֣את רֹדְפָ֑י",
+      "kjvText": "also the spear, and stop [the way] against",
+      "highlightedWord": "and stop"
+    },
+    {
+      "reference": "Psalm 78:48",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 48,
+      "hebrewText": "וַיַּסְגֵּ֣ר   לַבָּרָ֣ד בְּעִירָ֑ם",
+      "kjvText": "He gave up their cattle",
+      "highlightedWord": "He gave up"
+    },
+    {
+      "reference": "Psalm 78:50",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 50,
+      "hebrewText": "וְ֝חַיָּתָ֗ם לַדֶּ֥בֶר  הִסְגִּֽיר׃",
+      "kjvText": "their life over to the pestilence;",
+      "highlightedWord": "over"
+    },
+    {
+      "reference": "Psalm 78:62",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 62,
+      "hebrewText": "וַיַּסְגֵּ֣ר   לַחֶ֣רֶב עַמּ֑וֹ",
+      "kjvText": "his people over also unto the sword;",
+      "highlightedWord": "over"
+    },
+    {
+      "reference": "Ecclesiastes 12:4",
+      "book": "Ecclesiastes",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "וְסֻגְּר֤וּ   דְלָתַ֙יִם֙ בַּשּׁ֔וּק",
+      "kjvText": "And the doors shall be shut in the streets,",
+      "highlightedWord": "shall be shut"
+    },
+    {
+      "reference": "Isaiah 22:22",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 22,
+      "hebrewText": "וּפָתַח֙ וְאֵ֣ין  סֹגֵ֔ר   וְסָגַ֖ר וְאֵ֥ין",
+      "kjvText": "so he shall open, and none shall shut; and he shall shut,",
+      "highlightedWord": "and none shall shut;"
+    },
+    {
+      "reference": "Isaiah 22:22",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 22,
+      "hebrewText": "וְאֵ֣ין סֹגֵ֔ר  וְסָגַ֖ר   וְאֵ֥ין פֹּתֵֽחַ׃",
+      "kjvText": "and none shall shut; and he shall shut, and none shall open.",
+      "highlightedWord": "and he shall shut,"
+    },
+    {
+      "reference": "Isaiah 24:10",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "קִרְיַת־ תֹּ֑הוּ  סֻגַּ֥ר   כָּל־ בַּ֖יִת",
+      "kjvText": "every house is shut up, that no man may come in.",
+      "highlightedWord": "is shut up,"
+    },
+    {
+      "reference": "Isaiah 24:22",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 22,
+      "hebrewText": "עַל־ בּ֔וֹר  וְסֻגְּר֖וּ   עַל־ מַסְגֵּ֑ר",
+      "kjvText": "in the pit, and shall be shut up in the prison,",
+      "highlightedWord": "and shall be shut up"
+    },
+    {
+      "reference": "Isaiah 26:20",
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 20,
+      "hebrewText": "בֹּ֣א בַחֲדָרֶ֔יךָ  וּֽסְגֹ֥ר   [דְּלָתֶיךָ כ]",
+      "kjvText": "thou into thy chambers, and shut thy doors",
+      "highlightedWord": "and shut"
+    },
+    {
+      "reference": "Isaiah 45:1",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 1,
+      "hebrewText": "וּשְׁעָרִ֖ים לֹ֥א  יִסָּגֵֽרוּ׃",
+      "kjvText": "and the gates shall not be shut;",
+      "highlightedWord": "shall not be shut;"
+    },
+    {
+      "reference": "Isaiah 60:11",
+      "book": "Isaiah",
+      "chapter": 60,
+      "verse": 11,
+      "hebrewText": "וָלַ֖יְלָה לֹ֣א  יִסָּגֵ֑רוּ   לְהָבִ֤יא אֵלַ֙יִךְ֙",
+      "kjvText": "continually; they shall not be shut day",
+      "highlightedWord": "they shall not be shut"
+    },
+    {
+      "reference": "Jeremiah 13:19",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 19,
+      "hebrewText": "עָרֵ֥י הַנֶּ֛גֶב  סֻגְּר֖וּ   וְאֵ֣ין פֹּתֵ֑חַ",
+      "kjvText": "of the south shall be shut up, and none shall open",
+      "highlightedWord": "shall be shut up,"
+    },
+    {
+      "reference": "Lamentations 2:7",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "נִאֵ֣ר מִקְדָּשׁ֔וֹ  הִסְגִּיר֙   בְּיַד־ אוֹיֵ֔ב",
+      "kjvText": "his sanctuary, he hath given up into the hand",
+      "highlightedWord": "he hath given up"
+    },
+    {
+      "reference": "Ezekiel 3:24",
+      "book": "Ezekiel",
+      "chapter": 3,
+      "verse": 24,
+      "hebrewText": "אֵלַ֔י בֹּ֥א  הִסָּגֵ֖ר   בְּת֥וֹךְ בֵּיתֶֽךָ׃",
+      "kjvText": "unto me, Go, shut thyself within",
+      "highlightedWord": "shut"
+    },
+    {
+      "reference": "Ezekiel 44:1",
+      "book": "Ezekiel",
+      "chapter": 44,
+      "verse": 1,
+      "hebrewText": "קָדִ֑ים וְה֖וּא  סָגֽוּר׃",
+      "kjvText": "toward the east; and it [was] shut.",
+      "highlightedWord": "and it [was] shut."
+    },
+    {
+      "reference": "Ezekiel 44:2",
+      "book": "Ezekiel",
+      "chapter": 44,
+      "verse": 2,
+      "hebrewText": "הַשַּׁ֣עַר הַזֶּה֩  סָג֨וּר   יִהְיֶ֜ה לֹ֣א",
+      "kjvText": "unto me; This gate shall be shut, it shall not be opened,",
+      "highlightedWord": "shall be shut,"
+    },
+    {
+      "reference": "Ezekiel 44:2",
+      "book": "Ezekiel",
+      "chapter": 44,
+      "verse": 2,
+      "hebrewText": "ב֑וֹ וְהָיָ֖ה  סָגֽוּר׃",
+      "kjvText": "hath entered in by it, therefore it shall be shut.",
+      "highlightedWord": "in by it, therefore it shall be shut."
+    },
+    {
+      "reference": "Ezekiel 46:1",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "verse": 1,
+      "hebrewText": "קָדִ֔ים יִהְיֶ֣ה  סָג֔וּר   שֵׁ֖שֶׁת יְמֵ֣י",
+      "kjvText": "toward the east shall be shut the six",
+      "highlightedWord": "shall be shut"
+    },
+    {
+      "reference": "Ezekiel 46:2",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "verse": 2,
+      "hebrewText": "וְהַשַּׁ֥עַר לֹֽא־  יִסָּגֵ֖ר   עַד־ הָעָֽרֶב׃",
+      "kjvText": "but the gate shall not be shut until the evening.",
+      "highlightedWord": "shall not be shut"
+    },
+    {
+      "reference": "Ezekiel 46:12",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "verse": 12,
+      "hebrewText": "הַשַּׁבָּ֑ת וְיָצָ֛א  וְסָגַ֥ר   אֶת־ הַשַּׁ֖עַר",
+      "kjvText": "his going forth [one] shall shut the gate.",
+      "highlightedWord": "[one] shall shut"
+    },
+    {
+      "reference": "Amos 1:6",
+      "book": "Amos",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "גָּל֥וּת שְׁלֵמָ֖ה  לְהַסְגִּ֥יר   לֶאֱדֽוֹם׃",
+      "kjvText": "captivity, to deliver [them] up to Edom:",
+      "highlightedWord": "to deliver [them] up"
+    },
+    {
+      "reference": "Amos 1:9",
+      "book": "Amos",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "אֲשִׁיבֶ֑נּוּ עַֽל־  הַסְגִּירָ֞ם   גָּל֤וּת שְׁלֵמָה֙",
+      "kjvText": "I will not turn away [the punishment] thereof; because they delivered up the whole",
+      "highlightedWord": "[the punishment] thereof; because they delivered up"
+    },
+    {
+      "reference": "Amos 6:8",
+      "book": "Amos",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "וְאַרְמְנֹתָ֖יו שָׂנֵ֑אתִי  וְהִסְגַּרְתִּ֖י   עִ֥יר וּמְלֹאָֽהּ׃",
+      "kjvText": "his palaces: therefore will I deliver up the city",
+      "highlightedWord": "therefore will I deliver up"
+    },
+    {
+      "reference": "Obadiah 1:14",
+      "book": "Obadiah",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "פְּלִיטָ֑יו וְאַל־  תַּסְגֵּ֥ר   שְׂרִידָ֖יו בְּי֥וֹם",
+      "kjvText": "those of his that did escape; neither shouldest thou have delivered up those of his that did remain",
+      "highlightedWord": "neither shouldest thou have delivered up"
+    },
+    {
+      "reference": "Malachi 1:10",
+      "book": "Malachi",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "גַם־ בָּכֶם֙  וְיִסְגֹּ֣ר   דְּלָתַ֔יִם וְלֹֽא־",
+      "kjvText": "Who [is there] even among you that would shut the doors",
+      "highlightedWord": "Who [is there] even among you that would shut"
+    }
+  ]
+}

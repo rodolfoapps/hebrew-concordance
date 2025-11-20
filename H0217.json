@@ -1,0 +1,62 @@
+{
+  "number": "H0217",
+  "lemma": "אוּר",
+  "translit": "ur",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Isaiah 24:15",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 15,
+      "hebrewText": "עַל־ כֵּ֥ן  בָּאֻרִ֖ים   כַּבְּד֣וּ יְהוָ֑ה",
+      "kjvText": "ye the LORD in the fires, [even] the name",
+      "highlightedWord": "in the fires,"
+    },
+    {
+      "reference": "Isaiah 31:9",
+      "book": "Isaiah",
+      "chapter": 31,
+      "verse": 9,
+      "hebrewText": "יְהוָ֗ה אֲשֶׁר־  א֥וּר   לוֹ֙ בְּצִיּ֔וֹן",
+      "kjvText": "the LORD, whose fire [is] in Zion,",
+      "highlightedWord": "whose fire"
+    },
+    {
+      "reference": "Isaiah 44:16",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 16,
+      "hebrewText": "חַמּוֹתִ֖י רָאִ֥יתִי  אֽוּר׃",
+      "kjvText": "I am warm, I have seen the fire:",
+      "highlightedWord": "the fire:"
+    },
+    {
+      "reference": "Isaiah 47:14",
+      "book": "Isaiah",
+      "chapter": 47,
+      "verse": 14,
+      "hebrewText": "גַּחֶ֣לֶת לַחְמָ֔ם  א֖וּר   לָשֶׁ֥בֶת נֶגְדּֽוֹ׃",
+      "kjvText": "to warm at, [nor] fire to sit",
+      "highlightedWord": "at, [nor] fire"
+    },
+    {
+      "reference": "Isaiah 50:11",
+      "book": "Isaiah",
+      "chapter": 50,
+      "verse": 11,
+      "hebrewText": "זִיק֑וֹת לְכ֣וּ ׀  בְּא֣וּר   אֶשְׁכֶ֗ם וּבְזִיקוֹת֙",
+      "kjvText": "walk in the light of your fire,",
+      "highlightedWord": "in the light"
+    },
+    {
+      "reference": "Ezekiel 5:2",
+      "book": "Ezekiel",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "שְׁלִשִׁ֗ית  בָּא֤וּר   תַּבְעִיר֙ בְּת֣וֹךְ",
+      "kjvText": "Thou shalt burn with fire a third part",
+      "highlightedWord": "with fire"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "H6598",
+  "lemma": "פַּת־בַּג",
+  "translit": "path-bag",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Daniel 1:5",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "בְּיוֹמ֗וֹ מִפַּת־  בַּ֤ג   הַמֶּ֙לֶךְ֙ וּמִיֵּ֣ין",
+      "kjvText": "of the king's meat, and of the wine",
+      "highlightedWord": "meat,"
+    },
+    {
+      "reference": "Daniel 1:8",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "לֹֽא־ יִתְגָּאַ֛ל  בְּפַתְבַּ֥ג   הַמֶּ֖לֶךְ וּבְיֵ֣ין",
+      "kjvText": "of the king's meat, nor with the wine",
+      "highlightedWord": "meat,"
+    },
+    {
+      "reference": "Daniel 1:13",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "הָאֹ֣כְלִ֔ים אֵ֖ת  פַּתְבַּ֣ג   הַמֶּ֑לֶךְ וְכַאֲשֶׁ֣ר",
+      "kjvText": "of the king's meat: and as thou seest,",
+      "highlightedWord": "meat:"
+    },
+    {
+      "reference": "Daniel 1:15",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "הָאֹ֣כְלִ֔ים אֵ֖ת  פַּתְבַּ֥ג   הַמֶּֽלֶךְ׃",
+      "kjvText": "the portion of the king's meat.",
+      "highlightedWord": "meat."
+    },
+    {
+      "reference": "Daniel 1:16",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "נֹשֵׂא֙ אֶת־  פַּתְבָּגָ֔ם   וְיֵ֖ין מִשְׁתֵּיהֶ֑ם",
+      "kjvText": "took away the portion of their meat, and the wine",
+      "highlightedWord": "the portion of their meat,"
+    },
+    {
+      "reference": "Daniel 11:26",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 26,
+      "hebrewText": "וְאֹכְלֵ֧י פַת־  בָּג֛וֹ   יִשְׁבְּר֖וּהוּ וְחֵיל֣וֹ",
+      "kjvText": "Yea, they that feed of the portion of his meat shall destroy",
+      "highlightedWord": "of the portion of his meat"
+    }
+  ]
+}

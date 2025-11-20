@@ -1,0 +1,35 @@
+{
+  "number": "H6004",
+  "lemma": "עָמַם",
+  "translit": "amam",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Lamentations 4:1",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "אֵיכָה֙  יוּעַ֣ם   זָהָ֔ב יִשְׁנֶ֖א",
+      "kjvText": "How is the gold become dim! [how] is the most",
+      "highlightedWord": "become dim!"
+    },
+    {
+      "reference": "Ezekiel 28:3",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 3,
+      "hebrewText": "סָת֖וּם לֹ֥א  עֲמָמֽוּךָ׃",
+      "kjvText": "there is no secret that they can hide from thee:",
+      "highlightedWord": "that they can hide"
+    },
+    {
+      "reference": "Ezekiel 31:8",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 8,
+      "hebrewText": "אֲרָזִ֣ים לֹֽא־  עֲמָמֻהוּ֮   בְּגַן־ אֱלֹהִים֒",
+      "kjvText": "of God could not hide him: the fir trees",
+      "highlightedWord": "could not hide"
+    }
+  ]
+}

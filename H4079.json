@@ -1,0 +1,35 @@
+{
+  "number": "H4079",
+  "lemma": "מִדְוָנִים",
+  "translit": "midyan",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Proverbs 18:18",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 18,
+      "hebrewText": "מִ֭דְיָנִים   יַשְׁבִּ֣ית הַגּוֹרָ֑ל",
+      "kjvText": "The lot causeth contentions to cease,",
+      "highlightedWord": "causeth contentions"
+    },
+    {
+      "reference": "Proverbs 19:13",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 13,
+      "hebrewText": "וְדֶ֥לֶף טֹ֝רֵ֗ד  מִדְיְנֵ֥י   אִשָּֽׁה׃",
+      "kjvText": "of his father: and the contentions of a wife",
+      "highlightedWord": "and the contentions"
+    },
+    {
+      "reference": "Proverbs 21:9",
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 9,
+      "hebrewText": "גָּ֑ג מֵאֵ֥שֶׁת  מִ֝דְיָנִ֗ים   וּבֵ֥ית חָֽבֶר׃",
+      "kjvText": "of the housetop, than with a brawling woman",
+      "highlightedWord": "than with a brawling"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H5449",
+  "lemma": "סַבָּל",
+  "translit": "sabbal",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "1 Kings 5:15",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "אֶ֖לֶף נֹשֵׂ֣א  סַבָּ֑ל   וּשְׁמֹנִ֥ים אֶ֖לֶף",
+      "kjvText": "that bare burdens, and fourscore",
+      "highlightedWord": "burdens,"
+    },
+    {
+      "reference": "2 Chronicles 2:2",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "אֶ֙לֶף֙ אִ֣ישׁ  סַבָּ֔ל   וּשְׁמוֹנִ֥ים אֶ֛לֶף",
+      "kjvText": "men to bear burdens, and fourscore",
+      "highlightedWord": "to bear burdens,"
+    },
+    {
+      "reference": "2 Chronicles 2:18",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "שִׁבְעִ֥ים אֶ֙לֶף֙  סַבָּ֔ל   וּשְׁמֹנִ֥ים אֶ֖לֶף",
+      "kjvText": "thousand of them [to be] bearers of burdens, and fourscore",
+      "highlightedWord": "of them [to be] bearers of burdens,"
+    },
+    {
+      "reference": "2 Chronicles 34:13",
+      "book": "2 Chronicles",
+      "chapter": 34,
+      "verse": 13,
+      "hebrewText": "וְעַ֣ל  הַסַּבָּלִ֗ים   וּֽמְנַצְּחִים֙ לְכֹל֙",
+      "kjvText": "Also [they were] over the bearers of burdens, and [were] overseers",
+      "highlightedWord": "Also [they were] over the bearers of burdens,"
+    },
+    {
+      "reference": "Nehemiah 4:10",
+      "book": "Nehemiah",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "כָּשַׁל֙ כֹּ֣חַ  הַסַּבָּ֔ל   וְהֶעָפָ֖ר הַרְבֵּ֑ה",
+      "kjvText": "The strength of the bearers of burdens is decayed,",
+      "highlightedWord": "of the bearers of burdens"
+    }
+  ]
+}

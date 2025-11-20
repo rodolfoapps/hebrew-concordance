@@ -1,0 +1,26 @@
+{
+  "number": "H4463",
+  "lemma": "מְמוֹתֵי",
+  "translit": "mamoth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 16:4",
+      "book": "Jeremiah",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "מְמוֹתֵ֨י   תַחֲלֻאִ֜ים יָמֻ֗תוּ",
+      "kjvText": "of grievous deaths; they shall not be lamented;",
+      "highlightedWord": "deaths;"
+    },
+    {
+      "reference": "Ezekiel 28:8",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 8,
+      "hebrewText": "לַשַּׁ֖חַת יֽוֹרִד֑וּךָ  וָמַ֛תָּה   מְמוֹתֵ֥י חָלָ֖ל",
+      "kjvText": "and thou shalt die the deaths of [them that are] slain",
+      "highlightedWord": "the deaths"
+    }
+  ]
+}

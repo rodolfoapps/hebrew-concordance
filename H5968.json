@@ -1,0 +1,53 @@
+{
+  "number": "H5968",
+  "lemma": "עָלַף",
+  "translit": "alaph",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 38:14",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 14,
+      "hebrewText": "וַתְּכַ֤ס בַּצָּעִיף֙  וַתִּתְעַלָּ֔ף   וַתֵּ֙שֶׁב֙ בְּפֶ֣תַח",
+      "kjvText": "with a vail, and wrapped herself, and sat in",
+      "highlightedWord": "and wrapped herself,"
+    },
+    {
+      "reference": "Songs 5:14",
+      "book": "Songs",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "עֶ֣שֶׁת שֵׁ֔ן  מְעֻלֶּ֖פֶת   סַפִּירִֽים׃",
+      "kjvText": "ivory overlaid [with] sapphires.",
+      "highlightedWord": "overlaid"
+    },
+    {
+      "reference": "Isaiah 51:20",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 20,
+      "hebrewText": "בָּנַ֜יִךְ  עֻלְּפ֥וּ   שָׁכְב֛וּ בְּרֹ֥אשׁ",
+      "kjvText": "Thy sons have fainted, they lie",
+      "highlightedWord": "have fainted,"
+    },
+    {
+      "reference": "Amos 8:13",
+      "book": "Amos",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "בַּיּ֨וֹם הַה֜וּא  תִּ֠תְעַלַּפְנָה   הַבְּתוּלֹ֧ת הַיָּפ֛וֹת",
+      "kjvText": "and young men faint for thirst.",
+      "highlightedWord": "faint"
+    },
+    {
+      "reference": "Jonah 4:8",
+      "book": "Jonah",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "רֹ֥אשׁ יוֹנָ֖ה  וַיִּתְעַלָּ֑ף   וַיִּשְׁאַ֤ל אֶת־",
+      "kjvText": "of Jonah, that he fainted, and wished",
+      "highlightedWord": "that he fainted,"
+    }
+  ]
+}

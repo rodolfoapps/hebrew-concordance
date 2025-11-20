@@ -1,0 +1,26 @@
+{
+  "number": "H6280",
+  "lemma": "עָתַר",
+  "translit": "athar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 27:6",
+      "book": "Proverbs",
+      "chapter": 27,
+      "verse": 6,
+      "hebrewText": "פִּצְעֵ֣י אוֹהֵ֑ב  וְ֝נַעְתָּר֗וֹת   נְשִׁיק֥וֹת שׂוֹנֵֽא׃",
+      "kjvText": "of an enemy [are] deceitful.",
+      "highlightedWord": "[are] deceitful."
+    },
+    {
+      "reference": "Ezekiel 35:13",
+      "book": "Ezekiel",
+      "chapter": 35,
+      "verse": 13,
+      "hebrewText": "עָלַי֙ בְּפִיכֶ֔ם  וְהַעְתַּרְתֶּ֥ם   עָלַ֖י דִּבְרֵיכֶ֑ם",
+      "kjvText": "ye have boasted against me, and have multiplied your words",
+      "highlightedWord": "against me, and have multiplied"
+    }
+  ]
+}

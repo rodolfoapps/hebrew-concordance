@@ -1,0 +1,35 @@
+{
+  "number": "H2522",
+  "lemma": "חָלַשׁ",
+  "translit": "chalash",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 17:13",
+      "book": "Exodus",
+      "chapter": 17,
+      "verse": 13,
+      "hebrewText": "וַיַּחֲלֹ֧שׁ   יְהוֹשֻׁ֛עַ אֶת־",
+      "kjvText": "And Joshua discomfited Amalek",
+      "highlightedWord": "discomfited"
+    },
+    {
+      "reference": "Job 14:10",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 10,
+      "hebrewText": "וְגֶ֣בֶר יָ֭מוּת  וַֽיֶּחֱלָ֑שׁ   וַיִּגְוַ֖ע אָדָ֣ם",
+      "kjvText": "dieth, and wasteth away: yea, man",
+      "highlightedWord": "and wasteth away:"
+    },
+    {
+      "reference": "Isaiah 14:12",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 12,
+      "hebrewText": "נִגְדַּ֣עְתָּ לָאָ֔רֶץ  חוֹלֵ֖שׁ   עַל־ גּוֹיִֽם׃",
+      "kjvText": "to the ground, which didst weaken the nations!",
+      "highlightedWord": "which didst weaken"
+    }
+  ]
+}

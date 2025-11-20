@@ -1,0 +1,35 @@
+{
+  "number": "H6093",
+  "lemma": "עִצָּבוֹן",
+  "translit": "itstsabon",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 3:16",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "הַרְבָּ֤ה אַרְבֶּה֙  עִצְּבוֹנֵ֣ךְ   וְהֵֽרֹנֵ֔ךְ בְּעֶ֖צֶב",
+      "kjvText": "multiply thy sorrow and thy conception;",
+      "highlightedWord": "thy sorrow"
+    },
+    {
+      "reference": "Genesis 3:17",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "הָֽאֲדָמָה֙ בַּֽעֲבוּרֶ֔ךָ  בְּעִצָּבוֹן֙   תֹּֽאכֲלֶ֔נָּה כֹּ֖ל",
+      "kjvText": "[is] the ground for thy sake; in sorrow shalt thou eat",
+      "highlightedWord": "for thy sake; in sorrow"
+    },
+    {
+      "reference": "Genesis 5:29",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 29,
+      "hebrewText": "יְנַחֲמֵ֤נוּ מִֽמַּעֲשֵׂ֙נוּ֙  וּמֵעִצְּב֣וֹן   יָדֵ֔ינוּ מִן־",
+      "kjvText": "us concerning our work and toil of our hands,",
+      "highlightedWord": "and toil"
+    }
+  ]
+}

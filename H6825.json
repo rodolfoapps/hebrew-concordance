@@ -1,0 +1,35 @@
+{
+  "number": "H6825",
+  "lemma": "צְפוֹ",
+  "translit": "Tsepho or Tsephi",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:11",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 11,
+      "hebrewText": "תֵּימָ֣ן אוֹמָ֔ר  צְפ֥וֹ   וְגַעְתָּ֖ם וּקְנַֽז׃",
+      "kjvText": "Omar, Zepho, and Gatam,",
+      "highlightedWord": "Zepho,"
+    },
+    {
+      "reference": "Genesis 36:15",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 15,
+      "hebrewText": "אוֹמָ֔ר אַלּ֥וּף  צְפ֖וֹ   אַלּ֥וּף קְנַֽז׃",
+      "kjvText": "Omar, duke Zepho, duke Kenaz,",
+      "highlightedWord": "Zepho,"
+    },
+    {
+      "reference": "1 Chronicles 1:36",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 36,
+      "hebrewText": "תֵּימָ֤ן וְאוֹמָר֙  צְפִ֣י   וְגַעְתָּ֔ם קְנַ֖ז",
+      "kjvText": "and Omar, Zephi, and Gatam,",
+      "highlightedWord": "Zephi,"
+    }
+  ]
+}

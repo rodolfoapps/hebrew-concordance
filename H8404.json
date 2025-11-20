@@ -1,0 +1,26 @@
+{
+  "number": "H8404",
+  "lemma": "תַּבְעֵרָה",
+  "translit": "Taberah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 11:3",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "הַמָּק֥וֹם הַה֖וּא  תַּבְעֵרָ֑ה   כִּֽי־ בָעֲרָ֥ה",
+      "kjvText": "place Taberah: because the fire",
+      "highlightedWord": "Taberah:"
+    },
+    {
+      "reference": "Deuteronomy 9:22",
+      "book": "Deuteronomy",
+      "chapter": 9,
+      "verse": 22,
+      "hebrewText": "וּבְתַבְעֵרָה֙   וּבְמַסָּ֔ה וּבְקִבְרֹ֖ת",
+      "kjvText": "And at Taberah, and at Massah,",
+      "highlightedWord": "And at Taberah,"
+    }
+  ]
+}

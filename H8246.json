@@ -1,0 +1,62 @@
+{
+  "number": "H8246",
+  "lemma": "שָׁקַד",
+  "translit": "shaqad",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 25:33",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 33,
+      "hebrewText": "שְׁלֹשָׁ֣ה גְ֠בִעִים  מְֽשֻׁקָּדִ֞ים   בַּקָּנֶ֣ה הָאֶחָד֮",
+      "kjvText": "bowls made like unto almonds, [with] a knop",
+      "highlightedWord": "made like unto almonds,"
+    },
+    {
+      "reference": "Exodus 25:33",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 33,
+      "hebrewText": "וּשְׁלֹשָׁ֣ה גְבִעִ֗ים  מְשֻׁקָּדִ֛ים   בַּקָּנֶ֥ה הָאֶחָ֖ד",
+      "kjvText": "bowls made like almonds in the other",
+      "highlightedWord": "made like almonds"
+    },
+    {
+      "reference": "Exodus 25:34",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 34,
+      "hebrewText": "אַרְבָּעָ֣ה גְבִעִ֑ים  מְשֻׁקָּדִ֔ים   כַּפְתֹּרֶ֖יהָ וּפְרָחֶֽיהָ׃",
+      "kjvText": "bowls made like unto almonds, [with] their knops",
+      "highlightedWord": "made like unto almonds,"
+    },
+    {
+      "reference": "Exodus 37:19",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 19,
+      "hebrewText": "שְׁלֹשָׁ֣ה גְ֠בִעִים  מְֽשֻׁקָּדִ֞ים   בַּקָּנֶ֣ה הָאֶחָד֮",
+      "kjvText": "bowls made after the fashion of almonds in one",
+      "highlightedWord": "made after the fashion of almonds"
+    },
+    {
+      "reference": "Exodus 37:19",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 19,
+      "hebrewText": "וּשְׁלֹשָׁ֣ה גְבִעִ֗ים  מְשֻׁקָּדִ֛ים   בְּקָנֶ֥ה אֶחָ֖ד",
+      "kjvText": "bowls made like almonds in another",
+      "highlightedWord": "made like almonds"
+    },
+    {
+      "reference": "Exodus 37:20",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 20,
+      "hebrewText": "אַרְבָּעָ֣ה גְבִעִ֑ים  מְשֻׁ֨קָּדִ֔ים   כַּפְתֹּרֶ֖יהָ וּפְרָחֶֽיהָ׃",
+      "kjvText": "bowls made like almonds, his knops,",
+      "highlightedWord": "made like almonds,"
+    }
+  ]
+}

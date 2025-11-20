@@ -1,0 +1,35 @@
+{
+  "number": "H0788",
+  "lemma": "אַשְׁבֵּל",
+  "translit": "Ashbel",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:21",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 21,
+      "hebrewText": "בֶּ֤לַע וָבֶ֙כֶר֙  וְאַשְׁבֵּ֔ל   גֵּרָ֥א וְנַעֲמָ֖ן",
+      "kjvText": "and Becher, and Ashbel, Gera,",
+      "highlightedWord": "and Ashbel,"
+    },
+    {
+      "reference": "Numbers 26:38",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 38,
+      "hebrewText": "מִשְׁפַּ֙חַת֙ הַבַּלְעִ֔י  לְאַשְׁבֵּ֕ל   מִשְׁפַּ֖חַת הָֽאַשְׁבֵּלִ֑י",
+      "kjvText": "of the Belaites: of Ashbel, the family",
+      "highlightedWord": "of Ashbel,"
+    },
+    {
+      "reference": "1 Chronicles 8:1",
+      "book": "1 Chronicles",
+      "chapter": 8,
+      "verse": 1,
+      "hebrewText": "בֶּ֣לַע בְּכֹר֑וֹ  אַשְׁבֵּל֙   הַשֵּׁנִ֔י וְאַחְרַ֖ח",
+      "kjvText": "his firstborn, Ashbel the second,",
+      "highlightedWord": "Ashbel"
+    }
+  ]
+}

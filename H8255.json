@@ -1,0 +1,800 @@
+{
+  "number": "H8255",
+  "lemma": "שֶׁ֫קֶל",
+  "translit": "sheqel",
+  "totalOccurrences": 88,
+  "occurrences": [
+    {
+      "reference": "Genesis 23:15",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "אַרְבַּ֨ע מֵאֹ֧ת  שֶֽׁקֶל־   כֶּ֛סֶף בֵּינִ֥י",
+      "kjvText": "hundred shekels of silver;",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "Genesis 23:16",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 16,
+      "hebrewText": "אַרְבַּ֤ע מֵאוֹת֙  שֶׁ֣קֶל   כֶּ֔סֶף עֹבֵ֖ר",
+      "kjvText": "hundred shekels of silver,",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "Exodus 21:32",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 32,
+      "hebrewText": "כֶּ֣סֶף ׀ שְׁלֹשִׁ֣ים  שְׁקָלִ֗ים   יִתֵּן֙ לַֽאדֹנָ֔יו",
+      "kjvText": "thirty shekels of silver,",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "Exodus 30:13",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 13,
+      "hebrewText": "הַפְּקֻדִ֔ים מַחֲצִ֥ית  הַשֶּׁ֖קֶל   בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ",
+      "kjvText": "half a shekel after the shekel",
+      "highlightedWord": "a shekel"
+    },
+    {
+      "reference": "Exodus 30:13",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 13,
+      "hebrewText": "מַחֲצִ֥ית הַשֶּׁ֖קֶל  בְּשֶׁ֣קֶל   הַקֹּ֑דֶשׁ עֶשְׂרִ֤ים",
+      "kjvText": "a shekel after the shekel of the sanctuary:",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Exodus 30:13",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 13,
+      "hebrewText": "עֶשְׂרִ֤ים גֵּרָה֙  הַשֶּׁ֔קֶל   מַחֲצִ֣ית הַשֶּׁ֔קֶל",
+      "kjvText": "of the sanctuary: (a shekel [is] twenty",
+      "highlightedWord": "(a shekel"
+    },
+    {
+      "reference": "Exodus 30:13",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 13,
+      "hebrewText": "הַשֶּׁ֔קֶל מַחֲצִ֣ית  הַשֶּׁ֔קֶל   תְּרוּמָ֖ה לַֽיהוָֽה׃",
+      "kjvText": "an half shekel [shall be] the offering",
+      "highlightedWord": "shekel"
+    },
+    {
+      "reference": "Exodus 30:15",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 15,
+      "hebrewText": "יַמְעִ֔יט מִֽמַּחֲצִ֖ית  הַשָּׁ֑קֶל   לָתֵת֙ אֶת־",
+      "kjvText": "than half a shekel, when [they] give",
+      "highlightedWord": "a shekel,"
+    },
+    {
+      "reference": "Exodus 30:24",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 24,
+      "hebrewText": "חֲמֵ֥שׁ מֵא֖וֹת  בְּשֶׁ֣קֶל   הַקֹּ֑דֶשׁ וְשֶׁ֥מֶן",
+      "kjvText": "hundred [shekels], after the shekel of the sanctuary,",
+      "highlightedWord": "[shekels], after the shekel"
+    },
+    {
+      "reference": "Exodus 38:24",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 24,
+      "hebrewText": "מֵא֧וֹת וּשְׁלֹשִׁ֛ים  שֶׁ֖קֶל   בְּשֶׁ֥קֶל הַקֹּֽדֶשׁ׃",
+      "kjvText": "and thirty shekels, after the shekel",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Exodus 38:24",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 24,
+      "hebrewText": "וּשְׁלֹשִׁ֛ים שֶׁ֖קֶל  בְּשֶׁ֥קֶל   הַקֹּֽדֶשׁ׃",
+      "kjvText": "shekels, after the shekel of the sanctuary.",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Exodus 38:25",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 25,
+      "hebrewText": "וַחֲמִשָּׁ֧ה וְשִׁבְעִ֛ים  שֶׁ֖קֶל   בְּשֶׁ֥קֶל הַקֹּֽדֶשׁ׃",
+      "kjvText": "and threescore and fifteen shekels, after the shekel",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Exodus 38:25",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 25,
+      "hebrewText": "וְשִׁבְעִ֛ים שֶׁ֖קֶל  בְּשֶׁ֥קֶל   הַקֹּֽדֶשׁ׃",
+      "kjvText": "shekels, after the shekel of the sanctuary:",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Exodus 38:26",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 26,
+      "hebrewText": "לַגֻּלְגֹּ֔לֶת מַחֲצִ֥ית  הַשֶּׁ֖קֶל   בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ",
+      "kjvText": "[that is], half a shekel, after the shekel",
+      "highlightedWord": "a shekel,"
+    },
+    {
+      "reference": "Exodus 38:26",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 26,
+      "hebrewText": "מַחֲצִ֥ית הַשֶּׁ֖קֶל  בְּשֶׁ֣קֶל   הַקֹּ֑דֶשׁ לְכֹ֨ל",
+      "kjvText": "a shekel, after the shekel of the sanctuary,",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Exodus 38:29",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 29,
+      "hebrewText": "וְאַרְבַּע־ מֵא֖וֹת  שָֽׁקֶל׃",
+      "kjvText": "and four hundred shekels.",
+      "highlightedWord": "shekels."
+    },
+    {
+      "reference": "Leviticus 5:15",
+      "book": "Leviticus",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "בְּעֶרְכְּךָ֛ כֶּֽסֶף־  שְׁקָלִ֥ים   בְּשֶֽׁקֶל־ הַקֹּ֖דֶשׁ",
+      "kjvText": "with thy estimation by shekels of silver,",
+      "highlightedWord": "by shekels"
+    },
+    {
+      "reference": "Leviticus 5:15",
+      "book": "Leviticus",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "כֶּֽסֶף־ שְׁקָלִ֥ים  בְּשֶֽׁקֶל־   הַקֹּ֖דֶשׁ לְאָשָֽׁם׃",
+      "kjvText": "of silver, after the shekel of the sanctuary,",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Leviticus 27:3",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 3,
+      "hebrewText": "עֶרְכְּךָ֗ חֲמִשִּׁ֛ים  שֶׁ֥קֶל   כֶּ֖סֶף בְּשֶׁ֥קֶל",
+      "kjvText": "shall be fifty shekels of silver,",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "Leviticus 27:3",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 3,
+      "hebrewText": "שֶׁ֥קֶל כֶּ֖סֶף  בְּשֶׁ֥קֶל   הַקֹּֽדֶשׁ׃",
+      "kjvText": "of silver, after the shekel of the sanctuary.",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Leviticus 27:4",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 4,
+      "hebrewText": "עֶרְכְּךָ֖ שְׁלֹשִׁ֥ים  שָֽׁקֶל׃",
+      "kjvText": "shall be thirty shekels.",
+      "highlightedWord": "shekels."
+    },
+    {
+      "reference": "Leviticus 27:5",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 5,
+      "hebrewText": "הַזָּכָ֖ר עֶשְׂרִ֣ים  שְׁקָלִ֑ים   וְלַנְּקֵבָ֖ה עֲשֶׂ֥רֶת",
+      "kjvText": "twenty shekels, and for the female",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Leviticus 27:5",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 5,
+      "hebrewText": "וְלַנְּקֵבָ֖ה עֲשֶׂ֥רֶת  שְׁקָלִֽים׃",
+      "kjvText": "and for the female ten shekels.",
+      "highlightedWord": "shekels."
+    },
+    {
+      "reference": "Leviticus 27:6",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 6,
+      "hebrewText": "הַזָּכָ֔ר חֲמִשָּׁ֥ה  שְׁקָלִ֖ים   כָּ֑סֶף וְלַנְּקֵבָ֣ה",
+      "kjvText": "five shekels of silver,",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "Leviticus 27:6",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 6,
+      "hebrewText": "עֶרְכְּךָ֔ שְׁלֹ֥שֶׁת  שְׁקָלִ֖ים   כָּֽסֶף׃",
+      "kjvText": "[shall be] three shekels of silver.",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "Leviticus 27:7",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 7,
+      "hebrewText": "חֲמִשָּׁ֥ה עָשָׂ֖ר  שָׁ֑קֶל   וְלַנְּקֵבָ֖ה עֲשָׂרָ֥ה",
+      "kjvText": "shall be fifteen shekels, and for the female",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Leviticus 27:7",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 7,
+      "hebrewText": "וְלַנְּקֵבָ֖ה עֲשָׂרָ֥ה  שְׁקָלִֽים׃",
+      "kjvText": "and for the female ten shekels.",
+      "highlightedWord": "shekels."
+    },
+    {
+      "reference": "Leviticus 27:16",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 16,
+      "hebrewText": "שְׂעֹרִ֔ים בַּחֲמִשִּׁ֖ים  שֶׁ֥קֶל   כָּֽסֶף׃",
+      "kjvText": "[shall be valued] at fifty shekels of silver.",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "Leviticus 27:25",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 25,
+      "hebrewText": "עֶרְכְּךָ֔ יִהְיֶ֖ה  בְּשֶׁ֣קֶל   הַקֹּ֑דֶשׁ עֶשְׂרִ֥ים",
+      "kjvText": "And all thy estimations shall be according to the shekel of the sanctuary:",
+      "highlightedWord": "shall be according to the shekel"
+    },
+    {
+      "reference": "Leviticus 27:25",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 25,
+      "hebrewText": "גֵּרָ֖ה יִהְיֶ֥ה  הַשָּֽׁקֶל׃   ס",
+      "kjvText": "twenty gerahs shall be the shekel.",
+      "highlightedWord": "shall be the shekel."
+    },
+    {
+      "reference": "Numbers 3:47",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 47,
+      "hebrewText": "חֲמֵ֧שֶׁת חֲמֵ֛שֶׁת  שְׁקָלִ֖ים   לַגֻּלְגֹּ֑לֶת בְּשֶׁ֤קֶל",
+      "kjvText": "five shekels apiece by the poll,",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "Numbers 3:47",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 47,
+      "hebrewText": "שְׁקָלִ֖ים לַגֻּלְגֹּ֑לֶת  בְּשֶׁ֤קֶל   הַקֹּ֙דֶשׁ֙ תִּקָּ֔ח",
+      "kjvText": "apiece by the poll, after the shekel of the sanctuary",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Numbers 3:47",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 47,
+      "hebrewText": "עֶשְׂרִ֥ים גֵּרָ֖ה  הַשָּֽׁקֶל׃",
+      "kjvText": "shalt thou take [them]: (the shekel [is] twenty",
+      "highlightedWord": "[them]: (the shekel"
+    },
+    {
+      "reference": "Numbers 3:50",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 50,
+      "hebrewText": "מֵא֛וֹת וָאֶ֖לֶף  בְּשֶׁ֥קֶל   הַקֹּֽדֶשׁ׃",
+      "kjvText": "and five [shekels], after the shekel of the sanctuary:",
+      "highlightedWord": "[shekels], after the shekel"
+    },
+    {
+      "reference": "Numbers 7:13",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "כֶּ֔סֶף שִׁבְעִ֥ים  שֶׁ֖קֶל   בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ",
+      "kjvText": "of seventy shekels, after the shekel",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Numbers 7:13",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "שִׁבְעִ֥ים שֶׁ֖קֶל  בְּשֶׁ֣קֶל   הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם ׀",
+      "kjvText": "shekels, after the shekel of the sanctuary;",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Numbers 7:19",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "כֶּ֔סֶף שִׁבְעִ֥ים  שֶׁ֖קֶל   בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ",
+      "kjvText": "of seventy shekels, after the shekel",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Numbers 7:19",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "שִׁבְעִ֥ים שֶׁ֖קֶל  בְּשֶׁ֣קֶל   הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם ׀",
+      "kjvText": "shekels, after the shekel of the sanctuary;",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Numbers 7:25",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 25,
+      "hebrewText": "כֶּ֔סֶף שִׁבְעִ֥ים  שֶׁ֖קֶל   בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ",
+      "kjvText": "of seventy shekels, after the shekel",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Numbers 7:25",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 25,
+      "hebrewText": "שִׁבְעִ֥ים שֶׁ֖קֶל  בְּשֶׁ֣קֶל   הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם ׀",
+      "kjvText": "shekels, after the shekel of the sanctuary;",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Numbers 7:31",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 31,
+      "hebrewText": "כֶּ֔סֶף שִׁבְעִ֥ים  שֶׁ֖קֶל   בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ",
+      "kjvText": "of seventy shekels, after the shekel",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Numbers 7:31",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 31,
+      "hebrewText": "שִׁבְעִ֥ים שֶׁ֖קֶל  בְּשֶׁ֣קֶל   הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם ׀",
+      "kjvText": "shekels, after the shekel of the sanctuary;",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Numbers 7:37",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 37,
+      "hebrewText": "כֶּ֔סֶף שִׁבְעִ֥ים  שֶׁ֖קֶל   בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ",
+      "kjvText": "of seventy shekels, after the shekel",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Numbers 7:37",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 37,
+      "hebrewText": "שִׁבְעִ֥ים שֶׁ֖קֶל  בְּשֶׁ֣קֶל   הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם ׀",
+      "kjvText": "shekels, after the shekel of the sanctuary;",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Numbers 7:43",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 43,
+      "hebrewText": "כֶּ֔סֶף שִׁבְעִ֥ים  שֶׁ֖קֶל   בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ",
+      "kjvText": "of seventy shekels, after the shekel",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Numbers 7:43",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 43,
+      "hebrewText": "שִׁבְעִ֥ים שֶׁ֖קֶל  בְּשֶׁ֣קֶל   הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם ׀",
+      "kjvText": "shekels, after the shekel of the sanctuary;",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Numbers 7:49",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 49,
+      "hebrewText": "כֶּ֔סֶף שִׁבְעִ֥ים  שֶׁ֖קֶל   בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ",
+      "kjvText": "of seventy shekels, after the shekel",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Numbers 7:49",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 49,
+      "hebrewText": "שִׁבְעִ֥ים שֶׁ֖קֶל  בְּשֶׁ֣קֶל   הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם ׀",
+      "kjvText": "shekels, after the shekel of the sanctuary;",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Numbers 7:55",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 55,
+      "hebrewText": "כֶּ֔סֶף שִׁבְעִ֥ים  שֶׁ֖קֶל   בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ",
+      "kjvText": "of seventy shekels, after the shekel",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Numbers 7:55",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 55,
+      "hebrewText": "שִׁבְעִ֥ים שֶׁ֖קֶל  בְּשֶׁ֣קֶל   הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם ׀",
+      "kjvText": "shekels, after the shekel of the sanctuary;",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Numbers 7:61",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 61,
+      "hebrewText": "כֶּ֔סֶף שִׁבְעִ֥ים  שֶׁ֖קֶל   בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ",
+      "kjvText": "of seventy shekels, after the shekel",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Numbers 7:61",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 61,
+      "hebrewText": "שִׁבְעִ֥ים שֶׁ֖קֶל  בְּשֶׁ֣קֶל   הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם ׀",
+      "kjvText": "shekels, after the shekel of the sanctuary;",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Numbers 7:67",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 67,
+      "hebrewText": "כֶּ֔סֶף שִׁבְעִ֥ים  שֶׁ֖קֶל   בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ",
+      "kjvText": "of seventy shekels, after the shekel",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Numbers 7:67",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 67,
+      "hebrewText": "שִׁבְעִ֥ים שֶׁ֖קֶל  בְּשֶׁ֣קֶל   הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם ׀",
+      "kjvText": "shekels, after the shekel of the sanctuary;",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Numbers 7:73",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 73,
+      "hebrewText": "כֶּ֔סֶף שִׁבְעִ֥ים  שֶׁ֖קֶל   בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ",
+      "kjvText": "of seventy shekels, after the shekel",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Numbers 7:73",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 73,
+      "hebrewText": "שִׁבְעִ֥ים שֶׁ֖קֶל  בְּשֶׁ֣קֶל   הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם ׀",
+      "kjvText": "shekels, after the shekel of the sanctuary;",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Numbers 7:79",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 79,
+      "hebrewText": "כֶּ֔סֶף שִׁבְעִ֥ים  שֶׁ֖קֶל   בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ",
+      "kjvText": "of seventy shekels, after the shekel",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Numbers 7:79",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 79,
+      "hebrewText": "שִׁבְעִ֥ים שֶׁ֖קֶל  בְּשֶׁ֣קֶל   הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם ׀",
+      "kjvText": "shekels, after the shekel of the sanctuary;",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Numbers 7:85",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 85,
+      "hebrewText": "וְאַרְבַּע־ מֵא֖וֹת  בְּשֶׁ֥קֶל   הַקֹּֽדֶשׁ׃",
+      "kjvText": "hundred [shekels], after the shekel of the sanctuary:",
+      "highlightedWord": "[shekels], after the shekel"
+    },
+    {
+      "reference": "Numbers 7:86",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 86,
+      "hebrewText": "עֲשָׂרָ֛ה הַכַּ֖ף  בְּשֶׁ֣קֶל   הַקֹּ֑דֶשׁ כָּל־",
+      "kjvText": "[shekels] apiece, after the shekel of the sanctuary:",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Numbers 18:16",
+      "book": "Numbers",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "כֶּ֛סֶף חֲמֵ֥שֶׁת  שְׁקָלִ֖ים   בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ",
+      "kjvText": "of five shekels, after the shekel",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Numbers 18:16",
+      "book": "Numbers",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "חֲמֵ֥שֶׁת שְׁקָלִ֖ים  בְּשֶׁ֣קֶל   הַקֹּ֑דֶשׁ עֶשְׂרִ֥ים",
+      "kjvText": "shekels, after the shekel of the sanctuary,",
+      "highlightedWord": "after the shekel"
+    },
+    {
+      "reference": "Numbers 31:52",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 52,
+      "hebrewText": "מֵא֥וֹת וַחֲמִשִּׁ֖ים  שָׁ֑קֶל   מֵאֵת֙ שָׂרֵ֣י",
+      "kjvText": "hundred and fifty shekels.",
+      "highlightedWord": "shekels."
+    },
+    {
+      "reference": "Joshua 7:21",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 21,
+      "hebrewText": "טוֹבָ֜ה וּמָאתַ֧יִם  שְׁקָלִ֣ים   כֶּ֗סֶף וּלְשׁ֨וֹן",
+      "kjvText": "and two hundred shekels of silver,",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "Joshua 7:21",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 21,
+      "hebrewText": "אֶחָד֙ חֲמִשִּׁ֤ים  שְׁקָלִים֙   מִשְׁקָל֔וֹ וָֽאֶחְמְדֵ֖ם",
+      "kjvText": "of fifty shekels weight,",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "1 Samuel 9:8",
+      "book": "1 Samuel",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "בְיָדִ֔י רֶ֖בַע  שֶׁ֣קֶל   כָּ֑סֶף וְנָֽתַתִּי֙",
+      "kjvText": "the fourth part of a shekel of silver:",
+      "highlightedWord": "of a shekel"
+    },
+    {
+      "reference": "1 Samuel 17:5",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 5,
+      "hebrewText": "חֲמֵשֶׁת־ אֲלָפִ֥ים  שְׁקָלִ֖ים   נְחֹֽשֶֽׁת׃",
+      "kjvText": "[was] five thousand shekels of brass.",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "1 Samuel 17:7",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "שֵׁשׁ־ מֵא֥וֹת  שְׁקָלִ֖ים   בַּרְזֶ֑ל וְנֹשֵׂ֥א",
+      "kjvText": "hundred shekels of iron:",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "2 Samuel 14:26",
+      "book": "2 Samuel",
+      "chapter": 14,
+      "verse": 26,
+      "hebrewText": "רֹאשׁ֔וֹ מָאתַ֥יִם  שְׁקָלִ֖ים   בְּאֶ֥בֶן הַמֶּֽלֶךְ׃",
+      "kjvText": "at two hundred shekels after the king's",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "2 Samuel 24:24",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 24,
+      "hebrewText": "הַבָּקָ֔ר בְּכֶ֖סֶף  שְׁקָלִ֥ים   חֲמִשִּֽׁים׃",
+      "kjvText": "for fifty shekels of silver.",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "2 Kings 7:1",
+      "book": "2 Kings",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "סְאָֽה־ סֹ֣לֶת  בְּשֶׁ֗קֶל   וְסָאתַ֧יִם שְׂעֹרִ֛ים",
+      "kjvText": "of fine flour [be sold] for a shekel, and two measures",
+      "highlightedWord": "[be sold] for a shekel,"
+    },
+    {
+      "reference": "2 Kings 7:1",
+      "book": "2 Kings",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "וְסָאתַ֧יִם שְׂעֹרִ֛ים  בְּשֶׁ֖קֶל   בְּשַׁ֥עַר שֹׁמְרֽוֹן׃",
+      "kjvText": "of barley for a shekel, in the gate",
+      "highlightedWord": "for a shekel,"
+    },
+    {
+      "reference": "2 Kings 7:16",
+      "book": "2 Kings",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "סְאָה־ סֹ֜לֶת  בְּשֶׁ֗קֶל   וְסָאתַ֧יִם שְׂעֹרִ֛ים",
+      "kjvText": "of fine flour was [sold] for a shekel, and two measures",
+      "highlightedWord": "was [sold] for a shekel,"
+    },
+    {
+      "reference": "2 Kings 7:16",
+      "book": "2 Kings",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "וְסָאתַ֧יִם שְׂעֹרִ֛ים  בְּשֶׁ֖קֶל   כִּדְבַ֥ר יְהוָֽה׃",
+      "kjvText": "of barley for a shekel, according to the word",
+      "highlightedWord": "for a shekel,"
+    },
+    {
+      "reference": "2 Kings 7:18",
+      "book": "2 Kings",
+      "chapter": 7,
+      "verse": 18,
+      "hebrewText": "סָאתַ֨יִם שְׂעֹרִ֜ים  בְּשֶׁ֗קֶל   וּֽסְאָה־ סֹ֙לֶת֙",
+      "kjvText": "of barley for a shekel, and a measure",
+      "highlightedWord": "for a shekel,"
+    },
+    {
+      "reference": "2 Kings 7:18",
+      "book": "2 Kings",
+      "chapter": 7,
+      "verse": 18,
+      "hebrewText": "וּֽסְאָה־ סֹ֙לֶת֙  בְּשֶׁ֔קֶל   יִהְיֶה֙ כָּעֵ֣ת",
+      "kjvText": "of fine flour for a shekel, shall be to morrow",
+      "highlightedWord": "for a shekel,"
+    },
+    {
+      "reference": "2 Kings 15:20",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 20,
+      "hebrewText": "אַשּׁ֔וּר חֲמִשִּׁ֧ים  שְׁקָלִ֛ים   כֶּ֖סֶף לְאִ֣ישׁ",
+      "kjvText": "man fifty shekels of silver, to give",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "1 Chronicles 21:25",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 25,
+      "hebrewText": "לְאָרְנָ֖ן בַּמָּק֑וֹם  שִׁקְלֵ֣י   זָהָ֔ב מִשְׁקָ֖ל",
+      "kjvText": "six hundred shekels of gold by weight.",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "2 Chronicles 3:9",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "וּמִשְׁקָ֛ל לְמִסְמְר֥וֹת  לִשְׁקָלִ֖ים   חֲמִשִּׁ֣ים זָהָ֑ב",
+      "kjvText": "[was] fifty shekels of gold.",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "Nehemiah 5:15",
+      "book": "Nehemiah",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "אַחַר֙ כֶּֽסֶף־  שְׁקָלִ֣ים   אַרְבָּעִ֔ים גַּ֥ם",
+      "kjvText": "forty shekels of silver;",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "Nehemiah 10:32",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 32,
+      "hebrewText": "עָלֵ֛ינוּ שְׁלִשִׁ֥ית  הַשֶּׁ֖קֶל   בַּשָּׁנָ֑ה לַעֲבֹדַ֖ת",
+      "kjvText": "with the third part of a shekel for the service",
+      "highlightedWord": "of a shekel"
+    },
+    {
+      "reference": "Jeremiah 32:9",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 9,
+      "hebrewText": "הַכֶּ֔סֶף שִׁבְעָ֥ה  שְׁקָלִ֖ים   וַעֲשָׂרָ֥ה הַכָּֽסֶף׃",
+      "kjvText": "[even] seventeen shekels of silver.",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "Ezekiel 4:10",
+      "book": "Ezekiel",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "בְּמִשְׁק֕וֹל עֶשְׂרִ֥ים  שֶׁ֖קֶל   לַיּ֑וֹם מֵעֵ֥ת",
+      "kjvText": "twenty shekels a day:",
+      "highlightedWord": "shekels"
+    },
+    {
+      "reference": "Ezekiel 45:12",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 12,
+      "hebrewText": "וְהַשֶּׁ֖קֶל   עֶשְׂרִ֣ים גֵּרָ֑ה",
+      "kjvText": "And the shekel [shall be] twenty",
+      "highlightedWord": "And the shekel"
+    },
+    {
+      "reference": "Ezekiel 45:12",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 12,
+      "hebrewText": "גֵּרָ֑ה עֶשְׂרִ֨ים  שְׁקָלִ֜ים   חֲמִשָּׁ֧ה וְעֶשְׂרִ֣ים",
+      "kjvText": "twenty shekels, five",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Ezekiel 45:12",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 12,
+      "hebrewText": "חֲמִשָּׁ֧ה וְעֶשְׂרִ֣ים  שְׁקָלִ֗ים   עֲשָׂרָ֤ה וַחֲמִשָּׁה֙",
+      "kjvText": "and twenty shekels, fifteen",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Ezekiel 45:12",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 12,
+      "hebrewText": "עֲשָׂרָ֤ה וַחֲמִשָּׁה֙  שֶׁ֔קֶל   הַמָּנֶ֖ה יִֽהְיֶ֥ה",
+      "kjvText": "fifteen shekels, shall be your maneh.",
+      "highlightedWord": "shekels,"
+    },
+    {
+      "reference": "Amos 8:5",
+      "book": "Amos",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "אֵיפָה֙ וּלְהַגְדִּ֣יל  שֶׁ֔קֶל   וּלְעַוֵּ֖ת מֹאזְנֵ֥י",
+      "kjvText": "small, and the shekel great,",
+      "highlightedWord": "and the shekel"
+    }
+  ]
+}

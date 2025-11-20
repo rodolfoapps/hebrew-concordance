@@ -1,0 +1,35 @@
+{
+  "number": "H4844",
+  "lemma": "מְרֹרִים",
+  "translit": "maror or maror",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 12:8",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 8,
+      "hebrewText": "וּמַצּ֔וֹת עַל־  מְרֹרִ֖ים   יֹאכְלֻֽהוּ׃",
+      "kjvText": "and unleavened bread; [and] with bitter [herbs] they shall eat",
+      "highlightedWord": "[and] with bitter"
+    },
+    {
+      "reference": "Numbers 9:11",
+      "book": "Numbers",
+      "chapter": 9,
+      "verse": 11,
+      "hebrewText": "עַל־ מַצּ֥וֹת  וּמְרֹרִ֖ים   יֹאכְלֻֽהוּ׃",
+      "kjvText": "it with unleavened bread and bitter [herbs].",
+      "highlightedWord": "and bitter"
+    },
+    {
+      "reference": "Lamentations 3:15",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "הִשְׂבִּיעַ֥נִי  בַמְּרוֹרִ֖ים   הִרְוַ֥נִי לַעֲנָֽה׃",
+      "kjvText": "He hath filled me with bitterness, he hath made me drunken",
+      "highlightedWord": "me with bitterness,"
+    }
+  ]
+}

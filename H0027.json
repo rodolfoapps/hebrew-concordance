@@ -1,0 +1,53 @@
+{
+  "number": "H0027",
+  "lemma": "אֲבִידָן",
+  "translit": "Abidan",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Numbers 1:11",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "לְבִ֨נְיָמִ֔ן  אֲבִידָ֖ן   בֶּן־ גִּדְעֹנִֽי׃",
+      "kjvText": "Of Benjamin; Abidan the son",
+      "highlightedWord": "Abidan"
+    },
+    {
+      "reference": "Numbers 2:22",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 22,
+      "hebrewText": "לִבְנֵ֣י בִנְיָמִ֔ן  אֲבִידָ֖ן   בֶּן־ גִּדְעֹנִֽי׃",
+      "kjvText": "of Benjamin [shall be] Abidan the son",
+      "highlightedWord": "[shall be] Abidan"
+    },
+    {
+      "reference": "Numbers 7:60",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 60,
+      "hebrewText": "לִבְנֵ֣י בִנְיָמִ֑ן  אֲבִידָ֖ן   בֶּן־ גִּדְעֹנִֽי׃",
+      "kjvText": "day Abidan the son",
+      "highlightedWord": "Abidan"
+    },
+    {
+      "reference": "Numbers 7:65",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 65,
+      "hebrewText": "זֶ֛ה קָרְבַּ֥ן  אֲבִידָ֖ן   בֶּן־ גִּדְעֹנִֽי׃",
+      "kjvText": "this [was] the offering of Abidan the son",
+      "highlightedWord": "of Abidan"
+    },
+    {
+      "reference": "Numbers 10:24",
+      "book": "Numbers",
+      "chapter": 10,
+      "verse": 24,
+      "hebrewText": "בְּנֵ֣י בִנְיָמִ֑ן  אֲבִידָ֖ן   בֶּן־ גִּדְעוֹנִֽי׃",
+      "kjvText": "of Benjamin [was] Abidan the son",
+      "highlightedWord": "[was] Abidan"
+    }
+  ]
+}

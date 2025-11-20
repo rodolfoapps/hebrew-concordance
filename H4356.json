@@ -1,0 +1,35 @@
+{
+  "number": "H4356",
+  "lemma": "מִכְלָה",
+  "translit": "miklaah or miklah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 50:9",
+      "book": "Psalm",
+      "chapter": 50,
+      "verse": 9,
+      "hebrewText": "מִבֵּיתְךָ֣ פָ֑ר  מִ֝מִּכְלְאֹתֶ֗יךָ   עַתּוּדִֽים׃",
+      "kjvText": "[nor] he goats out of thy folds.",
+      "highlightedWord": "out of thy folds."
+    },
+    {
+      "reference": "Psalm 78:70",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 70,
+      "hebrewText": "עַבְדּ֑וֹ וַ֝יִּקָּחֵ֗הוּ  מִֽמִּכְלְאֹ֥ת   צֹֽאן׃",
+      "kjvText": "shall be cut off from the fold, and [there shall be] no herd",
+      "highlightedWord": "from the fold,"
+    },
+    {
+      "reference": "Habakkuk 3:17",
+      "book": "Habakkuk",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "אֹ֑כֶל גָּזַ֤ר  מִמִּכְלָה֙   צֹ֔אן וְאֵ֥ין",
+      "kjvText": "shall be cut off from the fold, and [there shall be] no herd",
+      "highlightedWord": "from the fold,"
+    }
+  ]
+}

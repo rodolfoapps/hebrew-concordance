@@ -1,0 +1,26 @@
+{
+  "number": "H1063",
+  "lemma": "בִּכּוּרָה",
+  "translit": "bikkurah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Hosea 9:10",
+      "book": "Hosea",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "מָצָ֙אתִי֙ יִשְׂרָאֵ֔ל  כְּבִכּוּרָ֤ה   בִתְאֵנָה֙ בְּרֵ֣אשִׁיתָ֔הּ",
+      "kjvText": "your fathers as the firstripe in the fig tree",
+      "highlightedWord": "as the firstripe"
+    },
+    {
+      "reference": "Micah 7:1",
+      "book": "Micah",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "אֶשְׁכּ֣וֹל לֶאֱכ֔וֹל  בִּכּוּרָ֖ה   אִוְּתָ֥ה נַפְשִֽׁי׃",
+      "kjvText": "my soul desired the firstripe fruit.",
+      "highlightedWord": "the firstripe fruit."
+    }
+  ]
+}

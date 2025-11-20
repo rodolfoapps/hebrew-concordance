@@ -1,0 +1,35 @@
+{
+  "number": "H6365",
+  "lemma": "פִּיד",
+  "translit": "pid",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 30:24",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 24,
+      "hebrewText": "יָ֑ד אִם־  בְּ֝פִיד֗וֹ   לָהֶ֥ן שֽׁוּעַ׃",
+      "kjvText": "though they cry in his destruction.",
+      "highlightedWord": "in his destruction."
+    },
+    {
+      "reference": "Job 31:29",
+      "book": "Job",
+      "chapter": 31,
+      "verse": 29,
+      "hebrewText": "אִם־ אֶ֭שְׂמַח  בְּפִ֣יד   מְשַׂנְאִ֑י וְ֝הִתְעֹרַ֗רְתִּי",
+      "kjvText": "If I rejoiced at the destruction of him that hated",
+      "highlightedWord": "at the destruction"
+    },
+    {
+      "reference": "Proverbs 24:22",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 22,
+      "hebrewText": "יָק֣וּם אֵידָ֑ם  וּפִ֥יד   שְׁ֝נֵיהֶ֗ם מִ֣י",
+      "kjvText": "and who knoweth the ruin of them both?",
+      "highlightedWord": "the ruin"
+    }
+  ]
+}

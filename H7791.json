@@ -1,0 +1,44 @@
+{
+  "number": "H7791",
+  "lemma": "שׁוּר",
+  "translit": "shur",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 49:22",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 22,
+      "hebrewText": "צָעֲדָ֖ה עֲלֵי־  שֽׁוּר׃",
+      "kjvText": "[whose] branches run over the wall:",
+      "highlightedWord": "over the wall:"
+    },
+    {
+      "reference": "2 Samuel 22:30",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 30,
+      "hebrewText": "בֵּאלֹהַ֖י אֲדַלֶּג־  שֽׁוּר׃",
+      "kjvText": "by my God have I leaped over a wall.",
+      "highlightedWord": "a wall."
+    },
+    {
+      "reference": "Job 24:11",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 11,
+      "hebrewText": "בֵּין־  שׁוּרֹתָ֥ם   יַצְהִ֑ירוּ יְקָבִ֥ים",
+      "kjvText": "within their walls, [and] tread",
+      "highlightedWord": "their walls,"
+    },
+    {
+      "reference": "Psalm 18:29",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 29,
+      "hebrewText": "וּ֝בֵֽאלֹהַ֗י אֲדַלֶּג־  שֽׁוּר׃",
+      "kjvText": "have I leaped over a wall.",
+      "highlightedWord": "a wall."
+    }
+  ]
+}

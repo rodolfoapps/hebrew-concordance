@@ -1,0 +1,26 @@
+{
+  "number": "H8170",
+  "lemma": "שַׁעַלְבֹנִי",
+  "translit": "Shaalboni",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 23:32",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 32,
+      "hebrewText": "אֶלְיַחְבָּא֙  הַשַּׁ֣עַלְבֹנִ֔י   בְּנֵ֥י יָשֵׁ֖ן",
+      "kjvText": "Eliahba the Shaalbonite, of the sons",
+      "highlightedWord": "the Shaalbonite,"
+    },
+    {
+      "reference": "1 Chronicles 11:33",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 33,
+      "hebrewText": "הַבַּ֣חֲרוּמִ֔י אֶלְיַחְבָּ֖א  הַשַּׁעַלְבֹנִֽי׃   ס",
+      "kjvText": "Eliahba the Shaalbonite,",
+      "highlightedWord": "the Shaalbonite,"
+    }
+  ]
+}

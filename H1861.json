@@ -1,0 +1,26 @@
+{
+  "number": "H1861",
+  "lemma": "דָּרְבָן",
+  "translit": "dorbown",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 13:21",
+      "book": "1 Samuel",
+      "chapter": 13,
+      "verse": 21,
+      "hebrewText": "וּלְהַקַּרְדֻּמִּ֑ים וּלְהַצִּ֖יב  הַדָּרְבָֽן׃",
+      "kjvText": "and to sharpen the goads.",
+      "highlightedWord": "the goads."
+    },
+    {
+      "reference": "Ecclesiastes 12:11",
+      "book": "Ecclesiastes",
+      "chapter": 12,
+      "verse": 11,
+      "hebrewText": "דִּבְרֵ֤י חֲכָמִים֙  כַּדָּ֣רְבֹנ֔וֹת   וּֽכְמַשְׂמְר֥וֹת נְטוּעִ֖ים",
+      "kjvText": "of the wise [are] as goads, and as nails",
+      "highlightedWord": "[are] as goads,"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H2775",
+  "lemma": "חָ֫רֶס;",
+  "translit": "cherec",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 28:27",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 27,
+      "hebrewText": "ק) וּבַגָּרָ֖ב  וּבֶחָ֑רֶס   אֲשֶׁ֥ר לֹא־",
+      "kjvText": "and with the scab, and with the itch, whereof thou canst",
+      "highlightedWord": "and with the itch,"
+    },
+    {
+      "reference": "Judges 8:13",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "הַמִּלְחָמָ֑ה מִֽלְמַעֲלֵ֖ה  הֶחָֽרֶס׃",
+      "kjvText": "from battle before the sun [was up],",
+      "highlightedWord": "the sun"
+    },
+    {
+      "reference": "Judges 14:18",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 18,
+      "hebrewText": "בְּטֶ֙רֶם֙ יָבֹ֣א  הַחַ֔רְסָה   מַה־ מָּת֣וֹק",
+      "kjvText": "day before the sun went down,",
+      "highlightedWord": "before the sun"
+    },
+    {
+      "reference": "Job 9:7",
+      "book": "Job",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "הָאֹמֵ֣ר  לַ֭חֶרֶס   וְלֹ֣א יִזְרָ֑ח",
+      "kjvText": "Which commandeth the sun, and it riseth",
+      "highlightedWord": "the sun,"
+    }
+  ]
+}

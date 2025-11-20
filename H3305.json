@@ -1,0 +1,44 @@
+{
+  "number": "H3305",
+  "lemma": "יָפוֹ",
+  "translit": "Yapho or Yapho",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Joshua 19:46",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 46,
+      "hebrewText": "הַגְּב֖וּל מ֥וּל  יָפֽוֹ׃",
+      "kjvText": "with the border before Japho.",
+      "highlightedWord": "Japho."
+    },
+    {
+      "reference": "2 Chronicles 2:16",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "עַל־ יָ֣ם  יָפ֑וֹ   וְאַתָּ֛ה תַּעֲלֶ֥ה",
+      "kjvText": "by sea to Joppa; and thou shalt carry it up",
+      "highlightedWord": "to Joppa;"
+    },
+    {
+      "reference": "Ezra 3:7",
+      "book": "Ezra",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "אֶל־ יָ֣ם  יָפ֔וֹא   כְּרִשְׁי֛וֹן כּ֥וֹרֶשׁ",
+      "kjvText": "to the sea of Joppa, according to the grant",
+      "highlightedWord": "of Joppa,"
+    },
+    {
+      "reference": "Jonah 1:3",
+      "book": "Jonah",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "יְהוָ֑ה וַיֵּ֨רֶד  יָפ֜וֹ   וַיִּמְצָ֥א אָנִיָּ֣ה ׀",
+      "kjvText": "and went down to Joppa; and he found",
+      "highlightedWord": "to Joppa;"
+    }
+  ]
+}

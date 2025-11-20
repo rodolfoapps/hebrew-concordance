@@ -1,0 +1,62 @@
+{
+  "number": "H7838",
+  "lemma": "שָׁחֹר",
+  "translit": "shachor",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Leviticus 13:31",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 31,
+      "hebrewText": "הָע֔וֹר וְשֵׂעָ֥ר  שָׁחֹ֖ר   אֵ֣ין בּ֑וֹ",
+      "kjvText": "than the skin, and [that there is] no black hair",
+      "highlightedWord": "and [that there is] no black"
+    },
+    {
+      "reference": "Leviticus 13:37",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 37,
+      "hebrewText": "הַנֶּ֜תֶק וְשֵׂעָ֨ר  שָׁחֹ֧ר   צָֽמַח־ בּ֛וֹ",
+      "kjvText": "at a stay, and [that] there is black hair",
+      "highlightedWord": "and [that] there is black"
+    },
+    {
+      "reference": "Songs 1:5",
+      "book": "Songs",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "שְׁחוֹרָ֤ה   אֲנִי֙ וְֽנָאוָ֔ה",
+      "kjvText": "I [am] black, but comely,",
+      "highlightedWord": "I [am] black,"
+    },
+    {
+      "reference": "Songs 5:11",
+      "book": "Songs",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "קְוּצּוֹתָיו֙ תַּלְתַּלִּ֔ים  שְׁחֹר֖וֹת   כָּעוֹרֵֽב׃",
+      "kjvText": "[are] bushy, [and] black as a raven.",
+      "highlightedWord": "[and] black"
+    },
+    {
+      "reference": "Zechariah 6:2",
+      "book": "Zechariah",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "הַשֵּׁנִ֖ית סוּסִ֥ים  שְׁחֹרִֽים׃",
+      "kjvText": "chariot black horses;",
+      "highlightedWord": "black"
+    },
+    {
+      "reference": "Zechariah 6:6",
+      "book": "Zechariah",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "בָּ֞הּ הַסּוּסִ֣ים  הַשְּׁחֹרִ֗ים   יֹֽצְאִים֙ אֶל־",
+      "kjvText": "The black horses",
+      "highlightedWord": "The black"
+    }
+  ]
+}

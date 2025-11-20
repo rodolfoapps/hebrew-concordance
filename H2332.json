@@ -1,0 +1,26 @@
+{
+  "number": "H2332",
+  "lemma": "חַוָּה",
+  "translit": "Chavvah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 3:20",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 20,
+      "hebrewText": "שֵׁ֥ם אִשְׁתּ֖וֹ  חַוָּ֑ה   כִּ֛י הִ֥וא",
+      "kjvText": "name Eve; because she was the mother",
+      "highlightedWord": "Eve;"
+    },
+    {
+      "reference": "Genesis 4:1",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "יָדַ֖ע אֶת־  חַוָּ֣ה   אִשְׁתּ֑וֹ וַתַּ֙הַר֙",
+      "kjvText": "knew Eve his wife;",
+      "highlightedWord": "Eve"
+    }
+  ]
+}

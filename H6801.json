@@ -1,0 +1,35 @@
+{
+  "number": "H6801",
+  "lemma": "צָנַף",
+  "translit": "tsanaph",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Leviticus 16:4",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "וּבְמִצְנֶ֥פֶת בַּ֖ד  יִצְנֹ֑ף   בִּגְדֵי־ קֹ֣דֶשׁ",
+      "kjvText": "mitre shall he be attired: these",
+      "highlightedWord": "shall he be attired:"
+    },
+    {
+      "reference": "Isaiah 22:18",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 18,
+      "hebrewText": "צָנ֤וֹף   יִצְנָפְךָ֙ צְנֵפָ֔ה",
+      "kjvText": "He will surely violently turn and toss",
+      "highlightedWord": "He will surely"
+    },
+    {
+      "reference": "Isaiah 22:18",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 18,
+      "hebrewText": "צָנ֤וֹף  יִצְנָפְךָ֙   צְנֵפָ֔ה כַּדּ֕וּר",
+      "kjvText": "He will surely violently turn and toss",
+      "highlightedWord": "violently turn"
+    }
+  ]
+}

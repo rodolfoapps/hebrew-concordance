@@ -1,0 +1,26 @@
+{
+  "number": "H4769",
+  "lemma": "מַרְבֵּץ",
+  "translit": "marbets",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 25:5",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 5,
+      "hebrewText": "בְּנֵ֥י עַמּ֖וֹן  לְמִרְבַּץ־   צֹ֑אן וִֽידַעְתֶּ֖ם",
+      "kjvText": "and the Ammonites a couchingplace for flocks:",
+      "highlightedWord": "a couchingplace"
+    },
+    {
+      "reference": "Zephaniah 2:15",
+      "book": "Zephaniah",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "הָיְתָ֣ה לְשַׁמָּ֗ה  מַרְבֵּץ֙   לַֽחַיָּ֔ה כֹּ֚ל",
+      "kjvText": "a place for beasts to lie down in! every one that passeth by",
+      "highlightedWord": "to lie down in!"
+    }
+  ]
+}

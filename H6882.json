@@ -1,0 +1,35 @@
+{
+  "number": "H6882",
+  "lemma": "צָרְעִי",
+  "translit": "Tsori or Tsorathi",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 2:53",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 53,
+      "hebrewText": "מֵאֵ֗לֶּה יָצְאוּ֙  הַצָּ֣רְעָתִ֔י   וְהָאֶשְׁתָּ֖אֻֽלִֽי׃ ס",
+      "kjvText": "of them came the Zareathites, and the Eshtaulites.",
+      "highlightedWord": "the Zareathites,"
+    },
+    {
+      "reference": "1 Chronicles 2:54",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 54,
+      "hebrewText": "וַחֲצִ֥י הַמָּנַחְתִּ֖י  הַצָּרְעִֽי׃",
+      "kjvText": "of the Manahethites, the Zorites.",
+      "highlightedWord": "the Zorites."
+    },
+    {
+      "reference": "1 Chronicles 4:2",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "אֵ֖לֶּה מִשְׁפְּח֥וֹת  הַצָּֽרְעָתִֽי׃   ס",
+      "kjvText": "These [are] the families of the Zorathites.",
+      "highlightedWord": "of the Zorathites."
+    }
+  ]
+}

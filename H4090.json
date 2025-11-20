@@ -1,0 +1,26 @@
+{
+  "number": "H4090",
+  "lemma": "מְדָנִים",
+  "translit": "medan",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 6:19",
+      "book": "Proverbs",
+      "chapter": 6,
+      "verse": 19,
+      "hebrewText": "שָׁ֑קֶר וּמְשַׁלֵּ֥חַ  מְ֝דָנִ֗ים   בֵּ֣ין אַחִֽים׃",
+      "kjvText": "and he that soweth discord among brethren.",
+      "highlightedWord": "discord"
+    },
+    {
+      "reference": "Proverbs 10:12",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "שִׂ֭נְאָה תְּעוֹרֵ֣ר  מְדָנִ֑ים   וְעַ֥ל כָּל־",
+      "kjvText": "stirreth up strifes: but love",
+      "highlightedWord": "strifes:"
+    }
+  ]
+}

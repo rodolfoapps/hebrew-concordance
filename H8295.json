@@ -1,0 +1,26 @@
+{
+  "number": "H8295",
+  "lemma": "שָׂרַט",
+  "translit": "sarat",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Leviticus 21:5",
+      "book": "Leviticus",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "וּבִ֨בְשָׂרָ֔ם לֹ֥א  יִשְׂרְט֖וּ   שָׂרָֽטֶת׃",
+      "kjvText": "of their beard, nor make any cuttings",
+      "highlightedWord": "nor make"
+    },
+    {
+      "reference": "Zechariah 12:3",
+      "book": "Zechariah",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "כָּל־ עֹמְסֶ֖יהָ  שָׂר֣וֹט   יִשָּׂרֵ֑טוּ וְנֶאֶסְפ֣וּ",
+      "kjvText": "all that burden themselves with it shall be cut in pieces, though all the people",
+      "highlightedWord": "themselves with it shall be cut in pieces,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H3042",
+  "lemma": "יְדָיָה",
+  "translit": "Yedayah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 4:37",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 37,
+      "hebrewText": "אַלּ֛וֹן בֶּן־  יְדָיָ֥ה   בֶן־ שִׁמְרִ֖י",
+      "kjvText": "the son of Jedaiah, the son",
+      "highlightedWord": "of Jedaiah,"
+    },
+    {
+      "reference": "Nehemiah 3:10",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "יָדָ֧ם הֶחֱזִ֛יק  יְדָיָ֥ה   בֶן־ חֲרוּמַ֖ף",
+      "kjvText": "repaired Jedaiah the son",
+      "highlightedWord": "Jedaiah"
+    }
+  ]
+}

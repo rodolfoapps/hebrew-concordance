@@ -1,0 +1,35 @@
+{
+  "number": "H7687",
+  "lemma": "שְׂגוּב",
+  "translit": "Segub",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 16:34",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 34,
+      "hebrewText": "[וּבִשְׂגִיב כ]  (וּבִשְׂג֤וּב   ק) צְעִירוֹ֙",
+      "kjvText": "thereof in his youngest [son] Segub, according to the word",
+      "highlightedWord": "[son] Segub,"
+    },
+    {
+      "reference": "1 Chronicles 2:21",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "ל֖וֹ אֶת־  שְׂגֽוּב׃",
+      "kjvText": "old; and she bare him Segub.",
+      "highlightedWord": "him Segub."
+    },
+    {
+      "reference": "1 Chronicles 2:22",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 22,
+      "hebrewText": "וּשְׂג֖וּב   הוֹלִ֣יד אֶת־",
+      "kjvText": "And Segub begat Jair,",
+      "highlightedWord": "And Segub"
+    }
+  ]
+}

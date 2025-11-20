@@ -1,0 +1,62 @@
+{
+  "number": "H4245",
+  "lemma": "מַחֲלֶה",
+  "translit": "machaleh",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 15:26",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 26,
+      "hebrewText": "חֻקָּ֑יו כָּֽל־  הַמַּֽחֲלָ֞ה   אֲשֶׁר־ שַׂ֤מְתִּי",
+      "kjvText": "I will put none of these diseases upon thee, which I have brought",
+      "highlightedWord": "none of these diseases"
+    },
+    {
+      "reference": "Exodus 23:25",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 25,
+      "hebrewText": "מֵימֶ֑יךָ וַהֲסִרֹתִ֥י  מַחֲלָ֖ה   מִקִּרְבֶּֽךָ׃",
+      "kjvText": "and I will take sickness away",
+      "highlightedWord": "sickness"
+    },
+    {
+      "reference": "1 Kings 8:37",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 37,
+      "hebrewText": "נֶ֖גַע כָּֽל־  מַחֲלָֽה׃",
+      "kjvText": "whatsoever plague, whatsoever sickness [there be];",
+      "highlightedWord": "whatsoever sickness"
+    },
+    {
+      "reference": "2 Chronicles 6:28",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 28,
+      "hebrewText": "נֶ֖גַע וְכָֽל־  מַחֲלָֽה׃",
+      "kjvText": "whatsoever sore or whatsoever sickness [there be]:",
+      "highlightedWord": "or whatsoever sickness"
+    },
+    {
+      "reference": "2 Chronicles 21:15",
+      "book": "2 Chronicles",
+      "chapter": 21,
+      "verse": 15,
+      "hebrewText": "בָּחֳלָיִ֥ים רַבִּ֖ים  בְּמַחֲלֵ֣ה   מֵעֶ֑יךָ עַד־",
+      "kjvText": "sickness by disease of thy bowels,",
+      "highlightedWord": "by disease"
+    },
+    {
+      "reference": "Proverbs 18:14",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 14,
+      "hebrewText": "אִ֭ישׁ יְכַלְכֵּ֣ל  מַחֲלֵ֑הוּ   וְר֥וּחַ נְ֝כֵאָ֗ה",
+      "kjvText": "will sustain his infirmity; but a wounded",
+      "highlightedWord": "his infirmity;"
+    }
+  ]
+}

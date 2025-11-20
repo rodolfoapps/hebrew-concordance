@@ -1,0 +1,647 @@
+{
+  "number": "H7979",
+  "lemma": "שֻׁלְחָן",
+  "translit": "shulchan",
+  "totalOccurrences": 71,
+  "occurrences": [
+    {
+      "reference": "Exodus 25:23",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 23,
+      "hebrewText": "וְעָשִׂ֥יתָ  שֻׁלְחָ֖ן   עֲצֵ֣י שִׁטִּ֑ים",
+      "kjvText": "Thou shalt also make a table [of] shittim",
+      "highlightedWord": "a table"
+    },
+    {
+      "reference": "Exodus 25:27",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 27,
+      "hebrewText": "לָשֵׂ֖את אֶת־  הַשֻּׁלְחָֽן׃",
+      "kjvText": "of the staves to bear the table.",
+      "highlightedWord": "the table."
+    },
+    {
+      "reference": "Exodus 25:28",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 28,
+      "hebrewText": "בָ֖ם אֶת־  הַשֻּׁלְחָֽן׃",
+      "kjvText": "them with gold, that the table may be borne",
+      "highlightedWord": "that the table"
+    },
+    {
+      "reference": "Exodus 25:30",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 30,
+      "hebrewText": "וְנָתַתָּ֧ עַֽל־  הַשֻּׁלְחָ֛ן   לֶ֥חֶם פָּנִ֖ים",
+      "kjvText": "And thou shalt set upon the table shewbread",
+      "highlightedWord": "upon the table"
+    },
+    {
+      "reference": "Exodus 26:35",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 35,
+      "hebrewText": "וְשַׂמְתָּ֤ אֶת־  הַשֻּׁלְחָן֙   מִח֣וּץ לַפָּרֹ֔כֶת",
+      "kjvText": "And thou shalt set the table without",
+      "highlightedWord": "the table"
+    },
+    {
+      "reference": "Exodus 26:35",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 35,
+      "hebrewText": "הַמְּנֹרָה֙ נֹ֣כַח  הַשֻּׁלְחָ֔ן   עַ֛ל צֶ֥לַע",
+      "kjvText": "over against the table on the side",
+      "highlightedWord": "the table"
+    },
+    {
+      "reference": "Exodus 26:35",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 35,
+      "hebrewText": "הַמִּשְׁכָּ֖ן תֵּימָ֑נָה  וְהַ֨שֻּׁלְחָ֔ן   תִּתֵּ֖ן עַל־",
+      "kjvText": "and thou shalt put the table on the north",
+      "highlightedWord": "the table"
+    },
+    {
+      "reference": "Exodus 30:27",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 27,
+      "hebrewText": "וְאֶת־  הַשֻּׁלְחָן֙   וְאֶת־ כָּל־",
+      "kjvText": "And the table and all his vessels,",
+      "highlightedWord": "And the table"
+    },
+    {
+      "reference": "Exodus 31:8",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 8,
+      "hebrewText": "וְאֶת־  הַשֻּׁלְחָן֙   וְאֶת־ כֵּלָ֔יו",
+      "kjvText": "And the table and his furniture,",
+      "highlightedWord": "And the table"
+    },
+    {
+      "reference": "Exodus 35:13",
+      "book": "Exodus",
+      "chapter": 35,
+      "verse": 13,
+      "hebrewText": "אֶת־  הַשֻּׁלְחָ֥ן   וְאֶת־ בַּדָּ֖יו",
+      "kjvText": "The table, and his staves,",
+      "highlightedWord": "The table,"
+    },
+    {
+      "reference": "Exodus 37:10",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 10,
+      "hebrewText": "וַיַּ֥עַשׂ אֶת־  הַשֻּׁלְחָ֖ן   עֲצֵ֣י שִׁטִּ֑ים",
+      "kjvText": "And he made the table [of] shittim",
+      "highlightedWord": "the table"
+    },
+    {
+      "reference": "Exodus 37:14",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 14,
+      "hebrewText": "לָשֵׂ֖את אֶת־  הַשֻּׁלְחָֽן׃",
+      "kjvText": "for the staves to bear the table.",
+      "highlightedWord": "the table."
+    },
+    {
+      "reference": "Exodus 37:15",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 15,
+      "hebrewText": "לָשֵׂ֖את אֶת־  הַשֻּׁלְחָֽן׃",
+      "kjvText": "them with gold, to bear the table.",
+      "highlightedWord": "the table."
+    },
+    {
+      "reference": "Exodus 37:16",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 16,
+      "hebrewText": "אֲשֶׁ֣ר עַל־  הַשֻּׁלְחָ֗ן   אֶת־ קְעָרֹתָ֤יו",
+      "kjvText": "the vessels which [were] upon the table, his dishes,",
+      "highlightedWord": "which [were] upon the table,"
+    },
+    {
+      "reference": "Exodus 39:36",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 36,
+      "hebrewText": "אֶת־  הַשֻּׁלְחָן֙   אֶת־ כָּל־",
+      "kjvText": "The table, [and] all the vessels",
+      "highlightedWord": "The table,"
+    },
+    {
+      "reference": "Exodus 40:4",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 4,
+      "hebrewText": "וְהֵבֵאתָ֙ אֶת־  הַשֻּׁלְחָ֔ן   וְעָרַכְתָּ֖ אֶת־",
+      "kjvText": "And thou shalt bring in the table, and set in order",
+      "highlightedWord": "in the table,"
+    },
+    {
+      "reference": "Exodus 40:22",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 22,
+      "hebrewText": "וַיִּתֵּ֤ן אֶת־  הַשֻּׁלְחָן֙   בְּאֹ֣הֶל מוֹעֵ֔ד",
+      "kjvText": "And he put the table in the tent",
+      "highlightedWord": "the table"
+    },
+    {
+      "reference": "Exodus 40:24",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 24,
+      "hebrewText": "מוֹעֵ֔ד נֹ֖כַח  הַשֻּׁלְחָ֑ן   עַ֛ל יֶ֥רֶךְ",
+      "kjvText": "over against the table, on the side",
+      "highlightedWord": "the table,"
+    },
+    {
+      "reference": "Leviticus 24:6",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "הַֽמַּעֲרָ֑כֶת עַ֛ל  הַשֻּׁלְחָ֥ן   הַטָּהֹ֖ר לִפְנֵ֥י",
+      "kjvText": "upon the pure table before",
+      "highlightedWord": "table"
+    },
+    {
+      "reference": "Numbers 3:31",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 31,
+      "hebrewText": "וּמִשְׁמַרְתָּ֗ם הָאָרֹ֤ן  וְהַשֻּׁלְחָן֙   וְהַמְּנֹרָ֣ה וְהַֽמִּזְבְּחֹ֔ת",
+      "kjvText": "[shall be] the ark, and the table, and the candlestick,",
+      "highlightedWord": "and the table,"
+    },
+    {
+      "reference": "Numbers 4:7",
+      "book": "Numbers",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "וְעַ֣ל ׀  שֻׁלְחַ֣ן   הַפָּנִ֗ים יִפְרְשׂוּ֮",
+      "kjvText": "And upon the table of shewbread",
+      "highlightedWord": "And upon the table"
+    },
+    {
+      "reference": "Judges 1:7",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "מְלַקְּטִים֙ תַּ֣חַת  שֻׁלְחָנִ֔י   כַּאֲשֶׁ֣ר עָשִׂ֔יתִי",
+      "kjvText": "gathered [their meat] under my table: as I have done,",
+      "highlightedWord": "[their meat] under my table:"
+    },
+    {
+      "reference": "1 Samuel 20:29",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 29,
+      "hebrewText": "בָ֔א אֶל־  שֻׁלְחַ֖ן   הַמֶּֽלֶךְ׃ ס",
+      "kjvText": "not unto the king's table.",
+      "highlightedWord": "table."
+    },
+    {
+      "reference": "1 Samuel 20:34",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 34,
+      "hebrewText": "יְהוֹנָתָ֛ן מֵעִ֥ם  הַשֻּׁלְחָ֖ן   בָּחֳרִי־ אָ֑ף",
+      "kjvText": "arose from the table in fierce",
+      "highlightedWord": "from the table"
+    },
+    {
+      "reference": "2 Samuel 9:7",
+      "book": "2 Samuel",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "לֶ֛חֶם עַל־  שֻׁלְחָנִ֖י   תָּמִֽיד׃",
+      "kjvText": "bread at my table continually.",
+      "highlightedWord": "at my table"
+    },
+    {
+      "reference": "2 Samuel 9:10",
+      "book": "2 Samuel",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "לֶ֖חֶם עַל־  שֻׁלְחָנִ֑י   וּלְצִיבָ֗א חֲמִשָּׁ֥ה",
+      "kjvText": "alway at my table. Now Ziba",
+      "highlightedWord": "at my table."
+    },
+    {
+      "reference": "2 Samuel 9:11",
+      "book": "2 Samuel",
+      "chapter": 9,
+      "verse": 11,
+      "hebrewText": "אֹכֵל֙ עַל־  שֻׁלְחָנִ֔י   כְּאַחַ֖ד מִבְּנֵ֥י",
+      "kjvText": "[said the king], he shall eat at my table, as one",
+      "highlightedWord": "at my table,"
+    },
+    {
+      "reference": "2 Samuel 9:13",
+      "book": "2 Samuel",
+      "chapter": 9,
+      "verse": 13,
+      "hebrewText": "כִּ֣י עַל־  שֻׁלְחַ֥ן   הַמֶּ֛לֶךְ תָּמִ֖יד",
+      "kjvText": "at the king's table; and was lame",
+      "highlightedWord": "table;"
+    },
+    {
+      "reference": "2 Samuel 19:28",
+      "book": "2 Samuel",
+      "chapter": 19,
+      "verse": 28,
+      "hebrewText": "עַבְדְּךָ֔ בְּאֹכְלֵ֖י  שֻׁלְחָנֶ֑ךָ   וּמַה־ יֶּשׁ־",
+      "kjvText": "among them that did eat at thine own table. What right",
+      "highlightedWord": "at thine own table."
+    },
+    {
+      "reference": "1 Kings 2:7",
+      "book": "1 Kings",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "וְהָי֖וּ בְּאֹכְלֵ֣י  שֻׁלְחָנֶ֑ךָ   כִּי־ כֵן֙",
+      "kjvText": "and let them be of those that eat at thy table: for so they came",
+      "highlightedWord": "at thy table:"
+    },
+    {
+      "reference": "1 Kings 4:27",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 27,
+      "hebrewText": "הַקָּרֵ֛ב אֶל־  שֻׁלְחַ֥ן   הַמֶּֽלֶךְ־ שְׁלֹמֹ֖ה",
+      "kjvText": "Solomon's table, every man",
+      "highlightedWord": "table,"
+    },
+    {
+      "reference": "1 Kings 7:48",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 48,
+      "hebrewText": "הַזָּהָ֔ב וְאֶת־  הַשֻּׁלְחָ֗ן   אֲשֶׁ֥ר עָלָ֛יו",
+      "kjvText": "of gold, and the table of gold,",
+      "highlightedWord": "and the table"
+    },
+    {
+      "reference": "1 Kings 10:5",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "וּמַאֲכַ֣ל  שֻׁלְחָנ֡וֹ   וּמוֹשַׁ֣ב עֲבָדָיו֩",
+      "kjvText": "And the meat of his table, and the sitting",
+      "highlightedWord": "of his table,"
+    },
+    {
+      "reference": "1 Kings 13:20",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 20,
+      "hebrewText": "יֹשְׁבִ֖ים אֶל־  הַשֻּׁלְחָ֑ן   פ וַֽיְהִי֙",
+      "kjvText": "And it came to pass, as they sat at the table, that the word",
+      "highlightedWord": "at the table,"
+    },
+    {
+      "reference": "1 Kings 18:19",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 19,
+      "hebrewText": "מֵא֔וֹת אֹכְלֵ֖י  שֻׁלְחַ֥ן   אִיזָֽבֶל׃",
+      "kjvText": "which eat at Jezebel's table.",
+      "highlightedWord": "table."
+    },
+    {
+      "reference": "2 Kings 4:10",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "שָׁ֛ם מִטָּ֥ה  וְשֻׁלְחָ֖ן   וְכִסֵּ֣א וּמְנוֹרָ֑ה",
+      "kjvText": "for him there a bed, and a table, and a stool,",
+      "highlightedWord": "and a table,"
+    },
+    {
+      "reference": "1 Chronicles 28:16",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "הַזָּהָ֥ב מִשְׁקָ֛ל  לְשֻׁלְחֲנ֥וֹת   הַֽמַּעֲרֶ֖כֶת לְשֻׁלְחַ֣ן",
+      "kjvText": "[he gave] gold for the tables of shewbread,",
+      "highlightedWord": "for the tables"
+    },
+    {
+      "reference": "1 Chronicles 28:16",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "לְשֻׁלְחֲנ֥וֹת הַֽמַּעֲרֶ֖כֶת  לְשֻׁלְחַ֣ן   וְשֻׁלְחָ֑ן וְכֶ֖סֶף",
+      "kjvText": "of shewbread, for every table; and [likewise] silver",
+      "highlightedWord": "for every table;"
+    },
+    {
+      "reference": "1 Chronicles 28:16",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "הַֽמַּעֲרֶ֖כֶת לְשֻׁלְחַ֣ן  וְשֻׁלְחָ֑ן   וְכֶ֖סֶף לְשֻׁלְחֲנ֥וֹת",
+      "kjvText": "and [likewise] silver for the tables of silver:",
+      "highlightedWord": "for the tables"
+    },
+    {
+      "reference": "1 Chronicles 28:16",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "וְשֻׁלְחָ֑ן וְכֶ֖סֶף  לְשֻׁלְחֲנ֥וֹת   הַכָּֽסֶף׃",
+      "kjvText": "also ten tables, and placed",
+      "highlightedWord": "tables,"
+    },
+    {
+      "reference": "2 Chronicles 4:8",
+      "book": "2 Chronicles",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "וַיַּ֣עַשׂ  שֻׁלְחָנוֹת֮   עֲשָׂרָה֒ וַיַּנַּח֙",
+      "kjvText": "also ten tables, and placed",
+      "highlightedWord": "tables,"
+    },
+    {
+      "reference": "2 Chronicles 4:19",
+      "book": "2 Chronicles",
+      "chapter": 4,
+      "verse": 19,
+      "hebrewText": "הַזָּהָ֔ב וְאֶת־  הַשֻּׁלְחָנ֔וֹת   וַעֲלֵיהֶ֖ם לֶ֥חֶם",
+      "kjvText": "altar also, and the tables whereon the shewbread",
+      "highlightedWord": "also, and the tables"
+    },
+    {
+      "reference": "2 Chronicles 9:4",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "וּמַאֲכַ֣ל  שֻׁלְחָנ֡וֹ   וּמוֹשַׁ֣ב עֲבָדָיו֩",
+      "kjvText": "And the meat of his table, and the sitting",
+      "highlightedWord": "of his table,"
+    },
+    {
+      "reference": "2 Chronicles 13:11",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 11,
+      "hebrewText": "לֶ֜חֶם עַל־  הַשֻּׁלְחָ֣ן   הַטָּה֗וֹר וּמְנוֹרַ֨ת",
+      "kjvText": "also [set they in order] upon the pure table; and the candlestick",
+      "highlightedWord": "table;"
+    },
+    {
+      "reference": "2 Chronicles 29:18",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 18,
+      "hebrewText": "כֵּלָ֔יו וְאֶת־  שֻׁלְחַ֥ן   הַֽמַּעֲרֶ֖כֶת וְאֶת־",
+      "kjvText": "thereof, and the shewbread table, with all the vessels",
+      "highlightedWord": "table,"
+    },
+    {
+      "reference": "Nehemiah 5:17",
+      "book": "Nehemiah",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "סְבִיבֹתֵ֖ינוּ עַל־  שֻׁלְחָנִֽי׃",
+      "kjvText": "Moreover [there were] at my table an hundred",
+      "highlightedWord": "Moreover [there were] at my table"
+    },
+    {
+      "reference": "Job 36:16",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 16,
+      "hebrewText": "תַּחְתֶּ֑יהָ וְנַ֥חַת  שֻׁ֝לְחָנְךָ֗   מָ֣לֵא דָֽשֶׁן׃",
+      "kjvText": "and that which should be set on thy table [should be] full",
+      "highlightedWord": "on thy table"
+    },
+    {
+      "reference": "Psalm 23:5",
+      "book": "Psalm",
+      "chapter": 23,
+      "verse": 5,
+      "hebrewText": "תַּעֲרֹ֬ךְ לְפָנַ֨י ׀  שֻׁלְחָ֗ן   נֶ֥גֶד צֹרְרָ֑י",
+      "kjvText": "Thou preparest a table before",
+      "highlightedWord": "a table"
+    },
+    {
+      "reference": "Psalm 69:22",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 22,
+      "hebrewText": "יְהִֽי־  שֻׁלְחָנָ֣ם   לִפְנֵיהֶ֣ם לְפָ֑ח",
+      "kjvText": "Let their table become a snare before",
+      "highlightedWord": "Let their table"
+    },
+    {
+      "reference": "Psalm 78:19",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 19,
+      "hebrewText": "אֵ֑ל לַעֲרֹ֥ךְ  שֻׁ֝לְחָ֗ן   בַּמִּדְבָּֽר׃",
+      "kjvText": "God furnish a table in the wilderness?",
+      "highlightedWord": "a table"
+    },
+    {
+      "reference": "Psalm 128:3",
+      "book": "Psalm",
+      "chapter": 128,
+      "verse": 3,
+      "hebrewText": "זֵיתִ֑ים סָ֝בִ֗יב  לְשֻׁלְחָנֶֽךָ׃",
+      "kjvText": "plants round about thy table.",
+      "highlightedWord": "thy table."
+    },
+    {
+      "reference": "Proverbs 9:2",
+      "book": "Proverbs",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "אַ֝֗ף עָֽרְכָ֥ה  שֻׁלְחָנָֽהּ׃",
+      "kjvText": "she hath also furnished her table.",
+      "highlightedWord": "her table."
+    },
+    {
+      "reference": "Isaiah 21:5",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "עָרֹ֧ךְ  הַשֻּׁלְחָ֛ן   צָפֹ֥ה הַצָּפִ֖ית",
+      "kjvText": "Prepare the table, watch",
+      "highlightedWord": "the table,"
+    },
+    {
+      "reference": "Isaiah 28:8",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 8,
+      "hebrewText": "כִּ֚י כָּל־  שֻׁלְחָנ֔וֹת   מָלְא֖וּ קִ֣יא",
+      "kjvText": "For all tables are full of vomit",
+      "highlightedWord": "For all tables"
+    },
+    {
+      "reference": "Isaiah 65:11",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 11,
+      "hebrewText": "הַֽעֹרְכִ֤ים לַגַּד֙  שֻׁלְחָ֔ן   וְהַֽמְמַלְאִ֖ים לַמְנִ֥י",
+      "kjvText": "that prepare a table for that troop,",
+      "highlightedWord": "a table"
+    },
+    {
+      "reference": "Ezekiel 23:41",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 41,
+      "hebrewText": "מִטָּ֣ה כְבוּדָּ֔ה  וְשֻׁלְחָ֥ן   עָר֖וּךְ לְפָנֶ֑יהָ",
+      "kjvText": "bed, and a table prepared",
+      "highlightedWord": "and a table"
+    },
+    {
+      "reference": "Ezekiel 39:20",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 20,
+      "hebrewText": "וּשְׂבַעְתֶּ֤ם עַל־  שֻׁלְחָנִי֙   ס֣וּס וָרֶ֔כֶב",
+      "kjvText": "Thus ye shall be filled at my table with horses",
+      "highlightedWord": "at my table"
+    },
+    {
+      "reference": "Ezekiel 40:39",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 39,
+      "hebrewText": "הַשַּׁ֗עַר שְׁנַ֤יִם  שֻׁלְחָנוֹת֙   מִפּ֔וֹ וּשְׁנַ֥יִם",
+      "kjvText": "[were] two tables on this side, and two tables",
+      "highlightedWord": "tables"
+    },
+    {
+      "reference": "Ezekiel 40:39",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 39,
+      "hebrewText": "מִפּ֔וֹ וּשְׁנַ֥יִם  שֻׁלְחָנ֖וֹת   מִפֹּ֑ה לִשְׁח֤וֹט",
+      "kjvText": "tables on this side, and two tables on that side, to slay",
+      "highlightedWord": "on this side, and two tables"
+    },
+    {
+      "reference": "Ezekiel 40:40",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 40,
+      "hebrewText": "הַצָּפ֔וֹנָה שְׁנַ֖יִם  שֻׁלְחָנ֑וֹת   וְאֶל־ הַכָּתֵ֣ף",
+      "kjvText": "[were] two tables; and on the other",
+      "highlightedWord": "tables;"
+    },
+    {
+      "reference": "Ezekiel 40:40",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 40,
+      "hebrewText": "הַשַּׁ֔עַר שְׁנַ֖יִם  שֻׁלְחָנֽוֹת׃",
+      "kjvText": "of the gate, [were] two tables.",
+      "highlightedWord": "tables."
+    },
+    {
+      "reference": "Ezekiel 40:41",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 41,
+      "hebrewText": "אַרְבָּעָ֨ה  שֻׁלְחָנ֜וֹת   מִפֹּ֗ה וְאַרְבָּעָ֧ה",
+      "kjvText": "Four tables [were] on this side, and four",
+      "highlightedWord": "tables"
+    },
+    {
+      "reference": "Ezekiel 40:41",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 41,
+      "hebrewText": "מִפֹּ֗ה וְאַרְבָּעָ֧ה  שֻׁלְחָנ֛וֹת   מִפֹּ֖ה לְכֶ֣תֶף",
+      "kjvText": "[were] on this side, and four tables on that side, by the side",
+      "highlightedWord": "tables"
+    },
+    {
+      "reference": "Ezekiel 40:41",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 41,
+      "hebrewText": "הַשָּׁ֑עַר שְׁמוֹנָ֥ה  שֻׁלְחָנ֖וֹת   אֲלֵיהֶ֥ם יִשְׁחָֽטוּ׃",
+      "kjvText": "eight tables, whereupon they slew",
+      "highlightedWord": "tables,"
+    },
+    {
+      "reference": "Ezekiel 40:42",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 42,
+      "hebrewText": "וְאַרְבָּעָה֩  שֻׁלְחָנ֨וֹת   לָעוֹלָ֜ה אַבְנֵ֣י",
+      "kjvText": "And the four tables [were] of hewn",
+      "highlightedWord": "tables"
+    },
+    {
+      "reference": "Ezekiel 40:43",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 43,
+      "hebrewText": "סָבִ֑יב וְאֶל־  הַשֻּׁלְחָנ֖וֹת   בְּשַׂ֥ר הַקָּרְבָֽן׃",
+      "kjvText": "round about: and upon the tables [was] the flesh",
+      "highlightedWord": "and upon the tables"
+    },
+    {
+      "reference": "Ezekiel 41:22",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 22,
+      "hebrewText": "אֵלַ֔י זֶ֚ה  הַשֻּׁלְחָ֔ן   אֲשֶׁ֖ר לִפְנֵ֥י",
+      "kjvText": "and he said unto me, This [is] the table that [is] before",
+      "highlightedWord": "unto me, This [is] the table"
+    },
+    {
+      "reference": "Ezekiel 44:16",
+      "book": "Ezekiel",
+      "chapter": 44,
+      "verse": 16,
+      "hebrewText": "יִקְרְב֥וּ אֶל־  שֻׁלְחָנִ֖י   לְשָׁרְתֵ֑נִי וְשָׁמְר֖וּ",
+      "kjvText": "and they shall come near to my table, to minister",
+      "highlightedWord": "to my table,"
+    },
+    {
+      "reference": "Daniel 11:27",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 27,
+      "hebrewText": "לְמֵרָ֔ע וְעַל־  שֻׁלְחָ֥ן   אֶחָ֖ד כָּזָ֣ב",
+      "kjvText": "at one table; but it shall not prosper:",
+      "highlightedWord": "table;"
+    },
+    {
+      "reference": "Malachi 1:7",
+      "book": "Malachi",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "גֵֽאַלְנ֑וּךָ בֶּאֱמָרְכֶ֕ם  שֻׁלְחַ֥ן   יְהוָ֖ה נִבְזֶ֥ה",
+      "kjvText": "thee? In that ye say, The table of the LORD",
+      "highlightedWord": "The table"
+    },
+    {
+      "reference": "Malachi 1:12",
+      "book": "Malachi",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "אוֹת֑וֹ בֶּאֱמָרְכֶ֗ם  שֻׁלְחַ֤ן   אֲדֹנָי֙ מְגֹאָ֣ל",
+      "kjvText": "it, in that ye say, The table of the LORD",
+      "highlightedWord": "The table"
+    }
+  ]
+}

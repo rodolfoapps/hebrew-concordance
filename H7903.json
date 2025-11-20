@@ -1,0 +1,44 @@
+{
+  "number": "H7903",
+  "lemma": "שְׁכֹ֫בֶת",
+  "translit": "shekobeth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Leviticus 18:20",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 20,
+      "hebrewText": "לֹא־ תִתֵּ֥ן  שְׁכָבְתְּךָ֖   לְזָ֑רַע לְטָמְאָה־",
+      "kjvText": "Moreover thou shalt not lie carnally",
+      "highlightedWord": "lie"
+    },
+    {
+      "reference": "Leviticus 18:23",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 23,
+      "hebrewText": "לֹא־ תִתֵּ֥ן  שְׁכָבְתְּךָ֖   לְטָמְאָה־ בָ֑הּ",
+      "kjvText": "Neither shalt thou lie with any beast",
+      "highlightedWord": "lie"
+    },
+    {
+      "reference": "Leviticus 20:15",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 15,
+      "hebrewText": "אֲשֶׁ֨ר יִתֵּ֧ן  שְׁכָבְתּ֛וֹ   בִּבְהֵמָ֖ה מ֣וֹת",
+      "kjvText": "have lain with thee beside",
+      "highlightedWord": "lain"
+    },
+    {
+      "reference": "Numbers 5:20",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 20,
+      "hebrewText": "בָּךְ֙ אֶת־  שְׁכָבְתּ֔וֹ   מִֽבַּלְעֲדֵ֖י אִישֵֽׁךְ׃",
+      "kjvText": "have lain with thee beside",
+      "highlightedWord": "lain"
+    }
+  ]
+}

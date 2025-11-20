@@ -1,0 +1,35 @@
+{
+  "number": "H1742",
+  "lemma": "דַּוָּי",
+  "translit": "davvay",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 1:5",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "וְכָל־ לֵבָ֖ב  דַּוָּֽי׃",
+      "kjvText": "is sick, and the whole heart faint.",
+      "highlightedWord": "faint."
+    },
+    {
+      "reference": "Jeremiah 8:18",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 18,
+      "hebrewText": "עָלַ֖י לִבִּ֥י  דַוָּֽי׃",
+      "kjvText": "my heart [is] faint in me.",
+      "highlightedWord": "[is] faint"
+    },
+    {
+      "reference": "Lamentations 1:22",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 22,
+      "hebrewText": "אַנְחֹתַ֖י וְלִבִּ֥י  דַוָּֽי׃   פ",
+      "kjvText": "[are] many, and my heart [is] faint.",
+      "highlightedWord": "[is] faint."
+    }
+  ]
+}

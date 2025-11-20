@@ -1,0 +1,26 @@
+{
+  "number": "H2747",
+  "lemma": "חֶ֫רֶט",
+  "translit": "cheret",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 32:4",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 4,
+      "hebrewText": "וַיָּ֤צַר אֹתוֹ֙  בַּחֶ֔רֶט   וַֽיַּעֲשֵׂ֖הוּ עֵ֣גֶל",
+      "kjvText": "and fashioned it with a graving tool, after he had made",
+      "highlightedWord": "it with a graving tool,"
+    },
+    {
+      "reference": "Isaiah 8:1",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 1,
+      "hebrewText": "וּכְתֹ֤ב עָלָיו֙  בְּחֶ֣רֶט   אֱנ֔וֹשׁ לְמַהֵ֥ר",
+      "kjvText": "in it with a man's pen concerning Mahershalalhashbaz.",
+      "highlightedWord": "pen"
+    }
+  ]
+}

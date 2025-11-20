@@ -1,0 +1,26 @@
+{
+  "number": "H7057",
+  "lemma": "קִמּוֹשׂ",
+  "translit": "qimmos",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 34:13",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 13,
+      "hebrewText": "אַרְמְנֹתֶ֙יהָ֙ סִירִ֔ים  קִמּ֥וֹשׂ   וָח֖וֹחַ בְּמִבְצָרֶ֑יהָ",
+      "kjvText": "in her palaces, nettles and brambles",
+      "highlightedWord": "nettles"
+    },
+    {
+      "reference": "Hosea 9:6",
+      "book": "Hosea",
+      "chapter": 9,
+      "verse": 6,
+      "hebrewText": "מַחְמַ֣ד לְכַסְפָּ֗ם  קִמּוֹשׂ֙   יִֽירָשֵׁ֔ם ח֖וֹחַ",
+      "kjvText": "[places] for their silver, nettles shall possess",
+      "highlightedWord": "nettles"
+    }
+  ]
+}

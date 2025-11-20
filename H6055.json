@@ -1,0 +1,26 @@
+{
+  "number": "H6055",
+  "lemma": "עֲנַנְיָה",
+  "translit": "Ananyah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 3:23",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 23,
+      "hebrewText": "מַעֲשֵׂיָ֛ה בֶּן־  עֲנָֽנְיָ֖ה   אֵ֥צֶל בֵּיתֽוֹ׃",
+      "kjvText": "the son of Ananiah by",
+      "highlightedWord": "of Ananiah"
+    },
+    {
+      "reference": "Nehemiah 11:32",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 32,
+      "hebrewText": "עֲנָת֥וֹת נֹ֖ב  עֲנָֽנְיָֽה׃",
+      "kjvText": "[And] at Anathoth, Nob, Ananiah,",
+      "highlightedWord": "Ananiah,"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H4134",
+  "lemma": "מוּך",
+  "translit": "muk",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Leviticus 25:25",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 25,
+      "hebrewText": "כִּֽי־  יָמ֣וּךְ   אָחִ֔יךָ וּמָכַ֖ר",
+      "kjvText": "If thy brother be waxen poor, and hath sold",
+      "highlightedWord": "be waxen poor,"
+    },
+    {
+      "reference": "Leviticus 25:35",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 35,
+      "hebrewText": "וְכִֽי־  יָמ֣וּךְ   אָחִ֔יךָ וּמָ֥טָה",
+      "kjvText": "And if thy brother be waxen poor, and fallen in decay",
+      "highlightedWord": "be waxen poor,"
+    },
+    {
+      "reference": "Leviticus 25:39",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 39,
+      "hebrewText": "וְכִֽי־  יָמ֥וּךְ   אָחִ֛יךָ עִמָּ֖ךְ",
+      "kjvText": "And if thy brother [that dwelleth] by thee be waxen poor, and be sold",
+      "highlightedWord": "[that dwelleth] by thee be waxen poor,"
+    },
+    {
+      "reference": "Leviticus 25:47",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 47,
+      "hebrewText": "וְתוֹשָׁב֙ עִמָּ֔ךְ  וּמָ֥ךְ   אָחִ֖יךָ עִמּ֑וֹ",
+      "kjvText": "and thy brother [that dwelleth] by him wax poor, and sell",
+      "highlightedWord": "[that dwelleth] by him wax poor,"
+    },
+    {
+      "reference": "Leviticus 27:8",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 8,
+      "hebrewText": "וְאִם־  מָ֥ךְ   הוּא֙ מֵֽעֶרְכֶּ֔ךָ",
+      "kjvText": "But if he be poorer than thy estimation,",
+      "highlightedWord": "But if he be poorer"
+    }
+  ]
+}

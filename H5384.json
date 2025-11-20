@@ -1,0 +1,26 @@
+{
+  "number": "H5384",
+  "lemma": "נָשֶׁה",
+  "translit": "nasheh",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 32:32",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 32,
+      "hebrewText": "אֶת־ גִּ֣יד  הַנָּשֶׁ֗ה   אֲשֶׁר֙ עַל־",
+      "kjvText": "not [of] the sinew which shrank, which [is] upon the hollow",
+      "highlightedWord": "which shrank,"
+    },
+    {
+      "reference": "Genesis 32:32",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 32,
+      "hebrewText": "יַעֲקֹ֔ב בְּגִ֖יד  הַנָּשֶֽׁה׃",
+      "kjvText": "thigh in the sinew that shrank.",
+      "highlightedWord": "that shrank."
+    }
+  ]
+}

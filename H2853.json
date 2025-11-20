@@ -1,0 +1,26 @@
+{
+  "number": "H2853",
+  "lemma": "חָתַל",
+  "translit": "chathal",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 16:4",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "לֹ֣א הֻמְלַ֔חַתְּ  וְהָחְתֵּ֖ל   לֹ֥א חֻתָּֽלְתְּ׃",
+      "kjvText": "at all, nor swaddled at all.",
+      "highlightedWord": "nor swaddled"
+    },
+    {
+      "reference": "Ezekiel 16:4",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "וְהָחְתֵּ֖ל לֹ֥א  חֻתָּֽלְתְּ׃",
+      "kjvText": "at all, nor swaddled at all.",
+      "highlightedWord": "at all."
+    }
+  ]
+}

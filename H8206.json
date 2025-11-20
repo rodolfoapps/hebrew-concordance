@@ -1,0 +1,35 @@
+{
+  "number": "H8206",
+  "lemma": "שֻׁפִּים",
+  "translit": "Shuppim",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 7:12",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "וְשֻׁפִּ֤ם   וְחֻפִּם֙ בְּנֵ֣י",
+      "kjvText": "Shuppim also, and Huppim, the children",
+      "highlightedWord": "Shuppim"
+    },
+    {
+      "reference": "1 Chronicles 7:15",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "אִשָּׁה֙ לְחֻפִּ֣ים  וּלְשֻׁפִּ֔ים   וְשֵׁ֤ם אֲחֹתוֹ֙",
+      "kjvText": "[the sister] of Huppim and Shuppim, whose sister's",
+      "highlightedWord": "and Shuppim,"
+    },
+    {
+      "reference": "1 Chronicles 26:16",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 16,
+      "hebrewText": "לְשֻׁפִּ֤ים   וּלְחֹסָה֙ לַֽמַּעֲרָ֔ב",
+      "kjvText": "To Shuppim and Hosah",
+      "highlightedWord": "To Shuppim"
+    }
+  ]
+}

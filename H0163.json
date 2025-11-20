@@ -1,0 +1,35 @@
+{
+  "number": "H0163",
+  "lemma": "אַהֲוָא",
+  "translit": "Ahava",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 8:15",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "הַבָּ֣א אֶֽל־  אַהֲוָ֔א   וַנַּחֲנֶ֥ה שָׁ֖ם",
+      "kjvText": "that runneth to Ahava; and there abode we in tents",
+      "highlightedWord": "to Ahava;"
+    },
+    {
+      "reference": "Ezra 8:21",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 21,
+      "hebrewText": "עַל־ הַנָּהָ֣ר  אַהֲוָ֔א   לְהִתְעַנּ֖וֹת לִפְנֵ֣י",
+      "kjvText": "there, at the river of Ahava, that we might afflict",
+      "highlightedWord": "of Ahava,"
+    },
+    {
+      "reference": "Ezra 8:31",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 31,
+      "hebrewText": "וַֽנִּסְעָ֞ה מִנְּהַ֣ר  אַֽהֲוָ֗א   בִּשְׁנֵ֤ים עָשָׂר֙",
+      "kjvText": "from the river of Ahava on the twelfth",
+      "highlightedWord": "of Ahava"
+    }
+  ]
+}

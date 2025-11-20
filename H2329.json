@@ -1,0 +1,35 @@
+{
+  "number": "H2329",
+  "lemma": "חוּג",
+  "translit": "chug",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 22:14",
+      "book": "Job",
+      "chapter": 22,
+      "verse": 14,
+      "hebrewText": "וְלֹ֣א יִרְאֶ֑ה  וְח֥וּג   שָׁ֝מַ֗יִם יִתְהַלָּֽךְ׃",
+      "kjvText": "not; and he walketh in the circuit of heaven.",
+      "highlightedWord": "in the circuit"
+    },
+    {
+      "reference": "Proverbs 8:27",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 27,
+      "hebrewText": "אָ֑נִי בְּח֥וּקוֹ  ח֝֗וּג   עַל־ פְּנֵ֥י",
+      "kjvText": "I [was] there: when he set a compass upon the face",
+      "highlightedWord": "a compass"
+    },
+    {
+      "reference": "Isaiah 40:22",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 22,
+      "hebrewText": "הַיֹּשֵׁב֙ עַל־  ח֣וּג   הָאָ֔רֶץ וְיֹשְׁבֶ֖יהָ",
+      "kjvText": "[It is] he that sitteth upon the circle of the earth,",
+      "highlightedWord": "upon the circle"
+    }
+  ]
+}

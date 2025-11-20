@@ -1,0 +1,26 @@
+{
+  "number": "H6977",
+  "lemma": "קְוֻצּוֹת",
+  "translit": "qevutstsoth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Songs 5:2",
+      "book": "Songs",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "נִמְלָא־ טָ֔ל  קְוֻּצּוֹתַ֖י   רְסִ֥יסֵי לָֽיְלָה׃",
+      "kjvText": "with dew, [and] my locks with the drops",
+      "highlightedWord": "[and] my locks"
+    },
+    {
+      "reference": "Songs 5:11",
+      "book": "Songs",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "כֶּ֣תֶם פָּ֑ז  קְוּצּוֹתָיו֙   תַּלְתַּלִּ֔ים שְׁחֹר֖וֹת",
+      "kjvText": "fine gold, his locks [are] bushy,",
+      "highlightedWord": "his locks"
+    }
+  ]
+}

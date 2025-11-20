@@ -1,0 +1,35 @@
+{
+  "number": "H3832",
+  "lemma": "לָבַט",
+  "translit": "labat",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Proverbs 10:8",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "וֶאֱוִ֥יל שְׂ֝פָתַ֗יִם  יִלָּבֵֽט׃",
+      "kjvText": "but a prating fool shall fall.",
+      "highlightedWord": "shall fall."
+    },
+    {
+      "reference": "Proverbs 10:10",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "וֶאֱוִ֥יל שְׂ֝פָתַ֗יִם  יִלָּבֵֽט׃",
+      "kjvText": "but a prating fool shall fall.",
+      "highlightedWord": "shall fall."
+    },
+    {
+      "reference": "Hosea 4:14",
+      "book": "Hosea",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "לֹֽא־ יָבִ֖ין  יִלָּבֵֽט׃",
+      "kjvText": "[that] doth not understand shall fall.",
+      "highlightedWord": "shall fall."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H3502",
+  "lemma": "יִתְרָה",
+  "translit": "yithrah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 15:7",
+      "book": "Isaiah",
+      "chapter": 15,
+      "verse": 7,
+      "hebrewText": "עַל־ כֵּ֖ן  יִתְרָ֣ה   עָשָׂ֑ה וּפְקֻדָּתָ֔ם",
+      "kjvText": "Therefore the abundance they have gotten,",
+      "highlightedWord": "Therefore the abundance"
+    },
+    {
+      "reference": "Jeremiah 48:36",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 36,
+      "hebrewText": "עַל־ כֵּ֛ן  יִתְרַ֥ת   עָשָׂ֖ה אָבָֽדוּ׃",
+      "kjvText": "of Kirheres: because the riches [that] he hath gotten",
+      "highlightedWord": "because the riches"
+    }
+  ]
+}

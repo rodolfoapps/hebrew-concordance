@@ -1,0 +1,44 @@
+{
+  "number": "H5009",
+  "lemma": "נַאֲקַת",
+  "translit": "neaqah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 2:24",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 24,
+      "hebrewText": "אֱלֹהִ֖ים אֶת־  נַאֲקָתָ֑ם   וַיִּזְכֹּ֤ר אֱלֹהִים֙",
+      "kjvText": "heard their groaning, and God",
+      "highlightedWord": "their groaning,"
+    },
+    {
+      "reference": "Exodus 6:5",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "שָׁמַ֗עְתִּי אֶֽת־  נַאֲקַת֙   בְּנֵ֣י יִשְׂרָאֵ֔ל",
+      "kjvText": "And I have also heard the groaning of the children",
+      "highlightedWord": "the groaning"
+    },
+    {
+      "reference": "Judges 2:18",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "יִנָּחֵ֤ם יְהוָה֙  מִנַּֽאֲקָתָ֔ם   מִפְּנֵ֥י לֹחֲצֵיהֶ֖ם",
+      "kjvText": "because of their groanings by reason of them that oppressed",
+      "highlightedWord": "of their groanings"
+    },
+    {
+      "reference": "Ezekiel 30:24",
+      "book": "Ezekiel",
+      "chapter": 30,
+      "verse": 24,
+      "hebrewText": "פַּרְעֹ֔ה וְנָאַ֛ק  נַאֲק֥וֹת   חָלָ֖ל לְפָנָֽיו׃",
+      "kjvText": "before him with the groanings of a deadly wounded",
+      "highlightedWord": "him with the groanings"
+    }
+  ]
+}

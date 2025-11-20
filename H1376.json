@@ -1,0 +1,26 @@
+{
+  "number": "H1376",
+  "lemma": "גְּבִיר",
+  "translit": "gebir",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 27:29",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 29,
+      "hebrewText": "לְאֻמִּ֔ים הֱוֵ֤ה  גְבִיר֙   לְאַחֶ֔יךָ וְיִשְׁתַּחֲוּ֥וּ",
+      "kjvText": "to thee: be lord over thy brethren,",
+      "highlightedWord": "lord"
+    },
+    {
+      "reference": "Genesis 27:37",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 37,
+      "hebrewText": "לְעֵשָׂ֗ו הֵ֣ן  גְּבִ֞יר   שַׂמְתִּ֥יו לָךְ֙",
+      "kjvText": "Behold, I have made him thy lord, and all his brethren",
+      "highlightedWord": "him thy lord,"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H2333",
+  "lemma": "חַוֹּת",
+  "translit": "chavvah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Numbers 32:41",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 41,
+      "hebrewText": "וַיִּלְכֹּ֖ד אֶת־  חַוֹּתֵיהֶ֑ם   וַיִּקְרָ֥א אֶתְהֶ֖ן",
+      "kjvText": "and took the small towns thereof, and called",
+      "highlightedWord": "the small towns"
+    },
+    {
+      "reference": "Joshua 13:30",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 30,
+      "hebrewText": "הַבָּשָׁ֗ן וְכָל־  חַוֹּ֥ת   יָאִ֛יר אֲשֶׁ֥ר",
+      "kjvText": "of Bashan, and all the towns of Jair,",
+      "highlightedWord": "and all the towns"
+    },
+    {
+      "reference": "1 Kings 4:13",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "גִּלְעָ֑ד ל֡וֹ  חַוֹּת֩   יָאִ֨יר בֶּן־",
+      "kjvText": "in Ramothgilead; to him [pertained] the towns of Jair",
+      "highlightedWord": "to him [pertained] the towns"
+    },
+    {
+      "reference": "1 Chronicles 2:23",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "וַ֠אֲרָם אֶת־  חַוֹּ֨ת   יָאִ֧יר מֵאִתָּ֛ם",
+      "kjvText": "and Aram, with the towns of Jair,",
+      "highlightedWord": "with the towns"
+    }
+  ]
+}

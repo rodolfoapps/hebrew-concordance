@@ -1,0 +1,35 @@
+{
+  "number": "H2646",
+  "lemma": "חֻפָּה",
+  "translit": "chuppah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 19:5",
+      "book": "Psalm",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "כְּ֭חָתָן יֹצֵ֣א  מֵחֻפָּת֑וֹ   יָשִׂ֥ישׂ כְּ֝גִבּ֗וֹר",
+      "kjvText": "coming out of his chamber, [and] rejoiceth",
+      "highlightedWord": "of his chamber,"
+    },
+    {
+      "reference": "Isaiah 4:5",
+      "book": "Isaiah",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "כָּל־ כָּב֖וֹד  חֻפָּֽה׃",
+      "kjvText": "for upon all the glory [shall be] a defence.",
+      "highlightedWord": "[shall be] a defence."
+    },
+    {
+      "reference": "Joel 2:16",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "מֵֽחֶדְר֔וֹ וְכַלָּ֖ה  מֵחֻפָּתָֽהּ׃",
+      "kjvText": "and the bride out of her closet.",
+      "highlightedWord": "out of her closet."
+    }
+  ]
+}

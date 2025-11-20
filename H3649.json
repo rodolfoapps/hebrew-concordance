@@ -1,0 +1,35 @@
+{
+  "number": "H3649",
+  "lemma": "כְּמָרִים",
+  "translit": "komer",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Kings 23:5",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 5,
+      "hebrewText": "וְהִשְׁבִּ֣ית אֶת־  הַכְּמָרִ֗ים   אֲשֶׁ֤ר נָֽתְנוּ֙",
+      "kjvText": "And he put down the idolatrous priests, whom the kings",
+      "highlightedWord": "the idolatrous priests,"
+    },
+    {
+      "reference": "Hosea 10:5",
+      "book": "Hosea",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "עָלָ֜יו עַמּ֗וֹ  וּכְמָרָיו֙   עָלָ֣יו יָגִ֔ילוּ",
+      "kjvText": "thereof shall mourn over it, and the priests thereof [that] rejoiced",
+      "highlightedWord": "over it, and the priests"
+    },
+    {
+      "reference": "Zephaniah 1:4",
+      "book": "Zephaniah",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "אֶת־ שֵׁ֥ם  הַכְּמָרִ֖ים   עִם־ הַכֹּהֲנִֽים׃",
+      "kjvText": "[and] the name of the Chemarims with the priests;",
+      "highlightedWord": "of the Chemarims"
+    }
+  ]
+}

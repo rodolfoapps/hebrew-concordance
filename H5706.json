@@ -1,0 +1,35 @@
+{
+  "number": "H5706",
+  "lemma": "עַד",
+  "translit": "ad",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 49:27",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 27,
+      "hebrewText": "בַּבֹּ֖קֶר יֹ֣אכַל  עַ֑ד   וְלָעֶ֖רֶב יְחַלֵּ֥ק",
+      "kjvText": "he shall devour the prey, and at night",
+      "highlightedWord": "the prey,"
+    },
+    {
+      "reference": "Isaiah 33:23",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 23,
+      "hebrewText": "אָ֣ז חֻלַּ֤ק  עַֽד־   שָׁלָל֙ מַרְבֶּ֔ה",
+      "kjvText": "the sail: then is the prey of a great",
+      "highlightedWord": "then is the prey"
+    },
+    {
+      "reference": "Zephaniah 3:8",
+      "book": "Zephaniah",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "לְי֖וֹם קוּמִ֣י  לְעַ֑ד   כִּ֣י מִשְׁפָּטִי֩",
+      "kjvText": "that I rise up to the prey: for my determination",
+      "highlightedWord": "to the prey:"
+    }
+  ]
+}

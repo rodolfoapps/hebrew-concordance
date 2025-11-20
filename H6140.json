@@ -1,0 +1,53 @@
+{
+  "number": "H6140",
+  "lemma": "עָקַשׁ",
+  "translit": "aqash",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Job 9:20",
+      "book": "Job",
+      "chapter": 9,
+      "verse": 20,
+      "hebrewText": "תָּֽם־ אָ֝֗נִי  וַֽיַּעְקְשֵֽׁנִי׃",
+      "kjvText": "me: [if I say], I [am] perfect, it shall also prove me perverse.",
+      "highlightedWord": "it shall also prove me perverse."
+    },
+    {
+      "reference": "Proverbs 10:9",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "יֵ֣לֶךְ בֶּ֑טַח  וּמְעַקֵּ֥שׁ   דְּ֝רָכָ֗יו יִוָּדֵֽעַ׃",
+      "kjvText": "surely: but he that perverteth his ways",
+      "highlightedWord": "but he that perverteth"
+    },
+    {
+      "reference": "Proverbs 28:18",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 18,
+      "hebrewText": "תָּ֭מִים יִוָּשֵׁ֑עַ  וְנֶעְקַ֥שׁ   דְּ֝רָכַ֗יִם יִפּ֥וֹל",
+      "kjvText": "shall be saved: but [he that is] perverse [in his] ways",
+      "highlightedWord": "but [he that is] perverse"
+    },
+    {
+      "reference": "Isaiah 59:8",
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 8,
+      "hebrewText": "בְּמַעְגְּלוֹתָ֑ם נְתִיבֽוֹתֵיהֶם֙  עִקְּשׁ֣וּ   לָהֶ֔ם כֹּ֚ל",
+      "kjvText": "in their goings: they have made them crooked paths:",
+      "highlightedWord": "they have made them crooked"
+    },
+    {
+      "reference": "Micah 3:9",
+      "book": "Micah",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "כָּל־ הַיְשָׁרָ֖ה  יְעַקֵּֽשׁוּ׃",
+      "kjvText": "judgment, and pervert all equity.",
+      "highlightedWord": "and pervert"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H7947",
+  "lemma": "שָׁלַב",
+  "translit": "shalab",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 26:17",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 17,
+      "hebrewText": "לַקֶּ֙רֶשׁ֙ הָאֶחָ֔ד  מְשֻׁלָּבֹ֔ת   אִשָּׁ֖ה אֶל־",
+      "kjvText": "board, set in order one",
+      "highlightedWord": "set in order"
+    },
+    {
+      "reference": "Exodus 36:22",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 22,
+      "hebrewText": "לַקֶּ֙רֶשׁ֙ הָֽאֶחָ֔ד  מְשֻׁלָּבֹ֔ת   אַחַ֖ת אֶל־",
+      "kjvText": "tenons, equally distant one",
+      "highlightedWord": "equally distant"
+    }
+  ]
+}

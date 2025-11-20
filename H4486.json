@@ -1,0 +1,44 @@
+{
+  "number": "H4486",
+  "lemma": "מַנְדַּע",
+  "translit": "manda",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:21",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "חָכְמְתָא֙ לְחַכִּימִ֔ין  וּמַנְדְּעָ֖א   לְיָדְעֵ֥י בִינָֽה׃",
+      "kjvText": "unto the wise, and knowledge to them that know",
+      "highlightedWord": "and knowledge"
+    },
+    {
+      "reference": "Daniel 4:34",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 34,
+      "hebrewText": "לִשְׁמַיָּ֣א נִטְלֵ֗ת  וּמַנְדְּעִי֙   עֲלַ֣י יְת֔וּב",
+      "kjvText": "unto heaven, and mine understanding returned",
+      "highlightedWord": "and mine understanding"
+    },
+    {
+      "reference": "Daniel 4:36",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 36,
+      "hebrewText": "בֵּהּ־ זִמְנָ֞א  מַנְדְּעִ֣י ׀   יְת֣וּב עֲלַ֗י",
+      "kjvText": "At the same time my reason returned",
+      "highlightedWord": "my reason"
+    },
+    {
+      "reference": "Daniel 5:12",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "ר֣וּחַ ׀ יַתִּירָ֡ה  וּמַנְדַּ֡ע   וְשָׂכְלְתָנ֡וּ מְפַשַּׁ֣ר",
+      "kjvText": "spirit, and knowledge, and understanding,",
+      "highlightedWord": "and knowledge,"
+    }
+  ]
+}

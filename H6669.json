@@ -1,0 +1,35 @@
+{
+  "number": "H6669",
+  "lemma": "צָהֹב",
+  "translit": "tsahob",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Leviticus 13:30",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 30,
+      "hebrewText": "וּב֛וֹ שֵׂעָ֥ר  צָהֹ֖ב   דָּ֑ק וְטִמֵּ֨א",
+      "kjvText": "than the skin; [and there be] in it a yellow thin",
+      "highlightedWord": "[and there be] in it a yellow"
+    },
+    {
+      "reference": "Leviticus 13:32",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 32,
+      "hebrewText": "ב֖וֹ שֵׂעָ֣ר  צָהֹ֑ב   וּמַרְאֵ֣ה הַנֶּ֔תֶק",
+      "kjvText": "spread not, and there be in it no yellow hair,",
+      "highlightedWord": "not, and there be in it no yellow"
+    },
+    {
+      "reference": "Leviticus 13:36",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 36,
+      "hebrewText": "הַכֹּהֵ֛ן לַשֵּׂעָ֥ר  הַצָּהֹ֖ב   טָמֵ֥א הֽוּא׃",
+      "kjvText": "shall not seek for yellow hair;",
+      "highlightedWord": "for yellow"
+    }
+  ]
+}

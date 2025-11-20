@@ -1,0 +1,2708 @@
+{
+  "number": "H0505",
+  "lemma": "אָ֫לֶפ",
+  "translit": "eleph",
+  "totalOccurrences": 505,
+  "occurrences": [
+    {
+      "reference": "Genesis 20:16",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 16,
+      "hebrewText": "הִנֵּ֨ה נָתַ֜תִּי  אֶ֤לֶף   כֶּ֙סֶף֙ לְאָחִ֔יךְ",
+      "kjvText": "thy brother a thousand [pieces] of silver:",
+      "highlightedWord": "a thousand"
+    },
+    {
+      "reference": "Genesis 24:60",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 60,
+      "hebrewText": "אַ֥תְּ הֲיִ֖י  לְאַלְפֵ֣י   רְבָבָ֑ה וְיִירַ֣שׁ",
+      "kjvText": "be thou [the mother] of thousands of millions,",
+      "highlightedWord": "[the mother] of thousands"
+    },
+    {
+      "reference": "Exodus 12:37",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 37,
+      "hebrewText": "כְּשֵׁשׁ־ מֵא֨וֹת  אֶ֧לֶף   רַגְלִ֛י הַגְּבָרִ֖ים",
+      "kjvText": "hundred thousand on foot",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Exodus 18:21",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 21,
+      "hebrewText": "עֲלֵהֶ֗ם שָׂרֵ֤י  אֲלָפִים֙   שָׂרֵ֣י מֵא֔וֹת",
+      "kjvText": "[such] over them, [to be] rulers of thousands, [and] rulers",
+      "highlightedWord": "of thousands,"
+    },
+    {
+      "reference": "Exodus 18:25",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 25,
+      "hebrewText": "הָעָ֑ם שָׂרֵ֤י  אֲלָפִים֙   שָׂרֵ֣י מֵא֔וֹת",
+      "kjvText": "rulers of thousands, rulers",
+      "highlightedWord": "of thousands,"
+    },
+    {
+      "reference": "Exodus 20:6",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 6,
+      "hebrewText": "וְעֹ֥֤שֶׂה חֶ֖֙סֶד֙  לַאֲלָפִ֑֔ים   לְאֹהֲבַ֖י וּלְשֹׁמְרֵ֥י",
+      "kjvText": "mercy unto thousands of them that love",
+      "highlightedWord": "unto thousands"
+    },
+    {
+      "reference": "Exodus 32:28",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 28,
+      "hebrewText": "הַה֔וּא כִּשְׁלֹ֥שֶׁת  אַלְפֵ֖י   אִֽישׁ׃",
+      "kjvText": "that day about three thousand men.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Exodus 34:7",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 7,
+      "hebrewText": "נֹצֵ֥ר חֶ֙סֶד֙  לָאֲלָפִ֔ים   נֹשֵׂ֥א עָוֹ֛ן",
+      "kjvText": "mercy for thousands, forgiving",
+      "highlightedWord": "for thousands,"
+    },
+    {
+      "reference": "Exodus 38:25",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 25,
+      "hebrewText": "מְאַ֣ת כִּכָּ֑ר  וְאֶלֶף֩   וּשְׁבַ֨ע מֵא֜וֹת",
+      "kjvText": "talents, and a thousand seven",
+      "highlightedWord": "and a thousand"
+    },
+    {
+      "reference": "Exodus 38:26",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 26,
+      "hebrewText": "לְשֵׁשׁ־ מֵא֥וֹת  אֶ֙לֶף֙   וּשְׁלֹ֣שֶׁת אֲלָפִ֔ים",
+      "kjvText": "hundred thousand and three",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Exodus 38:26",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 26,
+      "hebrewText": "אֶ֙לֶף֙ וּשְׁלֹ֣שֶׁת  אֲלָפִ֔ים   וַחֲמֵ֥שׁ מֵא֖וֹת",
+      "kjvText": "and three thousand and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Exodus 38:28",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 28,
+      "hebrewText": "וְאֶת־  הָאֶ֜לֶף   וּשְׁבַ֤ע הַמֵּאוֹת֙",
+      "kjvText": "And of the thousand seven hundred",
+      "highlightedWord": "And of the thousand"
+    },
+    {
+      "reference": "Exodus 38:29",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 29,
+      "hebrewText": "שִׁבְעִ֣ים כִּכָּ֑ר  וְאַלְפַּ֥יִם   וְאַרְבַּע־ מֵא֖וֹת",
+      "kjvText": "talents, and two thousand and four",
+      "highlightedWord": "and two thousand"
+    },
+    {
+      "reference": "Numbers 1:16",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "אֲבוֹתָ֑ם רָאשֵׁ֛י  אַלְפֵ֥י   יִשְׂרָאֵ֖ל הֵֽם׃",
+      "kjvText": "heads of thousands in",
+      "highlightedWord": "of thousands"
+    },
+    {
+      "reference": "Numbers 1:21",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 21,
+      "hebrewText": "שִׁשָּׁ֧ה וְאַרְבָּעִ֛ים  אֶ֖לֶף   וַחֲמֵ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "and six thousand and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 1:23",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 23,
+      "hebrewText": "תִּשְׁעָ֧ה וַחֲמִשִּׁ֛ים  אֶ֖לֶף   וּשְׁלֹ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "and nine thousand and three",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 1:25",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 25,
+      "hebrewText": "חֲמִשָּׁ֤ה וְאַרְבָּעִים֙  אֶ֔לֶף   וְשֵׁ֥שׁ מֵא֖וֹת",
+      "kjvText": "and five thousand six",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 1:27",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 27,
+      "hebrewText": "אַרְבָּעָ֧ה וְשִׁבְעִ֛ים  אֶ֖לֶף   וְשֵׁ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "[were] threescore and fourteen thousand and six",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 1:29",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 29,
+      "hebrewText": "אַרְבָּעָ֧ה וַחֲמִשִּׁ֛ים  אֶ֖לֶף   וְאַרְבַּ֥ע מֵאֽוֹת׃",
+      "kjvText": "and four thousand and four",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 1:31",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 31,
+      "hebrewText": "שִׁבְעָ֧ה וַחֲמִשִּׁ֛ים  אֶ֖לֶף   וְאַרְבַּ֥ע מֵאֽוֹת׃",
+      "kjvText": "and seven thousand and four",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 1:33",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 33,
+      "hebrewText": "אֶפְרָ֑יִם אַרְבָּעִ֥ים  אֶ֖לֶף   וַחֲמֵ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "[were] forty thousand and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 1:35",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 35,
+      "hebrewText": "שְׁנַ֧יִם וּשְׁלֹשִׁ֛ים  אֶ֖לֶף   וּמָאתָֽיִם׃ פ",
+      "kjvText": "and two thousand and two hundred.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 1:37",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 37,
+      "hebrewText": "חֲמִשָּׁ֧ה וּשְׁלֹשִׁ֛ים  אֶ֖לֶף   וְאַרְבַּ֥ע מֵאֽוֹת׃",
+      "kjvText": "and five thousand and four",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 1:39",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 39,
+      "hebrewText": "שְׁנַ֧יִם וְשִׁשִּׁ֛ים  אֶ֖לֶף   וּשְׁבַ֥ע מֵאֽוֹת׃",
+      "kjvText": "and two thousand and seven",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 1:41",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 41,
+      "hebrewText": "אֶחָ֧ד וְאַרְבָּעִ֛ים  אֶ֖לֶף   וַחֲמֵ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "and one thousand and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 1:43",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 43,
+      "hebrewText": "שְׁלֹשָׁ֧ה וַחֲמִשִּׁ֛ים  אֶ֖לֶף   וְאַרְבַּ֥ע מֵאֽוֹת׃",
+      "kjvText": "and three thousand and four",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 1:46",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 46,
+      "hebrewText": "שֵׁשׁ־ מֵא֥וֹת  אֶ֖לֶף   וּשְׁלֹ֣שֶׁת אֲלָפִ֑ים",
+      "kjvText": "hundred thousand and three",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 1:46",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 46,
+      "hebrewText": "אֶ֖לֶף וּשְׁלֹ֣שֶׁת  אֲלָפִ֑ים   וַחֲמֵ֥שׁ מֵא֖וֹת",
+      "kjvText": "and three thousand and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:4",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "אַרְבָּעָ֧ה וְשִׁבְעִ֛ים  אֶ֖לֶף   וְשֵׁ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "of them, [were] threescore and fourteen thousand and six",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:6",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "אַרְבָּעָ֧ה וַחֲמִשִּׁ֛ים  אֶ֖לֶף   וְאַרְבַּ֥ע מֵאֽוֹת׃",
+      "kjvText": "and four thousand and four",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:8",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "שִׁבְעָ֧ה וַחֲמִשִּׁ֛ים  אֶ֖לֶף   וְאַרְבַּ֥ע מֵאֽוֹת׃",
+      "kjvText": "and seven thousand and four",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:9",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "יְהוּדָ֗ה מְאַ֨ת  אֶ֜לֶף   וּשְׁמֹנִ֥ים אֶ֛לֶף",
+      "kjvText": "[were] an hundred thousand and fourscore",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:9",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "אֶ֜לֶף וּשְׁמֹנִ֥ים  אֶ֛לֶף   וְשֵֽׁשֶׁת־ אֲלָפִ֥ים",
+      "kjvText": "and fourscore thousand and six",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:9",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "אֶ֛לֶף וְשֵֽׁשֶׁת־  אֲלָפִ֥ים   וְאַרְבַּע־ מֵא֖וֹת",
+      "kjvText": "and six thousand and four",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:11",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "שִׁשָּׁ֧ה וְאַרְבָּעִ֛ים  אֶ֖לֶף   וַחֲמֵ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "and six thousand and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:13",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "תִּשְׁעָ֧ה וַחֲמִשִּׁ֛ים  אֶ֖לֶף   וּשְׁלֹ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "and nine thousand and three",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:15",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "חֲמִשָּׁ֤ה וְאַרְבָּעִים֙  אֶ֔לֶף   וְשֵׁ֥שׁ מֵא֖וֹת",
+      "kjvText": "and five thousand and six",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:16",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "רְאוּבֵ֗ן מְאַ֨ת  אֶ֜לֶף   וְאֶחָ֨ד וַחֲמִשִּׁ֥ים",
+      "kjvText": "[were] an hundred thousand and fifty",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:16",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "וְאֶחָ֨ד וַחֲמִשִּׁ֥ים  אֶ֛לֶף   וְאַרְבַּע־ מֵא֥וֹת",
+      "kjvText": "and one thousand and four",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:19",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "וּפְקֻדֵיהֶ֑ם אַרְבָּעִ֥ים  אֶ֖לֶף   וַחֲמֵ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "of them, [were] forty thousand and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:21",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "שְׁנַ֧יִם וּשְׁלֹשִׁ֛ים  אֶ֖לֶף   וּמָאתָֽיִם׃",
+      "kjvText": "and two thousand and two hundred.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:23",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "חֲמִשָּׁ֧ה וּשְׁלֹשִׁ֛ים  אֶ֖לֶף   וְאַרְבַּ֥ע מֵאֽוֹת׃",
+      "kjvText": "and five thousand and four",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:24",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 24,
+      "hebrewText": "אֶפְרַ֗יִם מְאַ֥ת  אֶ֛לֶף   וּשְׁמֹֽנַת־ אֲלָפִ֥ים",
+      "kjvText": "[were] an hundred thousand and eight",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:24",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 24,
+      "hebrewText": "אֶ֛לֶף וּשְׁמֹֽנַת־  אֲלָפִ֥ים   וּמֵאָ֖ה לְצִבְאֹתָ֑ם",
+      "kjvText": "and eight thousand and an hundred,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:26",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 26,
+      "hebrewText": "שְׁנַ֧יִם וְשִׁשִּׁ֛ים  אֶ֖לֶף   וּשְׁבַ֥ע מֵאֽוֹת׃",
+      "kjvText": "and two thousand and seven",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:28",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 28,
+      "hebrewText": "אֶחָ֧ד וְאַרְבָּעִ֛ים  אֶ֖לֶף   וַחֲמֵ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "and one thousand and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:30",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 30,
+      "hebrewText": "שְׁלֹשָׁ֧ה וַחֲמִשִּׁ֛ים  אֶ֖לֶף   וְאַרְבַּ֥ע מֵאֽוֹת׃",
+      "kjvText": "and three thousand and four",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:31",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 31,
+      "hebrewText": "דָ֔ן מְאַ֣ת  אֶ֗לֶף   וְשִׁבְעָ֧ה וַחֲמִשִּׁ֛ים",
+      "kjvText": "[were] an hundred thousand and fifty",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:31",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 31,
+      "hebrewText": "וְשִׁבְעָ֧ה וַחֲמִשִּׁ֛ים  אֶ֖לֶף   וְשֵׁ֣שׁ מֵא֑וֹת",
+      "kjvText": "and seven thousand and six",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:32",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 32,
+      "hebrewText": "שֵׁשׁ־ מֵא֥וֹת  אֶ֙לֶף֙   וּשְׁלֹ֣שֶׁת אֲלָפִ֔ים",
+      "kjvText": "hundred thousand and three",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 2:32",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 32,
+      "hebrewText": "אֶ֙לֶף֙ וּשְׁלֹ֣שֶׁת  אֲלָפִ֔ים   וַחֲמֵ֥שׁ מֵא֖וֹת",
+      "kjvText": "and three thousand and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 3:22",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 22,
+      "hebrewText": "פְּקֻ֣דֵיהֶ֔ם שִׁבְעַ֥ת  אֲלָפִ֖ים   וַחֲמֵ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "of them [were] seven thousand and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 3:28",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 28,
+      "hebrewText": "וָמָ֑עְלָה שְׁמֹנַ֤ת  אֲלָפִים֙   וְשֵׁ֣שׁ מֵא֔וֹת",
+      "kjvText": "[were] eight thousand and six",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 3:34",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 34,
+      "hebrewText": "וָמָ֑עְלָה שֵׁ֥שֶׁת  אֲלָפִ֖ים   וּמָאתָֽיִם׃",
+      "kjvText": "[were] six thousand and two hundred.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 3:39",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 39,
+      "hebrewText": "שְׁנַ֥יִם וְעֶשְׂרִ֖ים  אָֽלֶף׃   ס",
+      "kjvText": "[were] twenty and two thousand.",
+      "highlightedWord": "thousand."
+    },
+    {
+      "reference": "Numbers 3:43",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 43,
+      "hebrewText": "שְׁנַ֤יִם וְעֶשְׂרִים֙  אֶ֔לֶף   שְׁלֹשָׁ֥ה וְשִׁבְעִ֖ים",
+      "kjvText": "and two thousand two hundred",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 3:50",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 50,
+      "hebrewText": "וּשְׁלֹ֥שׁ מֵא֛וֹת  וָאֶ֖לֶף   בְּשֶׁ֥קֶל הַקֹּֽדֶשׁ׃",
+      "kjvText": "he the money; a thousand three",
+      "highlightedWord": "a thousand"
+    },
+    {
+      "reference": "Numbers 4:36",
+      "book": "Numbers",
+      "chapter": 4,
+      "verse": 36,
+      "hebrewText": "פְקֻדֵיהֶ֖ם לְמִשְׁפְּחֹתָ֑ם  אַלְפַּ֕יִם   שְׁבַ֥ע מֵא֖וֹת",
+      "kjvText": "of them by their families were two thousand seven",
+      "highlightedWord": "were two thousand"
+    },
+    {
+      "reference": "Numbers 4:40",
+      "book": "Numbers",
+      "chapter": 4,
+      "verse": 40,
+      "hebrewText": "לְבֵ֣ית אֲבֹתָ֑ם  אַלְפַּ֕יִם   וְשֵׁ֥שׁ מֵא֖וֹת",
+      "kjvText": "of their fathers, were two thousand and six",
+      "highlightedWord": "were two thousand"
+    },
+    {
+      "reference": "Numbers 4:44",
+      "book": "Numbers",
+      "chapter": 4,
+      "verse": 44,
+      "hebrewText": "לְמִשְׁפְּחֹתָ֑ם שְׁלֹ֥שֶׁת  אֲלָפִ֖ים   וּמָאתָֽיִם׃",
+      "kjvText": "were three thousand and two hundred.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 4:48",
+      "book": "Numbers",
+      "chapter": 4,
+      "verse": 48,
+      "hebrewText": "פְּקֻדֵיהֶ֑ם שְׁמֹנַ֣ת  אֲלָפִ֔ים   וַחֲמֵ֥שׁ מֵא֖וֹת",
+      "kjvText": "of them, were eight thousand and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 7:85",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 85,
+      "hebrewText": "כֶּ֣סֶף הַכֵּלִ֔ים  אַלְפַּ֥יִם   וְאַרְבַּע־ מֵא֖וֹת",
+      "kjvText": "vessels [weighed] two thousand and four",
+      "highlightedWord": "[weighed] two thousand"
+    },
+    {
+      "reference": "Numbers 10:4",
+      "book": "Numbers",
+      "chapter": 10,
+      "verse": 4,
+      "hebrewText": "הַנְּשִׂיאִ֔ים רָאשֵׁ֖י  אַלְפֵ֥י   יִשְׂרָאֵֽל׃",
+      "kjvText": "[which are] heads of the thousands of Israel,",
+      "highlightedWord": "of the thousands"
+    },
+    {
+      "reference": "Numbers 10:36",
+      "book": "Numbers",
+      "chapter": 10,
+      "verse": 36,
+      "hebrewText": "יְהוָ֔ה רִֽבְב֖וֹת  אַלְפֵ֥י   יִשְׂרָאֵֽל׃ ׆",
+      "kjvText": "unto the many thousands of Israel.",
+      "highlightedWord": "thousands"
+    },
+    {
+      "reference": "Numbers 11:21",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 21,
+      "hebrewText": "שֵׁשׁ־ מֵא֥וֹת  אֶ֙לֶף֙   רַגְלִ֔י הָעָ֕ם",
+      "kjvText": "hundred thousand footmen;",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 16:49",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 49,
+      "hebrewText": "אַרְבָּעָ֥ה עָשָׂ֛ר  אֶ֖לֶף   וּשְׁבַ֣ע מֵא֑וֹת",
+      "kjvText": "were fourteen thousand and seven",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 25:9",
+      "book": "Numbers",
+      "chapter": 25,
+      "verse": 9,
+      "hebrewText": "אַרְבָּעָ֥ה וְעֶשְׂרִ֖ים  אָֽלֶף׃   פ",
+      "kjvText": "were twenty and four thousand.",
+      "highlightedWord": "thousand."
+    },
+    {
+      "reference": "Numbers 26:7",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 7,
+      "hebrewText": "שְׁלֹשָׁ֤ה וְאַרְבָּעִים֙  אֶ֔לֶף   וּשְׁבַ֥ע מֵא֖וֹת",
+      "kjvText": "and three thousand and seven",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 26:14",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 14,
+      "hebrewText": "שְׁנַ֧יִם וְעֶשְׂרִ֛ים  אֶ֖לֶף   וּמָאתָֽיִם׃ ס",
+      "kjvText": "and two thousand and two hundred.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 26:18",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 18,
+      "hebrewText": "לִפְקֻדֵיהֶ֑ם אַרְבָּעִ֥ים  אֶ֖לֶף   וַחֲמֵ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "of them, forty thousand and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 26:22",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 22,
+      "hebrewText": "שִׁשָּׁ֧ה וְשִׁבְעִ֛ים  אֶ֖לֶף   וַחֲמֵ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "of them, threescore and sixteen thousand and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 26:25",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 25,
+      "hebrewText": "אַרְבָּעָ֧ה וְשִׁשִּׁ֛ים  אֶ֖לֶף   וּשְׁלֹ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "and four thousand and three",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 26:27",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 27,
+      "hebrewText": "לִפְקֻדֵיהֶ֑ם שִׁשִּׁ֥ים  אֶ֖לֶף   וַחֲמֵ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "of them, threescore thousand and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 26:34",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 34,
+      "hebrewText": "שְׁנַ֧יִם וַחֲמִשִּׁ֛ים  אֶ֖לֶף   וּשְׁבַ֥ע מֵאֽוֹת׃",
+      "kjvText": "and two thousand and seven",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 26:37",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 37,
+      "hebrewText": "שְׁנַ֧יִם וּשְׁלֹשִׁ֛ים  אֶ֖לֶף   וַחֲמֵ֣שׁ מֵא֑וֹת",
+      "kjvText": "and two thousand and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 26:41",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 41,
+      "hebrewText": "חֲמִשָּׁ֧ה וְאַרְבָּעִ֛ים  אֶ֖לֶף   וְשֵׁ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "and five thousand and six",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 26:43",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 43,
+      "hebrewText": "אַרְבָּעָ֧ה וְשִׁשִּׁ֛ים  אֶ֖לֶף   וְאַרְבַּ֥ע מֵאֽוֹת׃",
+      "kjvText": "and four thousand and four",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 26:47",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 47,
+      "hebrewText": "שְׁלֹשָׁ֧ה וַחֲמִשִּׁ֛ים  אֶ֖לֶף   וְאַרְבַּ֥ע מֵאֽוֹת׃",
+      "kjvText": "and three thousand and four",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 26:50",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 50,
+      "hebrewText": "חֲמִשָּׁ֧ה וְאַרְבָּעִ֛ים  אֶ֖לֶף   וְאַרְבַּ֥ע מֵאֽוֹת׃",
+      "kjvText": "and five thousand and four",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 26:51",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 51,
+      "hebrewText": "שֵׁשׁ־ מֵא֥וֹת  אֶ֖לֶף   וָאָ֑לֶף שְׁבַ֥ע",
+      "kjvText": "hundred thousand and a thousand",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 26:51",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 51,
+      "hebrewText": "מֵא֥וֹת אֶ֖לֶף  וָאָ֑לֶף   שְׁבַ֥ע מֵא֖וֹת",
+      "kjvText": "thousand and a thousand seven",
+      "highlightedWord": "and a thousand"
+    },
+    {
+      "reference": "Numbers 26:62",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 62,
+      "hebrewText": "שְׁלֹשָׁ֤ה וְעֶשְׂרִים֙  אֶ֔לֶף   כָּל־ זָכָ֖ר",
+      "kjvText": "and three thousand, all males",
+      "highlightedWord": "thousand,"
+    },
+    {
+      "reference": "Numbers 31:4",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 4,
+      "hebrewText": "אֶ֚לֶף   לַמַּטֶּ֔ה אֶ֖לֶף",
+      "kjvText": "So there were delivered out of the thousands of Israel,",
+      "highlightedWord": "out of the thousands"
+    },
+    {
+      "reference": "Numbers 31:4",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 4,
+      "hebrewText": "אֶ֚לֶף לַמַּטֶּ֔ה  אֶ֖לֶף   לַמַּטֶּ֑ה לְכֹל֙",
+      "kjvText": "So there were delivered out of the thousands of Israel,",
+      "highlightedWord": "out of the thousands"
+    },
+    {
+      "reference": "Numbers 31:5",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 5,
+      "hebrewText": "וַיִּמָּֽסְרוּ֙  מֵאַלְפֵ֣י   יִשְׂרָאֵ֔ל אֶ֖לֶף",
+      "kjvText": "So there were delivered out of the thousands of Israel,",
+      "highlightedWord": "out of the thousands"
+    },
+    {
+      "reference": "Numbers 31:5",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 5,
+      "hebrewText": "מֵאַלְפֵ֣י יִשְׂרָאֵ֔ל  אֶ֖לֶף   לַמַּטֶּ֑ה שְׁנֵים־",
+      "kjvText": "of Israel, a thousand of [every] tribe,",
+      "highlightedWord": "a thousand"
+    },
+    {
+      "reference": "Numbers 31:5",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 5,
+      "hebrewText": "שְׁנֵים־ עָשָׂ֥ר  אֶ֖לֶף   חֲלוּצֵ֥י צָבָֽא׃",
+      "kjvText": "twelve thousand armed",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 31:6",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 6,
+      "hebrewText": "אֹתָ֥ם מֹשֶׁ֛ה  אֶ֥לֶף   לַמַּטֶּ֖ה לַצָּבָ֑א",
+      "kjvText": "them to the war, a thousand of [every] tribe,",
+      "highlightedWord": "a thousand"
+    },
+    {
+      "reference": "Numbers 31:14",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 14,
+      "hebrewText": "הֶחָ֑יִל שָׂרֵ֤י  הָאֲלָפִים֙   וְשָׂרֵ֣י הַמֵּא֔וֹת",
+      "kjvText": "[with] the captains over thousands, and captains",
+      "highlightedWord": "over thousands,"
+    },
+    {
+      "reference": "Numbers 31:32",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 32,
+      "hebrewText": "שֵׁשׁ־ מֵא֥וֹת  אֶ֛לֶף   וְשִׁבְעִ֥ים אֶ֖לֶף",
+      "kjvText": "hundred thousand and seventy",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 31:32",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 32,
+      "hebrewText": "אֶ֛לֶף וְשִׁבְעִ֥ים  אֶ֖לֶף   וַחֲמֵֽשֶׁת־ אֲלָפִֽים׃",
+      "kjvText": "and seventy thousand and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 31:32",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 32,
+      "hebrewText": "אֶ֖לֶף וַחֲמֵֽשֶׁת־  אֲלָפִֽים׃",
+      "kjvText": "thousand and five thousand sheep,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 31:33",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 33,
+      "hebrewText": "שְׁנַ֥יִם וְשִׁבְעִ֖ים  אָֽלֶף׃",
+      "kjvText": "And threescore and twelve thousand beeves,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 31:34",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 34,
+      "hebrewText": "אֶחָ֥ד וְשִׁשִּׁ֖ים  אָֽלֶף׃",
+      "kjvText": "And threescore and one thousand asses,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 31:35",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 35,
+      "hebrewText": "שְׁנַ֥יִם וּשְׁלֹשִׁ֖ים  אָֽלֶף׃",
+      "kjvText": "and two thousand persons",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 31:36",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 36,
+      "hebrewText": "שְׁלֹשׁ־ מֵא֥וֹת  אֶ֙לֶף֙   וּשְׁלֹשִׁ֣ים אֶ֔לֶף",
+      "kjvText": "hundred thousand and seven",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 31:36",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 36,
+      "hebrewText": "אֶ֙לֶף֙ וּשְׁלֹשִׁ֣ים  אֶ֔לֶף   וְשִׁבְעַ֥ת אֲלָפִ֖ים",
+      "kjvText": "and thirty thousand and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 31:36",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 36,
+      "hebrewText": "אֶ֔לֶף וְשִׁבְעַ֥ת  אֲלָפִ֖ים   וַחֲמֵ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "and six thousand; of which the LORD'S",
+      "highlightedWord": "thousand;"
+    },
+    {
+      "reference": "Numbers 31:38",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 38,
+      "hebrewText": "שִׁשָּׁ֥ה וּשְׁלֹשִׁ֖ים  אָ֑לֶף   וּמִכְסָ֥ם לַיהוָ֖ה",
+      "kjvText": "and six thousand; of which the LORD'S",
+      "highlightedWord": "thousand;"
+    },
+    {
+      "reference": "Numbers 31:39",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 39,
+      "hebrewText": "וַחֲמֹרִ֕ים שְׁלֹשִׁ֥ים  אֶ֖לֶף   וַחֲמֵ֣שׁ מֵא֑וֹת",
+      "kjvText": "[were] thirty thousand and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 31:40",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 40,
+      "hebrewText": "שִׁשָּׁ֥ה עָשָׂ֖ר  אָ֑לֶף   וּמִכְסָם֙ לַֽיהוָ֔ה",
+      "kjvText": "[were] sixteen thousand; of which the LORD'S",
+      "highlightedWord": "thousand;"
+    },
+    {
+      "reference": "Numbers 31:43",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 43,
+      "hebrewText": "שְׁלֹשׁ־ מֵא֥וֹת  אֶ֙לֶף֙   וּשְׁלֹשִׁ֣ים אֶ֔לֶף",
+      "kjvText": "hundred thousand and thirty",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 31:43",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 43,
+      "hebrewText": "אֶ֙לֶף֙ וּשְׁלֹשִׁ֣ים  אֶ֔לֶף   שִׁבְעַ֥ת אֲלָפִ֖ים",
+      "kjvText": "and thirty thousand [and] seven",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 31:43",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 43,
+      "hebrewText": "אֶ֔לֶף שִׁבְעַ֥ת  אֲלָפִ֖ים   וַחֲמֵ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "[and] seven thousand and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 31:44",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 44,
+      "hebrewText": "שִׁשָּׁ֥ה וּשְׁלֹשִׁ֖ים  אָֽלֶף׃",
+      "kjvText": "And thirty and six thousand beeves,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 31:45",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 45,
+      "hebrewText": "וַחֲמֹרִ֕ים שְׁלֹשִׁ֥ים  אֶ֖לֶף   וַחֲמֵ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "And thirty thousand asses and five",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 31:46",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 46,
+      "hebrewText": "שִׁשָּׁ֥ה עָשָׂ֖ר  אָֽלֶף׃",
+      "kjvText": "And sixteen thousand persons;)",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 31:48",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 48,
+      "hebrewText": "הַפְּקֻדִ֕ים אֲשֶׁ֖ר  לְאַלְפֵ֣י   הַצָּבָ֑א שָׂרֵ֥י",
+      "kjvText": "And the officers which [were] over thousands of the host,",
+      "highlightedWord": "which [were] over thousands"
+    },
+    {
+      "reference": "Numbers 31:48",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 48,
+      "hebrewText": "הַצָּבָ֑א שָׂרֵ֥י  הָאֲלָפִ֖ים   וְשָׂרֵ֥י הַמֵּאֽוֹת׃",
+      "kjvText": "the captains of thousands, and captains",
+      "highlightedWord": "of thousands,"
+    },
+    {
+      "reference": "Numbers 31:52",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 52,
+      "hebrewText": "שִׁשָּׁ֨ה עָשָׂ֥ר  אֶ֛לֶף   שְׁבַע־ מֵא֥וֹת",
+      "kjvText": "of the captains of thousands, and of the captains",
+      "highlightedWord": "of thousands,"
+    },
+    {
+      "reference": "Numbers 31:52",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 52,
+      "hebrewText": "מֵאֵת֙ שָׂרֵ֣י  הָֽאֲלָפִ֔ים   וּמֵאֵ֖ת שָׂרֵ֥י",
+      "kjvText": "was sixteen thousand seven",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Numbers 31:54",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 54,
+      "hebrewText": "מֵאֵ֛ת שָׂרֵ֥י  הָאֲלָפִ֖ים   וְהַמֵּא֑וֹת וַיָּבִ֤אוּ",
+      "kjvText": "of the captains of thousands and of hundreds,",
+      "highlightedWord": "of thousands"
+    },
+    {
+      "reference": "Numbers 35:4",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 4,
+      "hebrewText": "הָעִיר֙ וָח֔וּצָה  אֶ֥לֶף   אַמָּ֖ה סָבִֽיב׃",
+      "kjvText": "and outward a thousand cubits",
+      "highlightedWord": "a thousand"
+    },
+    {
+      "reference": "Numbers 35:5",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 5,
+      "hebrewText": "פְּאַת־ קֵ֣דְמָה  אַלְפַּ֪יִם   בָּֽאַמָּ֟ה וְאֶת־",
+      "kjvText": "side two thousand cubits,",
+      "highlightedWord": "two thousand"
+    },
+    {
+      "reference": "Numbers 35:5",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 5,
+      "hebrewText": "פְּאַת־ נֶגֶב֩  אַלְפַּ֨יִם   בָּאַמָּ֜ה וְאֶת־",
+      "kjvText": "side two thousand cubits,",
+      "highlightedWord": "two thousand"
+    },
+    {
+      "reference": "Numbers 35:5",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 5,
+      "hebrewText": "פְּאַת־ יָ֣ם ׀  אַלְפַּ֣יִם   בָּֽאַמָּ֗ה וְאֵ֨ת",
+      "kjvText": "side two thousand cubits,",
+      "highlightedWord": "two thousand"
+    },
+    {
+      "reference": "Numbers 35:5",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 5,
+      "hebrewText": "פְּאַ֥ת צָפ֛וֹן  אַלְפַּ֥יִם   בָּאַמָּ֖ה וְהָעִ֣יר",
+      "kjvText": "side two thousand cubits;",
+      "highlightedWord": "two thousand"
+    },
+    {
+      "reference": "Deuteronomy 1:11",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "עֲלֵיכֶ֛ם כָּכֶ֖ם  אֶ֣לֶף   פְּעָמִ֑ים וִיבָרֵ֣ךְ",
+      "kjvText": "of your fathers make you a thousand times",
+      "highlightedWord": "make you a thousand"
+    },
+    {
+      "reference": "Deuteronomy 1:15",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "עֲלֵיכֶ֑ם שָׂרֵ֨י  אֲלָפִ֜ים   וְשָׂרֵ֣י מֵא֗וֹת",
+      "kjvText": "over you, captains over thousands, and captains",
+      "highlightedWord": "over thousands,"
+    },
+    {
+      "reference": "Deuteronomy 5:10",
+      "book": "Deuteronomy",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "וְעֹ֤֥שֶׂה חֶ֖֙סֶד֙  לַֽאֲלָפִ֑֔ים   לְאֹהֲבַ֖י וּלְשֹׁמְרֵ֥י",
+      "kjvText": "mercy unto thousands of them that love",
+      "highlightedWord": "unto thousands"
+    },
+    {
+      "reference": "Deuteronomy 7:9",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "(מִצְוֹתָ֖יו ק)  לְאֶ֥לֶף   דּֽוֹר׃",
+      "kjvText": "his commandments to a thousand generations;",
+      "highlightedWord": "to a thousand"
+    },
+    {
+      "reference": "Deuteronomy 32:30",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 30,
+      "hebrewText": "יִרְדֹּ֤ף אֶחָד֙  אֶ֔לֶף   וּשְׁנַ֖יִם יָנִ֣יסוּ",
+      "kjvText": "chase a thousand, and two",
+      "highlightedWord": "a thousand,"
+    },
+    {
+      "reference": "Deuteronomy 33:17",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 17,
+      "hebrewText": "אֶפְרַ֔יִם וְהֵ֖ם  אַלְפֵ֥י   מְנַשֶּֽׁה׃ ס",
+      "kjvText": "of Ephraim, and they [are] the thousands of Manasseh.",
+      "highlightedWord": "and they [are] the thousands"
+    },
+    {
+      "reference": "Joshua 3:4",
+      "book": "Joshua",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "(וּבֵינָ֔יו ק)  כְּאַלְפַּ֥יִם   אַמָּ֖ה בַּמִּדָּ֑ה",
+      "kjvText": "Yet there shall be a space between you and it, about two thousand cubits",
+      "highlightedWord": "between you and it, about two thousand"
+    },
+    {
+      "reference": "Joshua 4:13",
+      "book": "Joshua",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "כְּאַרְבָּעִ֥ים  אֶ֖לֶף   חֲלוּצֵ֣י הַצָּבָ֑א",
+      "kjvText": "About forty thousand prepared",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Joshua 7:3",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "כָּל־ הָעָם֒  כְּאַלְפַּ֣יִם   אִ֗ישׁ א֚וֹ",
+      "kjvText": "but let about two or three thousand men",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Joshua 7:3",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "א֚וֹ כִּשְׁלֹ֣שֶׁת  אֲלָפִ֣ים   אִ֔ישׁ יַעֲל֖וּ",
+      "kjvText": "about three thousand men:",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Joshua 7:4",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "שָׁ֔מָּה כִּשְׁלֹ֥שֶׁת  אֲלָפִ֖ים   אִ֑ישׁ וַיָּנֻ֕סוּ",
+      "kjvText": "about three thousand men:",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Joshua 8:3",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "יְ֠הוֹשֻׁעַ שְׁלֹשִׁ֨ים  אֶ֤לֶף   אִישׁ֙ גִּבּוֹרֵ֣י",
+      "kjvText": "chose out thirty thousand mighty men",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Joshua 8:12",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "וַיִּקַּ֕ח כַּחֲמֵ֥שֶׁת  אֲלָפִ֖ים   אִ֑ישׁ וַיָּ֨שֶׂם",
+      "kjvText": "about five thousand men,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Joshua 8:25",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 25,
+      "hebrewText": "שְׁנֵ֥ים עָשָׂ֖ר  אָ֑לֶף   כֹּ֖ל אַנְשֵׁ֥י",
+      "kjvText": "[were] twelve thousand, [even] all the men",
+      "highlightedWord": "thousand,"
+    },
+    {
+      "reference": "Joshua 22:14",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 14,
+      "hebrewText": "אֲבוֹתָ֛ם הֵ֖מָּה  לְאַלְפֵ֥י   יִשְׂרָאֵֽל׃",
+      "kjvText": "of their fathers among the thousands of Israel.",
+      "highlightedWord": "among the thousands"
+    },
+    {
+      "reference": "Joshua 22:21",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 21,
+      "hebrewText": "אֶת־ רָאשֵׁ֖י  אַלְפֵ֥י   יִשְׂרָאֵֽל׃",
+      "kjvText": "unto the heads of the thousands of Israel,",
+      "highlightedWord": "of the thousands"
+    },
+    {
+      "reference": "Joshua 22:30",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 30,
+      "hebrewText": "הָעֵדָ֜ה וְרָאשֵׁ֨י  אַלְפֵ֤י   יִשְׂרָאֵל֙ אֲשֶׁ֣ר",
+      "kjvText": "and heads of the thousands of Israel",
+      "highlightedWord": "of the thousands"
+    },
+    {
+      "reference": "Joshua 23:10",
+      "book": "Joshua",
+      "chapter": 23,
+      "verse": 10,
+      "hebrewText": "מִכֶּ֖ם יִרְדָּף־  אָ֑לֶף   כִּ֣י ׀ יְהוָ֣ה",
+      "kjvText": "of you shall chase a thousand: for the LORD",
+      "highlightedWord": "a thousand:"
+    },
+    {
+      "reference": "Judges 1:4",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "בְּבֶ֔זֶק עֲשֶׂ֥רֶת  אֲלָפִ֖ים   אִֽישׁ׃",
+      "kjvText": "of them in Bezek ten thousand men.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 3:29",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 29,
+      "hebrewText": "הַהִ֗יא כַּעֲשֶׂ֤רֶת  אֲלָפִים֙   אִ֔ישׁ כָּל־",
+      "kjvText": "about ten thousand men,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 4:6",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "עִמְּךָ֗ עֲשֶׂ֤רֶת  אֲלָפִים֙   אִ֔ישׁ מִבְּנֵ֥י",
+      "kjvText": "with thee ten thousand men",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 4:10",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "בְּרַגְלָ֔יו עֲשֶׂ֥רֶת  אַלְפֵ֖י   אִ֑ישׁ וַתַּ֥עַל",
+      "kjvText": "with ten thousand men",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 4:14",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "תָּב֔וֹר וַעֲשֶׂ֧רֶת  אֲלָפִ֛ים   אִ֖ישׁ אַחֲרָֽיו׃",
+      "kjvText": "Tabor, and ten thousand men after",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 5:8",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "וָרֹ֔מַח בְּאַרְבָּעִ֥ים  אֶ֖לֶף   בְּיִשְׂרָאֵֽל׃",
+      "kjvText": "seen among forty thousand in Israel?",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 7:3",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "עֶשְׂרִ֤ים וּשְׁנַ֙יִם֙  אֶ֔לֶף   וַעֲשֶׂ֥רֶת אֲלָפִ֖ים",
+      "kjvText": "and two thousand; and there remained",
+      "highlightedWord": "thousand;"
+    },
+    {
+      "reference": "Judges 7:3",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "אֶ֔לֶף וַעֲשֶׂ֥רֶת  אֲלָפִ֖ים   נִשְׁאָֽרוּ׃ ס",
+      "kjvText": "and there remained ten thousand.",
+      "highlightedWord": "thousand."
+    },
+    {
+      "reference": "Judges 8:10",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "כַּחֲמֵ֤שֶׁת עָשָׂר֙  אֶ֔לֶף   כֹּ֚ל הַנּ֣וֹתָרִ֔ים",
+      "kjvText": "with them, about fifteen thousand [men], all that were left",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 8:10",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "מֵאָ֨ה וְעֶשְׂרִ֥ים  אֶ֛לֶף   אִ֖ישׁ שֹׁ֥לֵֽף",
+      "kjvText": "and twenty thousand men",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 8:26",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 26,
+      "hebrewText": "אֲשֶׁ֣ר שָׁאָ֔ל  אֶ֥לֶף   וּשְׁבַע־ מֵא֖וֹת",
+      "kjvText": "that he requested was a thousand and seven",
+      "highlightedWord": "was a thousand"
+    },
+    {
+      "reference": "Judges 9:49",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 49,
+      "hebrewText": "מִֽגְדַּל־ שְׁכֶ֛ם  כְּאֶ֖לֶף   אִ֥ישׁ וְאִשָּֽׁה׃",
+      "kjvText": "died also, about a thousand men",
+      "highlightedWord": "also, about a thousand"
+    },
+    {
+      "reference": "Judges 12:6",
+      "book": "Judges",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "אַרְבָּעִ֥ים וּשְׁנַ֖יִם  אָֽלֶף׃",
+      "kjvText": "forty and two thousand.",
+      "highlightedWord": "thousand."
+    },
+    {
+      "reference": "Judges 15:11",
+      "book": "Judges",
+      "chapter": 15,
+      "verse": 11,
+      "hebrewText": "וַיֵּרְד֡וּ שְׁלֹשֶׁת֩  אֲלָפִ֨ים   אִ֜ישׁ מִֽיהוּדָ֗ה",
+      "kjvText": "to us.Then three thousand men of Judah",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 15:15",
+      "book": "Judges",
+      "chapter": 15,
+      "verse": 15,
+      "hebrewText": "וַיַּךְ־ בָּ֖הּ  אֶ֥לֶף   אִֽישׁ׃",
+      "kjvText": "it, and slew a thousand men",
+      "highlightedWord": "a thousand"
+    },
+    {
+      "reference": "Judges 15:16",
+      "book": "Judges",
+      "chapter": 15,
+      "verse": 16,
+      "hebrewText": "הַחֲמ֔וֹר הִכֵּ֖יתִי  אֶ֥לֶף   אִֽישׁ׃",
+      "kjvText": "of an ass have I slain a thousand men.",
+      "highlightedWord": "a thousand"
+    },
+    {
+      "reference": "Judges 16:5",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "לָ֔ךְ אִ֕ישׁ  אֶ֥לֶף   וּמֵאָ֖ה כָּֽסֶף׃",
+      "kjvText": "about three thousand men",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 16:27",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 27,
+      "hebrewText": "הַגָּ֗ג כִּשְׁלֹ֤שֶׁת  אֲלָפִים֙   אִ֣ישׁ וְאִשָּׁ֔ה",
+      "kjvText": "about three thousand men",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 17:2",
+      "book": "Judges",
+      "chapter": 17,
+      "verse": 2,
+      "hebrewText": "וַיֹּ֣אמֶר לְאִמּ֡וֹ  אֶלֶף֩   וּמֵאָ֨ה הַכֶּ֜סֶף",
+      "kjvText": "hundred thousand footmen",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 17:3",
+      "book": "Judges",
+      "chapter": 17,
+      "verse": 3,
+      "hebrewText": "וַיָּ֛שֶׁב אֶת־  אֶֽלֶף־   וּמֵאָ֥ה הַכֶּ֖סֶף",
+      "kjvText": "hundred thousand footmen",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 20:2",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 2,
+      "hebrewText": "אַרְבַּ֨ע מֵא֥וֹת  אֶ֛לֶף   אִ֥ישׁ רַגְלִ֖י",
+      "kjvText": "hundred thousand footmen",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 20:10",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 10,
+      "hebrewText": "יִשְׂרָאֵ֗ל וּמֵאָ֤ה  לָאֶ֙לֶף֙   וְאֶ֣לֶף לָרְבָבָ֔ה",
+      "kjvText": "and an hundred of a thousand, and a thousand",
+      "highlightedWord": "of a thousand,"
+    },
+    {
+      "reference": "Judges 20:10",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 10,
+      "hebrewText": "וּמֵאָ֤ה לָאֶ֙לֶף֙  וְאֶ֣לֶף   לָרְבָבָ֔ה לָקַ֥חַת",
+      "kjvText": "of a thousand, and a thousand out of ten thousand,",
+      "highlightedWord": "and a thousand"
+    },
+    {
+      "reference": "Judges 20:15",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 15,
+      "hebrewText": "עֶשְׂרִ֨ים וְשִׁשָּׁ֥ה  אֶ֛לֶף   אִ֖ישׁ שֹׁ֣לֵֽף",
+      "kjvText": "twenty and six thousand men that drew",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 20:17",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 17,
+      "hebrewText": "אַרְבַּ֨ע מֵא֥וֹת  אֶ֛לֶף   אִ֖ישׁ שֹׁ֣לֵֽף",
+      "kjvText": "four hundred thousand men that drew",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 20:21",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 21,
+      "hebrewText": "שְׁנַ֨יִם וְעֶשְׂרִ֥ים  אֶ֛לֶף   אִ֖ישׁ אָֽרְצָה׃",
+      "kjvText": "twenty and two thousand men.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 20:25",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 25,
+      "hebrewText": "שְׁמֹנַ֨ת עָשָׂ֥ר  אֶ֛לֶף   אִ֖ישׁ אָ֑רְצָה",
+      "kjvText": "again eighteen thousand men;",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 20:34",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 34,
+      "hebrewText": "לַגִּבְעָ֜ה עֲשֶׂרֶת֩  אֲלָפִ֨ים   אִ֤ישׁ בָּחוּר֙",
+      "kjvText": "Gibeah ten thousand chosen men",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 20:35",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 35,
+      "hebrewText": "עֶשְׂרִ֨ים וַחֲמִשָּׁ֥ה  אֶ֛לֶף   וּמֵאָ֖ה אִ֑ישׁ",
+      "kjvText": "and five thousand and an hundred",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 20:44",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 44,
+      "hebrewText": "שְׁמֹנָֽה־ עָשָׂ֥ר  אֶ֖לֶף   אִ֑ישׁ אֶת־",
+      "kjvText": "eighteen thousand men;",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 20:45",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 45,
+      "hebrewText": "בַּֽמְסִלּ֔וֹת חֲמֵ֥שֶׁת  אֲלָפִ֖ים   אִ֑ישׁ וַיַּדְבִּ֤יקוּ",
+      "kjvText": "five thousand men;",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 20:45",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 45,
+      "hebrewText": "וַיַּכּ֥וּ מִמֶּ֖נּוּ  אַלְפַּ֥יִם   אִֽישׁ׃",
+      "kjvText": "and slew two thousand men",
+      "highlightedWord": "two thousand"
+    },
+    {
+      "reference": "Judges 20:46",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 46,
+      "hebrewText": "עֶשְׂרִים֩ וַחֲמִשָּׁ֨ה  אֶ֥לֶף   אִ֛ישׁ שֹׁ֥לֵֽף",
+      "kjvText": "and five thousand men",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "Judges 21:10",
+      "book": "Judges",
+      "chapter": 21,
+      "verse": 10,
+      "hebrewText": "שְׁנֵים־ עָשָׂ֥ר  אֶ֛לֶף   אִ֖ישׁ מִבְּנֵ֣י",
+      "kjvText": "thither twelve thousand men",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Samuel 4:2",
+      "book": "1 Samuel",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "בַּשָּׂדֶ֔ה כְּאַרְבַּ֥עַת  אֲלָפִ֖ים   אִֽישׁ׃",
+      "kjvText": "in the field about four thousand men.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Samuel 4:10",
+      "book": "1 Samuel",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "מִיִּשְׂרָאֵ֔ל שְׁלֹשִׁ֥ים  אֶ֖לֶף   רַגְלִֽי׃",
+      "kjvText": "of Israel thirty thousand footmen.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Samuel 6:19",
+      "book": "1 Samuel",
+      "chapter": 6,
+      "verse": 19,
+      "hebrewText": "אִ֔ישׁ חֲמִשִּׁ֥ים  אֶ֖לֶף   אִ֑ישׁ וַיִּֽתְאַבְּל֣וּ",
+      "kjvText": "fifty thousand and threescore and ten",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Samuel 8:12",
+      "book": "1 Samuel",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "ל֔וֹ שָׂרֵ֥י  אֲלָפִ֖ים   וְשָׂרֵ֣י חֲמִשִּׁ֑ים",
+      "kjvText": "him captains over thousands, and captains",
+      "highlightedWord": "over thousands,"
+    },
+    {
+      "reference": "1 Samuel 10:19",
+      "book": "1 Samuel",
+      "chapter": 10,
+      "verse": 19,
+      "hebrewText": "יְהוָ֔ה לְשִׁבְטֵיכֶ֖ם  וּלְאַלְפֵיכֶֽם׃",
+      "kjvText": "by your tribes, and by your thousands.",
+      "highlightedWord": "and by your thousands."
+    },
+    {
+      "reference": "1 Samuel 11:8",
+      "book": "1 Samuel",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "שְׁלֹ֣שׁ מֵא֣וֹת  אֶ֔לֶף   וְאִ֥ישׁ יְהוּדָ֖ה",
+      "kjvText": "hundred thousand, and the men",
+      "highlightedWord": "thousand,"
+    },
+    {
+      "reference": "1 Samuel 11:8",
+      "book": "1 Samuel",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "יְהוּדָ֖ה שְׁלֹשִׁ֥ים  אָֽלֶף׃",
+      "kjvText": "of Judah thirty thousand.",
+      "highlightedWord": "thousand."
+    },
+    {
+      "reference": "1 Samuel 13:2",
+      "book": "1 Samuel",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "שָׁא֜וּל שְׁלֹ֣שֶׁת  אֲלָפִים֮   מִיִּשְׂרָאֵל֒ וַיִּהְי֨וּ",
+      "kjvText": "him three thousand [men] of Israel;",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Samuel 13:2",
+      "book": "1 Samuel",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "עִם־ שָׁא֜וּל  אַלְפַּ֗יִם   בְּמִכְמָשׂ֙ וּבְהַ֣ר",
+      "kjvText": "[men] of Israel; [whereof] two thousand were with Saul",
+      "highlightedWord": "[whereof] two thousand"
+    },
+    {
+      "reference": "1 Samuel 13:2",
+      "book": "1 Samuel",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "בֵּֽית־ אֵ֔ל  וְאֶ֗לֶף   הָיוּ֙ עִם־",
+      "kjvText": "Bethel, and a thousand were with Jonathan",
+      "highlightedWord": "and a thousand"
+    },
+    {
+      "reference": "1 Samuel 13:5",
+      "book": "1 Samuel",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "יִשְׂרָאֵ֗ל שְׁלֹשִׁ֨ים  אֶ֤לֶף   רֶ֙כֶב֙ וְשֵׁ֤שֶׁת",
+      "kjvText": "thirty thousand chariots,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Samuel 13:5",
+      "book": "1 Samuel",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "רֶ֙כֶב֙ וְשֵׁ֤שֶׁת  אֲלָפִים֙   פָּרָשִׁ֔ים וְעָ֕ם",
+      "kjvText": "and six thousand horsemen,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Samuel 15:4",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 4,
+      "hebrewText": "בַּטְּלָאִ֔ים מָאתַ֥יִם  אֶ֖לֶף   רַגְלִ֑י וַעֲשֶׂ֥רֶת",
+      "kjvText": "two hundred thousand footmen,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Samuel 15:4",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 4,
+      "hebrewText": "רַגְלִ֑י וַעֲשֶׂ֥רֶת  אֲלָפִ֖ים   אֶת־ אִ֥ישׁ",
+      "kjvText": "and ten thousand men",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Samuel 17:5",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 5,
+      "hebrewText": "הַשִּׁרְי֔וֹן חֲמֵשֶׁת־  אֲלָפִ֥ים   שְׁקָלִ֖ים נְחֹֽשֶֽׁת׃",
+      "kjvText": "[was] five thousand shekels",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Samuel 17:18",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 18,
+      "hebrewText": "תָּבִ֖יא לְשַׂר־  הָאָ֑לֶף   וְאֶת־ אַחֶ֙יךָ֙",
+      "kjvText": "unto the captain of [their] thousand, and look",
+      "highlightedWord": "of [their] thousand,"
+    },
+    {
+      "reference": "1 Samuel 18:7",
+      "book": "1 Samuel",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "[בַּאֱלְפֹו כ]  (בַּאֲלָפָ֔יו   ק) וְדָוִ֖ד",
+      "kjvText": "hath slain his thousands, and David",
+      "highlightedWord": "his thousands,"
+    },
+    {
+      "reference": "1 Samuel 18:8",
+      "book": "1 Samuel",
+      "chapter": 18,
+      "verse": 8,
+      "hebrewText": "וְלִ֥י נָתְנ֖וּ  הָאֲלָפִ֑ים   וְע֥וֹד ל֖וֹ",
+      "kjvText": "and to me they have ascribed [but] thousands: and [what] can he have more but the kingdom?",
+      "highlightedWord": "[but] thousands:"
+    },
+    {
+      "reference": "1 Samuel 18:13",
+      "book": "1 Samuel",
+      "chapter": 18,
+      "verse": 13,
+      "hebrewText": "ל֖וֹ שַׂר־  אָ֑לֶף   וַיֵּצֵ֥א וַיָּבֹ֖א",
+      "kjvText": "him his captain over a thousand; and he went out",
+      "highlightedWord": "over a thousand;"
+    },
+    {
+      "reference": "1 Samuel 21:12",
+      "book": "1 Samuel",
+      "chapter": 21,
+      "verse": 12,
+      "hebrewText": "[בַּאֲלָפֹו כ]  (בַּאֲלָפָ֔יו   ק) וְדָוִ֖ד",
+      "kjvText": "you all captains of thousands, and captains",
+      "highlightedWord": "of thousands,"
+    },
+    {
+      "reference": "1 Samuel 22:7",
+      "book": "1 Samuel",
+      "chapter": 22,
+      "verse": 7,
+      "hebrewText": "יָשִׂ֔ים שָׂרֵ֥י  אֲלָפִ֖ים   וְשָׂרֵ֥י מֵאֽוֹת׃",
+      "kjvText": "you all captains of thousands, and captains",
+      "highlightedWord": "of thousands,"
+    },
+    {
+      "reference": "1 Samuel 23:23",
+      "book": "1 Samuel",
+      "chapter": 23,
+      "verse": 23,
+      "hebrewText": "אֹת֔וֹ בְּכֹ֖ל  אַלְפֵ֥י   יְהוּדָֽה׃",
+      "kjvText": "that I will search him out throughout all the thousands of Judah.",
+      "highlightedWord": "him out throughout all the thousands"
+    },
+    {
+      "reference": "1 Samuel 24:2",
+      "book": "1 Samuel",
+      "chapter": 24,
+      "verse": 2,
+      "hebrewText": "שָׁא֗וּל שְׁלֹ֧שֶׁת  אֲלָפִ֛ים   אִ֥ישׁ בָּח֖וּר",
+      "kjvText": "took three thousand chosen men",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Samuel 25:2",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 2,
+      "hebrewText": "צֹ֥אן שְׁלֹֽשֶׁת־  אֲלָפִ֖ים   וְאֶ֣לֶף עִזִּ֑ים",
+      "kjvText": "and he had three thousand sheep,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Samuel 25:2",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 2,
+      "hebrewText": "שְׁלֹֽשֶׁת־ אֲלָפִ֖ים  וְאֶ֣לֶף   עִזִּ֑ים וַיְהִ֛י",
+      "kjvText": "sheep, and a thousand goats:",
+      "highlightedWord": "and a thousand"
+    },
+    {
+      "reference": "1 Samuel 26:2",
+      "book": "1 Samuel",
+      "chapter": 26,
+      "verse": 2,
+      "hebrewText": "וְאִתּ֛וֹ שְׁלֹֽשֶׁת־  אֲלָפִ֥ים   אִ֖ישׁ בְּחוּרֵ֣י",
+      "kjvText": "having three thousand chosen",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Samuel 29:2",
+      "book": "1 Samuel",
+      "chapter": 29,
+      "verse": 2,
+      "hebrewText": "עֹֽבְרִ֔ים לְמֵא֖וֹת  וְלַאֲלָפִ֑ים   וְדָוִ֣ד וַאֲנָשָׁ֗יו",
+      "kjvText": "by hundreds, and by thousands: but David",
+      "highlightedWord": "and by thousands:"
+    },
+    {
+      "reference": "1 Samuel 29:5",
+      "book": "1 Samuel",
+      "chapter": 29,
+      "verse": 5,
+      "hebrewText": "הִכָּ֤ה שָׁאוּל֙  בַּֽאֲלָפָ֔יו   וְדָוִ֖ד [בְּרִבְבֹתֹו",
+      "kjvText": "slew his thousands, and David",
+      "highlightedWord": "his thousands,"
+    },
+    {
+      "reference": "2 Samuel 6:1",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "בְּיִשְׂרָאֵ֖ל שְׁלֹשִׁ֥ים  אָֽלֶף׃",
+      "kjvText": "[men] of Israel, thirty thousand.",
+      "highlightedWord": "thousand."
+    },
+    {
+      "reference": "2 Samuel 8:4",
+      "book": "2 Samuel",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "דָּוִ֜ד מִמֶּ֗נּוּ  אֶ֤לֶף   וּשְׁבַע־ מֵאוֹת֙",
+      "kjvText": "took from him a thousand [chariots], and seven",
+      "highlightedWord": "from him a thousand"
+    },
+    {
+      "reference": "2 Samuel 8:4",
+      "book": "2 Samuel",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "פָּרָשִׁ֔ים וְעֶשְׂרִ֥ים  אֶ֖לֶף   אִ֣ישׁ רַגְלִ֑י",
+      "kjvText": "and twenty thousand footmen:",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "2 Samuel 8:5",
+      "book": "2 Samuel",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "עֶשְׂרִֽים־ וּשְׁנַ֥יִם  אֶ֖לֶף   אִֽישׁ׃",
+      "kjvText": "two and twenty thousand men.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "2 Samuel 8:13",
+      "book": "2 Samuel",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "שְׁמוֹנָ֥ה עָשָׂ֖ר  אָֽלֶף׃",
+      "kjvText": "[being] eighteen thousand [men].",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "2 Samuel 10:6",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "צוֹבָ֗א עֶשְׂרִ֥ים  אֶ֙לֶף֙   רַגְלִ֔י וְאֶת־",
+      "kjvText": "twenty thousand footmen,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "2 Samuel 10:6",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "מֶ֤לֶךְ מַֽעֲכָה֙  אֶ֣לֶף   אִ֔ישׁ וְאִ֣ישׁ",
+      "kjvText": "Maacah a thousand men,",
+      "highlightedWord": "a thousand"
+    },
+    {
+      "reference": "2 Samuel 10:6",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "עָשָׂ֥ר אֶ֖לֶף  אִֽישׁ׃",
+      "kjvText": "and of Ishtob twelve thousand men.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "2 Samuel 10:18",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 18,
+      "hebrewText": "רֶ֔כֶב וְאַרְבָּעִ֥ים  אֶ֖לֶף   פָּרָשִׁ֑ים וְאֵ֨ת",
+      "kjvText": "and forty thousand horsemen,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "2 Samuel 17:1",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 1,
+      "hebrewText": "שְׁנֵים־ עָשָׂ֥ר  אֶ֙לֶף֙   אִ֔ישׁ וְאָק֛וּמָה",
+      "kjvText": "twelve thousand men,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "2 Samuel 18:1",
+      "book": "2 Samuel",
+      "chapter": 18,
+      "verse": 1,
+      "hebrewText": "עֲלֵיהֶ֔ם שָׂרֵ֥י  אֲלָפִ֖ים   וְשָׂרֵ֥י מֵאֽוֹת׃",
+      "kjvText": "captains of thousands and captains",
+      "highlightedWord": "of thousands"
+    },
+    {
+      "reference": "2 Samuel 18:3",
+      "book": "2 Samuel",
+      "chapter": 18,
+      "verse": 3,
+      "hebrewText": "כָמֹ֖נוּ עֲשָׂרָ֣ה  אֲלָפִ֑ים   וְעַתָּ֣ה ט֔וֹב",
+      "kjvText": "ten thousand of us: therefore now [it is] better",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "2 Samuel 18:4",
+      "book": "2 Samuel",
+      "chapter": 18,
+      "verse": 4,
+      "hebrewText": "יָֽצְא֔וּ לְמֵא֖וֹת  וְלַאֲלָפִֽים׃",
+      "kjvText": "came out by hundreds and by thousands.",
+      "highlightedWord": "and by thousands."
+    },
+    {
+      "reference": "2 Samuel 18:7",
+      "book": "2 Samuel",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "הַה֖וּא עֶשְׂרִ֥ים  אָֽלֶף׃",
+      "kjvText": "that day of twenty thousand [men].",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "2 Samuel 18:12",
+      "book": "2 Samuel",
+      "chapter": 18,
+      "verse": 12,
+      "hebrewText": "עַל־ כַּפַּי֙  אֶ֣לֶף   כֶּ֔סֶף לֹֽא־",
+      "kjvText": "I should receive a thousand [shekels] of silver",
+      "highlightedWord": "a thousand"
+    },
+    {
+      "reference": "2 Samuel 19:17",
+      "book": "2 Samuel",
+      "chapter": 19,
+      "verse": 17,
+      "hebrewText": "וְאֶ֨לֶף   אִ֣ישׁ עִמּוֹ֮",
+      "kjvText": "And [there were] a thousand men",
+      "highlightedWord": "And [there were] a thousand"
+    },
+    {
+      "reference": "2 Samuel 24:9",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 9,
+      "hebrewText": "שְׁמֹנֶה֩ מֵא֨וֹת  אֶ֤לֶף   אִֽישׁ־ חַ֙יִל֙",
+      "kjvText": "eight hundred thousand valiant men",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "2 Samuel 24:9",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 9,
+      "hebrewText": "חֲמֵשׁ־ מֵא֥וֹת  אֶ֖לֶף   אִֽישׁ׃",
+      "kjvText": "[were] five hundred thousand men.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "2 Samuel 24:15",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 15,
+      "hebrewText": "שֶׁ֔בַע שִׁבְעִ֥ים  אֶ֖לֶף   אִֽישׁ׃",
+      "kjvText": "seventy thousand men.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Kings 3:4",
+      "book": "1 Kings",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "הַבָּמָ֣ה הַגְּדוֹלָ֑ה  אֶ֤לֶף   עֹלוֹת֙ יַעֲלֶ֣ה",
+      "kjvText": "high place: a thousand burnt offerings",
+      "highlightedWord": "a thousand"
+    },
+    {
+      "reference": "1 Kings 4:26",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 26,
+      "hebrewText": "לִשְׁלֹמֹ֗ה אַרְבָּעִ֥ים  אֶ֛לֶף   אֻרְוֹ֥ת סוּסִ֖ים",
+      "kjvText": "had forty thousand stalls",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Kings 4:26",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 26,
+      "hebrewText": "וּשְׁנֵים־ עָשָׂ֥ר  אֶ֖לֶף   פָּרָשִֽׁים׃",
+      "kjvText": "and twelve thousand horsemen.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Kings 4:32",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 32,
+      "hebrewText": "וַיְדַבֵּ֕ר שְׁלֹ֥שֶׁת  אֲלָפִ֖ים   מָשָׁ֑ל וַיְהִ֥י",
+      "kjvText": "three thousand proverbs:",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Kings 4:32",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 32,
+      "hebrewText": "שִׁיר֖וֹ חֲמִשָּׁ֥ה  וָאָֽלֶף׃",
+      "kjvText": "and his songs were a thousand and five.",
+      "highlightedWord": "were a thousand"
+    },
+    {
+      "reference": "1 Kings 5:11",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "לְחִירָ֜ם עֶשְׂרִים֩  אֶ֨לֶף   כֹּ֤ר חִטִּים֙",
+      "kjvText": "twenty thousand measures",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Kings 5:13",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "הַמַּ֔ס שְׁלֹשִׁ֥ים  אֶ֖לֶף   אִֽישׁ׃",
+      "kjvText": "and the levy was thirty thousand men.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Kings 5:14",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "לְבָנ֗וֹנָה עֲשֶׂ֨רֶת  אֲלָפִ֤ים   בַּחֹ֙דֶשׁ֙ חֲלִיפ֔וֹת",
+      "kjvText": "ten thousand a month",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Kings 5:15",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "לִשְׁלֹמֹ֛ה שִׁבְעִ֥ים  אֶ֖לֶף   נֹשֵׂ֣א סַבָּ֑ל",
+      "kjvText": "had threescore and ten thousand that bare",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Kings 5:15",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "סַבָּ֑ל וּשְׁמֹנִ֥ים  אֶ֖לֶף   חֹצֵ֥ב בָּהָֽר׃",
+      "kjvText": "and fourscore thousand hewers",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Kings 5:16",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "הַמְּלָאכָ֔ה שְׁלֹ֥שֶׁת  אֲלָפִ֖ים   וּשְׁלֹ֣שׁ מֵא֑וֹת",
+      "kjvText": "three thousand and three",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Kings 7:26",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 26,
+      "hebrewText": "פֶּ֣רַח שׁוֹשָׁ֑ן  אַלְפַּ֥יִם   בַּ֖ת יָכִֽיל׃",
+      "kjvText": "it contained two thousand baths.",
+      "highlightedWord": "two thousand"
+    },
+    {
+      "reference": "1 Kings 8:63",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 63,
+      "hebrewText": "עֶשְׂרִ֤ים וּשְׁנַ֙יִם֙  אֶ֔לֶף   וְצֹ֕אן מֵאָ֥ה",
+      "kjvText": "and twenty thousand oxen,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Kings 8:63",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 63,
+      "hebrewText": "מֵאָ֥ה וְעֶשְׂרִ֖ים  אָ֑לֶף   וַֽיַּחְנְכוּ֙ אֶת־",
+      "kjvText": "and twenty thousand sheep.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Kings 10:26",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 26,
+      "hebrewText": "וַיְהִי־ ל֗וֹ  אֶ֤לֶף   וְאַרְבַּע־ מֵאוֹת֙",
+      "kjvText": "and horsemen: and he had a thousand and four",
+      "highlightedWord": "and he had a thousand"
+    },
+    {
+      "reference": "1 Kings 10:26",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 26,
+      "hebrewText": "וּשְׁנֵים־ עָשָׂ֥ר  אֶ֖לֶף   פָּֽרָשִׁ֑ים וַיַּנְחֵם֙",
+      "kjvText": "and twelve thousand horsemen,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Kings 12:21",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 21,
+      "hebrewText": "מֵאָ֨ה וּשְׁמֹנִ֥ים  אֶ֛לֶף   בָּח֖וּר עֹשֵׂ֣ה",
+      "kjvText": "and fourscore thousand chosen men,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Kings 19:18",
+      "book": "1 Kings",
+      "chapter": 19,
+      "verse": 18,
+      "hebrewText": "בְיִשְׂרָאֵ֖ל שִׁבְעַ֣ת  אֲלָפִ֑ים   כָּל־ הַבִּרְכַּ֗יִם",
+      "kjvText": "[me] seven thousand in Israel,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Kings 20:15",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 15,
+      "hebrewText": "יִשְׂרָאֵ֖ל שִׁבְעַ֥ת  אֲלָפִֽים׃",
+      "kjvText": "of Israel, [being] seven thousand.",
+      "highlightedWord": "thousand."
+    },
+    {
+      "reference": "1 Kings 20:29",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 29,
+      "hebrewText": "אֲרָ֛ם מֵאָה־  אֶ֥לֶף   רַגְלִ֖י בְּי֥וֹם",
+      "kjvText": "an hundred thousand footmen",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Kings 20:30",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 30,
+      "hebrewText": "עֶשְׂרִ֨ים וְשִׁבְעָ֥ה  אֶ֛לֶף   אִ֖ישׁ הַנּוֹתָרִ֑ים",
+      "kjvText": "and seven thousand of the men",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "2 Kings 3:4",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "יִשְׂרָאֵל֙ מֵאָה־  אֶ֣לֶף   כָּרִ֔ים וּמֵ֥אָה",
+      "kjvText": "an hundred thousand lambs,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "2 Kings 3:4",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "כָּרִ֔ים וּמֵ֥אָה  אֶ֖לֶף   אֵילִ֥ים צָֽמֶר׃",
+      "kjvText": "and an hundred thousand rams,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "2 Kings 5:5",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "כֶ֗סֶף וְשֵׁ֤שֶׁת  אֲלָפִים֙   זָהָ֔ב וְעֶ֖שֶׂר",
+      "kjvText": "and six thousand [pieces] of gold,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "2 Kings 13:7",
+      "book": "2 Kings",
+      "chapter": 13,
+      "verse": 7,
+      "hebrewText": "רֶ֔כֶב וַעֲשֶׂ֥רֶת  אֲלָפִ֖ים   רַגְלִ֑י כִּ֤י",
+      "kjvText": "and ten thousand footmen;",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "2 Kings 14:7",
+      "book": "2 Kings",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "ק) עֲשֶׂ֣רֶת  אֲלָפִ֔ים   וְתָפַ֥שׂ אֶת־",
+      "kjvText": "of salt ten thousand, and took Selah",
+      "highlightedWord": "thousand,"
+    },
+    {
+      "reference": "2 Kings 15:19",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 19,
+      "hebrewText": "מְנַחֵם֙ לְפ֔וּל  אֶ֖לֶף   כִּכַּר־ כָּ֑סֶף",
+      "kjvText": "gave Pul a thousand talents of silver,",
+      "highlightedWord": "a thousand"
+    },
+    {
+      "reference": "2 Kings 18:23",
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 23,
+      "hebrewText": "וְאֶתְּנָ֤ה לְךָ֙  אַלְפַּ֣יִם   סוּסִ֔ים אִם־",
+      "kjvText": "and I will deliver thee two thousand horses,",
+      "highlightedWord": "thee two thousand"
+    },
+    {
+      "reference": "2 Kings 19:35",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 35,
+      "hebrewText": "שְׁמוֹנִ֥ים וַחֲמִשָּׁ֖ה  אָ֑לֶף   וַיַּשְׁכִּ֣ימוּ בַבֹּ֔קֶר",
+      "kjvText": "and five thousand: and when they arose early",
+      "highlightedWord": "thousand:"
+    },
+    {
+      "reference": "2 Kings 24:14",
+      "book": "2 Kings",
+      "chapter": 24,
+      "verse": 14,
+      "hebrewText": "(עֲשֶׂ֤רֶת ק)  אֲלָפִים֙   גּוֹלֶ֔ה וְכָל־",
+      "kjvText": "[even] ten thousand captives,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "2 Kings 24:16",
+      "book": "2 Kings",
+      "chapter": 24,
+      "verse": 16,
+      "hebrewText": "הַחַ֜יִל שִׁבְעַ֣ת  אֲלָפִ֗ים   וְהֶחָרָ֤שׁ וְהַמַּסְגֵּר֙",
+      "kjvText": "[even] seven thousand, and craftsmen",
+      "highlightedWord": "thousand,"
+    },
+    {
+      "reference": "2 Kings 24:16",
+      "book": "2 Kings",
+      "chapter": 24,
+      "verse": 16,
+      "hebrewText": "וְהֶחָרָ֤שׁ וְהַמַּסְגֵּר֙  אֶ֔לֶף   הַכֹּ֕ל גִּבּוֹרִ֖ים",
+      "kjvText": "and smiths a thousand, all [that were] strong",
+      "highlightedWord": "a thousand,"
+    },
+    {
+      "reference": "1 Chronicles 5:18",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 18,
+      "hebrewText": "אַרְבָּעִ֨ים וְאַרְבָּעָ֥ה  אֶ֛לֶף   וּשְׁבַע־ מֵא֥וֹת",
+      "kjvText": "and forty thousand seven",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 5:21",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 21,
+      "hebrewText": "גְּֽמַלֵּיהֶ֞ם חֲמִשִּׁ֥ים  אֶ֙לֶף֙   וְצֹ֗אן מָאתַ֤יִם",
+      "kjvText": "fifty thousand, and of sheep",
+      "highlightedWord": "thousand,"
+    },
+    {
+      "reference": "1 Chronicles 5:21",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 21,
+      "hebrewText": "מָאתַ֤יִם וַחֲמִשִּׁים֙  אֶ֔לֶף   וַחֲמוֹרִ֖ים אַלְפָּ֑יִם",
+      "kjvText": "and fifty thousand, and of asses",
+      "highlightedWord": "thousand,"
+    },
+    {
+      "reference": "1 Chronicles 5:21",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 21,
+      "hebrewText": "אֶ֔לֶף וַחֲמוֹרִ֖ים  אַלְפָּ֑יִם   וְנֶ֥פֶשׁ אָדָ֖ם",
+      "kjvText": "and of asses two thousand, and of men",
+      "highlightedWord": "two thousand,"
+    },
+    {
+      "reference": "1 Chronicles 5:21",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 21,
+      "hebrewText": "אָדָ֖ם מֵ֥אָה  אָֽלֶף׃",
+      "kjvText": "and of men an hundred thousand.",
+      "highlightedWord": "thousand."
+    },
+    {
+      "reference": "1 Chronicles 7:2",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "עֶשְׂרִֽים־ וּשְׁנַ֥יִם  אֶ֖לֶף   וְשֵׁ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "and twenty thousand and six",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 7:4",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "שְׁלֹשִׁ֥ים וְשִׁשָּׁ֖ה  אָ֑לֶף   כִּֽי־ הִרְבּ֥וּ",
+      "kjvText": "and thirty thousand [men]: for they had many",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 7:5",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "שְׁמוֹנִ֤ים וְשִׁבְעָה֙  אֶ֔לֶף   הִתְיַחְשָׂ֖ם לַכֹּֽל׃",
+      "kjvText": "fourscore and seven thousand.",
+      "highlightedWord": "thousand."
+    },
+    {
+      "reference": "1 Chronicles 7:7",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 7,
+      "hebrewText": "עֶשְׂרִ֤ים וּשְׁנַ֙יִם֙  אֶ֔לֶף   וּשְׁלֹשִׁ֖ים וְאַרְבָּעָֽה׃",
+      "kjvText": "and two thousand and thirty",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 7:9",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "חָ֑יִל עֶשְׂרִ֥ים  אֶ֖לֶף   וּמָאתָֽיִם׃ ס",
+      "kjvText": "[was] twenty thousand and two hundred.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 7:11",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "שִׁבְעָֽה־ עָשָׂ֥ר  אֶ֙לֶף֙   וּמָאתַ֔יִם יֹצְאֵ֥י",
+      "kjvText": "[were] seventeen thousand and two hundred",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 7:40",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 40,
+      "hebrewText": "עֶשְׂרִ֥ים וְשִׁשָּׁ֖ה  אָֽלֶף׃   ס",
+      "kjvText": "[was] twenty and six thousand men.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 9:13",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 13,
+      "hebrewText": "לְבֵ֣ית אֲבוֹתָ֔ם  אֶ֕לֶף   וּשְׁבַ֥ע מֵא֖וֹת",
+      "kjvText": "of their fathers, a thousand and seven",
+      "highlightedWord": "a thousand"
+    },
+    {
+      "reference": "1 Chronicles 12:15",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "הַקָּטָ֔ן וְהַגָּד֖וֹל  לְאָֽלֶף׃",
+      "kjvText": "seven thousand and one hundred.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 12:21",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 21,
+      "hebrewText": "וְצִלְּתָ֑י רָאשֵׁ֥י  הָאֲלָפִ֖ים   אֲשֶׁ֥ר לִמְנַשֶּֽׁה׃",
+      "kjvText": "seven thousand and one hundred.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 12:25",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 25,
+      "hebrewText": "וָרֹ֑מַח שֵׁ֧שֶׁת  אֲלָפִ֛ים   וּשְׁמוֹנֶ֥ה מֵא֖וֹת",
+      "kjvText": "seven thousand and one hundred.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 12:26",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 26,
+      "hebrewText": "לַצָּבָ֔א שִׁבְעַ֥ת  אֲלָפִ֖ים   וּמֵאָֽה׃ ס",
+      "kjvText": "of Levi four thousand and six hundred.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 12:27",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 27,
+      "hebrewText": "הַלֵּוִ֔י אַרְבַּ֥עַת  אֲלָפִ֖ים   וְשֵׁ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "and with him [were] three thousand and seven",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 12:28",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 28,
+      "hebrewText": "וְעִמּ֕וֹ שְׁלֹ֥שֶׁת  אֲלָפִ֖ים   וּשְׁבַ֥ע מֵאֽוֹת׃",
+      "kjvText": "twenty thousand and eight",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 12:30",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 30,
+      "hebrewText": "שָׁא֖וּל שְׁלֹ֣שֶׁת  אֲלָפִ֑ים   וְעַד־ הֵ֙נָּה֙",
+      "kjvText": "twenty thousand and eight",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 12:31",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 31,
+      "hebrewText": "אֶפְרַ֔יִם עֶשְׂרִ֥ים  אֶ֖לֶף   וּשְׁמוֹנֶ֣ה מֵא֑וֹת",
+      "kjvText": "eighteen thousand, which were expressed",
+      "highlightedWord": "thousand,"
+    },
+    {
+      "reference": "1 Chronicles 12:32",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 32,
+      "hebrewText": "שְׁמוֹנָ֥ה עָשָׂ֖ר  אָ֑לֶף   אֲשֶׁ֤ר נִקְּבוּ֙",
+      "kjvText": "And of Naphtali a thousand captains,",
+      "highlightedWord": "a thousand"
+    },
+    {
+      "reference": "1 Chronicles 12:34",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 34,
+      "hebrewText": "מִלְחָמָ֖ה חֲמִשִּׁ֣ים  אָ֑לֶף   וְלַעֲדֹ֖ר בְּלֹא־",
+      "kjvText": "And of Naphtali a thousand captains,",
+      "highlightedWord": "a thousand"
+    },
+    {
+      "reference": "1 Chronicles 12:35",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 35,
+      "hebrewText": "וּמִנַּפְתָּלִ֖י  שָׂרִ֣ים   אָ֑לֶף וְעִמָּהֶם֙",
+      "kjvText": "and eight thousand and six",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 12:35",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 35,
+      "hebrewText": "שְׁלֹשִׁ֥ים וְשִׁבְעָ֖ה  אָֽלֶף׃   ס",
+      "kjvText": "in war, forty thousand.",
+      "highlightedWord": "thousand."
+    },
+    {
+      "reference": "1 Chronicles 12:36",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 36,
+      "hebrewText": "עֶשְׂרִֽים־ וּשְׁמוֹנָ֥ה  אֶ֖לֶף   וְשֵׁ֥שׁ מֵאֽוֹת׃",
+      "kjvText": "in war, forty thousand.",
+      "highlightedWord": "thousand."
+    },
+    {
+      "reference": "1 Chronicles 12:37",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 37,
+      "hebrewText": "מִלְחָמָ֖ה אַרְבָּעִ֥ים  אָֽלֶף׃   ס",
+      "kjvText": "an hundred and twenty thousand.",
+      "highlightedWord": "thousand."
+    },
+    {
+      "reference": "1 Chronicles 12:38",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 38,
+      "hebrewText": "מֵאָ֥ה וְעֶשְׂרִ֖ים  אָֽלֶף׃",
+      "kjvText": "with the captains of thousands and hundreds,",
+      "highlightedWord": "of thousands"
+    },
+    {
+      "reference": "1 Chronicles 13:1",
+      "book": "1 Chronicles",
+      "chapter": 13,
+      "verse": 1,
+      "hebrewText": "עִם־ שָׂרֵ֧י  הָאֲלָפִ֛ים   וְהַמֵּא֖וֹת לְכָל־",
+      "kjvText": "with the captains of thousands and hundreds,",
+      "highlightedWord": "of thousands"
+    },
+    {
+      "reference": "1 Chronicles 15:25",
+      "book": "1 Chronicles",
+      "chapter": 15,
+      "verse": 25,
+      "hebrewText": "יִשְׂרָאֵ֖ל וְשָׂרֵ֣י  הָאֲלָפִ֑ים   הַהֹֽלְכִ֗ים לְֽהַעֲל֞וֹת",
+      "kjvText": "and the captains over thousands, went",
+      "highlightedWord": "over thousands,"
+    },
+    {
+      "reference": "1 Chronicles 16:15",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 15,
+      "hebrewText": "דָּבָ֥ר צִוָּ֖ה  לְאֶ֥לֶף   דּֽוֹר׃",
+      "kjvText": "[which] he commanded to a thousand generations;",
+      "highlightedWord": "to a thousand"
+    },
+    {
+      "reference": "1 Chronicles 18:4",
+      "book": "1 Chronicles",
+      "chapter": 18,
+      "verse": 4,
+      "hebrewText": "דָּוִ֨יד מִמֶּ֜נּוּ  אֶ֣לֶף   רֶ֗כֶב וְשִׁבְעַ֤ת",
+      "kjvText": "took from him a thousand chariots,",
+      "highlightedWord": "from him a thousand"
+    },
+    {
+      "reference": "1 Chronicles 18:4",
+      "book": "1 Chronicles",
+      "chapter": 18,
+      "verse": 4,
+      "hebrewText": "רֶ֗כֶב וְשִׁבְעַ֤ת  אֲלָפִים֙   פָּֽרָשִׁ֔ים וְעֶשְׂרִ֥ים",
+      "kjvText": "and seven thousand horsemen,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 18:4",
+      "book": "1 Chronicles",
+      "chapter": 18,
+      "verse": 4,
+      "hebrewText": "פָּֽרָשִׁ֔ים וְעֶשְׂרִ֥ים  אֶ֖לֶף   אִ֣ישׁ רַגְלִ֑י",
+      "kjvText": "and twenty thousand footmen:",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 18:5",
+      "book": "1 Chronicles",
+      "chapter": 18,
+      "verse": 5,
+      "hebrewText": "עֶשְׂרִֽים־ וּשְׁנַ֥יִם  אֶ֖לֶף   אִֽישׁ׃",
+      "kjvText": "two and twenty thousand men.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 18:12",
+      "book": "1 Chronicles",
+      "chapter": 18,
+      "verse": 12,
+      "hebrewText": "שְׁמוֹנָ֥ה עָשָׂ֖ר  אָֽלֶף׃",
+      "kjvText": "of salt eighteen thousand.",
+      "highlightedWord": "thousand."
+    },
+    {
+      "reference": "1 Chronicles 19:6",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "וּבְנֵ֨י עַמּ֜וֹן  אֶ֣לֶף   כִּכַּר־ כֶּ֗סֶף",
+      "kjvText": "sent a thousand talents",
+      "highlightedWord": "a thousand"
+    },
+    {
+      "reference": "1 Chronicles 19:7",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 7,
+      "hebrewText": "שְׁנַיִם֩ וּשְׁלֹשִׁ֨ים  אֶ֜לֶף   רֶ֗כֶב וְאֶת־",
+      "kjvText": "and two thousand chariots,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 19:18",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 18,
+      "hebrewText": "מֵאֲרָ֗ם שִׁבְעַ֤ת  אֲלָפִים֙   רֶ֔כֶב וְאַרְבָּעִ֥ים",
+      "kjvText": "seven thousand [men which fought in] chariots,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 19:18",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 18,
+      "hebrewText": "רֶ֔כֶב וְאַרְבָּעִ֥ים  אֶ֖לֶף   אִ֣ישׁ רַגְלִ֑י",
+      "kjvText": "and forty thousand footmen,",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 21:5",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "כָֽל־ יִשְׂרָאֵ֡ל  אֶ֣לֶף   אֲלָפִים֩ וּמֵאָ֨ה",
+      "kjvText": "And all [they of] Israel were a thousand thousand",
+      "highlightedWord": "were a thousand"
+    },
+    {
+      "reference": "1 Chronicles 21:5",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "יִשְׂרָאֵ֡ל אֶ֣לֶף  אֲלָפִים֩   וּמֵאָ֨ה אֶ֤לֶף",
+      "kjvText": "were a thousand thousand and an hundred",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 21:5",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "אֲלָפִים֩ וּמֵאָ֨ה  אֶ֤לֶף   אִישׁ֙ שֹׁ֣לֵֽף",
+      "kjvText": "and an hundred thousand men",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 21:5",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "מֵא֨וֹת וְשִׁבְעִ֥ים  אֶ֛לֶף   אִ֖ישׁ שֹׁ֥לֵֽף",
+      "kjvText": "threescore and ten thousand men",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 21:14",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 14,
+      "hebrewText": "מִיִּשְׂרָאֵ֔ל שִׁבְעִ֥ים  אֶ֖לֶף   אִֽישׁ׃",
+      "kjvText": "of Israel seventy thousand men.",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 22:14",
+      "book": "1 Chronicles",
+      "chapter": 22,
+      "verse": 14,
+      "hebrewText": "כִּכָּרִ֤ים מֵֽאָה־  אֶ֙לֶף֙   וְכֶ֗סֶף אֶ֤לֶף",
+      "kjvText": "an hundred thousand talents",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 22:14",
+      "book": "1 Chronicles",
+      "chapter": 22,
+      "verse": 14,
+      "hebrewText": "אֶ֙לֶף֙ וְכֶ֗סֶף  אֶ֤לֶף   אֲלָפִים֙ כִּכָּרִ֔ים",
+      "kjvText": "of gold, and a thousand thousand",
+      "highlightedWord": "and a thousand"
+    },
+    {
+      "reference": "1 Chronicles 22:14",
+      "book": "1 Chronicles",
+      "chapter": 22,
+      "verse": 14,
+      "hebrewText": "וְכֶ֗סֶף אֶ֤לֶף  אֲלָפִים֙   כִּכָּרִ֔ים וְלַנְּחֹ֤שֶׁת",
+      "kjvText": "and a thousand thousand talents",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 23:3",
+      "book": "1 Chronicles",
+      "chapter": 23,
+      "verse": 3,
+      "hebrewText": "שְׁלֹשִׁ֥ים וּשְׁמוֹנָ֖ה  אָֽלֶף׃",
+      "kjvText": "was thirty and eight thousand.",
+      "highlightedWord": "thousand."
+    },
+    {
+      "reference": "1 Chronicles 23:4",
+      "book": "1 Chronicles",
+      "chapter": 23,
+      "verse": 4,
+      "hebrewText": "עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה  אָ֑לֶף   וְשֹׁטְרִ֥ים וְשֹׁפְטִ֖ים",
+      "kjvText": "and four thousand [were] to set forward",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 23:4",
+      "book": "1 Chronicles",
+      "chapter": 23,
+      "verse": 4,
+      "hebrewText": "וְשֹׁפְטִ֖ים שֵׁ֥שֶׁת  אֲלָפִֽים׃",
+      "kjvText": "and six thousand [were] officers",
+      "highlightedWord": "thousand"
+    },
+    {
+      "reference": "1 Chronicles 23:5",
+      "book": "1 Chronicles",
+      "chapter": 23,
+      "verse": 5,
+      "hebrewText": "וְאַרְבַּ֥עַת  אֲלָפִ֖ים   שֹׁעֲרִ֑ים וְאַרְבַּ֤עַת",
+      "kjvText": "Moreover four thousand [were] porters;",
+      "highlightedWord": "thousand"
+    }
+  ]
+}

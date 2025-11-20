@@ -1,0 +1,35 @@
+{
+  "number": "H3842",
+  "lemma": "לְבָנָה",
+  "translit": "lebanah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Songs 6:10",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "שָׁ֑חַר יָפָ֣ה  כַלְּבָנָ֗ה   בָּרָה֙ כַּֽחַמָּ֔ה",
+      "kjvText": "fair as the moon, clear",
+      "highlightedWord": "as the moon,"
+    },
+    {
+      "reference": "Isaiah 24:23",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 23,
+      "hebrewText": "וְחָֽפְרָה֙  הַלְּבָנָ֔ה   וּבוֹשָׁ֖ה הַֽחַמָּ֑ה",
+      "kjvText": "Then the moon shall be confounded,",
+      "highlightedWord": "Then the moon"
+    },
+    {
+      "reference": "Isaiah 30:26",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 26,
+      "hebrewText": "וְהָיָ֤ה אוֹר־  הַלְּבָנָה֙   כְּא֣וֹר הַֽחַמָּ֔ה",
+      "kjvText": "Moreover the light of the moon shall be as the light",
+      "highlightedWord": "of the moon"
+    }
+  ]
+}

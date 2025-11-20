@@ -1,0 +1,26 @@
+{
+  "number": "H1325",
+  "lemma": "בַּתִּין",
+  "translit": "bath",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 7:22",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 22,
+      "hebrewText": "וְעַד־ חֲמַר֙  בַּתִּ֣ין   מְאָ֔ה וְעַד־",
+      "kjvText": "and to an hundred baths of wine,",
+      "highlightedWord": "baths"
+    },
+    {
+      "reference": "Ezra 7:22",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 22,
+      "hebrewText": "מְאָ֔ה וְעַד־  בַּתִּ֥ין   מְשַׁ֖ח מְאָ֑ה",
+      "kjvText": "and to an hundred baths of oil,",
+      "highlightedWord": "baths"
+    }
+  ]
+}

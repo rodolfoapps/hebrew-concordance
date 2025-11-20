@@ -1,0 +1,89 @@
+{
+  "number": "H2795",
+  "lemma": "חֵרֵשׁ",
+  "translit": "cheresh",
+  "totalOccurrences": 9,
+  "occurrences": [
+    {
+      "reference": "Exodus 4:11",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "אִלֵּ֔ם א֣וֹ  חֵרֵ֔שׁ   א֥וֹ פִקֵּ֖חַ",
+      "kjvText": "the dumb, or deaf, or the seeing,",
+      "highlightedWord": "or deaf,"
+    },
+    {
+      "reference": "Leviticus 19:14",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 14,
+      "hebrewText": "לֹא־ תְקַלֵּ֣ל  חֵרֵ֔שׁ   וְלִפְנֵ֣י עִוֵּ֔ר",
+      "kjvText": "Thou shalt not curse the deaf, nor put",
+      "highlightedWord": "the deaf,"
+    },
+    {
+      "reference": "Psalm 38:13",
+      "book": "Psalm",
+      "chapter": 38,
+      "verse": 13,
+      "hebrewText": "וַאֲנִ֣י  כְ֭חֵרֵשׁ   לֹ֣א אֶשְׁמָ֑ע",
+      "kjvText": "But I, as a deaf [man], heard",
+      "highlightedWord": "But I, as a deaf"
+    },
+    {
+      "reference": "Psalm 58:4",
+      "book": "Psalm",
+      "chapter": 58,
+      "verse": 4,
+      "hebrewText": "כְּמוֹ־ פֶ֥תֶן  חֵ֝רֵ֗שׁ   יַאְטֵ֥ם אָזְנֽוֹ׃",
+      "kjvText": "of a serpent: [they are] like the deaf adder",
+      "highlightedWord": "[they are] like the deaf"
+    },
+    {
+      "reference": "Isaiah 29:18",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 18,
+      "hebrewText": "בַיּוֹם־ הַה֛וּא  הַחֵרְשִׁ֖ים   דִּבְרֵי־ סֵ֑פֶר",
+      "kjvText": "And in that day shall the deaf hear",
+      "highlightedWord": "shall the deaf"
+    },
+    {
+      "reference": "Isaiah 35:5",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 5,
+      "hebrewText": "עִוְרִ֑ים וְאָזְנֵ֥י  חֵרְשִׁ֖ים   תִּפָּתַֽחְנָה׃",
+      "kjvText": "and the ears of the deaf shall be unstopped.",
+      "highlightedWord": "of the deaf"
+    },
+    {
+      "reference": "Isaiah 42:18",
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 18,
+      "hebrewText": "הַחֵרְשִׁ֖ים   שְׁמָ֑עוּ וְהַעִוְרִ֖ים",
+      "kjvText": "Hear, ye deaf; and look, ye blind,",
+      "highlightedWord": "ye deaf;"
+    },
+    {
+      "reference": "Isaiah 42:19",
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 19,
+      "hebrewText": "אִם־ עַבְדִּ֔י  וְחֵרֵ֖שׁ   כְּמַלְאָכִ֣י אֶשְׁלָ֑ח",
+      "kjvText": "but my servant? or deaf, as my messenger",
+      "highlightedWord": "or deaf,"
+    },
+    {
+      "reference": "Isaiah 43:8",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 8,
+      "hebrewText": "וְעֵינַ֣יִם יֵ֑שׁ  וְחֵרְשִׁ֖ים   וְאָזְנַ֥יִם לָֽמוֹ׃",
+      "kjvText": "eyes, and the deaf that have ears.",
+      "highlightedWord": "and the deaf"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H0642",
+  "lemma": "אֲפֻדַּת",
+  "translit": "aphuddah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 28:8",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 8,
+      "hebrewText": "וְחֵ֤שֶׁב  אֲפֻדָּתוֹ֙   אֲשֶׁ֣ר עָלָ֔יו",
+      "kjvText": "And the curious girdle of the ephod, which [is] upon it, shall be of the same, according to the work",
+      "highlightedWord": "of the ephod,"
+    },
+    {
+      "reference": "Exodus 39:5",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 5,
+      "hebrewText": "וְחֵ֨שֶׁב  אֲפֻדָּת֜וֹ   אֲשֶׁ֣ר עָלָ֗יו",
+      "kjvText": "And the curious girdle of his ephod, that [was] upon it, [was] of the same, according to the work",
+      "highlightedWord": "of his ephod,"
+    },
+    {
+      "reference": "Isaiah 30:22",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 22,
+      "hebrewText": "כַסְפֶּ֔ךָ וְאֶת־  אֲפֻדַּ֖ת   מַסֵּכַ֣ת זְהָבֶ֑ךָ",
+      "kjvText": "of silver, and the ornament of thy molten images",
+      "highlightedWord": "and the ornament"
+    }
+  ]
+}

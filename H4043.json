@@ -1,0 +1,575 @@
+{
+  "number": "H4043",
+  "lemma": "מָגֵן",
+  "translit": "magen or meginnah",
+  "totalOccurrences": 63,
+  "occurrences": [
+    {
+      "reference": "Genesis 15:1",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 1,
+      "hebrewText": "אַבְרָ֗ם אָנֹכִי֙  מָגֵ֣ן   לָ֔ךְ שְׂכָרְךָ֖",
+      "kjvText": "not, Abram: I [am] thy shield, [and] thy exceeding",
+      "highlightedWord": "I [am] thy shield,"
+    },
+    {
+      "reference": "Deuteronomy 33:29",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 29,
+      "hebrewText": "נוֹשַׁ֣ע בַּֽיהוָ֔ה  מָגֵ֣ן   עֶזְרֶ֔ךָ וַאֲשֶׁר־",
+      "kjvText": "by the LORD, the shield of thy help,",
+      "highlightedWord": "the shield"
+    },
+    {
+      "reference": "Judges 5:8",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "לָחֶ֣ם שְׁעָרִ֑ים  מָגֵ֤ן   אִם־ יֵֽרָאֶה֙",
+      "kjvText": "in the gates: was there a shield or spear",
+      "highlightedWord": "was there a shield"
+    },
+    {
+      "reference": "2 Samuel 1:21",
+      "book": "2 Samuel",
+      "chapter": 1,
+      "verse": 21,
+      "hebrewText": "שָׁ֤ם נִגְעַל֙  מָגֵ֣ן   גִּבּוֹרִ֔ים מָגֵ֣ן",
+      "kjvText": "of offerings: for there the shield of the mighty",
+      "highlightedWord": "for there the shield"
+    },
+    {
+      "reference": "2 Samuel 1:21",
+      "book": "2 Samuel",
+      "chapter": 1,
+      "verse": 21,
+      "hebrewText": "מָגֵ֣ן גִּבּוֹרִ֔ים  מָגֵ֣ן   שָׁא֔וּל בְּלִ֖י",
+      "kjvText": "is vilely cast away, the shield of Saul,",
+      "highlightedWord": "the shield"
+    },
+    {
+      "reference": "2 Samuel 22:3",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 3,
+      "hebrewText": "אֶחֱסֶה־ בּ֑וֹ  מָגִנִּ֞י   וְקֶ֣רֶן יִשְׁעִ֗י",
+      "kjvText": "in him will I trust: [he is] my shield, and the horn",
+      "highlightedWord": "[he is] my shield,"
+    },
+    {
+      "reference": "2 Samuel 22:31",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 31,
+      "hebrewText": "יְהוָה֙ צְרוּפָ֔ה  מָגֵ֣ן   ה֔וּא לְכֹ֖ל",
+      "kjvText": "[is] tried: he [is] a buckler to all them that trust",
+      "highlightedWord": "he [is] a buckler"
+    },
+    {
+      "reference": "2 Samuel 22:36",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 36,
+      "hebrewText": "וַתִּתֶּן־ לִ֖י  מָגֵ֣ן   יִשְׁעֶ֑ךָ וַעֲנֹתְךָ֖",
+      "kjvText": "Thou hast also given me the shield of thy salvation:",
+      "highlightedWord": "me the shield"
+    },
+    {
+      "reference": "1 Kings 10:17",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 17,
+      "hebrewText": "וּשְׁלֹשׁ־ מֵא֤וֹת  מָֽגִנִּים֙   זָהָ֣ב שָׁח֔וּט",
+      "kjvText": "hundred shields [of] beaten",
+      "highlightedWord": "shields"
+    },
+    {
+      "reference": "1 Kings 10:17",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 17,
+      "hebrewText": "יַעֲלֶ֖ה עַל־  הַמָּגֵ֣ן   הָאֶחָ֑ת וַיִּתְּנֵ֣ם",
+      "kjvText": "went to one shield: and the king put",
+      "highlightedWord": "shield:"
+    },
+    {
+      "reference": "1 Kings 14:26",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 26,
+      "hebrewText": "אֶת־ כָּל־  מָגִנֵּ֣י   הַזָּהָ֔ב אֲשֶׁ֥ר",
+      "kjvText": "all: and he took away all the shields of gold",
+      "highlightedWord": "all the shields"
+    },
+    {
+      "reference": "1 Kings 14:27",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 27,
+      "hebrewText": "רְחַבְעָם֙ תַּחְתָּ֔ם  מָגִנֵּ֖י   נְחֹ֑שֶׁת וְהִפְקִ֗יד",
+      "kjvText": "in their stead brasen shields, and committed",
+      "highlightedWord": "shields,"
+    },
+    {
+      "reference": "2 Kings 19:32",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 32,
+      "hebrewText": "וְלֹֽא־ יְקַדְּמֶ֣נָּה  מָגֵ֔ן   וְלֹֽא־ יִשְׁפֹּ֥ךְ",
+      "kjvText": "there, nor come before it with shield, nor cast",
+      "highlightedWord": "it with shield,"
+    },
+    {
+      "reference": "1 Chronicles 5:18",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 18,
+      "hebrewText": "אֲ֠נָשִׁים נֹשְׂאֵ֨י  מָגֵ֤ן   וְחֶ֙רֶב֙ וְדֹ֣רְכֵי",
+      "kjvText": "able to bear buckler and sword,",
+      "highlightedWord": "buckler"
+    },
+    {
+      "reference": "2 Chronicles 9:16",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "וּשְׁלֹשׁ־ מֵא֤וֹת  מָֽגִנִּים֙   זָהָ֣ב שָׁח֔וּט",
+      "kjvText": "hundred shields [made he of] beaten",
+      "highlightedWord": "shields"
+    },
+    {
+      "reference": "2 Chronicles 9:16",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "יַעֲלֶ֖ה עַל־  הַמָּגֵ֣ן   הָאֶחָ֑ת וַיִּתְּנֵ֣ם",
+      "kjvText": "went to one shield. And the king put",
+      "highlightedWord": "shield."
+    },
+    {
+      "reference": "2 Chronicles 12:9",
+      "book": "2 Chronicles",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "וַיִּקַּח֙ אֶת־  מָגִנֵּ֣י   הַזָּהָ֔ב אֲשֶׁ֥ר",
+      "kjvText": "all: he carried away also the shields of gold",
+      "highlightedWord": "also the shields"
+    },
+    {
+      "reference": "2 Chronicles 12:10",
+      "book": "2 Chronicles",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "רְחַבְעָם֙ תַּחְתֵּיהֶ֔ם  מָגִנֵּ֖י   נְחֹ֑שֶׁת וְהִפְקִ֗יד",
+      "kjvText": "made shields of brass,",
+      "highlightedWord": "shields"
+    },
+    {
+      "reference": "2 Chronicles 14:8",
+      "book": "2 Chronicles",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "וּמִבִּנְיָמִ֗ן נֹשְׂאֵ֤י  מָגֵן֙   וְדֹ֣רְכֵי קֶ֔שֶׁת",
+      "kjvText": "that bare shields and drew",
+      "highlightedWord": "shields"
+    },
+    {
+      "reference": "2 Chronicles 17:17",
+      "book": "2 Chronicles",
+      "chapter": 17,
+      "verse": 17,
+      "hebrewText": "נֹֽשְׁקֵי־ קֶ֥שֶׁת  וּמָגֵ֖ן   מָאתַ֥יִם אָֽלֶף׃",
+      "kjvText": "with bow and shield two hundred",
+      "highlightedWord": "and shield"
+    },
+    {
+      "reference": "2 Chronicles 23:9",
+      "book": "2 Chronicles",
+      "chapter": 23,
+      "verse": 9,
+      "hebrewText": "הַֽחֲנִיתִים֙ וְאֶת־  הַמָּגִנּוֹת֙   וְאֶת־ הַשְּׁלָטִ֔ים",
+      "kjvText": "spears, and bucklers, and shields,",
+      "highlightedWord": "and bucklers,"
+    },
+    {
+      "reference": "2 Chronicles 26:14",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 14,
+      "hebrewText": "לְכָל־ הַצָּבָ֗א  מָגִנִּ֤ים   וּרְמָחִים֙ וְכ֣וֹבָעִ֔ים",
+      "kjvText": "for them throughout all the host shields, and spears,",
+      "highlightedWord": "shields,"
+    },
+    {
+      "reference": "2 Chronicles 32:5",
+      "book": "2 Chronicles",
+      "chapter": 32,
+      "verse": 5,
+      "hebrewText": "שֶׁ֛לַח לָרֹ֖ב  וּמָגִנִּֽים׃",
+      "kjvText": "darts and shields in abundance.",
+      "highlightedWord": "and shields"
+    },
+    {
+      "reference": "2 Chronicles 32:27",
+      "book": "2 Chronicles",
+      "chapter": 32,
+      "verse": 27,
+      "hebrewText": "יְקָרָ֗ה וְלִבְשָׂמִים֙  וּלְמָ֣גִנִּ֔ים   וּלְכֹ֖ל כְּלֵ֥י",
+      "kjvText": "and for spices, and for shields, and for all manner of pleasant",
+      "highlightedWord": "and for shields,"
+    },
+    {
+      "reference": "Nehemiah 4:16",
+      "book": "Nehemiah",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "מַחֲזִיקִים֙ וְהָרְמָחִ֣ים  הַמָּגִנִּ֔ים   וְהַקְּשָׁת֖וֹת וְהַשִּׁרְיֹנִ֑ים",
+      "kjvText": "both the spears, the shields, and the bows,",
+      "highlightedWord": "the shields,"
+    },
+    {
+      "reference": "Job 15:26",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 26,
+      "hebrewText": "בַּ֝עֲבִ֗י גַּבֵּ֥י  מָֽגִנָּֽיו׃",
+      "kjvText": "upon the thick bosses of his bucklers:",
+      "highlightedWord": "of his bucklers:"
+    },
+    {
+      "reference": "Job 41:15",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 15,
+      "hebrewText": "גַּ֭אֲוָה אֲפִיקֵ֣י  מָֽגִנִּ֑ים   סָ֝ג֗וּר חוֹתָ֥ם",
+      "kjvText": "But thou, O LORD, [art] a shield for me; my glory,",
+      "highlightedWord": "[art] a shield"
+    },
+    {
+      "reference": "Psalm 3:3",
+      "book": "Psalm",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "וְאַתָּ֣ה יְ֭הוָה  מָגֵ֣ן   בַּעֲדִ֑י כְּ֝בוֹדִ֗י",
+      "kjvText": "But thou, O LORD, [art] a shield for me; my glory,",
+      "highlightedWord": "[art] a shield"
+    },
+    {
+      "reference": "Psalm 7:10",
+      "book": "Psalm",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "מָֽגִנִּ֥י   עַל־ אֱלֹהִ֑ים",
+      "kjvText": "My defence [is] of God, which saveth",
+      "highlightedWord": "My defence"
+    },
+    {
+      "reference": "Psalm 18:2",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "אֶֽחֱסֶה־ בּ֑וֹ  מָֽגִנִּ֥י   וְקֶֽרֶן־ יִ֝שְׁעִ֗י",
+      "kjvText": "in whom I will trust; my buckler, and the horn",
+      "highlightedWord": "my buckler,"
+    },
+    {
+      "reference": "Psalm 18:30",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 30,
+      "hebrewText": "יְהוָ֥ה צְרוּפָ֑ה  מָגֵ֥ן   ה֝֗וּא לְכֹ֤ל ׀",
+      "kjvText": "is tried: he [is] a buckler to all those that trust",
+      "highlightedWord": "he [is] a buckler"
+    },
+    {
+      "reference": "Psalm 18:35",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 35,
+      "hebrewText": "וַתִּתֶּן־ לִי֮  מָגֵ֪ן   יִ֫שְׁעֶ֥ךָ וִֽימִינְךָ֥",
+      "kjvText": "Thou hast also given me the shield of thy salvation:",
+      "highlightedWord": "me the shield"
+    },
+    {
+      "reference": "Psalm 28:7",
+      "book": "Psalm",
+      "chapter": 28,
+      "verse": 7,
+      "hebrewText": "יְהוָ֤ה ׀ עֻזִּ֥י  וּמָגִנִּי֮   בּ֤וֹ בָטַ֥ח",
+      "kjvText": "[is] my strength and my shield; my heart",
+      "highlightedWord": "and my shield;"
+    },
+    {
+      "reference": "Psalm 33:20",
+      "book": "Psalm",
+      "chapter": 33,
+      "verse": 20,
+      "hebrewText": "לַֽיהוָ֑ה עֶזְרֵ֖נוּ  וּמָגִנֵּ֣נוּ   הֽוּא׃",
+      "kjvText": "he [is] our help and our shield.",
+      "highlightedWord": "and our shield."
+    },
+    {
+      "reference": "Psalm 35:2",
+      "book": "Psalm",
+      "chapter": 35,
+      "verse": 2,
+      "hebrewText": "הַחֲזֵ֣ק  מָגֵ֣ן   וְצִנָּ֑ה וְ֝ק֗וּמָה",
+      "kjvText": "Take hold of shield and buckler,",
+      "highlightedWord": "of shield"
+    },
+    {
+      "reference": "Psalm 47:9",
+      "book": "Psalm",
+      "chapter": 47,
+      "verse": 9,
+      "hebrewText": "כִּ֣י לֵֽ֭אלֹהִים  מָֽגִנֵּי־   אֶ֗רֶץ מְאֹ֣ד",
+      "kjvText": "of Abraham: for the shields of the earth",
+      "highlightedWord": "for the shields"
+    },
+    {
+      "reference": "Psalm 59:11",
+      "book": "Psalm",
+      "chapter": 59,
+      "verse": 11,
+      "hebrewText": "בְ֭חֵילְךָ וְהוֹרִידֵ֑מוֹ  מָֽגִנֵּ֣נוּ   אֲדֹנָֽי׃",
+      "kjvText": "O Lord our shield.",
+      "highlightedWord": "our shield."
+    },
+    {
+      "reference": "Psalm 76:3",
+      "book": "Psalm",
+      "chapter": 76,
+      "verse": 3,
+      "hebrewText": "רִשְׁפֵי־ קָ֑שֶׁת  מָגֵ֬ן   וְחֶ֖רֶב וּמִלְחָמָ֣ה",
+      "kjvText": "of the bow, the shield, and the sword,",
+      "highlightedWord": "the shield,"
+    },
+    {
+      "reference": "Psalm 84:9",
+      "book": "Psalm",
+      "chapter": 84,
+      "verse": 9,
+      "hebrewText": "מָ֭גִנֵּנוּ   רְאֵ֣ה אֱלֹהִ֑ים",
+      "kjvText": "O God our shield, and look",
+      "highlightedWord": "our shield,"
+    },
+    {
+      "reference": "Psalm 84:11",
+      "book": "Psalm",
+      "chapter": 84,
+      "verse": 11,
+      "hebrewText": "כִּ֤י שֶׁ֨מֶשׁ ׀  וּמָגֵן֮   יְהוָ֪ה אֱלֹ֫הִ֥ים",
+      "kjvText": "[is] a sun and shield: the LORD",
+      "highlightedWord": "and shield:"
+    },
+    {
+      "reference": "Psalm 89:18",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 18,
+      "hebrewText": "כִּ֣י לַֽ֭יהוָה  מָֽגִנֵּ֑נוּ   וְלִקְד֖וֹשׁ יִשְׂרָאֵ֣ל",
+      "kjvText": "For the LORD [is] our defence; and the Holy One",
+      "highlightedWord": "[is] our defence;"
+    },
+    {
+      "reference": "Psalm 115:9",
+      "book": "Psalm",
+      "chapter": 115,
+      "verse": 9,
+      "hebrewText": "בַּיהוָ֑ה עֶזְרָ֖ם  וּמָגִנָּ֣ם   הֽוּא׃",
+      "kjvText": "he [is] their help and their shield.",
+      "highlightedWord": "and their shield."
+    },
+    {
+      "reference": "Psalm 115:10",
+      "book": "Psalm",
+      "chapter": 115,
+      "verse": 10,
+      "hebrewText": "בַיהוָ֑ה עֶזְרָ֖ם  וּמָגִנָּ֣ם   הֽוּא׃",
+      "kjvText": "he [is] their help and their shield.",
+      "highlightedWord": "and their shield."
+    },
+    {
+      "reference": "Psalm 115:11",
+      "book": "Psalm",
+      "chapter": 115,
+      "verse": 11,
+      "hebrewText": "בַיהוָ֑ה עֶזְרָ֖ם  וּמָגִנָּ֣ם   הֽוּא׃",
+      "kjvText": "he [is] their help and their shield.",
+      "highlightedWord": "and their shield."
+    },
+    {
+      "reference": "Psalm 119:114",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 114,
+      "hebrewText": "סִתְרִ֣י  וּמָגִנִּ֣י   אָ֑תָּה לִדְבָרְךָ֥",
+      "kjvText": "Thou [art] my hiding place and my shield: I hope",
+      "highlightedWord": "and my shield:"
+    },
+    {
+      "reference": "Psalm 144:2",
+      "book": "Psalm",
+      "chapter": 144,
+      "verse": 2,
+      "hebrewText": "וּֽמְפַלְטִ֫י לִ֥י  מָ֭גִנִּי   וּב֣וֹ חָסִ֑יתִי",
+      "kjvText": "and my deliverer; my shield, and [he] in whom I trust;",
+      "highlightedWord": "my shield,"
+    },
+    {
+      "reference": "Proverbs 2:7",
+      "book": "Proverbs",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "לַ֭יְשָׁרִים תּוּשִׁיָּ֑ה  מָ֝גֵ֗ן   לְהֹ֣לְכֵי תֹֽם׃",
+      "kjvText": "for the righteous: [he is] a buckler to them that walk",
+      "highlightedWord": "[he is] a buckler"
+    },
+    {
+      "reference": "Proverbs 6:11",
+      "book": "Proverbs",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "וּ֝מַחְסֹֽרְךָ֗ כְּאִ֣ישׁ  מָגֵֽן׃   פ",
+      "kjvText": "and thy want as an armed man.",
+      "highlightedWord": "as an armed"
+    },
+    {
+      "reference": "Proverbs 24:34",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 34,
+      "hebrewText": "וּ֝מַחְסֹרֶ֗יךָ כְּאִ֣ישׁ  מָגֵֽן׃   פ",
+      "kjvText": "and thy want as an armed man.",
+      "highlightedWord": "as an armed"
+    },
+    {
+      "reference": "Proverbs 30:5",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 5,
+      "hebrewText": "אֱל֣וֹהַּ צְרוּפָ֑ה  מָגֵ֥ן   ה֝֗וּא לַֽחֹסִ֥ים",
+      "kjvText": "[is] pure: he [is] a shield unto them that put their trust",
+      "highlightedWord": "he [is] a shield"
+    },
+    {
+      "reference": "Songs 4:4",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "לְתַלְפִּיּ֑וֹת אֶ֤לֶף  הַמָּגֵן֙   תָּל֣וּי עָלָ֔יו",
+      "kjvText": "a thousand bucklers, all shields",
+      "highlightedWord": "bucklers,"
+    },
+    {
+      "reference": "Isaiah 21:5",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "הַשָּׂרִ֖ים מִשְׁח֥וּ  מָגֵֽן׃   פ",
+      "kjvText": "ye princes, [and] anoint the shield.",
+      "highlightedWord": "the shield."
+    },
+    {
+      "reference": "Isaiah 22:6",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "וְקִ֥יר עֵרָ֖ה  מָגֵֽן׃",
+      "kjvText": "and Kir uncovered the shield.",
+      "highlightedWord": "the shield."
+    },
+    {
+      "reference": "Isaiah 37:33",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 33,
+      "hebrewText": "וְלֹֽא־ יְקַדְּמֶ֣נָּה  מָגֵ֔ן   וְלֹֽא־ יִשְׁפֹּ֥ךְ",
+      "kjvText": "there, nor come before it with shields, nor cast",
+      "highlightedWord": "it with shields,"
+    },
+    {
+      "reference": "Jeremiah 46:3",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 3,
+      "hebrewText": "עִרְכ֤וּ  מָגֵן֙   וְצִנָּ֔ה וּגְשׁ֖וּ",
+      "kjvText": "Order ye the buckler and shield,",
+      "highlightedWord": "ye the buckler"
+    },
+    {
+      "reference": "Jeremiah 46:9",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 9,
+      "hebrewText": "וּפוּט֙ תֹּפְשֵׂ֣י  מָגֵ֔ן   וְלוּדִ֕ים תֹּפְשֵׂ֖י",
+      "kjvText": "that handle the shield; and the Lydians,",
+      "highlightedWord": "the shield;"
+    },
+    {
+      "reference": "Ezekiel 23:24",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 24,
+      "hebrewText": "עַמִּ֔ים צִנָּ֤ה  וּמָגֵן֙   וְקוֹבַ֔ע יָשִׂ֥ימוּ",
+      "kjvText": "against thee buckler and shield and helmet",
+      "highlightedWord": "and shield"
+    },
+    {
+      "reference": "Ezekiel 27:10",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 10,
+      "hebrewText": "אַנְשֵׁ֖י מִלְחַמְתֵּ֑ךְ  מָגֵ֤ן   וְכוֹבַע֙ תִּלּוּ־",
+      "kjvText": "they hanged the shield and helmet",
+      "highlightedWord": "the shield"
+    },
+    {
+      "reference": "Ezekiel 38:4",
+      "book": "Ezekiel",
+      "chapter": 38,
+      "verse": 4,
+      "hebrewText": "רָב֙ צִנָּ֣ה  וּמָגֵ֔ן   תֹּפְשֵׂ֥י חֲרָב֖וֹת",
+      "kjvText": "[with] bucklers and shields, all of them handling",
+      "highlightedWord": "and shields,"
+    },
+    {
+      "reference": "Ezekiel 38:5",
+      "book": "Ezekiel",
+      "chapter": 38,
+      "verse": 5,
+      "hebrewText": "אִתָּ֑ם כֻּלָּ֖ם  מָגֵ֥ן   וְכוֹבָֽע׃",
+      "kjvText": "and Libya with them; all of them with shield and helmet:",
+      "highlightedWord": "with them; all of them with shield"
+    },
+    {
+      "reference": "Ezekiel 39:9",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 9,
+      "hebrewText": "וְ֠הִשִּׂיקוּ בְּנֶ֨שֶׁק  וּמָגֵ֤ן   וְצִנָּה֙ בְּקֶ֣שֶׁת",
+      "kjvText": "the weapons, both the shields and the bucklers,",
+      "highlightedWord": "both the shields"
+    },
+    {
+      "reference": "Hosea 4:18",
+      "book": "Hosea",
+      "chapter": 4,
+      "verse": 18,
+      "hebrewText": "הֵב֛וּ קָל֖וֹן  מָגִנֶּֽיהָ׃",
+      "kjvText": "continually: her rulers [with] shame",
+      "highlightedWord": "her rulers"
+    },
+    {
+      "reference": "Nahum 2:3",
+      "book": "Nahum",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "מָגֵ֨ן   גִּבֹּרֵ֜יהוּ מְאָדָּ֗ם",
+      "kjvText": "The shield of his mighty men",
+      "highlightedWord": "The shield"
+    }
+  ]
+}

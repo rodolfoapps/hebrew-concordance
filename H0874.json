@@ -1,0 +1,35 @@
+{
+  "number": "H0874",
+  "lemma": "בָּאַר",
+  "translit": "baar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 1:5",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "הוֹאִ֣יל מֹשֶׁ֔ה  בֵּאֵ֛ר   אֶת־ הַתּוֹרָ֥ה",
+      "kjvText": "Moses to declare this law,",
+      "highlightedWord": "to declare"
+    },
+    {
+      "reference": "Deuteronomy 27:8",
+      "book": "Deuteronomy",
+      "chapter": 27,
+      "verse": 8,
+      "hebrewText": "הַתּוֹרָ֥ה הַזֹּ֖את  בַּאֵ֥ר   הֵיטֵֽב׃ ס",
+      "kjvText": "of this law very plainly.",
+      "highlightedWord": "plainly."
+    },
+    {
+      "reference": "Habakkuk 2:2",
+      "book": "Habakkuk",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "כְּת֣וֹב חָז֔וֹן  וּבָאֵ֖ר   עַל־ הַלֻּח֑וֹת",
+      "kjvText": "the vision, and make [it] plain upon tables,",
+      "highlightedWord": "and make [it] plain"
+    }
+  ]
+}

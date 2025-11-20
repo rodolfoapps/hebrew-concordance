@@ -1,0 +1,44 @@
+{
+  "number": "H1550",
+  "lemma": "גְּלִילִים",
+  "translit": "galil",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Kings 6:34",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 34,
+      "hebrewText": "הַדֶּ֤לֶת הָֽאַחַת֙  גְּלִילִ֔ים   וּשְׁנֵ֧י קְלָעִ֛ים",
+      "kjvText": "door [were] folding, and the two",
+      "highlightedWord": "[were] folding,"
+    },
+    {
+      "reference": "1 Kings 6:34",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 34,
+      "hebrewText": "הַדֶּ֥לֶת הַשֵּׁנִ֖ית  גְּלִילִֽים׃",
+      "kjvText": "of the other door [were] folding.",
+      "highlightedWord": "[were] folding."
+    },
+    {
+      "reference": "Esther 1:6",
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "וְאַרְגָּמָ֔ן עַל־  גְּלִ֥ילֵי   כֶ֖סֶף וְעַמּ֣וּדֵי",
+      "kjvText": "to silver rings and pillars",
+      "highlightedWord": "rings"
+    },
+    {
+      "reference": "Songs 5:14",
+      "book": "Songs",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "יָדָיו֙  גְּלִילֵ֣י   זָהָ֔ב מְמֻלָּאִ֖ים",
+      "kjvText": "[are as] gold rings set",
+      "highlightedWord": "rings"
+    }
+  ]
+}

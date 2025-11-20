@@ -1,0 +1,26 @@
+{
+  "number": "H0908",
+  "lemma": "בָּדָא",
+  "translit": "bada",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 12:33",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 33,
+      "hebrewText": "בַּחֹ֖דֶשׁ אֲשֶׁר־  בָּדָ֣א   [מִלִּבַּד כ]",
+      "kjvText": "[even] in the month which he had devised of his own heart;",
+      "highlightedWord": "which he had devised"
+    },
+    {
+      "reference": "Nehemiah 6:8",
+      "book": "Nehemiah",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "מִֽלִּבְּךָ֖ אַתָּ֥ה  בוֹדָֽאם׃",
+      "kjvText": "as thou sayest, but thou feignest them out of thine own heart.",
+      "highlightedWord": "but thou feignest"
+    }
+  ]
+}

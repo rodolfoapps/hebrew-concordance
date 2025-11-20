@@ -1,0 +1,35 @@
+{
+  "number": "H7363",
+  "lemma": "רָחַף",
+  "translit": "rachaph",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 1:2",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "וְר֣וּחַ אֱלֹהִ֔ים  מְרַחֶ֖פֶת   עַל־ פְּנֵ֥י",
+      "kjvText": "of God moved upon",
+      "highlightedWord": "moved"
+    },
+    {
+      "reference": "Deuteronomy 32:11",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 11,
+      "hebrewText": "עַל־ גּוֹזָלָ֖יו  יְרַחֵ֑ף   יִפְרֹ֤שׂ כְּנָפָיו֙",
+      "kjvText": "her nest, fluttereth over her young,",
+      "highlightedWord": "fluttereth"
+    },
+    {
+      "reference": "Jeremiah 23:9",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 9,
+      "hebrewText": "לִבִּ֣י בְקִרְבִּ֗י  רָֽחֲפוּ֙   כָּל־ עַצְמוֹתַ֔י",
+      "kjvText": "all my bones shake; I am like a drunken",
+      "highlightedWord": "shake;"
+    }
+  ]
+}

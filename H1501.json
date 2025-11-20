@@ -1,0 +1,35 @@
+{
+  "number": "H1501",
+  "lemma": "גָּזָם",
+  "translit": "gazam",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Joel 1:4",
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "יֶ֤תֶר  הַגָּזָם֙   אָכַ֣ל הָֽאַרְבֶּ֔ה",
+      "kjvText": "That which the palmerworm hath left",
+      "highlightedWord": "That which the palmerworm"
+    },
+    {
+      "reference": "Joel 2:25",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 25,
+      "hebrewText": "הַיֶּ֖לֶק וְהֶחָסִ֣יל  וְהַגָּזָ֑ם   חֵילִי֙ הַגָּד֔וֹל",
+      "kjvText": "and the caterpiller, and the palmerworm, my great",
+      "highlightedWord": "and the palmerworm,"
+    },
+    {
+      "reference": "Amos 4:9",
+      "book": "Amos",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "וְזֵיתֵיכֶ֖ם יֹאכַ֣ל  הַגָּזָ֑ם   וְלֹֽא־ שַׁבְתֶּ֥ם",
+      "kjvText": "increased, the palmerworm devoured",
+      "highlightedWord": "the palmerworm"
+    }
+  ]
+}

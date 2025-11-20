@@ -1,0 +1,35 @@
+{
+  "number": "H6268",
+  "lemma": "עַתִּיק",
+  "translit": "Attiq",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 7:9",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "כָרְסָוָן֙ רְמִ֔יו  וְעַתִּ֥יק   יוֹמִ֖ין יְתִ֑ב",
+      "kjvText": "were cast down, and the Ancient of days",
+      "highlightedWord": "and the Ancient"
+    },
+    {
+      "reference": "Daniel 7:13",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "הֲוָ֑ה וְעַד־  עַתִּ֤יק   יֽוֹמַיָּא֙ מְטָ֔ה",
+      "kjvText": "to the Ancient of days,",
+      "highlightedWord": "the Ancient"
+    },
+    {
+      "reference": "Daniel 7:22",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 22,
+      "hebrewText": "דִּֽי־ אֲתָ֗ה  עַתִּיק֙   יֽוֹמַיָּ֔א וְדִינָ֣א",
+      "kjvText": "Until the Ancient of days",
+      "highlightedWord": "the Ancient"
+    }
+  ]
+}

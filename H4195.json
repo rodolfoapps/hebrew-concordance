@@ -1,0 +1,35 @@
+{
+  "number": "H4195",
+  "lemma": "מוֹתָר",
+  "translit": "mothar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Proverbs 14:23",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 23,
+      "hebrewText": "עֶ֭צֶב יִהְיֶ֣ה  מוֹתָ֑ר   וּדְבַר־ שְׂ֝פָתַ֗יִם",
+      "kjvText": "In all labour there is profit: but the talk",
+      "highlightedWord": "there is profit:"
+    },
+    {
+      "reference": "Proverbs 21:5",
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "חָ֭רוּץ אַךְ־  לְמוֹתָ֑ר   וְכָל־ אָ֝֗ץ",
+      "kjvText": "of the diligent [tend] only to plenteousness; but of every one [that is] hasty",
+      "highlightedWord": "[tend] only to plenteousness;"
+    },
+    {
+      "reference": "Ecclesiastes 3:19",
+      "book": "Ecclesiastes",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "אֶחָ֖ד לַכֹּ֑ל  וּמוֹתַ֨ר   הָאָדָ֤ם מִן־",
+      "kjvText": "so that a man hath no preeminence above a beast:",
+      "highlightedWord": "hath no preeminence"
+    }
+  ]
+}

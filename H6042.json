@@ -1,0 +1,35 @@
+{
+  "number": "H6042",
+  "lemma": "עֻנִּי",
+  "translit": "Unni",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 15:18",
+      "book": "1 Chronicles",
+      "chapter": 15,
+      "verse": 18,
+      "hebrewText": "וּשְׁמִֽירָמ֡וֹת וִיחִיאֵ֣ל ׀  וְעֻנִּ֡י   אֱלִיאָ֡ב וּבְנָיָ֡הוּ",
+      "kjvText": "and Jehiel, and Unni, Eliab,",
+      "highlightedWord": "and Unni,"
+    },
+    {
+      "reference": "1 Chronicles 15:20",
+      "book": "1 Chronicles",
+      "chapter": 15,
+      "verse": 20,
+      "hebrewText": "וּשְׁמִֽירָמ֤וֹת וִֽיחִיאֵל֙  וְעֻנִּ֣י   וֶֽאֱלִיאָ֔ב וּמַעֲשֵׂיָ֖הוּ",
+      "kjvText": "and Jehiel, and Unni, and Eliab,",
+      "highlightedWord": "and Unni,"
+    },
+    {
+      "reference": "Nehemiah 12:9",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "[וְעֻנֹּו כ]  (וְעֻנִּ֧י   ק) אֲחֵיהֶ֛ם",
+      "kjvText": "Also Bakbukiah and Unni, their brethren,",
+      "highlightedWord": "and Unni,"
+    }
+  ]
+}

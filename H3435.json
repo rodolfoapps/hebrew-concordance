@@ -1,0 +1,26 @@
+{
+  "number": "H3435",
+  "lemma": "יִשְׁבָּק",
+  "translit": "Yishbaq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 25:2",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 2,
+      "hebrewText": "מִדְיָ֑ן וְאֶת־  יִשְׁבָּ֖ק   וְאֶת־ שֽׁוּחַ׃",
+      "kjvText": "and Midian, and Ishbak, and Shuah.",
+      "highlightedWord": "and Ishbak,"
+    },
+    {
+      "reference": "1 Chronicles 1:32",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 32,
+      "hebrewText": "וּמְדָ֥ן וּמִדְיָ֖ן  וְיִשְׁבָּ֣ק   וְשׁ֑וּחַ וּבְנֵ֥י",
+      "kjvText": "and Midian, and Ishbak, and Shuah.",
+      "highlightedWord": "and Ishbak,"
+    }
+  ]
+}

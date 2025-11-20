@@ -1,0 +1,44 @@
+{
+  "number": "H6304",
+  "lemma": "פְּדוּת",
+  "translit": "peduth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 8:23",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 23,
+      "hebrewText": "וְשַׂמְתִּ֣י  פְדֻ֔ת   בֵּ֥ין עַמִּ֖י",
+      "kjvText": "And I will put a division between my people",
+      "highlightedWord": "a division"
+    },
+    {
+      "reference": "Psalm 111:9",
+      "book": "Psalm",
+      "chapter": 111,
+      "verse": 9,
+      "hebrewText": "פְּד֤וּת ׀   שָׁ֘לַ֤ח לְעַמּ֗וֹ",
+      "kjvText": "He sent redemption unto his people:",
+      "highlightedWord": "redemption"
+    },
+    {
+      "reference": "Psalm 130:7",
+      "book": "Psalm",
+      "chapter": 130,
+      "verse": 7,
+      "hebrewText": "וְהַרְבֵּ֖ה עִמּ֣וֹ  פְדֽוּת׃",
+      "kjvText": "and with him [is] plenteous redemption.",
+      "highlightedWord": "redemption."
+    },
+    {
+      "reference": "Isaiah 50:2",
+      "book": "Isaiah",
+      "chapter": 50,
+      "verse": 2,
+      "hebrewText": "קָצְרָ֤ה יָדִי֙  מִפְּד֔וּת   וְאִם־ אֵֽין־",
+      "kjvText": "at all, that it cannot redeem? or have I no power",
+      "highlightedWord": "that it cannot redeem?"
+    }
+  ]
+}

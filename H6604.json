@@ -1,0 +1,26 @@
+{
+  "number": "H6604",
+  "lemma": "פְּתוֹר",
+  "translit": "Pthowr",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 22:5",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "בֶּן־ בְּע֗וֹר  פְּ֠תוֹרָה   אֲשֶׁ֧ר עַל־",
+      "kjvText": "of Beor to Pethor, which [is] by the river",
+      "highlightedWord": "to Pethor,"
+    },
+    {
+      "reference": "Deuteronomy 23:4",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 4,
+      "hebrewText": "בֶּן־ בְּע֗וֹר  מִפְּת֛וֹר   אֲרַ֥ם נַהֲרַ֖יִם",
+      "kjvText": "of Beor of Pethor of Mesopotamia,",
+      "highlightedWord": "of Pethor"
+    }
+  ]
+}

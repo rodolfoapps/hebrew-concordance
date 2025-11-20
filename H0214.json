@@ -1,0 +1,719 @@
+{
+  "number": "H0214",
+  "lemma": "אוֹצָר",
+  "translit": "otsar",
+  "totalOccurrences": 79,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 28:12",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 12,
+      "hebrewText": "לְ֠ךָ אֶת־  אוֹצָר֨וֹ   הַטּ֜וֹב אֶת־",
+      "kjvText": "unto thee his good treasure, the heaven",
+      "highlightedWord": "treasure,"
+    },
+    {
+      "reference": "Deuteronomy 32:34",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 34,
+      "hebrewText": "עִמָּדִ֑י חָתֻ֖ם  בְּאוֹצְרֹתָֽי׃",
+      "kjvText": "with me, [and] sealed up among my treasures?",
+      "highlightedWord": "among my treasures?"
+    },
+    {
+      "reference": "Joshua 6:19",
+      "book": "Joshua",
+      "chapter": 6,
+      "verse": 19,
+      "hebrewText": "ה֖וּא לַֽיהוָ֑ה  אוֹצַ֥ר   יְהוָ֖ה יָבֽוֹא׃",
+      "kjvText": "they shall come into the treasury of the LORD.",
+      "highlightedWord": "into the treasury"
+    },
+    {
+      "reference": "Joshua 6:24",
+      "book": "Joshua",
+      "chapter": 6,
+      "verse": 24,
+      "hebrewText": "וְהַבַּרְזֶ֔ל נָתְנ֖וּ  אוֹצַ֥ר   בֵּית־ יְהוָֽה׃",
+      "kjvText": "they put into the treasury of the house",
+      "highlightedWord": "into the treasury"
+    },
+    {
+      "reference": "1 Kings 7:51",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 51,
+      "hebrewText": "הַכֵּלִ֔ים נָתַ֕ן  בְּאֹצְר֖וֹת   בֵּ֥ית יְהוָֽה׃",
+      "kjvText": "did he put among the treasures of the house",
+      "highlightedWord": "among the treasures"
+    },
+    {
+      "reference": "1 Kings 14:26",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 26,
+      "hebrewText": "וַיִּקַּ֞ח אֶת־  אֹצְר֣וֹת   בֵּית־ יְהוָ֗ה",
+      "kjvText": "And he took away the treasures of the house",
+      "highlightedWord": "the treasures"
+    },
+    {
+      "reference": "1 Kings 14:26",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 26,
+      "hebrewText": "יְהוָ֗ה וְאֶת־  אֽוֹצְרוֹת֙   בֵּ֣ית הַמֶּ֔לֶךְ",
+      "kjvText": "of the LORD, and the treasures of the king's",
+      "highlightedWord": "and the treasures"
+    },
+    {
+      "reference": "1 Kings 15:18",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 18,
+      "hebrewText": "וְהַזָּהָ֜ב הַֽנּוֹתָרִ֣ים ׀  בְּאוֹצְר֣וֹת   בֵּית־ יְהוָ֗ה",
+      "kjvText": "[that were] left in the treasures of the house",
+      "highlightedWord": "in the treasures"
+    },
+    {
+      "reference": "1 Kings 15:18",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 18,
+      "hebrewText": "יְהוָ֗ה וְאֶת־  אֽוֹצְרוֹת֙   בֵּ֣ית [מֶלֶךְ",
+      "kjvText": "of the LORD, and the treasures of the king's",
+      "highlightedWord": "and the treasures"
+    },
+    {
+      "reference": "2 Kings 12:18",
+      "book": "2 Kings",
+      "chapter": 12,
+      "verse": 18,
+      "hebrewText": "הַזָּהָ֗ב הַנִּמְצָ֛א  בְּאֹצְר֥וֹת   בֵּית־ יְהוָ֖ה",
+      "kjvText": "[that was] found in the treasures of the house",
+      "highlightedWord": "in the treasures"
+    },
+    {
+      "reference": "2 Kings 14:14",
+      "book": "2 Kings",
+      "chapter": 14,
+      "verse": 14,
+      "hebrewText": "בֵּית־ יְהוָ֗ה  וּבְאֹֽצְרוֹת֙   בֵּ֣ית הַמֶּ֔לֶךְ",
+      "kjvText": "of the LORD, and in the treasures of the king's",
+      "highlightedWord": "and in the treasures"
+    },
+    {
+      "reference": "2 Kings 16:8",
+      "book": "2 Kings",
+      "chapter": 16,
+      "verse": 8,
+      "hebrewText": "בֵּ֣ית יְהוָ֔ה  וּבְאֹֽצְר֖וֹת   בֵּ֣ית הַמֶּ֑לֶךְ",
+      "kjvText": "of the LORD, and in the treasures of the king's",
+      "highlightedWord": "and in the treasures"
+    },
+    {
+      "reference": "2 Kings 18:15",
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 15,
+      "hebrewText": "בֵית־ יְהוָ֑ה  וּבְאֹצְר֖וֹת   בֵּ֥ית הַמֶּֽלֶךְ׃",
+      "kjvText": "of the LORD, and in the treasures of the king's",
+      "highlightedWord": "and in the treasures"
+    },
+    {
+      "reference": "2 Kings 20:13",
+      "book": "2 Kings",
+      "chapter": 20,
+      "verse": 13,
+      "hebrewText": "אֲשֶׁ֥ר נִמְצָ֖א  בְּאֽוֹצְרֹתָ֑יו   לֹֽא־ הָיָ֣ה",
+      "kjvText": "and all that was found in his treasures: there was nothing",
+      "highlightedWord": "in his treasures:"
+    },
+    {
+      "reference": "2 Kings 20:15",
+      "book": "2 Kings",
+      "chapter": 20,
+      "verse": 15,
+      "hebrewText": "לֹֽא־ הִרְאִיתִ֖ם  בְּאֹצְרֹתָֽי׃",
+      "kjvText": "there is nothing among my treasures that I have not shewed",
+      "highlightedWord": "among my treasures"
+    },
+    {
+      "reference": "2 Kings 24:13",
+      "book": "2 Kings",
+      "chapter": 24,
+      "verse": 13,
+      "hebrewText": "אֶת־ כָּל־  אוֹצְרוֹת֙   בֵּ֣ית יְהוָ֔ה",
+      "kjvText": "And he carried out thence all the treasures of the house",
+      "highlightedWord": "thence all the treasures"
+    },
+    {
+      "reference": "2 Kings 24:13",
+      "book": "2 Kings",
+      "chapter": 24,
+      "verse": 13,
+      "hebrewText": "בֵּ֣ית יְהוָ֔ה  וְאֽוֹצְר֖וֹת   בֵּ֣ית הַמֶּ֑לֶךְ",
+      "kjvText": "of the LORD, and the treasures of the king's",
+      "highlightedWord": "and the treasures"
+    },
+    {
+      "reference": "1 Chronicles 9:26",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 26,
+      "hebrewText": "הַלְּשָׁכ֔וֹת וְעַ֥ל  הָאֹצְר֖וֹת   בֵּ֥ית הָאֱלֹהִֽים׃",
+      "kjvText": "and were over the chambers and treasuries of the house",
+      "highlightedWord": "and treasuries"
+    },
+    {
+      "reference": "1 Chronicles 26:20",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 20,
+      "hebrewText": "אֲחִיָּ֗ה עַל־  אֽוֹצְרוֹת֙   בֵּ֣ית הָאֱלֹהִ֔ים",
+      "kjvText": "Ahijah [was] over the treasures of the house",
+      "highlightedWord": "[was] over the treasures"
+    },
+    {
+      "reference": "1 Chronicles 26:20",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 20,
+      "hebrewText": "בֵּ֣ית הָאֱלֹהִ֔ים  וּלְאֹֽצְר֖וֹת   הַקֳּדָשִֽׁים׃",
+      "kjvText": "of God, and over the treasures of the dedicated things.",
+      "highlightedWord": "and over the treasures"
+    },
+    {
+      "reference": "1 Chronicles 26:22",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 22,
+      "hebrewText": "אָחִ֔יו עַל־  אֹצְר֖וֹת   בֵּ֥ית יְהוָֽה׃",
+      "kjvText": "his brother, [which were] over the treasures of the house",
+      "highlightedWord": "[which were] over the treasures"
+    },
+    {
+      "reference": "1 Chronicles 26:24",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 24,
+      "hebrewText": "נָגִ֖יד עַל־  הָאֹצָרֽוֹת׃",
+      "kjvText": "[was] ruler of the treasures.",
+      "highlightedWord": "of the treasures."
+    },
+    {
+      "reference": "1 Chronicles 26:26",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 26,
+      "hebrewText": "עַ֣ל כָּל־  אֹצְר֤וֹת   הַקֳּדָשִׁים֙ אֲשֶׁ֨ר",
+      "kjvText": "and his brethren [were] over all the treasures of the dedicated things,",
+      "highlightedWord": "[were] over all the treasures"
+    },
+    {
+      "reference": "1 Chronicles 27:25",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 25,
+      "hebrewText": "וְעַל֙  אֹצְר֣וֹת   הַמֶּ֔לֶךְ עַזְמָ֖וֶת",
+      "kjvText": "And over the king's treasures [was] Azmaveth",
+      "highlightedWord": "treasures"
+    },
+    {
+      "reference": "1 Chronicles 27:25",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 25,
+      "hebrewText": "ס וְעַ֣ל  הָֽאֹצָר֡וֹת   בַּשָּׂדֶ֞ה בֶּעָרִ֤ים",
+      "kjvText": "of Adiel: and over the storehouses in the fields,",
+      "highlightedWord": "and over the storehouses"
+    },
+    {
+      "reference": "1 Chronicles 27:27",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 27,
+      "hebrewText": "וְעַ֤ל שֶׁבַּכְּרָמִים֙  לְאֹצְר֣וֹת   הַיַּ֔יִן זַבְדִּ֖י",
+      "kjvText": "for the wine cellars [was] Zabdi",
+      "highlightedWord": "cellars"
+    },
+    {
+      "reference": "1 Chronicles 27:28",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 28,
+      "hebrewText": "ס וְעַל־  אֹצְר֥וֹת   הַשֶּׁ֖מֶן יוֹעָֽשׁ׃",
+      "kjvText": "the Gederite: and over the cellars of oil",
+      "highlightedWord": "and over the cellars"
+    },
+    {
+      "reference": "1 Chronicles 28:12",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 12,
+      "hebrewText": "הַלְּשָׁכ֖וֹת סָבִ֑יב  לְאֹֽצְרוֹת֙   בֵּ֣ית הָאֱלֹהִ֔ים",
+      "kjvText": "round about, of the treasuries of the house",
+      "highlightedWord": "of the treasuries"
+    },
+    {
+      "reference": "1 Chronicles 28:12",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 12,
+      "hebrewText": "בֵּ֣ית הָאֱלֹהִ֔ים  וּלְאֹצְר֖וֹת   הַקֳּדָשִֽׁים׃",
+      "kjvText": "of God, and of the treasuries of the dedicated things:",
+      "highlightedWord": "and of the treasuries"
+    },
+    {
+      "reference": "1 Chronicles 29:8",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 8,
+      "hebrewText": "אֲבָנִ֔ים נָתְנ֖וּ  לְאוֹצַ֣ר   בֵּית־ יְהוָ֑ה",
+      "kjvText": "gave [them] to the treasure of the house",
+      "highlightedWord": "[them] to the treasure"
+    },
+    {
+      "reference": "2 Chronicles 5:1",
+      "book": "2 Chronicles",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "הַכֵּלִ֔ים נָתַ֕ן  בְּאֹצְר֖וֹת   בֵּ֥ית הָאֱלֹהִֽים׃",
+      "kjvText": "put he among the treasures of the house",
+      "highlightedWord": "he among the treasures"
+    },
+    {
+      "reference": "2 Chronicles 8:15",
+      "book": "2 Chronicles",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "לְכָל־ דָּבָ֖ר  וְלָאֹצָרֽוֹת׃",
+      "kjvText": "concerning any matter, or concerning the treasures.",
+      "highlightedWord": "or concerning the treasures."
+    },
+    {
+      "reference": "2 Chronicles 11:11",
+      "book": "2 Chronicles",
+      "chapter": 11,
+      "verse": 11,
+      "hebrewText": "בָּהֶם֙ נְגִידִ֔ים  וְאֹצְר֥וֹת   מַאֲכָ֖ל וְשֶׁ֥מֶן",
+      "kjvText": "captains in them, and store of victual,",
+      "highlightedWord": "in them, and store"
+    },
+    {
+      "reference": "2 Chronicles 12:9",
+      "book": "2 Chronicles",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "וַיִּקַּ֞ח אֶת־  אֹצְר֣וֹת   בֵּית־ יְהוָ֗ה",
+      "kjvText": "and took away the treasures of the house",
+      "highlightedWord": "the treasures"
+    },
+    {
+      "reference": "2 Chronicles 12:9",
+      "book": "2 Chronicles",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "יְהוָ֗ה וְאֶת־  אֹֽצְרוֹת֙   בֵּ֣ית הַמֶּ֔לֶךְ",
+      "kjvText": "of the LORD, and the treasures of the king's",
+      "highlightedWord": "and the treasures"
+    },
+    {
+      "reference": "2 Chronicles 16:2",
+      "book": "2 Chronicles",
+      "chapter": 16,
+      "verse": 2,
+      "hebrewText": "כֶּ֣סֶף וְזָהָ֗ב  מֵאֹֽצְר֛וֹת   בֵּ֥ית יְהוָ֖ה",
+      "kjvText": "and gold out of the treasures of the house",
+      "highlightedWord": "out of the treasures"
+    },
+    {
+      "reference": "2 Chronicles 25:24",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 24,
+      "hebrewText": "אֱד֗וֹם וְאֶת־  אֹצְרוֹת֙   בֵּ֣ית הַמֶּ֔לֶךְ",
+      "kjvText": "with Obededom, and the treasures of the king's",
+      "highlightedWord": "and the treasures"
+    },
+    {
+      "reference": "2 Chronicles 32:27",
+      "book": "2 Chronicles",
+      "chapter": 32,
+      "verse": 27,
+      "hebrewText": "הַרְבֵּ֣ה מְאֹ֑ד  וְאֹֽצָר֣וֹת   עָֽשָׂה־ ל֠וֹ",
+      "kjvText": "and he made himself treasuries for silver,",
+      "highlightedWord": "himself treasuries"
+    },
+    {
+      "reference": "2 Chronicles 36:18",
+      "book": "2 Chronicles",
+      "chapter": 36,
+      "verse": 18,
+      "hebrewText": "הַגְּדֹלִ֣ים וְהַקְּטַנִּ֔ים  וְאֹֽצְרוֹת֙   בֵּ֣ית יְהוָ֔ה",
+      "kjvText": "and small, and the treasures of the house",
+      "highlightedWord": "and the treasures"
+    },
+    {
+      "reference": "2 Chronicles 36:18",
+      "book": "2 Chronicles",
+      "chapter": 36,
+      "verse": 18,
+      "hebrewText": "בֵּ֣ית יְהוָ֔ה  וְאֹצְר֥וֹת   הַמֶּ֖לֶךְ וְשָׂרָ֑יו",
+      "kjvText": "of the LORD, and the treasures of the king,",
+      "highlightedWord": "and the treasures"
+    },
+    {
+      "reference": "Ezra 2:69",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 69,
+      "hebrewText": "כְּכֹחָ֗ם נָתְנוּ֮  לְאוֹצַ֣ר   הַמְּלָאכָה֒ זָהָ֗ב",
+      "kjvText": "after their ability unto the treasure of the work",
+      "highlightedWord": "unto the treasure"
+    },
+    {
+      "reference": "Nehemiah 7:70",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 70,
+      "hebrewText": "הַתִּרְשָׁ֜תָא נָתַ֣ן  לָאוֹצָ֗ר   זָהָ֞ב דַּרְכְּמֹנִ֥ים",
+      "kjvText": "gave to the treasure a thousand",
+      "highlightedWord": "to the treasure"
+    },
+    {
+      "reference": "Nehemiah 7:71",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 71,
+      "hebrewText": "הָֽאָב֗וֹת נָֽתְנוּ֙  לְאוֹצַ֣ר   הַמְּלָאכָ֔ה זָהָ֕ב",
+      "kjvText": "gave to the treasure of the work",
+      "highlightedWord": "to the treasure"
+    },
+    {
+      "reference": "Nehemiah 10:38",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 38,
+      "hebrewText": "הַלְּשָׁכ֖וֹת לְבֵ֥ית  הָאוֹצָֽר׃",
+      "kjvText": "to the chambers, into the treasure house.",
+      "highlightedWord": "into the treasure"
+    },
+    {
+      "reference": "Nehemiah 12:44",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 44,
+      "hebrewText": "עַל־ הַנְּשָׁכ֗וֹת  לָא֨וֹצָר֥וֹת   לַתְּרוּמוֹת֮ לָרֵאשִׁ֣ית",
+      "kjvText": "over the chambers for the treasures, for the offerings,",
+      "highlightedWord": "for the treasures,"
+    },
+    {
+      "reference": "Nehemiah 13:12",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 12,
+      "hebrewText": "וְהַתִּיר֥וֹשׁ וְהַיִּצְהָ֖ר  לָאוֹצָרֽוֹת׃",
+      "kjvText": "and the oil unto the treasuries.",
+      "highlightedWord": "unto the treasuries."
+    },
+    {
+      "reference": "Nehemiah 13:13",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 13,
+      "hebrewText": "וָאוֹצְרָ֣ה עַל־  א֠וֹצָרוֹת   שֶׁלֶמְיָ֨ה הַכֹּהֵ֜ן",
+      "kjvText": "And I made treasurers over the treasuries, Shelemiah",
+      "highlightedWord": "over the treasuries,"
+    },
+    {
+      "reference": "Job 38:22",
+      "book": "Job",
+      "chapter": 38,
+      "verse": 22,
+      "hebrewText": "הֲ֭בָאתָ אֶל־  אֹצְר֣וֹת   שָׁ֑לֶג וְאֹצְר֖וֹת",
+      "kjvText": "Hast thou entered into the treasures of the snow?",
+      "highlightedWord": "into the treasures"
+    },
+    {
+      "reference": "Job 38:22",
+      "book": "Job",
+      "chapter": 38,
+      "verse": 22,
+      "hebrewText": "אֹצְר֣וֹת שָׁ֑לֶג  וְאֹצְר֖וֹת   בָּרָ֣ד תִּרְאֶֽה׃",
+      "kjvText": "or hast thou seen the treasures of the hail,",
+      "highlightedWord": "the treasures"
+    },
+    {
+      "reference": "Psalm 33:7",
+      "book": "Psalm",
+      "chapter": 33,
+      "verse": 7,
+      "hebrewText": "הַיָּ֑ם נֹתֵ֖ן  בְּאֹצָר֣וֹת   תְּהוֹמֽוֹת׃",
+      "kjvText": "he layeth up the depth in storehouses.",
+      "highlightedWord": "in storehouses."
+    },
+    {
+      "reference": "Psalm 135:7",
+      "book": "Psalm",
+      "chapter": 135,
+      "verse": 7,
+      "hebrewText": "מֽוֹצֵא־ ר֝וּחַ  מֵאֽוֹצְרוֹתָֽיו׃",
+      "kjvText": "the wind out of his treasuries.",
+      "highlightedWord": "out of his treasuries."
+    },
+    {
+      "reference": "Proverbs 8:21",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 21,
+      "hebrewText": "אֹהֲבַ֥י ׀ יֵ֑שׁ  וְאֹצְרֹ֖תֵיהֶ֣ם   אֲמַלֵּֽא׃ פ",
+      "kjvText": "and I will fill their treasures.",
+      "highlightedWord": "their treasures."
+    },
+    {
+      "reference": "Proverbs 10:2",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "לֹא־ י֭וֹעִילוּ  אוֹצְר֣וֹת   רֶ֑שַׁע וּ֝צְדָקָ֗ה",
+      "kjvText": "Treasures of wickedness profit",
+      "highlightedWord": "Treasures"
+    },
+    {
+      "reference": "Proverbs 15:16",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 16,
+      "hebrewText": "בְּיִרְאַ֣ת יְהוָ֑ה  מֵאוֹצָ֥ר   רָ֝֗ב וּמְה֥וּמָה",
+      "kjvText": "than great treasure and trouble",
+      "highlightedWord": "treasure"
+    },
+    {
+      "reference": "Proverbs 21:6",
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 6,
+      "hebrewText": "פֹּ֣עַל  א֭וֹצָרוֹת   בִּלְשׁ֣וֹן שָׁ֑קֶר",
+      "kjvText": "The getting of treasures by a lying",
+      "highlightedWord": "of treasures"
+    },
+    {
+      "reference": "Proverbs 21:20",
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 20,
+      "hebrewText": "אוֹצָ֤ר ׀   נֶחְמָ֣ד וָ֭שֶׁמֶן",
+      "kjvText": "[There is] treasure to be desired",
+      "highlightedWord": "[There is] treasure"
+    },
+    {
+      "reference": "Isaiah 2:7",
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "וְאֵ֥ין קֵ֖צֶה  לְאֹצְרֹתָ֑יו   וַתִּמָּלֵ֤א אַרְצוֹ֙",
+      "kjvText": "neither [is there any] end of their treasures; their land",
+      "highlightedWord": "of their treasures;"
+    },
+    {
+      "reference": "Isaiah 30:6",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 6,
+      "hebrewText": "דַּבֶּ֤שֶׁת גְּמַלִּים֙  אֽוֹצְרֹתָ֔ם   עַל־ עַ֖ם",
+      "kjvText": "of young asses, and their treasures upon the bunches",
+      "highlightedWord": "and their treasures"
+    },
+    {
+      "reference": "Isaiah 33:6",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 6,
+      "hebrewText": "יְהוָ֖ה הִ֥יא  אוֹצָרֽוֹ׃   ס",
+      "kjvText": "of the LORD [is] his treasure.",
+      "highlightedWord": "[is] his treasure."
+    },
+    {
+      "reference": "Isaiah 39:2",
+      "book": "Isaiah",
+      "chapter": 39,
+      "verse": 2,
+      "hebrewText": "אֲשֶׁ֥ר נִמְצָ֖א  בְּאֹֽצְרֹתָ֑יו   לֹֽא־ הָיָ֣ה",
+      "kjvText": "and all that was found in his treasures: there was nothing",
+      "highlightedWord": "in his treasures:"
+    },
+    {
+      "reference": "Isaiah 39:4",
+      "book": "Isaiah",
+      "chapter": 39,
+      "verse": 4,
+      "hebrewText": "לֹֽא־ הִרְאִיתִ֖ים  בְּאוֹצְרֹתָֽי׃",
+      "kjvText": "there is nothing among my treasures that I have not shewed",
+      "highlightedWord": "among my treasures"
+    },
+    {
+      "reference": "Isaiah 45:3",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 3,
+      "hebrewText": "וְנָתַתִּ֤י לְךָ֙  אוֹצְר֣וֹת   חֹ֔שֶׁךְ וּמַטְמֻנֵ֖י",
+      "kjvText": "And I will give thee the treasures of darkness,",
+      "highlightedWord": "thee the treasures"
+    },
+    {
+      "reference": "Jeremiah 10:13",
+      "book": "Jeremiah",
+      "chapter": 10,
+      "verse": 13,
+      "hebrewText": "וַיּ֥וֹצֵא ר֖וּחַ  מֵאֹצְרֹתָֽיו׃",
+      "kjvText": "the wind out of his treasures.",
+      "highlightedWord": "out of his treasures."
+    },
+    {
+      "reference": "Jeremiah 15:13",
+      "book": "Jeremiah",
+      "chapter": 15,
+      "verse": 13,
+      "hebrewText": "חֵילְךָ֧  וְאוֹצְרוֹתֶ֛יךָ   לָבַ֥ז אֶתֵּ֖ן",
+      "kjvText": "Thy substance and thy treasures will I give",
+      "highlightedWord": "and thy treasures"
+    },
+    {
+      "reference": "Jeremiah 17:3",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 3,
+      "hebrewText": "חֵילְךָ֥ כָל־  אוֹצְרוֹתֶ֖יךָ   לָבַ֣ז אֶתֵּ֑ן",
+      "kjvText": "thy substance [and] all thy treasures to the spoil,",
+      "highlightedWord": "[and] all thy treasures"
+    },
+    {
+      "reference": "Jeremiah 20:5",
+      "book": "Jeremiah",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "וְאֵ֨ת כָּל־  אוֹצְר֜וֹת   מַלְכֵ֣י יְהוּדָ֗ה",
+      "kjvText": "thereof, and all the precious things thereof, and all the treasures of the kings",
+      "highlightedWord": "thereof, and all the treasures"
+    },
+    {
+      "reference": "Jeremiah 38:11",
+      "book": "Jeremiah",
+      "chapter": 38,
+      "verse": 11,
+      "hebrewText": "אֶל־ תַּ֣חַת  הָאוֹצָ֔ר   וַיִּקַּ֤ח מִשָּׁם֙",
+      "kjvText": "of the king under the treasury, and took",
+      "highlightedWord": "under the treasury,"
+    },
+    {
+      "reference": "Jeremiah 48:7",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 7,
+      "hebrewText": "בִּטְחֵ֤ךְ בְּמַעֲשַׂ֙יִךְ֙  וּבְא֣וֹצְרוֹתַ֔יִךְ   גַּם־ אַ֖תְּ",
+      "kjvText": "in thy works and in thy treasures, thou shalt also be taken:",
+      "highlightedWord": "and in thy treasures,"
+    },
+    {
+      "reference": "Jeremiah 49:4",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 4,
+      "hebrewText": "הַשּֽׁוֹבֵבָ֑ה הַבֹּֽטְחָה֙  בְּאֹ֣צְרֹתֶ֔יהָ   מִ֖י יָב֥וֹא",
+      "kjvText": "that trusted in her treasures, [saying], Who shall come",
+      "highlightedWord": "in her treasures,"
+    },
+    {
+      "reference": "Jeremiah 50:25",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 25,
+      "hebrewText": "יְהוָה֙ אֶת־  א֣וֹצָר֔וֹ   וַיּוֹצֵ֖א אֶת־",
+      "kjvText": "hath opened his armoury, and hath brought forth",
+      "highlightedWord": "his armoury,"
+    },
+    {
+      "reference": "Jeremiah 50:37",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 37,
+      "hebrewText": "חֶ֥רֶב אֶל־  אוֹצְרֹתֶ֖יהָ   וּבֻזָּֽזוּ׃",
+      "kjvText": "a sword [is] upon her treasures; and they shall be robbed.",
+      "highlightedWord": "[is] upon her treasures;"
+    },
+    {
+      "reference": "Jeremiah 51:13",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 13,
+      "hebrewText": "רַבִּ֔ים רַבַּ֖ת  אֽוֹצָרֹ֑ת   בָּ֥א קִצֵּ֖ךְ",
+      "kjvText": "abundant in treasures, thine end",
+      "highlightedWord": "in treasures,"
+    },
+    {
+      "reference": "Jeremiah 51:16",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 16,
+      "hebrewText": "וַיֹּ֥צֵא ר֖וּחַ  מֵאֹצְרֹתָֽיו׃",
+      "kjvText": "the wind out of his treasures.",
+      "highlightedWord": "out of his treasures."
+    },
+    {
+      "reference": "Ezekiel 28:4",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 4,
+      "hebrewText": "זָהָ֥ב וָכֶ֖סֶף  בְּאוֹצְרוֹתֶֽיךָ׃",
+      "kjvText": "gold and silver into thy treasures:",
+      "highlightedWord": "into thy treasures:"
+    },
+    {
+      "reference": "Daniel 1:2",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "הֵבִ֔יא בֵּ֖ית  אוֹצַ֥ר   אֱלֹהָֽיו׃",
+      "kjvText": "the vessels into the treasure house",
+      "highlightedWord": "into the treasure"
+    },
+    {
+      "reference": "Hosea 13:15",
+      "book": "Hosea",
+      "chapter": 13,
+      "verse": 15,
+      "hebrewText": "ה֣וּא יִשְׁסֶ֔ה  אוֹצַ֖ר   כָּל־ כְּלִ֥י",
+      "kjvText": "he shall spoil the treasure of all pleasant",
+      "highlightedWord": "the treasure"
+    },
+    {
+      "reference": "Joel 1:17",
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "מֶגְרְפֹ֣תֵיהֶ֔ם נָשַׁ֙מּוּ֙  אֹֽצָר֔וֹת   נֶהֶרְס֖וּ מַמְּגֻר֑וֹת",
+      "kjvText": "under their clods, the garners are laid desolate,",
+      "highlightedWord": "the garners"
+    },
+    {
+      "reference": "Micah 6:10",
+      "book": "Micah",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "בֵּ֣ית רָשָׁ֔ע  אֹצְר֖וֹת   רֶ֑שַׁע וְאֵיפַ֥ת",
+      "kjvText": "Are there yet the treasures of wickedness",
+      "highlightedWord": "yet the treasures"
+    },
+    {
+      "reference": "Malachi 3:10",
+      "book": "Malachi",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "אֶל־ בֵּ֣ית  הָאוֹצָ֗ר   וִיהִ֥י טֶ֙רֶף֙",
+      "kjvText": "ye all the tithes into the storehouse, that there may be meat",
+      "highlightedWord": "into the storehouse,"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H2772",
+  "lemma": "חֹרֹנִי",
+  "translit": "Choroni",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 2:10",
+      "book": "Nehemiah",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "וַיִּשְׁמַ֞ע סַנְבַלַּ֣ט  הַחֹרֹנִ֗י   וְטֽוֹבִיָּה֙ הָעֶ֣בֶד",
+      "kjvText": "When Sanballat the Horonite, and Tobiah",
+      "highlightedWord": "the Horonite,"
+    },
+    {
+      "reference": "Nehemiah 2:19",
+      "book": "Nehemiah",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "וַיִּשְׁמַע֩ סַנְבַלַּ֨ט  הַחֹרֹנִ֜י   וְטֹבִיָּ֣ה ׀ הָעֶ֣בֶד",
+      "kjvText": "But when Sanballat the Horonite, and Tobiah",
+      "highlightedWord": "the Horonite,"
+    },
+    {
+      "reference": "Nehemiah 13:28",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 28,
+      "hebrewText": "חָתָ֖ן לְסַנְבַלַּ֣ט  הַחֹרֹנִ֑י   וָאַבְרִיחֵ֖הוּ מֵעָלָֽי׃",
+      "kjvText": "to Sanballat the Horonite: therefore I chased",
+      "highlightedWord": "the Horonite:"
+    }
+  ]
+}

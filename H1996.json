@@ -1,0 +1,26 @@
+{
+  "number": "H1996",
+  "lemma": "הֲמוֹן",
+  "translit": "Hamon Gog",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 39:11",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 11,
+      "hebrewText": "גֵּ֖יא הֲמ֥וֹן  גּֽוֹג׃",
+      "kjvText": "[it] The valley of Hamongog.",
+      "highlightedWord": "of Hamongog."
+    },
+    {
+      "reference": "Ezekiel 39:15",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 15,
+      "hebrewText": "גֵּ֖יא הֲמ֥וֹן  גּֽוֹג׃",
+      "kjvText": "it in the valley of Hamongog.",
+      "highlightedWord": "of Hamongog."
+    }
+  ]
+}

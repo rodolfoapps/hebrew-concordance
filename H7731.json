@@ -1,0 +1,26 @@
+{
+  "number": "H7731",
+  "lemma": "שׁוֹבַך",
+  "translit": "Shobak",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 10:16",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "וַיָּבֹ֖אוּ חֵילָ֑ם  וְשׁוֹבַ֛ךְ   שַׂר־ צְבָ֥א",
+      "kjvText": "to Helam; and Shobach the captain",
+      "highlightedWord": "and Shobach"
+    },
+    {
+      "reference": "2 Samuel 10:18",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 18,
+      "hebrewText": "פָּרָשִׁ֑ים וְאֵ֨ת  שׁוֹבַ֧ךְ   שַׂר־ צְבָא֛וֹ",
+      "kjvText": "and smote Shobach the captain",
+      "highlightedWord": "Shobach"
+    }
+  ]
+}

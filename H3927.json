@@ -1,0 +1,26 @@
+{
+  "number": "H3927",
+  "lemma": "לְמוֹאֵל",
+  "translit": "Lemuel or Lemoel",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 31:1",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 1,
+      "hebrewText": "דִּ֭בְרֵי  לְמוּאֵ֣ל   מֶ֑לֶךְ מַ֝שָּׂ֗א",
+      "kjvText": "of king Lemuel, the prophecy",
+      "highlightedWord": "Lemuel,"
+    },
+    {
+      "reference": "Proverbs 31:4",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 4,
+      "hebrewText": "אַ֤ל לַֽמְלָכִ֨ים ׀  לְֽמוֹאֵ֗ל   אַ֣ל לַֽמְלָכִ֣ים",
+      "kjvText": "[It is] not for kings, O Lemuel, [it is] not for kings",
+      "highlightedWord": "O Lemuel,"
+    }
+  ]
+}

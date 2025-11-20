@@ -1,0 +1,26 @@
+{
+  "number": "H3955",
+  "lemma": "לְשַׁד",
+  "translit": "lashad",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 11:8",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "טַעְמ֔וֹ כְּטַ֖עַם  לְשַׁ֥ד   הַשָּֽׁמֶן׃",
+      "kjvText": "of it was as the taste of fresh oil.",
+      "highlightedWord": "of fresh"
+    },
+    {
+      "reference": "Psalm 32:4",
+      "book": "Psalm",
+      "chapter": 32,
+      "verse": 4,
+      "hebrewText": "יָ֫דֶ֥ךָ נֶהְפַּ֥ךְ  לְשַׁדִּ֑י   בְּחַרְבֹ֖נֵי קַ֣יִץ",
+      "kjvText": "was heavy upon me: my moisture is turned",
+      "highlightedWord": "upon me: my moisture"
+    }
+  ]
+}

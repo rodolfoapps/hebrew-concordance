@@ -1,0 +1,80 @@
+{
+  "number": "H0703",
+  "lemma": "אַרְבַּע",
+  "translit": "arba",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:17",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 17,
+      "hebrewText": "מָאתַ֔יִן אִמְּרִ֖ין  אַרְבַּ֣ע   מְאָ֑ה וּצְפִירֵ֨י",
+      "kjvText": "two hundred rams, four hundred lambs;",
+      "highlightedWord": "four"
+    },
+    {
+      "reference": "Daniel 3:25",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 25,
+      "hebrewText": "חָזֵ֜ה גֻּבְרִ֣ין  אַרְבְּעָ֗ה   שְׁרַ֙יִן֙ מַהְלְכִ֣ין",
+      "kjvText": "I see four men loose,",
+      "highlightedWord": "four"
+    },
+    {
+      "reference": "Daniel 7:2",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "לֵֽילְיָ֑א וַאֲר֗וּ  אַרְבַּע֙   רוּחֵ֣י שְׁמַיָּ֔א",
+      "kjvText": "and, behold, the four winds",
+      "highlightedWord": "the four"
+    },
+    {
+      "reference": "Daniel 7:3",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "וְאַרְבַּ֤ע   חֵיוָן֙ רַבְרְבָ֔ן",
+      "kjvText": "And four great beasts",
+      "highlightedWord": "And four"
+    },
+    {
+      "reference": "Daniel 7:6",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "וְלַ֨הּ גַּפִּ֥ין  אַרְבַּ֛ע   דִּי־ ע֖וֹף",
+      "kjvText": "the back of it four wings",
+      "highlightedWord": "of it four"
+    },
+    {
+      "reference": "Daniel 7:6",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "(גַּבַּ֑הּ ק)  וְאַרְבְּעָ֤ה   רֵאשִׁין֙ לְחֵ֣יוְתָ֔א",
+      "kjvText": "the beast had also four heads;",
+      "highlightedWord": "had also four"
+    },
+    {
+      "reference": "Daniel 7:17",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "דִּ֥י אִנִּ֖ין  אַרְבַּ֑ע   אַרְבְּעָ֥ה מַלְכִ֖ין",
+      "kjvText": "which are four, [are] four",
+      "highlightedWord": "are four,"
+    },
+    {
+      "reference": "Daniel 7:17",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "אִנִּ֖ין אַרְבַּ֑ע  אַרְבְּעָ֥ה   מַלְכִ֖ין יְקוּמ֥וּן",
+      "kjvText": "are four, [are] four kings,",
+      "highlightedWord": "[are] four"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H0443",
+  "lemma": "אֶלְזָבָד",
+  "translit": "Elzabad",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 12:13",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 13,
+      "hebrewText": "יֽוֹחָנָן֙ הַשְּׁמִינִ֔י  אֶלְזָבָ֖ד   הַתְּשִׁיעִֽי׃",
+      "kjvText": "and Obed, Elzabad, whose brethren",
+      "highlightedWord": "Elzabad,"
+    },
+    {
+      "reference": "1 Chronicles 26:7",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 7,
+      "hebrewText": "וּרְפָאֵ֨ל וְעוֹבֵ֧ד  אֶלְזָבָ֛ד   אֶחָ֖יו בְּנֵי־",
+      "kjvText": "and Obed, Elzabad, whose brethren",
+      "highlightedWord": "Elzabad,"
+    }
+  ]
+}

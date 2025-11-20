@@ -1,0 +1,26 @@
+{
+  "number": "H5841",
+  "lemma": "עַזָּתִי",
+  "translit": "Azzathi",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 13:3",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "סַרְנֵ֣י פְלִשְׁתִּ֗ים  הָעַזָּתִ֤י   וְהָאַשְׁדּוֹדִי֙ הָאֶשְׁקְלוֹנִ֣י",
+      "kjvText": "of the Philistines; the Gazathites, and the Ashdothites,",
+      "highlightedWord": "the Gazathites,"
+    },
+    {
+      "reference": "Judges 16:2",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 2,
+      "hebrewText": "לַֽעַזָּתִ֣ים ׀   לֵאמֹ֗ר בָּ֤א",
+      "kjvText": "[And it was told] the Gazites, saying,",
+      "highlightedWord": "[And it was told] the Gazites,"
+    }
+  ]
+}

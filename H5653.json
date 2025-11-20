@@ -1,0 +1,26 @@
+{
+  "number": "H5653",
+  "lemma": "עַבְדָּא",
+  "translit": "Abda",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 4:6",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "וַאֲדֹנִירָ֥ם בֶּן־  עַבְדָּ֖א   עַל־ הַמַּֽס׃",
+      "kjvText": "the son of Abda [was] over the tribute.",
+      "highlightedWord": "of Abda"
+    },
+    {
+      "reference": "Nehemiah 11:17",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "מִשְׁנֶ֣ה מֵאֶחָ֑יו  וְעַבְדָּא֙   בֶּן־ שַׁמּ֔וּעַ",
+      "kjvText": "among his brethren, and Abda the son",
+      "highlightedWord": "and Abda"
+    }
+  ]
+}

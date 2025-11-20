@@ -1,0 +1,26 @@
+{
+  "number": "H0003",
+  "lemma": "אֵב",
+  "translit": "eb",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 8:12",
+      "book": "Job",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "עֹדֶ֣נּוּ  בְ֭אִבּוֹ   לֹ֣א יִקָּטֵ֑ף",
+      "kjvText": "Whilst it [is] yet in his greenness, [and] not cut down,",
+      "highlightedWord": "Whilst it [is] yet in his greenness,"
+    },
+    {
+      "reference": "Songs 6:11",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "יָרַ֔דְתִּי לִרְא֖וֹת  בְּאִבֵּ֣י   הַנָּ֑חַל לִרְאוֹת֙",
+      "kjvText": "to see the fruits of the valley,",
+      "highlightedWord": "the fruits"
+    }
+  ]
+}

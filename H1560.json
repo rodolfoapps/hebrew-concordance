@@ -1,0 +1,26 @@
+{
+  "number": "H1560",
+  "lemma": "גְּלָל",
+  "translit": "gelal",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:8",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "מִתְבְּנֵא֙ אֶ֣בֶן  גְּלָ֔ל   וְאָ֖ע מִתְּשָׂ֣ם",
+      "kjvText": "which is builded with great stones,",
+      "highlightedWord": "with great"
+    },
+    {
+      "reference": "Ezra 6:4",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "דִּי־ אֶ֤בֶן  גְּלָל֙   תְּלָתָ֔א וְנִדְבָּ֖ךְ",
+      "kjvText": "rows of great stones,",
+      "highlightedWord": "of great"
+    }
+  ]
+}

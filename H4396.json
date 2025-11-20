@@ -1,0 +1,35 @@
+{
+  "number": "H4396",
+  "lemma": "מִלֻּאַת",
+  "translit": "milluah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 28:17",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 17,
+      "hebrewText": "וּמִלֵּאתָ֥ בוֹ֙  מִלֻּ֣אַת   אֶ֔בֶן אַרְבָּעָ֖ה",
+      "kjvText": "And thou shalt set in it settings of stones,",
+      "highlightedWord": "in it settings"
+    },
+    {
+      "reference": "Exodus 28:20",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 20,
+      "hebrewText": "זָהָ֛ב יִהְי֖וּ  בְּמִלּוּאֹתָֽם׃",
+      "kjvText": "in gold in their inclosings.",
+      "highlightedWord": "in their inclosings."
+    },
+    {
+      "reference": "Exodus 39:13",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 13,
+      "hebrewText": "מִשְׁבְּצ֥וֹת זָהָ֖ב  בְּמִלֻּאֹתָֽם׃",
+      "kjvText": "in ouches of gold in their inclosings.",
+      "highlightedWord": "in their inclosings."
+    }
+  ]
+}

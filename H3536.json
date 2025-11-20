@@ -1,0 +1,44 @@
+{
+  "number": "H3536",
+  "lemma": "כִּבְשָׁן",
+  "translit": "kibshan",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 19:28",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 28,
+      "hebrewText": "הָאָ֔רֶץ כְּקִיטֹ֖ר  הַכִּבְשָֽׁן׃",
+      "kjvText": "went up as the smoke of a furnace.",
+      "highlightedWord": "of a furnace."
+    },
+    {
+      "reference": "Exodus 9:8",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "חָפְנֵיכֶ֔ם פִּ֖יחַ  כִּבְשָׁ֑ן   וּזְרָק֥וֹ מֹשֶׁ֛ה",
+      "kjvText": "of ashes of the furnace, and let Moses",
+      "highlightedWord": "of the furnace,"
+    },
+    {
+      "reference": "Exodus 9:10",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "אֶת־ פִּ֣יחַ  הַכִּבְשָׁ֗ן   וַיַּֽעַמְדוּ֙ לִפְנֵ֣י",
+      "kjvText": "ashes of the furnace, and stood",
+      "highlightedWord": "of the furnace,"
+    },
+    {
+      "reference": "Exodus 19:18",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 18,
+      "hebrewText": "עֲשָׁנוֹ֙ כְּעֶ֣שֶׁן  הַכִּבְשָׁ֔ן   וַיֶּחֱרַ֥ד כָּל־",
+      "kjvText": "as the smoke of a furnace, and the whole mount",
+      "highlightedWord": "of a furnace,"
+    }
+  ]
+}

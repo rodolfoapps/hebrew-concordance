@@ -1,0 +1,26 @@
+{
+  "number": "H7447",
+  "lemma": "רְסִיסִים",
+  "translit": "raciyc",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Songs 5:2",
+      "book": "Songs",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "טָ֔ל קְוֻּצּוֹתַ֖י  רְסִ֥יסֵי   לָֽיְלָה׃",
+      "kjvText": "[and] my locks with the drops of the night.",
+      "highlightedWord": "with the drops"
+    },
+    {
+      "reference": "Amos 6:11",
+      "book": "Amos",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "הַבַּ֥יִת הַגָּד֖וֹל  רְסִיסִ֑ים   וְהַבַּ֥יִת הַקָּטֹ֖ן",
+      "kjvText": "house with breaches, and the little",
+      "highlightedWord": "with breaches,"
+    }
+  ]
+}

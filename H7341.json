@@ -1,0 +1,917 @@
+{
+  "number": "H7341",
+  "lemma": "רֹ֫חַב",
+  "translit": "rochab",
+  "totalOccurrences": 101,
+  "occurrences": [
+    {
+      "reference": "Genesis 6:15",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "חֲמִשִּׁ֤ים אַמָּה֙  רָחְבָּ֔הּ   וּשְׁלֹשִׁ֥ים אַמָּ֖ה",
+      "kjvText": "cubits, the breadth of it fifty",
+      "highlightedWord": "the breadth"
+    },
+    {
+      "reference": "Genesis 13:17",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "בָּאָ֔רֶץ לְאָרְכָּ֖הּ  וּלְרָחְבָּ֑הּ   כִּ֥י לְךָ֖",
+      "kjvText": "in the length of it and in the breadth of it; for I will give",
+      "highlightedWord": "of it and in the breadth"
+    },
+    {
+      "reference": "Exodus 25:10",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 10,
+      "hebrewText": "וְאַמָּ֤ה וָחֵ֙צִי֙  רָחְבּ֔וֹ   וְאַמָּ֥ה וָחֵ֖צִי",
+      "kjvText": "and a half the breadth thereof, and a cubit",
+      "highlightedWord": "the breadth"
+    },
+    {
+      "reference": "Exodus 25:17",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 17,
+      "hebrewText": "וְאַמָּ֥ה וָחֵ֖צִי  רָחְבָּֽהּ׃",
+      "kjvText": "and a half the breadth thereof.",
+      "highlightedWord": "the breadth"
+    },
+    {
+      "reference": "Exodus 25:23",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 23,
+      "hebrewText": "אָרְכּוֹ֙ וְאַמָּ֣ה  רָחְבּ֔וֹ   וְאַמָּ֥ה וָחֵ֖צִי",
+      "kjvText": "thereof, and a cubit the breadth thereof, and a cubit",
+      "highlightedWord": "the breadth"
+    },
+    {
+      "reference": "Exodus 26:2",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 2,
+      "hebrewText": "וְעֶשְׂרִים֙ בָּֽאַמָּ֔ה  וְרֹ֙חַב֙   אַרְבַּ֣ע בָּאַמָּ֔ה",
+      "kjvText": "cubits, and the breadth of one",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Exodus 26:8",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 8,
+      "hebrewText": "שְׁלֹשִׁים֙ בָּֽאַמָּ֔ה  וְרֹ֙חַב֙   אַרְבַּ֣ע בָּאַמָּ֔ה",
+      "kjvText": "cubits, and the breadth of one",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Exodus 26:16",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 16,
+      "hebrewText": "וַחֲצִ֣י הָֽאַמָּ֔ה  רֹ֖חַב   הַקֶּ֥רֶשׁ הָאֶחָֽד׃",
+      "kjvText": "and a half [shall be] the breadth of one",
+      "highlightedWord": "[shall be] the breadth"
+    },
+    {
+      "reference": "Exodus 27:1",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 1,
+      "hebrewText": "וְחָמֵ֧שׁ אַמּ֣וֹת  רֹ֗חַב   רָב֤וּעַ יִהְיֶה֙",
+      "kjvText": "cubits broad; the altar",
+      "highlightedWord": "broad;"
+    },
+    {
+      "reference": "Exodus 27:12",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 12,
+      "hebrewText": "וְרֹ֤חַב   הֶֽחָצֵר֙ לִפְאַת־",
+      "kjvText": "And [for] the breadth of the court",
+      "highlightedWord": "And [for] the breadth"
+    },
+    {
+      "reference": "Exodus 27:13",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 13,
+      "hebrewText": "וְרֹ֣חַב   הֶֽחָצֵ֗ר לִפְאַ֛ת",
+      "kjvText": "And the breadth of the court",
+      "highlightedWord": "And the breadth"
+    },
+    {
+      "reference": "Exodus 27:18",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 18,
+      "hebrewText": "מֵאָ֨ה בָֽאַמָּ֜ה  וְרֹ֣חַב ׀   חֲמִשִּׁ֣ים בַּחֲמִשִּׁ֗ים",
+      "kjvText": "cubits, and the breadth fifty",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Exodus 28:16",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "אָרְכּ֖וֹ וְזֶ֥רֶת  רָחְבּֽוֹ׃",
+      "kjvText": "thereof, and a span [shall be] the breadth thereof.",
+      "highlightedWord": "[shall be] the breadth"
+    },
+    {
+      "reference": "Exodus 30:2",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 2,
+      "hebrewText": "אָרְכּ֜וֹ וְאַמָּ֤ה  רָחְבּוֹ֙   רָב֣וּעַ יִהְיֶ֔ה",
+      "kjvText": "thereof, and a cubit the breadth thereof; foursquare",
+      "highlightedWord": "the breadth"
+    },
+    {
+      "reference": "Exodus 36:9",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 9,
+      "hebrewText": "וְעֶשְׂרִים֙ בָּֽאַמָּ֔ה  וְרֹ֙חַב֙   אַרְבַּ֣ע בָּֽאַמָּ֔ה",
+      "kjvText": "cubits, and the breadth of one",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Exodus 36:15",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 15,
+      "hebrewText": "וְאַרְבַּ֣ע אַמּ֔וֹת  רֹ֖חַב   הַיְרִיעָ֣ה הָאֶחָ֑ת",
+      "kjvText": "cubits [was] the breadth of one",
+      "highlightedWord": "[was] the breadth"
+    },
+    {
+      "reference": "Exodus 36:21",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 21,
+      "hebrewText": "וַחֲצִ֣י הָֽאַמָּ֔ה  רֹ֖חַב   הַקֶּ֥רֶשׁ הָאֶחָֽד׃",
+      "kjvText": "cubits, and the breadth of a board",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Exodus 37:1",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 1,
+      "hebrewText": "וְאַמָּ֤ה וָחֵ֙צִי֙  רָחְבּ֔וֹ   וְאַמָּ֥ה וָחֵ֖צִי",
+      "kjvText": "and a half the breadth of it, and a cubit",
+      "highlightedWord": "the breadth"
+    },
+    {
+      "reference": "Exodus 37:6",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 6,
+      "hebrewText": "וְאַמָּ֥ה וָחֵ֖צִי  רָחְבָּֽהּ׃",
+      "kjvText": "and a half the breadth thereof.",
+      "highlightedWord": "the breadth"
+    },
+    {
+      "reference": "Exodus 37:10",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 10,
+      "hebrewText": "אָרְכּוֹ֙ וְאַמָּ֣ה  רָחְבּ֔וֹ   וְאַמָּ֥ה וָחֵ֖צִי",
+      "kjvText": "thereof, and a cubit the breadth thereof, and a cubit",
+      "highlightedWord": "the breadth"
+    },
+    {
+      "reference": "Exodus 37:25",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 25,
+      "hebrewText": "אָרְכּוֹ֩ וְאַמָּ֨ה  רָחְבּ֜וֹ   רָב֗וּעַ וְאַמָּתַ֙יִם֙",
+      "kjvText": "of it [was] a cubit, and the breadth of it a cubit;",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Exodus 38:1",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 1,
+      "hebrewText": "וְחָֽמֵשׁ־ אַמּ֤וֹת  רָחְבּוֹ֙   רָב֔וּעַ וְשָׁלֹ֥שׁ",
+      "kjvText": "cubits the breadth thereof; [it was] foursquare;",
+      "highlightedWord": "the breadth"
+    },
+    {
+      "reference": "Exodus 38:18",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 18,
+      "hebrewText": "אֹ֔רֶךְ וְקוֹמָ֤ה  בְרֹ֙חַב֙   חָמֵ֣שׁ אַמּ֔וֹת",
+      "kjvText": "and the height in the breadth [was] five",
+      "highlightedWord": "in the breadth"
+    },
+    {
+      "reference": "Exodus 39:9",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 9,
+      "hebrewText": "אָרְכּ֛וֹ וְזֶ֥רֶת  רָחְבּ֖וֹ   כָּפֽוּל׃",
+      "kjvText": "thereof, and a span the breadth thereof, [being] doubled.",
+      "highlightedWord": "the breadth"
+    },
+    {
+      "reference": "Deuteronomy 3:11",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "וְאַרְבַּ֥ע אַמּ֛וֹת  רָחְבָּ֖הּ   בְּאַמַּת־ אִֽישׁ׃",
+      "kjvText": "cubits the breadth of it, after the cubit",
+      "highlightedWord": "the breadth"
+    },
+    {
+      "reference": "1 Kings 4:29",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 29,
+      "hebrewText": "הַרְבֵּ֣ה מְאֹ֑ד  וְרֹ֣חַב   לֵ֔ב כַּח֕וֹל",
+      "kjvText": "much, and largeness of heart,",
+      "highlightedWord": "and largeness"
+    },
+    {
+      "reference": "1 Kings 6:2",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "אָרְכּ֖וֹ וְעֶשְׂרִ֤ים  רָחְבּ֑וֹ   וּשְׁלֹשִׁ֥ים אַמָּ֖ה",
+      "kjvText": "cubits, and the breadth thereof twenty",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "1 Kings 6:3",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "עַל־ פְּנֵ֖י  רֹ֣חַב   הַבָּ֑יִת עֶ֧שֶׂר",
+      "kjvText": "[was] the length thereof, according to the breadth of the house;",
+      "highlightedWord": "thereof, according to the breadth"
+    },
+    {
+      "reference": "1 Kings 6:3",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "עֶ֧שֶׂר בָּאַמָּ֛ה  רָחְבּ֖וֹ   עַל־ פְּנֵ֥י",
+      "kjvText": "cubits [was] the breadth thereof before the house.",
+      "highlightedWord": "[was] the breadth"
+    },
+    {
+      "reference": "1 Kings 6:6",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "חָמֵ֧שׁ בָּאַמָּ֣ה  רָחְבָּ֗הּ   וְהַתִּֽיכֹנָה֙ שֵׁ֤שׁ",
+      "kjvText": "cubits broad, and the middle",
+      "highlightedWord": "broad,"
+    },
+    {
+      "reference": "1 Kings 6:6",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "שֵׁ֤שׁ בָּֽאַמָּה֙  רָחְבָּ֔הּ   וְהַ֨שְּׁלִישִׁ֔ית שֶׁ֥בַע",
+      "kjvText": "cubits broad, and the third",
+      "highlightedWord": "broad,"
+    },
+    {
+      "reference": "1 Kings 6:6",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "שֶׁ֥בַע בָּאַמָּ֖ה  רָחְבָּ֑הּ   כִּ֡י מִגְרָעוֹת֩",
+      "kjvText": "cubits broad: for without [in the wall] of",
+      "highlightedWord": "broad:"
+    },
+    {
+      "reference": "1 Kings 6:20",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "וְעֶשְׂרִ֧ים אַמָּ֣ה  רֹ֗חַב   וְעֶשְׂרִ֤ים אַמָּה֙",
+      "kjvText": "cubits in breadth, and twenty",
+      "highlightedWord": "in breadth,"
+    },
+    {
+      "reference": "1 Kings 7:2",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "וַחֲמִשִּׁ֤ים אַמָּה֙  רָחְבּ֔וֹ   וּשְׁלֹשִׁ֥ים אַמָּ֖ה",
+      "kjvText": "cubits, and the breadth thereof fifty",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "1 Kings 7:6",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "וּשְׁלֹשִׁ֥ים אַמָּ֖ה  רָחְבּ֑וֹ   וְאוּלָם֙ עַל־",
+      "kjvText": "cubits, and the breadth thereof thirty",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "1 Kings 7:27",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 27,
+      "hebrewText": "וְאַרְבַּ֤ע בָּֽאַמָּה֙  רָחְבָּ֔הּ   וְשָׁלֹ֥שׁ בָּאַמָּ֖ה",
+      "kjvText": "cubits the breadth thereof, and three",
+      "highlightedWord": "the breadth"
+    },
+    {
+      "reference": "2 Chronicles 3:3",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "אַמּ֣וֹת שִׁשִּׁ֔ים  וְרֹ֖חַב   אַמּ֥וֹת עֶשְׂרִֽים׃",
+      "kjvText": "cubits, and the breadth twenty",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "2 Chronicles 3:4",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "עַל־ פְּנֵ֤י  רֹֽחַב־   הַבַּ֙יִת֙ אַמּ֣וֹת",
+      "kjvText": "[of the house], the length [of it was] according to the breadth of the house,",
+      "highlightedWord": "[of it was] according to the breadth"
+    },
+    {
+      "reference": "2 Chronicles 3:8",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "עַל־ פְּנֵ֤י  רֹֽחַב־   הַבַּ֙יִת֙ אַמּ֣וֹת",
+      "kjvText": "whereof [was] according to the breadth of the house,",
+      "highlightedWord": "the breadth"
+    },
+    {
+      "reference": "2 Chronicles 3:8",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "אַמּ֣וֹת עֶשְׂרִ֔ים  וְרָחְבּ֖וֹ   אַמּ֣וֹת עֶשְׂרִ֑ים",
+      "kjvText": "cubits, and the breadth thereof twenty",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "2 Chronicles 4:1",
+      "book": "2 Chronicles",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "וְעֶשְׂרִ֥ים אַמָּ֖ה  רָחְבּ֑וֹ   וְעֶ֥שֶׂר אַמּ֖וֹת",
+      "kjvText": "cubits the breadth thereof, and ten",
+      "highlightedWord": "the breadth"
+    },
+    {
+      "reference": "2 Chronicles 6:13",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "וְחָמֵ֤שׁ אַמּוֹת֙  רָחְבּ֔וֹ   וְאַמּ֥וֹת שָׁל֖וֹשׁ",
+      "kjvText": "cubits broad, and three",
+      "highlightedWord": "broad,"
+    },
+    {
+      "reference": "Job 37:10",
+      "book": "Job",
+      "chapter": 37,
+      "verse": 10,
+      "hebrewText": "יִתֶּן־ קָ֑רַח  וְרֹ֖חַב   מַ֣יִם בְּמוּצָֽק׃",
+      "kjvText": "is given: and the breadth of the waters",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Isaiah 8:8",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "כְּנָפָ֔יו מְלֹ֥א  רֹֽחַב־   אַרְצְךָ֖ עִמָּ֥נוּ",
+      "kjvText": "shall fill the breadth of thy land,",
+      "highlightedWord": "the breadth"
+    },
+    {
+      "reference": "Ezekiel 40:5",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 5,
+      "hebrewText": "וַיָּ֜מָד אֶת־  רֹ֤חַב   הַבִּנְיָן֙ קָנֶ֣ה",
+      "kjvText": "so he measured the breadth of the building,",
+      "highlightedWord": "the breadth"
+    },
+    {
+      "reference": "Ezekiel 40:6",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 6,
+      "hebrewText": "קָנֶ֤ה אֶחָד֙  רֹ֔חַב   וְאֵת֙ סַ֣ף",
+      "kjvText": "reed broad; and the other",
+      "highlightedWord": "broad;"
+    },
+    {
+      "reference": "Ezekiel 40:6",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 6,
+      "hebrewText": "קָנֶ֥ה אֶחָ֖ד  רֹֽחַב׃",
+      "kjvText": "reed broad.",
+      "highlightedWord": "broad."
+    },
+    {
+      "reference": "Ezekiel 40:7",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 7,
+      "hebrewText": "וְקָנֶ֤ה אֶחָד֙  רֹ֔חַב   וּבֵ֥ין הַתָּאִ֖ים",
+      "kjvText": "reed broad; and between the little chambers",
+      "highlightedWord": "broad;"
+    },
+    {
+      "reference": "Ezekiel 40:11",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 11,
+      "hebrewText": "וַיָּ֛מָד אֶת־  רֹ֥חַב   פֶּֽתַח־ הַשַּׁ֖עַר",
+      "kjvText": "And he measured the breadth of the entry",
+      "highlightedWord": "the breadth"
+    },
+    {
+      "reference": "Ezekiel 40:13",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 13,
+      "hebrewText": "הַתָּא֙ לְגַגּ֔וֹ  רֹ֕חַב   עֶשְׂרִ֥ים וְחָמֵ֖שׁ",
+      "kjvText": "to the roof of another: the breadth [was] five",
+      "highlightedWord": "of another: the breadth"
+    },
+    {
+      "reference": "Ezekiel 40:19",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 19,
+      "hebrewText": "וַיָּ֣מָד  רֹ֡חַב   מִלִּפְנֵי֩ הַשַּׁ֨עַר",
+      "kjvText": "Then he measured the breadth from the forefront",
+      "highlightedWord": "the breadth"
+    },
+    {
+      "reference": "Ezekiel 40:20",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 20,
+      "hebrewText": "מָדַ֥ד אָרְכּ֖וֹ  וְרָחְבּֽוֹ׃",
+      "kjvText": "the length thereof, and the breadth thereof.",
+      "highlightedWord": "thereof, and the breadth"
+    },
+    {
+      "reference": "Ezekiel 40:21",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 21,
+      "hebrewText": "אַמָּה֙ אָרְכּ֔וֹ  וְרֹ֕חַב   חָמֵ֥שׁ וְעֶשְׂרִ֖ים",
+      "kjvText": "cubits, and the breadth five",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Ezekiel 40:25",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 25,
+      "hebrewText": "אַמָּה֙ אֹ֔רֶךְ  וְרֹ֕חַב   חָמֵ֥שׁ וְעֶשְׂרִ֖ים",
+      "kjvText": "cubits, and the breadth five",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Ezekiel 40:29",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 29,
+      "hebrewText": "אַמָּה֙ אֹ֔רֶךְ  וְרֹ֕חַב   עֶשְׂרִ֥ים וְחָמֵ֖שׁ",
+      "kjvText": "and twenty cubits broad.",
+      "highlightedWord": "broad."
+    },
+    {
+      "reference": "Ezekiel 40:30",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 30,
+      "hebrewText": "וְעֶשְׂרִים֙ אַמָּ֔ה  וְרֹ֖חַב   חָמֵ֥שׁ אַמּֽוֹת׃",
+      "kjvText": "and five cubits broad.",
+      "highlightedWord": "broad."
+    },
+    {
+      "reference": "Ezekiel 40:33",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 33,
+      "hebrewText": "חֲמִשִּׁ֣ים אַמָּ֔ה  וְרֹ֕חַב   חָמֵ֥שׁ וְעֶשְׂרִ֖ים",
+      "kjvText": "and twenty cubits broad.",
+      "highlightedWord": "broad."
+    },
+    {
+      "reference": "Ezekiel 40:36",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 36,
+      "hebrewText": "חֲמִשִּׁ֣ים אַמָּ֔ה  וְרֹ֕חַב   חָמֵ֥שׁ וְעֶשְׂרִ֖ים",
+      "kjvText": "cubits, and the breadth five",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Ezekiel 40:42",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 42,
+      "hebrewText": "אַחַ֤ת וָחֵ֙צִי֙  וְרֹ֨חַב   אַמָּ֤ה אַחַת֙",
+      "kjvText": "and an half broad, and one",
+      "highlightedWord": "broad,"
+    },
+    {
+      "reference": "Ezekiel 40:47",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 47,
+      "hebrewText": "מֵאָ֣ה אַמָּ֗ה  וְרֹ֛חַב   מֵאָ֥ה אַמָּ֖ה",
+      "kjvText": "cubits broad, foursquare;",
+      "highlightedWord": "broad,"
+    },
+    {
+      "reference": "Ezekiel 40:48",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 48,
+      "hebrewText": "אַמּ֖וֹת מִפֹּ֑ה  וְרֹ֣חַב   הַשַּׁ֔עַר שָׁלֹ֤שׁ",
+      "kjvText": "cubits on that side: and the breadth of the gate",
+      "highlightedWord": "on that side: and the breadth"
+    },
+    {
+      "reference": "Ezekiel 40:49",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 49,
+      "hebrewText": "עֶשְׂרִ֣ים אַמָּ֗ה  וְרֹ֙חַב֙   עַשְׁתֵּ֣י עֶשְׂרֵ֣ה",
+      "kjvText": "cubits, and the breadth eleven",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Ezekiel 41:1",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 1,
+      "hebrewText": "שֵׁשׁ־ אַמּ֨וֹת  רֹ֧חַב־   מִפּ֛וֹ וְשֵׁשׁ־",
+      "kjvText": "cubits broad on the one side,",
+      "highlightedWord": "broad"
+    },
+    {
+      "reference": "Ezekiel 41:1",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 1,
+      "hebrewText": "וְשֵׁשׁ־ אַמּֽוֹת־  רֹ֥חַב   מִפּ֖וֹ רֹ֥חַב",
+      "kjvText": "cubits broad on the other side,",
+      "highlightedWord": "broad"
+    },
+    {
+      "reference": "Ezekiel 41:1",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 1,
+      "hebrewText": "רֹ֥חַב מִפּ֖וֹ  רֹ֥חַב   הָאֹֽהֶל׃",
+      "kjvText": "on the other side, [which was] the breadth of the tabernacle.",
+      "highlightedWord": "[which was] the breadth"
+    },
+    {
+      "reference": "Ezekiel 41:2",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 2,
+      "hebrewText": "וְרֹ֣חַב   הַפֶּתַח֮ עֶ֣שֶׂר",
+      "kjvText": "And the breadth of the door [was] ten",
+      "highlightedWord": "And the breadth"
+    },
+    {
+      "reference": "Ezekiel 41:2",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 2,
+      "hebrewText": "אַרְבָּעִ֣ים אַמָּ֔ה  וְרֹ֖חַב   עֶשְׂרִ֥ים אַמָּֽה׃",
+      "kjvText": "cubits: and the breadth, twenty",
+      "highlightedWord": "and the breadth,"
+    },
+    {
+      "reference": "Ezekiel 41:3",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 3,
+      "hebrewText": "שֵׁ֣שׁ אַמּ֔וֹת  וְרֹ֥חַב   הַפֶּ֖תַח שֶׁ֥בַע",
+      "kjvText": "cubits; and the breadth of the door,",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Ezekiel 41:4",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 4,
+      "hebrewText": "עֶשְׂרִ֣ים אַמָּ֗ה  וְרֹ֛חַב   עֶשְׂרִ֥ים אַמָּ֖ה",
+      "kjvText": "cubits; and the breadth, twenty",
+      "highlightedWord": "and the breadth,"
+    },
+    {
+      "reference": "Ezekiel 41:5",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 5,
+      "hebrewText": "שֵׁ֣שׁ אַמּ֑וֹת  וְרֹ֣חַב   הַצֵּלָע֩ אַרְבַּ֨ע",
+      "kjvText": "cubits; and the breadth of [every] side chamber,",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Ezekiel 41:7",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 7,
+      "hebrewText": "עַל־ כֵּ֥ן  רֹֽחַב־   לַבַּ֖יִת לְמָ֑עְלָה",
+      "kjvText": "the house: therefore the breadth of the house",
+      "highlightedWord": "therefore the breadth"
+    },
+    {
+      "reference": "Ezekiel 41:9",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 9,
+      "hebrewText": "רֹ֣חַב   הַקִּ֧יר אֲ‍ֽשֶׁר־",
+      "kjvText": "The thickness of the wall,",
+      "highlightedWord": "The thickness"
+    },
+    {
+      "reference": "Ezekiel 41:10",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 10,
+      "hebrewText": "וּבֵ֨ין הַלְּשָׁכ֜וֹת  רֹ֣חַב   עֶשְׂרִ֥ים אַמָּ֛ה",
+      "kjvText": "And between the chambers [was] the wideness of twenty",
+      "highlightedWord": "[was] the wideness"
+    },
+    {
+      "reference": "Ezekiel 41:11",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 11,
+      "hebrewText": "אֶחָ֖ד לַדָּר֑וֹם  וְרֹ֙חַב֙   מְק֣וֹם הַמֻּנָּ֔ח",
+      "kjvText": "toward the south: and the breadth of the place",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Ezekiel 41:12",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 12,
+      "hebrewText": "דֶּֽרֶךְ־ הַיָּ֗ם  רֹ֚חַב   שִׁבְעִ֣ים אַמָּ֔ה",
+      "kjvText": "cubits broad; and the wall",
+      "highlightedWord": "broad;"
+    },
+    {
+      "reference": "Ezekiel 41:12",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 12,
+      "hebrewText": "חָֽמֵשׁ־ אַמּ֥וֹת  רֹ֖חַב   סָבִ֣יב ׀ סָבִ֑יב",
+      "kjvText": "cubits thick round about,",
+      "highlightedWord": "thick"
+    },
+    {
+      "reference": "Ezekiel 41:14",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 14,
+      "hebrewText": "וְרֹחַב֩   פְּנֵ֨י הַבַּ֧יִת",
+      "kjvText": "Also the breadth of the face",
+      "highlightedWord": "Also the breadth"
+    },
+    {
+      "reference": "Ezekiel 42:2",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 2,
+      "hebrewText": "פֶּ֖תַח הַצָּפ֑וֹן  וְהָרֹ֖חַב   חֲמִשִּׁ֥ים אַמּֽוֹת׃",
+      "kjvText": "door, and the breadth [was] fifty",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Ezekiel 42:4",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 4,
+      "hebrewText": "עֶ֨שֶׂר אַמּ֥וֹת  רֹ֙חַב֙   אֶל־ הַפְּנִימִ֔ית",
+      "kjvText": "of ten cubits breadth inward, a way",
+      "highlightedWord": "breadth"
+    },
+    {
+      "reference": "Ezekiel 42:10",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 10,
+      "hebrewText": "בְּרֹ֣חַב ׀   גֶּ֣דֶר הֶחָצֵ֗ר",
+      "kjvText": "The chambers [were] in the thickness of the wall",
+      "highlightedWord": "[were] in the thickness"
+    },
+    {
+      "reference": "Ezekiel 42:11",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 11,
+      "hebrewText": "כְּאָרְכָּ֖ן כֵּ֣ן  רָחְבָּ֑ן   וְכֹל֙ מוֹצָ֣אֵיהֶ֔ן",
+      "kjvText": "hundred broad, to make a separation",
+      "highlightedWord": "broad,"
+    },
+    {
+      "reference": "Ezekiel 42:20",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 20,
+      "hebrewText": "חֲמֵ֣שׁ מֵא֔וֹת  וְרֹ֖חַב   חֲמֵ֣שׁ מֵא֑וֹת",
+      "kjvText": "hundred broad, to make a separation",
+      "highlightedWord": "broad,"
+    },
+    {
+      "reference": "Ezekiel 43:13",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 13,
+      "hebrewText": "הָאַמָּ֜ה וְאַמָּה־  רֹ֗חַב   וּגְבוּלָ֨הּ אֶל־",
+      "kjvText": "[shall be] a cubit, and the breadth a cubit,",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Ezekiel 43:14",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 14,
+      "hebrewText": "שְׁתַּ֣יִם אַמּ֔וֹת  וְרֹ֖חַב   אַמָּ֣ה אֶחָ֑ת",
+      "kjvText": "cubits, and the breadth one",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Ezekiel 43:14",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 14,
+      "hebrewText": "אַרְבַּ֣ע אַמּ֔וֹת  וְרֹ֖חַב   הָאַמָּֽה׃",
+      "kjvText": "cubits, and the breadth [one] cubit.",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Ezekiel 43:16",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 16,
+      "hebrewText": "בִּשְׁתֵּ֥ים עֶשְׂרֵ֖ה  רֹ֑חַב   רָב֕וּעַ אֶ֖ל",
+      "kjvText": "twelve broad, square",
+      "highlightedWord": "broad,"
+    },
+    {
+      "reference": "Ezekiel 43:17",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 17,
+      "hebrewText": "בְּאַרְבַּ֤ע עֶשְׂרֵה֙  רֹ֔חַב   אֶ֖ל אַרְבַּ֣עַת",
+      "kjvText": "and fourteen broad in the four",
+      "highlightedWord": "broad"
+    },
+    {
+      "reference": "Ezekiel 45:1",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 1,
+      "hebrewText": "אֶ֙לֶף֙ אֹ֔רֶךְ  וְרֹ֖חַב   עֲשָׂ֣רָה אָ֑לֶף",
+      "kjvText": "thousand [reeds], and the breadth [shall be] ten",
+      "highlightedWord": "[reeds], and the breadth"
+    },
+    {
+      "reference": "Ezekiel 45:3",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 3,
+      "hebrewText": "וְעֶשְׂרִים֙ אֶ֔לֶף  וְרֹ֖חַב   עֲשֶׂ֣רֶת אֲלָפִ֑ים",
+      "kjvText": "thousand, and the breadth of ten",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Ezekiel 45:5",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 5,
+      "hebrewText": "וַעֲשֶׂ֥רֶת אֲלָפִ֖ים  רֹ֑חַב   [יִהְיֶה כ]",
+      "kjvText": "thousand of breadth, shall also the Levites,",
+      "highlightedWord": "of breadth,"
+    },
+    {
+      "reference": "Ezekiel 45:6",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 6,
+      "hebrewText": "חֲמֵ֤שֶׁת אֲלָפִים֙  רֹ֔חַב   וְאֹ֗רֶךְ חֲמִשָּׁ֤ה",
+      "kjvText": "thousand broad, and five",
+      "highlightedWord": "broad,"
+    },
+    {
+      "reference": "Ezekiel 46:22",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "verse": 22,
+      "hebrewText": "אֹ֔רֶךְ וּשְׁלֹשִׁ֖ים  רֹ֑חַב   מִדָּ֣ה אַחַ֔ת",
+      "kjvText": "and thirty broad: these four",
+      "highlightedWord": "broad:"
+    },
+    {
+      "reference": "Ezekiel 48:8",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 8,
+      "hebrewText": "וְעֶשְׂרִ֨ים אֶ֜לֶף  רֹ֗חַב   וְאֹ֜רֶךְ כְּאַחַ֤ד",
+      "kjvText": "thousand [reeds in] breadth, and [in] length",
+      "highlightedWord": "[reeds in] breadth,"
+    },
+    {
+      "reference": "Ezekiel 48:9",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 9,
+      "hebrewText": "וְעֶשְׂרִים֙ אֶ֔לֶף  וְרֹ֖חַב   עֲשֶׂ֥רֶת אֲלָפִֽים׃",
+      "kjvText": "and of ten thousand in breadth.",
+      "highlightedWord": "in breadth."
+    },
+    {
+      "reference": "Ezekiel 48:10",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 10,
+      "hebrewText": "אֶ֗לֶף וְיָ֙מָּה֙  רֹ֚חַב   עֲשֶׂ֣רֶת אֲלָפִ֔ים",
+      "kjvText": "thousand in breadth, and toward the east",
+      "highlightedWord": "in breadth,"
+    },
+    {
+      "reference": "Ezekiel 48:10",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 10,
+      "hebrewText": "אֲלָפִ֔ים וְקָדִ֗ימָה  רֹ֚חַב   עֲשֶׂ֣רֶת אֲלָפִ֔ים",
+      "kjvText": "thousand in breadth, and toward the south",
+      "highlightedWord": "in breadth,"
+    },
+    {
+      "reference": "Ezekiel 48:13",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 13,
+      "hebrewText": "אֶ֙לֶף֙ אֹ֔רֶךְ  וְרֹ֖חַב   עֲשֶׂ֣רֶת אֲלָפִ֑ים",
+      "kjvText": "thousand in breadth: all the length",
+      "highlightedWord": "in breadth:"
+    },
+    {
+      "reference": "Ezekiel 48:13",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 13,
+      "hebrewText": "וְעֶשְׂרִים֙ אֶ֔לֶף  וְרֹ֖חַב   עֲשֶׂ֥רֶת אֲלָפִֽים׃",
+      "kjvText": "thousand, and the breadth ten",
+      "highlightedWord": "and the breadth"
+    },
+    {
+      "reference": "Ezekiel 48:15",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 15,
+      "hebrewText": "אֲלָפִ֜ים הַנּוֹתָ֣ר  בָּרֹ֗חַב   עַל־ פְּנֵ֨י",
+      "kjvText": "that are left in the breadth over against",
+      "highlightedWord": "in the breadth"
+    },
+    {
+      "reference": "Zechariah 2:2",
+      "book": "Zechariah",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "לִרְא֥וֹת כַּמָּֽה־  רָחְבָּ֖הּ   וְכַמָּ֥ה אָרְכָּֽהּ׃",
+      "kjvText": "what [is] the breadth thereof, and what [is] the length",
+      "highlightedWord": "[is] the breadth"
+    },
+    {
+      "reference": "Zechariah 5:2",
+      "book": "Zechariah",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "עֶשְׂרִ֣ים בָּֽאַמָּ֔ה  וְרָחְבָּ֖הּ   עֶ֥שֶׂר בָּאַמָּֽה׃",
+      "kjvText": "cubits, and the breadth thereof ten",
+      "highlightedWord": "and the breadth"
+    }
+  ]
+}

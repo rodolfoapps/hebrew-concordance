@@ -1,0 +1,53 @@
+{
+  "number": "H1158",
+  "lemma": "בָּעָה",
+  "translit": "baah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Isaiah 21:12",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 12,
+      "hebrewText": "לָ֑יְלָה אִם־  תִּבְעָי֥וּן   בְּעָ֖יוּ שֻׁ֥בוּ",
+      "kjvText": "and also the night: if ye will enquire, enquire",
+      "highlightedWord": "if ye will enquire,"
+    },
+    {
+      "reference": "Isaiah 21:12",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 12,
+      "hebrewText": "אִם־ תִּבְעָי֥וּן  בְּעָ֖יוּ   שֻׁ֥בוּ אֵתָֽיוּ׃",
+      "kjvText": "if ye will enquire, enquire ye: return,",
+      "highlightedWord": "enquire"
+    },
+    {
+      "reference": "Isaiah 30:13",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 13,
+      "hebrewText": "כְּפֶ֣רֶץ נֹפֵ֔ל  נִבְעֶ֖ה   בְּחוֹמָ֣ה נִשְׂגָּבָ֑ה",
+      "kjvText": "ready to fall, swelling out in a high",
+      "highlightedWord": "swelling out"
+    },
+    {
+      "reference": "Isaiah 64:2",
+      "book": "Isaiah",
+      "chapter": 64,
+      "verse": 2,
+      "hebrewText": "הֲמָסִ֗ים מַ֚יִם  תִּבְעֶה־   אֵ֔שׁ לְהוֹדִ֥יעַ",
+      "kjvText": "causeth the waters to boil, to make thy name",
+      "highlightedWord": "to boil,"
+    },
+    {
+      "reference": "Obadiah 1:6",
+      "book": "Obadiah",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "נֶחְפְּשׂ֣וּ עֵשָׂ֔ו  נִבְע֖וּ   מַצְפֻּנָֽיו׃",
+      "kjvText": "[how] are his hidden things sought up!",
+      "highlightedWord": "things sought up!"
+    }
+  ]
+}

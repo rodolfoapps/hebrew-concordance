@@ -1,0 +1,35 @@
+{
+  "number": "H6675",
+  "lemma": "צֹאָה",
+  "translit": "tsoah or tsoah(844b)",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Proverbs 30:12",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 12,
+      "hebrewText": "טָה֣וֹר בְּעֵינָ֑יו  וּ֝מִצֹּאָת֗וֹ   לֹ֣א רֻחָֽץ׃",
+      "kjvText": "and [yet] is not washed from their filthiness.",
+      "highlightedWord": "from their filthiness."
+    },
+    {
+      "reference": "Isaiah 4:4",
+      "book": "Isaiah",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "אֲדֹנָ֗י אֵ֚ת  צֹאַ֣ת   בְּנוֹת־ צִיּ֔וֹן",
+      "kjvText": "shall have washed away the filth of the daughters",
+      "highlightedWord": "the filth"
+    },
+    {
+      "reference": "Isaiah 28:8",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 8,
+      "hebrewText": "מָלְא֖וּ קִ֣יא  צֹאָ֑ה   בְּלִ֖י מָקֽוֹם׃",
+      "kjvText": "of vomit [and] filthiness, [so that there is] no place",
+      "highlightedWord": "[and] filthiness,"
+    }
+  ]
+}

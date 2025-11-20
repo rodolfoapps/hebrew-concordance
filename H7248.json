@@ -1,0 +1,26 @@
+{
+  "number": "H7248",
+  "lemma": "רַב־מָג",
+  "translit": "Rab-mag",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 39:3",
+      "book": "Jeremiah",
+      "chapter": 39,
+      "verse": 3,
+      "hebrewText": "אֶ֙צֶר֙ רַב־  מָ֔ג   וְכָל־ שְׁאֵרִ֔ית",
+      "kjvText": "Nergalsharezer, Rabmag, with all the residue",
+      "highlightedWord": "Rabmag,"
+    },
+    {
+      "reference": "Jeremiah 39:13",
+      "book": "Jeremiah",
+      "chapter": 39,
+      "verse": 13,
+      "hebrewText": "אֶ֖צֶר רַב־  מָ֑ג   וְכֹ֖ל רַבֵּ֥י",
+      "kjvText": "and Nergalsharezer, Rabmag, and all the king",
+      "highlightedWord": "Rabmag,"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H7685",
+  "lemma": "שָׂגָה",
+  "translit": "sagah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Job 8:7",
+      "book": "Job",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "מִצְעָ֑ר וְ֝אַחֲרִיתְךָ֗  יִשְׂגֶּ֥ה   מְאֹֽד׃ כִּֽי־",
+      "kjvText": "should greatly increase.",
+      "highlightedWord": "increase."
+    },
+    {
+      "reference": "Job 8:11",
+      "book": "Job",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "בְּלֹ֣א בִצָּ֑ה  יִשְׂגֶּה־   אָ֥חוּ בְלִי־",
+      "kjvText": "can the flag grow without water?",
+      "highlightedWord": "grow"
+    },
+    {
+      "reference": "Psalm 73:12",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 12,
+      "hebrewText": "וְשַׁלְוֵ֥י ע֝וֹלָ֗ם  הִשְׂגּוּ־   חָֽיִל׃",
+      "kjvText": "in the world; they increase [in] riches.",
+      "highlightedWord": "they increase"
+    },
+    {
+      "reference": "Psalm 92:12",
+      "book": "Psalm",
+      "chapter": 92,
+      "verse": 12,
+      "hebrewText": "כְּאֶ֖רֶז בַּלְּבָנ֣וֹן  יִשְׂגֶּֽה׃",
+      "kjvText": "like the palm tree: he shall grow like a cedar",
+      "highlightedWord": "he shall grow"
+    }
+  ]
+}

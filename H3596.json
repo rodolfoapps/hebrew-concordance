@@ -1,0 +1,26 @@
+{
+  "number": "H3596",
+  "lemma": "כִּילַי",
+  "translit": "kilay or kelay",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 32:5",
+      "book": "Isaiah",
+      "chapter": 32,
+      "verse": 5,
+      "hebrewText": "לְנָבָ֖ל נָדִ֑יב  וּלְכִילַ֕י   לֹ֥א יֵֽאָמֵ֖ר",
+      "kjvText": "liberal, nor the churl said",
+      "highlightedWord": "nor the churl"
+    },
+    {
+      "reference": "Isaiah 32:7",
+      "book": "Isaiah",
+      "chapter": 32,
+      "verse": 7,
+      "hebrewText": "וְכֵלַ֖י   כֵּלָ֣יו רָעִ֑ים",
+      "kjvText": "The instruments also of the churl [are] evil:",
+      "highlightedWord": "also of the churl"
+    }
+  ]
+}

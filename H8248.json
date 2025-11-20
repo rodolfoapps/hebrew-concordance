@@ -1,0 +1,557 @@
+{
+  "number": "H8248",
+  "lemma": "שָׁקָה",
+  "translit": "shaqah",
+  "totalOccurrences": 61,
+  "occurrences": [
+    {
+      "reference": "Genesis 2:6",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "מִן־ הָאָ֑רֶץ  וְהִשְׁקָ֖ה   אֶֽת־ כָּל־",
+      "kjvText": "the earth, and watered the whole face",
+      "highlightedWord": "and watered"
+    },
+    {
+      "reference": "Genesis 2:10",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "יֹצֵ֣א מֵעֵ֔דֶן  לְהַשְׁק֖וֹת   אֶת־ הַגָּ֑ן",
+      "kjvText": "of Eden to water the garden;",
+      "highlightedWord": "to water"
+    },
+    {
+      "reference": "Genesis 19:32",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 32,
+      "hebrewText": "לְכָ֨ה  נַשְׁקֶ֧ה   אֶת־ אָבִ֛ינוּ",
+      "kjvText": "our father drink wine,",
+      "highlightedWord": "drink"
+    },
+    {
+      "reference": "Genesis 19:33",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 33,
+      "hebrewText": "וַתַּשְׁקֶ֧יןָ   אֶת־ אֲבִיהֶ֛ן",
+      "kjvText": "their father drink wine",
+      "highlightedWord": "drink"
+    },
+    {
+      "reference": "Genesis 19:34",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 34,
+      "hebrewText": "אֶת־ אָבִ֑י  נַשְׁקֶ֨נּוּ   יַ֜יִן גַּם־",
+      "kjvText": "with my father: let us make him drink wine",
+      "highlightedWord": "let us make him drink"
+    },
+    {
+      "reference": "Genesis 19:35",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 35,
+      "hebrewText": "וַתַּשְׁקֶ֜יןָ   גַּ֣ם בַּלַּ֧יְלָה",
+      "kjvText": "their father drink wine",
+      "highlightedWord": "drink"
+    },
+    {
+      "reference": "Genesis 21:19",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 19,
+      "hebrewText": "הַחֵ֙מֶת֙ מַ֔יִם  וַתַּ֖שְׁקְ   אֶת־ הַנָּֽעַר׃",
+      "kjvText": "and gave the lad drink.",
+      "highlightedWord": "drink."
+    },
+    {
+      "reference": "Genesis 24:14",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 14,
+      "hebrewText": "וְגַם־ גְּמַלֶּ֖יךָ  אַשְׁקֶ֑ה   אֹתָ֤הּ הֹכַ֙חְתָּ֙",
+      "kjvText": "thy camels drink also: [let the same be] she [that] thou hast appointed",
+      "highlightedWord": "drink"
+    },
+    {
+      "reference": "Genesis 24:18",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 18,
+      "hebrewText": "עַל־ יָדָ֖הּ  וַתַּשְׁקֵֽהוּ׃",
+      "kjvText": "upon her hand, and gave him drink.",
+      "highlightedWord": "and gave him drink."
+    },
+    {
+      "reference": "Genesis 24:19",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 19,
+      "hebrewText": "וַתְּכַ֖ל  לְהַשְׁקֹת֑וֹ   וַתֹּ֗אמֶר גַּ֤ם",
+      "kjvText": "And when she had done giving him drink, she said,",
+      "highlightedWord": "giving him drink,"
+    },
+    {
+      "reference": "Genesis 24:43",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 43,
+      "hebrewText": "וְאָמַרְתִּ֣י אֵלֶ֔יהָ  הַשְׁקִֽינִי־   נָ֥א מְעַט־",
+      "kjvText": "water of thy pitcher to drink;",
+      "highlightedWord": "to drink;"
+    },
+    {
+      "reference": "Genesis 24:45",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 45,
+      "hebrewText": "וָאֹמַ֥ר אֵלֶ֖יהָ  הַשְׁקִ֥ינִי   נָֽא׃",
+      "kjvText": "[water]: and I said unto her, Let me drink, I pray thee.",
+      "highlightedWord": "unto her, Let me drink,"
+    },
+    {
+      "reference": "Genesis 24:46",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 46,
+      "hebrewText": "וְגַם־ גְּמַלֶּ֖יךָ  אַשְׁקֶ֑ה   וָאֵ֕שְׁתְּ וְגַ֥ם",
+      "kjvText": "thy camels drink also: so I drank,",
+      "highlightedWord": "drink"
+    },
+    {
+      "reference": "Genesis 24:46",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 46,
+      "hebrewText": "וְגַ֥ם הַגְּמַלִּ֖ים  הִשְׁקָֽתָה׃",
+      "kjvText": "and she made the camels drink also.",
+      "highlightedWord": "drink"
+    },
+    {
+      "reference": "Genesis 29:2",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 2,
+      "hebrewText": "הַבְּאֵ֣ר הַהִ֔וא  יַשְׁק֖וּ   הָעֲדָרִ֑ים וְהָאֶ֥בֶן",
+      "kjvText": "by it; for out of that well they watered the flocks:",
+      "highlightedWord": "they watered"
+    },
+    {
+      "reference": "Genesis 29:3",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 3,
+      "hebrewText": "פִּ֣י הַבְּאֵ֔ר  וְהִשְׁק֖וּ   אֶת־ הַצֹּ֑אן",
+      "kjvText": "mouth, and watered the sheep,",
+      "highlightedWord": "and watered"
+    },
+    {
+      "reference": "Genesis 29:7",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 7,
+      "hebrewText": "הֵאָסֵ֣ף הַמִּקְנֶ֑ה  הַשְׁק֥וּ   הַצֹּ֖אן וּלְכ֥וּ",
+      "kjvText": "should be gathered together: water ye the sheep,",
+      "highlightedWord": "water"
+    },
+    {
+      "reference": "Genesis 29:8",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 8,
+      "hebrewText": "פִּ֣י הַבְּאֵ֑ר  וְהִשְׁקִ֖ינוּ   הַצֹּֽאן׃",
+      "kjvText": "mouth; then we water the sheep.",
+      "highlightedWord": "then we water"
+    },
+    {
+      "reference": "Genesis 29:10",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 10,
+      "hebrewText": "פִּ֣י הַבְּאֵ֔ר  וַיַּ֕שְׁקְ   אֶת־ צֹ֥אן",
+      "kjvText": "mouth, and watered the flock",
+      "highlightedWord": "and watered"
+    },
+    {
+      "reference": "Exodus 2:16",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "אֶת־ הָ֣רְהָטִ֔ים  לְהַשְׁק֖וֹת   צֹ֥אן אֲבִיהֶֽן׃",
+      "kjvText": "the troughs to water their father's",
+      "highlightedWord": "to water"
+    },
+    {
+      "reference": "Exodus 2:17",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "מֹשֶׁה֙ וַיּ֣וֹשִׁעָ֔ן  וַיַּ֖שְׁקְ   אֶת־ צֹאנָֽם׃",
+      "kjvText": "and helped them, and watered their flock.",
+      "highlightedWord": "them, and watered"
+    },
+    {
+      "reference": "Exodus 2:19",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "דָלָה֙ לָ֔נוּ  וַיַּ֖שְׁקְ   אֶת־ הַצֹּֽאן׃",
+      "kjvText": "[water] enough for us, and watered the flock.",
+      "highlightedWord": "for us, and watered"
+    },
+    {
+      "reference": "Exodus 32:20",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 20,
+      "hebrewText": "פְּנֵ֣י הַמַּ֔יִם  וַיַּ֖שְׁקְ   אֶת־ בְּנֵ֥י",
+      "kjvText": "of Israel drink [of it].",
+      "highlightedWord": "drink"
+    },
+    {
+      "reference": "Numbers 5:24",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 24,
+      "hebrewText": "וְהִשְׁקָה֙   אֶת־ הָ֣אִשָּׁ֔ה",
+      "kjvText": "And he shall cause the woman to drink the bitter",
+      "highlightedWord": "to drink"
+    },
+    {
+      "reference": "Numbers 5:26",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 26,
+      "hebrewText": "הַמִּזְבֵּ֑חָה וְאַחַ֛ר  יַשְׁקֶ֥ה   אֶת־ הָאִשָּׁ֖ה",
+      "kjvText": "shall cause the woman to drink the water.",
+      "highlightedWord": "to drink"
+    },
+    {
+      "reference": "Numbers 5:27",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 27,
+      "hebrewText": "וְהִשְׁקָ֣הּ   אֶת־ הַמַּ֗יִם",
+      "kjvText": "And when he hath made her to drink the water,",
+      "highlightedWord": "And when he hath made her to drink"
+    },
+    {
+      "reference": "Numbers 20:8",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 8,
+      "hebrewText": "מִן־ הַסֶּ֔לַע  וְהִשְׁקִיתָ֥   אֶת־ הָעֵדָ֖ה",
+      "kjvText": "and their beasts drink.",
+      "highlightedWord": "drink."
+    },
+    {
+      "reference": "Deuteronomy 11:10",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 10,
+      "hebrewText": "אֶֽת־ זַרְעֲךָ֔  וְהִשְׁקִ֥יתָ   בְרַגְלְךָ֖ כְּגַ֥ן",
+      "kjvText": "thy seed, and wateredst [it] with thy foot,",
+      "highlightedWord": "and wateredst"
+    },
+    {
+      "reference": "Judges 4:19",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 19,
+      "hebrewText": "וַיֹּ֧אמֶר אֵלֶ֛יהָ  הַשְׁקִינִי־   נָ֥א מְעַט־",
+      "kjvText": "water to drink; for I am thirsty.",
+      "highlightedWord": "to drink;"
+    },
+    {
+      "reference": "Judges 4:19",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 19,
+      "hebrewText": "נֹ֧אוד הֶחָלָ֛ב  וַתַּשְׁקֵ֖הוּ   וַתְּכַסֵּֽהוּ׃",
+      "kjvText": "of milk, and gave him drink, and covered",
+      "highlightedWord": "and gave him drink,"
+    },
+    {
+      "reference": "1 Samuel 30:11",
+      "book": "1 Samuel",
+      "chapter": 30,
+      "verse": 11,
+      "hebrewText": "לֶ֙חֶם֙ וַיֹּ֔אכַל  וַיַּשְׁקֻ֖הוּ   מָֽיִם׃",
+      "kjvText": "and he did eat; and they made him drink water;",
+      "highlightedWord": "and they made him drink"
+    },
+    {
+      "reference": "2 Samuel 23:15",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "וַיֹּאמַ֑ר מִ֚י  יַשְׁקֵ֣נִי   מַ֔יִם מִבֹּ֥אר",
+      "kjvText": "and said, Oh that one would give me drink of the water",
+      "highlightedWord": "Oh that one would give me drink"
+    },
+    {
+      "reference": "1 Chronicles 11:17",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "וַיֹּאמַ֑ר מִ֚י  יַשְׁקֵ֣נִי   מַ֔יִם מִבּ֥וֹר",
+      "kjvText": "and said, Oh that one would give me drink of the water",
+      "highlightedWord": "Oh that one would give me drink"
+    },
+    {
+      "reference": "2 Chronicles 28:15",
+      "book": "2 Chronicles",
+      "chapter": 28,
+      "verse": 15,
+      "hebrewText": "וַ֠יַּנְעִלוּם וַיַּאֲכִל֨וּם  וַיַּשְׁק֜וּם   וַיְסֻכ֗וּם וַיְנַהֲל֤וּם",
+      "kjvText": "them, and gave them to eat and to drink, and anointed",
+      "highlightedWord": "and to drink,"
+    },
+    {
+      "reference": "Esther 1:7",
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "וְהַשְׁקוֹת֙   בִּכְלֵ֣י זָהָ֔ב",
+      "kjvText": "And they gave [them] drink in vessels",
+      "highlightedWord": "And they gave [them] drink"
+    },
+    {
+      "reference": "Job 21:24",
+      "book": "Job",
+      "chapter": 21,
+      "verse": 24,
+      "hebrewText": "וּמֹ֖חַ עַצְמוֹתָ֣יו  יְשֻׁקֶּֽה׃",
+      "kjvText": "and his bones are moistened with marrow.",
+      "highlightedWord": "are moistened"
+    },
+    {
+      "reference": "Job 22:7",
+      "book": "Job",
+      "chapter": 22,
+      "verse": 7,
+      "hebrewText": "מַ֭יִם עָיֵ֣ף  תַּשְׁקֶ֑ה   וּ֝מֵרָעֵ֗ב תִּֽמְנַֽע־",
+      "kjvText": "to the weary to drink, and thou hast withholden",
+      "highlightedWord": "to drink,"
+    },
+    {
+      "reference": "Psalm 36:8",
+      "book": "Psalm",
+      "chapter": 36,
+      "verse": 8,
+      "hebrewText": "וְנַ֖חַל עֲדָנֶ֣יךָ  תַשְׁקֵֽם׃",
+      "kjvText": "of thy house; and thou shalt make them drink of the river",
+      "highlightedWord": "and thou shalt make them drink"
+    },
+    {
+      "reference": "Psalm 60:3",
+      "book": "Psalm",
+      "chapter": 60,
+      "verse": 3,
+      "hebrewText": "עַמְּךָ֣ קָשָׁ֑ה  הִ֝שְׁקִיתָ֗נוּ   יַ֣יִן תַּרְעֵלָֽה׃",
+      "kjvText": "hard things: thou hast made us to drink the wine",
+      "highlightedWord": "thou hast made us to drink"
+    },
+    {
+      "reference": "Psalm 69:21",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 21,
+      "hebrewText": "רֹ֑אשׁ וְ֝לִצְמָאִ֗י  יַשְׁק֥וּנִי   חֹֽמֶץ׃",
+      "kjvText": "they gave me vinegar to drink.",
+      "highlightedWord": "to drink."
+    },
+    {
+      "reference": "Psalm 78:15",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 15,
+      "hebrewText": "צֻ֭רִים בַּמִּדְבָּ֑ר  וַ֝יַּ֗שְׁקְ   כִּתְהֹמ֥וֹת רַבָּֽה׃",
+      "kjvText": "in the wilderness, and gave [them] drink as [out of] the great",
+      "highlightedWord": "and gave [them] drink"
+    },
+    {
+      "reference": "Psalm 80:5",
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 5,
+      "hebrewText": "לֶ֣חֶם דִּמְעָ֑ה  וַ֝תַּשְׁקֵ֗מוֹ   בִּדְמָע֥וֹת שָׁלִֽישׁ׃",
+      "kjvText": "and givest them tears to drink in great measure.",
+      "highlightedWord": "to drink"
+    },
+    {
+      "reference": "Psalm 104:11",
+      "book": "Psalm",
+      "chapter": 104,
+      "verse": 11,
+      "hebrewText": "יַ֭שְׁקוּ   כָּל־ חַיְת֣וֹ",
+      "kjvText": "They give drink to every beast",
+      "highlightedWord": "They give drink"
+    },
+    {
+      "reference": "Psalm 104:13",
+      "book": "Psalm",
+      "chapter": 104,
+      "verse": 13,
+      "hebrewText": "מַשְׁקֶ֣ה   הָ֭רִים מֵעֲלִיּוֹתָ֑יו",
+      "kjvText": "He watereth the hills",
+      "highlightedWord": "He watereth"
+    },
+    {
+      "reference": "Proverbs 25:21",
+      "book": "Proverbs",
+      "chapter": 25,
+      "verse": 21,
+      "hebrewText": "וְאִם־ צָ֝מֵ֗א  הַשְׁקֵ֥הוּ   מָֽיִם׃",
+      "kjvText": "give him water to drink:",
+      "highlightedWord": "to drink:"
+    },
+    {
+      "reference": "Ecclesiastes 2:6",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "בְּרֵכ֣וֹת מָ֑יִם  לְהַשְׁק֣וֹת   מֵהֶ֔ם יַ֖עַר",
+      "kjvText": "of water, to water therewith the wood",
+      "highlightedWord": "to water"
+    },
+    {
+      "reference": "Songs 8:2",
+      "book": "Songs",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "אִמִּ֖י תְּלַמְּדֵ֑נִי  אַשְׁקְךָ֙   מִיַּ֣יִן הָרֶ֔קַח",
+      "kjvText": "[who] would instruct me: I would cause thee to drink of spiced",
+      "highlightedWord": "me: I would cause thee to drink"
+    },
+    {
+      "reference": "Isaiah 27:3",
+      "book": "Isaiah",
+      "chapter": 27,
+      "verse": 3,
+      "hebrewText": "נֹֽצְרָ֔הּ לִרְגָעִ֖ים  אַשְׁקֶ֑נָּה   פֶּ֚ן יִפְקֹ֣ד",
+      "kjvText": "do keep it; I will water it every moment:",
+      "highlightedWord": "it; I will water"
+    },
+    {
+      "reference": "Isaiah 43:20",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 20,
+      "hebrewText": "נְהָרוֹת֙ בִּֽישִׁימֹ֔ן  לְהַשְׁק֖וֹת   עַמִּ֥י בְחִירִֽי׃",
+      "kjvText": "in the desert, to give drink to my people,",
+      "highlightedWord": "to give drink"
+    },
+    {
+      "reference": "Jeremiah 8:14",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "אֱלֹהֵ֤ינוּ הֲדִמָּ֙נוּ֙  וַיַּשְׁקֵ֣נוּ   מֵי־ רֹ֔אשׁ",
+      "kjvText": "of gall to drink, because we have sinned",
+      "highlightedWord": "to drink,"
+    },
+    {
+      "reference": "Jeremiah 9:15",
+      "book": "Jeremiah",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "הַזֶּ֖ה לַֽעֲנָ֑ה  וְהִשְׁקִיתִ֖ים   מֵי־ רֹֽאשׁ׃",
+      "kjvText": "and give them water of gall to drink.",
+      "highlightedWord": "to drink."
+    },
+    {
+      "reference": "Jeremiah 16:7",
+      "book": "Jeremiah",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "מֵ֑ת וְלֹֽא־  יַשְׁק֤וּ   אוֹתָם֙ כּ֣וֹס",
+      "kjvText": "of consolation to drink for their father",
+      "highlightedWord": "to drink"
+    },
+    {
+      "reference": "Jeremiah 23:15",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "אוֹתָם֙ לַֽעֲנָ֔ה  וְהִשְׁקִתִ֖ים   מֵי־ רֹ֑אשׁ",
+      "kjvText": "them with wormwood, and make them drink the water",
+      "highlightedWord": "and make them drink"
+    },
+    {
+      "reference": "Jeremiah 25:15",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 15,
+      "hebrewText": "הַזֹּ֖את מִיָּדִ֑י  וְהִשְׁקִיתָ֤ה   אֹתוֹ֙ אֶת־",
+      "kjvText": "to whom I send thee, to drink it.",
+      "highlightedWord": "thee, to drink"
+    },
+    {
+      "reference": "Jeremiah 25:17",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 17,
+      "hebrewText": "מִיַּ֣ד יְהוָ֑ה  וָֽאַשְׁקֶה֙   אֶת־ כָּל־",
+      "kjvText": "and made all the nations to drink, unto whom the LORD",
+      "highlightedWord": "to drink,"
+    },
+    {
+      "reference": "Jeremiah 35:2",
+      "book": "Jeremiah",
+      "chapter": 35,
+      "verse": 2,
+      "hebrewText": "אַחַ֖ת הַלְּשָׁכ֑וֹת  וְהִשְׁקִיתָ֥   אוֹתָ֖ם יָֽיִן׃",
+      "kjvText": "and give them wine to drink.",
+      "highlightedWord": "to drink."
+    },
+    {
+      "reference": "Ezekiel 17:7",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "שִׁלְחָה־ לּ֔וֹ  לְהַשְׁק֣וֹת   אוֹתָ֔הּ מֵעֲרֻג֖וֹת",
+      "kjvText": "her branches toward him, that he might water it by the furrows",
+      "highlightedWord": "toward him, that he might water"
+    },
+    {
+      "reference": "Ezekiel 32:6",
+      "book": "Ezekiel",
+      "chapter": 32,
+      "verse": 6,
+      "hebrewText": "וְהִשְׁקֵיתִ֨י   אֶ֧רֶץ צָפָתְךָ֛",
+      "kjvText": "I will also water with thy blood",
+      "highlightedWord": "I will also water"
+    },
+    {
+      "reference": "Joel 3:18",
+      "book": "Joel",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "יְהוָה֙ יֵצֵ֔א  וְהִשְׁקָ֖ה   אֶת־ נַ֥חַל",
+      "kjvText": "of the LORD, and shall water the valley",
+      "highlightedWord": "and shall water"
+    },
+    {
+      "reference": "Amos 2:12",
+      "book": "Amos",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "וַתַּשְׁק֥וּ   אֶת־ הַנְּזִרִ֖ים",
+      "kjvText": "wine to drink; and commanded",
+      "highlightedWord": "to drink;"
+    },
+    {
+      "reference": "Habakkuk 2:15",
+      "book": "Habakkuk",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "ה֚וֹי  מַשְׁקֵ֣ה   רֵעֵ֔הוּ מְסַפֵּ֥חַ",
+      "kjvText": "unto him that giveth his neighbour drink, that puttest",
+      "highlightedWord": "drink,"
+    }
+  ]
+}

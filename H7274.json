@@ -1,0 +1,26 @@
+{
+  "number": "H7274",
+  "lemma": "רֹגְלִים",
+  "translit": "Rogelim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 17:27",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 27,
+      "hebrewText": "וּבַרְזִלַּ֥י הַגִּלְעָדִ֖י  מֵרֹגְלִֽים׃",
+      "kjvText": "the Gileadite of Rogelim,",
+      "highlightedWord": "of Rogelim,"
+    },
+    {
+      "reference": "2 Samuel 19:31",
+      "book": "2 Samuel",
+      "chapter": 19,
+      "verse": 31,
+      "hebrewText": "הַגִּלְעָדִ֔י יָרַ֖ד  מֵרֹגְלִ֑ים   וַיַּעֲבֹ֤ר אֶת־",
+      "kjvText": "came down from Rogelim, and went over",
+      "highlightedWord": "from Rogelim,"
+    }
+  ]
+}

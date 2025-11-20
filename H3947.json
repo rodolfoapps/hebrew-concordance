@@ -1,0 +1,2708 @@
+{
+  "number": "H3947",
+  "lemma": "לָקַח",
+  "translit": "laqach",
+  "totalOccurrences": 965,
+  "occurrences": [
+    {
+      "reference": "Genesis 2:15",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "וַיִּקַּ֛ח   יְהוָ֥ה אֱלֹהִ֖ים",
+      "kjvText": "God took the man,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 2:21",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "הָאָדָ֖ם וַיִּישָׁ֑ן  וַיִּקַּ֗ח   אַחַת֙ מִצַּלְעֹתָ֔יו",
+      "kjvText": "and he slept: and he took one",
+      "highlightedWord": "and he took"
+    },
+    {
+      "reference": "Genesis 2:22",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 22,
+      "hebrewText": "הַצֵּלָ֛ע אֲשֶׁר־  לָקַ֥ח   מִן־ הָֽאָדָ֖ם",
+      "kjvText": "God had taken from man,",
+      "highlightedWord": "had taken"
+    },
+    {
+      "reference": "Genesis 2:23",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "כִּ֥י מֵאִ֖ישׁ  לֻֽקֳחָה־   זֹּֽאת׃",
+      "kjvText": "because she was taken out of Man.",
+      "highlightedWord": "was taken"
+    },
+    {
+      "reference": "Genesis 3:6",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "הָעֵץ֙ לְהַשְׂכִּ֔יל  וַתִּקַּ֥ח   מִפִּרְי֖וֹ וַתֹּאכַ֑ל",
+      "kjvText": "to make [one] wise, she took of the fruit thereof,",
+      "highlightedWord": "she took"
+    },
+    {
+      "reference": "Genesis 3:19",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "כִּ֥י מִמֶּ֖נָּה  לֻקָּ֑חְתָּ   כִּֽי־ עָפָ֣ר",
+      "kjvText": "unto the ground; for out of it wast thou taken: for dust",
+      "highlightedWord": "for out of it wast thou taken:"
+    },
+    {
+      "reference": "Genesis 3:22",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 22,
+      "hebrewText": "יִשְׁלַ֣ח יָד֗וֹ  וְלָקַח֙   גַּ֚ם מֵעֵ֣ץ",
+      "kjvText": "his hand, and take also of the tree",
+      "highlightedWord": "and take"
+    },
+    {
+      "reference": "Genesis 3:23",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 23,
+      "hebrewText": "הָ֣אֲדָמָ֔ה אֲשֶׁ֥ר  לֻקַּ֖ח   מִשָּֽׁם׃",
+      "kjvText": "the ground from whence he was taken.",
+      "highlightedWord": "from whence he was taken."
+    },
+    {
+      "reference": "Genesis 4:11",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "אֶת־ פִּ֔יהָ  לָקַ֛חַת   אֶת־ דְּמֵ֥י",
+      "kjvText": "her mouth to receive thy brother's",
+      "highlightedWord": "to receive"
+    },
+    {
+      "reference": "Genesis 4:19",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 19,
+      "hebrewText": "וַיִּֽקַּֽח־   ל֥וֹ לֶ֖מֶךְ",
+      "kjvText": "And Lamech took unto him two wives:",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 5:24",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 24,
+      "hebrewText": "וְאֵינֶ֕נּוּ כִּֽי־  לָקַ֥ח   אֹת֖וֹ אֱלֹהִֽים׃",
+      "kjvText": "and he [was] not; for God took him.",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 6:2",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "טֹבֹ֖ת הֵ֑נָּה  וַיִּקְח֤וּ   לָהֶם֙ נָשִׁ֔ים",
+      "kjvText": "[were] fair; and they took them wives",
+      "highlightedWord": "and they took"
+    },
+    {
+      "reference": "Genesis 6:21",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 21,
+      "hebrewText": "וְאַתָּ֣ה  קַח־   לְךָ֗ מִכָּל־",
+      "kjvText": "And take thou unto thee of all food",
+      "highlightedWord": "And take"
+    },
+    {
+      "reference": "Genesis 7:2",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "הַבְּהֵמָ֣ה הַטְּהוֹרָ֗ה  תִּֽקַּח־   לְךָ֛ שִׁבְעָ֥ה",
+      "kjvText": "beast thou shalt take to thee by sevens,",
+      "highlightedWord": "thou shalt take"
+    },
+    {
+      "reference": "Genesis 8:9",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "וַיִּשְׁלַ֤ח יָדוֹ֙  וַיִּקָּחֶ֔הָ   וַיָּבֵ֥א אֹתָ֛הּ",
+      "kjvText": "his hand, and took her, and pulled her in",
+      "highlightedWord": "and took her,"
+    },
+    {
+      "reference": "Genesis 8:20",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 20,
+      "hebrewText": "מִזְבֵּ֖חַ לַֽיהוָ֑ה  וַיִּקַּ֞ח   מִכֹּ֣ל ׀ הַבְּהֵמָ֣ה",
+      "kjvText": "unto the LORD; and took of every clean",
+      "highlightedWord": "and took"
+    },
+    {
+      "reference": "Genesis 9:23",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 23,
+      "hebrewText": "וַיִּקַּח֩   שֵׁ֨ם וָיֶ֜פֶת",
+      "kjvText": "and Japheth took a garment,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 11:29",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 29,
+      "hebrewText": "וַיִּקַּ֨ח   אַבְרָ֧ם וְנָח֛וֹר",
+      "kjvText": "and Nahor took them wives:",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 11:31",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 31,
+      "hebrewText": "וַיִּקַּ֨ח   תֶּ֜רַח אֶת־",
+      "kjvText": "And Terah took Abram his son,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 12:5",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "וַיִּקַּ֣ח   אַבְרָם֩ אֶת־",
+      "kjvText": "And Abram took Sarai his wife,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 12:15",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "אֶל־ פַּרְעֹ֑ה  וַתֻּקַּ֥ח   הָאִשָּׁ֖ה בֵּ֥ית",
+      "kjvText": "and the woman was taken into Pharaoh's",
+      "highlightedWord": "was taken"
+    },
+    {
+      "reference": "Genesis 12:19",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 19,
+      "hebrewText": "אֲחֹ֣תִי הִ֔וא  וָאֶקַּ֥ח   אֹתָ֛הּ לִ֖י",
+      "kjvText": "She [is] my sister? so I might have taken her to me to wife:",
+      "highlightedWord": "so I might have taken"
+    },
+    {
+      "reference": "Genesis 12:19",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 19,
+      "hebrewText": "הִנֵּ֥ה אִשְׁתְּךָ֖  קַ֥ח   וָלֵֽךְ׃",
+      "kjvText": "now therefore behold thy wife, take [her], and go thy way.",
+      "highlightedWord": "take"
+    },
+    {
+      "reference": "Genesis 14:11",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "וַ֠יִּקְחוּ   אֶת־ כָּל־",
+      "kjvText": "And they took all the goods of Sodom",
+      "highlightedWord": "And they took"
+    },
+    {
+      "reference": "Genesis 14:12",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 12,
+      "hebrewText": "וַיִּקְח֨וּ   אֶת־ ל֧וֹט",
+      "kjvText": "And they took Lot, Abram's",
+      "highlightedWord": "And they took"
+    },
+    {
+      "reference": "Genesis 14:21",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 21,
+      "hebrewText": "הַנֶּ֔פֶשׁ וְהָרְכֻ֖שׁ  קַֽח־   לָֽךְ׃",
+      "kjvText": "me the persons, and take the goods",
+      "highlightedWord": "and take"
+    },
+    {
+      "reference": "Genesis 14:23",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 23,
+      "hebrewText": "נַ֔עַל וְאִם־  אֶקַּ֖ח   מִכָּל־ אֲשֶׁר־",
+      "kjvText": "and that I will not take any thing that [is] thine, lest thou shouldest say,",
+      "highlightedWord": "take"
+    },
+    {
+      "reference": "Genesis 14:24",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 24,
+      "hebrewText": "וּמַמְרֵ֔א הֵ֖ם  יִקְח֥וּ   חֶלְקָֽם׃ ס",
+      "kjvText": "let them take their portion.",
+      "highlightedWord": "take"
+    },
+    {
+      "reference": "Genesis 15:9",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 9,
+      "hebrewText": "וַיֹּ֣אמֶר אֵלָ֗יו  קְחָ֥ה   לִי֙ עֶגְלָ֣ה",
+      "kjvText": "And he said unto him, Take me an heifer",
+      "highlightedWord": "unto him, Take"
+    },
+    {
+      "reference": "Genesis 15:10",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 10,
+      "hebrewText": "וַיִּֽקַּֽח־   ל֣וֹ אֶת־",
+      "kjvText": "And he took unto him all these, and divided",
+      "highlightedWord": "And he took"
+    },
+    {
+      "reference": "Genesis 16:3",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 3,
+      "hebrewText": "וַתִּקַּ֞ח   שָׂרַ֣י אֵֽשֶׁת־",
+      "kjvText": "Abram's wife took Hagar her maid",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 17:23",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 23,
+      "hebrewText": "וַיִּקַּ֨ח   אַבְרָהָ֜ם אֶת־",
+      "kjvText": "And Abraham took Ishmael his son,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 18:4",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 4,
+      "hebrewText": "יֻקַּֽח־   נָ֣א מְעַט־",
+      "kjvText": "I pray you, be fetched, and wash",
+      "highlightedWord": "be fetched,"
+    },
+    {
+      "reference": "Genesis 18:5",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 5,
+      "hebrewText": "וְאֶקְחָ֨ה   פַת־ לֶ֜חֶם",
+      "kjvText": "And I will fetch a morsel of bread,",
+      "highlightedWord": "And I will fetch"
+    },
+    {
+      "reference": "Genesis 18:7",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "רָ֣ץ אַבְרָהָ֑ם  וַיִּקַּ֨ח   בֶּן־ בָּקָ֜ר",
+      "kjvText": "unto the herd, and fetcht a calf",
+      "highlightedWord": "and fetcht"
+    },
+    {
+      "reference": "Genesis 18:8",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 8,
+      "hebrewText": "וַיִּקַּ֨ח   חֶמְאָ֜ה וְחָלָ֗ב",
+      "kjvText": "And he took butter, and milk,",
+      "highlightedWord": "And he took"
+    },
+    {
+      "reference": "Genesis 19:14",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 14,
+      "hebrewText": "אֶל־ חֲתָנָ֣יו ׀  לֹקְחֵ֣י   בְנֹתָ֗יו וַיֹּ֙אמֶר֙",
+      "kjvText": "unto his sons in law, which married his daughters,",
+      "highlightedWord": "which married"
+    },
+    {
+      "reference": "Genesis 19:15",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 15,
+      "hebrewText": "לֵאמֹ֑ר קוּם֩  קַ֨ח   אֶֽת־ אִשְׁתְּךָ֜",
+      "kjvText": "Arise, take thy wife,",
+      "highlightedWord": "take"
+    },
+    {
+      "reference": "Genesis 20:2",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 2,
+      "hebrewText": "מֶ֣לֶךְ גְּרָ֔ר  וַיִּקַּ֖ח   אֶת־ שָׂרָֽה׃",
+      "kjvText": "of Gerar sent, and took Sarah.",
+      "highlightedWord": "and took"
+    },
+    {
+      "reference": "Genesis 20:3",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 3,
+      "hebrewText": "הָאִשָּׁ֣ה אֲשֶׁר־  לָקַ֔חְתָּ   וְהִ֖וא בְּעֻ֥לַת",
+      "kjvText": "for the woman which thou hast taken; for she [is] a man's",
+      "highlightedWord": "which thou hast taken;"
+    },
+    {
+      "reference": "Genesis 20:14",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 14,
+      "hebrewText": "וַיִּקַּ֨ח   אֲבִימֶ֜לֶךְ צֹ֣אן",
+      "kjvText": "And Abimelech took sheep, and oxen,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 21:14",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 14,
+      "hebrewText": "אַבְרָהָ֣ם ׀ בַּבֹּ֡קֶר  וַיִּֽקַּֽח־   לֶחֶם֩ וְחֵ֨מַת",
+      "kjvText": "in the morning, and took bread,",
+      "highlightedWord": "and took"
+    },
+    {
+      "reference": "Genesis 21:21",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 21,
+      "hebrewText": "בְּמִדְבַּ֣ר פָּארָ֑ן  וַתִּֽקַּֽח־   ל֥וֹ אִמּ֛וֹ",
+      "kjvText": "and his mother took him a wife",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 21:27",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 27,
+      "hebrewText": "וַיִּקַּ֤ח   אַבְרָהָם֙ צֹ֣אן",
+      "kjvText": "And Abraham took sheep and oxen,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 21:30",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 30,
+      "hebrewText": "שֶׁ֣בַע כְּבָשֹׂ֔ת  תִּקַּ֖ח   מִיָּדִ֑י בַּעֲבוּר֙",
+      "kjvText": "ewe lambs shalt thou take of my hand,",
+      "highlightedWord": "shalt thou take"
+    },
+    {
+      "reference": "Genesis 22:2",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 2,
+      "hebrewText": "וַיֹּ֡אמֶר  קַח־   נָ֠א אֶת־",
+      "kjvText": "And he said, Take now thy son,",
+      "highlightedWord": "Take now"
+    },
+    {
+      "reference": "Genesis 22:3",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 3,
+      "hebrewText": "אֶת־ חֲמֹר֔וֹ  וַיִּקַּ֞ח   אֶת־ שְׁנֵ֤י",
+      "kjvText": "his ass, and took two",
+      "highlightedWord": "and took"
+    },
+    {
+      "reference": "Genesis 22:6",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "וַיִּקַּ֨ח   אַבְרָהָ֜ם אֶת־",
+      "kjvText": "And Abraham took the wood",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 22:6",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "יִצְחָ֣ק בְּנ֔וֹ  וַיִּקַּ֣ח   בְּיָד֔וֹ אֶת־",
+      "kjvText": "his son; and he took the fire",
+      "highlightedWord": "and he took"
+    },
+    {
+      "reference": "Genesis 22:10",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 10,
+      "hebrewText": "אֶת־ יָד֔וֹ  וַיִּקַּ֖ח   אֶת־ הַֽמַּאֲכֶ֑לֶת",
+      "kjvText": "his hand, and took the knife",
+      "highlightedWord": "and took"
+    },
+    {
+      "reference": "Genesis 22:13",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 13,
+      "hebrewText": "וַיֵּ֤לֶךְ אַבְרָהָם֙  וַיִּקַּ֣ח   אֶת־ הָאַ֔יִל",
+      "kjvText": "went and took the ram,",
+      "highlightedWord": "and took"
+    },
+    {
+      "reference": "Genesis 23:13",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "כֶּ֤סֶף הַשָּׂדֶה֙  קַ֣ח   מִמֶּ֔נִּי וְאֶקְבְּרָ֥ה",
+      "kjvText": "for the field; take [it] of me, and I will bury",
+      "highlightedWord": "take"
+    },
+    {
+      "reference": "Genesis 24:3",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 3,
+      "hebrewText": "אֲשֶׁ֨ר לֹֽא־  תִקַּ֤ח   אִשָּׁה֙ לִבְנִ֔י",
+      "kjvText": "of the earth, that thou shalt not take a wife",
+      "highlightedWord": "that thou shalt not take"
+    },
+    {
+      "reference": "Genesis 24:4",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 4,
+      "hebrewText": "מוֹלַדְתִּ֖י תֵּלֵ֑ךְ  וְלָקַחְתָּ֥   אִשָּׁ֖ה לִבְנִ֥י",
+      "kjvText": "and to my kindred, and take a wife",
+      "highlightedWord": "and take"
+    },
+    {
+      "reference": "Genesis 24:7",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 7,
+      "hebrewText": "הַשָּׁמַ֗יִם אֲשֶׁ֨ר  לְקָחַ֜נִי   מִבֵּ֣ית אָבִי֮",
+      "kjvText": "of heaven, which took me from my father's",
+      "highlightedWord": "which took me"
+    },
+    {
+      "reference": "Genesis 24:7",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 7,
+      "hebrewText": "מַלְאָכוֹ֙ לְפָנֶ֔יךָ  וְלָקַחְתָּ֥   אִשָּׁ֛ה לִבְנִ֖י",
+      "kjvText": "before thee, and thou shalt take a wife",
+      "highlightedWord": "and thou shalt take"
+    },
+    {
+      "reference": "Genesis 24:10",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "וַיִּקַּ֣ח   הָ֠עֶבֶד עֲשָׂרָ֨ה",
+      "kjvText": "And the servant took ten camels",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 24:22",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 22,
+      "hebrewText": "הַגְּמַלִּים֙ לִשְׁתּ֔וֹת  וַיִּקַּ֤ח   הָאִישׁ֙ נֶ֣זֶם",
+      "kjvText": "that the man took a golden",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 24:37",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 37,
+      "hebrewText": "לֵאמֹ֑ר לֹא־  תִקַּ֤ח   אִשָּׁה֙ לִבְנִ֔י",
+      "kjvText": "saying, Thou shalt not take a wife",
+      "highlightedWord": "Thou shalt not take"
+    },
+    {
+      "reference": "Genesis 24:38",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 38,
+      "hebrewText": "וְאֶל־ מִשְׁפַּחְתִּ֑י  וְלָקַחְתָּ֥   אִשָּׁ֖ה לִבְנִֽי׃",
+      "kjvText": "and to my kindred, and take a wife",
+      "highlightedWord": "and take"
+    },
+    {
+      "reference": "Genesis 24:40",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 40,
+      "hebrewText": "וְהִצְלִ֣יחַ דַּרְכֶּ֔ךָ  וְלָקַחְתָּ֤   אִשָּׁה֙ לִבְנִ֔י",
+      "kjvText": "thy way; and thou shalt take a wife",
+      "highlightedWord": "and thou shalt take"
+    },
+    {
+      "reference": "Genesis 24:48",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 48,
+      "hebrewText": "בְּדֶ֣רֶךְ אֱמֶ֔ת  לָקַ֛חַת   אֶת־ בַּת־",
+      "kjvText": "way to take my master's",
+      "highlightedWord": "to take"
+    },
+    {
+      "reference": "Genesis 24:51",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 51,
+      "hebrewText": "רִבְקָ֥ה לְפָנֶ֖יךָ  קַ֣ח   וָלֵ֑ךְ וּתְהִ֤י",
+      "kjvText": "[is] before thee, take [her], and go,",
+      "highlightedWord": "take"
+    },
+    {
+      "reference": "Genesis 24:61",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 61,
+      "hebrewText": "אַחֲרֵ֣י הָאִ֑ישׁ  וַיִּקַּ֥ח   הָעֶ֛בֶד אֶת־",
+      "kjvText": "and the servant took Rebekah,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 24:65",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 65,
+      "hebrewText": "ה֣וּא אֲדֹנִ֑י  וַתִּקַּ֥ח   הַצָּעִ֖יף וַתִּתְכָּֽס׃",
+      "kjvText": "It [is] my master: therefore she took a vail,",
+      "highlightedWord": "therefore she took"
+    },
+    {
+      "reference": "Genesis 24:67",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 67,
+      "hebrewText": "שָׂרָ֣ה אִמּ֔וֹ  וַיִּקַּ֧ח   אֶת־ רִבְקָ֛ה",
+      "kjvText": "tent, and took Rebekah,",
+      "highlightedWord": "and took"
+    },
+    {
+      "reference": "Genesis 25:1",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 1,
+      "hebrewText": "וַיֹּ֧סֶף אַבְרָהָ֛ם  וַיִּקַּ֥ח   אִשָּׁ֖ה וּשְׁמָ֥הּ",
+      "kjvText": "Abraham took a wife,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 25:20",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 20,
+      "hebrewText": "אַרְבָּעִ֣ים שָׁנָ֔ה  בְּקַחְתּ֣וֹ   אֶת־ רִבְקָ֗ה",
+      "kjvText": "old when he took Rebekah",
+      "highlightedWord": "when he took"
+    },
+    {
+      "reference": "Genesis 26:34",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 34,
+      "hebrewText": "אַרְבָּעִ֣ים שָׁנָ֔ה  וַיִּקַּ֤ח   אִשָּׁה֙ אֶת־",
+      "kjvText": "years old when he took to wife Judith",
+      "highlightedWord": "when he took"
+    },
+    {
+      "reference": "Genesis 27:9",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 9,
+      "hebrewText": "אֶל־ הַצֹּ֔אן  וְקַֽח־   לִ֣י מִשָּׁ֗ם",
+      "kjvText": "now to the flock, and fetch me from thence two",
+      "highlightedWord": "and fetch"
+    },
+    {
+      "reference": "Genesis 27:13",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 13,
+      "hebrewText": "בְּקֹלִ֖י וְלֵ֥ךְ  קַֽח־   לִֽי׃",
+      "kjvText": "my voice, and go fetch me [them].",
+      "highlightedWord": "fetch"
+    },
+    {
+      "reference": "Genesis 27:14",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 14,
+      "hebrewText": "וַיֵּ֙לֶךְ֙  וַיִּקַּ֔ח   וַיָּבֵ֖א לְאִמּ֑וֹ",
+      "kjvText": "And he went, and fetched, and brought",
+      "highlightedWord": "and fetched,"
+    },
+    {
+      "reference": "Genesis 27:15",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 15,
+      "hebrewText": "וַתִּקַּ֣ח   רִ֠בְקָה אֶת־",
+      "kjvText": "And Rebekah took goodly raiment",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 27:35",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 35,
+      "hebrewText": "אָחִ֖יךָ בְּמִרְמָ֑ה  וַיִּקַּ֖ח   בִּרְכָתֶֽךָ׃",
+      "kjvText": "with subtilty, and hath taken away thy blessing.",
+      "highlightedWord": "and hath taken away"
+    },
+    {
+      "reference": "Genesis 27:36",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 36,
+      "hebrewText": "אֶת־ בְּכֹרָתִ֣י  לָקָ֔ח   וְהִנֵּ֥ה עַתָּ֖ה",
+      "kjvText": "two times: he took away my birthright;",
+      "highlightedWord": "he took away"
+    },
+    {
+      "reference": "Genesis 27:36",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 36,
+      "hebrewText": "וְהִנֵּ֥ה עַתָּ֖ה  לָקַ֣ח   בִּרְכָתִ֑י וַיֹּאמַ֕ר",
+      "kjvText": "my birthright; and, behold, now he hath taken away my blessing.",
+      "highlightedWord": "and, behold, now he hath taken away"
+    },
+    {
+      "reference": "Genesis 27:45",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 45,
+      "hebrewText": "לּ֔וֹ וְשָׁלַחְתִּ֖י  וּלְקַחְתִּ֣יךָ   מִשָּׁ֑ם לָמָ֥ה",
+      "kjvText": "to him: then I will send, and fetch thee from thence: why",
+      "highlightedWord": "and fetch"
+    },
+    {
+      "reference": "Genesis 27:46",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 46,
+      "hebrewText": "חֵ֑ת אִם־  לֹקֵ֣חַ   יַ֠עֲקֹב אִשָּׁ֨ה",
+      "kjvText": "if Jacob take a wife",
+      "highlightedWord": "take"
+    },
+    {
+      "reference": "Genesis 28:1",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 1,
+      "hebrewText": "ל֔וֹ לֹֽא־  תִקַּ֥ח   אִשָּׁ֖ה מִבְּנ֥וֹת",
+      "kjvText": "him, and said unto him, Thou shalt not take a wife",
+      "highlightedWord": "unto him, Thou shalt not take"
+    },
+    {
+      "reference": "Genesis 28:2",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 2,
+      "hebrewText": "אֲבִ֣י אִמֶּ֑ךָ  וְקַח־   לְךָ֤ מִשָּׁם֙",
+      "kjvText": "father; and take thee a wife",
+      "highlightedWord": "and take"
+    },
+    {
+      "reference": "Genesis 28:6",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 6,
+      "hebrewText": "פַּדֶּ֣נָֽה אֲרָ֔ם  לָקַֽחַת־   ל֥וֹ מִשָּׁ֖ם",
+      "kjvText": "to Padanaram, to take him a wife",
+      "highlightedWord": "to take"
+    },
+    {
+      "reference": "Genesis 28:6",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 6,
+      "hebrewText": "לֵאמֹ֔ר לֹֽא־  תִקַּ֥ח   אִשָּׁ֖ה מִבְּנ֥וֹת",
+      "kjvText": "saying, Thou shalt not take a wife",
+      "highlightedWord": "Thou shalt not take"
+    },
+    {
+      "reference": "Genesis 28:9",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 9,
+      "hebrewText": "אֶל־ יִשְׁמָעֵ֑אל  וַיִּקַּ֡ח   אֶֽת־ מָחֲלַ֣ת ׀",
+      "kjvText": "unto Ishmael, and took unto the wives",
+      "highlightedWord": "and took"
+    },
+    {
+      "reference": "Genesis 28:11",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 11,
+      "hebrewText": "בָ֣א הַשֶּׁ֔מֶשׁ  וַיִּקַּח֙   מֵאַבְנֵ֣י הַמָּק֔וֹם",
+      "kjvText": "was set; and he took of the stones",
+      "highlightedWord": "and he took"
+    },
+    {
+      "reference": "Genesis 28:18",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 18,
+      "hebrewText": "יַעֲקֹ֜ב בַּבֹּ֗קֶר  וַיִּקַּ֤ח   אֶת־ הָאֶ֙בֶן֙",
+      "kjvText": "in the morning, and took the stone",
+      "highlightedWord": "and took"
+    },
+    {
+      "reference": "Genesis 29:23",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 23,
+      "hebrewText": "וַיְהִ֣י בָעֶ֔רֶב  וַיִּקַּח֙   אֶת־ לֵאָ֣ה",
+      "kjvText": "And it came to pass in the evening, that he took Leah",
+      "highlightedWord": "that he took"
+    },
+    {
+      "reference": "Genesis 30:9",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 9,
+      "hebrewText": "עָמְדָ֖ה מִלֶּ֑דֶת  וַתִּקַּח֙   אֶת־ זִלְפָּ֣ה",
+      "kjvText": "bearing, she took Zilpah",
+      "highlightedWord": "she took"
+    },
+    {
+      "reference": "Genesis 30:15",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 15,
+      "hebrewText": "לָ֗הּ הַמְעַט֙  קַחְתֵּ֣ךְ   אֶת־ אִישִׁ֔י",
+      "kjvText": "unto her, [Is it] a small matter that thou hast taken my husband?",
+      "highlightedWord": "that thou hast taken"
+    },
+    {
+      "reference": "Genesis 30:15",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 15,
+      "hebrewText": "אֶת־ אִישִׁ֔י  וְלָקַ֕חַת   גַּ֥ם אֶת־",
+      "kjvText": "my husband? and wouldest thou take away my son's",
+      "highlightedWord": "and wouldest thou take away"
+    },
+    {
+      "reference": "Genesis 30:37",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 37,
+      "hebrewText": "וַיִּֽקַּֽח־   ל֣וֹ יַעֲקֹ֗ב",
+      "kjvText": "And Jacob took him rods of green",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 31:1",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 1,
+      "hebrewText": "לָבָן֙ לֵאמֹ֔ר  לָקַ֣ח   יַעֲקֹ֔ב אֵ֖ת",
+      "kjvText": "Jacob hath taken away all that [was] our father's;",
+      "highlightedWord": "hath taken away"
+    },
+    {
+      "reference": "Genesis 31:23",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 23,
+      "hebrewText": "וַיִּקַּ֤ח   אֶת־ אֶחָיו֙",
+      "kjvText": "And he took his brethren",
+      "highlightedWord": "And he took"
+    },
+    {
+      "reference": "Genesis 31:32",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 32,
+      "hebrewText": "מָ֥ה עִמָּדִ֖י  וְקַֽח־   לָ֑ךְ וְלֹֽא־",
+      "kjvText": "discern thou what [is] thine with me, and take [it] to thee. For Jacob",
+      "highlightedWord": "thou what [is] thine with me, and take"
+    },
+    {
+      "reference": "Genesis 31:34",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 34,
+      "hebrewText": "וְרָחֵ֞ל  לָקְחָ֣ה   אֶת־ הַתְּרָפִ֗ים",
+      "kjvText": "Now Rachel had taken the images,",
+      "highlightedWord": "had taken"
+    },
+    {
+      "reference": "Genesis 31:45",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 45,
+      "hebrewText": "וַיִּקַּ֥ח   יַעֲקֹ֖ב אָ֑בֶן",
+      "kjvText": "And Jacob took a stone,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 31:46",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 46,
+      "hebrewText": "לִקְט֣וּ אֲבָנִ֔ים  וַיִּקְח֥וּ   אֲבָנִ֖ים וַיַּֽעֲשׂוּ־",
+      "kjvText": "stones; and they took stones,",
+      "highlightedWord": "and they took"
+    },
+    {
+      "reference": "Genesis 31:50",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 50,
+      "hebrewText": "בְּנֹתַ֗י וְאִם־  תִּקַּ֤ח   נָשִׁים֙ עַל־",
+      "kjvText": "my daughters, or if thou shalt take [other] wives",
+      "highlightedWord": "or if thou shalt take"
+    },
+    {
+      "reference": "Genesis 32:13",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 13,
+      "hebrewText": "בַּלַּ֣יְלָה הַה֑וּא  וַיִּקַּ֞ח   מִן־ הַבָּ֧א",
+      "kjvText": "there that same night; and took of that which came",
+      "highlightedWord": "and took"
+    },
+    {
+      "reference": "Genesis 32:22",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 22,
+      "hebrewText": "בַּלַּ֣יְלָה ה֗וּא  וַיִּקַּ֞ח   אֶת־ שְׁתֵּ֤י",
+      "kjvText": "that night, and took his two",
+      "highlightedWord": "and took"
+    },
+    {
+      "reference": "Genesis 32:23",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 23,
+      "hebrewText": "וַיִּקָּחֵ֔ם   וַיַּֽעֲבִרֵ֖ם אֶת־",
+      "kjvText": "And he took them, and sent them over",
+      "highlightedWord": "And he took them,"
+    },
+    {
+      "reference": "Genesis 33:10",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 10,
+      "hebrewText": "חֵן֙ בְּעֵינֶ֔יךָ  וְלָקַחְתָּ֥   מִנְחָתִ֖י מִיָּדִ֑י",
+      "kjvText": "in thy sight, then receive my present",
+      "highlightedWord": "then receive"
+    },
+    {
+      "reference": "Genesis 33:11",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 11,
+      "hebrewText": "קַח־   נָ֤א אֶת־",
+      "kjvText": "Take, I pray thee, my blessing",
+      "highlightedWord": "Take,"
+    },
+    {
+      "reference": "Genesis 33:11",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 11,
+      "hebrewText": "וַיִּפְצַר־ בּ֖וֹ  וַיִּקָּֽח׃",
+      "kjvText": "And he urged him, and he took [it].",
+      "highlightedWord": "him, and he took"
+    },
+    {
+      "reference": "Genesis 34:2",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 2,
+      "hebrewText": "נְשִׂ֣יא הָאָ֑רֶץ  וַיִּקַּ֥ח   אֹתָ֛הּ וַיִּשְׁכַּ֥ב",
+      "kjvText": "saw her, he took her, and lay",
+      "highlightedWord": "her, he took"
+    },
+    {
+      "reference": "Genesis 34:4",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 4,
+      "hebrewText": "אָבִ֖יו לֵאמֹ֑ר  קַֽח־   לִ֛י אֶת־",
+      "kjvText": "saying, Get me this damsel",
+      "highlightedWord": "Get"
+    },
+    {
+      "reference": "Genesis 34:9",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 9,
+      "hebrewText": "וְאֶת־ בְּנֹתֵ֖ינוּ  תִּקְח֥וּ   לָכֶֽם׃",
+      "kjvText": "your daughters unto us, and take our daughters",
+      "highlightedWord": "unto us, and take"
+    },
+    {
+      "reference": "Genesis 34:16",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 16,
+      "hebrewText": "וְאֶת־ בְּנֹתֵיכֶ֖ם  נִֽקַּֽח־   לָ֑נוּ וְיָשַׁ֣בְנוּ",
+      "kjvText": "our daughters unto you, and we will take your daughters",
+      "highlightedWord": "unto you, and we will take"
+    },
+    {
+      "reference": "Genesis 34:17",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 17,
+      "hebrewText": "אֵלֵ֖ינוּ לְהִמּ֑וֹל  וְלָקַ֥חְנוּ   אֶת־ בִּתֵּ֖נוּ",
+      "kjvText": "unto us, to be circumcised; then will we take our daughter,",
+      "highlightedWord": "then will we take"
+    },
+    {
+      "reference": "Genesis 34:21",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 21,
+      "hebrewText": "אֶת־ בְּנֹתָם֙  נִקַּֽח־   לָ֣נוּ לְנָשִׁ֔ים",
+      "kjvText": "for them; let us take their daughters",
+      "highlightedWord": "let us take"
+    },
+    {
+      "reference": "Genesis 34:25",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 25,
+      "hebrewText": "בִּֽהְיוֹתָ֣ם כֹּֽאֲבִ֗ים  וַיִּקְח֣וּ   שְׁנֵֽי־ בְנֵי־",
+      "kjvText": "brethren, took each man",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 34:26",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 26,
+      "hebrewText": "לְפִי־ חָ֑רֶב  וַיִּקְח֧וּ   אֶת־ דִּינָ֛ה",
+      "kjvText": "and took Dinah out of Shechem's house,",
+      "highlightedWord": "out"
+    },
+    {
+      "reference": "Genesis 34:28",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 28,
+      "hebrewText": "אֲשֶׁ֥ר בַּשָּׂדֶ֖ה  לָקָֽחוּ׃",
+      "kjvText": "They took their sheep, and their oxen,",
+      "highlightedWord": "They took"
+    },
+    {
+      "reference": "Genesis 36:2",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 2,
+      "hebrewText": "עֵשָׂ֛ו  לָקַ֥ח   אֶת־ נָשָׁ֖יו",
+      "kjvText": "Esau took his wives of the daughters",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 36:6",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 6,
+      "hebrewText": "וַיִּקַּ֣ח   עֵשָׂ֡ו אֶת־",
+      "kjvText": "And Esau took his wives, and his sons,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 37:24",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 24,
+      "hebrewText": "וַיִּ֨קָּחֻ֔הוּ   וַיַּשְׁלִ֥כוּ אֹת֖וֹ",
+      "kjvText": "And they took him, and cast",
+      "highlightedWord": "And they took"
+    },
+    {
+      "reference": "Genesis 37:31",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 31,
+      "hebrewText": "וַיִּקְח֖וּ   אֶת־ כְּתֹ֣נֶת",
+      "kjvText": "And they took Joseph's coat,",
+      "highlightedWord": "And they took"
+    },
+    {
+      "reference": "Genesis 38:2",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 2,
+      "hebrewText": "וּשְׁמ֣וֹ שׁ֑וּעַ  וַיִּקָּחֶ֖הָ   וַיָּבֹ֥א אֵלֶֽיהָ׃",
+      "kjvText": "[was] Shuah; and he took her, and went in",
+      "highlightedWord": "and he took her,"
+    },
+    {
+      "reference": "Genesis 38:6",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 6,
+      "hebrewText": "וַיִּקַּ֧ח   יְהוּדָ֛ה אִשָּׁ֖ה",
+      "kjvText": "him.And Judah took a wife for Er",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 38:20",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 20,
+      "hebrewText": "רֵעֵ֣הוּ הָֽעֲדֻלָּמִ֔י  לָקַ֥חַת   הָעֵרָב֖וֹן מִיַּ֣ד",
+      "kjvText": "the Adullamite, to receive [his] pledge",
+      "highlightedWord": "to receive"
+    },
+    {
+      "reference": "Genesis 38:23",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 23,
+      "hebrewText": "וַיֹּ֤אמֶר יְהוּדָה֙  תִּֽקַּֽח־   לָ֔הּ פֶּ֖ן",
+      "kjvText": "said, Let her take [it] to her, lest we be shamed:",
+      "highlightedWord": "Let her take"
+    },
+    {
+      "reference": "Genesis 38:28",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 28,
+      "hebrewText": "וַיִּתֶּן־ יָ֑ד  וַתִּקַּ֣ח   הַמְיַלֶּ֗דֶת וַתִּקְשֹׁ֨ר",
+      "kjvText": "and the midwife took and bound",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 39:20",
+      "book": "Genesis",
+      "chapter": 39,
+      "verse": 20,
+      "hebrewText": "וַיִּקַּח֩   אֲדֹנֵ֨י יוֹסֵ֜ף",
+      "kjvText": "master took him, and put him",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 40:11",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 11,
+      "hebrewText": "פַּרְעֹ֖ה בְּיָדִ֑י  וָאֶקַּ֣ח   אֶת־ הָֽעֲנָבִ֗ים",
+      "kjvText": "[was] in my hand: and I took the grapes,",
+      "highlightedWord": "and I took"
+    },
+    {
+      "reference": "Genesis 42:16",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 16,
+      "hebrewText": "מִכֶּ֣ם אֶחָד֮  וְיִקַּ֣ח   אֶת־ אֲחִיכֶם֒",
+      "kjvText": "one of you, and let him fetch your brother,",
+      "highlightedWord": "of you, and let him fetch"
+    },
+    {
+      "reference": "Genesis 42:24",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 24,
+      "hebrewText": "וַיְדַבֵּ֣ר אֲלֵהֶ֔ם  וַיִּקַּ֤ח   מֵֽאִתָּם֙ אֶת־",
+      "kjvText": "and communed with them, and took from them Simeon,",
+      "highlightedWord": "with them, and took"
+    },
+    {
+      "reference": "Genesis 42:33",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 33,
+      "hebrewText": "רַעֲב֥וֹן בָּתֵּיכֶ֖ם  קְח֥וּ   וָלֵֽכוּ׃",
+      "kjvText": "of your brethren [here] with me, and take [food for] the famine",
+      "highlightedWord": "[here] with me, and take"
+    },
+    {
+      "reference": "Genesis 42:36",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 36,
+      "hebrewText": "וְאֶת־ בִּנְיָמִ֣ן  תִּקָּ֔חוּ   עָלַ֖י הָי֥וּ",
+      "kjvText": "[is] not, and Simeon [is] not, and ye will take Benjamin",
+      "highlightedWord": "[is] not, and ye will take"
+    },
+    {
+      "reference": "Genesis 43:11",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 11,
+      "hebrewText": "זֹ֣את עֲשׂוּ֒  קְח֞וּ   מִזִּמְרַ֤ת הָאָ֙רֶץ֙",
+      "kjvText": "do this; take of the best fruits",
+      "highlightedWord": "this; take"
+    },
+    {
+      "reference": "Genesis 43:12",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 12,
+      "hebrewText": "וְכֶ֥סֶף מִשְׁנֶ֖ה  קְח֣וּ   בְיֶדְכֶ֑ם וְאֶת־",
+      "kjvText": "And take double money",
+      "highlightedWord": "And take"
+    },
+    {
+      "reference": "Genesis 43:13",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 13,
+      "hebrewText": "וְאֶת־ אֲחִיכֶ֖ם  קָ֑חוּ   וְק֖וּמוּ שׁ֥וּבוּ",
+      "kjvText": "Take also your brother, and arise,",
+      "highlightedWord": "Take"
+    },
+    {
+      "reference": "Genesis 43:15",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 15,
+      "hebrewText": "וַיִּקְח֤וּ   הָֽאֲנָשִׁים֙ אֶת־",
+      "kjvText": "And the men took that present,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 43:15",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 15,
+      "hebrewText": "וּמִשְׁנֶה־ כֶּ֛סֶף  לָקְח֥וּ   בְיָדָ֖ם וְאֶת־",
+      "kjvText": "present, and they took double",
+      "highlightedWord": "and they took"
+    },
+    {
+      "reference": "Genesis 43:18",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 18,
+      "hebrewText": "וּלְהִתְנַפֵּ֣ל עָלֵ֔ינוּ  וְלָקַ֧חַת   אֹתָ֛נוּ לַעֲבָדִ֖ים",
+      "kjvText": "against us, and fall upon us, and take us for bondmen,",
+      "highlightedWord": "upon us, and take"
+    },
+    {
+      "reference": "Genesis 44:29",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 29,
+      "hebrewText": "וּלְקַחְתֶּ֧ם   גַּם־ אֶת־",
+      "kjvText": "And if ye take this also from me,",
+      "highlightedWord": "And if ye take"
+    },
+    {
+      "reference": "Genesis 45:18",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 18,
+      "hebrewText": "וּקְח֧וּ   אֶת־ אֲבִיכֶ֛ם",
+      "kjvText": "And take your father",
+      "highlightedWord": "And take"
+    },
+    {
+      "reference": "Genesis 45:19",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 19,
+      "hebrewText": "זֹ֣את עֲשׂ֑וּ  קְחוּ־   לָכֶם֩ מֵאֶ֨רֶץ",
+      "kjvText": "this do ye; take you wagons",
+      "highlightedWord": "ye; take"
+    },
+    {
+      "reference": "Genesis 46:6",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 6,
+      "hebrewText": "וַיִּקְח֣וּ   אֶת־ מִקְנֵיהֶ֗ם",
+      "kjvText": "And they took their cattle,",
+      "highlightedWord": "And they took"
+    },
+    {
+      "reference": "Genesis 47:2",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 2,
+      "hebrewText": "וּמִקְצֵ֣ה אֶחָ֔יו  לָקַ֖ח   חֲמִשָּׁ֣ה אֲנָשִׁ֑ים",
+      "kjvText": "And he took some of his brethren,",
+      "highlightedWord": "And he took"
+    },
+    {
+      "reference": "Genesis 48:1",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 1,
+      "hebrewText": "אָבִ֖יךָ חֹלֶ֑ה  וַיִּקַּ֞ח   אֶת־ שְׁנֵ֤י",
+      "kjvText": "[is] sick: and he took with him his two",
+      "highlightedWord": "and he took"
+    },
+    {
+      "reference": "Genesis 48:9",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 9,
+      "hebrewText": "בָּזֶ֑ה וַיֹּאמַ֕ר  קָֽחֶם־   נָ֥א אֵלַ֖י",
+      "kjvText": "me in this [place]. And he said, Bring them, I pray thee, unto me, and I will bless",
+      "highlightedWord": "Bring them,"
+    },
+    {
+      "reference": "Genesis 48:13",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 13,
+      "hebrewText": "וַיִּקַּ֣ח   יוֹסֵף֮ אֶת־",
+      "kjvText": "And Joseph took them both, Ephraim",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Genesis 48:22",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 22,
+      "hebrewText": "אַחֶ֑יךָ אֲשֶׁ֤ר  לָקַ֙חְתִּי֙   מִיַּ֣ד הָֽאֱמֹרִ֔י",
+      "kjvText": "above thy brethren, which I took out of the hand",
+      "highlightedWord": "which I took"
+    },
+    {
+      "reference": "Exodus 2:1",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "מִבֵּ֣ית לֵוִ֑י  וַיִּקַּ֖ח   אֶת־ בַּת־",
+      "kjvText": "of Levi, and took [to wife] a daughter",
+      "highlightedWord": "and took"
+    },
+    {
+      "reference": "Exodus 2:3",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "עוֹד֮ הַצְּפִינוֹ֒  וַתִּֽקַּֽח־   לוֹ֙ תֵּ֣בַת",
+      "kjvText": "hide him, she took for him an ark",
+      "highlightedWord": "him, she took"
+    },
+    {
+      "reference": "Exodus 2:5",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "אֶת־ אֲמָתָ֖הּ  וַתִּקָּחֶֽהָ",
+      "kjvText": "she sent her maid to fetch it.",
+      "highlightedWord": "to fetch"
+    },
+    {
+      "reference": "Exodus 2:9",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "אֶת־ שְׂכָרֵ֑ךְ  וַתִּקַּ֧ח   הָאִשָּׁ֛ה הַיֶּ֖לֶד",
+      "kjvText": "And the woman took the child,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Exodus 4:9",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "יִשְׁמְעוּן֙ לְקֹלֶ֔ךָ  וְלָקַחְתָּ֙   מִמֵּימֵ֣י הַיְאֹ֔ר",
+      "kjvText": "unto thy voice, that thou shalt take of the water",
+      "highlightedWord": "that thou shalt take"
+    },
+    {
+      "reference": "Exodus 4:9",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "הַמַּ֙יִם֙ אֲשֶׁ֣ר  תִּקַּ֣ח   מִן־ הַיְאֹ֔ר",
+      "kjvText": "[land]: and the water which thou takest out of the river",
+      "highlightedWord": "which thou takest"
+    },
+    {
+      "reference": "Exodus 4:17",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "הַמַּטֶּ֥ה הַזֶּ֖ה  תִּקַּ֣ח   בְּיָדֶ֑ךָ אֲשֶׁ֥ר",
+      "kjvText": "And thou shalt take this rod",
+      "highlightedWord": "And thou shalt take"
+    },
+    {
+      "reference": "Exodus 4:20",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 20,
+      "hebrewText": "וַיִּקַּ֨ח   מֹשֶׁ֜ה אֶת־",
+      "kjvText": "And Moses took his wife and his sons,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Exodus 4:20",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 20,
+      "hebrewText": "אַ֣רְצָה מִצְרָ֑יִם  וַיִּקַּ֥ח   מֹשֶׁ֛ה אֶת־",
+      "kjvText": "and Moses took the rod",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Exodus 4:25",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 25,
+      "hebrewText": "וַתִּקַּ֨ח   צִפֹּרָ֜ה צֹ֗ר",
+      "kjvText": "Then Zipporah took a sharp stone,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Exodus 5:11",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "אַתֶּ֗ם לְכ֨וּ  קְח֤וּ   לָכֶם֙ תֶּ֔בֶן",
+      "kjvText": "Go ye, get you straw where",
+      "highlightedWord": "ye, get"
+    },
+    {
+      "reference": "Exodus 6:7",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "וְלָקַחְתִּ֨י   אֶתְכֶ֥ם לִי֙",
+      "kjvText": "And I will take you to me for a people,",
+      "highlightedWord": "And I will take"
+    },
+    {
+      "reference": "Exodus 6:20",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "וַיִּקַּ֨ח   עַמְרָ֜ם אֶת־",
+      "kjvText": "And Amram took him Jochebed",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Exodus 6:23",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 23,
+      "hebrewText": "וַיִּקַּ֨ח   אַהֲרֹ֜ן אֶת־",
+      "kjvText": "And Aaron took him Elisheba, daughter",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Exodus 6:25",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 25,
+      "hebrewText": "בֶּֽן־ אַהֲרֹ֜ן  לָקַֽח־   ל֨וֹ מִבְּנ֤וֹת",
+      "kjvText": "son took him [one] of the daughters",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Exodus 7:9",
+      "book": "Exodus",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "אֶֽל־ אַהֲרֹ֗ן  קַ֧ח   אֶֽת־ מַטְּךָ֛",
+      "kjvText": "unto Aaron, Take thy rod,",
+      "highlightedWord": "Take"
+    },
+    {
+      "reference": "Exodus 7:15",
+      "book": "Exodus",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "נֶהְפַּ֥ךְ לְנָחָ֖שׁ  תִּקַּ֥ח   בְּיָדֶֽךָ׃",
+      "kjvText": "to a serpent shalt thou take in thine hand.",
+      "highlightedWord": "shalt thou take"
+    },
+    {
+      "reference": "Exodus 7:19",
+      "book": "Exodus",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "אֶֽל־ אַהֲרֹ֡ן  קַ֣ח   מַטְּךָ֣ וּנְטֵֽה־",
+      "kjvText": "unto Aaron, Take thy rod,",
+      "highlightedWord": "Take"
+    },
+    {
+      "reference": "Exodus 9:8",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "וְאֶֽל־ אַהֲרֹן֒  קְח֤וּ   לָכֶם֙ מְלֹ֣א",
+      "kjvText": "and unto Aaron, Take to you handfuls",
+      "highlightedWord": "Take"
+    },
+    {
+      "reference": "Exodus 9:10",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "וַיִּקְח֞וּ   אֶת־ פִּ֣יחַ",
+      "kjvText": "And they took ashes of the furnace,",
+      "highlightedWord": "And they took"
+    },
+    {
+      "reference": "Exodus 9:24",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 24,
+      "hebrewText": "בָרָ֔ד וְאֵ֕שׁ  מִתְלַקַּ֖חַת   בְּת֣וֹךְ הַבָּרָ֑ד",
+      "kjvText": "be left behind; for thereof must we take to serve",
+      "highlightedWord": "for thereof must we take"
+    },
+    {
+      "reference": "Exodus 10:26",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 26,
+      "hebrewText": "כִּ֚י מִמֶּ֣נּוּ  נִקַּ֔ח   לַעֲבֹ֖ד אֶת־",
+      "kjvText": "be left behind; for thereof must we take to serve",
+      "highlightedWord": "for thereof must we take"
+    },
+    {
+      "reference": "Exodus 12:3",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "לַחֹ֣דֶשׁ הַזֶּ֑ה  וְיִקְח֣וּ   לָהֶ֗ם אִ֛ישׁ",
+      "kjvText": "[day] of this month they shall take to them every man",
+      "highlightedWord": "they shall take"
+    },
+    {
+      "reference": "Exodus 12:4",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "מִהְיֹ֣ת מִשֶּׂה֒  וְלָקַ֣ח   ה֗וּא וּשְׁכֵנ֛וֹ",
+      "kjvText": "unto his house take [it] according to the number",
+      "highlightedWord": "take"
+    },
+    {
+      "reference": "Exodus 12:5",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "וּמִן־ הָעִזִּ֖ים  תִּקָּֽחוּ׃",
+      "kjvText": "year: ye shall take [it] out from the sheep,",
+      "highlightedWord": "ye shall take"
+    },
+    {
+      "reference": "Exodus 12:7",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "וְלָֽקְחוּ֙   מִן־ הַדָּ֔ם",
+      "kjvText": "And they shall take of the blood,",
+      "highlightedWord": "And they shall take"
+    },
+    {
+      "reference": "Exodus 12:21",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 21,
+      "hebrewText": "אֲלֵהֶ֑ם מִֽשְׁכ֗וּ  וּקְח֨וּ   לָכֶ֥ם צֹ֛אן",
+      "kjvText": "unto them, Draw out and take you a lamb",
+      "highlightedWord": "and take"
+    },
+    {
+      "reference": "Exodus 12:22",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 22,
+      "hebrewText": "וּלְקַחְתֶּ֞ם   אֲגֻדַּ֣ת אֵז֗וֹב",
+      "kjvText": "And ye shall take a bunch of hyssop,",
+      "highlightedWord": "And ye shall take"
+    },
+    {
+      "reference": "Exodus 12:32",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 32,
+      "hebrewText": "גַּם־ בְּקַרְכֶ֥ם  קְח֛וּ   כַּאֲשֶׁ֥ר דִּבַּרְתֶּ֖ם",
+      "kjvText": "Also take your flocks and your herds,",
+      "highlightedWord": "Also take"
+    },
+    {
+      "reference": "Exodus 13:19",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 19,
+      "hebrewText": "וַיִּקַּ֥ח   מֹשֶׁ֛ה אֶת־",
+      "kjvText": "And Moses took the bones of Joseph",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Exodus 14:6",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 6,
+      "hebrewText": "וְאֶת־ עַמּ֖וֹ  לָקַ֥ח   עִמּֽוֹ׃",
+      "kjvText": "his chariot, and took his people",
+      "highlightedWord": "and took"
+    },
+    {
+      "reference": "Exodus 14:7",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "וַיִּקַּ֗ח   שֵׁשׁ־ מֵא֥וֹת",
+      "kjvText": "And he took six hundred",
+      "highlightedWord": "And he took"
+    },
+    {
+      "reference": "Exodus 14:11",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "קְבָרִים֙ בְּמִצְרַ֔יִם  לְקַחְתָּ֖נוּ   לָמ֣וּת בַּמִּדְבָּ֑ר",
+      "kjvText": "in Egypt, hast thou taken us away to die",
+      "highlightedWord": "hast thou taken us away"
+    },
+    {
+      "reference": "Exodus 15:20",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 20,
+      "hebrewText": "וַתִּקַּח֩   מִרְיָ֨ם הַנְּבִיאָ֜ה",
+      "kjvText": "of Aaron, took a timbrel",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Exodus 16:16",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 16,
+      "hebrewText": "לַאֲשֶׁ֥ר בְּאָהֳל֖וֹ  תִּקָּֽחוּ׃",
+      "kjvText": "of your persons; take ye every man",
+      "highlightedWord": "take"
+    },
+    {
+      "reference": "Exodus 16:33",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 33,
+      "hebrewText": "אֶֽל־ אַהֲרֹ֗ן  קַ֚ח   צִנְצֶ֣נֶת אַחַ֔ת",
+      "kjvText": "said unto Aaron, Take a pot,",
+      "highlightedWord": "Take"
+    },
+    {
+      "reference": "Exodus 17:5",
+      "book": "Exodus",
+      "chapter": 17,
+      "verse": 5,
+      "hebrewText": "לִפְנֵ֣י הָעָ֔ם  וְקַ֥ח   אִתְּךָ֖ מִזִּקְנֵ֣י",
+      "kjvText": "the people, and take with thee of the elders",
+      "highlightedWord": "and take"
+    },
+    {
+      "reference": "Exodus 17:5",
+      "book": "Exodus",
+      "chapter": 17,
+      "verse": 5,
+      "hebrewText": "אֶת־ הַיְאֹ֔ר  קַ֥ח   בְּיָדְךָ֖ וְהָלָֽכְתָּ׃",
+      "kjvText": "the river, take in thine hand,",
+      "highlightedWord": "take"
+    },
+    {
+      "reference": "Exodus 17:12",
+      "book": "Exodus",
+      "chapter": 17,
+      "verse": 12,
+      "hebrewText": "מֹשֶׁה֙ כְּבֵדִ֔ים  וַיִּקְחוּ־   אֶ֛בֶן וַיָּשִׂ֥ימוּ",
+      "kjvText": "[were] heavy; and they took a stone,",
+      "highlightedWord": "and they took"
+    },
+    {
+      "reference": "Exodus 18:2",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "וַיִּקַּ֗ח   יִתְרוֹ֙ חֹתֵ֣ן",
+      "kjvText": "father in law, took Zipporah,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Exodus 18:12",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 12,
+      "hebrewText": "וַיִּקַּ֞ח   יִתְר֨וֹ חֹתֵ֥ן",
+      "kjvText": "father in law, took a burnt offering",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Exodus 21:10",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 10,
+      "hebrewText": "אִם־ אַחֶ֖רֶת  יִֽקַּֽח־   ל֑וֹ שְׁאֵרָ֛הּ",
+      "kjvText": "If he take him another",
+      "highlightedWord": "If he take"
+    },
+    {
+      "reference": "Exodus 21:14",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 14,
+      "hebrewText": "מֵעִ֣ם מִזְבְּחִ֔י  תִּקָּחֶ֖נּוּ   לָמֽוּת׃ ס",
+      "kjvText": "him with guile; thou shalt take him from mine altar,",
+      "highlightedWord": "thou shalt take"
+    },
+    {
+      "reference": "Exodus 22:11",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 11,
+      "hebrewText": "בִּמְלֶ֣אכֶת רֵעֵ֑הוּ  וְלָקַ֥ח   בְּעָלָ֖יו וְלֹ֥א",
+      "kjvText": "and the owner of it shall accept [thereof], and he shall not make [it] good.",
+      "highlightedWord": "of it shall accept"
+    },
+    {
+      "reference": "Exodus 23:8",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 8,
+      "hebrewText": "וְשֹׁ֖חַד לֹ֣א  תִקָּ֑ח   כִּ֤י הַשֹּׁ֙חַד֙",
+      "kjvText": "And thou shalt take no gift:",
+      "highlightedWord": "And thou shalt take"
+    },
+    {
+      "reference": "Exodus 24:6",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "וַיִּקַּ֤ח   מֹשֶׁה֙ חֲצִ֣י",
+      "kjvText": "And Moses took half of the blood,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Exodus 24:7",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 7,
+      "hebrewText": "וַיִּקַּח֙   סֵ֣פֶר הַבְּרִ֔ית",
+      "kjvText": "And he took the book of the covenant,",
+      "highlightedWord": "And he took"
+    },
+    {
+      "reference": "Exodus 24:8",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 8,
+      "hebrewText": "וַיִּקַּ֤ח   מֹשֶׁה֙ אֶת־",
+      "kjvText": "And Moses took the blood,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Exodus 25:2",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 2,
+      "hebrewText": "בְּנֵ֣י יִשְׂרָאֵ֔ל  וְיִקְחוּ־   לִ֖י תְּרוּמָ֑ה",
+      "kjvText": "of Israel, that they bring me an offering:",
+      "highlightedWord": "that they bring"
+    },
+    {
+      "reference": "Exodus 25:2",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 2,
+      "hebrewText": "יִדְּבֶ֣נּוּ לִבּ֔וֹ  תִּקְח֖וּ   אֶת־ תְּרוּמָתִֽי׃",
+      "kjvText": "with his heart ye shall take my offering.",
+      "highlightedWord": "ye shall take"
+    },
+    {
+      "reference": "Exodus 25:3",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 3,
+      "hebrewText": "הַתְּרוּמָ֔ה אֲשֶׁ֥ר  תִּקְח֖וּ   מֵאִתָּ֑ם זָהָ֥ב",
+      "kjvText": "And this [is] the offering which ye shall take of them; gold,",
+      "highlightedWord": "which ye shall take"
+    },
+    {
+      "reference": "Exodus 27:20",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 20,
+      "hebrewText": "בְּנֵ֣י יִשְׂרָאֵ֗ל  וְיִקְח֨וּ   אֵלֶ֜יךָ שֶׁ֣מֶן",
+      "kjvText": "of Israel, that they bring thee pure",
+      "highlightedWord": "that they bring"
+    },
+    {
+      "reference": "Exodus 28:5",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 5,
+      "hebrewText": "וְהֵם֙  יִקְח֣וּ   אֶת־ הַזָּהָ֔ב",
+      "kjvText": "And they shall take gold, and blue,",
+      "highlightedWord": "And they shall take"
+    },
+    {
+      "reference": "Exodus 28:9",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 9,
+      "hebrewText": "וְלָ֣קַחְתָּ֔   אֶת־ שְׁתֵּ֖י",
+      "kjvText": "And thou shalt take two onyx",
+      "highlightedWord": "And thou shalt take"
+    },
+    {
+      "reference": "Exodus 29:1",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 1,
+      "hebrewText": "לְכַהֵ֣ן לִ֑י  לְ֠קַח   פַּ֣ר אֶחָ֧ד",
+      "kjvText": "them, to minister unto me in the priest's office: Take one",
+      "highlightedWord": "Take"
+    },
+    {
+      "reference": "Exodus 29:5",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 5,
+      "hebrewText": "וְלָקַחְתָּ֣   אֶת־ הַבְּגָדִ֗ים",
+      "kjvText": "And thou shalt take the garments,",
+      "highlightedWord": "And thou shalt take"
+    },
+    {
+      "reference": "Exodus 29:7",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 7,
+      "hebrewText": "וְלָֽקַחְתָּ֙   אֶת־ שֶׁ֣מֶן",
+      "kjvText": "Then shalt thou take the anointing",
+      "highlightedWord": "Then shalt thou take"
+    },
+    {
+      "reference": "Exodus 29:12",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 12,
+      "hebrewText": "וְלָֽקַחְתָּ֙   מִדַּ֣ם הַפָּ֔ר",
+      "kjvText": "And thou shalt take of the blood",
+      "highlightedWord": "And thou shalt take"
+    },
+    {
+      "reference": "Exodus 29:13",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 13,
+      "hebrewText": "וְלָֽקַחְתָּ֗   אֶֽת־ כָּל־",
+      "kjvText": "And thou shalt take all the fat",
+      "highlightedWord": "And thou shalt take"
+    },
+    {
+      "reference": "Exodus 29:15",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 15,
+      "hebrewText": "הָאַ֥יִל הָאֶחָ֖ד  תִּקָּ֑ח   וְסָ֨מְכ֜וּ אַהֲרֹ֧ן",
+      "kjvText": "Thou shalt also take one ram;",
+      "highlightedWord": "Thou shalt also take"
+    },
+    {
+      "reference": "Exodus 29:16",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 16,
+      "hebrewText": "אֶת־ הָאָ֑יִל  וְלָֽקַחְתָּ֙   אֶת־ דָּמ֔וֹ",
+      "kjvText": "the ram, and thou shalt take his blood,",
+      "highlightedWord": "and thou shalt take"
+    },
+    {
+      "reference": "Exodus 29:19",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 19,
+      "hebrewText": "וְלָ֣קַחְתָּ֔   אֵ֖ת הָאַ֣יִל",
+      "kjvText": "And thou shalt take the other ram;",
+      "highlightedWord": "And thou shalt take"
+    },
+    {
+      "reference": "Exodus 29:20",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 20,
+      "hebrewText": "אֶת־ הָאַ֗יִל  וְלָקַחְתָּ֤   מִדָּמוֹ֙ וְנָֽתַתָּ֡ה",
+      "kjvText": "the ram, and take of his blood,",
+      "highlightedWord": "and take"
+    },
+    {
+      "reference": "Exodus 29:21",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 21,
+      "hebrewText": "וְלָקַחְתָּ֞   מִן־ הַדָּ֨ם",
+      "kjvText": "And thou shalt take of the blood",
+      "highlightedWord": "And thou shalt take"
+    },
+    {
+      "reference": "Exodus 29:22",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 22,
+      "hebrewText": "וְלָקַחְתָּ֣   מִן־ הָ֠אַיִל",
+      "kjvText": "Also thou shalt take of the ram",
+      "highlightedWord": "Also thou shalt take"
+    },
+    {
+      "reference": "Exodus 29:25",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 25,
+      "hebrewText": "וְלָקַחְתָּ֤   אֹתָם֙ מִיָּדָ֔ם",
+      "kjvText": "And thou shalt receive them of their hands,",
+      "highlightedWord": "And thou shalt receive"
+    },
+    {
+      "reference": "Exodus 29:26",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 26,
+      "hebrewText": "וְלָקַחְתָּ֣   אֶת־ הֶֽחָזֶ֗ה",
+      "kjvText": "And thou shalt take the breast",
+      "highlightedWord": "And thou shalt take"
+    },
+    {
+      "reference": "Exodus 29:31",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 31,
+      "hebrewText": "אֵ֥יל הַמִּלֻּאִ֖ים  תִּקָּ֑ח   וּבִשַּׁלְתָּ֥ אֶת־",
+      "kjvText": "And thou shalt take the ram",
+      "highlightedWord": "And thou shalt take"
+    },
+    {
+      "reference": "Exodus 30:16",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 16,
+      "hebrewText": "וְלָקַחְתָּ֞   אֶת־ כֶּ֣סֶף",
+      "kjvText": "And thou shalt take the atonement",
+      "highlightedWord": "And thou shalt take"
+    },
+    {
+      "reference": "Exodus 30:23",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 23,
+      "hebrewText": "וְאַתָּ֣ה  קַח־   לְךָ֮ בְּשָׂמִ֣ים",
+      "kjvText": "Take thou also unto thee principal",
+      "highlightedWord": "Take"
+    },
+    {
+      "reference": "Exodus 30:34",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 34,
+      "hebrewText": "אֶל־ מֹשֶׁ֜ה  קַח־   לְךָ֣ סַמִּ֗ים",
+      "kjvText": "unto Moses, Take unto thee sweet spices,",
+      "highlightedWord": "Take"
+    },
+    {
+      "reference": "Exodus 32:4",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 4,
+      "hebrewText": "וַיִּקַּ֣ח   מִיָּדָ֗ם וַיָּ֤צַר",
+      "kjvText": "And he received [them] at their hand,",
+      "highlightedWord": "And he received"
+    },
+    {
+      "reference": "Exodus 32:20",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 20,
+      "hebrewText": "וַיִּקַּ֞ח   אֶת־ הָעֵ֨גֶל",
+      "kjvText": "And he took the calf",
+      "highlightedWord": "And he took"
+    },
+    {
+      "reference": "Exodus 33:7",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 7,
+      "hebrewText": "וּמֹשֶׁה֩  יִקַּ֨ח   אֶת־ הָאֹ֜הֶל",
+      "kjvText": "And Moses took the tabernacle,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Exodus 34:4",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 4,
+      "hebrewText": "יְהוָ֖ה אֹת֑וֹ  וַיִּקַּ֣ח   בְּיָד֔וֹ שְׁנֵ֖י",
+      "kjvText": "had commanded him, and took in his hand",
+      "highlightedWord": "him, and took"
+    },
+    {
+      "reference": "Exodus 34:16",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 16,
+      "hebrewText": "וְלָקַחְתָּ֥   מִבְּנֹתָ֖יו לְבָנֶ֑יךָ",
+      "kjvText": "And thou take of their daughters",
+      "highlightedWord": "And thou take"
+    },
+    {
+      "reference": "Exodus 35:5",
+      "book": "Exodus",
+      "chapter": 35,
+      "verse": 5,
+      "hebrewText": "קְח֨וּ   מֵֽאִתְּכֶ֤ם תְּרוּמָה֙",
+      "kjvText": "Take ye from among you an offering",
+      "highlightedWord": "Take"
+    },
+    {
+      "reference": "Exodus 36:3",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 3,
+      "hebrewText": "וַיִּקְח֞וּ   מִלִּפְנֵ֣י מֹשֶׁ֗ה",
+      "kjvText": "And they received of Moses",
+      "highlightedWord": "And they received"
+    },
+    {
+      "reference": "Exodus 40:9",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 9,
+      "hebrewText": "וְלָקַחְתָּ֙   אֶת־ שֶׁ֣מֶן",
+      "kjvText": "And thou shalt take the anointing oil,",
+      "highlightedWord": "And thou shalt take"
+    },
+    {
+      "reference": "Exodus 40:20",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 20,
+      "hebrewText": "וַיִּקַּ֞ח   וַיִּתֵּ֤ן אֶת־",
+      "kjvText": "And he took and put the testimony",
+      "highlightedWord": "And he took"
+    },
+    {
+      "reference": "Leviticus 4:5",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "וְלָקַ֛ח   הַכֹּהֵ֥ן הַמָּשִׁ֖יחַ",
+      "kjvText": "that is anointed shall take of the bullock's",
+      "highlightedWord": "shall take"
+    },
+    {
+      "reference": "Leviticus 4:25",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 25,
+      "hebrewText": "וְלָקַ֨ח   הַכֹּהֵ֜ן מִדַּ֤ם",
+      "kjvText": "And the priest shall take of the blood",
+      "highlightedWord": "shall take"
+    },
+    {
+      "reference": "Leviticus 4:30",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 30,
+      "hebrewText": "וְלָקַ֨ח   הַכֹּהֵ֤ן מִדָּמָהּ֙",
+      "kjvText": "And the priest shall take of the blood",
+      "highlightedWord": "shall take"
+    },
+    {
+      "reference": "Leviticus 4:34",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 34,
+      "hebrewText": "וְלָקַ֨ח   הַכֹּהֵ֜ן מִדַּ֤ם",
+      "kjvText": "And the priest shall take of the blood",
+      "highlightedWord": "shall take"
+    },
+    {
+      "reference": "Leviticus 7:34",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 34,
+      "hebrewText": "שׁ֣וֹק הַתְּרוּמָ֗ה  לָקַ֙חְתִּי֙   מֵאֵ֣ת בְּנֵֽי־",
+      "kjvText": "shoulder have I taken of the children",
+      "highlightedWord": "have I taken"
+    },
+    {
+      "reference": "Leviticus 8:2",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "קַ֤ח   אֶֽת־ אַהֲרֹן֙",
+      "kjvText": "Take Aaron and his sons",
+      "highlightedWord": "Take"
+    },
+    {
+      "reference": "Leviticus 8:10",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "וַיִּקַּ֤ח   מֹשֶׁה֙ אֶת־",
+      "kjvText": "And Moses took the anointing oil,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Leviticus 8:15",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "וַיִּשְׁחָ֗ט  וַיִּקַּ֨ח   מֹשֶׁ֤ה אֶת־",
+      "kjvText": "[it]; and Moses took the blood,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Leviticus 8:16",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "וַיִּקַּ֗ח   אֶֽת־ כָּל־",
+      "kjvText": "And he took all the fat",
+      "highlightedWord": "And he took"
+    },
+    {
+      "reference": "Leviticus 8:23",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 23,
+      "hebrewText": "וַיִּשְׁחָ֓ט ׀  וַיִּקַּ֤ח   מֹשֶׁה֙ מִדָּמ֔וֹ",
+      "kjvText": "[it]; and Moses took of the blood",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Leviticus 8:25",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 25,
+      "hebrewText": "וַיִּקַּ֞ח   אֶת־ הַחֵ֣לֶב",
+      "kjvText": "And he took the fat, and the rump,",
+      "highlightedWord": "And he took"
+    },
+    {
+      "reference": "Leviticus 8:26",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 26,
+      "hebrewText": "לִפְנֵ֣י יְהוָ֗ה  לָ֠קַח   חַלַּ֨ת מַצָּ֤ה",
+      "kjvText": "the LORD, he took one",
+      "highlightedWord": "he took"
+    },
+    {
+      "reference": "Leviticus 8:28",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 28,
+      "hebrewText": "וַיִּקַּ֨ח   מֹשֶׁ֤ה אֹתָם֙",
+      "kjvText": "And Moses took them from off their hands,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Leviticus 8:29",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 29,
+      "hebrewText": "וַיִּקַּ֤ח   מֹשֶׁה֙ אֶת־",
+      "kjvText": "And Moses took the breast, and waved",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Leviticus 8:30",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 30,
+      "hebrewText": "וַיִּקַּ֨ח   מֹשֶׁ֜ה מִשֶּׁ֣מֶן",
+      "kjvText": "And Moses took of the anointing oil,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Leviticus 9:2",
+      "book": "Leviticus",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "אֶֽל־ אַהֲרֹ֗ן  קַח־   לְ֠ךָ עֵ֣גֶל",
+      "kjvText": "unto Aaron, Take thee a young",
+      "highlightedWord": "Take"
+    },
+    {
+      "reference": "Leviticus 9:3",
+      "book": "Leviticus",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "תְּדַבֵּ֣ר לֵאמֹ֑ר  קְח֤וּ   שְׂעִיר־ עִזִּים֙",
+      "kjvText": "saying, Take ye a kid",
+      "highlightedWord": "Take"
+    },
+    {
+      "reference": "Leviticus 9:5",
+      "book": "Leviticus",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "וַיִּקְח֗וּ   אֵ֚ת אֲשֶׁ֣ר",
+      "kjvText": "And they brought [that] which Moses",
+      "highlightedWord": "And they brought"
+    },
+    {
+      "reference": "Leviticus 9:15",
+      "book": "Leviticus",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "קָרְבַּ֣ן הָעָ֑ם  וַיִּקַּ֞ח   אֶת־ שְׂעִ֤יר",
+      "kjvText": "offering, and took the goat,",
+      "highlightedWord": "and took"
+    },
+    {
+      "reference": "Leviticus 10:1",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "וַיִּקְח֣וּ   בְנֵֽי־ אַ֠הֲרֹן",
+      "kjvText": "of Aaron, took either",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Leviticus 10:12",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "בָּנָיו֮ הַנּֽוֹתָרִים֒  קְח֣וּ   אֶת־ הַמִּנְחָ֗ה",
+      "kjvText": "that were left, Take the meat offering",
+      "highlightedWord": "Take"
+    },
+    {
+      "reference": "Leviticus 12:8",
+      "book": "Leviticus",
+      "chapter": 12,
+      "verse": 8,
+      "hebrewText": "דֵּ֣י שֶׂה֒  וְלָקְחָ֣ה   שְׁתֵּֽי־ תֹרִ֗ים",
+      "kjvText": "a lamb, then she shall bring two",
+      "highlightedWord": "then she shall bring"
+    },
+    {
+      "reference": "Leviticus 14:4",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "וְצִוָּה֙ הַכֹּהֵ֔ן  וְלָקַ֧ח   לַמִּטַּהֵ֛ר שְׁתֵּֽי־",
+      "kjvText": "command to take for him that is to be cleansed",
+      "highlightedWord": "to take"
+    },
+    {
+      "reference": "Leviticus 14:6",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 6,
+      "hebrewText": "הַצִּפֹּ֤ר הַֽחַיָּה֙  יִקַּ֣ח   אֹתָ֔הּ וְאֶת־",
+      "kjvText": "bird, he shall take it, and the cedar",
+      "highlightedWord": "he shall take"
+    },
+    {
+      "reference": "Leviticus 14:10",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 10,
+      "hebrewText": "וּבַיּ֣וֹם הַשְּׁמִינִ֗י  יִקַּ֤ח   שְׁנֵֽי־ כְבָשִׂים֙",
+      "kjvText": "day he shall take two",
+      "highlightedWord": "he shall take"
+    },
+    {
+      "reference": "Leviticus 14:12",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 12,
+      "hebrewText": "וְלָקַ֨ח   הַכֹּהֵ֜ן אֶת־",
+      "kjvText": "And the priest shall take one he lamb,",
+      "highlightedWord": "shall take"
+    },
+    {
+      "reference": "Leviticus 14:14",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 14,
+      "hebrewText": "וְלָקַ֣ח   הַכֹּהֵן֮ מִדַּ֣ם",
+      "kjvText": "And the priest shall take [some] of the blood",
+      "highlightedWord": "shall take"
+    },
+    {
+      "reference": "Leviticus 14:15",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 15,
+      "hebrewText": "וְלָקַ֥ח   הַכֹּהֵ֖ן מִלֹּ֣ג",
+      "kjvText": "And the priest shall take [some] of the log",
+      "highlightedWord": "shall take"
+    },
+    {
+      "reference": "Leviticus 14:21",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 21,
+      "hebrewText": "יָדוֹ֮ מַשֶּׂגֶת֒  וְ֠לָקַח   כֶּ֣בֶשׂ אֶחָ֥ד",
+      "kjvText": "and cannot get so much; then he shall take one",
+      "highlightedWord": "so much; then he shall take"
+    },
+    {
+      "reference": "Leviticus 14:24",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 24,
+      "hebrewText": "וְלָקַ֧ח   הַכֹּהֵ֛ן אֶת־",
+      "kjvText": "And the priest shall take the lamb",
+      "highlightedWord": "shall take"
+    },
+    {
+      "reference": "Leviticus 14:25",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 25,
+      "hebrewText": "כֶּ֣בֶשׂ הָֽאָשָׁם֒  וְלָקַ֤ח   הַכֹּהֵן֙ מִדַּ֣ם",
+      "kjvText": "and the priest shall take [some] of the blood",
+      "highlightedWord": "shall take"
+    },
+    {
+      "reference": "Leviticus 14:42",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 42,
+      "hebrewText": "וְלָקְחוּ֙   אֲבָנִ֣ים אֲחֵר֔וֹת",
+      "kjvText": "And they shall take other stones,",
+      "highlightedWord": "And they shall take"
+    },
+    {
+      "reference": "Leviticus 14:42",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 42,
+      "hebrewText": "וְעָפָ֥ר אַחֵ֛ר  יִקַּ֖ח   וְטָ֥ח אֶת־",
+      "kjvText": "of those stones; and he shall take other",
+      "highlightedWord": "and he shall take"
+    },
+    {
+      "reference": "Leviticus 14:49",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 49,
+      "hebrewText": "וְלָקַ֛ח   לְחַטֵּ֥א אֶת־",
+      "kjvText": "And he shall take to cleanse the house",
+      "highlightedWord": "And he shall take"
+    },
+    {
+      "reference": "Leviticus 14:51",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 51,
+      "hebrewText": "וְלָקַ֣ח   אֶת־ עֵֽץ־",
+      "kjvText": "And he shall take the cedar wood,",
+      "highlightedWord": "And he shall take"
+    },
+    {
+      "reference": "Leviticus 15:14",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 14,
+      "hebrewText": "וּבַיּ֣וֹם הַשְּׁמִינִ֗י  יִֽקַּֽח־   לוֹ֙ שְׁתֵּ֣י",
+      "kjvText": "day he shall take to him two",
+      "highlightedWord": "he shall take"
+    },
+    {
+      "reference": "Leviticus 15:29",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 29,
+      "hebrewText": "וּבַיּ֣וֹם הַשְּׁמִינִ֗י  תִּֽקַּֽח־   לָהּ֙ שְׁתֵּ֣י",
+      "kjvText": "day she shall take unto her two",
+      "highlightedWord": "she shall take"
+    },
+    {
+      "reference": "Leviticus 16:5",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "בְּנֵ֣י יִשְׂרָאֵ֔ל  יִקַּ֛ח   שְׁנֵֽי־ שְׂעִירֵ֥י",
+      "kjvText": "And he shall take of the congregation",
+      "highlightedWord": "And he shall take"
+    },
+    {
+      "reference": "Leviticus 16:7",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "וְלָקַ֖ח   אֶת־ שְׁנֵ֣י",
+      "kjvText": "And he shall take the two goats,",
+      "highlightedWord": "And he shall take"
+    },
+    {
+      "reference": "Leviticus 16:12",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 12,
+      "hebrewText": "וְלָקַ֣ח   מְלֹֽא־ הַ֠מַּחְתָּה",
+      "kjvText": "And he shall take a censer full",
+      "highlightedWord": "And he shall take"
+    },
+    {
+      "reference": "Leviticus 16:14",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 14,
+      "hebrewText": "וְלָקַח֙   מִדַּ֣ם הַפָּ֔ר",
+      "kjvText": "And he shall take of the blood",
+      "highlightedWord": "And he shall take"
+    },
+    {
+      "reference": "Leviticus 16:18",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 18,
+      "hebrewText": "וְכִפֶּ֣ר עָלָ֑יו  וְלָקַ֞ח   מִדַּ֤ם הַפָּר֙",
+      "kjvText": "and make an atonement for it; and shall take of the blood",
+      "highlightedWord": "for it; and shall take"
+    },
+    {
+      "reference": "Leviticus 18:17",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 17,
+      "hebrewText": "בִּתָּ֗הּ לֹ֤א  תִקַּח֙   לְגַלּ֣וֹת עֶרְוָתָ֔הּ",
+      "kjvText": "and her daughter, neither shalt thou take her son's",
+      "highlightedWord": "neither shalt thou take"
+    },
+    {
+      "reference": "Leviticus 18:18",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 18,
+      "hebrewText": "אֲחֹתָ֖הּ לֹ֣א  תִקָּ֑ח   לִצְרֹ֗ר לְגַלּ֧וֹת",
+      "kjvText": "Neither shalt thou take a wife",
+      "highlightedWord": "Neither shalt thou take"
+    },
+    {
+      "reference": "Leviticus 20:14",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 14,
+      "hebrewText": "וְאִ֗ישׁ אֲשֶׁ֨ר  יִקַּ֧ח   אֶת־ אִשָּׁ֛ה",
+      "kjvText": "And if a man take a wife",
+      "highlightedWord": "take"
+    },
+    {
+      "reference": "Leviticus 20:17",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 17,
+      "hebrewText": "וְאִ֣ישׁ אֲשֶׁר־  יִקַּ֣ח   אֶת־ אֲחֹת֡וֹ",
+      "kjvText": "And if a man shall take his sister,",
+      "highlightedWord": "shall take"
+    },
+    {
+      "reference": "Leviticus 20:21",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 21,
+      "hebrewText": "וְאִ֗ישׁ אֲשֶׁ֥ר  יִקַּ֛ח   אֶת־ אֵ֥שֶׁת",
+      "kjvText": "And if a man shall take his brother's",
+      "highlightedWord": "shall take"
+    },
+    {
+      "reference": "Leviticus 21:7",
+      "book": "Leviticus",
+      "chapter": 21,
+      "verse": 7,
+      "hebrewText": "וַחֲלָלָה֙ לֹ֣א  יִקָּ֔חוּ   וְאִשָּׁ֛ה גְּרוּשָׁ֥ה",
+      "kjvText": "They shall not take a wife",
+      "highlightedWord": "They shall not take"
+    },
+    {
+      "reference": "Leviticus 21:7",
+      "book": "Leviticus",
+      "chapter": 21,
+      "verse": 7,
+      "hebrewText": "מֵאִישָׁ֖הּ לֹ֣א  יִקָּ֑חוּ   כִּֽי־ קָדֹ֥שׁ",
+      "kjvText": "or profane; neither shall they take a woman",
+      "highlightedWord": "neither shall they take"
+    },
+    {
+      "reference": "Leviticus 21:13",
+      "book": "Leviticus",
+      "chapter": 21,
+      "verse": 13,
+      "hebrewText": "אִשָּׁ֥ה בִבְתוּלֶ֖יהָ  יִקָּֽח׃",
+      "kjvText": "And he shall take a wife",
+      "highlightedWord": "And he shall take"
+    },
+    {
+      "reference": "Leviticus 21:14",
+      "book": "Leviticus",
+      "chapter": 21,
+      "verse": 14,
+      "hebrewText": "אֵ֖לֶּה לֹ֣א  יִקָּ֑ח   כִּ֛י אִם־",
+      "kjvText": "[or] an harlot, these shall he not take: but he shall take",
+      "highlightedWord": "these shall he not take:"
+    },
+    {
+      "reference": "Leviticus 21:14",
+      "book": "Leviticus",
+      "chapter": 21,
+      "verse": 14,
+      "hebrewText": "בְּתוּלָ֥ה מֵעַמָּ֖יו  יִקַּ֥ח   אִשָּֽׁה׃",
+      "kjvText": "these shall he not take: but he shall take a virgin",
+      "highlightedWord": "but he shall take"
+    },
+    {
+      "reference": "Leviticus 23:40",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 40,
+      "hebrewText": "וּלְקַחְתֶּ֨ם   לָכֶ֜ם בַּיּ֣וֹם",
+      "kjvText": "And ye shall take you on the first day",
+      "highlightedWord": "And ye shall take"
+    },
+    {
+      "reference": "Leviticus 24:2",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 2,
+      "hebrewText": "בְּנֵ֣י יִשְׂרָאֵ֗ל  וְיִקְח֨וּ   אֵלֶ֜יךָ שֶׁ֣מֶן",
+      "kjvText": "of Israel, that they bring unto thee pure",
+      "highlightedWord": "that they bring"
+    },
+    {
+      "reference": "Leviticus 24:5",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 5,
+      "hebrewText": "וְלָקַחְתָּ֣   סֹ֔לֶת וְאָפִיתָ֣",
+      "kjvText": "And thou shalt take fine flour,",
+      "highlightedWord": "And thou shalt take"
+    },
+    {
+      "reference": "Leviticus 25:36",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 36,
+      "hebrewText": "אַל־  תִּקַּ֤ח   מֵֽאִתּוֹ֙ נֶ֣שֶׁךְ",
+      "kjvText": "Take thou no usury",
+      "highlightedWord": "Take"
+    },
+    {
+      "reference": "Numbers 1:17",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "וַיִּקַּ֥ח   מֹשֶׁ֖ה וְאַהֲרֹ֑ן",
+      "kjvText": "and Aaron took these men",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Numbers 3:12",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "וַאֲנִ֞י הִנֵּ֧ה  לָקַ֣חְתִּי   אֶת־ הַלְוִיִּ֗ם",
+      "kjvText": "And I, behold, I have taken the Levites",
+      "highlightedWord": "And I, behold, I have taken"
+    },
+    {
+      "reference": "Numbers 3:41",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 41,
+      "hebrewText": "וְלָקַחְתָּ֨   אֶת־ הַלְוִיִּ֥ם",
+      "kjvText": "And thou shalt take the Levites",
+      "highlightedWord": "And thou shalt take"
+    },
+    {
+      "reference": "Numbers 3:45",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 45,
+      "hebrewText": "קַ֣ח   אֶת־ הַלְוִיִּ֗ם",
+      "kjvText": "Take the Levites",
+      "highlightedWord": "Take"
+    },
+    {
+      "reference": "Numbers 3:47",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 47,
+      "hebrewText": "וְלָקַחְתָּ֗   חֲמֵ֧שֶׁת חֲמֵ֛שֶׁת",
+      "kjvText": "Thou shalt even take five shekels",
+      "highlightedWord": "Thou shalt even take"
+    },
+    {
+      "reference": "Numbers 3:47",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 47,
+      "hebrewText": "בְּשֶׁ֤קֶל הַקֹּ֙דֶשׁ֙  תִּקָּ֔ח   עֶשְׂרִ֥ים גֵּרָ֖ה",
+      "kjvText": "of the sanctuary shalt thou take [them]: (the shekel",
+      "highlightedWord": "shalt thou take"
+    },
+    {
+      "reference": "Numbers 3:49",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 49,
+      "hebrewText": "וַיִּקַּ֣ח   מֹשֶׁ֔ה אֵ֖ת",
+      "kjvText": "And Moses took the redemption money",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Numbers 3:50",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 50,
+      "hebrewText": "בְּנֵ֥י יִשְׂרָאֵ֖ל  לָקַ֣ח   אֶת־ הַכָּ֑סֶף",
+      "kjvText": "of Israel took he the money;",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Numbers 4:9",
+      "book": "Numbers",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "וְלָקְח֣וּ ׀   בֶּ֣גֶד תְּכֵ֗לֶת",
+      "kjvText": "And they shall take a cloth of blue,",
+      "highlightedWord": "And they shall take"
+    },
+    {
+      "reference": "Numbers 4:12",
+      "book": "Numbers",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "וְלָקְחוּ֩   אֶת־ כָּל־",
+      "kjvText": "And they shall take all the instruments",
+      "highlightedWord": "And they shall take"
+    },
+    {
+      "reference": "Numbers 5:17",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "וְלָקַ֧ח   הַכֹּהֵ֛ן מַ֥יִם",
+      "kjvText": "And the priest shall take holy water",
+      "highlightedWord": "shall take"
+    },
+    {
+      "reference": "Numbers 5:17",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "בְּקַרְקַ֣ע הַמִּשְׁכָּ֔ן  יִקַּ֥ח   הַכֹּהֵ֖ן וְנָתַ֥ן",
+      "kjvText": "the priest shall take, and put",
+      "highlightedWord": "shall take,"
+    },
+    {
+      "reference": "Numbers 5:25",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 25,
+      "hebrewText": "וְלָקַ֤ח   הַכֹּהֵן֙ מִיַּ֣ד",
+      "kjvText": "Then the priest shall take the jealousy",
+      "highlightedWord": "shall take"
+    },
+    {
+      "reference": "Numbers 6:18",
+      "book": "Numbers",
+      "chapter": 6,
+      "verse": 18,
+      "hebrewText": "רֹ֣אשׁ נִזְר֑וֹ  וְלָקַ֗ח   אֶת־ שְׂעַר֙",
+      "kjvText": "of the congregation, and shall take the hair",
+      "highlightedWord": "and shall take"
+    },
+    {
+      "reference": "Numbers 6:19",
+      "book": "Numbers",
+      "chapter": 6,
+      "verse": 19,
+      "hebrewText": "וְלָקַ֨ח   הַכֹּהֵ֜ן אֶת־",
+      "kjvText": "And the priest shall take the sodden",
+      "highlightedWord": "shall take"
+    },
+    {
+      "reference": "Numbers 7:5",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "קַ֚ח   מֵֽאִתָּ֔ם וְהָי֕וּ",
+      "kjvText": "Take [it] of them, that they may be to do",
+      "highlightedWord": "Take"
+    },
+    {
+      "reference": "Numbers 7:6",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "וַיִּקַּ֣ח   מֹשֶׁ֔ה אֶת־",
+      "kjvText": "And Moses took the wagons",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Numbers 8:6",
+      "book": "Numbers",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "קַ֚ח   אֶת־ הַלְוִיִּ֔ם",
+      "kjvText": "Take the Levites from among",
+      "highlightedWord": "Take"
+    },
+    {
+      "reference": "Numbers 8:8",
+      "book": "Numbers",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "וְלָֽקְחוּ֙   פַּ֣ר בֶּן־",
+      "kjvText": "Then let them take a young bullock",
+      "highlightedWord": "Then let them take"
+    },
+    {
+      "reference": "Numbers 8:8",
+      "book": "Numbers",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "בֶן־ בָּקָ֖ר  תִּקַּ֥ח   לְחַטָּֽאת׃",
+      "kjvText": "bullock shalt thou take for a sin offering.",
+      "highlightedWord": "shalt thou take"
+    },
+    {
+      "reference": "Numbers 8:16",
+      "book": "Numbers",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "מִבְּנֵ֣י יִשְׂרָאֵ֔ל  לָקַ֥חְתִּי   אֹתָ֖ם לִֽי׃",
+      "kjvText": "of Israel, have I taken them unto me.",
+      "highlightedWord": "have I taken"
+    },
+    {
+      "reference": "Numbers 8:18",
+      "book": "Numbers",
+      "chapter": 8,
+      "verse": 18,
+      "hebrewText": "וָאֶקַּח֙   אֶת־ הַלְוִיִּ֔ם",
+      "kjvText": "And I have taken the Levites",
+      "highlightedWord": "And I have taken"
+    }
+  ]
+}

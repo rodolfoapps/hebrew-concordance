@@ -1,0 +1,26 @@
+{
+  "number": "H3625",
+  "lemma": "כָּ֫לַח",
+  "translit": "Kelach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:11",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "עִ֖יר וְאֶת־  כָּֽלַח׃",
+      "kjvText": "and the city Rehoboth, and Calah,",
+      "highlightedWord": "and Calah,"
+    },
+    {
+      "reference": "Genesis 10:12",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "נִֽינְוֵ֖ה וּבֵ֣ין  כָּ֑לַח   הִ֖וא הָעִ֥יר",
+      "kjvText": "between Nineveh and Calah: the same [is] a great",
+      "highlightedWord": "and Calah:"
+    }
+  ]
+}

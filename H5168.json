@@ -1,0 +1,53 @@
+{
+  "number": "H5168",
+  "lemma": "נַחְנוּ",
+  "translit": "nachnu",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 42:11",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 11,
+      "hebrewText": "אִישׁ־ אֶחָ֖ד  נָ֑חְנוּ   כֵּנִ֣ים אֲנַ֔חְנוּ",
+      "kjvText": "We [are] all one man's",
+      "highlightedWord": "We"
+    },
+    {
+      "reference": "Exodus 16:7",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "עַל־ יְהוָ֑ה  וְנַ֣חְנוּ   מָ֔ה כִּ֥י",
+      "kjvText": "against the LORD: and what [are] we, that ye murmur",
+      "highlightedWord": "and what [are] we,"
+    },
+    {
+      "reference": "Exodus 16:8",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 8,
+      "hebrewText": "מַלִּינִ֖ם עָלָ֑יו  וְנַ֣חְנוּ   מָ֔ה לֹא־",
+      "kjvText": "which ye murmur against him: and what [are] we? your murmurings",
+      "highlightedWord": "against him: and what [are] we?"
+    },
+    {
+      "reference": "Numbers 32:32",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 32,
+      "hebrewText": "נַ֣חְנוּ   נַעֲבֹ֧ר חֲלוּצִ֛ים",
+      "kjvText": "We will pass over armed",
+      "highlightedWord": "We will"
+    },
+    {
+      "reference": "Lamentations 3:42",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 42,
+      "hebrewText": "נַ֤חְנוּ   פָשַׁ֙עְנוּ֙ וּמָרִ֔ינוּ",
+      "kjvText": "We have transgressed",
+      "highlightedWord": "We"
+    }
+  ]
+}

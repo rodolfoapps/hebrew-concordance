@@ -1,0 +1,80 @@
+{
+  "number": "H0057",
+  "lemma": "אָבֵל",
+  "translit": "abel",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Genesis 37:35",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 35,
+      "hebrewText": "אֶל־ בְּנִ֛י  אָבֵ֖ל   שְׁאֹ֑לָה וַיֵּ֥בְךְּ",
+      "kjvText": "unto my son mourning. Thus his father",
+      "highlightedWord": "mourning."
+    },
+    {
+      "reference": "Esther 6:12",
+      "book": "Esther",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "אֶל־ בֵּית֔וֹ  אָבֵ֖ל   וַחֲפ֥וּי רֹֽאשׁ׃",
+      "kjvText": "to his house mourning, and having his head",
+      "highlightedWord": "mourning,"
+    },
+    {
+      "reference": "Job 29:25",
+      "book": "Job",
+      "chapter": 29,
+      "verse": 25,
+      "hebrewText": "בַּגְּד֑וּד כַּאֲשֶׁ֖ר  אֲבֵלִ֣ים   יְנַחֵֽם׃",
+      "kjvText": "as one [that] comforteth the mourners.",
+      "highlightedWord": "the mourners."
+    },
+    {
+      "reference": "Psalm 35:14",
+      "book": "Psalm",
+      "chapter": 35,
+      "verse": 14,
+      "hebrewText": "לִ֭י הִתְהַלָּ֑כְתִּי  כַּאֲבֶל־   אֵ֝֗ם קֹדֵ֥ר",
+      "kjvText": "heavily, as one that mourneth [for his] mother.",
+      "highlightedWord": "as one that mourneth"
+    },
+    {
+      "reference": "Isaiah 57:18",
+      "book": "Isaiah",
+      "chapter": 57,
+      "verse": 18,
+      "hebrewText": "נִֽחֻמִ֛ים ל֖וֹ  וְלַאֲבֵלָֽיו׃",
+      "kjvText": "comforts unto him and to his mourners.",
+      "highlightedWord": "unto him and to his mourners."
+    },
+    {
+      "reference": "Isaiah 61:2",
+      "book": "Isaiah",
+      "chapter": 61,
+      "verse": 2,
+      "hebrewText": "לְנַחֵ֖ם כָּל־  אֲבֵלִֽים׃",
+      "kjvText": "of our God; to comfort all that mourn;",
+      "highlightedWord": "all that mourn;"
+    },
+    {
+      "reference": "Isaiah 61:3",
+      "book": "Isaiah",
+      "chapter": 61,
+      "verse": 3,
+      "hebrewText": "לָשׂ֣וּם ׀  לַאֲבֵלֵ֣י   צִיּ֗וֹן לָתֵת֩",
+      "kjvText": "To appoint unto them that mourn in Zion,",
+      "highlightedWord": "unto them that mourn"
+    },
+    {
+      "reference": "Lamentations 1:4",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "דַּרְכֵ֨י צִיּ֜וֹן  אֲבֵל֗וֹת   מִבְּלִי֙ בָּאֵ֣י",
+      "kjvText": "of Zion do mourn, because none come",
+      "highlightedWord": "do mourn,"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H6775",
+  "lemma": "צָמַד",
+  "translit": "tsamad",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Numbers 25:3",
+      "book": "Numbers",
+      "chapter": 25,
+      "verse": 3,
+      "hebrewText": "וַיִּצָּ֥מֶד   יִשְׂרָאֵ֖ל לְבַ֣עַל",
+      "kjvText": "And Israel joined himself unto Baalpeor:",
+      "highlightedWord": "joined"
+    },
+    {
+      "reference": "Numbers 25:5",
+      "book": "Numbers",
+      "chapter": 25,
+      "verse": 5,
+      "hebrewText": "אִ֣ישׁ אֲנָשָׁ֔יו  הַנִּצְמָדִ֖ים   לְבַ֥עַל פְּעֽוֹר׃",
+      "kjvText": "his men that were joined unto Baalpeor.",
+      "highlightedWord": "that were joined"
+    },
+    {
+      "reference": "2 Samuel 20:8",
+      "book": "2 Samuel",
+      "chapter": 20,
+      "verse": 8,
+      "hebrewText": "חֲג֥וֹר חֶ֙רֶב֙  מְצֻמֶּ֤דֶת   עַל־ מָתְנָיו֙",
+      "kjvText": "[with] a sword fastened upon his loins",
+      "highlightedWord": "fastened"
+    },
+    {
+      "reference": "Psalm 50:19",
+      "book": "Psalm",
+      "chapter": 50,
+      "verse": 19,
+      "hebrewText": "בְרָעָ֑ה וּ֝לְשׁוֹנְךָ֗  תַּצְמִ֥יד   מִרְמָֽה׃",
+      "kjvText": "and thy tongue frameth deceit.",
+      "highlightedWord": "frameth"
+    },
+    {
+      "reference": "Psalm 106:28",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 28,
+      "hebrewText": "וַ֭יִּצָּ֣מְדוּ   לְבַ֣עַל פְּע֑וֹר",
+      "kjvText": "They joined themselves also unto Baalpeor,",
+      "highlightedWord": "They joined"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H4683",
+  "lemma": "מַצָּה",
+  "translit": "matstsah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Proverbs 13:10",
+      "book": "Proverbs",
+      "chapter": 13,
+      "verse": 10,
+      "hebrewText": "בְּ֭זָדוֹן יִתֵּ֣ן  מַצָּ֑ה   וְאֶת־ נ֖וֹעָצִ֣ים",
+      "kjvText": "cometh contention: but with the well advised",
+      "highlightedWord": "contention:"
+    },
+    {
+      "reference": "Proverbs 17:19",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 19,
+      "hebrewText": "פֶּ֭שַׁע אֹהֵ֣ב  מַצָּ֑ה   מַגְבִּ֥יהַּ פִּ֝תְח֗וֹ",
+      "kjvText": "that loveth strife: [and] he that exalteth",
+      "highlightedWord": "strife:"
+    },
+    {
+      "reference": "Isaiah 58:4",
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 4,
+      "hebrewText": "הֵ֣ן לְרִ֤יב  וּמַצָּה֙   תָּצ֔וּמוּ וּלְהַכּ֖וֹת",
+      "kjvText": "for strife and debate, and to smite",
+      "highlightedWord": "and debate,"
+    }
+  ]
+}

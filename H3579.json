@@ -1,0 +1,26 @@
+{
+  "number": "H3579",
+  "lemma": "כָּזְבִּי",
+  "translit": "Kozbi",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 25:15",
+      "book": "Numbers",
+      "chapter": 25,
+      "verse": 15,
+      "hebrewText": "הַמֻּכָּ֛ה הַמִּדְיָנִ֖ית  כָּזְבִּ֣י   בַת־ צ֑וּר",
+      "kjvText": "that was slain [was] Cozbi, the daughter",
+      "highlightedWord": "[was] Cozbi,"
+    },
+    {
+      "reference": "Numbers 25:18",
+      "book": "Numbers",
+      "chapter": 25,
+      "verse": 18,
+      "hebrewText": "וְעַל־ דְּבַ֞ר  כָּזְבִּ֨י   בַת־ נְשִׂ֤יא",
+      "kjvText": "and in the matter of Cozbi, the daughter",
+      "highlightedWord": "of Cozbi,"
+    }
+  ]
+}

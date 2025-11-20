@@ -1,0 +1,863 @@
+{
+  "number": "H0753",
+  "lemma": "אֹ֫רֶך",
+  "translit": "orek",
+  "totalOccurrences": 95,
+  "occurrences": [
+    {
+      "reference": "Genesis 6:15",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "מֵא֣וֹת אַמָּ֗ה  אֹ֚רֶךְ   הַתֵּבָ֔ה חֲמִשִּׁ֤ים",
+      "kjvText": "And this [is the fashion] which thou shalt make it [of]: The length of the ark",
+      "highlightedWord": "it [of]: The length"
+    },
+    {
+      "reference": "Genesis 13:17",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "הִתְהַלֵּ֣ךְ בָּאָ֔רֶץ  לְאָרְכָּ֖הּ   וּלְרָחְבָּ֑הּ כִּ֥י",
+      "kjvText": "through the land in the length of it and in the breadth",
+      "highlightedWord": "in the length"
+    },
+    {
+      "reference": "Exodus 25:10",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 10,
+      "hebrewText": "אַמָּתַ֨יִם וָחֵ֜צִי  אָרְכּ֗וֹ   וְאַמָּ֤ה וָחֵ֙צִי֙",
+      "kjvText": "and a half [shall be] the length thereof, and a cubit",
+      "highlightedWord": "[shall be] the length"
+    },
+    {
+      "reference": "Exodus 25:17",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 17,
+      "hebrewText": "אַמָּתַ֤יִם וָחֵ֙צִי֙  אָרְכָּ֔הּ   וְאַמָּ֥ה וָחֵ֖צִי",
+      "kjvText": "and a half [shall be] the length thereof, and a cubit",
+      "highlightedWord": "[shall be] the length"
+    },
+    {
+      "reference": "Exodus 25:23",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 23,
+      "hebrewText": "שִׁטִּ֑ים אַמָּתַ֤יִם  אָרְכּוֹ֙   וְאַמָּ֣ה רָחְבּ֔וֹ",
+      "kjvText": "two cubits [shall be] the length thereof, and a cubit",
+      "highlightedWord": "[shall be] the length"
+    },
+    {
+      "reference": "Exodus 26:2",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 2,
+      "hebrewText": "אֹ֣רֶךְ ׀   הַיְרִיעָ֣ה הָֽאַחַ֗ת",
+      "kjvText": "The length of one curtain",
+      "highlightedWord": "The length"
+    },
+    {
+      "reference": "Exodus 26:8",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 8,
+      "hebrewText": "אֹ֣רֶךְ ׀   הַיְרִיעָ֣ה הָֽאַחַ֗ת",
+      "kjvText": "The length of one curtain",
+      "highlightedWord": "The length"
+    },
+    {
+      "reference": "Exodus 26:13",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 13,
+      "hebrewText": "מִזֶּה֙ בָּעֹדֵ֔ף  בְּאֹ֖רֶךְ   יְרִיעֹ֣ת הָאֹ֑הֶל",
+      "kjvText": "on the other side of that which remaineth in the length of the curtains",
+      "highlightedWord": "in the length"
+    },
+    {
+      "reference": "Exodus 26:16",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 16,
+      "hebrewText": "עֶ֥שֶׂר אַמּ֖וֹת  אֹ֣רֶךְ   הַקָּ֑רֶשׁ וְאַמָּה֙",
+      "kjvText": "cubits [shall be] the length of a board,",
+      "highlightedWord": "[shall be] the length"
+    },
+    {
+      "reference": "Exodus 27:1",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 1,
+      "hebrewText": "חָמֵשׁ֩ אַמּ֨וֹת  אֹ֜רֶךְ   וְחָמֵ֧שׁ אַמּ֣וֹת",
+      "kjvText": "five cubits long, and five cubits",
+      "highlightedWord": "long,"
+    },
+    {
+      "reference": "Exodus 27:9",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 9,
+      "hebrewText": "מֵאָ֤ה בָֽאַמָּה֙  אֹ֔רֶךְ   לַפֵּאָ֖ה הָאֶחָֽת׃",
+      "kjvText": "cubits long for one",
+      "highlightedWord": "long"
+    },
+    {
+      "reference": "Exodus 27:11",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 11,
+      "hebrewText": "לִפְאַ֤ת צָפוֹן֙  בָּאֹ֔רֶךְ   קְלָעִ֖ים מֵ֣אָה",
+      "kjvText": "side in length [there shall be] hangings",
+      "highlightedWord": "in length"
+    },
+    {
+      "reference": "Exodus 27:11",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 11,
+      "hebrewText": "קְלָעִ֖ים מֵ֣אָה  אֹ֑רֶךְ   [וְעַמְדּוּ כ]",
+      "kjvText": "of an hundred [cubits] long, and his twenty",
+      "highlightedWord": "[cubits] long,"
+    },
+    {
+      "reference": "Exodus 27:18",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 18,
+      "hebrewText": "אֹ֣רֶךְ   הֶֽחָצֵר֩ מֵאָ֨ה",
+      "kjvText": "The length of the court",
+      "highlightedWord": "The length"
+    },
+    {
+      "reference": "Exodus 28:16",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "כָּפ֑וּל זֶ֥רֶת  אָרְכּ֖וֹ   וְזֶ֥רֶת רָחְבּֽוֹ׃",
+      "kjvText": "a span [shall be] the length thereof, and a span",
+      "highlightedWord": "[shall be] the length"
+    },
+    {
+      "reference": "Exodus 30:2",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 2,
+      "hebrewText": "אַמָּ֨ה  אָרְכּ֜וֹ   וְאַמָּ֤ה רָחְבּוֹ֙",
+      "kjvText": "A cubit [shall be] the length thereof, and a cubit",
+      "highlightedWord": "[shall be] the length"
+    },
+    {
+      "reference": "Exodus 36:9",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 9,
+      "hebrewText": "אֹ֜רֶךְ   הַיְרִיעָ֣ה הָֽאַחַ֗ת",
+      "kjvText": "The length of one curtain",
+      "highlightedWord": "The length"
+    },
+    {
+      "reference": "Exodus 36:15",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 15,
+      "hebrewText": "אֹ֜רֶךְ   הַיְרִיעָ֣ה הָאַחַ֗ת",
+      "kjvText": "The length of one curtain",
+      "highlightedWord": "The length"
+    },
+    {
+      "reference": "Exodus 36:21",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 21,
+      "hebrewText": "עֶ֥שֶׂר אַמֹּ֖ת  אֹ֣רֶךְ   הַקָּ֑רֶשׁ וְאַמָּה֙",
+      "kjvText": "The length of a board [was] ten",
+      "highlightedWord": "The length"
+    },
+    {
+      "reference": "Exodus 37:1",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 1,
+      "hebrewText": "אַמָּתַ֨יִם וָחֵ֜צִי  אָרְכּ֗וֹ   וְאַמָּ֤ה וָחֵ֙צִי֙",
+      "kjvText": "and a half [was] the length of it, and a cubit",
+      "highlightedWord": "[was] the length"
+    },
+    {
+      "reference": "Exodus 37:6",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 6,
+      "hebrewText": "אַמָּתַ֤יִם וָחֵ֙צִי֙  אָרְכָּ֔הּ   וְאַמָּ֥ה וָחֵ֖צִי",
+      "kjvText": "and a half [was] the length thereof, and one cubit",
+      "highlightedWord": "[was] the length"
+    },
+    {
+      "reference": "Exodus 37:10",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 10,
+      "hebrewText": "שִׁטִּ֑ים אַמָּתַ֤יִם  אָרְכּוֹ֙   וְאַמָּ֣ה רָחְבּ֔וֹ",
+      "kjvText": "two cubits [was] the length thereof, and a cubit",
+      "highlightedWord": "[was] the length"
+    },
+    {
+      "reference": "Exodus 37:25",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 25,
+      "hebrewText": "שִׁטִּ֑ים אַמָּ֣ה  אָרְכּוֹ֩   וְאַמָּ֨ה רָחְבּ֜וֹ",
+      "kjvText": "wood: the length of it [was] a cubit,",
+      "highlightedWord": "the length"
+    },
+    {
+      "reference": "Exodus 38:1",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 1,
+      "hebrewText": "חָמֵשׁ֩ אַמּ֨וֹת  אָרְכּ֜וֹ   וְחָֽמֵשׁ־ אַמּ֤וֹת",
+      "kjvText": "cubits [was] the length thereof, and five",
+      "highlightedWord": "[was] the length"
+    },
+    {
+      "reference": "Exodus 38:18",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 18,
+      "hebrewText": "וְעֶשְׂרִ֤ים אַמָּה֙  אֹ֔רֶךְ   וְקוֹמָ֤ה בְרֹ֙חַב֙",
+      "kjvText": "cubits [was] the length, and the height",
+      "highlightedWord": "[was] the length,"
+    },
+    {
+      "reference": "Exodus 39:9",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 9,
+      "hebrewText": "הַחֹ֑שֶׁן זֶ֧רֶת  אָרְכּ֛וֹ   וְזֶ֥רֶת רָחְבּ֖וֹ",
+      "kjvText": "a span [was] the length thereof, and a span",
+      "highlightedWord": "[was] the length"
+    },
+    {
+      "reference": "Deuteronomy 3:11",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "תֵּ֧שַׁע אַמּ֣וֹת  אָרְכָּ֗הּ   וְאַרְבַּ֥ע אַמּ֛וֹת",
+      "kjvText": "cubits [was] the length thereof, and four",
+      "highlightedWord": "[was] the length"
+    },
+    {
+      "reference": "Deuteronomy 30:20",
+      "book": "Deuteronomy",
+      "chapter": 30,
+      "verse": 20,
+      "hebrewText": "ה֤וּא חַיֶּ֙יךָ֙  וְאֹ֣רֶךְ   יָמֶ֔יךָ לָשֶׁ֣בֶת",
+      "kjvText": "unto him: for he [is] thy life, and the length of thy days:",
+      "highlightedWord": "and the length"
+    },
+    {
+      "reference": "Judges 3:16",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "פֵי֖וֹת גֹּ֣מֶד  אָרְכָּ֑הּ   וַיַּחְגֹּ֤ר אוֹתָהּ֙",
+      "kjvText": "of a cubit length; and he did gird",
+      "highlightedWord": "length;"
+    },
+    {
+      "reference": "1 Kings 6:2",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "שִׁשִּֽׁים־ אַמָּ֥ה  אָרְכּ֖וֹ   וְעֶשְׂרִ֤ים רָחְבּ֑וֹ",
+      "kjvText": "for the LORD, the length thereof [was] threescore",
+      "highlightedWord": "the length"
+    },
+    {
+      "reference": "1 Kings 6:3",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "עֶשְׂרִ֣ים אַמָּה֙  אָרְכּ֔וֹ   עַל־ פְּנֵ֖י",
+      "kjvText": "cubits [was] the length thereof, according to the breadth",
+      "highlightedWord": "[was] the length"
+    },
+    {
+      "reference": "1 Kings 6:20",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "עֶשְׂרִים֩ אַמָּ֨ה  אֹ֜רֶךְ   וְעֶשְׂרִ֧ים אַמָּ֣ה",
+      "kjvText": "cubits in length, and twenty",
+      "highlightedWord": "in length,"
+    },
+    {
+      "reference": "1 Kings 7:2",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "מֵאָ֨ה אַמָּ֤ה  אָרְכּוֹ֙   וַחֲמִשִּׁ֤ים אַמָּה֙",
+      "kjvText": "of Lebanon; the length thereof [was] an hundred",
+      "highlightedWord": "the length"
+    },
+    {
+      "reference": "1 Kings 7:6",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "חֲמִשִּׁ֤ים אַמָּה֙  אָרְכּ֔וֹ   וּשְׁלֹשִׁ֥ים אַמָּ֖ה",
+      "kjvText": "of pillars; the length thereof [was] fifty",
+      "highlightedWord": "the length"
+    },
+    {
+      "reference": "1 Kings 7:27",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 27,
+      "hebrewText": "אַרְבַּ֣ע בָּאַמָּ֗ה  אֹ֚רֶךְ   הַמְּכוֹנָ֣ה הָֽאֶחָ֔ת",
+      "kjvText": "cubits [was] the length of one",
+      "highlightedWord": "[was] the length"
+    },
+    {
+      "reference": "2 Chronicles 3:3",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "בֵּ֣ית הָאֱלֹהִ֑ים  הָאֹ֡רֶךְ   אַמּ֞וֹת בַּמִּדָּ֤ה",
+      "kjvText": "of God. The length by cubits",
+      "highlightedWord": "The length"
+    },
+    {
+      "reference": "2 Chronicles 3:4",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "עַל־ פְּנֵ֨י  הָאֹ֜רֶךְ   עַל־ פְּנֵ֤י",
+      "kjvText": "that [was] in the front [of the house], the length [of it was] according to the breadth",
+      "highlightedWord": "[of the house], the length"
+    },
+    {
+      "reference": "2 Chronicles 3:8",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "קֹ֣דֶשׁ הַקֳּדָשִׁ֔ים  אָרְכּ֞וֹ   עַל־ פְּנֵ֤י",
+      "kjvText": "house, the length whereof [was] according to",
+      "highlightedWord": "the length"
+    },
+    {
+      "reference": "2 Chronicles 3:11",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "וְכַנְפֵי֙ הַכְּרוּבִ֔ים  אָרְכָּ֖ם   אַמּ֣וֹת עֶשְׂרִ֑ים",
+      "kjvText": "[were] twenty cubits long: one wing",
+      "highlightedWord": "long:"
+    },
+    {
+      "reference": "2 Chronicles 3:15",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "שְׁלֹשִׁ֥ים וְחָמֵ֖שׁ  אֹ֑רֶךְ   וְהַצֶּ֥פֶת אֲשֶׁר־",
+      "kjvText": "cubits high, and the chapiter",
+      "highlightedWord": "high,"
+    },
+    {
+      "reference": "2 Chronicles 4:1",
+      "book": "2 Chronicles",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "עֶשְׂרִ֤ים אַמָּה֙  אָרְכּ֔וֹ   וְעֶשְׂרִ֥ים אַמָּ֖ה",
+      "kjvText": "cubits the length thereof, and twenty",
+      "highlightedWord": "the length"
+    },
+    {
+      "reference": "2 Chronicles 6:13",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "חָמֵ֨שׁ אַמּ֜וֹת  אָרְכּ֗וֹ   וְחָמֵ֤שׁ אַמּוֹת֙",
+      "kjvText": "of five cubits long, and five cubits",
+      "highlightedWord": "long,"
+    },
+    {
+      "reference": "Job 12:12",
+      "book": "Job",
+      "chapter": 12,
+      "verse": 12,
+      "hebrewText": "בִּֽישִׁישִׁ֥ים חָכְמָ֑ה  וְאֹ֖רֶךְ   יָמִ֣ים תְּבוּנָֽה׃",
+      "kjvText": "[is] wisdom; and in length of days",
+      "highlightedWord": "and in length"
+    },
+    {
+      "reference": "Psalm 21:4",
+      "book": "Psalm",
+      "chapter": 21,
+      "verse": 4,
+      "hebrewText": "נָתַ֣תָּה לּ֑וֹ  אֹ֥רֶךְ   יָ֝מִ֗ים עוֹלָ֥ם",
+      "kjvText": "of thee, [and] thou gavest [it] him, [even] length of days",
+      "highlightedWord": "[it] him, [even] length"
+    },
+    {
+      "reference": "Psalm 23:6",
+      "book": "Psalm",
+      "chapter": 23,
+      "verse": 6,
+      "hebrewText": "בְּבֵית־ יְ֝הוָ֗ה  לְאֹ֣רֶךְ   יָמִֽים׃",
+      "kjvText": "With long life will I satisfy",
+      "highlightedWord": "With long"
+    },
+    {
+      "reference": "Psalm 91:16",
+      "book": "Psalm",
+      "chapter": 91,
+      "verse": 16,
+      "hebrewText": "אֹ֣רֶךְ   יָ֭מִים אַשְׂבִּיעֵ֑הוּ",
+      "kjvText": "With long life will I satisfy",
+      "highlightedWord": "With long"
+    },
+    {
+      "reference": "Psalm 93:5",
+      "book": "Psalm",
+      "chapter": 93,
+      "verse": 5,
+      "hebrewText": "קֹ֑דֶשׁ יְ֝הוָ֗ה  לְאֹ֣רֶךְ   יָמִֽים׃",
+      "kjvText": "For length of days, and long",
+      "highlightedWord": "For length"
+    },
+    {
+      "reference": "Proverbs 3:2",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "כִּ֤י  אֹ֣רֶךְ   יָ֭מִים וּשְׁנ֣וֹת",
+      "kjvText": "For length of days, and long",
+      "highlightedWord": "For length"
+    },
+    {
+      "reference": "Proverbs 3:16",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "אֹ֣רֶךְ   יָ֭מִים בִּֽימִינָ֑הּ",
+      "kjvText": "Length of days [is] in her right hand;",
+      "highlightedWord": "Length"
+    },
+    {
+      "reference": "Proverbs 25:15",
+      "book": "Proverbs",
+      "chapter": 25,
+      "verse": 15,
+      "hebrewText": "בְּאֹ֣רֶךְ   אַ֭פַּיִם יְפֻתֶּ֣ה",
+      "kjvText": "By long forbearing is a prince",
+      "highlightedWord": "By long"
+    },
+    {
+      "reference": "Lamentations 5:20",
+      "book": "Lamentations",
+      "chapter": 5,
+      "verse": 20,
+      "hebrewText": "תִּשְׁכָּחֵ֔נוּ תַּֽעַזְבֵ֖נוּ  לְאֹ֥רֶךְ   יָמִֽים׃",
+      "kjvText": "[and] forsake us so long time?",
+      "highlightedWord": "us so long"
+    },
+    {
+      "reference": "Ezekiel 31:7",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 7,
+      "hebrewText": "וַיְּיִ֣ף בְּגָדְל֔וֹ  בְּאֹ֖רֶךְ   דָּֽלִיּוֹתָ֑יו כִּֽי־",
+      "kjvText": "in his greatness, in the length of his branches:",
+      "highlightedWord": "in the length"
+    },
+    {
+      "reference": "Ezekiel 40:7",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 7,
+      "hebrewText": "קָנֶ֨ה אֶחָ֥ד  אֹ֙רֶךְ֙   וְקָנֶ֤ה אֶחָד֙",
+      "kjvText": "[was] one reed long, and one reed",
+      "highlightedWord": "long,"
+    },
+    {
+      "reference": "Ezekiel 40:11",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 11,
+      "hebrewText": "עֶ֣שֶׂר אַמּ֑וֹת  אֹ֣רֶךְ   הַשַּׁ֔עַר שְׁל֥וֹשׁ",
+      "kjvText": "cubits; [and] the length of the gate,",
+      "highlightedWord": "[and] the length"
+    },
+    {
+      "reference": "Ezekiel 40:18",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 18,
+      "hebrewText": "הַשְּׁעָרִ֔ים לְעֻמַּ֖ת  אֹ֣רֶךְ   הַשְּׁעָרִ֑ים הָרִֽצְפָ֖ה",
+      "kjvText": "over against the length of the gates",
+      "highlightedWord": "the length"
+    },
+    {
+      "reference": "Ezekiel 40:20",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 20,
+      "hebrewText": "הַחִֽיצוֹנָ֑ה מָדַ֥ד  אָרְכּ֖וֹ   וְרָחְבּֽוֹ׃",
+      "kjvText": "he measured the length thereof, and the breadth",
+      "highlightedWord": "the length"
+    },
+    {
+      "reference": "Ezekiel 40:21",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 21,
+      "hebrewText": "חֲמִשִּׁ֤ים אַמָּה֙  אָרְכּ֔וֹ   וְרֹ֕חַב חָמֵ֥שׁ",
+      "kjvText": "gate: the length thereof [was] fifty",
+      "highlightedWord": "the length"
+    },
+    {
+      "reference": "Ezekiel 40:25",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 25,
+      "hebrewText": "חֲמִשִּׁ֤ים אַמָּה֙  אֹ֔רֶךְ   וְרֹ֕חַב חָמֵ֥שׁ",
+      "kjvText": "like those windows: the length [was] fifty",
+      "highlightedWord": "the length"
+    },
+    {
+      "reference": "Ezekiel 40:29",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 29,
+      "hebrewText": "חֲמִשִּׁ֤ים אַמָּה֙  אֹ֔רֶךְ   וְרֹ֕חַב עֶשְׂרִ֥ים",
+      "kjvText": "cubits long, and five",
+      "highlightedWord": "long,"
+    },
+    {
+      "reference": "Ezekiel 40:30",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 30,
+      "hebrewText": "סָבִ֣יב ׀ סָבִ֑יב  אֹ֗רֶךְ   חָמֵ֤שׁ וְעֶשְׂרִים֙",
+      "kjvText": "cubits long, and five",
+      "highlightedWord": "long,"
+    },
+    {
+      "reference": "Ezekiel 40:33",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 33,
+      "hebrewText": "סָבִ֣יב ׀ סָבִ֑יב  אֹ֚רֶךְ   חֲמִשִּׁ֣ים אַמָּ֔ה",
+      "kjvText": "cubits long, and five",
+      "highlightedWord": "long,"
+    },
+    {
+      "reference": "Ezekiel 40:36",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 36,
+      "hebrewText": "סָבִ֣יב ׀ סָבִ֑יב  אֹ֚רֶךְ   חֲמִשִּׁ֣ים אַמָּ֔ה",
+      "kjvText": "to it round about: the length [was] fifty",
+      "highlightedWord": "the length"
+    },
+    {
+      "reference": "Ezekiel 40:42",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 42,
+      "hebrewText": "אַבְנֵ֣י גָזִ֗ית  אֹרֶךְ֩   אַמָּ֨ה אַחַ֤ת",
+      "kjvText": "and an half long, and a cubit",
+      "highlightedWord": "long,"
+    },
+    {
+      "reference": "Ezekiel 40:47",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 47,
+      "hebrewText": "אֶת־ הֶחָצֵ֜ר  אֹ֣רֶךְ ׀   מֵאָ֣ה אַמָּ֗ה",
+      "kjvText": "cubits long, and an hundred",
+      "highlightedWord": "long,"
+    },
+    {
+      "reference": "Ezekiel 40:49",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 49,
+      "hebrewText": "אֹ֣רֶךְ   הָאֻלָ֞ם עֶשְׂרִ֣ים",
+      "kjvText": "The length of the porch [was] twenty",
+      "highlightedWord": "The length"
+    },
+    {
+      "reference": "Ezekiel 41:2",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 2,
+      "hebrewText": "מִפּ֑וֹ וַיָּ֤מָד  אָרְכּוֹ֙   אַרְבָּעִ֣ים אַמָּ֔ה",
+      "kjvText": "on the other side: and he measured the length thereof, forty",
+      "highlightedWord": "the length"
+    },
+    {
+      "reference": "Ezekiel 41:4",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 4,
+      "hebrewText": "וַיָּ֨מָד אֶת־  אָרְכּ֜וֹ   עֶשְׂרִ֣ים אַמָּ֗ה",
+      "kjvText": "So he measured the length thereof, twenty",
+      "highlightedWord": "the length"
+    },
+    {
+      "reference": "Ezekiel 41:12",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 12,
+      "hebrewText": "סָבִ֣יב ׀ סָבִ֑יב  וְאָרְכּ֖וֹ   תִּשְׁעִ֥ים אַמָּֽה׃",
+      "kjvText": "round about, and the length thereof ninety",
+      "highlightedWord": "and the length"
+    },
+    {
+      "reference": "Ezekiel 41:13",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 13,
+      "hebrewText": "אֶת־ הַבַּ֔יִת  אֹ֖רֶךְ   מֵאָ֣ה אַמָּ֑ה",
+      "kjvText": "cubits long; and the separate place,",
+      "highlightedWord": "long;"
+    },
+    {
+      "reference": "Ezekiel 41:13",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 13,
+      "hebrewText": "וְהַבִּנְיָה֙ וְקִ֣ירוֹתֶ֔יהָ  אֹ֖רֶךְ   מֵאָ֥ה אַמָּֽה׃",
+      "kjvText": "thereof, an hundred cubits long;",
+      "highlightedWord": "long;"
+    },
+    {
+      "reference": "Ezekiel 41:15",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 15,
+      "hebrewText": "וּמָדַ֣ד  אֹֽרֶךְ־   הַ֠בִּנְיָן אֶל־",
+      "kjvText": "And he measured the length of the building",
+      "highlightedWord": "the length"
+    },
+    {
+      "reference": "Ezekiel 41:22",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 22,
+      "hebrewText": "אַמּ֨וֹת גָּבֹ֜הַּ  וְאָרְכּ֣וֹ   שְׁתַּֽיִם־ אַמּ֗וֹת",
+      "kjvText": "high, and the length thereof two",
+      "highlightedWord": "and the length"
+    },
+    {
+      "reference": "Ezekiel 41:22",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 22,
+      "hebrewText": "וּמִקְצֹֽעוֹתָיו֙ ל֔וֹ  וְאָרְכּ֥וֹ   וְקִֽירֹתָ֖יו עֵ֑ץ",
+      "kjvText": "and the corners thereof, and the length thereof, and the walls",
+      "highlightedWord": "thereof, and the length"
+    },
+    {
+      "reference": "Ezekiel 42:2",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 2,
+      "hebrewText": "אֹ֙רֶךְ֙   אַמּ֣וֹת הַמֵּאָ֔ה",
+      "kjvText": "Before the length of an hundred cubits",
+      "highlightedWord": "the length"
+    },
+    {
+      "reference": "Ezekiel 42:7",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 7,
+      "hebrewText": "פְּנֵ֣י הַלְּשָׁכ֑וֹת  אָרְכּ֖וֹ   חֲמִשִּׁ֥ים אַמָּֽה׃",
+      "kjvText": "of the chambers, the length thereof [was] fifty",
+      "highlightedWord": "the length"
+    },
+    {
+      "reference": "Ezekiel 42:8",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 8,
+      "hebrewText": "כִּֽי־  אֹ֣רֶךְ   הַלְּשָׁכ֗וֹת אֲשֶׁ֛ר",
+      "kjvText": "For the length of the chambers",
+      "highlightedWord": "For the length"
+    },
+    {
+      "reference": "Ezekiel 42:11",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 11,
+      "hebrewText": "דֶּ֣רֶךְ הַצָּפ֔וֹן  כְּאָרְכָּ֖ן   כֵּ֣ן רָחְבָּ֑ן",
+      "kjvText": "the north, as long as they, [and] as broad as",
+      "highlightedWord": "as long as"
+    },
+    {
+      "reference": "Ezekiel 42:20",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 20,
+      "hebrewText": "סָבִ֣יב ׀ סָבִ֔יב  אֹ֚רֶךְ   חֲמֵ֣שׁ מֵא֔וֹת",
+      "kjvText": "hundred [reeds] long, and five",
+      "highlightedWord": "[reeds] long,"
+    },
+    {
+      "reference": "Ezekiel 43:16",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 16,
+      "hebrewText": "שְׁתֵּ֤ים עֶשְׂרֵה֙  אֹ֔רֶךְ   בִּשְׁתֵּ֥ים עֶשְׂרֵ֖ה",
+      "kjvText": "[shall be] twelve [cubits] long, twelve",
+      "highlightedWord": "[cubits] long,"
+    },
+    {
+      "reference": "Ezekiel 43:17",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 17,
+      "hebrewText": "אַרְבַּ֧ע עֶשְׂרֵ֣ה  אֹ֗רֶךְ   בְּאַרְבַּ֤ע עֶשְׂרֵה֙",
+      "kjvText": "[shall be] fourteen [cubits] long and fourteen",
+      "highlightedWord": "[cubits] long"
+    },
+    {
+      "reference": "Ezekiel 45:1",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 1,
+      "hebrewText": "מִן־ הָאָרֶץ֒  אֹ֗רֶךְ   חֲמִשָּׁ֨ה וְעֶשְׂרִ֥ים",
+      "kjvText": "of the land: the length [shall be] the length",
+      "highlightedWord": "the length"
+    },
+    {
+      "reference": "Ezekiel 45:1",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 1,
+      "hebrewText": "וְעֶשְׂרִ֥ים אֶ֙לֶף֙  אֹ֔רֶךְ   וְרֹ֖חַב עֲשָׂ֣רָה",
+      "kjvText": "the length [shall be] the length of five",
+      "highlightedWord": "[shall be] the length"
+    },
+    {
+      "reference": "Ezekiel 45:3",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 3,
+      "hebrewText": "הַזֹּאת֙ תָּמ֔וֹד  אֹ֗רֶךְ   [חֲמֵשׁ כ]",
+      "kjvText": "shalt thou measure the length of five",
+      "highlightedWord": "the length"
+    },
+    {
+      "reference": "Ezekiel 45:5",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 5,
+      "hebrewText": "וְעֶשְׂרִ֥ים אֶ֙לֶף֙  אֹ֔רֶךְ   וַעֲשֶׂ֥רֶת אֲלָפִ֖ים",
+      "kjvText": "thousand of length, and the ten",
+      "highlightedWord": "of length,"
+    },
+    {
+      "reference": "Ezekiel 45:6",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 6,
+      "hebrewText": "אֲלָפִים֙ רֹ֔חַב  וְאֹ֗רֶךְ   חֲמִשָּׁ֤ה וְעֶשְׂרִים֙",
+      "kjvText": "thousand long, over against",
+      "highlightedWord": "long,"
+    },
+    {
+      "reference": "Ezekiel 45:7",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 7,
+      "hebrewText": "קֵ֖דְמָה קָדִ֑ימָה  וְאֹ֗רֶךְ   לְעֻמּוֹת֙ אַחַ֣ד",
+      "kjvText": "eastward: and the length [shall be] over against",
+      "highlightedWord": "and the length"
+    },
+    {
+      "reference": "Ezekiel 46:22",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "verse": 22,
+      "hebrewText": "קְטֻר֔וֹת אַרְבָּעִ֣ים  אֹ֔רֶךְ   וּשְׁלֹשִׁ֖ים רֹ֑חַב",
+      "kjvText": "of forty [cubits] long and thirty",
+      "highlightedWord": "[cubits] long"
+    },
+    {
+      "reference": "Ezekiel 48:8",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 8,
+      "hebrewText": "אֶ֜לֶף רֹ֗חַב  וְאֹ֜רֶךְ   כְּאַחַ֤ד הַחֲלָקִים֙",
+      "kjvText": "[reeds in] breadth, and [in] length as one",
+      "highlightedWord": "and [in] length"
+    },
+    {
+      "reference": "Ezekiel 48:9",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 9,
+      "hebrewText": "תָּרִ֖ימוּ לַֽיהוָ֑ה  אֹ֗רֶךְ   חֲמִשָּׁ֤ה וְעֶשְׂרִים֙",
+      "kjvText": "thousand in length, and of ten",
+      "highlightedWord": "in length,"
+    },
+    {
+      "reference": "Ezekiel 48:10",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 10,
+      "hebrewText": "אֲלָפִ֔ים וְנֶ֕גְבָּה  אֹ֕רֶךְ   חֲמִשָּׁ֥ה וְעֶשְׂרִ֖ים",
+      "kjvText": "thousand in length: and the sanctuary",
+      "highlightedWord": "in length:"
+    },
+    {
+      "reference": "Ezekiel 48:13",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 13,
+      "hebrewText": "וְעֶשְׂרִ֥ים אֶ֙לֶף֙  אֹ֔רֶךְ   וְרֹ֖חַב עֲשֶׂ֣רֶת",
+      "kjvText": "thousand in length, and ten",
+      "highlightedWord": "in length,"
+    },
+    {
+      "reference": "Ezekiel 48:13",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 13,
+      "hebrewText": "אֲלָפִ֑ים כָּל־  אֹ֗רֶךְ   חֲמִשָּׁ֤ה וְעֶשְׂרִים֙",
+      "kjvText": "in breadth: all the length [shall be] five",
+      "highlightedWord": "all the length"
+    },
+    {
+      "reference": "Ezekiel 48:18",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 18,
+      "hebrewText": "וְהַנּוֹתָ֨ר  בָּאֹ֜רֶךְ   לְעֻמַּ֣ת ׀ תְּרוּמַ֣ת",
+      "kjvText": "And the residue in length over against",
+      "highlightedWord": "in length"
+    },
+    {
+      "reference": "Zechariah 2:2",
+      "book": "Zechariah",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "רָחְבָּ֖הּ וְכַמָּ֥ה  אָרְכָּֽהּ׃",
+      "kjvText": "[is] the breadth thereof, and what [is] the length thereof.",
+      "highlightedWord": "thereof, and what [is] the length"
+    },
+    {
+      "reference": "Zechariah 5:2",
+      "book": "Zechariah",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "מְגִלָּ֣ה עָפָ֔ה  אָרְכָּהּ֙   עֶשְׂרִ֣ים בָּֽאַמָּ֔ה",
+      "kjvText": "roll; the length thereof [is] twenty",
+      "highlightedWord": "the length"
+    }
+  ]
+}

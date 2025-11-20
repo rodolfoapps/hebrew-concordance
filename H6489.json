@@ -1,0 +1,26 @@
+{
+  "number": "H6489",
+  "lemma": "פְּקוֹד",
+  "translit": "Peqod",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 50:21",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 21,
+      "hebrewText": "וְאֶל־ יוֹשְׁבֵ֖י  פְּק֑וֹד   חֲרֹ֨ב וְהַחֲרֵ֤ם",
+      "kjvText": "[even] against it, and against the inhabitants of Pekod: waste",
+      "highlightedWord": "of Pekod:"
+    },
+    {
+      "reference": "Ezekiel 23:23",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 23,
+      "hebrewText": "וְכָל־ כַּשְׂדִּ֗ים  פְּק֤וֹד   וְשׁ֙וֹעַ֙ וְק֔וֹעַ",
+      "kjvText": "and all the Chaldeans, Pekod, and Shoa,",
+      "highlightedWord": "Pekod,"
+    }
+  ]
+}

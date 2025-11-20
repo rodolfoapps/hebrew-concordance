@@ -1,0 +1,26 @@
+{
+  "number": "H2312",
+  "lemma": "חָ֫דֶק",
+  "translit": "chedeq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 15:19",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 19,
+      "hebrewText": "עָ֭צֵל כִּמְשֻׂ֣כַת  חָ֑דֶק   וְאֹ֖רַח יְשָׁרִ֣ים",
+      "kjvText": "[man is] as an hedge of thorns: but the way",
+      "highlightedWord": "of thorns:"
+    },
+    {
+      "reference": "Micah 7:4",
+      "book": "Micah",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "טוֹבָ֣ם  כְּחֵ֔דֶק   יָשָׁ֖ר מִמְּסוּכָ֑ה",
+      "kjvText": "The best of them [is] as a brier: the most upright",
+      "highlightedWord": "of them [is] as a brier:"
+    }
+  ]
+}

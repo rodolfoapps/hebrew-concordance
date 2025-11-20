@@ -1,0 +1,26 @@
+{
+  "number": "H5440",
+  "lemma": "סָבַך",
+  "translit": "sabak",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 8:17",
+      "book": "Job",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "גַּ֭ל שָֽׁרָשָׁ֣יו  יְסֻבָּ֑כוּ   בֵּ֖ית אֲבָנִ֣ים",
+      "kjvText": "His roots are wrapped about the heap,",
+      "highlightedWord": "are wrapped about"
+    },
+    {
+      "reference": "Nahum 1:10",
+      "book": "Nahum",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "עַד־ סִירִ֣ים  סְבֻכִ֔ים   וּכְסָבְאָ֖ם סְבוּאִ֑ים",
+      "kjvText": "For while [they be] folden together [as] thorns,",
+      "highlightedWord": "For while [they be] folden together"
+    }
+  ]
+}

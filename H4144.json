@@ -1,0 +1,26 @@
+{
+  "number": "H4144",
+  "lemma": "מוֹסְדֵי",
+  "translit": "mosad",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 82:5",
+      "book": "Psalm",
+      "chapter": 82,
+      "verse": 5,
+      "hebrewText": "יִ֝מּ֗וֹטוּ כָּל־  מ֥וֹסְדֵי   אָֽרֶץ׃",
+      "kjvText": "on in darkness: all the foundations of the earth",
+      "highlightedWord": "all the foundations"
+    },
+    {
+      "reference": "Proverbs 8:29",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 29,
+      "hebrewText": "פִ֑יו בְּ֝חוּק֗וֹ  מ֣וֹסְדֵי   אָֽרֶץ׃",
+      "kjvText": "when he appointed the foundations of the earth:",
+      "highlightedWord": "the foundations"
+    }
+  ]
+}

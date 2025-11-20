@@ -1,0 +1,35 @@
+{
+  "number": "H4875",
+  "lemma": "מְשֹׁאָה",
+  "translit": "meshoah or meshoah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 30:3",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 3,
+      "hebrewText": "אֶ֝֗מֶשׁ שׁוֹאָ֥ה  וּמְשֹׁאָֽה׃",
+      "kjvText": "in former time desolate and waste.",
+      "highlightedWord": "and waste."
+    },
+    {
+      "reference": "Job 38:27",
+      "book": "Job",
+      "chapter": 38,
+      "verse": 27,
+      "hebrewText": "לְהַשְׂבִּ֣יעַ שֹׁ֭אָה  וּמְשֹׁאָ֑ה   וּ֝לְהַצְמִ֗יחַ מֹ֣צָא",
+      "kjvText": "the desolate and waste [ground]; and to cause the bud",
+      "highlightedWord": "and waste"
+    },
+    {
+      "reference": "Zephaniah 1:15",
+      "book": "Zephaniah",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "י֤וֹם שֹׁאָה֙  וּמְשׁוֹאָ֔ה   י֥וֹם חֹ֙שֶׁךְ֙",
+      "kjvText": "of wasteness and desolation, a day",
+      "highlightedWord": "and desolation,"
+    }
+  ]
+}

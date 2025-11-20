@@ -1,0 +1,44 @@
+{
+  "number": "H6264",
+  "lemma": "עָתִיד",
+  "translit": "athid or athud",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 32:35",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 35,
+      "hebrewText": "אֵידָ֔ם וְחָ֖שׁ  עֲתִדֹ֥ת   לָֽמוֹ׃",
+      "kjvText": "[is] at hand, and the things that shall come upon them make haste.",
+      "highlightedWord": "and the things that shall come"
+    },
+    {
+      "reference": "Esther 3:14",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "הָֽעַמִּ֑ים לִהְי֥וֹת  עֲתִדִ֖ים   לַיּ֥וֹם הַזֶּֽה׃",
+      "kjvText": "unto all people, that they should be ready against that day.",
+      "highlightedWord": "that they should be ready"
+    },
+    {
+      "reference": "Job 3:8",
+      "book": "Job",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "אֹרְרֵי־ י֑וֹם  הָ֝עֲתִידִ֗ים   עֹרֵ֥ר לִוְיָתָֽן׃",
+      "kjvText": "the day, who are ready to raise up",
+      "highlightedWord": "who are ready"
+    },
+    {
+      "reference": "Job 15:24",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 24,
+      "hebrewText": "תִּ֝תְקְפֵ֗הוּ כְּמֶ֤לֶךְ ׀  עָתִ֬יד   לַכִּידֽוֹר׃",
+      "kjvText": "against him, as a king ready to the battle.",
+      "highlightedWord": "ready"
+    }
+  ]
+}

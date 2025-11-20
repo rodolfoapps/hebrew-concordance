@@ -1,0 +1,26 @@
+{
+  "number": "H6431",
+  "lemma": "פֶּ֫לֶת",
+  "translit": "Peleth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 16:1",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "וְא֥וֹן בֶּן־  פֶּ֖לֶת   בְּנֵ֥י רְאוּבֵֽן׃",
+      "kjvText": "the son of Peleth, sons",
+      "highlightedWord": "of Peleth,"
+    },
+    {
+      "reference": "1 Chronicles 2:33",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 33,
+      "hebrewText": "וּבְנֵ֥י יוֹנָתָ֖ן  פֶּ֣לֶת   וְזָזָ֑א אֵ֥לֶּה",
+      "kjvText": "of Jonathan; Peleth, and Zaza.",
+      "highlightedWord": "Peleth,"
+    }
+  ]
+}

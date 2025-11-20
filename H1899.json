@@ -1,0 +1,35 @@
+{
+  "number": "H1899",
+  "lemma": "הֶ֫גֶה",
+  "translit": "hegeh",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 37:2",
+      "book": "Job",
+      "chapter": 37,
+      "verse": 2,
+      "hebrewText": "בְּרֹ֣גֶז קֹל֑וֹ  וְ֝הֶ֗גֶה   מִפִּ֥יו יֵצֵֽא׃",
+      "kjvText": "of his voice, and the sound [that] goeth out",
+      "highlightedWord": "and the sound"
+    },
+    {
+      "reference": "Psalm 90:9",
+      "book": "Psalm",
+      "chapter": 90,
+      "verse": 9,
+      "hebrewText": "שָׁנֵ֣ינוּ כְמוֹ־  הֶֽגֶה׃",
+      "kjvText": "our years as a tale [that is told].",
+      "highlightedWord": "as a tale"
+    },
+    {
+      "reference": "Ezekiel 2:10",
+      "book": "Ezekiel",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "אֵלֶ֔יהָ קִנִ֥ים  וָהֶ֖גֶה   וָהִֽי׃ ס",
+      "kjvText": "therein lamentations, and mourning, and woe.",
+      "highlightedWord": "and mourning,"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H3437",
+  "lemma": "יָשׁוּב",
+  "translit": "Yashub or Yashib",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Numbers 26:24",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 24,
+      "hebrewText": "לְיָשׁ֕וּב   מִשְׁפַּ֖חַת הַיָּשׁוּבִ֑י",
+      "kjvText": "Of Jashub, the family",
+      "highlightedWord": "Of Jashub,"
+    },
+    {
+      "reference": "1 Chronicles 7:1",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "[יָשִׁיב כ]  (יָשׁ֥וּב   ק) וְשִׁמְר֖וֹן",
+      "kjvText": "and Puah, Jashub, and Shimron,",
+      "highlightedWord": "Jashub,"
+    },
+    {
+      "reference": "Ezra 10:29",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 29,
+      "hebrewText": "מַלּוּךְ֙ וַעֲדָיָ֔ה  יָשׁ֖וּב   וּשְׁאָ֥ל [יְרֵמֹות",
+      "kjvText": "and Adaiah, Jashub, and Sheal,",
+      "highlightedWord": "Jashub,"
+    }
+  ]
+}

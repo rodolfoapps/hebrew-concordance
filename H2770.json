@@ -1,0 +1,26 @@
+{
+  "number": "H2770",
+  "lemma": "חֶרְמֵשׁ",
+  "translit": "chermesh",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 16:9",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 9,
+      "hebrewText": "לָ֑ךְ מֵהָחֵ֤ל  חֶרְמֵשׁ֙   בַּקָּמָ֔ה תָּחֵ֣ל",
+      "kjvText": "from [such time as] thou beginnest [to put] the sickle to the corn.",
+      "highlightedWord": "[to put] the sickle"
+    },
+    {
+      "reference": "Deuteronomy 23:25",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 25,
+      "hebrewText": "מְלִילֹ֖ת בְּיָדֶ֑ךָ  וְחֶרְמֵשׁ֙   לֹ֣א תָנִ֔יף",
+      "kjvText": "but thou shalt not move a sickle unto thy neighbour's",
+      "highlightedWord": "a sickle"
+    }
+  ]
+}

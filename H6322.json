@@ -1,0 +1,44 @@
+{
+  "number": "H6322",
+  "lemma": "פּוּל",
+  "translit": "Pul",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "2 Kings 15:19",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 19,
+      "hebrewText": "בָּ֣א  פ֤וּל   מֶֽלֶךְ־ אַשּׁוּר֙",
+      "kjvText": "[And] Pul the king of Assyria",
+      "highlightedWord": "[And] Pul"
+    },
+    {
+      "reference": "2 Kings 15:19",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 19,
+      "hebrewText": "וַיִּתֵּ֤ן מְנַחֵם֙  לְפ֔וּל   אֶ֖לֶף כִּכַּר־",
+      "kjvText": "gave Pul a thousand",
+      "highlightedWord": "Pul"
+    },
+    {
+      "reference": "1 Chronicles 5:26",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 26,
+      "hebrewText": "אֶת־ ר֣וּחַ ׀  פּ֣וּל   מֶֽלֶךְ־ אַשּׁ֗וּר",
+      "kjvText": "the spirit of Pul king",
+      "highlightedWord": "of Pul"
+    },
+    {
+      "reference": "Isaiah 66:19",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 19,
+      "hebrewText": "הַגּוֹיִ֞ם תַּרְשִׁ֨ישׁ  פּ֥וּל   וְל֛וּד מֹ֥שְׁכֵי",
+      "kjvText": "[to] Tarshish, Pul, and Lud,",
+      "highlightedWord": "Pul,"
+    }
+  ]
+}

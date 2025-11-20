@@ -1,0 +1,35 @@
+{
+  "number": "H2686",
+  "lemma": "חָצַץ",
+  "translit": "chatsats",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Judges 5:11",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "מִקּ֣וֹל  מְחַֽצְצִ֗ים   בֵּ֚ין מַשְׁאַבִּ֔ים",
+      "kjvText": "[They that are delivered] from the noise of archers in the places of drawing water,",
+      "highlightedWord": "of archers"
+    },
+    {
+      "reference": "Job 21:21",
+      "book": "Job",
+      "chapter": 21,
+      "verse": 21,
+      "hebrewText": "וּמִסְפַּ֖ר חֳדָשָׁ֣יו  חֻצָּֽצוּ׃",
+      "kjvText": "of his months is cut off in the midst?",
+      "highlightedWord": "is cut off in the midst?"
+    },
+    {
+      "reference": "Proverbs 30:27",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 27,
+      "hebrewText": "לָאַרְבֶּ֑ה וַיֵּצֵ֖א  חֹצֵ֣ץ   כֻּלּֽוֹ׃",
+      "kjvText": "yet go they forth all of them by bands;",
+      "highlightedWord": "all of them by bands;"
+    }
+  ]
+}

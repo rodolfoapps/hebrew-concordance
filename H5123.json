@@ -1,0 +1,62 @@
+{
+  "number": "H5123",
+  "lemma": "נוּם",
+  "translit": "num",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Psalm 76:5",
+      "book": "Psalm",
+      "chapter": 76,
+      "verse": 5,
+      "hebrewText": "אַבִּ֣ירֵי לֵ֭ב  נָמ֣וּ   שְׁנָתָ֑ם וְלֹא־",
+      "kjvText": "are spoiled, they have slept their sleep:",
+      "highlightedWord": "they have slept"
+    },
+    {
+      "reference": "Psalm 121:3",
+      "book": "Psalm",
+      "chapter": 121,
+      "verse": 3,
+      "hebrewText": "רַגְלֶ֑ךָ אַל־  יָ֝נ֗וּם   שֹֽׁמְרֶֽךָ׃",
+      "kjvText": "he that keepeth thee will not slumber.",
+      "highlightedWord": "thee will not slumber."
+    },
+    {
+      "reference": "Psalm 121:4",
+      "book": "Psalm",
+      "chapter": 121,
+      "verse": 4,
+      "hebrewText": "הִנֵּ֣ה לֹֽא־  יָ֭נוּם   וְלֹ֣א יִישָׁ֑ן",
+      "kjvText": "Israel shall neither slumber nor sleep.",
+      "highlightedWord": "shall neither slumber"
+    },
+    {
+      "reference": "Isaiah 5:27",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 27,
+      "hebrewText": "בּ֔וֹ לֹ֥א  יָנ֖וּם   וְלֹ֣א יִישָׁ֑ן",
+      "kjvText": "nor stumble among them; none shall slumber nor sleep;",
+      "highlightedWord": "among them; none shall slumber"
+    },
+    {
+      "reference": "Isaiah 56:10",
+      "book": "Isaiah",
+      "chapter": 56,
+      "verse": 10,
+      "hebrewText": "שֹֽׁכְבִ֔ים אֹהֲבֵ֖י  לָנֽוּם׃",
+      "kjvText": "lying down, loving to slumber.",
+      "highlightedWord": "to slumber."
+    },
+    {
+      "reference": "Nahum 3:18",
+      "book": "Nahum",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "נָמ֤וּ   רֹעֶ֙יךָ֙ מֶ֣לֶךְ",
+      "kjvText": "Thy shepherds slumber, O king",
+      "highlightedWord": "slumber,"
+    }
+  ]
+}

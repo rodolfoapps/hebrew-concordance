@@ -1,0 +1,44 @@
+{
+  "number": "H2238",
+  "lemma": "זֶ֫רֶשׁ",
+  "translit": "Zeresh",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Esther 5:10",
+      "book": "Esther",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "אֹהֲבָ֖יו וְאֶת־  זֶ֥רֶשׁ   אִשְׁתּֽוֹ׃",
+      "kjvText": "for his friends, and Zeresh his wife.",
+      "highlightedWord": "and Zeresh"
+    },
+    {
+      "reference": "Esther 5:14",
+      "book": "Esther",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "וַתֹּ֣אמֶר לוֹ֩  זֶ֨רֶשׁ   אִשְׁתּ֜וֹ וְכָל־",
+      "kjvText": "Then said Zeresh his wife",
+      "highlightedWord": "Zeresh"
+    },
+    {
+      "reference": "Esther 6:13",
+      "book": "Esther",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "וַיְסַפֵּ֨ר הָמָ֜ן  לְזֶ֤רֶשׁ   אִשְׁתּוֹ֙ וּלְכָל־",
+      "kjvText": "told Zeresh his wife",
+      "highlightedWord": "Zeresh"
+    },
+    {
+      "reference": "Esther 6:13",
+      "book": "Esther",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "ל֨וֹ חֲכָמָ֜יו  וְזֶ֣רֶשׁ   אִשְׁתּ֗וֹ אִ֣ם",
+      "kjvText": "his wise men and Zeresh his wife",
+      "highlightedWord": "and Zeresh"
+    }
+  ]
+}

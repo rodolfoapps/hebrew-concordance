@@ -1,0 +1,26 @@
+{
+  "number": "H8657",
+  "lemma": "תֶּ֫רֶשׁ",
+  "translit": "Teresh",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Esther 2:21",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "קָצַף֩ בִּגְתָ֨ן  וָתֶ֜רֶשׁ   שְׁנֵֽי־ סָרִיסֵ֤י",
+      "kjvText": "Bigthan and Teresh, of those which kept",
+      "highlightedWord": "and Teresh,"
+    },
+    {
+      "reference": "Esther 6:2",
+      "book": "Esther",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "עַל־ בִּגְתָ֣נָא  וָתֶ֗רֶשׁ   שְׁנֵי֙ סָרִיסֵ֣י",
+      "kjvText": "of Bigthana and Teresh, two",
+      "highlightedWord": "and Teresh,"
+    }
+  ]
+}

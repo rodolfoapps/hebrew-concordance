@@ -1,0 +1,26 @@
+{
+  "number": "H4178",
+  "lemma": "מְמֹרָט",
+  "translit": "morat",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 18:2",
+      "book": "Isaiah",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "גּוֹי֙ מְמֻשָּׁ֣ךְ  וּמוֹרָ֔ט   אֶל־ עַ֥ם",
+      "kjvText": "scattered and peeled, to a people",
+      "highlightedWord": "and peeled,"
+    },
+    {
+      "reference": "Isaiah 18:7",
+      "book": "Isaiah",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "עַ֚ם מְמֻשָּׁ֣ךְ  וּמוֹרָ֔ט   וּמֵעַ֥ם נוֹרָ֖א",
+      "kjvText": "scattered and peeled, and from a people",
+      "highlightedWord": "and peeled,"
+    }
+  ]
+}

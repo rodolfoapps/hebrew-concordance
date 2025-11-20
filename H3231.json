@@ -1,0 +1,44 @@
+{
+  "number": "H3231",
+  "lemma": "יָמַן",
+  "translit": "yaman",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 13:9",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 9,
+      "hebrewText": "אִם־ הַשְּׂמֹ֣אל  וְאֵימִ֔נָה   וְאִם־ הַיָּמִ֖ין",
+      "kjvText": "I pray thee, from me: if [thou wilt take] the left hand, then I will go to the right; or if [thou depart] to the right hand,",
+      "highlightedWord": "then I will go to the right;"
+    },
+    {
+      "reference": "2 Samuel 14:19",
+      "book": "2 Samuel",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "אִם־ אִ֣שׁ ׀  לְהֵמִ֣ין   וּלְהַשְׂמִ֗יל מִכֹּ֤ל",
+      "kjvText": "can turn to the right hand or to the left",
+      "highlightedWord": "turn to the right hand"
+    },
+    {
+      "reference": "1 Chronicles 12:2",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "נֹ֣שְׁקֵי קֶ֗שֶׁת  מַיְמִינִ֤ים   וּמַשְׂמִאלִים֙ בָּֽאֲבָנִ֔ים",
+      "kjvText": "with bows, and could use both the right hand and the left",
+      "highlightedWord": "and could use both the right hand"
+    },
+    {
+      "reference": "Ezekiel 21:16",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 16,
+      "hebrewText": "הִתְאַחֲדִ֥י  הֵימִ֖נִי   הָשִׂ֣ימִי הַשְׂמִ֑ילִי",
+      "kjvText": "[either] on the right hand, [or] on the left,",
+      "highlightedWord": "the right hand,"
+    }
+  ]
+}

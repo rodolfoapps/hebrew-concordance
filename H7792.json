@@ -1,0 +1,35 @@
+{
+  "number": "H7792",
+  "lemma": "שׁוּר",
+  "translit": "shur",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:12",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "[וְשׁוּרַיָּ כ]  (וְשׁוּרַיָּ֣א   ק) [אֶשְׁכְלִלוּ",
+      "kjvText": "and have set up the walls [thereof], and joined",
+      "highlightedWord": "the walls"
+    },
+    {
+      "reference": "Ezra 4:13",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "דָךְ֙ תִּתְבְּנֵ֔א  וְשׁוּרַיָּ֖ה   יִֽשְׁתַּכְלְל֑וּן מִנְדָּֽה־",
+      "kjvText": "be builded, and the walls set up",
+      "highlightedWord": "and the walls"
+    },
+    {
+      "reference": "Ezra 4:16",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "דָךְ֙ תִּתְבְּנֵ֔א  וְשׁוּרַיָּ֖ה   יִֽשְׁתַּכְלְל֑וּן לָקֳבֵ֣ל",
+      "kjvText": "be builded [again], and the walls thereof set up,",
+      "highlightedWord": "[again], and the walls"
+    }
+  ]
+}

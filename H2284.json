@@ -1,0 +1,53 @@
+{
+  "number": "H2284",
+  "lemma": "חָגָב",
+  "translit": "chagab",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:22",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 22,
+      "hebrewText": "לְמִינֵ֔הוּ וְאֶת־  הֶחָגָ֖ב   לְמִינֵֽהוּ׃",
+      "kjvText": "after his kind, and the grasshopper after his kind.",
+      "highlightedWord": "and the grasshopper"
+    },
+    {
+      "reference": "Numbers 13:33",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 33,
+      "hebrewText": "וַנְּהִ֤י בְעֵינֵ֙ינוּ֙  כַּֽחֲגָבִ֔ים   וְכֵ֥ן הָיִ֖ינוּ",
+      "kjvText": "and we were in our own sight as grasshoppers, and so we were in their sight.",
+      "highlightedWord": "as grasshoppers,"
+    },
+    {
+      "reference": "2 Chronicles 7:13",
+      "book": "2 Chronicles",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "אֲצַוֶּ֥ה עַל־  חָגָ֖ב   לֶאֱכ֣וֹל הָאָ֑רֶץ",
+      "kjvText": "or if I command the locusts to devour",
+      "highlightedWord": "the locusts"
+    },
+    {
+      "reference": "Ecclesiastes 12:5",
+      "book": "Ecclesiastes",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "הַשָּׁקֵד֙ וְיִסְתַּבֵּ֣ל  הֶֽחָגָ֔ב   וְתָפֵ֖ר הָֽאֲבִיּוֹנָ֑ה",
+      "kjvText": "shall flourish, and the grasshopper shall be a burden,",
+      "highlightedWord": "and the grasshopper"
+    },
+    {
+      "reference": "Isaiah 40:22",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 22,
+      "hebrewText": "הָאָ֔רֶץ וְיֹשְׁבֶ֖יהָ  כַּחֲגָבִ֑ים   הַנּוֹטֶ֤ה כַדֹּק֙",
+      "kjvText": "and the inhabitants thereof [are] as grasshoppers; that stretcheth out",
+      "highlightedWord": "thereof [are] as grasshoppers;"
+    }
+  ]
+}

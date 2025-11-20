@@ -1,0 +1,35 @@
+{
+  "number": "H7293",
+  "lemma": "רָ֫הַב",
+  "translit": "Rahab",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 9:13",
+      "book": "Job",
+      "chapter": 9,
+      "verse": 13,
+      "hebrewText": "שָׁ֝חֲח֗וּ עֹ֣זְרֵי  רָֽהַב׃",
+      "kjvText": "his anger, the proud helpers",
+      "highlightedWord": "the proud"
+    },
+    {
+      "reference": "Job 26:12",
+      "book": "Job",
+      "chapter": 26,
+      "verse": 12,
+      "hebrewText": "ק) מָ֣חַץ  רָֽהַב׃",
+      "kjvText": "he smiteth through the proud.",
+      "highlightedWord": "through the proud."
+    },
+    {
+      "reference": "Isaiah 30:7",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 7,
+      "hebrewText": "קָרָ֣אתִי לָזֹ֔את  רַ֥הַב   הֵ֖ם שָֽׁבֶת׃",
+      "kjvText": "Their strength [is] to sit still.",
+      "highlightedWord": "strength"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H0612",
+  "lemma": "אֵסוּר",
+  "translit": "esur",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Judges 15:14",
+      "book": "Judges",
+      "chapter": 15,
+      "verse": 14,
+      "hebrewText": "בָאֵ֔שׁ וַיִּמַּ֥סּוּ  אֱסוּרָ֖יו   מֵעַ֥ל יָדָֽיו׃",
+      "kjvText": "with fire, and his bands loosed",
+      "highlightedWord": "and his bands"
+    },
+    {
+      "reference": "Ecclesiastes 4:14",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "כִּֽי־ מִבֵּ֥ית  הָסוּרִ֖ים   יָצָ֣א לִמְלֹ֑ךְ",
+      "kjvText": "[and] her hands [as] bands: whoso pleaseth",
+      "highlightedWord": "[as] bands:"
+    },
+    {
+      "reference": "Ecclesiastes 7:26",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 26,
+      "hebrewText": "וַחֲרָמִ֛ים לִבָּ֖הּ  אֲסוּרִ֣ים   יָדֶ֑יהָ ט֞וֹב",
+      "kjvText": "[and] her hands [as] bands: whoso pleaseth",
+      "highlightedWord": "[as] bands:"
+    },
+    {
+      "reference": "Jeremiah 37:15",
+      "book": "Jeremiah",
+      "chapter": 37,
+      "verse": 15,
+      "hebrewText": "אוֹת֜וֹ בֵּ֣ית  הָאֵס֗וּר   בֵּ֚ית יְהוֹנָתָ֣ן",
+      "kjvText": "him, and put him in prison in the house",
+      "highlightedWord": "him in prison"
+    }
+  ]
+}

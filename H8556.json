@@ -1,0 +1,35 @@
+{
+  "number": "H8556",
+  "lemma": "תִּמְנַת",
+  "translit": "Timnath Cherec",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Joshua 19:50",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 50,
+      "hebrewText": "אֶת־ תִּמְנַת־  סֶ֖רַח   בְּהַ֣ר אֶפְרָ֑יִם",
+      "kjvText": "which he asked, [even] Timnathserah in mount",
+      "highlightedWord": "[even] Timnathserah"
+    },
+    {
+      "reference": "Joshua 24:30",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 30,
+      "hebrewText": "נַחֲלָת֔וֹ בְּתִמְנַת־  סֶ֖רַח   אֲשֶׁ֣ר בְּהַר־",
+      "kjvText": "of his inheritance in Timnathserah, which [is] in mount",
+      "highlightedWord": "in Timnathserah,"
+    },
+    {
+      "reference": "Judges 2:9",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "נַחֲלָת֔וֹ בְּתִמְנַת־  חֶ֖רֶס   בְּהַ֣ר אֶפְרָ֑יִם",
+      "kjvText": "of his inheritance in Timnathheres, in the mount",
+      "highlightedWord": "in Timnathheres,"
+    }
+  ]
+}

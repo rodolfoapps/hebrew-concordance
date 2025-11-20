@@ -1,0 +1,26 @@
+{
+  "number": "H5733",
+  "lemma": "עַדְנָא",
+  "translit": "Adna",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 10:30",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 30,
+      "hebrewText": "פַּחַ֥ת מוֹאָ֖ב  עַדְנָ֣א   וּכְלָ֑ל בְּנָיָ֤ה",
+      "kjvText": "of Pahathmoab; Adna, and Chelal,",
+      "highlightedWord": "Adna,"
+    },
+    {
+      "reference": "Nehemiah 12:15",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "לְחָרִ֣ם  עַדְנָ֔א   לִמְרָי֖וֹת חֶלְקָֽי׃",
+      "kjvText": "Of Harim, Adna; of Meraioth, Helkai;",
+      "highlightedWord": "Adna;"
+    }
+  ]
+}

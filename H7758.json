@@ -1,0 +1,35 @@
+{
+  "number": "H7758",
+  "lemma": "שׁוֹלָל",
+  "translit": "sholal",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 12:17",
+      "book": "Job",
+      "chapter": 12,
+      "verse": 17,
+      "hebrewText": "מוֹלִ֣יךְ יוֹעֲצִ֣ים  שׁוֹלָ֑ל   וְֽשֹׁפְטִ֥ים יְהוֹלֵֽל׃",
+      "kjvText": "counsellors away spoiled, and maketh the judges",
+      "highlightedWord": "away spoiled,"
+    },
+    {
+      "reference": "Job 12:19",
+      "book": "Job",
+      "chapter": 12,
+      "verse": 19,
+      "hebrewText": "מוֹלִ֣יךְ כֹּהֲנִ֣ים  שׁוֹלָ֑ל   וְאֵֽתָנִ֣ים יְסַלֵּֽף׃",
+      "kjvText": "princes away spoiled, and overthroweth",
+      "highlightedWord": "away spoiled,"
+    },
+    {
+      "reference": "Micah 1:8",
+      "book": "Micah",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "[שִׁילַל כ]  (שֹׁולָ֖ל   ק) וְעָר֑וֹם",
+      "kjvText": "I will go stripped and naked:",
+      "highlightedWord": "stripped"
+    }
+  ]
+}

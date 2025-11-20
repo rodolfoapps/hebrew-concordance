@@ -1,0 +1,35 @@
+{
+  "number": "H1464",
+  "lemma": "גּוּד",
+  "translit": "gud",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 49:19",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 19,
+      "hebrewText": "גָּ֖ד גְּד֣וּד  יְגוּדֶ֑נּוּ   וְה֖וּא יָגֻ֥ד",
+      "kjvText": "a troop shall overcome him: but he shall overcome",
+      "highlightedWord": "shall overcome"
+    },
+    {
+      "reference": "Genesis 49:19",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 19,
+      "hebrewText": "יְגוּדֶ֑נּוּ וְה֖וּא  יָגֻ֥ד   עָקֵֽב׃ ס",
+      "kjvText": "shall overcome him: but he shall overcome at the last.",
+      "highlightedWord": "him: but he shall overcome"
+    },
+    {
+      "reference": "Habakkuk 3:16",
+      "book": "Habakkuk",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "לַעֲל֖וֹת לְעַ֥ם  יְגוּדֶֽנּוּ׃",
+      "kjvText": "unto the people, he will invade them with his troops.",
+      "highlightedWord": "he will invade them with his troops."
+    }
+  ]
+}

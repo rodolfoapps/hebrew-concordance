@@ -1,0 +1,44 @@
+{
+  "number": "H7833",
+  "lemma": "שָׁחַק",
+  "translit": "shachaq",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 30:36",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 36,
+      "hebrewText": "וְשָֽׁחַקְתָּ֣   מִמֶּנָּה֮ הָדֵק֒",
+      "kjvText": "And thou shalt beat [some] of it very small,",
+      "highlightedWord": "And thou shalt beat"
+    },
+    {
+      "reference": "2 Samuel 22:43",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 43,
+      "hebrewText": "וְאֶשְׁחָקֵ֖ם   כַּעֲפַר־ אָ֑רֶץ",
+      "kjvText": "Then did I beat them as small as the dust",
+      "highlightedWord": "Then did I beat"
+    },
+    {
+      "reference": "Job 14:19",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "אֲבָנִ֤ים ׀  שָׁ֥חֲקוּ   מַ֗יִם תִּשְׁטֹֽף־",
+      "kjvText": "The waters wear the stones:",
+      "highlightedWord": "wear"
+    },
+    {
+      "reference": "Psalm 18:42",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 42,
+      "hebrewText": "וְֽאֶשְׁחָקֵ֗ם   כְּעָפָ֥ר עַל־",
+      "kjvText": "Then did I beat them small as the dust",
+      "highlightedWord": "Then did I beat"
+    }
+  ]
+}

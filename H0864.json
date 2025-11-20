@@ -1,0 +1,44 @@
+{
+  "number": "H0864",
+  "lemma": "אֵתָם",
+  "translit": "Etham",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 13:20",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 20,
+      "hebrewText": "מִסֻּכֹּ֑ת וַיַּחֲנ֣וּ  בְאֵתָ֔ם   בִּקְצֵ֖ה הַמִּדְבָּֽר׃",
+      "kjvText": "and encamped in Etham, in the edge",
+      "highlightedWord": "in Etham,"
+    },
+    {
+      "reference": "Numbers 33:6",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 6,
+      "hebrewText": "מִסֻּכֹּ֑ת וַיַּחֲנ֣וּ  בְאֵתָ֔ם   אֲשֶׁ֖ר בִּקְצֵ֥ה",
+      "kjvText": "and pitched in Etham, which [is] in the edge",
+      "highlightedWord": "in Etham,"
+    },
+    {
+      "reference": "Numbers 33:7",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 7,
+      "hebrewText": "וַיִּסְעוּ֙  מֵֽאֵתָ֔ם   וַיָּ֙שָׁב֙ עַל־",
+      "kjvText": "And they removed from Etham, and turned again",
+      "highlightedWord": "from Etham,"
+    },
+    {
+      "reference": "Numbers 33:8",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 8,
+      "hebrewText": "יָמִים֙ בְּמִדְבַּ֣ר  אֵתָ֔ם   וַֽיַּחֲנ֖וּ בְּמָרָֽה׃",
+      "kjvText": "in the wilderness of Etham, and pitched",
+      "highlightedWord": "of Etham,"
+    }
+  ]
+}

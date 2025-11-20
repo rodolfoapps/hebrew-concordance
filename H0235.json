@@ -1,0 +1,62 @@
+{
+  "number": "H0235",
+  "lemma": "אָזַל",
+  "translit": "azal",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 32:36",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 36,
+      "hebrewText": "יִרְאֶה֙ כִּי־  אָ֣זְלַת   יָ֔ד וְאֶ֖פֶס",
+      "kjvText": "that [their] power is gone, and [there is] none",
+      "highlightedWord": "is gone,"
+    },
+    {
+      "reference": "1 Samuel 9:7",
+      "book": "1 Samuel",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "כִּ֤י הַלֶּ֙חֶם֙  אָזַ֣ל   מִכֵּלֵ֔ינוּ וּתְשׁוּרָ֥ה",
+      "kjvText": "for the bread is spent in our vessels,",
+      "highlightedWord": "is spent"
+    },
+    {
+      "reference": "Job 14:11",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "אָֽזְלוּ־   מַ֭יִם מִנִּי־",
+      "kjvText": "[As] the waters fail from the sea,",
+      "highlightedWord": "fail"
+    },
+    {
+      "reference": "Proverbs 20:14",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 14,
+      "hebrewText": "יֹאמַ֣ר הַקּוֹנֶ֑ה  וְאֹזֵ֥ל   ל֝֗וֹ אָ֣ז",
+      "kjvText": "the buyer: but when he is gone his way, then he boasteth.",
+      "highlightedWord": "but when he is gone"
+    },
+    {
+      "reference": "Jeremiah 2:36",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 36,
+      "hebrewText": "מַה־  תֵּזְלִ֥י   מְאֹ֖ד לְשַׁנּ֣וֹת",
+      "kjvText": "Why gaddest thou about so much",
+      "highlightedWord": "Why gaddest thou about"
+    },
+    {
+      "reference": "Ezekiel 27:19",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 19,
+      "hebrewText": "וְדָ֤ן וְיָוָן֙  מְאוּזָּ֔ל   בְּעִזְבוֹנַ֖יִךְ נָתָ֑נּוּ",
+      "kjvText": "also and Javan going to and fro occupied",
+      "highlightedWord": "going to and fro"
+    }
+  ]
+}

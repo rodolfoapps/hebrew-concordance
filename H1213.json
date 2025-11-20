@@ -1,0 +1,26 @@
+{
+  "number": "H1213",
+  "lemma": "בַּצְלוּת",
+  "translit": "Batsluth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:52",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 52,
+      "hebrewText": "בְּנֵי־  בַצְל֥וּת   בְּנֵי־ מְחִידָ֖א",
+      "kjvText": "The children of Bazluth, the children",
+      "highlightedWord": "of Bazluth,"
+    },
+    {
+      "reference": "Nehemiah 7:54",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 54,
+      "hebrewText": "בְּנֵי־  בַצְלִ֥ית   בְּנֵֽי־ מְחִידָ֖א",
+      "kjvText": "The children of Bazlith, the children",
+      "highlightedWord": "of Bazlith,"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H6191",
+  "lemma": "עָרֹם",
+  "translit": "arom",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 23:22",
+      "book": "1 Samuel",
+      "chapter": 23,
+      "verse": 22,
+      "hebrewText": "אָמַ֣ר אֵלַ֔י  עָר֥וֹם   יַעְרִ֖ם הֽוּא׃",
+      "kjvText": "him there: for it is told me [that] he dealeth very subtilly.",
+      "highlightedWord": "me [that] he dealeth very"
+    },
+    {
+      "reference": "Psalm 83:3",
+      "book": "Psalm",
+      "chapter": 83,
+      "verse": 3,
+      "hebrewText": "עַֽל־ עַ֭מְּךָ  יַעֲרִ֣ימוּ   ס֑וֹד וְ֝יִתְיָעֲצ֗וּ",
+      "kjvText": "They have taken crafty counsel",
+      "highlightedWord": "They have taken crafty"
+    },
+    {
+      "reference": "Proverbs 15:5",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "וְשֹׁמֵ֖ר תּוֹכַ֣חַת  יַעְרִֽם׃",
+      "kjvText": "reproof is prudent.",
+      "highlightedWord": "is prudent."
+    },
+    {
+      "reference": "Proverbs 19:25",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 25,
+      "hebrewText": "תַּ֭כֶּה וּפֶ֣תִי  יַעְרִ֑ם   וְהוֹכִ֥יחַ לְ֝נָב֗וֹן",
+      "kjvText": "and the simple will beware: and reprove",
+      "highlightedWord": "will beware:"
+    }
+  ]
+}

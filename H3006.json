@@ -1,0 +1,26 @@
+{
+  "number": "H3006",
+  "lemma": "יַבָּ֫שֶׁת",
+  "translit": "yabbesheth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 4:9",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "וְהָי֥וּ לְדָ֖ם  בַּיַּבָּֽשֶׁת׃",
+      "kjvText": "shall become blood upon the dry [land].",
+      "highlightedWord": "upon the dry"
+    },
+    {
+      "reference": "Psalm 95:5",
+      "book": "Psalm",
+      "chapter": 95,
+      "verse": 5,
+      "hebrewText": "וְה֣וּא עָשָׂ֑הוּ  וְ֝יַבֶּ֗שֶׁת   יָדָ֥יו יָצָֽרוּ׃",
+      "kjvText": "formed the dry [land].",
+      "highlightedWord": "the dry"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H0384",
+  "lemma": "אּיתִיאֵל",
+  "translit": "Ithiel",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 11:7",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "מַעֲשֵׂיָ֛ה בֶּן־  אִֽיתִיאֵ֖ל   בֶּן־ יְשַֽׁעְיָֽה׃",
+      "kjvText": "the son of Ithiel, the son",
+      "highlightedWord": "of Ithiel,"
+    },
+    {
+      "reference": "Proverbs 30:1",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 1,
+      "hebrewText": "נְאֻ֣ם הַ֭גֶּבֶר  לְאִֽיתִיאֵ֑ל   לְאִ֖יתִיאֵ֣ל וְאֻכָֽל׃",
+      "kjvText": "spake unto Ithiel, even unto Ithiel",
+      "highlightedWord": "unto Ithiel,"
+    },
+    {
+      "reference": "Proverbs 30:1",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 1,
+      "hebrewText": "הַ֭גֶּבֶר לְאִֽיתִיאֵ֑ל  לְאִ֖יתִיאֵ֣ל   וְאֻכָֽל׃",
+      "kjvText": "unto Ithiel, even unto Ithiel and Ucal,",
+      "highlightedWord": "even unto Ithiel"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H2203",
+  "lemma": "זָ֫פֶת",
+  "translit": "zepheth",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 2:3",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "וַתַּחְמְרָ֥ה בַחֵמָ֖ר  וּבַזָּ֑פֶת   וַתָּ֤שֶׂם בָּהּ֙",
+      "kjvText": "it with slime and with pitch, and put",
+      "highlightedWord": "and with pitch,"
+    },
+    {
+      "reference": "Isaiah 34:9",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 9,
+      "hebrewText": "וְנֶהֶפְכ֤וּ נְחָלֶ֙יהָ֙  לְזֶ֔פֶת   וַעֲפָרָ֖הּ לְגָפְרִ֑ית",
+      "kjvText": "thereof shall be turned into pitch, and the dust",
+      "highlightedWord": "into pitch,"
+    },
+    {
+      "reference": "Isaiah 34:9",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 9,
+      "hebrewText": "וְהָיְתָ֣ה אַרְצָ֔הּ  לְזֶ֖פֶת   בֹּעֵרָֽה׃",
+      "kjvText": "thereof shall become burning pitch.",
+      "highlightedWord": "pitch."
+    }
+  ]
+}

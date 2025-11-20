@@ -1,0 +1,26 @@
+{
+  "number": "H2604",
+  "lemma": "חֲנַן",
+  "translit": "chanan",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:27",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 27,
+      "hebrewText": "פְרֻ֔ק וַעֲוָיָתָ֖ךְ  בְּמִחַ֣ן   עֲנָ֑יִן הֵ֛ן",
+      "kjvText": "and thine iniquities by shewing mercy to the poor;",
+      "highlightedWord": "by shewing mercy"
+    },
+    {
+      "reference": "Daniel 6:11",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "לְדָנִיֵּ֑אל בָּעֵ֥א  וּמִתְחַנַּ֖ן   קֳדָ֥ם אֱלָהֵֽהּ׃",
+      "kjvText": "praying and making supplication before",
+      "highlightedWord": "and making supplication"
+    }
+  ]
+}

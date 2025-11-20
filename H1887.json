@@ -1,0 +1,26 @@
+{
+  "number": "H1887",
+  "lemma": "הֵא",
+  "translit": "he",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 47:23",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 23,
+      "hebrewText": "אַדְמַתְכֶ֖ם לְפַרְעֹ֑ה  הֵֽא־   לָכֶ֣ם זֶ֔רַע",
+      "kjvText": "for Pharaoh: lo, [here is] seed",
+      "highlightedWord": "lo,"
+    },
+    {
+      "reference": "Ezekiel 16:43",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 43,
+      "hebrewText": "וְגַם־ אֲנִ֨י  הֵ֜א   דַּרְכֵּ֣ךְ ׀ בְּרֹ֣אשׁ",
+      "kjvText": "but hast fretted me in all these [things]; behold, therefore I also will recompense",
+      "highlightedWord": "me in all these [things]; behold,"
+    }
+  ]
+}

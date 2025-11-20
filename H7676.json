@@ -1,0 +1,1007 @@
+{
+  "number": "H7676",
+  "lemma": "שַׁבָּת",
+  "translit": "shabbath",
+  "totalOccurrences": 111,
+  "occurrences": [
+    {
+      "reference": "Exodus 16:23",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 23,
+      "hebrewText": "יְהוָ֔ה שַׁבָּת֧וֹן  שַׁבַּת־   קֹ֛דֶשׁ לַֽיהוָ֖ה",
+      "kjvText": "of the holy sabbath unto the LORD:",
+      "highlightedWord": "sabbath"
+    },
+    {
+      "reference": "Exodus 16:25",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 25,
+      "hebrewText": "הַיּ֔וֹם כִּֽי־  שַׁבָּ֥ת   הַיּ֖וֹם לַיהוָ֑ה",
+      "kjvText": "for to day [is] a sabbath unto the LORD:",
+      "highlightedWord": "[is] a sabbath"
+    },
+    {
+      "reference": "Exodus 16:26",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 26,
+      "hebrewText": "וּבַיּ֧וֹם הַשְּׁבִיעִ֛י  שַׁבָּ֖ת   לֹ֥א יִֽהְיֶה־",
+      "kjvText": "day, [which is] the sabbath, in it there shall be none.",
+      "highlightedWord": "[which is] the sabbath,"
+    },
+    {
+      "reference": "Exodus 16:29",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 29,
+      "hebrewText": "נָתַ֣ן לָכֶ֣ם  הַשַּׁבָּת֒   עַל־ כֵּ֠ן",
+      "kjvText": "hath given you the sabbath, therefore he giveth",
+      "highlightedWord": "you the sabbath,"
+    },
+    {
+      "reference": "Exodus 20:8",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 8,
+      "hebrewText": "אֶת־ י֥֨וֹם  הַשַּׁבָּ֖֜ת   לְקַדְּשֽׁ֗וֹ",
+      "kjvText": "Remember the sabbath day,",
+      "highlightedWord": "the sabbath"
+    },
+    {
+      "reference": "Exodus 20:10",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 10,
+      "hebrewText": "וְי֙וֹם֙ הַשְּׁבִיעִ֔֜י  שַׁבָּ֖֣ת ׀   לַיהוָ֣ה אֱלֹהֶ֑֗יךָ",
+      "kjvText": "day [is] the sabbath of the LORD",
+      "highlightedWord": "[is] the sabbath"
+    },
+    {
+      "reference": "Exodus 20:11",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 11,
+      "hebrewText": "אֶת־ י֥וֹם  הַשַּׁבָּ֖ת   וַֽיְקַדְּשֵֽׁהוּ׃ ס",
+      "kjvText": "blessed the sabbath day,",
+      "highlightedWord": "the sabbath"
+    },
+    {
+      "reference": "Exodus 31:13",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 13,
+      "hebrewText": "אַ֥ךְ אֶת־  שַׁבְּתֹתַ֖י   תִּשְׁמֹ֑רוּ כִּי֩",
+      "kjvText": "Verily my sabbaths ye shall keep:",
+      "highlightedWord": "my sabbaths"
+    },
+    {
+      "reference": "Exodus 31:14",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 14,
+      "hebrewText": "וּשְׁמַרְתֶּם֙ אֶת־  הַשַּׁבָּ֔ת   כִּ֛י קֹ֥דֶשׁ",
+      "kjvText": "Ye shall keep the sabbath therefore; for it [is] holy",
+      "highlightedWord": "the sabbath"
+    },
+    {
+      "reference": "Exodus 31:15",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 15,
+      "hebrewText": "וּבַיּ֣וֹם הַשְּׁבִיעִ֗י  שַׁבַּ֧ת   שַׁבָּת֛וֹן קֹ֖דֶשׁ",
+      "kjvText": "but in the seventh [is] the sabbath of rest,",
+      "highlightedWord": "[is] the sabbath"
+    },
+    {
+      "reference": "Exodus 31:15",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 15,
+      "hebrewText": "מְלָאכָ֛ה בְּי֥וֹם  הַשַּׁבָּ֖ת   מ֥וֹת יוּמָֽת׃",
+      "kjvText": "[any] work in the sabbath day,",
+      "highlightedWord": "in the sabbath"
+    },
+    {
+      "reference": "Exodus 31:16",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 16,
+      "hebrewText": "יִשְׂרָאֵ֖ל אֶת־  הַשַּׁבָּ֑ת   לַעֲשׂ֧וֹת אֶת־",
+      "kjvText": "shall keep the sabbath, to observe",
+      "highlightedWord": "the sabbath,"
+    },
+    {
+      "reference": "Exodus 31:16",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 16,
+      "hebrewText": "לַעֲשׂ֧וֹת אֶת־  הַשַּׁבָּ֛ת   לְדֹרֹתָ֖ם בְּרִ֥ית",
+      "kjvText": "to observe the sabbath throughout their generations,",
+      "highlightedWord": "the sabbath"
+    },
+    {
+      "reference": "Exodus 35:2",
+      "book": "Exodus",
+      "chapter": 35,
+      "verse": 2,
+      "hebrewText": "לָכֶ֥ם קֹ֛דֶשׁ  שַׁבַּ֥ת   שַׁבָּת֖וֹן לַיהוָ֑ה",
+      "kjvText": "there shall be to you an holy day, a sabbath of rest",
+      "highlightedWord": "a sabbath"
+    },
+    {
+      "reference": "Exodus 35:3",
+      "book": "Exodus",
+      "chapter": 35,
+      "verse": 3,
+      "hebrewText": "מֹשְׁבֹֽתֵיכֶ֑ם בְּי֖וֹם  הַשַּׁבָּֽת׃   פ",
+      "kjvText": "throughout your habitations upon the sabbath day.",
+      "highlightedWord": "upon the sabbath"
+    },
+    {
+      "reference": "Leviticus 16:31",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 31,
+      "hebrewText": "שַׁבַּ֨ת   שַׁבָּת֥וֹן הִיא֙",
+      "kjvText": "It [shall be] a sabbath of rest",
+      "highlightedWord": "It [shall be] a sabbath"
+    },
+    {
+      "reference": "Leviticus 19:3",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 3,
+      "hebrewText": "תִּירָ֔אוּ וְאֶת־  שַׁבְּתֹתַ֖י   תִּשְׁמֹ֑רוּ אֲנִ֖י",
+      "kjvText": "and keep my sabbaths: I [am] the LORD",
+      "highlightedWord": "my sabbaths:"
+    },
+    {
+      "reference": "Leviticus 19:30",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 30,
+      "hebrewText": "אֶת־  שַׁבְּתֹתַ֣י   תִּשְׁמֹ֔רוּ וּמִקְדָּשִׁ֖י",
+      "kjvText": "Ye shall keep my sabbaths, and reverence",
+      "highlightedWord": "my sabbaths,"
+    },
+    {
+      "reference": "Leviticus 23:3",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 3,
+      "hebrewText": "וּבַיּ֣וֹם הַשְּׁבִיעִ֗י  שַׁבַּ֤ת   שַׁבָּתוֹן֙ מִקְרָא־",
+      "kjvText": "day [is] the sabbath of rest,",
+      "highlightedWord": "[is] the sabbath"
+    },
+    {
+      "reference": "Leviticus 23:3",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 3,
+      "hebrewText": "לֹ֣א תַעֲשׂ֑וּ  שַׁבָּ֥ת   הִוא֙ לַֽיהוָ֔ה",
+      "kjvText": "no work [therein]: it [is] the sabbath of the LORD",
+      "highlightedWord": "[therein]: it [is] the sabbath"
+    },
+    {
+      "reference": "Leviticus 23:11",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 11,
+      "hebrewText": "לִֽרְצֹנְכֶ֑ם מִֽמָּחֳרַת֙  הַשַּׁבָּ֔ת   יְנִיפֶ֖נּוּ הַכֹּהֵֽן׃",
+      "kjvText": "for you: on the morrow after the sabbath the priest",
+      "highlightedWord": "after the sabbath"
+    },
+    {
+      "reference": "Leviticus 23:15",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "לָכֶם֙ מִמָּחֳרַ֣ת  הַשַּׁבָּ֔ת   מִיּוֹם֙ הֲבִ֣יאֲכֶ֔ם",
+      "kjvText": "unto you from the morrow after the sabbath, from the day",
+      "highlightedWord": "after the sabbath,"
+    },
+    {
+      "reference": "Leviticus 23:15",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "הַתְּנוּפָ֑ה שֶׁ֥בַע  שַׁבָּת֖וֹת   תְּמִימֹ֥ת תִּהְיֶֽינָה׃",
+      "kjvText": "seven sabbaths shall be",
+      "highlightedWord": "sabbaths"
+    },
+    {
+      "reference": "Leviticus 23:16",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 16,
+      "hebrewText": "עַ֣ד מִֽמָּחֳרַ֤ת  הַשַּׁבָּת֙   הַשְּׁבִיעִ֔ת תִּסְפְּר֖וּ",
+      "kjvText": "after the seventh sabbath shall ye number",
+      "highlightedWord": "sabbath"
+    },
+    {
+      "reference": "Leviticus 23:32",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 32,
+      "hebrewText": "שַׁבַּ֨ת   שַׁבָּת֥וֹן הוּא֙",
+      "kjvText": "It [shall be] unto you a sabbath of rest,",
+      "highlightedWord": "It [shall be] unto you a sabbath"
+    },
+    {
+      "reference": "Leviticus 23:32",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 32,
+      "hebrewText": "עֶ֔רֶב תִּשְׁבְּת֖וּ  שַׁבַּתְּכֶֽם׃   פ",
+      "kjvText": "shall ye celebrate your sabbath.",
+      "highlightedWord": "your sabbath."
+    },
+    {
+      "reference": "Leviticus 23:38",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 38,
+      "hebrewText": "מִלְּבַ֖ד  שַׁבְּתֹ֣ת   יְּהוָ֑ה וּמִלְּבַ֣ד",
+      "kjvText": "Beside the sabbaths of the LORD,",
+      "highlightedWord": "Beside the sabbaths"
+    },
+    {
+      "reference": "Leviticus 24:8",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 8,
+      "hebrewText": "בְּי֨וֹם  הַשַּׁבָּ֜ת   בְּי֣וֹם הַשַּׁבָּ֗ת",
+      "kjvText": "Every sabbath he shall set it in order",
+      "highlightedWord": "Every sabbath"
+    },
+    {
+      "reference": "Leviticus 24:8",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 8,
+      "hebrewText": "הַשַּׁבָּ֜ת בְּי֣וֹם  הַשַּׁבָּ֗ת   יַֽעַרְכֶ֛נּוּ לִפְנֵ֥י",
+      "kjvText": "keep a sabbath unto the LORD.",
+      "highlightedWord": "a sabbath"
+    },
+    {
+      "reference": "Leviticus 25:2",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 2,
+      "hebrewText": "וְשָׁבְתָ֣ה הָאָ֔רֶץ  שַׁבָּ֖ת   לַיהוָֽה׃",
+      "kjvText": "keep a sabbath unto the LORD.",
+      "highlightedWord": "a sabbath"
+    },
+    {
+      "reference": "Leviticus 25:4",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 4,
+      "hebrewText": "וּבַשָּׁנָ֣ה הַשְּׁבִיעִ֗ת  שַׁבַּ֤ת   שַׁבָּתוֹן֙ יִהְיֶ֣ה",
+      "kjvText": "year shall be a sabbath of rest",
+      "highlightedWord": "shall be a sabbath"
+    },
+    {
+      "reference": "Leviticus 25:4",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 4,
+      "hebrewText": "יִהְיֶ֣ה לָאָ֔רֶץ  שַׁבָּ֖ת   לַיהוָ֑ה שָֽׂדְךָ֙",
+      "kjvText": "unto the land, a sabbath for the LORD:",
+      "highlightedWord": "a sabbath"
+    },
+    {
+      "reference": "Leviticus 25:6",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 6,
+      "hebrewText": "וְ֠הָיְתָה  שַׁבַּ֨ת   הָאָ֤רֶץ לָכֶם֙",
+      "kjvText": "And the sabbath of the land",
+      "highlightedWord": "And the sabbath"
+    },
+    {
+      "reference": "Leviticus 25:8",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 8,
+      "hebrewText": "לְךָ֗ שֶׁ֚בַע  שַׁבְּתֹ֣ת   שָׁנִ֔ים שֶׁ֥בַע",
+      "kjvText": "seven sabbaths of years",
+      "highlightedWord": "sabbaths"
+    },
+    {
+      "reference": "Leviticus 25:8",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 8,
+      "hebrewText": "יְמֵי֙ שֶׁ֚בַע  שַׁבְּתֹ֣ת   הַשָּׁנִ֔ים תֵּ֥שַׁע",
+      "kjvText": "of the seven sabbaths of years",
+      "highlightedWord": "sabbaths"
+    },
+    {
+      "reference": "Leviticus 26:2",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 2,
+      "hebrewText": "אֶת־  שַׁבְּתֹתַ֣י   תִּשְׁמֹ֔רוּ וּמִקְדָּשִׁ֖י",
+      "kjvText": "Ye shall keep my sabbaths, and reverence",
+      "highlightedWord": "my sabbaths,"
+    },
+    {
+      "reference": "Leviticus 26:34",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 34,
+      "hebrewText": "הָאָ֜רֶץ אֶת־  שַׁבְּתֹתֶ֗יהָ   כֹּ֚ל יְמֵ֣י",
+      "kjvText": "enjoy her sabbaths, as long",
+      "highlightedWord": "her sabbaths,"
+    },
+    {
+      "reference": "Leviticus 26:34",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 34,
+      "hebrewText": "וְהִרְצָ֖ת אֶת־  שַׁבְּתֹתֶֽיהָ׃",
+      "kjvText": "rest, and enjoy her sabbaths.",
+      "highlightedWord": "her sabbaths."
+    },
+    {
+      "reference": "Leviticus 26:35",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 35,
+      "hebrewText": "לֹֽא־ שָׁבְתָ֛ה  בְּשַׁבְּתֹתֵיכֶ֖ם   בְּשִׁבְתְּכֶ֥ם עָלֶֽיהָ׃",
+      "kjvText": "because it did not rest in your sabbaths, when ye dwelt",
+      "highlightedWord": "in your sabbaths,"
+    },
+    {
+      "reference": "Leviticus 26:43",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 43,
+      "hebrewText": "וְתִ֣רֶץ אֶת־  שַׁבְּתֹתֶ֗יהָ   בָּהְשַׁמָּה֙ מֵהֶ֔ם",
+      "kjvText": "of them, and shall enjoy her sabbaths, while she lieth desolate",
+      "highlightedWord": "her sabbaths,"
+    },
+    {
+      "reference": "Numbers 15:32",
+      "book": "Numbers",
+      "chapter": 15,
+      "verse": 32,
+      "hebrewText": "עֵצִ֖ים בְּי֥וֹם  הַשַּׁבָּֽת׃",
+      "kjvText": "sticks upon the sabbath day.",
+      "highlightedWord": "upon the sabbath"
+    },
+    {
+      "reference": "Numbers 28:9",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 9,
+      "hebrewText": "וּבְיוֹם֙  הַשַּׁבָּ֔ת   שְׁנֵֽי־ כְבָשִׂ֥ים",
+      "kjvText": "And on the sabbath day two",
+      "highlightedWord": "And on the sabbath"
+    },
+    {
+      "reference": "Numbers 28:10",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 10,
+      "hebrewText": "עֹלַ֥ת  שַׁבַּ֖ת   בְּשַׁבַּתּ֑וֹ עַל־",
+      "kjvText": "[This is] the burnt offering of every sabbath, beside the continual",
+      "highlightedWord": "of every sabbath,"
+    },
+    {
+      "reference": "Numbers 28:10",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 10,
+      "hebrewText": "עֹלַ֥ת שַׁבַּ֖ת  בְּשַׁבַּתּ֑וֹ   עַל־ עֹלַ֥ת",
+      "kjvText": "Keep the sabbath day to sanctify",
+      "highlightedWord": "the sabbath"
+    },
+    {
+      "reference": "Deuteronomy 5:12",
+      "book": "Deuteronomy",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "אֶת־ י֥וֹם֩  הַשַּׁבָּ֖֨ת   לְקַדְּשׁ֑֜וֹ כַּאֲשֶׁ֥ר",
+      "kjvText": "Keep the sabbath day to sanctify",
+      "highlightedWord": "the sabbath"
+    },
+    {
+      "reference": "Deuteronomy 5:14",
+      "book": "Deuteronomy",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "וְי֙וֹם֙ הַשְּׁבִיעִ֜֔י  שַׁבָּ֖֣ת ׀   לַיהוָ֖֣ה אֱלֹהֶ֑֗יךָ",
+      "kjvText": "day [is] the sabbath of the LORD",
+      "highlightedWord": "[is] the sabbath"
+    },
+    {
+      "reference": "Deuteronomy 5:15",
+      "book": "Deuteronomy",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "אֶת־ י֥וֹם  הַשַּׁבָּֽת׃   ס",
+      "kjvText": "thee to keep the sabbath day.",
+      "highlightedWord": "the sabbath"
+    },
+    {
+      "reference": "2 Kings 4:23",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "חֹ֖דֶשׁ וְלֹ֣א  שַׁבָּ֑ת   וַתֹּ֖אמֶר שָׁלֽוֹם׃",
+      "kjvText": "[it is] neither new moon, nor sabbath. And she said,",
+      "highlightedWord": "nor sabbath."
+    },
+    {
+      "reference": "2 Kings 11:5",
+      "book": "2 Kings",
+      "chapter": 11,
+      "verse": 5,
+      "hebrewText": "מִכֶּם֙ בָּאֵ֣י  הַשַּׁבָּ֔ת   וְשֹׁ֣מְרֵ֔י מִשְׁמֶ֖רֶת",
+      "kjvText": "of you that enter in on the sabbath shall even be keepers",
+      "highlightedWord": "on the sabbath"
+    },
+    {
+      "reference": "2 Kings 11:7",
+      "book": "2 Kings",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "כֹּ֖ל יֹצְאֵ֣י  הַשַּׁבָּ֑ת   וְשָֽׁמְר֛וּ אֶת־",
+      "kjvText": "of all you that go forth on the sabbath, even they shall keep",
+      "highlightedWord": "on the sabbath,"
+    },
+    {
+      "reference": "2 Kings 11:9",
+      "book": "2 Kings",
+      "chapter": 11,
+      "verse": 9,
+      "hebrewText": "אֲנָשָׁ֔יו בָּאֵ֣י  הַשַּׁבָּ֔ת   עִ֖ם יֹצְאֵ֣י",
+      "kjvText": "that were to come in on the sabbath, with them that should go out",
+      "highlightedWord": "on the sabbath,"
+    },
+    {
+      "reference": "2 Kings 11:9",
+      "book": "2 Kings",
+      "chapter": 11,
+      "verse": 9,
+      "hebrewText": "עִ֖ם יֹצְאֵ֣י  הַשַּׁבָּ֑ת   וַיָּבֹ֖אוּ אֶל־",
+      "kjvText": "with them that should go out on the sabbath, and came",
+      "highlightedWord": "on the sabbath,"
+    },
+    {
+      "reference": "2 Kings 16:18",
+      "book": "2 Kings",
+      "chapter": 16,
+      "verse": 18,
+      "hebrewText": "(מוּסַ֨ךְ ק)  הַשַּׁבָּ֜ת   אֲשֶׁר־ בָּנ֣וּ",
+      "kjvText": "And the covert for the sabbath that they had built",
+      "highlightedWord": "for the sabbath"
+    },
+    {
+      "reference": "1 Chronicles 9:32",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 32,
+      "hebrewText": "הַֽמַּעֲרָ֑כֶת לְהָכִ֖ין  שַׁבַּ֥ת   שַׁבָּֽת׃ ס",
+      "kjvText": "to prepare [it] every sabbath.",
+      "highlightedWord": "[it] every sabbath."
+    },
+    {
+      "reference": "1 Chronicles 9:32",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 32,
+      "hebrewText": "לְהָכִ֖ין שַׁבַּ֥ת  שַׁבָּֽת׃   ס",
+      "kjvText": "unto the LORD in the sabbaths, in the new moons,",
+      "highlightedWord": "in the sabbaths,"
+    },
+    {
+      "reference": "1 Chronicles 23:31",
+      "book": "1 Chronicles",
+      "chapter": 23,
+      "verse": 31,
+      "hebrewText": "עֹלוֹת֙ לַיהוָ֔ה  לַשַּׁבָּת֔וֹת   לֶחֳדָשִׁ֖ים וְלַמֹּעֲדִ֑ים",
+      "kjvText": "unto the LORD in the sabbaths, in the new moons,",
+      "highlightedWord": "in the sabbaths,"
+    },
+    {
+      "reference": "2 Chronicles 2:4",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "לַבֹּ֣קֶר וְלָעֶ֔רֶב  לַשַּׁבָּתוֹת֙   וְלֶ֣חֳדָשִׁ֔ים וּֽלְמוֹעֲדֵ֖י",
+      "kjvText": "and evening, on the sabbaths, and on the new moons,",
+      "highlightedWord": "on the sabbaths,"
+    },
+    {
+      "reference": "2 Chronicles 8:13",
+      "book": "2 Chronicles",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "כְּמִצְוַ֣ת מֹשֶׁ֔ה  לַשַּׁבָּתוֹת֙   וְלֶ֣חֳדָשִׁ֔ים וְלַמּ֣וֹעֲד֔וֹת",
+      "kjvText": "of Moses, on the sabbaths, and on the new moons,",
+      "highlightedWord": "on the sabbaths,"
+    },
+    {
+      "reference": "2 Chronicles 23:4",
+      "book": "2 Chronicles",
+      "chapter": 23,
+      "verse": 4,
+      "hebrewText": "מִכֶּ֜ם בָּאֵ֣י  הַשַּׁבָּ֗ת   לַכֹּֽהֲנִים֙ וְלַלְוִיִּ֔ם",
+      "kjvText": "of you entering on the sabbath, of the priests",
+      "highlightedWord": "on the sabbath,"
+    },
+    {
+      "reference": "2 Chronicles 23:8",
+      "book": "2 Chronicles",
+      "chapter": 23,
+      "verse": 8,
+      "hebrewText": "אֲנָשָׁ֔יו בָּאֵ֣י  הַשַּׁבָּ֔ת   עִ֖ם יוֹצְאֵ֣י",
+      "kjvText": "that were to come in on the sabbath, with them that were to go",
+      "highlightedWord": "on the sabbath,"
+    },
+    {
+      "reference": "2 Chronicles 23:8",
+      "book": "2 Chronicles",
+      "chapter": 23,
+      "verse": 8,
+      "hebrewText": "עִ֖ם יוֹצְאֵ֣י  הַשַּׁבָּ֑ת   כִּ֣י לֹ֥א",
+      "kjvText": "with them that were to go [out] on the sabbath: for Jehoiada",
+      "highlightedWord": "[out] on the sabbath:"
+    },
+    {
+      "reference": "2 Chronicles 31:3",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 3,
+      "hebrewText": "וְהָעֶ֔רֶב וְהָ֣עֹל֔וֹת  לַשַּׁבָּת֖וֹת   וְלֶחֳדָשִׁ֣ים וְלַמֹּעֲדִ֑ים",
+      "kjvText": "and the burnt offerings for the sabbaths, and for the new moons,",
+      "highlightedWord": "for the sabbaths,"
+    },
+    {
+      "reference": "2 Chronicles 36:21",
+      "book": "2 Chronicles",
+      "chapter": 36,
+      "verse": 21,
+      "hebrewText": "הָאָ֖רֶץ אֶת־  שַׁבְּתוֹתֶ֑יהָ   כָּל־ יְמֵ֤י",
+      "kjvText": "had enjoyed her sabbaths: [for] as long as",
+      "highlightedWord": "her sabbaths:"
+    },
+    {
+      "reference": "Nehemiah 9:14",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 14,
+      "hebrewText": "וְאֶת־  שַׁבַּ֥ת   קָדְשְׁךָ֖ הוֹדַ֣עַתָ",
+      "kjvText": "unto them thy holy sabbath, and commandedst",
+      "highlightedWord": "sabbath,"
+    },
+    {
+      "reference": "Nehemiah 10:31",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 31,
+      "hebrewText": "שֶׁ֜בֶר בְּי֤וֹם  הַשַּׁבָּת֙   לִמְכּ֔וֹר לֹא־",
+      "kjvText": "or any victuals on the sabbath day",
+      "highlightedWord": "on the sabbath"
+    },
+    {
+      "reference": "Nehemiah 10:31",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 31,
+      "hebrewText": "נִקַּ֥ח מֵהֶ֛ם  בַּשַּׁבָּ֖ת   וּבְי֣וֹם קֹ֑דֶשׁ",
+      "kjvText": "[that] we would not buy it of them on the sabbath, or on the holy",
+      "highlightedWord": "it of them on the sabbath,"
+    },
+    {
+      "reference": "Nehemiah 10:33",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 33,
+      "hebrewText": "וּלְעוֹלַ֣ת הַ֠תָּמִיד  הַשַּׁבָּת֨וֹת   הֶחֳדָשִׁ֜ים לַמּוֹעֲדִ֗ים",
+      "kjvText": "burnt offering, of the sabbaths, of the new moons,",
+      "highlightedWord": "of the sabbaths,"
+    },
+    {
+      "reference": "Nehemiah 13:15",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 15,
+      "hebrewText": "דֹּֽרְכִֽים־ גִּתּ֣וֹת ׀  בַּשַּׁבָּ֡ת   וּמְבִיאִ֣ים הָעֲרֵמ֣וֹת",
+      "kjvText": "wine presses on the sabbath, and bringing in",
+      "highlightedWord": "on the sabbath,"
+    },
+    {
+      "reference": "Nehemiah 13:15",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 15,
+      "hebrewText": "יְרוּשָׁלִַ֖ם בְּי֣וֹם  הַשַּׁבָּ֑ת   וָאָעִ֕יד בְּי֖וֹם",
+      "kjvText": "into Jerusalem on the sabbath day:",
+      "highlightedWord": "on the sabbath"
+    },
+    {
+      "reference": "Nehemiah 13:16",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "מֶ֑כֶר וּמֹכְרִ֧ים  בַּשַּׁבָּ֛ת   לִבְנֵ֥י יְהוּדָ֖ה",
+      "kjvText": "and sold on the sabbath unto the children",
+      "highlightedWord": "on the sabbath"
+    },
+    {
+      "reference": "Nehemiah 13:17",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "אֶת־ י֥וֹם  הַשַּׁבָּֽת׃",
+      "kjvText": "and profane the sabbath day?",
+      "highlightedWord": "the sabbath"
+    },
+    {
+      "reference": "Nehemiah 13:18",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 18,
+      "hebrewText": "לְחַלֵּ֖ל אֶת־  הַשַּׁבָּֽת׃   פ",
+      "kjvText": "upon Israel by profaning the sabbath.",
+      "highlightedWord": "the sabbath."
+    },
+    {
+      "reference": "Nehemiah 13:19",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 19,
+      "hebrewText": "יְרוּשָׁלִַ֜ם לִפְנֵ֣י  הַשַּׁבָּ֗ת   וָאֹֽמְרָה֙ וַיִּסָּגְר֣וּ",
+      "kjvText": "before the sabbath, I commanded",
+      "highlightedWord": "the sabbath,"
+    },
+    {
+      "reference": "Nehemiah 13:19",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 19,
+      "hebrewText": "עַ֖ד אַחַ֣ר  הַשַּׁבָּ֑ת   וּמִנְּעָרַ֗י הֶֽעֱמַ֙דְתִּי֙",
+      "kjvText": "till after the sabbath: and [some] of my servants",
+      "highlightedWord": "the sabbath:"
+    },
+    {
+      "reference": "Nehemiah 13:19",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 19,
+      "hebrewText": "מַשָּׂ֖א בְּי֥וֹם  הַשַּׁבָּֽת׃",
+      "kjvText": "be brought in on the sabbath day.",
+      "highlightedWord": "on the sabbath"
+    },
+    {
+      "reference": "Nehemiah 13:21",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 21,
+      "hebrewText": "לֹא־ בָ֖אוּ  בַּשַּׁבָּֽת׃   ס",
+      "kjvText": "forth came they no [more] on the sabbath.",
+      "highlightedWord": "they no [more] on the sabbath."
+    },
+    {
+      "reference": "Nehemiah 13:22",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 22,
+      "hebrewText": "אֶת־ י֣וֹם  הַשַּׁבָּ֑ת   גַּם־ זֹאת֙",
+      "kjvText": "to sanctify the sabbath day.",
+      "highlightedWord": "the sabbath"
+    },
+    {
+      "reference": "Psalm 92:1",
+      "book": "Psalm",
+      "chapter": 92,
+      "verse": 1,
+      "hebrewText": "שִׁ֗יר לְי֣וֹם  הַשַּׁבָּֽת׃   ט֗וֹב לְהֹד֥וֹת",
+      "kjvText": "[or] Song for the sabbath day.>>",
+      "highlightedWord": "for the sabbath"
+    },
+    {
+      "reference": "Isaiah 1:13",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "לִ֑י חֹ֤דֶשׁ  וְשַׁבָּת֙   קְרֹ֣א מִקְרָ֔א",
+      "kjvText": "unto me; the new moons and sabbaths, the calling",
+      "highlightedWord": "and sabbaths,"
+    },
+    {
+      "reference": "Isaiah 56:2",
+      "book": "Isaiah",
+      "chapter": 56,
+      "verse": 2,
+      "hebrewText": "בָּ֑הּ שֹׁמֵ֤ר  שַׁבָּת֙   מֵֽחַלְּל֔וֹ וְשֹׁמֵ֥ר",
+      "kjvText": "on it; that keepeth the sabbath from polluting",
+      "highlightedWord": "the sabbath"
+    },
+    {
+      "reference": "Isaiah 56:4",
+      "book": "Isaiah",
+      "chapter": 56,
+      "verse": 4,
+      "hebrewText": "יִשְׁמְרוּ֙ אֶת־  שַׁבְּתוֹתַ֔י   וּבָֽחֲר֖וּ בַּאֲשֶׁ֣ר",
+      "kjvText": "that keep my sabbaths, and choose",
+      "highlightedWord": "my sabbaths,"
+    },
+    {
+      "reference": "Isaiah 56:6",
+      "book": "Isaiah",
+      "chapter": 56,
+      "verse": 6,
+      "hebrewText": "כָּל־ שֹׁמֵ֤ר  שַׁבָּת֙   מֵֽחַלְּל֔וֹ וּמַחֲזִיקִ֖ים",
+      "kjvText": "every one that keepeth the sabbath from polluting",
+      "highlightedWord": "the sabbath"
+    },
+    {
+      "reference": "Isaiah 58:13",
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 13,
+      "hebrewText": "אִם־ תָּשִׁ֤יב  מִשַּׁבָּת֙   רַגְלֶ֔ךָ עֲשׂ֥וֹת",
+      "kjvText": "thy foot from the sabbath, [from] doing",
+      "highlightedWord": "from the sabbath,"
+    },
+    {
+      "reference": "Isaiah 58:13",
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 13,
+      "hebrewText": "קָדְשִׁ֑י וְקָרָ֨אתָ  לַשַּׁבָּ֜ת   עֹ֗נֶג לִקְד֤וֹשׁ",
+      "kjvText": "and call the sabbath a delight,",
+      "highlightedWord": "the sabbath"
+    },
+    {
+      "reference": "Isaiah 66:23",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 23,
+      "hebrewText": "בְּחָדְשׁ֔וֹ וּמִדֵּ֥י  שַׁבָּ֖ת   בְּשַׁבַּתּ֑וֹ יָב֧וֹא",
+      "kjvText": "and from one sabbath to another,",
+      "highlightedWord": "one sabbath"
+    },
+    {
+      "reference": "Isaiah 66:23",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 23,
+      "hebrewText": "וּמִדֵּ֥י שַׁבָּ֖ת  בְּשַׁבַּתּ֑וֹ   יָב֧וֹא כָל־",
+      "kjvText": "one sabbath to another, shall all flesh",
+      "highlightedWord": "to another,"
+    },
+    {
+      "reference": "Jeremiah 17:21",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 21,
+      "hebrewText": "מַשָּׂא֙ בְּי֣וֹם  הַשַּׁבָּ֔ת   וַהֲבֵאתֶ֖ם בְּשַׁעֲרֵ֥י",
+      "kjvText": "no burden on the sabbath day,",
+      "highlightedWord": "on the sabbath"
+    },
+    {
+      "reference": "Jeremiah 17:22",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 22,
+      "hebrewText": "מִבָּֽתֵּיכֶם֙ בְּי֣וֹם  הַשַּׁבָּ֔ת   וְכָל־ מְלָאכָ֖ה",
+      "kjvText": "out of your houses on the sabbath day,",
+      "highlightedWord": "on the sabbath"
+    },
+    {
+      "reference": "Jeremiah 17:22",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 22,
+      "hebrewText": "אֶת־ י֣וֹם  הַשַּׁבָּ֔ת   כַּאֲשֶׁ֥ר צִוִּ֖יתִי",
+      "kjvText": "but hallow ye the sabbath day,",
+      "highlightedWord": "ye the sabbath"
+    },
+    {
+      "reference": "Jeremiah 17:24",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 24,
+      "hebrewText": "הַזֹּ֖את בְּי֣וֹם  הַשַּׁבָּ֑ת   וּלְקַדֵּשׁ֙ אֶת־",
+      "kjvText": "of this city on the sabbath day,",
+      "highlightedWord": "on the sabbath"
+    },
+    {
+      "reference": "Jeremiah 17:24",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 24,
+      "hebrewText": "אֶת־ י֣וֹם  הַשַּׁבָּ֔ת   לְבִלְתִּ֥י עֲשֽׂוֹת־",
+      "kjvText": "day, but hallow the sabbath day, to do",
+      "highlightedWord": "the sabbath"
+    },
+    {
+      "reference": "Jeremiah 17:27",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 27,
+      "hebrewText": "אֶת־ י֣וֹם  הַשַּׁבָּ֔ת   וּלְבִלְתִּ֣י ׀ שְׂאֵ֣ת",
+      "kjvText": "unto me to hallow the sabbath day,",
+      "highlightedWord": "the sabbath"
+    },
+    {
+      "reference": "Jeremiah 17:27",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 27,
+      "hebrewText": "יְרוּשָׁלִַ֖ם בְּי֣וֹם  הַשַּׁבָּ֑ת   וְהִצַּ֧תִּי אֵ֣שׁ",
+      "kjvText": "of Jerusalem on the sabbath day;",
+      "highlightedWord": "on the sabbath"
+    },
+    {
+      "reference": "Lamentations 2:6",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "בְּצִיּוֹן֙ מוֹעֵ֣ד  וְשַׁבָּ֔ת   וַיִּנְאַ֥ץ בְּזַֽעַם־",
+      "kjvText": "hath caused the solemn feasts and sabbaths to be forgotten",
+      "highlightedWord": "and sabbaths"
+    },
+    {
+      "reference": "Ezekiel 20:12",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 12,
+      "hebrewText": "וְגַ֤ם אֶת־  שַׁבְּתוֹתַי֙   נָתַ֣תִּי לָהֶ֔ם",
+      "kjvText": "Moreover also I gave them my sabbaths, to be a sign",
+      "highlightedWord": "them my sabbaths,"
+    },
+    {
+      "reference": "Ezekiel 20:13",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 13,
+      "hebrewText": "בָּהֶ֔ם וְאֶת־  שַׁבְּתֹתַ֖י   חִלְּל֣וּ מְאֹ֑ד",
+      "kjvText": "he shall even live in them; and my sabbaths they greatly",
+      "highlightedWord": "in them; and my sabbaths"
+    },
+    {
+      "reference": "Ezekiel 20:16",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 16,
+      "hebrewText": "בָהֶ֔ם וְאֶת־  שַׁבְּתוֹתַ֖י   חִלֵּ֑לוּ כִּ֛י",
+      "kjvText": "but polluted my sabbaths: for their heart",
+      "highlightedWord": "my sabbaths:"
+    },
+    {
+      "reference": "Ezekiel 20:20",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 20,
+      "hebrewText": "וְאֶת־  שַׁבְּתוֹתַ֖י   קַדֵּ֑שׁוּ וְהָי֤וּ",
+      "kjvText": "And hallow my sabbaths; and they shall be a sign",
+      "highlightedWord": "my sabbaths;"
+    },
+    {
+      "reference": "Ezekiel 20:21",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 21,
+      "hebrewText": "בָּהֶ֔ם אֶת־  שַׁבְּתוֹתַ֖י   חִלֵּ֑לוּ וָאֹמַ֞ר",
+      "kjvText": "in them; they polluted my sabbaths: then I said,",
+      "highlightedWord": "my sabbaths:"
+    },
+    {
+      "reference": "Ezekiel 20:24",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 24,
+      "hebrewText": "מָאָ֔סוּ וְאֶת־  שַׁבְּתוֹתַ֖י   חִלֵּ֑לוּ וְאַחֲרֵי֙",
+      "kjvText": "and had polluted my sabbaths, and their eyes",
+      "highlightedWord": "my sabbaths,"
+    },
+    {
+      "reference": "Ezekiel 22:8",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 8,
+      "hebrewText": "בָּזִ֑ית וְאֶת־  שַׁבְּתֹתַ֖י   חִלָּֽלְתְּ׃",
+      "kjvText": "and hast profaned my sabbaths.",
+      "highlightedWord": "my sabbaths."
+    },
+    {
+      "reference": "Ezekiel 22:26",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 26,
+      "hebrewText": "לֹ֣א הוֹדִ֑יעוּ  וּמִשַׁבְּתוֹתַי֙   הֶעְלִ֣ימוּ עֵֽינֵיהֶ֔ם",
+      "kjvText": "their eyes from my sabbaths, and I am profaned",
+      "highlightedWord": "from my sabbaths,"
+    },
+    {
+      "reference": "Ezekiel 23:38",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 38,
+      "hebrewText": "הַה֔וּא וְאֶת־  שַׁבְּתוֹתַ֖י   חִלֵּֽלוּ׃",
+      "kjvText": "and have profaned my sabbaths.",
+      "highlightedWord": "my sabbaths."
+    },
+    {
+      "reference": "Ezekiel 44:24",
+      "book": "Ezekiel",
+      "chapter": 44,
+      "verse": 24,
+      "hebrewText": "יִשְׁמֹ֔רוּ וְאֶת־  שַׁבְּתוֹתַ֖י   יְקַדֵּֽשׁוּ׃",
+      "kjvText": "and they shall hallow my sabbaths.",
+      "highlightedWord": "my sabbaths."
+    },
+    {
+      "reference": "Ezekiel 45:17",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 17,
+      "hebrewText": "בַּחַגִּ֤ים וּבֶחֳדָשִׁים֙  וּבַשַּׁבָּת֔וֹת   בְּכָֽל־ מוֹעֲדֵ֖י",
+      "kjvText": "and in the new moons, and in the sabbaths, in all solemnities",
+      "highlightedWord": "and in the sabbaths,"
+    },
+    {
+      "reference": "Ezekiel 46:1",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "verse": 1,
+      "hebrewText": "הַֽמַּעֲשֶׂ֑ה וּבְי֤וֹם  הַשַּׁבָּת֙   יִפָּתֵ֔חַ וּבְי֥וֹם",
+      "kjvText": "the LORD in the sabbaths and in the new moons.",
+      "highlightedWord": "in the sabbaths"
+    },
+    {
+      "reference": "Ezekiel 46:3",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "verse": 3,
+      "hebrewText": "הַשַּׁ֣עַר הַה֔וּא  בַּשַּׁבָּת֖וֹת   וּבֶחֳדָשִׁ֑ים לִפְנֵ֖י",
+      "kjvText": "the LORD in the sabbaths and in the new moons.",
+      "highlightedWord": "in the sabbaths"
+    },
+    {
+      "reference": "Ezekiel 46:4",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "verse": 4,
+      "hebrewText": "לַֽיהוָ֑ה בְּי֣וֹם  הַשַּׁבָּ֗ת   שִׁשָּׁ֧ה כְבָשִׂ֛ים",
+      "kjvText": "unto the LORD in the sabbath day",
+      "highlightedWord": "in the sabbath"
+    },
+    {
+      "reference": "Ezekiel 46:12",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "verse": 12,
+      "hebrewText": "יַעֲשֶׂ֖ה בְּי֣וֹם  הַשַּׁבָּ֑ת   וְיָצָ֛א וְסָגַ֥ר",
+      "kjvText": "as he did on the sabbath day:",
+      "highlightedWord": "on the sabbath"
+    },
+    {
+      "reference": "Hosea 2:11",
+      "book": "Hosea",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "חַגָּ֖הּ חָדְשָׁ֣הּ  וְשַׁבַּתָּ֑הּ   וְכֹ֖ל מוֹעֲדָֽהּ׃",
+      "kjvText": "her new moons, and her sabbaths, and all her solemn feasts.",
+      "highlightedWord": "and her sabbaths,"
+    },
+    {
+      "reference": "Amos 8:5",
+      "book": "Amos",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "וְנַשְׁבִּ֣ירָה שֶּׁ֔בֶר  וְהַשַּׁבָּ֖ת   וְנִפְתְּחָה־ בָּ֑ר",
+      "kjvText": "corn? and the sabbath, that we may set forth",
+      "highlightedWord": "and the sabbath,"
+    }
+  ]
+}

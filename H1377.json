@@ -1,0 +1,62 @@
+{
+  "number": "H1377",
+  "lemma": "גְּבִירָה",
+  "translit": "gebirah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "1 Kings 11:19",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 19,
+      "hebrewText": "אֲח֖וֹת תַּחְפְּנֵ֥יס  הַגְּבִירָֽה׃",
+      "kjvText": "the sister of Tahpenes the queen.",
+      "highlightedWord": "the queen."
+    },
+    {
+      "reference": "1 Kings 15:13",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 13,
+      "hebrewText": "אִמּ֗וֹ וַיְסִרֶ֙הָ֙  מִגְּבִירָ֔ה   אֲשֶׁר־ עָשְׂתָ֥ה",
+      "kjvText": "even her he removed from [being] queen, because she had made",
+      "highlightedWord": "from [being] queen,"
+    },
+    {
+      "reference": "2 Kings 10:13",
+      "book": "2 Kings",
+      "chapter": 10,
+      "verse": 13,
+      "hebrewText": "הַמֶּ֖לֶךְ וּבְנֵ֥י  הַגְּבִירָֽה׃",
+      "kjvText": "and the children of the queen.",
+      "highlightedWord": "of the queen."
+    },
+    {
+      "reference": "2 Chronicles 15:16",
+      "book": "2 Chronicles",
+      "chapter": 15,
+      "verse": 16,
+      "hebrewText": "הַמֶּ֗לֶךְ הֱסִירָהּ֙  מִגְּבִירָ֔ה   אֲשֶׁר־ עָשְׂתָ֥ה",
+      "kjvText": "he removed her from [being] queen, because she had made",
+      "highlightedWord": "her from [being] queen,"
+    },
+    {
+      "reference": "Jeremiah 13:18",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 18,
+      "hebrewText": "אֱמֹ֥ר לַמֶּ֛לֶךְ  וְלַגְּבִירָ֖ה   הַשְׁפִּ֣ילוּ שֵׁ֑בוּ",
+      "kjvText": "unto the king and to the queen, Humble",
+      "highlightedWord": "and to the queen,"
+    },
+    {
+      "reference": "Jeremiah 29:2",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 2,
+      "hebrewText": "יְכָנְיָֽה־ הַ֠מֶּלֶךְ  וְהַגְּבִירָ֨ה   וְהַסָּרִיסִ֜ים שָׂרֵ֨י",
+      "kjvText": "the king, and the queen, and the eunuchs,",
+      "highlightedWord": "and the queen,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H5398",
+  "lemma": "נָשַׁף",
+  "translit": "nashaph",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 15:10",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 10,
+      "hebrewText": "נָשַׁ֥פְתָּ   בְרוּחֲךָ֖ כִּסָּ֣מוֹ",
+      "kjvText": "Thou didst blow with thy wind, the sea",
+      "highlightedWord": "Thou didst blow"
+    },
+    {
+      "reference": "Isaiah 40:24",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 24,
+      "hebrewText": "גִּזְעָ֑ם וְגַם־  נָשַׁ֤ף   בָּהֶם֙ וַיִּבָ֔שׁוּ",
+      "kjvText": "in the earth: and he shall also blow upon them, and they shall wither,",
+      "highlightedWord": "and he shall also blow"
+    }
+  ]
+}

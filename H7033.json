@@ -1,0 +1,44 @@
+{
+  "number": "H7033",
+  "lemma": "קָלָה",
+  "translit": "qalah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Leviticus 2:14",
+      "book": "Leviticus",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "לַיהוָ֑ה אָבִ֞יב  קָל֤וּי   בָּאֵשׁ֙ גֶּ֣רֶשׂ",
+      "kjvText": "green ears of corn dried by the fire,",
+      "highlightedWord": "of corn dried"
+    },
+    {
+      "reference": "Joshua 5:11",
+      "book": "Joshua",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "הַפֶּ֖סַח מַצּ֣וֹת  וְקָל֑וּי   בְּעֶ֖צֶם הַיּ֥וֹם",
+      "kjvText": "unleavened cakes, and parched [corn] in the selfsame",
+      "highlightedWord": "and parched"
+    },
+    {
+      "reference": "Psalm 38:7",
+      "book": "Psalm",
+      "chapter": 38,
+      "verse": 7,
+      "hebrewText": "כְ֭סָלַי מָלְא֣וּ  נִקְלֶ֑ה   וְאֵ֥ין מְ֝תֹ֗ם",
+      "kjvText": "are filled with a loathsome [disease]: and [there is] no soundness",
+      "highlightedWord": "with a loathsome"
+    },
+    {
+      "reference": "Jeremiah 29:22",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 22,
+      "hebrewText": "וּכְאֶחָ֔ב אֲשֶׁר־  קָלָ֥ם   מֶֽלֶךְ־ בָּבֶ֖ל",
+      "kjvText": "of Babylon roasted in the fire;",
+      "highlightedWord": "roasted"
+    }
+  ]
+}

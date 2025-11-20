@@ -1,0 +1,44 @@
+{
+  "number": "H7258",
+  "lemma": "רֵ֫בֶץ",
+  "translit": "rebets",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Proverbs 24:15",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 15,
+      "hebrewText": "אַֽל־ תְּשַׁדֵּ֥ד  רִבְצֽוֹ׃",
+      "kjvText": "spoil not his resting place:",
+      "highlightedWord": "not his resting place:"
+    },
+    {
+      "reference": "Isaiah 35:7",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 7,
+      "hebrewText": "בִּנְוֵ֤ה תַנִּים֙  רִבְצָ֔הּ   חָצִ֖יר לְקָנֶ֥ה",
+      "kjvText": "of dragons, where each lay, [shall be] grass",
+      "highlightedWord": "where each lay,"
+    },
+    {
+      "reference": "Isaiah 65:10",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 10,
+      "hebrewText": "וְעֵ֥מֶק עָכ֖וֹר  לְרֵ֣בֶץ   בָּקָ֑ר לְעַמִּ֖י",
+      "kjvText": "a place for the herds to lie down in, for my people",
+      "highlightedWord": "to lie down in,"
+    },
+    {
+      "reference": "Jeremiah 50:6",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 6,
+      "hebrewText": "הָלָ֔כוּ שָׁכְח֖וּ  רִבְצָֽם׃",
+      "kjvText": "they have forgotten their restingplace.",
+      "highlightedWord": "their restingplace."
+    }
+  ]
+}

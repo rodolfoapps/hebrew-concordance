@@ -1,0 +1,44 @@
+{
+  "number": "H0491",
+  "lemma": "אַלְמְנוּת",
+  "translit": "almanuth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 38:14",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 14,
+      "hebrewText": "וַתָּסַר֩ בִּגְדֵ֨י  אַלְמְנוּתָ֜הּ   מֵֽעָלֶ֗יהָ וַתְּכַ֤ס",
+      "kjvText": "And she put her widow's garments off",
+      "highlightedWord": "her widow's"
+    },
+    {
+      "reference": "Genesis 38:19",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 19,
+      "hebrewText": "וַתִּלְבַּ֖שׁ בִּגְדֵ֥י  אַלְמְנוּתָֽהּ׃",
+      "kjvText": "the garments of her widowhood.",
+      "highlightedWord": "of her widowhood."
+    },
+    {
+      "reference": "2 Samuel 20:3",
+      "book": "2 Samuel",
+      "chapter": 20,
+      "verse": 3,
+      "hebrewText": "י֥וֹם מֻתָ֖ן  אַלְמְנ֥וּת   חַיּֽוּת׃ ס",
+      "kjvText": "of their death, living in widowhood.",
+      "highlightedWord": "in widowhood."
+    },
+    {
+      "reference": "Isaiah 54:4",
+      "book": "Isaiah",
+      "chapter": 54,
+      "verse": 4,
+      "hebrewText": "תִּשְׁכָּ֔חִי וְחֶרְפַּ֥ת  אַלְמְנוּתַ֖יִךְ   לֹ֥א תִזְכְּרִי־",
+      "kjvText": "the reproach of thy widowhood any more.",
+      "highlightedWord": "of thy widowhood"
+    }
+  ]
+}

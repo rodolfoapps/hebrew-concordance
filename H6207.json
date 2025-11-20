@@ -1,0 +1,26 @@
+{
+  "number": "H6207",
+  "lemma": "עָרַק",
+  "translit": "araq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 30:3",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 3,
+      "hebrewText": "וּבְכָפָ֗ן גַּ֫לְמ֥וּד  הַֽעֹרְקִ֥ים   צִיָּ֑ה אֶ֝֗מֶשׁ",
+      "kjvText": "[they were] solitary; fleeing into the wilderness",
+      "highlightedWord": "fleeing"
+    },
+    {
+      "reference": "Job 30:17",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 17,
+      "hebrewText": "נִקַּ֣ר מֵעָלָ֑י  וְ֝עֹרְקַ֗י   לֹ֣א יִשְׁכָּבֽוּן׃",
+      "kjvText": "in me in the night season: and my sinews take no rest.",
+      "highlightedWord": "and my sinews"
+    }
+  ]
+}

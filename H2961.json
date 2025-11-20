@@ -1,0 +1,26 @@
+{
+  "number": "H2961",
+  "lemma": "טְרִיָּה",
+  "translit": "tari",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 15:15",
+      "book": "Judges",
+      "chapter": 15,
+      "verse": 15,
+      "hebrewText": "לְחִֽי־ חֲמ֖וֹר  טְרִיָּ֑ה   וַיִּשְׁלַ֤ח יָדוֹ֙",
+      "kjvText": "And he found a new jawbone of an ass,",
+      "highlightedWord": "a new"
+    },
+    {
+      "reference": "Isaiah 1:6",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "וְחַבּוּרָ֖ה וּמַכָּ֣ה  טְרִיָּ֑ה   לֹא־ זֹ֙רוּ֙",
+      "kjvText": "and bruises, and putrifying sores:",
+      "highlightedWord": "and putrifying"
+    }
+  ]
+}

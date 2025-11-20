@@ -1,0 +1,44 @@
+{
+  "number": "H1362",
+  "lemma": "גְּבַהּ",
+  "translit": "gabah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 101:5",
+      "book": "Psalm",
+      "chapter": 101,
+      "verse": 5,
+      "hebrewText": "אוֹת֪וֹ אַ֫צְמִ֥ית  גְּֽבַהּ־   עֵ֭ינַיִם וּרְחַ֣ב",
+      "kjvText": "him will I cut off: him that hath an high look",
+      "highlightedWord": "him that hath an high"
+    },
+    {
+      "reference": "Proverbs 16:5",
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "יְ֭הוָה כָּל־  גְּבַהּ־   לֵ֑ב יָ֥ד",
+      "kjvText": "Every one [that is] proud in heart",
+      "highlightedWord": "Every one [that is] proud"
+    },
+    {
+      "reference": "Ecclesiastes 7:8",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "אֶֽרֶךְ־ ר֖וּחַ  מִגְּבַהּ־   רֽוּחַ׃",
+      "kjvText": "[is] better than the proud in spirit.",
+      "highlightedWord": "than the proud"
+    },
+    {
+      "reference": "Ezekiel 31:3",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 3,
+      "hebrewText": "וְחֹ֥רֶשׁ מֵצַ֖ל  וּגְבַ֣הּ   קוֹמָ֑ה וּבֵ֣ין",
+      "kjvText": "shroud, and of an high stature;",
+      "highlightedWord": "and of an high"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H5226",
+  "lemma": "נֵ֫כַח",
+  "translit": "nekach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 14:2",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 2,
+      "hebrewText": "בַּ֣עַל צְפֹ֔ן  נִכְח֥וֹ   תַחֲנ֖וּ עַל־",
+      "kjvText": "Baalzephon: before it shall ye encamp",
+      "highlightedWord": "before"
+    },
+    {
+      "reference": "Ezekiel 46:9",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "verse": 9,
+      "hebrewText": "ב֔וֹ כִּ֥י  נִכְח֖וֹ   [יֵצְאוּ כ]",
+      "kjvText": "but shall go forth over against it.",
+      "highlightedWord": "over against"
+    }
+  ]
+}

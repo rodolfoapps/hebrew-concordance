@@ -1,0 +1,53 @@
+{
+  "number": "H2191",
+  "lemma": "זְעֵיר",
+  "translit": "zeer",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Job 36:2",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 2,
+      "hebrewText": "כַּתַּר־ לִ֣י  זְ֭עֵיר   וַאֲחַוֶּ֑ךָּ כִּ֤י",
+      "kjvText": "Suffer me a little, and I will shew",
+      "highlightedWord": "me a little,"
+    },
+    {
+      "reference": "Isaiah 28:10",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 10,
+      "hebrewText": "קַ֣ו לָקָ֑ו  זְעֵ֥יר   שָׁ֖ם זְעֵ֥יר",
+      "kjvText": "upon line; here a little, [and] there a little:",
+      "highlightedWord": "here a little,"
+    },
+    {
+      "reference": "Isaiah 28:10",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 10,
+      "hebrewText": "זְעֵ֥יר שָׁ֖ם  זְעֵ֥יר   שָֽׁם׃",
+      "kjvText": "here a little, [and] there a little:",
+      "highlightedWord": "[and] there a little:"
+    },
+    {
+      "reference": "Isaiah 28:13",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 13,
+      "hebrewText": "קַ֣ו לָקָ֔ו  זְעֵ֥יר   שָׁ֖ם זְעֵ֣יר",
+      "kjvText": "upon line; here a little, [and] there a little;",
+      "highlightedWord": "here a little,"
+    },
+    {
+      "reference": "Isaiah 28:13",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 13,
+      "hebrewText": "זְעֵ֥יר שָׁ֖ם  זְעֵ֣יר   שָׁ֑ם לְמַ֨עַן",
+      "kjvText": "here a little, [and] there a little; that they might go,",
+      "highlightedWord": "[and] there a little;"
+    }
+  ]
+}

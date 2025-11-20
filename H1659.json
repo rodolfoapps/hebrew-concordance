@@ -1,0 +1,26 @@
+{
+  "number": "H1659",
+  "lemma": "גָּשַׁשׁ",
+  "translit": "gashash",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 59:10",
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 10,
+      "hebrewText": "נְגַֽשְׁשָׁ֤ה   כַֽעִוְרִים֙ קִ֔יר",
+      "kjvText": "We grope for the wall like the blind,",
+      "highlightedWord": "We grope"
+    },
+    {
+      "reference": "Isaiah 59:10",
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 10,
+      "hebrewText": "וּכְאֵ֥ין עֵינַ֖יִם  נְגַשֵּׁ֑שָׁה   כָּשַׁ֤לְנוּ בַֽצָּהֳרַ֙יִם֙",
+      "kjvText": "like the blind, and we grope as if [we had] no eyes:",
+      "highlightedWord": "and we grope"
+    }
+  ]
+}

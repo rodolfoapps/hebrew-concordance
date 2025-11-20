@@ -1,0 +1,26 @@
+{
+  "number": "H0695",
+  "lemma": "אָ֫רֶב",
+  "translit": "ereb",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 37:8",
+      "book": "Job",
+      "chapter": 37,
+      "verse": 8,
+      "hebrewText": "חַיָּ֣ה בְמוֹ־  אָ֑רֶב   וּבִמְע֖וֹנֹתֶ֣יהָ תִשְׁכֹּֽן׃",
+      "kjvText": "into dens, and remain",
+      "highlightedWord": "dens,"
+    },
+    {
+      "reference": "Job 38:40",
+      "book": "Job",
+      "chapter": 38,
+      "verse": 40,
+      "hebrewText": "בַסֻּכָּ֣ה לְמוֹ־  אָֽרֶב׃",
+      "kjvText": "in the covert to lie in wait?",
+      "highlightedWord": "lie in wait?"
+    }
+  ]
+}

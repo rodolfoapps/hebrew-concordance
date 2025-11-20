@@ -1,0 +1,44 @@
+{
+  "number": "H8113",
+  "lemma": "שִׁמְרִי",
+  "translit": "Shimri",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 4:37",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 37,
+      "hebrewText": "יְדָיָ֥ה בֶן־  שִׁמְרִ֖י   בֶּן־ שְׁמַֽעְיָֽה׃",
+      "kjvText": "the son of Shimri, the son",
+      "highlightedWord": "of Shimri,"
+    },
+    {
+      "reference": "1 Chronicles 11:45",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 45,
+      "hebrewText": "יְדִֽיעֲאֵל֙ בֶּן־  שִׁמְרִ֔י   וְיֹחָ֥א אָחִ֖יו",
+      "kjvText": "the son of Shimri, and Joha",
+      "highlightedWord": "of Shimri,"
+    },
+    {
+      "reference": "1 Chronicles 26:10",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 10,
+      "hebrewText": "מְרָרִ֖י בָּנִ֑ים  שִׁמְרִ֤י   הָרֹאשׁ֙ כִּ֣י",
+      "kjvText": "had sons; Simri the chief,",
+      "highlightedWord": "Simri"
+    },
+    {
+      "reference": "2 Chronicles 29:13",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 13,
+      "hebrewText": "בְּנֵי֙ אֱלִ֣יצָפָ֔ן  שִׁמְרִ֖י   [וִיעוּאֵל כ]",
+      "kjvText": "of Elizaphan; Shimri, and Jeiel:",
+      "highlightedWord": "Shimri,"
+    }
+  ]
+}

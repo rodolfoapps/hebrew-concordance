@@ -1,0 +1,44 @@
+{
+  "number": "H3209",
+  "lemma": "יִלּוֹד",
+  "translit": "yillod",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 1:22",
+      "book": "Exodus",
+      "chapter": 1,
+      "verse": 22,
+      "hebrewText": "כָּל־ הַבֵּ֣ן  הַיִּלּ֗וֹד   הַיְאֹ֙רָה֙ תַּשְׁלִיכֻ֔הוּ",
+      "kjvText": "Every son that is born ye shall cast",
+      "highlightedWord": "that is born"
+    },
+    {
+      "reference": "Joshua 5:5",
+      "book": "Joshua",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "וְכָל־ הָ֠עָם  הַיִּלֹּדִ֨ים   בַּמִּדְבָּ֥ר בַּדֶּ֛רֶךְ",
+      "kjvText": "but all the people [that were] born in the wilderness",
+      "highlightedWord": "[that were] born"
+    },
+    {
+      "reference": "2 Samuel 5:14",
+      "book": "2 Samuel",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "וְאֵ֗לֶּה שְׁמ֛וֹת  הַיִּלֹּדִ֥ים   ל֖וֹ בִּירוּשָׁלִָ֑ם",
+      "kjvText": "And these [be] the names of those that were born unto him in Jerusalem;",
+      "highlightedWord": "of those that were born"
+    },
+    {
+      "reference": "2 Samuel 12:14",
+      "book": "2 Samuel",
+      "chapter": 12,
+      "verse": 14,
+      "hebrewText": "גַּ֗ם הַבֵּ֛ן  הַיִּלּ֥וֹד   לְךָ֖ מ֥וֹת",
+      "kjvText": "the child also [that is] born unto thee shall surely",
+      "highlightedWord": "also [that is] born"
+    }
+  ]
+}

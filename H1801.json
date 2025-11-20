@@ -1,0 +1,53 @@
+{
+  "number": "H1801",
+  "lemma": "דָּלַג",
+  "translit": "dalag",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 22:30",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 30,
+      "hebrewText": "גְּד֑וּד בֵּאלֹהַ֖י  אֲדַלֶּג־   שֽׁוּר׃",
+      "kjvText": "by my God have I leaped over a wall.",
+      "highlightedWord": "have I leaped over"
+    },
+    {
+      "reference": "Psalm 18:29",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 29,
+      "hebrewText": "גְּד֑וּד וּ֝בֵֽאלֹהַ֗י  אֲדַלֶּג־   שֽׁוּר׃",
+      "kjvText": "and by my God have I leaped over a wall.",
+      "highlightedWord": "have I leaped over"
+    },
+    {
+      "reference": "Songs 2:8",
+      "book": "Songs",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "זֶ֖ה בָּ֑א  מְדַלֵּג֙   עַל־ הֶ֣הָרִ֔ים",
+      "kjvText": "behold, he cometh leaping upon the mountains,",
+      "highlightedWord": "leaping"
+    },
+    {
+      "reference": "Isaiah 35:6",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 6,
+      "hebrewText": "אָ֣ז  יְדַלֵּ֤ג   כָּֽאַיָּל֙ פִּסֵּ֔חַ",
+      "kjvText": "Then shall the lame [man] leap as an hart,",
+      "highlightedWord": "[man] leap"
+    },
+    {
+      "reference": "Zephaniah 1:9",
+      "book": "Zephaniah",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "עַ֧ל כָּל־  הַדּוֹלֵ֛ג   עַל־ הַמִּפְתָּ֖ן",
+      "kjvText": "also will I punish all those that leap on the threshold,",
+      "highlightedWord": "all those that leap"
+    }
+  ]
+}

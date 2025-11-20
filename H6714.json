@@ -1,0 +1,44 @@
+{
+  "number": "H6714",
+  "lemma": "צֹ֫חַר",
+  "translit": "Tsochar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 23:8",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 8,
+      "hebrewText": "בְּעֶפְר֥וֹן בֶּן־  צֹֽחַר׃",
+      "kjvText": "for me to Ephron the son of Zohar,",
+      "highlightedWord": "of Zohar,"
+    },
+    {
+      "reference": "Genesis 25:9",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 9,
+      "hebrewText": "עֶפְרֹ֤ן בֶּן־  צֹ֙חַר֙   הַֽחִתִּ֔י אֲשֶׁ֖ר",
+      "kjvText": "the son of Zohar the Hittite,",
+      "highlightedWord": "of Zohar"
+    },
+    {
+      "reference": "Genesis 46:10",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 10,
+      "hebrewText": "וְאֹ֖הַד וְיָכִ֣ין  וְצֹ֑חַר   וְשָׁא֖וּל בֶּן־",
+      "kjvText": "and Jachin, and Zohar, and Shaul",
+      "highlightedWord": "and Zohar,"
+    },
+    {
+      "reference": "Exodus 6:15",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "וְאֹ֙הַד֙ וְיָכִ֣ין  וְצֹ֔חַר   וְשָׁא֖וּל בֶּן־",
+      "kjvText": "and Jachin, and Zohar, and Shaul",
+      "highlightedWord": "and Zohar,"
+    }
+  ]
+}

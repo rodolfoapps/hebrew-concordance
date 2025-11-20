@@ -1,0 +1,35 @@
+{
+  "number": "H5132",
+  "lemma": "נוּץ",
+  "translit": "nuts",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Songs 6:11",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "הֲפָֽרְחָ֣ה הַגֶּ֔פֶן  הֵנֵ֖צוּ   הָרִמֹּנִֽים׃",
+      "kjvText": "[and] the pomegranates budded.",
+      "highlightedWord": "budded."
+    },
+    {
+      "reference": "Songs 7:12",
+      "book": "Songs",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "פִּתַּ֣ח הַסְּמָדַ֔ר  הֵנֵ֖צוּ   הָרִמּוֹנִ֑ים שָׁ֛ם",
+      "kjvText": "[and] the pomegranates bud forth: there will I give",
+      "highlightedWord": "bud forth:"
+    },
+    {
+      "reference": "Lamentations 4:15",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "תִּגָּ֔עוּ כִּ֥י  נָצ֖וּ   גַּם־ נָ֑עוּ",
+      "kjvText": "touch not: when they fled away and wandered,",
+      "highlightedWord": "not: when they fled away"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H8323",
+  "lemma": "שָׂרַר",
+  "translit": "sarar",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Numbers 16:13",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 13,
+      "hebrewText": "בַּמִּדְבָּ֑ר כִּֽי־  תִשְׂתָּרֵ֥ר   עָלֵ֖ינוּ גַּם־",
+      "kjvText": "except thou make thyself altogether a prince",
+      "highlightedWord": "thyself altogether"
+    },
+    {
+      "reference": "Numbers 16:13",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 13,
+      "hebrewText": "עָלֵ֖ינוּ גַּם־  הִשְׂתָּרֵֽר׃",
+      "kjvText": "thyself altogether a prince over us?",
+      "highlightedWord": "a prince"
+    },
+    {
+      "reference": "Esther 1:22",
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 22,
+      "hebrewText": "כָּל־ אִישׁ֙  שֹׂרֵ֣ר   בְּבֵית֔וֹ וּמְדַבֵּ֖ר",
+      "kjvText": "that every man should bear rule in his own house,",
+      "highlightedWord": "should bear rule"
+    },
+    {
+      "reference": "Proverbs 8:16",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "בִּ֭י שָׂרִ֣ים  יָשֹׂ֑רוּ   וּ֝נְדִיבִ֗ים כָּל־",
+      "kjvText": "By me princes rule, and nobles,",
+      "highlightedWord": "rule,"
+    },
+    {
+      "reference": "Isaiah 32:1",
+      "book": "Isaiah",
+      "chapter": 32,
+      "verse": 1,
+      "hebrewText": "וּלְשָׂרִ֖ים לְמִשְׁפָּ֥ט  יָשֹֽׂרוּ׃",
+      "kjvText": "and princes shall rule in judgment.",
+      "highlightedWord": "shall rule"
+    }
+  ]
+}

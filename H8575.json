@@ -1,0 +1,53 @@
+{
+  "number": "H8575",
+  "lemma": "תַּנְחוּמִים",
+  "translit": "tanchum",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Job 15:11",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 11,
+      "hebrewText": "הַמְעַ֣ט מִ֭מְּךָ  תַּנְחֻמ֣וֹת   אֵ֑ל וְ֝דָבָ֗ר",
+      "kjvText": "[Are] the consolations of God small",
+      "highlightedWord": "[Are] the consolations"
+    },
+    {
+      "reference": "Job 21:2",
+      "book": "Job",
+      "chapter": 21,
+      "verse": 2,
+      "hebrewText": "וּתְהִי־ זֹ֝֗את  תַּנְח֥וּמֹֽתֵיכֶֽם׃",
+      "kjvText": "my speech, and let this be your consolations.",
+      "highlightedWord": "and let this be your consolations."
+    },
+    {
+      "reference": "Psalm 94:19",
+      "book": "Psalm",
+      "chapter": 94,
+      "verse": 19,
+      "hebrewText": "שַׂרְעַפַּ֣י בְּקִרְבִּ֑י  תַּ֝נְחוּמֶ֗יךָ   יְֽשַׁעַשְׁע֥וּ נַפְשִֽׁי׃",
+      "kjvText": "within me thy comforts delight",
+      "highlightedWord": "me thy comforts"
+    },
+    {
+      "reference": "Isaiah 66:11",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 11,
+      "hebrewText": "וּשְׂבַעְתֶּ֔ם מִשֹּׁ֖ד  תַּנְחֻמֶ֑יהָ   לְמַ֧עַן תָּמֹ֛צּוּ",
+      "kjvText": "with the breasts of her consolations; that ye may milk out,",
+      "highlightedWord": "of her consolations;"
+    },
+    {
+      "reference": "Jeremiah 16:7",
+      "book": "Jeremiah",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "אוֹתָם֙ כּ֣וֹס  תַּנְחוּמִ֔ים   עַל־ אָבִ֖יו",
+      "kjvText": "neither shall [men] give them the cup of consolation to drink",
+      "highlightedWord": "of consolation"
+    }
+  ]
+}

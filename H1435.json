@@ -1,0 +1,44 @@
+{
+  "number": "H1435",
+  "lemma": "גִּדֵּל",
+  "translit": "Giddel",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:47",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 47,
+      "hebrewText": "בְּנֵי־  גִדֵּ֥ל   בְּנֵי־ גַ֖חַר",
+      "kjvText": "The children of Giddel, the children",
+      "highlightedWord": "of Giddel,"
+    },
+    {
+      "reference": "Ezra 2:56",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 56,
+      "hebrewText": "דַרְק֖וֹן בְּנֵ֥י  גִדֵּֽל׃",
+      "kjvText": "of Darkon, the children of Giddel,",
+      "highlightedWord": "of Giddel,"
+    },
+    {
+      "reference": "Nehemiah 7:49",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 49,
+      "hebrewText": "חָנָ֥ן בְּנֵי־  גִדֵּ֖ל   בְּנֵי־ גָֽחַר׃",
+      "kjvText": "the children of Giddel, the children",
+      "highlightedWord": "of Giddel,"
+    },
+    {
+      "reference": "Nehemiah 7:58",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 58,
+      "hebrewText": "דַרְק֖וֹן בְּנֵ֥י  גִדֵּֽל׃",
+      "kjvText": "of Darkon, the children of Giddel,",
+      "highlightedWord": "of Giddel,"
+    }
+  ]
+}

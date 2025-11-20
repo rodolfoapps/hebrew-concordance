@@ -1,0 +1,26 @@
+{
+  "number": "H3620",
+  "lemma": "כְּלוּב",
+  "translit": "Kelub",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 4:11",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "וּכְל֥וּב   אֲחִֽי־ שׁוּחָ֖ה",
+      "kjvText": "And Chelub the brother of Shuah",
+      "highlightedWord": "And Chelub"
+    },
+    {
+      "reference": "1 Chronicles 27:26",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 26,
+      "hebrewText": "עֶזְרִ֖י בֶּן־  כְּלֽוּב׃",
+      "kjvText": "[was] Ezri the son of Chelub:",
+      "highlightedWord": "of Chelub:"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H4364",
+  "lemma": "מַכְמֹרִים",
+  "translit": "makmar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 141:10",
+      "book": "Psalm",
+      "chapter": 141,
+      "verse": 10,
+      "hebrewText": "יִפְּל֣וּ  בְמַכְמֹרָ֣יו   רְשָׁעִ֑ים יַ֥חַד",
+      "kjvText": "fall into their own nets, whilst that I withal",
+      "highlightedWord": "into their own nets,"
+    },
+    {
+      "reference": "Isaiah 51:20",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 20,
+      "hebrewText": "חוּצ֖וֹת כְּת֣וֹא  מִכְמָ֑ר   הַֽמְלֵאִ֥ים חֲמַת־",
+      "kjvText": "as a wild bull in a net: they are full",
+      "highlightedWord": "in a net:"
+    }
+  ]
+}

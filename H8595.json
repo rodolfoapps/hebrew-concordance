@@ -1,0 +1,26 @@
+{
+  "number": "H8595",
+  "lemma": "תַּעְתֻּ֫עַ",
+  "translit": "tatuim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 10:15",
+      "book": "Jeremiah",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "הֵ֔מָּה מַעֲשֵׂ֖ה  תַּעְתֻּעִ֑ים   בְּעֵ֥ת פְּקֻדָּתָ֖ם",
+      "kjvText": "[and] the work of errors: in the time",
+      "highlightedWord": "of errors:"
+    },
+    {
+      "reference": "Jeremiah 51:18",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 18,
+      "hebrewText": "הֵ֔מָּה מַעֲשֵׂ֖ה  תַּעְתֻּעִ֑ים   בְּעֵ֥ת פְּקֻדָּתָ֖ם",
+      "kjvText": "the work of errors: in the time",
+      "highlightedWord": "of errors:"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H8278",
+  "lemma": "שְׂרָד",
+  "translit": "serad",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 31:10",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 10,
+      "hebrewText": "וְאֵ֖ת בִּגְדֵ֣י  הַשְּׂרָ֑ד   וְאֶת־ בִּגְדֵ֤י",
+      "kjvText": "And the cloths of service, and the holy",
+      "highlightedWord": "of service,"
+    },
+    {
+      "reference": "Exodus 35:19",
+      "book": "Exodus",
+      "chapter": 35,
+      "verse": 19,
+      "hebrewText": "אֶת־ בִּגְדֵ֥י  הַשְּׂרָ֖ד   לְשָׁרֵ֣ת בַּקֹּ֑דֶשׁ",
+      "kjvText": "The cloths of service, to do service",
+      "highlightedWord": "of service,"
+    },
+    {
+      "reference": "Exodus 39:1",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 1,
+      "hebrewText": "עָשׂ֥וּ בִגְדֵי־  שְׂרָ֖ד   לְשָׁרֵ֣ת בַּקֹּ֑דֶשׁ",
+      "kjvText": "cloths of service, to do service",
+      "highlightedWord": "of service,"
+    },
+    {
+      "reference": "Exodus 39:41",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 41,
+      "hebrewText": "אֶת־ בִּגְדֵ֥י  הַשְּׂרָ֖ד   לְשָׁרֵ֣ת בַּקֹּ֑דֶשׁ",
+      "kjvText": "The cloths of service to do service",
+      "highlightedWord": "of service"
+    }
+  ]
+}

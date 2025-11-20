@@ -1,0 +1,71 @@
+{
+  "number": "H8450",
+  "lemma": "תּוֹרִין",
+  "translit": "tor",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:9",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "חַשְׁחָ֡ן וּבְנֵ֣י  תוֹרִ֣ין   וְדִכְרִ֣ין וְאִמְּרִ֣ין ׀",
+      "kjvText": "both young bullocks, and rams,",
+      "highlightedWord": "bullocks,"
+    },
+    {
+      "reference": "Ezra 6:17",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 17,
+      "hebrewText": "אֱלָהָ֣א דְנָה֒  תּוֹרִ֣ין   מְאָ֔ה דִּכְרִ֣ין",
+      "kjvText": "an hundred bullocks, two hundred",
+      "highlightedWord": "bullocks,"
+    },
+    {
+      "reference": "Ezra 7:17",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "בְּכַסְפָּ֣א דְנָ֗ה  תּוֹרִ֤ין ׀   דִּכְרִין֙ אִמְּרִ֔ין",
+      "kjvText": "with this money bullocks, rams, lambs,",
+      "highlightedWord": "bullocks,"
+    },
+    {
+      "reference": "Daniel 4:25",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 25,
+      "hebrewText": "מְדֹרָ֜ךְ וְעִשְׂבָּ֥א  כְתוֹרִ֣ין ׀   לָ֣ךְ יְטַֽעֲמ֗וּן",
+      "kjvText": "grass as oxen, and they shall wet",
+      "highlightedWord": "as oxen,"
+    },
+    {
+      "reference": "Daniel 4:32",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 32,
+      "hebrewText": "מְדֹרָ֗ךְ עִשְׂבָּ֤א  כְתוֹרִין֙   לָ֣ךְ יְטַעֲמ֔וּן",
+      "kjvText": "grass as oxen, and seven",
+      "highlightedWord": "as oxen,"
+    },
+    {
+      "reference": "Daniel 4:33",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 33,
+      "hebrewText": "טְרִ֔יד וְעִשְׂבָּ֤א  כְתוֹרִין֙   יֵאכֻ֔ל וּמִטַּ֥ל",
+      "kjvText": "grass as oxen, and his body",
+      "highlightedWord": "as oxen,"
+    },
+    {
+      "reference": "Daniel 5:21",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 21,
+      "hebrewText": "מְדוֹרֵ֔הּ עִשְׂבָּ֤א  כְתוֹרִין֙   יְטַ֣עֲמוּנֵּ֔הּ וּמִטַּ֥ל",
+      "kjvText": "him with grass like oxen, and his body",
+      "highlightedWord": "like oxen,"
+    }
+  ]
+}

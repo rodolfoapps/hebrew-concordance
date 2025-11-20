@@ -1,0 +1,53 @@
+{
+  "number": "H3849",
+  "lemma": "לֹג",
+  "translit": "log",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Leviticus 14:10",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 10,
+      "hebrewText": "בְּלוּלָ֣ה בַשֶּׁ֔מֶן  וְלֹ֥ג   אֶחָ֖ד שָֽׁמֶן׃",
+      "kjvText": "with oil, and one log of oil.",
+      "highlightedWord": "log"
+    },
+    {
+      "reference": "Leviticus 14:12",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 12,
+      "hebrewText": "לְאָשָׁ֖ם וְאֶת־  לֹ֣ג   הַשָּׁ֑מֶן וְהֵנִ֥יף",
+      "kjvText": "him for a trespass offering, and the log of oil,",
+      "highlightedWord": "and the log"
+    },
+    {
+      "reference": "Leviticus 14:15",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 15,
+      "hebrewText": "וְלָקַ֥ח הַכֹּהֵ֖ן  מִלֹּ֣ג   הַשָּׁ֑מֶן וְיָצַ֛ק",
+      "kjvText": "shall take [some] of the log of oil,",
+      "highlightedWord": "[some] of the log"
+    },
+    {
+      "reference": "Leviticus 14:21",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 21,
+      "hebrewText": "בַּשֶּׁ֛מֶן לְמִנְחָ֖ה  וְלֹ֥ג   שָֽׁמֶן׃",
+      "kjvText": "for a meat offering, and a log of oil;",
+      "highlightedWord": "and a log"
+    },
+    {
+      "reference": "Leviticus 14:24",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 24,
+      "hebrewText": "הָאָשָׁ֖ם וְאֶת־  לֹ֣ג   הַשָּׁ֑מֶן וְהֵנִ֨יף",
+      "kjvText": "of the trespass offering, and the log of oil,",
+      "highlightedWord": "and the log"
+    }
+  ]
+}

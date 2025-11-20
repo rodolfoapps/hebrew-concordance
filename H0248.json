@@ -1,0 +1,26 @@
+{
+  "number": "H0248",
+  "lemma": "אֶזְר֫וֹעַ",
+  "translit": "ezroa",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 31:22",
+      "book": "Job",
+      "chapter": 31,
+      "verse": 22,
+      "hebrewText": "מִשִּׁכְמָ֣ה תִפּ֑וֹל  וְ֝אֶזְרֹעִ֗י   מִקָּנָ֥ה תִשָּׁבֵֽר׃",
+      "kjvText": "from my shoulder blade, and mine arm be broken",
+      "highlightedWord": "and mine arm"
+    },
+    {
+      "reference": "Jeremiah 32:21",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 21,
+      "hebrewText": "וּבְיָ֤ד חֲזָקָה֙  וּבְאֶזְר֣וֹעַ   נְטוּיָ֔ה וּבְמוֹרָ֖א",
+      "kjvText": "and with a stretched out arm, and with great",
+      "highlightedWord": "arm,"
+    }
+  ]
+}

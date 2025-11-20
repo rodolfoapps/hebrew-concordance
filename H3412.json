@@ -1,0 +1,71 @@
+{
+  "number": "H3412",
+  "lemma": "יַרְמוּת",
+  "translit": "Yarmuth",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Joshua 10:3",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "פִּרְאָ֨ם מֶֽלֶךְ־  יַרְמ֜וּת   וְאֶל־ יָפִ֧יעַ",
+      "kjvText": "king of Jarmuth, and unto Japhia",
+      "highlightedWord": "of Jarmuth,"
+    },
+    {
+      "reference": "Joshua 10:5",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "חֶבְר֤וֹן מֶֽלֶךְ־  יַרְמוּת֙   מֶֽלֶךְ־ לָכִ֣ישׁ",
+      "kjvText": "the king of Jarmuth, the king",
+      "highlightedWord": "of Jarmuth,"
+    },
+    {
+      "reference": "Joshua 10:23",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 23,
+      "hebrewText": "אֶת־ מֶ֣לֶךְ  יַרְמ֔וּת   אֶת־ מֶ֥לֶךְ",
+      "kjvText": "the king of Jarmuth, the king",
+      "highlightedWord": "of Jarmuth,"
+    },
+    {
+      "reference": "Joshua 12:11",
+      "book": "Joshua",
+      "chapter": 12,
+      "verse": 11,
+      "hebrewText": "מֶ֤לֶךְ  יַרְמוּת֙   אֶחָ֔ד מֶ֥לֶךְ",
+      "kjvText": "The king of Jarmuth, one; the king",
+      "highlightedWord": "of Jarmuth,"
+    },
+    {
+      "reference": "Joshua 15:35",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 35,
+      "hebrewText": "יַרְמוּת֙   וַעֲדֻלָּ֔ם שׂוֹכֹ֖ה",
+      "kjvText": "Jarmuth, and Adullam, Socoh,",
+      "highlightedWord": "Jarmuth,"
+    },
+    {
+      "reference": "Joshua 21:29",
+      "book": "Joshua",
+      "chapter": 21,
+      "verse": 29,
+      "hebrewText": "אֶת־  יַרְמוּת֙   וְאֶת־ מִגְרָשֶׁ֔הָ",
+      "kjvText": "Jarmuth with her suburbs, Engannim",
+      "highlightedWord": "Jarmuth"
+    },
+    {
+      "reference": "Nehemiah 11:29",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 29,
+      "hebrewText": "רִמּ֛וֹן וּבְצָרְעָ֖ה  וּבְיַרְמֽוּת׃",
+      "kjvText": "and at Zareah, and at Jarmuth,",
+      "highlightedWord": "and at Jarmuth,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H0554",
+  "lemma": "אֲמֻצִּים",
+  "translit": "amots",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Zechariah 6:3",
+      "book": "Zechariah",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "סוּסִ֥ים בְּרֻדִּ֖ים  אֲמֻצִּֽים׃",
+      "kjvText": "chariot grisled and bay horses.",
+      "highlightedWord": "and bay"
+    },
+    {
+      "reference": "Zechariah 6:7",
+      "book": "Zechariah",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "וְהָאֲמֻצִּ֣ים   יָצְא֗וּ וַיְבַקְשׁוּ֙",
+      "kjvText": "And the bay went forth, and sought",
+      "highlightedWord": "And the bay"
+    }
+  ]
+}

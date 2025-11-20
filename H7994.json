@@ -1,0 +1,26 @@
+{
+  "number": "H7994",
+  "lemma": "שָׁלָך",
+  "translit": "shalak",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:17",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "הַכּ֥וֹס וְאֶת־  הַשָּׁלָ֖ךְ   וְאֶת־ הַיַּנְשֽׁוּף׃",
+      "kjvText": "And the little owl, and the cormorant, and the great owl,",
+      "highlightedWord": "and the cormorant,"
+    },
+    {
+      "reference": "Deuteronomy 14:17",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 17,
+      "hebrewText": "הָרָחָ֖מָה וְאֶת־  הַשָּׁלָֽךְ׃",
+      "kjvText": "and the gier eagle, and the cormorant,",
+      "highlightedWord": "and the cormorant,"
+    }
+  ]
+}

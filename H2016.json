@@ -1,0 +1,26 @@
+{
+  "number": "H2016",
+  "lemma": "הֵ֫פֶך",
+  "translit": "hephek",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 16:34",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 34,
+      "hebrewText": "וַיְהִי־ בָ֨ךְ  הֵ֤פֶךְ   מִן־ הַנָּשִׁים֙",
+      "kjvText": "And the contrary is in thee from [other] women",
+      "highlightedWord": "And the contrary"
+    },
+    {
+      "reference": "Ezekiel 16:34",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 34,
+      "hebrewText": "לָ֖ךְ וַתְּהִ֥י  לְהֶֽפֶךְ׃",
+      "kjvText": "unto thee, therefore thou art contrary.",
+      "highlightedWord": "contrary."
+    }
+  ]
+}

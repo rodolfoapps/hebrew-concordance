@@ -1,0 +1,26 @@
+{
+  "number": "H8143",
+  "lemma": "שֶׁנְהַבִּים",
+  "translit": "shenhabbim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 10:22",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 22,
+      "hebrewText": "זָהָ֣ב וָכֶ֔סֶף  שֶׁנְהַבִּ֥ים   וְקֹפִ֖ים וְתֻכִּיִּֽים׃",
+      "kjvText": "and silver, ivory, and apes,",
+      "highlightedWord": "ivory,"
+    },
+    {
+      "reference": "2 Chronicles 9:21",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 21,
+      "hebrewText": "זָהָ֣ב וָכֶ֔סֶף  שֶׁנְהַבִּ֥ים   וְקוֹפִ֖ים וְתוּכִּיִּֽים׃",
+      "kjvText": "and silver, ivory, and apes,",
+      "highlightedWord": "ivory,"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H0092",
+  "lemma": "אֲגֻדָּה",
+  "translit": "aguddah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 12:22",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 22,
+      "hebrewText": "וּלְקַחְתֶּ֞ם  אֲגֻדַּ֣ת   אֵז֗וֹב וּטְבַלְתֶּם֮",
+      "kjvText": "And ye shall take a bunch of hyssop,",
+      "highlightedWord": "a bunch"
+    },
+    {
+      "reference": "2 Samuel 2:25",
+      "book": "2 Samuel",
+      "chapter": 2,
+      "verse": 25,
+      "hebrewText": "אַבְנֵ֔ר וַיִּהְי֖וּ  לַאֲגֻדָּ֣ה   אֶחָ֑ת וַיַּ֣עַמְד֔וּ",
+      "kjvText": "and became one troop, and stood",
+      "highlightedWord": "troop,"
+    },
+    {
+      "reference": "Isaiah 58:6",
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 6,
+      "hebrewText": "רֶ֔שַׁע הַתֵּ֖ר  אֲגֻדּ֣וֹת   מוֹטָ֑ה וְשַׁלַּ֤ח",
+      "kjvText": "the heavy burdens, and to let the oppressed",
+      "highlightedWord": "burdens,"
+    },
+    {
+      "reference": "Amos 9:6",
+      "book": "Amos",
+      "chapter": 9,
+      "verse": 6,
+      "hebrewText": "(מַעֲלֹותָ֔יו ק)  וַאֲגֻדָּת֖וֹ   עַל־ אֶ֣רֶץ",
+      "kjvText": "and hath founded his troop in the earth;",
+      "highlightedWord": "his troop"
+    }
+  ]
+}

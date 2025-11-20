@@ -1,0 +1,26 @@
+{
+  "number": "H8312",
+  "lemma": "שַׂרְעַף",
+  "translit": "sarappim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 94:19",
+      "book": "Psalm",
+      "chapter": 94,
+      "verse": 19,
+      "hebrewText": "בְּרֹ֣ב  שַׂרְעַפַּ֣י   בְּקִרְבִּ֑י תַּ֝נְחוּמֶ֗יךָ",
+      "kjvText": "In the multitude of my thoughts within",
+      "highlightedWord": "of my thoughts"
+    },
+    {
+      "reference": "Psalm 139:23",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 23,
+      "hebrewText": "בְּ֝חָנֵ֗נִי וְדַ֣ע  שַׂרְעַפָּֽי׃",
+      "kjvText": "try me, and know my thoughts:",
+      "highlightedWord": "my thoughts:"
+    }
+  ]
+}

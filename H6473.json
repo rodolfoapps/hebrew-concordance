@@ -1,0 +1,44 @@
+{
+  "number": "H6473",
+  "lemma": "פָּעַר",
+  "translit": "paar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Job 16:10",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 10,
+      "hebrewText": "פָּעֲר֬וּ   עָלַ֨י ׀ בְּפִיהֶ֗ם",
+      "kjvText": "They have gaped upon me with their mouth;",
+      "highlightedWord": "They have gaped"
+    },
+    {
+      "reference": "Job 29:23",
+      "book": "Job",
+      "chapter": 29,
+      "verse": 23,
+      "hebrewText": "לִ֑י וּ֝פִיהֶ֗ם  פָּעֲר֥וּ   לְמַלְקֽוֹשׁ׃",
+      "kjvText": "for me as for the rain; and they opened their mouth",
+      "highlightedWord": "and they opened"
+    },
+    {
+      "reference": "Psalm 119:131",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 131,
+      "hebrewText": "פִּֽי־  פָ֭עַרְתִּי   וָאֶשְׁאָ֑פָה כִּ֖י",
+      "kjvText": "I opened my mouth, and panted:",
+      "highlightedWord": "I opened"
+    },
+    {
+      "reference": "Isaiah 5:14",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "שְּׁאוֹל֙ נַפְשָׁ֔הּ  וּפָעֲרָ֥ה   פִ֖יהָ לִבְלִי־",
+      "kjvText": "herself, and opened her mouth",
+      "highlightedWord": "and opened"
+    }
+  ]
+}

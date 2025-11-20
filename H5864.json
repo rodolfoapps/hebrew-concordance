@@ -1,0 +1,26 @@
+{
+  "number": "H5864",
+  "lemma": "עִיִּים",
+  "translit": "Iyyim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 33:45",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 45,
+      "hebrewText": "וַיִּסְע֖וּ  מֵעִיִּ֑ים   וַֽיַּחֲנ֖וּ בְּדִיבֹ֥ן",
+      "kjvText": "And they departed from Iim, and pitched",
+      "highlightedWord": "from Iim,"
+    },
+    {
+      "reference": "Joshua 15:29",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 29,
+      "hebrewText": "בַּעֲלָ֥ה  וְעִיִּ֖ים   וָעָֽצֶם׃",
+      "kjvText": "Baalah, and Iim, and Azem,",
+      "highlightedWord": "and Iim,"
+    }
+  ]
+}

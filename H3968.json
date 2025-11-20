@@ -1,0 +1,26 @@
+{
+  "number": "H3968",
+  "lemma": "מֵאָה",
+  "translit": "Meah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 3:1",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "וְעַד־ מִגְדַּ֤ל  הַמֵּאָה֙   קִדְּשׁ֔וּהוּ עַ֖ד",
+      "kjvText": "of it; even unto the tower of Meah they sanctified",
+      "highlightedWord": "of Meah"
+    },
+    {
+      "reference": "Nehemiah 12:39",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 39,
+      "hebrewText": "חֲנַנְאֵל֙ וּמִגְדַּ֣ל  הַמֵּאָ֔ה   וְעַ֖ד שַׁ֣עַר",
+      "kjvText": "and the tower of Meah, even unto the sheep",
+      "highlightedWord": "of Meah,"
+    }
+  ]
+}

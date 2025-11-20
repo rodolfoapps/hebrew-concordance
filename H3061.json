@@ -1,0 +1,71 @@
+{
+  "number": "H3061",
+  "lemma": "יְהוּד",
+  "translit": "Yehud",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:1",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "יְה֣וּדָיֵ֔א דִּ֥י  בִיה֖וּד   וּבִירוּשְׁלֶ֑ם בְּשֻׁ֛ם",
+      "kjvText": "the Jews that [were] in Judah and Jerusalem",
+      "highlightedWord": "that [were] in Judah"
+    },
+    {
+      "reference": "Ezra 5:8",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "דִּֽי־ אֲזַ֜לְנָא  לִיה֤וּד   מְדִֽינְתָּא֙ לְבֵית֙",
+      "kjvText": "into the province of Judea, to the house",
+      "highlightedWord": "of Judea,"
+    },
+    {
+      "reference": "Ezra 7:14",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 14,
+      "hebrewText": "לְבַקָּרָ֥א עַל־  יְה֖וּד   וְלִֽירוּשְׁלֶ֑ם בְּדָ֥ת",
+      "kjvText": "concerning Judah and Jerusalem,",
+      "highlightedWord": "Judah"
+    },
+    {
+      "reference": "Daniel 2:25",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 25,
+      "hebrewText": "גָֽלוּתָא֙ דִּ֣י  יְה֔וּד   דִּ֥י פִשְׁרָ֖א",
+      "kjvText": "of Judah, that will make known",
+      "highlightedWord": "Judah,"
+    },
+    {
+      "reference": "Daniel 5:13",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "גָלוּתָא֙ דִּ֣י  יְה֔וּד   דִּ֥י הַיְתִ֛י",
+      "kjvText": "of the captivity of Judah, whom the king",
+      "highlightedWord": "of Judah,"
+    },
+    {
+      "reference": "Daniel 5:13",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "אַ֖בִי מִן־  יְהֽוּד׃",
+      "kjvText": "brought out of Jewry?",
+      "highlightedWord": "Jewry?"
+    },
+    {
+      "reference": "Daniel 6:13",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "גָלוּתָ֜א דִּ֣י  יְה֗וּד   לָא־ שָׂ֨ם",
+      "kjvText": "of the captivity of Judah, regardeth",
+      "highlightedWord": "of Judah,"
+    }
+  ]
+}

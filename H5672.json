@@ -1,0 +1,44 @@
+{
+  "number": "H5672",
+  "lemma": "עֲבִי",
+  "translit": "abi or obi",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Kings 7:26",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 26,
+      "hebrewText": "וְעָבְי֣וֹ   טֶ֔פַח וּשְׂפָת֛וֹ",
+      "kjvText": "And it [was] an hand breadth thick, and the brim",
+      "highlightedWord": "thick,"
+    },
+    {
+      "reference": "2 Chronicles 4:5",
+      "book": "2 Chronicles",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "וְעָבְי֣וֹ   טֶ֔פַח וּשְׂפָתוֹ֙",
+      "kjvText": "And the thickness of it [was] an handbreadth,",
+      "highlightedWord": "And the thickness"
+    },
+    {
+      "reference": "Job 15:26",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 26,
+      "hebrewText": "אֵלָ֣יו בְּצַוָּ֑אר  בַּ֝עֲבִ֗י   גַּבֵּ֥י מָֽגִנָּֽיו׃",
+      "kjvText": "upon him, [even] on [his] neck, upon the thick bosses",
+      "highlightedWord": "upon the thick"
+    },
+    {
+      "reference": "Jeremiah 52:21",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 21,
+      "hebrewText": "אַמָּ֖ה יְסֻבֶּ֑נּוּ  וְעָבְי֛וֹ   אַרְבַּ֥ע אַצְבָּע֖וֹת",
+      "kjvText": "did compass it; and the thickness thereof [was] four",
+      "highlightedWord": "it; and the thickness"
+    }
+  ]
+}

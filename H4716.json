@@ -1,0 +1,26 @@
+{
+  "number": "H4716",
+  "lemma": "מָק",
+  "translit": "maq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 3:24",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 24,
+      "hebrewText": "תַ֨חַת בֹּ֜שֶׂם  מַ֣ק   יִֽהְיֶ֗ה וְתַ֨חַת",
+      "kjvText": "And it shall come to pass, [that] instead of sweet smell there shall be stink; and instead of a girdle",
+      "highlightedWord": "there shall be stink;"
+    },
+    {
+      "reference": "Isaiah 5:24",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 24,
+      "hebrewText": "יִרְפֶּ֔ה שָׁרְשָׁם֙  כַּמָּ֣ק   יִֽהְיֶ֔ה וּפִרְחָ֖ם",
+      "kjvText": "[so] their root shall be as rottenness, and their blossom",
+      "highlightedWord": "shall be as rottenness,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H8547",
+  "lemma": "תָּ֫מַח",
+  "translit": "Tamach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:53",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 53,
+      "hebrewText": "סִֽיסְרָ֖א בְּנֵי־  תָֽמַח׃",
+      "kjvText": "of Sisera, the children of Thamah,",
+      "highlightedWord": "of Thamah,"
+    },
+    {
+      "reference": "Nehemiah 7:55",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 55,
+      "hebrewText": "סִֽיסְרָ֖א בְּנֵי־  תָֽמַח׃",
+      "kjvText": "of Sisera, the children of Tamah,",
+      "highlightedWord": "of Tamah,"
+    }
+  ]
+}

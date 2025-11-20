@@ -1,0 +1,35 @@
+{
+  "number": "H7674",
+  "lemma": "שָׁ֫בֶת",
+  "translit": "shebeth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 21:19",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 19,
+      "hebrewText": "הַמַּכֶּ֑ה רַ֥ק  שִׁבְתּ֛וֹ   יִתֵּ֖ן וְרַפֹּ֥א",
+      "kjvText": "only he shall pay [for] the loss of his time, and shall cause [him] to be thoroughly",
+      "highlightedWord": "[for] the loss of his time,"
+    },
+    {
+      "reference": "Proverbs 20:3",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 3,
+      "hebrewText": "כָּב֣וֹד לָ֭אִישׁ  שֶׁ֣בֶת   מֵרִ֑יב וְכָל־",
+      "kjvText": "for a man to cease from strife:",
+      "highlightedWord": "to cease"
+    },
+    {
+      "reference": "Isaiah 30:7",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 7,
+      "hebrewText": "רַ֥הַב הֵ֖ם  שָֽׁבֶת׃",
+      "kjvText": "Their strength [is] to sit still.",
+      "highlightedWord": "[is] to sit still."
+    }
+  ]
+}

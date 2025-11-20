@@ -1,0 +1,44 @@
+{
+  "number": "H4734",
+  "lemma": "מִקְלַ֫עַת",
+  "translit": "miqlaath",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Kings 6:18",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 18,
+      "hebrewText": "הַבַּ֙יִת֙ פְּנִ֔ימָה  מִקְלַ֣עַת   פְּקָעִ֔ים וּפְטוּרֵ֖י",
+      "kjvText": "within [was] carved with knops",
+      "highlightedWord": "[was] carved"
+    },
+    {
+      "reference": "1 Kings 6:29",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 29,
+      "hebrewText": "קָלַ֗ע פִּתּוּחֵי֙  מִקְלְעוֹת֙   כְּרוּבִ֣ים וְתִֽמֹרֹ֔ת",
+      "kjvText": "with carved figures of cherubims",
+      "highlightedWord": "figures"
+    },
+    {
+      "reference": "1 Kings 6:32",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 32,
+      "hebrewText": "וְקָלַ֣ע עֲ֠לֵיהֶם  מִקְלְע֨וֹת   כְּרוּבִ֧ים וְתִמֹר֛וֹת",
+      "kjvText": "and he carved upon them carvings of cherubims",
+      "highlightedWord": "upon them carvings"
+    },
+    {
+      "reference": "1 Kings 7:31",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 31,
+      "hebrewText": "עַל־ פִּ֙יהָ֙  מִקְלָע֔וֹת   וּמִסְגְּרֹתֵיהֶ֥ם מְרֻבָּע֖וֹת",
+      "kjvText": "and also upon the mouth of it [were] gravings with their borders,",
+      "highlightedWord": "of it [were] gravings"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H5294",
+  "lemma": "נְעַרְיָה",
+  "translit": "Nearyah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 3:22",
+      "book": "1 Chronicles",
+      "chapter": 3,
+      "verse": 22,
+      "hebrewText": "וְ֠יִגְאָל וּבָרִ֧יחַ  וּנְעַרְיָ֛ה   וְשָׁפָ֖ט שִׁשָּֽׁה׃",
+      "kjvText": "and Bariah, and Neariah, and Shaphat,",
+      "highlightedWord": "and Neariah,"
+    },
+    {
+      "reference": "1 Chronicles 3:23",
+      "book": "1 Chronicles",
+      "chapter": 3,
+      "verse": 23,
+      "hebrewText": "וּבֶן־  נְעַרְיָ֗ה   אֶלְיוֹעֵינַ֧י וְחִזְקִיָּ֛ה",
+      "kjvText": "And the sons of Neariah; Elioenai,",
+      "highlightedWord": "of Neariah;"
+    },
+    {
+      "reference": "1 Chronicles 4:42",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 42,
+      "hebrewText": "מֵא֑וֹת וּפְלַטְיָ֡ה  וּ֠נְעַרְיָה   וּרְפָיָ֧ה וְעֻזִּיאֵ֛ל",
+      "kjvText": "Pelatiah, and Neariah, and Rephaiah,",
+      "highlightedWord": "and Neariah,"
+    }
+  ]
+}

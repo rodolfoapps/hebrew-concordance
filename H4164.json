@@ -1,0 +1,35 @@
+{
+  "number": "H4164",
+  "lemma": "מוּצָק",
+  "translit": "mutsaq or mutsaq",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 36:16",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 16,
+      "hebrewText": "רַ֭חַב לֹא־  מוּצָ֣ק   תַּחְתֶּ֑יהָ וְנַ֥חַת",
+      "kjvText": "where [there is] no straitness; and that which should be set",
+      "highlightedWord": "[there is] no straitness;"
+    },
+    {
+      "reference": "Job 37:10",
+      "book": "Job",
+      "chapter": 37,
+      "verse": 10,
+      "hebrewText": "וְרֹ֖חַב מַ֣יִם  בְּמוּצָֽק׃",
+      "kjvText": "of the waters is straitened.",
+      "highlightedWord": "is straitened."
+    },
+    {
+      "reference": "Isaiah 9:1",
+      "book": "Isaiah",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "מוּעָף֮ לַאֲשֶׁ֣ר  מוּצָ֣ק   לָהּ֒ כָּעֵ֣ת",
+      "kjvText": "Nevertheless the dimness [shall] not [be] such as [was] in her vexation, when",
+      "highlightedWord": "[shall] not [be] such as [was] in her vexation,"
+    }
+  ]
+}

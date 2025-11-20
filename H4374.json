@@ -1,0 +1,44 @@
+{
+  "number": "H4374",
+  "lemma": "מְכַסֶּה",
+  "translit": "mekasseh",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Leviticus 9:19",
+      "book": "Leviticus",
+      "chapter": 9,
+      "verse": 19,
+      "hebrewText": "הָאַ֔יִל הָֽאַלְיָ֤ה  וְהַֽמְכַסֶּה֙   וְהַכְּלָיֹ֔ת וְיֹתֶ֖רֶת",
+      "kjvText": "the rump, and that which covereth [the inwards], and the kidneys,",
+      "highlightedWord": "and that which covereth"
+    },
+    {
+      "reference": "Isaiah 14:11",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "יֻצַּ֣ע רִמָּ֔ה  וּמְכַסֶּ֖יךָ   תּוֹלֵעָֽה׃",
+      "kjvText": "under thee, and the worms cover thee.",
+      "highlightedWord": "cover"
+    },
+    {
+      "reference": "Isaiah 23:18",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 18,
+      "hebrewText": "לֶאֱכֹ֥ל לְשָׂבְעָ֖ה  וְלִמְכַסֶּ֥ה   עָתִֽיק׃ פ",
+      "kjvText": "and for durable clothing.",
+      "highlightedWord": "clothing."
+    },
+    {
+      "reference": "Ezekiel 27:7",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 7,
+      "hebrewText": "אֱלִישָׁ֖ה הָיָ֥ה  מְכַסֵּֽךְ׃",
+      "kjvText": "of Elishah was that which covered thee.",
+      "highlightedWord": "was that which covered"
+    }
+  ]
+}

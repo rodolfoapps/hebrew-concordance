@@ -1,0 +1,71 @@
+{
+  "number": "H2417",
+  "lemma": "חַי",
+  "translit": "chay",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:10",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "שְׁמַיָּ֑א וּמְצַלַּ֕יִן  לְחַיֵּ֥י   מַלְכָּ֖א וּבְנֽוֹהִי׃",
+      "kjvText": "and pray for the life of the king,",
+      "highlightedWord": "for the life"
+    },
+    {
+      "reference": "Daniel 2:30",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 30,
+      "hebrewText": "מִן־ כָּל־  חַיַּיָּ֔א   רָזָ֥א דְנָ֖ה",
+      "kjvText": "any living, but",
+      "highlightedWord": "living,"
+    },
+    {
+      "reference": "Daniel 4:17",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "דִּ֣י יִנְדְּע֣וּן  חַ֠יַּיָּא   דִּֽי־ שַׁלִּ֨יט",
+      "kjvText": "the intent that the living may know",
+      "highlightedWord": "that the living"
+    },
+    {
+      "reference": "Daniel 4:34",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 34,
+      "hebrewText": "ק) בָּרְכֵ֔ת  וּלְחַ֥י   עָלְמָ֖א שַׁבְּחֵ֣ת",
+      "kjvText": "and honoured him that liveth for ever,",
+      "highlightedWord": "him that liveth"
+    },
+    {
+      "reference": "Daniel 6:20",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "עֲבֵד֙ אֱלָהָ֣א  חַיָּ֔א   אֱלָהָ֗ךְ דִּ֣י",
+      "kjvText": "servant of the living God,",
+      "highlightedWord": "of the living"
+    },
+    {
+      "reference": "Daniel 6:26",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 26,
+      "hebrewText": "ה֣וּא ׀ אֱלָהָ֣א  חַיָּ֗א   וְקַיָּם֙ לְעָ֣לְמִ֔ין",
+      "kjvText": "of Daniel: for he [is] the living God,",
+      "highlightedWord": "for he [is] the living"
+    },
+    {
+      "reference": "Daniel 7:12",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "שָׁלְטָנְה֑וֹן וְאַרְכָ֧ה  בְחַיִּ֛ין   יְהִ֥יבַת לְה֖וֹן",
+      "kjvText": "taken away: yet their lives were prolonged",
+      "highlightedWord": "yet their lives"
+    }
+  ]
+}

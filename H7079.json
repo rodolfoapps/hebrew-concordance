@@ -1,0 +1,26 @@
+{
+  "number": "H7079",
+  "lemma": "קְנָת",
+  "translit": "Qenath",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 32:42",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 42,
+      "hebrewText": "וַיִּלְכֹּ֥ד אֶת־  קְנָ֖ת   וְאֶת־ בְּנֹתֶ֑יהָ",
+      "kjvText": "and took Kenath, and the villages",
+      "highlightedWord": "Kenath,"
+    },
+    {
+      "reference": "1 Chronicles 2:23",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "מֵאִתָּ֛ם אֶת־  קְנָ֥ת   וְאֶת־ בְּנֹתֶ֖יהָ",
+      "kjvText": "of Jair, from them, with Kenath, and the towns",
+      "highlightedWord": "from them, with Kenath,"
+    }
+  ]
+}

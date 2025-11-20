@@ -1,0 +1,44 @@
+{
+  "number": "H5353",
+  "lemma": "נְקוֹדָא",
+  "translit": "Neqoda",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:48",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 48,
+      "hebrewText": "רְצִ֥ין בְּנֵי־  נְקוֹדָ֖א   בְּנֵ֥י גַזָּֽם׃",
+      "kjvText": "the children of Nekoda, the children",
+      "highlightedWord": "of Nekoda,"
+    },
+    {
+      "reference": "Ezra 2:60",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 60,
+      "hebrewText": "טוֹבִיָּ֖ה בְּנֵ֣י  נְקוֹדָ֑א   שֵׁ֥שׁ מֵא֖וֹת",
+      "kjvText": "the children of Nekoda, six",
+      "highlightedWord": "of Nekoda,"
+    },
+    {
+      "reference": "Nehemiah 7:50",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 50,
+      "hebrewText": "רְצִ֖ין בְּנֵ֥י  נְקוֹדָֽא׃",
+      "kjvText": "of Rezin, the children of Nekoda,",
+      "highlightedWord": "of Nekoda,"
+    },
+    {
+      "reference": "Nehemiah 7:62",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 62,
+      "hebrewText": "טוֹבִיָּ֖ה בְּנֵ֣י  נְקוֹדָ֑א   שֵׁ֥שׁ מֵא֖וֹת",
+      "kjvText": "the children of Nekoda, six",
+      "highlightedWord": "of Nekoda,"
+    }
+  ]
+}

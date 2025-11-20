@@ -1,0 +1,35 @@
+{
+  "number": "H3530",
+  "lemma": "כִּבְרַת",
+  "translit": "kibrah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 35:16",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 16,
+      "hebrewText": "וַֽיְהִי־ ע֥וֹד  כִּבְרַת־   הָאָ֖רֶץ לָב֣וֹא",
+      "kjvText": "and there was but a little way",
+      "highlightedWord": "a little"
+    },
+    {
+      "reference": "Genesis 48:7",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 7,
+      "hebrewText": "בַּדֶּ֔רֶךְ בְּע֥וֹד  כִּבְרַת־   אֶ֖רֶץ לָבֹ֣א",
+      "kjvText": "when yet [there was] but a little way",
+      "highlightedWord": "yet [there was] but a little"
+    },
+    {
+      "reference": "2 Kings 5:19",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 19,
+      "hebrewText": "וַיֵּ֥לֶךְ מֵאִתּ֖וֹ  כִּבְרַת־   אָֽרֶץ׃ ס",
+      "kjvText": "So he departed from him a little way.",
+      "highlightedWord": "from him a little"
+    }
+  ]
+}

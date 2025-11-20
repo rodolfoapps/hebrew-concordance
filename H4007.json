@@ -1,0 +1,35 @@
+{
+  "number": "H4007",
+  "lemma": "מַבָּט",
+  "translit": "mabbat or mebbat",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 20:5",
+      "book": "Isaiah",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "וָבֹ֑שׁוּ מִכּוּשׁ֙  מַבָּטָ֔ם   וּמִן־ מִצְרַ֖יִם",
+      "kjvText": "of Ethiopia their expectation, and of Egypt",
+      "highlightedWord": "their expectation,"
+    },
+    {
+      "reference": "Isaiah 20:6",
+      "book": "Isaiah",
+      "chapter": 20,
+      "verse": 6,
+      "hebrewText": "הִנֵּה־ כֹ֣ה  מַבָּטֵ֗נוּ   אֲשֶׁר־ נַ֤סְנוּ",
+      "kjvText": "Behold, such [is] our expectation, whither we flee",
+      "highlightedWord": "[is] our expectation,"
+    },
+    {
+      "reference": "Zechariah 9:5",
+      "book": "Zechariah",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "כִּֽי־ הֹבִ֣ישׁ  מֶבָּטָ֑הּ   וְאָ֤בַד מֶ֙לֶךְ֙",
+      "kjvText": "and Ekron; for her expectation shall be ashamed;",
+      "highlightedWord": "for her expectation"
+    }
+  ]
+}

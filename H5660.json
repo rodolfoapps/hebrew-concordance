@@ -1,0 +1,35 @@
+{
+  "number": "H5660",
+  "lemma": "עַבְדִּי",
+  "translit": "Abdi",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 6:44",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 44,
+      "hebrewText": "קִישִׁ֔י בֶּן־  עַבְדִּ֖י   בֶּן־ מַלּֽוּךְ׃",
+      "kjvText": "the son of Abdi, the son",
+      "highlightedWord": "of Abdi,"
+    },
+    {
+      "reference": "2 Chronicles 29:12",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 12,
+      "hebrewText": "קִ֚ישׁ בֶּן־  עַבְדִּ֔י   וַעֲזַרְיָ֖הוּ בֶּן־",
+      "kjvText": "the son of Abdi, and Azariah",
+      "highlightedWord": "of Abdi,"
+    },
+    {
+      "reference": "Ezra 10:26",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 26,
+      "hebrewText": "זְכַרְיָה֙ וִיחִיאֵ֣ל  וְעַבְדִּ֔י   וִירֵמ֖וֹת וְאֵלִיָּֽה׃",
+      "kjvText": "and Jehiel, and Abdi, and Jeremoth,",
+      "highlightedWord": "and Abdi,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H0148",
+  "lemma": "אֲדַרְגָּזְרַיָּא",
+  "translit": "adargazar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:2",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "סִגְנַיָּ֣א וּֽפַחֲוָתָ֡א  אֲדַרְגָּזְרַיָּא֩   גְדָ֨בְרַיָּ֤א דְּתָבְרַיָּא֙",
+      "kjvText": "and the captains, the judges, the treasurers,",
+      "highlightedWord": "the judges,"
+    },
+    {
+      "reference": "Daniel 3:3",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "סִגְנַיָּ֣א וּֽפַחֲוָתָ֡א  אֲדַרְגָּזְרַיָּ֣א   גְדָבְרַיָּא֩ דְּתָ֨בְרַיָּ֜א",
+      "kjvText": "and captains, the judges, the treasurers,",
+      "highlightedWord": "the judges,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H6563",
+  "lemma": "פֶּ֫רֶק",
+  "translit": "pereq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Obadiah 1:14",
+      "book": "Obadiah",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "תַּעֲמֹד֙ עַל־  הַפֶּ֔רֶק   לְהַכְרִ֖ית אֶת־",
+      "kjvText": "Neither shouldest thou have stood in the crossway, to cut off",
+      "highlightedWord": "in the crossway,"
+    },
+    {
+      "reference": "Nahum 3:1",
+      "book": "Nahum",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "כֻּלָּ֗הּ כַּ֤חַשׁ  פֶּ֙רֶק֙   מְלֵאָ֔ה לֹ֥א",
+      "kjvText": "of lies [and] robbery; the prey",
+      "highlightedWord": "[and] robbery;"
+    }
+  ]
+}

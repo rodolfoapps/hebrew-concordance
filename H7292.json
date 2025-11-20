@@ -1,0 +1,44 @@
+{
+  "number": "H7292",
+  "lemma": "רָהַב",
+  "translit": "rahab",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 138:3",
+      "book": "Psalm",
+      "chapter": 138,
+      "verse": 3,
+      "hebrewText": "קָ֭רָֽאתִי וַֽתַּעֲנֵ֑נִי  תַּרְהִבֵ֖נִי   בְנַפְשִׁ֣י עֹֽז׃",
+      "kjvText": "thou answeredst me, [and] strengthenedst me [with] strength",
+      "highlightedWord": "me, [and] strengthenedst"
+    },
+    {
+      "reference": "Proverbs 6:3",
+      "book": "Proverbs",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "לֵ֥ךְ הִ֝תְרַפֵּ֗ס  וּרְהַ֥ב   רֵעֶֽיךָ׃",
+      "kjvText": "humble thyself, and make sure thy friend.",
+      "highlightedWord": "thyself, and make sure"
+    },
+    {
+      "reference": "Songs 6:5",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "מִנֶּגְדִּ֔י שֶׁ֥הֵ֖ם  הִרְהִיבֻ֑נִי   שַׂעְרֵךְ֙ כְּעֵ֣דֶר",
+      "kjvText": "from me, for they have overcome me: thy hair",
+      "highlightedWord": "have overcome"
+    },
+    {
+      "reference": "Isaiah 3:5",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "וְאִ֣ישׁ בְּרֵעֵ֑הוּ  יִרְהֲב֗וּ   הַנַּ֙עַר֙ בַּזָּקֵ֔ן",
+      "kjvText": "the child shall behave himself proudly against the ancient,",
+      "highlightedWord": "shall behave himself proudly"
+    }
+  ]
+}

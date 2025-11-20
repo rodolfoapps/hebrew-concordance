@@ -1,0 +1,26 @@
+{
+  "number": "H7530",
+  "lemma": "רֶ֫צֶף",
+  "translit": "Retseph",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Kings 19:12",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "וְאֶת־ חָרָ֑ן  וְרֶ֥צֶף   וּבְנֵי־ עֶ֖דֶן",
+      "kjvText": "and Haran, and Rezeph, and the children",
+      "highlightedWord": "and Rezeph,"
+    },
+    {
+      "reference": "Isaiah 37:12",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 12,
+      "hebrewText": "וְאֶת־ חָרָ֑ן  וְרֶ֥צֶף   וּבְנֵי־ עֶ֖דֶן",
+      "kjvText": "and Haran, and Rezeph, and the children",
+      "highlightedWord": "and Rezeph,"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H0844",
+  "lemma": "אַשְׂרִיאֵל",
+  "translit": "Asriel",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Numbers 26:31",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 31,
+      "hebrewText": "וְאַ֨שְׂרִיאֵ֔ל   מִשְׁפַּ֖חַת הָֽאַשְׂרִֽאֵלִ֑י",
+      "kjvText": "And [of] Asriel, the family",
+      "highlightedWord": "And [of] Asriel,"
+    },
+    {
+      "reference": "Joshua 17:2",
+      "book": "Joshua",
+      "chapter": 17,
+      "verse": 2,
+      "hebrewText": "חֵ֗לֶק וְלִבְנֵ֤י  אַשְׂרִיאֵל֙   וְלִבְנֵי־ שֶׁ֔כֶם",
+      "kjvText": "and for the children of Asriel, and for the children",
+      "highlightedWord": "of Asriel,"
+    },
+    {
+      "reference": "1 Chronicles 7:14",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 14,
+      "hebrewText": "בְּנֵ֣י מְנַשֶּׁ֔ה  אַשְׂרִיאֵ֖ל   אֲשֶׁ֣ר יָלָ֑דָה",
+      "kjvText": "of Manasseh; Ashriel, whom she bare:",
+      "highlightedWord": "Ashriel,"
+    }
+  ]
+}

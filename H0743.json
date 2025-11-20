@@ -1,0 +1,26 @@
+{
+  "number": "H0743",
+  "lemma": "אֲרִידָ֫תָא",
+  "translit": "Ariydatha'",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 12:9",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "וָרֹ֑מַח וּפְנֵ֤י  אַרְיֵה֙   פְּנֵיהֶ֔ם וְכִצְבָאיִ֥ם",
+      "kjvText": "And Poratha, and Adalia, and Aridatha,",
+      "highlightedWord": "and Aridatha,"
+    },
+    {
+      "reference": "Esther 9:8",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "אֲדַלְיָ֖א וְאֵ֥ת ׀  אֲרִידָֽתָא׃",
+      "kjvText": "And Poratha, and Adalia, and Aridatha,",
+      "highlightedWord": "and Aridatha,"
+    }
+  ]
+}

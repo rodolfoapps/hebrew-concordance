@@ -1,0 +1,35 @@
+{
+  "number": "H6638",
+  "lemma": "צָבָה",
+  "translit": "tsabah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Numbers 5:21",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 21,
+      "hebrewText": "וְאֶת־ בִּטְנֵ֖ךְ  צָבָֽה׃",
+      "kjvText": "to make [thy] belly to swell, and [thy] thigh",
+      "highlightedWord": "to swell,"
+    },
+    {
+      "reference": "Numbers 5:22",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 22,
+      "hebrewText": "הָאֵ֙לֶּה֙ בְּֽמֵעַ֔יִךְ  לַצְבּ֥וֹת   בֶּ֖טֶן וְלַנְפִּ֣ל",
+      "kjvText": "to make [thy] belly to swell, and [thy] thigh",
+      "highlightedWord": "to swell,"
+    },
+    {
+      "reference": "Numbers 5:27",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 27,
+      "hebrewText": "הַמְאָֽרֲרִים֙ לְמָרִ֔ים  וְצָבְתָ֣ה   בִטְנָ֔הּ וְנָפְלָ֖ה",
+      "kjvText": "and her belly shall swell, and her thigh",
+      "highlightedWord": "shall swell,"
+    }
+  ]
+}

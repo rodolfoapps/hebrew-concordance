@@ -1,0 +1,26 @@
+{
+  "number": "H3683",
+  "lemma": "כָּסַח",
+  "translit": "kasach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 80:16",
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 16,
+      "hebrewText": "שְׂרֻפָ֣ה בָאֵ֣שׁ  כְּסוּחָ֑ה   מִגַּעֲרַ֖ת פָּנֶ֣יךָ",
+      "kjvText": "with fire, [it is] cut down: they perish",
+      "highlightedWord": "[it is] cut down:"
+    },
+    {
+      "reference": "Isaiah 33:12",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 12,
+      "hebrewText": "שִׂ֑יד קוֹצִ֥ים  כְּסוּחִ֖ים   בָּאֵ֥שׁ יִצַּֽתּוּ׃",
+      "kjvText": "[as] thorns cut up shall they be burned",
+      "highlightedWord": "cut up"
+    }
+  ]
+}

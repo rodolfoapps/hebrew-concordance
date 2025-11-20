@@ -1,0 +1,26 @@
+{
+  "number": "H7885",
+  "lemma": "שַׁ֫יִט",
+  "translit": "shayit",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 28:15",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 15,
+      "hebrewText": "[שִׁיט כ]  (שֹׁ֣וט   ק) שׁוֹטֵ֤ף",
+      "kjvText": "galley with oars, neither shall gallant",
+      "highlightedWord": "with oars,"
+    },
+    {
+      "reference": "Isaiah 33:21",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 21,
+      "hebrewText": "בּוֹ֙ אֳנִי־  שַׁ֔יִט   וְצִ֥י אַדִּ֖יר",
+      "kjvText": "galley with oars, neither shall gallant",
+      "highlightedWord": "with oars,"
+    }
+  ]
+}

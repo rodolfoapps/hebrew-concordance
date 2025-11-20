@@ -1,0 +1,26 @@
+{
+  "number": "H4314",
+  "lemma": "מֵי",
+  "translit": "Me Zahab",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:39",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 39,
+      "hebrewText": "בַּ֖ת מֵ֥י  זָהָֽב׃",
+      "kjvText": "of Matred, the daughter of Mezahab.",
+      "highlightedWord": "of Mezahab."
+    },
+    {
+      "reference": "1 Chronicles 1:50",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 50,
+      "hebrewText": "בַּ֖ת מֵ֥י  זָהָֽב׃",
+      "kjvText": "of Matred, the daughter of Mezahab.",
+      "highlightedWord": "of Mezahab."
+    }
+  ]
+}

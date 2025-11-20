@@ -1,0 +1,44 @@
+{
+  "number": "H0521",
+  "lemma": "אַמִּין",
+  "translit": "ammah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:3",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "מְסֽוֹבְלִ֑ין רוּמֵהּ֙  אַמִּ֣ין   שִׁתִּ֔ין פְּתָיֵ֖הּ",
+      "kjvText": "thereof threescore cubits, [and] the breadth",
+      "highlightedWord": "cubits,"
+    },
+    {
+      "reference": "Ezra 6:3",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "שִׁתִּ֔ין פְּתָיֵ֖הּ  אַמִּ֥ין   שִׁתִּֽין׃",
+      "kjvText": "thereof threescore cubits;",
+      "highlightedWord": "cubits;"
+    },
+    {
+      "reference": "Daniel 3:1",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "דְהַ֔ב רוּמֵהּ֙  אַמִּ֣ין   שִׁתִּ֔ין פְּתָיֵ֖הּ",
+      "kjvText": "[was] threescore cubits, [and] the breadth",
+      "highlightedWord": "cubits,"
+    },
+    {
+      "reference": "Daniel 3:1",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "שִׁתִּ֔ין פְּתָיֵ֖הּ  אַמִּ֣ין   שִׁ֑ת אֲקִימֵהּ֙",
+      "kjvText": "thereof six cubits: he set it up",
+      "highlightedWord": "cubits:"
+    }
+  ]
+}

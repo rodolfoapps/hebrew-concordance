@@ -1,0 +1,26 @@
+{
+  "number": "H0482",
+  "lemma": "אֵ֫לֶם",
+  "translit": "elem",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 56:1",
+      "book": "Psalm",
+      "chapter": 56,
+      "verse": 1,
+      "hebrewText": "עַל־ י֬וֹנַת  אֵ֣לֶם   רְ֭חֹקִים לְדָוִ֣ד",
+      "kjvText": "righteousness, O congregation? do ye judge",
+      "highlightedWord": "O congregation?"
+    },
+    {
+      "reference": "Psalm 58:1",
+      "book": "Psalm",
+      "chapter": 58,
+      "verse": 1,
+      "hebrewText": "מִכְתָּֽם׃ הַֽאֻמְנָ֗ם  אֵ֣לֶם   צֶ֭דֶק תְּדַבֵּר֑וּן",
+      "kjvText": "righteousness, O congregation? do ye judge",
+      "highlightedWord": "O congregation?"
+    }
+  ]
+}

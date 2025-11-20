@@ -1,0 +1,35 @@
+{
+  "number": "H5150",
+  "lemma": "נִחוּמִים",
+  "translit": "nichum or nichum",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 57:18",
+      "book": "Isaiah",
+      "chapter": 57,
+      "verse": 18,
+      "hebrewText": "וְאַנְחֵ֕הוּ וַאֲשַׁלֵּ֧ם  נִֽחֻמִ֛ים   ל֖וֹ וְלַאֲבֵלָֽיו׃",
+      "kjvText": "him also, and restore comforts unto him and to his mourners.",
+      "highlightedWord": "comforts"
+    },
+    {
+      "reference": "Hosea 11:8",
+      "book": "Hosea",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "יַ֖חַד נִכְמְר֥וּ  נִחוּמָֽי׃",
+      "kjvText": "is turned within me, my repentings are kindled",
+      "highlightedWord": "within me, my repentings"
+    },
+    {
+      "reference": "Zechariah 1:13",
+      "book": "Zechariah",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "טוֹבִ֑ים דְּבָרִ֖ים  נִחֻמִֽים׃",
+      "kjvText": "words [and] comfortable words.",
+      "highlightedWord": "[and] comfortable"
+    }
+  ]
+}

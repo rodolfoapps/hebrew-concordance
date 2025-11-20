@@ -1,0 +1,44 @@
+{
+  "number": "H3258",
+  "lemma": "יַעְבֵּץ",
+  "translit": "Yabets",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 2:55",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 55,
+      "hebrewText": "(יֹשְׁבֵ֣י ק)  יַעְבֵּ֔ץ   תִּרְעָתִ֥ים שִׁמְעָתִ֖ים",
+      "kjvText": "which dwelt at Jabez; the Tirathites,",
+      "highlightedWord": "at Jabez;"
+    },
+    {
+      "reference": "1 Chronicles 4:9",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "וַיְהִ֣י  יַעְבֵּ֔ץ   נִכְבָּ֖ד מֵאֶחָ֑יו",
+      "kjvText": "And Jabez was more honourable",
+      "highlightedWord": "And Jabez"
+    },
+    {
+      "reference": "1 Chronicles 4:9",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "קָרְאָ֨ה שְׁמ֤וֹ  יַעְבֵּץ֙   לֵאמֹ֔ר כִּ֥י",
+      "kjvText": "his name Jabez, saying,",
+      "highlightedWord": "Jabez,"
+    },
+    {
+      "reference": "1 Chronicles 4:10",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "וַיִּקְרָ֣א  יַ֠עְבֵּץ   לֵאלֹהֵ֨י יִשְׂרָאֵ֜ל",
+      "kjvText": "And Jabez called on the God",
+      "highlightedWord": "And Jabez"
+    }
+  ]
+}

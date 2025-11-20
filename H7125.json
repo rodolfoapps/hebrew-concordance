@@ -1,0 +1,908 @@
+{
+  "number": "H7125",
+  "lemma": "קְרָאת",
+  "translit": "qirah",
+  "totalOccurrences": 100,
+  "occurrences": [
+    {
+      "reference": "Genesis 14:17",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 17,
+      "hebrewText": "מֶֽלֶךְ־ סְדֹם֮  לִקְרָאתוֹ֒   אַחֲרֵ֣י שׁוּב֗וֹ",
+      "kjvText": "went out to meet him after",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Genesis 15:10",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 10,
+      "hebrewText": "אִישׁ־ בִּתְר֖וֹ  לִקְרַ֣את   רֵעֵ֑הוּ וְאֶת־",
+      "kjvText": "piece one against another:",
+      "highlightedWord": "one against"
+    },
+    {
+      "reference": "Genesis 18:2",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "וַיַּ֗רְא וַיָּ֤רָץ  לִקְרָאתָם֙   מִפֶּ֣תַח הָאֹ֔הֶל",
+      "kjvText": "[them], he ran to meet them from the tent",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Genesis 19:1",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 1,
+      "hebrewText": "לוֹט֙ וַיָּ֣קָם  לִקְרָאתָ֔ם   וַיִּשְׁתַּ֥חוּ אַפַּ֖יִם",
+      "kjvText": "[them] rose up to meet them; and he bowed",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Genesis 24:17",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 17,
+      "hebrewText": "וַיָּ֥רָץ הָעֶ֖בֶד  לִקְרָאתָ֑הּ   וַיֹּ֕אמֶר הַגְמִיאִ֥ינִי",
+      "kjvText": "ran to meet her, and said,",
+      "highlightedWord": "to meet her,"
+    },
+    {
+      "reference": "Genesis 24:65",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 65,
+      "hebrewText": "הַהֹלֵ֤ךְ בַּשָּׂדֶה֙  לִקְרָאתֵ֔נוּ   וַיֹּ֥אמֶר הָעֶ֖בֶד",
+      "kjvText": "in the field to meet us? And the servant",
+      "highlightedWord": "to meet us?"
+    },
+    {
+      "reference": "Genesis 29:13",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 13,
+      "hebrewText": "אֲחֹת֗וֹ וַיָּ֤רָץ  לִקְרָאתוֹ֙   וַיְחַבֶּק־ לוֹ֙",
+      "kjvText": "that he ran to meet him, and embraced",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Genesis 30:16",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 16,
+      "hebrewText": "וַתֵּצֵ֨א לֵאָ֜ה  לִקְרָאת֗וֹ   וַתֹּ֙אמֶר֙ אֵלַ֣י",
+      "kjvText": "went out to meet him, and said,",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Genesis 32:6",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 6,
+      "hebrewText": "וְגַם֙ הֹלֵ֣ךְ  לִקְרָֽאתְךָ֔   וְאַרְבַּע־ מֵא֥וֹת",
+      "kjvText": "and also he cometh to meet thee, and four hundred",
+      "highlightedWord": "to meet thee,"
+    },
+    {
+      "reference": "Genesis 33:4",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 4,
+      "hebrewText": "וַיָּ֨רָץ עֵשָׂ֤ו  לִקְרָאתוֹ֙   וַֽיְחַבְּקֵ֔הוּ וַיִּפֹּ֥ל",
+      "kjvText": "ran to meet him, and embraced",
+      "highlightedWord": "to meet him,"
+    },
+    {
+      "reference": "Genesis 46:29",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 29,
+      "hebrewText": "מֶרְכַּבְתּ֔וֹ וַיַּ֛עַל  לִקְרַֽאת־   יִשְׂרָאֵ֥ל אָבִ֖יו",
+      "kjvText": "and went up to meet Israel",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Exodus 4:14",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "הוּא֙ יֹצֵ֣א  לִקְרָאתֶ֔ךָ   וְרָאֲךָ֖ וְשָׂמַ֥ח",
+      "kjvText": "And also, behold, he cometh forth to meet thee: and when he seeth",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Exodus 4:27",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 27,
+      "hebrewText": "אַהֲרֹ֔ן לֵ֛ךְ  לִקְרַ֥את   מֹשֶׁ֖ה הַמִּדְבָּ֑רָה",
+      "kjvText": "into the wilderness to meet Moses.",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Exodus 5:20",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 20,
+      "hebrewText": "אַהֲרֹ֔ן נִצָּבִ֖ים  לִקְרָאתָ֑ם   בְּצֵאתָ֖ם מֵאֵ֥ת",
+      "kjvText": "who stood in the way, as they came forth",
+      "highlightedWord": "in the way,"
+    },
+    {
+      "reference": "Exodus 7:15",
+      "book": "Exodus",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "הַמַּ֔יְמָה וְנִצַּבְתָּ֥  לִקְרָאת֖וֹ   עַל־ שְׂפַ֣ת",
+      "kjvText": "brink against he come; and the rod",
+      "highlightedWord": "against he come;"
+    },
+    {
+      "reference": "Exodus 14:27",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 27,
+      "hebrewText": "וּמִצְרַ֖יִם נָסִ֣ים  לִקְרָאת֑וֹ   וַיְנַעֵ֧ר יְהוָ֛ה",
+      "kjvText": "fled against it; and the LORD",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "Exodus 18:7",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "וַיֵּצֵ֨א מֹשֶׁ֜ה  לִקְרַ֣את   חֹֽתְנ֗וֹ וַיִּשְׁתַּ֙חוּ֙",
+      "kjvText": "went out to meet his father in law,",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Exodus 19:17",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 17,
+      "hebrewText": "אֶת־ הָעָ֛ם  לִקְרַ֥את   הָֽאֱלֹהִ֖ים מִן־",
+      "kjvText": "out of the camp to meet with God;",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Numbers 20:18",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 18,
+      "hebrewText": "בַּחֶ֖רֶב אֵצֵ֥א  לִקְרָאתֶֽךָ׃",
+      "kjvText": "by me, lest I come out against thee with the sword.",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "Numbers 20:20",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 20,
+      "hebrewText": "וַיֵּצֵ֤א אֱדוֹם֙  לִקְרָאת֔וֹ   בְּעַ֥ם כָּבֵ֖ד",
+      "kjvText": "came out against him with much",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "Numbers 21:23",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 23,
+      "hebrewText": "עַמּ֗וֹ וַיֵּצֵ֞א  לִקְרַ֤את   יִשְׂרָאֵל֙ הַמִּדְבָּ֔רָה",
+      "kjvText": "and went out against Israel",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "Numbers 21:33",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 33,
+      "hebrewText": "מֶֽלֶךְ־ הַבָּשָׁ֨ן  לִקְרָאתָ֜ם   ה֧וּא וְכָל־",
+      "kjvText": "went out against them, he, and all his people,",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "Numbers 22:34",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 34,
+      "hebrewText": "אַתָּ֛ה נִצָּ֥ב  לִקְרָאתִ֖י   בַּדָּ֑רֶךְ וְעַתָּ֛ה",
+      "kjvText": "in the way against me: now therefore, if it displease thee,",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "Numbers 22:36",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 36,
+      "hebrewText": "בִלְעָ֑ם וַיֵּצֵ֨א  לִקְרָאת֜וֹ   אֶל־ עִ֣יר",
+      "kjvText": "he went out to meet him unto a city",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Numbers 23:3",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 3,
+      "hebrewText": "יִקָּרֵ֤ה יְהוָה֙  לִקְרָאתִ֔י   וּדְבַ֥ר מַה־",
+      "kjvText": "will come to meet me: and whatsoever",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Numbers 24:1",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 1,
+      "hebrewText": "כְּפַֽעַם־ בְּפַ֖עַם  לִקְרַ֣את   נְחָשִׁ֑ים וַיָּ֥שֶׁת",
+      "kjvText": "not, as at other times, to seek for enchantments,",
+      "highlightedWord": "to seek"
+    },
+    {
+      "reference": "Numbers 31:13",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 13,
+      "hebrewText": "נְשִׂיאֵ֥י הָעֵדָ֖ה  לִקְרָאתָ֑ם   אֶל־ מִח֖וּץ",
+      "kjvText": "went forth to meet them without",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Deuteronomy 1:44",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 44,
+      "hebrewText": "בָּהָ֤ר הַהוּא֙  לִקְרַאתְכֶ֔ם   וַיִּרְדְּפ֣וּ אֶתְכֶ֔ם",
+      "kjvText": "came out against you, and chased",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "Deuteronomy 2:32",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 32,
+      "hebrewText": "וַיֵּצֵא֩ סִיחֹ֨ן  לִקְרָאתֵ֜נוּ   ה֧וּא וְכָל־",
+      "kjvText": "came out against us, he and all his people,",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "Deuteronomy 3:1",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "מֶֽלֶךְ־ הַבָּשָׁ֨ן  לִקְרָאתֵ֜נוּ   ה֧וּא וְכָל־",
+      "kjvText": "came out against us, he and all his people,",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "Deuteronomy 29:7",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 7,
+      "hebrewText": "מֶֽלֶךְ־ הַבָּשָׁ֧ן  לִקְרָאתֵ֛נוּ   לַמִּלְחָמָ֖ה וַנַּכֵּֽם׃",
+      "kjvText": "came out against us unto battle,",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "Joshua 8:5",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "כִּֽי־ יֵצְא֤וּ  לִקְרָאתֵ֙נוּ֙   כַּאֲשֶׁ֣ר בָּרִֽאשֹׁנָ֔ה",
+      "kjvText": "and it shall come to pass, when they come out against us, as at the first,",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "Joshua 8:14",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "אַנְשֵֽׁי־ הָעִ֣יר  לִקְרַֽאת־   יִ֠שְׂרָאֵל לַֽמִּלְחָמָ֞ה",
+      "kjvText": "went out against Israel",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "Joshua 8:22",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 22,
+      "hebrewText": "מִן־ הָעִיר֙  לִקְרָאתָ֔ם   וַיִּֽהְי֤וּ לְיִשְׂרָאֵל֙",
+      "kjvText": "of the city against them; so they were in the midst",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "Joshua 9:11",
+      "book": "Joshua",
+      "chapter": 9,
+      "verse": 11,
+      "hebrewText": "לַדֶּ֔רֶךְ וּלְכ֖וּ  לִקְרָאתָ֑ם   וַאֲמַרְתֶּ֤ם אֲלֵיהֶם֙",
+      "kjvText": "and go to meet them, and say",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Joshua 11:20",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 20,
+      "hebrewText": "אֶת־ לִבָּם֩  לִקְרַ֨את   הַמִּלְחָמָ֤ה אֶת־",
+      "kjvText": "their hearts, that they should come against Israel",
+      "highlightedWord": "that they should come against"
+    },
+    {
+      "reference": "Judges 4:18",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 18,
+      "hebrewText": "וַתֵּצֵ֣א יָעֵל֮  לִקְרַ֣את   סִֽיסְרָא֒ וַתֹּ֣אמֶר",
+      "kjvText": "went out to meet Sisera,",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Judges 4:22",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 22,
+      "hebrewText": "וַתֵּצֵ֤א יָעֵל֙  לִקְרָאת֔וֹ   וַתֹּ֣אמֶר ל֔וֹ",
+      "kjvText": "came out to meet him, and said",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Judges 6:35",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 35,
+      "hebrewText": "וּבְנַפְתָּלִ֔י וַֽיַּעֲל֖וּ  לִקְרָאתָֽם׃",
+      "kjvText": "and they came up to meet them.",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Judges 7:24",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 24,
+      "hebrewText": "לֵאמֹ֗ר רְד֞וּ  לִקְרַ֤את   מִדְיָן֙ וְלִכְד֤וּ",
+      "kjvText": "Come down against the Midianites,",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "Judges 11:31",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 31,
+      "hebrewText": "מִדַּלְתֵ֤י בֵיתִי֙  לִקְרָאתִ֔י   בְּשׁוּבִ֥י בְשָׁל֖וֹם",
+      "kjvText": "of my house to meet me, when I return",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Judges 11:34",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 34,
+      "hebrewText": "בִתּוֹ֙ יֹצֵ֣את  לִקְרָאת֔וֹ   בְתֻפִּ֖ים וּבִמְחֹל֑וֹת",
+      "kjvText": "came out to meet him with timbrels",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Judges 14:5",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 5,
+      "hebrewText": "אֲרָי֔וֹת שֹׁאֵ֖ג  לִקְרָאתֽוֹ׃",
+      "kjvText": "lion roared against him.",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "Judges 15:14",
+      "book": "Judges",
+      "chapter": 15,
+      "verse": 14,
+      "hebrewText": "וּפְלִשְׁתִּ֖ים הֵרִ֣יעוּ  לִקְרָאת֑וֹ   וַתִּצְלַ֨ח עָלָ֜יו",
+      "kjvText": "shouted against him: and the Spirit",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "Judges 19:3",
+      "book": "Judges",
+      "chapter": 19,
+      "verse": 3,
+      "hebrewText": "הַֽנַּעֲרָ֔ה וַיִּשְׂמַ֖ח  לִקְרָאתֽוֹ׃",
+      "kjvText": "saw him, he rejoiced to meet him.",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Judges 20:25",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 25,
+      "hebrewText": "וַיֵּצֵא֩ בִנְיָמִ֨ן ׀  לִקְרָאתָ֥ם ׀   מִֽן־ הַגִּבְעָה֮",
+      "kjvText": "went forth against them out of Gibeah",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "Judges 20:31",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 31,
+      "hebrewText": "בְנֵֽי־ בִנְיָמִן֙  לִקְרַ֣את   הָעָ֔ם הָנְתְּק֖וּ",
+      "kjvText": "went out against the people,",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "2 Samuel 6:20",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "בַּת־ שָׁאוּל֙  לִקְרַ֣את   דָּוִ֔ד וַתֹּ֗אמֶר",
+      "kjvText": "came out to meet David,",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "2 Samuel 10:5",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "לְדָוִד֙ וַיִּשְׁלַ֣ח  לִקְרָאתָ֔ם   כִּֽי־ הָי֥וּ",
+      "kjvText": "he sent to meet them, because the men",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "2 Samuel 10:9",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "ק) וַֽיַּעֲרֹ֖ךְ  לִקְרַ֥את   אֲרָֽם׃",
+      "kjvText": "and put [them] in array against the Syrians:",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "2 Samuel 10:10",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "אָחִ֑יו וַֽיַּעֲרֹ֕ךְ  לִקְרַ֖את   בְּנֵ֥י עַמּֽוֹן׃",
+      "kjvText": "that he might put [them] in array against the children",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "2 Samuel 10:17",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 17,
+      "hebrewText": "וַיַּעַרְכ֤וּ אֲרָם֙  לִקְרַ֣את   דָּוִ֔ד וַיִּלָּחֲמ֖וּ",
+      "kjvText": "set themselves in array against David,",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "2 Samuel 15:32",
+      "book": "2 Samuel",
+      "chapter": 15,
+      "verse": 32,
+      "hebrewText": "לֵאלֹהִ֑ים וְהִנֵּ֤ה  לִקְרָאתוֹ֙   חוּשַׁ֣י הָאַרְכִּ֔י",
+      "kjvText": "the Archite came to meet him with his coat",
+      "highlightedWord": "came to meet"
+    },
+    {
+      "reference": "2 Samuel 18:6",
+      "book": "2 Samuel",
+      "chapter": 18,
+      "verse": 6,
+      "hebrewText": "הָעָ֛ם הַשָּׂדֶ֖ה  לִקְרַ֣את   יִשְׂרָאֵ֑ל וַתְּהִ֥י",
+      "kjvText": "into the field against Israel:",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "2 Samuel 19:15",
+      "book": "2 Samuel",
+      "chapter": 19,
+      "verse": 15,
+      "hebrewText": "הַגִּלְגָּ֗לָה לָלֶ֙כֶת֙  לִקְרַ֣את   הַמֶּ֔לֶךְ לְהַעֲבִ֥יר",
+      "kjvText": "to go to meet the king,",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "2 Samuel 19:16",
+      "book": "2 Samuel",
+      "chapter": 19,
+      "verse": 16,
+      "hebrewText": "אִ֣ישׁ יְהוּדָ֔ה  לִקְרַ֖את   הַמֶּ֥לֶךְ דָּוִֽד׃",
+      "kjvText": "of Judah to meet king",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "2 Samuel 19:20",
+      "book": "2 Samuel",
+      "chapter": 19,
+      "verse": 20,
+      "hebrewText": "יוֹסֵ֔ף לָרֶ֕דֶת  לִקְרַ֖את   אֲדֹנִ֥י הַמֶּֽלֶךְ׃",
+      "kjvText": "to go down to meet my lord",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "2 Samuel 19:24",
+      "book": "2 Samuel",
+      "chapter": 19,
+      "verse": 24,
+      "hebrewText": "שָׁא֔וּל יָרַ֖ד  לִקְרַ֣את   הַמֶּ֑לֶךְ וְלֹא־",
+      "kjvText": "came down to meet the king,",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "2 Samuel 19:25",
+      "book": "2 Samuel",
+      "chapter": 19,
+      "verse": 25,
+      "hebrewText": "בָ֥א יְרוּשָׁלִַ֖ם  לִקְרַ֣את   הַמֶּ֑לֶךְ וַיֹּ֤אמֶר",
+      "kjvText": "to Jerusalem to meet the king,",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "1 Kings 2:8",
+      "book": "1 Kings",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "וְהֽוּא־ יָרַ֤ד  לִקְרָאתִי֙   הַיַּרְדֵּ֔ן וָאֶשָּׁ֨בַֽע",
+      "kjvText": "but he came down to meet me at Jordan,",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "1 Kings 2:19",
+      "book": "1 Kings",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "וַיָּקָם֩ הַמֶּ֨לֶךְ  לִקְרָאתָ֜הּ   וַיִּשְׁתַּ֣חוּ לָ֗הּ",
+      "kjvText": "rose up to meet her, and bowed",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "1 Kings 18:7",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "וְהִנֵּ֥ה אֵלִיָּ֖הוּ  לִקְרָאת֑וֹ   וַיַּכִּרֵ֙הוּ֙ וַיִּפֹּ֣ל",
+      "kjvText": "behold, Elijah met him: and he knew",
+      "highlightedWord": "met"
+    },
+    {
+      "reference": "1 Kings 18:16",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "וַיֵּ֧לֶךְ עֹבַדְיָ֛הוּ  לִקְרַ֥את   אַחְאָ֖ב וַיַּגֶּד־",
+      "kjvText": "So Obadiah went to meet Ahab, and told",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "1 Kings 18:16",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "וַיֵּ֥לֶךְ אַחְאָ֖ב  לִקְרַ֥את   אֵלִיָּֽהוּ׃",
+      "kjvText": "him: and Ahab went to meet Elijah.",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "1 Kings 20:27",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 27,
+      "hebrewText": "וְכָלְכְּל֔וּ וַיֵּלְכ֖וּ  לִקְרָאתָ֑ם   וַיַּחֲנ֨וּ בְנֵֽי־",
+      "kjvText": "and went against them: and the children",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "1 Kings 21:18",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 18,
+      "hebrewText": "ק֣וּם רֵ֗ד  לִקְרַ֛את   אַחְאָ֥ב מֶֽלֶךְ־",
+      "kjvText": "Arise, go down to meet Ahab king",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "2 Kings 1:3",
+      "book": "2 Kings",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "ק֣וּם עֲלֵ֔ה  לִקְרַ֖את   מַלְאֲכֵ֣י מֶֽלֶךְ־",
+      "kjvText": "go up to meet the messengers",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "2 Kings 1:6",
+      "book": "2 Kings",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "אִ֣ישׁ ׀ עָלָ֣ה  לִקְרָאתֵ֗נוּ   וַיֹּ֣אמֶר אֵלֵינוּ֮",
+      "kjvText": "up to meet us, and said",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "2 Kings 1:7",
+      "book": "2 Kings",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "אֲשֶׁ֥ר עָלָ֖ה  לִקְרַאתְכֶ֑ם   וַיְדַבֵּ֣ר אֲלֵיכֶ֔ם",
+      "kjvText": "[was he] which came up to meet you, and told",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "2 Kings 2:15",
+      "book": "2 Kings",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "אֱלִישָׁ֑ע וַיָּבֹ֙אוּ֙  לִקְרָאת֔וֹ   וַיִּשְׁתַּחֲווּ־ ל֖וֹ",
+      "kjvText": "And they came to meet him, and bowed",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "2 Kings 4:26",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 26,
+      "hebrewText": "רֽוּץ־ נָ֣א  לִקְרָאתָהּ֒   וֶאֱמָר־ לָ֗הּ",
+      "kjvText": "Run now, I pray thee, to meet her, and say",
+      "highlightedWord": "now, I pray thee, to meet"
+    },
+    {
+      "reference": "2 Kings 4:31",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 31,
+      "hebrewText": "קָ֑שֶׁב וַיָּ֤שָׁב  לִקְרָאתוֹ֙   וַיַּגֶּד־ ל֣וֹ",
+      "kjvText": "Wherefore he went again to meet him, and told",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "2 Kings 5:21",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 21,
+      "hebrewText": "מֵעַ֧ל הַמֶּרְכָּבָ֛ה  לִקְרָאת֖וֹ   וַיֹּ֥אמֶר הֲשָׁלֽוֹם׃",
+      "kjvText": "from the chariot to meet him, and said,",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "2 Kings 5:26",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 26,
+      "hebrewText": "מֵעַ֥ל מֶרְכַּבְתּ֖וֹ  לִקְרָאתֶ֑ךָ   הַעֵ֞ת לָקַ֤חַת",
+      "kjvText": "again from his chariot to meet thee? [Is it] a time",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "2 Kings 8:8",
+      "book": "2 Kings",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "מִנְחָ֔ה וְלֵ֕ךְ  לִקְרַ֖את   אִ֣ישׁ הָאֱלֹהִ֑ים",
+      "kjvText": "and go, meet the man",
+      "highlightedWord": "meet"
+    },
+    {
+      "reference": "2 Kings 8:9",
+      "book": "2 Kings",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "וַיֵּ֣לֶךְ חֲזָאֵל֮  לִקְרָאתוֹ֒   וַיִּקַּ֨ח מִנְחָ֤ה",
+      "kjvText": "went to meet him, and took",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "2 Kings 9:17",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "רַכָּ֛ב וּֽשְׁלַ֥ח  לִקְרָאתָ֖ם   וְיֹאמַ֥ר הֲשָׁלֽוֹם׃",
+      "kjvText": "and send to meet them, and let him say,",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "2 Kings 9:18",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 18,
+      "hebrewText": "רֹכֵ֨ב הַסּ֜וּס  לִקְרָאת֗וֹ   וַיֹּ֙אמֶר֙ כֹּֽה־",
+      "kjvText": "one on horseback to meet him, and said,",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "2 Kings 9:21",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 21,
+      "hebrewText": "בְּרִכְבּ֗וֹ וַיֵּֽצְאוּ֙  לִקְרַ֣את   יֵה֔וּא וַיִּמְצָאֻ֔הוּ",
+      "kjvText": "and they went out against Jehu,",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "2 Kings 10:15",
+      "book": "2 Kings",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "בֶּן־ רֵכָ֨ב  לִקְרָאת֜וֹ   וַֽיְבָרְכֵ֗הוּ וַיֹּ֨אמֶר",
+      "kjvText": "of Rechab [coming] to meet him: and he saluted",
+      "highlightedWord": "[coming] to meet"
+    },
+    {
+      "reference": "2 Kings 16:10",
+      "book": "2 Kings",
+      "chapter": 16,
+      "verse": 10,
+      "hebrewText": "הַמֶּ֣לֶךְ אָחָ֡ז  לִ֠קְרַאת   תִּגְלַ֨ת פִּלְאֶ֤סֶר",
+      "kjvText": "to Damascus to meet Tiglathpileser",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "2 Kings 23:29",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 29,
+      "hebrewText": "הַמֶּ֤לֶךְ יֹאשִׁיָּ֙הוּ֙  לִקְרָאת֔וֹ   וַיְמִיתֵ֙הוּ֙ בִּמְגִדּ֔וֹ",
+      "kjvText": "went against him; and he slew",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "1 Chronicles 19:5",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "הָֽאֲנָשִׁים֙ וַיִּשְׁלַ֣ח  לִקְרָאתָ֔ם   כִּי־ הָי֥וּ",
+      "kjvText": "were served. And he sent to meet them: for the men",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "1 Chronicles 19:10",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "בְּיִשְׂרָאֵ֔ל וַֽיַּעֲרֹ֖ךְ  לִקְרַ֥את   אֲרָֽם׃",
+      "kjvText": "and put [them] in array against the Syrians.",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "1 Chronicles 19:11",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 11,
+      "hebrewText": "אָחִ֑יו וַיַּ֣עַרְכ֔וּ  לִקְרַ֖את   בְּנֵ֥י עַמּֽוֹן׃",
+      "kjvText": "and they set [themselves] in array against the children",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "1 Chronicles 19:17",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 17,
+      "hebrewText": "וַיַּעֲרֹ֨ךְ דָּוִ֜יד  לִקְרַ֤את   אֲרָם֙ מִלְחָמָ֔ה",
+      "kjvText": "in array against the Syrians,",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "2 Chronicles 35:20",
+      "book": "2 Chronicles",
+      "chapter": 35,
+      "verse": 20,
+      "hebrewText": "פְּרָ֑ת וַיֵּצֵ֥א  לִקְרָאת֖וֹ   יֹאשִׁיָּֽהוּ׃",
+      "kjvText": "and Josiah went out against him.",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "Job 39:21",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 21,
+      "hebrewText": "בְּכֹ֑חַ יֵ֝צֵ֗א  לִקְרַאת־   נָֽשֶׁק׃",
+      "kjvText": "he goeth on to meet the armed men.",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Psalm 35:3",
+      "book": "Psalm",
+      "chapter": 35,
+      "verse": 3,
+      "hebrewText": "חֲנִ֣ית וּ֭סְגֹר  לִקְרַ֣את   רֹדְפָ֑י אֱמֹ֥ר",
+      "kjvText": "and stop [the way] against them that persecute",
+      "highlightedWord": "[the way] against"
+    },
+    {
+      "reference": "Psalm 59:4",
+      "book": "Psalm",
+      "chapter": 59,
+      "verse": 4,
+      "hebrewText": "וְיִכּוֹנָ֑נוּ ע֖וּרָה  לִקְרָאתִ֣י   וּרְאֵה׃",
+      "kjvText": "awake to help me, and behold.",
+      "highlightedWord": "to help"
+    },
+    {
+      "reference": "Proverbs 7:10",
+      "book": "Proverbs",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "וְהִנֵּ֣ה אִ֭שָּׁה  לִקְרָאת֑וֹ   שִׁ֥ית ז֝וֹנָ֗ה",
+      "kjvText": "And, behold, there met him a woman",
+      "highlightedWord": "And, behold, there met"
+    },
+    {
+      "reference": "Proverbs 7:15",
+      "book": "Proverbs",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "כֵּ֭ן יָצָ֣אתִי  לִקְרָאתֶ֑ךָ   לְשַׁחֵ֥ר פָּ֝נֶ֗יךָ",
+      "kjvText": "Therefore came I forth to meet thee, diligently to seek",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Isaiah 7:3",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "צֵא־ נָא֙  לִקְרַ֣את   אָחָ֔ז אַתָּ֕ה",
+      "kjvText": "Go forth now to meet Ahaz,",
+      "highlightedWord": "now to meet"
+    },
+    {
+      "reference": "Isaiah 14:9",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 9,
+      "hebrewText": "רָגְזָ֥ה לְךָ֖  לִקְרַ֣את   בּוֹאֶ֑ךָ עוֹרֵ֨ר",
+      "kjvText": "from beneath is moved for thee to meet [thee] at thy coming:",
+      "highlightedWord": "for thee to meet"
+    },
+    {
+      "reference": "Isaiah 21:14",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 14,
+      "hebrewText": "לִקְרַ֥את   צָמֵ֖א הֵתָ֣יוּ",
+      "kjvText": "water to him that was thirsty,",
+      "highlightedWord": "to him"
+    },
+    {
+      "reference": "Jeremiah 41:6",
+      "book": "Jeremiah",
+      "chapter": 41,
+      "verse": 6,
+      "hebrewText": "בֶּן־ נְתַנְיָ֤ה  לִקְרָאתָם֙   מִן־ הַמִּצְפָּ֔ה",
+      "kjvText": "from Mizpah to meet them, weeping",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Jeremiah 51:31",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 31,
+      "hebrewText": "רָ֤ץ  לִקְרַאת־   רָץ֙ יָר֔וּץ",
+      "kjvText": "shall run to meet another,",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Jeremiah 51:31",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 31,
+      "hebrewText": "יָר֔וּץ וּמַגִּ֖יד  לִקְרַ֣את   מַגִּ֑יד לְהַגִּיד֙",
+      "kjvText": "and one messenger to meet another,",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Amos 4:12",
+      "book": "Amos",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "לָּ֔ךְ הִכּ֥וֹן  לִקְרַאת־   אֱלֹהֶ֖יךָ יִשְׂרָאֵֽל׃",
+      "kjvText": "this unto thee, prepare to meet thy God,",
+      "highlightedWord": "to meet"
+    },
+    {
+      "reference": "Zechariah 2:3",
+      "book": "Zechariah",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "אַחֵ֔ר יֹצֵ֖א  לִקְרָאתֽוֹ׃",
+      "kjvText": "angel went out to meet him,",
+      "highlightedWord": "to meet"
+    }
+  ]
+}

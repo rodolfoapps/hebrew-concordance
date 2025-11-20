@@ -1,0 +1,71 @@
+{
+  "number": "H0234",
+  "lemma": "אַזְכָּרָה",
+  "translit": "azkarah",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Leviticus 2:2",
+      "book": "Leviticus",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "הַכֹּהֵ֜ן אֶת־  אַזְכָּרָתָהּ֙   הַמִּזְבֵּ֔חָה אִשֵּׁ֛ה",
+      "kjvText": "shall burn the memorial of it upon the altar,",
+      "highlightedWord": "the memorial"
+    },
+    {
+      "reference": "Leviticus 2:9",
+      "book": "Leviticus",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "הַמִּנְחָה֙ אֶת־  אַזְכָּ֣רָתָ֔הּ   וְהִקְטִ֖יר הַמִּזְבֵּ֑חָה",
+      "kjvText": "from the meat offering a memorial thereof, and shall burn",
+      "highlightedWord": "a memorial"
+    },
+    {
+      "reference": "Leviticus 2:16",
+      "book": "Leviticus",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "הַכֹּהֵ֜ן אֶת־  אַזְכָּרָתָ֗הּ   מִגִּרְשָׂהּ֙ וּמִשַּׁמְנָ֔הּ",
+      "kjvText": "shall burn the memorial of it, [part] of the beaten corn",
+      "highlightedWord": "the memorial"
+    },
+    {
+      "reference": "Leviticus 5:12",
+      "book": "Leviticus",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "קֻמְצ֜וֹ אֶת־  אַזְכָּרָתָה֙   וְהִקְטִ֣יר הַמִּזְבֵּ֔חָה",
+      "kjvText": "his handful of it, [even] a memorial thereof, and burn",
+      "highlightedWord": "of it, [even] a memorial"
+    },
+    {
+      "reference": "Leviticus 6:15",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "רֵ֧יחַ נִיחֹ֛חַ  אַזְכָּרָתָ֖הּ   לַיהוָֽה׃",
+      "kjvText": "savour, [even] the memorial of it, unto the LORD.",
+      "highlightedWord": "[even] the memorial"
+    },
+    {
+      "reference": "Leviticus 24:7",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 7,
+      "hebrewText": "וְהָיְתָ֤ה לַלֶּ֙חֶם֙  לְאַזְכָּרָ֔ה   אִשֶּׁ֖ה לַֽיהוָֽה׃",
+      "kjvText": "that it may be on the bread for a memorial, [even] an offering made by fire",
+      "highlightedWord": "for a memorial,"
+    },
+    {
+      "reference": "Numbers 5:26",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 26,
+      "hebrewText": "הַמִּנְחָה֙ אֶת־  אַזְכָּ֣רָתָ֔הּ   וְהִקְטִ֖יר הַמִּזְבֵּ֑חָה",
+      "kjvText": "of the offering, [even] the memorial thereof, and burn",
+      "highlightedWord": "[even] the memorial"
+    }
+  ]
+}

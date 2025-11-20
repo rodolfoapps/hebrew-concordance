@@ -1,0 +1,26 @@
+{
+  "number": "H0051",
+  "lemma": "אֲבִישׁוּר",
+  "translit": "Abishur",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 2:28",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 28,
+      "hebrewText": "שַׁמַּ֔י נָדָ֖ב  וַאֲבִישֽׁוּר׃",
+      "kjvText": "of Shammai; Nadab, and Abishur.",
+      "highlightedWord": "and Abishur."
+    },
+    {
+      "reference": "1 Chronicles 2:29",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 29,
+      "hebrewText": "וְשֵׁ֛ם אֵ֥שֶׁת  אֲבִישׁ֖וּר   אֲבִיהָ֑יִל וַתֵּ֣לֶד",
+      "kjvText": "of the wife of Abishur [was] Abihail,",
+      "highlightedWord": "of Abishur"
+    }
+  ]
+}

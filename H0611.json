@@ -1,0 +1,53 @@
+{
+  "number": "H0611",
+  "lemma": "אָסוֹן",
+  "translit": "ason",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 42:4",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 4,
+      "hebrewText": "פֶּן־ יִקְרָאֶ֖נּוּ  אָסֽוֹן׃",
+      "kjvText": "Lest peradventure mischief befall him.",
+      "highlightedWord": "mischief"
+    },
+    {
+      "reference": "Genesis 42:38",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 38,
+      "hebrewText": "נִשְׁאָ֗ר וּקְרָאָ֤הוּ  אָסוֹן֙   בַּדֶּ֙רֶךְ֙ אֲשֶׁ֣ר",
+      "kjvText": "and he is left alone: if mischief befall",
+      "highlightedWord": "alone: if mischief"
+    },
+    {
+      "reference": "Genesis 44:29",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 29,
+      "hebrewText": "פָּנַ֖י וְקָרָ֣הוּ  אָס֑וֹן   וְהֽוֹרַדְתֶּ֧ם אֶת־",
+      "kjvText": "me, and mischief befall him,",
+      "highlightedWord": "and mischief"
+    },
+    {
+      "reference": "Exodus 21:22",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 22,
+      "hebrewText": "וְלֹ֥א יִהְיֶ֖ה  אָס֑וֹן   עָנ֣וֹשׁ יֵעָנֵ֗שׁ",
+      "kjvText": "depart [from her], and yet no mischief follow: he shall be surely",
+      "highlightedWord": "[from her], and yet no mischief follow:"
+    },
+    {
+      "reference": "Exodus 21:23",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 23,
+      "hebrewText": "וְאִם־  אָס֖וֹן   יִהְיֶ֑ה וְנָתַתָּ֥ה",
+      "kjvText": "And if [any] mischief follow, then thou shalt give",
+      "highlightedWord": "And if [any] mischief follow,"
+    }
+  ]
+}

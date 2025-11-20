@@ -1,0 +1,35 @@
+{
+  "number": "H7100",
+  "lemma": "קֶ֫צַח",
+  "translit": "qetsach",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 28:25",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 25,
+      "hebrewText": "פָנֶ֔יהָ וְהֵפִ֥יץ  קֶ֖צַח   וְכַמֹּ֣ן יִזְרֹ֑ק",
+      "kjvText": "thereof, doth he not cast abroad the fitches, and scatter",
+      "highlightedWord": "the fitches,"
+    },
+    {
+      "reference": "Isaiah 28:27",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 27,
+      "hebrewText": "בֶֽחָרוּץ֙ י֣וּדַשׁ  קֶ֔צַח   וְאוֹפַ֣ן עֲגָלָ֔ה",
+      "kjvText": "For the fitches are not threshed",
+      "highlightedWord": "For the fitches"
+    },
+    {
+      "reference": "Isaiah 28:27",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 27,
+      "hebrewText": "בַמַּטֶּ֛ה יֵחָ֥בֶט  קֶ֖צַח   וְכַמֹּ֥ן בַּשָּֽׁבֶט׃",
+      "kjvText": "upon the cummin; but the fitches are beaten out",
+      "highlightedWord": "but the fitches"
+    }
+  ]
+}

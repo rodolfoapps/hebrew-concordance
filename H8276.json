@@ -1,0 +1,26 @@
+{
+  "number": "H8276",
+  "lemma": "שָׂרַג",
+  "translit": "sarag",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 40:17",
+      "book": "Job",
+      "chapter": 40,
+      "verse": 17,
+      "hebrewText": "(פַחֲדָ֣יו ק)  יְשֹׂרָֽגוּ׃",
+      "kjvText": "of his stones are wrapped together.",
+      "highlightedWord": "are wrapped together."
+    },
+    {
+      "reference": "Lamentations 1:14",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "פְּשָׁעַ֜י בְּיָד֗וֹ  יִשְׂתָּ֥רְג֛וּ   עָל֥וּ עַל־",
+      "kjvText": "by his hand: they are wreathed, [and] come up",
+      "highlightedWord": "they are wreathed,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H1412",
+  "lemma": "גֻּדְגֹּ֫דָה",
+  "translit": "Gudgodah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 10:7",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "מִשָּׁ֥ם נָסְע֖וּ  הַגֻּדְגֹּ֑דָה   וּמִן־ הַגֻּדְגֹּ֣דָה",
+      "kjvText": "From thence they journeyed unto Gudgodah; and from Gudgodah",
+      "highlightedWord": "unto Gudgodah;"
+    },
+    {
+      "reference": "Deuteronomy 10:7",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "הַגֻּדְגֹּ֑דָה וּמִן־  הַגֻּדְגֹּ֣דָה   יָטְבָ֔תָה אֶ֖רֶץ",
+      "kjvText": "unto Gudgodah; and from Gudgodah to Jotbath,",
+      "highlightedWord": "and from Gudgodah"
+    }
+  ]
+}

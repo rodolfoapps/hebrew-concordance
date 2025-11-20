@@ -1,0 +1,35 @@
+{
+  "number": "H5447",
+  "lemma": "סֵ֫בֶל",
+  "translit": "sebel",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 11:28",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 28,
+      "hebrewText": "אֹת֔וֹ לְכָל־  סֵ֖בֶל   בֵּ֥ית יוֹסֵֽף׃",
+      "kjvText": "he made him ruler over all the charge of the house",
+      "highlightedWord": "over all the charge"
+    },
+    {
+      "reference": "Nehemiah 4:17",
+      "book": "Nehemiah",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "בַּחוֹמָ֛ה וְהַנֹּשְׂאִ֥ים  בַּסֶּ֖בֶל   עֹמְשִׂ֑ים בְּאַחַ֤ת",
+      "kjvText": "and they that bare burdens, with those that laded,",
+      "highlightedWord": "burdens,"
+    },
+    {
+      "reference": "Psalm 81:6",
+      "book": "Psalm",
+      "chapter": 81,
+      "verse": 6,
+      "hebrewText": "הֲסִיר֣וֹתִי  מִסֵּ֣בֶל   שִׁכְמ֑וֹ כַּ֝פָּ֗יו",
+      "kjvText": "his shoulder from the burden: his hands",
+      "highlightedWord": "from the burden:"
+    }
+  ]
+}

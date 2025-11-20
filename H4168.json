@@ -1,0 +1,35 @@
+{
+  "number": "H4168",
+  "lemma": "מוֹקֵד",
+  "translit": "moqed",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 102:3",
+      "book": "Psalm",
+      "chapter": 102,
+      "verse": 3,
+      "hebrewText": "יָמָ֑י וְ֝עַצְמוֹתַ֗י  כְּמוֹ־   קֵ֥ד נִחָֽרוּ׃",
+      "kjvText": "and my bones are burned as an hearth.",
+      "highlightedWord": "as an hearth."
+    },
+    {
+      "reference": "Psalm 102:3",
+      "book": "Psalm",
+      "chapter": 102,
+      "verse": 3,
+      "hebrewText": "וְ֝עַצְמוֹתַ֗י כְּמוֹ־  קֵ֥ד   נִחָֽרוּ׃",
+      "kjvText": "with everlasting burnings?",
+      "highlightedWord": "burnings?"
+    },
+    {
+      "reference": "Isaiah 33:14",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 14,
+      "hebrewText": "יָג֥וּר לָ֖נוּ  מוֹקְדֵ֥י   עוֹלָֽם׃",
+      "kjvText": "with everlasting burnings?",
+      "highlightedWord": "burnings?"
+    }
+  ]
+}

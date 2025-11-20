@@ -1,0 +1,26 @@
+{
+  "number": "H2507",
+  "lemma": "חֵ֫לֶק",
+  "translit": "Cheleq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 26:30",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 30,
+      "hebrewText": "מִשְׁפַּ֖חַת הָאִֽיעֶזְרִ֑י  לְחֵ֕לֶק   מִשְׁפַּ֖חַת הַֽחֶלְקִֽי׃",
+      "kjvText": "of the Jeezerites: of Helek, the family",
+      "highlightedWord": "of Helek,"
+    },
+    {
+      "reference": "Joshua 17:2",
+      "book": "Joshua",
+      "chapter": 17,
+      "verse": 2,
+      "hebrewText": "אֲבִיעֶ֜זֶר וְלִבְנֵי־  חֵ֗לֶק   וְלִבְנֵ֤י אַשְׂרִיאֵל֙",
+      "kjvText": "and for the children of Helek, and for the children",
+      "highlightedWord": "of Helek,"
+    }
+  ]
+}

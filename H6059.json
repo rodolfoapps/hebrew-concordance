@@ -1,0 +1,35 @@
+{
+  "number": "H6059",
+  "lemma": "עָנַק",
+  "translit": "anaq",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 15:14",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 14,
+      "hebrewText": "הַעֲנֵ֤יק   תַּעֲנִיק֙ ל֔וֹ",
+      "kjvText": "Thou shalt furnish him liberally",
+      "highlightedWord": "Thou shalt furnish"
+    },
+    {
+      "reference": "Deuteronomy 15:14",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 14,
+      "hebrewText": "הַעֲנֵ֤יק  תַּעֲנִיק֙   ל֔וֹ מִצֹּ֣אנְךָ֔",
+      "kjvText": "Thou shalt furnish him liberally out of thy flock,",
+      "highlightedWord": "him liberally"
+    },
+    {
+      "reference": "Psalm 73:6",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 6,
+      "hebrewText": "לָ֭כֵן  עֲנָקַ֣תְמוֹ   גַאֲוָ֑ה יַעֲטָף־",
+      "kjvText": "Therefore pride compasseth them about as a chain; violence",
+      "highlightedWord": "compasseth them about as a chain;"
+    }
+  ]
+}

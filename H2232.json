@@ -1,0 +1,512 @@
+{
+  "number": "H2232",
+  "lemma": "זָרַע",
+  "translit": "zara",
+  "totalOccurrences": 56,
+  "occurrences": [
+    {
+      "reference": "Genesis 1:11",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "דֶּ֔שֶׁא עֵ֚שֶׂב  מַזְרִ֣יעַ   זֶ֔רַע עֵ֣ץ",
+      "kjvText": "the herb yielding seed,",
+      "highlightedWord": "yielding"
+    },
+    {
+      "reference": "Genesis 1:12",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "דֶּ֠שֶׁא עֵ֣שֶׂב  מַזְרִ֤יעַ   זֶ֙רַע֙ לְמִינֵ֔הוּ",
+      "kjvText": "[and] herb yielding seed",
+      "highlightedWord": "yielding"
+    },
+    {
+      "reference": "Genesis 1:29",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 29,
+      "hebrewText": "כָּל־ עֵ֣שֶׂב ׀  זֹרֵ֣עַ   זֶ֗רַע אֲשֶׁר֙",
+      "kjvText": "you every herb bearing seed,",
+      "highlightedWord": "bearing"
+    },
+    {
+      "reference": "Genesis 1:29",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 29,
+      "hebrewText": "פְרִי־ עֵ֖ץ  זֹרֵ֣עַ   זָ֑רַע לָכֶ֥ם",
+      "kjvText": "of a tree yielding seed;",
+      "highlightedWord": "yielding"
+    },
+    {
+      "reference": "Genesis 26:12",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 12,
+      "hebrewText": "וַיִּזְרַ֤ע   יִצְחָק֙ בָּאָ֣רֶץ",
+      "kjvText": "Then Isaac sowed in that land,",
+      "highlightedWord": "sowed"
+    },
+    {
+      "reference": "Genesis 47:23",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 23,
+      "hebrewText": "לָכֶ֣ם זֶ֔רַע  וּזְרַעְתֶּ֖ם   אֶת־ הָאֲדָמָֽה׃",
+      "kjvText": "[here is] seed for you, and ye shall sow the land.",
+      "highlightedWord": "for you, and ye shall sow"
+    },
+    {
+      "reference": "Exodus 23:10",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 10,
+      "hebrewText": "וְשֵׁ֥שׁ שָׁנִ֖ים  תִּזְרַ֣ע   אֶת־ אַרְצֶ֑ךָ",
+      "kjvText": "years thou shalt sow thy land,",
+      "highlightedWord": "thou shalt sow"
+    },
+    {
+      "reference": "Exodus 23:16",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 16,
+      "hebrewText": "מַעֲשֶׂ֔יךָ אֲשֶׁ֥ר  תִּזְרַ֖ע   בַּשָּׂדֶ֑ה וְחַ֤ג",
+      "kjvText": "of thy labours, which thou hast sown in the field:",
+      "highlightedWord": "which thou hast sown"
+    },
+    {
+      "reference": "Leviticus 11:37",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 37,
+      "hebrewText": "זֵר֖וּעַ אֲשֶׁ֣ר  יִזָּרֵ֑עַ   טָה֖וֹר הֽוּא׃",
+      "kjvText": "seed which is to be sown, it [shall be] clean.",
+      "highlightedWord": "which is to be sown,"
+    },
+    {
+      "reference": "Leviticus 12:2",
+      "book": "Leviticus",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "אִשָּׁה֙ כִּ֣י  תַזְרִ֔יעַ   וְיָלְדָ֖ה זָכָ֑ר",
+      "kjvText": "If a woman have conceived seed, and born",
+      "highlightedWord": "have conceived seed,"
+    },
+    {
+      "reference": "Leviticus 19:19",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 19,
+      "hebrewText": "שָׂדְךָ֖ לֹא־  תִזְרַ֣ע   כִּלְאָ֑יִם וּבֶ֤גֶד",
+      "kjvText": "with a diverse kind: thou shalt not sow thy field",
+      "highlightedWord": "thou shalt not sow"
+    },
+    {
+      "reference": "Leviticus 25:3",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 3,
+      "hebrewText": "שֵׁ֤שׁ שָׁנִים֙  תִּזְרַ֣ע   שָׂדֶ֔ךָ וְשֵׁ֥שׁ",
+      "kjvText": "years thou shalt sow thy field,",
+      "highlightedWord": "thou shalt sow"
+    },
+    {
+      "reference": "Leviticus 25:4",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 4,
+      "hebrewText": "שָֽׂדְךָ֙ לֹ֣א  תִזְרָ֔ע   וְכַרְמְךָ֖ לֹ֥א",
+      "kjvText": "for the LORD: thou shalt neither sow thy field,",
+      "highlightedWord": "thou shalt neither sow"
+    },
+    {
+      "reference": "Leviticus 25:11",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 11,
+      "hebrewText": "לָכֶ֑ם לֹ֣א  תִזְרָ֔עוּ   וְלֹ֤א תִקְצְרוּ֙",
+      "kjvText": "year be unto you: ye shall not sow, neither reap",
+      "highlightedWord": "be unto you: ye shall not sow,"
+    },
+    {
+      "reference": "Leviticus 25:20",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 20,
+      "hebrewText": "הֵ֚ן לֹ֣א  נִזְרָ֔ע   וְלֹ֥א נֶאֱסֹ֖ף",
+      "kjvText": "year? behold, we shall not sow, nor gather",
+      "highlightedWord": "behold, we shall not sow,"
+    },
+    {
+      "reference": "Leviticus 25:22",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 22,
+      "hebrewText": "וּזְרַעְתֶּ֗ם   אֵ֚ת הַשָּׁנָ֣ה",
+      "kjvText": "And ye shall sow the eighth year,",
+      "highlightedWord": "And ye shall sow"
+    },
+    {
+      "reference": "Leviticus 26:16",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 16,
+      "hebrewText": "וּמְדִיבֹ֣ת נָ֑פֶשׁ  וּזְרַעְתֶּ֤ם   לָרִיק֙ זַרְעֲכֶ֔ם",
+      "kjvText": "of heart: and ye shall sow your seed",
+      "highlightedWord": "and ye shall sow"
+    },
+    {
+      "reference": "Numbers 5:28",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 28,
+      "hebrewText": "הִ֑וא וְנִקְּתָ֖ה  וְנִזְרְעָ֥ה   זָֽרַע׃",
+      "kjvText": "then she shall be free, and shall conceive seed.",
+      "highlightedWord": "and shall conceive"
+    },
+    {
+      "reference": "Deuteronomy 11:10",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 10,
+      "hebrewText": "מִשָּׁ֑ם אֲשֶׁ֤ר  תִּזְרַע֙   אֶֽת־ זַרְעֲךָ֔",
+      "kjvText": "from whence ye came out, where thou sowedst thy seed,",
+      "highlightedWord": "where thou sowedst"
+    },
+    {
+      "reference": "Deuteronomy 21:4",
+      "book": "Deuteronomy",
+      "chapter": 21,
+      "verse": 4,
+      "hebrewText": "בּ֖וֹ וְלֹ֣א  יִזָּרֵ֑עַ   וְעָֽרְפוּ־ שָׁ֥ם",
+      "kjvText": "which is neither eared nor sown, and shall strike off",
+      "highlightedWord": "nor sown,"
+    },
+    {
+      "reference": "Deuteronomy 22:9",
+      "book": "Deuteronomy",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "לֹא־  תִזְרַ֥ע   כַּרְמְךָ֖ כִּלְאָ֑יִם",
+      "kjvText": "Thou shalt not sow thy vineyard",
+      "highlightedWord": "Thou shalt not sow"
+    },
+    {
+      "reference": "Deuteronomy 22:9",
+      "book": "Deuteronomy",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "הַזֶּ֙רַע֙ אֲשֶׁ֣ר  תִּזְרָ֔ע   וּתְבוּאַ֖ת הַכָּֽרֶם׃",
+      "kjvText": "of thy seed which thou hast sown, and the fruit",
+      "highlightedWord": "which thou hast sown,"
+    },
+    {
+      "reference": "Deuteronomy 29:23",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 23,
+      "hebrewText": "אַרְצָהּ֒ לֹ֤א  תִזָּרַע֙   וְלֹ֣א תַצְמִ֔חַ",
+      "kjvText": "[and] burning, [that] it is not sown, nor beareth,",
+      "highlightedWord": "[that] it is not sown,"
+    },
+    {
+      "reference": "Judges 6:3",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "וְהָיָ֖ה אִם־  זָרַ֣ע   יִשְׂרָאֵ֑ל וְעָלָ֨ה",
+      "kjvText": "And [so] it was, when Israel had sown, that the Midianites",
+      "highlightedWord": "had sown,"
+    },
+    {
+      "reference": "Judges 9:45",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 45,
+      "hebrewText": "אֶת־ הָעִ֔יר  וַיִּזְרָעֶ֖הָ   מֶֽלַח׃ פ",
+      "kjvText": "the city, and sowed it with salt.",
+      "highlightedWord": "and sowed"
+    },
+    {
+      "reference": "2 Kings 19:29",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 29,
+      "hebrewText": "וּבַשָּׁנָ֣ה הַשְּׁלִישִׁ֗ית  זִרְע֧וּ   וְקִצְר֛וּ וְנִטְע֥וּ",
+      "kjvText": "year sow ye, and reap,",
+      "highlightedWord": "sow"
+    },
+    {
+      "reference": "Job 4:8",
+      "book": "Job",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "חֹ֣רְשֵׁי אָ֑וֶן  וְזֹרְעֵ֖י   עָמָ֣ל יִקְצְרֻֽהוּ׃",
+      "kjvText": "iniquity, and sow wickedness,",
+      "highlightedWord": "and sow"
+    },
+    {
+      "reference": "Job 31:8",
+      "book": "Job",
+      "chapter": 31,
+      "verse": 8,
+      "hebrewText": "אֶ֭זְרְעָה   וְאַחֵ֣ר יֹאכֵ֑ל",
+      "kjvText": "[Then] let me sow, and let another",
+      "highlightedWord": "[Then] let me sow,"
+    },
+    {
+      "reference": "Psalm 97:11",
+      "book": "Psalm",
+      "chapter": 97,
+      "verse": 11,
+      "hebrewText": "א֭וֹר  זָרֻ֣עַ   לַצַּדִּ֑יק וּֽלְיִשְׁרֵי־",
+      "kjvText": "Light is sown for the righteous,",
+      "highlightedWord": "is sown"
+    },
+    {
+      "reference": "Psalm 107:37",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 37,
+      "hebrewText": "וַיִּזְרְע֣וּ   שָׂ֭דוֹת וַיִּטְּע֣וּ",
+      "kjvText": "And sow the fields, and plant",
+      "highlightedWord": "And sow"
+    },
+    {
+      "reference": "Psalm 126:5",
+      "book": "Psalm",
+      "chapter": 126,
+      "verse": 5,
+      "hebrewText": "הַזֹּרְעִ֥ים   בְּדִמְעָ֗ה בְּרִנָּ֥ה",
+      "kjvText": "They that sow in tears shall reap",
+      "highlightedWord": "They that sow"
+    },
+    {
+      "reference": "Proverbs 11:18",
+      "book": "Proverbs",
+      "chapter": 11,
+      "verse": 18,
+      "hebrewText": "פְעֻלַּת־ שָׁ֑קֶר  וְזֹרֵ֥עַ   צְ֝דָקָ֗ה שֶׂ֣כֶר",
+      "kjvText": "work: but to him that soweth righteousness",
+      "highlightedWord": "but to him that soweth"
+    },
+    {
+      "reference": "Proverbs 22:8",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 8,
+      "hebrewText": "זוֹרֵ֣עַ   עַ֭וְלָה [יִקְצֹור־",
+      "kjvText": "He that soweth iniquity shall reap",
+      "highlightedWord": "He that soweth"
+    },
+    {
+      "reference": "Ecclesiastes 11:4",
+      "book": "Ecclesiastes",
+      "chapter": 11,
+      "verse": 4,
+      "hebrewText": "ר֖וּחַ לֹ֣א  יִזְרָ֑ע   וְרֹאֶ֥ה בֶעָבִ֖ים",
+      "kjvText": "the wind shall not sow; and he that regardeth",
+      "highlightedWord": "shall not sow;"
+    },
+    {
+      "reference": "Ecclesiastes 11:6",
+      "book": "Ecclesiastes",
+      "chapter": 11,
+      "verse": 6,
+      "hebrewText": "בַּבֹּ֙קֶר֙  זְרַ֣ע   אֶת־ זַרְעֶ֔ךָ",
+      "kjvText": "In the morning sow thy seed,",
+      "highlightedWord": "sow"
+    },
+    {
+      "reference": "Isaiah 17:10",
+      "book": "Isaiah",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "וּזְמֹ֥רַת זָ֖ר  תִּזְרָעֶֽנּוּ׃",
+      "kjvText": "plants, and shalt set it with strange",
+      "highlightedWord": "and shalt set"
+    },
+    {
+      "reference": "Isaiah 28:24",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 24,
+      "hebrewText": "יַחֲרֹ֥שׁ הַחֹרֵ֖שׁ  לִזְרֹ֑עַ   יְפַתַּ֥ח וִֽישַׂדֵּ֖ד",
+      "kjvText": "all day to sow? doth he open",
+      "highlightedWord": "to sow?"
+    },
+    {
+      "reference": "Isaiah 30:23",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 23,
+      "hebrewText": "זַרְעֲךָ֜ אֲשֶׁר־  תִּזְרַ֣ע   אֶת־ הָאֲדָמָ֗ה",
+      "kjvText": "of thy seed, that thou shalt sow the ground",
+      "highlightedWord": "that thou shalt sow"
+    },
+    {
+      "reference": "Isaiah 32:20",
+      "book": "Isaiah",
+      "chapter": 32,
+      "verse": 20,
+      "hebrewText": "אַשְׁרֵיכֶ֕ם  זֹרְעֵ֖י   עַל־ כָּל־",
+      "kjvText": "Blessed [are] ye that sow beside all waters,",
+      "highlightedWord": "[are] ye that sow"
+    },
+    {
+      "reference": "Isaiah 37:30",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 30,
+      "hebrewText": "וּבַשָּׁנָ֣ה הַשְּׁלִישִׁ֗ית  זִרְע֧וּ   וְקִצְר֛וּ וְנִטְע֥וּ",
+      "kjvText": "year sow ye, and reap,",
+      "highlightedWord": "sow"
+    },
+    {
+      "reference": "Isaiah 40:24",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 24,
+      "hebrewText": "אַ֚ף בַּל־  זֹרָ֔עוּ   אַ֛ף בַּל־",
+      "kjvText": "Yea, they shall not be planted; yea, they shall not be sown: yea, their stock",
+      "highlightedWord": "yea, they shall not be sown:"
+    },
+    {
+      "reference": "Isaiah 55:10",
+      "book": "Isaiah",
+      "chapter": 55,
+      "verse": 10,
+      "hebrewText": "וְנָ֤תַן זֶ֙רַע֙  לַזֹּרֵ֔עַ   וְלֶ֖חֶם לָאֹכֵֽל׃",
+      "kjvText": "seed to the sower, and bread",
+      "highlightedWord": "to the sower,"
+    },
+    {
+      "reference": "Jeremiah 2:2",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "בְּאֶ֖רֶץ לֹ֥א  זְרוּעָֽה׃",
+      "kjvText": "in a land [that was] not sown.",
+      "highlightedWord": "[that was] not sown."
+    },
+    {
+      "reference": "Jeremiah 4:3",
+      "book": "Jeremiah",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "נִ֑יר וְאַֽל־  תִּזְרְע֖וּ   אֶל־ קוֹצִֽים׃",
+      "kjvText": "your fallow ground, and sow not among thorns.",
+      "highlightedWord": "and sow"
+    },
+    {
+      "reference": "Jeremiah 12:13",
+      "book": "Jeremiah",
+      "chapter": 12,
+      "verse": 13,
+      "hebrewText": "זָרְע֤וּ   חִטִּים֙ וְקֹצִ֣ים",
+      "kjvText": "They have sown wheat, but shall reap",
+      "highlightedWord": "They have sown"
+    },
+    {
+      "reference": "Jeremiah 31:27",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 27,
+      "hebrewText": "נְאֻם־ יְהוָ֑ה  וְזָרַעְתִּ֗י   אֶת־ בֵּ֤ית",
+      "kjvText": "the LORD, that I will sow the house",
+      "highlightedWord": "that I will sow"
+    },
+    {
+      "reference": "Jeremiah 35:7",
+      "book": "Jeremiah",
+      "chapter": 35,
+      "verse": 7,
+      "hebrewText": "וְזֶ֤רַע לֹֽא־  תִזְרָ֙עוּ֙   וְכֶ֣רֶם לֹֽא־",
+      "kjvText": "house, nor sow seed,",
+      "highlightedWord": "nor sow"
+    },
+    {
+      "reference": "Jeremiah 50:16",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 16,
+      "hebrewText": "כִּרְת֤וּ  זוֹרֵ֙עַ֙   מִבָּבֶ֔ל וְתֹפֵ֥שׂ",
+      "kjvText": "Cut off the sower from Babylon,",
+      "highlightedWord": "the sower"
+    },
+    {
+      "reference": "Ezekiel 36:9",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 9,
+      "hebrewText": "אֲלֵיכֶ֔ם וְנֶעֱבַדְתֶּ֖ם  וְנִזְרַעְתֶּֽם׃",
+      "kjvText": "unto you, and ye shall be tilled and sown:",
+      "highlightedWord": "and sown:"
+    },
+    {
+      "reference": "Hosea 2:23",
+      "book": "Hosea",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "וּזְרַעְתִּ֤יהָ   לִּי֙ בָּאָ֔רֶץ",
+      "kjvText": "And I will sow her unto me in the earth;",
+      "highlightedWord": "And I will sow"
+    },
+    {
+      "reference": "Hosea 8:7",
+      "book": "Hosea",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "כִּ֛י ר֥וּחַ  יִזְרָ֖עוּ   וְסוּפָ֣תָה יִקְצֹ֑רוּ",
+      "kjvText": "For they have sown the wind,",
+      "highlightedWord": "For they have sown"
+    },
+    {
+      "reference": "Hosea 10:12",
+      "book": "Hosea",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "זִרְע֨וּ   לָכֶ֤ם לִצְדָקָה֙",
+      "kjvText": "Sow to yourselves in righteousness,",
+      "highlightedWord": "Sow"
+    },
+    {
+      "reference": "Micah 6:15",
+      "book": "Micah",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "אַתָּ֥ה  תִזְרַ֖ע   וְלֹ֣א תִקְצ֑וֹר",
+      "kjvText": "Thou shalt sow, but thou shalt not reap;",
+      "highlightedWord": "Thou shalt sow,"
+    },
+    {
+      "reference": "Nahum 1:14",
+      "book": "Nahum",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "יְהוָ֔ה לֹֽא־  יִזָּרַ֥ע   מִשִּׁמְךָ֖ ע֑וֹד",
+      "kjvText": "concerning thee, [that] no more of thy name be sown: out of the house",
+      "highlightedWord": "be sown:"
+    },
+    {
+      "reference": "Haggai 1:6",
+      "book": "Haggai",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "זְרַעְתֶּ֨ם   הַרְבֵּ֜ה וְהָבֵ֣א",
+      "kjvText": "Ye have sown much, and bring",
+      "highlightedWord": "Ye have sown"
+    },
+    {
+      "reference": "Zechariah 10:9",
+      "book": "Zechariah",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "וְאֶזְרָעֵם֙   בָּֽעַמִּ֔ים וּבַמֶּרְחַקִּ֖ים",
+      "kjvText": "And I will sow them among the people:",
+      "highlightedWord": "And I will sow"
+    }
+  ]
+}

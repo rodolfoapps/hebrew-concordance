@@ -1,0 +1,35 @@
+{
+  "number": "H8177",
+  "lemma": "שְׂעַר",
+  "translit": "sear",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:27",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 27,
+      "hebrewText": "נוּרָ֜א בְּגֶשְׁמְה֗וֹן  וּשְׂעַ֤ר   רֵֽאשְׁהוֹן֙ לָ֣א",
+      "kjvText": "nor was an hair of their head",
+      "highlightedWord": "was an hair"
+    },
+    {
+      "reference": "Daniel 4:33",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 33,
+      "hebrewText": "עַ֣ד דִּ֥י  שַׂעְרֵ֛הּ   כְּנִשְׁרִ֥ין רְבָ֖ה",
+      "kjvText": "till his hairs were grown",
+      "highlightedWord": "his hairs"
+    },
+    {
+      "reference": "Daniel 7:9",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "כִּתְלַ֣ג חִוָּ֗ר  וּשְׂעַ֤ר   רֵאשֵׁהּ֙ כַּעֲמַ֣ר",
+      "kjvText": "as snow, and the hair of his head",
+      "highlightedWord": "and the hair"
+    }
+  ]
+}

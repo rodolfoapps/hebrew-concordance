@@ -1,0 +1,35 @@
+{
+  "number": "H5161",
+  "lemma": "נֶחֱלָמִי",
+  "translit": "Nechelami",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 29:24",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 24,
+      "hebrewText": "וְאֶל־ שְׁמַעְיָ֥הוּ  הַנֶּחֱלָמִ֖י   תֹּאמַ֥ר לֵאמֹֽר׃",
+      "kjvText": "to Shemaiah the Nehelamite, saying,",
+      "highlightedWord": "the Nehelamite,"
+    },
+    {
+      "reference": "Jeremiah 29:31",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 31,
+      "hebrewText": "אֶל־ שְׁמַעְיָ֖ה  הַנֶּחֱלָמִ֑י   יַ֡עַן אֲשֶׁר֩",
+      "kjvText": "concerning Shemaiah the Nehelamite; Because that Shemaiah",
+      "highlightedWord": "the Nehelamite;"
+    },
+    {
+      "reference": "Jeremiah 29:32",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 32,
+      "hebrewText": "עַל־ שְׁמַעְיָ֣ה  הַנֶּחֱלָמִי֮   וְעַל־ זַרְעוֹ֒",
+      "kjvText": "Shemaiah the Nehelamite, and his seed:",
+      "highlightedWord": "the Nehelamite,"
+    }
+  ]
+}

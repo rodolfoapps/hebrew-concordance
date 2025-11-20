@@ -1,0 +1,26 @@
+{
+  "number": "H3460",
+  "lemma": "יִשְׁמַעְיָה",
+  "translit": "Yishmayah or Yishmayahu",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 12:4",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "וְיִֽשְׁמַֽעְיָ֧ה   הַגִּבְעוֹנִ֛י גִּבּ֥וֹר",
+      "kjvText": "And Ismaiah the Gibeonite,",
+      "highlightedWord": "And Ismaiah"
+    },
+    {
+      "reference": "1 Chronicles 27:19",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 19,
+      "hebrewText": "לִזְבוּלֻ֕ן  יִֽשְׁמַֽעְיָ֖הוּ   בֶּן־ עֹבַדְיָ֑הוּ",
+      "kjvText": "Of Zebulun, Ishmaiah the son",
+      "highlightedWord": "Ishmaiah"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H5620",
+  "lemma": "סַר",
+  "translit": "sar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 20:43",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 43,
+      "hebrewText": "עַל־ בֵּית֖וֹ  סַ֣ר   וְזָעֵ֑ף וַיָּבֹ֖א",
+      "kjvText": "to his house heavy and displeased,",
+      "highlightedWord": "heavy"
+    },
+    {
+      "reference": "1 Kings 21:4",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 4,
+      "hebrewText": "אֶל־ בֵּית֜וֹ  סַ֣ר   וְזָעֵ֗ף עַל־",
+      "kjvText": "into his house heavy and displeased",
+      "highlightedWord": "heavy"
+    },
+    {
+      "reference": "1 Kings 21:5",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "זֶּה֙ רוּחֲךָ֣  סָרָ֔ה   וְאֵינְךָ֖ אֹכֵ֥ל",
+      "kjvText": "unto him, Why is thy spirit so sad, that thou eatest",
+      "highlightedWord": "so sad,"
+    }
+  ]
+}

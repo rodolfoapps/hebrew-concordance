@@ -1,0 +1,35 @@
+{
+  "number": "H7536",
+  "lemma": "רֹק",
+  "translit": "roq",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 7:19",
+      "book": "Job",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "עַד־ בִּלְעִ֥י  רֻקִּֽי׃",
+      "kjvText": "till I swallow down my spittle?",
+      "highlightedWord": "my spittle?"
+    },
+    {
+      "reference": "Job 30:10",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 10,
+      "hebrewText": "לֹא־ חָ֥שְׂכוּ  רֹֽק׃",
+      "kjvText": "from me, and spare not to spit in my face.",
+      "highlightedWord": "not to spit"
+    },
+    {
+      "reference": "Isaiah 50:6",
+      "book": "Isaiah",
+      "chapter": 50,
+      "verse": 6,
+      "hebrewText": "הִסְתַּ֔רְתִּי מִכְּלִמּ֖וֹת  וָרֹֽק׃",
+      "kjvText": "not my face from shame and spitting.",
+      "highlightedWord": "and spitting."
+    }
+  ]
+}

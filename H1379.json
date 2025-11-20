@@ -1,0 +1,53 @@
+{
+  "number": "H1379",
+  "lemma": "גָּבַל",
+  "translit": "gabal",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 19:12",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "וְהִגְבַּלְתָּ֤   אֶת־ הָעָם֙",
+      "kjvText": "And thou shalt set bounds unto the people",
+      "highlightedWord": "And thou shalt set bounds"
+    },
+    {
+      "reference": "Exodus 19:23",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 23,
+      "hebrewText": "בָּ֙נוּ֙ לֵאמֹ֔ר  הַגְבֵּ֥ל   אֶת־ הָהָ֖ר",
+      "kjvText": "us, saying, Set bounds about the mount,",
+      "highlightedWord": "Set bounds"
+    },
+    {
+      "reference": "Deuteronomy 19:14",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 14,
+      "hebrewText": "רֵֽעֲךָ֔ אֲשֶׁ֥ר  גָּבְל֖וּ   רִאשֹׁנִ֑ים בְּנַחֲלָֽתְךָ֙",
+      "kjvText": "which they of old time have set in thine inheritance,",
+      "highlightedWord": "have set"
+    },
+    {
+      "reference": "Joshua 18:20",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 20,
+      "hebrewText": "וְהַיַּרְדֵּ֥ן  יִגְבֹּל־   אֹת֖וֹ לִפְאַת־",
+      "kjvText": "And Jordan was the border of it on the east",
+      "highlightedWord": "was the border"
+    },
+    {
+      "reference": "Zechariah 9:2",
+      "book": "Zechariah",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "וְגַם־ חֲמָ֖ת  תִּגְבָּל־   בָּ֑הּ צֹ֣ר",
+      "kjvText": "And Hamath also shall border thereby; Tyrus,",
+      "highlightedWord": "also shall border"
+    }
+  ]
+}

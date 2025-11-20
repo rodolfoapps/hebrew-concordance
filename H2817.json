@@ -1,0 +1,26 @@
+{
+  "number": "H2817",
+  "lemma": "חֲשׂוּפָא",
+  "translit": "Chasupha or Chasupha",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:43",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 43,
+      "hebrewText": "צִיחָ֥א בְנֵי־  חֲשׂוּפָ֖א   בְּנֵ֥י טַבָּעֽוֹת׃",
+      "kjvText": "the children of Hasupha, the children",
+      "highlightedWord": "of Hasupha,"
+    },
+    {
+      "reference": "Nehemiah 7:46",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 46,
+      "hebrewText": "צִחָ֥א בְנֵי־  חֲשֻׂפָ֖א   בְּנֵ֥י טַבָּעֽוֹת׃",
+      "kjvText": "the children of Hashupha, the children",
+      "highlightedWord": "of Hashupha,"
+    }
+  ]
+}

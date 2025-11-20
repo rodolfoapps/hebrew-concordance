@@ -1,0 +1,26 @@
+{
+  "number": "H6762",
+  "lemma": "צֵ֫לַע",
+  "translit": "Tsela",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 18:28",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 28,
+      "hebrewText": "וְצֵלַ֡ע   הָאֶ֜לֶף וְהַיְבוּסִ֨י",
+      "kjvText": "And Zelah, Eleph, and Jebusi,",
+      "highlightedWord": "And Zelah,"
+    },
+    {
+      "reference": "2 Samuel 21:14",
+      "book": "2 Samuel",
+      "chapter": 21,
+      "verse": 14,
+      "hebrewText": "בְּאֶ֨רֶץ בִּנְיָמִ֜ן  בְּצֵלָ֗ע   בְּקֶ֙בֶר֙ קִ֣ישׁ",
+      "kjvText": "of Benjamin in Zelah, in the sepulchre",
+      "highlightedWord": "in Zelah,"
+    }
+  ]
+}

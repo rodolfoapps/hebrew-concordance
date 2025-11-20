@@ -1,0 +1,26 @@
+{
+  "number": "H4143",
+  "lemma": "מוּסָד",
+  "translit": "musad",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 8:16",
+      "book": "2 Chronicles",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "עַד־ הַיּ֛וֹם  מוּסַ֥ד   בֵּית־ יְהוָ֖ה",
+      "kjvText": "unto the day of the foundation of the house",
+      "highlightedWord": "of the foundation"
+    },
+    {
+      "reference": "Isaiah 28:16",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "פִּנַּ֤ת יִקְרַת֙  מוּסָ֣ד   מוּסָּ֔ד הַֽמַּאֲמִ֖ין",
+      "kjvText": "[stone], a sure foundation: he that believeth",
+      "highlightedWord": "foundation:"
+    }
+  ]
+}

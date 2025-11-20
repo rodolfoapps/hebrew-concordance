@@ -1,0 +1,26 @@
+{
+  "number": "H3029",
+  "lemma": "יְדָא",
+  "translit": "yeda",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:23",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "אֱלָ֣הּ אֲבָהָתִ֗י  מְהוֹדֵ֤א   וּמְשַׁבַּח֙ אֲנָ֔ה",
+      "kjvText": "I thank thee, and praise",
+      "highlightedWord": "thank"
+    },
+    {
+      "reference": "Daniel 6:10",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "בִּרְכ֗וֹהִי וּמְצַלֵּ֤א  וּמוֹדֵא֙   קֳדָ֣ם אֱלָהֵ֔הּ",
+      "kjvText": "and prayed, and gave thanks before",
+      "highlightedWord": "and gave thanks"
+    }
+  ]
+}

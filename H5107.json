@@ -1,0 +1,44 @@
+{
+  "number": "H5107",
+  "lemma": "נוּב",
+  "translit": "nub",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 62:10",
+      "book": "Psalm",
+      "chapter": 62,
+      "verse": 10,
+      "hebrewText": "חַ֤יִל ׀ כִּֽי־  יָנ֑וּב   אַל־ תָּשִׁ֥יתוּ",
+      "kjvText": "if riches increase, set",
+      "highlightedWord": "increase,"
+    },
+    {
+      "reference": "Psalm 92:14",
+      "book": "Psalm",
+      "chapter": 92,
+      "verse": 14,
+      "hebrewText": "ע֭וֹד  יְנוּב֣וּן   בְּשֵׂיבָ֑ה דְּשֵׁנִ֖ים",
+      "kjvText": "They shall still bring forth fruit in old age;",
+      "highlightedWord": "They shall still bring forth fruit"
+    },
+    {
+      "reference": "Proverbs 10:31",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 31,
+      "hebrewText": "פִּֽי־ צַ֭דִּיק  יָנ֣וּב   חָכְמָ֑ה וּלְשׁ֥וֹן",
+      "kjvText": "of the just bringeth forth wisdom:",
+      "highlightedWord": "bringeth forth"
+    },
+    {
+      "reference": "Zechariah 9:17",
+      "book": "Zechariah",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "בַּֽחוּרִ֔ים וְתִיר֖וֹשׁ  יְנוֹבֵ֥ב   בְּתֻלֽוֹת׃",
+      "kjvText": "shall make the young men cheerful, and new wine",
+      "highlightedWord": "cheerful,"
+    }
+  ]
+}

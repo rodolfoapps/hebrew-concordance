@@ -1,0 +1,35 @@
+{
+  "number": "H5241",
+  "lemma": "נְמוּאֵל",
+  "translit": "Nemuel",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Numbers 26:9",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 9,
+      "hebrewText": "וּבְנֵ֣י אֱלִיאָ֔ב  נְמוּאֵ֖ל   וְדָתָ֣ן וַאֲבִירָ֑ם",
+      "kjvText": "of Eliab; Nemuel, and Dathan,",
+      "highlightedWord": "Nemuel,"
+    },
+    {
+      "reference": "Numbers 26:12",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 12,
+      "hebrewText": "שִׁמְעוֹן֮ לְמִשְׁפְּחֹתָם֒  לִנְמוּאֵ֗ל   מִשְׁפַּ֙חַת֙ הַנְּמ֣וּאֵלִ֔י",
+      "kjvText": "after their families: of Nemuel, the family",
+      "highlightedWord": "of Nemuel,"
+    },
+    {
+      "reference": "1 Chronicles 4:24",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 24,
+      "hebrewText": "בְּנֵ֖י שִׁמְע֑וֹן  נְמוּאֵ֣ל   וְיָמִ֔ין יָרִ֖יב",
+      "kjvText": "of Simeon [were], Nemuel, and Jamin,",
+      "highlightedWord": "[were], Nemuel,"
+    }
+  ]
+}

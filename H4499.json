@@ -1,0 +1,26 @@
+{
+  "number": "H4499",
+  "lemma": "מְנוּסָה",
+  "translit": "menusah or menusah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 26:36",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 36,
+      "hebrewText": "נִדָּ֔ף וְנָס֧וּ  מְנֻֽסַת־   חֶ֛רֶב וְנָפְל֖וּ",
+      "kjvText": "them; and they shall flee, as fleeing from a sword;",
+      "highlightedWord": "as fleeing"
+    },
+    {
+      "reference": "Isaiah 52:12",
+      "book": "Isaiah",
+      "chapter": 52,
+      "verse": 12,
+      "hebrewText": "בְחִפָּזוֹן֙ תֵּצֵ֔אוּ  וּבִמְנוּסָ֖ה   לֹ֣א תֵלֵכ֑וּן",
+      "kjvText": "nor go by flight: for the LORD",
+      "highlightedWord": "by flight:"
+    }
+  ]
+}

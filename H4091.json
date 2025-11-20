@@ -1,0 +1,26 @@
+{
+  "number": "H4091",
+  "lemma": "מְדָן",
+  "translit": "Medan",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 25:2",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 2,
+      "hebrewText": "יָקְשָׁ֔ן וְאֶת־  מְדָ֖ן   וְאֶת־ מִדְיָ֑ן",
+      "kjvText": "and Jokshan, and Medan, and Midian,",
+      "highlightedWord": "and Medan,"
+    },
+    {
+      "reference": "1 Chronicles 1:32",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 32,
+      "hebrewText": "זִמְרָ֧ן וְיָקְשָׁ֛ן  וּמְדָ֥ן   וּמִדְיָ֖ן וְיִשְׁבָּ֣ק",
+      "kjvText": "and Jokshan, and Medan, and Midian,",
+      "highlightedWord": "and Medan,"
+    }
+  ]
+}

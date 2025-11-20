@@ -1,0 +1,44 @@
+{
+  "number": "H7298",
+  "lemma": "רְהָטִים",
+  "translit": "rahat",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 30:38",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 38,
+      "hebrewText": "אֲשֶׁ֣ר פִּצֵּ֔ל  בָּרֳהָטִ֖ים   בְּשִֽׁקֲת֣וֹת הַמָּ֑יִם",
+      "kjvText": "the flocks in the gutters in the watering",
+      "highlightedWord": "in the gutters"
+    },
+    {
+      "reference": "Genesis 30:41",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 41,
+      "hebrewText": "לְעֵינֵ֥י הַצֹּ֖אן  בָּרֳהָטִ֑ים   לְיַחְמֵ֖נָּה בַּמַּקְלֽוֹת׃",
+      "kjvText": "of the cattle in the gutters, that they might conceive",
+      "highlightedWord": "in the gutters,"
+    },
+    {
+      "reference": "Exodus 2:16",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "וַתְּמַלֶּ֙אנָה֙ אֶת־  הָ֣רְהָטִ֔ים   לְהַשְׁק֖וֹת צֹ֥אן",
+      "kjvText": "[water], and filled the troughs to water",
+      "highlightedWord": "the troughs"
+    },
+    {
+      "reference": "Songs 7:5",
+      "book": "Songs",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "מֶ֖לֶךְ אָס֥וּר  בָּרְהָטִֽים׃",
+      "kjvText": "the king [is] held in the galleries.",
+      "highlightedWord": "in the galleries."
+    }
+  ]
+}

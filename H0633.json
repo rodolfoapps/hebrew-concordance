@@ -1,0 +1,71 @@
+{
+  "number": "H0633",
+  "lemma": "אֱסָר",
+  "translit": "esar",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Daniel 6:7",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "מַלְכָּ֔א וּלְתַקָּפָ֖ה  אֱסָ֑ר   דִּ֣י כָל־",
+      "kjvText": "and to make a firm decree, that whosoever shall ask",
+      "highlightedWord": "decree,"
+    },
+    {
+      "reference": "Daniel 6:8",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "מַלְכָּ֔א תְּקִ֥ים  אֱסָרָ֖א   וְתִרְשֻׁ֣ם כְּתָבָ֑א",
+      "kjvText": "establish the decree, and sign",
+      "highlightedWord": "the decree,"
+    },
+    {
+      "reference": "Daniel 6:9",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "רְשַׁ֥ם כְּתָבָ֖א  וֶאֱסָרָֽא׃",
+      "kjvText": "signed the writing and the decree.",
+      "highlightedWord": "and the decree."
+    },
+    {
+      "reference": "Daniel 6:12",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "מַלְכָּא֮ עַל־  אֱסָ֣ר   מַלְכָּא֒ הֲלָ֧א",
+      "kjvText": "the king's decree; Hast thou not",
+      "highlightedWord": "decree;"
+    },
+    {
+      "reference": "Daniel 6:12",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "מַלְכָּא֒ הֲלָ֧א  אֱסָ֣ר   רְשַׁ֗מְתָּ דִּ֣י",
+      "kjvText": "signed a decree, that every",
+      "highlightedWord": "a decree,"
+    },
+    {
+      "reference": "Daniel 6:13",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "טְעֵ֔ם וְעַל־  אֱסָרָ֖א   דִּ֣י רְשַׁ֑מְתָּ",
+      "kjvText": "O king, nor the decree that thou hast signed,",
+      "highlightedWord": "nor the decree"
+    },
+    {
+      "reference": "Daniel 6:15",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "דִּֽי־ כָל־  אֱסָ֥ר   וּקְיָ֛ם דִּֽי־",
+      "kjvText": "[is], That no decree nor statute",
+      "highlightedWord": "decree"
+    }
+  ]
+}

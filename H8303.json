@@ -1,0 +1,26 @@
+{
+  "number": "H8303",
+  "lemma": "שִׂרְיֹן",
+  "translit": "Siryon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 3:9",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "יִקְרְא֥וּ לְחֶרְמ֖וֹן  שִׂרְיֹ֑ן   וְהָ֣אֱמֹרִ֔י יִקְרְאוּ־",
+      "kjvText": "call Sirion; and the Amorites",
+      "highlightedWord": "Sirion;"
+    },
+    {
+      "reference": "Psalm 29:6",
+      "book": "Psalm",
+      "chapter": 29,
+      "verse": 6,
+      "hebrewText": "עֵ֑גֶל לְבָנ֥וֹן  וְ֝שִׂרְיֹ֗ן   כְּמ֣וֹ בֶן־",
+      "kjvText": "Lebanon and Sirion like a young",
+      "highlightedWord": "and Sirion"
+    }
+  ]
+}

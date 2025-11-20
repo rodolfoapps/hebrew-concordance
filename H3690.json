@@ -1,0 +1,26 @@
+{
+  "number": "H3690",
+  "lemma": "כִּסְלָה",
+  "translit": "kislah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 4:6",
+      "book": "Job",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "הֲלֹ֣א יִ֭רְאָתְךָ  כִּסְלָתֶ֑ךָ   תִּ֝קְוָתְךָ֗ וְתֹ֣ם",
+      "kjvText": "[Is] not [this] thy fear, thy confidence, thy hope,",
+      "highlightedWord": "thy confidence,"
+    },
+    {
+      "reference": "Psalm 85:8",
+      "book": "Psalm",
+      "chapter": 85,
+      "verse": 8,
+      "hebrewText": "וְֽאַל־ יָשׁ֥וּבוּ  לְכִסְלָֽה׃",
+      "kjvText": "but let them not turn again to folly.",
+      "highlightedWord": "to folly."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H5188",
+  "lemma": "נְטִיפוֹת",
+  "translit": "netiphah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 8:26",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 26,
+      "hebrewText": "מִן־ הַשַּׂהֲרֹנִ֨ים  וְהַנְּטִפ֜וֹת   וּבִגְדֵ֣י הָאַרְגָּמָ֗ן",
+      "kjvText": "beside ornaments, and collars, and purple",
+      "highlightedWord": "and collars,"
+    },
+    {
+      "reference": "Isaiah 3:19",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "הַנְּטִיפ֥וֹת   וְהַשֵּׁיר֖וֹת וְהָֽרְעָלֽוֹת׃",
+      "kjvText": "The chains, and the bracelets,",
+      "highlightedWord": "The chains,"
+    }
+  ]
+}

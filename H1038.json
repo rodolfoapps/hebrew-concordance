@@ -1,0 +1,26 @@
+{
+  "number": "H1038",
+  "lemma": "בֵּית",
+  "translit": "Beth Maakah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 20:14",
+      "book": "2 Samuel",
+      "chapter": 20,
+      "verse": 14,
+      "hebrewText": "אָבֵ֛לָה וּבֵ֥ית  מַעֲכָ֖ה   וְכָל־ הַבֵּרִ֑ים",
+      "kjvText": "unto Abel, and to Bethmaachah, and all the Berites:",
+      "highlightedWord": "and to Bethmaachah,"
+    },
+    {
+      "reference": "2 Samuel 20:15",
+      "book": "2 Samuel",
+      "chapter": 20,
+      "verse": 15,
+      "hebrewText": "בְּאָבֵ֙לָה֙ בֵּ֣ית  הַֽמַּעֲכָ֔ה   וַיִּשְׁפְּכ֤וּ סֹֽלְלָה֙",
+      "kjvText": "him in Abel of Bethmaachah, and they cast up",
+      "highlightedWord": "of Bethmaachah,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H2410",
+  "lemma": "חֲטִיטָא",
+  "translit": "Chatita",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:42",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 42,
+      "hebrewText": "עַקּ֔וּב בְּנֵ֥י  חֲטִיטָ֖א   בְּנֵ֣י שֹׁבָ֑י",
+      "kjvText": "the children of Hatita, the children",
+      "highlightedWord": "of Hatita,"
+    },
+    {
+      "reference": "Nehemiah 7:45",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 45,
+      "hebrewText": "עַקּ֔וּב בְּנֵ֥י  חֲטִיטָ֖א   בְּנֵ֣י שֹׁבָ֑י",
+      "kjvText": "the children of Hatita, the children",
+      "highlightedWord": "of Hatita,"
+    }
+  ]
+}

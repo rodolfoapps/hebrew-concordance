@@ -1,0 +1,44 @@
+{
+  "number": "H7683",
+  "lemma": "שָׁגַג",
+  "translit": "shagag",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Leviticus 5:18",
+      "book": "Leviticus",
+      "chapter": 5,
+      "verse": 18,
+      "hebrewText": "שִׁגְגָת֧וֹ אֲשֶׁר־  שָׁגָ֛ג   וְה֥וּא לֹֽא־",
+      "kjvText": "for him concerning his ignorance wherein he erred and wist",
+      "highlightedWord": "wherein he erred"
+    },
+    {
+      "reference": "Numbers 15:28",
+      "book": "Numbers",
+      "chapter": 15,
+      "verse": 28,
+      "hebrewText": "הַשֹּׁגֶ֛גֶת בְּחֶטְאָ֥ה  בִשְׁגָגָ֖ה   לִפְנֵ֣י יְהוָ֑ה",
+      "kjvText": "for the soul that sinneth ignorantly, when he sinneth",
+      "highlightedWord": "that sinneth ignorantly,"
+    },
+    {
+      "reference": "Job 12:16",
+      "book": "Job",
+      "chapter": 12,
+      "verse": 16,
+      "hebrewText": "וְתֽוּשִׁיָּ֑ה ל֝֗וֹ  שֹׁגֵ֥ג   וּמַשְׁגֶּֽה׃",
+      "kjvText": "and wisdom: the deceived and the deceiver",
+      "highlightedWord": "the deceived"
+    },
+    {
+      "reference": "Psalm 119:67",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 67,
+      "hebrewText": "אֶ֭עֱנֶה אֲנִ֣י  שֹׁגֵ֑ג   וְ֝עַתָּ֗ה אִמְרָתְךָ֥",
+      "kjvText": "Before I was afflicted I went astray: but now have I kept",
+      "highlightedWord": "I went astray:"
+    }
+  ]
+}

@@ -1,0 +1,1889 @@
+{
+  "number": "H0157",
+  "lemma": "אָהַב",
+  "translit": "aheb",
+  "totalOccurrences": 209,
+  "occurrences": [
+    {
+      "reference": "Genesis 22:2",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 2,
+      "hebrewText": "יְחִֽידְךָ֤ אֲשֶׁר־  אָהַ֙בְתָּ֙   אֶת־ יִצְחָ֔ק",
+      "kjvText": "[son] Isaac, whom thou lovest, and get thee",
+      "highlightedWord": "whom thou lovest,"
+    },
+    {
+      "reference": "Genesis 24:67",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 67,
+      "hebrewText": "ל֥וֹ לְאִשָּׁ֖ה  וַיֶּאֱהָבֶ֑הָ   וַיִּנָּחֵ֥ם יִצְחָ֖ק",
+      "kjvText": "and she became his wife; and he loved her: and Isaac",
+      "highlightedWord": "and he loved"
+    },
+    {
+      "reference": "Genesis 25:28",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 28,
+      "hebrewText": "וַיֶּאֱהַ֥ב   יִצְחָ֛ק אֶת־",
+      "kjvText": "And Isaac loved Esau,",
+      "highlightedWord": "loved"
+    },
+    {
+      "reference": "Genesis 25:28",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 28,
+      "hebrewText": "בְּפִ֑יו וְרִבְקָ֖ה  אֹהֶ֥בֶת   אֶֽת־ יַעֲקֹֽב׃",
+      "kjvText": "but Rebekah loved Jacob.",
+      "highlightedWord": "loved"
+    },
+    {
+      "reference": "Genesis 27:4",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 4,
+      "hebrewText": "מַטְעַמִּ֜ים כַּאֲשֶׁ֥ר  אָהַ֛בְתִּי   וְהָבִ֥יאָה לִּ֖י",
+      "kjvText": "such as I love, and bring",
+      "highlightedWord": "I love,"
+    },
+    {
+      "reference": "Genesis 27:9",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 9,
+      "hebrewText": "לְאָבִ֖יךָ כַּאֲשֶׁ֥ר  אָהֵֽב׃",
+      "kjvText": "for thy father, such as he loveth:",
+      "highlightedWord": "such as he loveth:"
+    },
+    {
+      "reference": "Genesis 27:14",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 14,
+      "hebrewText": "מַטְעַמִּ֔ים כַּאֲשֶׁ֖ר  אָהֵ֥ב   אָבִֽיו׃",
+      "kjvText": "such as his father loved.",
+      "highlightedWord": "loved."
+    },
+    {
+      "reference": "Genesis 29:18",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 18,
+      "hebrewText": "וַיֶּאֱהַ֥ב   יַעֲקֹ֖ב אֶת־",
+      "kjvText": "And Jacob loved Rachel; and said,",
+      "highlightedWord": "loved"
+    },
+    {
+      "reference": "Genesis 29:20",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 20,
+      "hebrewText": "כְּיָמִ֣ים אֲחָדִ֔ים  בְּאַהֲבָת֖וֹ   אֹתָֽהּ׃",
+      "kjvText": "also unto Rachel, and he loved also Rachel",
+      "highlightedWord": "and he loved"
+    },
+    {
+      "reference": "Genesis 29:30",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 30,
+      "hebrewText": "אֶל־ רָחֵ֔ל  וַיֶּאֱהַ֥ב   גַּֽם־ אֶת־",
+      "kjvText": "also unto Rachel, and he loved also Rachel",
+      "highlightedWord": "and he loved"
+    },
+    {
+      "reference": "Genesis 29:32",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 32,
+      "hebrewText": "כִּ֥י עַתָּ֖ה  יֶאֱהָבַ֥נִי   אִישִֽׁי׃",
+      "kjvText": "now therefore my husband will love me.",
+      "highlightedWord": "will love"
+    },
+    {
+      "reference": "Genesis 34:3",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 3,
+      "hebrewText": "בַּֽת־ יַעֲקֹ֑ב  וַיֶּֽאֱהַב֙   אֶת־ הַֽנַּעֲרָ֔",
+      "kjvText": "of Jacob, and he loved the damsel,",
+      "highlightedWord": "and he loved"
+    },
+    {
+      "reference": "Genesis 37:3",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 3,
+      "hebrewText": "וְיִשְׂרָאֵ֗ל  אָהַ֤ב   אֶת־ יוֹסֵף֙",
+      "kjvText": "Now Israel loved Joseph",
+      "highlightedWord": "loved"
+    },
+    {
+      "reference": "Genesis 37:4",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 4,
+      "hebrewText": "כִּֽי־ אֹת֞וֹ  אָהַ֤ב   אֲבִיהֶם֙ מִכָּל־",
+      "kjvText": "that their father loved him more than all his brethren,",
+      "highlightedWord": "loved"
+    },
+    {
+      "reference": "Genesis 44:20",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 20,
+      "hebrewText": "לְאִמּ֖וֹ וְאָבִ֥יו  אֲהֵבֽוֹ׃",
+      "kjvText": "and his father loveth him.",
+      "highlightedWord": "loveth"
+    },
+    {
+      "reference": "Exodus 20:6",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 6,
+      "hebrewText": "חֶ֖֙סֶד֙ לַאֲלָפִ֑֔ים  לְאֹהֲבַ֖י   וּלְשֹׁמְרֵ֥י מִצְוֹתָֽי׃",
+      "kjvText": "unto thousands of them that love me, and keep",
+      "highlightedWord": "of them that love"
+    },
+    {
+      "reference": "Exodus 21:5",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "יֹאמַר֙ הָעֶ֔בֶד  אָהַ֙בְתִּי֙   אֶת־ אֲדֹנִ֔י",
+      "kjvText": "say, I love my master,",
+      "highlightedWord": "I love"
+    },
+    {
+      "reference": "Leviticus 19:18",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 18,
+      "hebrewText": "בְּנֵ֣י עַמֶּ֔ךָ  וְאָֽהַבְתָּ֥   לְרֵעֲךָ֖ כָּמ֑וֹךָ",
+      "kjvText": "of thy people, but thou shalt love thy neighbour",
+      "highlightedWord": "but thou shalt love"
+    },
+    {
+      "reference": "Leviticus 19:34",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 34,
+      "hebrewText": "הַגָּ֣ר אִתְּכֶ֗ם  וְאָהַבְתָּ֥   לוֹ֙ כָּמ֔וֹךָ",
+      "kjvText": "with you shall be unto you as one born among you, and thou shalt love him as thyself; for ye were strangers",
+      "highlightedWord": "among you, and thou shalt love"
+    },
+    {
+      "reference": "Deuteronomy 4:37",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 37,
+      "hebrewText": "וְתַ֗חַת כִּ֤י  אָהַב֙   אֶת־ אֲבֹתֶ֔יךָ",
+      "kjvText": "And because he loved thy fathers,",
+      "highlightedWord": "And because he loved"
+    },
+    {
+      "reference": "Deuteronomy 5:10",
+      "book": "Deuteronomy",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "חֶ֖֙סֶד֙ לַֽאֲלָפִ֑֔ים  לְאֹהֲבַ֖י   וּלְשֹׁמְרֵ֥י [מִצְוֹתֹו",
+      "kjvText": "unto thousands of them that love me and keep",
+      "highlightedWord": "of them that love"
+    },
+    {
+      "reference": "Deuteronomy 6:5",
+      "book": "Deuteronomy",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "וְאָ֣הַבְתָּ֔   אֵ֖ת יְהוָ֣ה",
+      "kjvText": "And thou shalt love the LORD thy God",
+      "highlightedWord": "And thou shalt love"
+    },
+    {
+      "reference": "Deuteronomy 7:9",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "הַבְּרִ֣ית וְהַחֶ֗סֶד  לְאֹהֲבָ֛יו   וּלְשֹׁמְרֵ֥י [מִצְוֹתֹו",
+      "kjvText": "and mercy with them that love him and keep",
+      "highlightedWord": "with them that love"
+    },
+    {
+      "reference": "Deuteronomy 7:13",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "וַאֲהֵ֣בְךָ֔   וּבֵרַכְךָ֖ וְהִרְבֶּ֑ךָ",
+      "kjvText": "And he will love thee, and bless",
+      "highlightedWord": "And he will love"
+    },
+    {
+      "reference": "Deuteronomy 10:12",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "בְּכָל־ דְּרָכָיו֙  וּלְאַהֲבָ֣ה   אֹת֔וֹ וְלַֽעֲבֹד֙",
+      "kjvText": "in all his ways, and to love him, and to serve",
+      "highlightedWord": "and to love"
+    },
+    {
+      "reference": "Deuteronomy 10:15",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "חָשַׁ֥ק יְהוָ֖ה  לְאַהֲבָ֣ה   אוֹתָ֑ם וַיִּבְחַ֞ר",
+      "kjvText": "in thy fathers to love them, and he chose",
+      "highlightedWord": "to love"
+    },
+    {
+      "reference": "Deuteronomy 10:18",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 18,
+      "hebrewText": "יָת֖וֹם וְאַלְמָנָ֑ה  וְאֹהֵ֣ב   גֵּ֔ר לָ֥תֶת",
+      "kjvText": "and widow, and loveth the stranger,",
+      "highlightedWord": "and loveth"
+    },
+    {
+      "reference": "Deuteronomy 10:19",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 19,
+      "hebrewText": "וַאֲהַבְתֶּ֖ם   אֶת־ הַגֵּ֑ר",
+      "kjvText": "Love ye therefore the stranger:",
+      "highlightedWord": "Love"
+    },
+    {
+      "reference": "Deuteronomy 11:1",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 1,
+      "hebrewText": "וְאָ֣הַבְתָּ֔   אֵ֖ת יְהוָ֣ה",
+      "kjvText": "Therefore thou shalt love the LORD",
+      "highlightedWord": "Therefore thou shalt love"
+    },
+    {
+      "reference": "Deuteronomy 11:13",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 13,
+      "hebrewText": "אֶתְכֶ֖ם הַיּ֑וֹם  לְאַהֲבָ֞ה   אֶת־ יְהוָ֤ה",
+      "kjvText": "you this day, to love the LORD",
+      "highlightedWord": "to love"
+    },
+    {
+      "reference": "Deuteronomy 11:22",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 22,
+      "hebrewText": "אֶתְכֶ֖ם לַעֲשֹׂתָ֑הּ  לְאַהֲבָ֞ה   אֶת־ יְהוָ֧ה",
+      "kjvText": "you, to do them, to love the LORD",
+      "highlightedWord": "them, to love"
+    },
+    {
+      "reference": "Deuteronomy 13:3",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "לָדַ֗עַת הֲיִשְׁכֶ֤ם  אֹֽהֲבִים֙   אֶת־ יְהוָ֣ה",
+      "kjvText": "whether ye love the LORD",
+      "highlightedWord": "love"
+    },
+    {
+      "reference": "Deuteronomy 15:16",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 16,
+      "hebrewText": "מֵעִמָּ֑ךְ כִּ֤י  אֲהֵֽבְךָ֙   וְאֶת־ בֵּיתֶ֔ךָ",
+      "kjvText": "unto thee, I will not go away from thee; because he loveth thee and thine house,",
+      "highlightedWord": "from thee; because he loveth"
+    },
+    {
+      "reference": "Deuteronomy 19:9",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 9,
+      "hebrewText": "מְצַוְּךָ֮ הַיּוֹם֒  לְאַהֲבָ֞ה   אֶת־ יְהוָ֧ה",
+      "kjvText": "thee this day, to love the LORD",
+      "highlightedWord": "to love"
+    },
+    {
+      "reference": "Deuteronomy 21:15",
+      "book": "Deuteronomy",
+      "chapter": 21,
+      "verse": 15,
+      "hebrewText": "נָשִׁ֗ים הָאַחַ֤ת  אֲהוּבָה֙   וְהָאַחַ֣ת שְׂנוּאָ֔ה",
+      "kjvText": "wives, one beloved, and another hated,",
+      "highlightedWord": "beloved,"
+    },
+    {
+      "reference": "Deuteronomy 21:15",
+      "book": "Deuteronomy",
+      "chapter": 21,
+      "verse": 15,
+      "hebrewText": "ל֣וֹ בָנִ֔ים  הָאֲהוּבָ֖ה   וְהַשְּׂנוּאָ֑ה וְהָיָ֛ה",
+      "kjvText": "him children, [both] the beloved and the hated;",
+      "highlightedWord": "[both] the beloved"
+    },
+    {
+      "reference": "Deuteronomy 21:16",
+      "book": "Deuteronomy",
+      "chapter": 21,
+      "verse": 16,
+      "hebrewText": "אֶת־ בֶּן־  הָ֣אֲהוּבָ֔ה   עַל־ פְּנֵ֥י",
+      "kjvText": "not make the son of the beloved firstborn",
+      "highlightedWord": "of the beloved"
+    },
+    {
+      "reference": "Deuteronomy 23:5",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 5,
+      "hebrewText": "לִבְרָכָ֑ה כִּ֥י  אֲהֵֽבְךָ֖   יְהוָ֥ה אֱלֹהֶֽיךָ׃",
+      "kjvText": "thy God loved thee.",
+      "highlightedWord": "loved"
+    },
+    {
+      "reference": "Deuteronomy 30:6",
+      "book": "Deuteronomy",
+      "chapter": 30,
+      "verse": 6,
+      "hebrewText": "לְבַ֣ב זַרְעֶ֑ךָ  לְאַהֲבָ֞ה   אֶת־ יְהוָ֧ה",
+      "kjvText": "of thy seed, to love the LORD",
+      "highlightedWord": "to love"
+    },
+    {
+      "reference": "Deuteronomy 30:16",
+      "book": "Deuteronomy",
+      "chapter": 30,
+      "verse": 16,
+      "hebrewText": "מְצַוְּךָ֮ הַיּוֹם֒  לְאַהֲבָ֞ה   אֶת־ יְהוָ֤ה",
+      "kjvText": "thee this day to love the LORD",
+      "highlightedWord": "to love"
+    },
+    {
+      "reference": "Deuteronomy 30:20",
+      "book": "Deuteronomy",
+      "chapter": 30,
+      "verse": 20,
+      "hebrewText": "לְאַֽהֲבָה֙   אֶת־ יְהוָ֣ה",
+      "kjvText": "That thou mayest love the LORD",
+      "highlightedWord": "That thou mayest love"
+    },
+    {
+      "reference": "Joshua 22:5",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "עֶֽבֶד־ יְהוָה֒  לְ֠אַהֲבָה   אֶת־ יְהוָ֨ה",
+      "kjvText": "charged you, to love the LORD",
+      "highlightedWord": "you, to love"
+    },
+    {
+      "reference": "Joshua 23:11",
+      "book": "Joshua",
+      "chapter": 23,
+      "verse": 11,
+      "hebrewText": "מְאֹ֖ד לְנַפְשֹֽׁתֵיכֶ֑ם  לְאַהֲבָ֖ה   אֶת־ יְהוָ֥ה",
+      "kjvText": "therefore unto yourselves, that ye love the LORD",
+      "highlightedWord": "that ye love"
+    },
+    {
+      "reference": "Judges 5:31",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 31,
+      "hebrewText": "אוֹיְבֶ֙יךָ֙ יְהוָ֔ה  וְאֹ֣הֲבָ֔יו   כְּצֵ֥את הַשֶּׁ֖מֶשׁ",
+      "kjvText": "O LORD: but [let] them that love him [be] as the sun",
+      "highlightedWord": "but [let] them that love"
+    },
+    {
+      "reference": "Judges 14:16",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 16,
+      "hebrewText": "שְׂנֵאתַ֙נִי֙ וְלֹ֣א  אֲהַבְתָּ֔נִי   הַֽחִידָ֥ה חַ֙דְתָּ֙",
+      "kjvText": "Thou dost but hate me, and lovest me not: thou hast put forth",
+      "highlightedWord": "me, and lovest"
+    },
+    {
+      "reference": "Judges 16:4",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "אַחֲרֵי־ כֵ֔ן  וַיֶּאֱהַ֥ב   אִשָּׁ֖ה בְּנַ֣חַל",
+      "kjvText": "And it came to pass afterward, that he loved a woman",
+      "highlightedWord": "that he loved"
+    },
+    {
+      "reference": "Judges 16:15",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 15,
+      "hebrewText": "אֵ֚יךְ תֹּאמַ֣ר  אֲהַבְתִּ֔יךְ   וְלִבְּךָ֖ אֵ֣ין",
+      "kjvText": "canst thou say, I love thee, when thine heart",
+      "highlightedWord": "I love"
+    },
+    {
+      "reference": "Ruth 4:15",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "כַלָּתֵ֤ךְ אֲ‍ֽשֶׁר־  אֲהֵבַ֙תֶךְ֙   יְלָדַ֔תּוּ אֲשֶׁר־",
+      "kjvText": "for thy daughter in law, which loveth thee, which is better",
+      "highlightedWord": "which loveth"
+    },
+    {
+      "reference": "1 Samuel 1:5",
+      "book": "1 Samuel",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "אֶת־ חַנָּה֙  אָהֵ֔ב   וַֽיהוָ֖ה סָגַ֥ר",
+      "kjvText": "portion; for he loved Hannah:",
+      "highlightedWord": "for he loved"
+    },
+    {
+      "reference": "1 Samuel 16:21",
+      "book": "1 Samuel",
+      "chapter": 16,
+      "verse": 21,
+      "hebrewText": "וַֽיַּעֲמֹ֖ד לְפָנָ֑יו  וַיֶּאֱהָבֵ֣הֽוּ   מְאֹ֔ד וַֽיְהִי־",
+      "kjvText": "before him: and he loved him greatly;",
+      "highlightedWord": "him: and he loved"
+    },
+    {
+      "reference": "1 Samuel 18:1",
+      "book": "1 Samuel",
+      "chapter": 18,
+      "verse": 1,
+      "hebrewText": "[וַיֶּאֱהָבֹו כ]  (וַיֶּאֱהָבֵ֥הוּ   ק) יְהוֹנָתָ֖ן",
+      "kjvText": "and Jonathan loved him as his own soul.",
+      "highlightedWord": "loved"
+    },
+    {
+      "reference": "1 Samuel 18:16",
+      "book": "1 Samuel",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "יִשְׂרָאֵל֙ וִיהוּדָ֔ה  אֹהֵ֖ב   אֶת־ דָּוִ֑ד",
+      "kjvText": "and Judah loved David,",
+      "highlightedWord": "loved"
+    },
+    {
+      "reference": "1 Samuel 18:20",
+      "book": "1 Samuel",
+      "chapter": 18,
+      "verse": 20,
+      "hebrewText": "וַתֶּאֱהַ֛ב   מִיכַ֥ל בַּת־",
+      "kjvText": "daughter loved David:",
+      "highlightedWord": "loved"
+    },
+    {
+      "reference": "1 Samuel 18:22",
+      "book": "1 Samuel",
+      "chapter": 18,
+      "verse": 22,
+      "hebrewText": "וְכָל־ עֲבָדָ֖יו  אֲהֵב֑וּךָ   וְעַתָּ֖ה הִתְחַתֵּ֥ן",
+      "kjvText": "in thee, and all his servants love thee: now therefore be the king's",
+      "highlightedWord": "love"
+    },
+    {
+      "reference": "1 Samuel 18:28",
+      "book": "1 Samuel",
+      "chapter": 18,
+      "verse": 28,
+      "hebrewText": "בַּת־ שָׁא֖וּל  אֲהֵבַֽתְהוּ׃",
+      "kjvText": "Saul's daughter loved him.",
+      "highlightedWord": "loved"
+    },
+    {
+      "reference": "1 Samuel 20:17",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 17,
+      "hebrewText": "אַהֲבַ֥ת נַפְשׁ֖וֹ  אֲהֵבֽוֹ׃   ס",
+      "kjvText": "because he loved him: for he loved him as he loved",
+      "highlightedWord": "him: for he loved"
+    },
+    {
+      "reference": "2 Samuel 1:23",
+      "book": "2 Samuel",
+      "chapter": 1,
+      "verse": 23,
+      "hebrewText": "שָׁא֣וּל וִיהוֹנָתָ֗ן  הַנֶּאֱהָבִ֤ים   וְהַנְּעִימִם֙ בְּחַיֵּיהֶ֔ם",
+      "kjvText": "and Jonathan [were] lovely and pleasant",
+      "highlightedWord": "[were] lovely"
+    },
+    {
+      "reference": "2 Samuel 12:24",
+      "book": "2 Samuel",
+      "chapter": 12,
+      "verse": 24,
+      "hebrewText": "שְׁלֹמֹ֔ה וַיהוָ֖ה  אֲהֵבֽוֹ׃",
+      "kjvText": "Solomon: and the LORD loved him.",
+      "highlightedWord": "loved"
+    },
+    {
+      "reference": "2 Samuel 13:1",
+      "book": "2 Samuel",
+      "chapter": 13,
+      "verse": 1,
+      "hebrewText": "וּשְׁמָ֣הּ תָּמָ֑ר  וַיֶּאֱהָבֶ֖הָ   אַמְנ֥וֹן בֶּן־",
+      "kjvText": "the son of David loved her.",
+      "highlightedWord": "loved"
+    },
+    {
+      "reference": "2 Samuel 13:4",
+      "book": "2 Samuel",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "אָחִ֖י אֲנִ֥י  אֹהֵֽב׃",
+      "kjvText": "said unto him, I love Tamar,",
+      "highlightedWord": "unto him, I love"
+    },
+    {
+      "reference": "2 Samuel 13:15",
+      "book": "2 Samuel",
+      "chapter": 13,
+      "verse": 15,
+      "hebrewText": "מֵאַהֲבָ֖ה אֲשֶׁ֣ר  אֲהֵבָ֑הּ   וַֽיֹּאמֶר־ לָ֥הּ",
+      "kjvText": "than the love wherewith he had loved her. And Amnon",
+      "highlightedWord": "wherewith he had loved"
+    },
+    {
+      "reference": "2 Samuel 19:6",
+      "book": "2 Samuel",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "לְאַֽהֲבָה֙   אֶת־ שֹׂ֣נְאֶ֔יךָ",
+      "kjvText": "In that thou lovest thine enemies,",
+      "highlightedWord": "In that thou lovest"
+    },
+    {
+      "reference": "2 Samuel 19:6",
+      "book": "2 Samuel",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "וְלִשְׂנֹ֖א אֶת־  אֹהֲבֶ֑יךָ   כִּ֣י ׀ הִגַּ֣דְתָּ",
+      "kjvText": "and hatest thy friends. For thou hast declared",
+      "highlightedWord": "thy friends."
+    },
+    {
+      "reference": "1 Kings 3:3",
+      "book": "1 Kings",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "וַיֶּאֱהַ֤ב   שְׁלֹמֹה֙ אֶת־",
+      "kjvText": "And Solomon loved the LORD, walking",
+      "highlightedWord": "loved"
+    },
+    {
+      "reference": "1 Kings 5:1",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "אָבִ֑יהוּ כִּ֣י  אֹהֵ֗ב   הָיָ֥ה חִירָ֛ם",
+      "kjvText": "for Hiram was ever a lover of David.",
+      "highlightedWord": "a lover"
+    },
+    {
+      "reference": "1 Kings 11:1",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 1,
+      "hebrewText": "וְהַמֶּ֣לֶךְ שְׁלֹמֹ֗ה  אָהַ֞ב   נָשִׁ֧ים נָכְרִיּ֛וֹת",
+      "kjvText": "But king Solomon loved many strange",
+      "highlightedWord": "loved"
+    },
+    {
+      "reference": "2 Chronicles 11:21",
+      "book": "2 Chronicles",
+      "chapter": 11,
+      "verse": 21,
+      "hebrewText": "וַיֶּאֱהַ֨ב   רְחַבְעָ֜ם אֶת־",
+      "kjvText": "And Rehoboam loved Maachah",
+      "highlightedWord": "loved"
+    },
+    {
+      "reference": "2 Chronicles 19:2",
+      "book": "2 Chronicles",
+      "chapter": 19,
+      "verse": 2,
+      "hebrewText": "וּלְשֹׂנְאֵ֥י יְהוָ֖ה  תֶּאֱהָ֑ב   וּבָזֹאת֙ עָלֶ֣יךָ",
+      "kjvText": "the ungodly, and love them that hate",
+      "highlightedWord": "and love"
+    },
+    {
+      "reference": "2 Chronicles 20:7",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 7,
+      "hebrewText": "לְזֶ֛רַע אַבְרָהָ֥ם  אֹֽהַבְךָ֖   לְעוֹלָֽם׃",
+      "kjvText": "of Abraham thy friend for ever?",
+      "highlightedWord": "thy friend"
+    },
+    {
+      "reference": "2 Chronicles 26:10",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 10,
+      "hebrewText": "וּבַכַּרְמֶ֔ל כִּֽי־  אֹהֵ֥ב   אֲדָמָ֖ה הָיָֽה׃",
+      "kjvText": "and in Carmel: for he loved husbandry.",
+      "highlightedWord": "for he loved"
+    },
+    {
+      "reference": "Nehemiah 1:5",
+      "book": "Nehemiah",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "הַבְּרִית֙ וָחֶ֔סֶד  לְאֹהֲבָ֖יו   וּלְשֹׁמְרֵ֥י מִצְוֹתָֽיו׃",
+      "kjvText": "and mercy for them that love him and observe",
+      "highlightedWord": "for them that love"
+    },
+    {
+      "reference": "Nehemiah 13:26",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 26,
+      "hebrewText": "מֶ֜לֶךְ כָּמֹ֗הוּ  וְאָה֤וּב   לֵֽאלֹהָיו֙ הָיָ֔ה",
+      "kjvText": "was there no king like him, who was beloved of his God,",
+      "highlightedWord": "like him, who was beloved"
+    },
+    {
+      "reference": "Esther 2:17",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "וַיֶּאֱהַ֨ב   הַמֶּ֤לֶךְ אֶת־",
+      "kjvText": "And the king loved Esther",
+      "highlightedWord": "loved"
+    },
+    {
+      "reference": "Esther 5:10",
+      "book": "Esther",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "וַיָּבֵ֥א אֶת־  אֹהֲבָ֖יו   וְאֶת־ זֶ֥רֶשׁ",
+      "kjvText": "and called for his friends, and Zeresh",
+      "highlightedWord": "for his friends,"
+    },
+    {
+      "reference": "Esther 5:14",
+      "book": "Esther",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "אִשְׁתּ֜וֹ וְכָל־  אֹֽהֲבָ֗יו   יַֽעֲשׂוּ־ עֵץ֮",
+      "kjvText": "his wife and all his friends unto him, Let a gallows",
+      "highlightedWord": "and all his friends"
+    },
+    {
+      "reference": "Esther 6:13",
+      "book": "Esther",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "אִשְׁתּוֹ֙ וּלְכָל־  אֹ֣הֲבָ֔יו   אֵ֖ת כָּל־",
+      "kjvText": "his wife and all his friends every [thing] that had befallen",
+      "highlightedWord": "and all his friends"
+    },
+    {
+      "reference": "Job 19:19",
+      "book": "Job",
+      "chapter": 19,
+      "verse": 19,
+      "hebrewText": "סוֹדִ֑י וְזֶֽה־  אָ֝הַ֗בְתִּי   נֶהְפְּכוּ־ בִֽי׃",
+      "kjvText": "abhorred me: and they whom I loved are turned",
+      "highlightedWord": "me: and they whom I loved"
+    },
+    {
+      "reference": "Psalm 4:2",
+      "book": "Psalm",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "כְבוֹדִ֣י לִ֭כְלִמָּה  תֶּאֱהָב֣וּן   רִ֑יק תְּבַקְשׁ֖וּ",
+      "kjvText": "into shame? [how long] will ye love vanity,",
+      "highlightedWord": "[how long] will ye love"
+    },
+    {
+      "reference": "Psalm 5:11",
+      "book": "Psalm",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "וְֽיַעְלְצ֥וּ בְ֝ךָ֗  אֹהֲבֵ֥י   שְׁמֶֽךָ׃",
+      "kjvText": "because thou defendest them: let them also that love thy name",
+      "highlightedWord": "them: let them also that love"
+    },
+    {
+      "reference": "Psalm 11:5",
+      "book": "Psalm",
+      "chapter": 11,
+      "verse": 5,
+      "hebrewText": "יִ֫בְחָ֥ן וְ֭רָשָׁע  וְאֹהֵ֣ב   חָמָ֑ס שָֽׂנְאָ֥ה",
+      "kjvText": "but the wicked and him that loveth violence",
+      "highlightedWord": "and him that loveth"
+    },
+    {
+      "reference": "Psalm 11:7",
+      "book": "Psalm",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "יְ֭הוָה צְדָק֣וֹת  אָהֵ֑ב   יָ֝שָׁ֗ר יֶחֱז֥וּ",
+      "kjvText": "LORD loveth righteousness;",
+      "highlightedWord": "loveth"
+    },
+    {
+      "reference": "Psalm 26:8",
+      "book": "Psalm",
+      "chapter": 26,
+      "verse": 8,
+      "hebrewText": "יְֽהוָ֗ה  אָ֭הַבְתִּי   מְע֣וֹן בֵּיתֶ֑ךָ",
+      "kjvText": "LORD, I have loved the habitation",
+      "highlightedWord": "I have loved"
+    },
+    {
+      "reference": "Psalm 31:23",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 23,
+      "hebrewText": "אֶֽהֱב֥וּ   אֶת־ יְהוָ֗ה",
+      "kjvText": "O love the LORD, all ye his saints:",
+      "highlightedWord": "O love"
+    },
+    {
+      "reference": "Psalm 33:5",
+      "book": "Psalm",
+      "chapter": 33,
+      "verse": 5,
+      "hebrewText": "אֹ֭הֵב   צְדָקָ֣ה וּמִשְׁפָּ֑ט",
+      "kjvText": "He loveth righteousness and judgment:",
+      "highlightedWord": "He loveth"
+    },
+    {
+      "reference": "Psalm 34:12",
+      "book": "Psalm",
+      "chapter": 34,
+      "verse": 12,
+      "hebrewText": "הֶחָפֵ֣ץ חַיִּ֑ים  אֹהֵ֥ב   יָ֝מִ֗ים לִרְא֥וֹת",
+      "kjvText": "life, [and] loveth [many] days,",
+      "highlightedWord": "[and] loveth"
+    },
+    {
+      "reference": "Psalm 37:28",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 28,
+      "hebrewText": "כִּ֤י יְהוָ֨ה ׀  אֹ֘הֵ֤ב   מִשְׁפָּ֗ט וְלֹא־",
+      "kjvText": "For the LORD loveth judgment,",
+      "highlightedWord": "loveth"
+    },
+    {
+      "reference": "Psalm 38:11",
+      "book": "Psalm",
+      "chapter": 38,
+      "verse": 11,
+      "hebrewText": "אֹֽהֲבַ֨י ׀   וְרֵעַ֗י מִנֶּ֣גֶד",
+      "kjvText": "My lovers and my friends stand",
+      "highlightedWord": "My lovers"
+    },
+    {
+      "reference": "Psalm 40:16",
+      "book": "Psalm",
+      "chapter": 40,
+      "verse": 16,
+      "hebrewText": "יִגְדַּ֣ל יְהוָ֑ה  אֹֽ֝הֲבֵ֗י   תְּשׁוּעָתֶֽךָ׃",
+      "kjvText": "and be glad in thee: let such as love thy salvation",
+      "highlightedWord": "in thee: let such as love"
+    },
+    {
+      "reference": "Psalm 45:7",
+      "book": "Psalm",
+      "chapter": 45,
+      "verse": 7,
+      "hebrewText": "אָהַ֣בְתָּ   צֶּדֶק֮ וַתִּשְׂנָ֫א",
+      "kjvText": "Thou lovest righteousness, and hatest",
+      "highlightedWord": "Thou lovest"
+    },
+    {
+      "reference": "Psalm 47:4",
+      "book": "Psalm",
+      "chapter": 47,
+      "verse": 4,
+      "hebrewText": "יַעֲקֹ֖ב אֲשֶׁר־  אָהֵ֣ב   סֶֽלָה׃",
+      "kjvText": "of Jacob whom he loved. Selah.",
+      "highlightedWord": "whom he loved."
+    },
+    {
+      "reference": "Psalm 52:3",
+      "book": "Psalm",
+      "chapter": 52,
+      "verse": 3,
+      "hebrewText": "אָהַ֣בְתָּ   רָּ֣ע מִטּ֑וֹב",
+      "kjvText": "Thou lovest evil more than good;",
+      "highlightedWord": "Thou lovest"
+    },
+    {
+      "reference": "Psalm 52:4",
+      "book": "Psalm",
+      "chapter": 52,
+      "verse": 4,
+      "hebrewText": "אָהַ֥בְתָּ   כָֽל־ דִּבְרֵי־",
+      "kjvText": "Thou lovest all devouring words,",
+      "highlightedWord": "Thou lovest"
+    },
+    {
+      "reference": "Psalm 69:36",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 36,
+      "hebrewText": "עֲ֭בָדָיו יִנְחָל֑וּהָ  וְאֹהֲבֵ֥י   שְׁ֝מ֗וֹ יִשְׁכְּנוּ־",
+      "kjvText": "shall inherit it: and they that love his name",
+      "highlightedWord": "it: and they that love"
+    },
+    {
+      "reference": "Psalm 70:4",
+      "book": "Psalm",
+      "chapter": 70,
+      "verse": 4,
+      "hebrewText": "יִגְדַּ֣ל אֱלֹהִ֑ים  אֹ֝הֲבֵ֗י   יְשׁוּעָתֶֽךָ׃",
+      "kjvText": "and be glad in thee: and let such as love thy salvation",
+      "highlightedWord": "in thee: and let such as love"
+    },
+    {
+      "reference": "Psalm 78:68",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 68,
+      "hebrewText": "צִ֝יּ֗וֹן אֲשֶׁ֣ר  אָהֵֽב׃",
+      "kjvText": "the mount Zion which he loved.",
+      "highlightedWord": "which he loved."
+    },
+    {
+      "reference": "Psalm 87:2",
+      "book": "Psalm",
+      "chapter": 87,
+      "verse": 2,
+      "hebrewText": "אֹהֵ֣ב   יְ֭הוָה שַׁעֲרֵ֣י",
+      "kjvText": "The LORD loveth the gates of Zion",
+      "highlightedWord": "loveth"
+    },
+    {
+      "reference": "Psalm 88:18",
+      "book": "Psalm",
+      "chapter": 88,
+      "verse": 18,
+      "hebrewText": "הִרְחַ֣קְתָּ מִ֭מֶּנִּי  אֹהֵ֣ב   וָרֵ֑עַ מְֽיֻדָּעַ֥י",
+      "kjvText": "Lover and friend hast thou put far",
+      "highlightedWord": "Lover"
+    },
+    {
+      "reference": "Psalm 97:10",
+      "book": "Psalm",
+      "chapter": 97,
+      "verse": 10,
+      "hebrewText": "אֹהֲבֵ֥י   יְהוָ֗ה שִׂנְא֫וּ",
+      "kjvText": "Ye that love the LORD, hate",
+      "highlightedWord": "Ye that love"
+    },
+    {
+      "reference": "Psalm 99:4",
+      "book": "Psalm",
+      "chapter": 99,
+      "verse": 4,
+      "hebrewText": "מֶלֶךְ֮ מִשְׁפָּ֪ט  אָ֫הֵ֥ב   אַ֭תָּה כּוֹנַ֣נְתָּ",
+      "kjvText": "strength also loveth judgment;",
+      "highlightedWord": "also loveth"
+    },
+    {
+      "reference": "Psalm 109:17",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 17,
+      "hebrewText": "וַיֶּאֱהַ֣ב   קְ֭לָלָה וַתְּבוֹאֵ֑הוּ",
+      "kjvText": "As he loved cursing, so let it come",
+      "highlightedWord": "As he loved"
+    },
+    {
+      "reference": "Psalm 116:1",
+      "book": "Psalm",
+      "chapter": 116,
+      "verse": 1,
+      "hebrewText": "אָ֭הַבְתִּי   כִּֽי־ יִשְׁמַ֥ע ׀",
+      "kjvText": "I love the LORD, because he hath heard",
+      "highlightedWord": "I love"
+    },
+    {
+      "reference": "Psalm 119:47",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 47,
+      "hebrewText": "בְּמִצְוֹתֶ֗יךָ אֲשֶׁ֣ר  אָהָֽבְתִּי׃",
+      "kjvText": "myself in thy commandments, which I have loved.",
+      "highlightedWord": "which I have loved."
+    },
+    {
+      "reference": "Psalm 119:48",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 48,
+      "hebrewText": "מִ֭צְוֹתֶיךָ אֲשֶׁ֥ר  אָהָ֗בְתִּי   וְאָשִׂ֥יחָה בְחֻקֶּֽיךָ׃",
+      "kjvText": "unto thy commandments, which I have loved; and I will meditate",
+      "highlightedWord": "which I have loved;"
+    },
+    {
+      "reference": "Psalm 119:97",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 97,
+      "hebrewText": "מָֽה־  אָהַ֥בְתִּי   תוֹרָתֶ֑ךָ כָּל־",
+      "kjvText": "MEM. O how love I thy law!",
+      "highlightedWord": "MEM. O how love I"
+    },
+    {
+      "reference": "Psalm 119:113",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 113,
+      "hebrewText": "שָׂנֵ֑אתִי וְֽתוֹרָתְךָ֥  אָהָֽבְתִּי׃",
+      "kjvText": "but thy law do I love.",
+      "highlightedWord": "do I love."
+    },
+    {
+      "reference": "Psalm 119:119",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 119,
+      "hebrewText": "אָ֑רֶץ לָ֝כֵ֗ן  אָהַ֥בְתִּי   עֵדֹתֶֽיךָ׃",
+      "kjvText": "[like] dross: therefore I love thy testimonies.",
+      "highlightedWord": "therefore I love"
+    },
+    {
+      "reference": "Psalm 119:127",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 127,
+      "hebrewText": "עַל־ כֵּ֭ן  אָהַ֣בְתִּי   מִצְוֹתֶ֑יךָ מִזָּהָ֥ב",
+      "kjvText": "Therefore I love thy commandments",
+      "highlightedWord": "Therefore I love"
+    },
+    {
+      "reference": "Psalm 119:132",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 132,
+      "hebrewText": "וְחָנֵּ֑נִי כְּ֝מִשְׁפָּ֗ט  לְאֹהֲבֵ֥י   שְׁמֶֽךָ׃",
+      "kjvText": "unto me, as thou usest to do unto those that love thy name.",
+      "highlightedWord": "to do unto those that love"
+    },
+    {
+      "reference": "Psalm 119:140",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 140,
+      "hebrewText": "מְאֹ֗ד וְֽעַבְדְּךָ֥  אֲהֵבָֽהּ׃",
+      "kjvText": "pure: therefore thy servant loveth it.",
+      "highlightedWord": "loveth"
+    },
+    {
+      "reference": "Psalm 119:159",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 159,
+      "hebrewText": "כִּי־ פִקּוּדֶ֣יךָ  אָהָ֑בְתִּי   יְ֝הוָ֗ה כְּֽחַסְדְּךָ֥",
+      "kjvText": "Consider how I love thy precepts:",
+      "highlightedWord": "how I love"
+    },
+    {
+      "reference": "Psalm 119:163",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 163,
+      "hebrewText": "וַאֲתַעֵ֑בָה תּוֹרָתְךָ֥  אָהָֽבְתִּי׃",
+      "kjvText": "lying: [but] thy law do I love.",
+      "highlightedWord": "do I love."
+    },
+    {
+      "reference": "Psalm 119:165",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 165,
+      "hebrewText": "שָׁל֣וֹם רָ֭ב  לְאֹהֲבֵ֣י   תוֹרָתֶ֑ךָ וְאֵֽין־",
+      "kjvText": "peace have they which love thy law:",
+      "highlightedWord": "have they which love"
+    },
+    {
+      "reference": "Psalm 119:167",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 167,
+      "hebrewText": "נַ֭פְשִׁי עֵדֹתֶ֑יךָ  וָאֹהֲבֵ֥ם   מְאֹֽד׃",
+      "kjvText": "thy testimonies; and I love them exceedingly.",
+      "highlightedWord": "and I love"
+    },
+    {
+      "reference": "Psalm 122:6",
+      "book": "Psalm",
+      "chapter": 122,
+      "verse": 6,
+      "hebrewText": "יְרוּשָׁלִָ֑ם יִ֝שְׁלָ֗יוּ  אֹהֲבָֽיִךְ׃",
+      "kjvText": "they shall prosper that love thee.",
+      "highlightedWord": "that love"
+    },
+    {
+      "reference": "Psalm 145:20",
+      "book": "Psalm",
+      "chapter": 145,
+      "verse": 20,
+      "hebrewText": "אֶת־ כָּל־  אֹהֲבָ֑יו   וְאֵ֖ת כָּל־",
+      "kjvText": "preserveth all them that love him: but all the wicked",
+      "highlightedWord": "all them that love"
+    },
+    {
+      "reference": "Psalm 146:8",
+      "book": "Psalm",
+      "chapter": 146,
+      "verse": 8,
+      "hebrewText": "כְּפוּפִ֑ים יְ֝הוָ֗ה  אֹהֵ֥ב   צַדִּיקִֽים׃",
+      "kjvText": "the LORD loveth the righteous:",
+      "highlightedWord": "loveth"
+    },
+    {
+      "reference": "Proverbs 1:22",
+      "book": "Proverbs",
+      "chapter": 1,
+      "verse": 22,
+      "hebrewText": "מָתַ֣י ׀ פְּתָיִם֮  תְּֽאֵהֲב֫וּ   פֶ֥תִי וְלֵצִ֗ים",
+      "kjvText": "How long, ye simple ones, will ye love simplicity?",
+      "highlightedWord": "will ye love"
+    },
+    {
+      "reference": "Proverbs 3:12",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "אֶ֥ת אֲשֶׁ֣ר  יֶאֱהַ֣ב   יְהוָ֣ה יוֹכִ֑יחַ",
+      "kjvText": "For whom the LORD loveth he correcteth;",
+      "highlightedWord": "loveth"
+    },
+    {
+      "reference": "Proverbs 4:6",
+      "book": "Proverbs",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "תַּעַזְבֶ֥הָ וְתִשְׁמְרֶ֑ךָּ  אֱהָבֶ֥הָ   וְתִצְּרֶֽךָּ׃",
+      "kjvText": "her not, and she shall preserve thee: love her, and she shall keep",
+      "highlightedWord": "thee: love"
+    },
+    {
+      "reference": "Proverbs 8:17",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "[אֹהֲבֶיהָ כ]  (אֹהֲבַ֣י   ק) אֵהָ֑ב",
+      "kjvText": "I love them that love me; and those that seek me early",
+      "highlightedWord": "them that love"
+    },
+    {
+      "reference": "Proverbs 8:17",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "(אֹהֲבַ֣י ק)  אֵהָ֑ב   וּ֝מְשַׁחֲרַ֗י יִמְצָאֻֽנְנִי׃",
+      "kjvText": "I love them that love",
+      "highlightedWord": "I love"
+    },
+    {
+      "reference": "Proverbs 8:21",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 21,
+      "hebrewText": "לְהַנְחִ֖יל  אֹהֲבַ֥י ׀   יֵ֑שׁ וְאֹצְרֹ֖תֵיהֶ֣ם",
+      "kjvText": "That I may cause those that love me to inherit",
+      "highlightedWord": "That I may cause those that love"
+    },
+    {
+      "reference": "Proverbs 8:36",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 36,
+      "hebrewText": "כָּל־ מְ֝שַׂנְאַ֗י  אָ֣הֲבוּ   מָֽוֶת׃ פ",
+      "kjvText": "all they that hate me love death.",
+      "highlightedWord": "me love"
+    },
+    {
+      "reference": "Proverbs 9:8",
+      "book": "Proverbs",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "הוֹכַ֥ח לְ֝חָכָ֗ם  וְיֶאֱהָבֶֽךָּ׃",
+      "kjvText": "a wise man, and he will love thee.",
+      "highlightedWord": "and he will love"
+    },
+    {
+      "reference": "Proverbs 12:1",
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "אֹהֵ֣ב   מ֭וּסָר אֹ֣הֵֽב",
+      "kjvText": "Whoso loveth instruction loveth",
+      "highlightedWord": "Whoso loveth"
+    },
+    {
+      "reference": "Proverbs 12:1",
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "אֹהֵ֣ב מ֭וּסָר  אֹ֣הֵֽב   דָּ֑עַת וְשֹׂנֵ֖א",
+      "kjvText": "instruction loveth knowledge:",
+      "highlightedWord": "loveth"
+    },
+    {
+      "reference": "Proverbs 13:24",
+      "book": "Proverbs",
+      "chapter": 13,
+      "verse": 24,
+      "hebrewText": "שׂוֹנֵ֣א בְנ֑וֹ  וְ֝אֹהֲב֗וֹ   שִֽׁחֲר֥וֹ מוּסָֽר׃",
+      "kjvText": "his son: but he that loveth him chasteneth",
+      "highlightedWord": "but he that loveth"
+    },
+    {
+      "reference": "Proverbs 14:20",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 20,
+      "hebrewText": "יִשָּׂ֣נֵא רָ֑שׁ  וְאֹהֲבֵ֖י   עָשִׁ֣יר רַבִּֽים׃",
+      "kjvText": "but the rich [hath] many friends.",
+      "highlightedWord": "friends."
+    },
+    {
+      "reference": "Proverbs 15:9",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 9,
+      "hebrewText": "וּמְרַדֵּ֖ף צְדָקָ֣ה  יֶאֱהָֽב׃",
+      "kjvText": "unto the LORD: but he loveth him that followeth",
+      "highlightedWord": "but he loveth"
+    },
+    {
+      "reference": "Proverbs 15:12",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 12,
+      "hebrewText": "לֹ֣א  יֶאֱהַב־   לֵ֭ץ הוֹכֵ֣חַֽ",
+      "kjvText": "A scorner loveth not one that reproveth",
+      "highlightedWord": "loveth"
+    },
+    {
+      "reference": "Proverbs 16:13",
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 13,
+      "hebrewText": "וְדֹבֵ֖ר יְשָׁרִ֣ים  יֶאֱהָֽב׃",
+      "kjvText": "of kings; and they love him that speaketh",
+      "highlightedWord": "and they love"
+    },
+    {
+      "reference": "Proverbs 17:17",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 17,
+      "hebrewText": "בְּכָל־ עֵ֭ת  אֹהֵ֣ב   הָרֵ֑עַ וְאָ֥ח",
+      "kjvText": "A friend loveth at all times,",
+      "highlightedWord": "loveth"
+    },
+    {
+      "reference": "Proverbs 17:19",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 19,
+      "hebrewText": "אֹ֣הֵֽב   פֶּ֭שַׁע אֹהֵ֣ב",
+      "kjvText": "He loveth transgression that loveth",
+      "highlightedWord": "He loveth"
+    },
+    {
+      "reference": "Proverbs 17:19",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 19,
+      "hebrewText": "אֹ֣הֵֽב פֶּ֭שַׁע  אֹהֵ֣ב   מַצָּ֑ה מַגְבִּ֥יהַּ",
+      "kjvText": "transgression that loveth strife:",
+      "highlightedWord": "that loveth"
+    },
+    {
+      "reference": "Proverbs 18:21",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 21,
+      "hebrewText": "בְּיַד־ לָשׁ֑וֹן  וְ֝אֹהֲבֶ֗יהָ   יֹאכַ֥ל פִּרְיָֽהּ׃",
+      "kjvText": "of the tongue: and they that love it shall eat",
+      "highlightedWord": "and they that love"
+    },
+    {
+      "reference": "Proverbs 18:24",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 24,
+      "hebrewText": "לְהִתְרֹעֵ֑עַ וְיֵ֥שׁ  אֹ֝הֵ֗ב   דָּבֵ֥ק מֵאָֽח׃",
+      "kjvText": "and there is a friend [that] sticketh closer",
+      "highlightedWord": "a friend"
+    },
+    {
+      "reference": "Proverbs 19:8",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 8,
+      "hebrewText": "קֹֽנֶה־ לֵּ֭ב  אֹהֵ֣ב   נַפְשׁ֑וֹ שֹׁמֵ֥ר",
+      "kjvText": "wisdom loveth his own soul:",
+      "highlightedWord": "loveth"
+    },
+    {
+      "reference": "Proverbs 20:13",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 13,
+      "hebrewText": "אַל־  תֶּֽאֱהַ֣ב   שֵׁ֭נָה פֶּן־",
+      "kjvText": "Love not sleep,",
+      "highlightedWord": "Love"
+    },
+    {
+      "reference": "Proverbs 21:17",
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 17,
+      "hebrewText": "אִ֣ישׁ מַ֭חְסוֹר  אֹהֵ֣ב   שִׂמְחָ֑ה אֹהֵ֥ב",
+      "kjvText": "He that loveth pleasure",
+      "highlightedWord": "He that loveth"
+    },
+    {
+      "reference": "Proverbs 21:17",
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 17,
+      "hebrewText": "אֹהֵ֣ב שִׂמְחָ֑ה  אֹהֵ֥ב   יַֽיִן־ וָ֝שֶׁ֗מֶן",
+      "kjvText": "man: he that loveth wine",
+      "highlightedWord": "he that loveth"
+    },
+    {
+      "reference": "Proverbs 22:11",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 11,
+      "hebrewText": "אֹהֵ֥ב   [טְהֹור־ כ]",
+      "kjvText": "He that loveth pureness of heart,",
+      "highlightedWord": "He that loveth"
+    },
+    {
+      "reference": "Proverbs 27:6",
+      "book": "Proverbs",
+      "chapter": 27,
+      "verse": 6,
+      "hebrewText": "נֶ֭אֱמָנִים פִּצְעֵ֣י  אוֹהֵ֑ב   וְ֝נַעְתָּר֗וֹת נְשִׁיק֥וֹת",
+      "kjvText": "[are] the wounds of a friend; but the kisses",
+      "highlightedWord": "of a friend;"
+    },
+    {
+      "reference": "Proverbs 29:3",
+      "book": "Proverbs",
+      "chapter": 29,
+      "verse": 3,
+      "hebrewText": "אִֽישׁ־  אֹהֵ֣ב   חָ֭כְמָה יְשַׂמַּ֣ח",
+      "kjvText": "Whoso loveth wisdom rejoiceth",
+      "highlightedWord": "loveth"
+    },
+    {
+      "reference": "Ecclesiastes 3:8",
+      "book": "Ecclesiastes",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "עֵ֤ת  לֶֽאֱהֹב֙   וְעֵ֣ת לִשְׂנֹ֔א",
+      "kjvText": "A time to love, and a time to hate;",
+      "highlightedWord": "to love,"
+    },
+    {
+      "reference": "Ecclesiastes 5:10",
+      "book": "Ecclesiastes",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "אֹהֵ֥ב   כֶּ֙סֶף֙ לֹא־",
+      "kjvText": "He that loveth silver",
+      "highlightedWord": "He that loveth"
+    },
+    {
+      "reference": "Ecclesiastes 5:10",
+      "book": "Ecclesiastes",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "כֶּ֔סֶף וּמִֽי־  אֹהֵ֥ב   בֶּהָמ֖וֹן לֹ֣א",
+      "kjvText": "with silver; nor he that loveth abundance",
+      "highlightedWord": "nor he that loveth"
+    },
+    {
+      "reference": "Ecclesiastes 9:9",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 9,
+      "hebrewText": "אִשָּׁ֣ה אֲשֶׁר־  אָהַ֗בְתָּ   כָּל־ יְמֵי֙",
+      "kjvText": "with the wife whom thou lovest all the days",
+      "highlightedWord": "whom thou lovest"
+    },
+    {
+      "reference": "Songs 1:3",
+      "book": "Songs",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "כֵּ֖ן עֲלָמ֥וֹת  אֲהֵבֽוּךָ׃",
+      "kjvText": "therefore do the virgins love thee.",
+      "highlightedWord": "love"
+    },
+    {
+      "reference": "Songs 1:4",
+      "book": "Songs",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "מִיַּ֔יִן מֵישָׁרִ֖ים  אֲהֵבֽוּךָ׃   ס",
+      "kjvText": "more than wine: the upright love thee.",
+      "highlightedWord": "love"
+    },
+    {
+      "reference": "Songs 1:7",
+      "book": "Songs",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "הַגִּ֣ידָה לִּ֗י  שֶׁ֤אָהֲבָה֙   נַפְשִׁ֔י אֵיכָ֣ה",
+      "kjvText": "me, O thou whom my soul loveth, where thou feedest,",
+      "highlightedWord": "loveth,"
+    },
+    {
+      "reference": "Songs 3:1",
+      "book": "Songs",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "בִּקַּ֕שְׁתִּי אֵ֥ת  שֶׁאָהֲבָ֖ה   נַפְשִׁ֑י בִּקַּשְׁתִּ֖יו",
+      "kjvText": "him whom my soul loveth: I sought",
+      "highlightedWord": "loveth:"
+    },
+    {
+      "reference": "Songs 3:2",
+      "book": "Songs",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "אֲבַקְשָׁ֕ה אֵ֥ת  שֶׁאָהֲבָ֖ה   נַפְשִׁ֑י בִּקַּשְׁתִּ֖יו",
+      "kjvText": "him whom my soul loveth: I sought",
+      "highlightedWord": "loveth:"
+    },
+    {
+      "reference": "Songs 3:3",
+      "book": "Songs",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "בָּעִ֑יר אֵ֛ת  שֶׁאָהֲבָ֥ה   נַפְשִׁ֖י רְאִיתֶֽם׃",
+      "kjvText": "ye him whom my soul loveth?",
+      "highlightedWord": "loveth?"
+    },
+    {
+      "reference": "Songs 3:4",
+      "book": "Songs",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "שֶֽׁמָּצָ֔אתִי אֵ֥ת  שֶׁאָהֲבָ֖ה   נַפְשִׁ֑י אֲחַזְתִּיו֙",
+      "kjvText": "him whom my soul loveth: I held",
+      "highlightedWord": "loveth:"
+    },
+    {
+      "reference": "Isaiah 1:23",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 23,
+      "hebrewText": "גַּנָּבִ֔ים כֻּלּוֹ֙  אֹהֵ֣ב   שֹׁ֔חַד וְרֹדֵ֖ף",
+      "kjvText": "of thieves: every one loveth gifts,",
+      "highlightedWord": "every one loveth"
+    },
+    {
+      "reference": "Isaiah 41:8",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 8,
+      "hebrewText": "זֶ֖רַע אַבְרָהָ֥ם  אֹהֲבִֽי׃",
+      "kjvText": "the seed of Abraham my friend.",
+      "highlightedWord": "my friend."
+    },
+    {
+      "reference": "Isaiah 43:4",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 4,
+      "hebrewText": "נִכְבַּ֖דְתָּ וַאֲנִ֣י  אֲהַבְתִּ֑יךָ   וְאֶתֵּ֤ן אָדָם֙",
+      "kjvText": "thou hast been honourable, and I have loved thee: therefore will I give",
+      "highlightedWord": "and I have loved"
+    },
+    {
+      "reference": "Isaiah 48:14",
+      "book": "Isaiah",
+      "chapter": 48,
+      "verse": 14,
+      "hebrewText": "אֵ֑לֶּה יְהוָ֣ה  אֲהֵב֔וֹ   יַעֲשֶׂ֤ה חֶפְצוֹ֙",
+      "kjvText": "these [things]? The LORD hath loved him: he will do",
+      "highlightedWord": "hath loved"
+    },
+    {
+      "reference": "Isaiah 56:6",
+      "book": "Isaiah",
+      "chapter": 56,
+      "verse": 6,
+      "hebrewText": "יְהוָה֙ לְשָׁ֣רְת֔וֹ  וּֽלְאַהֲבָה֙   אֶת־ שֵׁ֣ם",
+      "kjvText": "to serve him, and to love the name",
+      "highlightedWord": "him, and to love"
+    },
+    {
+      "reference": "Isaiah 56:10",
+      "book": "Isaiah",
+      "chapter": 56,
+      "verse": 10,
+      "hebrewText": "הֹזִים֙ שֹֽׁכְבִ֔ים  אֹהֲבֵ֖י   לָנֽוּם׃",
+      "kjvText": "lying down, loving to slumber.",
+      "highlightedWord": "loving"
+    },
+    {
+      "reference": "Isaiah 57:8",
+      "book": "Isaiah",
+      "chapter": 57,
+      "verse": 8,
+      "hebrewText": "לָ֣ךְ מֵהֶ֔ם  אָהַ֥בְתְּ   מִשְׁכָּבָ֖ם יָ֥ד",
+      "kjvText": "and made thee [a covenant] with them; thou lovedst their bed",
+      "highlightedWord": "thee [a covenant] with them; thou lovedst"
+    },
+    {
+      "reference": "Isaiah 61:8",
+      "book": "Isaiah",
+      "chapter": 61,
+      "verse": 8,
+      "hebrewText": "אֲנִ֤י יְהוָה֙  אֹהֵ֣ב   מִשְׁפָּ֔ט שֹׂנֵ֥א",
+      "kjvText": "For I the LORD love judgment,",
+      "highlightedWord": "love"
+    },
+    {
+      "reference": "Isaiah 66:10",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 10,
+      "hebrewText": "בָ֖הּ כָּל־  אֹהֲבֶ֑יהָ   שִׂ֤ישׂוּ אִתָּהּ֙",
+      "kjvText": "and be glad with her, all ye that love her: rejoice",
+      "highlightedWord": "with her, all ye that love"
+    },
+    {
+      "reference": "Jeremiah 2:25",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 25,
+      "hebrewText": "ל֕וֹא כִּֽי־  אָהַ֥בְתִּי   זָרִ֖ים וְאַחֲרֵיהֶ֥ם",
+      "kjvText": "There is no hope: no; for I have loved strangers,",
+      "highlightedWord": "no; for I have loved"
+    },
+    {
+      "reference": "Jeremiah 5:31",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "verse": 31,
+      "hebrewText": "יְדֵיהֶ֔ם וְעַמִּ֖י  אָ֣הֲבוּ   כֵ֑ן וּמַֽה־",
+      "kjvText": "and my people love [to have it] so: and what will ye do",
+      "highlightedWord": "love"
+    },
+    {
+      "reference": "Jeremiah 8:2",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "הַשָּׁמַ֗יִם אֲשֶׁ֨ר  אֲהֵב֜וּם   וַאֲשֶׁ֤ר עֲבָדוּם֙",
+      "kjvText": "of heaven, whom they have loved, and whom they have served,",
+      "highlightedWord": "whom they have loved,"
+    },
+    {
+      "reference": "Jeremiah 14:10",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 10,
+      "hebrewText": "הַזֶּ֗ה כֵּ֤ן  אָֽהֲבוּ֙   לָנ֔וּעַ רַגְלֵיהֶ֖ם",
+      "kjvText": "unto this people, Thus have they loved to wander,",
+      "highlightedWord": "Thus have they loved"
+    },
+    {
+      "reference": "Jeremiah 20:4",
+      "book": "Jeremiah",
+      "chapter": 20,
+      "verse": 4,
+      "hebrewText": "לְךָ֣ וּלְכָל־  אֹהֲבֶ֗יךָ   וְנָֽפְל֛וּ בְּחֶ֥רֶב",
+      "kjvText": "thee a terror to thyself, and to all thy friends: and they shall fall",
+      "highlightedWord": "to thyself, and to all thy friends:"
+    },
+    {
+      "reference": "Jeremiah 20:6",
+      "book": "Jeremiah",
+      "chapter": 20,
+      "verse": 6,
+      "hebrewText": "אַתָּה֙ וְכָל־  אֹ֣הֲבֶ֔יךָ   אֲשֶׁר־ נִבֵּ֥אתָ",
+      "kjvText": "and shalt be buried there, thou, and all thy friends, to whom thou hast prophesied",
+      "highlightedWord": "there, thou, and all thy friends,"
+    },
+    {
+      "reference": "Jeremiah 22:20",
+      "book": "Jeremiah",
+      "chapter": 22,
+      "verse": 20,
+      "hebrewText": "נִשְׁבְּר֖וּ כָּל־  מְאַהֲבָֽיִךְ׃",
+      "kjvText": "from the passages: for all thy lovers are destroyed.",
+      "highlightedWord": "for all thy lovers"
+    },
+    {
+      "reference": "Jeremiah 22:22",
+      "book": "Jeremiah",
+      "chapter": 22,
+      "verse": 22,
+      "hebrewText": "תִּרְעֶה־ ר֔וּחַ  וּֽמְאַהֲבַ֖יִךְ   בַּשְּׁבִ֣י יֵלֵ֑כוּ",
+      "kjvText": "all thy pastors, and thy lovers shall go",
+      "highlightedWord": "and thy lovers"
+    },
+    {
+      "reference": "Jeremiah 30:14",
+      "book": "Jeremiah",
+      "chapter": 30,
+      "verse": 14,
+      "hebrewText": "כָּל־  מְאַהֲבַ֣יִךְ   שְׁכֵח֔וּךְ אוֹתָ֖ךְ",
+      "kjvText": "All thy lovers have forgotten",
+      "highlightedWord": "All thy lovers"
+    },
+    {
+      "reference": "Jeremiah 31:3",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 3,
+      "hebrewText": "וְאַהֲבַ֤ת עוֹלָם֙  אֲהַבְתִּ֔יךְ   עַל־ כֵּ֖ן",
+      "kjvText": "of old unto me, [saying], Yea, I have loved thee with an everlasting",
+      "highlightedWord": "unto me, [saying], Yea, I have loved"
+    },
+    {
+      "reference": "Lamentations 1:2",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "מְנַחֵ֖ם מִכָּל־  אֹהֲבֶ֑יהָ   כָּל־ רֵעֶ֙יהָ֙",
+      "kjvText": "[are] on her cheeks: among all her lovers she hath none to comfort",
+      "highlightedWord": "among all her lovers"
+    },
+    {
+      "reference": "Lamentations 1:19",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 19,
+      "hebrewText": "קָרָ֤אתִי  לַֽמְאַהֲבַי֙   הֵ֣מָּה רִמּ֔וּנִי",
+      "kjvText": "I called for my lovers, [but] they deceived",
+      "highlightedWord": "for my lovers,"
+    },
+    {
+      "reference": "Ezekiel 16:33",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 33,
+      "hebrewText": "נְדָנַ֙יִךְ֙ לְכָל־  מְאַֽהֲבַ֔יִךְ   וַתִּשְׁחֳדִ֣י אוֹתָ֗ם",
+      "kjvText": "thy gifts to all thy lovers, and hirest",
+      "highlightedWord": "to all thy lovers,"
+    },
+    {
+      "reference": "Ezekiel 16:36",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 36,
+      "hebrewText": "בְּתַזְנוּתַ֖יִךְ עַל־  מְאַהֲבָ֑יִךְ   וְעַל֙ כָּל־",
+      "kjvText": "through thy whoredoms with thy lovers, and with all the idols",
+      "highlightedWord": "with thy lovers,"
+    },
+    {
+      "reference": "Ezekiel 16:37",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 37,
+      "hebrewText": "אֶת־ כָּל־  מְאַהֲבַ֙יִךְ֙   אֲשֶׁ֣ר עָרַ֣בְתְּ",
+      "kjvText": "Behold, therefore I will gather all thy lovers, with whom thou hast taken pleasure,",
+      "highlightedWord": "all thy lovers,"
+    },
+    {
+      "reference": "Ezekiel 16:37",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 37,
+      "hebrewText": "כָּל־ אֲשֶׁ֣ר  אָהַ֔בְתְּ   עַ֖ל כָּל־",
+      "kjvText": "with whom thou hast taken pleasure, and all [them] that thou hast loved, with all [them] that thou hast hated;",
+      "highlightedWord": "and all [them] that thou hast loved,"
+    },
+    {
+      "reference": "Ezekiel 23:5",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 5,
+      "hebrewText": "וַתַּעְגַּב֙ עַֽל־  מְאַהֲבֶ֔יהָ   אֶל־ אַשּׁ֖וּר",
+      "kjvText": "and she doted on her lovers, on the Assyrians",
+      "highlightedWord": "on her lovers,"
+    },
+    {
+      "reference": "Ezekiel 23:9",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 9,
+      "hebrewText": "נְתַתִּ֖יהָ בְּיַד־  מְאַֽהֲבֶ֑יהָ   בְּיַד֙ בְּנֵ֣י",
+      "kjvText": "her into the hand of her lovers, into the hand",
+      "highlightedWord": "of her lovers,"
+    },
+    {
+      "reference": "Ezekiel 23:22",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 22,
+      "hebrewText": "מֵעִ֤יר אֶת־  מְאַהֲבַ֙יִךְ֙   עָלַ֔יִךְ אֵ֛ת",
+      "kjvText": "Behold, I will raise up thy lovers against thee, from whom thy mind",
+      "highlightedWord": "thy lovers"
+    },
+    {
+      "reference": "Daniel 9:4",
+      "book": "Daniel",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "הַבְּרִית֙ וְֽהַחֶ֔סֶד  לְאֹהֲבָ֖יו   וּלְשֹׁמְרֵ֥י מִצְוֹתָֽיו׃",
+      "kjvText": "and mercy to them that love him, and to them that keep",
+      "highlightedWord": "to them that love"
+    },
+    {
+      "reference": "Hosea 2:5",
+      "book": "Hosea",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "אֵלְכָ֞ה אַחֲרֵ֤י  מְאַהֲבַי֙   נֹתְנֵ֤י לַחְמִי֙",
+      "kjvText": "after my lovers, that give",
+      "highlightedWord": "my lovers,"
+    },
+    {
+      "reference": "Hosea 2:7",
+      "book": "Hosea",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "וְרִדְּפָ֤ה אֶת־  מְאַהֲבֶ֙יהָ֙   וְלֹֽא־ תַשִּׂ֣יג",
+      "kjvText": "And she shall follow after her lovers, but she shall not overtake",
+      "highlightedWord": "after her lovers,"
+    },
+    {
+      "reference": "Hosea 2:10",
+      "book": "Hosea",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "נַבְלֻתָ֖הּ לְעֵינֵ֣י  מְאַהֲבֶ֑יהָ   וְאִ֖ישׁ לֹֽא־",
+      "kjvText": "in the sight of her lovers, and none",
+      "highlightedWord": "of her lovers,"
+    },
+    {
+      "reference": "Hosea 2:12",
+      "book": "Hosea",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "נָֽתְנוּ־ לִ֖י  מְאַֽהֲבָ֑י   וְשַׂמְתִּ֣ים לְיַ֔עַר",
+      "kjvText": "These [are] my rewards that my lovers have given",
+      "highlightedWord": "that my lovers"
+    },
+    {
+      "reference": "Hosea 2:13",
+      "book": "Hosea",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "וַתֵּ֖לֶךְ אַחֲרֵ֣י  מְאַהֲבֶ֑יהָ   וְאֹתִ֥י שָׁכְחָ֖ה",
+      "kjvText": "after her lovers, and forgat",
+      "highlightedWord": "her lovers,"
+    },
+    {
+      "reference": "Hosea 3:1",
+      "book": "Hosea",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "ע֚וֹד לֵ֣ךְ  אֱ‍ֽהַב־   אִשָּׁ֔ה אֲהֻ֥בַת",
+      "kjvText": "unto me, Go yet, love a woman",
+      "highlightedWord": "yet, love"
+    },
+    {
+      "reference": "Hosea 3:1",
+      "book": "Hosea",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "אֱ‍ֽהַב־ אִשָּׁ֔ה  אֲהֻ֥בַת   רֵ֖עַ וּמְנָאָ֑פֶת",
+      "kjvText": "a woman beloved of [her] friend,",
+      "highlightedWord": "beloved"
+    },
+    {
+      "reference": "Hosea 3:1",
+      "book": "Hosea",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "אֱלֹהִ֣ים אֲחֵרִ֔ים  וְאֹהֲבֵ֖י   אֲשִׁישֵׁ֥י עֲנָבִֽים׃",
+      "kjvText": "gods, and love flagons",
+      "highlightedWord": "and love"
+    },
+    {
+      "reference": "Hosea 4:18",
+      "book": "Hosea",
+      "chapter": 4,
+      "verse": 18,
+      "hebrewText": "הַזְנֵ֣ה הִזְנ֔וּ  אָהֲב֥וּ   הֵב֛וּ קָל֖וֹן",
+      "kjvText": "[with] shame do love, Give",
+      "highlightedWord": "do love,"
+    },
+    {
+      "reference": "Hosea 4:18",
+      "book": "Hosea",
+      "chapter": 4,
+      "verse": 18,
+      "hebrewText": "הִזְנ֔וּ אָהֲב֥וּ  הֵב֛וּ   קָל֖וֹן מָגִנֶּֽיהָ׃",
+      "kjvText": "from thy God, thou hast loved a reward",
+      "highlightedWord": "thou hast loved"
+    },
+    {
+      "reference": "Hosea 9:1",
+      "book": "Hosea",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "מֵעַ֣ל אֱלֹהֶ֑יךָ  אָהַ֣בְתָּ   אֶתְנָ֔ן עַ֖ל",
+      "kjvText": "from thy God, thou hast loved a reward",
+      "highlightedWord": "thou hast loved"
+    },
+    {
+      "reference": "Hosea 9:10",
+      "book": "Hosea",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "וַיִּהְי֥וּ שִׁקּוּצִ֖ים  כְּאָהֳבָֽם׃",
+      "kjvText": "and [their] abominations were according as they loved.",
+      "highlightedWord": "were according as they loved."
+    },
+    {
+      "reference": "Hosea 10:11",
+      "book": "Hosea",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "עֶגְלָ֤ה מְלֻמָּדָה֙  אֹהַ֣בְתִּי   לָד֔וּשׁ וַאֲנִ֣י",
+      "kjvText": "[that is] taught, [and] loveth to tread out",
+      "highlightedWord": "[and] loveth"
+    },
+    {
+      "reference": "Hosea 11:1",
+      "book": "Hosea",
+      "chapter": 11,
+      "verse": 1,
+      "hebrewText": "נַ֥עַר יִשְׂרָאֵ֖ל  וָאֹהֲבֵ֑הוּ   וּמִמִּצְרַ֖יִם קָרָ֥אתִי",
+      "kjvText": "[was] a child, then I loved him, and called",
+      "highlightedWord": "then I loved"
+    },
+    {
+      "reference": "Hosea 12:7",
+      "book": "Hosea",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "מִרְמָ֖ה לַעֲשֹׁ֥ק  אָהֵֽב׃",
+      "kjvText": "[are] in his hand: he loveth to oppress.",
+      "highlightedWord": "he loveth"
+    },
+    {
+      "reference": "Hosea 14:4",
+      "book": "Hosea",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "אֶרְפָּא֙ מְשׁ֣וּבָתָ֔ם  אֹהֲבֵ֖ם   נְדָבָ֑ה כִּ֛י",
+      "kjvText": "their backsliding, I will love them freely:",
+      "highlightedWord": "I will love"
+    },
+    {
+      "reference": "Amos 4:5",
+      "book": "Amos",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "כִּ֣י כֵ֤ן  אֲהַבְתֶּם֙   בְּנֵ֣י יִשְׂרָאֵ֔ל",
+      "kjvText": "for this liketh you, O ye children",
+      "highlightedWord": "liketh"
+    },
+    {
+      "reference": "Amos 5:15",
+      "book": "Amos",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "שִׂנְאוּ־ רָע֙  וְאֶ֣הֱבוּ   ט֔וֹב וְהַצִּ֥יגוּ",
+      "kjvText": "the evil, and love the good,",
+      "highlightedWord": "and love"
+    },
+    {
+      "reference": "Micah 3:2",
+      "book": "Micah",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "שֹׂ֥נְאֵי ט֖וֹב  וְאֹ֣הֲבֵי   [רָעָה כ]",
+      "kjvText": "the good, and love the evil;",
+      "highlightedWord": "and love"
+    },
+    {
+      "reference": "Zechariah 8:17",
+      "book": "Zechariah",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "שֶׁ֖קֶר אַֽל־  תֶּאֱהָ֑בוּ   כִּ֧י אֶת־",
+      "kjvText": "against his neighbour; and love no false",
+      "highlightedWord": "and love"
+    },
+    {
+      "reference": "Zechariah 8:19",
+      "book": "Zechariah",
+      "chapter": 8,
+      "verse": 19,
+      "hebrewText": "וְהָאֱמֶ֥ת וְהַשָּׁל֖וֹם  אֱהָֽבוּ׃   פ",
+      "kjvText": "feasts; therefore love the truth",
+      "highlightedWord": "therefore love"
+    },
+    {
+      "reference": "Zechariah 13:6",
+      "book": "Zechariah",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "הֻכֵּ֖יתִי בֵּ֥ית  מְאַהֲבָֽי׃   ס",
+      "kjvText": "[in] the house of my friends.",
+      "highlightedWord": "of my friends."
+    },
+    {
+      "reference": "Malachi 1:2",
+      "book": "Malachi",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "אָהַ֤בְתִּי   אֶתְכֶם֙ אָמַ֣ר",
+      "kjvText": "I have loved you, saith the LORD.",
+      "highlightedWord": "I have loved"
+    },
+    {
+      "reference": "Malachi 1:2",
+      "book": "Malachi",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "וַאֲמַרְתֶּ֖ם בַּמָּ֣ה  אֲהַבְתָּ֑נוּ   הֲלוֹא־ אָ֨ח",
+      "kjvText": "Yet ye say, Wherein hast thou loved us? [Was] not Esau",
+      "highlightedWord": "Wherein hast thou loved"
+    },
+    {
+      "reference": "Malachi 1:2",
+      "book": "Malachi",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "נְאֻם־ יְהוָ֔ה  וָאֹהַ֖ב   אֶֽת־ יַעֲקֹֽב׃",
+      "kjvText": "saith the LORD: yet I loved Jacob,",
+      "highlightedWord": "yet I loved"
+    },
+    {
+      "reference": "Malachi 2:11",
+      "book": "Malachi",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "יְהוָה֙ אֲשֶׁ֣ר  אָהֵ֔ב   וּבָעַ֖ל בַּת־",
+      "kjvText": "of the LORD which he loved, and hath married",
+      "highlightedWord": "which he loved,"
+    }
+  ]
+}

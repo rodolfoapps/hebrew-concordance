@@ -1,0 +1,35 @@
+{
+  "number": "H4610",
+  "lemma": "מַעֲלֵה",
+  "translit": "Maaleh Aqrabbim",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Numbers 34:4",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 4,
+      "hebrewText": "מִנֶּ֜גֶב לְמַעֲלֵ֤ה  עַקְרַבִּים֙   וְעָ֣בַר צִ֔נָה",
+      "kjvText": "to the ascent of Akrabbim, and pass on",
+      "highlightedWord": "of Akrabbim,"
+    },
+    {
+      "reference": "Joshua 15:3",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 3,
+      "hebrewText": "מִנֶּ֜גֶב לְמַעֲלֵ֤ה  עַקְרַבִּים֙   וְעָ֣בַר צִ֔נָה",
+      "kjvText": "to the south side to Maalehacrabbim, and passed",
+      "highlightedWord": "to Maalehacrabbim,"
+    },
+    {
+      "reference": "Judges 1:36",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 36,
+      "hebrewText": "הָאֱמֹרִ֔י מִֽמַּעֲלֵ֖ה  עַקְרַבִּ֑ים   מֵהַסֶּ֖לַע וָמָֽעְלָה׃",
+      "kjvText": "[was] from the going up to Akrabbim, from the rock,",
+      "highlightedWord": "to Akrabbim,"
+    }
+  ]
+}

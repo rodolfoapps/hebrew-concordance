@@ -1,0 +1,35 @@
+{
+  "number": "H1457",
+  "lemma": "גָּהַר",
+  "translit": "gahar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 18:42",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 42,
+      "hebrewText": "רֹ֤אשׁ הַכַּרְמֶל֙  וַיִּגְהַ֣ר   אַ֔רְצָה וַיָּ֥שֶׂם",
+      "kjvText": "of Carmel; and he cast himself down upon the earth,",
+      "highlightedWord": "and he cast himself down"
+    },
+    {
+      "reference": "2 Kings 4:34",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 34,
+      "hebrewText": "(כַּפָּ֔יו ק)  וַיִּגְהַ֖ר   עָלָ֑יו וַיָּ֖חָם",
+      "kjvText": "upon his hands: and he stretched himself upon the child; and the flesh",
+      "highlightedWord": "and he stretched"
+    },
+    {
+      "reference": "2 Kings 4:35",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 35,
+      "hebrewText": "הֵ֔נָּה וַיַּ֖עַל  וַיִּגְהַ֣ר   עָלָ֑יו וַיְזוֹרֵ֤ר",
+      "kjvText": "and went up, and stretched himself upon him: and the child",
+      "highlightedWord": "and stretched"
+    }
+  ]
+}

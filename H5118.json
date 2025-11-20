@@ -1,0 +1,26 @@
+{
+  "number": "H5118",
+  "lemma": "נ֫וּחַ",
+  "translit": "nuach or noach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 6:41",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 41,
+      "hebrewText": "יְהוָ֤ה אֱלֹהִים֙  לְֽנוּחֶ֔ךָ   אַתָּ֖ה וַאֲר֣וֹן",
+      "kjvText": "God, into thy resting place, thou, and the ark",
+      "highlightedWord": "into thy resting"
+    },
+    {
+      "reference": "Esther 9:16",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "עַל־ נַפְשָׁ֗ם  וְנ֙וֹחַ֙   מֵאֹ֣יְבֵיהֶ֔ם וְהָרֹג֙",
+      "kjvText": "for their lives, and had rest from their enemies,",
+      "highlightedWord": "and had rest"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H6427",
+  "lemma": "פַּלָּצוּת",
+  "translit": "pallatsuth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Job 21:6",
+      "book": "Job",
+      "chapter": 21,
+      "verse": 6,
+      "hebrewText": "וְאָחַ֥ז בְּ֝שָׂרִ֗י  פַּלָּצֽוּת׃",
+      "kjvText": "I am afraid, and trembling taketh hold on",
+      "highlightedWord": "and trembling"
+    },
+    {
+      "reference": "Psalm 55:5",
+      "book": "Psalm",
+      "chapter": 55,
+      "verse": 5,
+      "hebrewText": "בִ֑י וַ֝תְּכַסֵּ֗נִי  פַּלָּצֽוּת׃",
+      "kjvText": "are come upon me, and horror hath overwhelmed",
+      "highlightedWord": "upon me, and horror"
+    },
+    {
+      "reference": "Isaiah 21:4",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 4,
+      "hebrewText": "תָּעָ֣ה לְבָבִ֔י  פַּלָּצ֖וּת   בִּֽעֲתָ֑תְנִי אֵ֚ת",
+      "kjvText": "panted, fearfulness affrighted",
+      "highlightedWord": "fearfulness"
+    },
+    {
+      "reference": "Ezekiel 7:18",
+      "book": "Ezekiel",
+      "chapter": 7,
+      "verse": 18,
+      "hebrewText": "וְכִסְּתָ֥ה אוֹתָ֖ם  פַּלָּצ֑וּת   וְאֶ֤ל כָּל־",
+      "kjvText": "[themselves] with sackcloth, and horror shall cover",
+      "highlightedWord": "and horror"
+    }
+  ]
+}

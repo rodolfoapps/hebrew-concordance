@@ -1,0 +1,62 @@
+{
+  "number": "H7858",
+  "lemma": "שֵׁ֫טֶף",
+  "translit": "sheteph",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Job 38:25",
+      "book": "Job",
+      "chapter": 38,
+      "verse": 25,
+      "hebrewText": "מִֽי־ פִלַּ֣ג  לַשֶּׁ֣טֶף   תְּעָלָ֑ה וְ֝דֶ֗רֶךְ",
+      "kjvText": "a watercourse for the overflowing of waters, or a way",
+      "highlightedWord": "for the overflowing of waters,"
+    },
+    {
+      "reference": "Psalm 32:6",
+      "book": "Psalm",
+      "chapter": 32,
+      "verse": 6,
+      "hebrewText": "מְ֫צֹ֥א רַ֗ק  לְ֭שֵׁטֶף   מַ֣יִם רַבִּ֑ים",
+      "kjvText": "when thou mayest be found: surely in the floods of great",
+      "highlightedWord": "surely in the floods"
+    },
+    {
+      "reference": "Proverbs 27:4",
+      "book": "Proverbs",
+      "chapter": 27,
+      "verse": 4,
+      "hebrewText": "אַכְזְרִיּ֣וּת חֵ֭מָה  וְשֶׁ֣טֶף   אָ֑ף וּמִ֥י",
+      "kjvText": "and anger [is] outrageous; but who [is] able to stand",
+      "highlightedWord": "[is] outrageous;"
+    },
+    {
+      "reference": "Daniel 9:26",
+      "book": "Daniel",
+      "chapter": 9,
+      "verse": 26,
+      "hebrewText": "הַבָּא֙ וְקִצּ֣וֹ  בַשֶּׁ֔טֶף   וְעַד֙ קֵ֣ץ",
+      "kjvText": "and the end thereof [shall be] with a flood, and unto the end",
+      "highlightedWord": "thereof [shall be] with a flood,"
+    },
+    {
+      "reference": "Daniel 11:22",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 22,
+      "hebrewText": "וּזְרֹע֥וֹת  הַשֶּׁ֛טֶף   יִשָּׁטְפ֥וּ מִלְּפָנָ֖יו",
+      "kjvText": "And with the arms of a flood shall they be overflown",
+      "highlightedWord": "of a flood"
+    },
+    {
+      "reference": "Nahum 1:8",
+      "book": "Nahum",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "וּבְשֶׁ֣טֶף   עֹבֵ֔ר כָּלָ֖ה",
+      "kjvText": "But with an overrunning flood he will make",
+      "highlightedWord": "flood"
+    }
+  ]
+}

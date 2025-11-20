@@ -1,0 +1,26 @@
+{
+  "number": "H4378",
+  "lemma": "מַכָּר",
+  "translit": "makkar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Kings 12:5",
+      "book": "2 Kings",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "אִ֖ישׁ מֵאֵ֣ת  מַכָּר֑וֹ   וְהֵ֗ם יְחַזְּקוּ֙",
+      "kjvText": "[it] to them, every man of his acquaintance: and let them repair",
+      "highlightedWord": "of his acquaintance:"
+    },
+    {
+      "reference": "2 Kings 12:7",
+      "book": "2 Kings",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "כֶ֙סֶף֙ מֵאֵ֣ת  מַכָּֽרֵיכֶ֔ם   כִּֽי־ לְבֶ֥דֶק",
+      "kjvText": "no [more] money of your acquaintance, but deliver",
+      "highlightedWord": "of your acquaintance,"
+    }
+  ]
+}

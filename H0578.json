@@ -1,0 +1,26 @@
+{
+  "number": "H0578",
+  "lemma": "אָנָה",
+  "translit": "anah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 3:26",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 26,
+      "hebrewText": "וְאָנ֥וּ   וְאָבְל֖וּ פְּתָחֶ֑יהָ",
+      "kjvText": "And her gates shall lament and mourn;",
+      "highlightedWord": "shall lament"
+    },
+    {
+      "reference": "Isaiah 19:8",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 8,
+      "hebrewText": "וְאָנוּ֙   הַדַּיָּגִ֔ים וְאָ֣בְל֔וּ",
+      "kjvText": "The fishers also shall mourn, and all they that cast",
+      "highlightedWord": "also shall mourn,"
+    }
+  ]
+}

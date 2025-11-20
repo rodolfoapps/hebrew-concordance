@@ -1,0 +1,35 @@
+{
+  "number": "H4119",
+  "lemma": "מֹ֫הַר",
+  "translit": "mohar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 34:12",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 12,
+      "hebrewText": "עָלַ֤י מְאֹד֙  מֹ֣הַר   וּמַתָּ֔ן וְאֶ֨תְּנָ֔ה",
+      "kjvText": "me never so much dowry and gift,",
+      "highlightedWord": "dowry"
+    },
+    {
+      "reference": "Exodus 22:17",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 17,
+      "hebrewText": "כֶּ֣סֶף יִשְׁקֹ֔ל  כְּמֹ֖הַר   הַבְּתוּלֹֽת׃ ס",
+      "kjvText": "money according to the dowry of virgins.",
+      "highlightedWord": "according to the dowry"
+    },
+    {
+      "reference": "1 Samuel 18:25",
+      "book": "1 Samuel",
+      "chapter": 18,
+      "verse": 25,
+      "hebrewText": "חֵ֤פֶץ לַמֶּ֙לֶךְ֙  בְּמֹ֔הַר   כִּ֗י בְּמֵאָה֙",
+      "kjvText": "desireth not any dowry, but an hundred",
+      "highlightedWord": "not any dowry,"
+    }
+  ]
+}

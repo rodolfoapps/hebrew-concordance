@@ -1,0 +1,26 @@
+{
+  "number": "H3085",
+  "lemma": "יְהוֹעַדָּה",
+  "translit": "Yehoaddah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 8:36",
+      "book": "1 Chronicles",
+      "chapter": 8,
+      "verse": 36,
+      "hebrewText": "הוֹלִ֣יד אֶת־  יְהוֹעַדָּ֔ה   וִיהֽוֹעַדָּ֗ה הוֹלִ֛יד",
+      "kjvText": "begat Jehoadah; and Jehoadah",
+      "highlightedWord": "Jehoadah;"
+    },
+    {
+      "reference": "1 Chronicles 8:36",
+      "book": "1 Chronicles",
+      "chapter": 8,
+      "verse": 36,
+      "hebrewText": "אֶת־ יְהוֹעַדָּ֔ה  וִיהֽוֹעַדָּ֗ה   הוֹלִ֛יד אֶת־",
+      "kjvText": "Jehoadah; and Jehoadah begat",
+      "highlightedWord": "and Jehoadah"
+    }
+  ]
+}

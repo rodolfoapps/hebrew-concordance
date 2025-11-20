@@ -1,0 +1,26 @@
+{
+  "number": "H2910",
+  "lemma": "טֻחוֹת",
+  "translit": "tuchah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 38:36",
+      "book": "Job",
+      "chapter": 38,
+      "verse": 36,
+      "hebrewText": "מִי־ שָׁ֭ת  בַּטֻּח֣וֹת   חָכְמָ֑ה א֤וֹ",
+      "kjvText": "wisdom in the inward parts? or who hath given",
+      "highlightedWord": "in the inward parts?"
+    },
+    {
+      "reference": "Psalm 51:6",
+      "book": "Psalm",
+      "chapter": 51,
+      "verse": 6,
+      "hebrewText": "אֱ֭מֶת חָפַ֣צְתָּ  בַטֻּח֑וֹת   וּ֝בְסָתֻ֗ם חָכְמָ֥ה",
+      "kjvText": "truth in the inward parts: and in the hidden",
+      "highlightedWord": "in the inward parts:"
+    }
+  ]
+}

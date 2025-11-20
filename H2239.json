@@ -1,0 +1,71 @@
+{
+  "number": "H2239",
+  "lemma": "זָ֫רֶת",
+  "translit": "zereth",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Exodus 28:16",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "יִֽהְיֶ֖ה כָּפ֑וּל  זֶ֥רֶת   אָרְכּ֖וֹ וְזֶ֥רֶת",
+      "kjvText": "it shall be [being] doubled; a span [shall be] the length",
+      "highlightedWord": "a span"
+    },
+    {
+      "reference": "Exodus 28:16",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "זֶ֥רֶת אָרְכּ֖וֹ  וְזֶ֥רֶת   רָחְבּֽוֹ׃",
+      "kjvText": "[shall be] the length thereof, and a span [shall be] the breadth",
+      "highlightedWord": "thereof, and a span"
+    },
+    {
+      "reference": "Exodus 39:9",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 9,
+      "hebrewText": "אֶת־ הַחֹ֑שֶׁן  זֶ֧רֶת   אָרְכּ֛וֹ וְזֶ֥רֶת",
+      "kjvText": "double: a span [was] the length",
+      "highlightedWord": "a span"
+    },
+    {
+      "reference": "Exodus 39:9",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 9,
+      "hebrewText": "זֶ֧רֶת אָרְכּ֛וֹ  וְזֶ֥רֶת   רָחְבּ֖וֹ כָּפֽוּל׃",
+      "kjvText": "[was] the length thereof, and a span the breadth",
+      "highlightedWord": "thereof, and a span"
+    },
+    {
+      "reference": "1 Samuel 17:4",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 4,
+      "hebrewText": "שֵׁ֥שׁ אַמּ֖וֹת  וָזָֽרֶת׃",
+      "kjvText": "[was] six cubits and a span.",
+      "highlightedWord": "and a span."
+    },
+    {
+      "reference": "Isaiah 40:12",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 12,
+      "hebrewText": "מַ֗יִם וְשָׁמַ֙יִם֙  בַּזֶּ֣רֶת   תִּכֵּ֔ן וְכָ֥ל",
+      "kjvText": "heaven with the span, and comprehended",
+      "highlightedWord": "with the span,"
+    },
+    {
+      "reference": "Ezekiel 43:13",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 13,
+      "hebrewText": "שְׂפָתָ֤הּ סָבִיב֙  זֶ֣רֶת   הָאֶחָ֔ד וְזֶ֖ה",
+      "kjvText": "[shall be] a span: and this [shall be] the higher place",
+      "highlightedWord": "span:"
+    }
+  ]
+}

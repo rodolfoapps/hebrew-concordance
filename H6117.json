@@ -1,0 +1,53 @@
+{
+  "number": "H6117",
+  "lemma": "עָקַב",
+  "translit": "aqab",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 27:36",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 36,
+      "hebrewText": "שְׁמ֜וֹ יַעֲקֹ֗ב  וַֽיַּעְקְבֵ֙נִי֙   זֶ֣ה פַעֲמַ֔יִם",
+      "kjvText": "Jacob? for he hath supplanted me these",
+      "highlightedWord": "for he hath supplanted me"
+    },
+    {
+      "reference": "Job 37:4",
+      "book": "Job",
+      "chapter": 37,
+      "verse": 4,
+      "hebrewText": "גְּאוֹנ֑וֹ וְלֹ֥א  יְ֝עַקְּבֵ֗ם   כִּֽי־ יִשָּׁמַ֥ע",
+      "kjvText": "of his excellency; and he will not stay them when his voice",
+      "highlightedWord": "and he will not stay"
+    },
+    {
+      "reference": "Jeremiah 9:4",
+      "book": "Jeremiah",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "כָל־ אָח֙  עָק֣וֹב   יַעְקֹ֔ב וְכָל־",
+      "kjvText": "for every brother will utterly supplant,",
+      "highlightedWord": "will utterly"
+    },
+    {
+      "reference": "Jeremiah 9:4",
+      "book": "Jeremiah",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "אָח֙ עָק֣וֹב  יַעְקֹ֔ב   וְכָל־ רֵ֖עַ",
+      "kjvText": "will utterly supplant, and every neighbour",
+      "highlightedWord": "supplant,"
+    },
+    {
+      "reference": "Hosea 12:3",
+      "book": "Hosea",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "בַּבֶּ֖טֶן  עָקַ֣ב   אֶת־ אָחִ֑יו",
+      "kjvText": "He took his brother by the heel in the womb,",
+      "highlightedWord": "by the heel"
+    }
+  ]
+}

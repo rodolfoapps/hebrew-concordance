@@ -1,0 +1,26 @@
+{
+  "number": "H3856",
+  "lemma": "לָהַהּ",
+  "translit": "lahah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 47:13",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 13,
+      "hebrewText": "הָרָעָ֖ב מְאֹ֑ד  וַתֵּ֜לַהּ   אֶ֤רֶץ מִצְרַ֙יִם֙",
+      "kjvText": "of Canaan fainted by reason",
+      "highlightedWord": "fainted"
+    },
+    {
+      "reference": "Proverbs 26:18",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 18,
+      "hebrewText": "כְּֽ֭מִתְלַהְלֵהַּ   הַיֹּרֶ֥ה זִקִּ֗ים",
+      "kjvText": "As a mad [man] who casteth firebrands,",
+      "highlightedWord": "As a mad"
+    }
+  ]
+}

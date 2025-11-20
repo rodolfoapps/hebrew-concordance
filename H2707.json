@@ -1,0 +1,44 @@
+{
+  "number": "H2707",
+  "lemma": "חָקָה",
+  "translit": "chaqah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Kings 6:35",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 35,
+      "hebrewText": "מְיֻשָּׁ֖ר עַל־  הַמְּחֻקֶּֽה׃",
+      "kjvText": "fitted upon the carved work.",
+      "highlightedWord": "upon the carved work."
+    },
+    {
+      "reference": "Job 13:27",
+      "book": "Job",
+      "chapter": 13,
+      "verse": 27,
+      "hebrewText": "שָׁרְשֵׁ֥י רַ֝גְלַ֗י  תִּתְחַקֶּֽה׃",
+      "kjvText": "unto all my paths; thou settest a print upon the heels",
+      "highlightedWord": "thou settest a print"
+    },
+    {
+      "reference": "Ezekiel 8:10",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "בֵּ֣ית יִשְׂרָאֵ֑ל  מְחֻקֶּ֥ה   עַל־ הַקִּ֖יר",
+      "kjvText": "of Israel, pourtrayed upon the wall",
+      "highlightedWord": "pourtrayed"
+    },
+    {
+      "reference": "Ezekiel 23:14",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 14,
+      "hebrewText": "וַתֵּ֗רֶא אַנְשֵׁי֙  מְחֻקֶּ֣ה   עַל־ הַקִּ֔יר",
+      "kjvText": "men pourtrayed upon the wall,",
+      "highlightedWord": "pourtrayed"
+    }
+  ]
+}

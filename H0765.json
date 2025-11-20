@@ -1,0 +1,26 @@
+{
+  "number": "H0765",
+  "lemma": "אֲרָן",
+  "translit": "Aran",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:28",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 28,
+      "hebrewText": "דִישָׁ֖ן ע֥וּץ  וַאֲרָֽן׃",
+      "kjvText": "of Dishan [are] these; Uz, and Aran.",
+      "highlightedWord": "and Aran."
+    },
+    {
+      "reference": "1 Chronicles 1:42",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 42,
+      "hebrewText": "דִישׁ֖וֹן ע֥וּץ  וַאֲרָֽן׃   פ",
+      "kjvText": "of Dishan; Uz, and Aran.",
+      "highlightedWord": "and Aran."
+    }
+  ]
+}

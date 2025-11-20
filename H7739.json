@@ -1,0 +1,26 @@
+{
+  "number": "H7739",
+  "lemma": "שְׁוָה",
+  "translit": "shvah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:29",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 29,
+      "hebrewText": "וּבַיְתֵ֖הּ נְוָלִ֣י  יִשְׁתַּוֵּ֑ה   כָּל־ קֳבֵ֗ל",
+      "kjvText": "and their houses shall be made a dunghill:",
+      "highlightedWord": "shall be made"
+    },
+    {
+      "reference": "Daniel 5:21",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 21,
+      "hebrewText": "[שְׁוִי כ]  (שַׁוִּ֗יְו   ק) וְעִם־",
+      "kjvText": "and his heart was made like",
+      "highlightedWord": "was made"
+    }
+  ]
+}

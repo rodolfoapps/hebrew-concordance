@@ -1,0 +1,44 @@
+{
+  "number": "H8275",
+  "lemma": "שַׁרְבִיט",
+  "translit": "sharbit",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Esther 4:11",
+      "book": "Esther",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "הַמֶּ֛לֶךְ אֶת־  שַׁרְבִ֥יט   הַזָּהָ֖ב וְחָיָ֑ה",
+      "kjvText": "the golden sceptre, that he may live:",
+      "highlightedWord": "sceptre,"
+    },
+    {
+      "reference": "Esther 5:2",
+      "book": "Esther",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "לְאֶסְתֵּ֗ר אֶת־  שַׁרְבִ֤יט   הַזָּהָב֙ אֲשֶׁ֣ר",
+      "kjvText": "the golden sceptre that [was] in his hand.",
+      "highlightedWord": "sceptre"
+    },
+    {
+      "reference": "Esther 5:2",
+      "book": "Esther",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "וַתִּגַּ֖ע בְּרֹ֥אשׁ  הַשַּׁרְבִֽיט׃   ס",
+      "kjvText": "and touched the top of the sceptre.",
+      "highlightedWord": "of the sceptre."
+    },
+    {
+      "reference": "Esther 8:4",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "לְאֶסְתֵּ֔ר אֵ֖ת  שַׁרְבִ֣ט   הַזָּהָ֑ב וַתָּ֣קָם",
+      "kjvText": "the golden sceptre toward Esther.",
+      "highlightedWord": "sceptre"
+    }
+  ]
+}

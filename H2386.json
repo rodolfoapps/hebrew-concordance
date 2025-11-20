@@ -1,0 +1,71 @@
+{
+  "number": "H2386",
+  "lemma": "חֲזִיר",
+  "translit": "chazir",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:7",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "וְאֶת־  הַ֠חֲזִיר   כִּֽי־ מַפְרִ֨יס",
+      "kjvText": "And the swine, though he divide",
+      "highlightedWord": "And the swine,"
+    },
+    {
+      "reference": "Deuteronomy 14:8",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "וְאֶת־  הַ֠חֲזִיר   כִּֽי־ מַפְרִ֨יס",
+      "kjvText": "And the swine, because it divideth",
+      "highlightedWord": "And the swine,"
+    },
+    {
+      "reference": "Psalm 80:13",
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 13,
+      "hebrewText": "יְכַרְסְמֶ֣נָּֽה  חֲזִ֣יר   מִיָּ֑ עַ seg>ר וְזִ֖יז",
+      "kjvText": "The boar out of the wood doth waste",
+      "highlightedWord": "The boar"
+    },
+    {
+      "reference": "Proverbs 11:22",
+      "book": "Proverbs",
+      "chapter": 11,
+      "verse": 22,
+      "hebrewText": "זָ֭הָב בְּאַ֣ף  חֲזִ֑יר   אִשָּׁ֥ה יָ֝פָ֗ה",
+      "kjvText": "of gold in a swine's snout,",
+      "highlightedWord": "in a swine's"
+    },
+    {
+      "reference": "Isaiah 65:4",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 4,
+      "hebrewText": "הָאֹֽכְלִים֙ בְּשַׂ֣ר  הַחֲזִ֔יר   [וּפְרַק כ]",
+      "kjvText": "which eat swine's flesh,",
+      "highlightedWord": "swine's"
+    },
+    {
+      "reference": "Isaiah 66:3",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 3,
+      "hebrewText": "מִנְחָה֙ דַּם־  חֲזִ֔יר   מַזְכִּ֥יר לְבֹנָ֖ה",
+      "kjvText": "an oblation, [as if he offered] swine's blood;",
+      "highlightedWord": "[as if he offered] swine's"
+    },
+    {
+      "reference": "Isaiah 66:17",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 17,
+      "hebrewText": "אֹֽכְלֵי֙ בְּשַׂ֣ר  הַחֲזִ֔יר   וְהַשֶּׁ֖קֶץ וְהָעַכְבָּ֑ר",
+      "kjvText": "eating swine's flesh,",
+      "highlightedWord": "swine's"
+    }
+  ]
+}

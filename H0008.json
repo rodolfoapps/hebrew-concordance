@@ -1,0 +1,26 @@
+{
+  "number": "H0008",
+  "lemma": "אֹבֵד",
+  "translit": "obed",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 24:20",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 20,
+      "hebrewText": "וְאַחֲרִית֖וֹ עֲדֵ֥י  אֹבֵֽד׃",
+      "kjvText": "but his latter end [shall be] that he perish for ever.",
+      "highlightedWord": "end [shall be] that he perish"
+    },
+    {
+      "reference": "Numbers 24:24",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 24,
+      "hebrewText": "ה֖וּא עֲדֵ֥י  אֹבֵֽד׃",
+      "kjvText": "Eber, and he also shall perish for ever.",
+      "highlightedWord": "and he also shall perish"
+    }
+  ]
+}

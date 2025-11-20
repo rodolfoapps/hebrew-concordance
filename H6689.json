@@ -1,0 +1,44 @@
+{
+  "number": "H6689",
+  "lemma": "צוּף",
+  "translit": "Tsuph",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 1:1",
+      "book": "1 Samuel",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "תֹּ֥חוּ בֶן־  צ֖וּף   אֶפְרָתִֽי׃",
+      "kjvText": "the son of Zuph, an Ephrathite:",
+      "highlightedWord": "of Zuph,"
+    },
+    {
+      "reference": "1 Samuel 9:5",
+      "book": "1 Samuel",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "בָּ֚אוּ בְּאֶ֣רֶץ  צ֔וּף   וְשָׁא֥וּל אָמַ֛ר",
+      "kjvText": "to the land of Zuph, Saul",
+      "highlightedWord": "of Zuph,"
+    },
+    {
+      "reference": "1 Chronicles 6:26",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 26,
+      "hebrewText": "ק) אֶלְקָנָ֔ה  צוֹפַ֥י   בְּנ֖וֹ וְנַ֥חַת",
+      "kjvText": "of Elkanah; Zophai his son,",
+      "highlightedWord": "Zophai"
+    },
+    {
+      "reference": "1 Chronicles 6:35",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 35,
+      "hebrewText": "[צִיף כ]  (צוּף֙   ק) בֶּן־",
+      "kjvText": "The son of Zuph, the son of Elkanah,",
+      "highlightedWord": "of Zuph,"
+    }
+  ]
+}

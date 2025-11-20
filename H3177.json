@@ -1,0 +1,26 @@
+{
+  "number": "H3177",
+  "lemma": "יַחְלְאֵל",
+  "translit": "Yachleel",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:14",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 14,
+      "hebrewText": "סֶ֥רֶד וְאֵל֖וֹן  וְיַחְלְאֵֽל׃",
+      "kjvText": "Sered, and Elon, and Jahleel.",
+      "highlightedWord": "and Jahleel."
+    },
+    {
+      "reference": "Numbers 26:26",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 26,
+      "hebrewText": "מִשְׁפַּ֖חַת הָאֵלֹנִ֑י  לְיַ֨חְלְאֵ֔ל   מִשְׁפַּ֖חַת הַיַּחְלְאֵלִֽי׃",
+      "kjvText": "of the Elonites: of Jahleel, the family",
+      "highlightedWord": "of Jahleel,"
+    }
+  ]
+}

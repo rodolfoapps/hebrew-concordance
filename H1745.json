@@ -1,0 +1,26 @@
+{
+  "number": "H1745",
+  "lemma": "דּוּמָה",
+  "translit": "dumah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 94:17",
+      "book": "Psalm",
+      "chapter": 94,
+      "verse": 17,
+      "hebrewText": "כִּמְעַ֓ט ׀ שָֽׁכְנָ֖ה  דוּמָ֣ה   נַפְשִֽׁי׃",
+      "kjvText": "had almost dwelt in silence.",
+      "highlightedWord": "in silence."
+    },
+    {
+      "reference": "Psalm 115:17",
+      "book": "Psalm",
+      "chapter": 115,
+      "verse": 17,
+      "hebrewText": "כָּל־ יֹרְדֵ֥י  דוּמָֽה׃",
+      "kjvText": "neither any that go down into silence.",
+      "highlightedWord": "into silence."
+    }
+  ]
+}

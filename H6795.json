@@ -1,0 +1,35 @@
+{
+  "number": "H6795",
+  "lemma": "צָנַח",
+  "translit": "tsanach",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:18",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 18,
+      "hebrewText": "אָבִ֙יהָ֙ שָׂדֶ֔ה  וַתִּצְנַ֖ח   מֵעַ֣ל הַחֲמ֑וֹר",
+      "kjvText": "a field: and she lighted off [her] ass;",
+      "highlightedWord": "and she lighted off"
+    },
+    {
+      "reference": "Judges 1:14",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "אָבִ֙יהָ֙ הַשָּׂדֶ֔ה  וַתִּצְנַ֖ח   מֵעַ֣ל הַחֲמ֑וֹר",
+      "kjvText": "a field: and she lighted from off [her] ass;",
+      "highlightedWord": "and she lighted"
+    },
+    {
+      "reference": "Judges 4:21",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 21,
+      "hebrewText": "הַיָּתֵד֙ בְּרַקָּת֔וֹ  וַתִּצְנַ֖ח   בָּאָ֑רֶץ וְהֽוּא־",
+      "kjvText": "into his temples, and fastened it into the ground:",
+      "highlightedWord": "and fastened"
+    }
+  ]
+}

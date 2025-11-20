@@ -1,0 +1,35 @@
+{
+  "number": "H3447",
+  "lemma": "יָשַׁט",
+  "translit": "yashat",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Esther 4:11",
+      "book": "Esther",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "לְ֠בַד מֵאֲשֶׁ֨ר  יֽוֹשִׁיט־   ל֥וֹ הַמֶּ֛לֶךְ",
+      "kjvText": "such to whom the king shall hold out the golden",
+      "highlightedWord": "shall hold out"
+    },
+    {
+      "reference": "Esther 5:2",
+      "book": "Esther",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "חֵ֖ן בְּעֵינָ֑יו  וַיּ֨וֹשֶׁט   הַמֶּ֜לֶךְ לְאֶסְתֵּ֗ר",
+      "kjvText": "and the king held out to Esther",
+      "highlightedWord": "held out"
+    },
+    {
+      "reference": "Esther 8:4",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "וַיּ֤וֹשֶׁט   הַמֶּ֙לֶךְ֙ לְאֶסְתֵּ֔ר",
+      "kjvText": "Then the king held out the golden",
+      "highlightedWord": "held out"
+    }
+  ]
+}

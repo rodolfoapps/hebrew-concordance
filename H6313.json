@@ -1,0 +1,44 @@
+{
+  "number": "H6313",
+  "lemma": "פּוּג",
+  "translit": "pug",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 45:26",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 26,
+      "hebrewText": "אֶ֣רֶץ מִצְרָ֑יִם  וַיָּ֣פָג   לִבּ֔וֹ כִּ֥י",
+      "kjvText": "And Jacob's heart fainted, for he believed",
+      "highlightedWord": "fainted,"
+    },
+    {
+      "reference": "Psalm 38:8",
+      "book": "Psalm",
+      "chapter": 38,
+      "verse": 8,
+      "hebrewText": "נְפוּג֣וֹתִי   וְנִדְכֵּ֣יתִי עַד־",
+      "kjvText": "I am feeble and sore broken:",
+      "highlightedWord": "I am feeble"
+    },
+    {
+      "reference": "Psalm 77:2",
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 2,
+      "hebrewText": "נִ֭גְּרָה וְלֹ֣א  תָפ֑וּג   מֵאֲנָ֖ה הִנָּחֵ֣ם",
+      "kjvText": "in the night, and ceased not: my soul",
+      "highlightedWord": "and ceased"
+    },
+    {
+      "reference": "Habakkuk 1:4",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "עַל־ כֵּן֙  תָּפ֣וּג   תּוֹרָ֔ה וְלֹֽא־",
+      "kjvText": "Therefore the law is slacked, and judgment",
+      "highlightedWord": "is slacked,"
+    }
+  ]
+}

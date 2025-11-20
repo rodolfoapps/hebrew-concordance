@@ -1,0 +1,35 @@
+{
+  "number": "H8272",
+  "lemma": "שַׂר־אֶ֫צֶר",
+  "translit": "Sharetser or Saretser",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Kings 19:37",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 37,
+      "hebrewText": "אֱלֹהָ֗יו וְֽאַדְרַמֶּ֨לֶךְ  וְשַׂרְאֶ֤צֶר   (בָּנָיו֙ ק)",
+      "kjvText": "that Adrammelech and Sharezer his sons",
+      "highlightedWord": "and Sharezer"
+    },
+    {
+      "reference": "Isaiah 37:38",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 38,
+      "hebrewText": "אֱלֹהָ֗יו וְֽאַדְרַמֶּ֨לֶךְ  וְשַׂרְאֶ֤צֶר   בָּנָיו֙ הִכֻּ֣הוּ",
+      "kjvText": "that Adrammelech and Sharezer his sons",
+      "highlightedWord": "and Sharezer"
+    },
+    {
+      "reference": "Zechariah 7:2",
+      "book": "Zechariah",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "אֵ֔ל שַׂר־  אֶ֕צֶר   וְרֶ֥גֶם מֶ֖לֶךְ",
+      "kjvText": "of God Sherezer and Regemmelech,",
+      "highlightedWord": "Sherezer"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H0654",
+  "lemma": "אֶפְלָל",
+  "translit": "Ephlal",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 2:37",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 37,
+      "hebrewText": "הוֹלִ֣יד אֶת־  אֶפְלָ֔ל   וְאֶפְלָ֖ל הוֹלִ֥יד",
+      "kjvText": "begat Ephlal, and Ephlal",
+      "highlightedWord": "Ephlal,"
+    },
+    {
+      "reference": "1 Chronicles 2:37",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 37,
+      "hebrewText": "אֶת־ אֶפְלָ֔ל  וְאֶפְלָ֖ל   הוֹלִ֥יד אֶת־",
+      "kjvText": "begat Ephlal, and Ephlal begat Obed,",
+      "highlightedWord": "and Ephlal"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H2920",
+  "lemma": "טַל",
+  "translit": "tal",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:15",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "דִּ֣י בָרָ֑א  וּבְטַ֤ל   שְׁמַיָּא֙ יִצְטַבַּ֔ע",
+      "kjvText": "and let it be wet with the dew of heaven,",
+      "highlightedWord": "with the dew"
+    },
+    {
+      "reference": "Daniel 4:23",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "דִּ֣י בָרָ֑א  וּבְטַ֧ל   שְׁמַיָּ֣א יִצְטַבַּ֗ע",
+      "kjvText": "and let it be wet with the dew of heaven,",
+      "highlightedWord": "with the dew"
+    },
+    {
+      "reference": "Daniel 4:25",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 25,
+      "hebrewText": "לָ֣ךְ יְטַֽעֲמ֗וּן  וּמִטַּ֤ל   שְׁמַיָּא֙ לָ֣ךְ",
+      "kjvText": "and they shall wet thee with the dew of heaven,",
+      "highlightedWord": "thee with the dew"
+    },
+    {
+      "reference": "Daniel 4:33",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 33,
+      "hebrewText": "כְתוֹרִין֙ יֵאכֻ֔ל  וּמִטַּ֥ל   שְׁמַיָּ֖א גִּשְׁמֵ֣הּ",
+      "kjvText": "was wet with the dew of heaven,",
+      "highlightedWord": "with the dew"
+    },
+    {
+      "reference": "Daniel 5:21",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 21,
+      "hebrewText": "כְתוֹרִין֙ יְטַ֣עֲמוּנֵּ֔הּ  וּמִטַּ֥ל   שְׁמַיָּ֖א גִּשְׁמֵ֣הּ",
+      "kjvText": "was wet with the dew of heaven;",
+      "highlightedWord": "with the dew"
+    }
+  ]
+}

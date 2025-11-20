@@ -1,0 +1,44 @@
+{
+  "number": "H4223",
+  "lemma": "מְחָא",
+  "translit": "mecha",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:11",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "בַּיְתֵ֔הּ וּזְקִ֖יף  יִתְמְחֵ֣א   עֲלֹ֑הִי וּבַיְתֵ֛הּ",
+      "kjvText": "and being set up, let him be hanged thereon;",
+      "highlightedWord": "let him be hanged"
+    },
+    {
+      "reference": "Daniel 2:34",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 34,
+      "hebrewText": "לָ֣א בִידַ֔יִן  וּמְחָ֤ת   לְצַלְמָא֙ עַל־",
+      "kjvText": "hands, which smote the image",
+      "highlightedWord": "which smote"
+    },
+    {
+      "reference": "Daniel 2:35",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 35,
+      "hebrewText": "וְאַבְנָ֣א ׀ דִּֽי־  מְחָ֣ת   לְצַלְמָ֗א הֲוָ֛ת",
+      "kjvText": "for them: and the stone that smote the image",
+      "highlightedWord": "that smote"
+    },
+    {
+      "reference": "Daniel 4:35",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 35,
+      "hebrewText": "אִיתַי֙ דִּֽי־  יְמַחֵ֣א   בִידֵ֔הּ וְיֵ֥אמַר",
+      "kjvText": "and none can stay his hand, or say",
+      "highlightedWord": "stay"
+    }
+  ]
+}

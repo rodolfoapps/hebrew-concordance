@@ -1,0 +1,26 @@
+{
+  "number": "H1874",
+  "lemma": "דַּרְקוֹן",
+  "translit": "Darqon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:56",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 56,
+      "hebrewText": "יַעְלָ֥ה בְנֵי־  דַרְק֖וֹן   בְּנֵ֥י גִדֵּֽל׃",
+      "kjvText": "the children of Darkon, the children",
+      "highlightedWord": "of Darkon,"
+    },
+    {
+      "reference": "Nehemiah 7:58",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 58,
+      "hebrewText": "יַעְלָ֥א בְנֵי־  דַרְק֖וֹן   בְּנֵ֥י גִדֵּֽל׃",
+      "kjvText": "the children of Darkon, the children",
+      "highlightedWord": "of Darkon,"
+    }
+  ]
+}

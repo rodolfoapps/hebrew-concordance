@@ -1,0 +1,26 @@
+{
+  "number": "H1726",
+  "lemma": "דַּהֲרוֹת",
+  "translit": "daharah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 5:22",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 22,
+      "hebrewText": "עִקְּבֵי־ ס֑וּס  מִֽדַּהֲר֖וֹת   דַּהֲר֥וֹת אַבִּירָֽיו׃",
+      "kjvText": "broken by the means of the pransings, the pransings",
+      "highlightedWord": "by the means of the pransings,"
+    },
+    {
+      "reference": "Judges 5:22",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 22,
+      "hebrewText": "ס֑וּס מִֽדַּהֲר֖וֹת  דַּהֲר֥וֹת   אַבִּירָֽיו׃",
+      "kjvText": "by the means of the pransings, the pransings of their mighty ones.",
+      "highlightedWord": "the pransings"
+    }
+  ]
+}

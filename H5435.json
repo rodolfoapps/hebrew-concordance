@@ -1,0 +1,44 @@
+{
+  "number": "H5435",
+  "lemma": "סֹ֫בֶא",
+  "translit": "sobe",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 21:20",
+      "book": "Deuteronomy",
+      "chapter": 21,
+      "verse": 20,
+      "hebrewText": "בְּקֹלֵ֑נוּ זוֹלֵ֖ל  וְסֹבֵֽא׃",
+      "kjvText": "is become dross, thy wine mixed",
+      "highlightedWord": "thy wine"
+    },
+    {
+      "reference": "Isaiah 1:22",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 22,
+      "hebrewText": "הָיָ֣ה לְסִיגִ֑ים  סָבְאֵ֖ךְ   מָה֥וּל בַּמָּֽיִם׃",
+      "kjvText": "is become dross, thy wine mixed",
+      "highlightedWord": "thy wine"
+    },
+    {
+      "reference": "Hosea 4:18",
+      "book": "Hosea",
+      "chapter": 4,
+      "verse": 18,
+      "hebrewText": "סָ֖ר  סָבְאָ֑ם   הַזְנֵ֣ה הִזְנ֔וּ",
+      "kjvText": "Their drink is sour:",
+      "highlightedWord": "Their drink"
+    },
+    {
+      "reference": "Nahum 1:10",
+      "book": "Nahum",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "סִירִ֣ים סְבֻכִ֔ים  וּכְסָבְאָ֖ם   סְבוּאִ֑ים אֻ֨כְּל֔וּ",
+      "kjvText": "and while they are drunken [as] drunkards, they shall be devoured",
+      "highlightedWord": "[as] drunkards,"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H6082",
+  "lemma": "עֹ֫פֶר",
+  "translit": "opher",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Songs 2:9",
+      "book": "Songs",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "לִצְבִ֔י א֖וֹ  לְעֹ֣פֶר   הָֽאַיָּלִ֑ים הִנֵּה־",
+      "kjvText": "a roe or a young hart:",
+      "highlightedWord": "or a young"
+    },
+    {
+      "reference": "Songs 2:17",
+      "book": "Songs",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "לִצְבִ֗י א֛וֹ  לְעֹ֥פֶר   הָאַיָּלִ֖ים עַל־",
+      "kjvText": "a roe or a young hart",
+      "highlightedWord": "or a young"
+    },
+    {
+      "reference": "Songs 4:5",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "שָׁדַ֛יִךְ כִּשְׁנֵ֥י  עֳפָרִ֖ים   תְּאוֹמֵ֣י צְבִיָּ֑ה",
+      "kjvText": "[are] like two young roes",
+      "highlightedWord": "young"
+    },
+    {
+      "reference": "Songs 7:3",
+      "book": "Songs",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "שָׁדַ֛יִךְ כִּשְׁנֵ֥י  עֳפָרִ֖ים   תָּאֳמֵ֥י צְבִיָּֽה׃",
+      "kjvText": "[are] like two young roes",
+      "highlightedWord": "young"
+    },
+    {
+      "reference": "Songs 8:14",
+      "book": "Songs",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "לִצְבִי֙ א֚וֹ  לְעֹ֣פֶר   הָֽאַיָּלִ֔ים עַ֖ל",
+      "kjvText": "to a roe or to a young hart",
+      "highlightedWord": "or to a young"
+    }
+  ]
+}

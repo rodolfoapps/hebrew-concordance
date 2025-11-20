@@ -1,0 +1,44 @@
+{
+  "number": "H3331",
+  "lemma": "יָצַע",
+  "translit": "yatsa",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Esther 4:3",
+      "book": "Esther",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "שַׂ֣ק וָאֵ֔פֶר  יֻצַּ֖ע   לָֽרַבִּֽים׃",
+      "kjvText": "and many lay in sackcloth",
+      "highlightedWord": "lay"
+    },
+    {
+      "reference": "Psalm 139:8",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 8,
+      "hebrewText": "שָׁ֣ם אָ֑תָּה  וְאַצִּ֖יעָה   שְּׁא֣וֹל הִנֶּֽךָּ׃",
+      "kjvText": "into heaven, thou [art] there: if I make my bed in hell,",
+      "highlightedWord": "thou [art] there: if I make my bed"
+    },
+    {
+      "reference": "Isaiah 14:11",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "נְבָלֶ֑יךָ תַּחְתֶּ֙יךָ֙  יֻצַּ֣ע   רִמָּ֔ה וּמְכַסֶּ֖יךָ",
+      "kjvText": "the worm is spread under thee, and the worms",
+      "highlightedWord": "is spread"
+    },
+    {
+      "reference": "Isaiah 58:5",
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 5,
+      "hebrewText": "וְשַׂ֤ק וָאֵ֙פֶר֙  יַצִּ֔יעַ   הֲלָזֶה֙ תִּקְרָא־",
+      "kjvText": "as a bulrush, and to spread sackcloth",
+      "highlightedWord": "and to spread"
+    }
+  ]
+}

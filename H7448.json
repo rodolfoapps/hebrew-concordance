@@ -1,0 +1,44 @@
+{
+  "number": "H7448",
+  "lemma": "רֶ֫סֶן",
+  "translit": "resen",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Job 30:11",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 11,
+      "hebrewText": "פִ֭תַּח וַיְעַנֵּ֑נִי  וְ֝רֶ֗סֶן   מִפָּנַ֥י שִׁלֵּֽחוּ׃",
+      "kjvText": "me, they have also let loose the bridle before",
+      "highlightedWord": "the bridle"
+    },
+    {
+      "reference": "Job 41:13",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 13,
+      "hebrewText": "לְבוּשׁ֑וֹ בְּכֶ֥פֶל  רִ֝סְנ֗וֹ   מִ֣י יָבֽוֹא׃",
+      "kjvText": "[to him] with his double bridle?",
+      "highlightedWord": "bridle?"
+    },
+    {
+      "reference": "Psalm 32:9",
+      "book": "Psalm",
+      "chapter": 32,
+      "verse": 9,
+      "hebrewText": "הָ֫בִ֥ין בְּמֶֽתֶג־  וָרֶ֣סֶן   עֶדְי֣וֹ לִבְל֑וֹם",
+      "kjvText": "in with bit and bridle, lest",
+      "highlightedWord": "and bridle,"
+    },
+    {
+      "reference": "Isaiah 30:28",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 28,
+      "hebrewText": "בְּנָ֣פַת שָׁ֑וְא  וְרֶ֣סֶן   מַתְעֶ֔ה עַ֖ל",
+      "kjvText": "of vanity: and [there shall be] a bridle in the jaws",
+      "highlightedWord": "and [there shall be] a bridle"
+    }
+  ]
+}

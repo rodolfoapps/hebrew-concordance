@@ -1,0 +1,44 @@
+{
+  "number": "H8361",
+  "lemma": "שִׁתִּין",
+  "translit": "shittin",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:3",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "רוּמֵהּ֙ אַמִּ֣ין  שִׁתִּ֔ין   פְּתָיֵ֖הּ אַמִּ֥ין",
+      "kjvText": "the height thereof threescore cubits,",
+      "highlightedWord": "thereof threescore"
+    },
+    {
+      "reference": "Ezra 6:3",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "פְּתָיֵ֖הּ אַמִּ֥ין  שִׁתִּֽין׃",
+      "kjvText": "[and] the breadth thereof threescore cubits;",
+      "highlightedWord": "thereof threescore"
+    },
+    {
+      "reference": "Daniel 3:1",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "רוּמֵהּ֙ אַמִּ֣ין  שִׁתִּ֔ין   פְּתָיֵ֖הּ אַמִּ֣ין",
+      "kjvText": "whose height [was] threescore cubits,",
+      "highlightedWord": "[was] threescore"
+    },
+    {
+      "reference": "Daniel 5:31",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 31,
+      "hebrewText": "כְּבַ֥ר שְׁנִ֖ין  שִׁתִּ֥ין   וְתַרְתֵּֽין׃",
+      "kjvText": "the kingdom, [being] about threescore and two",
+      "highlightedWord": "[being] about threescore"
+    }
+  ]
+}

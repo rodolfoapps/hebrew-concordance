@@ -1,0 +1,53 @@
+{
+  "number": "H3463",
+  "lemma": "יָשֵׁן",
+  "translit": "yashen",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 26:7",
+      "book": "1 Samuel",
+      "chapter": 26,
+      "verse": 7,
+      "hebrewText": "שָׁא֗וּל שֹׁכֵ֤ב  יָשֵׁן֙   בַּמַּעְגָּ֔ל וַחֲנִית֥וֹ",
+      "kjvText": "lay sleeping within the trench,",
+      "highlightedWord": "sleeping"
+    },
+    {
+      "reference": "1 Kings 3:20",
+      "book": "1 Kings",
+      "chapter": 3,
+      "verse": 20,
+      "hebrewText": "מֵֽאֶצְלִ֗י וַאֲמָֽתְךָ֙  יְשֵׁנָ֔ה   וַתַּשְׁכִּיבֵ֖הוּ בְּחֵיקָ֑הּ",
+      "kjvText": "me, while thine handmaid slept, and laid",
+      "highlightedWord": "slept,"
+    },
+    {
+      "reference": "1 Kings 18:27",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 27,
+      "hebrewText": "ל֑וֹ אוּלַ֛י  יָשֵׁ֥ן   ה֖וּא וְיִקָֽץ׃",
+      "kjvText": "[or] peradventure he sleepeth, and must be awaked.",
+      "highlightedWord": "he sleepeth,"
+    },
+    {
+      "reference": "Psalm 78:65",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 65,
+      "hebrewText": "וַיִּקַ֖ץ  כְּיָשֵׁ֥ן ׀   אֲדֹנָ֑י כְּ֝גִבּ֗וֹר",
+      "kjvText": "awaked as one out of sleep, [and] like a mighty man",
+      "highlightedWord": "as one out of sleep,"
+    },
+    {
+      "reference": "Daniel 12:2",
+      "book": "Daniel",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "וְרַבִּ֕ים  מִיְּשֵׁנֵ֥י   אַדְמַת־ עָפָ֖ר",
+      "kjvText": "And many of them that sleep in the dust",
+      "highlightedWord": "of them that sleep"
+    }
+  ]
+}

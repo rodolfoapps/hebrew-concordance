@@ -1,0 +1,26 @@
+{
+  "number": "H2185",
+  "lemma": "זֹנוֹת",
+  "translit": "zonoth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 3:16",
+      "book": "1 Kings",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "שְׁתַּ֛יִם נָשִׁ֥ים  זֹנ֖וֹת   אֶל־ הַמֶּ֑לֶךְ",
+      "kjvText": "and they washed his armour; according unto the word",
+      "highlightedWord": "his armour;"
+    },
+    {
+      "reference": "1 Kings 22:38",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 38,
+      "hebrewText": "אֶת־ דָּמ֔וֹ  וְהַזֹּנ֖וֹת   רָחָ֑צוּ כִּדְבַ֥ר",
+      "kjvText": "and they washed his armour; according unto the word",
+      "highlightedWord": "his armour;"
+    }
+  ]
+}

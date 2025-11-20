@@ -1,0 +1,62 @@
+{
+  "number": "H6458",
+  "lemma": "פָּסַל",
+  "translit": "pasal",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 34:1",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 1,
+      "hebrewText": "אֶל־ מֹשֶׁ֔ה  פְּסָל־   לְךָ֛ שְׁנֵֽי־",
+      "kjvText": "said unto Moses, Hew thee two tables",
+      "highlightedWord": "Hew"
+    },
+    {
+      "reference": "Exodus 34:4",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 4,
+      "hebrewText": "וַיִּפְסֹ֡ל   שְׁנֵֽי־ לֻחֹ֨ת",
+      "kjvText": "And he hewed two tables",
+      "highlightedWord": "And he hewed"
+    },
+    {
+      "reference": "Deuteronomy 10:1",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "יְהוָ֣ה אֵלַ֗י  פְּסָל־   לְךָ֞ שְׁנֵֽי־",
+      "kjvText": "said unto me, Hew thee two",
+      "highlightedWord": "unto me, Hew"
+    },
+    {
+      "reference": "Deuteronomy 10:3",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "עֲצֵ֣י שִׁטִּ֔ים  וָאֶפְסֹ֛ל   שְׁנֵי־ לֻחֹ֥ת",
+      "kjvText": "wood, and hewed two",
+      "highlightedWord": "and hewed"
+    },
+    {
+      "reference": "1 Kings 5:18",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 18,
+      "hebrewText": "וַֽיִּפְסְל֞וּ   בֹּנֵ֧י שְׁלֹמֹ֛ה",
+      "kjvText": "builders did hew [them], and the stonesquarers:",
+      "highlightedWord": "did hew"
+    },
+    {
+      "reference": "Habakkuk 2:18",
+      "book": "Habakkuk",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "פֶּ֗סֶל כִּ֤י  פְסָלוֹ֙   יֹֽצְר֔וֹ מַסֵּכָ֖ה",
+      "kjvText": "that the maker thereof hath graven it; the molten image,",
+      "highlightedWord": "thereof hath graven"
+    }
+  ]
+}

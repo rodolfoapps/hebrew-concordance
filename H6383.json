@@ -1,0 +1,26 @@
+{
+  "number": "H6383",
+  "lemma": "פֶּ֫לִאי",
+  "translit": "pili or pali",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 13:18",
+      "book": "Judges",
+      "chapter": 13,
+      "verse": 18,
+      "hebrewText": "לִשְׁמִ֑י וְהוּא־  פֶֽלִאי׃   ס",
+      "kjvText": "thou thus after my name, seeing it [is] secret?",
+      "highlightedWord": "seeing it [is] secret?"
+    },
+    {
+      "reference": "Psalm 139:6",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 6,
+      "hebrewText": "[פִּלְאִיָּה כ]  (פְּלִ֣יאָֽה   ק) דַ֣עַת",
+      "kjvText": "[Such] knowledge [is] too wonderful for me; it is high,",
+      "highlightedWord": "[is] too wonderful"
+    }
+  ]
+}

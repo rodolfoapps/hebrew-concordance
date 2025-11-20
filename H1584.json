@@ -1,0 +1,53 @@
+{
+  "number": "H1584",
+  "lemma": "גָּמַר",
+  "translit": "gamar",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Psalm 7:9",
+      "book": "Psalm",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "יִגְמָר־   נָ֬א רַ֨ע ׀",
+      "kjvText": "of the wicked come to an end; but establish",
+      "highlightedWord": "come to an end;"
+    },
+    {
+      "reference": "Psalm 12:1",
+      "book": "Psalm",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "יְ֭הוָה כִּי־  גָמַ֣ר   חָסִ֑יד כִּי־",
+      "kjvText": "for the godly man ceaseth; for the faithful",
+      "highlightedWord": "ceaseth;"
+    },
+    {
+      "reference": "Psalm 57:2",
+      "book": "Psalm",
+      "chapter": 57,
+      "verse": 2,
+      "hebrewText": "עֶלְי֑וֹן לָ֝אֵ֗ל  גֹּמֵ֥ר   עָלָֽי׃",
+      "kjvText": "unto God that performeth [all things] for me.",
+      "highlightedWord": "that performeth"
+    },
+    {
+      "reference": "Psalm 77:8",
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 8,
+      "hebrewText": "לָנֶ֣צַח חַסְדּ֑וֹ  גָּ֥מַר   אֹ֝֗מֶר לְדֹ֣ר",
+      "kjvText": "doth [his] promise fail for evermore?",
+      "highlightedWord": "fail"
+    },
+    {
+      "reference": "Psalm 138:8",
+      "book": "Psalm",
+      "chapter": 138,
+      "verse": 8,
+      "hebrewText": "יְהוָה֮  יִגְמֹ֪ר   בַּ֫עֲדִ֥י יְ֭הוָה",
+      "kjvText": "The LORD will perfect [that which] concerneth me: thy mercy,",
+      "highlightedWord": "will perfect"
+    }
+  ]
+}

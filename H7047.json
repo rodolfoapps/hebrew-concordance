@@ -1,0 +1,35 @@
+{
+  "number": "H7047",
+  "lemma": "קֶ֫לֶס",
+  "translit": "qeles",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 44:13",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 13,
+      "hebrewText": "לִשְׁכֵנֵ֑ינוּ לַ֥עַג  וָ֝קֶ֗לֶס   לִסְבִיבוֹתֵֽינוּ׃",
+      "kjvText": "a scorn and a derision to them that are round about",
+      "highlightedWord": "and a derision"
+    },
+    {
+      "reference": "Psalm 79:4",
+      "book": "Psalm",
+      "chapter": 79,
+      "verse": 4,
+      "hebrewText": "לִשְׁכֵנֵ֑ינוּ לַ֥עַג  וָ֝קֶ֗לֶס   לִסְבִיבוֹתֵֽינוּ׃",
+      "kjvText": "a scorn and derision to them that are round about",
+      "highlightedWord": "and derision"
+    },
+    {
+      "reference": "Jeremiah 20:8",
+      "book": "Jeremiah",
+      "chapter": 20,
+      "verse": 8,
+      "hebrewText": "לִ֛י לְחֶרְפָּ֥ה  וּלְקֶ֖לֶס   כָּל־ הַיּֽוֹם׃",
+      "kjvText": "was made a reproach unto me, and a derision, daily.",
+      "highlightedWord": "unto me, and a derision,"
+    }
+  ]
+}

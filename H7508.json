@@ -1,0 +1,53 @@
+{
+  "number": "H7508",
+  "lemma": "רְפִידִים",
+  "translit": "Rephidim",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 17:1",
+      "book": "Exodus",
+      "chapter": 17,
+      "verse": 1,
+      "hebrewText": "יְהוָ֑ה וַֽיַּחֲנוּ֙  בִּרְפִידִ֔ים   וְאֵ֥ין מַ֖יִם",
+      "kjvText": "and pitched in Rephidim: and [there was] no water",
+      "highlightedWord": "in Rephidim:"
+    },
+    {
+      "reference": "Exodus 17:8",
+      "book": "Exodus",
+      "chapter": 17,
+      "verse": 8,
+      "hebrewText": "עִם־ יִשְׂרָאֵ֖ל  בִּרְפִידִֽם׃",
+      "kjvText": "and fought with Israel in Rephidim.",
+      "highlightedWord": "in Rephidim."
+    },
+    {
+      "reference": "Exodus 19:2",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 2,
+      "hebrewText": "וַיִּסְע֣וּ  מֵרְפִידִ֗ים   וַיָּבֹ֙אוּ֙ מִדְבַּ֣ר",
+      "kjvText": "For they were departed from Rephidim, and were come",
+      "highlightedWord": "from Rephidim,"
+    },
+    {
+      "reference": "Numbers 33:14",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 14,
+      "hebrewText": "מֵאָל֑וּשׁ וַֽיַּחֲנוּ֙  בִּרְפִידִ֔ם   וְלֹא־ הָ֨יָה",
+      "kjvText": "and encamped at Rephidim, where was no water",
+      "highlightedWord": "at Rephidim,"
+    },
+    {
+      "reference": "Numbers 33:15",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 15,
+      "hebrewText": "וַיִּסְע֖וּ  מֵרְפִידִ֑ם   וַֽיַּחֲנ֖וּ בְּמִדְבַּ֥ר",
+      "kjvText": "And they departed from Rephidim, and pitched",
+      "highlightedWord": "from Rephidim,"
+    }
+  ]
+}

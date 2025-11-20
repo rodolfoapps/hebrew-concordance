@@ -1,0 +1,53 @@
+{
+  "number": "H4615",
+  "lemma": "מַעֲמַקִּים",
+  "translit": "maamaqqim",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Psalm 69:2",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 2,
+      "hebrewText": "מָעֳמָ֑ד בָּ֥אתִי  בְמַעֲמַקֵּי־   מַ֝֗יִם וְשִׁבֹּ֥לֶת",
+      "kjvText": "I am come into deep waters,",
+      "highlightedWord": "into deep"
+    },
+    {
+      "reference": "Psalm 69:14",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 14,
+      "hebrewText": "אִנָּצְלָ֥ה מִ֝שֹּֽׂנְאַ֗י  וּמִמַּֽעֲמַקֵּי־   מָֽיִם׃",
+      "kjvText": "from them that hate me, and out of the deep waters.",
+      "highlightedWord": "me, and out of the deep"
+    },
+    {
+      "reference": "Psalm 130:1",
+      "book": "Psalm",
+      "chapter": 130,
+      "verse": 1,
+      "hebrewText": "שִׁ֥יר הַֽמַּעֲל֑וֹת  מִמַּעֲמַקִּ֖ים   קְרָאתִ֣יךָ יְהוָֽה׃",
+      "kjvText": "Out of the depths have I cried",
+      "highlightedWord": "Out of the depths"
+    },
+    {
+      "reference": "Isaiah 51:10",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 10,
+      "hebrewText": "רַבָּ֑ה הַשָּׂ֙מָה֙  מַֽעֲמַקֵּי־   יָ֔ם דֶּ֖רֶךְ",
+      "kjvText": "that hath made the depths of the sea",
+      "highlightedWord": "the depths"
+    },
+    {
+      "reference": "Ezekiel 27:34",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 34,
+      "hebrewText": "נִשְׁבֶּ֥רֶת מִיַּמִּ֖ים  בְּמַֽעֲמַקֵּי־   מָ֑יִם מַעֲרָבֵ֥ךְ",
+      "kjvText": "by the seas in the depths of the waters",
+      "highlightedWord": "in the depths"
+    }
+  ]
+}

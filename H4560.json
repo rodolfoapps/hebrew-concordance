@@ -1,0 +1,26 @@
+{
+  "number": "H4560",
+  "lemma": "מָסַר",
+  "translit": "masar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 31:5",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 5,
+      "hebrewText": "וַיִּמָּֽסְרוּ֙   מֵאַלְפֵ֣י יִשְׂרָאֵ֔ל",
+      "kjvText": "So there were delivered out of the thousands",
+      "highlightedWord": "So there were delivered"
+    },
+    {
+      "reference": "Numbers 31:16",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 16,
+      "hebrewText": "בִּדְבַ֣ר בִּלְעָ֔ם  לִמְסָר־   מַ֥עַל בַּיהוָ֖ה",
+      "kjvText": "of Balaam, to commit trespass",
+      "highlightedWord": "to commit"
+    }
+  ]
+}

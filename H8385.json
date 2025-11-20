@@ -1,0 +1,26 @@
+{
+  "number": "H8385",
+  "lemma": "תַּאֲנַת",
+  "translit": "ta'anah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 14:4",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "הִ֔יא כִּי־  תֹאֲנָ֥ה   הֽוּא־ מְבַקֵּ֖שׁ",
+      "kjvText": "that he sought an occasion against the Philistines:",
+      "highlightedWord": "an occasion"
+    },
+    {
+      "reference": "Jeremiah 2:24",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 24,
+      "hebrewText": "שָׁאֲפָ֣ה ר֔וּחַ  תַּאֲנָתָ֖הּ   מִ֣י יְשִׁיבֶ֑נָּה",
+      "kjvText": "at her pleasure; in her occasion who can turn her away?",
+      "highlightedWord": "in her occasion"
+    }
+  ]
+}

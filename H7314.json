@@ -1,0 +1,53 @@
+{
+  "number": "H7314",
+  "lemma": "רוּם",
+  "translit": "rum",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:3",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "וְאֻשּׁ֖וֹהִי מְסֽוֹבְלִ֑ין  רוּמֵהּ֙   אַמִּ֣ין שִׁתִּ֔ין",
+      "kjvText": "thereof be strongly laid; the height thereof threescore",
+      "highlightedWord": "the height"
+    },
+    {
+      "reference": "Daniel 3:1",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "דִּֽי־ דְהַ֔ב  רוּמֵהּ֙   אַמִּ֣ין שִׁתִּ֔ין",
+      "kjvText": "of gold, whose height [was] threescore",
+      "highlightedWord": "whose height"
+    },
+    {
+      "reference": "Daniel 4:10",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "בְּג֥וֹא אַרְעָ֖א  וְרוּמֵ֥הּ   שַׂגִּֽיא׃",
+      "kjvText": "of the earth, and the height thereof [was] great.",
+      "highlightedWord": "and the height"
+    },
+    {
+      "reference": "Daniel 4:11",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "אִֽילָנָ֖א וּתְקִ֑ף  וְרוּמֵהּ֙   יִמְטֵ֣א לִשְׁמַיָּ֔א",
+      "kjvText": "and was strong, and the height thereof reached",
+      "highlightedWord": "and the height"
+    },
+    {
+      "reference": "Daniel 4:20",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 20,
+      "hebrewText": "רְבָ֖ה וּתְקִ֑ף  וְרוּמֵהּ֙   יִמְטֵ֣א לִשְׁמַיָּ֔א",
+      "kjvText": "and was strong, whose height reached",
+      "highlightedWord": "whose height"
+    }
+  ]
+}

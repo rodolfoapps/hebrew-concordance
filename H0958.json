@@ -1,0 +1,26 @@
+{
+  "number": "H0958",
+  "lemma": "בָּזָא",
+  "translit": "baza",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 18:2",
+      "book": "Isaiah",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "וּמְבוּסָ֔ה אֲשֶׁר־  בָּזְא֥וּ   נְהָרִ֖ים אַרְצֽוֹ׃",
+      "kjvText": "whose land the rivers have spoiled!",
+      "highlightedWord": "have spoiled!"
+    },
+    {
+      "reference": "Isaiah 18:7",
+      "book": "Isaiah",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "וּמְבוּסָ֗ה אֲשֶׁ֨ר  בָּזְא֤וּ   נְהָרִים֙ אַרְצ֔וֹ",
+      "kjvText": "the rivers have spoiled, to the place",
+      "highlightedWord": "have spoiled,"
+    }
+  ]
+}

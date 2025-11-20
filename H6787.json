@@ -1,0 +1,26 @@
+{
+  "number": "H6787",
+  "lemma": "צְמָרַ֫יִם",
+  "translit": "Tsemarayim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 18:22",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 22,
+      "hebrewText": "וּבֵ֧ית הָֽעֲרָבָ֛ה  וּצְמָרַ֖יִם   וּבֵֽית־ אֵֽל׃",
+      "kjvText": "And Betharabah, and Zemaraim, and Bethel,",
+      "highlightedWord": "and Zemaraim,"
+    },
+    {
+      "reference": "2 Chronicles 13:4",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "מֵעַל֙ לְהַ֣ר  צְמָרַ֔יִם   אֲשֶׁ֖ר בְּהַ֣ר",
+      "kjvText": "upon mount Zemaraim, which [is] in mount",
+      "highlightedWord": "Zemaraim,"
+    }
+  ]
+}

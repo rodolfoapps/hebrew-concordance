@@ -1,0 +1,845 @@
+{
+  "number": "H2889",
+  "lemma": "טָהוֹר",
+  "translit": "tahor",
+  "totalOccurrences": 93,
+  "occurrences": [
+    {
+      "reference": "Genesis 7:2",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "מִכֹּ֣ל ׀ הַבְּהֵמָ֣ה  הַטְּהוֹרָ֗ה   תִּֽקַּח־ לְךָ֛",
+      "kjvText": "Of every clean beast thou shalt take",
+      "highlightedWord": "Of every clean"
+    },
+    {
+      "reference": "Genesis 7:2",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "אֲ֠שֶׁר לֹ֣א  טְהֹרָ֥ה   הִ֛וא שְׁנַ֖יִם",
+      "kjvText": "Of clean beasts, and of beasts",
+      "highlightedWord": "Of clean"
+    },
+    {
+      "reference": "Genesis 7:8",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "מִן־ הַבְּהֵמָה֙  הַטְּהוֹרָ֔ה   וּמִן־ הַ֨בְּהֵמָ֔ה",
+      "kjvText": "Of clean beasts, and of beasts",
+      "highlightedWord": "Of clean"
+    },
+    {
+      "reference": "Genesis 7:8",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "אֲשֶׁ֥ר אֵינֶ֖נָּה  טְהֹרָ֑ה   וּמִ֨ן־ הָע֔וֹף",
+      "kjvText": "and of beasts that [are] not clean, and of fowls,",
+      "highlightedWord": "that [are] not clean,"
+    },
+    {
+      "reference": "Genesis 8:20",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 20,
+      "hebrewText": "מִכֹּ֣ל ׀ הַבְּהֵמָ֣ה  הַטְּהוֹרָ֗ה   וּמִכֹּל֙ הָע֣וֹף",
+      "kjvText": "and took of every clean beast,",
+      "highlightedWord": "of every clean"
+    },
+    {
+      "reference": "Genesis 8:20",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 20,
+      "hebrewText": "וּמִכֹּל֙ הָע֣וֹף  הַטָּהֹ֔ר   וַיַּ֥עַל עֹלֹ֖ת",
+      "kjvText": "beast, and of every clean fowl,",
+      "highlightedWord": "and of every clean"
+    },
+    {
+      "reference": "Exodus 25:11",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 11,
+      "hebrewText": "אֹתוֹ֙ זָהָ֣ב  טָה֔וֹר   מִבַּ֥יִת וּמִח֖וּץ",
+      "kjvText": "And thou shalt overlay it with pure gold,",
+      "highlightedWord": "it with pure"
+    },
+    {
+      "reference": "Exodus 25:17",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 17,
+      "hebrewText": "כַפֹּ֖רֶת זָהָ֣ב  טָה֑וֹר   אַמָּתַ֤יִם וָחֵ֙צִי֙",
+      "kjvText": "a mercy seat [of] pure gold:",
+      "highlightedWord": "[of] pure"
+    },
+    {
+      "reference": "Exodus 25:24",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 24,
+      "hebrewText": "אֹת֖וֹ זָהָ֣ב  טָה֑וֹר   וְעָשִׂ֥יתָ לּ֛וֹ",
+      "kjvText": "And thou shalt overlay it with pure gold,",
+      "highlightedWord": "it with pure"
+    },
+    {
+      "reference": "Exodus 25:29",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 29,
+      "hebrewText": "בָּהֵ֑ן זָהָ֥ב  טָה֖וֹר   תַּעֲשֶׂ֥ה אֹתָֽם׃",
+      "kjvText": "withal: [of] pure gold",
+      "highlightedWord": "[of] pure"
+    },
+    {
+      "reference": "Exodus 25:31",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 31,
+      "hebrewText": "מְנֹרַ֖ת זָהָ֣ב  טָה֑וֹר   מִקְשָׁ֞ה תֵּעָשֶׂ֤ה",
+      "kjvText": "a candlestick [of] pure gold:",
+      "highlightedWord": "[of] pure"
+    },
+    {
+      "reference": "Exodus 25:36",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 36,
+      "hebrewText": "אַחַ֖ת זָהָ֥ב  טָהֽוֹר׃",
+      "kjvText": "beaten work [of] pure gold.",
+      "highlightedWord": "[of] pure"
+    },
+    {
+      "reference": "Exodus 25:38",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 38,
+      "hebrewText": "וּמַחְתֹּתֶ֖יהָ זָהָ֥ב  טָהֽוֹר׃",
+      "kjvText": "thereof, and the snuffdishes thereof, [shall be of] pure gold.",
+      "highlightedWord": "thereof, [shall be of] pure"
+    },
+    {
+      "reference": "Exodus 25:39",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 39,
+      "hebrewText": "כִּכָּ֛ר זָהָ֥ב  טָה֖וֹר   יַעֲשֶׂ֣ה אֹתָ֑הּ",
+      "kjvText": "[Of] a talent of pure gold",
+      "highlightedWord": "of pure"
+    },
+    {
+      "reference": "Exodus 28:14",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 14,
+      "hebrewText": "שַׁרְשְׁרֹת֙ זָהָ֣ב  טָה֔וֹר   מִגְבָּלֹ֛ת תַּעֲשֶׂ֥ה",
+      "kjvText": "chains [of] pure gold",
+      "highlightedWord": "[of] pure"
+    },
+    {
+      "reference": "Exodus 28:22",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 22,
+      "hebrewText": "עֲבֹ֑ת זָהָ֖ב  טָהֽוֹר׃",
+      "kjvText": "[of] wreathen work [of] pure gold.",
+      "highlightedWord": "[of] pure"
+    },
+    {
+      "reference": "Exodus 28:36",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 36,
+      "hebrewText": "צִּ֖יץ זָהָ֣ב  טָה֑וֹר   וּפִתַּחְתָּ֤ עָלָיו֙",
+      "kjvText": "a plate [of] pure gold,",
+      "highlightedWord": "[of] pure"
+    },
+    {
+      "reference": "Exodus 30:3",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 3,
+      "hebrewText": "אֹת֜וֹ זָהָ֣ב  טָה֗וֹר   אֶת־ גַּגּ֧וֹ",
+      "kjvText": "And thou shalt overlay it with pure gold,",
+      "highlightedWord": "it with pure"
+    },
+    {
+      "reference": "Exodus 30:35",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 35,
+      "hebrewText": "רוֹקֵ֑חַ מְמֻלָּ֖ח  טָה֥וֹר   קֹֽדֶשׁ׃",
+      "kjvText": "tempered together, pure [and] holy:",
+      "highlightedWord": "together, pure"
+    },
+    {
+      "reference": "Exodus 31:8",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 8,
+      "hebrewText": "וְאֶת־ הַמְּנֹרָ֥ה  הַטְּהֹרָ֖ה   וְאֶת־ כָּל־",
+      "kjvText": "and his furniture, and the pure candlestick",
+      "highlightedWord": "and the pure"
+    },
+    {
+      "reference": "Exodus 37:2",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 2,
+      "hebrewText": "וַיְצַפֵּ֛הוּ זָהָ֥ב  טָה֖וֹר   מִבַּ֣יִת וּמִח֑וּץ",
+      "kjvText": "And he overlaid it with pure gold",
+      "highlightedWord": "it with pure"
+    },
+    {
+      "reference": "Exodus 37:6",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 6,
+      "hebrewText": "כַּפֹּ֖רֶת זָהָ֣ב  טָה֑וֹר   אַמָּתַ֤יִם וָחֵ֙צִי֙",
+      "kjvText": "the mercy seat [of] pure gold:",
+      "highlightedWord": "[of] pure"
+    },
+    {
+      "reference": "Exodus 37:11",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 11,
+      "hebrewText": "אֹת֖וֹ זָהָ֣ב  טָה֑וֹר   וַיַּ֥עַשׂ ל֛וֹ",
+      "kjvText": "And he overlaid it with pure gold,",
+      "highlightedWord": "it with pure"
+    },
+    {
+      "reference": "Exodus 37:16",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 16,
+      "hebrewText": "בָּהֵ֑ן זָהָ֖ב  טָהֽוֹר׃   פ",
+      "kjvText": "to cover withal, [of] pure gold.",
+      "highlightedWord": "[of] pure"
+    },
+    {
+      "reference": "Exodus 37:17",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 17,
+      "hebrewText": "הַמְּנֹרָ֖ה זָהָ֣ב  טָה֑וֹר   מִקְשָׁ֞ה עָשָׂ֤ה",
+      "kjvText": "the candlestick [of] pure gold:",
+      "highlightedWord": "[of] pure"
+    },
+    {
+      "reference": "Exodus 37:22",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 22,
+      "hebrewText": "אַחַ֖ת זָהָ֥ב  טָהֽוֹר׃",
+      "kjvText": "beaten work [of] pure gold.",
+      "highlightedWord": "[of] pure"
+    },
+    {
+      "reference": "Exodus 37:23",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 23,
+      "hebrewText": "וּמַחְתֹּתֶ֖יהָ זָהָ֥ב  טָהֽוֹר׃",
+      "kjvText": "and his snuffdishes, [of] pure gold.",
+      "highlightedWord": "[of] pure"
+    },
+    {
+      "reference": "Exodus 37:24",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 24,
+      "hebrewText": "כִּכָּ֛ר זָהָ֥ב  טָה֖וֹר   עָשָׂ֣ה אֹתָ֑הּ",
+      "kjvText": "[Of] a talent of pure gold made",
+      "highlightedWord": "of pure"
+    },
+    {
+      "reference": "Exodus 37:26",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 26,
+      "hebrewText": "אֹת֜וֹ זָהָ֣ב  טָה֗וֹר   אֶת־ גַּגּ֧וֹ",
+      "kjvText": "And he overlaid it with pure gold,",
+      "highlightedWord": "it with pure"
+    },
+    {
+      "reference": "Exodus 37:29",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 29,
+      "hebrewText": "קְטֹ֥רֶת הַסַּמִּ֖ים  טָה֑וֹר   מַעֲשֵׂ֖ה רֹקֵֽחַ׃",
+      "kjvText": "oil, and the pure incense",
+      "highlightedWord": "and the pure"
+    },
+    {
+      "reference": "Exodus 39:15",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 15,
+      "hebrewText": "עֲבֹ֑ת זָהָ֖ב  טָהֽוֹר׃",
+      "kjvText": "[of] wreathen work [of] pure gold.",
+      "highlightedWord": "[of] pure"
+    },
+    {
+      "reference": "Exodus 39:25",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 25,
+      "hebrewText": "פַעֲמֹנֵ֖י זָהָ֣ב  טָה֑וֹר   וַיִּתְּנ֨וּ אֶת־",
+      "kjvText": "bells [of] pure gold,",
+      "highlightedWord": "[of] pure"
+    },
+    {
+      "reference": "Exodus 39:30",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 30,
+      "hebrewText": "הַקֹּ֖דֶשׁ זָהָ֣ב  טָה֑וֹר   וַיִּכְתְּב֣וּ עָלָ֗יו",
+      "kjvText": "crown [of] pure gold,",
+      "highlightedWord": "[of] pure"
+    },
+    {
+      "reference": "Exodus 39:37",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 37,
+      "hebrewText": "אֶת־ הַמְּנֹרָ֨ה  הַטְּהֹרָ֜ה   אֶת־ נֵרֹתֶ֗יהָ",
+      "kjvText": "The pure candlestick, [with] the lamps",
+      "highlightedWord": "The pure"
+    },
+    {
+      "reference": "Leviticus 4:12",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "אֶל־ מָק֤וֹם  טָהוֹר֙   אֶל־ שֶׁ֣פֶךְ",
+      "kjvText": "the camp unto a clean place,",
+      "highlightedWord": "unto a clean"
+    },
+    {
+      "reference": "Leviticus 6:11",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "אֶל־ מָק֖וֹם  טָהֽוֹר׃",
+      "kjvText": "without the camp unto a clean place.",
+      "highlightedWord": "unto a clean"
+    },
+    {
+      "reference": "Leviticus 7:19",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "וְהַ֨בָּשָׂ֔ר כָּל־  טָה֖וֹר   יֹאכַ֥ל בָּשָֽׂר׃",
+      "kjvText": "and as for the flesh, all that be clean shall eat",
+      "highlightedWord": "all that be clean"
+    },
+    {
+      "reference": "Leviticus 10:10",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "הַטָּמֵ֖א וּבֵ֥ין  הַטָּהֽוֹר׃",
+      "kjvText": "and between unclean and clean;",
+      "highlightedWord": "and clean;"
+    },
+    {
+      "reference": "Leviticus 10:14",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "תֹּֽאכְלוּ֙ בְּמָק֣וֹם  טָה֔וֹר   אַתָּ֕ה וּבָנֶ֥יךָ",
+      "kjvText": "shall ye eat in a clean place;",
+      "highlightedWord": "in a clean"
+    },
+    {
+      "reference": "Leviticus 11:36",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 36,
+      "hebrewText": "מַ֖יִם יִהְיֶ֣ה  טָה֑וֹר   וְנֹגֵ֥עַ בְּנִבְלָתָ֖ם",
+      "kjvText": "of water, shall be clean: but that which toucheth",
+      "highlightedWord": "shall be clean:"
+    },
+    {
+      "reference": "Leviticus 11:37",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 37,
+      "hebrewText": "אֲשֶׁ֣ר יִזָּרֵ֑עַ  טָה֖וֹר   הֽוּא׃",
+      "kjvText": "which is to be sown, it [shall be] clean.",
+      "highlightedWord": "it [shall be] clean."
+    },
+    {
+      "reference": "Leviticus 11:47",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 47,
+      "hebrewText": "הַטָּמֵ֖א וּבֵ֣ין  הַטָּהֹ֑ר   וּבֵ֤ין הַֽחַיָּה֙",
+      "kjvText": "between the unclean and the clean, and between the beast",
+      "highlightedWord": "and the clean,"
+    },
+    {
+      "reference": "Leviticus 13:13",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 13,
+      "hebrewText": "הָפַ֥ךְ לָבָ֖ן  טָה֥וֹר   הֽוּא׃",
+      "kjvText": "it is all turned white: he [is] clean.",
+      "highlightedWord": "he [is] clean."
+    },
+    {
+      "reference": "Leviticus 13:17",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "אֶת־ הַנֶּ֖גַע  טָה֥וֹר   הֽוּא׃ פ",
+      "kjvText": "[that hath] the plague: he [is] clean.",
+      "highlightedWord": "he [is] clean."
+    },
+    {
+      "reference": "Leviticus 13:37",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 37,
+      "hebrewText": "נִרְפָּ֥א הַנֶּ֖תֶק  טָה֣וֹר   ה֑וּא וְטִהֲר֖וֹ",
+      "kjvText": "is healed, he [is] clean: and the priest",
+      "highlightedWord": "he [is] clean:"
+    },
+    {
+      "reference": "Leviticus 13:39",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 39,
+      "hebrewText": "פָּרַ֥ח בָּע֖וֹר  טָה֥וֹר   הֽוּא׃ ס",
+      "kjvText": "in the skin; he [is] clean.",
+      "highlightedWord": "he [is] clean."
+    },
+    {
+      "reference": "Leviticus 13:40",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 40,
+      "hebrewText": "קֵרֵ֥חַ ה֖וּא  טָה֥וֹר   הֽוּא׃",
+      "kjvText": "he [is] bald; [yet is] he clean.",
+      "highlightedWord": "[yet is] he clean."
+    },
+    {
+      "reference": "Leviticus 13:41",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 41,
+      "hebrewText": "גִּבֵּ֥חַ ה֖וּא  טָה֥וֹר   הֽוּא׃",
+      "kjvText": "he [is] forehead bald: [yet is] he clean.",
+      "highlightedWord": "[yet is] he clean."
+    },
+    {
+      "reference": "Leviticus 14:4",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "צִפֳּרִ֥ים חַיּ֖וֹת  טְהֹר֑וֹת   וְעֵ֣ץ אֶ֔רֶז",
+      "kjvText": "alive [and] clean, and cedar",
+      "highlightedWord": "[and] clean,"
+    },
+    {
+      "reference": "Leviticus 14:57",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 57,
+      "hebrewText": "הַטָּמֵ֖א וּבְי֣וֹם  הַטָּהֹ֑ר   זֹ֥את תּוֹרַ֖ת",
+      "kjvText": "and when [it is] clean: this [is] the law",
+      "highlightedWord": "[it is] clean:"
+    },
+    {
+      "reference": "Leviticus 15:8",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 8,
+      "hebrewText": "יָרֹ֛ק הַזָּ֖ב  בַּטָּה֑וֹר   וְכִבֶּ֧ס בְּגָדָ֛יו",
+      "kjvText": "spit upon him that is clean; then he shall wash",
+      "highlightedWord": "upon him that is clean;"
+    },
+    {
+      "reference": "Leviticus 20:25",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 25,
+      "hebrewText": "בֵּֽין־ הַבְּהֵמָ֤ה  הַטְּהֹרָה֙   לַטְּמֵאָ֔ה וּבֵין־",
+      "kjvText": "Ye shall therefore put difference between clean beasts",
+      "highlightedWord": "between clean"
+    },
+    {
+      "reference": "Leviticus 20:25",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 25,
+      "hebrewText": "הָע֥וֹף הַטָּמֵ֖א  לַטָּהֹ֑ר   וְלֹֽא־ תְשַׁקְּצ֨וּ",
+      "kjvText": "fowls and clean: and ye shall not make your souls",
+      "highlightedWord": "and clean:"
+    },
+    {
+      "reference": "Leviticus 24:4",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 4,
+      "hebrewText": "עַ֚ל הַמְּנֹרָ֣ה  הַטְּהֹרָ֔ה   יַעֲרֹ֖ךְ אֶת־",
+      "kjvText": "the lamps upon the pure candlestick",
+      "highlightedWord": "upon the pure"
+    },
+    {
+      "reference": "Leviticus 24:6",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "עַ֛ל הַשֻּׁלְחָ֥ן  הַטָּהֹ֖ר   לִפְנֵ֥י יְהוָֽה׃",
+      "kjvText": "on a row, upon the pure table",
+      "highlightedWord": "upon the pure"
+    },
+    {
+      "reference": "Numbers 5:28",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 28,
+      "hebrewText": "נִטְמְאָה֙ הָֽאִשָּׁ֔ה  וּטְהֹרָ֖ה   הִ֑וא וְנִקְּתָ֖ה",
+      "kjvText": "be not defiled, but be clean; then she shall be free,",
+      "highlightedWord": "but be clean;"
+    },
+    {
+      "reference": "Numbers 9:13",
+      "book": "Numbers",
+      "chapter": 9,
+      "verse": 13,
+      "hebrewText": "אֲשֶׁר־ ה֨וּא  טָה֜וֹר   וּבְדֶ֣רֶךְ לֹא־",
+      "kjvText": "But the man that [is] clean, and is not in a journey,",
+      "highlightedWord": "that [is] clean,"
+    },
+    {
+      "reference": "Numbers 18:11",
+      "book": "Numbers",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "עוֹלָ֑ם כָּל־  טָה֥וֹר   בְּבֵיתְךָ֖ יֹאכַ֥ל",
+      "kjvText": "for ever: every one that is clean in thy house",
+      "highlightedWord": "every one that is clean"
+    },
+    {
+      "reference": "Numbers 18:13",
+      "book": "Numbers",
+      "chapter": 18,
+      "verse": 13,
+      "hebrewText": "יִהְיֶ֑ה כָּל־  טָה֥וֹר   בְּבֵיתְךָ֖ יֹאכֲלֶֽנּוּ׃",
+      "kjvText": "unto the LORD, shall be thine; every one that is clean in thine house",
+      "highlightedWord": "shall be thine; every one that is clean"
+    },
+    {
+      "reference": "Numbers 19:9",
+      "book": "Numbers",
+      "chapter": 19,
+      "verse": 9,
+      "hebrewText": "וְאָסַ֣ף ׀ אִ֣ישׁ  טָה֗וֹר   אֵ֚ת אֵ֣פֶר",
+      "kjvText": "And a man [that is] clean shall gather",
+      "highlightedWord": "[that is] clean"
+    },
+    {
+      "reference": "Numbers 19:9",
+      "book": "Numbers",
+      "chapter": 19,
+      "verse": 9,
+      "hebrewText": "לַֽמַּחֲנֶ֖ה בְּמָק֣וֹם  טָה֑וֹר   וְ֠הָיְתָה לַעֲדַ֨ת",
+      "kjvText": "the camp in a clean place,",
+      "highlightedWord": "in a clean"
+    },
+    {
+      "reference": "Numbers 19:18",
+      "book": "Numbers",
+      "chapter": 19,
+      "verse": 18,
+      "hebrewText": "בַּמַּיִם֮ אִ֣ישׁ  טָהוֹר֒   וְהִזָּ֤ה עַל־",
+      "kjvText": "And a clean person shall take",
+      "highlightedWord": "And a clean"
+    },
+    {
+      "reference": "Numbers 19:19",
+      "book": "Numbers",
+      "chapter": 19,
+      "verse": 19,
+      "hebrewText": "וְהִזָּ֤ה  הַטָּהֹר֙   עַל־ הַטָּמֵ֔א",
+      "kjvText": "And the clean [person] shall sprinkle",
+      "highlightedWord": "And the clean"
+    },
+    {
+      "reference": "Deuteronomy 12:15",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "שְׁעָרֶ֑יךָ הַטָּמֵ֤א  וְהַטָּהוֹר֙   יֹאכְלֶ֔נּוּ כַּצְּבִ֖י",
+      "kjvText": "thee: the unclean and the clean may eat",
+      "highlightedWord": "and the clean"
+    },
+    {
+      "reference": "Deuteronomy 12:22",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 22,
+      "hebrewText": "תֹּאכְלֶ֑נּוּ הַטָּמֵא֙  וְהַטָּה֔וֹר   יַחְדָּ֖ו יֹאכְלֶֽנּוּ׃",
+      "kjvText": "them: the unclean and the clean shall eat",
+      "highlightedWord": "and the clean"
+    },
+    {
+      "reference": "Deuteronomy 14:11",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "כָּל־ צִפּ֥וֹר  טְהֹרָ֖ה   תֹּאכֵֽלוּ׃",
+      "kjvText": "[Of] all clean birds ye shall eat.",
+      "highlightedWord": "[Of] all clean"
+    },
+    {
+      "reference": "Deuteronomy 14:20",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 20,
+      "hebrewText": "כָּל־ ע֥וֹף  טָה֖וֹר   תֹּאכֵֽלוּ׃",
+      "kjvText": "[But of] all clean fowls ye may eat.",
+      "highlightedWord": "[But of] all clean"
+    },
+    {
+      "reference": "Deuteronomy 15:22",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 22,
+      "hebrewText": "תֹּאכֲלֶ֑נּוּ הַטָּמֵ֤א  וְהַטָּהוֹר֙   יַחְדָּ֔ו כַּצְּבִ֖י",
+      "kjvText": "the unclean and the clean [person shall eat it] alike,",
+      "highlightedWord": "and the clean"
+    },
+    {
+      "reference": "Deuteronomy 23:10",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 10,
+      "hebrewText": "לֹא־ יִהְיֶ֥ה  טָה֖וֹר   מִקְּרֵה־ לָ֑יְלָה",
+      "kjvText": "If there be among you any man, that is not clean by reason of uncleanness that chanceth",
+      "highlightedWord": "that is not clean"
+    },
+    {
+      "reference": "1 Samuel 20:26",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 26,
+      "hebrewText": "ה֔וּא בִּלְתִּ֥י  טָה֛וֹר   ה֖וּא כִּֽי־",
+      "kjvText": "him, he [is] not clean; surely he [is] not clean.",
+      "highlightedWord": "clean;"
+    },
+    {
+      "reference": "1 Samuel 20:26",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 26,
+      "hebrewText": "כִּֽי־ לֹ֥א  טָהֽוֹר׃   ס",
+      "kjvText": "clean; surely he [is] not clean.",
+      "highlightedWord": "surely he [is] not clean."
+    },
+    {
+      "reference": "1 Chronicles 28:17",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 17,
+      "hebrewText": "וְהַקְּשָׂוֹ֖ת זָהָ֣ב  טָה֑וֹר   וְלִכְפוֹרֵ֨י הַזָּהָ֤ב",
+      "kjvText": "Also pure gold for the fleshhooks,",
+      "highlightedWord": "Also pure"
+    },
+    {
+      "reference": "2 Chronicles 3:4",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "מִפְּנִ֖ימָה זָהָ֥ב  טָהֽוֹר׃",
+      "kjvText": "it within with pure gold.",
+      "highlightedWord": "with pure"
+    },
+    {
+      "reference": "2 Chronicles 9:17",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "וַיְצַפֵּ֖הוּ זָהָ֥ב  טָהֽוֹר׃",
+      "kjvText": "and overlaid it with pure gold.",
+      "highlightedWord": "it with pure"
+    },
+    {
+      "reference": "2 Chronicles 13:11",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 11,
+      "hebrewText": "עַל־ הַשֻּׁלְחָ֣ן  הַטָּה֗וֹר   וּמְנוֹרַ֨ת הַזָּהָ֤ב",
+      "kjvText": "the shewbread also [set they in order] upon the pure table;",
+      "highlightedWord": "also [set they in order] upon the pure"
+    },
+    {
+      "reference": "2 Chronicles 30:17",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 17,
+      "hebrewText": "לְכֹל֙ לֹ֣א  טָה֔וֹר   לְהַקְדִּ֖ישׁ לַיהוָֽה׃",
+      "kjvText": "of the passovers for every one [that was] not clean, to sanctify",
+      "highlightedWord": "for every one [that was] not clean,"
+    },
+    {
+      "reference": "Ezra 6:20",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "כְּאֶחָ֖ד כֻּלָּ֣ם  טְהוֹרִ֑ים   וַיִּשְׁחֲט֤וּ הַפֶּ֙סַח֙",
+      "kjvText": "together, all of them [were] pure, and killed",
+      "highlightedWord": "all of them [were] pure,"
+    },
+    {
+      "reference": "Job 14:4",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "מִֽי־ יִתֵּ֣ן  טָ֭הוֹר   מִטָּמֵ֗א לֹ֣א",
+      "kjvText": "Who can bring a clean [thing] out of an unclean?",
+      "highlightedWord": "a clean"
+    },
+    {
+      "reference": "Job 28:19",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 19,
+      "hebrewText": "כּ֑וּשׁ בְּכֶ֥תֶם  טָ֝ה֗וֹר   לֹ֣א תְסֻלֶּֽה׃",
+      "kjvText": "it, neither shall it be valued with pure gold.",
+      "highlightedWord": "with pure"
+    },
+    {
+      "reference": "Psalm 12:6",
+      "book": "Psalm",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "יְהוָה֮ אֲמָר֪וֹת  טְהֹ֫ר֥וֹת   כֶּ֣סֶף צָ֭רוּף",
+      "kjvText": "of the LORD [are] pure words:",
+      "highlightedWord": "[are] pure"
+    },
+    {
+      "reference": "Psalm 19:9",
+      "book": "Psalm",
+      "chapter": 19,
+      "verse": 9,
+      "hebrewText": "יִרְאַ֤ת יְהוָ֨ה ׀  טְהוֹרָה֮   עוֹמֶ֪דֶת לָ֫עַ֥ד",
+      "kjvText": "of the LORD [is] clean, enduring",
+      "highlightedWord": "[is] clean,"
+    },
+    {
+      "reference": "Psalm 51:10",
+      "book": "Psalm",
+      "chapter": 51,
+      "verse": 10,
+      "hebrewText": "לֵ֣ב  טָ֭הוֹר   בְּרָא־ לִ֣י",
+      "kjvText": "Create in me a clean heart, O God;",
+      "highlightedWord": "in me a clean"
+    },
+    {
+      "reference": "Proverbs 15:26",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 26,
+      "hebrewText": "מַחְשְׁב֣וֹת רָ֑ע  וּ֝טְהֹרִ֗ים   אִמְרֵי־ נֹֽעַם׃",
+      "kjvText": "to the LORD: but [the words] of the pure [are] pleasant",
+      "highlightedWord": "but [the words] of the pure"
+    },
+    {
+      "reference": "Proverbs 22:11",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 11,
+      "hebrewText": "[טְהֹור־ כ]  (טְהָר־   לֵ֑ב ק)",
+      "kjvText": "[There is] a generation [that are] pure in their own eyes,",
+      "highlightedWord": "[that are] pure"
+    },
+    {
+      "reference": "Proverbs 30:12",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 12,
+      "hebrewText": "דּ֭וֹר  טָה֣וֹר   בְּעֵינָ֑יו וּ֝מִצֹּאָת֗וֹ",
+      "kjvText": "[There is] a generation [that are] pure in their own eyes,",
+      "highlightedWord": "[that are] pure"
+    },
+    {
+      "reference": "Ecclesiastes 9:2",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "וְלָרָשָׁע֙ לַטּוֹב֙  וְלַטָּה֣וֹר   וְלַטָּמֵ֔א וְלַזֹּבֵ֔חַ",
+      "kjvText": "to the good and to the clean, and to the unclean;",
+      "highlightedWord": "and to the clean,"
+    },
+    {
+      "reference": "Isaiah 66:20",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 20,
+      "hebrewText": "הַמִּנְחָ֛ה בִּכְלִ֥י  טָה֖וֹר   בֵּ֥ית יְהוָֽה׃",
+      "kjvText": "an offering in a clean vessel",
+      "highlightedWord": "in a clean"
+    },
+    {
+      "reference": "Ezekiel 22:26",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 26,
+      "hebrewText": "וּבֵין־ הַטָּמֵ֥א  לְטָה֖וֹר   לֹ֣א הוֹדִ֑יעוּ",
+      "kjvText": "[difference] between the unclean and the clean, and have hid",
+      "highlightedWord": "and the clean,"
+    },
+    {
+      "reference": "Ezekiel 36:25",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 25,
+      "hebrewText": "עֲלֵיכֶ֛ם מַ֥יִם  טְהוֹרִ֖ים   וּטְהַרְתֶּ֑ם מִכֹּ֧ל",
+      "kjvText": "Then will I sprinkle clean water",
+      "highlightedWord": "clean"
+    },
+    {
+      "reference": "Ezekiel 44:23",
+      "book": "Ezekiel",
+      "chapter": 44,
+      "verse": 23,
+      "hebrewText": "וּבֵין־ טָמֵ֥א  לְטָה֖וֹר   יוֹדִעֻֽם׃",
+      "kjvText": "between the unclean and the clean.",
+      "highlightedWord": "and the clean."
+    },
+    {
+      "reference": "Zechariah 3:5",
+      "book": "Zechariah",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "יָשִׂ֛ימוּ צָנִ֥יף  טָה֖וֹר   עַל־ רֹאשׁ֑וֹ",
+      "kjvText": "Let them set a fair mitre",
+      "highlightedWord": "a fair"
+    },
+    {
+      "reference": "Zechariah 3:5",
+      "book": "Zechariah",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "וַיָּשִׂימוּ֩ הַצָּנִ֨יף  הַטָּה֜וֹר   עַל־ רֹאשׁ֗וֹ",
+      "kjvText": "So they set a fair mitre",
+      "highlightedWord": "a fair"
+    },
+    {
+      "reference": "Malachi 1:11",
+      "book": "Malachi",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "לִשְׁמִ֖י וּמִנְחָ֣ה  טְהוֹרָ֑ה   כִּֽי־ גָד֤וֹל",
+      "kjvText": "unto my name, and a pure offering:",
+      "highlightedWord": "and a pure"
+    }
+  ]
+}

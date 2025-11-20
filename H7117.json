@@ -1,0 +1,53 @@
+{
+  "number": "H7117",
+  "lemma": "קְצָת",
+  "translit": "qetsath",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 7:70",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 70,
+      "hebrewText": "וּמִקְצָת֙   רָאשֵׁ֣י הָֽאָב֔וֹת",
+      "kjvText": "And some of the chief of the fathers",
+      "highlightedWord": "And some of"
+    },
+    {
+      "reference": "Daniel 1:2",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "מֶֽלֶךְ־ יְהוּדָ֗ה  וּמִקְצָת֙   כְּלֵ֣י בֵית־",
+      "kjvText": "into his hand, with part of the vessels",
+      "highlightedWord": "with part"
+    },
+    {
+      "reference": "Daniel 1:5",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "שָׁנִ֣ים שָׁל֑וֹשׁ  וּמִ֨קְצָתָ֔ם   יַֽעַמְד֖וּ לִפְנֵ֥י",
+      "kjvText": "years, that at the end thereof they might stand",
+      "highlightedWord": "that at the end"
+    },
+    {
+      "reference": "Daniel 1:15",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "וּמִקְצָת֙   יָמִ֣ים עֲשָׂרָ֔ה",
+      "kjvText": "And at the end of ten days",
+      "highlightedWord": "And at the end"
+    },
+    {
+      "reference": "Daniel 1:18",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 18,
+      "hebrewText": "וּלְמִקְצָת֙   הַיָּמִ֔ים אֲשֶׁר־",
+      "kjvText": "Now at the end of the days",
+      "highlightedWord": "Now at the end"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H5194",
+  "lemma": "נָ֫טַע",
+  "translit": "neta",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Job 14:9",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 9,
+      "hebrewText": "קָצִ֣יר כְּמוֹ־  נָֽטַע׃",
+      "kjvText": "and bring forth boughs like a plant.",
+      "highlightedWord": "like a plant."
+    },
+    {
+      "reference": "Isaiah 5:7",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "וְאִ֣ישׁ יְהוּדָ֔ה  נְטַ֖ע   שַׁעֲשׁוּעָ֑יו וַיְקַ֤ו",
+      "kjvText": "his pleasant plant: and he looked",
+      "highlightedWord": "plant:"
+    },
+    {
+      "reference": "Isaiah 17:10",
+      "book": "Isaiah",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "כֵּ֗ן תִּטְּעִי֙  נִטְעֵ֣י   נַעֲמָנִ֔ים וּזְמֹ֥רַת",
+      "kjvText": "pleasant plants, and shalt set",
+      "highlightedWord": "plants,"
+    },
+    {
+      "reference": "Isaiah 17:11",
+      "book": "Isaiah",
+      "chapter": 17,
+      "verse": 11,
+      "hebrewText": "בְּי֤וֹם  נִטְעֵךְ֙   תְּשַׂגְשֵׂ֔גִי וּבַבֹּ֖קֶר",
+      "kjvText": "In the day shalt thou make thy plant to grow,",
+      "highlightedWord": "shalt thou make thy plant"
+    }
+  ]
+}

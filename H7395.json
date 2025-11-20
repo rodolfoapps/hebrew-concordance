@@ -1,0 +1,35 @@
+{
+  "number": "H7395",
+  "lemma": "רַכָּב",
+  "translit": "rakkab",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 22:34",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 34,
+      "hebrewText": "הַשִּׁרְיָ֑ן וַיֹּ֣אמֶר  לְרַכָּב֗וֹ   הֲפֹ֥ךְ יָדְךָ֛",
+      "kjvText": "wherefore he said unto the driver of his chariot, Turn",
+      "highlightedWord": "unto the driver of his chariot,"
+    },
+    {
+      "reference": "2 Kings 9:17",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "יְהוֹרָ֗ם קַ֥ח  רַכָּ֛ב   וּֽשְׁלַ֥ח לִקְרָאתָ֖ם",
+      "kjvText": "Take an horseman, and send",
+      "highlightedWord": "an horseman,"
+    },
+    {
+      "reference": "2 Chronicles 18:33",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 33,
+      "hebrewText": "הַשִּׁרְיָ֑ן וַיֹּ֣אמֶר  לָֽרַכָּ֗ב   הֲפֹ֧ךְ [יָדֶיךָ",
+      "kjvText": "therefore he said to his chariot man,",
+      "highlightedWord": "to his chariot"
+    }
+  ]
+}

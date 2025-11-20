@@ -1,0 +1,62 @@
+{
+  "number": "H7468",
+  "lemma": "רְעוּת",
+  "translit": "reuth",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 11:2",
+      "book": "Exodus",
+      "chapter": 11,
+      "verse": 2,
+      "hebrewText": "וְאִשָּׁה֙ מֵאֵ֣ת  רְעוּתָ֔הּ   כְּלֵי־ כֶ֖סֶף",
+      "kjvText": "and every woman of her neighbour, jewels",
+      "highlightedWord": "of her neighbour,"
+    },
+    {
+      "reference": "Esther 1:19",
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 19,
+      "hebrewText": "יִתֵּ֣ן הַמֶּ֔לֶךְ  לִרְעוּתָ֖הּ   הַטּוֹבָ֥ה מִמֶּֽנָּה׃",
+      "kjvText": "her royal estate unto another that is better",
+      "highlightedWord": "unto another"
+    },
+    {
+      "reference": "Isaiah 34:15",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 15,
+      "hebrewText": "דַיּ֖וֹת אִשָּׁ֥ה  רְעוּתָֽהּ׃",
+      "kjvText": "every one with her mate.",
+      "highlightedWord": "with her mate."
+    },
+    {
+      "reference": "Isaiah 34:16",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 16,
+      "hebrewText": "נֶעְדָּ֔רָה אִשָּׁ֥ה  רְעוּתָ֖הּ   לֹ֣א פָקָ֑דוּ",
+      "kjvText": "shall want her mate: for my mouth",
+      "highlightedWord": "her mate:"
+    },
+    {
+      "reference": "Jeremiah 9:20",
+      "book": "Jeremiah",
+      "chapter": 9,
+      "verse": 20,
+      "hebrewText": "נֶ֔הִי וְאִשָּׁ֥ה  רְעוּתָ֖הּ   קִינָֽה׃",
+      "kjvText": "and every one her neighbour lamentation.",
+      "highlightedWord": "her neighbour"
+    },
+    {
+      "reference": "Zechariah 11:9",
+      "book": "Zechariah",
+      "chapter": 11,
+      "verse": 9,
+      "hebrewText": "אֶת־ בְּשַׂ֥ר  רְעוּתָֽהּ׃",
+      "kjvText": "every one the flesh of another.",
+      "highlightedWord": "of another."
+    }
+  ]
+}

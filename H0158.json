@@ -1,0 +1,26 @@
+{
+  "number": "H0158",
+  "lemma": "אֲהָבִים",
+  "translit": "ahab",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 5:19",
+      "book": "Proverbs",
+      "chapter": 5,
+      "verse": 19,
+      "hebrewText": "אַיֶּ֥לֶת  אֲהָבִ֗ים   וְֽיַעֲלַ֫ת־ חֵ֥ן",
+      "kjvText": "[Let her be as] the loving hind",
+      "highlightedWord": "[Let her be as] the loving"
+    },
+    {
+      "reference": "Hosea 8:9",
+      "book": "Hosea",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "אֶפְרַ֖יִם הִתְנ֥וּ  אֲהָבִֽים׃",
+      "kjvText": "by himself: Ephraim hath hired lovers.",
+      "highlightedWord": "lovers."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H1474",
+  "lemma": "גּוֹלָן",
+  "translit": "Golan",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 4:43",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 43,
+      "hebrewText": "לַגָּדִ֔י וְאֶת־  גּוֹלָ֥ן   בַּבָּשָׁ֖ן לַֽמְנַשִּֽׁי׃",
+      "kjvText": "of the Gadites; and Golan in Bashan,",
+      "highlightedWord": "and Golan"
+    },
+    {
+      "reference": "Joshua 20:8",
+      "book": "Joshua",
+      "chapter": 20,
+      "verse": 8,
+      "hebrewText": "[גָּלֹון כ]  (גֹּולָ֥ן   ק) בַּבָּשָׁ֖ן",
+      "kjvText": "of Gad, and Golan in Bashan",
+      "highlightedWord": "and Golan"
+    },
+    {
+      "reference": "Joshua 21:27",
+      "book": "Joshua",
+      "chapter": 21,
+      "verse": 27,
+      "hebrewText": "[גָּלֹון כ]  (גֹּולָ֤ן   ק) בַּבָּשָׁן֙",
+      "kjvText": "of Manasseh [they gave] Golan in Bashan",
+      "highlightedWord": "[they gave] Golan"
+    },
+    {
+      "reference": "1 Chronicles 6:71",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 71,
+      "hebrewText": "מְנַשֶּׁ֔ה אֶת־  גּוֹלָ֥ן   בַּבָּשָׁ֖ן וְאֶת־",
+      "kjvText": "of Manasseh, Golan in Bashan",
+      "highlightedWord": "Golan"
+    }
+  ]
+}

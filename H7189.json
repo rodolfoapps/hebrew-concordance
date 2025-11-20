@@ -1,0 +1,26 @@
+{
+  "number": "H7189",
+  "lemma": "קֹ֫שֶׁט",
+  "translit": "qoshet",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 60:4",
+      "book": "Psalm",
+      "chapter": 60,
+      "verse": 4,
+      "hebrewText": "לְהִתְנוֹסֵ֑ס מִ֝פְּנֵ֗י  קֹ֣שֶׁט   סֶֽלָה׃",
+      "kjvText": "because of the truth. Selah.",
+      "highlightedWord": "of the truth."
+    },
+    {
+      "reference": "Proverbs 22:21",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 21,
+      "hebrewText": "לְהוֹדִֽיעֲךָ֗  קֹ֭שְׁטְ   אִמְרֵ֣י אֱמֶ֑ת",
+      "kjvText": "That I might make thee know the certainty of the words",
+      "highlightedWord": "the certainty"
+    }
+  ]
+}

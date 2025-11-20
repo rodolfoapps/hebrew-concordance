@@ -1,0 +1,26 @@
+{
+  "number": "H6425",
+  "lemma": "פֶּ֫לֶס",
+  "translit": "peles",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 16:11",
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 11,
+      "hebrewText": "פֶּ֤לֶס ׀   וּמֹאזְנֵ֣י מִ֭שְׁפָּט",
+      "kjvText": "A just weight and balance",
+      "highlightedWord": "weight"
+    },
+    {
+      "reference": "Isaiah 40:12",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 12,
+      "hebrewText": "הָאָ֑רֶץ וְשָׁקַ֤ל  בַּפֶּ֙לֶס֙   הָרִ֔ים וּגְבָע֖וֹת",
+      "kjvText": "the mountains in scales, and the hills",
+      "highlightedWord": "in scales,"
+    }
+  ]
+}

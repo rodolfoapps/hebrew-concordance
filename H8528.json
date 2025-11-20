@@ -1,0 +1,26 @@
+{
+  "number": "H8528",
+  "lemma": "תֵּל",
+  "translit": "Tel Melach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:59",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 59,
+      "hebrewText": "הָֽעֹלִים֙ מִתֵּ֥ל  מֶ֙לַח֙   תֵּ֣ל חַרְשָׁ֔א",
+      "kjvText": "And these [were] they which went up from Telmelah, Telharsa,",
+      "highlightedWord": "from Telmelah,"
+    },
+    {
+      "reference": "Nehemiah 7:61",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 61,
+      "hebrewText": "הָעוֹלִים֙ מִתֵּ֥ל  מֶ֙לַח֙   תֵּ֣ל חַרְשָׁ֔א",
+      "kjvText": "And these [were] they which went up [also] from Telmelah, Telharesha,",
+      "highlightedWord": "[also] from Telmelah,"
+    }
+  ]
+}

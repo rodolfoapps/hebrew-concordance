@@ -1,0 +1,53 @@
+{
+  "number": "H4531",
+  "lemma": "מַסָּה",
+  "translit": "maccah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 4:34",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 34,
+      "hebrewText": "מִקֶּ֣רֶב גּוֹי֒  בְּמַסֹּת֩   בְּאֹתֹ֨ת וּבְמוֹפְתִ֜ים",
+      "kjvText": "of [another] nation, by temptations, by signs,",
+      "highlightedWord": "by temptations,"
+    },
+    {
+      "reference": "Deuteronomy 7:19",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "הַמַּסֹּ֨ת   הַגְּדֹלֹ֜ת אֲשֶׁר־",
+      "kjvText": "The great temptations which thine eyes",
+      "highlightedWord": "temptations"
+    },
+    {
+      "reference": "Deuteronomy 29:3",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 3,
+      "hebrewText": "הַמַּסּוֹת֙   הַגְּדֹלֹ֔ת אֲשֶׁ֥ר",
+      "kjvText": "The great temptations which thine eyes",
+      "highlightedWord": "temptations"
+    },
+    {
+      "reference": "Job 9:23",
+      "book": "Job",
+      "chapter": 9,
+      "verse": 23,
+      "hebrewText": "יָמִ֣ית פִּתְאֹ֑ם  לְמַסַּ֖ת   נְקִיִּ֣ם יִלְעָֽג׃",
+      "kjvText": "he will laugh at the trial of the innocent.",
+      "highlightedWord": "at the trial"
+    },
+    {
+      "reference": "Psalm 95:8",
+      "book": "Psalm",
+      "chapter": 95,
+      "verse": 8,
+      "hebrewText": "כִּמְרִיבָ֑ה כְּי֥וֹם  מַ֝סָּ֗ה   בַּמִּדְבָּֽר׃",
+      "kjvText": "[and] as [in] the day of temptation in the wilderness:",
+      "highlightedWord": "of temptation"
+    }
+  ]
+}

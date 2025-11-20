@@ -1,0 +1,26 @@
+{
+  "number": "H8464",
+  "lemma": "תַּחְמָס",
+  "translit": "tachmas",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:16",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 16,
+      "hebrewText": "הַֽיַּעֲנָ֔ה וְאֶת־  הַתַּחְמָ֖ס   וְאֶת־ הַשָּׁ֑חַף",
+      "kjvText": "And the owl, and the night hawk, and the cuckow,",
+      "highlightedWord": "and the night hawk,"
+    },
+    {
+      "reference": "Deuteronomy 14:15",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 15,
+      "hebrewText": "הַֽיַּעֲנָ֔ה וְאֶת־  הַתַּחְמָ֖ס   וְאֶת־ הַשָּׁ֑חַף",
+      "kjvText": "And the owl, and the night hawk, and the cuckow,",
+      "highlightedWord": "and the night hawk,"
+    }
+  ]
+}

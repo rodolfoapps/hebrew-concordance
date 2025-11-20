@@ -1,0 +1,35 @@
+{
+  "number": "H1618",
+  "lemma": "גָּרָב",
+  "translit": "garab",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Leviticus 21:20",
+      "book": "Leviticus",
+      "chapter": 21,
+      "verse": 20,
+      "hebrewText": "בְּעֵינ֑וֹ א֤וֹ  גָרָב֙   א֣וֹ יַלֶּ֔פֶת",
+      "kjvText": "in his eye, or be scurvy, or scabbed,",
+      "highlightedWord": "or be scurvy,"
+    },
+    {
+      "reference": "Leviticus 22:22",
+      "book": "Leviticus",
+      "chapter": 22,
+      "verse": 22,
+      "hebrewText": "יַבֶּ֗לֶת א֤וֹ  גָרָב֙   א֣וֹ יַלֶּ֔פֶת",
+      "kjvText": "or having a wen, or scurvy, or scabbed,",
+      "highlightedWord": "or scurvy,"
+    },
+    {
+      "reference": "Deuteronomy 28:27",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 27,
+      "hebrewText": "(וּבַטְּחֹרִ֔ים ק)  וּבַגָּרָ֖ב   וּבֶחָ֑רֶס אֲשֶׁ֥ר",
+      "kjvText": "and with the emerods, and with the scab, and with the itch,",
+      "highlightedWord": "and with the scab,"
+    }
+  ]
+}

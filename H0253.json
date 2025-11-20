@@ -1,0 +1,26 @@
+{
+  "number": "H0253",
+  "lemma": "אָח",
+  "translit": "ach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 6:11",
+      "book": "Ezekiel",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "בְּרַגְלְךָ֙ וֶֽאֱמָר־  אָ֔ח   אֶ֛ל כָּל־",
+      "kjvText": "and say, Alas for all the evil",
+      "highlightedWord": "Alas"
+    },
+    {
+      "reference": "Ezekiel 21:15",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 15,
+      "hebrewText": "אִבְחַת־ חָ֑רֶב  אָ֛ח   עֲשׂוּיָ֥ה לְבָרָ֖ק",
+      "kjvText": "be multiplied: ah! [it is] made",
+      "highlightedWord": "ah!"
+    }
+  ]
+}

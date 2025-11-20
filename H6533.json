@@ -1,0 +1,35 @@
+{
+  "number": "H6533",
+  "lemma": "פָּרַם",
+  "translit": "param",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Leviticus 10:6",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "וּבִגְדֵיכֶ֤ם לֹֽא־  תִפְרֹ֙מוּ֙   וְלֹ֣א תָמֻ֔תוּ",
+      "kjvText": "not your heads, neither rend your clothes;",
+      "highlightedWord": "neither rend"
+    },
+    {
+      "reference": "Leviticus 13:45",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 45,
+      "hebrewText": "בְּגָדָ֞יו יִהְי֤וּ  פְרֻמִים֙   וְרֹאשׁוֹ֙ יִהְיֶ֣ה",
+      "kjvText": "[is], his clothes shall be rent, and his head",
+      "highlightedWord": "shall be rent,"
+    },
+    {
+      "reference": "Leviticus 21:10",
+      "book": "Leviticus",
+      "chapter": 21,
+      "verse": 10,
+      "hebrewText": "וּבְגָדָ֖יו לֹ֥א  יִפְרֹֽם׃",
+      "kjvText": "his head, nor rend his clothes;",
+      "highlightedWord": "nor rend"
+    }
+  ]
+}

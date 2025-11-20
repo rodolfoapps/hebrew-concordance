@@ -1,0 +1,2708 @@
+{
+  "number": "H7227",
+  "lemma": "רָב",
+  "translit": "rab",
+  "totalOccurrences": 462,
+  "occurrences": [
+    {
+      "reference": "Genesis 6:5",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "יְהוָ֔ה כִּ֥י  רַבָּ֛ה   רָעַ֥ת הָאָדָ֖ם",
+      "kjvText": "of man [was] great in the earth,",
+      "highlightedWord": "[was] great"
+    },
+    {
+      "reference": "Genesis 7:11",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "מַעְיְנֹת֙ תְּה֣וֹם  רַבָּ֔ה   וַאֲרֻבֹּ֥ת הַשָּׁמַ֖יִם",
+      "kjvText": "were all the fountains of the great deep",
+      "highlightedWord": "of the great"
+    },
+    {
+      "reference": "Genesis 13:6",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "הָיָ֤ה רְכוּשָׁם֙  רָ֔ב   וְלֹ֥א יָֽכְל֖וּ",
+      "kjvText": "for their substance was great, so that they could",
+      "highlightedWord": "was great,"
+    },
+    {
+      "reference": "Genesis 18:20",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 20,
+      "hebrewText": "וַעֲמֹרָ֖ה כִּי־  רָ֑בָּה   וְחַ֨טָּאתָ֔ם כִּ֥י",
+      "kjvText": "and Gomorrah is great, and because their sin",
+      "highlightedWord": "is great,"
+    },
+    {
+      "reference": "Genesis 21:34",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 34,
+      "hebrewText": "פְּלִשְׁתִּ֖ים יָמִ֥ים  רַבִּֽים׃   פ",
+      "kjvText": "in the Philistines' land many days.",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "Genesis 24:25",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 25,
+      "hebrewText": "גַּם־ מִסְפּ֖וֹא  רַ֣ב   עִמָּ֑נוּ גַּם־",
+      "kjvText": "straw and provender enough, and room",
+      "highlightedWord": "enough,"
+    },
+    {
+      "reference": "Genesis 25:23",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 23,
+      "hebrewText": "מִלְאֹ֣ם יֶֽאֱמָ֔ץ  וְרַ֖ב   יַעֲבֹ֥ד צָעִֽיר׃",
+      "kjvText": "than [the other] people; and the elder shall serve",
+      "highlightedWord": "and the elder"
+    },
+    {
+      "reference": "Genesis 26:14",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 14,
+      "hebrewText": "בָקָ֔ר וַעֲבֻדָּ֖ה  רַבָּ֑ה   וַיְקַנְא֥וּ אֹת֖וֹ",
+      "kjvText": "of herds, and great store of servants:",
+      "highlightedWord": "and great store"
+    },
+    {
+      "reference": "Genesis 30:43",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 43,
+      "hebrewText": "לוֹ֙ צֹ֣אן  רַבּ֔וֹת   וּשְׁפָחוֹת֙ וַעֲבָדִ֔ים",
+      "kjvText": "exceedingly, and had much cattle,",
+      "highlightedWord": "and had much"
+    },
+    {
+      "reference": "Genesis 33:9",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 9,
+      "hebrewText": "יֶשׁ־ לִ֣י  רָ֑ב   אָחִ֕י יְהִ֥י",
+      "kjvText": "I have enough, my brother;",
+      "highlightedWord": "enough,"
+    },
+    {
+      "reference": "Genesis 36:7",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 7,
+      "hebrewText": "הָיָ֧ה רְכוּשָׁ֛ם  רָ֖ב   מִשֶּׁ֣בֶת יַחְדָּ֑ו",
+      "kjvText": "For their riches were more than that they might dwell",
+      "highlightedWord": "were more"
+    },
+    {
+      "reference": "Genesis 37:34",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 34,
+      "hebrewText": "בְּנ֖וֹ יָמִ֥ים  רַבִּֽים׃",
+      "kjvText": "and mourned for his son many days.",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "Genesis 45:28",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 28,
+      "hebrewText": "וַיֹּ֙אמֶר֙ יִשְׂרָאֵ֔ל  רַ֛ב   עוֹד־ יוֹסֵ֥ף",
+      "kjvText": "said, [It is] enough; Joseph",
+      "highlightedWord": "[It is] enough;"
+    },
+    {
+      "reference": "Genesis 50:20",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 20,
+      "hebrewText": "לְהַחֲיֹ֥ת עַם־  רָֽב׃",
+      "kjvText": "to save much people",
+      "highlightedWord": "much"
+    },
+    {
+      "reference": "Exodus 1:9",
+      "book": "Exodus",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "בְּנֵ֣י יִשְׂרָאֵ֔ל  רַ֥ב   וְעָצ֖וּם מִמֶּֽנּוּ׃",
+      "kjvText": "of Israel [are] more and mightier",
+      "highlightedWord": "[are] more"
+    },
+    {
+      "reference": "Exodus 2:23",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "וַיְהִי֩ בַיָּמִ֨ים  הָֽרַבִּ֜ים   הָהֵ֗ם וַיָּ֙מָת֙",
+      "kjvText": "of the land now [are] many, and ye make them rest",
+      "highlightedWord": "now [are] many,"
+    },
+    {
+      "reference": "Exodus 5:5",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "פַּרְעֹ֔ה הֵן־  רַבִּ֥ים   עַתָּ֖ה עַ֣ם",
+      "kjvText": "of the land now [are] many, and ye make them rest",
+      "highlightedWord": "now [are] many,"
+    },
+    {
+      "reference": "Exodus 9:28",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 28,
+      "hebrewText": "אֶל־ יְהוָ֔ה  וְרַ֕ב   מִֽהְיֹ֛ת קֹלֹ֥ת",
+      "kjvText": "the LORD (for [it is] enough) that there be no [more] mighty",
+      "highlightedWord": "(for [it is] enough)"
+    },
+    {
+      "reference": "Exodus 12:38",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 38,
+      "hebrewText": "וְגַם־ עֵ֥רֶב  רַ֖ב   עָלָ֣ה אִתָּ֑ם",
+      "kjvText": "And a mixed multitude went up",
+      "highlightedWord": "multitude"
+    },
+    {
+      "reference": "Exodus 19:21",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 21,
+      "hebrewText": "וְנָפַ֥ל מִמֶּ֖נּוּ  רָֽב׃",
+      "kjvText": "to gaze, and many of them perish.",
+      "highlightedWord": "and many"
+    },
+    {
+      "reference": "Exodus 23:2",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 2,
+      "hebrewText": "תִהְיֶ֥ה אַחֲרֵֽי־  רַבִּ֖ים   לְרָעֹ֑ת וְלֹא־",
+      "kjvText": "Thou shalt not follow a multitude to [do] evil;",
+      "highlightedWord": "a multitude"
+    },
+    {
+      "reference": "Exodus 23:2",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 2,
+      "hebrewText": "לִנְטֹ֛ת אַחֲרֵ֥י  רַבִּ֖ים   לְהַטֹּֽת׃",
+      "kjvText": "after many to wrest",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "Exodus 23:29",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 29,
+      "hebrewText": "הָאָ֙רֶץ֙ שְׁמָמָ֔ה  וְרַבָּ֥ה   עָלֶ֖יךָ חַיַּ֥ת",
+      "kjvText": "of the field multiply against thee.",
+      "highlightedWord": "multiply"
+    },
+    {
+      "reference": "Exodus 34:6",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 6,
+      "hebrewText": "אֶ֥רֶךְ אַפַּ֖יִם  וְרַב־   חֶ֥סֶד וֶאֱמֶֽת׃",
+      "kjvText": "longsuffering, and abundant in goodness",
+      "highlightedWord": "and abundant"
+    },
+    {
+      "reference": "Leviticus 15:25",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 25,
+      "hebrewText": "דָּמָ֜הּ יָמִ֣ים  רַבִּ֗ים   בְּלֹא֙ עֶת־",
+      "kjvText": "an issue of her blood many days out",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "Leviticus 25:51",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 51,
+      "hebrewText": "אִם־ ע֥וֹד  רַבּ֖וֹת   בַּשָּׁנִ֑ים לְפִיהֶן֙",
+      "kjvText": "If [there be] yet many years",
+      "highlightedWord": "If [there be] yet many"
+    },
+    {
+      "reference": "Numbers 9:19",
+      "book": "Numbers",
+      "chapter": 9,
+      "verse": 19,
+      "hebrewText": "הַמִּשְׁכָּ֖ן יָמִ֣ים  רַבִּ֑ים   וְשָׁמְר֧וּ בְנֵי־",
+      "kjvText": "upon the tabernacle many days,",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "Numbers 11:33",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 33,
+      "hebrewText": "בָּעָ֔ם מַכָּ֖ה  רַבָּ֥ה   מְאֹֽד׃",
+      "kjvText": "the people with a very great plague.",
+      "highlightedWord": "great"
+    },
+    {
+      "reference": "Numbers 13:18",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 18,
+      "hebrewText": "ה֖וּא אִם־  רָֽב׃",
+      "kjvText": "or weak, few or many;",
+      "highlightedWord": "or many;"
+    },
+    {
+      "reference": "Numbers 14:18",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 18,
+      "hebrewText": "אֶ֤רֶךְ אַפַּ֙יִם֙  וְרַב־   חֶ֔סֶד נֹשֵׂ֥א",
+      "kjvText": "[is] longsuffering, and of great mercy,",
+      "highlightedWord": "and of great"
+    },
+    {
+      "reference": "Numbers 16:3",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 3,
+      "hebrewText": "וַיֹּאמְר֣וּ אֲלֵהֶם֮  רַב־   לָכֶם֒ כִּ֤י",
+      "kjvText": "and said unto them, [Ye take] too much upon you, seeing all the congregation",
+      "highlightedWord": "unto them, [Ye take] too much"
+    },
+    {
+      "reference": "Numbers 16:7",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "ה֣וּא הַקָּד֑וֹשׁ  רַב־   לָכֶ֖ם בְּנֵ֥י",
+      "kjvText": "he [shall be] holy: [ye take] too much upon you, ye sons",
+      "highlightedWord": "[ye take] too much"
+    },
+    {
+      "reference": "Numbers 20:11",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 11,
+      "hebrewText": "וַיֵּצְאוּ֙ מַ֣יִם  רַבִּ֔ים   וַתֵּ֥שְׁתְּ הָעֵדָ֖ה",
+      "kjvText": "came out abundantly, and the congregation",
+      "highlightedWord": "abundantly,"
+    },
+    {
+      "reference": "Numbers 20:15",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 15,
+      "hebrewText": "בְּמִצְרַ֖יִם יָמִ֣ים  רַבִּ֑ים   וַיָּרֵ֥עוּ לָ֛נוּ",
+      "kjvText": "in Egypt a long time;",
+      "highlightedWord": "a long"
+    },
+    {
+      "reference": "Numbers 21:6",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 6,
+      "hebrewText": "וַיָּ֥מָת עַם־  רָ֖ב   מִיִּשְׂרָאֵֽל׃",
+      "kjvText": "the people; and much people",
+      "highlightedWord": "and much"
+    },
+    {
+      "reference": "Numbers 22:3",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 3,
+      "hebrewText": "מְאֹ֖ד כִּ֣י  רַב־   ה֑וּא וַיָּ֣קָץ",
+      "kjvText": "the people, because they [were] many: and Moab",
+      "highlightedWord": "because they [were] many:"
+    },
+    {
+      "reference": "Numbers 22:15",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 15,
+      "hebrewText": "שְׁלֹ֣חַ שָׂרִ֔ים  רַבִּ֥ים   וְנִכְבָּדִ֖ים מֵאֵֽלֶּה׃",
+      "kjvText": "princes, more, and more honourable",
+      "highlightedWord": "more,"
+    },
+    {
+      "reference": "Numbers 24:7",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 7,
+      "hebrewText": "וְזַרְע֖וֹ בְּמַ֣יִם  רַבִּ֑ים   וְיָרֹ֤ם מֵֽאֲגַג֙",
+      "kjvText": "and his seed [shall be] in many waters,",
+      "highlightedWord": "[shall be] in many"
+    },
+    {
+      "reference": "Numbers 26:54",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 54,
+      "hebrewText": "לָרַ֗ב   תַּרְבֶּה֙ נַחֲלָת֔וֹ",
+      "kjvText": "To many thou shalt give the more",
+      "highlightedWord": "To many"
+    },
+    {
+      "reference": "Numbers 26:56",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 56,
+      "hebrewText": "נַחֲלָת֑וֹ בֵּ֥ין  רַ֖ב   לִמְעָֽט׃ ס",
+      "kjvText": "thereof be divided between many and few.",
+      "highlightedWord": "between many"
+    },
+    {
+      "reference": "Numbers 32:1",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 1,
+      "hebrewText": "וּמִקְנֶ֣ה ׀  רַ֗ב   הָיָ֞ה לִבְנֵ֧י",
+      "kjvText": "great multitude of cattle:",
+      "highlightedWord": "multitude"
+    },
+    {
+      "reference": "Numbers 33:54",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 54,
+      "hebrewText": "בְּגוֹרָ֜ל לְמִשְׁפְּחֹֽתֵיכֶ֗ם  לָרַ֞ב   תַּרְבּ֤וּ אֶת־",
+      "kjvText": "among your families: [and] to the more ye shall give the more",
+      "highlightedWord": "[and] to the more"
+    },
+    {
+      "reference": "Numbers 35:8",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 8,
+      "hebrewText": "יִשְׂרָאֵ֔ל מֵאֵ֤ת  הָרַב֙   תַּרְבּ֔וּ וּמֵאֵ֥ת",
+      "kjvText": "of Israel: from [them that have] many ye shall give many;",
+      "highlightedWord": "from [them that have] many"
+    },
+    {
+      "reference": "Deuteronomy 1:6",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "בְּחֹרֵ֣ב לֵאמֹ֑ר  רַב־   לָכֶ֥ם שֶׁ֖בֶת",
+      "kjvText": "Ye have dwelt long enough in this mount:",
+      "highlightedWord": "long enough"
+    },
+    {
+      "reference": "Deuteronomy 1:46",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 46,
+      "hebrewText": "בְקָדֵ֖שׁ יָמִ֣ים  רַבִּ֑ים   כַּיָּמִ֖ים אֲשֶׁ֥ר",
+      "kjvText": "in Kadesh many days,",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "Deuteronomy 2:1",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "שֵׂעִ֖יר יָמִ֥ים  רַבִּֽים׃   ס",
+      "kjvText": "mount Seir many days.",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "Deuteronomy 2:3",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "רַב־   לָכֶ֕ם סֹ֖ב",
+      "kjvText": "this mountain long enough: turn",
+      "highlightedWord": "long enough:"
+    },
+    {
+      "reference": "Deuteronomy 2:10",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "עַ֣ם גָּד֥וֹל  וְרַ֛ב   וָרָ֖ם כָּעֲנָקִֽים׃",
+      "kjvText": "great, and many, and tall,",
+      "highlightedWord": "and many,"
+    },
+    {
+      "reference": "Deuteronomy 2:21",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "עַ֣ם גָּד֥וֹל  וְרַ֛ב   וָרָ֖ם כָּעֲנָקִ֑ים",
+      "kjvText": "great, and many, and tall,",
+      "highlightedWord": "and many,"
+    },
+    {
+      "reference": "Deuteronomy 3:19",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "כִּֽי־ מִקְנֶ֥ה  רַ֖ב   לָכֶ֑ם יֵֽשְׁבוּ֙",
+      "kjvText": "([for] I know that ye have much cattle,)",
+      "highlightedWord": "that ye have much"
+    },
+    {
+      "reference": "Deuteronomy 3:26",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 26,
+      "hebrewText": "יְהוָ֤ה אֵלַי֙  רַב־   לָ֔ךְ אַל־",
+      "kjvText": "said unto me, Let it suffice thee; speak",
+      "highlightedWord": "unto me, Let it suffice"
+    },
+    {
+      "reference": "Deuteronomy 7:1",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "וְנָשַׁ֣ל גּֽוֹיִם־  רַבִּ֣ים ׀   מִפָּנֶ֡יךָ הַֽחִתִּי֩",
+      "kjvText": "it, and hath cast out many nations",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "Deuteronomy 7:1",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "שִׁבְעָ֣ה גוֹיִ֔ם  רַבִּ֥ים   וַעֲצוּמִ֖ים מִמֶּֽךָּ׃",
+      "kjvText": "nations greater and mightier",
+      "highlightedWord": "greater"
+    },
+    {
+      "reference": "Deuteronomy 7:17",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "תֹאמַר֙ בִּלְבָ֣בְךָ֔  רַבִּ֛ים   הַגּוֹיִ֥ם הָאֵ֖לֶּה",
+      "kjvText": "These nations [are] more than I; how",
+      "highlightedWord": "[are] more"
+    },
+    {
+      "reference": "Deuteronomy 9:14",
+      "book": "Deuteronomy",
+      "chapter": 9,
+      "verse": 14,
+      "hebrewText": "לְגוֹי־ עָצ֥וּם  וָרָ֖ב   מִמֶּֽנּוּ׃",
+      "kjvText": "mightier and greater than they.",
+      "highlightedWord": "and greater"
+    },
+    {
+      "reference": "Deuteronomy 15:6",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "וְהַֽעֲבַטְתָּ֞ גּוֹיִ֣ם  רַבִּ֗ים   וְאַתָּה֙ לֹ֣א",
+      "kjvText": "thee: and thou shalt lend unto many nations,",
+      "highlightedWord": "unto many"
+    },
+    {
+      "reference": "Deuteronomy 15:6",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "וּמָֽשַׁלְתָּ֙ בְּגוֹיִ֣ם  רַבִּ֔ים   וּבְךָ֖ לֹ֥א",
+      "kjvText": "and thou shalt reign over many nations,",
+      "highlightedWord": "over many"
+    },
+    {
+      "reference": "Deuteronomy 20:1",
+      "book": "Deuteronomy",
+      "chapter": 20,
+      "verse": 1,
+      "hebrewText": "וָרֶ֙כֶב֙ עַ֚ם  רַ֣ב   מִמְּךָ֔ לֹ֥א",
+      "kjvText": "[and] a people more than thou, be not afraid",
+      "highlightedWord": "more"
+    },
+    {
+      "reference": "Deuteronomy 20:19",
+      "book": "Deuteronomy",
+      "chapter": 20,
+      "verse": 19,
+      "hebrewText": "עִיר֩ יָמִ֨ים  רַבִּ֜ים   לְֽהִלָּחֵ֧ם עָלֶ֣יהָ",
+      "kjvText": "a city a long time,",
+      "highlightedWord": "a long"
+    },
+    {
+      "reference": "Deuteronomy 25:3",
+      "book": "Deuteronomy",
+      "chapter": 25,
+      "verse": 3,
+      "hebrewText": "אֵ֙לֶּה֙ מַכָּ֣ה  רַבָּ֔ה   וְנִקְלָ֥ה אָחִ֖יךָ",
+      "kjvText": "and beat him above these with many stripes,",
+      "highlightedWord": "him above these with many"
+    },
+    {
+      "reference": "Deuteronomy 26:5",
+      "book": "Deuteronomy",
+      "chapter": 26,
+      "verse": 5,
+      "hebrewText": "גָּד֖וֹל עָצ֥וּם  וָרָֽב׃",
+      "kjvText": "great, mighty, and populous:",
+      "highlightedWord": "and populous:"
+    },
+    {
+      "reference": "Deuteronomy 28:12",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 12,
+      "hebrewText": "וְהִלְוִ֙יתָ֙ גּוֹיִ֣ם  רַבִּ֔ים   וְאַתָּ֖ה לֹ֥א",
+      "kjvText": "and thou shalt lend unto many nations,",
+      "highlightedWord": "unto many"
+    },
+    {
+      "reference": "Deuteronomy 28:38",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 38,
+      "hebrewText": "זֶ֥רַע  רַ֖ב   תּוֹצִ֣יא הַשָּׂדֶ֑ה",
+      "kjvText": "thee.Thou shalt carry much seed out",
+      "highlightedWord": "much"
+    },
+    {
+      "reference": "Deuteronomy 31:17",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 17,
+      "hebrewText": "וּמְצָאֻ֛הוּ רָע֥וֹת  רַבּ֖וֹת   וְצָר֑וֹת וְאָמַר֙",
+      "kjvText": "from them, and they shall be devoured, and many evils",
+      "highlightedWord": "and many"
+    },
+    {
+      "reference": "Deuteronomy 31:21",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 21,
+      "hebrewText": "אֹת֜וֹ רָע֣וֹת  רַבּוֹת֮   וְצָרוֹת֒ וְ֠עָנְתָה",
+      "kjvText": "And it shall come to pass, when many evils",
+      "highlightedWord": "And it shall come to pass, when many"
+    },
+    {
+      "reference": "Deuteronomy 33:7",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 7,
+      "hebrewText": "תְּבִיאֶ֑נּוּ יָדָיו֙  רָ֣ב   ל֔וֹ וְעֵ֥זֶר",
+      "kjvText": "let his hands be sufficient for him; and be thou an help",
+      "highlightedWord": "be sufficient"
+    },
+    {
+      "reference": "Joshua 10:11",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "עֲזֵקָ֖ה וַיָּמֻ֑תוּ  רַבִּ֗ים   אֲשֶׁר־ מֵ֙תוּ֙",
+      "kjvText": "and they died: [they were] more which died",
+      "highlightedWord": "[they were] more"
+    },
+    {
+      "reference": "Joshua 11:4",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 4,
+      "hebrewText": "עִמָּ֔ם עַם־  רָ֕ב   כַּח֛וֹל אֲשֶׁ֥ר",
+      "kjvText": "they and all their hosts with them, much people,",
+      "highlightedWord": "with them, much"
+    },
+    {
+      "reference": "Joshua 11:4",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 4,
+      "hebrewText": "וְס֥וּס וָרֶ֖כֶב  רַב־   מְאֹֽד׃",
+      "kjvText": "and chariots very many.",
+      "highlightedWord": "many."
+    },
+    {
+      "reference": "Joshua 11:8",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "עַד־ צִיד֣וֹן  רַבָּ֗ה   וְעַד֙ מִשְׂרְפ֣וֹת",
+      "kjvText": "them, and chased them unto great Zidon,",
+      "highlightedWord": "them unto great"
+    },
+    {
+      "reference": "Joshua 11:18",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 18,
+      "hebrewText": "יָמִ֣ים  רַבִּ֗ים   עָשָׂ֧ה יְהוֹשֻׁ֛עַ",
+      "kjvText": "war a long time",
+      "highlightedWord": "a long"
+    },
+    {
+      "reference": "Joshua 17:14",
+      "book": "Joshua",
+      "chapter": 17,
+      "verse": 14,
+      "hebrewText": "וַֽאֲנִ֣י עַם־  רָ֔ב   עַ֥ד אֲשֶׁר־",
+      "kjvText": "to inherit, seeing I [am] a great people,",
+      "highlightedWord": "seeing I [am] a great"
+    },
+    {
+      "reference": "Joshua 17:15",
+      "book": "Joshua",
+      "chapter": 17,
+      "verse": 15,
+      "hebrewText": "אִם־ עַם־  רַ֤ב   אַתָּה֙ עֲלֵ֣ה",
+      "kjvText": "answered them, If thou [be] a great people,",
+      "highlightedWord": "them, If thou [be] a great"
+    },
+    {
+      "reference": "Joshua 17:17",
+      "book": "Joshua",
+      "chapter": 17,
+      "verse": 17,
+      "hebrewText": "לֵאמֹ֑ר עַם־  רַ֣ב   אַתָּ֗ה וְכֹ֤חַ",
+      "kjvText": "saying, Thou [art] a great people,",
+      "highlightedWord": "Thou [art] a great"
+    },
+    {
+      "reference": "Joshua 19:9",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 9,
+      "hebrewText": "בְּנֵֽי־ יְהוּדָה֙  רַ֣ב   מֵהֶ֔ם וַיִּנְחֲל֥וּ",
+      "kjvText": "of Judah was too much for them: therefore the children",
+      "highlightedWord": "was too much"
+    },
+    {
+      "reference": "Joshua 19:28",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 28,
+      "hebrewText": "עַ֖ד צִיד֥וֹן  רַבָּֽה׃",
+      "kjvText": "and Kanah, [even] unto great Zidon;",
+      "highlightedWord": "[even] unto great"
+    },
+    {
+      "reference": "Joshua 22:3",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 3,
+      "hebrewText": "זֶ֚ה יָמִ֣ים  רַבִּ֔ים   עַ֖ד הַיּ֣וֹם",
+      "kjvText": "your brethren these many days",
+      "highlightedWord": "these many"
+    },
+    {
+      "reference": "Joshua 22:8",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 8,
+      "hebrewText": "לֵאמֹ֗ר בִּנְכָסִ֨ים  רַבִּ֜ים   שׁ֤וּבוּ אֶל־",
+      "kjvText": "Return with much riches",
+      "highlightedWord": "with much"
+    },
+    {
+      "reference": "Joshua 22:8",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 8,
+      "hebrewText": "אָֽהֳלֵיכֶם֙ וּבְמִקְנֶ֣ה  רַב־   מְאֹ֔ד בְּכֶ֨סֶף",
+      "kjvText": "and with very much cattle,",
+      "highlightedWord": "much"
+    },
+    {
+      "reference": "Joshua 23:1",
+      "book": "Joshua",
+      "chapter": 23,
+      "verse": 1,
+      "hebrewText": "וַֽיְהִי֙ מִיָּמִ֣ים  רַבִּ֔ים   אַ֠חֲרֵי אֲשֶׁר־",
+      "kjvText": "And it came to pass a long time after",
+      "highlightedWord": "And it came to pass a long"
+    },
+    {
+      "reference": "Joshua 24:7",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 7,
+      "hebrewText": "בַמִּדְבָּ֖ר יָמִ֥ים  רַבִּֽים׃",
+      "kjvText": "in the wilderness a long season.",
+      "highlightedWord": "a long"
+    },
+    {
+      "reference": "Judges 7:2",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "אֶל־ גִּדְע֔וֹן  רַ֗ב   הָעָם֙ אֲשֶׁ֣ר",
+      "kjvText": "The people that [are] with thee [are] too many for me to give",
+      "highlightedWord": "that [are] with thee [are] too many"
+    },
+    {
+      "reference": "Judges 7:4",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "עוֹד֮ הָעָ֣ם  רָב֒   הוֹרֵ֤ד אוֹתָם֙",
+      "kjvText": "The people [are] yet [too] many; bring them down",
+      "highlightedWord": "[are] yet [too] many;"
+    },
+    {
+      "reference": "Judges 8:30",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 30,
+      "hebrewText": "כִּֽי־ נָשִׁ֥ים  רַבּ֖וֹת   הָ֥יוּ לֽוֹ׃",
+      "kjvText": "begotten: for he had many wives.",
+      "highlightedWord": "for he had many"
+    },
+    {
+      "reference": "Judges 9:40",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 40,
+      "hebrewText": "וַֽיִּפְּל֛וּ חֲלָלִ֥ים  רַבִּ֖ים   עַד־ פֶּ֥תַח",
+      "kjvText": "before him, and many were overthrown",
+      "highlightedWord": "him, and many"
+    },
+    {
+      "reference": "Judges 16:30",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 30,
+      "hebrewText": "הֵמִ֣ית בְּמוֹת֔וֹ  רַבִּ֕ים   מֵאֲשֶׁ֥ר הֵמִ֖ית",
+      "kjvText": "at his death were more than [they] which he slew",
+      "highlightedWord": "were more"
+    },
+    {
+      "reference": "1 Samuel 2:5",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "יָלְדָ֣ה שִׁבְעָ֔ה  וְרַבַּ֥ת   בָּנִ֖ים אֻמְלָֽלָה׃",
+      "kjvText": "seven; and she that hath many children",
+      "highlightedWord": "and she that hath many"
+    },
+    {
+      "reference": "1 Samuel 12:17",
+      "book": "1 Samuel",
+      "chapter": 12,
+      "verse": 17,
+      "hebrewText": "כִּֽי־ רָעַתְכֶ֤ם  רַבָּה֙   אֲשֶׁ֤ר עֲשִׂיתֶם֙",
+      "kjvText": "that your wickedness [is] great, which ye have done",
+      "highlightedWord": "[is] great,"
+    },
+    {
+      "reference": "1 Samuel 14:6",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 6,
+      "hebrewText": "מַעְצ֔וֹר לְהוֹשִׁ֥יעַ  בְּרַ֖ב   א֥וֹ בִמְעָֽט׃",
+      "kjvText": "to the LORD to save by many or by few.",
+      "highlightedWord": "by many"
+    },
+    {
+      "reference": "1 Samuel 14:19",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "וַיֵּ֥לֶךְ הָל֖וֹךְ  וָרָ֑ב   פ וַיֹּ֧אמֶר",
+      "kjvText": "went on and increased: and Saul said",
+      "highlightedWord": "and increased:"
+    },
+    {
+      "reference": "1 Samuel 26:13",
+      "book": "1 Samuel",
+      "chapter": 26,
+      "verse": 13,
+      "hebrewText": "הָהָ֖ר מֵֽרָחֹ֑ק  רַ֥ב   הַמָּק֖וֹם בֵּינֵיהֶֽם׃",
+      "kjvText": "afar off; a great space",
+      "highlightedWord": "a great"
+    },
+    {
+      "reference": "2 Samuel 3:22",
+      "book": "2 Samuel",
+      "chapter": 3,
+      "verse": 22,
+      "hebrewText": "מֵֽהַגְּד֔וּד וְשָׁלָ֥ל  רָ֖ב   עִמָּ֣ם הֵבִ֑יאוּ",
+      "kjvText": "and brought in a great spoil",
+      "highlightedWord": "a great"
+    },
+    {
+      "reference": "2 Samuel 13:34",
+      "book": "2 Samuel",
+      "chapter": 13,
+      "verse": 34,
+      "hebrewText": "וְהִנֵּ֨ה עַם־  רַ֜ב   הֹלְכִ֥ים מִדֶּ֛רֶךְ",
+      "kjvText": "and, behold, there came much people",
+      "highlightedWord": "much"
+    },
+    {
+      "reference": "2 Samuel 14:2",
+      "book": "2 Samuel",
+      "chapter": 14,
+      "verse": 2,
+      "hebrewText": "זֶ֚ה יָמִ֣ים  רַבִּ֔ים   מִתְאַבֶּ֖לֶת עַל־",
+      "kjvText": "but be as a woman that had a long time",
+      "highlightedWord": "that had a long"
+    },
+    {
+      "reference": "2 Samuel 15:12",
+      "book": "2 Samuel",
+      "chapter": 15,
+      "verse": 12,
+      "hebrewText": "וְהָעָ֛ם הוֹלֵ֥ךְ  וָרָ֖ב   אֶת־ אַבְשָׁלֽוֹם׃",
+      "kjvText": "for the people increased continually",
+      "highlightedWord": "increased"
+    },
+    {
+      "reference": "2 Samuel 22:17",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 17,
+      "hebrewText": "יַֽמְשֵׁ֖נִי מִמַּ֥יִם  רַבִּֽים׃",
+      "kjvText": "me; he drew me out of many waters;",
+      "highlightedWord": "me out of many"
+    },
+    {
+      "reference": "2 Samuel 23:20",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 20,
+      "hebrewText": "(חַ֛יִל ק)  רַב־   פְּעָלִ֖ים מִֽקַּבְצְאֵ֑ל",
+      "kjvText": "of Kabzeel, who had done many acts,",
+      "highlightedWord": "who had done many"
+    },
+    {
+      "reference": "2 Samuel 24:14",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 14,
+      "hebrewText": "יְהוָה֙ כִּֽי־  רַבִּ֣ים   [רַחֲמֹו כ]",
+      "kjvText": "for his mercies [are] great: and let me not fall",
+      "highlightedWord": "[are] great:"
+    },
+    {
+      "reference": "2 Samuel 24:16",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 16,
+      "hebrewText": "הַמַּשְׁחִ֤ית בָּעָם֙  רַ֔ב   עַתָּ֖ה הֶ֣רֶף",
+      "kjvText": "the people, It is enough: stay",
+      "highlightedWord": "It is enough:"
+    },
+    {
+      "reference": "1 Kings 2:38",
+      "book": "1 Kings",
+      "chapter": 2,
+      "verse": 38,
+      "hebrewText": "בִּירוּשָׁלִַ֖ם יָמִ֥ים  רַבִּֽים׃   ס",
+      "kjvText": "dwelt in Jerusalem many days.",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "1 Kings 3:8",
+      "book": "1 Kings",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "בָּחָ֑רְתָּ עַם־  רָ֕ב   אֲשֶׁ֧ר לֹֽא־",
+      "kjvText": "which thou hast chosen, a great people,",
+      "highlightedWord": "a great"
+    },
+    {
+      "reference": "1 Kings 3:11",
+      "book": "1 Kings",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "לְּךָ֜ יָמִ֣ים  רַבִּ֗ים   וְלֹֽא־ שָׁאַ֤לְתָּ",
+      "kjvText": "and hast not asked for thyself long life;",
+      "highlightedWord": "for thyself long"
+    },
+    {
+      "reference": "1 Kings 4:20",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 20,
+      "hebrewText": "יְהוּדָ֤ה וְיִשְׂרָאֵל֙  רַבִּ֔ים   כַּח֥וֹל אֲשֶׁר־",
+      "kjvText": "and Israel [were] many, as the sand",
+      "highlightedWord": "[were] many,"
+    },
+    {
+      "reference": "1 Kings 5:7",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "עַל־ הָעָ֥ם  הָרָ֖ב   הַזֶּֽה׃",
+      "kjvText": "a wise son over this great people.",
+      "highlightedWord": "over this great"
+    },
+    {
+      "reference": "1 Kings 10:2",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "בְּשָׂמִ֧ים וְזָהָ֛ב  רַב־   מְאֹ֖ד וְאֶ֣בֶן",
+      "kjvText": "and very much gold,",
+      "highlightedWord": "much"
+    },
+    {
+      "reference": "1 Kings 11:1",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 1,
+      "hebrewText": "נָשִׁ֧ים נָכְרִיּ֛וֹת  רַבּ֖וֹת   וְאֶת־ בַּת־",
+      "kjvText": "Solomon loved many strange women,",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "1 Kings 12:28",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 28,
+      "hebrewText": "וַיֹּ֣אמֶר אֲלֵהֶ֗ם  רַב־   לָכֶם֙ מֵעֲל֣וֹת",
+      "kjvText": "and said unto them, It is too much for you to go up",
+      "highlightedWord": "unto them, It is too much"
+    },
+    {
+      "reference": "1 Kings 18:1",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 1,
+      "hebrewText": "וַיְהִי֙ יָמִ֣ים  רַבִּ֔ים   וּדְבַר־ יְהוָ֗ה",
+      "kjvText": "And it came to pass [after] many days,",
+      "highlightedWord": "And it came to pass [after] many"
+    },
+    {
+      "reference": "1 Kings 18:25",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 25,
+      "hebrewText": "כִּ֥י אַתֶּ֖ם  הָרַבִּ֑ים   וְקִרְאוּ֙ בְּשֵׁ֣ם",
+      "kjvText": "[it] first; for ye [are] many; and call",
+      "highlightedWord": "for ye [are] many;"
+    },
+    {
+      "reference": "1 Kings 19:4",
+      "book": "1 Kings",
+      "chapter": 19,
+      "verse": 4,
+      "hebrewText": "לָמ֔וּת וַיֹּ֣אמֶר ׀  רַ֗ב   עַתָּ֤ה יְהוָה֙",
+      "kjvText": "and said, It is enough; now, O LORD,",
+      "highlightedWord": "It is enough;"
+    },
+    {
+      "reference": "1 Kings 19:7",
+      "book": "1 Kings",
+      "chapter": 19,
+      "verse": 7,
+      "hebrewText": "אֱכֹ֑ל כִּ֛י  רַ֥ב   מִמְּךָ֖ הַדָּֽרֶךְ׃",
+      "kjvText": "because the journey [is] too great for thee.",
+      "highlightedWord": "[is] too great"
+    },
+    {
+      "reference": "2 Kings 6:16",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 16,
+      "hebrewText": "תִּירָ֑א כִּ֤י  רַבִּים֙   אֲשֶׁ֣ר אִתָּ֔נוּ",
+      "kjvText": "Fear not: for they that [be] with us [are] more than they that [be] with them.",
+      "highlightedWord": "not: for they that [be] with us [are] more"
+    },
+    {
+      "reference": "2 Kings 9:22",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 22,
+      "hebrewText": "אִמְּךָ֛ וּכְשָׁפֶ֖יהָ  הָרַבִּֽים׃",
+      "kjvText": "and her witchcrafts [are so] many?",
+      "highlightedWord": "[are so] many?"
+    },
+    {
+      "reference": "2 Kings 12:10",
+      "book": "2 Kings",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "כִּרְאוֹתָ֔ם כִּֽי־  רַ֥ב   הַכֶּ֖סֶף בָּֽאָר֑וֹן",
+      "kjvText": "And it was [so], when they saw that [there was] much money",
+      "highlightedWord": "that [there was] much"
+    },
+    {
+      "reference": "2 Kings 25:8",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 8,
+      "hebrewText": "בָּ֞א נְבוּזַרְאֲדָ֧ן  רַב־   טַבָּחִ֛ים עֶ֥בֶד",
+      "kjvText": "Nebuzaradan, captain of the guard,",
+      "highlightedWord": "captain"
+    },
+    {
+      "reference": "2 Kings 25:10",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 10,
+      "hebrewText": "כַּשְׂדִּ֔ים אֲשֶׁ֖ר  רַב־   טַבָּחִֽים׃",
+      "kjvText": "of the Chaldees, that [were with] the captain of the guard,",
+      "highlightedWord": "that [were with] the captain"
+    },
+    {
+      "reference": "2 Kings 25:11",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 11,
+      "hebrewText": "הֶגְלָ֕ה נְבוּזַרְאֲדָ֖ן  רַב־   טַבָּחִֽים׃",
+      "kjvText": "did Nebuzaradan the captain of the guard",
+      "highlightedWord": "the captain"
+    },
+    {
+      "reference": "2 Kings 25:12",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 12,
+      "hebrewText": "הָאָ֔רֶץ הִשְׁאִ֖יר  רַב־   טַבָּחִ֑ים לְכֹֽרְמִ֖ים",
+      "kjvText": "But the captain of the guard left",
+      "highlightedWord": "But the captain"
+    },
+    {
+      "reference": "2 Kings 25:15",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 15,
+      "hebrewText": "כָּ֑סֶף לָקַ֖ח  רַב־   טַבָּחִֽים׃",
+      "kjvText": "[in] silver, the captain of the guard",
+      "highlightedWord": "the captain"
+    },
+    {
+      "reference": "2 Kings 25:18",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 18,
+      "hebrewText": "וַיִּקַּ֣ח  רַב־   טַבָּחִ֗ים אֶת־",
+      "kjvText": "And the captain of the guard took",
+      "highlightedWord": "And the captain"
+    },
+    {
+      "reference": "2 Kings 25:20",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 20,
+      "hebrewText": "אֹתָ֔ם נְבוּזַרְאֲדָ֖ן  רַב־   טַבָּחִ֑ים וַיֹּ֧לֶךְ",
+      "kjvText": "And Nebuzaradan captain of the guard",
+      "highlightedWord": "captain"
+    },
+    {
+      "reference": "1 Chronicles 4:27",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 27,
+      "hebrewText": "אֵ֖ין בָּנִ֣ים  רַבִּ֑ים   וְכֹל֙ מִשְׁפַּחְתָּ֔ם",
+      "kjvText": "but his brethren had not many children,",
+      "highlightedWord": "had not many"
+    },
+    {
+      "reference": "1 Chronicles 5:22",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 22,
+      "hebrewText": "כִּֽי־ חֲלָלִ֤ים  רַבִּים֙   נָפָ֔לוּ כִּ֥י",
+      "kjvText": "For there fell down many slain,",
+      "highlightedWord": "down many"
+    },
+    {
+      "reference": "1 Chronicles 7:22",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 22,
+      "hebrewText": "אֲבִיהֶ֖ם יָמִ֣ים  רַבִּ֑ים   וַיָּבֹ֥אוּ אֶחָ֖יו",
+      "kjvText": "mourned many days,",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "1 Chronicles 11:22",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 22,
+      "hebrewText": "אִֽישׁ־ חַ֛יִל  רַב־   פְּעָלִ֖ים מִֽן־",
+      "kjvText": "of Kabzeel, who had done many acts;",
+      "highlightedWord": "who had done many"
+    },
+    {
+      "reference": "1 Chronicles 18:8",
+      "book": "1 Chronicles",
+      "chapter": 18,
+      "verse": 8,
+      "hebrewText": "דָּוִ֛יד נְחֹ֖שֶׁת  רַבָּ֣ה   מְאֹ֑ד בָּ֣הּ ׀",
+      "kjvText": "very much brass,",
+      "highlightedWord": "much"
+    },
+    {
+      "reference": "1 Chronicles 21:13",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 13,
+      "hebrewText": "יְהוָ֗ה כִּֽי־  רַבִּ֤ים   רַחֲמָיו֙ מְאֹ֔ד",
+      "kjvText": "for very great [are] his mercies:",
+      "highlightedWord": "great"
+    },
+    {
+      "reference": "1 Chronicles 21:15",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 15,
+      "hebrewText": "לַמַּלְאָ֤ךְ הַמַּשְׁחִית֙  רַ֔ב   עַתָּ֖ה הֶ֣רֶף",
+      "kjvText": "that destroyed, It is enough, stay",
+      "highlightedWord": "It is enough,"
+    },
+    {
+      "reference": "1 Chronicles 22:8",
+      "book": "1 Chronicles",
+      "chapter": 22,
+      "verse": 8,
+      "hebrewText": "כִּ֚י דָּמִ֣ים  רַבִּ֔ים   שָׁפַ֥כְתָּ אַ֖רְצָה",
+      "kjvText": "because thou hast shed much blood",
+      "highlightedWord": "much"
+    },
+    {
+      "reference": "1 Chronicles 24:4",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 4,
+      "hebrewText": "בְֽנֵי־ אֶלְעָזָ֡ר  רַבִּ֞ים   לְרָאשֵׁ֧י הַגְּבָרִ֛ים",
+      "kjvText": "And there were more chief men",
+      "highlightedWord": "And there were more"
+    },
+    {
+      "reference": "1 Chronicles 28:5",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 5,
+      "hebrewText": "בָּנַ֔י כִּ֚י  רַבִּ֣ים   בָּנִ֔ים נָ֥תַן",
+      "kjvText": "hath given me many sons,)",
+      "highlightedWord": "me many"
+    },
+    {
+      "reference": "2 Chronicles 1:9",
+      "book": "2 Chronicles",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "עַל־ עַ֕ם  רַ֖ב   כַּעֲפַ֥ר הָאָֽרֶץ׃",
+      "kjvText": "of the earth in multitude.",
+      "highlightedWord": "in multitude."
+    },
+    {
+      "reference": "2 Chronicles 1:11",
+      "book": "2 Chronicles",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "וְגַם־ יָמִ֥ים  רַבִּ֖ים   לֹ֣א שָׁאָ֑לְתָּ",
+      "kjvText": "neither yet hast asked long life;",
+      "highlightedWord": "long"
+    },
+    {
+      "reference": "2 Chronicles 13:8",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 8,
+      "hebrewText": "וְאַתֶּם֙ הָמ֣וֹן  רָ֔ב   וְעִמָּכֶם֙ עֶגְלֵ֣י",
+      "kjvText": "of David; and ye [be] a great multitude,",
+      "highlightedWord": "and ye [be] a great"
+    },
+    {
+      "reference": "2 Chronicles 13:17",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "וְעַמּ֖וֹ מַכָּ֣ה  רַבָּ֑ה   וַיִּפְּל֤וּ חֲלָלִים֙",
+      "kjvText": "slew them with a great slaughter:",
+      "highlightedWord": "them with a great"
+    },
+    {
+      "reference": "2 Chronicles 14:11",
+      "book": "2 Chronicles",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "לַעְזוֹר֙ בֵּ֥ין  רַב֙   לְאֵ֣ין כֹּ֔חַ",
+      "kjvText": "whether with many, or with them that have no power:",
+      "highlightedWord": "with many,"
+    },
+    {
+      "reference": "2 Chronicles 14:14",
+      "book": "2 Chronicles",
+      "chapter": 14,
+      "verse": 14,
+      "hebrewText": "כִּֽי־ בִזָּ֥ה  רַבָּ֖ה   הָיְתָ֥ה בָהֶֽם׃",
+      "kjvText": "all the cities; for there was exceeding much spoil",
+      "highlightedWord": "for there was exceeding much"
+    },
+    {
+      "reference": "2 Chronicles 15:3",
+      "book": "2 Chronicles",
+      "chapter": 15,
+      "verse": 3,
+      "hebrewText": "וְיָמִ֥ים  רַבִּ֖ים   לְיִשְׂרָאֵ֑ל לְלֹ֣א ׀",
+      "kjvText": "Now for a long season Israel",
+      "highlightedWord": "Now for a long"
+    },
+    {
+      "reference": "2 Chronicles 15:5",
+      "book": "2 Chronicles",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "כִּ֚י מְהוּמֹ֣ת  רַבּ֔וֹת   עַ֥ל כָּל־",
+      "kjvText": "nor to him that came in, but great vexations",
+      "highlightedWord": "but great"
+    },
+    {
+      "reference": "2 Chronicles 17:13",
+      "book": "2 Chronicles",
+      "chapter": 17,
+      "verse": 13,
+      "hebrewText": "וּמְלָאכָ֥ה  רַבָּ֛ה   הָ֥יָה ל֖וֹ",
+      "kjvText": "And he had much business in the cities",
+      "highlightedWord": "And he had much"
+    },
+    {
+      "reference": "2 Chronicles 20:2",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 2,
+      "hebrewText": "עָלֶ֜יךָ הָמ֥וֹן  רָ֛ב   מֵעֵ֥בֶר לַיָּ֖ם",
+      "kjvText": "There cometh a great multitude",
+      "highlightedWord": "a great"
+    },
+    {
+      "reference": "2 Chronicles 20:12",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 12,
+      "hebrewText": "לִ֠פְנֵי הֶהָמ֥וֹן  הָרָ֛ב   הַזֶּ֖ה הַבָּ֣א",
+      "kjvText": "against this great company",
+      "highlightedWord": "this great"
+    },
+    {
+      "reference": "2 Chronicles 20:15",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 15,
+      "hebrewText": "מִפְּנֵ֨י הֶהָמ֤וֹן  הָרָב֙   הַזֶּ֔ה כִּ֣י",
+      "kjvText": "by reason of this great multitude;",
+      "highlightedWord": "of this great"
+    },
+    {
+      "reference": "2 Chronicles 20:25",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 25,
+      "hebrewText": "הַשָּׁלָ֖ל כִּ֥י  רַב־   הֽוּא׃",
+      "kjvText": "of the spoil, it was so much.",
+      "highlightedWord": "it was so much."
+    },
+    {
+      "reference": "2 Chronicles 21:3",
+      "book": "2 Chronicles",
+      "chapter": 21,
+      "verse": 3,
+      "hebrewText": "אֲ֠בִיהֶם מַתָּנ֨וֹת  רַבּ֜וֹת   לְכֶ֤סֶף וּלְזָהָב֙",
+      "kjvText": "gave them great gifts",
+      "highlightedWord": "them great"
+    },
+    {
+      "reference": "2 Chronicles 21:15",
+      "book": "2 Chronicles",
+      "chapter": 21,
+      "verse": 15,
+      "hebrewText": "וְאַתָּ֛ה בָּחֳלָיִ֥ים  רַבִּ֖ים   בְּמַחֲלֵ֣ה מֵעֶ֑יךָ",
+      "kjvText": "And thou [shalt have] great sickness",
+      "highlightedWord": "And thou [shalt have] great"
+    },
+    {
+      "reference": "2 Chronicles 24:11",
+      "book": "2 Chronicles",
+      "chapter": 24,
+      "verse": 11,
+      "hebrewText": "וְכִרְאוֹתָ֞ם כִּי־  רַ֣ב   הַכֶּ֗סֶף וּבָ֨א",
+      "kjvText": "and when they saw that [there was] much money,",
+      "highlightedWord": "that [there was] much"
+    },
+    {
+      "reference": "2 Chronicles 24:25",
+      "book": "2 Chronicles",
+      "chapter": 24,
+      "verse": 25,
+      "hebrewText": "(בְּמַחֲלוּיִ֣ם ק)  רַבִּים֒   הִתְקַשְּׁר֨וּ עָלָ֜יו",
+      "kjvText": "from him, (for they left him in great diseases,)",
+      "highlightedWord": "him in great"
+    },
+    {
+      "reference": "2 Chronicles 25:13",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 13,
+      "hebrewText": "וַיָּבֹ֖זּוּ בִּזָּ֥ה  רַבָּֽה׃   ס",
+      "kjvText": "thousand of them, and took much spoil.",
+      "highlightedWord": "much"
+    },
+    {
+      "reference": "2 Chronicles 26:10",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 10,
+      "hebrewText": "וַיַּחְצֹב֙ בֹּר֣וֹת  רַבִּ֔ים   כִּ֤י מִקְנֶה־",
+      "kjvText": "and digged many wells:",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "2 Chronicles 26:10",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 10,
+      "hebrewText": "כִּ֤י מִקְנֶה־  רַּב֙   הָ֣יָה ל֔וֹ",
+      "kjvText": "wells: for he had much cattle,",
+      "highlightedWord": "for he had much"
+    },
+    {
+      "reference": "2 Chronicles 28:8",
+      "book": "2 Chronicles",
+      "chapter": 28,
+      "verse": 8,
+      "hebrewText": "וְגַם־ שָׁלָ֥ל  רָ֖ב   בָּזְז֣וּ מֵהֶ֑ם",
+      "kjvText": "and took also away much spoil",
+      "highlightedWord": "much"
+    },
+    {
+      "reference": "2 Chronicles 28:13",
+      "book": "2 Chronicles",
+      "chapter": 28,
+      "verse": 13,
+      "hebrewText": "אַשְׁמָתֵ֑ינוּ כִּֽי־  רַבָּ֤ה   אַשְׁמָה֙ לָ֔נוּ",
+      "kjvText": "for our trespass is great, and [there is] fierce",
+      "highlightedWord": "is great,"
+    },
+    {
+      "reference": "2 Chronicles 30:13",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 13,
+      "hebrewText": "יְרוּשָׁלִַ֙ם֙ עַם־  רָ֔ב   לַעֲשׂ֛וֹת אֶת־",
+      "kjvText": "at Jerusalem much people",
+      "highlightedWord": "much"
+    },
+    {
+      "reference": "2 Chronicles 30:17",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 17,
+      "hebrewText": "כִּי־  רַבַּ֥ת   בַּקָּהָ֖ל אֲשֶׁ֣ר",
+      "kjvText": "For [there were] many in the congregation",
+      "highlightedWord": "For [there were] many"
+    },
+    {
+      "reference": "2 Chronicles 30:18",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 18,
+      "hebrewText": "מַרְבִּ֣ית הָעָ֡ם  רַ֠בַּת   מֵֽאֶפְרַ֨יִם וּמְנַשֶּׁ֜ה",
+      "kjvText": "of the people, [even] many of Ephraim,",
+      "highlightedWord": "[even] many"
+    },
+    {
+      "reference": "2 Chronicles 32:4",
+      "book": "2 Chronicles",
+      "chapter": 32,
+      "verse": 4,
+      "hebrewText": "וַיִּקָּבְצ֣וּ עַם־  רָ֔ב   וַֽיִּסְתְּמוּ֙ אֶת־",
+      "kjvText": "So there was gathered much people",
+      "highlightedWord": "much"
+    },
+    {
+      "reference": "2 Chronicles 32:4",
+      "book": "2 Chronicles",
+      "chapter": 32,
+      "verse": 4,
+      "hebrewText": "וּמָצְא֖וּ מַ֥יִם  רַבִּֽים׃",
+      "kjvText": "come, and find much water?",
+      "highlightedWord": "much"
+    },
+    {
+      "reference": "2 Chronicles 32:7",
+      "book": "2 Chronicles",
+      "chapter": 32,
+      "verse": 7,
+      "hebrewText": "כִּֽי־ עִמָּ֥נוּ  רַ֖ב   מֵעִמּֽוֹ׃",
+      "kjvText": "nor for all the multitude that [is] with him: for [there be] more with us than with him:",
+      "highlightedWord": "that [is] with him: for [there be] more"
+    },
+    {
+      "reference": "2 Chronicles 32:23",
+      "book": "2 Chronicles",
+      "chapter": 32,
+      "verse": 23,
+      "hebrewText": "וְ֠רַבִּים   מְבִיאִ֨ים מִנְחָ֤ה",
+      "kjvText": "And many brought gifts",
+      "highlightedWord": "And many"
+    },
+    {
+      "reference": "2 Chronicles 32:29",
+      "book": "2 Chronicles",
+      "chapter": 32,
+      "verse": 29,
+      "hebrewText": "אֱלֹהִ֔ים רְכ֖וּשׁ  רַ֥ב   מְאֹֽד׃",
+      "kjvText": "him substance very much.",
+      "highlightedWord": "much."
+    },
+    {
+      "reference": "Ezra 3:12",
+      "book": "Ezra",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "וְרַבִּ֡ים   מֵהַכֹּהֲנִ֣ים וְהַלְוִיִּם֩",
+      "kjvText": "But many of the priests and Levites",
+      "highlightedWord": "But many"
+    },
+    {
+      "reference": "Ezra 3:12",
+      "book": "Ezra",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "בְּק֣וֹל גָּד֑וֹל  וְרַבִּ֛ים   בִּתְרוּעָ֥ה בְשִׂמְחָ֖ה",
+      "kjvText": "voice; and many shouted",
+      "highlightedWord": "and many"
+    },
+    {
+      "reference": "Ezra 10:1",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "מִיִּשְׂרָאֵ֜ל קָהָ֣ל  רַב־   מְאֹ֗ד אֲנָשִׁ֤ים",
+      "kjvText": "a very great congregation",
+      "highlightedWord": "great"
+    },
+    {
+      "reference": "Ezra 10:13",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 13,
+      "hebrewText": "אֲבָ֞ל הָעָ֥ם  רָב֙   וְהָעֵ֣ת גְּשָׁמִ֔ים",
+      "kjvText": "the people [are] many, and [it is] a time",
+      "highlightedWord": "[are] many,"
+    },
+    {
+      "reference": "Nehemiah 5:2",
+      "book": "Nehemiah",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "וּבְנֹתֵ֖ינוּ אֲנַ֣חְנוּ  רַבִּ֑ים   וְנִקְחָ֥ה דָגָ֖ן",
+      "kjvText": "and our daughters, [are] many: therefore we take up",
+      "highlightedWord": "[are] many:"
+    },
+    {
+      "reference": "Nehemiah 6:18",
+      "book": "Nehemiah",
+      "chapter": 6,
+      "verse": 18,
+      "hebrewText": "כִּי־  רַבִּ֣ים   בִּֽיהוּדָ֗ה בַּעֲלֵ֤י",
+      "kjvText": "For [there were] many in Judah sworn",
+      "highlightedWord": "For [there were] many"
+    },
+    {
+      "reference": "Nehemiah 7:2",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "אֶת־ הָאֱלֹהִ֖ים  מֵרַבִּֽים׃",
+      "kjvText": "and feared God above many.",
+      "highlightedWord": "above many."
+    },
+    {
+      "reference": "Nehemiah 9:17",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "אֶֽרֶךְ־ אַפַּ֥יִם  וְרַב־   [וְחֶסֶד כ]",
+      "kjvText": "to anger, and of great kindness,",
+      "highlightedWord": "and of great"
+    },
+    {
+      "reference": "Nehemiah 9:19",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 19,
+      "hebrewText": "וְאַתָּה֙ בְּרַחֲמֶ֣יךָ  הָֽרַבִּ֔ים   לֹ֥א עֲזַבְתָּ֖ם",
+      "kjvText": "Yet thou in thy manifold mercies",
+      "highlightedWord": "Yet thou in thy manifold"
+    },
+    {
+      "reference": "Nehemiah 9:27",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 27,
+      "hebrewText": "תִּשְׁמָ֔ע וּֽכְרַחֲמֶ֣יךָ  הָֽרַבִּ֗ים   תִּתֵּ֤ן לָהֶם֙",
+      "kjvText": "[them] from heaven; and according to thy manifold mercies",
+      "highlightedWord": "and according to thy manifold"
+    },
+    {
+      "reference": "Nehemiah 9:28",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 28,
+      "hebrewText": "וְתַצִּילֵ֥ם כְּֽרַחֲמֶ֖יךָ  רַבּ֥וֹת   עִתִּֽים׃",
+      "kjvText": "[them] from heaven; and many times",
+      "highlightedWord": "and many"
+    },
+    {
+      "reference": "Nehemiah 9:30",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 30,
+      "hebrewText": "עֲלֵיהֶם֙ שָׁנִ֣ים  רַבּ֔וֹת   וַתָּ֨עַד בָּ֧ם",
+      "kjvText": "Yet many years didst thou forbear",
+      "highlightedWord": "Yet many"
+    },
+    {
+      "reference": "Nehemiah 9:31",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 31,
+      "hebrewText": "וּֽבְרַחֲמֶ֧יךָ  הָרַבִּ֛ים   לֹֽא־ עֲשִׂיתָ֥ם",
+      "kjvText": "Nevertheless for thy great mercies'",
+      "highlightedWord": "Nevertheless for thy great"
+    },
+    {
+      "reference": "Nehemiah 9:35",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 35,
+      "hebrewText": "בְּמַלְכוּתָם֩ וּבְטוּבְךָ֨  הָרָ֜ב   אֲשֶׁר־ נָתַ֣תָּ",
+      "kjvText": "thee in their kingdom, and in thy great goodness",
+      "highlightedWord": "and in thy great"
+    },
+    {
+      "reference": "Nehemiah 13:26",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 26,
+      "hebrewText": "יִשְׂרָאֵ֡ל וּבַגּוֹיִ֣ם  הָרַבִּים֩   לֹֽא־ הָיָ֨ה",
+      "kjvText": "sin by these things? yet among many nations",
+      "highlightedWord": "by these things? yet among many"
+    },
+    {
+      "reference": "Esther 1:4",
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "גְּדוּלָּת֑וֹ יָמִ֣ים  רַבִּ֔ים   שְׁמוֹנִ֥ים וּמְאַ֖ת",
+      "kjvText": "majesty many days,",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "Esther 1:7",
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "וְיֵ֥ין מַלְכ֛וּת  רָ֖ב   כְּיַ֥ד הַמֶּֽלֶךְ׃",
+      "kjvText": "wine in abundance, according to the state",
+      "highlightedWord": "in abundance,"
+    },
+    {
+      "reference": "Esther 1:8",
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "עַ֚ל כָּל־  רַ֣ב   בֵּית֔וֹ לַעֲשׂ֖וֹת",
+      "kjvText": "had appointed to all the officers of his house,",
+      "highlightedWord": "to all the officers"
+    },
+    {
+      "reference": "Esther 1:20",
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 20,
+      "hebrewText": "מַלְכוּת֔וֹ כִּ֥י  רַבָּ֖ה   הִ֑יא וְכָל־",
+      "kjvText": "throughout all his empire, (for it is great,) all the wives",
+      "highlightedWord": "(for it is great,)"
+    },
+    {
+      "reference": "Esther 2:8",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "וּֽבְהִקָּבֵ֞ץ נְעָר֥וֹת  רַבּ֛וֹת   אֶל־ שׁוּשַׁ֥ן",
+      "kjvText": "was heard, and when many maidens",
+      "highlightedWord": "and when many"
+    },
+    {
+      "reference": "Esther 4:3",
+      "book": "Esther",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "וָאֵ֔פֶר יֻצַּ֖ע  לָֽרַבִּֽים׃",
+      "kjvText": "and wailing; and many lay",
+      "highlightedWord": "and many"
+    },
+    {
+      "reference": "Esther 8:17",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "וְי֣וֹם ט֑וֹב  וְרַבִּ֞ים   מֵֽעַמֵּ֤י הָאָ֙רֶץ֙",
+      "kjvText": "day. And many of the people",
+      "highlightedWord": "And many"
+    },
+    {
+      "reference": "Job 1:3",
+      "book": "Job",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "אֲתוֹנ֔וֹת וַעֲבֻדָּ֖ה  רַבָּ֣ה   מְאֹ֑ד וַיְהִי֙",
+      "kjvText": "and a very great household;",
+      "highlightedWord": "great"
+    },
+    {
+      "reference": "Job 4:3",
+      "book": "Job",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "הִ֭נֵּה יִסַּ֣רְתָּ  רַבִּ֑ים   וְיָדַ֖יִם רָפ֣וֹת",
+      "kjvText": "Behold, thou hast instructed many, and thou hast strengthened",
+      "highlightedWord": "many,"
+    },
+    {
+      "reference": "Job 5:25",
+      "book": "Job",
+      "chapter": 5,
+      "verse": 25,
+      "hebrewText": "וְֽ֭יָדַעְתָּ כִּי־  רַ֣ב   זַרְעֶ֑ךָ וְ֝צֶאֱצָאֶ֗יךָ",
+      "kjvText": "also that thy seed [shall be] great, and thine offspring",
+      "highlightedWord": "[shall be] great,"
+    },
+    {
+      "reference": "Job 11:19",
+      "book": "Job",
+      "chapter": 11,
+      "verse": 19,
+      "hebrewText": "וְחִלּ֖וּ פָנֶ֣יךָ  רַבִּֽים׃",
+      "kjvText": "and none shall make [thee] afraid; yea, many shall make suit",
+      "highlightedWord": "yea, many"
+    },
+    {
+      "reference": "Job 16:2",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 2,
+      "hebrewText": "שָׁמַ֣עְתִּי כְאֵ֣לֶּה  רַבּ֑וֹת   מְנַחֲמֵ֖י עָמָ֣ל",
+      "kjvText": "I have heard many such things: miserable",
+      "highlightedWord": "many such things:"
+    },
+    {
+      "reference": "Job 22:5",
+      "book": "Job",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "הֲלֹ֣א רָעָֽתְךָ֣  רַבָּ֑ה   וְאֵֽין־ קֵ֝֗ץ",
+      "kjvText": "[Is] not thy wickedness great? and thine iniquities",
+      "highlightedWord": "great?"
+    },
+    {
+      "reference": "Job 23:6",
+      "book": "Job",
+      "chapter": 23,
+      "verse": 6,
+      "hebrewText": "הַבְּרָב־   כֹּ֭חַ יָרִ֣יב",
+      "kjvText": "[the thing that is] appointed for me: and many such",
+      "highlightedWord": "for me: and many"
+    },
+    {
+      "reference": "Job 23:14",
+      "book": "Job",
+      "chapter": 23,
+      "verse": 14,
+      "hebrewText": "חֻקִּ֑י וְכָהֵ֖נָּה  רַבּ֣וֹת   עִמּֽוֹ׃",
+      "kjvText": "[the thing that is] appointed for me: and many such",
+      "highlightedWord": "for me: and many"
+    },
+    {
+      "reference": "Job 30:18",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 18,
+      "hebrewText": "בְּרָב־   כֹּ֭חַ יִתְחַפֵּ֣שׂ",
+      "kjvText": "because my wealth [was] great, and because mine hand",
+      "highlightedWord": "[was] great,"
+    },
+    {
+      "reference": "Job 31:25",
+      "book": "Job",
+      "chapter": 31,
+      "verse": 25,
+      "hebrewText": "אֶ֭שְׂמַח כִּי־  רַ֣ב   חֵילִ֑י וְכִֽי־",
+      "kjvText": "because my wealth [was] great, and because mine hand",
+      "highlightedWord": "[was] great,"
+    },
+    {
+      "reference": "Job 31:34",
+      "book": "Job",
+      "chapter": 31,
+      "verse": 34,
+      "hebrewText": "אֶֽעֱר֨וֹץ ׀ הָ֘מ֤וֹן  רַבָּ֗ה   וּבוּז־ מִשְׁפָּח֥וֹת",
+      "kjvText": "Did I fear a great multitude,",
+      "highlightedWord": "a great"
+    },
+    {
+      "reference": "Job 32:9",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 9,
+      "hebrewText": "לֹֽא־  רַבִּ֥ים   יֶחְכָּ֑מוּ וּ֝זְקֵנִ֗ים",
+      "kjvText": "Great men are not [always] wise:",
+      "highlightedWord": "Great men"
+    },
+    {
+      "reference": "Job 35:9",
+      "book": "Job",
+      "chapter": 35,
+      "verse": 9,
+      "hebrewText": "יְשַׁוְּע֖וּ מִזְּר֣וֹעַ  רַבִּֽים׃",
+      "kjvText": "by reason of the arm of the mighty.",
+      "highlightedWord": "of the mighty."
+    },
+    {
+      "reference": "Job 36:18",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 18,
+      "hebrewText": "יְסִֽיתְךָ֣ בְסָ֑פֶק  וְרָב־   כֹּ֝֗פֶר אַל־",
+      "kjvText": "[and] distil upon man abundantly.",
+      "highlightedWord": "abundantly."
+    },
+    {
+      "reference": "Job 36:28",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 28,
+      "hebrewText": "עֲלֵ֤י ׀ אָדָ֬ם  רָֽב׃",
+      "kjvText": "[and] distil upon man abundantly.",
+      "highlightedWord": "abundantly."
+    },
+    {
+      "reference": "Job 38:21",
+      "book": "Job",
+      "chapter": 38,
+      "verse": 21,
+      "hebrewText": "וּמִסְפַּ֖ר יָמֶ֣יךָ  רַבִּֽים׃",
+      "kjvText": "of thy days [is] great?",
+      "highlightedWord": "[is] great?"
+    },
+    {
+      "reference": "Job 39:11",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 11,
+      "hebrewText": "בּ֭וֹ כִּי־  רַ֣ב   כֹּח֑וֹ וְתַעֲזֹ֖ב",
+      "kjvText": "him, because his strength [is] great? or wilt thou leave",
+      "highlightedWord": "[is] great?"
+    },
+    {
+      "reference": "Psalm 3:1",
+      "book": "Psalm",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "רַבּ֣וּ צָרָ֑י  רַ֝בִּ֗ים   קָמִ֥ים עָלָֽי׃",
+      "kjvText": "that trouble me! many [are] they that rise up",
+      "highlightedWord": "me! many"
+    },
+    {
+      "reference": "Psalm 3:2",
+      "book": "Psalm",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "רַבִּים֮   אֹמְרִ֪ים לְנַ֫פְשִׁ֥י",
+      "kjvText": "Many [there be] which say of my soul,",
+      "highlightedWord": "Many"
+    },
+    {
+      "reference": "Psalm 4:6",
+      "book": "Psalm",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "רַבִּ֥ים   אֹמְרִים֮ מִֽי־",
+      "kjvText": "[There be] many that say,",
+      "highlightedWord": "[There be] many"
+    },
+    {
+      "reference": "Psalm 18:16",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "יַֽ֝מְשֵׁ֗נִי מִמַּ֥יִם  רַבִּֽים׃",
+      "kjvText": "me, he drew me out of many waters.",
+      "highlightedWord": "me out of many"
+    },
+    {
+      "reference": "Psalm 19:10",
+      "book": "Psalm",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "מִ֭זָּהָב וּמִפַּ֣ז  רָ֑ב   וּמְתוּקִ֥ים מִ֝דְּבַ֗שׁ",
+      "kjvText": "[are they] than gold, yea, than much fine gold:",
+      "highlightedWord": "yea, than much"
+    },
+    {
+      "reference": "Psalm 19:11",
+      "book": "Psalm",
+      "chapter": 19,
+      "verse": 11,
+      "hebrewText": "בְּ֝שָׁמְרָ֗ם עֵ֣קֶב  רָֽב׃",
+      "kjvText": "[and] in keeping of them [there is] great reward.",
+      "highlightedWord": "of them [there is] great"
+    },
+    {
+      "reference": "Psalm 19:13",
+      "book": "Psalm",
+      "chapter": 19,
+      "verse": 13,
+      "hebrewText": "וְ֝נִקֵּ֗יתִי מִפֶּ֥שַֽׁע  רָֽב׃",
+      "kjvText": "and I shall be innocent from the great transgression.",
+      "highlightedWord": "from the great"
+    },
+    {
+      "reference": "Psalm 22:12",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 12,
+      "hebrewText": "סְ֭בָבוּנִי פָּרִ֣ים  רַבִּ֑ים   אַבִּירֵ֖י בָשָׁ֣ן",
+      "kjvText": "Many bulls have compassed",
+      "highlightedWord": "Many"
+    },
+    {
+      "reference": "Psalm 22:25",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 25,
+      "hebrewText": "תְֽהִלָּ֫תִ֥י בְּקָהָ֥ל  רָ֑ב   נְדָרַ֥י אֲ֝שַׁלֵּ֗ם",
+      "kjvText": "My praise [shall be] of thee in the great congregation:",
+      "highlightedWord": "[shall be] of thee in the great"
+    },
+    {
+      "reference": "Psalm 25:11",
+      "book": "Psalm",
+      "chapter": 25,
+      "verse": 11,
+      "hebrewText": "לַ֝עֲוֹנִ֗י כִּ֣י  רַב־   הֽוּא׃",
+      "kjvText": "mine iniquity; for it [is] great.",
+      "highlightedWord": "for it [is] great."
+    },
+    {
+      "reference": "Psalm 29:3",
+      "book": "Psalm",
+      "chapter": 29,
+      "verse": 3,
+      "hebrewText": "עַל־ מַ֥יִם  רַבִּֽים׃",
+      "kjvText": "the LORD [is] upon many waters.",
+      "highlightedWord": "[is] upon many"
+    },
+    {
+      "reference": "Psalm 31:13",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 13,
+      "hebrewText": "שָׁמַ֨עְתִּי ׀ דִּבַּ֥ת  רַבִּים֮   מָג֪וֹר מִסָּ֫בִ֥יב",
+      "kjvText": "the slander of many: fear",
+      "highlightedWord": "of many:"
+    },
+    {
+      "reference": "Psalm 31:19",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 19,
+      "hebrewText": "מָ֤ה  רַֽב־   טוּבְךָ֮ אֲשֶׁר־",
+      "kjvText": "[Oh] how great [is] thy goodness,",
+      "highlightedWord": "[Oh] how great"
+    },
+    {
+      "reference": "Psalm 32:6",
+      "book": "Psalm",
+      "chapter": 32,
+      "verse": 6,
+      "hebrewText": "לְ֭שֵׁטֶף מַ֣יִם  רַבִּ֑ים   אֵ֝לָ֗יו לֹ֣א",
+      "kjvText": "surely in the floods of great waters",
+      "highlightedWord": "of great"
+    },
+    {
+      "reference": "Psalm 32:10",
+      "book": "Psalm",
+      "chapter": 32,
+      "verse": 10,
+      "hebrewText": "רַבִּ֥ים   מַכְאוֹבִ֗ים לָרָ֫שָׁ֥ע",
+      "kjvText": "Many sorrows [shall be] to the wicked:",
+      "highlightedWord": "Many"
+    },
+    {
+      "reference": "Psalm 34:19",
+      "book": "Psalm",
+      "chapter": 34,
+      "verse": 19,
+      "hebrewText": "רַ֭בּוֹת   רָע֣וֹת צַדִּ֑יק",
+      "kjvText": "Many [are] the afflictions",
+      "highlightedWord": "Many"
+    },
+    {
+      "reference": "Psalm 35:18",
+      "book": "Psalm",
+      "chapter": 35,
+      "verse": 18,
+      "hebrewText": "א֭וֹדְךָ בְּקָהָ֣ל  רָ֑ב   בְּעַ֖ם עָצ֣וּם",
+      "kjvText": "I will give thee thanks in the great congregation:",
+      "highlightedWord": "in the great"
+    },
+    {
+      "reference": "Psalm 36:6",
+      "book": "Psalm",
+      "chapter": 36,
+      "verse": 6,
+      "hebrewText": "מִ֭שְׁפָּטֶךָ תְּה֣וֹם  רַבָּ֑ה   אָ֤דָֽם־ וּבְהֵמָ֖ה",
+      "kjvText": "thy judgments [are] a great deep:",
+      "highlightedWord": "[are] a great"
+    },
+    {
+      "reference": "Psalm 37:16",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 16,
+      "hebrewText": "מֵ֝הֲמ֗וֹן רְשָׁעִ֥ים  רַבִּֽים׃",
+      "kjvText": "than the riches of many wicked.",
+      "highlightedWord": "of many"
+    },
+    {
+      "reference": "Psalm 40:3",
+      "book": "Psalm",
+      "chapter": 40,
+      "verse": 3,
+      "hebrewText": "לֵֽאלֹ֫הֵ֥ינוּ יִרְא֣וּ  רַבִּ֣ים   וְיִירָ֑אוּ וְ֝יִבְטְח֗וּ",
+      "kjvText": "unto our God: many shall see",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "Psalm 40:5",
+      "book": "Psalm",
+      "chapter": 40,
+      "verse": 5,
+      "hebrewText": "רַבּ֤וֹת   עָשִׂ֨יתָ ׀ אַתָּ֤ה ׀",
+      "kjvText": "Many, O LORD my God,",
+      "highlightedWord": "Many,"
+    },
+    {
+      "reference": "Psalm 40:9",
+      "book": "Psalm",
+      "chapter": 40,
+      "verse": 9,
+      "hebrewText": "צֶ֨דֶק ׀ בְּקָ֘הָ֤ל  רָ֗ב   הִנֵּ֣ה שְׂ֭פָתַי",
+      "kjvText": "righteousness in the great congregation:",
+      "highlightedWord": "in the great"
+    },
+    {
+      "reference": "Psalm 40:10",
+      "book": "Psalm",
+      "chapter": 40,
+      "verse": 10,
+      "hebrewText": "וַ֝אֲמִתְּךָ֗ לְקָהָ֥ל  רָֽב׃",
+      "kjvText": "and thy truth from the great congregation.",
+      "highlightedWord": "from the great"
+    },
+    {
+      "reference": "Psalm 48:2",
+      "book": "Psalm",
+      "chapter": 48,
+      "verse": 2,
+      "hebrewText": "קִ֝רְיַ֗ת מֶ֣לֶךְ  רָֽב׃",
+      "kjvText": "the city of the great King.",
+      "highlightedWord": "of the great"
+    },
+    {
+      "reference": "Psalm 55:18",
+      "book": "Psalm",
+      "chapter": 55,
+      "verse": 18,
+      "hebrewText": "לִ֑י כִּֽי־  בְ֝רַבִּ֗ים   הָי֥וּ עִמָּדִֽי׃",
+      "kjvText": "from the battle [that was] against me: for there were many with me.",
+      "highlightedWord": "[that was] against me: for there were many"
+    },
+    {
+      "reference": "Psalm 56:2",
+      "book": "Psalm",
+      "chapter": 56,
+      "verse": 2,
+      "hebrewText": "הַיּ֑וֹם כִּֽי־  רַבִּ֨ים   לֹחֲמִ֖ים לִ֣י",
+      "kjvText": "swallow [me] up: for [they be] many that fight",
+      "highlightedWord": "[me] up: for [they be] many"
+    },
+    {
+      "reference": "Psalm 62:2",
+      "book": "Psalm",
+      "chapter": 62,
+      "verse": 2,
+      "hebrewText": "לֹא־ אֶמּ֥וֹט  רַבָּֽה׃",
+      "kjvText": "[he is] my defence; I shall not be greatly moved.",
+      "highlightedWord": "I shall not be greatly"
+    },
+    {
+      "reference": "Psalm 65:9",
+      "book": "Psalm",
+      "chapter": 65,
+      "verse": 9,
+      "hebrewText": "הָאָ֨רֶץ ׀ וַתְּשֹׁ֪קְקֶ֡הָ  רַבַּ֬ת   תַּעְשְׁרֶ֗נָּה פֶּ֣לֶג",
+      "kjvText": "and waterest it: thou greatly enrichest",
+      "highlightedWord": "it: thou greatly"
+    },
+    {
+      "reference": "Psalm 68:11",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 11,
+      "hebrewText": "הַֽ֝מְבַשְּׂר֗וֹת צָבָ֥א  רָֽב׃",
+      "kjvText": "the word: great [was] the company",
+      "highlightedWord": "great"
+    },
+    {
+      "reference": "Psalm 71:7",
+      "book": "Psalm",
+      "chapter": 71,
+      "verse": 7,
+      "hebrewText": "כְּ֭מוֹפֵת הָיִ֣יתִי  לְרַבִּ֑ים   וְ֝אַתָּ֗ה מַֽחֲסִי־",
+      "kjvText": "I am as a wonder unto many; but thou [art] my strong",
+      "highlightedWord": "unto many;"
+    },
+    {
+      "reference": "Psalm 71:20",
+      "book": "Psalm",
+      "chapter": 71,
+      "verse": 20,
+      "hebrewText": "ק) צָר֥וֹת  רַבּ֗וֹת   וְרָ֫ע֥וֹת תָּשׁ֥וּב",
+      "kjvText": "[Thou], which hast shewed me great and sore",
+      "highlightedWord": "me great"
+    },
+    {
+      "reference": "Psalm 77:19",
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 19,
+      "hebrewText": "ק) בְּמַ֣יִם  רַבִּ֑ים   וְ֝עִקְּבוֹתֶ֗יךָ לֹ֣א",
+      "kjvText": "and thy path in the great waters,",
+      "highlightedWord": "in the great"
+    },
+    {
+      "reference": "Psalm 78:15",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 15,
+      "hebrewText": "וַ֝יַּ֗שְׁקְ כִּתְהֹמ֥וֹת  רַבָּֽה׃",
+      "kjvText": "and gave [them] drink as [out of] the great depths.",
+      "highlightedWord": "as [out of] the great"
+    },
+    {
+      "reference": "Psalm 86:5",
+      "book": "Psalm",
+      "chapter": 86,
+      "verse": 5,
+      "hebrewText": "ט֣וֹב וְסַלָּ֑ח  וְרַב־   חֶ֝֗סֶד לְכָל־",
+      "kjvText": "and ready to forgive; and plenteous in mercy",
+      "highlightedWord": "and plenteous"
+    },
+    {
+      "reference": "Psalm 86:15",
+      "book": "Psalm",
+      "chapter": 86,
+      "verse": 15,
+      "hebrewText": "אֶ֥רֶךְ אַ֝פַּ֗יִם  וְרַב־   חֶ֥סֶד וֶאֱמֶֽת׃",
+      "kjvText": "longsuffering, and plenteous in mercy",
+      "highlightedWord": "and plenteous"
+    },
+    {
+      "reference": "Psalm 89:7",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 7,
+      "hebrewText": "בְּסוֹד־ קְדֹשִׁ֣ים  רַבָּ֑ה   וְ֝נוֹרָ֗א עַל־",
+      "kjvText": "God is greatly to be feared",
+      "highlightedWord": "is greatly"
+    },
+    {
+      "reference": "Psalm 89:50",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 50,
+      "hebrewText": "בְ֝חֵיקִ֗י כָּל־  רַבִּ֥ים   עַמִּֽים׃",
+      "kjvText": "in my bosom [the reproach of] all the mighty people;",
+      "highlightedWord": "[the reproach of] all the mighty"
+    },
+    {
+      "reference": "Psalm 93:4",
+      "book": "Psalm",
+      "chapter": 93,
+      "verse": 4,
+      "hebrewText": "מִקֹּל֨וֹת ׀ מַ֤יִם  רַבִּ֗ים   אַדִּירִ֣ים מִשְׁבְּרֵי־",
+      "kjvText": "than the noise of many waters,",
+      "highlightedWord": "of many"
+    },
+    {
+      "reference": "Psalm 97:1",
+      "book": "Psalm",
+      "chapter": 97,
+      "verse": 1,
+      "hebrewText": "יִ֝שְׂמְח֗וּ אִיִּ֥ים  רַבִּֽים׃",
+      "kjvText": "rejoice; let the multitude of isles",
+      "highlightedWord": "let the multitude"
+    },
+    {
+      "reference": "Psalm 103:8",
+      "book": "Psalm",
+      "chapter": 103,
+      "verse": 8,
+      "hebrewText": "אֶ֖רֶךְ אַפַּ֣יִם  וְרַב־   חָֽסֶד׃",
+      "kjvText": "slow to anger, and plenteous in mercy.",
+      "highlightedWord": "and plenteous"
+    },
+    {
+      "reference": "Psalm 106:43",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 43,
+      "hebrewText": "פְּעָמִ֥ים  רַבּ֗וֹת   יַצִּ֫ילֵ֥ם וְ֭הֵמָּה",
+      "kjvText": "Many times did he deliver",
+      "highlightedWord": "Many"
+    },
+    {
+      "reference": "Psalm 107:23",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 23,
+      "hebrewText": "מְ֝לָאכָ֗ה בְּמַ֣יִם  רַבִּֽים׃   ׆",
+      "kjvText": "that do business in great waters;",
+      "highlightedWord": "in great"
+    },
+    {
+      "reference": "Psalm 109:30",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 30,
+      "hebrewText": "בְּפִ֑י וּבְת֖וֹךְ  רַבִּ֣ים   אֲהַֽלְלֶֽנּוּ׃",
+      "kjvText": "him among the multitude.",
+      "highlightedWord": "the multitude."
+    },
+    {
+      "reference": "Psalm 110:6",
+      "book": "Psalm",
+      "chapter": 110,
+      "verse": 6,
+      "hebrewText": "עַל־ אֶ֥רֶץ  רַבָּֽה׃",
+      "kjvText": "the heads over many countries.",
+      "highlightedWord": "over many"
+    },
+    {
+      "reference": "Psalm 119:156",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 156,
+      "hebrewText": "רַחֲמֶ֖יךָ  רַבִּ֥ים ׀   יְהוָ֑ה כְּֽמִשְׁפָּטֶ֥יךָ",
+      "kjvText": "Great [are] thy tender mercies,",
+      "highlightedWord": "Great"
+    },
+    {
+      "reference": "Psalm 119:157",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 157,
+      "hebrewText": "רַ֭בִּים   רֹדְפַ֣י וְצָרָ֑י",
+      "kjvText": "Many [are] my persecutors",
+      "highlightedWord": "Many"
+    },
+    {
+      "reference": "Psalm 119:162",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 162,
+      "hebrewText": "כְּ֝מוֹצֵ֗א שָׁלָ֥ל  רָֽב׃",
+      "kjvText": "as one that findeth great spoil.",
+      "highlightedWord": "great"
+    },
+    {
+      "reference": "Psalm 119:165",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 165,
+      "hebrewText": "שָׁל֣וֹם  רָ֭ב   לְאֹהֲבֵ֣י תוֹרָתֶ֑ךָ",
+      "kjvText": "Great peace have they which love",
+      "highlightedWord": "Great"
+    },
+    {
+      "reference": "Psalm 120:6",
+      "book": "Psalm",
+      "chapter": 120,
+      "verse": 6,
+      "hebrewText": "רַ֭בַּת   שָֽׁכְנָה־ לָּ֣הּ",
+      "kjvText": "My soul hath long dwelt",
+      "highlightedWord": "hath long"
+    },
+    {
+      "reference": "Psalm 123:3",
+      "book": "Psalm",
+      "chapter": 123,
+      "verse": 3,
+      "hebrewText": "חָנֵּ֑נוּ כִּֽי־  רַ֝֗ב   שָׂבַ֥עְנוּ בֽוּז׃",
+      "kjvText": "have mercy upon us: for we are exceedingly filled",
+      "highlightedWord": "upon us: for we are exceedingly"
+    },
+    {
+      "reference": "Psalm 123:4",
+      "book": "Psalm",
+      "chapter": 123,
+      "verse": 4,
+      "hebrewText": "רַבַּת֮   שָֽׂבְעָה־ לָּ֪הּ",
+      "kjvText": "Our soul is exceedingly filled",
+      "highlightedWord": "is exceedingly"
+    },
+    {
+      "reference": "Psalm 129:1",
+      "book": "Psalm",
+      "chapter": 129,
+      "verse": 1,
+      "hebrewText": "שִׁ֗יר הַֽמַּ֫עֲל֥וֹת  רַ֭בַּת   צְרָר֣וּנִי מִנְּעוּרַ֑י",
+      "kjvText": "Many a time have they afflicted",
+      "highlightedWord": "Many a time"
+    },
+    {
+      "reference": "Psalm 129:2",
+      "book": "Psalm",
+      "chapter": 129,
+      "verse": 2,
+      "hebrewText": "רַ֭בַּת   צְרָר֣וּנִי מִנְּעוּרָ֑י",
+      "kjvText": "Many a time have they afflicted",
+      "highlightedWord": "Many a time"
+    },
+    {
+      "reference": "Psalm 135:10",
+      "book": "Psalm",
+      "chapter": 135,
+      "verse": 10,
+      "hebrewText": "שֶֽׁ֭הִכָּה גּוֹיִ֣ם  רַבִּ֑ים   וְ֝הָרַ֗ג מְלָכִ֥ים",
+      "kjvText": "Who smote great nations, and slew",
+      "highlightedWord": "great"
+    },
+    {
+      "reference": "Psalm 144:7",
+      "book": "Psalm",
+      "chapter": 144,
+      "verse": 7,
+      "hebrewText": "וְ֭הַצִּילֵנִי מִמַּ֣יִם  רַבִּ֑ים   מִ֝יַּ֗ד בְּנֵ֣י",
+      "kjvText": "me, and deliver me out of great waters,",
+      "highlightedWord": "me out of great"
+    },
+    {
+      "reference": "Psalm 145:7",
+      "book": "Psalm",
+      "chapter": 145,
+      "verse": 7,
+      "hebrewText": "זֵ֣כֶר  רַב־   טוּבְךָ֣ יַבִּ֑יעוּ",
+      "kjvText": "the memory of thy great goodness,",
+      "highlightedWord": "of thy great"
+    },
+    {
+      "reference": "Psalm 147:5",
+      "book": "Psalm",
+      "chapter": 147,
+      "verse": 5,
+      "hebrewText": "גָּד֣וֹל אֲדוֹנֵ֣ינוּ  וְרַב־   כֹּ֑חַ לִ֝תְבוּנָת֗וֹ",
+      "kjvText": "[is] our Lord, and of great power:",
+      "highlightedWord": "and of great"
+    },
+    {
+      "reference": "Proverbs 7:26",
+      "book": "Proverbs",
+      "chapter": 7,
+      "verse": 26,
+      "hebrewText": "כִּֽי־  רַבִּ֣ים   חֲלָלִ֣ים הִפִּ֑ילָה",
+      "kjvText": "For she hath cast down many wounded:",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "Proverbs 10:21",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 21,
+      "hebrewText": "צַ֭דִּיק יִרְע֣וּ  רַבִּ֑ים   וֶֽ֝אֱוִילִ֗ים בַּחֲסַר־",
+      "kjvText": "feed many: but fools",
+      "highlightedWord": "many:"
+    },
+    {
+      "reference": "Proverbs 13:7",
+      "book": "Proverbs",
+      "chapter": 13,
+      "verse": 7,
+      "hebrewText": "מִ֝תְרוֹשֵׁ֗שׁ וְה֣וֹן  רָֽב׃",
+      "kjvText": "yet [hath] great riches.",
+      "highlightedWord": "[hath] great"
+    },
+    {
+      "reference": "Proverbs 14:20",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 20,
+      "hebrewText": "וְאֹהֲבֵ֖י עָשִׁ֣יר  רַבִּֽים׃",
+      "kjvText": "but the rich [hath] many friends.",
+      "highlightedWord": "[hath] many"
+    },
+    {
+      "reference": "Proverbs 14:29",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 29,
+      "hebrewText": "אֶ֣רֶךְ אַ֭פַּיִם  רַב־   תְּבוּנָ֑ה וּקְצַר־",
+      "kjvText": "to wrath [is] of great understanding:",
+      "highlightedWord": "[is] of great"
+    },
+    {
+      "reference": "Proverbs 15:6",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "צַ֭דִּיק חֹ֣סֶן  רָ֑ב   וּבִתְבוּאַ֖ת רָשָׁ֣ע",
+      "kjvText": "of the righteous [is] much treasure:",
+      "highlightedWord": "[is] much"
+    },
+    {
+      "reference": "Proverbs 15:16",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 16,
+      "hebrewText": "יְהוָ֑ה מֵאוֹצָ֥ר  רָ֝֗ב   וּמְה֥וּמָה בֽוֹ׃",
+      "kjvText": "of the LORD than great treasure",
+      "highlightedWord": "than great"
+    },
+    {
+      "reference": "Proverbs 19:4",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 4,
+      "hebrewText": "יֹ֭סִיף רֵעִ֣ים  רַבִּ֑ים   וְ֝דָ֗ל מֵרֵ֥עהוּ",
+      "kjvText": "maketh many friends;",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "Proverbs 19:6",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "רַ֭בִּים   יְחַלּ֣וּ פְנֵֽי־",
+      "kjvText": "Many will intreat the favour",
+      "highlightedWord": "Many"
+    },
+    {
+      "reference": "Proverbs 19:21",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 21,
+      "hebrewText": "רַבּ֣וֹת   מַחֲשָׁב֣וֹת בְּלֶב־",
+      "kjvText": "[There are] many devices in a man's",
+      "highlightedWord": "[There are] many"
+    },
+    {
+      "reference": "Proverbs 22:1",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 1,
+      "hebrewText": "שֵׁ֭ם מֵעֹ֣שֶׁר  רָ֑ב   מִכֶּ֥סֶף וּ֝מִזָּהָ֗ב",
+      "kjvText": "[is] rather to be chosen than great riches,",
+      "highlightedWord": "than great"
+    },
+    {
+      "reference": "Proverbs 26:10",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 10,
+      "hebrewText": "רַ֥ב   מְחֽוֹלֵֽל־ כֹּ֑ל",
+      "kjvText": "The great [God] that formed",
+      "highlightedWord": "The great"
+    },
+    {
+      "reference": "Proverbs 28:2",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 2,
+      "hebrewText": "בְּפֶ֣שַֽׁע אֶ֭רֶץ  רַבִּ֣ים   שָׂרֶ֑יהָ וּבְאָדָ֥ם",
+      "kjvText": "of a land many [are] the princes",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "Proverbs 28:12",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 12,
+      "hebrewText": "בַּעֲלֹ֣ץ צַ֭דִּיקִים  רַבָּ֣ה   תִפְאָ֑רֶת וּבְק֥וּם",
+      "kjvText": "[men] do rejoice, [there is] great glory:",
+      "highlightedWord": "[there is] great"
+    },
+    {
+      "reference": "Proverbs 28:16",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "חֲסַ֣ר תְּ֭בוּנוֹת  וְרַ֥ב   מַעֲשַׁקּ֑וֹת [שֹׂנְאֵי",
+      "kjvText": "understanding [is] also a great oppressor:",
+      "highlightedWord": "[is] also a great"
+    },
+    {
+      "reference": "Proverbs 28:20",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 20,
+      "hebrewText": "אִ֣ישׁ אֱ֭מוּנוֹת  רַב־   בְּרָכ֑וֹת וְאָ֥ץ",
+      "kjvText": "man shall abound with blessings:",
+      "highlightedWord": "shall abound"
+    },
+    {
+      "reference": "Proverbs 28:27",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 27,
+      "hebrewText": "וּמַעְלִ֥ים עֵ֝ינָ֗יו  רַב־   מְאֵרֽוֹת׃",
+      "kjvText": "his eyes shall have many a curse.",
+      "highlightedWord": "shall have many"
+    },
+    {
+      "reference": "Proverbs 29:22",
+      "book": "Proverbs",
+      "chapter": 29,
+      "verse": 22,
+      "hebrewText": "וּבַ֖עַל חֵמָ֣ה  רַב־   פָּֽשַׁע׃",
+      "kjvText": "man aboundeth in transgression.",
+      "highlightedWord": "aboundeth in"
+    },
+    {
+      "reference": "Proverbs 29:26",
+      "book": "Proverbs",
+      "chapter": 29,
+      "verse": 26,
+      "hebrewText": "רַ֭בִּים   מְבַקְשִׁ֣ים פְּנֵי־",
+      "kjvText": "Many seek the ruler's",
+      "highlightedWord": "Many"
+    },
+    {
+      "reference": "Proverbs 31:29",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 29,
+      "hebrewText": "רַבּ֣וֹת   בָּ֭נוֹת עָ֣שׂוּ",
+      "kjvText": "Many daughters have done",
+      "highlightedWord": "Many"
+    },
+    {
+      "reference": "Ecclesiastes 1:18",
+      "book": "Ecclesiastes",
+      "chapter": 1,
+      "verse": 18,
+      "hebrewText": "בְּרֹ֥ב חָכְמָ֖ה  רָב־   כָּ֑עַס וְיוֹסִ֥יף",
+      "kjvText": "This also [is] vanity and a great evil.",
+      "highlightedWord": "and a great"
+    },
+    {
+      "reference": "Ecclesiastes 2:21",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "הֶ֖בֶל וְרָעָ֥ה  רַבָּֽה׃",
+      "kjvText": "This also [is] vanity and a great evil.",
+      "highlightedWord": "and a great"
+    },
+    {
+      "reference": "Ecclesiastes 6:1",
+      "book": "Ecclesiastes",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "תַּ֣חַת הַשָּׁ֑מֶשׁ  וְרַבָּ֥ה   הִ֖יא עַל־",
+      "kjvText": "under the sun, and it [is] common among men:",
+      "highlightedWord": "and it [is] common"
+    },
+    {
+      "reference": "Ecclesiastes 6:3",
+      "book": "Ecclesiastes",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "מֵאָ֡ה וְשָׁנִים֩  רַבּ֨וֹת   יִֽחְיֶ֜ה וְרַ֣ב ׀",
+      "kjvText": "[children], and live many years,",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "Ecclesiastes 6:3",
+      "book": "Ecclesiastes",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "רַבּ֨וֹת יִֽחְיֶ֜ה  וְרַ֣ב ׀   שֶׁיִּהְי֣וּ יְמֵֽי־",
+      "kjvText": "of his years be many, and his soul",
+      "highlightedWord": "be many,"
+    },
+    {
+      "reference": "Ecclesiastes 7:22",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 22,
+      "hebrewText": "גַּם־ פְּעָמִ֥ים  רַבּ֖וֹת   יָדַ֣ע לִבֶּ֑ךָ",
+      "kjvText": "but they have sought out many inventions.",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "Ecclesiastes 7:29",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 29,
+      "hebrewText": "בִקְשׁ֖וּ חִשְּׁבֹנ֥וֹת  רַבִּֽים׃",
+      "kjvText": "but they have sought out many inventions.",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "Ecclesiastes 8:6",
+      "book": "Ecclesiastes",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "רָעַ֥ת הָאָדָ֖ם  רַבָּ֥ה   עָלָֽיו׃",
+      "kjvText": "of man [is] great upon him.",
+      "highlightedWord": "[is] great"
+    },
+    {
+      "reference": "Ecclesiastes 10:6",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "הַסֶּ֔כֶל בַּמְּרוֹמִ֖ים  רַבִּ֑ים   וַעֲשִׁירִ֖ים בַּשֵּׁ֥פֶל",
+      "kjvText": "is set in great dignity,",
+      "highlightedWord": "in great"
+    },
+    {
+      "reference": "Songs 8:7",
+      "book": "Songs",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "מַ֣יִם  רַבִּ֗ים   לֹ֤א יֽוּכְלוּ֙",
+      "kjvText": "Many waters cannot",
+      "highlightedWord": "Many"
+    },
+    {
+      "reference": "Isaiah 2:3",
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "וְֽהָלְכ֞וּ עַמִּ֣ים  רַבִּ֗ים   וְאָמְרוּ֙ לְכ֣וּ ׀",
+      "kjvText": "And many people shall go",
+      "highlightedWord": "And many"
+    },
+    {
+      "reference": "Isaiah 2:4",
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "וְהוֹכִ֖יחַ לְעַמִּ֣ים  רַבִּ֑ים   וְכִתְּת֨וּ חַרְבוֹתָ֜ם",
+      "kjvText": "and shall rebuke many people:",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "Isaiah 5:9",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 9,
+      "hebrewText": "לֹ֞א בָּתִּ֤ים  רַבִּים֙   לְשַׁמָּ֣ה יִֽהְי֔וּ",
+      "kjvText": "Of a truth many houses",
+      "highlightedWord": "many"
+    },
+    {
+      "reference": "Isaiah 6:12",
+      "book": "Isaiah",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "אֶת־ הָאָדָ֑ם  וְרַבָּ֥ה   הָעֲזוּבָ֖ה בְּקֶ֥רֶב",
+      "kjvText": "far away, and [there be] a great forsaking",
+      "highlightedWord": "and [there be] a great"
+    },
+    {
+      "reference": "Isaiah 8:7",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "הַנָּהָ֗ר הָעֲצוּמִים֙  וְהָ֣רַבִּ֔ים   אֶת־ מֶ֥לֶךְ",
+      "kjvText": "strong and many, [even] the king",
+      "highlightedWord": "and many,"
+    },
+    {
+      "reference": "Isaiah 8:15",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "וְכָ֥שְׁלוּ בָ֖ם  רַבִּ֑ים   וְנָפְל֣וּ וְנִשְׁבָּ֔רוּ",
+      "kjvText": "And many among them shall stumble,",
+      "highlightedWord": "And many"
+    },
+    {
+      "reference": "Isaiah 13:4",
+      "book": "Isaiah",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "דְּמ֣וּת עַם־  רָ֑ב   ק֠וֹל שְׁא֞וֹן",
+      "kjvText": "like as of a great people;",
+      "highlightedWord": "of a great"
+    },
+    {
+      "reference": "Isaiah 16:14",
+      "book": "Isaiah",
+      "chapter": 16,
+      "verse": 14,
+      "hebrewText": "בְּכֹ֖ל הֶהָמ֣וֹן  הָרָ֑ב   וּשְׁאָ֥ר מְעַ֛ט",
+      "kjvText": "shall be contemned, with all that great multitude;",
+      "highlightedWord": "with all that great"
+    },
+    {
+      "reference": "Isaiah 17:12",
+      "book": "Isaiah",
+      "chapter": 17,
+      "verse": 12,
+      "hebrewText": "הֲמוֹן֙ עַמִּ֣ים  רַבִּ֔ים   כַּהֲמ֥וֹת יַמִּ֖ים",
+      "kjvText": "to the multitude of many people,",
+      "highlightedWord": "of many"
+    },
+    {
+      "reference": "Isaiah 17:13",
+      "book": "Isaiah",
+      "chapter": 17,
+      "verse": 13,
+      "hebrewText": "כִּשְׁא֞וֹן מַ֤יִם  רַבִּים֙   יִשָּׁא֔וּן וְגָ֥עַר",
+      "kjvText": "like the rushing of many waters:",
+      "highlightedWord": "of many"
+    },
+    {
+      "reference": "Isaiah 19:20",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 20,
+      "hebrewText": "לָהֶ֛ם מוֹשִׁ֥יעַ  וָרָ֖ב   וְהִצִּילָֽם׃",
+      "kjvText": "them a saviour, and a great one, and he shall deliver",
+      "highlightedWord": "and a great one,"
+    },
+    {
+      "reference": "Isaiah 21:7",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 7,
+      "hebrewText": "וְהִקְשִׁ֥יב קֶ֖שֶׁב  רַב־   קָֽשֶׁב׃",
+      "kjvText": "diligently with much heed:",
+      "highlightedWord": "with much"
+    },
+    {
+      "reference": "Isaiah 23:3",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 3,
+      "hebrewText": "וּבְמַ֤יִם  רַבִּים֙   זֶ֣רַע שִׁחֹ֔ר",
+      "kjvText": "And by great waters the seed",
+      "highlightedWord": "And by great"
+    }
+  ]
+}

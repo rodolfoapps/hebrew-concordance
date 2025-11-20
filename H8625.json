@@ -1,0 +1,35 @@
+{
+  "number": "H8625",
+  "lemma": "תְּקַל",
+  "translit": "tqal",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 5:25",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 25,
+      "hebrewText": "מְנֵ֥א מְנֵ֖א  תְּקֵ֥ל   וּפַרְסִֽין׃",
+      "kjvText": "MENE, MENE, TEKEL, UPHARSIN.",
+      "highlightedWord": "TEKEL,"
+    },
+    {
+      "reference": "Daniel 5:27",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 27,
+      "hebrewText": "תְּקֵ֑ל   תְּקִ֥ילְתָּה בְמֹֽאזַנְיָ֖א",
+      "kjvText": "TEKEL; Thou art weighed",
+      "highlightedWord": "TEKEL;"
+    },
+    {
+      "reference": "Daniel 5:27",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 27,
+      "hebrewText": "תְּקֵ֑ל  תְּקִ֥ילְתָּה   בְמֹֽאזַנְיָ֖א וְהִשְׁתְּכַ֥חַתְּ",
+      "kjvText": "TEKEL; Thou art weighed in the balances,",
+      "highlightedWord": "Thou art weighed"
+    }
+  ]
+}

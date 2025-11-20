@@ -1,0 +1,26 @@
+{
+  "number": "H5602",
+  "lemma": "סֵ֫פֶל",
+  "translit": "sephel",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 5:25",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 25,
+      "hebrewText": "חָלָ֣ב נָתָ֑נָה  בְּסֵ֥פֶל   אַדִּירִ֖ים הִקְרִ֥יבָה",
+      "kjvText": "butter in a lordly dish.",
+      "highlightedWord": "dish."
+    },
+    {
+      "reference": "Judges 6:38",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 38,
+      "hebrewText": "הַגִּזָּ֔ה מְל֥וֹא  הַסֵּ֖פֶל   מָֽיִם׃",
+      "kjvText": "out of the fleece, a bowl full",
+      "highlightedWord": "a bowl"
+    }
+  ]
+}

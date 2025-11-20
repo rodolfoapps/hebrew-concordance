@@ -1,0 +1,44 @@
+{
+  "number": "H7880",
+  "lemma": "שִׂ֫יחַ",
+  "translit": "siach",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 2:5",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "וְכֹ֣ל ׀  שִׂ֣יחַ   הַשָּׂדֶ֗ה טֶ֚רֶם",
+      "kjvText": "And every plant of the field before",
+      "highlightedWord": "And every plant"
+    },
+    {
+      "reference": "Genesis 21:15",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 15,
+      "hebrewText": "תַּ֖חַת אַחַ֥ד  הַשִּׂיחִֽם׃",
+      "kjvText": "the child under one of the shrubs.",
+      "highlightedWord": "of the shrubs."
+    },
+    {
+      "reference": "Job 30:4",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 4,
+      "hebrewText": "מַלּ֣וּחַ עֲלֵי־  שִׂ֑יחַ   וְשֹׁ֖רֶשׁ רְתָמִ֣ים",
+      "kjvText": "mallows by the bushes, and juniper",
+      "highlightedWord": "by the bushes,"
+    },
+    {
+      "reference": "Job 30:7",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 7,
+      "hebrewText": "בֵּין־  שִׂיחִ֥ים   יִנְהָ֑קוּ תַּ֖חַת",
+      "kjvText": "Among the bushes they brayed;",
+      "highlightedWord": "Among the bushes"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H0552",
+  "lemma": "אֻמְנָם",
+  "translit": "umnam",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 18:13",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 13,
+      "hebrewText": "לֵאמֹ֗ר הַאַ֥ף  אֻמְנָ֛ם   אֵלֵ֖ד וַאֲנִ֥י",
+      "kjvText": "saying, Shall I of a surety bear",
+      "highlightedWord": "Shall I of a surety"
+    },
+    {
+      "reference": "Numbers 22:37",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 37,
+      "hebrewText": "הָלַ֖כְתָּ אֵלָ֑י  הַֽאֻמְנָ֔ם   לֹ֥א אוּכַ֖ל",
+      "kjvText": "thou not unto me? am I not able indeed to promote thee to honour?",
+      "highlightedWord": "indeed"
+    },
+    {
+      "reference": "1 Kings 8:27",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 27,
+      "hebrewText": "כִּ֚י  הַֽאֻמְנָ֔ם   יֵשֵׁ֥ב אֱלֹהִ֖ים",
+      "kjvText": "But will God indeed dwell",
+      "highlightedWord": "indeed"
+    },
+    {
+      "reference": "2 Chronicles 6:18",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 18,
+      "hebrewText": "כִּ֚י  הַֽאֻמְנָ֔ם   יֵשֵׁ֧ב אֱלֹהִ֛ים",
+      "kjvText": "But will God in very deed dwell",
+      "highlightedWord": "in very deed"
+    },
+    {
+      "reference": "Psalm 58:1",
+      "book": "Psalm",
+      "chapter": 58,
+      "verse": 1,
+      "hebrewText": "לְדָוִ֥ד מִכְתָּֽם׃  הַֽאֻמְנָ֗ם   אֵ֣לֶם צֶ֭דֶק",
+      "kjvText": "Do ye indeed speak righteousness,",
+      "highlightedWord": "Do ye indeed"
+    }
+  ]
+}

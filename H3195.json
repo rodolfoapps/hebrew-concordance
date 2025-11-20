@@ -1,0 +1,35 @@
+{
+  "number": "H3195",
+  "lemma": "יְטוּר",
+  "translit": "Yetur",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 25:15",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 15,
+      "hebrewText": "חֲדַ֣ד וְתֵימָ֔א  יְט֥וּר   נָפִ֖ישׁ וָקֵֽדְמָה׃",
+      "kjvText": "and Tema, Jetur, Naphish,",
+      "highlightedWord": "Jetur,"
+    },
+    {
+      "reference": "1 Chronicles 1:31",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 31,
+      "hebrewText": "יְט֥וּר   נָפִ֖ישׁ וָקֵ֑דְמָה",
+      "kjvText": "Jetur, Naphish, and Kedemah.",
+      "highlightedWord": "Jetur,"
+    },
+    {
+      "reference": "1 Chronicles 5:19",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 19,
+      "hebrewText": "עִם־ הַֽהַגְרִיאִ֑ים  וִיט֥וּר   וְנָפִ֖ישׁ וְנוֹדָֽב׃",
+      "kjvText": "with the Hagarites, with Jetur, and Nephish,",
+      "highlightedWord": "with Jetur,"
+    }
+  ]
+}

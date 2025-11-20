@@ -1,0 +1,53 @@
+{
+  "number": "H6617",
+  "lemma": "פָּתַל",
+  "translit": "pathal",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 30:8",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 8,
+      "hebrewText": "נַפְתּוּלֵ֨י אֱלֹהִ֧ים ׀  נִפְתַּ֛לְתִּי   עִם־ אֲחֹתִ֖י",
+      "kjvText": "wrestlings have I wrestled with my sister,",
+      "highlightedWord": "have I wrestled"
+    },
+    {
+      "reference": "2 Samuel 22:27",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 27,
+      "hebrewText": "וְעִם־ עִקֵּ֖שׁ  תִּתַּפָּֽל׃",
+      "kjvText": "and with the froward thou wilt shew thyself unsavoury.",
+      "highlightedWord": "thou wilt shew thyself unsavoury."
+    },
+    {
+      "reference": "Job 5:13",
+      "book": "Job",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "בְּעָרְמָ֑ם וַעֲצַ֖ת  נִפְתָּלִ֣ים   נִמְהָֽרָה׃",
+      "kjvText": "and the counsel of the froward is carried headlong.",
+      "highlightedWord": "of the froward"
+    },
+    {
+      "reference": "Psalm 18:26",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 26,
+      "hebrewText": "וְעִם־ עִ֝קֵּ֗שׁ  תִּתְפַּתָּֽל׃",
+      "kjvText": "and with the froward thou wilt shew thyself froward.",
+      "highlightedWord": "thou wilt shew thyself froward."
+    },
+    {
+      "reference": "Proverbs 8:8",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "אֵ֥ין בָּ֝הֶ֗ם  נִפְתָּ֥ל   וְעִקֵּֽשׁ׃",
+      "kjvText": "[are] in righteousness; [there is] nothing froward or perverse",
+      "highlightedWord": "[there is] nothing froward"
+    }
+  ]
+}

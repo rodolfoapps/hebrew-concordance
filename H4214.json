@@ -1,0 +1,26 @@
+{
+  "number": "H4214",
+  "lemma": "מִזְרֶה",
+  "translit": "mizreh",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 30:24",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 24,
+      "hebrewText": "זֹרֶ֥ה בָרַ֖חַת  וּבַמִּזְרֶֽה׃",
+      "kjvText": "with the shovel and with the fan.",
+      "highlightedWord": "and with the fan."
+    },
+    {
+      "reference": "Jeremiah 15:7",
+      "book": "Jeremiah",
+      "chapter": 15,
+      "verse": 7,
+      "hebrewText": "וָאֶזְרֵ֥ם  בְּמִזְרֶ֖ה   בְּשַׁעֲרֵ֣י הָאָ֑רֶץ",
+      "kjvText": "And I will fan them with a fan in the gates",
+      "highlightedWord": "them with a fan"
+    }
+  ]
+}

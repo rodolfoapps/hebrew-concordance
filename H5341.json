@@ -1,0 +1,557 @@
+{
+  "number": "H5341",
+  "lemma": "נָצַר",
+  "translit": "natsar",
+  "totalOccurrences": 61,
+  "occurrences": [
+    {
+      "reference": "Exodus 34:7",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 7,
+      "hebrewText": "נֹצֵ֥ר   חֶ֙סֶד֙ לָאֲלָפִ֔ים",
+      "kjvText": "Keeping mercy for thousands,",
+      "highlightedWord": "Keeping"
+    },
+    {
+      "reference": "Deuteronomy 32:10",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 10,
+      "hebrewText": "יְסֹֽבְבֶ֙נְהוּ֙ יְב֣וֹנְנֵ֔הוּ  יִצְּרֶ֖נְהוּ   כְּאִישׁ֥וֹן עֵינֽוֹ׃",
+      "kjvText": "he instructed him, he kept him as the apple",
+      "highlightedWord": "him, he kept"
+    },
+    {
+      "reference": "Deuteronomy 33:9",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 9,
+      "hebrewText": "אִמְרָתֶ֔ךָ וּבְרִֽיתְךָ֖  יִנְצֹֽרוּ׃",
+      "kjvText": "thy word, and kept thy covenant.",
+      "highlightedWord": "and kept"
+    },
+    {
+      "reference": "2 Kings 17:9",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 9,
+      "hebrewText": "עָ֣רֵיהֶ֔ם מִמִּגְדַּ֥ל  נוֹצְרִ֖ים   עַד־ עִ֥יר",
+      "kjvText": "from the tower of the watchmen to the fenced",
+      "highlightedWord": "of the watchmen"
+    },
+    {
+      "reference": "2 Kings 18:8",
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 8,
+      "hebrewText": "גְּבוּלֶ֑יהָ מִמִּגְדַּ֥ל  נוֹצְרִ֖ים   עַד־ עִ֥יר",
+      "kjvText": "thereof, from the tower of the watchmen to the fenced",
+      "highlightedWord": "of the watchmen"
+    },
+    {
+      "reference": "Job 7:20",
+      "book": "Job",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "אֶפְעַ֨ל ׀ לָךְ֮  נֹצֵ֪ר   הָאָ֫דָ֥ם לָ֤מָה",
+      "kjvText": "what shall I do unto thee, O thou preserver of men?",
+      "highlightedWord": "unto thee, O thou preserver"
+    },
+    {
+      "reference": "Job 27:18",
+      "book": "Job",
+      "chapter": 27,
+      "verse": 18,
+      "hebrewText": "וּ֝כְסֻכָּ֗ה עָשָׂ֥ה  נֹצֵֽר׃",
+      "kjvText": "and as a booth [that] the keeper maketh.",
+      "highlightedWord": "[that] the keeper"
+    },
+    {
+      "reference": "Psalm 12:7",
+      "book": "Psalm",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "יְהוָ֥ה תִּשְׁמְרֵ֑ם  תִּצְּרֶ֓נּוּ ׀   מִן־ הַדּ֖וֹר",
+      "kjvText": "them, O LORD, thou shalt preserve them from this",
+      "highlightedWord": "thou shalt preserve"
+    },
+    {
+      "reference": "Psalm 25:10",
+      "book": "Psalm",
+      "chapter": 25,
+      "verse": 10,
+      "hebrewText": "חֶ֣סֶד וֶאֱמֶ֑ת  לְנֹצְרֵ֥י   בְ֝רִית֗וֹ וְעֵדֹתָֽיו׃",
+      "kjvText": "and truth unto such as keep his covenant",
+      "highlightedWord": "unto such as keep"
+    },
+    {
+      "reference": "Psalm 25:21",
+      "book": "Psalm",
+      "chapter": 25,
+      "verse": 21,
+      "hebrewText": "תֹּם־ וָיֹ֥שֶׁר  יִצְּר֑וּנִי   כִּ֝֗י קִוִּיתִֽיךָ׃",
+      "kjvText": "and uprightness preserve me; for I wait",
+      "highlightedWord": "preserve"
+    },
+    {
+      "reference": "Psalm 31:23",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 23,
+      "hebrewText": "חֲסִ֫ידָ֥יו אֱ֭מוּנִים  נֹצֵ֣ר   יְהוָ֑ה וּמְשַׁלֵּ֥ם",
+      "kjvText": "[for] the LORD preserveth the faithful,",
+      "highlightedWord": "preserveth"
+    },
+    {
+      "reference": "Psalm 32:7",
+      "book": "Psalm",
+      "chapter": 32,
+      "verse": 7,
+      "hebrewText": "לִי֮ מִצַּ֪ר  תִּ֫צְּרֵ֥נִי   רָנֵּ֥י פַלֵּ֑ט",
+      "kjvText": "Thou [art] my hiding place; thou shalt preserve me from trouble;",
+      "highlightedWord": "thou shalt preserve"
+    },
+    {
+      "reference": "Psalm 34:13",
+      "book": "Psalm",
+      "chapter": 34,
+      "verse": 13,
+      "hebrewText": "נְצֹ֣ר   לְשׁוֹנְךָ֣ מֵרָ֑ע",
+      "kjvText": "Keep thy tongue from evil,",
+      "highlightedWord": "Keep"
+    },
+    {
+      "reference": "Psalm 40:11",
+      "book": "Psalm",
+      "chapter": 40,
+      "verse": 11,
+      "hebrewText": "וַ֝אֲמִתְּךָ֗ תָּמִ֥יד  יִצְּרֽוּנִי׃",
+      "kjvText": "and thy truth continually preserve me.",
+      "highlightedWord": "preserve"
+    },
+    {
+      "reference": "Psalm 61:7",
+      "book": "Psalm",
+      "chapter": 61,
+      "verse": 7,
+      "hebrewText": "וֶ֝אֱמֶ֗ת מַ֣ן  יִנְצְרֻֽהוּ׃",
+      "kjvText": "and truth, [which] may preserve him.",
+      "highlightedWord": "[which] may preserve"
+    },
+    {
+      "reference": "Psalm 64:1",
+      "book": "Psalm",
+      "chapter": 64,
+      "verse": 1,
+      "hebrewText": "מִפַּ֥חַד א֝וֹיֵ֗ב  תִּצֹּ֥ר   חַיָּֽי׃",
+      "kjvText": "in my prayer: preserve my life",
+      "highlightedWord": "preserve"
+    },
+    {
+      "reference": "Psalm 78:7",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 7,
+      "hebrewText": "אֵ֑ל וּמִצְוֹתָ֥יו  יִנְצֹֽרוּ׃",
+      "kjvText": "of God, but keep his commandments:",
+      "highlightedWord": "but keep"
+    },
+    {
+      "reference": "Psalm 105:45",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 45,
+      "hebrewText": "חֻ֭קָּיו וְתוֹרֹתָ֥יו  יִנְצֹ֗רוּ   הַֽלְלוּ־ יָֽהּ׃",
+      "kjvText": "his statutes, and keep his laws.",
+      "highlightedWord": "and keep"
+    },
+    {
+      "reference": "Psalm 119:2",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 2,
+      "hebrewText": "אַ֭שְׁרֵי  נֹצְרֵ֥י   עֵדֹתָ֗יו בְּכָל־",
+      "kjvText": "Blessed [are] they that keep his testimonies,",
+      "highlightedWord": "[are] they that keep"
+    },
+    {
+      "reference": "Psalm 119:22",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 22,
+      "hebrewText": "כִּ֖י עֵדֹתֶ֣יךָ  נָצָֽרְתִּי׃",
+      "kjvText": "and contempt; for I have kept thy testimonies.",
+      "highlightedWord": "for I have kept"
+    },
+    {
+      "reference": "Psalm 119:33",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 33,
+      "hebrewText": "דֶּ֥רֶךְ חֻקֶּ֗יךָ  וְאֶצְּרֶ֥נָּה   עֵֽקֶב׃",
+      "kjvText": "of thy statutes; and I shall keep it [unto] the end.",
+      "highlightedWord": "and I shall keep"
+    },
+    {
+      "reference": "Psalm 119:34",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 34,
+      "hebrewText": "הֲ֭בִינֵנִי  וְאֶצְּרָ֥ה   תֽוֹרָתֶ֗ךָ וְאֶשְׁמְרֶ֥נָּה",
+      "kjvText": "Give me understanding, and I shall keep thy law;",
+      "highlightedWord": "and I shall keep"
+    },
+    {
+      "reference": "Psalm 119:56",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 56,
+      "hebrewText": "כִּ֖י פִקֻּדֶ֣יךָ  נָצָֽרְתִּי׃",
+      "kjvText": "This I had, because I kept thy precepts.",
+      "highlightedWord": "This I had, because I kept"
+    },
+    {
+      "reference": "Psalm 119:69",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 69,
+      "hebrewText": "בְּכָל־ לֵ֤ב ׀  אֱצֹּ֬ר   פִּקּוּדֶֽיךָ׃",
+      "kjvText": "a lie against me: [but] I will keep thy precepts",
+      "highlightedWord": "against me: [but] I will keep"
+    },
+    {
+      "reference": "Psalm 119:100",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 100,
+      "hebrewText": "כִּ֖י פִקּוּדֶ֣יךָ  נָצָֽרְתִּי׃",
+      "kjvText": "more than the ancients, because I keep thy precepts.",
+      "highlightedWord": "because I keep"
+    },
+    {
+      "reference": "Psalm 119:115",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 115,
+      "hebrewText": "מִמֶּ֥נִּי מְרֵעִ֑ים  וְ֝אֶצְּרָ֗ה   מִצְוֹ֥ת אֱלֹהָֽי׃",
+      "kjvText": "from me, ye evildoers: for I will keep the commandments",
+      "highlightedWord": "for I will keep"
+    },
+    {
+      "reference": "Psalm 119:129",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 129,
+      "hebrewText": "עַל־ כֵּ֝֗ן  נְצָרָ֥תַם   נַפְשִֽׁי׃",
+      "kjvText": "therefore doth my soul keep them.",
+      "highlightedWord": "keep"
+    },
+    {
+      "reference": "Psalm 119:145",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 145,
+      "hebrewText": "יְהוָ֗ה חֻקֶּ֥יךָ  אֶצֹּֽרָה׃",
+      "kjvText": "me, O LORD: I will keep thy statutes.",
+      "highlightedWord": "I will keep"
+    },
+    {
+      "reference": "Psalm 140:1",
+      "book": "Psalm",
+      "chapter": 140,
+      "verse": 1,
+      "hebrewText": "מֵאִ֖ישׁ חֲמָסִ֣ים  תִּנְצְרֵֽנִי׃",
+      "kjvText": "man: preserve me from the violent",
+      "highlightedWord": "preserve"
+    },
+    {
+      "reference": "Psalm 140:4",
+      "book": "Psalm",
+      "chapter": 140,
+      "verse": 4,
+      "hebrewText": "מֵאִ֣ישׁ חֲמָסִ֣ים  תִּנְצְרֵ֑נִי   אֲשֶׁ֥ר חָ֝שְׁב֗וּ",
+      "kjvText": "of the wicked; preserve me from the violent",
+      "highlightedWord": "preserve"
+    },
+    {
+      "reference": "Psalm 141:3",
+      "book": "Psalm",
+      "chapter": 141,
+      "verse": 3,
+      "hebrewText": "שָׁמְרָ֣ה לְפִ֑י  נִ֝צְּרָ֗ה   עַל־ דַּ֥ל",
+      "kjvText": "before my mouth; keep the door",
+      "highlightedWord": "keep"
+    },
+    {
+      "reference": "Proverbs 2:8",
+      "book": "Proverbs",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "לִ֭נְצֹר   אָרְח֣וֹת מִשְׁפָּ֑ט",
+      "kjvText": "He keepeth the paths of judgment,",
+      "highlightedWord": "He keepeth"
+    },
+    {
+      "reference": "Proverbs 2:11",
+      "book": "Proverbs",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "עָלֶ֗יךָ תְּבוּנָ֥ה  תִנְצְרֶֽכָּה׃",
+      "kjvText": "thee, understanding shall keep thee:",
+      "highlightedWord": "shall keep"
+    },
+    {
+      "reference": "Proverbs 3:1",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "תִּשְׁכָּ֑ח וּ֝מִצְוֹתַ֗י  יִצֹּ֥ר   לִבֶּֽךָ׃",
+      "kjvText": "but let thine heart keep my commandments:",
+      "highlightedWord": "keep"
+    },
+    {
+      "reference": "Proverbs 3:21",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 21,
+      "hebrewText": "יָלֻ֣זוּ מֵעֵינֶ֑יךָ  נְצֹ֥ר   תֻּ֝שִׁיָּ֗ה וּמְזִמָּֽה׃",
+      "kjvText": "from thine eyes: keep sound wisdom",
+      "highlightedWord": "keep"
+    },
+    {
+      "reference": "Proverbs 4:6",
+      "book": "Proverbs",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "וְתִשְׁמְרֶ֑ךָּ אֱהָבֶ֥הָ  וְתִצְּרֶֽךָּ׃",
+      "kjvText": "thee: love her, and she shall keep thee.",
+      "highlightedWord": "her, and she shall keep"
+    },
+    {
+      "reference": "Proverbs 4:13",
+      "book": "Proverbs",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "אַל־ תֶּ֑רֶף  נִ֝צְּרֶ֗הָ   כִּי־ הִ֥יא",
+      "kjvText": "let [her] not go: keep her; for she [is] thy life.",
+      "highlightedWord": "keep"
+    },
+    {
+      "reference": "Proverbs 4:23",
+      "book": "Proverbs",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "מִֽכָּל־ מִ֭שְׁמָר  נְצֹ֣ר   לִבֶּ֑ךָ כִּֽי־",
+      "kjvText": "Keep thy heart with all diligence;",
+      "highlightedWord": "Keep"
+    },
+    {
+      "reference": "Proverbs 5:2",
+      "book": "Proverbs",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "וְ֝דַ֗עַת שְׂפָתֶ֥יךָ  יִנְצֹֽרוּ׃",
+      "kjvText": "and [that] thy lips may keep knowledge.",
+      "highlightedWord": "may keep"
+    },
+    {
+      "reference": "Proverbs 6:20",
+      "book": "Proverbs",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "נְצֹ֣ר   בְּ֭נִי מִצְוַ֣ת",
+      "kjvText": "My son, keep thy father's commandment,",
+      "highlightedWord": "keep"
+    },
+    {
+      "reference": "Proverbs 7:10",
+      "book": "Proverbs",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "שִׁ֥ית ז֝וֹנָ֗ה  וּנְצֻ֥רַת   לֵֽב׃",
+      "kjvText": "of an harlot, and subtil of heart.",
+      "highlightedWord": "and subtil"
+    },
+    {
+      "reference": "Proverbs 13:3",
+      "book": "Proverbs",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "נֹצֵ֣ר   פִּ֭יו שֹׁמֵ֣ר",
+      "kjvText": "He that keepeth his mouth keepeth",
+      "highlightedWord": "He that keepeth"
+    },
+    {
+      "reference": "Proverbs 13:6",
+      "book": "Proverbs",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "צְ֭דָקָה  תִּצֹּ֣ר   תָּם־ דָּ֑רֶךְ",
+      "kjvText": "Righteousness keepeth [him that is] upright",
+      "highlightedWord": "keepeth"
+    },
+    {
+      "reference": "Proverbs 16:17",
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 17,
+      "hebrewText": "שֹׁמֵ֥ר נַ֝פְשׁ֗וֹ  נֹצֵ֥ר   דַּרְכּֽוֹ׃",
+      "kjvText": "from evil: he that keepeth his way",
+      "highlightedWord": "he that keepeth"
+    },
+    {
+      "reference": "Proverbs 20:28",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 28,
+      "hebrewText": "חֶ֣סֶד וֶ֭אֱמֶת  יִצְּרוּ־   מֶ֑לֶךְ וְסָעַ֖ד",
+      "kjvText": "and truth preserve the king:",
+      "highlightedWord": "preserve"
+    },
+    {
+      "reference": "Proverbs 22:12",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 12,
+      "hebrewText": "עֵינֵ֣י יְ֭הוָה  נָ֣צְרוּ   דָ֑עַת וַ֝יְסַלֵּ֗ף",
+      "kjvText": "of the LORD preserve knowledge,",
+      "highlightedWord": "preserve"
+    },
+    {
+      "reference": "Proverbs 24:12",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 12,
+      "hebrewText": "הֽוּא־ יָבִ֗ין  וְנֹצֵ֣ר   נַ֭פְשְׁךָ ה֣וּא",
+      "kjvText": "consider [it]? and he that keepeth thy soul,",
+      "highlightedWord": "[it]? and he that keepeth"
+    },
+    {
+      "reference": "Proverbs 27:18",
+      "book": "Proverbs",
+      "chapter": 27,
+      "verse": 18,
+      "hebrewText": "נֹצֵ֣ר   תְּ֭אֵנָה יֹאכַ֣ל",
+      "kjvText": "Whoso keepeth the fig tree shall eat",
+      "highlightedWord": "Whoso keepeth"
+    },
+    {
+      "reference": "Proverbs 28:7",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 7,
+      "hebrewText": "נוֹצֵ֣ר   תּ֭וֹרָה בֵּ֣ן",
+      "kjvText": "Whoso keepeth the law [is] a wise",
+      "highlightedWord": "Whoso keepeth"
+    },
+    {
+      "reference": "Isaiah 1:8",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "בְמִקְשָׁ֖ה כְּעִ֥יר  נְצוּרָֽה׃",
+      "kjvText": "in a garden of cucumbers, as a besieged city.",
+      "highlightedWord": "as a besieged"
+    },
+    {
+      "reference": "Isaiah 26:3",
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 3,
+      "hebrewText": "יֵ֣צֶר סָמ֔וּךְ  תִּצֹּ֖ר   שָׁל֣וֹם ׀ שָׁל֑וֹם",
+      "kjvText": "Thou wilt keep [him] in perfect peace,",
+      "highlightedWord": "Thou wilt keep"
+    },
+    {
+      "reference": "Isaiah 27:3",
+      "book": "Isaiah",
+      "chapter": 27,
+      "verse": 3,
+      "hebrewText": "אֲנִ֤י יְהוָה֙  נֹֽצְרָ֔הּ   לִרְגָעִ֖ים אַשְׁקֶ֑נָּה",
+      "kjvText": "I the LORD do keep it; I will water",
+      "highlightedWord": "do keep"
+    },
+    {
+      "reference": "Isaiah 27:3",
+      "book": "Isaiah",
+      "chapter": 27,
+      "verse": 3,
+      "hebrewText": "לַ֥יְלָה וָי֖וֹם  אֶצֳּרֶֽנָּה׃",
+      "kjvText": "lest [any] hurt it, I will keep it night",
+      "highlightedWord": "it, I will keep"
+    },
+    {
+      "reference": "Isaiah 42:6",
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 6,
+      "hebrewText": "וְאַחְזֵ֣ק בְּיָדֶ֑ךָ  וְאֶצָּרְךָ֗   וְאֶתֶּנְךָ֛ לִבְרִ֥ית",
+      "kjvText": "thine hand, and will keep thee, and give",
+      "highlightedWord": "and will keep"
+    },
+    {
+      "reference": "Isaiah 48:6",
+      "book": "Isaiah",
+      "chapter": 48,
+      "verse": 6,
+      "hebrewText": "חֲדָשׁוֹת֙ מֵעַ֔תָּה  וּנְצֻר֖וֹת   וְלֹ֥א יְדַעְתָּֽם׃",
+      "kjvText": "from this time, even hidden things, and thou didst not know",
+      "highlightedWord": "even hidden things,"
+    },
+    {
+      "reference": "Isaiah 49:8",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 8,
+      "hebrewText": "יְשׁוּעָ֖ה עֲזַרְתִּ֑יךָ  וְאֶצָּרְךָ֗   וְאֶתֶּנְךָ֙ לִבְרִ֣ית",
+      "kjvText": "have I helped thee: and I will preserve thee, and give",
+      "highlightedWord": "thee: and I will preserve"
+    },
+    {
+      "reference": "Isaiah 65:4",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 4,
+      "hebrewText": "הַיֹּֽשְׁבִים֙ בַּקְּבָרִ֔ים  וּבַנְּצוּרִ֖ים   יָלִ֑ינוּ הָאֹֽכְלִים֙",
+      "kjvText": "and lodge in the monuments, which eat",
+      "highlightedWord": "in the monuments,"
+    },
+    {
+      "reference": "Jeremiah 4:16",
+      "book": "Jeremiah",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "עַל־ יְרוּשָׁלִַ֔ם  נֹצְרִ֥ים   בָּאִ֖ים מֵאֶ֣רֶץ",
+      "kjvText": "against Jerusalem, [that] watchers come",
+      "highlightedWord": "[that] watchers"
+    },
+    {
+      "reference": "Jeremiah 31:6",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 6,
+      "hebrewText": "י֔וֹם קָרְא֥וּ  נֹצְרִ֖ים   בְּהַ֣ר אֶפְרָ֑יִם",
+      "kjvText": "a day, [that] the watchmen upon the mount",
+      "highlightedWord": "[that] the watchmen"
+    },
+    {
+      "reference": "Ezekiel 6:12",
+      "book": "Ezekiel",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "יִפּ֔וֹל וְהַנִּשְׁאָר֙  וְהַנָּצ֔וּר   בָּרָעָ֖ב יָמ֑וּת",
+      "kjvText": "and he that remaineth and is besieged shall die",
+      "highlightedWord": "and is besieged"
+    },
+    {
+      "reference": "Nahum 2:1",
+      "book": "Nahum",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "עַל־ פָּנַ֖יִךְ  נָצ֣וֹר   מְצֻרָ֑ה צַפֵּה־",
+      "kjvText": "before thy face: keep the munition,",
+      "highlightedWord": "keep"
+    }
+  ]
+}

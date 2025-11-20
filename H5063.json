@@ -1,0 +1,71 @@
+{
+  "number": "H5063",
+  "lemma": "נֶ֫גֶף",
+  "translit": "negeph",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Exodus 12:13",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 13,
+      "hebrewText": "יִֽהְיֶ֨ה בָכֶ֥ם  נֶ֙גֶף֙   לְמַשְׁחִ֔ית בְּהַכֹּתִ֖י",
+      "kjvText": "I will pass over you, and the plague shall not be upon you to destroy",
+      "highlightedWord": "over you, and the plague"
+    },
+    {
+      "reference": "Exodus 30:12",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 12,
+      "hebrewText": "יִהְיֶ֥ה בָהֶ֛ם  נֶ֖גֶף   בִּפְקֹ֥ד אֹתָֽם׃",
+      "kjvText": "when thou numberest them; that there be no plague among them, when [thou] numberest",
+      "highlightedWord": "them; that there be no plague"
+    },
+    {
+      "reference": "Numbers 8:19",
+      "book": "Numbers",
+      "chapter": 8,
+      "verse": 19,
+      "hebrewText": "בִּבְנֵ֤י יִשְׂרָאֵל֙  נֶ֔גֶף   בְּגֶ֥שֶׁת בְּנֵֽי־",
+      "kjvText": "of Israel: that there be no plague among the children",
+      "highlightedWord": "that there be no plague"
+    },
+    {
+      "reference": "Numbers 16:46",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 46,
+      "hebrewText": "יְהוָ֖ה הֵחֵ֥ל  הַנָּֽגֶף׃",
+      "kjvText": "from the LORD; the plague is begun.",
+      "highlightedWord": "the plague"
+    },
+    {
+      "reference": "Numbers 16:47",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 47,
+      "hebrewText": "וְהִנֵּ֛ה הֵחֵ֥ל  הַנֶּ֖גֶף   בָּעָ֑ם וַיִּתֵּן֙",
+      "kjvText": "of the congregation; and, behold, the plague was begun",
+      "highlightedWord": "and, behold, the plague"
+    },
+    {
+      "reference": "Joshua 22:17",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 17,
+      "hebrewText": "הַזֶּ֑ה וַיְהִ֥י  הַנֶּ֖גֶף   בַּעֲדַ֥ת יְהוָֽה׃",
+      "kjvText": "until this day, although there was a plague in the congregation",
+      "highlightedWord": "although there was a plague"
+    },
+    {
+      "reference": "Isaiah 8:14",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "לְמִקְדָּ֑שׁ וּלְאֶ֣בֶן  נֶ֠גֶף   וּלְצ֨וּר מִכְשׁ֜וֹל",
+      "kjvText": "but for a stone of stumbling and for a rock",
+      "highlightedWord": "of stumbling"
+    }
+  ]
+}

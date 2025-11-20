@@ -1,0 +1,26 @@
+{
+  "number": "H1105",
+  "lemma": "בֶּ֫לַע",
+  "translit": "bela",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 52:4",
+      "book": "Psalm",
+      "chapter": 52,
+      "verse": 4,
+      "hebrewText": "כָֽל־ דִּבְרֵי־  בָ֗לַע   לְשׁ֣וֹן מִרְמָֽה׃",
+      "kjvText": "Thou lovest all devouring words,",
+      "highlightedWord": "all devouring"
+    },
+    {
+      "reference": "Jeremiah 51:44",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 44,
+      "hebrewText": "וְהֹצֵאתִ֤י אֶת־  בִּלְעוֹ֙   מִפִּ֔יו וְלֹֽא־",
+      "kjvText": "out of his mouth that which he hath swallowed up: and the nations",
+      "highlightedWord": "that which he hath swallowed up:"
+    }
+  ]
+}

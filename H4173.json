@@ -1,0 +1,35 @@
+{
+  "number": "H4173",
+  "lemma": "מוֹרַג",
+  "translit": "morag or morag",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 24:22",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 22,
+      "hebrewText": "הַבָּקָ֣ר לָעֹלָ֔ה  וְהַמֹּרִגִּ֛ים   וּכְלֵ֥י הַבָּקָ֖ר",
+      "kjvText": "for burnt sacrifice, and threshing instruments and [other] instruments",
+      "highlightedWord": "and threshing instruments"
+    },
+    {
+      "reference": "1 Chronicles 21:23",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 23,
+      "hebrewText": "הַבָּקָ֜ר לָֽעֹל֗וֹת  וְהַמּוֹרִגִּ֧ים   לָעֵצִ֛ים וְהַחִטִּ֥ים",
+      "kjvText": "[also] for burnt offerings, and the threshing instruments for wood,",
+      "highlightedWord": "and the threshing instruments"
+    },
+    {
+      "reference": "Isaiah 41:15",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 15,
+      "hebrewText": "הִנֵּ֣ה שַׂמְתִּ֗יךְ  לְמוֹרַג֙   חָר֣וּץ חָדָ֔שׁ",
+      "kjvText": "sharp threshing instrument having",
+      "highlightedWord": "threshing"
+    }
+  ]
+}

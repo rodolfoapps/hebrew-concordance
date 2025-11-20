@@ -1,0 +1,35 @@
+{
+  "number": "H2257",
+  "lemma": "חֲבָל",
+  "translit": "chabal",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:22",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 22,
+      "hebrewText": "לְמָה֙ יִשְׂגֵּ֣א  חֲבָלָ֔א   לְהַנְזָקַ֖ת מַלְכִֽין׃",
+      "kjvText": "why should damage grow",
+      "highlightedWord": "should damage"
+    },
+    {
+      "reference": "Daniel 3:25",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 25,
+      "hebrewText": "בְּגֽוֹא־ נוּרָ֔א  וַחֲבָ֖ל   לָא־ אִיתַ֣י",
+      "kjvText": "no hurt; and the form",
+      "highlightedWord": "hurt;"
+    },
+    {
+      "reference": "Daniel 6:23",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 23,
+      "hebrewText": "גֻּבָּ֗א וְכָל־  חֲבָל֙   לָא־ הִשְׁתְּכַ֣ח",
+      "kjvText": "manner of hurt was found",
+      "highlightedWord": "of hurt"
+    }
+  ]
+}

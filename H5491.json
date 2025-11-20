@@ -1,0 +1,53 @@
+{
+  "number": "H5491",
+  "lemma": "סוֹף",
+  "translit": "soph",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:11",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "לִשְׁמַיָּ֔א וַחֲזוֹתֵ֖הּ  לְס֥וֹף   כָּל־ אַרְעָֽא׃",
+      "kjvText": "and the sight thereof to the end of all",
+      "highlightedWord": "thereof to the end"
+    },
+    {
+      "reference": "Daniel 4:22",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 22,
+      "hebrewText": "לִשְׁמַיָּ֔א וְשָׁלְטָנָ֖ךְ  לְס֥וֹף   אַרְעָֽא׃",
+      "kjvText": "and thy dominion to the end of the earth.",
+      "highlightedWord": "to the end"
+    },
+    {
+      "reference": "Daniel 6:26",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 26,
+      "hebrewText": "וְשָׁלְטָנֵ֖הּ עַד־  סוֹפָֽא׃",
+      "kjvText": "[shall be even] unto the end.",
+      "highlightedWord": "the end."
+    },
+    {
+      "reference": "Daniel 7:26",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 26,
+      "hebrewText": "וּלְהוֹבָדָ֖ה עַד־  סוֹפָֽא׃",
+      "kjvText": "and to destroy [it] unto the end.",
+      "highlightedWord": "the end."
+    },
+    {
+      "reference": "Daniel 7:28",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 28,
+      "hebrewText": "עַד־ כָּ֖ה  סוֹפָ֣א   דִֽי־ מִלְּתָ֑א",
+      "kjvText": "Hitherto [is] the end of the matter.",
+      "highlightedWord": "[is] the end"
+    }
+  ]
+}

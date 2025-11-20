@@ -1,0 +1,35 @@
+{
+  "number": "H2443",
+  "lemma": "חַכָּה",
+  "translit": "chakkah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 41:1",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 1,
+      "hebrewText": "תִּמְשֹׁ֣ךְ לִוְיָתָ֣ן  בְּחַכָּ֑ה   וּ֝בְחֶ֗בֶל תַּשְׁקִ֥יעַ",
+      "kjvText": "leviathan with an hook? or his tongue",
+      "highlightedWord": "with an hook?"
+    },
+    {
+      "reference": "Isaiah 19:8",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 8,
+      "hebrewText": "מַשְׁלִיכֵ֥י בַיְא֖וֹר  חַכָּ֑ה   וּפֹרְשֵׂ֥י מִכְמֹ֛רֶת",
+      "kjvText": "and all they that cast angle into the brooks",
+      "highlightedWord": "angle"
+    },
+    {
+      "reference": "Habakkuk 1:15",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "כֻּלֹּה֙  בְּחַכָּ֣ה   הֵֽעֲלָ֔ה יְגֹרֵ֣הוּ",
+      "kjvText": "They take up all of them with the angle, they catch",
+      "highlightedWord": "all of them with the angle,"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H1655",
+  "lemma": "גִּשְׁמָא",
+  "translit": "geshem",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:27",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 27,
+      "hebrewText": "שְׁלֵ֨ט נוּרָ֜א  בְּגֶשְׁמְה֗וֹן   וּשְׂעַ֤ר רֵֽאשְׁהוֹן֙",
+      "kjvText": "men, upon whose bodies the fire",
+      "highlightedWord": "upon whose bodies"
+    },
+    {
+      "reference": "Daniel 3:28",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 28,
+      "hebrewText": "[גֶשְׁמֵיהֹון כ]  (גֶשְׁמְהֹ֗ון   ק) דִּ֠י",
+      "kjvText": "and yielded their bodies, that they might not",
+      "highlightedWord": "their bodies,"
+    },
+    {
+      "reference": "Daniel 4:33",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 33,
+      "hebrewText": "וּמִטַּ֥ל שְׁמַיָּ֖א  גִּשְׁמֵ֣הּ   יִצְטַבַּ֑ע עַ֣ד",
+      "kjvText": "as oxen, and his body was wet",
+      "highlightedWord": "and his body"
+    },
+    {
+      "reference": "Daniel 5:21",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 21,
+      "hebrewText": "וּמִטַּ֥ל שְׁמַיָּ֖א  גִּשְׁמֵ֣הּ   יִצְטַבַּ֑ע עַ֣ד",
+      "kjvText": "like oxen, and his body was wet",
+      "highlightedWord": "and his body"
+    },
+    {
+      "reference": "Daniel 7:11",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "חֵֽיוְתָא֙ וְהוּבַ֣ד  גִּשְׁמַ֔הּ   וִיהִיבַ֖ת לִיקֵדַ֥ת",
+      "kjvText": "was slain, and his body destroyed,",
+      "highlightedWord": "and his body"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H1591",
+  "lemma": "גְּנֵבָה",
+  "translit": "genebah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 22:3",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 3,
+      "hebrewText": "ל֔וֹ וְנִמְכַּ֖ר  בִּגְנֵבָתֽוֹ׃",
+      "kjvText": "if he have nothing, then he shall be sold for his theft.",
+      "highlightedWord": "for his theft."
+    },
+    {
+      "reference": "Exodus 22:4",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 4,
+      "hebrewText": "תִמָּצֵ֨א בְיָד֜וֹ  הַגְּנֵבָ֗ה   מִשּׁ֧וֹר עַד־",
+      "kjvText": "If the theft be certainly found",
+      "highlightedWord": "If the theft"
+    }
+  ]
+}

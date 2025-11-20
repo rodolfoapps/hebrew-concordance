@@ -1,0 +1,26 @@
+{
+  "number": "H4489",
+  "lemma": "מֹנִים",
+  "translit": "moneh",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 31:7",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 7,
+      "hebrewText": "מַשְׂכֻּרְתִּ֖י עֲשֶׂ֣רֶת  מֹנִ֑ים   וְלֹֽא־ נְתָנ֣וֹ",
+      "kjvText": "ten times; but God",
+      "highlightedWord": "times;"
+    },
+    {
+      "reference": "Genesis 31:41",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 41,
+      "hebrewText": "מַשְׂכֻּרְתִּ֖י עֲשֶׂ֥רֶת  מֹנִֽים׃",
+      "kjvText": "my wages ten times.",
+      "highlightedWord": "times."
+    }
+  ]
+}

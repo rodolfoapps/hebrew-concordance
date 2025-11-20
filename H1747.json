@@ -1,0 +1,44 @@
+{
+  "number": "H1747",
+  "lemma": "דּוּמִיָּה",
+  "translit": "dumiyyah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 22:2",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 2,
+      "hebrewText": "וְ֝לַ֗יְלָה וְֽלֹא־  דֽוּמִיָּ֥ה   לִֽי׃",
+      "kjvText": "not; and in the night season, and am not silent.",
+      "highlightedWord": "and am not silent."
+    },
+    {
+      "reference": "Psalm 39:2",
+      "book": "Psalm",
+      "chapter": 39,
+      "verse": 2,
+      "hebrewText": "נֶאֱלַ֣מְתִּי  ד֭וּמִיָּה   הֶחֱשֵׁ֣יתִי מִטּ֑וֹב",
+      "kjvText": "I was dumb with silence, I held my peace,",
+      "highlightedWord": "with silence,"
+    },
+    {
+      "reference": "Psalm 62:1",
+      "book": "Psalm",
+      "chapter": 62,
+      "verse": 1,
+      "hebrewText": "אֶל־ אֱ֭לֹהִים  דּֽוּמִיָּ֣ה   נַפְשִׁ֑י מִ֝מֶּ֗נּוּ",
+      "kjvText": "Truly my soul waiteth upon God:",
+      "highlightedWord": "waiteth"
+    },
+    {
+      "reference": "Psalm 65:1",
+      "book": "Psalm",
+      "chapter": 65,
+      "verse": 1,
+      "hebrewText": "שִֽׁיר׃ לְךָ֤  דֻֽמִיָּ֬ה   תְהִלָּ֓ה אֱלֹ֘הִ֥ים",
+      "kjvText": "Praise waiteth for thee, O God,",
+      "highlightedWord": "waiteth"
+    }
+  ]
+}

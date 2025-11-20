@@ -1,0 +1,35 @@
+{
+  "number": "H0922",
+  "lemma": "בֹּ֫הוּ",
+  "translit": "bohu",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 1:2",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "הָיְתָ֥ה תֹ֙הוּ֙  וָבֹ֔הוּ   וְחֹ֖שֶׁךְ עַל־",
+      "kjvText": "without form, and void; and darkness",
+      "highlightedWord": "and void;"
+    },
+    {
+      "reference": "Isaiah 34:11",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 11,
+      "hebrewText": "תֹ֖הוּ וְאַבְנֵי־  בֹֽהוּ׃",
+      "kjvText": "and the stones of emptiness.",
+      "highlightedWord": "of emptiness."
+    },
+    {
+      "reference": "Jeremiah 4:23",
+      "book": "Jeremiah",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "וְהִנֵּה־ תֹ֖הוּ  וָבֹ֑הוּ   וְאֶל־ הַשָּׁמַ֖יִם",
+      "kjvText": "and, lo, [it was] without form, and void; and the heavens,",
+      "highlightedWord": "and void;"
+    }
+  ]
+}

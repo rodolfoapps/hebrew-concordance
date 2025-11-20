@@ -1,0 +1,26 @@
+{
+  "number": "H5191",
+  "lemma": "נְטַל",
+  "translit": "netal",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:34",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 34,
+      "hebrewText": "עַיְנַ֣י ׀ לִשְׁמַיָּ֣א  נִטְלֵ֗ת   וּמַנְדְּעִי֙ עֲלַ֣י",
+      "kjvText": "Nebuchadnezzar lifted up mine eyes",
+      "highlightedWord": "lifted up"
+    },
+    {
+      "reference": "Daniel 7:4",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "מְּרִ֨יטוּ גַפַּ֜יהּ  וּנְטִ֣ילַת   מִן־ אַרְעָ֗א",
+      "kjvText": "thereof were plucked, and it was lifted up from",
+      "highlightedWord": "and it was lifted up"
+    }
+  ]
+}

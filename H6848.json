@@ -1,0 +1,53 @@
+{
+  "number": "H6848",
+  "lemma": "צֶ֫פַע;",
+  "translit": "tsepha'",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Proverbs 23:32",
+      "book": "Proverbs",
+      "chapter": 23,
+      "verse": 32,
+      "hebrewText": "כְּנָחָ֣שׁ יִשָּׁ֑ךְ  וּֽכְצִפְעֹנִ֥י   יַפְרִֽשׁ׃",
+      "kjvText": "and stingeth like an adder.",
+      "highlightedWord": "like an adder."
+    },
+    {
+      "reference": "Isaiah 11:8",
+      "book": "Isaiah",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "וְעַל֙ מְאוּרַ֣ת  צִפְעוֹנִ֔י   גָּמ֖וּל יָד֥וֹ",
+      "kjvText": "his hand on the cockatrice' den.",
+      "highlightedWord": "on the cockatrice'"
+    },
+    {
+      "reference": "Isaiah 14:29",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 29,
+      "hebrewText": "נָחָשׁ֙ יֵ֣צֵא  צֶ֔פַע   וּפִרְי֖וֹ שָׂרָ֥ף",
+      "kjvText": "shall come forth a cockatrice, and his fruit",
+      "highlightedWord": "a cockatrice,"
+    },
+    {
+      "reference": "Isaiah 59:5",
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 5,
+      "hebrewText": "בֵּיצֵ֤י  צִפְעוֹנִי֙   בִּקֵּ֔עוּ וְקוּרֵ֥י",
+      "kjvText": "They hatch cockatrice' eggs, and weave",
+      "highlightedWord": "cockatrice'"
+    },
+    {
+      "reference": "Jeremiah 8:17",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "בָּכֶ֗ם נְחָשִׁים֙  צִפְעֹנִ֔ים   אֲשֶׁ֥ר אֵין־",
+      "kjvText": "serpents, cockatrices, among you, which [will] not [be] charmed,",
+      "highlightedWord": "cockatrices,"
+    }
+  ]
+}

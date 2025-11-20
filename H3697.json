@@ -1,0 +1,26 @@
+{
+  "number": "H3697",
+  "lemma": "כָּסַם",
+  "translit": "kasam",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 44:20",
+      "book": "Ezekiel",
+      "chapter": 44,
+      "verse": 20,
+      "hebrewText": "לֹ֣א יְשַׁלֵּ֑חוּ  כָּס֥וֹם   יִכְסְמ֖וּ אֶת־",
+      "kjvText": "to grow long; they shall only poll",
+      "highlightedWord": "they shall only"
+    },
+    {
+      "reference": "Ezekiel 44:20",
+      "book": "Ezekiel",
+      "chapter": 44,
+      "verse": 20,
+      "hebrewText": "יְשַׁלֵּ֑חוּ כָּס֥וֹם  יִכְסְמ֖וּ   אֶת־ רָאשֵׁיהֶֽם׃",
+      "kjvText": "they shall only poll their heads.",
+      "highlightedWord": "poll"
+    }
+  ]
+}

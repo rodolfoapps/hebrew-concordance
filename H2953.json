@@ -1,0 +1,26 @@
+{
+  "number": "H2953",
+  "lemma": "טִפְרֵי",
+  "translit": "tephar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:33",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 33,
+      "hebrewText": "כְּנִשְׁרִ֥ין רְבָ֖ה  וְטִפְר֥וֹהִי   כְצִפְּרִֽין׃",
+      "kjvText": "like eagles' [feathers], and his nails like birds'",
+      "highlightedWord": "[feathers], and his nails"
+    },
+    {
+      "reference": "Daniel 7:19",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "דִּֽי־ פַרְזֶל֙  וְטִפְרַ֣יהּ   דִּֽי־ נְחָ֔שׁ",
+      "kjvText": "[were of] iron, and his nails [of] brass;",
+      "highlightedWord": "and his nails"
+    }
+  ]
+}

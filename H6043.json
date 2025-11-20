@@ -1,0 +1,26 @@
+{
+  "number": "H6043",
+  "lemma": "עֲנָיָה",
+  "translit": "Anayah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 8:4",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "מַתִּתְיָ֡ה וְשֶׁ֡מַע  וַ֠עֲנָיָה   וְאוּרִיָּ֧ה וְחִלְקִיָּ֛ה",
+      "kjvText": "and Shema, and Anaiah, and Urijah,",
+      "highlightedWord": "and Anaiah,"
+    },
+    {
+      "reference": "Nehemiah 10:22",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 22,
+      "hebrewText": "פְּלַטְיָ֥ה חָנָ֖ן  עֲנָיָֽה׃",
+      "kjvText": "Pelatiah, Hanan, Anaiah,",
+      "highlightedWord": "Anaiah,"
+    }
+  ]
+}

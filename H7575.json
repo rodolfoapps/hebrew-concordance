@@ -1,0 +1,26 @@
+{
+  "number": "H7575",
+  "lemma": "רִתְמָה",
+  "translit": "Rithmah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 33:18",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 18,
+      "hebrewText": "מֵחֲצֵרֹ֑ת וַֽיַּחֲנ֖וּ  בְּרִתְמָֽה׃",
+      "kjvText": "from Hazeroth, and pitched in Rithmah.",
+      "highlightedWord": "in Rithmah."
+    },
+    {
+      "reference": "Numbers 33:19",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 19,
+      "hebrewText": "וַיִּסְע֖וּ  מֵרִתְמָ֑ה   וַֽיַּחֲנ֖וּ בְּרִמֹּ֥ן",
+      "kjvText": "And they departed from Rithmah, and pitched",
+      "highlightedWord": "from Rithmah,"
+    }
+  ]
+}

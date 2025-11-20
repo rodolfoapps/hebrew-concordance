@@ -1,0 +1,44 @@
+{
+  "number": "H1261",
+  "lemma": "בְּרֻדִּים",
+  "translit": "barod",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 31:10",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 10,
+      "hebrewText": "עֲקֻדִּ֥ים נְקֻדִּ֖ים  וּבְרֻדִּֽים׃",
+      "kjvText": "speckled, and grisled.",
+      "highlightedWord": "and grisled."
+    },
+    {
+      "reference": "Genesis 31:12",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 12,
+      "hebrewText": "עֲקֻדִּ֥ים נְקֻדִּ֖ים  וּבְרֻדִּ֑ים   כִּ֣י רָאִ֔יתִי",
+      "kjvText": "speckled, and grisled: for I have seen",
+      "highlightedWord": "and grisled:"
+    },
+    {
+      "reference": "Zechariah 6:3",
+      "book": "Zechariah",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "הָרְבִעִ֔ית סוּסִ֥ים  בְּרֻדִּ֖ים   אֲמֻצִּֽים׃",
+      "kjvText": "chariot grisled and bay",
+      "highlightedWord": "grisled"
+    },
+    {
+      "reference": "Zechariah 6:6",
+      "book": "Zechariah",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "אֶל־ אַֽחֲרֵיהֶ֑ם  וְהַ֨בְּרֻדִּ֔ים   יָצְא֖וּ אֶל־",
+      "kjvText": "after them; and the grisled go forth",
+      "highlightedWord": "them; and the grisled"
+    }
+  ]
+}

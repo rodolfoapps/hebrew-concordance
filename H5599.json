@@ -1,0 +1,53 @@
+{
+  "number": "H5599",
+  "lemma": "סָפִ֫יחַ",
+  "translit": "caphiyach",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Leviticus 25:5",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 5,
+      "hebrewText": "אֵ֣ת  סְפִ֤יחַ   קְצִֽירְךָ֙ לֹ֣א",
+      "kjvText": "That which groweth of its own accord of thy harvest",
+      "highlightedWord": "That which groweth of its own accord"
+    },
+    {
+      "reference": "Leviticus 25:11",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 11,
+      "hebrewText": "תִקְצְרוּ֙ אֶת־  סְפִיחֶ֔יהָ   וְלֹ֥א תִבְצְר֖וּ",
+      "kjvText": "neither reap that which groweth of itself in it, nor gather",
+      "highlightedWord": "that which groweth"
+    },
+    {
+      "reference": "2 Kings 19:29",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 29,
+      "hebrewText": "אָכ֤וֹל הַשָּׁנָה֙  סָפִ֔יחַ   וּבַשָּׁנָ֥ה הַשֵּׁנִ֖ית",
+      "kjvText": "this year such things as grow of themselves, and in the second",
+      "highlightedWord": "such things as grow"
+    },
+    {
+      "reference": "Job 14:19",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "מַ֗יִם תִּשְׁטֹֽף־  סְפִיחֶ֥יהָ   עֲפַר־ אָ֑רֶץ",
+      "kjvText": "thou washest away the things which grow [out] of the dust",
+      "highlightedWord": "the things which grow"
+    },
+    {
+      "reference": "Isaiah 37:30",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 30,
+      "hebrewText": "אָכ֤וֹל הַשָּׁנָה֙  סָפִ֔יחַ   וּבַשָּׁנָ֥ה הַשֵּׁנִ֖ית",
+      "kjvText": "[this] year such as groweth of itself; and the second",
+      "highlightedWord": "such as groweth"
+    }
+  ]
+}

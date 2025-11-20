@@ -1,0 +1,26 @@
+{
+  "number": "H7511",
+  "lemma": "רָפַס",
+  "translit": "raphas or raphas",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 68:30",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 30,
+      "hebrewText": "בְּעֶגְלֵ֬י עַמִּ֗ים  מִתְרַפֵּ֥ס   בְּרַצֵּי־ כָ֑סֶף",
+      "kjvText": "of the people, [till every one] submit himself with pieces",
+      "highlightedWord": "[till every one] submit"
+    },
+    {
+      "reference": "Proverbs 6:3",
+      "book": "Proverbs",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "רֵעֶ֑ךָ לֵ֥ךְ  הִ֝תְרַפֵּ֗ס   וּרְהַ֥ב רֵעֶֽיךָ׃",
+      "kjvText": "go, humble thyself, and make sure",
+      "highlightedWord": "humble"
+    }
+  ]
+}

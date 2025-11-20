@@ -1,0 +1,26 @@
+{
+  "number": "H8195",
+  "lemma": "שְׁפוֹ",
+  "translit": "Shepho",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:23",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 23,
+      "hebrewText": "וּמָנַ֖חַת וְעֵיבָ֑ל  שְׁפ֖וֹ   וְאוֹנָֽם׃",
+      "kjvText": "and Ebal, Shepho, and Onam.",
+      "highlightedWord": "Shepho,"
+    },
+    {
+      "reference": "1 Chronicles 1:40",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 40,
+      "hebrewText": "וּמָנַ֛חַת וְעֵיבָ֖ל  שְׁפִ֣י   וְאוֹנָ֑ם ס",
+      "kjvText": "and Ebal, Shephi, and Onam.",
+      "highlightedWord": "Shephi,"
+    }
+  ]
+}

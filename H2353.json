@@ -1,0 +1,26 @@
+{
+  "number": "H2353",
+  "lemma": "חוּר",
+  "translit": "chur",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Esther 1:6",
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "ח֣וּר ׀   כַּרְפַּ֣ס וּתְכֵ֗לֶת",
+      "kjvText": "[Where were] white, green, and blue,",
+      "highlightedWord": "[Where were] white,"
+    },
+    {
+      "reference": "Esther 8:15",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "מַלְכוּת֙ תְּכֵ֣לֶת  וָח֔וּר   וַעֲטֶ֤רֶת זָהָב֙",
+      "kjvText": "of blue and white, and with a great",
+      "highlightedWord": "and white,"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "H4315",
+  "lemma": "מֵיטַב",
+  "translit": "metab",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Genesis 47:6",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 6,
+      "hebrewText": "לְפָנֶ֣יךָ הִ֔וא  בְּמֵיטַ֣ב   הָאָ֔רֶץ הוֹשֵׁ֥ב",
+      "kjvText": "[is] before thee; in the best of the land",
+      "highlightedWord": "in the best"
+    },
+    {
+      "reference": "Genesis 47:11",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 11,
+      "hebrewText": "בְּאֶ֣רֶץ מִצְרַ֔יִם  בְּמֵיטַ֥ב   הָאָ֖רֶץ בְּאֶ֣רֶץ",
+      "kjvText": "of Egypt, in the best of the land,",
+      "highlightedWord": "in the best"
+    },
+    {
+      "reference": "Exodus 22:5",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "בִּשְׂדֵ֣ה אַחֵ֑ר  מֵיטַ֥ב   שָׂדֵ֛הוּ וּמֵיטַ֥ב",
+      "kjvText": "field; of the best of his own field,",
+      "highlightedWord": "of the best"
+    },
+    {
+      "reference": "Exodus 22:5",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "מֵיטַ֥ב שָׂדֵ֛הוּ  וּמֵיטַ֥ב   כַּרְמ֖וֹ יְשַׁלֵּֽם׃",
+      "kjvText": "of his own field, and of the best of his own vineyard,",
+      "highlightedWord": "and of the best"
+    },
+    {
+      "reference": "1 Samuel 15:9",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 9,
+      "hebrewText": "אֲגָ֗ג וְעַל־  מֵיטַ֣ב   הַצֹּאן֩ וְהַבָּקָ֨ר",
+      "kjvText": "Agag, and the best of the sheep,",
+      "highlightedWord": "and the best"
+    },
+    {
+      "reference": "1 Samuel 15:15",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 15,
+      "hebrewText": "הָעָם֙ עַל־  מֵיטַ֤ב   הַצֹּאן֙ וְהַבָּקָ֔ר",
+      "kjvText": "spared the best of the sheep",
+      "highlightedWord": "the best"
+    }
+  ]
+}

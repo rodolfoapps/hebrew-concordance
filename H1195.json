@@ -1,0 +1,35 @@
+{
+  "number": "H1195",
+  "lemma": "בַּעֲנָא",
+  "translit": "Baana",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 4:12",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "בַּֽעֲנָא֙   בֶּן־ אֲחִיל֔וּד",
+      "kjvText": "Baana the son of Ahilud;",
+      "highlightedWord": "Baana"
+    },
+    {
+      "reference": "1 Kings 4:16",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "בַּֽעֲנָא֙   בֶּן־ חוּשָׁ֔י",
+      "kjvText": "Baanah the son of Hushai",
+      "highlightedWord": "Baanah"
+    },
+    {
+      "reference": "Nehemiah 3:4",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "צָד֖וֹק בֶּֽן־  בַּעֲנָֽא׃   ס",
+      "kjvText": "Zadok the son of Baana.",
+      "highlightedWord": "of Baana."
+    }
+  ]
+}

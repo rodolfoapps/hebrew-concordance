@@ -1,0 +1,647 @@
+{
+  "number": "H7673",
+  "lemma": "שָׁבַת",
+  "translit": "shabath",
+  "totalOccurrences": 71,
+  "occurrences": [
+    {
+      "reference": "Genesis 2:2",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "אֲשֶׁ֣ר עָשָׂ֑ה  וַיִּשְׁבֹּת֙   בַּיּ֣וֹם הַשְּׁבִיעִ֔י",
+      "kjvText": "which he had made; and he rested on the seventh",
+      "highlightedWord": "and he rested"
+    },
+    {
+      "reference": "Genesis 2:3",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "כִּ֣י ב֤וֹ  שָׁבַת֙   מִכָּל־ מְלַאכְתּ֔וֹ",
+      "kjvText": "it: because that in it he had rested from all his work",
+      "highlightedWord": "that in it he had rested"
+    },
+    {
+      "reference": "Genesis 8:22",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 22,
+      "hebrewText": "וָלַ֖יְלָה לֹ֥א  יִשְׁבֹּֽתוּ׃",
+      "kjvText": "and day and night shall not cease.",
+      "highlightedWord": "shall not cease."
+    },
+    {
+      "reference": "Exodus 5:5",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "עַ֣ם הָאָ֑רֶץ  וְהִשְׁבַּתֶּ֥ם   אֹתָ֖ם מִסִּבְלֹתָֽם׃",
+      "kjvText": "now [are] many, and ye make them rest from their burdens.",
+      "highlightedWord": "and ye make them rest"
+    },
+    {
+      "reference": "Exodus 12:15",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "בַּיּ֣וֹם הָרִאשׁ֔וֹן  תַּשְׁבִּ֥יתוּ   שְּׂאֹ֖ר מִבָּתֵּיכֶ֑ם",
+      "kjvText": "day ye shall put away leaven",
+      "highlightedWord": "ye shall put away"
+    },
+    {
+      "reference": "Exodus 16:30",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 30,
+      "hebrewText": "וַיִּשְׁבְּת֥וּ   הָעָ֖ם בַּיּ֥וֹם",
+      "kjvText": "So the people rested on the seventh",
+      "highlightedWord": "rested"
+    },
+    {
+      "reference": "Exodus 23:12",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 12,
+      "hebrewText": "וּבַיּ֥וֹם הַשְּׁבִיעִ֖י  תִּשְׁבֹּ֑ת   לְמַ֣עַן יָנ֗וּחַ",
+      "kjvText": "day thou shalt rest: that thine ox",
+      "highlightedWord": "thou shalt rest:"
+    },
+    {
+      "reference": "Exodus 31:17",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 17,
+      "hebrewText": "וּבַיּוֹם֙ הַשְּׁבִיעִ֔י  שָׁבַ֖ת   וַיִּנָּפַֽשׁ׃ ס",
+      "kjvText": "day he rested, and was refreshed.",
+      "highlightedWord": "he rested,"
+    },
+    {
+      "reference": "Exodus 34:21",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 21,
+      "hebrewText": "וּבַיּ֥וֹם הַשְּׁבִיעִ֖י  תִּשְׁבֹּ֑ת   בֶּחָרִ֥ישׁ וּבַקָּצִ֖יר",
+      "kjvText": "day thou shalt rest: in earing time",
+      "highlightedWord": "thou shalt rest:"
+    },
+    {
+      "reference": "Exodus 34:21",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 21,
+      "hebrewText": "בֶּחָרִ֥ישׁ וּבַקָּצִ֖יר  תִּשְׁבֹּֽת׃",
+      "kjvText": "and in harvest thou shalt rest.",
+      "highlightedWord": "thou shalt rest."
+    },
+    {
+      "reference": "Leviticus 2:13",
+      "book": "Leviticus",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "תִּמְלָח֒ וְלֹ֣א  תַשְׁבִּ֗ית   מֶ֚לַח בְּרִ֣ית",
+      "kjvText": "of thy God to be lacking from thy meat offering:",
+      "highlightedWord": "to be lacking"
+    },
+    {
+      "reference": "Leviticus 23:32",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 32,
+      "hebrewText": "עַד־ עֶ֔רֶב  תִּשְׁבְּת֖וּ   שַׁבַּתְּכֶֽם׃ פ",
+      "kjvText": "unto even, shall ye celebrate your sabbath.",
+      "highlightedWord": "shall ye celebrate"
+    },
+    {
+      "reference": "Leviticus 25:2",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 2,
+      "hebrewText": "נֹתֵ֣ן לָכֶ֑ם  וְשָׁבְתָ֣ה   הָאָ֔רֶץ שַׁבָּ֖ת",
+      "kjvText": "you, then shall the land keep a sabbath",
+      "highlightedWord": "keep"
+    },
+    {
+      "reference": "Leviticus 26:6",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 6,
+      "hebrewText": "וְאֵ֣ין מַחֲרִ֑יד  וְהִשְׁבַּתִּ֞י   חַיָּ֤ה רָעָה֙",
+      "kjvText": "and none shall make [you] afraid: and I will rid evil",
+      "highlightedWord": "and I will rid"
+    },
+    {
+      "reference": "Leviticus 26:34",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 34,
+      "hebrewText": "אֹיְבֵיכֶ֑ם אָ֚ז  תִּשְׁבַּ֣ת   הָאָ֔רֶץ וְהִרְצָ֖ת",
+      "kjvText": "[even] then shall the land rest, and enjoy",
+      "highlightedWord": "rest,"
+    },
+    {
+      "reference": "Leviticus 26:35",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 35,
+      "hebrewText": "יְמֵ֥י הָשַּׁמָּ֖ה  תִּשְׁבֹּ֑ת   אֵ֣ת אֲשֶׁ֧ר",
+      "kjvText": "it lieth desolate it shall rest; because it did not rest",
+      "highlightedWord": "it shall rest;"
+    },
+    {
+      "reference": "Leviticus 26:35",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 35,
+      "hebrewText": "אֲשֶׁ֧ר לֹֽא־  שָׁבְתָ֛ה   בְּשַׁבְּתֹתֵיכֶ֖ם בְּשִׁבְתְּכֶ֥ם",
+      "kjvText": "it shall rest; because it did not rest in your sabbaths,",
+      "highlightedWord": "because it did not rest"
+    },
+    {
+      "reference": "Deuteronomy 32:26",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 26,
+      "hebrewText": "אָמַ֖רְתִּי אַפְאֵיהֶ֑ם  אַשְׁבִּ֥יתָה   מֵאֱנ֖וֹשׁ זִכְרָֽם׃",
+      "kjvText": "I would make the remembrance of them to cease from among men:",
+      "highlightedWord": "of them to cease"
+    },
+    {
+      "reference": "Joshua 5:12",
+      "book": "Joshua",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "וַיִּשְׁבֹּ֨ת   הַמָּ֜ן מִֽמָּחֳרָ֗ת",
+      "kjvText": "And the manna ceased on the morrow",
+      "highlightedWord": "ceased"
+    },
+    {
+      "reference": "Joshua 22:25",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 25,
+      "hebrewText": "חֵ֖לֶק בַּֽיהוָ֑ה  וְהִשְׁבִּ֤יתוּ   בְנֵיכֶם֙ אֶת־",
+      "kjvText": "make our children cease from fearing",
+      "highlightedWord": "cease"
+    },
+    {
+      "reference": "Ruth 4:14",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "אֲ֠שֶׁר לֹ֣א  הִשְׁבִּ֥ית   לָ֛ךְ גֹּאֵ֖ל",
+      "kjvText": "[be] the LORD, which hath not left thee this day",
+      "highlightedWord": "which hath not left"
+    },
+    {
+      "reference": "2 Kings 23:5",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 5,
+      "hebrewText": "וְהִשְׁבִּ֣ית   אֶת־ הַכְּמָרִ֗ים",
+      "kjvText": "And he put down the idolatrous priests,",
+      "highlightedWord": "And he put down"
+    },
+    {
+      "reference": "2 Kings 23:11",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 11,
+      "hebrewText": "וַיַּשְׁבֵּ֣ת   אֶת־ הַסּוּסִ֗ים",
+      "kjvText": "And he took away the horses",
+      "highlightedWord": "And he took away"
+    },
+    {
+      "reference": "2 Chronicles 16:5",
+      "book": "2 Chronicles",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "אֶת־ הָרָמָ֑ה  וַיַּשְׁבֵּ֖ת   אֶת־ מְלַאכְתּֽוֹ׃",
+      "kjvText": "of Ramah, and let his work cease.",
+      "highlightedWord": "cease."
+    },
+    {
+      "reference": "2 Chronicles 36:21",
+      "book": "2 Chronicles",
+      "chapter": 36,
+      "verse": 21,
+      "hebrewText": "יְמֵ֤י הָשַּׁמָּה֙  שָׁבָ֔תָה   לְמַלֹּ֖אות שִׁבְעִ֥ים",
+      "kjvText": "she lay desolate she kept sabbath, to fulfil",
+      "highlightedWord": "she kept sabbath,"
+    },
+    {
+      "reference": "Nehemiah 4:11",
+      "book": "Nehemiah",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "תּוֹכָ֖ם וַהֲרַגְנ֑וּם  וְהִשְׁבַּ֖תְנוּ   אֶת־ הַמְּלָאכָֽה׃",
+      "kjvText": "them, and cause the work to cease.",
+      "highlightedWord": "to cease."
+    },
+    {
+      "reference": "Nehemiah 6:3",
+      "book": "Nehemiah",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "לָרֶ֑דֶת לָ֣מָּה  תִשְׁבַּ֤ת   הַמְּלָאכָה֙ כַּאֲשֶׁ֣ר",
+      "kjvText": "why should the work cease, whilst",
+      "highlightedWord": "cease,"
+    },
+    {
+      "reference": "Job 32:1",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 1,
+      "hebrewText": "וַֽיִּשְׁבְּת֡וּ   שְׁלֹ֤שֶׁת הָאֲנָשִׁ֣ים",
+      "kjvText": "men ceased to answer",
+      "highlightedWord": "ceased"
+    },
+    {
+      "reference": "Psalm 8:2",
+      "book": "Psalm",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "לְמַ֥עַן צוֹרְרֶ֑יךָ  לְהַשְׁבִּ֥ית   א֝וֹיֵ֗ב וּמִתְנַקֵּֽם׃",
+      "kjvText": "because of thine enemies, that thou mightest still the enemy",
+      "highlightedWord": "that thou mightest still"
+    },
+    {
+      "reference": "Psalm 46:9",
+      "book": "Psalm",
+      "chapter": 46,
+      "verse": 9,
+      "hebrewText": "מַשְׁבִּ֥ית   מִלְחָמוֹת֮ עַד־",
+      "kjvText": "He maketh wars to cease unto the end",
+      "highlightedWord": "to cease"
+    },
+    {
+      "reference": "Psalm 89:44",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 44,
+      "hebrewText": "הִשְׁבַּ֥תָּ   מִטְּהָר֑וֹ וְ֝כִסְא֗וֹ",
+      "kjvText": "Thou hast made his glory to cease, and cast",
+      "highlightedWord": "to cease,"
+    },
+    {
+      "reference": "Psalm 119:119",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 119,
+      "hebrewText": "סִגִ֗ים  הִשְׁבַּ֥תָּ   כָל־ רִשְׁעֵי־",
+      "kjvText": "Thou puttest away all the wicked",
+      "highlightedWord": "Thou puttest away"
+    },
+    {
+      "reference": "Proverbs 18:18",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 18,
+      "hebrewText": "מִ֭דְיָנִים  יַשְׁבִּ֣ית   הַגּוֹרָ֑ל וּבֵ֖ין",
+      "kjvText": "causeth contentions to cease, and parteth",
+      "highlightedWord": "to cease,"
+    },
+    {
+      "reference": "Proverbs 22:10",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 10,
+      "hebrewText": "וְיֵצֵ֣א מָד֑וֹן  וְ֝יִשְׁבֹּ֗ת   דִּ֣ין וְקָלֽוֹן׃",
+      "kjvText": "yea, strife and reproach shall cease.",
+      "highlightedWord": "shall cease."
+    },
+    {
+      "reference": "Isaiah 13:11",
+      "book": "Isaiah",
+      "chapter": 13,
+      "verse": 11,
+      "hebrewText": "רְשָׁעִ֖ים עֲוֹנָ֑ם  וְהִשְׁבַּתִּי֙   גְּא֣וֹן זֵדִ֔ים",
+      "kjvText": "of the proud to cease, and will lay low",
+      "highlightedWord": "to cease,"
+    },
+    {
+      "reference": "Isaiah 14:4",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "וְאָמָ֑רְתָּ אֵ֚יךְ  שָׁבַ֣ת   נֹגֵ֔שׂ שָׁבְתָ֖ה",
+      "kjvText": "How hath the oppressor ceased! the golden city",
+      "highlightedWord": "ceased!"
+    },
+    {
+      "reference": "Isaiah 14:4",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "שָׁבַ֣ת נֹגֵ֔שׂ  שָׁבְתָ֖ה   מַדְהֵבָֽה׃",
+      "kjvText": "ceased! the golden city ceased!",
+      "highlightedWord": "ceased!"
+    },
+    {
+      "reference": "Isaiah 16:10",
+      "book": "Isaiah",
+      "chapter": 16,
+      "verse": 10,
+      "hebrewText": "הַדֹּרֵ֖ךְ הֵידָ֥ד  הִשְׁבַּֽתִּי׃",
+      "kjvText": "I have made [their vintage] shouting to cease.",
+      "highlightedWord": "to cease."
+    },
+    {
+      "reference": "Isaiah 17:3",
+      "book": "Isaiah",
+      "chapter": 17,
+      "verse": 3,
+      "hebrewText": "וְנִשְׁבַּ֤ת   מִבְצָר֙ מֵֽאֶפְרַ֔יִם",
+      "kjvText": "The fortress also shall cease from Ephraim,",
+      "highlightedWord": "also shall cease"
+    },
+    {
+      "reference": "Isaiah 21:2",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 2,
+      "hebrewText": "כָּל־ אַנְחָתָ֖ה  הִשְׁבַּֽתִּי׃",
+      "kjvText": "all the sighing thereof have I made to cease.",
+      "highlightedWord": "thereof have I made to cease."
+    },
+    {
+      "reference": "Isaiah 24:8",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 8,
+      "hebrewText": "שָׁבַת֙   מְשׂ֣וֹשׂ תֻּפִּ֔ים",
+      "kjvText": "of tabrets ceaseth, the noise",
+      "highlightedWord": "ceaseth,"
+    },
+    {
+      "reference": "Isaiah 24:8",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 8,
+      "hebrewText": "שְׁא֣וֹן עַלִּיזִ֑ים  שָׁבַ֖ת   מְשׂ֥וֹשׂ כִּנּֽוֹר׃",
+      "kjvText": "the joy of the harp ceaseth.",
+      "highlightedWord": "ceaseth."
+    },
+    {
+      "reference": "Isaiah 30:11",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 11,
+      "hebrewText": "מִנֵּי־ אֹ֑רַח  הַשְׁבִּ֥יתוּ   מִפָּנֵ֖ינוּ אֶת־",
+      "kjvText": "of Israel to cease from before",
+      "highlightedWord": "to cease"
+    },
+    {
+      "reference": "Isaiah 33:8",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 8,
+      "hebrewText": "נָשַׁ֣מּוּ מְסִלּ֔וֹת  שָׁבַ֖ת   עֹבֵ֣ר אֹ֑רַח",
+      "kjvText": "the wayfaring man ceaseth: he hath broken",
+      "highlightedWord": "ceaseth:"
+    },
+    {
+      "reference": "Jeremiah 7:34",
+      "book": "Jeremiah",
+      "chapter": 7,
+      "verse": 34,
+      "hebrewText": "וְהִשְׁבַּתִּ֣י ׀   מֵעָרֵ֣י יְהוּדָ֗ה",
+      "kjvText": "Then will I cause to cease from the cities",
+      "highlightedWord": "Then will I cause to cease"
+    },
+    {
+      "reference": "Jeremiah 16:9",
+      "book": "Jeremiah",
+      "chapter": 16,
+      "verse": 9,
+      "hebrewText": "יִשְׂרָאֵ֔ל הִנְנִ֨י  מַשְׁבִּ֜ית   מִן־ הַמָּק֥וֹם",
+      "kjvText": "of Israel; Behold, I will cause to cease out of this place",
+      "highlightedWord": "Behold, I will cause to cease"
+    },
+    {
+      "reference": "Jeremiah 31:36",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 36,
+      "hebrewText": "זֶ֨רַע יִשְׂרָאֵ֜ל  יִשְׁבְּת֗וּ   מִֽהְי֥וֹת גּ֛וֹי",
+      "kjvText": "of Israel also shall cease from being a nation",
+      "highlightedWord": "also shall cease"
+    },
+    {
+      "reference": "Jeremiah 36:29",
+      "book": "Jeremiah",
+      "chapter": 36,
+      "verse": 29,
+      "hebrewText": "הָאָ֣רֶץ הַזֹּ֔את  וְהִשְׁבִּ֥ית   מִמֶּ֖נָּה אָדָ֥ם",
+      "kjvText": "this land, and shall cause to cease from thence man",
+      "highlightedWord": "and shall cause to cease"
+    },
+    {
+      "reference": "Jeremiah 48:33",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 33,
+      "hebrewText": "וְיַ֙יִן֙ מִיקָבִ֣ים  הִשְׁבַּ֔תִּי   לֹֽא־ יִדְרֹ֣ךְ",
+      "kjvText": "and I have caused wine to fail from the winepresses:",
+      "highlightedWord": "to fail"
+    },
+    {
+      "reference": "Jeremiah 48:35",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 35,
+      "hebrewText": "וְהִשְׁבַּתִּ֥י   לְמוֹאָ֖ב נְאֻם־",
+      "kjvText": "Moreover I will cause to cease in Moab,",
+      "highlightedWord": "Moreover I will cause to cease"
+    },
+    {
+      "reference": "Lamentations 5:14",
+      "book": "Lamentations",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "זְקֵנִים֙ מִשַּׁ֣עַר  שָׁבָ֔תוּ   בַּחוּרִ֖ים מִנְּגִינָתָֽם׃",
+      "kjvText": "The elders have ceased from the gate,",
+      "highlightedWord": "have ceased"
+    },
+    {
+      "reference": "Lamentations 5:15",
+      "book": "Lamentations",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "שָׁבַת֙   מְשׂ֣וֹשׂ לִבֵּ֔נוּ",
+      "kjvText": "of our heart is ceased; our dance",
+      "highlightedWord": "is ceased;"
+    },
+    {
+      "reference": "Ezekiel 6:6",
+      "book": "Ezekiel",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "מִזְבְּחֽוֹתֵיכֶ֗ם וְנִשְׁבְּר֤וּ  וְנִשְׁבְּתוּ֙   גִּלּ֣וּלֵיכֶ֔ם וְנִגְדְּעוּ֙",
+      "kjvText": "may be broken and cease, and your images",
+      "highlightedWord": "and cease,"
+    },
+    {
+      "reference": "Ezekiel 7:24",
+      "book": "Ezekiel",
+      "chapter": 7,
+      "verse": 24,
+      "hebrewText": "אֶת־ בָּֽתֵּיהֶ֑ם  וְהִשְׁבַּתִּי֙   גְּא֣וֹן עַזִּ֔ים",
+      "kjvText": "of the strong to cease; and their holy places",
+      "highlightedWord": "to cease;"
+    },
+    {
+      "reference": "Ezekiel 12:23",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "verse": 23,
+      "hebrewText": "אֲדֹנָ֣י יְהוִה֒  הִשְׁבַּ֙תִּי֙   אֶת־ הַמָּשָׁ֣ל",
+      "kjvText": "I will make this proverb to cease, and they shall no more use it as a proverb",
+      "highlightedWord": "to cease,"
+    },
+    {
+      "reference": "Ezekiel 16:41",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 41,
+      "hebrewText": "נָשִׁ֣ים רַבּ֑וֹת  וְהִשְׁבַּתִּיךְ֙   מִזּוֹנָ֔ה וְגַם־",
+      "kjvText": "women: and I will cause thee to cease from playing the harlot,",
+      "highlightedWord": "and I will cause thee to cease"
+    },
+    {
+      "reference": "Ezekiel 23:27",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 27,
+      "hebrewText": "וְהִשְׁבַּתִּ֤י   זִמָּתֵךְ֙ מִמֵּ֔ךְ",
+      "kjvText": "Thus will I make thy lewdness to cease from thee, and thy whoredom",
+      "highlightedWord": "to cease"
+    },
+    {
+      "reference": "Ezekiel 23:48",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 48,
+      "hebrewText": "וְהִשְׁבַּתִּ֥י   זִמָּ֖ה מִן־",
+      "kjvText": "Thus will I cause lewdness to cease out of the land,",
+      "highlightedWord": "to cease"
+    },
+    {
+      "reference": "Ezekiel 26:13",
+      "book": "Ezekiel",
+      "chapter": 26,
+      "verse": 13,
+      "hebrewText": "וְהִשְׁבַּתִּ֖י   הֲמ֣וֹן שִׁירָ֑יִךְ",
+      "kjvText": "of thy songs to cease; and the sound",
+      "highlightedWord": "to cease;"
+    },
+    {
+      "reference": "Ezekiel 30:10",
+      "book": "Ezekiel",
+      "chapter": 30,
+      "verse": 10,
+      "hebrewText": "אֲדֹנָ֣י יְהוִ֑ה  וְהִשְׁבַּתִּי֙   אֶת־ הֲמ֣וֹן",
+      "kjvText": "of Egypt to cease by the hand",
+      "highlightedWord": "to cease"
+    },
+    {
+      "reference": "Ezekiel 30:13",
+      "book": "Ezekiel",
+      "chapter": 30,
+      "verse": 13,
+      "hebrewText": "וְהַאֲבַדְתִּ֨י גִלּוּלִ֜ים  וְהִשְׁבַּתִּ֤י   אֱלִילִים֙ מִנֹּ֔ף",
+      "kjvText": "and I will cause [their] images to cease out of Noph;",
+      "highlightedWord": "to cease"
+    },
+    {
+      "reference": "Ezekiel 30:18",
+      "book": "Ezekiel",
+      "chapter": 30,
+      "verse": 18,
+      "hebrewText": "מֹט֣וֹת מִצְרַ֔יִם  וְנִשְׁבַּת־   בָּ֖הּ גְּא֣וֹן",
+      "kjvText": "of her strength shall cease in her:",
+      "highlightedWord": "shall cease"
+    },
+    {
+      "reference": "Ezekiel 33:28",
+      "book": "Ezekiel",
+      "chapter": 33,
+      "verse": 28,
+      "hebrewText": "שְׁמָמָ֣ה וּמְשַׁמָּ֔ה  וְנִשְׁבַּ֖ת   גְּא֣וֹן עֻזָּ֑הּ",
+      "kjvText": "of her strength shall cease; and the mountains",
+      "highlightedWord": "shall cease;"
+    },
+    {
+      "reference": "Ezekiel 34:10",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 10,
+      "hebrewText": "צֹאנִ֣י מִיָּדָ֗ם  וְהִשְׁבַּתִּים֙   מֵרְע֣וֹת צֹ֔אן",
+      "kjvText": "at their hand, and cause them to cease from feeding",
+      "highlightedWord": "and cause them to cease"
+    },
+    {
+      "reference": "Ezekiel 34:25",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 25,
+      "hebrewText": "בְּרִ֣ית שָׁל֔וֹם  וְהִשְׁבַּתִּ֥י   חַיָּֽה־ רָעָ֖ה",
+      "kjvText": "beasts to cease out of the land:",
+      "highlightedWord": "to cease"
+    },
+    {
+      "reference": "Daniel 9:27",
+      "book": "Daniel",
+      "chapter": 9,
+      "verse": 27,
+      "hebrewText": "וַחֲצִ֨י הַשָּׁב֜וּעַ  יַשְׁבִּ֣ית ׀   זֶ֣בַח וּמִנְחָ֗ה",
+      "kjvText": "and the oblation to cease, and for the overspreading",
+      "highlightedWord": "to cease,"
+    },
+    {
+      "reference": "Daniel 11:18",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 18,
+      "hebrewText": "וְלָכַ֣ד רַבִּ֑ים  וְהִשְׁבִּ֨ית   קָצִ֤ין חֶרְפָּתוֹ֙",
+      "kjvText": "for his own behalf shall cause the reproach offered by him to cease; without",
+      "highlightedWord": "offered by him to cease;"
+    },
+    {
+      "reference": "Hosea 1:4",
+      "book": "Hosea",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "בֵּ֣ית יֵה֔וּא  וְהִ֨שְׁבַּתִּ֔י   מַמְלְכ֖וּת בֵּ֥ית",
+      "kjvText": "of Jehu, and will cause to cease the kingdom",
+      "highlightedWord": "and will cause to cease"
+    },
+    {
+      "reference": "Hosea 2:11",
+      "book": "Hosea",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "וְהִשְׁבַּתִּי֙   כָּל־ מְשׂוֹשָׂ֔הּ",
+      "kjvText": "I will also cause all her mirth to cease, her feast days,",
+      "highlightedWord": "to cease,"
+    },
+    {
+      "reference": "Hosea 7:4",
+      "book": "Hosea",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "בֹּעֵ֖רָה מֵֽאֹפֶ֑ה  יִשְׁבּ֣וֹת   מֵעִ֔יר מִלּ֥וּשׁ",
+      "kjvText": "by the baker, [who] ceaseth from raising",
+      "highlightedWord": "[who] ceaseth"
+    },
+    {
+      "reference": "Amos 8:4",
+      "book": "Amos",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "הַשֹּׁאֲפִ֖ים אֶבְי֑וֹן  וְלַשְׁבִּ֖ית   [עַנְוֵי־ כ]",
+      "kjvText": "the poor of the land to fail,",
+      "highlightedWord": "to fail,"
+    }
+  ]
+}

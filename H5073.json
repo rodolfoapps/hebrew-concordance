@@ -1,0 +1,26 @@
+{
+  "number": "H5073",
+  "lemma": "נִדְבָּך",
+  "translit": "nidbak",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:4",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "נִדְבָּכִ֞ין   דִּי־ אֶ֤בֶן",
+      "kjvText": "[With] three rows of great stones,",
+      "highlightedWord": "rows"
+    },
+    {
+      "reference": "Ezra 6:4",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "גְּלָל֙ תְּלָתָ֔א  וְנִדְבָּ֖ךְ   דִּי־ אָ֣ע",
+      "kjvText": "stones, and a row of new",
+      "highlightedWord": "and a row"
+    }
+  ]
+}

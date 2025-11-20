@@ -1,0 +1,44 @@
+{
+  "number": "H4953",
+  "lemma": "מַשְׁרוֹקִיתָא",
+  "translit": "mashroqi",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:5",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "קָ֣ל קַרְנָ֣א  מַ֠שְׁרוֹקִיתָא   [קִיתָרֹוס כ]",
+      "kjvText": "of the cornet, flute, harp,",
+      "highlightedWord": "flute,"
+    },
+    {
+      "reference": "Daniel 3:7",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "קָ֣ל קַרְנָא֩  מַשְׁר֨וֹקִיתָ֜א   [קִיתָרֹס כ]",
+      "kjvText": "of the cornet, flute, harp,",
+      "highlightedWord": "flute,"
+    },
+    {
+      "reference": "Daniel 3:10",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "קָ֣ל קַרְנָ֣א  מַ֠שְׁרֹקִיתָא   [קִיתָרֹס כ]",
+      "kjvText": "of the cornet, flute, harp,",
+      "highlightedWord": "flute,"
+    },
+    {
+      "reference": "Daniel 3:15",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "קָ֣ל קַרְנָ֣א  מַשְׁרוֹקִיתָ֣א   [קִיתָרֹס כ]",
+      "kjvText": "of the cornet, flute, harp,",
+      "highlightedWord": "flute,"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H5559",
+  "lemma": "סְלַק",
+  "translit": "cliq",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:12",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "יְהוּדָיֵ֗א דִּ֤י  סְלִ֙קוּ֙   מִן־ לְוָתָ֔ךְ",
+      "kjvText": "that the Jews which came up from thee",
+      "highlightedWord": "came up"
+    },
+    {
+      "reference": "Daniel 2:29",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 29,
+      "hebrewText": "עַל־ מִשְׁכְּבָ֣ךְ  סְלִ֔קוּ   מָ֛ה דִּ֥י",
+      "kjvText": "thy thoughts came [into thy mind] upon",
+      "highlightedWord": "came"
+    },
+    {
+      "reference": "Daniel 7:3",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "חֵיוָן֙ רַבְרְבָ֔ן  סָלְקָ֖ן   מִן־ יַמָּ֑א",
+      "kjvText": "great beasts came up from the sea,",
+      "highlightedWord": "came up"
+    },
+    {
+      "reference": "Daniel 7:8",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "אָחֳרִ֤י זְעֵירָה֙  סִלְקָ֣ת   [בֵּינֵיהֹון כ]",
+      "kjvText": "and, behold, there came up among",
+      "highlightedWord": "there came up"
+    },
+    {
+      "reference": "Daniel 7:20",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "וְאָחֳרִי֙ דִּ֣י  סִלְקַ֔ת   [וּנְפַלוּ כ]",
+      "kjvText": "and [of] the other which came up, and before",
+      "highlightedWord": "which came up,"
+    }
+  ]
+}

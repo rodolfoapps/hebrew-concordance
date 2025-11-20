@@ -1,0 +1,26 @@
+{
+  "number": "H8250",
+  "lemma": "שִׁקּוּי",
+  "translit": "shiqquy",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 3:8",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "תְּהִ֣י לְשָׁרֶּ֑ךָ  וְ֝שִׁקּ֗וּי   לְעַצְמוֹתֶֽיךָ׃",
+      "kjvText": "to thy navel, and marrow to thy bones.",
+      "highlightedWord": "and marrow"
+    },
+    {
+      "reference": "Hosea 2:5",
+      "book": "Hosea",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "וּפִשְׁתִּ֔י שַׁמְנִ֖י  וְשִׁקּוּיָֽי׃",
+      "kjvText": "and my flax, mine oil and my drink.",
+      "highlightedWord": "and my drink."
+    }
+  ]
+}

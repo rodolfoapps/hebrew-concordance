@@ -1,0 +1,26 @@
+{
+  "number": "H5751",
+  "lemma": "עוֹד",
+  "translit": "od",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Lamentations 4:17",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "[עֹודֵינָה כ]  (עֹודֵ֙ינוּ֙   ק) תִּכְלֶ֣ינָה",
+      "kjvText": "While the word [was] in the king's",
+      "highlightedWord": "While"
+    },
+    {
+      "reference": "Daniel 4:31",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 31,
+      "hebrewText": "ע֗וֹד   מִלְּתָא֙ בְּפֻ֣ם",
+      "kjvText": "While the word [was] in the king's",
+      "highlightedWord": "While"
+    }
+  ]
+}

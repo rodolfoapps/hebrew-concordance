@@ -1,0 +1,26 @@
+{
+  "number": "H0911",
+  "lemma": "בְּדַד",
+  "translit": "Bedad",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:35",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 35,
+      "hebrewText": "הֲדַ֣ד בֶּן־  בְּדַ֗ד   הַמַּכֶּ֤ה אֶת־",
+      "kjvText": "the son of Bedad, who smote",
+      "highlightedWord": "of Bedad,"
+    },
+    {
+      "reference": "1 Chronicles 1:46",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 46,
+      "hebrewText": "הֲדַ֣ד בֶּן־  בְּדַ֗ד   הַמַּכֶּ֤ה אֶת־",
+      "kjvText": "the son of Bedad, which smote",
+      "highlightedWord": "of Bedad,"
+    }
+  ]
+}

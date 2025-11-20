@@ -1,0 +1,26 @@
+{
+  "number": "H1766",
+  "lemma": "דָּחַק",
+  "translit": "dachaq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 2:18",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "מִפְּנֵ֥י לֹחֲצֵיהֶ֖ם  וְדֹחֲקֵיהֶֽם׃",
+      "kjvText": "by reason of them that oppressed them and vexed them.",
+      "highlightedWord": "them and vexed"
+    },
+    {
+      "reference": "Joel 2:8",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "אָחִיו֙ לֹ֣א  יִדְחָק֔וּן   גֶּ֥בֶר בִּמְסִלָּת֖וֹ",
+      "kjvText": "Neither shall one thrust another;",
+      "highlightedWord": "thrust"
+    }
+  ]
+}

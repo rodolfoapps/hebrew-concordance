@@ -1,0 +1,26 @@
+{
+  "number": "H5961",
+  "lemma": "עֲלָמוֹת",
+  "translit": "alamoth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 15:20",
+      "book": "1 Chronicles",
+      "chapter": 15,
+      "verse": 20,
+      "hebrewText": "בִּנְבָלִ֖ים עַל־  עֲלָמֽוֹת׃",
+      "kjvText": "with psalteries on Alamoth;",
+      "highlightedWord": "on Alamoth;"
+    },
+    {
+      "reference": "Psalm 46:1",
+      "book": "Psalm",
+      "chapter": 46,
+      "verse": 1,
+      "hebrewText": "קֹ֑רַח עַֽל־  עֲלָמ֥וֹת   שִֽׁיר׃ אֱלֹהִ֣ים",
+      "kjvText": "of Korah, A Song upon Alamoth.>>",
+      "highlightedWord": "upon Alamoth.&gt;&gt;"
+    }
+  ]
+}

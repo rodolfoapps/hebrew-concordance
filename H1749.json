@@ -1,0 +1,44 @@
+{
+  "number": "H1749",
+  "lemma": "דּוֹנָג",
+  "translit": "donag",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 22:14",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 14,
+      "hebrewText": "הָיָ֣ה לִ֭בִּי  כַּדּוֹנָ֑ג   נָ֝מֵ֗ס בְּת֣וֹךְ",
+      "kjvText": "my heart is like wax; it is melted",
+      "highlightedWord": "is like wax;"
+    },
+    {
+      "reference": "Psalm 68:2",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 2,
+      "hebrewText": "תִּ֫נְדֹּ֥ף כְּהִמֵּ֣ס  דּ֭וֹנַג   מִפְּנֵי־ אֵ֑שׁ",
+      "kjvText": "[so] drive [them] away: as wax melteth",
+      "highlightedWord": "as wax"
+    },
+    {
+      "reference": "Psalm 97:5",
+      "book": "Psalm",
+      "chapter": 97,
+      "verse": 5,
+      "hebrewText": "הָרִ֗ים  כַּדּוֹנַ֗ג   נָ֭מַסּוּ מִלִּפְנֵ֣י",
+      "kjvText": "melted like wax at the presence",
+      "highlightedWord": "like wax"
+    },
+    {
+      "reference": "Micah 1:4",
+      "book": "Micah",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "וְהָעֲמָקִ֖ים יִתְבַּקָּ֑עוּ  כַּדּוֹנַג֙   מִפְּנֵ֣י הָאֵ֔שׁ",
+      "kjvText": "shall be cleft, as wax before",
+      "highlightedWord": "as wax"
+    }
+  ]
+}

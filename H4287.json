@@ -1,0 +1,35 @@
+{
+  "number": "H4287",
+  "lemma": "מַ֫חַת",
+  "translit": "Machath",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 6:35",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 35,
+      "hebrewText": "אֶלְקָנָ֔ה בֶּן־  מַ֖חַת   בֶּן־ עֲמָשָֽׂי׃",
+      "kjvText": "the son of Mahath, the son",
+      "highlightedWord": "of Mahath,"
+    },
+    {
+      "reference": "2 Chronicles 29:12",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 12,
+      "hebrewText": "וַיָּקֻ֣מוּ הַ֠לְוִיִּם  מַ֣חַת   בֶּן־ עֲמָשַׂ֞י",
+      "kjvText": "arose, Mahath the son",
+      "highlightedWord": "Mahath"
+    },
+    {
+      "reference": "2 Chronicles 31:13",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 13,
+      "hebrewText": "וֶאֱלִיאֵ֣ל וְיִסְמַכְיָ֔הוּ  וּמַ֖חַת   וּבְנָיָ֑הוּ פְּקִידִ֗ים",
+      "kjvText": "and Ismachiah, and Mahath, and Benaiah,",
+      "highlightedWord": "and Mahath,"
+    }
+  ]
+}

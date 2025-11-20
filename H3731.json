@@ -1,0 +1,35 @@
+{
+  "number": "H3731",
+  "lemma": "כַּפְתּוֹר",
+  "translit": "Kaphtor or Kaphtor",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 2:23",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "כַּפְתֹּרִים֙ הַיֹּצְאִ֣ים  מִכַּפְתּ֔וֹר   הִשְׁמִידֻ֖ם וַיֵּשְׁב֥וּ",
+      "kjvText": "which came forth out of Caphtor, destroyed",
+      "highlightedWord": "out of Caphtor,"
+    },
+    {
+      "reference": "Jeremiah 47:4",
+      "book": "Jeremiah",
+      "chapter": 47,
+      "verse": 4,
+      "hebrewText": "שְׁאֵרִ֖ית אִ֥י  כַפְתּֽוֹר׃",
+      "kjvText": "the remnant of the country of Caphtor.",
+      "highlightedWord": "of Caphtor."
+    },
+    {
+      "reference": "Amos 9:7",
+      "book": "Amos",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "מִצְרַ֔יִם וּפְלִשְׁתִּיִּ֥ים  מִכַּפְתּ֖וֹר   וַאֲרָ֥ם מִקִּֽיר׃",
+      "kjvText": "and the Philistines from Caphtor, and the Syrians",
+      "highlightedWord": "from Caphtor,"
+    }
+  ]
+}

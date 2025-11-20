@@ -1,0 +1,26 @@
+{
+  "number": "H5349",
+  "lemma": "נֹקֵד",
+  "translit": "noqed",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Kings 3:4",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "מוֹאָ֖ב הָיָ֣ה  נֹקֵ֑ד   וְהֵשִׁ֤יב לְמֶֽלֶךְ־",
+      "kjvText": "of Moab was a sheepmaster, and rendered",
+      "highlightedWord": "was a sheepmaster,"
+    },
+    {
+      "reference": "Amos 1:1",
+      "book": "Amos",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "אֲשֶׁר־ הָיָ֥ה  בַנֹּקְדִ֖ים   מִתְּק֑וֹעַ אֲשֶׁר֩",
+      "kjvText": "of Amos, who was among the herdmen of Tekoa,",
+      "highlightedWord": "who was among the herdmen"
+    }
+  ]
+}

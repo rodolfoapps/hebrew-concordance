@@ -1,0 +1,26 @@
+{
+  "number": "H7786",
+  "lemma": "שׂוּר",
+  "translit": "sur or sur",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 9:22",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 22,
+      "hebrewText": "וַיָּ֧שַׂר   אֲבִימֶ֛לֶךְ עַל־",
+      "kjvText": "When Abimelech had reigned three years",
+      "highlightedWord": "had reigned"
+    },
+    {
+      "reference": "Hosea 12:4",
+      "book": "Hosea",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "וָיָּ֤שַׂר   אֶל־ מַלְאָךְ֙",
+      "kjvText": "Yea, he had power over the angel,",
+      "highlightedWord": "Yea, he had power"
+    }
+  ]
+}

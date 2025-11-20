@@ -1,0 +1,26 @@
+{
+  "number": "H8014",
+  "lemma": "שַׁלְמָי",
+  "translit": "Salmay",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:46",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 46,
+      "hebrewText": "[שַׁמְלַי כ]  (שַׁלְמַ֖י   ק) בְּנֵ֥י",
+      "kjvText": "of Hagaba, the children of Shalmai,",
+      "highlightedWord": "of Shalmai,"
+    },
+    {
+      "reference": "Nehemiah 7:48",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 48,
+      "hebrewText": "חֲגָבָ֖ה בְּנֵ֥י  שַׁלְמָֽי׃",
+      "kjvText": "of Hagaba, the children of Shalmai,",
+      "highlightedWord": "of Shalmai,"
+    }
+  ]
+}

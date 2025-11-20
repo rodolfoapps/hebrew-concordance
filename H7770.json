@@ -1,0 +1,26 @@
+{
+  "number": "H7770",
+  "lemma": "שׁ֫וּעַ",
+  "translit": "Shuwa'",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 38:2",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 2,
+      "hebrewText": "כְּנַעֲנִ֖י וּשְׁמ֣וֹ  שׁ֑וּעַ   וַיִּקָּחֶ֖הָ וַיָּבֹ֥א",
+      "kjvText": "whose name [was] Shuah; and he took her,",
+      "highlightedWord": "[was] Shuah;"
+    },
+    {
+      "reference": "Genesis 38:12",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 12,
+      "hebrewText": "וַתָּ֖מָת בַּת־  שׁ֣וּעַ   אֵֽשֶׁת־ יְהוּדָ֑ה",
+      "kjvText": "the daughter of Shuah Judah's",
+      "highlightedWord": "of Shuah"
+    }
+  ]
+}

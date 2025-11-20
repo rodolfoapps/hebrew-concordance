@@ -1,0 +1,35 @@
+{
+  "number": "H0033",
+  "lemma": "אֲבִי",
+  "translit": "Abi Haezri",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Judges 6:11",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "לְיוֹאָ֖שׁ אֲבִ֣י  הָֽעֶזְרִ֑י   וְגִדְע֣וֹן בְּנ֗וֹ",
+      "kjvText": "that [pertained] unto Joash the Abiezrite: and his son",
+      "highlightedWord": "the Abiezrite:"
+    },
+    {
+      "reference": "Judges 6:24",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 24,
+      "hebrewText": "בְּעָפְרָ֖ת אֲבִ֥י  הָעֶזְרִֽי׃   פ",
+      "kjvText": "it [is] yet in Ophrah of the Abiezrites.",
+      "highlightedWord": "of the Abiezrites."
+    },
+    {
+      "reference": "Judges 8:32",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 32,
+      "hebrewText": "בְּעָפְרָ֖ה אֲבִ֥י  הָֽעֶזְרִֽי׃   פ",
+      "kjvText": "in Ophrah of the Abiezrites.",
+      "highlightedWord": "of the Abiezrites."
+    }
+  ]
+}

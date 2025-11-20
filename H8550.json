@@ -1,0 +1,53 @@
+{
+  "number": "H8550",
+  "lemma": "תֻּמִּים",
+  "translit": "Tummim",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 28:30",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 30,
+      "hebrewText": "הָאוּרִים֙ וְאֶת־  הַתֻּמִּ֔ים   וְהָיוּ֙ עַל־",
+      "kjvText": "the Urim and the Thummim; and they shall be upon Aaron's",
+      "highlightedWord": "and the Thummim;"
+    },
+    {
+      "reference": "Leviticus 8:8",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "הָאוּרִ֖ים וְאֶת־  הַתֻּמִּֽים׃",
+      "kjvText": "the Urim and the Thummim.",
+      "highlightedWord": "and the Thummim."
+    },
+    {
+      "reference": "Deuteronomy 33:8",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 8,
+      "hebrewText": "וּלְלֵוִ֣י אָמַ֔ר  תֻּמֶּ֥יךָ   וְאוּרֶ֖יךָ לְאִ֣ישׁ",
+      "kjvText": "he said, [Let] thy Thummim and thy Urim",
+      "highlightedWord": "[Let] thy Thummim"
+    },
+    {
+      "reference": "Ezra 2:63",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 63,
+      "hebrewText": "כֹּהֵ֖ן לְאוּרִ֥ים  וּלְתֻמִּֽים׃",
+      "kjvText": "a priest with Urim and with Thummim.",
+      "highlightedWord": "and with Thummim."
+    },
+    {
+      "reference": "Nehemiah 7:65",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 65,
+      "hebrewText": "הַכֹּהֵ֖ן לְאוּרִ֥ים  וְתוּמִּֽים׃",
+      "kjvText": "[up] a priest with Urim and Thummim.",
+      "highlightedWord": "and Thummim."
+    }
+  ]
+}

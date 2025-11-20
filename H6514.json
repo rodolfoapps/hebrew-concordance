@@ -1,0 +1,26 @@
+{
+  "number": "H6514",
+  "lemma": "פְּרִידָא",
+  "translit": "Peruda or Perida",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:55",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 55,
+      "hebrewText": "הַסֹּפֶ֖רֶת בְּנֵ֥י  פְרוּדָֽא׃",
+      "kjvText": "of Sophereth, the children of Peruda,",
+      "highlightedWord": "of Peruda,"
+    },
+    {
+      "reference": "Nehemiah 7:57",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 57,
+      "hebrewText": "סוֹפֶ֖רֶת בְּנֵ֥י  פְרִידָֽא׃",
+      "kjvText": "of Sophereth, the children of Perida,",
+      "highlightedWord": "of Perida,"
+    }
+  ]
+}

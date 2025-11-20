@@ -1,0 +1,26 @@
+{
+  "number": "H0161",
+  "lemma": "אֹ֫הַד",
+  "translit": "Ohad",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:10",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 10,
+      "hebrewText": "יְמוּאֵ֧ל וְיָמִ֛ין  וְאֹ֖הַד   וְיָכִ֣ין וְצֹ֑חַר",
+      "kjvText": "and Jamin, and Ohad, and Jachin,",
+      "highlightedWord": "and Ohad,"
+    },
+    {
+      "reference": "Exodus 6:15",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "יְמוּאֵ֨ל וְיָמִ֤ין  וְאֹ֙הַד֙   וְיָכִ֣ין וְצֹ֔חַר",
+      "kjvText": "and Jamin, and Ohad, and Jachin,",
+      "highlightedWord": "and Ohad,"
+    }
+  ]
+}

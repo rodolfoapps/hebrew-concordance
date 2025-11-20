@@ -1,0 +1,638 @@
+{
+  "number": "H5707",
+  "lemma": "עֵד",
+  "translit": "ed",
+  "totalOccurrences": 70,
+  "occurrences": [
+    {
+      "reference": "Genesis 31:44",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 44,
+      "hebrewText": "וָאָ֑תָּה וְהָיָ֥ה  לְעֵ֖ד   בֵּינִ֥י וּבֵינֶֽךָ׃",
+      "kjvText": "a covenant, I and thou; and let it be for a witness between me and thee.",
+      "highlightedWord": "I and thou; and let it be for a witness"
+    },
+    {
+      "reference": "Genesis 31:48",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 48,
+      "hebrewText": "הַגַּ֨ל הַזֶּ֥ה  עֵ֛ד   בֵּינִ֥י וּבֵינְךָ֖",
+      "kjvText": "This heap [is] a witness between me and thee this day.",
+      "highlightedWord": "[is] a witness"
+    },
+    {
+      "reference": "Genesis 31:50",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 50,
+      "hebrewText": "רְאֵ֕ה אֱלֹהִ֥ים  עֵ֖ד   בֵּינִ֥י וּבֵינֶֽךָ׃",
+      "kjvText": "God [is] witness betwixt me and thee.",
+      "highlightedWord": "[is] witness"
+    },
+    {
+      "reference": "Genesis 31:52",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 52,
+      "hebrewText": "עֵ֚ד   הַגַּ֣ל הַזֶּ֔ה",
+      "kjvText": "This heap [be] witness, and [this] pillar",
+      "highlightedWord": "[be] witness,"
+    },
+    {
+      "reference": "Exodus 20:16",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 16,
+      "hebrewText": "תַעֲנֶ֥ה בְרֵעֲךָ֖  עֵ֥ד   שָֽׁקֶר׃ ס",
+      "kjvText": "false witness against thy neighbour.",
+      "highlightedWord": "witness"
+    },
+    {
+      "reference": "Exodus 22:13",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 13,
+      "hebrewText": "יִטָּרֵ֖ף יְבִאֵ֣הוּ  עֵ֑ד   הַטְּרֵפָ֖ה לֹ֥א",
+      "kjvText": "[then] let him bring it [for] witness, [and] he shall not make good",
+      "highlightedWord": "it [for] witness,"
+    },
+    {
+      "reference": "Exodus 23:1",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 1,
+      "hebrewText": "רָשָׁ֔ע לִהְיֹ֖ת  עֵ֥ד   חָמָֽס׃ ס",
+      "kjvText": "to be an unrighteous witness.",
+      "highlightedWord": "witness."
+    },
+    {
+      "reference": "Leviticus 5:1",
+      "book": "Leviticus",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "אָלָ֔ה וְה֣וּא  עֵ֔ד   א֥וֹ רָאָ֖ה",
+      "kjvText": "of swearing, and [is] a witness, whether",
+      "highlightedWord": "and [is] a witness,"
+    },
+    {
+      "reference": "Numbers 5:13",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "וְהִ֣יא נִטְמָ֑אָה  וְעֵד֙   אֵ֣ין בָּ֔הּ",
+      "kjvText": "and she be defiled, and [there be] no witness against her, neither she be taken",
+      "highlightedWord": "and [there be] no witness"
+    },
+    {
+      "reference": "Numbers 35:30",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 30,
+      "hebrewText": "נֶ֔פֶשׁ לְפִ֣י  עֵדִ֔ים   יִרְצַ֖ח אֶת־",
+      "kjvText": "by the mouth of witnesses: but one",
+      "highlightedWord": "of witnesses:"
+    },
+    {
+      "reference": "Numbers 35:30",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 30,
+      "hebrewText": "אֶת־ הָרֹצֵ֑חַ  וְעֵ֣ד   אֶחָ֔ד לֹא־",
+      "kjvText": "but one witness shall not testify",
+      "highlightedWord": "witness"
+    },
+    {
+      "reference": "Deuteronomy 5:20",
+      "book": "Deuteronomy",
+      "chapter": 5,
+      "verse": 20,
+      "hebrewText": "תַעֲנֶ֥ה בְרֵֽעֲךָ֖  עֵ֥ד   שָֽׁוְא׃ ס",
+      "kjvText": "false witness against thy neighbour.",
+      "highlightedWord": "witness"
+    },
+    {
+      "reference": "Deuteronomy 17:6",
+      "book": "Deuteronomy",
+      "chapter": 17,
+      "verse": 6,
+      "hebrewText": "פִּ֣י ׀ שְׁנַ֣יִם  עֵדִ֗ים   א֛וֹ שְׁלֹשָׁ֥ה",
+      "kjvText": "of two witnesses, or three",
+      "highlightedWord": "witnesses,"
+    },
+    {
+      "reference": "Deuteronomy 17:6",
+      "book": "Deuteronomy",
+      "chapter": 17,
+      "verse": 6,
+      "hebrewText": "א֛וֹ שְׁלֹשָׁ֥ה  עֵדִ֖ים   יוּמַ֣ת הַמֵּ֑ת",
+      "kjvText": "or three witnesses, shall he that is worthy of death",
+      "highlightedWord": "witnesses,"
+    },
+    {
+      "reference": "Deuteronomy 17:6",
+      "book": "Deuteronomy",
+      "chapter": 17,
+      "verse": 6,
+      "hebrewText": "עַל־ פִּ֖י  עֵ֥ד   אֶחָֽד׃",
+      "kjvText": "of one witness he shall not be put to death.",
+      "highlightedWord": "witness"
+    },
+    {
+      "reference": "Deuteronomy 17:7",
+      "book": "Deuteronomy",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "יַ֣ד  הָעֵדִ֞ים   תִּֽהְיֶה־ בּ֤וֹ",
+      "kjvText": "The hands of the witnesses shall be first",
+      "highlightedWord": "of the witnesses"
+    },
+    {
+      "reference": "Deuteronomy 19:15",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 15,
+      "hebrewText": "לֹֽא־ יָקוּם֩  עֵ֨ד   אֶחָ֜ד בְּאִ֗ישׁ",
+      "kjvText": "One witness shall not rise up",
+      "highlightedWord": "witness"
+    },
+    {
+      "reference": "Deuteronomy 19:15",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 15,
+      "hebrewText": "פִּ֣י ׀ שְׁנֵ֣י  עֵדִ֗ים   א֛וֹ עַל־",
+      "kjvText": "of two witnesses, or at the mouth",
+      "highlightedWord": "witnesses,"
+    },
+    {
+      "reference": "Deuteronomy 19:15",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 15,
+      "hebrewText": "פִּ֥י שְׁלֹשָֽׁה־  עֵדִ֖ים   יָק֥וּם דָּבָֽר׃",
+      "kjvText": "of three witnesses, shall the matter",
+      "highlightedWord": "witnesses,"
+    },
+    {
+      "reference": "Deuteronomy 19:16",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 16,
+      "hebrewText": "כִּֽי־ יָק֥וּם  עֵד־   חָמָ֖ס בְּאִ֑ישׁ",
+      "kjvText": "If a false witness rise up",
+      "highlightedWord": "witness"
+    },
+    {
+      "reference": "Deuteronomy 19:18",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 18,
+      "hebrewText": "הֵיטֵ֑ב וְהִנֵּ֤ה  עֵֽד־   שֶׁ֙קֶר֙ הָעֵ֔ד",
+      "kjvText": "inquisition: and, behold, [if] the witness [be] a false",
+      "highlightedWord": "and, behold, [if] the witness"
+    },
+    {
+      "reference": "Deuteronomy 19:18",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 18,
+      "hebrewText": "עֵֽד־ שֶׁ֙קֶר֙  הָעֵ֔ד   שֶׁ֖קֶר עָנָ֥ה",
+      "kjvText": "[be] a false witness, [and] hath testified",
+      "highlightedWord": "witness,"
+    },
+    {
+      "reference": "Deuteronomy 31:19",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 19,
+      "hebrewText": "הַשִּׁירָ֥ה הַזֹּ֛את  לְעֵ֖ד   בִּבְנֵ֥י יִשְׂרָאֵֽל׃",
+      "kjvText": "that this song may be a witness for me against the children",
+      "highlightedWord": "may be a witness"
+    },
+    {
+      "reference": "Deuteronomy 31:21",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 21,
+      "hebrewText": "הַזֹּ֤את לְפָנָיו֙  לְעֵ֔ד   כִּ֛י לֹ֥א",
+      "kjvText": "against them as a witness; for it shall not be forgotten",
+      "highlightedWord": "them as a witness;"
+    },
+    {
+      "reference": "Deuteronomy 31:26",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 26,
+      "hebrewText": "שָׁ֥ם בְּךָ֖  לְעֵֽד׃",
+      "kjvText": "your God, that it may be there for a witness against thee.",
+      "highlightedWord": "that it may be there for a witness"
+    },
+    {
+      "reference": "Joshua 22:27",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 27,
+      "hebrewText": "כִּי֩  עֵ֨ד   ה֜וּא בֵּינֵ֣ינוּ",
+      "kjvText": "But [that] it [may be] a witness between us, and you, and our generations",
+      "highlightedWord": "But [that] it [may be] a witness"
+    },
+    {
+      "reference": "Joshua 22:28",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 28,
+      "hebrewText": "לְזֶ֔בַח כִּי־  עֵ֣ד   ה֔וּא בֵּינֵ֖ינוּ",
+      "kjvText": "nor for sacrifices; but it [is] a witness between us and you.",
+      "highlightedWord": "but it [is] a witness"
+    },
+    {
+      "reference": "Joshua 22:34",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 34,
+      "hebrewText": "לַמִּזְבֵּ֑חַ כִּ֣י  עֵ֥ד   הוּא֙ בֵּֽינֹתֵ֔ינוּ",
+      "kjvText": "the altar [Ed]: for it [shall be] a witness between us that the LORD",
+      "highlightedWord": "[Ed]: for it [shall be] a witness"
+    },
+    {
+      "reference": "Joshua 24:22",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 22,
+      "hebrewText": "אֶל־ הָעָ֗ם  עֵדִ֤ים   אַתֶּם֙ בָּכֶ֔ם",
+      "kjvText": "unto the people, Ye [are] witnesses against yourselves that ye have chosen",
+      "highlightedWord": "Ye [are] witnesses"
+    },
+    {
+      "reference": "Joshua 24:22",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 22,
+      "hebrewText": "אוֹת֑וֹ וַיֹּאמְר֖וּ  עֵדִֽים׃",
+      "kjvText": "him. And they said, [We are] witnesses.",
+      "highlightedWord": "[We are] witnesses."
+    },
+    {
+      "reference": "Ruth 4:9",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "וְכָל־ הָעָ֗ם  עֵדִ֤ים   אַתֶּם֙ הַיּ֔וֹם",
+      "kjvText": "and [unto] all the people, Ye [are] witnesses this day,",
+      "highlightedWord": "Ye [are] witnesses"
+    },
+    {
+      "reference": "Ruth 4:10",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "וּמִשַּׁ֣עַר מְקוֹמ֑וֹ  עֵדִ֥ים   אַתֶּ֖ם הַיּֽוֹם׃",
+      "kjvText": "of his place: ye [are] witnesses this day.",
+      "highlightedWord": "ye [are] witnesses"
+    },
+    {
+      "reference": "Ruth 4:11",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "בַּשַּׁ֛עַר וְהַזְּקֵנִ֖ים  עֵדִ֑ים   יִתֵּן֩ יְהוָ֨ה",
+      "kjvText": "said, [We are] witnesses. The LORD",
+      "highlightedWord": "[We are] witnesses."
+    },
+    {
+      "reference": "1 Samuel 12:5",
+      "book": "1 Samuel",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "וַיֹּ֨אמֶר אֲלֵיהֶ֜ם  עֵ֧ד   יְהוָ֣ה בָּכֶ֗ם",
+      "kjvText": "unto them, The LORD [is] witness against you, and his anointed",
+      "highlightedWord": "[is] witness"
+    },
+    {
+      "reference": "1 Samuel 12:5",
+      "book": "1 Samuel",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "יְהוָ֣ה בָּכֶ֗ם  וְעֵ֤ד   מְשִׁיחוֹ֙ הַיּ֣וֹם",
+      "kjvText": "against you, and his anointed [is] witness this day,",
+      "highlightedWord": "[is] witness"
+    },
+    {
+      "reference": "1 Samuel 12:5",
+      "book": "1 Samuel",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "מְא֑וּמָה וַיֹּ֖אמֶר  עֵֽד׃   פ",
+      "kjvText": "And they answered, [He is] witness.",
+      "highlightedWord": "[He is] witness."
+    },
+    {
+      "reference": "Job 10:17",
+      "book": "Job",
+      "chapter": 10,
+      "verse": 17,
+      "hebrewText": "תְּחַדֵּ֬שׁ  עֵדֶ֨יךָ ׀   נֶגְדִּ֗י וְתֶ֣רֶב",
+      "kjvText": "Thou renewest thy witnesses against me, and increasest",
+      "highlightedWord": "thy witnesses"
+    },
+    {
+      "reference": "Job 16:8",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 8,
+      "hebrewText": "וַֽ֭תִּקְמְטֵנִי  לְעֵ֣ד   הָיָ֑ה וַיָּ֥קָם",
+      "kjvText": "And thou hast filled me with wrinkles, [which] is a witness [against me]: and my leanness",
+      "highlightedWord": "[which] is a witness"
+    },
+    {
+      "reference": "Job 16:19",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 19,
+      "hebrewText": "הִנֵּה־ בַשָּׁמַ֣יִם  עֵדִ֑י   וְ֝שָׂהֲדִ֗י בַּמְּרוֹמִֽים׃",
+      "kjvText": "Also now, behold, my witness [is] in heaven,",
+      "highlightedWord": "Also now, behold, my witness"
+    },
+    {
+      "reference": "Psalm 27:12",
+      "book": "Psalm",
+      "chapter": 27,
+      "verse": 12,
+      "hebrewText": "קָֽמוּ־ בִ֥י  עֵֽדֵי־   שֶׁ֝֗קֶר וִיפֵ֥חַ",
+      "kjvText": "for false witnesses are risen up",
+      "highlightedWord": "witnesses"
+    },
+    {
+      "reference": "Psalm 35:11",
+      "book": "Psalm",
+      "chapter": 35,
+      "verse": 11,
+      "hebrewText": "יְ֭קוּמוּן  עֵדֵ֣י   חָמָ֑ס אֲשֶׁ֥ר",
+      "kjvText": "FALSE witnesses did rise up;",
+      "highlightedWord": "witnesses"
+    },
+    {
+      "reference": "Psalm 89:37",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 37,
+      "hebrewText": "יִכּ֣וֹן עוֹלָ֑ם  וְעֵ֥ד   בַּ֝שַּׁ֗חַק נֶאֱמָ֥ן",
+      "kjvText": "and [as] a faithful witness in heaven.",
+      "highlightedWord": "witness"
+    },
+    {
+      "reference": "Proverbs 6:19",
+      "book": "Proverbs",
+      "chapter": 6,
+      "verse": 19,
+      "hebrewText": "יָפִ֣יחַ כְּ֭זָבִים  עֵ֣ד   שָׁ֑קֶר וּמְשַׁלֵּ֥חַ",
+      "kjvText": "A false witness [that] speaketh lies,",
+      "highlightedWord": "witness"
+    },
+    {
+      "reference": "Proverbs 12:17",
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 17,
+      "hebrewText": "יַגִּ֣יד צֶ֑דֶק  וְעֵ֖ד   שְׁקָרִ֣ים מִרְמָֽה׃",
+      "kjvText": "but a false witness deceit.",
+      "highlightedWord": "witness"
+    },
+    {
+      "reference": "Proverbs 14:5",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 5,
+      "hebrewText": "עֵ֣ד   אֱ֭מוּנִים לֹ֣א",
+      "kjvText": "A faithful witness will not lie:",
+      "highlightedWord": "witness"
+    },
+    {
+      "reference": "Proverbs 14:5",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 5,
+      "hebrewText": "וְיָפִ֥יחַ כְּ֝זָבִ֗ים  עֵ֣ד   שָֽׁקֶר׃",
+      "kjvText": "but a false witness will utter",
+      "highlightedWord": "witness"
+    },
+    {
+      "reference": "Proverbs 14:25",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 25,
+      "hebrewText": "מַצִּ֣יל נְ֭פָשׁוֹת  עֵ֣ד   אֱמֶ֑ת וְיָפִ֖חַ",
+      "kjvText": "A true witness delivereth souls:",
+      "highlightedWord": "witness"
+    },
+    {
+      "reference": "Proverbs 19:5",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "עֵ֣ד   שְׁ֭קָרִים לֹ֣א",
+      "kjvText": "A false witness shall not be unpunished,",
+      "highlightedWord": "witness"
+    },
+    {
+      "reference": "Proverbs 19:9",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 9,
+      "hebrewText": "עֵ֣ד   שְׁ֭קָרִים לֹ֣א",
+      "kjvText": "A false witness shall not be unpunished,",
+      "highlightedWord": "witness"
+    },
+    {
+      "reference": "Proverbs 19:28",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 28,
+      "hebrewText": "עֵ֣ד   בְּ֭לִיַּעַל יָלִ֣יץ",
+      "kjvText": "An ungodly witness scorneth judgment:",
+      "highlightedWord": "witness"
+    },
+    {
+      "reference": "Proverbs 21:28",
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 28,
+      "hebrewText": "עֵד־   כְּזָבִ֥ים יֹאבֵ֑ד",
+      "kjvText": "A false witness shall perish:",
+      "highlightedWord": "witness"
+    },
+    {
+      "reference": "Proverbs 24:28",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 28,
+      "hebrewText": "אַל־ תְּהִ֣י  עֵד־   חִנָּ֣ם בְּרֵעֶ֑ךָ",
+      "kjvText": "Be not a witness against thy neighbour",
+      "highlightedWord": "Be not a witness"
+    },
+    {
+      "reference": "Proverbs 25:18",
+      "book": "Proverbs",
+      "chapter": 25,
+      "verse": 18,
+      "hebrewText": "עֹנֶ֥ה בְ֝רֵעֵ֗הוּ  עֵ֣ד   שָֽׁקֶר׃",
+      "kjvText": "false witness against his neighbour",
+      "highlightedWord": "witness"
+    },
+    {
+      "reference": "Isaiah 8:2",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "וְאָעִ֣ידָה לִּ֔י  עֵדִ֖ים   נֶאֱמָנִ֑ים אֵ֚ת",
+      "kjvText": "unto me faithful witnesses to record,",
+      "highlightedWord": "witnesses"
+    },
+    {
+      "reference": "Isaiah 19:20",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 20,
+      "hebrewText": "וְהָיָ֨ה לְא֥וֹת  וּלְעֵ֛ד   לַֽיהוָ֥ה צְבָא֖וֹת",
+      "kjvText": "And it shall be for a sign and for a witness unto the LORD",
+      "highlightedWord": "and for a witness"
+    },
+    {
+      "reference": "Isaiah 30:8",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 8,
+      "hebrewText": "לְי֣וֹם אַחֲר֔וֹן  לָעַ֖ד   עַד־ עוֹלָֽם׃",
+      "kjvText": "let them bring forth their witnesses, that they may be justified:",
+      "highlightedWord": "their witnesses,"
+    },
+    {
+      "reference": "Isaiah 43:9",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 9,
+      "hebrewText": "יַשְׁמִיעֻ֑נוּ יִתְּנ֤וּ  עֵֽדֵיהֶם֙   וְיִצְדָּ֔קוּ וְיִשְׁמְע֖וּ",
+      "kjvText": "let them bring forth their witnesses, that they may be justified:",
+      "highlightedWord": "their witnesses,"
+    },
+    {
+      "reference": "Isaiah 43:10",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 10,
+      "hebrewText": "אַתֶּ֤ם  עֵדַי֙   נְאֻם־ יְהוָ֔ה",
+      "kjvText": "Ye [are] my witnesses, saith the LORD,",
+      "highlightedWord": "Ye [are] my witnesses,"
+    },
+    {
+      "reference": "Isaiah 43:12",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 12,
+      "hebrewText": "זָ֑ר וְאַתֶּ֥ם  עֵדַ֛י   נְאֻם־ יְהוָ֖ה",
+      "kjvText": "when [there was] no strange [god] among you: therefore ye [are] my witnesses, saith",
+      "highlightedWord": "[god] among you: therefore ye [are] my witnesses,"
+    },
+    {
+      "reference": "Isaiah 44:8",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 8,
+      "hebrewText": "וְהִגַּ֖דְתִּי וְאַתֶּ֣ם  עֵדָ֑י   הֲיֵ֤שׁ אֱל֙וֹהַּ֙",
+      "kjvText": "and have declared [it]? ye [are] even my witnesses. Is there",
+      "highlightedWord": "[it]? ye [are] even my witnesses."
+    },
+    {
+      "reference": "Isaiah 44:9",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 9,
+      "hebrewText": "בַּל־ יוֹעִ֑ילוּ  וְעֵדֵיהֶ֣ם   הֵׅ֗מָּׅהׅ בַּל־",
+      "kjvText": "shall not profit; and they [are] their own witnesses; they see",
+      "highlightedWord": "and they [are] their own witnesses;"
+    },
+    {
+      "reference": "Isaiah 55:4",
+      "book": "Isaiah",
+      "chapter": 55,
+      "verse": 4,
+      "hebrewText": "הֵ֛ן  עֵ֥ד   לְאוּמִּ֖ים נְתַתִּ֑יו",
+      "kjvText": "Behold, I have given him [for] a witness to the people,",
+      "highlightedWord": "him [for] a witness"
+    },
+    {
+      "reference": "Jeremiah 29:23",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 23,
+      "hebrewText": "(הַיֹּודֵ֥עַ ק)  וָעֵ֖ד   נְאֻם־ יְהוָֽה׃",
+      "kjvText": "them; even I know, and [am] a witness, saith",
+      "highlightedWord": "and [am] a witness,"
+    },
+    {
+      "reference": "Jeremiah 32:10",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 10,
+      "hebrewText": "וָֽאֶחְתֹּ֔ם וָאָעֵ֖ד  עֵדִ֑ים   וָאֶשְׁקֹ֥ל הַכֶּ֖סֶף",
+      "kjvText": "[it], and took witnesses, and weighed",
+      "highlightedWord": "witnesses,"
+    },
+    {
+      "reference": "Jeremiah 32:12",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 12,
+      "hebrewText": "דֹּדִ֔י וּלְעֵינֵי֙  הָֽעֵדִ֔ים   הַכֹּתְבִ֖ים בְּסֵ֣פֶר",
+      "kjvText": "[son], and in the presence of the witnesses that subscribed",
+      "highlightedWord": "of the witnesses"
+    },
+    {
+      "reference": "Jeremiah 32:25",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 25,
+      "hebrewText": "בַּכֶּ֖סֶף וְהָעֵ֣ד  עֵדִ֑ים   וְהָעִ֥יר נִתְּנָ֖ה",
+      "kjvText": "and take witnesses; for the city",
+      "highlightedWord": "witnesses;"
+    },
+    {
+      "reference": "Jeremiah 32:44",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 44,
+      "hebrewText": "וְחָתוֹם֮ וְהָעֵ֣ד  עֵדִים֒   בְּאֶ֨רֶץ בִּנְיָמִ֜ן",
+      "kjvText": "[them], and take witnesses in the land",
+      "highlightedWord": "witnesses"
+    },
+    {
+      "reference": "Jeremiah 42:5",
+      "book": "Jeremiah",
+      "chapter": 42,
+      "verse": 5,
+      "hebrewText": "יְהוָה֙ בָּ֔נוּ  לְעֵ֖ד   אֱמֶ֣ת וְנֶאֱמָ֑ן",
+      "kjvText": "and faithful witness between us, if we do",
+      "highlightedWord": "witness"
+    },
+    {
+      "reference": "Micah 1:2",
+      "book": "Micah",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "יְהוִ֤ה בָּכֶם֙  לְעֵ֔ד   אֲדֹנָ֖י מֵהֵיכַ֥ל",
+      "kjvText": "GOD be witness against you, the Lord",
+      "highlightedWord": "be witness"
+    },
+    {
+      "reference": "Malachi 3:5",
+      "book": "Malachi",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "לַמִּשְׁפָּט֒ וְהָיִ֣יתִי ׀  עֵ֣ד   מְמַהֵ֗ר בַּֽמְכַשְּׁפִים֙",
+      "kjvText": "and I will be a swift witness against the sorcerers,",
+      "highlightedWord": "witness"
+    }
+  ]
+}

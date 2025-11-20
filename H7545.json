@@ -1,0 +1,26 @@
+{
+  "number": "H7545",
+  "lemma": "רֹ֫קַח",
+  "translit": "roqach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 30:25",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 25,
+      "hebrewText": "מִשְׁחַת־ קֹ֔דֶשׁ  רֹ֥קַח   מִרְקַ֖חַת מַעֲשֵׂ֣ה",
+      "kjvText": "ointment, an ointment compound",
+      "highlightedWord": "an ointment"
+    },
+    {
+      "reference": "Exodus 30:35",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 35,
+      "hebrewText": "אֹתָהּ֙ קְטֹ֔רֶת  רֹ֖קַח   מַעֲשֵׂ֣ה רוֹקֵ֑חַ",
+      "kjvText": "it a perfume, a confection after the art",
+      "highlightedWord": "a confection"
+    }
+  ]
+}

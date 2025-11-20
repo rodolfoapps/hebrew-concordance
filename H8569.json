@@ -1,0 +1,26 @@
+{
+  "number": "H8569",
+  "lemma": "תְּנוּאַת",
+  "translit": "tenuah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 14:34",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 34,
+      "hebrewText": "וִֽידַעְתֶּ֖ם אֶת־  תְּנוּאָתִֽי׃",
+      "kjvText": "and ye shall know my breach of promise.",
+      "highlightedWord": "my breach of promise."
+    },
+    {
+      "reference": "Job 33:10",
+      "book": "Job",
+      "chapter": 33,
+      "verse": 10,
+      "hebrewText": "הֵ֣ן  תְּ֭נוּאוֹת   עָלַ֣י יִמְצָ֑א",
+      "kjvText": "Behold, he findeth occasions against me, he counteth",
+      "highlightedWord": "occasions"
+    }
+  ]
+}

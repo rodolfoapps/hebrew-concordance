@@ -1,0 +1,35 @@
+{
+  "number": "H1849",
+  "lemma": "דָּפַק",
+  "translit": "daphaq",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 33:13",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 13,
+      "hebrewText": "עָל֣וֹת עָלָ֑י  וּדְפָקוּם֙   י֣וֹם אֶחָ֔ד",
+      "kjvText": "with young [are] with me: and if men should overdrive them one",
+      "highlightedWord": "[are] with me: and if men should overdrive"
+    },
+    {
+      "reference": "Judges 19:22",
+      "book": "Judges",
+      "chapter": 19,
+      "verse": 22,
+      "hebrewText": "אֶת־ הַבַּ֔יִת  מִֽתְדַּפְּקִ֖ים   עַל־ הַדָּ֑לֶת",
+      "kjvText": "round about, [and] beat at the door,",
+      "highlightedWord": "[and] beat"
+    },
+    {
+      "reference": "Songs 5:2",
+      "book": "Songs",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "ק֣וֹל ׀ דּוֹדִ֣י  דוֹפֵ֗ק   פִּתְחִי־ לִ֞י",
+      "kjvText": "of my beloved that knocketh, [saying], Open",
+      "highlightedWord": "that knocketh,"
+    }
+  ]
+}

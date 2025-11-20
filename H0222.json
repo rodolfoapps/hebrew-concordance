@@ -1,0 +1,44 @@
+{
+  "number": "H0222",
+  "lemma": "אוּרִיאֵל",
+  "translit": "Uriel",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 6:24",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 24,
+      "hebrewText": "תַּ֤חַת בְּנוֹ֙  אוּרִיאֵ֣ל   בְּנ֔וֹ עֻזִּיָּ֥ה",
+      "kjvText": "Tahath his son, Uriel his son, Uzziah",
+      "highlightedWord": "Uriel"
+    },
+    {
+      "reference": "1 Chronicles 15:5",
+      "book": "1 Chronicles",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "לִבְנֵ֖י קְהָ֑ת  אוּרִיאֵ֣ל   הַשָּׂ֔ר וְאֶחָ֖יו",
+      "kjvText": "of Kohath; Uriel the chief,",
+      "highlightedWord": "Uriel"
+    },
+    {
+      "reference": "1 Chronicles 15:11",
+      "book": "1 Chronicles",
+      "chapter": 15,
+      "verse": 11,
+      "hebrewText": "הַכֹּֽהֲנִ֑ים וְלַלְוִיִּ֗ם  לְאֽוּרִיאֵ֤ל   עֲשָׂיָה֙ וְיוֹאֵ֣ל",
+      "kjvText": "and for the Levites, for Uriel, Asaiah,",
+      "highlightedWord": "for Uriel,"
+    },
+    {
+      "reference": "2 Chronicles 13:2",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "מִיכָיָ֥הוּ בַת־  אוּרִיאֵ֖ל   מִן־ גִּבְעָ֑ה",
+      "kjvText": "the daughter of Uriel of Gibeah.",
+      "highlightedWord": "of Uriel"
+    }
+  ]
+}

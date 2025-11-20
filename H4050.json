@@ -1,0 +1,44 @@
+{
+  "number": "H4050",
+  "lemma": "מְגֵרָה",
+  "translit": "megerah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 12:31",
+      "book": "2 Samuel",
+      "chapter": 12,
+      "verse": 31,
+      "hebrewText": "הוֹצִ֗יא וַיָּ֣שֶׂם  בַּ֠מְּגֵרָה   וּבַחֲרִצֵ֨י הַבַּרְזֶ֜ל",
+      "kjvText": "that [were] therein, and put [them] under saws, and under harrows",
+      "highlightedWord": "[them] under saws,"
+    },
+    {
+      "reference": "1 Kings 7:9",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "גָּזִ֔ית מְגֹרָר֥וֹת  בַּמְּגֵרָ֖ה   מִבַּ֣יִת וּמִח֑וּץ",
+      "kjvText": "sawed with saws, within",
+      "highlightedWord": "with saws,"
+    },
+    {
+      "reference": "1 Chronicles 20:3",
+      "book": "1 Chronicles",
+      "chapter": 20,
+      "verse": 3,
+      "hebrewText": "הוֹצִ֗יא וַיָּ֨שַׂר  בַּמְּגֵרָ֜ה   וּבַחֲרִיצֵ֤י הַבַּרְזֶל֙",
+      "kjvText": "that [were] in it, and cut [them] with saws, and with harrows",
+      "highlightedWord": "[them] with saws,"
+    },
+    {
+      "reference": "1 Chronicles 20:3",
+      "book": "1 Chronicles",
+      "chapter": 20,
+      "verse": 3,
+      "hebrewText": "וּבַחֲרִיצֵ֤י הַבַּרְזֶל֙  וּבַמְּגֵר֔וֹת   וְכֵן֙ יַעֲשֶׂ֣ה",
+      "kjvText": "of iron, and with axes. Even so dealt",
+      "highlightedWord": "and with axes."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H0719",
+  "lemma": "אַרְוַד",
+  "translit": "Arvad",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 27:8",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 8,
+      "hebrewText": "יֹשְׁבֵ֤י צִידוֹן֙  וְאַרְוַ֔ד   הָי֥וּ שָׁטִ֖ים",
+      "kjvText": "of Zidon and Arvad were thy mariners:",
+      "highlightedWord": "and Arvad"
+    },
+    {
+      "reference": "Ezekiel 27:11",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 11,
+      "hebrewText": "בְּנֵ֧י  אַרְוַ֣ד   וְחֵילֵ֗ךְ עַל־",
+      "kjvText": "The men of Arvad with thine army",
+      "highlightedWord": "of Arvad"
+    }
+  ]
+}

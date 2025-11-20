@@ -1,0 +1,80 @@
+{
+  "number": "H8421",
+  "lemma": "תּוּב",
+  "translit": "tub",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:5",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "יְהָ֑ךְ וֶאֱדַ֛יִן  יְתִיב֥וּן   נִשְׁתְּוָנָ֖א עַל־",
+      "kjvText": "and then they returned answer by letter",
+      "highlightedWord": "they returned answer"
+    },
+    {
+      "reference": "Ezra 5:11",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "וּכְנֵ֥מָא פִתְגָמָ֖א  הֲתִיב֣וּנָא   לְמֵמַ֑ר אֲנַ֣חְנָא",
+      "kjvText": "And thus they returned us answer,",
+      "highlightedWord": "they returned"
+    },
+    {
+      "reference": "Ezra 6:5",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "וְהֵיבֵ֣ל לְבָבֶ֑ל  יַהֲתִיב֗וּן   וִ֠יהָךְ לְהֵיכְלָ֤א",
+      "kjvText": "unto Babylon, be restored, and brought again",
+      "highlightedWord": "be restored,"
+    },
+    {
+      "reference": "Daniel 2:14",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "בֵּאדַ֣יִן דָּנִיֵּ֗אל  הֲתִיב֙   עֵטָ֣א וּטְעֵ֔ם",
+      "kjvText": "Daniel answered with counsel",
+      "highlightedWord": "answered"
+    },
+    {
+      "reference": "Daniel 3:16",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "דְּנָ֛ה פִּתְגָ֖ם  לַהֲתָבוּתָֽךְ׃",
+      "kjvText": "careful to answer thee in",
+      "highlightedWord": "to answer"
+    },
+    {
+      "reference": "Daniel 4:34",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 34,
+      "hebrewText": "וּמַנְדְּעִי֙ עֲלַ֣י  יְת֔וּב   [וּלְעִלָּיָא כ]",
+      "kjvText": "and mine understanding returned unto me,",
+      "highlightedWord": "returned"
+    },
+    {
+      "reference": "Daniel 4:36",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 36,
+      "hebrewText": "זִמְנָ֞א מַנְדְּעִ֣י ׀  יְת֣וּב   עֲלַ֗י וְלִיקַ֨ר",
+      "kjvText": "my reason returned unto me;",
+      "highlightedWord": "returned"
+    },
+    {
+      "reference": "Daniel 4:36",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 36,
+      "hebrewText": "הַדְרִ֤י וְזִוִי֙  יְת֣וּב   עֲלַ֔י וְלִ֕י",
+      "kjvText": "and brightness returned unto me;",
+      "highlightedWord": "returned"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "H6144",
+  "lemma": "עָר",
+  "translit": "Ar",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Numbers 21:15",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 15,
+      "hebrewText": "נָטָ֖ה לְשֶׁ֣בֶת  עָ֑ר   וְנִשְׁעַ֖ן לִגְב֥וּל",
+      "kjvText": "to the dwelling of Ar, and lieth",
+      "highlightedWord": "of Ar,"
+    },
+    {
+      "reference": "Numbers 21:28",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 28,
+      "hebrewText": "סִיחֹ֑ן אָֽכְלָה֙  עָ֣ר   מוֹאָ֔ב בַּעֲלֵ֖י",
+      "kjvText": "it hath consumed Ar of Moab,",
+      "highlightedWord": "Ar"
+    },
+    {
+      "reference": "Deuteronomy 2:9",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "נָתַ֥תִּי אֶת־  עָ֖ר   יְרֻשָּׁה׃",
+      "kjvText": "because I have given Ar unto the children",
+      "highlightedWord": "Ar"
+    },
+    {
+      "reference": "Deuteronomy 2:18",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "מוֹאָ֖ב אֶת־  עָֽר׃",
+      "kjvText": "Thou art to pass over through Ar, the coast",
+      "highlightedWord": "through Ar,"
+    },
+    {
+      "reference": "Deuteronomy 2:29",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 29,
+      "hebrewText": "וְהַמּ֣וֹאָבִ֔ים הַיֹּשְׁבִ֖ים  בְּעָ֑ר   עַ֤ד אֲשֶֽׁר־",
+      "kjvText": "which dwell in Ar, did",
+      "highlightedWord": "in Ar,"
+    },
+    {
+      "reference": "Isaiah 15:1",
+      "book": "Isaiah",
+      "chapter": 15,
+      "verse": 1,
+      "hebrewText": "בְּלֵ֞יל שֻׁדַּ֨ד  עָ֤ר   מוֹאָב֙ נִדְמָ֔ה",
+      "kjvText": "Because in the night Ar of Moab",
+      "highlightedWord": "Ar"
+    }
+  ]
+}

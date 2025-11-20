@@ -1,0 +1,26 @@
+{
+  "number": "H5902",
+  "lemma": "עִירָם",
+  "translit": "Iram",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:43",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 43,
+      "hebrewText": "מַגְדִּיאֵ֖ל אַלּ֣וּף  עִירָ֑ם   אֵ֣לֶּה ׀ אַלּוּפֵ֣י",
+      "kjvText": "duke Iram: these [be] the dukes",
+      "highlightedWord": "Iram:"
+    },
+    {
+      "reference": "1 Chronicles 1:54",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 54,
+      "hebrewText": "מַגְדִּיאֵ֖ל אַלּ֣וּף  עִירָ֑ם   אֵ֖לֶּה אַלּוּפֵ֥י",
+      "kjvText": "duke Iram. These [are] the dukes",
+      "highlightedWord": "Iram."
+    }
+  ]
+}

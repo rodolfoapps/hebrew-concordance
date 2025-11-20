@@ -1,0 +1,26 @@
+{
+  "number": "H0916",
+  "lemma": "בְּדֹ֫לַח",
+  "translit": "bedolach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 2:12",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "ט֑וֹב שָׁ֥ם  הַבְּדֹ֖לַח   וְאֶ֥בֶן הַשֹּֽׁהַם׃",
+      "kjvText": "[is] good: there [is] bdellium and the onyx",
+      "highlightedWord": "there [is] bdellium"
+    },
+    {
+      "reference": "Numbers 11:7",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "וְעֵינ֖וֹ כְּעֵ֥ין  הַבְּדֹֽלַח׃",
+      "kjvText": "thereof as the colour of bdellium.",
+      "highlightedWord": "of bdellium."
+    }
+  ]
+}

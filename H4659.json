@@ -1,0 +1,35 @@
+{
+  "number": "H4659",
+  "lemma": "מִפְעָלִים",
+  "translit": "miph'al",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 46:8",
+      "book": "Psalm",
+      "chapter": 46,
+      "verse": 8,
+      "hebrewText": "לְֽכוּ־ חֲ֭זוּ  מִפְעֲל֣וֹת   יְהוָ֑ה אֲשֶׁר־",
+      "kjvText": "behold the works of the LORD,",
+      "highlightedWord": "the works"
+    },
+    {
+      "reference": "Psalm 66:5",
+      "book": "Psalm",
+      "chapter": 66,
+      "verse": 5,
+      "hebrewText": "לְכ֣וּ וּ֭רְאוּ  מִפְעֲל֣וֹת   אֱלֹהִ֑ים נוֹרָ֥א",
+      "kjvText": "and see the works of God:",
+      "highlightedWord": "the works"
+    },
+    {
+      "reference": "Proverbs 8:22",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 22,
+      "hebrewText": "דַּרְכּ֑וֹ קֶ֖דֶם  מִפְעָלָ֣יו   מֵאָֽז׃",
+      "kjvText": "of his way, before his works of old.",
+      "highlightedWord": "his works"
+    }
+  ]
+}

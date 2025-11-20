@@ -1,0 +1,44 @@
+{
+  "number": "H2393",
+  "lemma": "חֶזְקַת",
+  "translit": "chezqah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 12:1",
+      "book": "2 Chronicles",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "מַלְכ֤וּת רְחַבְעָם֙  וּכְחֶזְקָת֔וֹ   עָזַ֖ב אֶת־",
+      "kjvText": "the kingdom, and had strengthened himself, he forsook",
+      "highlightedWord": "and had strengthened"
+    },
+    {
+      "reference": "2 Chronicles 26:16",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 16,
+      "hebrewText": "וּכְחֶזְקָת֗וֹ   גָּבַ֤הּ לִבּוֹ֙",
+      "kjvText": "But when he was strong, his heart",
+      "highlightedWord": "But when he was strong,"
+    },
+    {
+      "reference": "Isaiah 8:11",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "יְהוָ֛ה אֵלַ֖י  כְּחֶזְקַ֣ת   הַיָּ֑ד וְיִסְּרֵ֕נִי",
+      "kjvText": "spake thus to me with a strong hand,",
+      "highlightedWord": "thus to me with a strong"
+    },
+    {
+      "reference": "Daniel 11:2",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 2,
+      "hebrewText": "גָּדוֹל֙ מִכֹּ֔ל  וּכְחֶזְקָת֣וֹ   בְעָשְׁר֔וֹ יָעִ֣יר",
+      "kjvText": "than [they] all: and by his strength through his riches",
+      "highlightedWord": "and by his strength"
+    }
+  ]
+}

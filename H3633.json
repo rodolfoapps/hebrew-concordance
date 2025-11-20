@@ -1,0 +1,26 @@
+{
+  "number": "H3633",
+  "lemma": "כַּלְכֹּל",
+  "translit": "Kalkol",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 4:31",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 31,
+      "hebrewText": "הָאֶזְרָחִ֗י וְהֵימָ֧ן  וְכַלְכֹּ֛ל   וְדַרְדַּ֖ע בְּנֵ֣י",
+      "kjvText": "and Heman, and Chalcol, and Darda,",
+      "highlightedWord": "and Chalcol,"
+    },
+    {
+      "reference": "1 Chronicles 2:6",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "וְאֵיתָ֧ן וְהֵימָ֛ן  וְכַלְכֹּ֥ל   וָדָ֖רַע כֻּלָּ֥ם",
+      "kjvText": "and Heman, and Calcol, and Dara:",
+      "highlightedWord": "and Calcol,"
+    }
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "number": "H5193",
+  "lemma": "נָטַע",
+  "translit": "nata",
+  "totalOccurrences": 58,
+  "occurrences": [
+    {
+      "reference": "Genesis 2:8",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "וַיִּטַּ֞ע   יְהוָ֧ה אֱלֹהִ֛ים",
+      "kjvText": "God planted a garden",
+      "highlightedWord": "planted"
+    },
+    {
+      "reference": "Genesis 9:20",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 20,
+      "hebrewText": "אִ֣ישׁ הָֽאֲדָמָ֑ה  וַיִּטַּ֖ע   כָּֽרֶם׃",
+      "kjvText": "[to be] an husbandman, and he planted a vineyard:",
+      "highlightedWord": "and he planted"
+    },
+    {
+      "reference": "Genesis 21:33",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 33,
+      "hebrewText": "וַיִּטַּ֥ע   אֶ֖שֶׁל בִּבְאֵ֣ר",
+      "kjvText": "And [Abraham] planted a grove",
+      "highlightedWord": "And [Abraham] planted"
+    },
+    {
+      "reference": "Exodus 15:17",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 17,
+      "hebrewText": "תְּבִאֵ֗מוֹ  וְתִטָּעֵ֙מוֹ֙   בְּהַ֣ר נַחֲלָֽתְךָ֔",
+      "kjvText": "Thou shalt bring them in, and plant them in the mountain",
+      "highlightedWord": "them in, and plant"
+    },
+    {
+      "reference": "Leviticus 19:23",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 23,
+      "hebrewText": "אֶל־ הָאָ֗רֶץ  וּנְטַעְתֶּם֙   כָּל־ עֵ֣ץ",
+      "kjvText": "into the land, and shall have planted all manner of trees",
+      "highlightedWord": "and shall have planted"
+    },
+    {
+      "reference": "Numbers 24:6",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "נָהָ֑ר כַּאֲהָלִים֙  נָטַ֣ע   יְהוָ֔ה כַּאֲרָזִ֖ים",
+      "kjvText": "which the LORD hath planted, [and] as cedar trees",
+      "highlightedWord": "hath planted,"
+    },
+    {
+      "reference": "Deuteronomy 6:11",
+      "book": "Deuteronomy",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "אֲשֶׁ֣ר לֹא־  נָטָ֑עְתָּ   וְאָכַלְתָּ֖ וְשָׂבָֽעְתָּ׃",
+      "kjvText": "and olive trees, which thou plantedst not; when thou shalt have eaten",
+      "highlightedWord": "which thou plantedst"
+    },
+    {
+      "reference": "Deuteronomy 16:21",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 21,
+      "hebrewText": "לֹֽא־  תִטַּ֥ע   לְךָ֛ אֲשֵׁרָ֖ה",
+      "kjvText": "Thou shalt not plant thee a grove",
+      "highlightedWord": "Thou shalt not plant"
+    },
+    {
+      "reference": "Deuteronomy 20:6",
+      "book": "Deuteronomy",
+      "chapter": 20,
+      "verse": 6,
+      "hebrewText": "הָאִ֞ישׁ אֲשֶׁר־  נָטַ֥ע   כֶּ֙רֶם֙ וְלֹ֣א",
+      "kjvText": "And what man [is he] that hath planted a vineyard,",
+      "highlightedWord": "[is he] that hath planted"
+    },
+    {
+      "reference": "Deuteronomy 28:30",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 30,
+      "hebrewText": "בּ֑וֹ כֶּ֥רֶם  תִּטַּ֖ע   וְלֹ֥א תְחַלְּלֶֽנּוּ׃",
+      "kjvText": "and thou shalt not dwell therein: thou shalt plant a vineyard,",
+      "highlightedWord": "therein: thou shalt plant"
+    },
+    {
+      "reference": "Deuteronomy 28:39",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 39,
+      "hebrewText": "כְּרָמִ֥ים  תִּטַּ֖ע   וְעָבָ֑דְתָּ וְיַ֤יִן",
+      "kjvText": "Thou shalt plant vineyards, and dress",
+      "highlightedWord": "Thou shalt plant"
+    },
+    {
+      "reference": "Joshua 24:13",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 13,
+      "hebrewText": "אֲשֶׁ֣ר לֹֽא־  נְטַעְתֶּ֔ם   אַתֶּ֖ם אֹכְלִֽים׃",
+      "kjvText": "and oliveyards which ye planted not do ye eat.",
+      "highlightedWord": "which ye planted"
+    },
+    {
+      "reference": "2 Samuel 7:10",
+      "book": "2 Samuel",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "לְעַמִּ֨י לְיִשְׂרָאֵ֤ל  וּנְטַעְתִּיו֙   וְשָׁכַ֣ן תַּחְתָּ֔יו",
+      "kjvText": "Israel, and will plant them, that they may dwell",
+      "highlightedWord": "and will plant"
+    },
+    {
+      "reference": "2 Kings 19:29",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 29,
+      "hebrewText": "זִרְע֧וּ וְקִצְר֛וּ  וְנִטְע֥וּ   כְרָמִ֖ים וְאִכְל֥וּ",
+      "kjvText": "ye, and reap, and plant vineyards,",
+      "highlightedWord": "and plant"
+    },
+    {
+      "reference": "1 Chronicles 17:9",
+      "book": "1 Chronicles",
+      "chapter": 17,
+      "verse": 9,
+      "hebrewText": "לְעַמִּ֨י יִשְׂרָאֵ֤ל  וּנְטַעְתִּ֙יהוּ֙   וְשָׁכַ֣ן תַּחְתָּ֔יו",
+      "kjvText": "Israel, and will plant them, and they shall dwell",
+      "highlightedWord": "and will plant"
+    },
+    {
+      "reference": "Psalm 44:2",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 2,
+      "hebrewText": "גּוֹיִ֣ם ה֭וֹרַשְׁתָּ  וַתִּטָּעֵ֑ם   תָּרַ֥ע לְ֝אֻמִּ֗ים",
+      "kjvText": "with thy hand, and plantedst them; [how] thou didst afflict",
+      "highlightedWord": "and plantedst"
+    },
+    {
+      "reference": "Psalm 80:8",
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 8,
+      "hebrewText": "תְּגָרֵ֥שׁ גּ֝וֹיִ֗ם  וַתִּטָּעֶֽהָ׃",
+      "kjvText": "the heathen, and planted it.",
+      "highlightedWord": "and planted"
+    },
+    {
+      "reference": "Psalm 80:15",
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 15,
+      "hebrewText": "וְ֭כַנָּה אֲשֶׁר־  נָטְעָ֣ה   יְמִינֶ֑ךָ וְעַל־",
+      "kjvText": "which thy right hand hath planted, and the branch",
+      "highlightedWord": "hath planted,"
+    },
+    {
+      "reference": "Psalm 94:9",
+      "book": "Psalm",
+      "chapter": 94,
+      "verse": 9,
+      "hebrewText": "הֲנֹ֣טַֽע   אֹ֭זֶן הֲלֹ֣א",
+      "kjvText": "He that planted the ear,",
+      "highlightedWord": "He that planted"
+    },
+    {
+      "reference": "Psalm 104:16",
+      "book": "Psalm",
+      "chapter": 104,
+      "verse": 16,
+      "hebrewText": "לְ֝בָנ֗וֹן אֲשֶׁ֣ר  נָטָֽע׃",
+      "kjvText": "of Lebanon, which he hath planted;",
+      "highlightedWord": "which he hath planted;"
+    },
+    {
+      "reference": "Psalm 107:37",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 37,
+      "hebrewText": "וַיִּזְרְע֣וּ שָׂ֭דוֹת  וַיִּטְּע֣וּ   כְרָמִ֑ים וַ֝יַּעֲשׂ֗וּ",
+      "kjvText": "the fields, and plant vineyards,",
+      "highlightedWord": "and plant"
+    },
+    {
+      "reference": "Proverbs 31:16",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 16,
+      "hebrewText": "[נְטַע כ]  (נָ֣טְעָה   ק) כָּֽרֶם׃",
+      "kjvText": "of her hands she planteth a vineyard.",
+      "highlightedWord": "she planteth"
+    },
+    {
+      "reference": "Ecclesiastes 2:4",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "לִי֙ בָּתִּ֔ים  נָטַ֥עְתִּי   לִ֖י כְּרָמִֽים׃",
+      "kjvText": "me houses; I planted me vineyards:",
+      "highlightedWord": "I planted"
+    },
+    {
+      "reference": "Ecclesiastes 2:5",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "גַּנּ֖וֹת וּפַרְדֵּסִ֑ים  וְנָטַ֥עְתִּי   בָהֶ֖ם עֵ֥ץ",
+      "kjvText": "and orchards, and I planted trees",
+      "highlightedWord": "and I planted"
+    },
+    {
+      "reference": "Ecclesiastes 3:2",
+      "book": "Ecclesiastes",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "לָמ֑וּת עֵ֣ת  לָטַ֔עַת   וְעֵ֖ת לַעֲק֥וֹר",
+      "kjvText": "a time to plant, and a time",
+      "highlightedWord": "to plant,"
+    },
+    {
+      "reference": "Ecclesiastes 3:2",
+      "book": "Ecclesiastes",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "וְעֵ֖ת לַעֲק֥וֹר  נָטֽוּעַ׃",
+      "kjvText": "to pluck up [that which is] planted;",
+      "highlightedWord": "[that which is] planted;"
+    },
+    {
+      "reference": "Ecclesiastes 12:11",
+      "book": "Ecclesiastes",
+      "chapter": 12,
+      "verse": 11,
+      "hebrewText": "כַּדָּ֣רְבֹנ֔וֹת וּֽכְמַשְׂמְר֥וֹת  נְטוּעִ֖ים   בַּעֲלֵ֣י אֲסֻפּ֑וֹת",
+      "kjvText": "and as nails fastened [by] the masters",
+      "highlightedWord": "fastened"
+    },
+    {
+      "reference": "Isaiah 5:2",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "וַֽיְעַזְּקֵ֣הוּ וַֽיְסַקְּלֵ֗הוּ  וַיִּטָּעֵ֙הוּ֙   שֹׂרֵ֔ק וַיִּ֤בֶן",
+      "kjvText": "it, and gathered out the stones thereof, and planted it with the choicest vine,",
+      "highlightedWord": "thereof, and planted"
+    },
+    {
+      "reference": "Isaiah 17:10",
+      "book": "Isaiah",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "עַל־ כֵּ֗ן  תִּטְּעִי֙   נִטְעֵ֣י נַעֲמָנִ֔ים",
+      "kjvText": "of thy strength, therefore shalt thou plant pleasant",
+      "highlightedWord": "therefore shalt thou plant"
+    },
+    {
+      "reference": "Isaiah 37:30",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 30,
+      "hebrewText": "זִרְע֧וּ וְקִצְר֛וּ  וְנִטְע֥וּ   כְרָמִ֖ים [וְאָכֹול",
+      "kjvText": "ye, and reap, and plant vineyards,",
+      "highlightedWord": "and plant"
+    },
+    {
+      "reference": "Isaiah 40:24",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 24,
+      "hebrewText": "אַ֣ף בַּל־  נִטָּ֗עוּ   אַ֚ף בַּל־",
+      "kjvText": "Yea, they shall not be planted; yea, they shall not be sown:",
+      "highlightedWord": "Yea, they shall not be planted;"
+    },
+    {
+      "reference": "Isaiah 44:14",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 14,
+      "hebrewText": "בַּעֲצֵי־ יָ֑עַר  נָטַ֥ע   אֹ֖רֶ seg type='small'>ן seg> וְגֶ֥שֶׁם",
+      "kjvText": "of the forest: he planteth an ash,",
+      "highlightedWord": "he planteth"
+    },
+    {
+      "reference": "Isaiah 51:16",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 16,
+      "hebrewText": "יָדִ֖י כִּסִּיתִ֑יךָ  לִנְטֹ֤עַ   שָׁמַ֙יִם֙ וְלִיסֹ֣ד",
+      "kjvText": "of mine hand, that I may plant the heavens,",
+      "highlightedWord": "that I may plant"
+    },
+    {
+      "reference": "Isaiah 65:21",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 21,
+      "hebrewText": "בָתִּ֖ים וְיָשָׁ֑בוּ  וְנָטְע֣וּ   כְרָמִ֔ים וְאָכְל֖וּ",
+      "kjvText": "and inhabit [them]; and they shall plant vineyards,",
+      "highlightedWord": "[them]; and they shall plant"
+    },
+    {
+      "reference": "Isaiah 65:22",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 22,
+      "hebrewText": "יֵשֵׁ֔ב לֹ֥א  יִטְּע֖וּ   וְאַחֵ֣ר יֹאכֵ֑ל",
+      "kjvText": "inhabit; they shall not plant, and another",
+      "highlightedWord": "they shall not plant,"
+    },
+    {
+      "reference": "Jeremiah 1:10",
+      "book": "Jeremiah",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "וְלַהֲר֑וֹס לִבְנ֖וֹת  וְלִנְטֽוֹעַ׃   פ",
+      "kjvText": "to build, and to plant.",
+      "highlightedWord": "and to plant."
+    },
+    {
+      "reference": "Jeremiah 2:21",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "וְאָֽנֹכִי֙  נְטַעְתִּ֣יךְ   שֹׂרֵ֔ק כֻּלֹּ֖ה",
+      "kjvText": "Yet I had planted thee a noble vine,",
+      "highlightedWord": "Yet I had planted"
+    },
+    {
+      "reference": "Jeremiah 11:17",
+      "book": "Jeremiah",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "וַיהוָ֤ה צְבָאוֹת֙  הַנּוֹטֵ֣עַ   אוֹתָ֔ךְ דִּבֶּ֥ר",
+      "kjvText": "of hosts, that planted thee, hath pronounced",
+      "highlightedWord": "that planted"
+    },
+    {
+      "reference": "Jeremiah 12:2",
+      "book": "Jeremiah",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "נְטַעְתָּם֙   גַּם־ שֹׁרָ֔שׁוּ",
+      "kjvText": "Thou hast planted them, yea, they have taken root:",
+      "highlightedWord": "Thou hast planted"
+    },
+    {
+      "reference": "Jeremiah 18:9",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 9,
+      "hebrewText": "מַמְלָכָ֑ה לִבְנֹ֖ת  וְלִנְטֹֽעַ׃",
+      "kjvText": "to build and to plant [it];",
+      "highlightedWord": "and to plant"
+    },
+    {
+      "reference": "Jeremiah 24:6",
+      "book": "Jeremiah",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "וְלֹ֣א אֶהֱרֹ֔ס  וּנְטַעְתִּ֖ים   וְלֹ֥א אֶתּֽוֹשׁ׃",
+      "kjvText": "them, and not pull [them] down; and I will plant them, and not pluck [them] up.",
+      "highlightedWord": "and I will plant"
+    },
+    {
+      "reference": "Jeremiah 29:5",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 5,
+      "hebrewText": "בָתִּ֖ים וְשֵׁ֑בוּ  וְנִטְע֣וּ   גַנּ֔וֹת וְאִכְל֖וּ",
+      "kjvText": "and dwell [in them]; and plant gardens,",
+      "highlightedWord": "[in them]; and plant"
+    },
+    {
+      "reference": "Jeremiah 29:28",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 28,
+      "hebrewText": "בָתִּים֙ וְשֵׁ֔בוּ  וְנִטְע֣וּ   גַנּ֔וֹת וְאִכְל֖וּ",
+      "kjvText": "and dwell [in them]; and plant gardens,",
+      "highlightedWord": "[in them]; and plant"
+    },
+    {
+      "reference": "Jeremiah 31:5",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 5,
+      "hebrewText": "ע֚וֹד  תִּטְּעִ֣י   כְרָמִ֔ים בְּהָרֵ֖י",
+      "kjvText": "Thou shalt yet plant vines",
+      "highlightedWord": "Thou shalt yet plant"
+    },
+    {
+      "reference": "Jeremiah 31:5",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 5,
+      "hebrewText": "בְּהָרֵ֖י שֹֽׁמְר֑וֹן  נָטְע֥וּ   נֹטְעִ֖ים וְחִלֵּֽלוּ׃",
+      "kjvText": "of Samaria: the planters shall plant,",
+      "highlightedWord": "the planters"
+    },
+    {
+      "reference": "Jeremiah 31:5",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 5,
+      "hebrewText": "שֹֽׁמְר֑וֹן נָטְע֥וּ  נֹטְעִ֖ים   וְחִלֵּֽלוּ׃",
+      "kjvText": "the planters shall plant, and shall eat [them] as common things.",
+      "highlightedWord": "shall plant,"
+    },
+    {
+      "reference": "Jeremiah 31:28",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 28,
+      "hebrewText": "עֲלֵיהֶ֛ם לִבְנ֥וֹת  וְלִנְט֖וֹעַ   נְאֻם־ יְהוָֽה׃",
+      "kjvText": "them, to build, and to plant, saith",
+      "highlightedWord": "and to plant,"
+    },
+    {
+      "reference": "Jeremiah 32:41",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 41,
+      "hebrewText": "לְהֵטִ֣יב אוֹתָ֑ם  וּנְטַעְתִּ֞ים   בָּאָ֤רֶץ הַזֹּאת֙",
+      "kjvText": "over them to do them good, and I will plant them in this land",
+      "highlightedWord": "and I will plant"
+    },
+    {
+      "reference": "Jeremiah 35:7",
+      "book": "Jeremiah",
+      "chapter": 35,
+      "verse": 7,
+      "hebrewText": "וְכֶ֣רֶם לֹֽא־  תִטָּ֔עוּ   וְלֹ֥א יִֽהְיֶ֖ה",
+      "kjvText": "seed, nor plant vineyard,",
+      "highlightedWord": "nor plant"
+    },
+    {
+      "reference": "Jeremiah 42:10",
+      "book": "Jeremiah",
+      "chapter": 42,
+      "verse": 10,
+      "hebrewText": "וְלֹ֣א אֶהֱרֹ֔ס  וְנָטַעְתִּ֥י   אֶתְכֶ֖ם וְלֹ֣א",
+      "kjvText": "you, and not pull [you] down, and I will plant you, and not pluck [you] up:",
+      "highlightedWord": "and I will plant"
+    },
+    {
+      "reference": "Jeremiah 45:4",
+      "book": "Jeremiah",
+      "chapter": 45,
+      "verse": 4,
+      "hebrewText": "וְאֵ֥ת אֲשֶׁר־  נָטַ֖עְתִּי   אֲנִ֣י נֹתֵ֑שׁ",
+      "kjvText": "will I break down, and that which I have planted I will pluck up,",
+      "highlightedWord": "and that which I have planted"
+    },
+    {
+      "reference": "Ezekiel 28:26",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 26,
+      "hebrewText": "וּבָנ֤וּ בָתִּים֙  וְנָטְע֣וּ   כְרָמִ֔ים וְיָשְׁב֖וּ",
+      "kjvText": "houses, and plant vineyards;",
+      "highlightedWord": "and plant"
+    },
+    {
+      "reference": "Ezekiel 36:36",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 36,
+      "hebrewText": "בָּנִ֙יתִי֙ הַנֶּ֣הֱרָס֔וֹת  נָטַ֖עְתִּי   הַנְּשַׁמָּ֑ה אֲנִ֥י",
+      "kjvText": "the ruined [places, and] plant that that was desolate:",
+      "highlightedWord": "[places, and] plant"
+    },
+    {
+      "reference": "Daniel 11:45",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 45,
+      "hebrewText": "וְיִטַּע֙   אָהֳלֶ֣י אַפַּדְנ֔וֹ",
+      "kjvText": "And he shall plant the tabernacles",
+      "highlightedWord": "And he shall plant"
+    },
+    {
+      "reference": "Amos 5:11",
+      "book": "Amos",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "כַּרְמֵי־ חֶ֣מֶד  נְטַעְתֶּ֔ם   וְלֹ֥א תִשְׁתּ֖וּ",
+      "kjvText": "but ye shall not dwell in them; ye have planted pleasant",
+      "highlightedWord": "in them; ye have planted"
+    },
+    {
+      "reference": "Amos 9:14",
+      "book": "Amos",
+      "chapter": 9,
+      "verse": 14,
+      "hebrewText": "נְשַׁמּוֹת֙ וְיָשָׁ֔בוּ  וְנָטְע֣וּ   כְרָמִ֔ים וְשָׁת֖וּ",
+      "kjvText": "and inhabit [them]; and they shall plant vineyards,",
+      "highlightedWord": "[them]; and they shall plant"
+    },
+    {
+      "reference": "Amos 9:15",
+      "book": "Amos",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "וּנְטַעְתִּ֖ים   עַל־ אַדְמָתָ֑ם",
+      "kjvText": "And I will plant them upon their land,",
+      "highlightedWord": "And I will plant"
+    },
+    {
+      "reference": "Zephaniah 1:13",
+      "book": "Zephaniah",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "וְלֹ֣א יֵשֵׁ֔בוּ  וְנָטְע֣וּ   כְרָמִ֔ים וְלֹ֥א",
+      "kjvText": "but not inhabit [them]; and they shall plant vineyards,",
+      "highlightedWord": "[them]; and they shall plant"
+    }
+  ]
+}

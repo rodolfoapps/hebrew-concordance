@@ -1,0 +1,35 @@
+{
+  "number": "H4764",
+  "lemma": "מֵרַב",
+  "translit": "Merab",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 14:49",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 49,
+      "hebrewText": "שֵׁ֤ם הַבְּכִירָה֙  מֵרַ֔ב   וְשֵׁ֥ם הַקְּטַנָּ֖ה",
+      "kjvText": "of the firstborn Merab, and the name",
+      "highlightedWord": "Merab,"
+    },
+    {
+      "reference": "1 Samuel 18:17",
+      "book": "1 Samuel",
+      "chapter": 18,
+      "verse": 17,
+      "hebrewText": "בִתִּ֨י הַגְּדוֹלָ֤ה  מֵרַב֙   אֹתָהּ֙ אֶתֶּן־",
+      "kjvText": "daughter Merab, her will I give",
+      "highlightedWord": "Merab,"
+    },
+    {
+      "reference": "1 Samuel 18:19",
+      "book": "1 Samuel",
+      "chapter": 18,
+      "verse": 19,
+      "hebrewText": "תֵּ֛ת אֶת־  מֵרַ֥ב   בַּת־ שָׁא֖וּל",
+      "kjvText": "But it came to pass at the time when Merab Saul's",
+      "highlightedWord": "when Merab"
+    }
+  ]
+}

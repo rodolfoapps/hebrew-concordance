@@ -1,0 +1,26 @@
+{
+  "number": "H7932",
+  "lemma": "שְׁכַן",
+  "translit": "sheken",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:12",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "וֵֽאלָהָ֞א דִּ֣י  שַׁכִּ֧ן   שְׁמֵ֣הּ תַּמָּ֗ה",
+      "kjvText": "that hath caused his name to dwell there",
+      "highlightedWord": "to dwell"
+    },
+    {
+      "reference": "Daniel 4:21",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 21,
+      "hebrewText": "בָּרָ֔א וּבְעַנְפ֕וֹהִי  יִשְׁכְּנָ֖ן   צִפֲּרֵ֥י שְׁמַיָּֽא׃",
+      "kjvText": "of the heaven had their habitation:",
+      "highlightedWord": "had their habitation:"
+    }
+  ]
+}

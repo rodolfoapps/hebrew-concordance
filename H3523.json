@@ -1,0 +1,26 @@
+{
+  "number": "H3523",
+  "lemma": "כְּבִיר",
+  "translit": "kabir",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 19:13",
+      "book": "1 Samuel",
+      "chapter": 19,
+      "verse": 13,
+      "hebrewText": "הַמִּטָּ֔ה וְאֵת֙  כְּבִ֣יר   הָֽעִזִּ֔ים שָׂ֖מָה",
+      "kjvText": "and put a pillow of goats'",
+      "highlightedWord": "a pillow"
+    },
+    {
+      "reference": "1 Samuel 19:16",
+      "book": "1 Samuel",
+      "chapter": 19,
+      "verse": 16,
+      "hebrewText": "אֶל־ הַמִּטָּ֑ה  וּכְבִ֥יר   הָעִזִּ֖ים מְרַאֲשֹׁתָֽיו׃",
+      "kjvText": "in the bed, with a pillow of goats'",
+      "highlightedWord": "with a pillow"
+    }
+  ]
+}

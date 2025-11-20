@@ -1,0 +1,53 @@
+{
+  "number": "H0485",
+  "lemma": "אֲלֻמִּים",
+  "translit": "alummah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 37:7",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 7,
+      "hebrewText": "אֲנַ֜חְנוּ מְאַלְּמִ֤ים  אֲלֻמִּים֙   בְּת֣וֹךְ הַשָּׂדֶ֔ה",
+      "kjvText": "For, behold, we [were] binding sheaves in the field,",
+      "highlightedWord": "sheaves"
+    },
+    {
+      "reference": "Genesis 37:7",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 7,
+      "hebrewText": "וְהִנֵּ֛ה קָ֥מָה  אֲלֻמָּתִ֖י   וְגַם־ נִצָּ֑בָה",
+      "kjvText": "in the field, and, lo, my sheaf arose,",
+      "highlightedWord": "and, lo, my sheaf"
+    },
+    {
+      "reference": "Genesis 37:7",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 7,
+      "hebrewText": "וְהִנֵּ֤ה תְסֻבֶּ֙ינָה֙  אֲלֻמֹּ֣תֵיכֶ֔ם   וַתִּֽשְׁתַּחֲוֶ֖יןָ לַאֲלֻמָּתִֽי׃",
+      "kjvText": "and also stood upright; and, behold, your sheaves stood round about,",
+      "highlightedWord": "and, behold, your sheaves"
+    },
+    {
+      "reference": "Genesis 37:7",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 7,
+      "hebrewText": "אֲלֻמֹּ֣תֵיכֶ֔ם וַתִּֽשְׁתַּחֲוֶ֖יןָ  לַאֲלֻמָּתִֽי׃",
+      "kjvText": "and made obeisance to my sheaf.",
+      "highlightedWord": "to my sheaf."
+    },
+    {
+      "reference": "Psalm 126:6",
+      "book": "Psalm",
+      "chapter": 126,
+      "verse": 6,
+      "hebrewText": "בְרִנָּ֑ה נֹ֝שֵׂ֗א  אֲלֻמֹּתָֽיו׃",
+      "kjvText": "bringing his sheaves [with him].",
+      "highlightedWord": "his sheaves"
+    }
+  ]
+}

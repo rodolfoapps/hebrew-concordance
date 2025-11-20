@@ -1,0 +1,35 @@
+{
+  "number": "H2176",
+  "lemma": "זִמְרָת",
+  "translit": "zimrath",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 15:2",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "עָזִּ֤י  וְזִמְרָת֙   יָ֔הּ וַֽיְהִי־",
+      "kjvText": "[is] my strength and song, and he is become my salvation:",
+      "highlightedWord": "and song,"
+    },
+    {
+      "reference": "Psalm 118:14",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 14,
+      "hebrewText": "עָזִּ֣י  וְזִמְרָ֣ת   יָ֑הּ וַֽיְהִי־",
+      "kjvText": "[is] my strength and song, and is become my salvation.",
+      "highlightedWord": "and song,"
+    },
+    {
+      "reference": "Isaiah 12:2",
+      "book": "Isaiah",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "כִּֽי־ עָזִּ֤י  וְזִמְרָת֙   יָ֣הּ יְהוָ֔ה",
+      "kjvText": "[is] my strength and [my] song; he also is become my salvation.",
+      "highlightedWord": "and [my] song;"
+    }
+  ]
+}

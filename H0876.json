@@ -1,0 +1,26 @@
+{
+  "number": "H0876",
+  "lemma": "בְּאֵ֫רָה",
+  "translit": "Beer",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 21:16",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 16,
+      "hebrewText": "וּמִשָּׁ֖ם  בְּאֵ֑רָה   הִ֣וא הַבְּאֵ֗ר",
+      "kjvText": "And from thence [they went] to Beer: that [is] the well",
+      "highlightedWord": "And from thence [they went] to Beer:"
+    },
+    {
+      "reference": "Judges 9:21",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 21,
+      "hebrewText": "וַיִּבְרַ֖ח וַיֵּ֣לֶךְ  בְּאֵ֑רָה   וַיֵּ֣שֶׁב שָׁ֔ם",
+      "kjvText": "and went to Beer, and dwelt",
+      "highlightedWord": "to Beer,"
+    }
+  ]
+}

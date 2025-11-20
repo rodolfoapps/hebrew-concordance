@@ -1,0 +1,26 @@
+{
+  "number": "H8391",
+  "lemma": "תְּאַשּׁוּר",
+  "translit": "teashshur",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 41:19",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 19,
+      "hebrewText": "בְּר֛וֹשׁ תִּדְהָ֥ר  וּתְאַשּׁ֖וּר   יַחְדָּֽו׃",
+      "kjvText": "[and] the pine, and the box tree together:",
+      "highlightedWord": "and the box tree"
+    },
+    {
+      "reference": "Isaiah 60:13",
+      "book": "Isaiah",
+      "chapter": 60,
+      "verse": 13,
+      "hebrewText": "בְּר֛וֹשׁ תִּדְהָ֥ר  וּתְאַשּׁ֖וּר   יַחְדָּ֑ו לְפָאֵר֙",
+      "kjvText": "the pine tree, and the box together,",
+      "highlightedWord": "and the box"
+    }
+  ]
+}

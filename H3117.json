@@ -1,0 +1,2708 @@
+{
+  "number": "H3117",
+  "lemma": "יוֹם",
+  "translit": "yom",
+  "totalOccurrences": 2303,
+  "occurrences": [
+    {
+      "reference": "Genesis 1:5",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "אֱלֹהִ֤ים ׀ לָאוֹר֙  י֔וֹם   וְלַחֹ֖שֶׁךְ קָ֣רָא",
+      "kjvText": "the light Day, and the darkness",
+      "highlightedWord": "Day,"
+    },
+    {
+      "reference": "Genesis 1:5",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "וַֽיְהִי־ בֹ֖קֶר  י֥וֹם   אֶחָֽד׃ פ",
+      "kjvText": "and the morning were the first day.",
+      "highlightedWord": "day."
+    },
+    {
+      "reference": "Genesis 1:8",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "וַֽיְהִי־ בֹ֖קֶר  י֥וֹם   שֵׁנִֽי׃ פ",
+      "kjvText": "and the morning were the second day.",
+      "highlightedWord": "day."
+    },
+    {
+      "reference": "Genesis 1:13",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "וַֽיְהִי־ בֹ֖קֶר  י֥וֹם   שְׁלִישִֽׁי׃ פ",
+      "kjvText": "and the morning were the third day.",
+      "highlightedWord": "day."
+    },
+    {
+      "reference": "Genesis 1:14",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "לְהַבְדִּ֕יל בֵּ֥ין  הַיּ֖וֹם   וּבֵ֣ין הַלָּ֑יְלָה",
+      "kjvText": "to divide the day from the night;",
+      "highlightedWord": "the day"
+    },
+    {
+      "reference": "Genesis 1:14",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "לְאֹתֹת֙ וּלְמ֣וֹעֲדִ֔ים  וּלְיָמִ֖ים   וְשָׁנִֽים׃",
+      "kjvText": "and for seasons, and for days, and years:",
+      "highlightedWord": "and for days,"
+    },
+    {
+      "reference": "Genesis 1:16",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "הַגָּדֹל֙ לְמֶמְשֶׁ֣לֶת  הַיּ֔וֹם   וְאֶת־ הַמָּא֤וֹר",
+      "kjvText": "to rule the day, and the lesser",
+      "highlightedWord": "the day,"
+    },
+    {
+      "reference": "Genesis 1:18",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 18,
+      "hebrewText": "וְלִמְשֹׁל֙  בַּיּ֣וֹם   וּבַלַּ֔יְלָה וּֽלֲהַבְדִּ֔יל",
+      "kjvText": "And to rule over the day and over the night,",
+      "highlightedWord": "over the day"
+    },
+    {
+      "reference": "Genesis 1:19",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 19,
+      "hebrewText": "וַֽיְהִי־ בֹ֖קֶר  י֥וֹם   רְבִיעִֽי׃ פ",
+      "kjvText": "and the morning were the fourth day.",
+      "highlightedWord": "day."
+    },
+    {
+      "reference": "Genesis 1:23",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 23,
+      "hebrewText": "וַֽיְהִי־ בֹ֖קֶר  י֥וֹם   חֲמִישִֽׁי׃ פ",
+      "kjvText": "and the morning were the fifth day.",
+      "highlightedWord": "day."
+    },
+    {
+      "reference": "Genesis 1:31",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 31,
+      "hebrewText": "וַֽיְהִי־ בֹ֖קֶר  י֥וֹם   הַשִּׁשִּֽׁי׃ פ",
+      "kjvText": "and the morning were the sixth day.",
+      "highlightedWord": "day."
+    },
+    {
+      "reference": "Genesis 2:2",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "וַיְכַ֤ל אֱלֹהִים֙  בַּיּ֣וֹם   הַשְּׁבִיעִ֔י מְלַאכְתּ֖וֹ",
+      "kjvText": "And on the seventh day God ended",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Genesis 2:2",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "עָשָׂ֑ה וַיִּשְׁבֹּת֙  בַּיּ֣וֹם   הַשְּׁבִיעִ֔י מִכָּל־",
+      "kjvText": "on the seventh day from all his work",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Genesis 2:3",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "אֱלֹהִים֙ אֶת־  י֣וֹם   הַשְּׁבִיעִ֔י וַיְקַדֵּ֖שׁ",
+      "kjvText": "the seventh day, and sanctified",
+      "highlightedWord": "day,"
+    },
+    {
+      "reference": "Genesis 2:4",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "וְהָאָ֖רֶץ בְּהִבָּֽרְאָ֑ם  בְּי֗וֹם   עֲשׂ֛וֹת יְהוָ֥ה",
+      "kjvText": "when they were created, in the day that the LORD",
+      "highlightedWord": "in the day"
+    },
+    {
+      "reference": "Genesis 2:17",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "מִמֶּ֑נּוּ כִּ֗י  בְּי֛וֹם   אֲכָלְךָ֥ מִמֶּ֖נּוּ",
+      "kjvText": "thou shalt not eat of it: for in the day that thou eatest",
+      "highlightedWord": "of it: for in the day"
+    },
+    {
+      "reference": "Genesis 3:5",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "אֱלֹהִ֔ים כִּ֗י  בְּיוֹם֙   אֲכָלְכֶ֣ם מִמֶּ֔נּוּ",
+      "kjvText": "doth know that in the day ye eat",
+      "highlightedWord": "that in the day"
+    },
+    {
+      "reference": "Genesis 3:8",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "בַּגָּ֖ן לְר֣וּחַ  הַיּ֑וֹם   וַיִּתְחַבֵּ֨א הָֽאָדָ֜ם",
+      "kjvText": "in the cool of the day: and Adam",
+      "highlightedWord": "of the day:"
+    },
+    {
+      "reference": "Genesis 3:14",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "תֹּאכַ֖ל כָּל־  יְמֵ֥י   חַיֶּֽיךָ׃",
+      "kjvText": "shalt thou eat all the days of thy life:",
+      "highlightedWord": "all the days"
+    },
+    {
+      "reference": "Genesis 3:17",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "תֹּֽאכֲלֶ֔נָּה כֹּ֖ל  יְמֵ֥י   חַיֶּֽיךָ׃",
+      "kjvText": "[of] it all the days of thy life;",
+      "highlightedWord": "the days"
+    },
+    {
+      "reference": "Genesis 4:3",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "וַֽיְהִ֖י מִקֵּ֣ץ  יָמִ֑ים   וַיָּבֵ֨א קַ֜יִן",
+      "kjvText": "And in process of time it came to pass, that Cain",
+      "highlightedWord": "of time"
+    },
+    {
+      "reference": "Genesis 4:14",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "גֵּרַ֨שְׁתָּ אֹתִ֜י  הַיּ֗וֹם   מֵעַל֙ פְּנֵ֣י",
+      "kjvText": "Behold, thou hast driven me out this day from the face",
+      "highlightedWord": "this day"
+    },
+    {
+      "reference": "Genesis 5:1",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "תּוֹלְדֹ֖ת אָדָ֑ם  בְּי֗וֹם   בְּרֹ֤א אֱלֹהִים֙",
+      "kjvText": "of Adam. In the day that God",
+      "highlightedWord": "In the day"
+    },
+    {
+      "reference": "Genesis 5:2",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "שְׁמָם֙ אָדָ֔ם  בְּי֖וֹם   הִבָּֽרְאָֽם׃ ס",
+      "kjvText": "Adam, in the day when they were created.",
+      "highlightedWord": "in the day"
+    },
+    {
+      "reference": "Genesis 5:4",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "וַיִּֽהְי֣וּ  יְמֵי־   אָדָ֗ם אַֽחֲרֵי֙",
+      "kjvText": "And the days of Adam after",
+      "highlightedWord": "And the days"
+    },
+    {
+      "reference": "Genesis 5:5",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "וַיִּֽהְי֞וּ כָּל־  יְמֵ֤י   אָדָם֙ אֲשֶׁר־",
+      "kjvText": "And all the days that Adam lived",
+      "highlightedWord": "And all the days"
+    },
+    {
+      "reference": "Genesis 5:8",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "וַיִּֽהְיוּ֙ כָּל־  יְמֵי־   שֵׁ֔ת שְׁתֵּ֤ים",
+      "kjvText": "And all the days of Seth were nine",
+      "highlightedWord": "And all the days"
+    },
+    {
+      "reference": "Genesis 5:11",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "וַיִּֽהְיוּ֙ כָּל־  יְמֵ֣י   אֱנ֔וֹשׁ חָמֵ֣שׁ",
+      "kjvText": "And all the days of Enos were nine",
+      "highlightedWord": "And all the days"
+    },
+    {
+      "reference": "Genesis 5:14",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "וַיִּֽהְיוּ֙ כָּל־  יְמֵ֣י   קֵינָ֔ן עֶ֣שֶׂר",
+      "kjvText": "And all the days of Cainan were nine",
+      "highlightedWord": "And all the days"
+    },
+    {
+      "reference": "Genesis 5:17",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "וַיִּהְיוּ֙ כָּל־  יְמֵ֣י   מַהֲלַלְאֵ֔ל חָמֵ֤שׁ",
+      "kjvText": "And all the days of Mahalaleel",
+      "highlightedWord": "And all the days"
+    },
+    {
+      "reference": "Genesis 5:20",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 20,
+      "hebrewText": "וַיִּֽהְיוּ֙ כָּל־  יְמֵי־   יֶ֔רֶד שְׁתַּ֤יִם",
+      "kjvText": "And all the days of Jared were nine",
+      "highlightedWord": "And all the days"
+    },
+    {
+      "reference": "Genesis 5:23",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 23,
+      "hebrewText": "וַיְהִ֖י כָּל־  יְמֵ֣י   חֲנ֑וֹךְ חָמֵ֤שׁ",
+      "kjvText": "And all the days of Enoch were three",
+      "highlightedWord": "And all the days"
+    },
+    {
+      "reference": "Genesis 5:27",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 27,
+      "hebrewText": "וַיִּהְיוּ֙ כָּל־  יְמֵ֣י   מְתוּשֶׁ֔לַח תֵּ֤שַׁע",
+      "kjvText": "And all the days of Methuselah",
+      "highlightedWord": "And all the days"
+    },
+    {
+      "reference": "Genesis 5:31",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 31,
+      "hebrewText": "וַֽיְהִי֙ כָּל־  יְמֵי־   לֶ֔מֶךְ שֶׁ֤בַע",
+      "kjvText": "And all the days of Lamech were seven",
+      "highlightedWord": "And all the days"
+    },
+    {
+      "reference": "Genesis 6:3",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "בָשָׂ֑ר וְהָי֣וּ  יָמָ֔יו   מֵאָ֥ה וְעֶשְׂרִ֖ים",
+      "kjvText": "[is] flesh: yet his days shall be an hundred",
+      "highlightedWord": "yet his days"
+    },
+    {
+      "reference": "Genesis 6:4",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "הָי֣וּ בָאָרֶץ֮  בַּיָּמִ֣ים   הָהֵם֒ וְגַ֣ם",
+      "kjvText": "in the earth in those days; and also after",
+      "highlightedWord": "in those days;"
+    },
+    {
+      "reference": "Genesis 6:5",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "רַ֖ע כָּל־  הַיּֽוֹם׃",
+      "kjvText": "[was] only evil continually.",
+      "highlightedWord": "continually."
+    },
+    {
+      "reference": "Genesis 7:4",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "כִּי֩  לְיָמִ֨ים   ע֜וֹד שִׁבְעָ֗ה",
+      "kjvText": "seven days, and I will cause it to rain",
+      "highlightedWord": "days,"
+    },
+    {
+      "reference": "Genesis 7:4",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "הָאָ֔רֶץ אַרְבָּעִ֣ים  י֔וֹם   וְאַרְבָּעִ֖ים לָ֑יְלָה",
+      "kjvText": "forty days and forty",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Genesis 7:10",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "וַֽיְהִ֖י לְשִׁבְעַ֣ת  הַיָּמִ֑ים   וּמֵ֣י הַמַּבּ֔וּל",
+      "kjvText": "And it came to pass after seven days, that the waters",
+      "highlightedWord": "days,"
+    },
+    {
+      "reference": "Genesis 7:11",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "בְּשִׁבְעָֽה־ עָשָׂ֥ר  י֖וֹם   לַחֹ֑דֶשׁ בַּיּ֣וֹם",
+      "kjvText": "the seventeenth day of the month,",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Genesis 7:11",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "י֖וֹם לַחֹ֑דֶשׁ  בַּיּ֣וֹם   הַזֶּ֗ה נִבְקְעוּ֙",
+      "kjvText": "the same day were all the fountains",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Genesis 7:12",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "הָאָ֑רֶץ אַרְבָּעִ֣ים  י֔וֹם   וְאַרְבָּעִ֖ים לָֽיְלָה׃",
+      "kjvText": "forty days and forty",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Genesis 7:13",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "בְּעֶ֨צֶם  הַיּ֤וֹם   הַזֶּה֙ בָּ֣א",
+      "kjvText": "In the selfsame day entered Noah,",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Genesis 7:17",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "הַמַּבּ֛וּל אַרְבָּעִ֥ים  י֖וֹם   עַל־ הָאָ֑רֶץ",
+      "kjvText": "was forty days upon the earth;",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Genesis 7:24",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 24,
+      "hebrewText": "חֲמִשִּׁ֥ים וּמְאַ֖ת  יֽוֹם׃",
+      "kjvText": "an hundred and fifty days.",
+      "highlightedWord": "days."
+    },
+    {
+      "reference": "Genesis 8:3",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "חֲמִשִּׁ֥ים וּמְאַ֖ת  יֽוֹם׃",
+      "kjvText": "and fifty days the waters",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Genesis 8:4",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "בְּשִׁבְעָה־ עָשָׂ֥ר  י֖וֹם   לַחֹ֑דֶשׁ עַ֖ל",
+      "kjvText": "on the seventeenth day of the month,",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Genesis 8:6",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "מִקֵּ֖ץ אַרְבָּעִ֣ים  י֑וֹם   וַיִּפְתַּ֣ח נֹ֔חַ",
+      "kjvText": "of forty days, that Noah",
+      "highlightedWord": "days,"
+    },
+    {
+      "reference": "Genesis 8:10",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "ע֔וֹד שִׁבְעַ֥ת  יָמִ֖ים   אֲחֵרִ֑ים וַיֹּ֛סֶף",
+      "kjvText": "seven days; and again",
+      "highlightedWord": "days;"
+    },
+    {
+      "reference": "Genesis 8:12",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "ע֔וֹד שִׁבְעַ֥ת  יָמִ֖ים   אֲחֵרִ֑ים וַיְשַׁלַּח֙",
+      "kjvText": "seven days; and sent forth",
+      "highlightedWord": "days;"
+    },
+    {
+      "reference": "Genesis 8:14",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "בְּשִׁבְעָ֧ה וְעֶשְׂרִ֛ים  י֖וֹם   לַחֹ֑דֶשׁ יָבְשָׁ֖ה",
+      "kjvText": "and twentieth day of the month,",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Genesis 8:22",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 22,
+      "hebrewText": "עֹ֖ד כָּל־  יְמֵ֣י   הָאָ֑רֶץ זֶ֡רַע",
+      "kjvText": "While the earth remaineth, seedtime",
+      "highlightedWord": "remaineth,"
+    },
+    {
+      "reference": "Genesis 8:22",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 22,
+      "hebrewText": "וְקַ֧יִץ וָחֹ֛רֶף  וְי֥וֹם   וָלַ֖יְלָה לֹ֥א",
+      "kjvText": "and winter, and day and night",
+      "highlightedWord": "and day"
+    },
+    {
+      "reference": "Genesis 9:29",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 29,
+      "hebrewText": "וַיִּֽהְיוּ֙ כָּל־  יְמֵי־   נֹ֔חַ תְּשַׁ֤ע",
+      "kjvText": "And all the days of Noah were nine",
+      "highlightedWord": "And all the days"
+    },
+    {
+      "reference": "Genesis 10:25",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 25,
+      "hebrewText": "פֶּ֗לֶג כִּ֤י  בְיָמָיו֙   נִפְלְגָ֣ה הָאָ֔רֶץ",
+      "kjvText": "[was] Peleg; for in his days was the earth",
+      "highlightedWord": "for in his days"
+    },
+    {
+      "reference": "Genesis 11:32",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 32,
+      "hebrewText": "וַיִּהְי֣וּ  יְמֵי־   תֶ֔רַח חָמֵ֥שׁ",
+      "kjvText": "And the days of Terah were two hundred",
+      "highlightedWord": "And the days"
+    },
+    {
+      "reference": "Genesis 14:1",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 1,
+      "hebrewText": "וַיְהִ֗י  בִּימֵי֙   אַמְרָפֶ֣ל מֶֽלֶךְ־",
+      "kjvText": "And it came to pass in the days of Amraphel",
+      "highlightedWord": "And it came to pass in the days"
+    },
+    {
+      "reference": "Genesis 15:18",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 18,
+      "hebrewText": "בַּיּ֣וֹם   הַה֗וּא כָּרַ֧ת",
+      "kjvText": "In the same day the LORD made",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Genesis 17:12",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 12,
+      "hebrewText": "וּבֶן־ שְׁמֹנַ֣ת  יָמִ֗ים   יִמּ֥וֹל לָכֶ֛ם",
+      "kjvText": "And he that is eight days old",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Genesis 17:23",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 23,
+      "hebrewText": "עָרְלָתָ֗ם בְּעֶ֙צֶם֙  הַיּ֣וֹם   הַזֶּ֔ה כַּאֲשֶׁ֛ר",
+      "kjvText": "in the selfsame day, as God",
+      "highlightedWord": "day,"
+    },
+    {
+      "reference": "Genesis 17:26",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 26,
+      "hebrewText": "בְּעֶ֙צֶם֙  הַיּ֣וֹם   הַזֶּ֔ה נִמּ֖וֹל",
+      "kjvText": "In the selfsame day was Abraham",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Genesis 18:1",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 1,
+      "hebrewText": "הָאֹ֖הֶל כְּחֹ֥ם  הַיּֽוֹם׃",
+      "kjvText": "door in the heat of the day;",
+      "highlightedWord": "of the day;"
+    },
+    {
+      "reference": "Genesis 18:11",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "זְקֵנִ֔ים בָּאִ֖ים  בַּיָּמִ֑ים   חָדַל֙ לִהְי֣וֹת",
+      "kjvText": "[and] well stricken in age; [and] it ceased",
+      "highlightedWord": "in age;"
+    },
+    {
+      "reference": "Genesis 19:37",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 37,
+      "hebrewText": "מוֹאָ֖ב עַד־  הַיּֽוֹם׃",
+      "kjvText": "of the Moabites unto this day.",
+      "highlightedWord": "unto this day."
+    },
+    {
+      "reference": "Genesis 19:38",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 38,
+      "hebrewText": "עַמּ֖וֹן עַד־  הַיּֽוֹם׃   ס",
+      "kjvText": "of Ammon unto this day.",
+      "highlightedWord": "unto this day."
+    },
+    {
+      "reference": "Genesis 21:4",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 4,
+      "hebrewText": "בֶּן־ שְׁמֹנַ֖ת  יָמִ֑ים   כַּאֲשֶׁ֛ר צִוָּ֥ה",
+      "kjvText": "Isaac being eight days old, as God",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Genesis 21:8",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 8,
+      "hebrewText": "מִשְׁתֶּ֣ה גָד֔וֹל  בְּי֖וֹם   הִגָּמֵ֥ל אֶת־",
+      "kjvText": "feast the [same] day that Isaac",
+      "highlightedWord": "the [same] day"
+    },
+    {
+      "reference": "Genesis 21:26",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 26,
+      "hebrewText": "שָׁמַ֖עְתִּי בִּלְתִּ֥י  הַיּֽוֹם׃",
+      "kjvText": "yet heard I [of it], but to day.",
+      "highlightedWord": "to day."
+    },
+    {
+      "reference": "Genesis 21:34",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 34,
+      "hebrewText": "בְּאֶ֥רֶץ פְּלִשְׁתִּ֖ים  יָמִ֥ים   רַבִּֽים׃ פ",
+      "kjvText": "land many days.",
+      "highlightedWord": "days."
+    },
+    {
+      "reference": "Genesis 22:4",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 4,
+      "hebrewText": "בַּיּ֣וֹם   הַשְּׁלִישִׁ֗י וַיִּשָּׂ֨א",
+      "kjvText": "Then on the third day Abraham",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Genesis 22:14",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 14,
+      "hebrewText": "אֲשֶׁר֙ יֵאָמֵ֣ר  הַיּ֔וֹם   בְּהַ֥ר יְהוָ֖ה",
+      "kjvText": "it is said [to] this day, In the mount",
+      "highlightedWord": "[to] this day,"
+    },
+    {
+      "reference": "Genesis 24:1",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 1,
+      "hebrewText": "זָקֵ֔ן בָּ֖א  בַּיָּמִ֑ים   וַֽיהוָ֛ה בֵּרַ֥ךְ",
+      "kjvText": "[and] well stricken in age: and the LORD",
+      "highlightedWord": "in age:"
+    },
+    {
+      "reference": "Genesis 24:12",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 12,
+      "hebrewText": "נָ֥א לְפָנַ֖י  הַיּ֑וֹם   וַעֲשֵׂה־ חֶ֕סֶד",
+      "kjvText": "good speed this day, and shew",
+      "highlightedWord": "this day,"
+    },
+    {
+      "reference": "Genesis 24:42",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 42,
+      "hebrewText": "וָאָבֹ֥א  הַיּ֖וֹם   אֶל־ הָעָ֑יִן",
+      "kjvText": "And I came this day unto the well,",
+      "highlightedWord": "this day"
+    },
+    {
+      "reference": "Genesis 24:55",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 55,
+      "hebrewText": "הַנַּעֲרָ֥ אִתָּ֛נוּ  יָמִ֖ים   א֣וֹ עָשׂ֑וֹר",
+      "kjvText": "abide with us [a few] days, at the least",
+      "highlightedWord": "with us [a few] days,"
+    },
+    {
+      "reference": "Genesis 25:7",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 7,
+      "hebrewText": "וְאֵ֗לֶּה  יְמֵ֛י   שְׁנֵֽי־ חַיֵּ֥י",
+      "kjvText": "And these [are] the days of the years",
+      "highlightedWord": "And these [are] the days"
+    },
+    {
+      "reference": "Genesis 25:24",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 24,
+      "hebrewText": "וַיִּמְלְא֥וּ  יָמֶ֖יהָ   לָלֶ֑דֶת וְהִנֵּ֥ה",
+      "kjvText": "And when her days to be delivered",
+      "highlightedWord": "And when her days"
+    },
+    {
+      "reference": "Genesis 25:31",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 31,
+      "hebrewText": "יַעֲקֹ֑ב מִכְרָ֥ה  כַיּ֛וֹם   אֶת־ בְּכֹֽרָתְךָ֖",
+      "kjvText": "said, Sell me this day thy birthright.",
+      "highlightedWord": "me this day"
+    },
+    {
+      "reference": "Genesis 25:33",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 33,
+      "hebrewText": "הִשָּׁ֤בְעָה לִּי֙  כַּיּ֔וֹם   וַיִּשָּׁבַ֖ע ל֑וֹ",
+      "kjvText": "Swear to me this day; and he sware",
+      "highlightedWord": "to me this day;"
+    },
+    {
+      "reference": "Genesis 26:1",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 1,
+      "hebrewText": "אֲשֶׁ֥ר הָיָ֖ה  בִּימֵ֣י   אַבְרָהָ֑ם וַיֵּ֧לֶךְ",
+      "kjvText": "famine that was in the days of Abraham.",
+      "highlightedWord": "that was in the days"
+    },
+    {
+      "reference": "Genesis 26:8",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 8,
+      "hebrewText": "ל֥וֹ שָׁם֙  הַיָּמִ֔ים   וַיַּשְׁקֵ֗ף אֲבִימֶ֙לֶךְ֙",
+      "kjvText": "And it came to pass, when he had been there a long time, that Abimelech",
+      "highlightedWord": "time,"
+    },
+    {
+      "reference": "Genesis 26:15",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 15,
+      "hebrewText": "עַבְדֵ֣י אָבִ֔יו  בִּימֵ֖י   אַבְרָהָ֣ם אָבִ֑יו",
+      "kjvText": "had digged in the days of Abraham",
+      "highlightedWord": "in the days"
+    },
+    {
+      "reference": "Genesis 26:18",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 18,
+      "hebrewText": "אֲשֶׁ֤ר חָֽפְרוּ֙  בִּימֵי֙   אַבְרָהָ֣ם אָבִ֔יו",
+      "kjvText": "which they had digged in the days of Abraham",
+      "highlightedWord": "in the days"
+    },
+    {
+      "reference": "Genesis 26:32",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 32,
+      "hebrewText": "וַיְהִ֣י ׀  בַּיּ֣וֹם   הַה֗וּא וַיָּבֹ֙אוּ֙",
+      "kjvText": "And it came to pass the same day, that Isaac's",
+      "highlightedWord": "And it came to pass the same day,"
+    },
+    {
+      "reference": "Genesis 26:33",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 33,
+      "hebrewText": "שֶׁ֔בַע עַ֖ד  הַיּ֥וֹם   הַזֶּֽה׃ ס",
+      "kjvText": "[is] Beersheba unto this day.",
+      "highlightedWord": "unto this day."
+    },
+    {
+      "reference": "Genesis 27:2",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 2,
+      "hebrewText": "לֹ֥א יָדַ֖עְתִּי  י֥וֹם   מוֹתִֽי׃",
+      "kjvText": "I know not the day of my death:",
+      "highlightedWord": "not the day"
+    },
+    {
+      "reference": "Genesis 27:41",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 41,
+      "hebrewText": "בְּלִבּ֗וֹ יִקְרְבוּ֙  יְמֵי֙   אֵ֣בֶל אָבִ֔י",
+      "kjvText": "in his heart, The days of mourning",
+      "highlightedWord": "The days"
+    },
+    {
+      "reference": "Genesis 27:44",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 44,
+      "hebrewText": "וְיָשַׁבְתָּ֥ עִמּ֖וֹ  יָמִ֣ים   אֲחָדִ֑ים עַ֥ד",
+      "kjvText": "with him a few days, until",
+      "highlightedWord": "days,"
+    },
+    {
+      "reference": "Genesis 27:45",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 45,
+      "hebrewText": "גַּם־ שְׁנֵיכֶ֖ם  י֥וֹם   אֶחָֽד׃",
+      "kjvText": "also of you both in one day?",
+      "highlightedWord": "day?"
+    },
+    {
+      "reference": "Genesis 29:7",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 7,
+      "hebrewText": "הֵ֥ן עוֹד֙  הַיּ֣וֹם   גָּד֔וֹל לֹא־",
+      "kjvText": "[it is] yet high day, neither [is it] time",
+      "highlightedWord": "day,"
+    },
+    {
+      "reference": "Genesis 29:14",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 14,
+      "hebrewText": "עִמּ֖וֹ חֹ֥דֶשׁ  יָמִֽים׃",
+      "kjvText": "And he abode with him the space of a month.",
+      "highlightedWord": "with him the space"
+    },
+    {
+      "reference": "Genesis 29:20",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 20,
+      "hebrewText": "וַיִּהְי֤וּ בְעֵינָיו֙  כְּיָמִ֣ים   אֲחָדִ֔ים בְּאַהֲבָת֖וֹ",
+      "kjvText": "unto him [but] a few days, for the love he had",
+      "highlightedWord": "days,"
+    },
+    {
+      "reference": "Genesis 29:21",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 21,
+      "hebrewText": "כִּ֥י מָלְא֖וּ  יָמָ֑י   וְאָב֖וֹאָה אֵלֶֽיהָ׃",
+      "kjvText": "[me] my wife, for my days are fulfilled,",
+      "highlightedWord": "for my days"
+    },
+    {
+      "reference": "Genesis 30:14",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 14,
+      "hebrewText": "וַיֵּ֨לֶךְ רְאוּבֵ֜ן  בִּימֵ֣י   קְצִיר־ חִטִּ֗ים",
+      "kjvText": "went in the days of wheat",
+      "highlightedWord": "the days"
+    },
+    {
+      "reference": "Genesis 30:32",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 32,
+      "hebrewText": "בְּכָל־ צֹֽאנְךָ֜  הַיּ֗וֹם   הָסֵ֨ר מִשָּׁ֜ם",
+      "kjvText": "through all thy flock to day, removing",
+      "highlightedWord": "to day,"
+    },
+    {
+      "reference": "Genesis 30:33",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 33,
+      "hebrewText": "בִּ֤י צִדְקָתִי֙  בְּי֣וֹם   מָחָ֔ר כִּֽי־",
+      "kjvText": "answer for me in time to come,",
+      "highlightedWord": "for me in time"
+    },
+    {
+      "reference": "Genesis 30:35",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 35,
+      "hebrewText": "וַיָּ֣סַר  בַּיּוֹם֩   הַה֨וּא אֶת־",
+      "kjvText": "And he removed that day the he goats",
+      "highlightedWord": "that day"
+    },
+    {
+      "reference": "Genesis 30:36",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 36,
+      "hebrewText": "דֶּ֚רֶךְ שְׁלֹ֣שֶׁת  יָמִ֔ים   בֵּינ֖וֹ וּבֵ֣ין",
+      "kjvText": "three days' journey",
+      "highlightedWord": "days'"
+    },
+    {
+      "reference": "Genesis 31:22",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 22,
+      "hebrewText": "וַיֻּגַּ֥ד לְלָבָ֖ן  בַּיּ֣וֹם   הַשְּׁלִישִׁ֑י כִּ֥י",
+      "kjvText": "on the third day that Jacob",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Genesis 31:23",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 23,
+      "hebrewText": "דֶּ֖רֶךְ שִׁבְעַ֣ת  יָמִ֑ים   וַיַּדְבֵּ֥ק אֹת֖וֹ",
+      "kjvText": "seven days' journey;",
+      "highlightedWord": "days'"
+    },
+    {
+      "reference": "Genesis 31:39",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 39,
+      "hebrewText": "תְּבַקְשֶׁ֑נָּה גְּנֻֽבְתִ֣י  י֔וֹם   וּגְנֻֽבְתִ֖י לָֽיְלָה׃",
+      "kjvText": "it, [whether] stolen by day, or stolen",
+      "highlightedWord": "by day,"
+    },
+    {
+      "reference": "Genesis 31:40",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 40,
+      "hebrewText": "הָיִ֧יתִי  בַיּ֛וֹם   אֲכָלַ֥נִי חֹ֖רֶב",
+      "kjvText": "[Thus] I was; in the day the drought",
+      "highlightedWord": "[Thus] I was; in the day"
+    },
+    {
+      "reference": "Genesis 31:43",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 43,
+      "hebrewText": "אֶֽעֱשֶׂ֤ה לָאֵ֙לֶּה֙  הַיּ֔וֹם   א֥וֹ לִבְנֵיהֶ֖ן",
+      "kjvText": "[is] mine: and what can I do this day unto these my daughters,",
+      "highlightedWord": "this day"
+    },
+    {
+      "reference": "Genesis 31:48",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 48,
+      "hebrewText": "בֵּינִ֥י וּבֵינְךָ֖  הַיּ֑וֹם   עַל־ כֵּ֥ן",
+      "kjvText": "[is] a witness between me and thee this day. Therefore was the name",
+      "highlightedWord": "between me and thee this day."
+    },
+    {
+      "reference": "Genesis 32:32",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 32,
+      "hebrewText": "הַיָּרֵ֔ךְ עַ֖ד  הַיּ֣וֹם   הַזֶּ֑ה כִּ֤י",
+      "kjvText": "of the thigh, unto this day: because he touched",
+      "highlightedWord": "unto this day:"
+    },
+    {
+      "reference": "Genesis 33:13",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 13,
+      "hebrewText": "עָלָ֑י וּדְפָקוּם֙  י֣וֹם   אֶחָ֔ד וָמֵ֖תוּ",
+      "kjvText": "them one day, all the flock",
+      "highlightedWord": "day,"
+    },
+    {
+      "reference": "Genesis 33:16",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 16,
+      "hebrewText": "וַיָּשָׁב֩  בַּיּ֨וֹם   הַה֥וּא עֵשָׂ֛ו",
+      "kjvText": "returned that day on his way",
+      "highlightedWord": "that day"
+    },
+    {
+      "reference": "Genesis 34:25",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 25,
+      "hebrewText": "וַיְהִי֩  בַיּ֨וֹם   הַשְּׁלִישִׁ֜י בִּֽהְיוֹתָ֣ם",
+      "kjvText": "And it came to pass on the third day, when they were sore,",
+      "highlightedWord": "day,"
+    },
+    {
+      "reference": "Genesis 35:3",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 3,
+      "hebrewText": "הָעֹנֶ֤ה אֹתִי֙  בְּי֣וֹם   צָֽרָתִ֔י וַיְהִי֙",
+      "kjvText": "who answered me in the day of my distress,",
+      "highlightedWord": "me in the day"
+    },
+    {
+      "reference": "Genesis 35:20",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 20,
+      "hebrewText": "רָחֵ֖ל עַד־  הַיּֽוֹם׃",
+      "kjvText": "of Rachel's grave unto this day.",
+      "highlightedWord": "unto this day."
+    },
+    {
+      "reference": "Genesis 35:28",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 28,
+      "hebrewText": "וַיִּֽהְי֖וּ  יְמֵ֣י   יִצְחָ֑ק מְאַ֥ת",
+      "kjvText": "And the days of Isaac were an hundred",
+      "highlightedWord": "And the days"
+    },
+    {
+      "reference": "Genesis 35:29",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 29,
+      "hebrewText": "זָקֵ֖ן וּשְׂבַ֣ע  יָמִ֑ים   וַיִּקְבְּר֣וּ אֹת֔וֹ",
+      "kjvText": "and full of days: and his sons",
+      "highlightedWord": "of days:"
+    },
+    {
+      "reference": "Genesis 37:34",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 34,
+      "hebrewText": "עַל־ בְּנ֖וֹ  יָמִ֥ים   רַבִּֽים׃",
+      "kjvText": "for his son many days.",
+      "highlightedWord": "days."
+    },
+    {
+      "reference": "Genesis 38:12",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 12,
+      "hebrewText": "וַיִּרְבּוּ֙  הַיָּמִ֔ים   וַתָּ֖מָת בַּת־",
+      "kjvText": "And in process of time the daughter",
+      "highlightedWord": "of time"
+    },
+    {
+      "reference": "Genesis 39:10",
+      "book": "Genesis",
+      "chapter": 39,
+      "verse": 10,
+      "hebrewText": "אֶל־ יוֹסֵ֖ף  י֣וֹם ׀   י֑וֹם וְלֹא־",
+      "kjvText": "to Joseph day by day,",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Genesis 39:10",
+      "book": "Genesis",
+      "chapter": 39,
+      "verse": 10,
+      "hebrewText": "יוֹסֵ֖ף י֣וֹם ׀  י֑וֹם   וְלֹא־ שָׁמַ֥ע",
+      "kjvText": "day by day, that he hearkened",
+      "highlightedWord": "by day,"
+    },
+    {
+      "reference": "Genesis 39:11",
+      "book": "Genesis",
+      "chapter": 39,
+      "verse": 11,
+      "hebrewText": "וַיְהִי֙  כְּהַיּ֣וֹם   הַזֶּ֔ה וַיָּבֹ֥א",
+      "kjvText": "And it came to pass about this time, that [Joseph] went",
+      "highlightedWord": "And it came to pass about this time,"
+    },
+    {
+      "reference": "Genesis 40:4",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 4,
+      "hebrewText": "אֹתָ֑ם וַיִּהְי֥וּ  יָמִ֖ים   בְּמִשְׁמָֽר׃",
+      "kjvText": "with them, and he served them: and they continued a season in ward.",
+      "highlightedWord": "them: and they continued a season"
+    },
+    {
+      "reference": "Genesis 40:7",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 7,
+      "hebrewText": "פְּנֵיכֶ֥ם רָעִ֖ים  הַיּֽוֹם׃",
+      "kjvText": "Wherefore look ye [so] sadly to day?",
+      "highlightedWord": "to day?"
+    },
+    {
+      "reference": "Genesis 40:12",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 12,
+      "hebrewText": "הַשָּׂ֣רִגִ֔ים שְׁלֹ֥שֶׁת  יָמִ֖ים   הֵֽם׃",
+      "kjvText": "branches [are] three days:",
+      "highlightedWord": "days:"
+    },
+    {
+      "reference": "Genesis 40:13",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 13,
+      "hebrewText": "בְּע֣וֹד ׀ שְׁלֹ֣שֶׁת  יָמִ֗ים   יִשָּׂ֤א פַרְעֹה֙",
+      "kjvText": "within three days shall Pharaoh",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Genesis 40:18",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 18,
+      "hebrewText": "הַסַּלִּ֔ים שְׁלֹ֥שֶׁת  יָמִ֖ים   הֵֽם׃",
+      "kjvText": "baskets [are] three days:",
+      "highlightedWord": "days:"
+    },
+    {
+      "reference": "Genesis 40:19",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 19,
+      "hebrewText": "בְּע֣וֹד ׀ שְׁלֹ֣שֶׁת  יָמִ֗ים   יִשָּׂ֨א פַרְעֹ֤ה",
+      "kjvText": "Yet within three days shall Pharaoh",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Genesis 40:20",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 20,
+      "hebrewText": "וַיְהִ֣י ׀  בַּיּ֣וֹם   הַשְּׁלִישִׁ֗י י֚וֹם",
+      "kjvText": "And it came to pass the third day, [which was] Pharaoh's",
+      "highlightedWord": "day,"
+    },
+    {
+      "reference": "Genesis 40:20",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 20,
+      "hebrewText": "בַּיּ֣וֹם הַשְּׁלִישִׁ֗י  י֚וֹם   הֻלֶּ֣דֶת אֶת־",
+      "kjvText": "And it came to pass at the end of two full years,",
+      "highlightedWord": "of two full"
+    },
+    {
+      "reference": "Genesis 41:1",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 1,
+      "hebrewText": "מִקֵּ֖ץ שְׁנָתַ֣יִם  יָמִ֑ים   וּפַרְעֹ֣ה חֹלֵ֔ם",
+      "kjvText": "And it came to pass at the end of two full years,",
+      "highlightedWord": "of two full"
+    },
+    {
+      "reference": "Genesis 41:9",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 9,
+      "hebrewText": "אֲנִ֖י מַזְכִּ֥יר  הַיּֽוֹם׃",
+      "kjvText": "I do remember my faults this day:",
+      "highlightedWord": "this day:"
+    },
+    {
+      "reference": "Genesis 42:13",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 13,
+      "hebrewText": "אֶת־ אָבִ֙ינוּ֙  הַיּ֔וֹם   וְהָאֶחָ֖ד אֵינֶֽנּוּ׃",
+      "kjvText": "and, behold, the youngest [is] this day with our father,",
+      "highlightedWord": "[is] this day"
+    },
+    {
+      "reference": "Genesis 42:17",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 17,
+      "hebrewText": "מִשְׁמָ֖ר שְׁלֹ֥שֶׁת  יָמִֽים׃",
+      "kjvText": "into ward three days.",
+      "highlightedWord": "days."
+    },
+    {
+      "reference": "Genesis 42:18",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 18,
+      "hebrewText": "אֲלֵהֶ֤ם יוֹסֵף֙  בַּיּ֣וֹם   הַשְּׁלִישִׁ֔י זֹ֥את",
+      "kjvText": "unto them the third day, This do,",
+      "highlightedWord": "day,"
+    },
+    {
+      "reference": "Genesis 42:32",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 32,
+      "hebrewText": "אֵינֶ֔נּוּ וְהַקָּטֹ֥ן  הַיּ֛וֹם   אֶת־ אָבִ֖ינוּ",
+      "kjvText": "[is] not, and the youngest [is] this day with our father",
+      "highlightedWord": "[is] this day"
+    },
+    {
+      "reference": "Genesis 43:9",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 9,
+      "hebrewText": "לְךָ֖ כָּל־  הַיָּמִֽים׃",
+      "kjvText": "then let me bear the blame for ever:",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Genesis 44:32",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 32,
+      "hebrewText": "לְאָבִ֖י כָּל־  הַיָּמִֽים׃",
+      "kjvText": "to my father for ever.",
+      "highlightedWord": "for ever."
+    },
+    {
+      "reference": "Genesis 47:8",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 8,
+      "hebrewText": "יַעֲקֹ֑ב כַּמָּ֕ה  יְמֵ֖י   שְׁנֵ֥י חַיֶּֽיךָ׃",
+      "kjvText": "unto Pharaoh, The days of the years",
+      "highlightedWord": "The days"
+    },
+    {
+      "reference": "Genesis 47:9",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 9,
+      "hebrewText": "אֶל־ פַּרְעֹ֔ה  יְמֵי֙   שְׁנֵ֣י מְגוּרַ֔י",
+      "kjvText": "unto Pharaoh, The days of the years",
+      "highlightedWord": "The days"
+    },
+    {
+      "reference": "Genesis 47:9",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 9,
+      "hebrewText": "וְרָעִ֗ים הָיוּ֙  יְמֵי֙   שְׁנֵ֣י חַיַּ֔י",
+      "kjvText": "and evil have the days of the years",
+      "highlightedWord": "have the days"
+    },
+    {
+      "reference": "Genesis 47:9",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 9,
+      "hebrewText": "הִשִּׂ֗יגוּ אֶת־  יְמֵי֙   שְׁנֵי֙ חַיֵּ֣י",
+      "kjvText": "been, and have not attained unto the days of the years",
+      "highlightedWord": "unto the days"
+    },
+    {
+      "reference": "Genesis 47:9",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 9,
+      "hebrewText": "חַיֵּ֣י אֲבֹתַ֔י  בִּימֵ֖י   מְגוּרֵיהֶֽם׃",
+      "kjvText": "of my fathers in the days of their pilgrimage.",
+      "highlightedWord": "in the days"
+    },
+    {
+      "reference": "Genesis 47:23",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 23,
+      "hebrewText": "קָנִ֨יתִי אֶתְכֶ֥ם  הַיּ֛וֹם   וְאֶת־ אַדְמַתְכֶ֖ם",
+      "kjvText": "Behold, I have bought you this day and your land",
+      "highlightedWord": "you this day"
+    },
+    {
+      "reference": "Genesis 47:26",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 26,
+      "hebrewText": "לְחֹק֩ עַד־  הַיּ֨וֹם   הַזֶּ֜ה עַל־",
+      "kjvText": "of Egypt unto this day, [that] Pharaoh",
+      "highlightedWord": "unto this day,"
+    },
+    {
+      "reference": "Genesis 47:28",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 28,
+      "hebrewText": "שָׁנָ֑ה וַיְהִ֤י  יְמֵֽי־   יַעֲקֹב֙ שְׁנֵ֣י",
+      "kjvText": "And the time drew nigh that Israel",
+      "highlightedWord": "And the time"
+    },
+    {
+      "reference": "Genesis 47:29",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 29,
+      "hebrewText": "וַיִּקְרְב֣וּ  יְמֵֽי־   יִשְׂרָאֵל֮ לָמוּת֒",
+      "kjvText": "And the time drew nigh that Israel",
+      "highlightedWord": "And the time"
+    },
+    {
+      "reference": "Genesis 48:15",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 15,
+      "hebrewText": "מֵעוֹדִ֖י עַד־  הַיּ֥וֹם   הַזֶּֽה׃",
+      "kjvText": "me all my life long unto this day,",
+      "highlightedWord": "unto this day,"
+    },
+    {
+      "reference": "Genesis 48:20",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 20,
+      "hebrewText": "וַיְבָ֨רֲכֵ֜ם  בַּיּ֣וֹם   הַהוּא֮ לֵאמוֹר֒",
+      "kjvText": "And he blessed them that day, saying,",
+      "highlightedWord": "them that day,"
+    },
+    {
+      "reference": "Genesis 49:1",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 1,
+      "hebrewText": "אֶתְכֶ֖ם בְּאַחֲרִ֥ית  הַיָּמִֽים׃",
+      "kjvText": "you in the last days.",
+      "highlightedWord": "days."
+    },
+    {
+      "reference": "Genesis 50:3",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 3,
+      "hebrewText": "לוֹ֙ אַרְבָּעִ֣ים  י֔וֹם   כִּ֛י כֵּ֥ן",
+      "kjvText": "And forty days were fulfilled",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Genesis 50:3",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 3,
+      "hebrewText": "כֵּ֥ן יִמְלְא֖וּ  יְמֵ֣י   הַחֲנֻטִ֑ים וַיִּבְכּ֥וּ",
+      "kjvText": "for him; for so are fulfilled the days of those which are embalmed:",
+      "highlightedWord": "the days"
+    },
+    {
+      "reference": "Genesis 50:3",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 3,
+      "hebrewText": "מִצְרַ֖יִם שִׁבְעִ֥ים  יֽוֹם׃",
+      "kjvText": "for him threescore and ten days.",
+      "highlightedWord": "days."
+    },
+    {
+      "reference": "Genesis 50:4",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 4,
+      "hebrewText": "וַיַּֽעַבְרוּ֙  יְמֵ֣י   בְכִית֔וֹ וַיְדַבֵּ֣ר",
+      "kjvText": "And when the days of his mourning",
+      "highlightedWord": "And when the days"
+    },
+    {
+      "reference": "Genesis 50:10",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 10,
+      "hebrewText": "אֵ֖בֶל שִׁבְעַ֥ת  יָמִֽים׃",
+      "kjvText": "for his father seven days.",
+      "highlightedWord": "days."
+    },
+    {
+      "reference": "Genesis 50:20",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 20,
+      "hebrewText": "לְמַ֗עַן עֲשֹׂ֛ה  כַּיּ֥וֹם   הַזֶּ֖ה לְהַחֲיֹ֥ת",
+      "kjvText": "bring to pass, as [it is] this day, to save",
+      "highlightedWord": "as [it is] this day,"
+    },
+    {
+      "reference": "Exodus 2:11",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "וַיְהִ֣י ׀  בַּיָּמִ֣ים   הָהֵ֗ם וַיִּגְדַּ֤ל",
+      "kjvText": "And it came to pass in those days, when Moses",
+      "highlightedWord": "And it came to pass in those days,"
+    },
+    {
+      "reference": "Exodus 2:13",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "וַיֵּצֵא֙  בַּיּ֣וֹם   הַשֵּׁנִ֔י וְהִנֵּ֛ה",
+      "kjvText": "the second day, behold, two",
+      "highlightedWord": "day,"
+    },
+    {
+      "reference": "Exodus 2:18",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "מִהַרְתֶּ֥ן בֹּ֖א  הַיּֽוֹם׃",
+      "kjvText": "so soon to day?",
+      "highlightedWord": "to day?"
+    },
+    {
+      "reference": "Exodus 2:23",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "וַיְהִי֩  בַיָּמִ֨ים   הָֽרַבִּ֜ים הָהֵ֗ם",
+      "kjvText": "And it came to pass in process of time, that the king",
+      "highlightedWord": "of time,"
+    },
+    {
+      "reference": "Exodus 3:18",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "דֶּ֣רֶךְ שְׁלֹ֤שֶׁת  יָמִים֙   בַּמִּדְבָּ֔ר וְנִזְבְּחָ֖ה",
+      "kjvText": "we beseech thee, three days' journey",
+      "highlightedWord": "days'"
+    },
+    {
+      "reference": "Exodus 5:3",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "דֶּרֶךְ֩ שְׁלֹ֨שֶׁת  יָמִ֜ים   בַּמִּדְבָּ֗ר וְנִזְבְּחָה֙",
+      "kjvText": "we pray thee, three days' journey",
+      "highlightedWord": "days'"
+    },
+    {
+      "reference": "Exodus 5:6",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "וַיְצַ֥ו פַּרְעֹ֖ה  בַּיּ֣וֹם   הַה֑וּא אֶת־",
+      "kjvText": "commanded the same day the taskmasters",
+      "highlightedWord": "the same day"
+    },
+    {
+      "reference": "Exodus 5:13",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "מַעֲשֵׂיכֶם֙ דְּבַר־  י֣וֹם   בְּיוֹמ֔וֹ כַּאֲשֶׁ֖ר",
+      "kjvText": "your works, [your] daily tasks,",
+      "highlightedWord": "[your] daily"
+    },
+    {
+      "reference": "Exodus 5:13",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "דְּבַר־ י֣וֹם  בְּיוֹמ֔וֹ   כַּאֲשֶׁ֖ר בִּהְי֥וֹת",
+      "kjvText": "both yesterday and to day, as heretofore?",
+      "highlightedWord": "and to day,"
+    },
+    {
+      "reference": "Exodus 5:14",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "תְּמ֖וֹל גַּם־  הַיּֽוֹם׃",
+      "kjvText": "both yesterday and to day, as heretofore?",
+      "highlightedWord": "and to day,"
+    },
+    {
+      "reference": "Exodus 5:19",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 19,
+      "hebrewText": "מִלִּבְנֵיכֶ֖ם דְּבַר־  י֥וֹם   בְּיוֹמֽוֹ׃",
+      "kjvText": "And it came to pass on the day [when] the LORD",
+      "highlightedWord": "And it came to pass on the day"
+    },
+    {
+      "reference": "Exodus 5:19",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 19,
+      "hebrewText": "דְּבַר־ י֥וֹם  בְּיוֹמֽוֹ׃",
+      "kjvText": "And it came to pass on the day [when] the LORD",
+      "highlightedWord": "And it came to pass on the day"
+    },
+    {
+      "reference": "Exodus 6:28",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 28,
+      "hebrewText": "וַיְהִ֗י  בְּי֨וֹם   דִּבֶּ֧ר יְהוָ֛ה",
+      "kjvText": "And it came to pass on the day [when] the LORD",
+      "highlightedWord": "And it came to pass on the day"
+    },
+    {
+      "reference": "Exodus 7:25",
+      "book": "Exodus",
+      "chapter": 7,
+      "verse": 25,
+      "hebrewText": "וַיִּמָּלֵ֖א שִׁבְעַ֣ת  יָמִ֑ים   אַחֲרֵ֥י הַכּוֹת־",
+      "kjvText": "And seven days were fulfilled, after",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 8:22",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 22,
+      "hebrewText": "וְהִפְלֵיתִי֩  בַיּ֨וֹם   הַה֜וּא אֶת־",
+      "kjvText": "And I will sever in that day the land",
+      "highlightedWord": "in that day"
+    },
+    {
+      "reference": "Exodus 8:27",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 27,
+      "hebrewText": "דֶּ֚רֶךְ שְׁלֹ֣שֶׁת  יָמִ֔ים   נֵלֵ֖ךְ בַּמִּדְבָּ֑ר",
+      "kjvText": "three days' journey",
+      "highlightedWord": "days'"
+    },
+    {
+      "reference": "Exodus 9:18",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 18,
+      "hebrewText": "בְּמִצְרַ֔יִם לְמִן־  הַיּ֥וֹם   הִוָּסְדָ֖ה וְעַד־",
+      "kjvText": "have seen, since the day that they were upon the earth",
+      "highlightedWord": "since the day"
+    },
+    {
+      "reference": "Exodus 10:6",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "וַאֲב֣וֹת אֲבֹתֶ֔יךָ  מִיּ֗וֹם   הֱיוֹתָם֙ עַל־",
+      "kjvText": "have seen, since the day that they were upon the earth",
+      "highlightedWord": "since the day"
+    },
+    {
+      "reference": "Exodus 10:6",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "הָ֣אֲדָמָ֔ה עַ֖ד  הַיּ֣וֹם   הַזֶּ֑ה וַיִּ֥פֶן",
+      "kjvText": "that they were upon the earth unto this day. And he turned",
+      "highlightedWord": "unto this day."
+    },
+    {
+      "reference": "Exodus 10:13",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 13,
+      "hebrewText": "בָּאָ֔רֶץ כָּל־  הַיּ֥וֹם   הַה֖וּא וְכָל־",
+      "kjvText": "upon the land all that day, and all [that] night;",
+      "highlightedWord": "all that day,"
+    },
+    {
+      "reference": "Exodus 10:22",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 22,
+      "hebrewText": "מִצְרַ֖יִם שְׁלֹ֥שֶׁת  יָמִֽים׃",
+      "kjvText": "of Egypt three days:",
+      "highlightedWord": "days:"
+    },
+    {
+      "reference": "Exodus 10:23",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 23,
+      "hebrewText": "מִתַּחְתָּ֖יו שְׁלֹ֣שֶׁת  יָמִ֑ים   וּֽלְכָל־ בְּנֵ֧י",
+      "kjvText": "from his place for three days: but all the children",
+      "highlightedWord": "days:"
+    },
+    {
+      "reference": "Exodus 10:28",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 28,
+      "hebrewText": "פָּנַ֔י כִּ֗י  בְּי֛וֹם   רְאֹתְךָ֥ פָנַ֖י",
+      "kjvText": "no more; for in [that] day thou seest",
+      "highlightedWord": "for in [that] day"
+    },
+    {
+      "reference": "Exodus 12:6",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "אַרְבָּעָ֥ה עָשָׂ֛ר  י֖וֹם   לַחֹ֣דֶשׁ הַזֶּ֑ה",
+      "kjvText": "it up until the fourteenth day of the same month:",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 12:14",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 14,
+      "hebrewText": "וְהָיָה֩  הַיּ֨וֹם   הַזֶּ֤ה לָכֶם֙",
+      "kjvText": "And this day shall be unto you for a memorial;",
+      "highlightedWord": "And this day"
+    },
+    {
+      "reference": "Exodus 12:15",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "שִׁבְעַ֤ת  יָמִים֙   מַצּ֣וֹת תֹּאכֵ֔לוּ",
+      "kjvText": "Seven days shall ye eat",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 12:15",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "תֹּאכֵ֔לוּ אַ֚ךְ  בַּיּ֣וֹם   הָרִאשׁ֔וֹן תַּשְׁבִּ֥יתוּ",
+      "kjvText": "the first day ye shall put away",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 12:15",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "הַהִוא֙ מִיִּשְׂרָאֵ֔ל  מִיּ֥וֹם   הָרִאשֹׁ֖ן עַד־",
+      "kjvText": "from the first day until the seventh",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 12:15",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "הָרִאשֹׁ֖ן עַד־  י֥וֹם   הַשְּׁבִעִֽי׃",
+      "kjvText": "until the seventh day, that soul",
+      "highlightedWord": "day,"
+    },
+    {
+      "reference": "Exodus 12:16",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 16,
+      "hebrewText": "וּבַיּ֤וֹם   הָרִאשׁוֹן֙ מִקְרָא־",
+      "kjvText": "And in the first day [there shall be] an holy",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 12:16",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 16,
+      "hebrewText": "מִקְרָא־ קֹ֔דֶשׁ  וּבַיּוֹם֙   הַשְּׁבִיעִ֔י מִקְרָא־",
+      "kjvText": "and in the seventh day there shall be an holy",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 12:17",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 17,
+      "hebrewText": "כִּ֗י בְּעֶ֙צֶם֙  הַיּ֣וֹם   הַזֶּ֔ה הוֹצֵ֥אתִי",
+      "kjvText": "for in this selfsame day have I brought",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 12:17",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 17,
+      "hebrewText": "וּשְׁמַרְתֶּ֞ם אֶת־  הַיּ֥וֹם   הַזֶּ֛ה לְדֹרֹתֵיכֶ֖ם",
+      "kjvText": "therefore shall ye observe this day in your generations",
+      "highlightedWord": "this day"
+    },
+    {
+      "reference": "Exodus 12:18",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 18,
+      "hebrewText": "בְּאַרְבָּעָה֩ עָשָׂ֨ר  י֤וֹם   לַחֹ֙דֶשׁ֙ בָּעֶ֔רֶב",
+      "kjvText": "[month], on the fourteenth day of the month",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 12:18",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 18,
+      "hebrewText": "מַצֹּ֑ת עַ֠ד  י֣וֹם   הָאֶחָ֧ד וְעֶשְׂרִ֛ים",
+      "kjvText": "and twentieth day of the month",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 12:19",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 19,
+      "hebrewText": "שִׁבְעַ֣ת  יָמִ֔ים   שְׂאֹ֕ר לֹ֥א",
+      "kjvText": "Seven days shall there be no leaven",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 12:41",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 41,
+      "hebrewText": "וַיְהִ֗י בְּעֶ֙צֶם֙  הַיּ֣וֹם   הַזֶּ֔ה יָֽצְא֛וּ",
+      "kjvText": "even the selfsame day it came to pass, that all the hosts",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 12:51",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 51,
+      "hebrewText": "וַיְהִ֕י בְּעֶ֖צֶם  הַיּ֣וֹם   הַזֶּ֑ה הוֹצִ֨יא",
+      "kjvText": "And it came to pass the selfsame day, [that] the LORD",
+      "highlightedWord": "day,"
+    },
+    {
+      "reference": "Exodus 13:3",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "זָכ֞וֹר אֶת־  הַיּ֤וֹם   הַזֶּה֙ אֲשֶׁ֨ר",
+      "kjvText": "this day, in which ye came out",
+      "highlightedWord": "day,"
+    },
+    {
+      "reference": "Exodus 13:4",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "הַיּ֖וֹם   אַתֶּ֣ם יֹצְאִ֑ים",
+      "kjvText": "This day came ye out in the month",
+      "highlightedWord": "This day"
+    },
+    {
+      "reference": "Exodus 13:6",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "שִׁבְעַ֥ת  יָמִ֖ים   תֹּאכַ֣ל מַצֹּ֑ת",
+      "kjvText": "Seven days thou shalt eat",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 13:6",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "תֹּאכַ֣ל מַצֹּ֑ת  וּבַיּוֹם֙   הַשְּׁבִיעִ֔י חַ֖ג",
+      "kjvText": "and in the seventh day [shall be] a feast",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 13:7",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 7,
+      "hebrewText": "אֵ֖ת שִׁבְעַ֣ת  הַיָּמִ֑ים   וְלֹֽא־ יֵרָאֶ֨ה",
+      "kjvText": "seven days; and there shall no leavened bread",
+      "highlightedWord": "days;"
+    },
+    {
+      "reference": "Exodus 13:8",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 8,
+      "hebrewText": "וְהִגַּדְתָּ֣ לְבִנְךָ֔  בַּיּ֥וֹם   הַה֖וּא לֵאמֹ֑ר",
+      "kjvText": "thy son in that day, saying,",
+      "highlightedWord": "in that day,"
+    },
+    {
+      "reference": "Exodus 13:10",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 10,
+      "hebrewText": "הַזֹּ֖את לְמוֹעֲדָ֑הּ  מִיָּמִ֖ים   יָמִֽימָה׃ ס",
+      "kjvText": "in his season from year to year.",
+      "highlightedWord": "from year"
+    },
+    {
+      "reference": "Exodus 13:10",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 10,
+      "hebrewText": "לְמוֹעֲדָ֑הּ מִיָּמִ֖ים  יָמִֽימָה׃   ס",
+      "kjvText": "in his season from year to year.",
+      "highlightedWord": "to year."
+    },
+    {
+      "reference": "Exodus 14:13",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "יַעֲשֶׂ֥ה לָכֶ֖ם  הַיּ֑וֹם   כִּ֗י אֲשֶׁ֨ר",
+      "kjvText": "which he will shew to you to day: for the Egyptians",
+      "highlightedWord": "to you to day:"
+    },
+    {
+      "reference": "Exodus 14:13",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "אֶת־ מִצְרַ֙יִם֙  הַיּ֔וֹם   לֹ֥א תֹסִ֛יפוּ",
+      "kjvText": "whom ye have seen to day, ye shall see",
+      "highlightedWord": "to day,"
+    },
+    {
+      "reference": "Exodus 14:30",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 30,
+      "hebrewText": "וַיּ֨וֹשַׁע יְהוָ֜ה  בַּיּ֥וֹם   הַה֛וּא אֶת־",
+      "kjvText": "Israel that day out of the hand",
+      "highlightedWord": "that day"
+    },
+    {
+      "reference": "Exodus 15:22",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 22,
+      "hebrewText": "וַיֵּלְכ֧וּ שְׁלֹֽשֶׁת־  יָמִ֛ים   בַּמִּדְבָּ֖ר וְלֹא־",
+      "kjvText": "three days in the wilderness,",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 16:1",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "בַּחֲמִשָּׁ֨ה עָשָׂ֥ר  יוֹם֙   לַחֹ֣דֶשׁ הַשֵּׁנִ֔י",
+      "kjvText": "on the fifteenth day of the second",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 16:4",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "וְלָֽקְטוּ֙ דְּבַר־  י֣וֹם   בְּיוֹמ֔וֹ לְמַ֧עַן",
+      "kjvText": "And it shall come to pass, that on the sixth day they shall prepare",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 16:4",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "דְּבַר־ י֣וֹם  בְּיוֹמ֔וֹ   לְמַ֧עַן אֲנַסֶּ֛נּוּ",
+      "kjvText": "And it shall come to pass, that on the sixth day they shall prepare",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 16:5",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "וְהָיָה֙  בַּיּ֣וֹם   הַשִּׁשִּׁ֔י וְהֵכִ֖ינוּ",
+      "kjvText": "And it shall come to pass, that on the sixth day they shall prepare",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 16:5",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "אֲשֶֽׁר־ יִלְקְט֖וּ  י֥וֹם ׀   יֽוֹם׃ ס",
+      "kjvText": "And it came to pass, [that] on the sixth day they gathered",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 16:5",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "יִלְקְט֖וּ י֥וֹם ׀  יֽוֹם׃   ס",
+      "kjvText": "And it came to pass, [that] on the sixth day they gathered",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 16:22",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 22,
+      "hebrewText": "וַיְהִ֣י ׀  בַּיּ֣וֹם   הַשִּׁשִּׁ֗י לָֽקְט֥וּ",
+      "kjvText": "And it came to pass, [that] on the sixth day they gathered",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 16:25",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 25,
+      "hebrewText": "מֹשֶׁה֙ אִכְלֻ֣הוּ  הַיּ֔וֹם   כִּֽי־ שַׁבָּ֥ת",
+      "kjvText": "Eat that to day; for to day",
+      "highlightedWord": "that to day;"
+    },
+    {
+      "reference": "Exodus 16:25",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 25,
+      "hebrewText": "כִּֽי־ שַׁבָּ֥ת  הַיּ֖וֹם   לַיהוָ֑ה הַיּ֕וֹם",
+      "kjvText": "that to day; for to day [is] a sabbath",
+      "highlightedWord": "for to day"
+    },
+    {
+      "reference": "Exodus 16:25",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 25,
+      "hebrewText": "הַיּ֖וֹם לַיהוָ֑ה  הַיּ֕וֹם   לֹ֥א תִמְצָאֻ֖הוּ",
+      "kjvText": "unto the LORD: to day ye shall not find",
+      "highlightedWord": "to day"
+    },
+    {
+      "reference": "Exodus 16:26",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 26,
+      "hebrewText": "שֵׁ֥שֶׁת  יָמִ֖ים   תִּלְקְטֻ֑הוּ וּבַיּ֧וֹם",
+      "kjvText": "Six days ye shall gather",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 16:26",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 26,
+      "hebrewText": "יָמִ֖ים תִּלְקְטֻ֑הוּ  וּבַיּ֧וֹם   הַשְּׁבִיעִ֛י שַׁבָּ֖ת",
+      "kjvText": "it; but on the seventh day, [which is] the sabbath,",
+      "highlightedWord": "day,"
+    },
+    {
+      "reference": "Exodus 16:27",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 27,
+      "hebrewText": "וַֽיְהִי֙  בַּיּ֣וֹם   הַשְּׁבִיעִ֔י יָצְא֥וּ",
+      "kjvText": "on the seventh day for to gather,",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 16:29",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 29,
+      "hebrewText": "נֹתֵ֥ן לָכֶ֛ם  בַּיּ֥וֹם   הַשִּׁשִּׁ֖י לֶ֣חֶם",
+      "kjvText": "you on the sixth day the bread",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 16:29",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 29,
+      "hebrewText": "הַשִּׁשִּׁ֖י לֶ֣חֶם  יוֹמָ֑יִם   שְׁב֣וּ ׀ אִ֣ישׁ",
+      "kjvText": "the bread of two days; abide",
+      "highlightedWord": "of two days;"
+    },
+    {
+      "reference": "Exodus 16:29",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 29,
+      "hebrewText": "אִ֛ישׁ מִמְּקֹמ֖וֹ  בַּיּ֥וֹם   הַשְּׁבִיעִֽי׃",
+      "kjvText": "of his place on the seventh day.",
+      "highlightedWord": "day."
+    },
+    {
+      "reference": "Exodus 16:30",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 30,
+      "hebrewText": "וַיִּשְׁבְּת֥וּ הָעָ֖ם  בַּיּ֥וֹם   הַשְּׁבִעִֽי׃",
+      "kjvText": "rested on the seventh day.",
+      "highlightedWord": "day."
+    },
+    {
+      "reference": "Exodus 19:1",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 1,
+      "hebrewText": "מֵאֶ֣רֶץ מִצְרָ֑יִם  בַּיּ֣וֹם   הַזֶּ֔ה בָּ֖אוּ",
+      "kjvText": "of Egypt, the same day came",
+      "highlightedWord": "the same day"
+    },
+    {
+      "reference": "Exodus 19:10",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "הָעָ֔ם וְקִדַּשְׁתָּ֥ם  הַיּ֖וֹם   וּמָחָ֑ר וְכִבְּס֖וּ",
+      "kjvText": "and sanctify them to day and to morrow,",
+      "highlightedWord": "them to day"
+    },
+    {
+      "reference": "Exodus 19:11",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 11,
+      "hebrewText": "וְהָי֥וּ נְכֹנִ֖ים  לַיּ֣וֹם   הַשְּׁלִישִׁ֑י כִּ֣י ׀",
+      "kjvText": "against the third day: for the third",
+      "highlightedWord": "day:"
+    },
+    {
+      "reference": "Exodus 19:11",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 11,
+      "hebrewText": "הַשְּׁלִישִׁ֑י כִּ֣י ׀  בַּיּ֣וֹם   הַשְּׁלִישִׁ֗י יֵרֵ֧ד",
+      "kjvText": "for the third day the LORD",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 19:15",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 15,
+      "hebrewText": "נְכֹנִ֖ים לִשְׁלֹ֣שֶׁת  יָמִ֑ים   אַֽל־ תִּגְּשׁ֖וּ",
+      "kjvText": "against the third day: come",
+      "highlightedWord": "day:"
+    },
+    {
+      "reference": "Exodus 19:16",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 16,
+      "hebrewText": "וַיְהִי֩  בַיּ֨וֹם   הַשְּׁלִישִׁ֜י בִּֽהְיֹ֣ת",
+      "kjvText": "And it came to pass on the third day in the morning,",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 20:8",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 8,
+      "hebrewText": "זָכ֛וֹר֩ אֶת־  י֥֨וֹם   הַשַּׁבָּ֖֜ת לְקַדְּשֽׁ֗וֹ",
+      "kjvText": "the sabbath day, to keep it holy.",
+      "highlightedWord": "day,"
+    },
+    {
+      "reference": "Exodus 20:9",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 9,
+      "hebrewText": "שֵׁ֤֣שֶׁת  יָמִ֣ים֙   תַּֽעֲבֹ֔ד֮ וְעָשִׂ֖֣יתָ",
+      "kjvText": "Six days shalt thou labour, and do",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 20:10",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 10,
+      "hebrewText": "וְי֙וֹם֙   הַשְּׁבִיעִ֔֜י שַׁבָּ֖֣ת ׀",
+      "kjvText": "But the seventh day [is] the sabbath",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 20:11",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 11,
+      "hebrewText": "כִּ֣י שֵֽׁשֶׁת־  יָמִים֩   עָשָׂ֨ה יְהוָ֜ה",
+      "kjvText": "For [in] six days the LORD made",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 20:11",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 11,
+      "hebrewText": "בָּ֔ם וַיָּ֖נַח  בַּיּ֣וֹם   הַשְּׁבִיעִ֑י עַל־",
+      "kjvText": "the seventh day: wherefore the LORD",
+      "highlightedWord": "day:"
+    },
+    {
+      "reference": "Exodus 20:11",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 11,
+      "hebrewText": "יְהוָ֛ה אֶת־  י֥וֹם   הַשַּׁבָּ֖ת וַֽיְקַדְּשֵֽׁהוּ׃",
+      "kjvText": "the sabbath day, and hallowed",
+      "highlightedWord": "day,"
+    },
+    {
+      "reference": "Exodus 20:12",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 12,
+      "hebrewText": "לְמַ֙עַן֙ יַאֲרִכ֣וּן  יָמֶ֔יךָ   עַ֚ל הָאֲדָמָ֔ה",
+      "kjvText": "and thy mother: that thy days may be long",
+      "highlightedWord": "that thy days"
+    },
+    {
+      "reference": "Exodus 21:21",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 21,
+      "hebrewText": "אַ֥ךְ אִם־  י֛וֹם   א֥וֹ יוֹמַ֖יִם",
+      "kjvText": "if he continue a day or two,",
+      "highlightedWord": "a day"
+    },
+    {
+      "reference": "Exodus 21:21",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 21,
+      "hebrewText": "י֛וֹם א֥וֹ  יוֹמַ֖יִם   יַעֲמֹ֑ד לֹ֣א",
+      "kjvText": "seven days it shall be with his dam;",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 22:30",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 30,
+      "hebrewText": "לְצֹאנֶ֑ךָ שִׁבְעַ֤ת  יָמִים֙   יִהְיֶ֣ה עִם־",
+      "kjvText": "seven days it shall be with his dam;",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 22:30",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 30,
+      "hebrewText": "עִם־ אִמּ֔וֹ  בַּיּ֥וֹם   הַשְּׁמִינִ֖י תִּתְּנוֹ־",
+      "kjvText": "on the eighth day thou shalt give",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 23:12",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 12,
+      "hebrewText": "שֵׁ֤שֶׁת  יָמִים֙   תַּעֲשֶׂ֣ה מַעֲשֶׂ֔יךָ",
+      "kjvText": "Six days thou shalt do thy work,",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 23:12",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 12,
+      "hebrewText": "תַּעֲשֶׂ֣ה מַעֲשֶׂ֔יךָ  וּבַיּ֥וֹם   הַשְּׁבִיעִ֖י תִּשְׁבֹּ֑ת",
+      "kjvText": "and on the seventh day thou shalt rest:",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 23:15",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "תִּשְׁמֹר֒ שִׁבְעַ֣ת  יָמִים֩   תֹּאכַ֨ל מַצּ֜וֹת",
+      "kjvText": "seven days, as I commanded",
+      "highlightedWord": "days,"
+    },
+    {
+      "reference": "Exodus 23:26",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 26,
+      "hebrewText": "אֶת־ מִסְפַּ֥ר  יָמֶ֖יךָ   אֲמַלֵּֽא׃",
+      "kjvText": "the number of thy days I will fulfil.",
+      "highlightedWord": "of thy days"
+    },
+    {
+      "reference": "Exodus 24:16",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 16,
+      "hebrewText": "הֶעָנָ֖ן שֵׁ֣שֶׁת  יָמִ֑ים   וַיִּקְרָ֧א אֶל־",
+      "kjvText": "it six days: and the seventh",
+      "highlightedWord": "days:"
+    },
+    {
+      "reference": "Exodus 24:16",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 16,
+      "hebrewText": "אֶל־ מֹשֶׁ֛ה  בַּיּ֥וֹם   הַשְּׁבִיעִ֖י מִתּ֥וֹךְ",
+      "kjvText": "and the seventh day he called",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 24:18",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 18,
+      "hebrewText": "בָּהָ֔ר אַרְבָּעִ֣ים  י֔וֹם   וְאַרְבָּעִ֖ים לָֽיְלָה׃",
+      "kjvText": "forty days and forty",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 29:30",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 30,
+      "hebrewText": "שִׁבְעַ֣ת  יָמִ֗ים   יִלְבָּשָׁ֧ם הַכֹּהֵ֛ן",
+      "kjvText": "them on seven days, when he cometh",
+      "highlightedWord": "days,"
+    },
+    {
+      "reference": "Exodus 29:35",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 35,
+      "hebrewText": "אֹתָ֑כָה שִׁבְעַ֥ת  יָמִ֖ים   תְּמַלֵּ֥א יָדָֽם׃",
+      "kjvText": "thee: seven days shalt thou consecrate",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 29:36",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 36,
+      "hebrewText": "חַטָּ֜את תַּעֲשֶׂ֤ה  לַיּוֹם֙   עַל־ הַכִּפֻּרִ֔ים",
+      "kjvText": "And thou shalt offer every day a bullock",
+      "highlightedWord": "every day"
+    },
+    {
+      "reference": "Exodus 29:37",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 37,
+      "hebrewText": "שִׁבְעַ֣ת  יָמִ֗ים   תְּכַפֵּר֙ עַל־",
+      "kjvText": "Seven days thou shalt make an atonement",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 29:38",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 38,
+      "hebrewText": "שָׁנָ֛ה שְׁנַ֥יִם  לַיּ֖וֹם   תָּמִֽיד׃",
+      "kjvText": "year day by day",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 31:15",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 15,
+      "hebrewText": "שֵׁ֣שֶׁת  יָמִים֮   יֵעָשֶׂ֣ה מְלָאכָה֒",
+      "kjvText": "Six days may work be done;",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 31:15",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 15,
+      "hebrewText": "יֵעָשֶׂ֣ה מְלָאכָה֒  וּבַיּ֣וֹם   הַשְּׁבִיעִ֗י שַׁבַּ֧ת",
+      "kjvText": "in the sabbath day, he shall surely",
+      "highlightedWord": "day,"
+    },
+    {
+      "reference": "Exodus 31:15",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 15,
+      "hebrewText": "הָעֹשֶׂ֧ה מְלָאכָ֛ה  בְּי֥וֹם   הַשַּׁבָּ֖ת מ֥וֹת",
+      "kjvText": "for [in] six days the LORD",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 31:17",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 17,
+      "hebrewText": "כִּי־ שֵׁ֣שֶׁת  יָמִ֗ים   עָשָׂ֤ה יְהוָה֙",
+      "kjvText": "for [in] six days the LORD",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 31:17",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 17,
+      "hebrewText": "וְאֶת־ הָאָ֔רֶץ  וּבַיּוֹם֙   הַשְּׁבִיעִ֔י שָׁבַ֖ת",
+      "kjvText": "and on the seventh day he rested,",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 32:28",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 28,
+      "hebrewText": "מִן־ הָעָם֙  בַּיּ֣וֹם   הַה֔וּא כִּשְׁלֹ֥שֶׁת",
+      "kjvText": "of the people that day about three",
+      "highlightedWord": "that day"
+    },
+    {
+      "reference": "Exodus 32:29",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 29,
+      "hebrewText": "מִלְא֨וּ יֶדְכֶ֤ם  הַיּוֹם֙   לַֽיהוָ֔ה כִּ֛י",
+      "kjvText": "Consecrate yourselves to day to the LORD,",
+      "highlightedWord": "to day"
+    },
+    {
+      "reference": "Exodus 32:29",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 29,
+      "hebrewText": "וְלָתֵ֧ת עֲלֵיכֶ֛ם  הַיּ֖וֹם   בְּרָכָֽה׃",
+      "kjvText": "upon you a blessing this day.",
+      "highlightedWord": "this day."
+    },
+    {
+      "reference": "Exodus 32:34",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 34,
+      "hebrewText": "יֵלֵ֣ךְ לְפָנֶ֑יךָ  וּבְי֣וֹם   פָּקְדִ֔י וּפָקַדְתִּ֥י",
+      "kjvText": "before thee: nevertheless in the day when I visit",
+      "highlightedWord": "thee: nevertheless in the day"
+    },
+    {
+      "reference": "Exodus 34:11",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 11,
+      "hebrewText": "אָנֹכִ֖י מְצַוְּךָ֣  הַיּ֑וֹם   הִנְנִ֧י גֹרֵ֣שׁ",
+      "kjvText": "thou that which I command thee this day: behold, I drive out",
+      "highlightedWord": "thee this day:"
+    },
+    {
+      "reference": "Exodus 34:18",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 18,
+      "hebrewText": "תִּשְׁמֹר֒ שִׁבְעַ֨ת  יָמִ֜ים   תֹּאכַ֤ל מַצּוֹת֙",
+      "kjvText": "Seven days thou shalt eat",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 34:21",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 21,
+      "hebrewText": "שֵׁ֤שֶׁת  יָמִים֙   תַּעֲבֹ֔ד וּבַיּ֥וֹם",
+      "kjvText": "Six days thou shalt work,",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 34:21",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 21,
+      "hebrewText": "יָמִים֙ תַּעֲבֹ֔ד  וּבַיּ֥וֹם   הַשְּׁבִיעִ֖י תִּשְׁבֹּ֑ת",
+      "kjvText": "but on the seventh day thou shalt rest:",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 34:28",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 28,
+      "hebrewText": "יְהוָ֗ה אַרְבָּעִ֥ים  יוֹם֙   וְאַרְבָּעִ֣ים לַ֔יְלָה",
+      "kjvText": "forty days and forty",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 35:2",
+      "book": "Exodus",
+      "chapter": 35,
+      "verse": 2,
+      "hebrewText": "שֵׁ֣שֶׁת  יָמִים֮   תֵּעָשֶׂ֣ה מְלָאכָה֒",
+      "kjvText": "them.Six days shall work be done,",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Exodus 35:2",
+      "book": "Exodus",
+      "chapter": 35,
+      "verse": 2,
+      "hebrewText": "תֵּעָשֶׂ֣ה מְלָאכָה֒  וּבַיּ֣וֹם   הַשְּׁבִיעִ֗י יִהְיֶ֨ה",
+      "kjvText": "but on the seventh day there shall be to you an holy day,",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 35:3",
+      "book": "Exodus",
+      "chapter": 35,
+      "verse": 3,
+      "hebrewText": "בְּכֹ֖ל מֹשְׁבֹֽתֵיכֶ֑ם  בְּי֖וֹם   הַשַּׁבָּֽת׃ פ",
+      "kjvText": "upon the sabbath day.",
+      "highlightedWord": "day."
+    },
+    {
+      "reference": "Exodus 40:2",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 2,
+      "hebrewText": "בְּיוֹם־   הַחֹ֥דֶשׁ הָרִאשׁ֖וֹן",
+      "kjvText": "On the first day of the first month",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Exodus 40:37",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 37,
+      "hebrewText": "יִסְע֔וּ עַד־  י֖וֹם   הֵעָלֹתֽוֹ׃",
+      "kjvText": "then they journeyed not till the day that it was taken up.",
+      "highlightedWord": "not till the day"
+    },
+    {
+      "reference": "Leviticus 6:5",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "ל֛וֹ יִתְּנֶ֖נּוּ  בְּי֥וֹם   אַשְׁמָתֽוֹ׃",
+      "kjvText": "thereto, [and] give it unto him to whom it appertaineth, in the day of his trespass offering.",
+      "highlightedWord": "it unto him to whom it appertaineth, in the day"
+    },
+    {
+      "reference": "Leviticus 6:20",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "יַקְרִ֣יבוּ לַֽיהוָ֗ה  בְּיוֹם֙   הִמָּשַׁ֣ח אֹת֔וֹ",
+      "kjvText": "unto the LORD in the day when he is anointed;",
+      "highlightedWord": "in the day"
+    },
+    {
+      "reference": "Leviticus 7:15",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "תּוֹדַ֣ת שְׁלָמָ֔יו  בְּי֥וֹם   קָרְבָּנ֖וֹ יֵאָכֵ֑ל",
+      "kjvText": "shall be eaten the same day that it is offered;",
+      "highlightedWord": "the same day"
+    },
+    {
+      "reference": "Leviticus 7:16",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "זֶ֚בַח קָרְבָּנ֔וֹ  בְּי֛וֹם   הַקְרִיב֥וֹ אֶת־",
+      "kjvText": "it shall be eaten the same day that he offereth",
+      "highlightedWord": "the same day"
+    },
+    {
+      "reference": "Leviticus 7:17",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "מִבְּשַׂ֣ר הַזָּ֑בַח  בַּיּוֹם֙   הַשְּׁלִישִׁ֔י בָּאֵ֖שׁ",
+      "kjvText": "on the third day shall be burnt",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Leviticus 7:18",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 18,
+      "hebrewText": "זֶ֨בַח שְׁלָמָ֜יו  בַּיּ֣וֹם   הַשְּׁלִישִׁי֮ לֹ֣א",
+      "kjvText": "on the third day, it shall not be accepted,",
+      "highlightedWord": "day,"
+    },
+    {
+      "reference": "Leviticus 7:35",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 35,
+      "hebrewText": "מֵאִשֵּׁ֖י יְהוָ֑ה  בְּיוֹם֙   הִקְרִ֣יב אֹתָ֔ם",
+      "kjvText": "made by fire, in the day [when] he presented",
+      "highlightedWord": "in the day"
+    },
+    {
+      "reference": "Leviticus 7:36",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 36,
+      "hebrewText": "לָתֵ֣ת לָהֶ֗ם  בְּיוֹם֙   מָשְׁח֣וֹ אֹתָ֔ם",
+      "kjvText": "of Israel, in the day that he anointed",
+      "highlightedWord": "in the day"
+    },
+    {
+      "reference": "Leviticus 7:38",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 38,
+      "hebrewText": "בְּהַ֣ר סִינָ֑י  בְּי֨וֹם   צַוֹּת֜וֹ אֶת־",
+      "kjvText": "Sinai, in the day that he commanded",
+      "highlightedWord": "in the day"
+    },
+    {
+      "reference": "Leviticus 8:33",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 33,
+      "hebrewText": "תֵֽצְאוּ֙ שִׁבְעַ֣ת  יָמִ֔ים   עַ֚ד י֣וֹם",
+      "kjvText": "[in] seven days, until the days",
+      "highlightedWord": "days,"
+    },
+    {
+      "reference": "Leviticus 8:33",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 33,
+      "hebrewText": "יָמִ֔ים עַ֚ד  י֣וֹם   מְלֹ֔את יְמֵ֖י",
+      "kjvText": "days, until the days of your consecration",
+      "highlightedWord": "until the days"
+    },
+    {
+      "reference": "Leviticus 8:33",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 33,
+      "hebrewText": "י֣וֹם מְלֹ֔את  יְמֵ֖י   מִלֻּאֵיכֶ֑ם כִּ֚י",
+      "kjvText": "for seven days shall he consecrate",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Leviticus 8:33",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 33,
+      "hebrewText": "כִּ֚י שִׁבְעַ֣ת  יָמִ֔ים   יְמַלֵּ֖א אֶת־",
+      "kjvText": "As he hath done this day, [so] the LORD",
+      "highlightedWord": "this day,"
+    },
+    {
+      "reference": "Leviticus 8:34",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 34,
+      "hebrewText": "כַּאֲשֶׁ֥ר עָשָׂ֖ה  בַּיּ֣וֹם   הַזֶּ֑ה צִוָּ֧ה",
+      "kjvText": "As he hath done this day, [so] the LORD",
+      "highlightedWord": "this day,"
+    },
+    {
+      "reference": "Leviticus 8:35",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 35,
+      "hebrewText": "וָלַ֙יְלָה֙ שִׁבְעַ֣ת  יָמִ֔ים   וּשְׁמַרְתֶּ֛ם אֶת־",
+      "kjvText": "seven days, and keep",
+      "highlightedWord": "days,"
+    },
+    {
+      "reference": "Leviticus 9:1",
+      "book": "Leviticus",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "וַיְהִי֙  בַּיּ֣וֹם   הַשְּׁמִינִ֔י קָרָ֣א",
+      "kjvText": "And it came to pass on the eighth day, [that] Moses",
+      "highlightedWord": "day,"
+    },
+    {
+      "reference": "Leviticus 9:4",
+      "book": "Leviticus",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "בַשָּׁ֑מֶן כִּ֣י  הַיּ֔וֹם   יְהוָ֖ה נִרְאָ֥ה",
+      "kjvText": "with oil: for to day the LORD",
+      "highlightedWord": "for to day"
+    },
+    {
+      "reference": "Leviticus 10:19",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 19,
+      "hebrewText": "מֹשֶׁ֗ה הֵ֣ן  הַ֠יּוֹם   הִקְרִ֨יבוּ אֶת־",
+      "kjvText": "unto Moses, Behold, this day have they offered",
+      "highlightedWord": "Behold, this day"
+    },
+    {
+      "reference": "Leviticus 10:19",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 19,
+      "hebrewText": "וְאָכַ֤לְתִּי חַטָּאת֙  הַיּ֔וֹם   הַיִּיטַ֖ב בְּעֵינֵ֥י",
+      "kjvText": "the sin offering to day, should it have been accepted",
+      "highlightedWord": "to day,"
+    },
+    {
+      "reference": "Leviticus 12:2",
+      "book": "Leviticus",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "וְטָֽמְאָה֙ שִׁבְעַ֣ת  יָמִ֔ים   כִּימֵ֛י נִדַּ֥ת",
+      "kjvText": "seven days; according to the days",
+      "highlightedWord": "days;"
+    },
+    {
+      "reference": "Leviticus 12:2",
+      "book": "Leviticus",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "שִׁבְעַ֣ת יָמִ֔ים  כִּימֵ֛י   נִדַּ֥ת דְּוֹתָ֖הּ",
+      "kjvText": "days; according to the days of the separation",
+      "highlightedWord": "according to the days"
+    },
+    {
+      "reference": "Leviticus 12:3",
+      "book": "Leviticus",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "וּבַיּ֖וֹם   הַשְּׁמִינִ֑י יִמּ֖וֹל",
+      "kjvText": "And in the eighth day the flesh",
+      "highlightedWord": "day"
+    },
+    {
+      "reference": "Leviticus 12:4",
+      "book": "Leviticus",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "וּשְׁלֹשִׁ֥ים  יוֹם֙   וּשְׁלֹ֣שֶׁת יָמִ֔ים",
+      "kjvText": "and thirty days; she shall touch",
+      "highlightedWord": "days;"
+    },
+    {
+      "reference": "Leviticus 12:4",
+      "book": "Leviticus",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "יוֹם֙ וּשְׁלֹ֣שֶׁת  יָמִ֔ים   תֵּשֵׁ֖ב בִּדְמֵ֣י",
+      "kjvText": "threescore and six days.",
+      "highlightedWord": "days."
+    },
+    {
+      "reference": "Leviticus 12:4",
+      "book": "Leviticus",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "עַד־ מְלֹ֖את  יְמֵ֥י   טָהֳרָֽהּ׃",
+      "kjvText": "threescore and six days.",
+      "highlightedWord": "days."
+    },
+    {
+      "reference": "Leviticus 12:5",
+      "book": "Leviticus",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "כְּנִדָּתָ֑הּ וְשִׁשִּׁ֥ים  יוֹם֙   וְשֵׁ֣שֶׁת יָמִ֔ים",
+      "kjvText": "threescore and six days.",
+      "highlightedWord": "days."
+    },
+    {
+      "reference": "Leviticus 12:5",
+      "book": "Leviticus",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "יוֹם֙ וְשֵׁ֣שֶׁת  יָמִ֔ים   תֵּשֵׁ֖ב עַל־",
+      "kjvText": "And when the days of her purifying",
+      "highlightedWord": "And when the days"
+    },
+    {
+      "reference": "Leviticus 12:6",
+      "book": "Leviticus",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "וּבִמְלֹ֣את ׀  יְמֵ֣י   טָהֳרָ֗הּ לְבֵן֮",
+      "kjvText": "And when the days of her purifying",
+      "highlightedWord": "And when the days"
+    },
+    {
+      "reference": "Leviticus 13:4",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "הַנֶּ֖גַע שִׁבְעַ֥ת  יָמִֽים׃",
+      "kjvText": "seven days:",
+      "highlightedWord": "days:"
+    },
+    {
+      "reference": "Leviticus 13:5",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "וְרָאָ֣הוּ הַכֹּהֵן֮  בַּיּ֣וֹם   הַשְּׁבִיעִי֒ וְהִנֵּ֤ה",
+      "kjvText": "on him the seventh day: and, behold, [if] the plague",
+      "highlightedWord": "day:"
+    },
+    {
+      "reference": "Leviticus 13:5",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "הַכֹּהֵ֛ן שִׁבְעַ֥ת  יָמִ֖ים   שֵׁנִֽית׃",
+      "kjvText": "shall shut him up seven days more:",
+      "highlightedWord": "days"
+    },
+    {
+      "reference": "Leviticus 13:6",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "הַכֹּהֵ֨ן אֹת֜וֹ  בַּיּ֣וֹם   הַשְּׁבִיעִי֮ שֵׁנִית֒",
+      "kjvText": "the seventh day: and, behold, [if] the plague",
+      "highlightedWord": "day:"
+    },
+    {
+      "reference": "Leviticus 13:14",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 14,
+      "hebrewText": "וּבְי֨וֹם   הֵרָא֥וֹת בּ֛וֹ",
+      "kjvText": "But when raw flesh",
+      "highlightedWord": "But when"
+    }
+  ]
+}

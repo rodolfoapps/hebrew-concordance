@@ -1,0 +1,44 @@
+{
+  "number": "H5322",
+  "lemma": "נֵץ",
+  "translit": "nets",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 40:10",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 10,
+      "hebrewText": "כְפֹרַ֙חַת֙ עָלְתָ֣ה  נִצָּ֔הּ   הִבְשִׁ֥ילוּ אַשְׁכְּלֹתֶ֖יהָ",
+      "kjvText": "and it [was] as though it budded, [and] her blossoms shot forth;",
+      "highlightedWord": "[and] her blossoms"
+    },
+    {
+      "reference": "Leviticus 11:16",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 16,
+      "hebrewText": "הַשָּׁ֑חַף וְאֶת־  הַנֵּ֖ץ   לְמִינֵֽהוּ׃",
+      "kjvText": "and the cuckow, and the hawk after his kind,",
+      "highlightedWord": "and the hawk"
+    },
+    {
+      "reference": "Deuteronomy 14:15",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 15,
+      "hebrewText": "הַשָּׁ֑חַף וְאֶת־  הַנֵּ֖ץ   לְמִינֵֽהוּ׃",
+      "kjvText": "and the cuckow, and the hawk after his kind,",
+      "highlightedWord": "and the hawk"
+    },
+    {
+      "reference": "Job 39:26",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 26,
+      "hebrewText": "הֲ‍ֽ֭מִבִּינָ֣תְךָ יַֽאֲבֶר־  נֵ֑ץ   יִפְרֹ֖שׂ [כְּנָפֹו",
+      "kjvText": "Doth the hawk fly by thy wisdom,",
+      "highlightedWord": "Doth the hawk"
+    }
+  ]
+}

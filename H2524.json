@@ -1,0 +1,44 @@
+{
+  "number": "H2524",
+  "lemma": "חָם",
+  "translit": "cham",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 38:13",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 13,
+      "hebrewText": "לֵאמֹ֑ר הִנֵּ֥ה  חָמִ֛יךְ   עֹלֶ֥ה תִמְנָ֖תָה",
+      "kjvText": "saying, Behold thy father in law goeth up",
+      "highlightedWord": "Behold thy father in law"
+    },
+    {
+      "reference": "Genesis 38:25",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 25,
+      "hebrewText": "שָׁלְחָ֤ה אֶל־  חָמִ֙יהָ֙   לֵאמֹ֔ר לְאִישׁ֙",
+      "kjvText": "she sent to her father in law, saying,",
+      "highlightedWord": "to her father in law,"
+    },
+    {
+      "reference": "1 Samuel 4:19",
+      "book": "1 Samuel",
+      "chapter": 4,
+      "verse": 19,
+      "hebrewText": "הָאֱלֹהִ֔ים וּמֵ֥ת  חָמִ֖יהָ   וְאִישָׁ֑הּ וַתִּכְרַ֣ע",
+      "kjvText": "was taken, and that her father in law and her husband",
+      "highlightedWord": "and that her father in law"
+    },
+    {
+      "reference": "1 Samuel 4:21",
+      "book": "1 Samuel",
+      "chapter": 4,
+      "verse": 21,
+      "hebrewText": "הָאֱלֹהִ֔ים וְאֶל־  חָמִ֖יהָ   וְאִישָֽׁהּ׃",
+      "kjvText": "was taken, and because of her father in law and her husband.",
+      "highlightedWord": "and because of her father in law"
+    }
+  ]
+}

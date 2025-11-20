@@ -1,0 +1,35 @@
+{
+  "number": "H8496",
+  "lemma": "תֹּך",
+  "translit": "tok or tok",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 10:7",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "מָ֭לֵא וּמִרְמ֣וֹת  וָתֹ֑ךְ   תַּ֥חַת לְ֝שׁוֹנ֗וֹ",
+      "kjvText": "and deceit and fraud: under his tongue",
+      "highlightedWord": "and fraud:"
+    },
+    {
+      "reference": "Psalm 55:11",
+      "book": "Psalm",
+      "chapter": 55,
+      "verse": 11,
+      "hebrewText": "יָמִ֥ישׁ מֵ֝רְחֹבָ֗הּ  תֹּ֣ךְ   וּמִרְמָֽה׃",
+      "kjvText": "[is] in the midst thereof: deceit and guile",
+      "highlightedWord": "thereof: deceit"
+    },
+    {
+      "reference": "Psalm 72:14",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 14,
+      "hebrewText": "מִתּ֣וֹךְ   וּ֭מֵחָמָס יִגְאַ֣ל",
+      "kjvText": "their soul from deceit and violence:",
+      "highlightedWord": "from deceit"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H4976",
+  "lemma": "מַתָּן",
+  "translit": "mattan",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 34:12",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 12,
+      "hebrewText": "מְאֹד֙ מֹ֣הַר  וּמַתָּ֔ן   וְאֶ֨תְּנָ֔ה כַּאֲשֶׁ֥ר",
+      "kjvText": "dowry and gift, and I will give",
+      "highlightedWord": "and gift,"
+    },
+    {
+      "reference": "Numbers 18:11",
+      "book": "Numbers",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "לְּךָ֞ תְּרוּמַ֣ת  מַתָּנָ֗ם   לְכָל־ תְּנוּפֹת֮",
+      "kjvText": "And this [is] thine; the heave offering of their gift, with all the wave offerings",
+      "highlightedWord": "of their gift,"
+    },
+    {
+      "reference": "Proverbs 18:16",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "מַתָּ֣ן   אָ֭דָם יַרְחִ֣יב",
+      "kjvText": "A man's gift maketh room",
+      "highlightedWord": "gift"
+    },
+    {
+      "reference": "Proverbs 19:6",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "הָ֝רֵ֗עַ לְאִ֣ישׁ  מַתָּֽן׃",
+      "kjvText": "to him that giveth gifts.",
+      "highlightedWord": "that giveth gifts."
+    },
+    {
+      "reference": "Proverbs 21:14",
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 14,
+      "hebrewText": "מַתָּ֣ן   בַּ֭סֵּתֶר יִכְפֶּה־",
+      "kjvText": "A gift in secret pacifieth",
+      "highlightedWord": "A gift"
+    }
+  ]
+}

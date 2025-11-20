@@ -1,0 +1,26 @@
+{
+  "number": "H8162",
+  "lemma": "שַׁעַטְנֵז",
+  "translit": "shaatnez",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 19:19",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 19,
+      "hebrewText": "וּבֶ֤גֶד כִּלְאַ֙יִם֙  שַֽׁעַטְנֵ֔ז   לֹ֥א יַעֲלֶ֖ה",
+      "kjvText": "mingled of linen and woollen come",
+      "highlightedWord": "of linen and woollen"
+    },
+    {
+      "reference": "Deuteronomy 22:11",
+      "book": "Deuteronomy",
+      "chapter": 22,
+      "verse": 11,
+      "hebrewText": "לֹ֤א תִלְבַּשׁ֙  שַֽׁעַטְנֵ֔ז   צֶ֥מֶר וּפִשְׁתִּ֖ים",
+      "kjvText": "Thou shalt not wear a garment of divers sorts, [as] of woollen",
+      "highlightedWord": "a garment of divers sorts,"
+    }
+  ]
+}

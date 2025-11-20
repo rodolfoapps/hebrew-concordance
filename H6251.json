@@ -1,0 +1,44 @@
+{
+  "number": "H6251",
+  "lemma": "עַשְׁתְּרוֹת",
+  "translit": "ashtaroth",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 7:13",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "שְׁגַר־ אֲלָפֶ֙יךָ֙  וְעַשְׁתְּרֹ֣ת   צֹאנֶ֔ךָ עַ֚ל",
+      "kjvText": "of thy kine, and the flocks of thy sheep,",
+      "highlightedWord": "and the flocks"
+    },
+    {
+      "reference": "Deuteronomy 28:4",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 4,
+      "hebrewText": "שְׁגַ֥ר אֲלָפֶ֖יךָ  וְעַשְׁתְּר֥וֹת   צֹאנֶֽךָ׃",
+      "kjvText": "of thy kine, and the flocks of thy sheep.",
+      "highlightedWord": "and the flocks"
+    },
+    {
+      "reference": "Deuteronomy 28:18",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 18,
+      "hebrewText": "שְׁגַ֥ר אֲלָפֶ֖יךָ  וְעַשְׁתְּר֥וֹת   צֹאנֶֽךָ׃",
+      "kjvText": "of thy kine, and the flocks of thy sheep.",
+      "highlightedWord": "and the flocks"
+    },
+    {
+      "reference": "Deuteronomy 28:51",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 51,
+      "hebrewText": "שְׁגַ֥ר אֲלָפֶ֖יךָ  וְעַשְׁתְּרֹ֣ת   צֹאנֶ֑ךָ עַ֥ד",
+      "kjvText": "of thy kine, or flocks of thy sheep,",
+      "highlightedWord": "or flocks"
+    }
+  ]
+}

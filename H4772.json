@@ -1,0 +1,53 @@
+{
+  "number": "H4772",
+  "lemma": "מַרְגְּלֹת",
+  "translit": "margeloth",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Ruth 3:4",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "וּבָ֛את וְגִלִּ֥ית  מַרְגְּלֹתָ֖יו   [וְשָׁכָבְתִּי כ]",
+      "kjvText": "and uncover his feet, and lay thee down;",
+      "highlightedWord": "his feet,"
+    },
+    {
+      "reference": "Ruth 3:7",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "בַלָּ֔ט וַתְּגַ֥ל  מַרְגְּלֹתָ֖יו   וַתִּשְׁכָּֽב׃",
+      "kjvText": "and uncovered his feet, and laid her down.",
+      "highlightedWord": "his feet,"
+    },
+    {
+      "reference": "Ruth 3:8",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "אִשָּׁ֔ה שֹׁכֶ֖בֶת  מַרְגְּלֹתָֽיו׃",
+      "kjvText": "lay at his feet.",
+      "highlightedWord": "at his feet."
+    },
+    {
+      "reference": "Ruth 3:14",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "[מַרְגְּלָתַו כ]  (מַרְגְּלֹותָיו֙   ק) עַד־",
+      "kjvText": "And she lay at his feet until the morning:",
+      "highlightedWord": "at his feet"
+    },
+    {
+      "reference": "Daniel 10:6",
+      "book": "Daniel",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "אֵ֔שׁ וּזְרֹֽעֹתָיו֙  וּמַרְגְּלֹתָ֔יו   כְּעֵ֖ין נְחֹ֣שֶׁת",
+      "kjvText": "and his arms and his feet like in colour",
+      "highlightedWord": "and his feet"
+    }
+  ]
+}

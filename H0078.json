@@ -1,0 +1,26 @@
+{
+  "number": "H0078",
+  "lemma": "אּבְצָן",
+  "translit": "Ibtsan",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 12:8",
+      "book": "Judges",
+      "chapter": 12,
+      "verse": 8,
+      "hebrewText": "אֶת־ יִשְׂרָאֵ֔ל  אִבְצָ֖ן   מִבֵּ֥ית לָֽחֶם׃",
+      "kjvText": "And after him Ibzan of Bethlehem",
+      "highlightedWord": "him Ibzan"
+    },
+    {
+      "reference": "Judges 12:10",
+      "book": "Judges",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "וַיָּ֣מָת  אִבְצָ֔ן   וַיִּקָּבֵ֖ר בְּבֵ֥ית",
+      "kjvText": "Then died Ibzan, and was buried",
+      "highlightedWord": "Ibzan,"
+    }
+  ]
+}

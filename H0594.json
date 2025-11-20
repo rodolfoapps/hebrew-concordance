@@ -1,0 +1,44 @@
+{
+  "number": "H0594",
+  "lemma": "אֲנָך",
+  "translit": "anak",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Amos 7:7",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 7,
+      "hebrewText": "עַל־ חוֹמַ֣ת  אֲנָ֑ךְ   וּבְיָד֖וֹ אֲנָֽךְ׃",
+      "kjvText": "upon a wall [made] by a plumbline, with a plumbline",
+      "highlightedWord": "[made] by a plumbline,"
+    },
+    {
+      "reference": "Amos 7:7",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 7,
+      "hebrewText": "אֲנָ֑ךְ וּבְיָד֖וֹ  אֲנָֽךְ׃",
+      "kjvText": "[made] by a plumbline, with a plumbline in his hand.",
+      "highlightedWord": "with a plumbline"
+    },
+    {
+      "reference": "Amos 7:8",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "עָמ֔וֹס וָאֹמַ֖ר  אֲנָ֑ךְ   וַיֹּ֣אמֶר אֲדֹנָ֗י",
+      "kjvText": "thou? And I said, A plumbline. Then said",
+      "highlightedWord": "A plumbline."
+    },
+    {
+      "reference": "Amos 7:8",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "הִנְנִ֨י שָׂ֤ם  אֲנָךְ֙   בְּקֶ֙רֶב֙ עַמִּ֣י",
+      "kjvText": "Behold, I will set a plumbline in the midst",
+      "highlightedWord": "a plumbline"
+    }
+  ]
+}

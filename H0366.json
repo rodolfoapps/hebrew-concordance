@@ -1,0 +1,35 @@
+{
+  "number": "H0366",
+  "lemma": "אָיֹם",
+  "translit": "ayom",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Songs 6:4",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "נָאוָ֖ה כִּירוּשָׁלִָ֑ם  אֲיֻמָּ֖ה   כַּנִּדְגָּלֽוֹת׃",
+      "kjvText": "as Jerusalem, terrible as [an army] with banners.",
+      "highlightedWord": "terrible"
+    },
+    {
+      "reference": "Songs 6:10",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "בָּרָה֙ כַּֽחַמָּ֔ה  אֲיֻמָּ֖ה   כַּנִּדְגָּלֽוֹת׃ ס",
+      "kjvText": "as the sun, [and] terrible as [an army] with banners?",
+      "highlightedWord": "[and] terrible"
+    },
+    {
+      "reference": "Habakkuk 1:7",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "אָיֹ֥ם   וְנוֹרָ֖א ה֑וּא",
+      "kjvText": "They [are] terrible and dreadful:",
+      "highlightedWord": "They [are] terrible"
+    }
+  ]
+}

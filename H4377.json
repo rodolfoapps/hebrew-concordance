@@ -1,0 +1,35 @@
+{
+  "number": "H4377",
+  "lemma": "מֶ֫כֶר",
+  "translit": "meker",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Numbers 20:19",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 19,
+      "hebrewText": "וּמִקְנַ֔י וְנָתַתִּ֖י  מִכְרָ֑ם   רַ֥ק אֵין־",
+      "kjvText": "fish, and all manner of ware, and sold",
+      "highlightedWord": "and all manner of ware,"
+    },
+    {
+      "reference": "Nehemiah 13:16",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "דָּ֖אג וְכָל־  מֶ֑כֶר   וּמֹכְרִ֧ים בַּשַּׁבָּ֛ת",
+      "kjvText": "fish, and all manner of ware, and sold",
+      "highlightedWord": "and all manner of ware,"
+    },
+    {
+      "reference": "Proverbs 31:10",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 10,
+      "hebrewText": "וְרָחֹ֖ק מִפְּנִינִ֣ים  מִכְרָֽהּ׃",
+      "kjvText": "woman? for her price [is] far",
+      "highlightedWord": "for her price"
+    }
+  ]
+}

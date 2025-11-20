@@ -1,0 +1,35 @@
+{
+  "number": "H7697",
+  "lemma": "שִׁגָּעוֹן",
+  "translit": "shiggaon",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 28:28",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 28,
+      "hebrewText": "יַכְּכָ֣ה יְהוָ֔ה  בְּשִׁגָּע֖וֹן   וּבְעִוָּר֑וֹן וּבְתִמְה֖וֹן",
+      "kjvText": "shall smite thee with madness, and blindness,",
+      "highlightedWord": "thee with madness,"
+    },
+    {
+      "reference": "2 Kings 9:20",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 20,
+      "hebrewText": "נִמְשִׁ֔י כִּ֥י  בְשִׁגָּע֖וֹן   יִנְהָֽג׃",
+      "kjvText": "of Nimshi; for he driveth furiously.",
+      "highlightedWord": "furiously."
+    },
+    {
+      "reference": "Zechariah 12:4",
+      "book": "Zechariah",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "בַּתִּמָּה֔וֹן וְרֹכְב֖וֹ  בַּשִּׁגָּע֑וֹן   וְעַל־ בֵּ֤ית",
+      "kjvText": "and his rider with madness: and I will open",
+      "highlightedWord": "with madness:"
+    }
+  ]
+}

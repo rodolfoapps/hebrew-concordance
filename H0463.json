@@ -1,0 +1,26 @@
+{
+  "number": "H0463",
+  "lemma": "אֱלִיעָם",
+  "translit": "Eliam",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 11:3",
+      "book": "2 Samuel",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "שֶׁ֣בַע בַּת־  אֱלִיעָ֔ם   אֵ֖שֶׁת אוּרִיָּ֥ה",
+      "kjvText": "the daughter of Eliam, the wife",
+      "highlightedWord": "of Eliam,"
+    },
+    {
+      "reference": "2 Samuel 23:34",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 34,
+      "hebrewText": "הַמַּֽעֲכָתִ֑י ס  אֱלִיעָ֥ם   בֶּן־ אֲחִיתֹ֖פֶל",
+      "kjvText": "of the Maachathite, Eliam the son",
+      "highlightedWord": "Eliam"
+    }
+  ]
+}

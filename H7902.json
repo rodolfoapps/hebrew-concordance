@@ -1,0 +1,53 @@
+{
+  "number": "H7902",
+  "lemma": "שִׁכְבַת",
+  "translit": "shekabah",
+  "totalOccurrences": 9,
+  "occurrences": [
+    {
+      "reference": "Exodus 16:13",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 13,
+      "hebrewText": "וּבַבֹּ֗קֶר הָֽיְתָה֙  שִׁכְבַ֣ת   הַטַּ֔ל סָבִ֖יב",
+      "kjvText": "the dew lay round about",
+      "highlightedWord": "lay"
+    },
+    {
+      "reference": "Exodus 16:14",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 14,
+      "hebrewText": "וַתַּ֖עַל  שִׁכְבַ֣ת   הַטָּ֑ל וְהִנֵּ֞ה",
+      "kjvText": "And when the dew that lay was gone up,",
+      "highlightedWord": "that lay"
+    },
+    {
+      "reference": "Leviticus 15:16",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 16,
+      "hebrewText": "תֵצֵ֥א מִמֶּ֖נּוּ  שִׁכְבַת־   זָ֑רַע וְרָחַ֥ץ",
+      "kjvText": "seed of copulation go out",
+      "highlightedWord": "of copulation"
+    },
+    {
+      "reference": "Leviticus 15:17",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 17,
+      "hebrewText": "יִהְיֶ֥ה עָלָ֖יו  שִׁכְבַת־   זָ֑רַע וְכֻבַּ֥ס",
+      "kjvText": "whereon is the seed of copulation, shall be washed",
+      "highlightedWord": "of copulation,"
+    },
+    {
+      "reference": "Leviticus 15:18",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 18,
+      "hebrewText": "אִ֛ישׁ אֹתָ֖הּ  שִׁכְבַת־   זָ֑רַע וְרָחֲצ֣וּ",
+      "kjvText": "[with] seed of copulation, they shall [both] bathe",
+      "highlightedWord": "of copulation,"
+    }
+  ]
+}

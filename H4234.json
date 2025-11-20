@@ -1,0 +1,62 @@
+{
+  "number": "H4234",
+  "lemma": "מָחוֹל",
+  "translit": "machol",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Psalm 30:11",
+      "book": "Psalm",
+      "chapter": 30,
+      "verse": 11,
+      "hebrewText": "הָפַ֣כְתָּ מִסְפְּדִי֮  לְמָח֪וֹל   לִ֥י פִּתַּ֥חְתָּ",
+      "kjvText": "for me my mourning into dancing: thou hast put off",
+      "highlightedWord": "into dancing:"
+    },
+    {
+      "reference": "Psalm 149:3",
+      "book": "Psalm",
+      "chapter": 149,
+      "verse": 3,
+      "hebrewText": "יְהַֽלְל֣וּ שְׁמ֣וֹ  בְמָח֑וֹל   בְּתֹ֥ף וְ֝כִנּ֗וֹר",
+      "kjvText": "his name in the dance: let them sing praises",
+      "highlightedWord": "in the dance:"
+    },
+    {
+      "reference": "Psalm 150:4",
+      "book": "Psalm",
+      "chapter": 150,
+      "verse": 4,
+      "hebrewText": "הַֽ֭לְלוּהוּ בְתֹ֣ף  וּמָח֑וֹל   הַֽ֝לְל֗וּהוּ בְּמִנִּ֥ים",
+      "kjvText": "him with the timbrel and dance: praise",
+      "highlightedWord": "and dance:"
+    },
+    {
+      "reference": "Jeremiah 31:4",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 4,
+      "hebrewText": "תֻפַּ֔יִךְ וְיָצָ֖את  בִּמְח֥וֹל   מְשַׂחֲקִֽים׃",
+      "kjvText": "and shalt go forth in the dances of them that make merry.",
+      "highlightedWord": "in the dances"
+    },
+    {
+      "reference": "Jeremiah 31:13",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 13,
+      "hebrewText": "תִּשְׂמַ֤ח בְּתוּלָה֙  בְּמָח֔וֹל   וּבַחֻרִ֥ים וּזְקֵנִ֖ים",
+      "kjvText": "rejoice in the dance, both young men",
+      "highlightedWord": "in the dance,"
+    },
+    {
+      "reference": "Lamentations 5:15",
+      "book": "Lamentations",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "נֶהְפַּ֥ךְ לְאֵ֖בֶל  מְחֹלֵֽנוּ׃",
+      "kjvText": "is ceased; our dance is turned",
+      "highlightedWord": "our dance"
+    }
+  ]
+}

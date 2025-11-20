@@ -1,0 +1,53 @@
+{
+  "number": "H1794",
+  "lemma": "דָּכָה",
+  "translit": "dakah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Psalm 10:10",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "[וַדָּכַה כ]  (יִדְכֶּ֥ה   ק) יָשֹׁ֑חַ",
+      "kjvText": "He croucheth, [and] humbleth",
+      "highlightedWord": "He croucheth,"
+    },
+    {
+      "reference": "Psalm 38:8",
+      "book": "Psalm",
+      "chapter": 38,
+      "verse": 8,
+      "hebrewText": "נְפוּג֣וֹתִי  וְנִדְכֵּ֣יתִי   עַד־ מְאֹ֑ד",
+      "kjvText": "and sore broken: I have roared",
+      "highlightedWord": "broken:"
+    },
+    {
+      "reference": "Psalm 44:19",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 19,
+      "hebrewText": "כִּ֣י  דִ֭כִּיתָנוּ   בִּמְק֣וֹם תַּנִּ֑ים",
+      "kjvText": "Though thou hast sore broken us in the place",
+      "highlightedWord": "Though thou hast sore broken"
+    },
+    {
+      "reference": "Psalm 51:8",
+      "book": "Psalm",
+      "chapter": 51,
+      "verse": 8,
+      "hebrewText": "תָּ֝גֵ֗לְנָה עֲצָמ֥וֹת  דִּכִּֽיתָ׃",
+      "kjvText": "[that] the bones [which] thou hast broken may rejoice.",
+      "highlightedWord": "[which] thou hast broken"
+    },
+    {
+      "reference": "Psalm 51:17",
+      "book": "Psalm",
+      "chapter": 51,
+      "verse": 17,
+      "hebrewText": "לֵב־ נִשְׁבָּ֥ר  וְנִדְכֶּ֑ה   אֱ֝לֹהִ֗ים לֹ֣א",
+      "kjvText": "a broken and a contrite heart,",
+      "highlightedWord": "and a contrite"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H4642",
+  "lemma": "מַעֲשַׁקּוֹת",
+  "translit": "maashaqqah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 28:16",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "תְּ֭בוּנוֹת וְרַ֥ב  מַעֲשַׁקּ֑וֹת   [שֹׂנְאֵי כ]",
+      "kjvText": "[is] also a great oppressor: [but] he that hateth",
+      "highlightedWord": "oppressor:"
+    },
+    {
+      "reference": "Isaiah 33:15",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 15,
+      "hebrewText": "מֹאֵ֞ס בְּבֶ֣צַע  מַעֲשַׁקּ֗וֹת   נֹעֵ֤ר כַּפָּיו֙",
+      "kjvText": "the gain of oppressions, that shaketh",
+      "highlightedWord": "of oppressions,"
+    }
+  ]
+}

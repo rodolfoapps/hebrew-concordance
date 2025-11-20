@@ -1,0 +1,35 @@
+{
+  "number": "H2808",
+  "lemma": "חֶשְׁבּוֹן",
+  "translit": "cheshbon",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ecclesiastes 7:25",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 25,
+      "hebrewText": "וּבַקֵּ֥שׁ חָכְמָ֖ה  וְחֶשְׁבּ֑וֹן   וְלָדַ֙עַת֙ רֶ֣שַׁע",
+      "kjvText": "wisdom, and the reason [of things], and to know",
+      "highlightedWord": "and the reason"
+    },
+    {
+      "reference": "Ecclesiastes 7:27",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 27,
+      "hebrewText": "לְאַחַ֖ת לִמְצֹ֥א  חֶשְׁבּֽוֹן׃",
+      "kjvText": "by one, to find out the account:",
+      "highlightedWord": "the account:"
+    },
+    {
+      "reference": "Ecclesiastes 9:10",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "אֵ֨ין מַעֲשֶׂ֤ה  וְחֶשְׁבּוֹן֙   וְדַ֣עַת וְחָכְמָ֔ה",
+      "kjvText": "for [there is] no work, nor device, nor knowledge,",
+      "highlightedWord": "nor device,"
+    }
+  ]
+}

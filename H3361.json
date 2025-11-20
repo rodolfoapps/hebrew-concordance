@@ -1,0 +1,26 @@
+{
+  "number": "H3361",
+  "lemma": "יָקְמְעָם",
+  "translit": "Yoqmeam",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 4:12",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "עַ֖ד מֵעֵ֥בֶר  לְיָקְמֳעָֽם׃   ס",
+      "kjvText": "[even] unto [the place that is] beyond Jokneam:",
+      "highlightedWord": "Jokneam:"
+    },
+    {
+      "reference": "1 Chronicles 6:68",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 68,
+      "hebrewText": "וְאֶֽת־  יָקְמְעָם֙   וְאֶת־ מִגְרָשֶׁ֔יהָ",
+      "kjvText": "And Jokmeam with her suburbs,",
+      "highlightedWord": "And Jokmeam"
+    }
+  ]
+}

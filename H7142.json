@@ -1,0 +1,35 @@
+{
+  "number": "H7142",
+  "lemma": "קֵרֵ֫חַ",
+  "translit": "qereach",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Leviticus 13:40",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 40,
+      "hebrewText": "יִמָּרֵ֖ט רֹאשׁ֑וֹ  קֵרֵ֥חַ   ה֖וּא טָה֥וֹר",
+      "kjvText": "off his head, he [is] bald; [yet is] he clean.",
+      "highlightedWord": "he [is] bald;"
+    },
+    {
+      "reference": "2 Kings 2:23",
+      "book": "2 Kings",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "ל֔וֹ עֲלֵ֥ה  קֵרֵ֖חַ   עֲלֵ֥ה קֵרֵֽחַ׃",
+      "kjvText": "unto him, Go up, thou bald head; go up,",
+      "highlightedWord": "thou bald head;"
+    },
+    {
+      "reference": "2 Kings 2:23",
+      "book": "2 Kings",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "קֵרֵ֖חַ עֲלֵ֥ה  קֵרֵֽחַ׃",
+      "kjvText": "thou bald head; go up, thou bald head.",
+      "highlightedWord": "thou bald head."
+    }
+  ]
+}

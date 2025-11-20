@@ -1,0 +1,44 @@
+{
+  "number": "H6312",
+  "lemma": "פּוּאָה",
+  "translit": "Puah or Puvvah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:13",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 13,
+      "hebrewText": "יִשָׂשכָ֑ר תּוֹלָ֥ע  וּפֻוָּ֖ה   וְי֥וֹב וְשִׁמְרֽוֹן׃",
+      "kjvText": "Tola, and Phuvah, and Job,",
+      "highlightedWord": "and Phuvah,"
+    },
+    {
+      "reference": "Numbers 26:23",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 23,
+      "hebrewText": "מִשְׁפַּ֖חַת הַתּוֹלָעִ֑י  לְפֻוָ֕ה   מִשְׁפַּ֖חַת הַפּוּנִֽי׃",
+      "kjvText": "of the Tolaites: of Pua, the family",
+      "highlightedWord": "of Pua,"
+    },
+    {
+      "reference": "Judges 10:1",
+      "book": "Judges",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "תּוֹלָ֧ע בֶּן־  פּוּאָ֛ה   בֶּן־ דּוֹד֖וֹ",
+      "kjvText": "Tola the son of Puah, the son of Dodo,",
+      "highlightedWord": "of Puah,"
+    },
+    {
+      "reference": "1 Chronicles 7:1",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "יִשָׂשכָ֗ר תּוֹלָ֧ע  וּפוּאָ֛ה   [יָשִׁיב כ]",
+      "kjvText": "[were], Tola, and Puah, Jashub,",
+      "highlightedWord": "and Puah,"
+    }
+  ]
+}

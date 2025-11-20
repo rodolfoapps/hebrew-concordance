@@ -1,0 +1,26 @@
+{
+  "number": "H1095",
+  "lemma": "בֵּלְטְשַׁאצַּר",
+  "translit": "Belteshatstsar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 1:7",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "וַיָּ֨שֶׂם לְדָֽנִיֵּ֜אל  בֵּ֣לְטְשַׁאצַּ֗ר   וְלַֽחֲנַנְיָה֙ שַׁדְרַ֔ךְ",
+      "kjvText": "unto Daniel [the name] of Belteshazzar; and to Hananiah,",
+      "highlightedWord": "[the name] of Belteshazzar;"
+    },
+    {
+      "reference": "Daniel 10:1",
+      "book": "Daniel",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "נִקְרָ֥א שְׁמ֖וֹ  בֵּלְטְשַׁאצַּ֑ר   וֶאֱמֶ֤ת הַדָּבָר֙",
+      "kjvText": "was called Belteshazzar; and the thing",
+      "highlightedWord": "Belteshazzar;"
+    }
+  ]
+}

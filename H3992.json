@@ -1,0 +1,44 @@
+{
+  "number": "H3992",
+  "lemma": "מָאַר",
+  "translit": "maar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Leviticus 13:51",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 51,
+      "hebrewText": "לִמְלָאכָ֑ה צָרַ֧עַת  מַמְאֶ֛רֶת   הַנֶּ֖גַע טָמֵ֥א",
+      "kjvText": "the plague [is] a fretting leprosy;",
+      "highlightedWord": "[is] a fretting"
+    },
+    {
+      "reference": "Leviticus 13:52",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 52,
+      "hebrewText": "כִּֽי־ צָרַ֤עַת  מַמְאֶ֙רֶת֙   הִ֔וא בָּאֵ֖שׁ",
+      "kjvText": "wherein the plague is: for it [is] a fretting leprosy;",
+      "highlightedWord": "is: for it [is] a fretting"
+    },
+    {
+      "reference": "Leviticus 14:44",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 44,
+      "hebrewText": "בַּבָּ֑יִת צָרַ֨עַת  מַמְאֶ֥רֶת   הִ֛וא בַּבַּ֖יִת",
+      "kjvText": "in the house, it [is] a fretting leprosy",
+      "highlightedWord": "it [is] a fretting"
+    },
+    {
+      "reference": "Ezekiel 28:24",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 24,
+      "hebrewText": "יִשְׂרָאֵ֗ל סִלּ֤וֹן  מַמְאִיר֙   וְק֣וֹץ מַכְאִ֔ב",
+      "kjvText": "And there shall be no more a pricking brier",
+      "highlightedWord": "And there shall be no more a pricking"
+    }
+  ]
+}

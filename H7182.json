@@ -1,0 +1,44 @@
+{
+  "number": "H7182",
+  "lemma": "קָ֫שֶׁב",
+  "translit": "qesheb",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Kings 18:29",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 29,
+      "hebrewText": "עֹנֶ֖ה וְאֵ֥ין  קָֽשֶׁב׃",
+      "kjvText": "nor any to answer, nor any that regarded.",
+      "highlightedWord": "nor any that regarded."
+    },
+    {
+      "reference": "2 Kings 4:31",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 31,
+      "hebrewText": "ק֖וֹל וְאֵ֣ין  קָ֑שֶׁב   וַיָּ֤שָׁב לִקְרָאתוֹ֙",
+      "kjvText": "but [there was] neither voice, nor hearing. Wherefore he went again",
+      "highlightedWord": "nor hearing."
+    },
+    {
+      "reference": "Isaiah 21:7",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 7,
+      "hebrewText": "גָּמָ֑ל וְהִקְשִׁ֥יב  קֶ֖שֶׁב   רַב־ קָֽשֶׁב׃",
+      "kjvText": "and he hearkened diligently with much",
+      "highlightedWord": "diligently"
+    },
+    {
+      "reference": "Isaiah 21:7",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 7,
+      "hebrewText": "קֶ֖שֶׁב רַב־  קָֽשֶׁב׃",
+      "kjvText": "diligently with much heed:",
+      "highlightedWord": "heed:"
+    }
+  ]
+}

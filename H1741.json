@@ -1,0 +1,26 @@
+{
+  "number": "H1741",
+  "lemma": "דְּוָי",
+  "translit": "devay",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 6:7",
+      "book": "Job",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "נַפְשִׁ֑י הֵ֝֗מָּה  כִּדְוֵ֥י   לַחְמִֽי׃",
+      "kjvText": "to touch [are] as my sorrowful meat.",
+      "highlightedWord": "[are] as my sorrowful"
+    },
+    {
+      "reference": "Psalm 41:3",
+      "book": "Psalm",
+      "chapter": 41,
+      "verse": 3,
+      "hebrewText": "עַל־ עֶ֣רֶשׂ  דְּוָ֑י   כָּל־ מִ֝שְׁכָּב֗וֹ",
+      "kjvText": "him upon the bed of languishing: thou wilt make",
+      "highlightedWord": "of languishing:"
+    }
+  ]
+}

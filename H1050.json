@@ -1,0 +1,26 @@
+{
+  "number": "H1050",
+  "lemma": "בֵּית",
+  "translit": "Beth-rechob",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 18:28",
+      "book": "Judges",
+      "chapter": 18,
+      "verse": 28,
+      "hebrewText": "אֲשֶׁ֣ר לְבֵית־  רְח֑וֹב   וַיִּבְנ֥וּ אֶת־",
+      "kjvText": "and it was in the valley that [lieth] by Bethrehob. And they built",
+      "highlightedWord": "that [lieth] by Bethrehob."
+    },
+    {
+      "reference": "2 Samuel 10:6",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "אֲרַ֨ם בֵּית־  רְח֜וֹב   וְאֶת־ אֲרַ֣ם",
+      "kjvText": "the Syrians of Bethrehob, and the Syrians",
+      "highlightedWord": "of Bethrehob,"
+    }
+  ]
+}

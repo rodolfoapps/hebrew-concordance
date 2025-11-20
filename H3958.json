@@ -1,0 +1,26 @@
+{
+  "number": "H3958",
+  "lemma": "לֶ֫שֶׁם",
+  "translit": "leshem",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 28:19",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 19,
+      "hebrewText": "וְהַטּ֖וּר הַשְּׁלִישִׁ֑י  לֶ֥שֶׁם   שְׁב֖וֹ וְאַחְלָֽמָה׃",
+      "kjvText": "row a ligure, an agate,",
+      "highlightedWord": "a ligure,"
+    },
+    {
+      "reference": "Exodus 39:12",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 12,
+      "hebrewText": "וְהַטּ֖וּר הַשְּׁלִישִׁ֑י  לֶ֥שֶׁם   שְׁב֖וֹ וְאַחְלָֽמָה׃",
+      "kjvText": "row, a ligure, an agate,",
+      "highlightedWord": "a ligure,"
+    }
+  ]
+}

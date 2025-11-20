@@ -1,0 +1,26 @@
+{
+  "number": "H7984",
+  "lemma": "שִׁלְטֹנֵי",
+  "translit": "shilton or shilton",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:2",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "תִּפְתָּיֵ֔א וְכֹ֖ל  שִׁלְטֹנֵ֣י   מְדִֽינָתָ֑א לְמֵתֵא֙",
+      "kjvText": "and all the rulers of the provinces,",
+      "highlightedWord": "the rulers"
+    },
+    {
+      "reference": "Daniel 3:3",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "תִּפְתָּיֵ֗א וְכֹל֙  שִׁלְטֹנֵ֣י   מְדִֽינָתָ֔א לַחֲנֻכַּ֣ת",
+      "kjvText": "and all the rulers of the provinces,",
+      "highlightedWord": "the rulers"
+    }
+  ]
+}

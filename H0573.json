@@ -1,0 +1,26 @@
+{
+  "number": "H0573",
+  "lemma": "אֲמִתַּי",
+  "translit": "Amittay",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Kings 14:25",
+      "book": "2 Kings",
+      "chapter": 14,
+      "verse": 25,
+      "hebrewText": "יוֹנָ֤ה בֶן־  אֲמִתַּי֙   הַנָּבִ֔יא אֲשֶׁ֖ר",
+      "kjvText": "the son of Amittai, the prophet,",
+      "highlightedWord": "of Amittai,"
+    },
+    {
+      "reference": "Jonah 1:1",
+      "book": "Jonah",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "יוֹנָ֥ה בֶן־  אֲמִתַּ֖י   לֵאמֹֽר׃",
+      "kjvText": "the son of Amittai, saying,",
+      "highlightedWord": "of Amittai,"
+    }
+  ]
+}

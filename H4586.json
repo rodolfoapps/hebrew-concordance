@@ -1,0 +1,44 @@
+{
+  "number": "H4586",
+  "lemma": "מְעוּנִים",
+  "translit": "Meunim or Meinim",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 4:41",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 41,
+      "hebrewText": "[הַמְּעִינִים כ]  (הַמְּעוּנִ֨ים   ק) אֲשֶׁ֤ר",
+      "kjvText": "in Gurbaal, and the Mehunims.",
+      "highlightedWord": "and the Mehunims."
+    },
+    {
+      "reference": "2 Chronicles 26:7",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 7,
+      "hebrewText": "בְּגוּר־ בָּ֖עַל  וְהַמְּעוּנִֽים׃",
+      "kjvText": "in Gurbaal, and the Mehunims.",
+      "highlightedWord": "and the Mehunims."
+    },
+    {
+      "reference": "Ezra 2:50",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 50,
+      "hebrewText": "[מְעִינִים כ]  (מְעוּנִ֖ים   ק) בְּנֵ֥י",
+      "kjvText": "the children of Mehunim, the children",
+      "highlightedWord": "of Mehunim,"
+    },
+    {
+      "reference": "Nehemiah 7:52",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 52,
+      "hebrewText": "בֵסַ֥י בְּנֵי־  מְעוּנִ֖ים   בְּנֵ֥י [נְפוּשְׁסִים",
+      "kjvText": "the children of Meunim, the children",
+      "highlightedWord": "of Meunim,"
+    }
+  ]
+}

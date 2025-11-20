@@ -1,0 +1,26 @@
+{
+  "number": "H4014",
+  "lemma": "מִבְצָר",
+  "translit": "Mibtsar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:42",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 42,
+      "hebrewText": "תֵּימָ֖ן אַלּ֥וּף  מִבְצָֽר׃",
+      "kjvText": "Teman, duke Mibzar,",
+      "highlightedWord": "Mibzar,"
+    },
+    {
+      "reference": "1 Chronicles 1:53",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 53,
+      "hebrewText": "תֵּימָ֖ן אַלּ֣וּף  מִבְצָֽר׃",
+      "kjvText": "Teman, duke Mibzar,",
+      "highlightedWord": "Mibzar,"
+    }
+  ]
+}

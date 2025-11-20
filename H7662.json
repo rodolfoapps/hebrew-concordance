@@ -1,0 +1,53 @@
+{
+  "number": "H7662",
+  "lemma": "שְׁבַק",
+  "translit": "shebaq",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:7",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "שְׁבֻ֕קוּ   לַעֲבִידַ֖ת בֵּית־",
+      "kjvText": "of God alone; let the governor",
+      "highlightedWord": "alone;"
+    },
+    {
+      "reference": "Daniel 2:44",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 44,
+      "hebrewText": "אָחֳרָ֖ן לָ֣א  תִשְׁתְּבִ֑ק   תַּדִּ֤ק וְתָסֵיף֙",
+      "kjvText": "shall not be left to other",
+      "highlightedWord": "be left"
+    },
+    {
+      "reference": "Daniel 4:15",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "שָׁרְשׁ֙וֹהִי֙ בְּאַרְעָ֣א  שְׁבֻ֔קוּ   וּבֶֽאֱסוּר֙ דִּֽי־",
+      "kjvText": "Nevertheless leave the stump",
+      "highlightedWord": "leave"
+    },
+    {
+      "reference": "Daniel 4:23",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "שָׁרְשׁ֙וֹהִי֙ בְּאַרְעָ֣א  שְׁבֻ֔קוּ   וּבֶאֱסוּר֙ דִּֽי־",
+      "kjvText": "it; yet leave the stump",
+      "highlightedWord": "leave"
+    },
+    {
+      "reference": "Daniel 4:26",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 26,
+      "hebrewText": "וְדִ֣י אֲמַ֗רוּ  לְמִשְׁבַּ֞ק   עִקַּ֤ר שָׁרְשׁ֙וֹהִי֙",
+      "kjvText": "And whereas they commanded to leave the stump",
+      "highlightedWord": "to leave"
+    }
+  ]
+}

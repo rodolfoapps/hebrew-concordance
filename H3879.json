@@ -1,0 +1,44 @@
+{
+  "number": "H3879",
+  "lemma": "לֵוָיֵא",
+  "translit": "Levay",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:16",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 16,
+      "hebrewText": "יִ֠שְׂרָאֵל כָּהֲנַיָּ֨א  וְלֵוָיֵ֜א   וּשְׁאָ֣ר בְּנֵי־",
+      "kjvText": "the priests, and the Levites, and the rest",
+      "highlightedWord": "and the Levites,"
+    },
+    {
+      "reference": "Ezra 6:18",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 18,
+      "hebrewText": "כָהֲנַיָּ֜א בִּפְלֻגָּתְה֗וֹן  וְלֵוָיֵא֙   בְּמַחְלְקָ֣תְה֔וֹן עַל־",
+      "kjvText": "in their divisions, and the Levites in their courses,",
+      "highlightedWord": "and the Levites"
+    },
+    {
+      "reference": "Ezra 7:13",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "יִשְׂרָאֵ֜ל וְכָהֲנ֣וֹהִי  וְלֵוָיֵ֗א   לִמְהָ֧ךְ לִֽירוּשְׁלֶ֛ם",
+      "kjvText": "and [of] his priests and Levites, in my realm,",
+      "highlightedWord": "and Levites,"
+    },
+    {
+      "reference": "Ezra 7:24",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 24,
+      "hebrewText": "כָל־ כָּהֲנַיָּ֣א  וְ֠לֵוָיֵא   זַמָּ֨רַיָּ֤א תָרָֽעַיָּא֙",
+      "kjvText": "of the priests and Levites, singers,",
+      "highlightedWord": "and Levites,"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H5934",
+  "lemma": "עֲלוּם",
+  "translit": "alumim",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Job 20:11",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 11,
+      "hebrewText": "[עֲלוּמֹו כ]  (עֲלוּמָ֑יו   ק) וְ֝עִמּ֗וֹ",
+      "kjvText": "are full [of the sin] of his youth, which shall lie down",
+      "highlightedWord": "[of the sin] of his youth,"
+    },
+    {
+      "reference": "Job 33:25",
+      "book": "Job",
+      "chapter": 33,
+      "verse": 25,
+      "hebrewText": "יָ֝שׁ֗וּב לִימֵ֥י  עֲלוּמָֽיו׃",
+      "kjvText": "to the days of his youth:",
+      "highlightedWord": "of his youth:"
+    },
+    {
+      "reference": "Psalm 89:45",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 45,
+      "hebrewText": "הִ֭קְצַרְתָּ יְמֵ֣י  עֲלוּמָ֑יו   הֶֽעֱטִ֨יתָ עָלָ֖יו",
+      "kjvText": "The days of his youth hast thou shortened:",
+      "highlightedWord": "of his youth"
+    },
+    {
+      "reference": "Isaiah 54:4",
+      "book": "Isaiah",
+      "chapter": 54,
+      "verse": 4,
+      "hebrewText": "כִּ֣י בֹ֤שֶׁת  עֲלוּמַ֙יִךְ֙   תִּשְׁכָּ֔חִי וְחֶרְפַּ֥ת",
+      "kjvText": "the shame of thy youth, and shalt not remember",
+      "highlightedWord": "of thy youth,"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H0943",
+  "lemma": "בּוּך",
+  "translit": "buk",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 14:3",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 3,
+      "hebrewText": "לִבְנֵ֣י יִשְׂרָאֵ֔ל  נְבֻכִ֥ים   הֵ֖ם בָּאָ֑רֶץ",
+      "kjvText": "of Israel, They [are] entangled in the land,",
+      "highlightedWord": "They [are] entangled"
+    },
+    {
+      "reference": "Esther 3:15",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "וְהָעִ֥יר שׁוּשָׁ֖ן  נָבֽוֹכָה׃   פ",
+      "kjvText": "but the city Shushan was perplexed.",
+      "highlightedWord": "was perplexed."
+    },
+    {
+      "reference": "Joel 1:18",
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 18,
+      "hebrewText": "נֶּאֶנְחָ֣ה בְהֵמָ֗ה  נָבֹ֙כוּ֙   עֶדְרֵ֣י בָקָ֔ר",
+      "kjvText": "of cattle are perplexed, because they have no pasture;",
+      "highlightedWord": "are perplexed,"
+    }
+  ]
+}

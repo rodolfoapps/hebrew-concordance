@@ -1,0 +1,44 @@
+{
+  "number": "H1896",
+  "lemma": "הֵגָי",
+  "translit": "Hege'",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Esther 2:3",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "אֶל־ יַ֥ד  הֵגֶ֛א   סְרִ֥יס הַמֶּ֖לֶךְ",
+      "kjvText": "unto the custody of Hege the king's",
+      "highlightedWord": "of Hege"
+    },
+    {
+      "reference": "Esther 2:8",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "אֶל־ יַ֣ד  הֵגָ֑י   וַתִּלָּקַ֤ח אֶסְתֵּר֙",
+      "kjvText": "to the custody of Hegai, that Esther",
+      "highlightedWord": "of Hegai,"
+    },
+    {
+      "reference": "Esther 2:8",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "אֶל־ יַ֥ד  הֵגַ֖י   שֹׁמֵ֥ר הַנָּשִֽׁים׃",
+      "kjvText": "to the custody of Hegai, keeper",
+      "highlightedWord": "of Hegai,"
+    },
+    {
+      "reference": "Esther 2:15",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "אֲשֶׁ֥ר יֹאמַ֛ר  הֵגַ֥י   סְרִיס־ הַמֶּ֖לֶךְ",
+      "kjvText": "nothing but what Hegai the king's",
+      "highlightedWord": "but what Hegai"
+    }
+  ]
+}

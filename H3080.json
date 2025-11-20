@@ -1,0 +1,26 @@
+{
+  "number": "H3080",
+  "lemma": "יְהוֹיָרִיב",
+  "translit": "Yehoyarib",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 9:10",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "הַֽכֹּהֲנִ֑ים יְדַֽעְיָ֥ה  וִיהוֹיָרִ֖יב   וְיָכִֽין׃",
+      "kjvText": "Jedaiah, and Jehoiarib, and Jachin,",
+      "highlightedWord": "and Jehoiarib,"
+    },
+    {
+      "reference": "1 Chronicles 24:7",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 7,
+      "hebrewText": "הַגּוֹרָ֤ל הָרִאשׁוֹן֙  לִיה֣וֹיָרִ֔יב   לִֽידַעְיָ֖ה הַשֵּׁנִֽי׃",
+      "kjvText": "came forth to Jehoiarib, the second",
+      "highlightedWord": "to Jehoiarib,"
+    }
+  ]
+}

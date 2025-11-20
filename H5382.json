@@ -1,0 +1,62 @@
+{
+  "number": "H5382",
+  "lemma": "נָשָׁה",
+  "translit": "nashah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Genesis 41:51",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 51,
+      "hebrewText": "מְנַשֶּׁ֑ה כִּֽי־  נַשַּׁ֤נִי   אֱלֹהִים֙ אֶת־",
+      "kjvText": "For God, [said he], hath made me forget all my toil,",
+      "highlightedWord": "[said he], hath made me forget"
+    },
+    {
+      "reference": "Job 11:6",
+      "book": "Job",
+      "chapter": 11,
+      "verse": 6,
+      "hebrewText": "וְדַ֡ע כִּֽי־  יַשֶּׁ֥ה   לְךָ֥ אֱ֝ל֗וֹהַ",
+      "kjvText": "therefore that God exacteth of thee [less] than thine iniquity",
+      "highlightedWord": "exacteth"
+    },
+    {
+      "reference": "Job 39:17",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 17,
+      "hebrewText": "כִּֽי־  הִשָּׁ֣הּ   אֱל֣וֹהַּ חָכְמָ֑ה",
+      "kjvText": "Because God hath deprived her of wisdom,",
+      "highlightedWord": "hath deprived"
+    },
+    {
+      "reference": "Isaiah 44:21",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 21,
+      "hebrewText": "יִשְׂרָאֵ֖ל לֹ֥א  תִנָּשֵֽׁנִי׃",
+      "kjvText": "O Israel, thou shalt not be forgotten of me.",
+      "highlightedWord": "thou shalt not be forgotten"
+    },
+    {
+      "reference": "Jeremiah 23:39",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 39,
+      "hebrewText": "לָכֵ֣ן הִנְנִ֔י  וְנָשִׁ֥יתִי   אֶתְכֶ֖ם נָשֹׁ֑א",
+      "kjvText": "Therefore, behold, I, even I, will utterly forget you, and I will forsake",
+      "highlightedWord": "forget"
+    },
+    {
+      "reference": "Lamentations 3:17",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "מִשָּׁל֛וֹם נַפְשִׁ֖י  נָשִׁ֥יתִי   טוֹבָֽה׃",
+      "kjvText": "from peace: I forgat prosperity.",
+      "highlightedWord": "I forgat"
+    }
+  ]
+}

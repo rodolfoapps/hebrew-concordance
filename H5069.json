@@ -1,0 +1,44 @@
+{
+  "number": "H5069",
+  "lemma": "נְדַב",
+  "translit": "nedab",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 7:13",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "דִּ֣י כָל־  מִתְנַדַּ֣ב   בְּמַלְכוּתִי֩ מִן־",
+      "kjvText": "in my realm, which are minded of their own freewill to go up",
+      "highlightedWord": "which are minded of their own freewill"
+    },
+    {
+      "reference": "Ezra 7:15",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "מַלְכָּ֣א וְיָעֲט֗וֹהִי  הִתְנַדַּ֙בוּ֙   לֶאֱלָ֣הּ יִשְׂרָאֵ֔ל",
+      "kjvText": "and his counsellors have freely offered unto the God",
+      "highlightedWord": "have freely offered"
+    },
+    {
+      "reference": "Ezra 7:16",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "בָּבֶ֑ל עִם֩  הִתְנַדָּב֨וּת   עַמָּ֤א וְכָֽהֲנַיָּא֙",
+      "kjvText": "with the freewill offering of the people,",
+      "highlightedWord": "the freewill offering"
+    },
+    {
+      "reference": "Ezra 7:16",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "עַמָּ֤א וְכָֽהֲנַיָּא֙  מִֽתְנַדְּבִ֔ין   לְבֵ֥ית אֱלָהֲהֹ֖ם",
+      "kjvText": "and of the priests, offering willingly for the house",
+      "highlightedWord": "offering willingly"
+    }
+  ]
+}

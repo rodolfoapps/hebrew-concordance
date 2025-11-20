@@ -1,0 +1,44 @@
+{
+  "number": "H5842",
+  "lemma": "עֵט",
+  "translit": "et",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Job 19:24",
+      "book": "Job",
+      "chapter": 19,
+      "verse": 24,
+      "hebrewText": "בְּעֵט־   בַּרְזֶ֥ל וְעֹפָ֑רֶת",
+      "kjvText": "with an iron pen and lead",
+      "highlightedWord": "pen"
+    },
+    {
+      "reference": "Psalm 45:1",
+      "book": "Psalm",
+      "chapter": 45,
+      "verse": 1,
+      "hebrewText": "לְמֶ֑לֶךְ לְ֝שׁוֹנִ֗י  עֵ֤ט ׀   סוֹפֵ֬ר מָהִֽיר׃",
+      "kjvText": "my tongue [is] the pen of a ready",
+      "highlightedWord": "[is] the pen"
+    },
+    {
+      "reference": "Jeremiah 8:8",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "לַשֶּׁ֣קֶר עָשָׂ֔ה  עֵ֖ט   שֶׁ֥קֶר סֹפְרִֽים׃",
+      "kjvText": "made he [it]; the pen of the scribes",
+      "highlightedWord": "he [it]; the pen"
+    },
+    {
+      "reference": "Jeremiah 17:1",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 1,
+      "hebrewText": "יְהוּדָ֗ה כְּתוּבָ֛ה  בְּעֵ֥ט   בַּרְזֶ֖ל בְּצִפֹּ֣רֶן",
+      "kjvText": "[is] written with a pen of iron,",
+      "highlightedWord": "with a pen"
+    }
+  ]
+}

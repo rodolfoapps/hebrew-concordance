@@ -1,0 +1,35 @@
+{
+  "number": "H5807",
+  "lemma": "עֱזוּז",
+  "translit": "ezuz",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 78:4",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 4,
+      "hebrewText": "תְּהִלּ֣וֹת יְהוָ֑ה  וֶעֱזוּז֥וֹ   וְ֝נִפְלְאוֹתָ֗יו אֲשֶׁ֣ר",
+      "kjvText": "of the LORD, and his strength, and his wonderful works",
+      "highlightedWord": "and his strength,"
+    },
+    {
+      "reference": "Psalm 145:6",
+      "book": "Psalm",
+      "chapter": 145,
+      "verse": 6,
+      "hebrewText": "וֶעֱז֣וּז   נוֹרְאֹתֶ֣יךָ יֹאמֵ֑רוּ",
+      "kjvText": "And [men] shall speak of the might of thy terrible acts:",
+      "highlightedWord": "of the might"
+    },
+    {
+      "reference": "Isaiah 42:25",
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 25,
+      "hebrewText": "חֵמָ֣ה אַפּ֔וֹ  וֶעֱז֖וּז   מִלְחָמָ֑ה וַתְּלַהֲטֵ֤הוּ",
+      "kjvText": "of his anger, and the strength of battle:",
+      "highlightedWord": "and the strength"
+    }
+  ]
+}

@@ -1,0 +1,944 @@
+{
+  "number": "H4758",
+  "lemma": "מַרְאֶה",
+  "translit": "mareh",
+  "totalOccurrences": 104,
+  "occurrences": [
+    {
+      "reference": "Genesis 2:9",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "עֵ֛ץ נֶחְמָ֥ד  לְמַרְאֶ֖ה   וְט֣וֹב לְמַאֲכָ֑ל",
+      "kjvText": "that is pleasant to the sight, and good",
+      "highlightedWord": "to the sight,"
+    },
+    {
+      "reference": "Genesis 12:11",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 11,
+      "hebrewText": "אִשָּׁ֥ה יְפַת־  מַרְאֶ֖ה   אָֽתְּ׃",
+      "kjvText": "woman to look upon:",
+      "highlightedWord": "to look upon:"
+    },
+    {
+      "reference": "Genesis 24:16",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 16,
+      "hebrewText": "וְהַֽנַּעֲרָ֗ טֹבַ֤ת  מַרְאֶה֙   מְאֹ֔ד בְּתוּלָ֕ה",
+      "kjvText": "fair to look upon, a virgin,",
+      "highlightedWord": "to look upon,"
+    },
+    {
+      "reference": "Genesis 26:7",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 7,
+      "hebrewText": "כִּֽי־ טוֹבַ֥ת  מַרְאֶ֖ה   הִֽיא׃",
+      "kjvText": "because she [was] fair to look upon.",
+      "highlightedWord": "to look upon."
+    },
+    {
+      "reference": "Genesis 29:17",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 17,
+      "hebrewText": "תֹּ֖אַר וִיפַ֥ת  מַרְאֶֽה׃",
+      "kjvText": "was beautiful and well favoured.",
+      "highlightedWord": "favoured."
+    },
+    {
+      "reference": "Genesis 39:6",
+      "book": "Genesis",
+      "chapter": 39,
+      "verse": 6,
+      "hebrewText": "תֹ֖אַר וִיפֵ֥ה  מַרְאֶֽה׃",
+      "kjvText": "[person], and well favoured.",
+      "highlightedWord": "favoured."
+    },
+    {
+      "reference": "Genesis 41:2",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 2,
+      "hebrewText": "פָּר֔וֹת יְפ֥וֹת  מַרְאֶ֖ה   וּבְרִיאֹ֣ת בָּשָׂ֑ר",
+      "kjvText": "well favoured kine",
+      "highlightedWord": "favoured"
+    },
+    {
+      "reference": "Genesis 41:3",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 3,
+      "hebrewText": "הַיְאֹ֔ר רָע֥וֹת  מַרְאֶ֖ה   וְדַקּ֣וֹת בָּשָׂ֑ר",
+      "kjvText": "ill favoured and leanfleshed;",
+      "highlightedWord": "favoured"
+    },
+    {
+      "reference": "Genesis 41:4",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 4,
+      "hebrewText": "הַפָּר֗וֹת רָע֤וֹת  הַמַּרְאֶה֙   וְדַקֹּ֣ת הַבָּשָׂ֔ר",
+      "kjvText": "And the ill favoured and leanfleshed",
+      "highlightedWord": "favoured"
+    },
+    {
+      "reference": "Genesis 41:4",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 4,
+      "hebrewText": "הַפָּר֔וֹת יְפֹ֥ת  הַמַּרְאֶ֖ה   וְהַבְּרִיאֹ֑ת וַיִּיקַ֖ץ",
+      "kjvText": "the seven well favoured and fat kine.",
+      "highlightedWord": "favoured"
+    },
+    {
+      "reference": "Genesis 41:21",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 21,
+      "hebrewText": "אֶל־ קִרְבֶּ֔נָה  וּמַרְאֵיהֶ֣ן   רַ֔ע כַּאֲשֶׁ֖ר",
+      "kjvText": "that they had eaten them; but they [were] still ill favoured,",
+      "highlightedWord": "but they [were] still"
+    },
+    {
+      "reference": "Exodus 3:3",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "וְאֶרְאֶ֔ה אֶת־  הַמַּרְאֶ֥ה   הַגָּדֹ֖ל הַזֶּ֑ה",
+      "kjvText": "and see this great sight, why the bush",
+      "highlightedWord": "sight,"
+    },
+    {
+      "reference": "Exodus 24:17",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 17,
+      "hebrewText": "וּמַרְאֵה֙   כְּב֣וֹד יְהוָ֔ה",
+      "kjvText": "And the sight of the glory of the LORD",
+      "highlightedWord": "And the sight"
+    },
+    {
+      "reference": "Leviticus 13:3",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "הָפַ֣ךְ ׀ לָבָ֗ן  וּמַרְאֵ֤ה   הַנֶּ֙גַע֙ עָמֹק֙",
+      "kjvText": "and the plague in sight [be] deeper",
+      "highlightedWord": "in sight"
+    },
+    {
+      "reference": "Leviticus 13:4",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "וְעָמֹק֙ אֵין־  מַרְאֶ֣הָ   מִן־ הָע֔וֹר",
+      "kjvText": "of his flesh, and in sight [be] not deeper",
+      "highlightedWord": "and in sight"
+    },
+    {
+      "reference": "Leviticus 13:12",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 12,
+      "hebrewText": "רַגְלָ֑יו לְכָל־  מַרְאֵ֖ה   עֵינֵ֥י הַכֹּהֵֽן׃",
+      "kjvText": "seeth it, behold, it [be] in sight lower",
+      "highlightedWord": "it, behold, it [be] in sight"
+    },
+    {
+      "reference": "Leviticus 13:20",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 20,
+      "hebrewText": "הַכֹּהֵ֗ן וְהִנֵּ֤ה  מַרְאֶ֙הָ֙   שָׁפָ֣ל מִן־",
+      "kjvText": "seeth it, behold, it [be] in sight lower",
+      "highlightedWord": "it, behold, it [be] in sight"
+    },
+    {
+      "reference": "Leviticus 13:25",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 25,
+      "hebrewText": "לָבָ֜ן בַּבַּהֶ֗רֶת  וּמַרְאֶ֙הָ֙   עָמֹ֣ק מִן־",
+      "kjvText": "white, and it [be in] sight deeper",
+      "highlightedWord": "and it [be in] sight"
+    },
+    {
+      "reference": "Leviticus 13:30",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 30,
+      "hebrewText": "הַנֶּ֗גַע וְהִנֵּ֤ה  מַרְאֵ֙הוּ֙   עָמֹ֣ק מִן־",
+      "kjvText": "the plague: and, behold, if it [be] in sight deeper",
+      "highlightedWord": "and, behold, if it [be] in sight"
+    },
+    {
+      "reference": "Leviticus 13:31",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 31,
+      "hebrewText": "וְהִנֵּ֤ה אֵין־  מַרְאֵ֙הוּ֙   עָמֹ֣ק מִן־",
+      "kjvText": "of the scall, and, behold, it [be] not in sight deeper",
+      "highlightedWord": "and, behold, it [be] not in sight"
+    },
+    {
+      "reference": "Leviticus 13:32",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 32,
+      "hebrewText": "שֵׂעָ֣ר צָהֹ֑ב  וּמַרְאֵ֣ה   הַנֶּ֔תֶק אֵ֥ין",
+      "kjvText": "and the scall [be] not in sight deeper",
+      "highlightedWord": "[be] not in sight"
+    },
+    {
+      "reference": "Leviticus 13:34",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 34,
+      "hebrewText": "הַנֶּ֙תֶק֙ בָּע֔וֹר  וּמַרְאֵ֕הוּ   אֵינֶ֥נּוּ עָמֹ֖ק",
+      "kjvText": "in the skin, nor [be] in sight deeper",
+      "highlightedWord": "nor [be] in sight"
+    },
+    {
+      "reference": "Leviticus 13:43",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 43,
+      "hebrewText": "א֣וֹ בְגַבַּחְתּ֑וֹ  כְּמַרְאֵ֥ה   צָרַ֖עַת ע֥וֹר",
+      "kjvText": "as the leprosy appeareth in the skin",
+      "highlightedWord": "appeareth"
+    },
+    {
+      "reference": "Leviticus 14:37",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 37,
+      "hebrewText": "א֖וֹ אֲדַמְדַּמֹּ֑ת  וּמַרְאֵיהֶ֥ן   שָׁפָ֖ל מִן־",
+      "kjvText": "or reddish, which in sight [are] lower",
+      "highlightedWord": "which in sight"
+    },
+    {
+      "reference": "Numbers 8:4",
+      "book": "Numbers",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "מִקְשָׁ֣ה הִ֑וא  כַּמַּרְאֶ֗ה   אֲשֶׁ֨ר הֶרְאָ֤ה",
+      "kjvText": "thereof, [was] beaten work: according unto the pattern which the LORD",
+      "highlightedWord": "according unto the pattern"
+    },
+    {
+      "reference": "Numbers 9:15",
+      "book": "Numbers",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "עַֽל־ הַמִּשְׁכָּ֛ן  כְּמַרְאֵה־   אֵ֖שׁ עַד־",
+      "kjvText": "there was upon the tabernacle as it were the appearance of fire,",
+      "highlightedWord": "as it were the appearance"
+    },
+    {
+      "reference": "Numbers 9:16",
+      "book": "Numbers",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "הֶעָנָ֖ן יְכַסֶּ֑נּוּ  וּמַרְאֵה־   אֵ֖שׁ לָֽיְלָה׃",
+      "kjvText": "covered it [by day], and the appearance of fire",
+      "highlightedWord": "it [by day], and the appearance"
+    },
+    {
+      "reference": "Numbers 12:8",
+      "book": "Numbers",
+      "chapter": 12,
+      "verse": 8,
+      "hebrewText": "אֲדַבֶּר־ בּ֗וֹ  וּמַרְאֶה֙   וְלֹ֣א בְחִידֹ֔ת",
+      "kjvText": "to mouth, even apparently, and not in dark speeches;",
+      "highlightedWord": "even apparently,"
+    },
+    {
+      "reference": "Deuteronomy 28:34",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 34,
+      "hebrewText": "וְהָיִ֖יתָ מְשֻׁגָּ֑ע  מִמַּרְאֵ֥ה   עֵינֶ֖יךָ אֲשֶׁ֥ר",
+      "kjvText": "So that thou shalt be mad for the sight of thine eyes",
+      "highlightedWord": "for the sight"
+    },
+    {
+      "reference": "Deuteronomy 28:67",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 67,
+      "hebrewText": "אֲשֶׁ֣ר תִּפְחָ֔ד  וּמִמַּרְאֵ֥ה   עֵינֶ֖יךָ אֲשֶׁ֥ר",
+      "kjvText": "wherewith thou shalt fear, and for the sight of thine eyes",
+      "highlightedWord": "and for the sight"
+    },
+    {
+      "reference": "Joshua 22:10",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 10,
+      "hebrewText": "מִזְבֵּ֥חַ גָּד֖וֹל  לְמַרְאֶֽה׃",
+      "kjvText": "a great altar to see to.",
+      "highlightedWord": "to see to."
+    },
+    {
+      "reference": "Judges 13:6",
+      "book": "Judges",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "בָּ֣א אֵלַ֔י  וּמַרְאֵ֕הוּ   כְּמַרְאֵ֛ה מַלְאַ֥ךְ",
+      "kjvText": "came unto me, and his countenance [was] like the countenance",
+      "highlightedWord": "unto me, and his countenance"
+    },
+    {
+      "reference": "Judges 13:6",
+      "book": "Judges",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "אֵלַ֔י וּמַרְאֵ֕הוּ  כְּמַרְאֵ֛ה   מַלְאַ֥ךְ הָאֱלֹהִ֖ים",
+      "kjvText": "unto me, and his countenance [was] like the countenance of an angel",
+      "highlightedWord": "[was] like the countenance"
+    },
+    {
+      "reference": "1 Samuel 16:7",
+      "book": "1 Samuel",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "תַּבֵּ֧ט אֶל־  מַרְאֵ֛הוּ   וְאֶל־ גְּבֹ֥הַּ",
+      "kjvText": "Look not on his countenance, or on the height",
+      "highlightedWord": "not on his countenance,"
+    },
+    {
+      "reference": "1 Samuel 17:42",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 42,
+      "hebrewText": "עִם־ יְפֵ֥ה  מַרְאֶֽה׃",
+      "kjvText": "and ruddy, and of a fair countenance.",
+      "highlightedWord": "countenance."
+    },
+    {
+      "reference": "2 Samuel 11:2",
+      "book": "2 Samuel",
+      "chapter": 11,
+      "verse": 2,
+      "hebrewText": "וְהָ֣אִשָּׁ֔ה טוֹבַ֥ת  מַרְאֶ֖ה   מְאֹֽד׃",
+      "kjvText": "[was] very beautiful to look upon.",
+      "highlightedWord": "to look upon."
+    },
+    {
+      "reference": "2 Samuel 14:27",
+      "book": "2 Samuel",
+      "chapter": 14,
+      "verse": 27,
+      "hebrewText": "אִשָּׁ֖ה יְפַ֥ת  מַרְאֶֽה׃   פ",
+      "kjvText": "she was a woman of a fair countenance.",
+      "highlightedWord": "countenance."
+    },
+    {
+      "reference": "2 Samuel 23:21",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 21,
+      "hebrewText": "(אִ֣ישׁ ק)  מַרְאֶ֗ה   וּבְיַ֤ד הַמִּצְרִי֙",
+      "kjvText": "an Egyptian, a goodly man:",
+      "highlightedWord": "a goodly"
+    },
+    {
+      "reference": "Esther 1:11",
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "כִּֽי־ טוֹבַ֥ת  מַרְאֶ֖ה   הִֽיא׃",
+      "kjvText": "for she [was] fair to look on.",
+      "highlightedWord": "to look on."
+    },
+    {
+      "reference": "Esther 2:2",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "בְּתוּל֖וֹת טוֹב֥וֹת  מַרְאֶֽה׃",
+      "kjvText": "but I could not discern the form thereof: an image",
+      "highlightedWord": "the form"
+    },
+    {
+      "reference": "Esther 2:3",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "בְ֠תוּלָה טוֹבַ֨ת  מַרְאֶ֜ה   אֶל־ שׁוּשַׁ֤ן",
+      "kjvText": "but I could not discern the form thereof: an image",
+      "highlightedWord": "the form"
+    },
+    {
+      "reference": "Esther 2:7",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "תֹּ֙אַר֙ וְטוֹבַ֣ת  מַרְאֶ֔ה   וּבְמ֤וֹת אָבִ֙יהָ֙",
+      "kjvText": "but I could not discern the form thereof: an image",
+      "highlightedWord": "the form"
+    },
+    {
+      "reference": "Job 4:16",
+      "book": "Job",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "וְֽלֹא־ אַכִּ֬יר  מַרְאֵ֗הוּ   תְּ֭מוּנָה לְנֶ֣גֶד",
+      "kjvText": "but I could not discern the form thereof: an image",
+      "highlightedWord": "the form"
+    },
+    {
+      "reference": "Job 41:9",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 9,
+      "hebrewText": "הֲגַ֖ם אֶל־  מַרְאָ֣יו   יֻטָֽל׃",
+      "kjvText": "shall not [one] be cast down even at the sight of him?",
+      "highlightedWord": "even at the sight"
+    },
+    {
+      "reference": "Ecclesiastes 6:9",
+      "book": "Ecclesiastes",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "ט֛וֹב  מַרְאֵ֥ה   עֵינַ֖יִם מֵֽהֲלָךְ־",
+      "kjvText": "Better [is] the sight of the eyes",
+      "highlightedWord": "[is] the sight"
+    },
+    {
+      "reference": "Ecclesiastes 11:9",
+      "book": "Ecclesiastes",
+      "chapter": 11,
+      "verse": 9,
+      "hebrewText": "בְּדַרְכֵ֣י לִבְּךָ֔  וּבְמַרְאֵ֖י   עֵינֶ֑יךָ וְדָ֕ע",
+      "kjvText": "of thine heart, and in the sight of thine eyes:",
+      "highlightedWord": "and in the sight"
+    },
+    {
+      "reference": "Songs 2:14",
+      "book": "Songs",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "הַרְאִ֙ינִי֙ אֶת־  מַרְאַ֔יִךְ   הַשְׁמִיעִ֖ינִי אֶת־",
+      "kjvText": "let me see thy countenance, let me hear",
+      "highlightedWord": "thy countenance,"
+    },
+    {
+      "reference": "Songs 2:14",
+      "book": "Songs",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "קוֹלֵ֥ךְ עָרֵ֖ב  וּמַרְאֵ֥יךְ   נָאוֶֽה׃ ס",
+      "kjvText": "[is] thy voice, and thy countenance [is] comely.",
+      "highlightedWord": "and thy countenance"
+    },
+    {
+      "reference": "Songs 5:15",
+      "book": "Songs",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "אַדְנֵי־ פָ֑ז  מַרְאֵ֙הוּ֙   כַּלְּבָנ֔וֹן בָּח֖וּר",
+      "kjvText": "of fine gold: his countenance [is] as Lebanon,",
+      "highlightedWord": "his countenance"
+    },
+    {
+      "reference": "Isaiah 11:3",
+      "book": "Isaiah",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "יְהוָ֑ה וְלֹֽא־  לְמַרְאֵ֤ה   עֵינָיו֙ יִשְׁפּ֔וֹט",
+      "kjvText": "and he shall not judge after the sight of his eyes,",
+      "highlightedWord": "after the sight"
+    },
+    {
+      "reference": "Isaiah 52:14",
+      "book": "Isaiah",
+      "chapter": 52,
+      "verse": 14,
+      "hebrewText": "מִשְׁחַ֥ת מֵאִ֖ישׁ  מַרְאֵ֑הוּ   וְתֹאֲר֖וֹ מִבְּנֵ֥י",
+      "kjvText": "were astonied at thee; his visage was so marred",
+      "highlightedWord": "at thee; his visage"
+    },
+    {
+      "reference": "Isaiah 53:2",
+      "book": "Isaiah",
+      "chapter": 53,
+      "verse": 2,
+      "hebrewText": "וְנִרְאֵ֥הוּ וְלֹֽא־  מַרְאֶ֖ה   וְנֶחְמְדֵֽהוּ׃",
+      "kjvText": "and when we shall see him, [there is] no beauty that we should desire",
+      "highlightedWord": "him, [there is] no beauty"
+    },
+    {
+      "reference": "Ezekiel 1:5",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "חַיּ֑וֹת וְזֶה֙  מַרְאֵֽיהֶ֔ן   דְּמ֥וּת אָדָ֖ם",
+      "kjvText": "living creatures. And this [was] their appearance; they",
+      "highlightedWord": "And this [was] their appearance;"
+    },
+    {
+      "reference": "Ezekiel 1:13",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "וּדְמ֨וּת הַחַיּ֜וֹת  מַרְאֵיהֶ֣ם   כְּגַחֲלֵי־ אֵ֗שׁ",
+      "kjvText": "of the living creatures, their appearance [was] like burning",
+      "highlightedWord": "their appearance"
+    },
+    {
+      "reference": "Ezekiel 1:13",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "אֵ֗שׁ בֹּֽעֲרוֹת֙  כְּמַרְאֵ֣ה   הַלַּפִּדִ֔ים הִ֕יא",
+      "kjvText": "of fire, [and] like the appearance of lamps:",
+      "highlightedWord": "[and] like the appearance"
+    },
+    {
+      "reference": "Ezekiel 1:14",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "רָצ֣וֹא וָשׁ֑וֹב  כְּמַרְאֵ֖ה   הַבָּזָֽק׃",
+      "kjvText": "and returned as the appearance of a flash of lightning.",
+      "highlightedWord": "as the appearance"
+    },
+    {
+      "reference": "Ezekiel 1:16",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "מַרְאֵ֨ה   הָאוֹפַנִּ֤ים וּמַעֲשֵׂיהֶם֙",
+      "kjvText": "The appearance of the wheels",
+      "highlightedWord": "The appearance"
+    },
+    {
+      "reference": "Ezekiel 1:16",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "אֶחָ֖ד לְאַרְבַּעְתָּ֑ן  וּמַרְאֵיהֶם֙   וּמַ֣עֲשֵׂיהֶ֔ם כַּאֲשֶׁ֛ר",
+      "kjvText": "likeness: and their appearance and their work",
+      "highlightedWord": "and their appearance"
+    },
+    {
+      "reference": "Ezekiel 1:26",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 26,
+      "hebrewText": "עַל־ רֹאשָׁ֔ם  כְּמַרְאֵ֥ה   אֶֽבֶן־ סַפִּ֖יר",
+      "kjvText": "of a throne, as the appearance of a sapphire",
+      "highlightedWord": "as the appearance"
+    },
+    {
+      "reference": "Ezekiel 1:26",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 26,
+      "hebrewText": "הַכִּסֵּ֔א דְּמ֞וּת  כְּמַרְאֵ֥ה   אָדָ֛ם עָלָ֖יו",
+      "kjvText": "[was] the likeness as the appearance of a man",
+      "highlightedWord": "as the appearance"
+    },
+    {
+      "reference": "Ezekiel 1:27",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 27,
+      "hebrewText": "כְּעֵ֣ין חַשְׁמַ֗ל  כְּמַרְאֵה־   אֵ֤שׁ בֵּֽית־",
+      "kjvText": "of amber, as the appearance of fire",
+      "highlightedWord": "as the appearance"
+    },
+    {
+      "reference": "Ezekiel 1:27",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 27,
+      "hebrewText": "לָהּ֙ סָבִ֔יב  מִמַּרְאֵ֥ה   מָתְנָ֖יו וּלְמָ֑עְלָה",
+      "kjvText": "within it, from the appearance of his loins",
+      "highlightedWord": "it, from the appearance"
+    },
+    {
+      "reference": "Ezekiel 1:27",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 27,
+      "hebrewText": "מָתְנָ֖יו וּלְמָ֑עְלָה  וּמִמַּרְאֵ֤ה   מָתְנָיו֙ וּלְמַ֔טָּה",
+      "kjvText": "even upward, and from the appearance of his loins",
+      "highlightedWord": "and from the appearance"
+    },
+    {
+      "reference": "Ezekiel 1:27",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 27,
+      "hebrewText": "וּלְמַ֔טָּה רָאִ֙יתִי֙  כְּמַרְאֵה־   אֵ֔שׁ וְנֹ֥גַֽהּ",
+      "kjvText": "I saw as it were the appearance of fire,",
+      "highlightedWord": "as it were the appearance"
+    },
+    {
+      "reference": "Ezekiel 1:28",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 28,
+      "hebrewText": "כְּמַרְאֵ֣ה   הַקֶּ֡שֶׁת אֲשֶׁר֩",
+      "kjvText": "As the appearance of the bow",
+      "highlightedWord": "As the appearance"
+    },
+    {
+      "reference": "Ezekiel 1:28",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 28,
+      "hebrewText": "הַגֶּ֗שֶׁם כֵּ֣ן  מַרְאֵ֤ה   הַנֹּ֙גַהּ֙ סָבִ֔יב",
+      "kjvText": "of rain, so [was] the appearance of the brightness",
+      "highlightedWord": "so [was] the appearance"
+    },
+    {
+      "reference": "Ezekiel 1:28",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 28,
+      "hebrewText": "סָבִ֔יב ה֕וּא  מַרְאֵ֖ה   דְּמ֣וּת כְּבוֹד־",
+      "kjvText": "round about. This [was] the appearance of the likeness",
+      "highlightedWord": "This [was] the appearance"
+    },
+    {
+      "reference": "Ezekiel 8:2",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "וְהִנֵּ֤ה דְמוּת֙  כְּמַרְאֵה־   אֵ֔שׁ מִמַּרְאֵ֥ה",
+      "kjvText": "and lo a likeness as the appearance of fire:",
+      "highlightedWord": "as the appearance"
+    },
+    {
+      "reference": "Ezekiel 8:2",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "כְּמַרְאֵה־ אֵ֔שׁ  מִמַּרְאֵ֥ה   מָתְנָ֛יו וּלְמַ֖טָּה",
+      "kjvText": "of fire: from the appearance of his loins",
+      "highlightedWord": "from the appearance"
+    },
+    {
+      "reference": "Ezekiel 8:2",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "וּמִמָּתְנָ֣יו וּלְמַ֔עְלָה  כְּמַרְאֵה־   זֹ֖הַר כְּעֵ֥ין",
+      "kjvText": "even upward, as the appearance of brightness,",
+      "highlightedWord": "as the appearance"
+    },
+    {
+      "reference": "Ezekiel 8:4",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "אֱלֹהֵ֣י יִשְׂרָאֵ֑ל  כַּמַּרְאֶ֕ה   אֲשֶׁ֥ר רָאִ֖יתִי",
+      "kjvText": "of Israel [was] there, according to the vision that I saw",
+      "highlightedWord": "[was] there, according to the vision"
+    },
+    {
+      "reference": "Ezekiel 10:1",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "כְּאֶ֣בֶן סַפִּ֔יר  כְּמַרְאֵ֖ה   דְּמ֣וּת כִּסֵּ֑א",
+      "kjvText": "stone, as the appearance of the likeness",
+      "highlightedWord": "as the appearance"
+    },
+    {
+      "reference": "Ezekiel 10:9",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "הַכְּר֣וּב אֶחָ֑ד  וּמַרְאֵה֙   הָא֣וֹפַנִּ֔ים כְּעֵ֖ין",
+      "kjvText": "cherub: and the appearance of the wheels",
+      "highlightedWord": "and the appearance"
+    },
+    {
+      "reference": "Ezekiel 10:10",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "וּמַ֨רְאֵיהֶ֔ם   דְּמ֥וּת אֶחָ֖ד",
+      "kjvText": "And [as for] their appearances, they four",
+      "highlightedWord": "And [as for] their appearances,"
+    },
+    {
+      "reference": "Ezekiel 10:22",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 22,
+      "hebrewText": "נְהַר־ כְּבָ֔ר  מַרְאֵיהֶ֖ם   וְאוֹתָ֑ם אִ֛ישׁ",
+      "kjvText": "of Chebar, their appearances and themselves: they went",
+      "highlightedWord": "their appearances"
+    },
+    {
+      "reference": "Ezekiel 11:24",
+      "book": "Ezekiel",
+      "chapter": 11,
+      "verse": 24,
+      "hebrewText": "אֶל־ הַגּוֹלָ֔ה  בַּמַּרְאֶ֖ה   בְּר֣וּחַ אֱלֹהִ֑ים",
+      "kjvText": "and brought me in a vision by the Spirit",
+      "highlightedWord": "me in a vision"
+    },
+    {
+      "reference": "Ezekiel 11:24",
+      "book": "Ezekiel",
+      "chapter": 11,
+      "verse": 24,
+      "hebrewText": "וַיַּ֙עַל֙ מֵֽעָלַ֔י  הַמַּרְאֶ֖ה   אֲשֶׁ֥ר רָאִֽיתִי׃",
+      "kjvText": "to them of the captivity. So the vision that I had seen",
+      "highlightedWord": "So the vision"
+    },
+    {
+      "reference": "Ezekiel 23:15",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "טְבוּלִים֙ בְּרָ֣אשֵׁיהֶ֔ם  מַרְאֵ֥ה   שָׁלִשִׁ֖ים כֻּלָּ֑ם",
+      "kjvText": "all of them princes to look to, after the manner",
+      "highlightedWord": "to look to,"
+    },
+    {
+      "reference": "Ezekiel 23:16",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 16,
+      "hebrewText": "ק) עֲלֵיהֶ֖ם  לְמַרְאֵ֣ה   עֵינֶ֑יהָ וַתִּשְׁלַ֧ח",
+      "kjvText": "And as soon as she saw them with her eyes,",
+      "highlightedWord": "And as soon as she saw"
+    },
+    {
+      "reference": "Ezekiel 40:3",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 3,
+      "hebrewText": "וְהִנֵּה־ אִישׁ֙  מַרְאֵ֙הוּ֙   כְּמַרְאֵ֣ה נְחֹ֔שֶׁת",
+      "kjvText": "me thither, and, behold, [there was] a man, whose appearance [was] like the appearance",
+      "highlightedWord": "whose appearance"
+    },
+    {
+      "reference": "Ezekiel 40:3",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 3,
+      "hebrewText": "אִישׁ֙ מַרְאֵ֙הוּ֙  כְּמַרְאֵ֣ה   נְחֹ֔שֶׁת וּפְתִיל־",
+      "kjvText": "whose appearance [was] like the appearance of brass,",
+      "highlightedWord": "[was] like the appearance"
+    },
+    {
+      "reference": "Ezekiel 41:21",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 21,
+      "hebrewText": "וּפְנֵ֣י הַקֹּ֔דֶשׁ  הַמַּרְאֶ֖ה   כַּמַּרְאֶֽה׃",
+      "kjvText": "of the sanctuary; the appearance [of the one] as the appearance",
+      "highlightedWord": "the appearance"
+    },
+    {
+      "reference": "Ezekiel 41:21",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 21,
+      "hebrewText": "הַקֹּ֔דֶשׁ הַמַּרְאֶ֖ה  כַּמַּרְאֶֽה׃",
+      "kjvText": "the appearance [of the one] as the appearance [of the other].",
+      "highlightedWord": "[of the one] as the appearance"
+    },
+    {
+      "reference": "Ezekiel 42:11",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 11,
+      "hebrewText": "וְדֶ֙רֶךְ֙ לִפְנֵיהֶ֔ם  כְּמַרְאֵ֣ה   הַלְּשָׁכ֗וֹת אֲשֶׁר֙",
+      "kjvText": "before them [was] like the appearance of the chambers",
+      "highlightedWord": "them [was] like the appearance"
+    },
+    {
+      "reference": "Ezekiel 43:3",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 3,
+      "hebrewText": "וּכְמַרְאֵ֨ה   הַמַּרְאֶ֜ה אֲשֶׁ֣ר",
+      "kjvText": "And [it was] according to the appearance of the vision",
+      "highlightedWord": "And [it was] according to the appearance"
+    },
+    {
+      "reference": "Ezekiel 43:3",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 3,
+      "hebrewText": "וּכְמַרְאֵ֨ה  הַמַּרְאֶ֜ה   אֲשֶׁ֣ר רָאִ֗יתִי",
+      "kjvText": "And [it was] according to the appearance of the vision which I saw,",
+      "highlightedWord": "of the vision"
+    },
+    {
+      "reference": "Ezekiel 43:3",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 3,
+      "hebrewText": "אֲשֶׁ֣ר רָאִ֗יתִי  כַּמַּרְאֶ֤ה   אֲשֶׁר־ רָאִ֙יתִי֙",
+      "kjvText": "which I saw, [even] according to the vision that I saw",
+      "highlightedWord": "[even] according to the vision"
+    },
+    {
+      "reference": "Ezekiel 43:3",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 3,
+      "hebrewText": "אֶת־ הָעִ֔יר  וּמַרְא֕וֹת   כַּמַּרְאֶ֕ה אֲשֶׁ֥ר",
+      "kjvText": "and the visions [were] like the vision that I saw",
+      "highlightedWord": "[were] like the vision"
+    },
+    {
+      "reference": "Ezekiel 43:3",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 3,
+      "hebrewText": "הָעִ֔יר וּמַרְא֕וֹת  כַּמַּרְאֶ֕ה   אֲשֶׁ֥ר רָאִ֖יתִי",
+      "kjvText": "but well favoured, and skilful",
+      "highlightedWord": "favoured,"
+    },
+    {
+      "reference": "Daniel 1:4",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "ק) וְטוֹבֵ֨י  מַרְאֶ֜ה   וּמַשְׂכִּילִ֣ים בְּכָל־",
+      "kjvText": "but well favoured, and skilful",
+      "highlightedWord": "favoured,"
+    },
+    {
+      "reference": "Daniel 1:13",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "וְיֵרָא֤וּ לְפָנֶ֙יךָ֙  מַרְאֵ֔ינוּ   וּמַרְאֵה֙ הַיְלָדִ֔ים",
+      "kjvText": "Then let our countenances be looked upon",
+      "highlightedWord": "Then let our countenances"
+    },
+    {
+      "reference": "Daniel 1:13",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "לְפָנֶ֙יךָ֙ מַרְאֵ֔ינוּ  וּמַרְאֵה֙   הַיְלָדִ֔ים הָאֹ֣כְלִ֔ים",
+      "kjvText": "before thee, and the countenance of the children",
+      "highlightedWord": "thee, and the countenance"
+    },
+    {
+      "reference": "Daniel 1:15",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "עֲשָׂרָ֔ה נִרְאָ֤ה  מַרְאֵיהֶם֙   ט֔וֹב וּבְרִיאֵ֖י",
+      "kjvText": "days their countenances appeared",
+      "highlightedWord": "their countenances"
+    },
+    {
+      "reference": "Daniel 8:15",
+      "book": "Daniel",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "עֹמֵ֥ד לְנֶגְדִּ֖י  כְּמַרְאֵה־   גָֽבֶר׃",
+      "kjvText": "then, behold, there stood before me as the appearance of a man.",
+      "highlightedWord": "before me as the appearance"
+    },
+    {
+      "reference": "Daniel 8:16",
+      "book": "Daniel",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "לְהַלָּ֖ז אֶת־  הַמַּרְאֶֽה׃",
+      "kjvText": "[man] to understand the vision.",
+      "highlightedWord": "the vision."
+    },
+    {
+      "reference": "Daniel 8:26",
+      "book": "Daniel",
+      "chapter": 8,
+      "verse": 26,
+      "hebrewText": "וּמַרְאֵ֨ה   הָעֶ֧רֶב וְהַבֹּ֛קֶר",
+      "kjvText": "And the vision of the evening",
+      "highlightedWord": "And the vision"
+    },
+    {
+      "reference": "Daniel 8:27",
+      "book": "Daniel",
+      "chapter": 8,
+      "verse": 27,
+      "hebrewText": "וָאֶשְׁתּוֹמֵ֥ם עַל־  הַמַּרְאֶ֖ה   וְאֵ֥ין מֵבִֽין׃",
+      "kjvText": "and I was astonished at the vision, but none understood",
+      "highlightedWord": "at the vision,"
+    },
+    {
+      "reference": "Daniel 9:23",
+      "book": "Daniel",
+      "chapter": 9,
+      "verse": 23,
+      "hebrewText": "בַּדָּבָ֔ר וְהָבֵ֖ן  בַּמַּרְאֶֽה׃",
+      "kjvText": "the matter, and consider the vision.",
+      "highlightedWord": "the vision."
+    },
+    {
+      "reference": "Daniel 10:1",
+      "book": "Daniel",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "וּבִ֥ינָה ל֖וֹ  בַּמַּרְאֶֽה׃",
+      "kjvText": "and had understanding of the vision.",
+      "highlightedWord": "of the vision."
+    },
+    {
+      "reference": "Daniel 10:6",
+      "book": "Daniel",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "כְתַרְשִׁ֗ישׁ וּפָנָ֞יו  כְּמַרְאֵ֤ה   בָרָק֙ וְעֵינָיו֙",
+      "kjvText": "and his face as the appearance of lightning,",
+      "highlightedWord": "as the appearance"
+    },
+    {
+      "reference": "Daniel 10:18",
+      "book": "Daniel",
+      "chapter": 10,
+      "verse": 18,
+      "hebrewText": "וַיִּגַּע־ בִּ֛י  כְּמַרְאֵ֥ה   אָדָ֖ם וַֽיְחַזְּקֵֽנִי׃",
+      "kjvText": "and touched me [one] like the appearance of a man,",
+      "highlightedWord": "me [one] like the appearance"
+    },
+    {
+      "reference": "Joel 2:4",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "כְּמַרְאֵ֥ה   סוּסִ֖ים מַרְאֵ֑הוּ",
+      "kjvText": "The appearance of them [is] as the appearance",
+      "highlightedWord": "The appearance"
+    },
+    {
+      "reference": "Joel 2:4",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "כְּמַרְאֵ֥ה סוּסִ֖ים  מַרְאֵ֑הוּ   וּכְפָרָשִׁ֖ים כֵּ֥ן",
+      "kjvText": "The appearance of them [is] as the appearance of horses;",
+      "highlightedWord": "of them [is] as the appearance"
+    },
+    {
+      "reference": "Nahum 2:4",
+      "book": "Nahum",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "יִֽשְׁתַּקְשְׁק֖וּן בָּרְחֹב֑וֹת  מַרְאֵיהֶן֙   כַּלַּפִּידִ֔ם כַּבְּרָקִ֖ים",
+      "kjvText": "in the broad ways: they shall seem like torches,",
+      "highlightedWord": "they shall seem"
+    }
+  ]
+}

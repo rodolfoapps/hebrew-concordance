@@ -1,0 +1,26 @@
+{
+  "number": "H2577",
+  "lemma": "חֲמָתִי",
+  "translit": "Chamathi",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:18",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 18,
+      "hebrewText": "הַצְּמָרִ֖י וְאֶת־  הַֽחֲמָתִ֑י   וְאַחַ֣ר נָפֹ֔צוּ",
+      "kjvText": "and the Zemarite, and the Hamathite: and afterward",
+      "highlightedWord": "and the Hamathite:"
+    },
+    {
+      "reference": "1 Chronicles 1:16",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "הַצְּמָרִ֖י וְאֶת־  הַֽחֲמָתִֽי׃   ס",
+      "kjvText": "and the Zemarite, and the Hamathite.",
+      "highlightedWord": "and the Hamathite."
+    }
+  ]
+}

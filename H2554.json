@@ -1,0 +1,80 @@
+{
+  "number": "H2554",
+  "lemma": "חָמַס",
+  "translit": "chamas",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Job 15:33",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 33,
+      "hebrewText": "יַחְמֹ֣ס   כַּגֶּ֣פֶן בִּסְר֑וֹ",
+      "kjvText": "He shall shake off his unripe grape",
+      "highlightedWord": "He shall shake off"
+    },
+    {
+      "reference": "Job 21:27",
+      "book": "Job",
+      "chapter": 21,
+      "verse": 27,
+      "hebrewText": "וּ֝מְזִמּ֗וֹת עָלַ֥י  תַּחְמֹֽסוּ׃",
+      "kjvText": "and the devices [which] ye wrongfully imagine against me.",
+      "highlightedWord": "[which] ye wrongfully imagine"
+    },
+    {
+      "reference": "Proverbs 8:36",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 36,
+      "hebrewText": "וְֽ֭חֹטְאִי  חֹמֵ֣ס   נַפְשׁ֑וֹ כָּל־",
+      "kjvText": "But he that sinneth against me wrongeth his own soul:",
+      "highlightedWord": "against me wrongeth"
+    },
+    {
+      "reference": "Jeremiah 13:22",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 22,
+      "hebrewText": "נִגְל֥וּ שׁוּלַ֖יִךְ  נֶחְמְס֥וּ   עֲקֵבָֽיִךְ׃",
+      "kjvText": "discovered, [and] thy heels made bare.",
+      "highlightedWord": "made bare."
+    },
+    {
+      "reference": "Jeremiah 22:3",
+      "book": "Jeremiah",
+      "chapter": 22,
+      "verse": 3,
+      "hebrewText": "תֹּנוּ֙ אַל־  תַּחְמֹ֔סוּ   וְדָ֣ם נָקִ֔י",
+      "kjvText": "and do no wrong, do no violence to the stranger,",
+      "highlightedWord": "do no violence"
+    },
+    {
+      "reference": "Lamentations 2:6",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "וַיַּחְמֹ֤ס   כַּגַּן֙ שֻׂכּ֔וֹ",
+      "kjvText": "And he hath violently taken away his tabernacle,",
+      "highlightedWord": "And he hath violently taken away"
+    },
+    {
+      "reference": "Ezekiel 22:26",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 26,
+      "hebrewText": "כֹּהֲנֶ֜יהָ  חָמְס֣וּ   תוֹרָתִי֮ וַיְחַלְּל֣וּ",
+      "kjvText": "Her priests have violated my law,",
+      "highlightedWord": "have violated"
+    },
+    {
+      "reference": "Zephaniah 3:4",
+      "book": "Zephaniah",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "חִלְּלוּ־ קֹ֔דֶשׁ  חָמְס֖וּ   תּוֹרָֽה׃",
+      "kjvText": "the sanctuary, they have done violence to the law.",
+      "highlightedWord": "they have done violence"
+    }
+  ]
+}

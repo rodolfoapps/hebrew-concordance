@@ -1,0 +1,44 @@
+{
+  "number": "H0174",
+  "lemma": "אֲהָלִים",
+  "translit": "ahalim",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Numbers 24:6",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "עֲלֵ֣י נָהָ֑ר  כַּאֲהָלִים֙   נָטַ֣ע יְהוָ֔ה",
+      "kjvText": "by the river's side, as the trees of lign aloes which the LORD",
+      "highlightedWord": "as the trees of lign aloes"
+    },
+    {
+      "reference": "Psalm 45:8",
+      "book": "Psalm",
+      "chapter": 45,
+      "verse": 8,
+      "hebrewText": "מֹר־  וַאֲהָל֣וֹת   קְ֭צִיעוֹת כָּל־",
+      "kjvText": "[smell] of myrrh, and aloes, [and] cassia,",
+      "highlightedWord": "and aloes,"
+    },
+    {
+      "reference": "Proverbs 7:17",
+      "book": "Proverbs",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "מִשְׁכָּבִ֑י מֹ֥ר  אֲ֝הָלִ֗ים   וְקִנָּמֽוֹן׃",
+      "kjvText": "with myrrh, aloes, and cinnamon.",
+      "highlightedWord": "aloes,"
+    },
+    {
+      "reference": "Songs 4:14",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "לְבוֹנָ֑ה מֹ֚ר  וַאֲהָל֔וֹת   עִ֖ם כָּל־",
+      "kjvText": "myrrh and aloes, with all the chief",
+      "highlightedWord": "and aloes,"
+    }
+  ]
+}

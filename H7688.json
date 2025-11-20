@@ -1,0 +1,35 @@
+{
+  "number": "H7688",
+  "lemma": "שָׁגַח",
+  "translit": "shagach",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 33:14",
+      "book": "Psalm",
+      "chapter": 33,
+      "verse": 14,
+      "hebrewText": "מִֽמְּכוֹן־ שִׁבְתּ֥וֹ  הִשְׁגִּ֑יחַ   אֶ֖ל כָּל־",
+      "kjvText": "of his habitation he looketh upon all the inhabitants",
+      "highlightedWord": "he looketh"
+    },
+    {
+      "reference": "Songs 2:9",
+      "book": "Songs",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "אַחַ֣ר כָּתְלֵ֔נוּ  מַשְׁגִּ֙יחַ֙   מִן־ הַֽחֲלֹּנ֔וֹת",
+      "kjvText": "our wall, he looketh forth at the windows,",
+      "highlightedWord": "he looketh forth"
+    },
+    {
+      "reference": "Isaiah 14:16",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 16,
+      "hebrewText": "רֹאֶ֙יךָ֙ אֵלֶ֣יךָ  יַשְׁגִּ֔יחוּ   אֵלֶ֖יךָ יִתְבּוֹנָ֑נוּ",
+      "kjvText": "They that see thee shall narrowly look upon thee, [and] consider",
+      "highlightedWord": "thee shall narrowly look"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H5338",
+  "lemma": "נְצַל",
+  "translit": "netsal",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:29",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 29,
+      "hebrewText": "דִּֽי־ יִכֻּ֥ל  לְהַצָּלָ֖ה   כִּדְנָֽה׃",
+      "kjvText": "God that can deliver after this sort.",
+      "highlightedWord": "deliver"
+    },
+    {
+      "reference": "Daniel 6:14",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 14,
+      "hebrewText": "הֲוָ֥א מִשְׁתַּדַּ֖ר  לְהַצָּלוּתֵֽהּ׃",
+      "kjvText": "of the sun to deliver him.",
+      "highlightedWord": "to deliver"
+    },
+    {
+      "reference": "Daniel 6:27",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 27,
+      "hebrewText": "מְשֵׁיזִ֣ב  וּמַצִּ֗ל   וְעָבֵד֙ אָתִ֣ין",
+      "kjvText": "He delivereth and rescueth, and he worketh",
+      "highlightedWord": "and rescueth,"
+    }
+  ]
+}

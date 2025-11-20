@@ -1,0 +1,35 @@
+{
+  "number": "H5016",
+  "lemma": "נְבוּאָה",
+  "translit": "nebuah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 9:29",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 29,
+      "hebrewText": "הַנָּבִ֔יא וְעַל־  נְבוּאַ֞ת   אֲחִיָּ֣ה הַשִּֽׁילוֹנִ֗י",
+      "kjvText": "the prophet, and in the prophecy of Ahijah",
+      "highlightedWord": "and in the prophecy"
+    },
+    {
+      "reference": "2 Chronicles 15:8",
+      "book": "2 Chronicles",
+      "chapter": 15,
+      "verse": 8,
+      "hebrewText": "הַדְּבָרִ֣ים הָאֵ֗לֶּה  וְהַנְּבוּאָה֮   עֹדֵ֣ד הַנָּבִיא֒",
+      "kjvText": "these words, and the prophecy of Oded",
+      "highlightedWord": "and the prophecy"
+    },
+    {
+      "reference": "Nehemiah 6:12",
+      "book": "Nehemiah",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "שְׁלָח֑וֹ כִּ֤י  הַנְּבוּאָה֙   דִּבֶּ֣ר עָלַ֔י",
+      "kjvText": "him; but that he pronounced this prophecy against me: for Tobiah",
+      "highlightedWord": "this prophecy"
+    }
+  ]
+}

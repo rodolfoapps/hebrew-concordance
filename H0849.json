@@ -1,0 +1,26 @@
+{
+  "number": "H0849",
+  "lemma": "אֶשְׁתַּדּוּר",
+  "translit": "eshtaddur",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:15",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "מַלְכִין֙ וּמְדִנָ֔ן  וְאֶשְׁתַּדּוּר֙   עָבְדִ֣ין בְּגַוַּ֔הּ",
+      "kjvText": "and that they have moved sedition within the same",
+      "highlightedWord": "sedition"
+    },
+    {
+      "reference": "Ezra 4:19",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 19,
+      "hebrewText": "מִֽתְנַשְּׂאָ֑ה וּמְרַ֥ד  וְאֶשְׁתַּדּ֖וּר   מִתְעֲבֶד־ בַּֽהּ׃",
+      "kjvText": "and [that] rebellion and sedition have been made",
+      "highlightedWord": "and sedition"
+    }
+  ]
+}

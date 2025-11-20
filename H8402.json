@@ -1,0 +1,35 @@
+{
+  "number": "H8402",
+  "lemma": "תִּבְנִי",
+  "translit": "Tibni",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 16:21",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 21,
+      "hebrewText": "הָ֠יָה אַחֲרֵ֨י  תִבְנִ֤י   בֶן־ גִּינַת֙",
+      "kjvText": "followed Tibni the son",
+      "highlightedWord": "Tibni"
+    },
+    {
+      "reference": "1 Kings 16:22",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 22,
+      "hebrewText": "אֲשֶׁ֥ר אַחֲרֵ֖י  תִּבְנִ֣י   בֶן־ גִּינַ֑ת",
+      "kjvText": "that followed Tibni the son",
+      "highlightedWord": "Tibni"
+    },
+    {
+      "reference": "1 Kings 16:22",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 22,
+      "hebrewText": "גִּינַ֑ת וַיָּ֣מָת  תִּבְנִ֔י   וַיִּמְלֹ֖ךְ עָמְרִֽי׃",
+      "kjvText": "of Ginath: so Tibni died,",
+      "highlightedWord": "so Tibni"
+    }
+  ]
+}

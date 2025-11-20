@@ -1,0 +1,26 @@
+{
+  "number": "H7446",
+  "lemma": "רִסָּה",
+  "translit": "Rissah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 33:21",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 21,
+      "hebrewText": "מִלִּבְנָ֑ה וַֽיַּחֲנ֖וּ  בְּרִסָּֽה׃",
+      "kjvText": "from Libnah, and pitched at Rissah.",
+      "highlightedWord": "at Rissah."
+    },
+    {
+      "reference": "Numbers 33:22",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 22,
+      "hebrewText": "וַיִּסְע֖וּ  מֵרִסָּ֑ה   וַֽיַּחֲנ֖וּ בִּקְהֵלָֽתָה׃",
+      "kjvText": "And they journeyed from Rissah, and pitched",
+      "highlightedWord": "from Rissah,"
+    }
+  ]
+}

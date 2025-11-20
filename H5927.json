@@ -1,0 +1,2708 @@
+{
+  "number": "H5927",
+  "lemma": "עָלָה",
+  "translit": "alah",
+  "totalOccurrences": 888,
+  "occurrences": [
+    {
+      "reference": "Genesis 2:6",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "וְאֵ֖ד  יַֽעֲלֶ֣ה   מִן־ הָאָ֑רֶץ",
+      "kjvText": "But there went up a mist from",
+      "highlightedWord": "But there went up"
+    },
+    {
+      "reference": "Genesis 8:20",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 20,
+      "hebrewText": "הָע֣וֹף הַטָּהֹ֔ר  וַיַּ֥עַל   עֹלֹ֖ת בַּמִּזְבֵּֽחַ׃",
+      "kjvText": "fowl, and offered burnt offerings",
+      "highlightedWord": "and offered"
+    },
+    {
+      "reference": "Genesis 13:1",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 1,
+      "hebrewText": "וַיַּעַל֩   אַבְרָ֨ם מִמִּצְרַ֜יִם",
+      "kjvText": "And Abram went up out of Egypt,",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Genesis 17:22",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 22,
+      "hebrewText": "לְדַבֵּ֣ר אִתּ֑וֹ  וַיַּ֣עַל   אֱלֹהִ֔ים מֵעַ֖ל",
+      "kjvText": "with him, and God went up from Abraham.",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Genesis 19:15",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 15,
+      "hebrewText": "וּכְמוֹ֙ הַשַּׁ֣חַר  עָלָ֔ה   וַיָּאִ֥יצוּ הַמַּלְאָכִ֖ים",
+      "kjvText": "the morning arose, then the angels",
+      "highlightedWord": "arose,"
+    },
+    {
+      "reference": "Genesis 19:28",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 28,
+      "hebrewText": "וַיַּ֗רְא וְהִנֵּ֤ה  עָלָה֙   קִיטֹ֣ר הָאָ֔רֶץ",
+      "kjvText": "of the country went up as the smoke",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Genesis 19:30",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 30,
+      "hebrewText": "וַיַּעַל֩   ל֨וֹט מִצּ֜וֹעַר",
+      "kjvText": "And Lot went up out of Zoar, and dwelt",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Genesis 22:2",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 2,
+      "hebrewText": "אֶ֖רֶץ הַמֹּרִיָּ֑ה  וְהַעֲלֵ֤הוּ   שָׁם֙ לְעֹלָ֔ה",
+      "kjvText": "of Moriah; and offer him there for a burnt offering",
+      "highlightedWord": "and offer him"
+    },
+    {
+      "reference": "Genesis 22:13",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 13,
+      "hebrewText": "אֶת־ הָאַ֔יִל  וַיַּעֲלֵ֥הוּ   לְעֹלָ֖ה תַּ֥חַת",
+      "kjvText": "the ram, and offered him up for a burnt offering",
+      "highlightedWord": "and offered him up"
+    },
+    {
+      "reference": "Genesis 24:16",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 16,
+      "hebrewText": "וַתְּמַלֵּ֥א כַדָּ֖הּ  וַתָּֽעַל׃",
+      "kjvText": "and filled her pitcher, and came up.",
+      "highlightedWord": "and came up."
+    },
+    {
+      "reference": "Genesis 26:23",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 23,
+      "hebrewText": "וַיַּ֥עַל   מִשָּׁ֖ם בְּאֵ֥ר",
+      "kjvText": "And he went up from thence to Beersheba.",
+      "highlightedWord": "And he went up"
+    },
+    {
+      "reference": "Genesis 28:12",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 12,
+      "hebrewText": "מַלְאֲכֵ֣י אֱלֹהִ֔ים  עֹלִ֥ים   וְיֹרְדִ֖ים בּֽוֹ׃",
+      "kjvText": "of God ascending and descending",
+      "highlightedWord": "ascending"
+    },
+    {
+      "reference": "Genesis 31:10",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 10,
+      "hebrewText": "וְהִנֵּ֤ה הָֽעַתֻּדִים֙  הָעֹלִ֣ים   עַל־ הַצֹּ֔אן",
+      "kjvText": "and, behold, the rams which leaped upon the cattle",
+      "highlightedWord": "which leaped"
+    },
+    {
+      "reference": "Genesis 31:12",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 12,
+      "hebrewText": "כָּל־ הָֽעַתֻּדִים֙  הָעֹלִ֣ים   עַל־ הַצֹּ֔אן",
+      "kjvText": "all the rams which leap upon the cattle",
+      "highlightedWord": "which leap"
+    },
+    {
+      "reference": "Genesis 32:24",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 24,
+      "hebrewText": "עִמּ֔וֹ עַ֖ד  עֲל֥וֹת   הַשָּֽׁחַר׃",
+      "kjvText": "a man with him until the breaking of the day.",
+      "highlightedWord": "with him until the breaking"
+    },
+    {
+      "reference": "Genesis 32:26",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 26,
+      "hebrewText": "שַׁלְּחֵ֔נִי כִּ֥י  עָלָ֖ה   הַשָּׁ֑חַר וַיֹּ֙אמֶר֙",
+      "kjvText": "for the day breaketh. And he said,",
+      "highlightedWord": "breaketh."
+    },
+    {
+      "reference": "Genesis 35:1",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 1,
+      "hebrewText": "יַעֲקֹ֔ב ק֛וּם  עֲלֵ֥ה   בֵֽית־ אֵ֖ל",
+      "kjvText": "Arise, go up to Bethel,",
+      "highlightedWord": "go up"
+    },
+    {
+      "reference": "Genesis 35:3",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 3,
+      "hebrewText": "וְנָק֥וּמָה  וְנַעֲלֶ֖ה   בֵּֽית־ אֵ֑ל",
+      "kjvText": "And let us arise, and go up to Bethel;",
+      "highlightedWord": "and go up"
+    },
+    {
+      "reference": "Genesis 35:13",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 13,
+      "hebrewText": "וַיַּ֥עַל   מֵעָלָ֖יו אֱלֹהִ֑ים",
+      "kjvText": "And God went up from him in the place",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Genesis 37:28",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 28,
+      "hebrewText": "סֹֽחֲרִ֗ים וַֽיִּמְשְׁכוּ֙  וַיַּֽעֲל֤וּ   אֶת־ יוֹסֵף֙",
+      "kjvText": "and they drew and lifted up Joseph",
+      "highlightedWord": "and lifted up"
+    },
+    {
+      "reference": "Genesis 38:12",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 12,
+      "hebrewText": "וַיִּנָּ֣חֶם יְהוּדָ֗ה  וַיַּ֜עַל   עַל־ גֹּֽזֲזֵ֤י",
+      "kjvText": "was comforted, and went up unto his sheepshearers",
+      "highlightedWord": "and went up"
+    },
+    {
+      "reference": "Genesis 38:13",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 13,
+      "hebrewText": "הִנֵּ֥ה חָמִ֛יךְ  עֹלֶ֥ה   תִמְנָ֖תָה לָגֹ֥ז",
+      "kjvText": "Behold thy father in law goeth up to Timnath",
+      "highlightedWord": "goeth up"
+    },
+    {
+      "reference": "Genesis 40:10",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 10,
+      "hebrewText": "וְהִ֤יא כְפֹרַ֙חַת֙  עָלְתָ֣ה   נִצָּ֔הּ הִבְשִׁ֥ילוּ",
+      "kjvText": "[and] her blossoms shot forth; and the clusters",
+      "highlightedWord": "shot forth;"
+    },
+    {
+      "reference": "Genesis 41:2",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 2,
+      "hebrewText": "מִן־ הַיְאֹ֗ר  עֹלֹת֙   שֶׁ֣בַע פָּר֔וֹת",
+      "kjvText": "And, behold, there came up out of the river",
+      "highlightedWord": "And, behold, there came up"
+    },
+    {
+      "reference": "Genesis 41:3",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 3,
+      "hebrewText": "פָּר֣וֹת אֲחֵר֗וֹת  עֹל֤וֹת   אַחֲרֵיהֶן֙ מִן־",
+      "kjvText": "kine came up after them",
+      "highlightedWord": "came up"
+    },
+    {
+      "reference": "Genesis 41:5",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 5,
+      "hebrewText": "שֶׁ֣בַע שִׁבֳּלִ֗ים  עֹל֛וֹת   בְּקָנֶ֥ה אֶחָ֖ד",
+      "kjvText": "ears of corn came up upon one",
+      "highlightedWord": "came up"
+    },
+    {
+      "reference": "Genesis 41:18",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 18,
+      "hebrewText": "מִן־ הַיְאֹ֗ר  עֹלֹת֙   שֶׁ֣בַע פָּר֔וֹת",
+      "kjvText": "And, behold, there came up out of the river",
+      "highlightedWord": "And, behold, there came up"
+    },
+    {
+      "reference": "Genesis 41:19",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 19,
+      "hebrewText": "פָּר֤וֹת אֲחֵרוֹת֙  עֹל֣וֹת   אַחֲרֵיהֶ֔ן דַּלּ֨וֹת",
+      "kjvText": "other kine came up after them, poor",
+      "highlightedWord": "came up"
+    },
+    {
+      "reference": "Genesis 41:22",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 22,
+      "hebrewText": "שֶׁ֣בַע שִׁבֳּלִ֗ים  עֹלֹ֛ת   בְּקָנֶ֥ה אֶחָ֖ד",
+      "kjvText": "ears came up in one",
+      "highlightedWord": "came up"
+    },
+    {
+      "reference": "Genesis 41:27",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 27,
+      "hebrewText": "הָֽרַקּ֨וֹת וְהָרָעֹ֜ת  הָעֹלֹ֣ת   אַחֲרֵיהֶ֗ן שֶׁ֤בַע",
+      "kjvText": "kine that came up after them",
+      "highlightedWord": "that came up"
+    },
+    {
+      "reference": "Genesis 44:17",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 17,
+      "hebrewText": "עָ֔בֶד וְאַתֶּ֕ם  עֲל֥וּ   לְשָׁל֖וֹם אֶל־",
+      "kjvText": "he shall be my servant; and as for you, get you up in peace",
+      "highlightedWord": "and as for you, get you up"
+    },
+    {
+      "reference": "Genesis 44:24",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 24,
+      "hebrewText": "וַיְהִי֙ כִּ֣י  עָלִ֔ינוּ   אֶֽל־ עַבְדְּךָ֖",
+      "kjvText": "And it came to pass when we came up unto thy servant",
+      "highlightedWord": "And it came to pass when we came up"
+    },
+    {
+      "reference": "Genesis 44:33",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 33,
+      "hebrewText": "לַֽאדֹנִ֑י וְהַנַּ֖עַר  יַ֥עַל   עִם־ אֶחָֽיו׃",
+      "kjvText": "and let the lad go up with his brethren.",
+      "highlightedWord": "go up"
+    },
+    {
+      "reference": "Genesis 44:34",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 34,
+      "hebrewText": "כִּי־ אֵיךְ֙  אֶֽעֱלֶ֣ה   אֶל־ אָבִ֔י",
+      "kjvText": "For how shall I go up to my father,",
+      "highlightedWord": "shall I go up"
+    },
+    {
+      "reference": "Genesis 45:9",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 9,
+      "hebrewText": "מַהֲרוּ֮  וַעֲל֣וּ   אֶל־ אָבִי֒",
+      "kjvText": "Haste ye, and go up to my father,",
+      "highlightedWord": "ye, and go up"
+    },
+    {
+      "reference": "Genesis 45:25",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 25,
+      "hebrewText": "וַֽיַּעֲל֖וּ   מִמִּצְרָ֑יִם וַיָּבֹ֙אוּ֙",
+      "kjvText": "And they went up out of Egypt,",
+      "highlightedWord": "And they went up"
+    },
+    {
+      "reference": "Genesis 46:4",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 4,
+      "hebrewText": "מִצְרַ֔יְמָה וְאָנֹכִ֖י  אַֽעַלְךָ֣   גַם־ עָלֹ֑ה",
+      "kjvText": "with thee into Egypt; and I will also surely bring thee up",
+      "highlightedWord": "and I will also surely"
+    },
+    {
+      "reference": "Genesis 46:4",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 4,
+      "hebrewText": "אַֽעַלְךָ֣ גַם־  עָלֹ֑ה   וְיוֹסֵ֕ף יָשִׁ֥ית",
+      "kjvText": "and I will also surely bring thee up [again]: and Joseph",
+      "highlightedWord": "bring thee up"
+    },
+    {
+      "reference": "Genesis 46:29",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 29,
+      "hebrewText": "יוֹסֵף֙ מֶרְכַּבְתּ֔וֹ  וַיַּ֛עַל   לִקְרַֽאת־ יִשְׂרָאֵ֥ל",
+      "kjvText": "his chariot, and went up to meet",
+      "highlightedWord": "and went up"
+    },
+    {
+      "reference": "Genesis 46:31",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 31,
+      "hebrewText": "בֵּ֣ית אָבִ֔יו  אֶעֱלֶ֖ה   וְאַגִּ֣ידָה לְפַרְעֹ֑ה",
+      "kjvText": "house, I will go up, and shew",
+      "highlightedWord": "I will go up,"
+    },
+    {
+      "reference": "Genesis 49:4",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 4,
+      "hebrewText": "תּוֹתַ֔ר כִּ֥י  עָלִ֖יתָ   מִשְׁכְּבֵ֣י אָבִ֑יךָ",
+      "kjvText": "thou shalt not excel; because thou wentest up to thy father's",
+      "highlightedWord": "because thou wentest up"
+    },
+    {
+      "reference": "Genesis 49:4",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 4,
+      "hebrewText": "חִלַּ֖לְתָּ יְצוּעִ֥י  עָלָֽה׃   פ",
+      "kjvText": "then defiledst thou [it]: he went up to my couch.",
+      "highlightedWord": "[it]: he went up"
+    },
+    {
+      "reference": "Genesis 49:9",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 9,
+      "hebrewText": "מִטֶּ֖רֶף בְּנִ֣י  עָלִ֑יתָ   כָּרַ֨ע רָבַ֧ץ",
+      "kjvText": "my son, thou art gone up: he stooped down,",
+      "highlightedWord": "thou art gone up:"
+    },
+    {
+      "reference": "Genesis 50:5",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 5,
+      "hebrewText": "תִּקְבְּרֵ֑נִי וְעַתָּ֗ה  אֶֽעֱלֶה־   נָּ֛א וְאֶקְבְּרָ֥ה",
+      "kjvText": "there shalt thou bury me. Now therefore let me go up, I pray thee, and bury",
+      "highlightedWord": "Now therefore let me go up,"
+    },
+    {
+      "reference": "Genesis 50:6",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 6,
+      "hebrewText": "וַיֹּ֖אמֶר פַּרְעֹ֑ה  עֲלֵ֛ה   וּקְבֹ֥ר אֶת־",
+      "kjvText": "said, Go up, and bury",
+      "highlightedWord": "Go up,"
+    },
+    {
+      "reference": "Genesis 50:7",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 7,
+      "hebrewText": "וַיַּ֥עַל   יוֹסֵ֖ף לִקְבֹּ֣ר",
+      "kjvText": "And Joseph went up to bury his father:",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Genesis 50:7",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 7,
+      "hebrewText": "אֶת־ אָבִ֑יו  וַיַּֽעֲל֨וּ   אִתּ֜וֹ כָּל־",
+      "kjvText": "his father: and with him went up all the servants",
+      "highlightedWord": "and with him went up"
+    },
+    {
+      "reference": "Genesis 50:9",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 9,
+      "hebrewText": "וַיַּ֣עַל   עִמּ֔וֹ גַּם־",
+      "kjvText": "And there went up with him both chariots",
+      "highlightedWord": "And there went up"
+    },
+    {
+      "reference": "Genesis 50:14",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 14,
+      "hebrewText": "וְאֶחָ֔יו וְכָל־  הָעֹלִ֥ים   אִתּ֖וֹ לִקְבֹּ֣ר",
+      "kjvText": "he, and his brethren, and all that went up with him to bury",
+      "highlightedWord": "and all that went up"
+    },
+    {
+      "reference": "Genesis 50:24",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 24,
+      "hebrewText": "יִפְקֹ֣ד אֶתְכֶ֗ם  וְהֶעֱלָ֤ה   אֶתְכֶם֙ מִן־",
+      "kjvText": "visit you, and bring you out of this land",
+      "highlightedWord": "you, and bring you out"
+    },
+    {
+      "reference": "Genesis 50:25",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 25,
+      "hebrewText": "אֱלֹהִים֙ אֶתְכֶ֔ם  וְהַעֲלִתֶ֥ם   אֶת־ עַצְמֹתַ֖י",
+      "kjvText": "visit you, and ye shall carry up my bones",
+      "highlightedWord": "you, and ye shall carry up"
+    },
+    {
+      "reference": "Exodus 1:10",
+      "book": "Exodus",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "וְנִלְחַם־ בָּ֖נוּ  וְעָלָ֥ה   מִן־ הָאָֽרֶץ׃",
+      "kjvText": "and fight against us, and [so] get them up out of the land.",
+      "highlightedWord": "against us, and [so] get them up"
+    },
+    {
+      "reference": "Exodus 2:23",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "הָעֲבֹדָ֖ה וַיִּזְעָ֑קוּ  וַתַּ֧עַל   שַׁוְעָתָ֛ם אֶל־",
+      "kjvText": "and their cry came up unto God",
+      "highlightedWord": "came up"
+    },
+    {
+      "reference": "Exodus 3:8",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "מִיַּ֣ד מִצְרַ֗יִם  וּֽלְהַעֲלֹתוֹ֮   מִן־ הָאָ֣רֶץ",
+      "kjvText": "of the Egyptians, and to bring them up out of that land",
+      "highlightedWord": "and to bring"
+    },
+    {
+      "reference": "Exodus 3:17",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "וָאֹמַ֗ר  אַעֲלֶ֣ה   אֶתְכֶם֮ מֵעֳנִ֣י",
+      "kjvText": "And I have said, I will bring you up out of the affliction",
+      "highlightedWord": "I will bring"
+    },
+    {
+      "reference": "Exodus 8:3",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "הַיְאֹר֮ צְפַרְדְּעִים֒  וְעָלוּ֙   וּבָ֣אוּ בְּבֵיתֶ֔ךָ",
+      "kjvText": "abundantly, which shall go up and come",
+      "highlightedWord": "which shall go up"
+    },
+    {
+      "reference": "Exodus 8:4",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "וּבְכָל־ עֲבָדֶ֑יךָ  יַעֲל֖וּ   הַֽצְפַרְדְּעִֽים׃",
+      "kjvText": "And the frogs shall come up both on thee, and upon thy people,",
+      "highlightedWord": "shall come up"
+    },
+    {
+      "reference": "Exodus 8:5",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "וְעַל־ הָאֲגַמִּ֑ים  וְהַ֥עַל   אֶת־ הַֽצְפַרְדְּעִ֖ים",
+      "kjvText": "and cause frogs to come up upon the land",
+      "highlightedWord": "to come up"
+    },
+    {
+      "reference": "Exodus 8:6",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "מֵימֵ֣י מִצְרָ֑יִם  וַתַּ֙עַל֙   הַצְּפַרְדֵּ֔עַ וַתְּכַ֖ס",
+      "kjvText": "and the frogs came up, and covered",
+      "highlightedWord": "came up,"
+    },
+    {
+      "reference": "Exodus 8:7",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "הַֽחֲרְטֻמִּ֖ים בְּלָטֵיהֶ֑ם  וַיַּעֲל֥וּ   אֶת־ הַֽצְפַרְדְּעִ֖ים",
+      "kjvText": "so with their enchantments, and brought up frogs",
+      "highlightedWord": "and brought up"
+    },
+    {
+      "reference": "Exodus 10:12",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "מִצְרַ֙יִם֙ בָּֽאַרְבֶּ֔ה  וְיַ֖עַל   עַל־ אֶ֣רֶץ",
+      "kjvText": "for the locusts, that they may come up upon the land",
+      "highlightedWord": "that they may come up"
+    },
+    {
+      "reference": "Exodus 10:14",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "וַיַּ֣עַל   הָֽאַרְבֶּ֗ה עַ֚ל",
+      "kjvText": "And the locusts went up over all the land",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Exodus 12:38",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 38,
+      "hebrewText": "עֵ֥רֶב רַ֖ב  עָלָ֣ה   אִתָּ֑ם וְצֹ֣אן",
+      "kjvText": "multitude went up also with them; and flocks,",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Exodus 13:18",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 18,
+      "hebrewText": "ס֑וּף וַחֲמֻשִׁ֛ים  עָל֥וּ   בְנֵי־ יִשְׂרָאֵ֖ל",
+      "kjvText": "of Israel went up harnessed",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Exodus 13:19",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 19,
+      "hebrewText": "אֱלֹהִים֙ אֶתְכֶ֔ם  וְהַעֲלִיתֶ֧ם   אֶת־ עַצְמֹתַ֛י",
+      "kjvText": "my bones away hence with you.",
+      "highlightedWord": "away"
+    },
+    {
+      "reference": "Exodus 16:13",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 13,
+      "hebrewText": "וַיְהִ֣י בָעֶ֔רֶב  וַתַּ֣עַל   הַשְּׂלָ֔ו וַתְּכַ֖ס",
+      "kjvText": "the quails came up, and covered",
+      "highlightedWord": "came up,"
+    },
+    {
+      "reference": "Exodus 16:14",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 14,
+      "hebrewText": "וַתַּ֖עַל   שִׁכְבַ֣ת הַטָּ֑ל",
+      "kjvText": "that lay was gone up, behold, upon the face",
+      "highlightedWord": "was gone up,"
+    },
+    {
+      "reference": "Exodus 17:3",
+      "book": "Exodus",
+      "chapter": 17,
+      "verse": 3,
+      "hebrewText": "לָ֤מָּה זֶּה֙  הֶעֱלִיתָ֣נוּ   מִמִּצְרַ֔יִם לְהָמִ֥ית",
+      "kjvText": "and said, Wherefore [is] this [that] thou hast brought us up out of Egypt,",
+      "highlightedWord": "Wherefore [is] this [that] thou hast brought"
+    },
+    {
+      "reference": "Exodus 17:10",
+      "book": "Exodus",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "אַהֲרֹ֣ן וְח֔וּר  עָל֖וּ   רֹ֥אשׁ הַגִּבְעָֽה׃",
+      "kjvText": "and Hur went up to the top",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Exodus 19:3",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 3,
+      "hebrewText": "וּמֹשֶׁ֥ה  עָלָ֖ה   אֶל־ הָאֱלֹהִ֑ים",
+      "kjvText": "And Moses went up unto God,",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Exodus 19:12",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "הִשָּׁמְר֥וּ לָכֶ֛ם  עֲל֥וֹת   בָּהָ֖ר וּנְגֹ֣עַ",
+      "kjvText": "Take heed to yourselves, [that ye] go [not] up into the mount,",
+      "highlightedWord": "to yourselves, [that ye] go [not] up"
+    },
+    {
+      "reference": "Exodus 19:13",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 13,
+      "hebrewText": "הַיֹּבֵ֔ל הֵ֖מָּה  יַעֲל֥וּ   בָהָֽר׃",
+      "kjvText": "soundeth long, they shall come up to the mount.",
+      "highlightedWord": "they shall come up"
+    },
+    {
+      "reference": "Exodus 19:18",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 18,
+      "hebrewText": "יְהוָ֖ה בָּאֵ֑שׁ  וַיַּ֤עַל   עֲשָׁנוֹ֙ כְּעֶ֣שֶׁן",
+      "kjvText": "and the smoke thereof ascended as the smoke",
+      "highlightedWord": "thereof ascended"
+    },
+    {
+      "reference": "Exodus 19:20",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 20,
+      "hebrewText": "רֹ֥אשׁ הָהָ֖ר  וַיַּ֥עַל   מֹשֶֽׁה׃",
+      "kjvText": "of the mount; and Moses went up.",
+      "highlightedWord": "went up."
+    },
+    {
+      "reference": "Exodus 19:23",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 23,
+      "hebrewText": "יוּכַ֣ל הָעָ֔ם  לַעֲלֹ֖ת   אֶל־ הַ֣ר",
+      "kjvText": "cannot come up to mount",
+      "highlightedWord": "come up"
+    },
+    {
+      "reference": "Exodus 19:24",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 24,
+      "hebrewText": "לֶךְ־ רֵ֔ד  וְעָלִ֥יתָ   אַתָּ֖ה וְאַהֲרֹ֣ן",
+      "kjvText": "get thee down, and thou shalt come up, thou, and Aaron",
+      "highlightedWord": "and thou shalt come up,"
+    },
+    {
+      "reference": "Exodus 19:24",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 24,
+      "hebrewText": "אַל־ יֶֽהֶרְס֛וּ  לַעֲלֹ֥ת   אֶל־ יְהוָ֖ה",
+      "kjvText": "break through to come up unto the LORD,",
+      "highlightedWord": "to come up"
+    },
+    {
+      "reference": "Exodus 20:26",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 26,
+      "hebrewText": "וְלֹֽא־  תַעֲלֶ֥ה   בְמַעֲלֹ֖ת עַֽל־",
+      "kjvText": "Neither shalt thou go up by steps",
+      "highlightedWord": "Neither shalt thou go up"
+    },
+    {
+      "reference": "Exodus 24:1",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 1,
+      "hebrewText": "מֹשֶׁ֨ה אָמַ֜ר  עֲלֵ֣ה   אֶל־ יְהוָ֗ה",
+      "kjvText": "unto Moses, Come up unto the LORD,",
+      "highlightedWord": "Come up"
+    },
+    {
+      "reference": "Exodus 24:2",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 2,
+      "hebrewText": "וְהָעָ֕ם לֹ֥א  יַעֲל֖וּ   עִמּֽוֹ׃",
+      "kjvText": "neither shall the people go up with him.",
+      "highlightedWord": "go up"
+    },
+    {
+      "reference": "Exodus 24:5",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 5,
+      "hebrewText": "בְּנֵ֣י יִשְׂרָאֵ֔ל  וַיַּֽעֲל֖וּ   עֹלֹ֑ת וַֽיִּזְבְּח֞וּ",
+      "kjvText": "of Israel, which offered burnt offerings,",
+      "highlightedWord": "which offered"
+    },
+    {
+      "reference": "Exodus 24:9",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 9,
+      "hebrewText": "וַיַּ֥עַל   מֹשֶׁ֖ה וְאַהֲרֹ֑ן",
+      "kjvText": "Then went up Moses, and Aaron,",
+      "highlightedWord": "Then went up"
+    },
+    {
+      "reference": "Exodus 24:12",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 12,
+      "hebrewText": "אֶל־ מֹשֶׁ֗ה  עֲלֵ֥ה   אֵלַ֛י הָהָ֖רָה",
+      "kjvText": "unto Moses, Come up to me into the mount,",
+      "highlightedWord": "Come up"
+    },
+    {
+      "reference": "Exodus 24:13",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 13,
+      "hebrewText": "וִיהוֹשֻׁ֖עַ מְשָׁרְת֑וֹ  וַיַּ֥עַל   מֹשֶׁ֖ה אֶל־",
+      "kjvText": "and Moses went up into the mount",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Exodus 24:15",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 15,
+      "hebrewText": "וַיַּ֥עַל   מֹשֶׁ֖ה אֶל־",
+      "kjvText": "And Moses went up into the mount,",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Exodus 24:18",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 18,
+      "hebrewText": "בְּת֥וֹךְ הֶעָנָ֖ן  וַיַּ֣עַל   אֶל־ הָהָ֑ר",
+      "kjvText": "of the cloud, and gat him up into the mount:",
+      "highlightedWord": "and gat him up"
+    },
+    {
+      "reference": "Exodus 25:37",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 37,
+      "hebrewText": "נֵרֹתֶ֖יהָ שִׁבְעָ֑ה  וְהֶֽעֱלָה֙   אֶת־ נֵ֣רֹתֶ֔יהָ",
+      "kjvText": "lamps thereof: and they shall light the lamps",
+      "highlightedWord": "thereof: and they shall light"
+    },
+    {
+      "reference": "Exodus 27:20",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 20,
+      "hebrewText": "כָּתִ֖ית לַמָּא֑וֹר  לְהַעֲלֹ֥ת   נֵ֖ר תָּמִֽיד׃",
+      "kjvText": "to cause the lamp to burn always.",
+      "highlightedWord": "to burn"
+    },
+    {
+      "reference": "Exodus 30:8",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 8,
+      "hebrewText": "וּבְהַעֲלֹ֨ת   אַהֲרֹ֧ן אֶת־",
+      "kjvText": "And when Aaron lighteth the lamps",
+      "highlightedWord": "lighteth"
+    },
+    {
+      "reference": "Exodus 30:9",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 9,
+      "hebrewText": "לֹא־  תַעֲל֥וּ   עָלָ֛יו קְטֹ֥רֶת",
+      "kjvText": "Ye shall offer no strange incense",
+      "highlightedWord": "Ye shall offer"
+    },
+    {
+      "reference": "Exodus 32:1",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 1,
+      "hebrewText": "הָאִ֗ישׁ אֲשֶׁ֤ר  הֶֽעֱלָ֙נוּ֙   מֵאֶ֣רֶץ מִצְרַ֔יִם",
+      "kjvText": "the man that brought us up out of the land",
+      "highlightedWord": "that brought"
+    },
+    {
+      "reference": "Exodus 32:4",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 4,
+      "hebrewText": "יִשְׂרָאֵ֔ל אֲשֶׁ֥ר  הֶעֱל֖וּךָ   מֵאֶ֥רֶץ מִצְרָֽיִם׃",
+      "kjvText": "O Israel, which brought thee up out of the land",
+      "highlightedWord": "which brought"
+    },
+    {
+      "reference": "Exodus 32:6",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 6,
+      "hebrewText": "וַיַּשְׁכִּ֙ימוּ֙ מִֽמָּחֳרָ֔ת  וַיַּעֲל֣וּ   עֹלֹ֔ת וַיַּגִּ֖שׁוּ",
+      "kjvText": "on the morrow, and offered burnt offerings,",
+      "highlightedWord": "and offered"
+    },
+    {
+      "reference": "Exodus 32:7",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 7,
+      "hebrewText": "עַמְּךָ֔ אֲשֶׁ֥ר  הֶעֱלֵ֖יתָ   מֵאֶ֥רֶץ מִצְרָֽיִם׃",
+      "kjvText": "for thy people, which thou broughtest out of the land",
+      "highlightedWord": "which thou broughtest"
+    },
+    {
+      "reference": "Exodus 32:8",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 8,
+      "hebrewText": "יִשְׂרָאֵ֔ל אֲשֶׁ֥ר  הֶֽעֱל֖וּךָ   מֵאֶ֥רֶץ מִצְרָֽיִם׃",
+      "kjvText": "O Israel, which have brought thee up out of the land",
+      "highlightedWord": "which have brought thee up"
+    },
+    {
+      "reference": "Exodus 32:23",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 23,
+      "hebrewText": "הָאִ֗ישׁ אֲשֶׁ֤ר  הֶֽעֱלָ֙נוּ֙   מֵאֶ֣רֶץ מִצְרַ֔יִם",
+      "kjvText": "the man that brought us up out of the land",
+      "highlightedWord": "that brought us up"
+    },
+    {
+      "reference": "Exodus 32:30",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 30,
+      "hebrewText": "גְדֹלָ֑ה וְעַתָּה֙  אֶֽעֱלֶ֣ה   אֶל־ יְהוָ֔ה",
+      "kjvText": "sin: and now I will go up unto the LORD;",
+      "highlightedWord": "and now I will go up"
+    },
+    {
+      "reference": "Exodus 33:1",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 1,
+      "hebrewText": "מֹשֶׁה֙ לֵ֣ךְ  עֲלֵ֣ה   מִזֶּ֔ה אַתָּ֣ה",
+      "kjvText": "Depart, [and] go up hence, thou and the people",
+      "highlightedWord": "[and] go up"
+    },
+    {
+      "reference": "Exodus 33:1",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 1,
+      "hebrewText": "וְהָעָ֔ם אֲשֶׁ֥ר  הֶֽעֱלִ֖יתָ   מֵאֶ֣רֶץ מִצְרָ֑יִם",
+      "kjvText": "hence, thou and the people which thou hast brought up out of the land",
+      "highlightedWord": "which thou hast brought up"
+    },
+    {
+      "reference": "Exodus 33:3",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 3,
+      "hebrewText": "כִּי֩ לֹ֨א  אֶֽעֱלֶ֜ה   בְּקִרְבְּךָ֗ כִּ֤י",
+      "kjvText": "and honey: for I will not go up in the midst",
+      "highlightedWord": "for I will not go up"
+    },
+    {
+      "reference": "Exodus 33:5",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 5,
+      "hebrewText": "רֶ֧גַע אֶחָ֛ד  אֶֽעֱלֶ֥ה   בְקִרְבְּךָ֖ וְכִלִּיתִ֑יךָ",
+      "kjvText": "people: I will come up into the midst",
+      "highlightedWord": "I will come up"
+    },
+    {
+      "reference": "Exodus 33:12",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 12,
+      "hebrewText": "אֹמֵ֤ר אֵלַי֙  הַ֚עַל   אֶת־ הָעָ֣ם",
+      "kjvText": "thou sayest unto me, Bring up this people:",
+      "highlightedWord": "unto me, Bring up"
+    },
+    {
+      "reference": "Exodus 33:15",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 15,
+      "hebrewText": "הֹלְכִ֔ים אַֽל־  תַּעֲלֵ֖נוּ   מִזֶּֽה׃",
+      "kjvText": "go not [with me], carry us not up hence.",
+      "highlightedWord": "not [with me], carry us not up"
+    },
+    {
+      "reference": "Exodus 34:2",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 2,
+      "hebrewText": "נָכ֖וֹן לַבֹּ֑קֶר  וְעָלִ֤יתָ   בַבֹּ֙קֶר֙ אֶל־",
+      "kjvText": "in the morning, and come up in the morning",
+      "highlightedWord": "and come up"
+    },
+    {
+      "reference": "Exodus 34:3",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 3,
+      "hebrewText": "וְאִישׁ֙ לֹֽא־  יַעֲלֶ֣ה   עִמָּ֔ךְ וְגַם־",
+      "kjvText": "And no man shall come up with thee, neither",
+      "highlightedWord": "shall come up"
+    },
+    {
+      "reference": "Exodus 34:4",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 4,
+      "hebrewText": "מֹשֶׁ֤ה בַבֹּ֙קֶר֙  וַיַּ֙עַל֙   אֶל־ הַ֣ר",
+      "kjvText": "in the morning, and went up unto mount",
+      "highlightedWord": "and went up"
+    },
+    {
+      "reference": "Exodus 34:24",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 24,
+      "hebrewText": "אֶֽת־ אַרְצְךָ֔  בַּעֲלֹֽתְךָ֗   לֵרָאוֹת֙ אֶת־",
+      "kjvText": "thy land, when thou shalt go up to appear",
+      "highlightedWord": "when thou shalt go up"
+    },
+    {
+      "reference": "Exodus 40:4",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 4,
+      "hebrewText": "אֶת־ הַמְּנֹרָ֔ה  וְהַעֲלֵיתָ֖   אֶת־ נֵרֹתֶֽיהָ׃",
+      "kjvText": "in the candlestick, and light the lamps",
+      "highlightedWord": "and light"
+    },
+    {
+      "reference": "Exodus 40:25",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 25,
+      "hebrewText": "וַיַּ֥עַל   הַנֵּרֹ֖ת לִפְנֵ֣י",
+      "kjvText": "And he lighted the lamps before",
+      "highlightedWord": "And he lighted"
+    },
+    {
+      "reference": "Exodus 40:29",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 29,
+      "hebrewText": "אֹֽהֶל־ מוֹעֵ֑ד  וַיַּ֣עַל   עָלָ֗יו אֶת־",
+      "kjvText": "of the congregation, and offered upon it the burnt offering",
+      "highlightedWord": "and offered"
+    },
+    {
+      "reference": "Exodus 40:36",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 36,
+      "hebrewText": "וּבְהֵעָל֤וֹת   הֶֽעָנָן֙ מֵעַ֣ל",
+      "kjvText": "And when the cloud was taken up from",
+      "highlightedWord": "was taken up"
+    },
+    {
+      "reference": "Exodus 40:37",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 37,
+      "hebrewText": "וְאִם־ לֹ֥א  יֵעָלֶ֖ה   הֶעָנָ֑ן וְלֹ֣א",
+      "kjvText": "But if the cloud were not taken up, then they journeyed",
+      "highlightedWord": "were not taken up,"
+    },
+    {
+      "reference": "Exodus 40:37",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 37,
+      "hebrewText": "עַד־ י֖וֹם  הֵעָלֹתֽוֹ׃",
+      "kjvText": "not till the day that it was taken up.",
+      "highlightedWord": "that it was taken up."
+    },
+    {
+      "reference": "Leviticus 2:12",
+      "book": "Leviticus",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "הַמִּזְבֵּ֥חַ לֹא־  יַעֲל֖וּ   לְרֵ֥יחַ נִיחֹֽחַ׃",
+      "kjvText": "them unto the LORD: but they shall not be burnt on the altar",
+      "highlightedWord": "but they shall not be burnt"
+    },
+    {
+      "reference": "Leviticus 11:3",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "שֶׁ֙סַע֙ פְּרָסֹ֔ת  מַעֲלַ֥ת   גֵּרָ֖ה בַּבְּהֵמָ֑ה",
+      "kjvText": "and is clovenfooted, [and] cheweth the cud,",
+      "highlightedWord": "[and] cheweth"
+    },
+    {
+      "reference": "Leviticus 11:4",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 4,
+      "hebrewText": "לֹ֣א תֹֽאכְל֔וּ  מִֽמַּעֲלֵי֙   הַגֵּרָ֔ה וּמִמַּפְרִיסֵ֖י",
+      "kjvText": "these shall ye not eat of them that chew the cud,",
+      "highlightedWord": "of them that chew"
+    },
+    {
+      "reference": "Leviticus 11:4",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 4,
+      "hebrewText": "הַ֠גָּמָל כִּֽי־  מַעֲלֵ֨ה   גֵרָ֜ה ה֗וּא",
+      "kjvText": "[as] the camel, because he cheweth the cud,",
+      "highlightedWord": "because he cheweth"
+    },
+    {
+      "reference": "Leviticus 11:5",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 5,
+      "hebrewText": "הַשָּׁפָ֗ן כִּֽי־  מַעֲלֵ֤ה   גֵרָה֙ ה֔וּא",
+      "kjvText": "And the coney, because he cheweth the cud,",
+      "highlightedWord": "because he cheweth"
+    },
+    {
+      "reference": "Leviticus 11:6",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 6,
+      "hebrewText": "הָאַרְנֶ֗בֶת כִּֽי־  מַעֲלַ֤ת   גֵּרָה֙ הִ֔וא",
+      "kjvText": "And the hare, because he cheweth the cud,",
+      "highlightedWord": "because he cheweth"
+    },
+    {
+      "reference": "Leviticus 11:26",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 26,
+      "hebrewText": "וְגֵרָה֙ אֵינֶ֣נָּה  מַעֲלָ֔ה   טְמֵאִ֥ים הֵ֖ם",
+      "kjvText": "and [is] not clovenfooted, nor cheweth the cud,",
+      "highlightedWord": "nor cheweth"
+    },
+    {
+      "reference": "Leviticus 11:45",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 45,
+      "hebrewText": "אֲנִ֣י יְהוָ֗ה  הַֽמַּעֲלֶ֤ה   אֶתְכֶם֙ מֵאֶ֣רֶץ",
+      "kjvText": "For I [am] the LORD that bringeth you up out of the land",
+      "highlightedWord": "that bringeth"
+    },
+    {
+      "reference": "Leviticus 14:20",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 20,
+      "hebrewText": "וְהֶעֱלָ֧ה   הַכֹּהֵ֛ן אֶת־",
+      "kjvText": "And the priest shall offer the burnt offering",
+      "highlightedWord": "shall offer"
+    },
+    {
+      "reference": "Leviticus 16:9",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 9,
+      "hebrewText": "הַשָּׂעִ֔יר אֲשֶׁ֨ר  עָלָ֥ה   עָלָ֛יו הַגּוֹרָ֖ל",
+      "kjvText": "lot fell, and offer",
+      "highlightedWord": "fell,"
+    },
+    {
+      "reference": "Leviticus 16:10",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 10,
+      "hebrewText": "וְהַשָּׂעִ֗יר אֲשֶׁר֩  עָלָ֨ה   עָלָ֤יו הַגּוֹרָל֙",
+      "kjvText": "on which the lot fell to be the scapegoat,",
+      "highlightedWord": "fell"
+    },
+    {
+      "reference": "Leviticus 17:8",
+      "book": "Leviticus",
+      "chapter": 17,
+      "verse": 8,
+      "hebrewText": "בְּתוֹכָ֑ם אֲשֶׁר־  יַעֲלֶ֥ה   עֹלָ֖ה אוֹ־",
+      "kjvText": "among you, that offereth a burnt offering",
+      "highlightedWord": "you, that offereth"
+    },
+    {
+      "reference": "Leviticus 19:19",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 19,
+      "hebrewText": "שַֽׁעַטְנֵ֔ז לֹ֥א  יַעֲלֶ֖ה   עָלֶֽיךָ׃ פ",
+      "kjvText": "of linen and woollen come upon thee.",
+      "highlightedWord": "come"
+    },
+    {
+      "reference": "Leviticus 24:2",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 2,
+      "hebrewText": "כָּתִ֖ית לַמָּא֑וֹר  לְהַעֲלֹ֥ת   נֵ֖ר תָּמִֽיד׃",
+      "kjvText": "to cause the lamps to burn continually.",
+      "highlightedWord": "to burn"
+    },
+    {
+      "reference": "Numbers 8:2",
+      "book": "Numbers",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "וְאָמַרְתָּ֖ אֵלָ֑יו  בְּהַעֲלֹֽתְךָ֙   אֶת־ הַנֵּרֹ֔ת",
+      "kjvText": "and say unto him, When thou lightest the lamps,",
+      "highlightedWord": "unto him, When thou lightest"
+    },
+    {
+      "reference": "Numbers 8:3",
+      "book": "Numbers",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "פְּנֵ֣י הַמְּנוֹרָ֔ה  הֶעֱלָ֖ה   נֵרֹתֶ֑יהָ כַּֽאֲשֶׁ֛ר",
+      "kjvText": "did so; he lighted the lamps",
+      "highlightedWord": "so; he lighted"
+    },
+    {
+      "reference": "Numbers 9:17",
+      "book": "Numbers",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "וּלְפִ֞י  הֵעָלֹ֤ת   הֶֽעָנָן֙ מֵעַ֣ל",
+      "kjvText": "the cloud was taken up from the tabernacle,",
+      "highlightedWord": "was taken up"
+    },
+    {
+      "reference": "Numbers 9:21",
+      "book": "Numbers",
+      "chapter": 9,
+      "verse": 21,
+      "hebrewText": "עַד־ בֹּ֔קֶר  וְנַעֲלָ֧ה   הֶֽעָנָ֛ן בַּבֹּ֖קֶר",
+      "kjvText": "and [that] the cloud was taken up in the morning,",
+      "highlightedWord": "was taken up"
+    },
+    {
+      "reference": "Numbers 9:21",
+      "book": "Numbers",
+      "chapter": 9,
+      "verse": 21,
+      "hebrewText": "יוֹמָ֣ם וָלַ֔יְלָה  וְנַעֲלָ֥ה   הֶעָנָ֖ן וְנָסָֽעוּ׃",
+      "kjvText": "that the cloud was taken up, they journeyed.",
+      "highlightedWord": "was taken up,"
+    },
+    {
+      "reference": "Numbers 9:22",
+      "book": "Numbers",
+      "chapter": 9,
+      "verse": 22,
+      "hebrewText": "וְלֹ֣א יִסָּ֑עוּ  וּבְהֵעָלֹת֖וֹ   יִסָּֽעוּ׃",
+      "kjvText": "in their tents, and journeyed not: but when it was taken up, they journeyed.",
+      "highlightedWord": "not: but when it was taken up,"
+    },
+    {
+      "reference": "Numbers 10:11",
+      "book": "Numbers",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "בְּעֶשְׂרִ֣ים בַּחֹ֑דֶשׁ  נַעֲלָה֙   הֶֽעָנָ֔ן מֵעַ֖ל",
+      "kjvText": "that the cloud was taken up from off the tabernacle",
+      "highlightedWord": "was taken up"
+    },
+    {
+      "reference": "Numbers 13:17",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "וַיֹּ֣אמֶר אֲלֵהֶ֗ם  עֲל֥וּ   זֶה֙ בַּנֶּ֔גֶב",
+      "kjvText": "and said unto them, Get you up this [way] southward,",
+      "highlightedWord": "unto them, Get you up"
+    },
+    {
+      "reference": "Numbers 13:17",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "זֶה֙ בַּנֶּ֔גֶב  וַעֲלִיתֶ֖ם   אֶת־ הָהָֽר׃",
+      "kjvText": "this [way] southward, and go up into the mountain:",
+      "highlightedWord": "and go up"
+    },
+    {
+      "reference": "Numbers 13:21",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 21,
+      "hebrewText": "וַֽיַּעֲל֖וּ   וַיָּתֻ֣רוּ אֶת־",
+      "kjvText": "So they went up, and searched the land",
+      "highlightedWord": "So they went up,"
+    },
+    {
+      "reference": "Numbers 13:22",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 22,
+      "hebrewText": "וַיַּעֲל֣וּ   בַנֶּגֶב֮ וַיָּבֹ֣א",
+      "kjvText": "And they ascended by the south,",
+      "highlightedWord": "And they ascended"
+    },
+    {
+      "reference": "Numbers 13:30",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 30,
+      "hebrewText": "מֹשֶׁ֑ה וַיֹּ֗אמֶר  עָלֹ֤ה   נַעֲלֶה֙ וְיָרַ֣שְׁנוּ",
+      "kjvText": "and said, Let us go up at once,",
+      "highlightedWord": "Let us go up"
+    },
+    {
+      "reference": "Numbers 13:30",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 30,
+      "hebrewText": "וַיֹּ֗אמֶר עָלֹ֤ה  נַעֲלֶה֙   וְיָרַ֣שְׁנוּ אֹתָ֔הּ",
+      "kjvText": "Let us go up at once, and possess",
+      "highlightedWord": "at once,"
+    },
+    {
+      "reference": "Numbers 13:31",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 31,
+      "hebrewText": "וְהָ֨אֲנָשִׁ֜ים אֲשֶׁר־  עָל֤וּ   עִמּוֹ֙ אָֽמְר֔וּ",
+      "kjvText": "But the men that went up with him said,",
+      "highlightedWord": "that went up"
+    },
+    {
+      "reference": "Numbers 13:31",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 31,
+      "hebrewText": "לֹ֥א נוּכַ֖ל  לַעֲל֣וֹת   אֶל־ הָעָ֑ם",
+      "kjvText": "We be not able to go up against the people;",
+      "highlightedWord": "to go up"
+    },
+    {
+      "reference": "Numbers 14:13",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "מִצְרַ֔יִם כִּֽי־  הֶעֱלִ֧יתָ   בְכֹחֲךָ֛ אֶת־",
+      "kjvText": "shall hear [it], (for thou broughtest up this people",
+      "highlightedWord": "[it], (for thou broughtest up"
+    },
+    {
+      "reference": "Numbers 14:40",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 40,
+      "hebrewText": "וַיַּשְׁכִּ֣מוּ בַבֹּ֔קֶר  וַיַּֽעֲל֥וּ   אֶל־ רֹאשׁ־",
+      "kjvText": "in the morning, and gat them up into the top",
+      "highlightedWord": "and gat them up"
+    },
+    {
+      "reference": "Numbers 14:40",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 40,
+      "hebrewText": "לֵאמֹ֑ר הִנֶּ֗נּוּ  וְעָלִ֛ינוּ   אֶל־ הַמָּק֛וֹם",
+      "kjvText": "Lo, we [be here], and will go up unto the place",
+      "highlightedWord": "we [be here], and will go up"
+    },
+    {
+      "reference": "Numbers 14:42",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 42,
+      "hebrewText": "אַֽל־  תַּעֲל֔וּ   כִּ֛י אֵ֥ין",
+      "kjvText": "Go not up, for the LORD [is] not among",
+      "highlightedWord": "Go not up,"
+    },
+    {
+      "reference": "Numbers 14:44",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 44,
+      "hebrewText": "וַיַּעְפִּ֕לוּ  לַעֲל֖וֹת   אֶל־ רֹ֣אשׁ",
+      "kjvText": "But they presumed to go up unto the hill",
+      "highlightedWord": "to go up"
+    },
+    {
+      "reference": "Numbers 16:12",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 12,
+      "hebrewText": "וַיֹּאמְר֖וּ לֹ֥א  נַעֲלֶֽה׃",
+      "kjvText": "which said, We will not come up:",
+      "highlightedWord": "We will not come up:"
+    },
+    {
+      "reference": "Numbers 16:13",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 13,
+      "hebrewText": "הַמְעַ֗ט כִּ֤י  הֶֽעֱלִיתָ֙נוּ֙   מֵאֶ֨רֶץ זָבַ֤ת",
+      "kjvText": "that thou hast brought us up out of a land",
+      "highlightedWord": "thou hast brought us up"
+    },
+    {
+      "reference": "Numbers 16:14",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 14,
+      "hebrewText": "תְּנַקֵּ֖ר לֹ֥א  נַעֲלֶֽה׃",
+      "kjvText": "of these men? we will not come up.",
+      "highlightedWord": "we will not come up."
+    },
+    {
+      "reference": "Numbers 16:24",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 24,
+      "hebrewText": "הָעֵדָ֖ה לֵאמֹ֑ר  הֵֽעָלוּ֙   מִסָּבִ֔יב לְמִשְׁכַּן־",
+      "kjvText": "saying, Get you up from about",
+      "highlightedWord": "Get you up"
+    },
+    {
+      "reference": "Numbers 16:27",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 27,
+      "hebrewText": "וַיֵּעָל֗וּ   מֵעַ֧ל מִשְׁכַּן־",
+      "kjvText": "So they gat up from the tabernacle",
+      "highlightedWord": "So they gat up"
+    },
+    {
+      "reference": "Numbers 19:2",
+      "book": "Numbers",
+      "chapter": 19,
+      "verse": 2,
+      "hebrewText": "אֲשֶׁ֛ר לֹא־  עָלָ֥ה   עָלֶ֖יהָ עֹֽל׃",
+      "kjvText": "[and] upon which never came yoke:",
+      "highlightedWord": "came"
+    },
+    {
+      "reference": "Numbers 20:5",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "וְלָמָ֤ה  הֶֽעֱלִיתֻ֙נוּ֙   מִמִּצְרַ֔יִם לְהָבִ֣יא",
+      "kjvText": "And wherefore have ye made us to come up out of Egypt,",
+      "highlightedWord": "And wherefore have ye made us to come up"
+    },
+    {
+      "reference": "Numbers 20:19",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 19,
+      "hebrewText": "יִשְׂרָאֵל֮ בַּֽמְסִלָּ֣ה  נַעֲלֶה֒   וְאִם־ מֵימֶ֤יךָ",
+      "kjvText": "said unto him, We will go by the high way:",
+      "highlightedWord": "unto him, We will go"
+    },
+    {
+      "reference": "Numbers 20:25",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 25,
+      "hebrewText": "אֶלְעָזָ֖ר בְּנ֑וֹ  וְהַ֥עַל   אֹתָ֖ם הֹ֥ר",
+      "kjvText": "his son, and bring them up unto mount",
+      "highlightedWord": "and bring them up"
+    },
+    {
+      "reference": "Numbers 20:27",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 27,
+      "hebrewText": "צִוָּ֣ה יְהוָ֑ה  וַֽיַּעֲלוּ֙   אֶל־ הֹ֣ר",
+      "kjvText": "commanded: and they went up into mount",
+      "highlightedWord": "and they went up"
+    },
+    {
+      "reference": "Numbers 21:5",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "וּבְמֹשֶׁה֒ לָמָ֤ה  הֶֽעֱלִיתֻ֙נוּ֙   מִמִּצְרַ֔יִם לָמ֖וּת",
+      "kjvText": "and against Moses, Wherefore have ye brought us up out of Egypt",
+      "highlightedWord": "Wherefore have ye brought us up"
+    },
+    {
+      "reference": "Numbers 21:17",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 17,
+      "hebrewText": "הַשִּׁירָ֖ה הַזֹּ֑את  עֲלִ֥י   בְאֵ֖ר עֱנוּ־",
+      "kjvText": "this song, Spring up, O well;",
+      "highlightedWord": "Spring up,"
+    },
+    {
+      "reference": "Numbers 21:33",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 33,
+      "hebrewText": "וַיִּפְנוּ֙  וַֽיַּעֲל֔וּ   דֶּ֖רֶךְ הַבָּשָׁ֑ן",
+      "kjvText": "And they turned and went up by the way",
+      "highlightedWord": "and went up"
+    },
+    {
+      "reference": "Numbers 22:41",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 41,
+      "hebrewText": "אֶת־ בִּלְעָ֔ם  וַֽיַּעֲלֵ֖הוּ   בָּמ֣וֹת בָּ֑עַל",
+      "kjvText": "Balaam, and brought him up into the high places",
+      "highlightedWord": "and brought him up"
+    },
+    {
+      "reference": "Numbers 23:2",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 2,
+      "hebrewText": "דִּבֶּ֣ר בִּלְעָ֑ם  וַיַּ֨עַל   בָּלָ֧ק וּבִלְעָ֛ם",
+      "kjvText": "and Balaam offered on [every] altar",
+      "highlightedWord": "offered"
+    },
+    {
+      "reference": "Numbers 23:4",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 4,
+      "hebrewText": "הַֽמִּזְבְּחֹת֙ עָרַ֔כְתִּי  וָאַ֛עַל   פָּ֥ר וָאַ֖יִל",
+      "kjvText": "altars, and I have offered upon [every] altar",
+      "highlightedWord": "and I have offered"
+    },
+    {
+      "reference": "Numbers 23:14",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 14,
+      "hebrewText": "שִׁבְעָ֣ה מִזְבְּחֹ֔ת  וַיַּ֛עַל   פָּ֥ר וָאַ֖יִל",
+      "kjvText": "altars, and offered a bullock",
+      "highlightedWord": "and offered"
+    },
+    {
+      "reference": "Numbers 23:30",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 30,
+      "hebrewText": "אָמַ֣ר בִּלְעָ֑ם  וַיַּ֛עַל   פָּ֥ר וָאַ֖יִל",
+      "kjvText": "had said, and offered a bullock",
+      "highlightedWord": "and offered"
+    },
+    {
+      "reference": "Numbers 27:12",
+      "book": "Numbers",
+      "chapter": 27,
+      "verse": 12,
+      "hebrewText": "אֶל־ מֹשֶׁ֔ה  עֲלֵ֛ה   אֶל־ הַ֥ר",
+      "kjvText": "unto Moses, Get thee up into this mount",
+      "highlightedWord": "Get thee up"
+    },
+    {
+      "reference": "Numbers 32:9",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 9,
+      "hebrewText": "וַֽיַּעֲל֞וּ   עַד־ נַ֣חַל",
+      "kjvText": "For when they went up unto the valley",
+      "highlightedWord": "For when they went up"
+    },
+    {
+      "reference": "Numbers 32:11",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 11,
+      "hebrewText": "יִרְא֨וּ הָאֲנָשִׁ֜ים  הָעֹלִ֣ים   מִמִּצְרַ֗יִם מִבֶּ֨ן",
+      "kjvText": "none of the men that came up out of Egypt,",
+      "highlightedWord": "that came up"
+    },
+    {
+      "reference": "Numbers 33:38",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 38,
+      "hebrewText": "וַיַּעַל֩   אַהֲרֹ֨ן הַכֹּהֵ֜ן",
+      "kjvText": "the priest went up into mount",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Deuteronomy 1:21",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 21,
+      "hebrewText": "אֶת־ הָאָ֑רֶץ  עֲלֵ֣ה   רֵ֗שׁ כַּאֲשֶׁר֩",
+      "kjvText": "before thee: go up [and] possess",
+      "highlightedWord": "thee: go up"
+    },
+    {
+      "reference": "Deuteronomy 1:22",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 22,
+      "hebrewText": "הַדֶּ֙רֶךְ֙ אֲשֶׁ֣ר  נַעֲלֶה־   בָּ֔הּ וְאֵת֙",
+      "kjvText": "by what way we must go up, and into what cities",
+      "highlightedWord": "we must go up,"
+    },
+    {
+      "reference": "Deuteronomy 1:24",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 24,
+      "hebrewText": "וַיִּפְנוּ֙  וַיַּעֲל֣וּ   הָהָ֔רָה וַיָּבֹ֖אוּ",
+      "kjvText": "And they turned and went up into the mountain,",
+      "highlightedWord": "and went up"
+    },
+    {
+      "reference": "Deuteronomy 1:26",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 26,
+      "hebrewText": "וְלֹ֥א אֲבִיתֶ֖ם  לַעֲלֹ֑ת   וַתַּמְר֕וּ אֶת־",
+      "kjvText": "Notwithstanding ye would not go up, but rebelled",
+      "highlightedWord": "not go up,"
+    },
+    {
+      "reference": "Deuteronomy 1:28",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 28,
+      "hebrewText": "אָנָ֣ה ׀ אֲנַ֣חְנוּ  עֹלִ֗ים   אַחֵינוּ֩ הֵמַ֨סּוּ",
+      "kjvText": "Whither shall we go up? our brethren",
+      "highlightedWord": "Whither shall we go up?"
+    },
+    {
+      "reference": "Deuteronomy 1:41",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 41,
+      "hebrewText": "לַֽיהוָה֒ אֲנַ֤חְנוּ  נַעֲלֶה֙   וְנִלְחַ֔מְנוּ כְּכֹ֥ל",
+      "kjvText": "against the LORD, we will go up and fight,",
+      "highlightedWord": "we will go up"
+    },
+    {
+      "reference": "Deuteronomy 1:41",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 41,
+      "hebrewText": "מִלְחַמְתּ֔וֹ וַתָּהִ֖ינוּ  לַעֲלֹ֥ת   הָהָֽרָה׃",
+      "kjvText": "ye were ready to go up into the hill.",
+      "highlightedWord": "to go up"
+    },
+    {
+      "reference": "Deuteronomy 1:42",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 42,
+      "hebrewText": "לָהֶם֙ לֹ֤א  תַֽעֲלוּ֙   וְלֹא־ תִלָּ֣חֲמ֔וּ",
+      "kjvText": "unto me, Say unto them, Go not up, neither fight;",
+      "highlightedWord": "unto them, Go not up,"
+    },
+    {
+      "reference": "Deuteronomy 1:43",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 43,
+      "hebrewText": "יְהוָ֔ה וַתָּזִ֖דוּ  וַתַּעֲל֥וּ   הָהָֽרָה׃",
+      "kjvText": "presumptuously up into the hill.",
+      "highlightedWord": "up"
+    },
+    {
+      "reference": "Deuteronomy 3:1",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "וַנֵּ֣פֶן  וַנַּ֔עַל   דֶּ֖רֶךְ הַבָּשָׁ֑ן",
+      "kjvText": "Then we turned, and went up the way",
+      "highlightedWord": "and went up"
+    },
+    {
+      "reference": "Deuteronomy 3:27",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 27,
+      "hebrewText": "עֲלֵ֣ה ׀   רֹ֣אשׁ הַפִּסְגָּ֗ה",
+      "kjvText": "Get thee up into the top of Pisgah,",
+      "highlightedWord": "Get thee up"
+    },
+    {
+      "reference": "Deuteronomy 5:5",
+      "book": "Deuteronomy",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "הָאֵ֔שׁ וְלֹֽא־  עֲלִיתֶ֥ם   בָּהָ֖ר לֵאמֹֽר׃",
+      "kjvText": "of the fire, and went not up into the mount;)",
+      "highlightedWord": "and went not up"
+    },
+    {
+      "reference": "Deuteronomy 9:9",
+      "book": "Deuteronomy",
+      "chapter": 9,
+      "verse": 9,
+      "hebrewText": "בַּעֲלֹתִ֣י   הָהָ֗רָה לָקַ֜חַת",
+      "kjvText": "When I was gone up into the mount",
+      "highlightedWord": "When I was gone up"
+    },
+    {
+      "reference": "Deuteronomy 9:23",
+      "book": "Deuteronomy",
+      "chapter": 9,
+      "verse": 23,
+      "hebrewText": "בַּרְנֵ֙עַ֙ לֵאמֹ֔ר  עֲלוּ֙   וּרְשׁ֣וּ אֶת־",
+      "kjvText": "saying, Go up and possess",
+      "highlightedWord": "Go up"
+    },
+    {
+      "reference": "Deuteronomy 10:1",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "אֲבָנִים֙ כָּרִ֣אשֹׁנִ֔ים  וַעֲלֵ֥ה   אֵלַ֖י הָהָ֑רָה",
+      "kjvText": "like unto the first, and come up unto me into the mount,",
+      "highlightedWord": "and come up"
+    },
+    {
+      "reference": "Deuteronomy 10:3",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "אֲבָנִ֖ים כָּרִאשֹׁנִ֑ים  וָאַ֣עַל   הָהָ֔רָה וּשְׁנֵ֥י",
+      "kjvText": "like unto the first, and went up into the mount,",
+      "highlightedWord": "and went up"
+    },
+    {
+      "reference": "Deuteronomy 12:13",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 13,
+      "hebrewText": "לְךָ֔ פֶּֽן־  תַּעֲלֶ֖ה   עֹלֹתֶ֑יךָ בְּכָל־",
+      "kjvText": "Take heed to thyself that thou offer not thy burnt offerings",
+      "highlightedWord": "to thyself that thou offer"
+    },
+    {
+      "reference": "Deuteronomy 12:14",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 14,
+      "hebrewText": "שְׁבָטֶ֔יךָ שָׁ֖ם  תַּעֲלֶ֣ה   עֹלֹתֶ֑יךָ וְשָׁ֣ם",
+      "kjvText": "of thy tribes, there thou shalt offer thy burnt offerings,",
+      "highlightedWord": "there thou shalt offer"
+    },
+    {
+      "reference": "Deuteronomy 14:6",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 6,
+      "hebrewText": "שְׁתֵּ֣י פְרָס֔וֹת  מַעֲלַ֥ת   גֵּרָ֖ה בַּבְּהֵמָ֑ה",
+      "kjvText": "claws, [and] cheweth the cud",
+      "highlightedWord": "[and] cheweth"
+    },
+    {
+      "reference": "Deuteronomy 14:7",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "לֹ֤א תֹֽאכְלוּ֙  מִמַּֽעֲלֵ֣י   הַגֵּרָ֔ה וּמִמַּפְרִיסֵ֥י",
+      "kjvText": "Nevertheless these ye shall not eat of them that chew the cud,",
+      "highlightedWord": "of them that chew"
+    },
+    {
+      "reference": "Deuteronomy 14:7",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "הַשָּׁפָ֜ן כִּֽי־  מַעֲלֵ֧ה   גֵרָ֣ה הֵ֗מָּה",
+      "kjvText": "and the coney: for they chew the cud,",
+      "highlightedWord": "for they chew"
+    },
+    {
+      "reference": "Deuteronomy 17:8",
+      "book": "Deuteronomy",
+      "chapter": 17,
+      "verse": 8,
+      "hebrewText": "בִּשְׁעָרֶ֑יךָ וְקַמְתָּ֣  וְעָלִ֔יתָ   אֶל־ הַמָּק֔וֹם",
+      "kjvText": "then shalt thou arise, and get thee up into the place",
+      "highlightedWord": "and get thee up"
+    },
+    {
+      "reference": "Deuteronomy 20:1",
+      "book": "Deuteronomy",
+      "chapter": 20,
+      "verse": 1,
+      "hebrewText": "אֱלֹהֶ֙יךָ֙ עִמָּ֔ךְ  הַמַּֽעַלְךָ֖   מֵאֶ֥רֶץ מִצְרָֽיִם׃",
+      "kjvText": "thy God [is] with thee, which brought thee up out of the land",
+      "highlightedWord": "[is] with thee, which brought thee up"
+    },
+    {
+      "reference": "Deuteronomy 25:7",
+      "book": "Deuteronomy",
+      "chapter": 25,
+      "verse": 7,
+      "hebrewText": "אֶת־ יְבִמְתּ֑וֹ  וְעָלְתָה֩   יְבִמְתּ֨וֹ הַשַּׁ֜עְרָה",
+      "kjvText": "then let his brother's wife go up to the gate",
+      "highlightedWord": "go up"
+    },
+    {
+      "reference": "Deuteronomy 27:6",
+      "book": "Deuteronomy",
+      "chapter": 27,
+      "verse": 6,
+      "hebrewText": "יְהוָ֣ה אֱלֹהֶ֑יךָ  וְהַעֲלִ֤יתָ   עָלָיו֙ עוֹלֹ֔ת",
+      "kjvText": "stones: and thou shalt offer burnt offerings",
+      "highlightedWord": "and thou shalt offer"
+    },
+    {
+      "reference": "Deuteronomy 28:43",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 43,
+      "hebrewText": "אֲשֶׁ֣ר בְּקִרְבְּךָ֔  יַעֲלֶ֥ה   עָלֶ֖יךָ מַ֣עְלָה",
+      "kjvText": "that [is] within thee shall get up above thee very",
+      "highlightedWord": "thee shall get up"
+    },
+    {
+      "reference": "Deuteronomy 28:61",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 61,
+      "hebrewText": "הַתּוֹרָ֣ה הַזֹּ֑את  יַעְלֵ֤ם   יְהוָה֙ עָלֶ֔יךָ",
+      "kjvText": "them will the LORD bring upon thee, until thou be destroyed.",
+      "highlightedWord": "bring"
+    },
+    {
+      "reference": "Deuteronomy 29:23",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 23,
+      "hebrewText": "תַצְמִ֔חַ וְלֹֽא־  יַעֲלֶ֥ה   בָ֖הּ כָּל־",
+      "kjvText": "nor any grass groweth therein, like the overthrow",
+      "highlightedWord": "groweth"
+    },
+    {
+      "reference": "Deuteronomy 30:12",
+      "book": "Deuteronomy",
+      "chapter": 30,
+      "verse": 12,
+      "hebrewText": "לֵאמֹ֗ר מִ֣י  יַעֲלֶה־   לָּ֤נוּ הַשָּׁמַ֙יְמָה֙",
+      "kjvText": "that thou shouldest say, Who shall go up for us to heaven,",
+      "highlightedWord": "Who shall go up"
+    },
+    {
+      "reference": "Deuteronomy 32:49",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 49,
+      "hebrewText": "עֲלֵ֡ה   אֶל־ הַר֩",
+      "kjvText": "Get thee up into this mountain Abarim,",
+      "highlightedWord": "Get thee up"
+    },
+    {
+      "reference": "Deuteronomy 32:50",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 50,
+      "hebrewText": "אֲשֶׁ֤ר אַתָּה֙  עֹלֶ֣ה   שָׁ֔מָּה וְהֵאָסֵ֖ף",
+      "kjvText": "in the mount whither thou goest up, and be gathered",
+      "highlightedWord": "whither thou goest up,"
+    },
+    {
+      "reference": "Deuteronomy 34:1",
+      "book": "Deuteronomy",
+      "chapter": 34,
+      "verse": 1,
+      "hebrewText": "וַיַּ֨עַל   מֹשֶׁ֜ה מֵֽעַרְבֹ֤ת",
+      "kjvText": "And Moses went up from the plains",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Joshua 2:6",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "וְהִ֖יא  הֶעֱלָ֣תַם   הַגָּ֑גָה וַֽתִּטְמְנֵם֙",
+      "kjvText": "But she had brought them up to the roof",
+      "highlightedWord": "But she had brought them up"
+    },
+    {
+      "reference": "Joshua 2:8",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "יִשְׁכָּב֑וּן וְהִ֛יא  עָלְתָ֥ה   עֲלֵיהֶ֖ם עַל־",
+      "kjvText": "And before they were laid down, she came up unto them upon the roof;",
+      "highlightedWord": "she came up"
+    },
+    {
+      "reference": "Joshua 4:16",
+      "book": "Joshua",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "אֲר֣וֹן הָעֵד֑וּת  וְיַעֲל֖וּ   מִן־ הַיַּרְדֵּֽן׃",
+      "kjvText": "of the testimony, that they come up out of Jordan.",
+      "highlightedWord": "that they come up"
+    },
+    {
+      "reference": "Joshua 4:17",
+      "book": "Joshua",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "הַכֹּהֲנִ֖ים לֵאמֹ֑ר  עֲל֖וּ   מִן־ הַיַּרְדֵּֽן׃",
+      "kjvText": "saying, Come ye up out of Jordan.",
+      "highlightedWord": "Come ye up"
+    },
+    {
+      "reference": "Joshua 4:18",
+      "book": "Joshua",
+      "chapter": 4,
+      "verse": 18,
+      "hebrewText": "[בַּעֲלֹות כ]  (כַּעֲלֹ֨ות   ק) הַכֹּהֲנִ֜ים",
+      "kjvText": "of the LORD were come up out of the midst",
+      "highlightedWord": "were come up"
+    },
+    {
+      "reference": "Joshua 4:19",
+      "book": "Joshua",
+      "chapter": 4,
+      "verse": 19,
+      "hebrewText": "וְהָעָ֗ם  עָלוּ֙   מִן־ הַיַּרְדֵּ֔ן",
+      "kjvText": "And the people came up out of Jordan",
+      "highlightedWord": "came up"
+    },
+    {
+      "reference": "Joshua 6:5",
+      "book": "Joshua",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "הָעִיר֙ תַּחְתֶּ֔יהָ  וְעָל֥וּ   הָעָ֖ם אִ֥ישׁ",
+      "kjvText": "and the people shall ascend up every man",
+      "highlightedWord": "shall ascend up"
+    },
+    {
+      "reference": "Joshua 6:20",
+      "book": "Joshua",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "הַֽחוֹמָ֜ה תַּחְתֶּ֗יהָ  וַיַּ֨עַל   הָעָ֤ם הָעִ֙ירָה֙",
+      "kjvText": "so that the people went up into the city,",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Joshua 7:2",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "אֲלֵיהֶם֙ לֵאמֹ֔ר  עֲל֖וּ   וְרַגְּל֣וּ אֶת־",
+      "kjvText": "unto them, saying, Go up and view",
+      "highlightedWord": "Go up"
+    },
+    {
+      "reference": "Joshua 7:2",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "אֶת־ הָאָ֑רֶץ  וַֽיַּעֲלוּ֙   הָאֲנָשִׁ֔ים וַֽיְרַגְּל֖וּ",
+      "kjvText": "And the men went up and viewed",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Joshua 7:3",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "אֵלָיו֮ אַל־  יַ֣עַל   כָּל־ הָעָם֒",
+      "kjvText": "unto him, Let not all the people go up; but let about two or three",
+      "highlightedWord": "go up;"
+    },
+    {
+      "reference": "Joshua 7:3",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "אֲלָפִ֣ים אִ֔ישׁ  יַעֲל֖וּ   וְיַכּ֣וּ אֶת־",
+      "kjvText": "thousand men go up and smite Ai;",
+      "highlightedWord": "go up"
+    },
+    {
+      "reference": "Joshua 7:4",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "וַיַּעֲל֤וּ   מִן־ הָעָם֙",
+      "kjvText": "So there went up thither of the people",
+      "highlightedWord": "So there went up"
+    },
+    {
+      "reference": "Joshua 7:6",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "וְזִקְנֵ֣י יִשְׂרָאֵ֑ל  וַיַּעֲל֥וּ   עָפָ֖ר עַל־",
+      "kjvText": "of Israel, and put dust",
+      "highlightedWord": "and put"
+    },
+    {
+      "reference": "Joshua 7:24",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 24,
+      "hebrewText": "יִשְׂרָאֵ֖ל עִמּ֑וֹ  וַיַּעֲל֥וּ   אֹתָ֖ם עֵ֥מֶק",
+      "kjvText": "and his tent, and all that he had: and they brought them unto the valley",
+      "highlightedWord": "and all that he had: and they brought"
+    },
+    {
+      "reference": "Joshua 8:1",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 1,
+      "hebrewText": "הַמִּלְחָמָ֔ה וְק֖וּם  עֲלֵ֣ה   הָעָ֑י רְאֵ֣ה ׀",
+      "kjvText": "with thee, and arise, go up to Ai:",
+      "highlightedWord": "go up"
+    },
+    {
+      "reference": "Joshua 8:3",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "עַ֥ם הַמִּלְחָמָ֖ה  לַעֲל֣וֹת   הָעָ֑י וַיִּבְחַ֣ר",
+      "kjvText": "of war, to go up against Ai:",
+      "highlightedWord": "to go up"
+    },
+    {
+      "reference": "Joshua 8:10",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "אֶת־ הָעָ֑ם  וַיַּ֨עַל   ה֜וּא וְזִקְנֵ֧י",
+      "kjvText": "the people, and went up, he and the elders",
+      "highlightedWord": "and went up,"
+    },
+    {
+      "reference": "Joshua 8:11",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "אֲשֶׁ֣ר אִתּ֗וֹ  עָלוּ֙   וַֽיִּגְּשׁ֔וּ וַיָּבֹ֖אוּ",
+      "kjvText": "[even the people] of war that [were] with him, went up, and drew nigh,",
+      "highlightedWord": "that [were] with him, went up,"
+    },
+    {
+      "reference": "Joshua 8:20",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 20,
+      "hebrewText": "וַיִּרְא֗וּ וְהִנֵּ֨ה  עָלָ֜ה   עֲשַׁ֤ן הָעִיר֙",
+      "kjvText": "of the city ascended up to heaven,",
+      "highlightedWord": "ascended up"
+    },
+    {
+      "reference": "Joshua 8:21",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 21,
+      "hebrewText": "הָעִ֔יר וְכִ֥י  עָלָ֖ה   עֲשַׁ֣ן הָעִ֑יר",
+      "kjvText": "of the city ascended, then they turned again,",
+      "highlightedWord": "ascended,"
+    },
+    {
+      "reference": "Joshua 8:31",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 31,
+      "hebrewText": "עֲלֵיהֶ֖ן בַּרְזֶ֑ל  וַיַּעֲל֨וּ   עָלָ֤יו עֹלוֹת֙",
+      "kjvText": "[any] iron: and they offered thereon burnt offerings",
+      "highlightedWord": "and they offered"
+    },
+    {
+      "reference": "Joshua 10:4",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 4,
+      "hebrewText": "עֲלֽוּ־   אֵלַ֣י וְעִזְרֻ֔נִי",
+      "kjvText": "Come up unto me, and help",
+      "highlightedWord": "Come up"
+    },
+    {
+      "reference": "Joshua 10:5",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "וַיֵּאָסְפ֨וּ  וַֽיַּעֲל֜וּ   חֲמֵ֣שֶׁת ׀ מַלְכֵ֣י",
+      "kjvText": "gathered themselves together, and went up, they and all their hosts,",
+      "highlightedWord": "and went up,"
+    },
+    {
+      "reference": "Joshua 10:6",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "יָדֶ֖יךָ מֵֽעֲבָדֶ֑יךָ  עֲלֵ֧ה   אֵלֵ֣ינוּ מְהֵרָ֗ה",
+      "kjvText": "from thy servants; come up to us quickly,",
+      "highlightedWord": "come up"
+    },
+    {
+      "reference": "Joshua 10:7",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "וַיַּ֨עַל   יְהוֹשֻׁ֜עַ מִן־",
+      "kjvText": "So Joshua ascended from Gilgal,",
+      "highlightedWord": "ascended"
+    },
+    {
+      "reference": "Joshua 10:9",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "כָּל־ הַלַּ֕יְלָה  עָלָ֖ה   מִן־ הַגִּלְגָּֽל׃",
+      "kjvText": "unto them suddenly, [and] went up from Gilgal",
+      "highlightedWord": "[and] went up"
+    },
+    {
+      "reference": "Joshua 10:33",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 33,
+      "hebrewText": "אָ֣ז  עָלָ֗ה   הֹרָם֙ מֶ֣לֶךְ",
+      "kjvText": "king of Gezer came up to help Lachish;",
+      "highlightedWord": "came up"
+    },
+    {
+      "reference": "Joshua 10:36",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 36,
+      "hebrewText": "וַיַּ֣עַל   יְ֠הוֹשֻׁעַ וְכָֽל־",
+      "kjvText": "And Joshua went up from Eglon,",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Joshua 11:17",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "הָהָ֤ר הֶֽחָלָק֙  הָעוֹלֶ֣ה   שֵׂעִ֔יר וְעַד־",
+      "kjvText": "Halak, that goeth up to Seir,",
+      "highlightedWord": "that goeth up"
+    },
+    {
+      "reference": "Joshua 12:7",
+      "book": "Joshua",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "הָהָ֥ר הֶחָלָ֖ק  הָעֹלֶ֣ה   שֵׂעִ֑ירָה וַיִּתְּנָ֨הּ",
+      "kjvText": "Halak, that goeth up to Seir;",
+      "highlightedWord": "that goeth up"
+    },
+    {
+      "reference": "Joshua 14:8",
+      "book": "Joshua",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "וְאַחַי֙ אֲשֶׁ֣ר  עָל֣וּ   עִמִּ֔י הִמְסִ֖יו",
+      "kjvText": "Nevertheless my brethren that went up with me made the heart",
+      "highlightedWord": "that went up"
+    },
+    {
+      "reference": "Joshua 15:3",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 3,
+      "hebrewText": "וְעָ֣בַר צִ֔נָה  וְעָלָ֥ה   מִנֶּ֖גֶב לְקָדֵ֣שׁ",
+      "kjvText": "along to Zin, and ascended up on the south side",
+      "highlightedWord": "and ascended up"
+    },
+    {
+      "reference": "Joshua 15:3",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 3,
+      "hebrewText": "וְעָבַ֤ר חֶצְרוֹן֙  וְעָלָ֣ה   אַדָּ֔רָה וְנָסַ֖ב",
+      "kjvText": "along to Hezron, and went up to Adar,",
+      "highlightedWord": "and went up"
+    },
+    {
+      "reference": "Joshua 15:6",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "וְעָלָ֤ה   הַגְּבוּל֙ בֵּ֣ית",
+      "kjvText": "And the border went up to Bethhogla,",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Joshua 15:6",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "לְבֵ֣ית הָעֲרָבָ֑ה  וְעָלָ֣ה   הַגְּב֔וּל אֶ֥בֶן",
+      "kjvText": "and the border went up to the stone",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Joshua 15:7",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 7,
+      "hebrewText": "וְעָלָ֨ה   הַגְּב֥וּל ׀ דְּבִרָה֮",
+      "kjvText": "And the border went up toward Debir",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Joshua 15:8",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 8,
+      "hebrewText": "וְעָלָ֨ה   הַגְּב֜וּל גֵּ֣י",
+      "kjvText": "And the border went up by the valley",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Joshua 15:8",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 8,
+      "hebrewText": "הִ֖יא יְרֽוּשָׁלִָ֑ם  וְעָלָ֨ה   הַגְּב֜וּל אֶל־",
+      "kjvText": "and the border went up to the top",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Joshua 15:15",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 15,
+      "hebrewText": "וַיַּ֣עַל   מִשָּׁ֔ם אֶל־",
+      "kjvText": "And he went up thence to the inhabitants",
+      "highlightedWord": "And he went up"
+    },
+    {
+      "reference": "Joshua 16:1",
+      "book": "Joshua",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "מִזְרָ֑חָה הַמִּדְבָּ֗ר  עֹלֶ֧ה   מִירִיח֛וֹ בָּהָ֖ר",
+      "kjvText": "to the wilderness that goeth up from Jericho",
+      "highlightedWord": "that goeth up"
+    },
+    {
+      "reference": "Joshua 17:15",
+      "book": "Joshua",
+      "chapter": 17,
+      "verse": 15,
+      "hebrewText": "רַ֤ב אַתָּה֙  עֲלֵ֣ה   לְךָ֣ הַיַּ֔עְרָה",
+      "kjvText": "people, [then] get thee up to the wood",
+      "highlightedWord": "[then] get thee up"
+    },
+    {
+      "reference": "Joshua 18:11",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "וַיַּ֗עַל   גּוֹרַ֛ל מַטֵּ֥ה",
+      "kjvText": "of Benjamin came up according to their families:",
+      "highlightedWord": "came up"
+    },
+    {
+      "reference": "Joshua 18:12",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 12,
+      "hebrewText": "מִן־ הַיַּרְדֵּ֑ן  וְעָלָ֣ה   הַגְּבוּל֩ אֶל־",
+      "kjvText": "and the border went up to the side",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Joshua 18:12",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 12,
+      "hebrewText": "יְרִיח֜וֹ מִצָּפ֗וֹן  וְעָלָ֤ה   בָהָר֙ יָ֔מָּה",
+      "kjvText": "on the north side, and went up through the mountains",
+      "highlightedWord": "side, and went up"
+    },
+    {
+      "reference": "Joshua 19:10",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "וַיַּ֙עַל֙   הַגּוֹרָ֣ל הַשְּׁלִישִׁ֔י",
+      "kjvText": "lot came up for the children",
+      "highlightedWord": "came up"
+    },
+    {
+      "reference": "Joshua 19:11",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 11,
+      "hebrewText": "וְעָלָ֨ה   גְבוּלָ֧ם ׀ לַיָּ֛מָּה",
+      "kjvText": "And their border went up toward the sea,",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Joshua 19:12",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "אֶל־ הַדָּֽבְרַ֖ת  וְעָלָ֥ה   יָפִֽיעַ׃",
+      "kjvText": "to Daberath, and goeth up to Japhia,",
+      "highlightedWord": "and goeth up"
+    },
+    {
+      "reference": "Joshua 19:47",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 47,
+      "hebrewText": "דָ֖ן מֵהֶ֑ם  וַיַּעֲל֣וּ   בְנֵֽי־ דָ֠ן",
+      "kjvText": "of Dan went up to fight",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Joshua 22:12",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 12,
+      "hebrewText": "יִשְׂרָאֵל֙ שִׁלֹ֔ה  לַעֲל֥וֹת   עֲלֵיהֶ֖ם לַצָּבָֽא׃",
+      "kjvText": "at Shiloh, to go up to war",
+      "highlightedWord": "to go up"
+    },
+    {
+      "reference": "Joshua 22:23",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 23,
+      "hebrewText": "יְהוָ֑ה וְאִם־  לְהַעֲל֨וֹת   עָלָ֜יו עוֹלָ֣ה",
+      "kjvText": "the LORD, or if to offer thereon burnt offering",
+      "highlightedWord": "or if to offer"
+    },
+    {
+      "reference": "Joshua 22:33",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 33,
+      "hebrewText": "וְלֹ֣א אָמְר֗וּ  לַעֲל֤וֹת   עֲלֵיהֶם֙ לַצָּבָ֔א",
+      "kjvText": "and did not intend to go up against them in battle,",
+      "highlightedWord": "to go up"
+    },
+    {
+      "reference": "Joshua 24:17",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 17,
+      "hebrewText": "אֱלֹהֵ֔ינוּ הוּא֩  הַמַּעֲלֶ֨ה   אֹתָ֧נוּ וְאֶת־",
+      "kjvText": "our God, he [it is] that brought us up and our fathers",
+      "highlightedWord": "he [it is] that brought us up"
+    },
+    {
+      "reference": "Joshua 24:32",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 32,
+      "hebrewText": "י֠וֹסֵף אֲשֶׁר־  הֶעֱל֨וּ   בְנֵי־ יִשְׂרָאֵ֥ל ׀",
+      "kjvText": "of Israel brought up out of Egypt,",
+      "highlightedWord": "brought up"
+    },
+    {
+      "reference": "Judges 1:1",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "לֵאמֹ֑ר מִ֣י  יַעֲלֶה־   לָּ֧נוּ אֶל־",
+      "kjvText": "saying, Who shall go up for us against the Canaanites",
+      "highlightedWord": "Who shall go up"
+    },
+    {
+      "reference": "Judges 1:2",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "יְהוָ֖ה יְהוּדָ֣ה  יַעֲלֶ֑ה   הִנֵּ֛ה נָתַ֥תִּי",
+      "kjvText": "Judah shall go up: behold, I have delivered",
+      "highlightedWord": "shall go up:"
+    },
+    {
+      "reference": "Judges 1:3",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "לְשִׁמְע֨וֹן אָחִ֜יו  עֲלֵ֧ה   אִתִּ֣י בְגוֹרָלִ֗י",
+      "kjvText": "his brother, Come up with me into my lot,",
+      "highlightedWord": "Come up"
+    },
+    {
+      "reference": "Judges 1:4",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "וַיַּ֣עַל   יְהוּדָ֔ה וַיִּתֵּ֧ן",
+      "kjvText": "And Judah went up; and the LORD",
+      "highlightedWord": "went up;"
+    },
+    {
+      "reference": "Judges 1:16",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "חֹתֵ֨ן מֹשֶׁ֜ה  עָל֨וּ   מֵעִ֤יר הַתְּמָרִים֙",
+      "kjvText": "father in law, went up out of the city",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Judges 1:22",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 22,
+      "hebrewText": "וַיַּעֲל֧וּ   בֵית־ יוֹסֵ֛ף",
+      "kjvText": "of Joseph, they also went up against Bethel:",
+      "highlightedWord": "they also went up"
+    },
+    {
+      "reference": "Judges 2:1",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "וַיַּ֧עַל   מַלְאַךְ־ יְהוָ֛ה",
+      "kjvText": "of the LORD came up from Gilgal",
+      "highlightedWord": "came up"
+    },
+    {
+      "reference": "Judges 2:1",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "פ וַיֹּאמֶר֩  אַעֲלֶ֨ה   אֶתְכֶ֜ם מִמִּצְרַ֗יִם",
+      "kjvText": "and said, I made you to go up out of Egypt,",
+      "highlightedWord": "I made you to go up"
+    },
+    {
+      "reference": "Judges 4:5",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "בְּהַ֣ר אֶפְרָ֑יִם  וַיַּעֲל֥וּ   אֵלֶ֛יהָ בְּנֵ֥י",
+      "kjvText": "of Israel came up to her for judgment.",
+      "highlightedWord": "came up"
+    },
+    {
+      "reference": "Judges 4:10",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "נַפְתָּלִי֙ קֶ֔דְשָׁה  וַיַּ֣עַל   בְּרַגְלָ֔יו עֲשֶׂ֥רֶת",
+      "kjvText": "to Kedesh; and he went up with ten",
+      "highlightedWord": "and he went up"
+    },
+    {
+      "reference": "Judges 4:10",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "אַלְפֵ֖י אִ֑ישׁ  וַתַּ֥עַל   עִמּ֖וֹ דְּבוֹרָֽה׃",
+      "kjvText": "and Deborah went up with him.",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Judges 4:12",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "לְסִֽיסְרָ֑א כִּ֥י  עָלָ֛ה   בָּרָ֥ק בֶּן־",
+      "kjvText": "of Abinoam was gone up to mount",
+      "highlightedWord": "was gone up"
+    },
+    {
+      "reference": "Judges 6:3",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "זָרַ֣ע יִשְׂרָאֵ֑ל  וְעָלָ֨ה   מִדְיָ֧ן וַֽעֲמָלֵ֛ק",
+      "kjvText": "that the Midianites came up, and the Amalekites,",
+      "highlightedWord": "came up,"
+    },
+    {
+      "reference": "Judges 6:3",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "וּבְנֵי־ קֶ֖דֶם  וְעָל֥וּ   עָלָֽיו׃",
+      "kjvText": "of the east, even they came up against them;",
+      "highlightedWord": "even they came up"
+    },
+    {
+      "reference": "Judges 6:5",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "הֵם֩ וּמִקְנֵיהֶ֨ם  יַעֲל֜וּ   וְאָהֳלֵיהֶ֗ם [יָבֹאוּ",
+      "kjvText": "For they came up with their cattle",
+      "highlightedWord": "For they came up"
+    },
+    {
+      "reference": "Judges 6:8",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "יִשְׂרָאֵ֗ל אָנֹכִ֞י  הֶעֱלֵ֤יתִי   אֶתְכֶם֙ מִמִּצְרַ֔יִם",
+      "kjvText": "of Israel, I brought you up from Egypt,",
+      "highlightedWord": "I brought you up"
+    },
+    {
+      "reference": "Judges 6:13",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "הֲלֹ֤א מִמִּצְרַ֙יִם֙  הֶעֱלָ֣נוּ   יְהוָ֔ה וְעַתָּה֙",
+      "kjvText": "Did not the LORD bring us up from Egypt?",
+      "highlightedWord": "bring us up"
+    },
+    {
+      "reference": "Judges 6:21",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 21,
+      "hebrewText": "בַּבָּשָׂ֖ר וּבַמַּצּ֑וֹת  וַתַּ֨עַל   הָאֵ֜שׁ מִן־",
+      "kjvText": "and the unleavened cakes; and there rose up fire",
+      "highlightedWord": "and there rose up"
+    },
+    {
+      "reference": "Judges 6:26",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 26,
+      "hebrewText": "הַפָּ֣ר הַשֵּׁנִ֔י  וְהַעֲלִ֣יתָ   עוֹלָ֔ה בַּעֲצֵ֥י",
+      "kjvText": "bullock, and offer a burnt sacrifice",
+      "highlightedWord": "and offer"
+    },
+    {
+      "reference": "Judges 6:28",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 28,
+      "hebrewText": "הַפָּ֣ר הַשֵּׁנִ֔י  הֹֽעֲלָ֔ה   עַל־ הַמִּזְבֵּ֖חַ",
+      "kjvText": "bullock was offered upon the altar",
+      "highlightedWord": "was offered"
+    },
+    {
+      "reference": "Judges 6:35",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 35,
+      "hebrewText": "וּבִזְבֻלוּן֙ וּבְנַפְתָּלִ֔י  וַֽיַּעֲל֖וּ   לִקְרָאתָֽם׃",
+      "kjvText": "and unto Naphtali; and they came up to meet",
+      "highlightedWord": "and they came up"
+    },
+    {
+      "reference": "Judges 8:8",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "וַיַּ֤עַל   מִשָּׁם֙ פְּנוּאֵ֔ל",
+      "kjvText": "And he went up thence to Penuel,",
+      "highlightedWord": "And he went up"
+    },
+    {
+      "reference": "Judges 8:11",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "וַיַּ֣עַל   גִּדְע֗וֹן דֶּ֚רֶךְ",
+      "kjvText": "And Gideon went up by the way",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Judges 9:48",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 48,
+      "hebrewText": "וַיַּ֨עַל   אֲבִימֶ֜לֶךְ הַר־",
+      "kjvText": "And Abimelech gat him up to mount",
+      "highlightedWord": "gat him up"
+    },
+    {
+      "reference": "Judges 9:51",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 51,
+      "hebrewText": "וַֽיִּסְגְּר֖וּ בַּעֲדָ֑ם  וַֽיַּעֲל֖וּ   עַל־ גַּ֥ג",
+      "kjvText": "and shut [it] to them, and gat them up to the top",
+      "highlightedWord": "[it] to them, and gat them up"
+    },
+    {
+      "reference": "Judges 11:13",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 13,
+      "hebrewText": "אֶת־ אַרְצִי֙  בַּעֲלוֹת֣וֹ   מִמִּצְרַ֔יִם מֵאַרְנ֥וֹן",
+      "kjvText": "my land, when they came up out of Egypt,",
+      "highlightedWord": "when they came up"
+    },
+    {
+      "reference": "Judges 11:16",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 16,
+      "hebrewText": "כִּ֖י  בַּעֲלוֹתָ֣ם   מִמִּצְרָ֑יִם וַיֵּ֨לֶךְ",
+      "kjvText": "But when Israel came up from Egypt,",
+      "highlightedWord": "came up"
+    },
+    {
+      "reference": "Judges 11:31",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 31,
+      "hebrewText": "וְהָיָה֙ לַֽיהוָ֔ה  וְהַעֲלִיתִ֖הוּ   עוֹלָֽה׃ פ",
+      "kjvText": "shall surely be the LORD'S, and I will offer it up for a burnt offering.",
+      "highlightedWord": "and I will offer it up"
+    },
+    {
+      "reference": "Judges 12:3",
+      "book": "Judges",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "בְּיָדִ֑י וְלָמָ֞ה  עֲלִיתֶ֥ם   אֵלַ֛י הַיּ֥וֹם",
+      "kjvText": "them into my hand: wherefore then are ye come up unto me this day,",
+      "highlightedWord": "wherefore then are ye come up"
+    },
+    {
+      "reference": "Judges 13:5",
+      "book": "Judges",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "וּמוֹרָה֙ לֹא־  יַעֲלֶ֣ה   עַל־ רֹאשׁ֔וֹ",
+      "kjvText": "and no razor shall come on his head:",
+      "highlightedWord": "shall come"
+    },
+    {
+      "reference": "Judges 13:16",
+      "book": "Judges",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "עֹלָ֔ה לַיהוָ֖ה  תַּעֲלֶ֑נָּה   כִּ֚י לֹא־",
+      "kjvText": "a burnt offering, thou must offer it unto the LORD.",
+      "highlightedWord": "thou must offer"
+    },
+    {
+      "reference": "Judges 13:19",
+      "book": "Judges",
+      "chapter": 13,
+      "verse": 19,
+      "hebrewText": "וְאֶת־ הַמִּנְחָ֔ה  וַיַּ֥עַל   עַל־ הַצּ֖וּר",
+      "kjvText": "with a meat offering, and offered [it] upon a rock",
+      "highlightedWord": "and offered"
+    },
+    {
+      "reference": "Judges 13:20",
+      "book": "Judges",
+      "chapter": 13,
+      "verse": 20,
+      "hebrewText": "וַיְהִי֩  בַעֲל֨וֹת   הַלַּ֜הַב מֵעַ֤ל",
+      "kjvText": "For it came to pass, when the flame went up toward heaven",
+      "highlightedWord": "went up"
+    },
+    {
+      "reference": "Judges 13:20",
+      "book": "Judges",
+      "chapter": 13,
+      "verse": 20,
+      "hebrewText": "הַמִּזְבֵּ֙חַ֙ הַשָּׁמַ֔יְמָה  וַיַּ֥עַל   מַלְאַךְ־ יְהוָ֖ה",
+      "kjvText": "of the LORD ascended in the flame",
+      "highlightedWord": "ascended"
+    },
+    {
+      "reference": "Judges 14:2",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 2,
+      "hebrewText": "וַיַּ֗עַל   וַיַּגֵּד֙ לְאָבִ֣יו",
+      "kjvText": "And he came up, and told his father",
+      "highlightedWord": "And he came up,"
+    },
+    {
+      "reference": "Judges 14:19",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "וַיִּ֣חַר אַפּ֔וֹ  וַיַּ֖עַל   בֵּ֥ית אָבִֽיהוּ׃",
+      "kjvText": "was kindled, and he went up to his father's",
+      "highlightedWord": "and he went up"
+    },
+    {
+      "reference": "Judges 15:6",
+      "book": "Judges",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "וַֽיִּתְּנָ֖הּ לְמֵרֵעֵ֑הוּ  וַיַּעֲל֣וּ   פְלִשְׁתִּ֔ים וַיִּשְׂרְפ֥וּ",
+      "kjvText": "And the Philistines came up, and burnt",
+      "highlightedWord": "came up,"
+    },
+    {
+      "reference": "Judges 15:9",
+      "book": "Judges",
+      "chapter": 15,
+      "verse": 9,
+      "hebrewText": "וַיַּעֲל֣וּ   פְלִשְׁתִּ֔ים וַֽיַּחֲנ֖וּ",
+      "kjvText": "Then the Philistines went up, and pitched",
+      "highlightedWord": "went up,"
+    },
+    {
+      "reference": "Judges 15:10",
+      "book": "Judges",
+      "chapter": 15,
+      "verse": 10,
+      "hebrewText": "יְהוּדָ֔ה לָמָ֖ה  עֲלִיתֶ֣ם   עָלֵ֑ינוּ וַיֹּאמְר֗וּ",
+      "kjvText": "said, Why are ye come up against us? And they answered,",
+      "highlightedWord": "Why are ye come up"
+    },
+    {
+      "reference": "Judges 15:10",
+      "book": "Judges",
+      "chapter": 15,
+      "verse": 10,
+      "hebrewText": "אֶת־ שִׁמְשׁוֹן֙  עָלִ֔ינוּ   לַעֲשׂ֣וֹת ל֔וֹ",
+      "kjvText": "Samson are we come up, to do",
+      "highlightedWord": "are we come up,"
+    },
+    {
+      "reference": "Judges 15:13",
+      "book": "Judges",
+      "chapter": 15,
+      "verse": 13,
+      "hebrewText": "עֲבֹתִ֣ים חֲדָשִׁ֔ים  וַֽיַּעֲל֖וּהוּ   מִן־ הַסָּֽלַע׃",
+      "kjvText": "cords, and brought him up from the rock.",
+      "highlightedWord": "and brought him up"
+    },
+    {
+      "reference": "Judges 16:3",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 3,
+      "hebrewText": "עַל־ כְּתֵפָ֑יו  וַֽיַּעֲלֵם֙   אֶל־ רֹ֣אשׁ",
+      "kjvText": "[them] upon his shoulders, and carried them up to the top",
+      "highlightedWord": "and carried them up"
+    },
+    {
+      "reference": "Judges 16:5",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "וַיַּעֲל֨וּ   אֵלֶ֜יהָ סַרְנֵ֣י",
+      "kjvText": "of the Philistines came up unto her, and said",
+      "highlightedWord": "came up"
+    },
+    {
+      "reference": "Judges 16:8",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 8,
+      "hebrewText": "וַיַּעֲלוּ־   לָ֞הּ סַרְנֵ֣י",
+      "kjvText": "of the Philistines brought up to her seven",
+      "highlightedWord": "brought up"
+    },
+    {
+      "reference": "Judges 16:17",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 17,
+      "hebrewText": "מוֹרָה֙ לֹֽא־  עָלָ֣ה   עַל־ רֹאשִׁ֔י",
+      "kjvText": "and said unto her, There hath not come a razor",
+      "highlightedWord": "unto her, There hath not come"
+    }
+  ]
+}

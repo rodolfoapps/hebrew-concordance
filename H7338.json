@@ -1,0 +1,26 @@
+{
+  "number": "H7338",
+  "lemma": "רַ֫חַב",
+  "translit": "rachab",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 36:16",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 16,
+      "hebrewText": "מִפִּי־ צָ֗ר  רַ֭חַב   לֹא־ מוּצָ֣ק",
+      "kjvText": "thee out of the strait [into] a broad place, where",
+      "highlightedWord": "[into] a broad place,"
+    },
+    {
+      "reference": "Job 38:18",
+      "book": "Job",
+      "chapter": 38,
+      "verse": 18,
+      "hebrewText": "הִ֭תְבֹּנַנְתָּ עַד־  רַחֲבֵי־   אָ֑רֶץ הַ֝גֵּ֗ד",
+      "kjvText": "Hast thou perceived the breadth of the earth?",
+      "highlightedWord": "the breadth"
+    }
+  ]
+}

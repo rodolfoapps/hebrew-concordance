@@ -1,0 +1,26 @@
+{
+  "number": "H5363",
+  "lemma": "נֹ֫קֶף",
+  "translit": "noqeph",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 17:6",
+      "book": "Isaiah",
+      "chapter": 17,
+      "verse": 6,
+      "hebrewText": "בּ֤וֹ עֽוֹלֵלֹת֙  כְּנֹ֣קֶף   זַ֔יִת שְׁנַ֧יִם",
+      "kjvText": "shall be left in it, as the shaking of an olive tree,",
+      "highlightedWord": "in it, as the shaking"
+    },
+    {
+      "reference": "Isaiah 24:13",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 13,
+      "hebrewText": "בְּת֣וֹךְ הָֽעַמִּ֑ים  כְּנֹ֣קֶף   זַ֔יִת כְּעוֹלֵלֹ֖ת",
+      "kjvText": "the people, [there shall be] as the shaking of an olive tree,",
+      "highlightedWord": "[there shall be] as the shaking"
+    }
+  ]
+}

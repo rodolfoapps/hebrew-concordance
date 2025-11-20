@@ -1,0 +1,26 @@
+{
+  "number": "H2629",
+  "lemma": "חָסַם",
+  "translit": "chasam",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 25:4",
+      "book": "Deuteronomy",
+      "chapter": 25,
+      "verse": 4,
+      "hebrewText": "לֹא־  תַחְסֹ֥ם   שׁ֖וֹר בְּדִישֽׁוֹ׃",
+      "kjvText": "Thou shalt not muzzle the ox",
+      "highlightedWord": "Thou shalt not muzzle"
+    },
+    {
+      "reference": "Ezekiel 39:11",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 11,
+      "hebrewText": "קִדְמַ֣ת הַיָּ֔ם  וְחֹסֶ֥מֶת   הִ֖יא אֶת־",
+      "kjvText": "of the sea: and it shall stop the [noses] of the passengers:",
+      "highlightedWord": "and it shall stop"
+    }
+  ]
+}

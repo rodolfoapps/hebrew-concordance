@@ -1,0 +1,35 @@
+{
+  "number": "H1566",
+  "lemma": "גָּלַע",
+  "translit": "gala",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Proverbs 17:14",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 14,
+      "hebrewText": "מָד֑וֹן וְלִפְנֵ֥י  הִ֝תְגַּלַּ֗ע   הָרִ֥יב נְטֽוֹשׁ׃",
+      "kjvText": "contention, before it be meddled with.",
+      "highlightedWord": "it be meddled"
+    },
+    {
+      "reference": "Proverbs 18:1",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 1,
+      "hebrewText": "בְּכָל־ תּ֝וּשִׁיָּ֗ה  יִתְגַּלָּֽע׃",
+      "kjvText": "himself, seeketh [and] intermeddleth with all wisdom.",
+      "highlightedWord": "[and] intermeddleth"
+    },
+    {
+      "reference": "Proverbs 20:3",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 3,
+      "hebrewText": "וְכָל־ אֱ֝וִ֗יל  יִתְגַּלָּֽע׃",
+      "kjvText": "but every fool will be meddling.",
+      "highlightedWord": "will be meddling."
+    }
+  ]
+}

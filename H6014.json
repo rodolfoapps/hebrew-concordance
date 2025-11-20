@@ -1,0 +1,35 @@
+{
+  "number": "H6014",
+  "lemma": "עָמַר",
+  "translit": "amar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 21:14",
+      "book": "Deuteronomy",
+      "chapter": 21,
+      "verse": 14,
+      "hebrewText": "בַּכָּ֑סֶף לֹא־  תִתְעַמֵּ֣ר   בָּ֔הּ תַּ֖חַת",
+      "kjvText": "for money, thou shalt not make merchandise of her, because",
+      "highlightedWord": "thou shalt not make merchandise"
+    },
+    {
+      "reference": "Deuteronomy 24:7",
+      "book": "Deuteronomy",
+      "chapter": 24,
+      "verse": 7,
+      "hebrewText": "מִבְּנֵ֣י יִשְׂרָאֵ֔ל  וְהִתְעַמֶּר־   בּ֖וֹ וּמְכָר֑וֹ",
+      "kjvText": "of Israel, and maketh merchandise of him, or selleth",
+      "highlightedWord": "and maketh merchandise"
+    },
+    {
+      "reference": "Psalm 129:7",
+      "book": "Psalm",
+      "chapter": 129,
+      "verse": 7,
+      "hebrewText": "קוֹצֵ֗ר וְחִצְנ֥וֹ  מְעַמֵּֽר׃",
+      "kjvText": "not his hand; nor he that bindeth sheaves his bosom.",
+      "highlightedWord": "nor he that bindeth sheaves"
+    }
+  ]
+}

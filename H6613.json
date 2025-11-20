@@ -1,0 +1,26 @@
+{
+  "number": "H6613",
+  "lemma": "פְּתָא",
+  "translit": "pethay",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:3",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "אַמִּ֣ין שִׁתִּ֔ין  פְּתָיֵ֖הּ   אַמִּ֥ין שִׁתִּֽין׃",
+      "kjvText": "cubits, [and] the breadth thereof threescore",
+      "highlightedWord": "[and] the breadth"
+    },
+    {
+      "reference": "Daniel 3:1",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "אַמִּ֣ין שִׁתִּ֔ין  פְּתָיֵ֖הּ   אַמִּ֣ין שִׁ֑ת",
+      "kjvText": "cubits, [and] the breadth thereof six",
+      "highlightedWord": "[and] the breadth"
+    }
+  ]
+}

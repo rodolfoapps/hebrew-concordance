@@ -1,0 +1,62 @@
+{
+  "number": "H2556",
+  "lemma": "חָמֵץ",
+  "translit": "chamets",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 12:34",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 34,
+      "hebrewText": "בְּצֵק֖וֹ טֶ֣רֶם  יֶחְמָ֑ץ   מִשְׁאֲרֹתָ֛ם צְרֻרֹ֥ת",
+      "kjvText": "their dough before it was leavened, their kneadingtroughs",
+      "highlightedWord": "before it was leavened,"
+    },
+    {
+      "reference": "Exodus 12:39",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 39,
+      "hebrewText": "כִּ֣י לֹ֣א  חָמֵ֑ץ   כִּֽי־ גֹרְשׁ֣וּ",
+      "kjvText": "out of Egypt, for it was not leavened; because they were thrust out",
+      "highlightedWord": "for it was not leavened;"
+    },
+    {
+      "reference": "Psalm 71:4",
+      "book": "Psalm",
+      "chapter": 71,
+      "verse": 4,
+      "hebrewText": "מִכַּ֖ף מְעַוֵּ֣ל  וְחוֹמֵץ׃",
+      "kjvText": "of the unrighteous and cruel man.",
+      "highlightedWord": "and cruel man."
+    },
+    {
+      "reference": "Psalm 73:21",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 21,
+      "hebrewText": "כִּ֭י  יִתְחַמֵּ֣ץ   לְבָבִ֑י וְ֝כִלְיוֹתַ֗י",
+      "kjvText": "Thus my heart was grieved, and I was pricked",
+      "highlightedWord": "was grieved,"
+    },
+    {
+      "reference": "Isaiah 63:1",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 1,
+      "hebrewText": "בָּ֣א מֵאֱד֗וֹם  חֲמ֤וּץ   בְּגָדִים֙ מִבָּצְרָ֔ה",
+      "kjvText": "from Edom, with dyed garments",
+      "highlightedWord": "with dyed"
+    },
+    {
+      "reference": "Hosea 7:4",
+      "book": "Hosea",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "בָּצֵ֖ק עַד־  חֻמְצָתֽוֹ׃",
+      "kjvText": "the dough, until it be leavened.",
+      "highlightedWord": "until it be leavened."
+    }
+  ]
+}

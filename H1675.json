@@ -1,0 +1,44 @@
+{
+  "number": "H1675",
+  "lemma": "דָּאַו",
+  "translit": "daah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 28:49",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 49,
+      "hebrewText": "הָאָ֔רֶץ כַּאֲשֶׁ֥ר  יִדְאֶ֖ה   הַנָּ֑שֶׁר גּ֕וֹי",
+      "kjvText": "[as swift] as the eagle flieth; a nation",
+      "highlightedWord": "flieth;"
+    },
+    {
+      "reference": "Psalm 18:10",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 10,
+      "hebrewText": "כְּ֭רוּב וַיָּעֹ֑ף  וַ֝יֵּ֗דֶא   עַל־ כַּנְפֵי־",
+      "kjvText": "and did fly: yea, he did fly upon the wings",
+      "highlightedWord": "yea, he did fly"
+    },
+    {
+      "reference": "Jeremiah 48:40",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 40,
+      "hebrewText": "הִנֵּ֥ה כַנֶּ֖שֶׁר  יִדְאֶ֑ה   וּפָרַ֥שׂ כְּנָפָ֖יו",
+      "kjvText": "the LORD; Behold, he shall fly as an eagle,",
+      "highlightedWord": "Behold, he shall fly"
+    },
+    {
+      "reference": "Jeremiah 49:22",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 22,
+      "hebrewText": "כַנֶּ֙שֶׁר֙ יַעֲלֶ֣ה  וְיִדְאֶ֔ה   וְיִפְרֹ֥שׂ כְּנָפָ֖יו",
+      "kjvText": "Behold, he shall come up and fly as the eagle,",
+      "highlightedWord": "and fly"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H7524",
+  "lemma": "רֶ֫צַח",
+  "translit": "retsach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 42:10",
+      "book": "Psalm",
+      "chapter": 42,
+      "verse": 10,
+      "hebrewText": "בְּרֶ֤צַח ׀   בְּֽעַצְמוֹתַ֗י חֵרְפ֥וּנִי",
+      "kjvText": "[As] with a sword in my bones,",
+      "highlightedWord": "[As] with a sword"
+    },
+    {
+      "reference": "Ezekiel 21:22",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 22,
+      "hebrewText": "לִפְתֹּ֤חַ פֶּה֙  בְּרֶ֔צַח   לְהָרִ֥ים ק֖וֹל",
+      "kjvText": "the mouth in the slaughter, to lift up",
+      "highlightedWord": "in the slaughter,"
+    }
+  ]
+}

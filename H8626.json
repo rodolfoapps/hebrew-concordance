@@ -1,0 +1,35 @@
+{
+  "number": "H8626",
+  "lemma": "תָּקַן",
+  "translit": "taqan",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ecclesiastes 1:15",
+      "book": "Ecclesiastes",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "לֹא־ יוּכַ֣ל  לִתְקֹ֑ן   וְחֶסְר֖וֹן לֹא־",
+      "kjvText": "cannot be made straight: and that which is wanting",
+      "highlightedWord": "be made straight:"
+    },
+    {
+      "reference": "Ecclesiastes 7:13",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "מִ֤י יוּכַל֙  לְתַקֵּ֔ן   אֵ֖ת אֲשֶׁ֥ר",
+      "kjvText": "for who can make [that] straight, which he hath made crooked?",
+      "highlightedWord": "make [that] straight,"
+    },
+    {
+      "reference": "Ecclesiastes 12:9",
+      "book": "Ecclesiastes",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "וְאִזֵּ֣ן וְחִקֵּ֔ר  תִּקֵּ֖ן   מְשָׁלִ֥ים הַרְבֵּֽה׃",
+      "kjvText": "and sought out, [and] set in order many",
+      "highlightedWord": "[and] set in order"
+    }
+  ]
+}

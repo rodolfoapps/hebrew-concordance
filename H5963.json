@@ -1,0 +1,26 @@
+{
+  "number": "H5963",
+  "lemma": "עַלְמֹן",
+  "translit": "Almon Diblathayemah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 33:46",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 46,
+      "hebrewText": "וַֽיַּחֲנ֖וּ בְּעַלְמֹ֥ן  דִּבְלָתָֽיְמָה׃",
+      "kjvText": "and encamped in Almondiblathaim.",
+      "highlightedWord": "in Almondiblathaim."
+    },
+    {
+      "reference": "Numbers 33:47",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 47,
+      "hebrewText": "וַיִּסְע֖וּ מֵעַלְמֹ֣ן  דִּבְלָתָ֑יְמָה   וַֽיַּחֲנ֛וּ בְּהָרֵ֥י",
+      "kjvText": "And they removed from Almondiblathaim, and pitched",
+      "highlightedWord": "from Almondiblathaim,"
+    }
+  ]
+}

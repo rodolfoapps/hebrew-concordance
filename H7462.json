@@ -1,0 +1,1484 @@
+{
+  "number": "H7462",
+  "lemma": "רָעָה",
+  "translit": "ra'ah",
+  "totalOccurrences": 164,
+  "occurrences": [
+    {
+      "reference": "Genesis 4:2",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "וַֽיְהִי־ הֶ֙בֶל֙  רֹ֣עֵה   צֹ֔אן וְקַ֕יִן",
+      "kjvText": "And Abel was a keeper of sheep,",
+      "highlightedWord": "was a keeper"
+    },
+    {
+      "reference": "Genesis 29:7",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 7,
+      "hebrewText": "הַצֹּ֖אן וּלְכ֥וּ  רְעֽוּ׃",
+      "kjvText": "and go [and] feed [them].",
+      "highlightedWord": "[and] feed"
+    },
+    {
+      "reference": "Genesis 29:9",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 9,
+      "hebrewText": "לְאָבִ֔יהָ כִּ֥י  רֹעָ֖ה   הִֽוא׃",
+      "kjvText": "sheep: for she kept them.",
+      "highlightedWord": "for she kept them."
+    },
+    {
+      "reference": "Genesis 30:31",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 31,
+      "hebrewText": "הַזֶּ֔ה אָשׁ֛וּבָה  אֶרְעֶ֥ה   צֹֽאנְךָ֖ אֶשְׁמֹֽר׃",
+      "kjvText": "for me, I will again feed [and] keep",
+      "highlightedWord": "feed"
+    },
+    {
+      "reference": "Genesis 30:36",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 36,
+      "hebrewText": "יַעֲקֹ֑ב וְיַעֲקֹ֗ב  רֹעֶ֛ה   אֶת־ צֹ֥אן",
+      "kjvText": "and Jacob fed the rest",
+      "highlightedWord": "fed"
+    },
+    {
+      "reference": "Genesis 36:24",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 24,
+      "hebrewText": "הַיֵּמִם֙ בַּמִּדְבָּ֔ר  בִּרְעֹת֥וֹ   אֶת־ הַחֲמֹרִ֖ים",
+      "kjvText": "in the wilderness, as he fed the asses",
+      "highlightedWord": "as he fed"
+    },
+    {
+      "reference": "Genesis 37:2",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 2,
+      "hebrewText": "שָׁנָה֙ הָיָ֨ה  רֹעֶ֤ה   אֶת־ אֶחָיו֙",
+      "kjvText": "old, was feeding the flock",
+      "highlightedWord": "was feeding"
+    },
+    {
+      "reference": "Genesis 37:12",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 12,
+      "hebrewText": "וַיֵּלְכ֖וּ אֶחָ֑יו  לִרְע֛וֹת   אֶׅתׅ־ צֹ֥אן",
+      "kjvText": "went to feed their father's",
+      "highlightedWord": "to feed"
+    },
+    {
+      "reference": "Genesis 37:13",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 13,
+      "hebrewText": "הֲל֤וֹא אַחֶ֙יךָ֙  רֹעִ֣ים   בִּשְׁכֶ֔ם לְכָ֖ה",
+      "kjvText": "Do not thy brethren feed [the flock] in Shechem?",
+      "highlightedWord": "feed"
+    },
+    {
+      "reference": "Genesis 37:16",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 16,
+      "hebrewText": "אֵיפֹ֖ה הֵ֥ם  רֹעִֽים׃",
+      "kjvText": "me, I pray thee, where they feed [their flocks].",
+      "highlightedWord": "they feed"
+    },
+    {
+      "reference": "Genesis 41:2",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 2,
+      "hebrewText": "וּבְרִיאֹ֣ת בָּשָׂ֑ר  וַתִּרְעֶ֖ינָה   בָּאָֽחוּ׃",
+      "kjvText": "and fatfleshed; and they fed in a meadow.",
+      "highlightedWord": "and they fed"
+    },
+    {
+      "reference": "Genesis 41:18",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 18,
+      "hebrewText": "וִיפֹ֣ת תֹּ֑אַר  וַתִּרְעֶ֖ינָה   בָּאָֽחוּ׃",
+      "kjvText": "favoured; and they fed in a meadow:",
+      "highlightedWord": "and they fed"
+    },
+    {
+      "reference": "Genesis 46:32",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 32,
+      "hebrewText": "וְהָאֲנָשִׁים֙  רֹ֣עֵי   צֹ֔אן כִּֽי־",
+      "kjvText": "And the men [are] shepherds, for their trade hath been to feed cattle;",
+      "highlightedWord": "[are] shepherds,"
+    },
+    {
+      "reference": "Genesis 46:34",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 34,
+      "hebrewText": "מִצְרַ֖יִם כָּל־  רֹ֥עֵה   צֹֽאן׃",
+      "kjvText": "of Goshen; for every shepherd [is] an abomination",
+      "highlightedWord": "for every shepherd"
+    },
+    {
+      "reference": "Genesis 47:3",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 3,
+      "hebrewText": "אֶל־ פַּרְעֹ֗ה  רֹעֵ֥ה   צֹאן֙ עֲבָדֶ֔יךָ",
+      "kjvText": "Thy servants [are] shepherds, both we, [and] also our fathers.",
+      "highlightedWord": "[are] shepherds,"
+    },
+    {
+      "reference": "Genesis 48:15",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 15,
+      "hebrewText": "וְיִצְחָ֔ק הָֽאֱלֹהִים֙  הָרֹעֶ֣ה   אֹתִ֔י מֵעוֹדִ֖י",
+      "kjvText": "the God which fed me all my life long",
+      "highlightedWord": "which fed"
+    },
+    {
+      "reference": "Genesis 49:24",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 24,
+      "hebrewText": "יַעֲקֹ֔ב מִשָּׁ֥ם  רֹעֶ֖ה   אֶ֥בֶן יִשְׂרָאֵֽל׃",
+      "kjvText": "[God] of Jacob; (from thence [is] the shepherd, the stone",
+      "highlightedWord": "(from thence [is] the shepherd,"
+    },
+    {
+      "reference": "Exodus 2:17",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "וַיָּבֹ֥אוּ  הָרֹעִ֖ים   וַיְגָרְשׁ֑וּם וַיָּ֤קָם",
+      "kjvText": "And the shepherds came",
+      "highlightedWord": "And the shepherds"
+    },
+    {
+      "reference": "Exodus 2:19",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "הִצִּילָ֖נוּ מִיַּ֣ד  הָרֹעִ֑ים   וְגַם־ דָּלֹ֤ה",
+      "kjvText": "us out of the hand of the shepherds, and also drew",
+      "highlightedWord": "of the shepherds,"
+    },
+    {
+      "reference": "Exodus 3:1",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "וּמֹשֶׁ֗ה הָיָ֥ה  רֹעֶ֛ה   אֶת־ צֹ֛אן",
+      "kjvText": "nor herds feed before",
+      "highlightedWord": "feed"
+    },
+    {
+      "reference": "Exodus 34:3",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 3,
+      "hebrewText": "וְהַבָּקָר֙ אַל־  יִרְע֔וּ   אֶל־ מ֖וּל",
+      "kjvText": "nor herds feed before",
+      "highlightedWord": "feed"
+    },
+    {
+      "reference": "Numbers 14:33",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 33,
+      "hebrewText": "וּ֠בְנֵיכֶם יִהְי֨וּ  רֹעִ֤ים   בַּמִּדְבָּר֙ אַרְבָּעִ֣ים",
+      "kjvText": "And your children shall wander in the wilderness",
+      "highlightedWord": "shall wander"
+    },
+    {
+      "reference": "Numbers 27:17",
+      "book": "Numbers",
+      "chapter": 27,
+      "verse": 17,
+      "hebrewText": "אֵין־ לָהֶ֖ם  רֹעֶֽה׃",
+      "kjvText": "be not as sheep which have no shepherd.",
+      "highlightedWord": "which have no shepherd."
+    },
+    {
+      "reference": "Judges 14:20",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 20,
+      "hebrewText": "לְמֵ֣רֵעֵ֔הוּ אֲשֶׁ֥ר  רֵעָ֖ה   לֽוֹ׃",
+      "kjvText": "was [given] to his companion, whom he had used as his friend.",
+      "highlightedWord": "whom he had used as his friend."
+    },
+    {
+      "reference": "1 Samuel 16:11",
+      "book": "1 Samuel",
+      "chapter": 16,
+      "verse": 11,
+      "hebrewText": "הַקָּטָ֔ן וְהִנֵּ֥ה  רֹעֶ֖ה   בַּצֹּ֑אן וַיֹּ֨אמֶר",
+      "kjvText": "yet the youngest, and, behold, he keepeth the sheep.",
+      "highlightedWord": "and, behold, he keepeth"
+    },
+    {
+      "reference": "1 Samuel 17:15",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 15,
+      "hebrewText": "מֵעַ֣ל שָׁא֑וּל  לִרְע֛וֹת   אֶת־ צֹ֥אן",
+      "kjvText": "from Saul to feed his father's",
+      "highlightedWord": "to feed"
+    },
+    {
+      "reference": "1 Samuel 17:34",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 34,
+      "hebrewText": "אֶל־ שָׁא֔וּל  רֹעֶ֨ה   הָיָ֧ה עַבְדְּךָ֛",
+      "kjvText": "Thy servant kept his father's",
+      "highlightedWord": "kept"
+    },
+    {
+      "reference": "1 Samuel 17:40",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 40,
+      "hebrewText": "אֹ֠תָם בִּכְלִ֨י  הָרֹעִ֧ים   אֲשֶׁר־ ל֛וֹ",
+      "kjvText": "and put them in a shepherd's bag",
+      "highlightedWord": "them in a shepherd's"
+    },
+    {
+      "reference": "1 Samuel 25:7",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 7,
+      "hebrewText": "לָ֑ךְ עַתָּ֗ה  הָרֹעִ֤ים   אֲשֶׁר־ לְךָ֙",
+      "kjvText": "that thou hast shearers: now thy shepherds which were with us, we hurt",
+      "highlightedWord": "now thy shepherds"
+    },
+    {
+      "reference": "1 Samuel 25:16",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 16,
+      "hebrewText": "הֱיוֹתֵ֥נוּ עִמָּ֖ם  רֹעִ֥ים   הַצֹּֽאן׃",
+      "kjvText": "all the while we were with them keeping the sheep.",
+      "highlightedWord": "we were with them keeping"
+    },
+    {
+      "reference": "2 Samuel 5:2",
+      "book": "2 Samuel",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "לְךָ֗ אַתָּ֨ה  תִרְעֶ֤ה   אֶת־ עַמִּי֙",
+      "kjvText": "said to thee, Thou shalt feed my people",
+      "highlightedWord": "to thee, Thou shalt feed"
+    },
+    {
+      "reference": "2 Samuel 7:7",
+      "book": "2 Samuel",
+      "chapter": 7,
+      "verse": 7,
+      "hebrewText": "אֲשֶׁ֣ר צִוִּ֗יתִי  לִרְע֛וֹת   אֶת־ עַמִּ֥י",
+      "kjvText": "whom I commanded to feed my people",
+      "highlightedWord": "to feed"
+    },
+    {
+      "reference": "1 Kings 22:17",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 17,
+      "hebrewText": "אֵין־ לָהֶ֖ם  רֹעֶ֑ה   וַיֹּ֤אמֶר יְהוָה֙",
+      "kjvText": "as sheep that have not a shepherd: and the LORD",
+      "highlightedWord": "that have not a shepherd:"
+    },
+    {
+      "reference": "2 Kings 10:12",
+      "book": "2 Kings",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "ה֛וּא בֵּֽית־  עֵ֥קֶד   הָרֹעִ֖ים בַּדָּֽרֶךְ׃",
+      "kjvText": "to Samaria. [And] as he [was] at the shearing house",
+      "highlightedWord": "[And] as he [was] at the shearing"
+    },
+    {
+      "reference": "2 Kings 10:12",
+      "book": "2 Kings",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "בֵּֽית־ עֵ֥קֶד  הָרֹעִ֖ים   בַּדָּֽרֶךְ׃",
+      "kjvText": "said unto thee, Thou shalt feed my people",
+      "highlightedWord": "unto thee, Thou shalt feed"
+    },
+    {
+      "reference": "1 Chronicles 11:2",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 2,
+      "hebrewText": "לְךָ֗ אַתָּ֨ה  תִרְעֶ֤ה   אֶת־ עַמִּי֙",
+      "kjvText": "said unto thee, Thou shalt feed my people",
+      "highlightedWord": "unto thee, Thou shalt feed"
+    },
+    {
+      "reference": "1 Chronicles 17:6",
+      "book": "1 Chronicles",
+      "chapter": 17,
+      "verse": 6,
+      "hebrewText": "אֲשֶׁ֥ר צִוִּ֛יתִי  לִרְע֥וֹת   אֶת־ עַמִּ֖י",
+      "kjvText": "whom I commanded to feed my people,",
+      "highlightedWord": "to feed"
+    },
+    {
+      "reference": "1 Chronicles 27:29",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 29,
+      "hebrewText": "וְעַל־ הַבָּקָר֙  הָרֹעִ֣ים   בַּשָּׁר֔וֹן [שִׁטְרַי",
+      "kjvText": "And over the herds that fed in Sharon",
+      "highlightedWord": "that fed"
+    },
+    {
+      "reference": "2 Chronicles 18:16",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "אֵין־ לָהֶ֖ן  רֹעֶ֑ה   וַיֹּ֤אמֶר יְהוָה֙",
+      "kjvText": "as sheep that have no shepherd: and the LORD",
+      "highlightedWord": "that have no shepherd:"
+    },
+    {
+      "reference": "Job 1:14",
+      "book": "Job",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "חֹֽרְשׁ֔וֹת וְהָאֲתֹנ֖וֹת  רֹע֥וֹת   עַל־ יְדֵיהֶֽם׃",
+      "kjvText": "and the asses feeding beside",
+      "highlightedWord": "feeding"
+    },
+    {
+      "reference": "Job 24:2",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 2,
+      "hebrewText": "עֵ֥דֶר גָּ֝זְל֗וּ  וַיִּרְעֽוּ׃",
+      "kjvText": "flocks, and feed [thereof].",
+      "highlightedWord": "and feed"
+    },
+    {
+      "reference": "Job 24:21",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 21,
+      "hebrewText": "רֹעֶ֣ה   עֲ֭קָרָה לֹ֣א",
+      "kjvText": "He evil entreateth the barren",
+      "highlightedWord": "He evil entreateth"
+    },
+    {
+      "reference": "Psalm 23:1",
+      "book": "Psalm",
+      "chapter": 23,
+      "verse": 1,
+      "hebrewText": "לְדָוִ֑ד יְהוָ֥ה  רֹ֝עִ֗י   לֹ֣א אֶחְסָֽר׃",
+      "kjvText": "The LORD [is] my shepherd; I shall not want.",
+      "highlightedWord": "[is] my shepherd;"
+    },
+    {
+      "reference": "Psalm 28:9",
+      "book": "Psalm",
+      "chapter": 28,
+      "verse": 9,
+      "hebrewText": "אֶת־ נַחֲלָתֶ֑ךָ  וּֽרְעֵ֥ם   וְ֝נַשְּׂאֵ֗ם עַד־",
+      "kjvText": "thine inheritance: feed them also, and lift them up",
+      "highlightedWord": "feed"
+    },
+    {
+      "reference": "Psalm 37:3",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 3,
+      "hebrewText": "שְׁכָן־ אֶ֝֗רֶץ  וּרְעֵ֥ה   אֱמוּנָֽה׃",
+      "kjvText": "and verily thou shalt be fed.",
+      "highlightedWord": "thou shalt be fed."
+    },
+    {
+      "reference": "Psalm 49:14",
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 14,
+      "hebrewText": "שַׁתּוּ֮ מָ֤וֶת  יִ֫רְעֵ֥ם   וַיִּרְדּ֘וּ בָ֤ם",
+      "kjvText": "death shall feed on them; and the upright",
+      "highlightedWord": "shall feed"
+    },
+    {
+      "reference": "Psalm 78:71",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 71,
+      "hebrewText": "עָל֗וֹת הֱ֫בִיא֥וֹ  לִ֭רְעוֹת   בְּיַעֲקֹ֣ב עַמּ֑וֹ",
+      "kjvText": "he brought him to feed Jacob",
+      "highlightedWord": "him to feed"
+    },
+    {
+      "reference": "Psalm 78:72",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 72,
+      "hebrewText": "וַ֭יִּרְעֵם   כְּתֹ֣ם לְבָב֑וֹ",
+      "kjvText": "So he fed them according to the integrity",
+      "highlightedWord": "So he fed"
+    },
+    {
+      "reference": "Psalm 80:1",
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 1,
+      "hebrewText": "לְאָסָ֣ף מִזְמֽוֹר׃  רֹ֘עֵ֤ה   יִשְׂרָאֵ֨ל ׀ הַאֲזִ֗ינָה",
+      "kjvText": "Give ear, O Shepherd of Israel,",
+      "highlightedWord": "O Shepherd"
+    },
+    {
+      "reference": "Psalm 80:13",
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 13,
+      "hebrewText": "וְזִ֖יז שָׂדַ֣י  יִרְעֶֽנָּה׃",
+      "kjvText": "of the field doth devour it.",
+      "highlightedWord": "doth devour"
+    },
+    {
+      "reference": "Proverbs 10:21",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 21,
+      "hebrewText": "שִׂפְתֵ֣י צַ֭דִּיק  יִרְע֣וּ   רַבִּ֑ים וֶֽ֝אֱוִילִ֗ים",
+      "kjvText": "of the righteous feed many:",
+      "highlightedWord": "feed"
+    },
+    {
+      "reference": "Proverbs 13:20",
+      "book": "Proverbs",
+      "chapter": 13,
+      "verse": 20,
+      "hebrewText": "(יֶחְכָּ֑ם ק)  וְרֹעֶ֖ה   כְסִילִ֣ים יֵרֽוֹעַ׃",
+      "kjvText": "[men] shall be wise: but a companion of fools",
+      "highlightedWord": "but a companion"
+    },
+    {
+      "reference": "Proverbs 15:14",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 14,
+      "hebrewText": "ק) כְ֝סִילִ֗ים  יִרְעֶ֥ה   אִוֶּֽלֶת׃",
+      "kjvText": "of fools feedeth on foolishness.",
+      "highlightedWord": "feedeth"
+    },
+    {
+      "reference": "Proverbs 22:24",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 24,
+      "hebrewText": "אַל־  תִּ֭תְרַע   אֶת־ בַּ֣עַל",
+      "kjvText": "Make no friendship with an angry man;",
+      "highlightedWord": "Make no friendship"
+    },
+    {
+      "reference": "Proverbs 28:7",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 7,
+      "hebrewText": "בֵּ֣ן מֵבִ֑ין  וְרֹעֶה   זֽ֝וֹלְלִ֗ים יַכְלִ֥ים",
+      "kjvText": "son: but he that is a companion of riotous",
+      "highlightedWord": "but he that is a companion"
+    },
+    {
+      "reference": "Proverbs 29:3",
+      "book": "Proverbs",
+      "chapter": 29,
+      "verse": 3,
+      "hebrewText": "יְשַׂמַּ֣ח אָבִ֑יו  וְרֹעֶ֥ה   ז֝וֹנ֗וֹת יְאַבֶּד־",
+      "kjvText": "his father: but he that keepeth company with harlots",
+      "highlightedWord": "but he that keepeth company"
+    },
+    {
+      "reference": "Ecclesiastes 12:11",
+      "book": "Ecclesiastes",
+      "chapter": 12,
+      "verse": 11,
+      "hebrewText": "אֲסֻפּ֑וֹת נִתְּנ֖וּ  מֵרֹעֶ֥ה   אֶחָֽד׃",
+      "kjvText": "[which] are given from one shepherd.",
+      "highlightedWord": "shepherd."
+    },
+    {
+      "reference": "Songs 1:7",
+      "book": "Songs",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "נַפְשִׁ֔י אֵיכָ֣ה  תִרְעֶ֔ה   אֵיכָ֖ה תַּרְבִּ֣יץ",
+      "kjvText": "loveth, where thou feedest, where",
+      "highlightedWord": "where thou feedest,"
+    },
+    {
+      "reference": "Songs 1:8",
+      "book": "Songs",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "בְּעִקְבֵ֣י הַצֹּ֗אן  וּרְעִי֙   אֶת־ גְּדִיֹּתַ֔יִךְ",
+      "kjvText": "of the flock, and feed thy kids",
+      "highlightedWord": "and feed"
+    },
+    {
+      "reference": "Songs 1:8",
+      "book": "Songs",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "עַ֖ל מִשְׁכְּנ֥וֹת  הָרֹעִֽים׃   ס",
+      "kjvText": "thy kids beside the shepherds' tents.",
+      "highlightedWord": "beside the shepherds'"
+    },
+    {
+      "reference": "Songs 2:16",
+      "book": "Songs",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "וַאֲנִ֣י ל֔וֹ  הָרֹעֶ֖ה   בַּשּׁוֹשַׁנִּֽים׃",
+      "kjvText": "My beloved [is] mine, and I [am] his: he feedeth among the lilies.",
+      "highlightedWord": "[is] mine, and I [am] his: he feedeth"
+    },
+    {
+      "reference": "Songs 4:5",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "תְּאוֹמֵ֣י צְבִיָּ֑ה  הָרוֹעִ֖ים   בַּשּׁוֹשַׁנִּֽים׃",
+      "kjvText": "that are twins, which feed among the lilies.",
+      "highlightedWord": "which feed"
+    },
+    {
+      "reference": "Songs 6:2",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "לַעֲרוּג֖וֹת הַבֹּ֑שֶׂם  לִרְעוֹת֙   בַּגַּנִּ֔ים וְלִלְקֹ֖ט",
+      "kjvText": "of spices, to feed in the gardens,",
+      "highlightedWord": "to feed"
+    },
+    {
+      "reference": "Songs 6:3",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "וְדוֹדִ֣י לִ֔י  הָרֹעֶ֖ה   בַּשּׁוֹשַׁנִּֽים׃ ס",
+      "kjvText": "and my beloved [is] mine: he feedeth among the lilies.",
+      "highlightedWord": "[is] mine: he feedeth"
+    },
+    {
+      "reference": "Isaiah 5:17",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "וְרָע֥וּ   כְבָשִׂ֖ים כְּדָבְרָ֑ם",
+      "kjvText": "Then shall the lambs feed after their manner,",
+      "highlightedWord": "feed"
+    },
+    {
+      "reference": "Isaiah 11:7",
+      "book": "Isaiah",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "וּפָרָ֤ה וָדֹב֙  תִּרְעֶ֔ינָה   יַחְדָּ֖ו יִרְבְּצ֣וּ",
+      "kjvText": "and the bear shall feed; their young ones",
+      "highlightedWord": "shall feed;"
+    },
+    {
+      "reference": "Isaiah 13:20",
+      "book": "Isaiah",
+      "chapter": 13,
+      "verse": 20,
+      "hebrewText": "שָׁם֙ עֲרָבִ֔י  וְרֹעִ֖ים   לֹא־ יַרְבִּ֥צוּ",
+      "kjvText": "pitch tent there; neither shall the shepherds make their fold",
+      "highlightedWord": "there; neither shall the shepherds"
+    },
+    {
+      "reference": "Isaiah 14:30",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 30,
+      "hebrewText": "וְרָעוּ֙   בְּכוֹרֵ֣י דַלִּ֔ים",
+      "kjvText": "of the poor shall feed, and the needy",
+      "highlightedWord": "shall feed,"
+    },
+    {
+      "reference": "Isaiah 27:10",
+      "book": "Isaiah",
+      "chapter": 27,
+      "verse": 10,
+      "hebrewText": "כַּמִּדְבָּ֑ר שָׁ֣ם  יִרְעֶ֥ה   עֵ֛גֶל וְשָׁ֥ם",
+      "kjvText": "there shall the calf feed, and there shall he lie down,",
+      "highlightedWord": "feed,"
+    },
+    {
+      "reference": "Isaiah 30:23",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 23,
+      "hebrewText": "דָשֵׁ֖ן וְשָׁמֵ֑ן  יִרְעֶ֥ה   מִקְנֶ֛יךָ בַּיּ֥וֹם",
+      "kjvText": "shall thy cattle feed in large",
+      "highlightedWord": "feed"
+    },
+    {
+      "reference": "Isaiah 31:4",
+      "book": "Isaiah",
+      "chapter": 31,
+      "verse": 4,
+      "hebrewText": "עָלָיו֙ מְלֹ֣א  רֹעִ֔ים   מִקּוֹלָם֙ לֹ֣א",
+      "kjvText": "when a multitude of shepherds is called forth",
+      "highlightedWord": "of shepherds"
+    },
+    {
+      "reference": "Isaiah 40:11",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 11,
+      "hebrewText": "כְּרֹעֶה֙   עֶדְר֣וֹ יִרְעֶ֔ה",
+      "kjvText": "He shall feed his flock",
+      "highlightedWord": "He shall feed"
+    },
+    {
+      "reference": "Isaiah 40:11",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 11,
+      "hebrewText": "כְּרֹעֶה֙ עֶדְר֣וֹ  יִרְעֶ֔ה   בִּזְרֹעוֹ֙ יְקַבֵּ֣ץ",
+      "kjvText": "his flock like a shepherd: he shall gather",
+      "highlightedWord": "like a shepherd:"
+    },
+    {
+      "reference": "Isaiah 44:20",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 20,
+      "hebrewText": "רֹעֶ֣ה   אֵ֔פֶר לֵ֥ב",
+      "kjvText": "He feedeth on ashes: a deceived",
+      "highlightedWord": "He feedeth"
+    },
+    {
+      "reference": "Isaiah 49:9",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 9,
+      "hebrewText": "עַל־ דְּרָכִ֣ים  יִרְע֔וּ   וּבְכָל־ שְׁפָיִ֖ים",
+      "kjvText": "Shew yourselves. They shall feed in the ways,",
+      "highlightedWord": "yourselves. They shall feed"
+    },
+    {
+      "reference": "Isaiah 56:11",
+      "book": "Isaiah",
+      "chapter": 56,
+      "verse": 11,
+      "hebrewText": "שָׂבְעָ֔ה וְהֵ֣מָּה  רֹעִ֔ים   לֹ֥א יָדְע֖וּ",
+      "kjvText": "enough, and they [are] shepherds [that] cannot understand:",
+      "highlightedWord": "and they [are] shepherds"
+    },
+    {
+      "reference": "Isaiah 61:5",
+      "book": "Isaiah",
+      "chapter": 61,
+      "verse": 5,
+      "hebrewText": "וְעָמְד֣וּ זָרִ֔ים  וְרָע֖וּ   צֹאנְכֶ֑ם וּבְנֵ֣י",
+      "kjvText": "shall stand and feed your flocks,",
+      "highlightedWord": "and feed"
+    },
+    {
+      "reference": "Isaiah 63:11",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 11,
+      "hebrewText": "מִיָּ֗ם אֵ֚ת  רֹעֵ֣י   צֹאנ֔וֹ אַיֵּ֛ה",
+      "kjvText": "out of the sea with the shepherd of his flock?",
+      "highlightedWord": "with the shepherd"
+    },
+    {
+      "reference": "Isaiah 65:25",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 25,
+      "hebrewText": "זְאֵ֨ב וְטָלֶ֜ה  יִרְע֣וּ   כְאֶחָ֗ד וְאַרְיֵה֙",
+      "kjvText": "and the lamb shall feed together,",
+      "highlightedWord": "shall feed"
+    },
+    {
+      "reference": "Jeremiah 2:8",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "לֹ֣א יְדָע֔וּנִי  וְהָרֹעִ֖ים   פָּ֣שְׁעוּ בִ֑י",
+      "kjvText": "knew me not: the pastors also transgressed",
+      "highlightedWord": "me not: the pastors"
+    },
+    {
+      "reference": "Jeremiah 2:16",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "(וְתַחְפַּנְחֵ֑ס ק)  יִרְע֖וּךְ   קָדְקֹֽד׃",
+      "kjvText": "and Tahapanes have broken the crown of thy head.",
+      "highlightedWord": "have broken"
+    },
+    {
+      "reference": "Jeremiah 3:15",
+      "book": "Jeremiah",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "וְנָתַתִּ֥י לָכֶ֛ם  רֹעִ֖ים   כְּלִבִּ֑י וְרָע֥וּ",
+      "kjvText": "And I will give you pastors according to mine heart,",
+      "highlightedWord": "you pastors"
+    },
+    {
+      "reference": "Jeremiah 3:15",
+      "book": "Jeremiah",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "רֹעִ֖ים כְּלִבִּ֑י  וְרָע֥וּ   אֶתְכֶ֖ם דֵּעָ֥ה",
+      "kjvText": "according to mine heart, which shall feed you with knowledge",
+      "highlightedWord": "which shall feed"
+    },
+    {
+      "reference": "Jeremiah 6:3",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "אֵלֶ֛יהָ יָבֹ֥אוּ  רֹעִ֖ים   וְעֶדְרֵיהֶ֑ם תָּקְע֨וּ",
+      "kjvText": "The shepherds with their flocks",
+      "highlightedWord": "The shepherds"
+    },
+    {
+      "reference": "Jeremiah 6:3",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "אֹהָלִים֙ סָבִ֔יב  רָע֖וּ   אִ֥ישׁ אֶת־",
+      "kjvText": "against her round about; they shall feed every one",
+      "highlightedWord": "they shall feed"
+    },
+    {
+      "reference": "Jeremiah 10:21",
+      "book": "Jeremiah",
+      "chapter": 10,
+      "verse": 21,
+      "hebrewText": "כִּ֤י נִבְעֲרוּ֙  הָֽרֹעִ֔ים   וְאֶת־ יְהוָ֖ה",
+      "kjvText": "For the pastors are become brutish,",
+      "highlightedWord": "For the pastors"
+    },
+    {
+      "reference": "Jeremiah 12:10",
+      "book": "Jeremiah",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "רֹעִ֤ים   רַבִּים֙ שִֽׁחֲת֣וּ",
+      "kjvText": "Many pastors have destroyed",
+      "highlightedWord": "pastors"
+    },
+    {
+      "reference": "Jeremiah 17:16",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 16,
+      "hebrewText": "לֹא־ אַ֣צְתִּי ׀  מֵרֹעֶ֣ה   אַחֲרֶ֗יךָ וְי֥וֹם",
+      "kjvText": "As for me, I have not hastened from [being] a pastor to follow",
+      "highlightedWord": "from [being] a pastor"
+    },
+    {
+      "reference": "Jeremiah 22:22",
+      "book": "Jeremiah",
+      "chapter": 22,
+      "verse": 22,
+      "hebrewText": "כָּל־  רֹעַ֙יִךְ֙   תִּרְעֶה־ ר֔וּחַ",
+      "kjvText": "The wind shall eat up all thy pastors,",
+      "highlightedWord": "shall eat up"
+    },
+    {
+      "reference": "Jeremiah 22:22",
+      "book": "Jeremiah",
+      "chapter": 22,
+      "verse": 22,
+      "hebrewText": "כָּל־ רֹעַ֙יִךְ֙  תִּרְעֶה־   ר֔וּחַ וּֽמְאַהֲבַ֖יִךְ",
+      "kjvText": "shall eat up all thy pastors, and thy lovers",
+      "highlightedWord": "all thy pastors,"
+    },
+    {
+      "reference": "Jeremiah 23:1",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 1,
+      "hebrewText": "ה֣וֹי  רֹעִ֗ים   מְאַבְּדִ֧ים וּמְפִצִ֛ים",
+      "kjvText": "Woe be unto the pastors that destroy",
+      "highlightedWord": "be unto the pastors"
+    },
+    {
+      "reference": "Jeremiah 23:2",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 2,
+      "hebrewText": "יִשְׂרָאֵ֗ל עַֽל־  הָרֹעִים֮   הָרֹעִ֣ים אֶת־",
+      "kjvText": "of Israel against the pastors that feed",
+      "highlightedWord": "against the pastors"
+    },
+    {
+      "reference": "Jeremiah 23:2",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 2,
+      "hebrewText": "עַֽל־ הָרֹעִים֮  הָרֹעִ֣ים   אֶת־ עַמִּי֒",
+      "kjvText": "against the pastors that feed my people;",
+      "highlightedWord": "that feed"
+    },
+    {
+      "reference": "Jeremiah 23:4",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 4,
+      "hebrewText": "וַהֲקִמֹתִ֧י עֲלֵיהֶ֛ם  רֹעִ֖ים   וְרָע֑וּם וְלֹא־",
+      "kjvText": "And I will set up shepherds over them which shall feed",
+      "highlightedWord": "shepherds"
+    },
+    {
+      "reference": "Jeremiah 23:4",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 4,
+      "hebrewText": "עֲלֵיהֶ֛ם רֹעִ֖ים  וְרָע֑וּם   וְלֹא־ יִֽירְא֨וּ",
+      "kjvText": "shepherds over them which shall feed them: and they shall fear",
+      "highlightedWord": "over them which shall feed"
+    },
+    {
+      "reference": "Jeremiah 25:34",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 34,
+      "hebrewText": "הֵילִ֨ילוּ  הָרֹעִ֜ים   וְזַעֲק֗וּ וְהִֽתְפַּלְּשׁוּ֙",
+      "kjvText": "Howl, ye shepherds, and cry;",
+      "highlightedWord": "ye shepherds,"
+    },
+    {
+      "reference": "Jeremiah 25:35",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 35,
+      "hebrewText": "מָנ֖וֹס מִן־  הָֽרֹעִ֑ים   וּפְלֵיטָ֖ה מֵאַדִּירֵ֥י",
+      "kjvText": "And the shepherds shall have no way",
+      "highlightedWord": "And the shepherds"
+    },
+    {
+      "reference": "Jeremiah 25:36",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 36,
+      "hebrewText": "ק֚וֹל צַעֲקַ֣ת  הָֽרֹעִ֔ים   וִֽילְלַ֖ת אַדִּירֵ֣י",
+      "kjvText": "of the cry of the shepherds, and an howling",
+      "highlightedWord": "of the shepherds,"
+    },
+    {
+      "reference": "Jeremiah 31:10",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 10,
+      "hebrewText": "יְקַבְּצֶ֔נּוּ וּשְׁמָר֖וֹ  כְּרֹעֶ֥ה   עֶדְרֽוֹ׃",
+      "kjvText": "him, and keep him, as a shepherd [doth] his flock.",
+      "highlightedWord": "him, as a shepherd"
+    },
+    {
+      "reference": "Jeremiah 33:12",
+      "book": "Jeremiah",
+      "chapter": 33,
+      "verse": 12,
+      "hebrewText": "עָרָ֑יו נְוֵ֣ה  רֹעִ֔ים   מַרְבִּצִ֖ים צֹֽאן׃",
+      "kjvText": "thereof, shall be an habitation of shepherds causing [their] flocks",
+      "highlightedWord": "of shepherds"
+    },
+    {
+      "reference": "Jeremiah 43:12",
+      "book": "Jeremiah",
+      "chapter": 43,
+      "verse": 12,
+      "hebrewText": "כַּאֲשֶׁר־ יַעְטֶ֤ה  הָֽרֹעֶה֙   אֶת־ בִּגְד֔וֹ",
+      "kjvText": "of Egypt, as a shepherd putteth on",
+      "highlightedWord": "as a shepherd"
+    },
+    {
+      "reference": "Jeremiah 49:19",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 19,
+      "hebrewText": "וּמִי־ זֶ֣ה  רֹעֶ֔ה   אֲשֶׁ֥ר יַעֲמֹ֖ד",
+      "kjvText": "over her? for who [is] like me? and who will appoint me the time? and who [is] that shepherd that will stand",
+      "highlightedWord": "and who [is] that shepherd"
+    },
+    {
+      "reference": "Jeremiah 50:6",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 6,
+      "hebrewText": "ק) עַמִּ֔י  רֹעֵיהֶ֣ם   הִתְע֔וּם הָרִ֖ים",
+      "kjvText": "sheep: their shepherds have caused them to go astray,",
+      "highlightedWord": "their shepherds"
+    },
+    {
+      "reference": "Jeremiah 50:19",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 19,
+      "hebrewText": "אֶל־ נָוֵ֔הוּ  וְרָעָ֥ה   הַכַּרְמֶ֖ל וְהַבָּשָׁ֑ן",
+      "kjvText": "to his habitation, and he shall feed on Carmel",
+      "highlightedWord": "and he shall feed"
+    },
+    {
+      "reference": "Jeremiah 50:44",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 44,
+      "hebrewText": "וּמִֽי־ זֶ֣ה  רֹעֶ֔ה   אֲשֶׁ֥ר יַעֲמֹ֖ד",
+      "kjvText": "over her? for who [is] like me? and who will appoint me the time? and who [is] that shepherd that will stand",
+      "highlightedWord": "and who [is] that shepherd"
+    },
+    {
+      "reference": "Jeremiah 51:23",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 23,
+      "hebrewText": "וְנִפַּצְתִּ֤י בְךָ֙  רֹעֶ֣ה   וְעֶדְר֔וֹ וְנִפַּצְתִּ֥י",
+      "kjvText": "I will also break in pieces with thee the shepherd and his flock;",
+      "highlightedWord": "with thee the shepherd"
+    },
+    {
+      "reference": "Ezekiel 34:2",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 2,
+      "hebrewText": "הִנָּבֵ֖א עַל־  רוֹעֵ֣י   יִשְׂרָאֵ֑ל הִנָּבֵ֣א",
+      "kjvText": "prophesy against the shepherds of Israel,",
+      "highlightedWord": "against the shepherds"
+    },
+    {
+      "reference": "Ezekiel 34:2",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 2,
+      "hebrewText": "וְאָמַרְתָּ֩ אֲלֵיהֶ֨ם  לָרֹעִ֜ים   כֹּ֥ה אָמַ֣ר ׀",
+      "kjvText": "GOD unto the shepherds; Woe",
+      "highlightedWord": "unto the shepherds;"
+    },
+    {
+      "reference": "Ezekiel 34:2",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 2,
+      "hebrewText": "יְהוִ֗ה ה֤וֹי  רֹעֵֽי־   יִשְׂרָאֵל֙ אֲשֶׁ֤ר",
+      "kjvText": "Woe [be] to the shepherds of Israel",
+      "highlightedWord": "[be] to the shepherds"
+    },
+    {
+      "reference": "Ezekiel 34:2",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 2,
+      "hebrewText": "אֲשֶׁ֤ר הָיוּ֙  רֹעִ֣ים   אוֹתָ֔ם הֲל֣וֹא",
+      "kjvText": "of Israel that do feed themselves! should not the shepherds",
+      "highlightedWord": "that do feed"
+    },
+    {
+      "reference": "Ezekiel 34:2",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 2,
+      "hebrewText": "הֲל֣וֹא הַצֹּ֔אן  יִרְע֖וּ   הָרֹעִֽים׃",
+      "kjvText": "that do feed themselves! should not the shepherds feed",
+      "highlightedWord": "themselves! should not the shepherds"
+    },
+    {
+      "reference": "Ezekiel 34:2",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 2,
+      "hebrewText": "הַצֹּ֔אן יִרְע֖וּ  הָרֹעִֽים׃",
+      "kjvText": "themselves! should not the shepherds feed the flocks?",
+      "highlightedWord": "feed"
+    },
+    {
+      "reference": "Ezekiel 34:3",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 3,
+      "hebrewText": "הַצֹּ֖אן לֹ֥א  תִרְעֽוּ׃",
+      "kjvText": "them that are fed: [but] ye feed not the flock.",
+      "highlightedWord": "[but] ye feed"
+    },
+    {
+      "reference": "Ezekiel 34:5",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 5,
+      "hebrewText": "וַתְּפוּצֶ֖ינָה מִבְּלִ֣י  רֹעֶ֑ה   וַתִּהְיֶ֧ינָה לְאָכְלָ֛ה",
+      "kjvText": "And they were scattered, because [there is] no shepherd: and they became meat",
+      "highlightedWord": "because [there is] no shepherd:"
+    },
+    {
+      "reference": "Ezekiel 34:7",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 7,
+      "hebrewText": "לָכֵ֣ן  רֹעִ֔ים   שִׁמְע֖וּ אֶת־",
+      "kjvText": "Therefore, ye shepherds, hear the word",
+      "highlightedWord": "Therefore, ye shepherds,"
+    },
+    {
+      "reference": "Ezekiel 34:8",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 8,
+      "hebrewText": "הַשָּׂדֶה֙ מֵאֵ֣ין  רֹעֶ֔ה   וְלֹֽא־ דָרְשׁ֥וּ",
+      "kjvText": "of the field, because [there was] no shepherd, neither did my shepherds",
+      "highlightedWord": "because [there was] no shepherd,"
+    },
+    {
+      "reference": "Ezekiel 34:8",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 8,
+      "hebrewText": "וְלֹֽא־ דָרְשׁ֥וּ  רֹעַ֖י   אֶת־ צֹאנִ֑י",
+      "kjvText": "because [there was] no shepherd, neither did my shepherds search",
+      "highlightedWord": "neither did my shepherds"
+    },
+    {
+      "reference": "Ezekiel 34:8",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 8,
+      "hebrewText": "אֶת־ צֹאנִ֑י  וַיִּרְע֤וּ   הָֽרֹעִים֙ אוֹתָ֔ם",
+      "kjvText": "for my flock, but the shepherds fed",
+      "highlightedWord": "but the shepherds"
+    },
+    {
+      "reference": "Ezekiel 34:8",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 8,
+      "hebrewText": "צֹאנִ֑י וַיִּרְע֤וּ  הָֽרֹעִים֙   אוֹתָ֔ם וְאֶת־",
+      "kjvText": "but the shepherds fed themselves, and fed",
+      "highlightedWord": "fed"
+    },
+    {
+      "reference": "Ezekiel 34:8",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 8,
+      "hebrewText": "צֹאנִ֖י לֹ֥א  רָעֽוּ׃   ס",
+      "kjvText": "fed themselves, and fed not my flock;",
+      "highlightedWord": "themselves, and fed"
+    },
+    {
+      "reference": "Ezekiel 34:9",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 9,
+      "hebrewText": "לָכֵן֙  הָֽרֹעִ֔ים   שִׁמְע֖וּ דְּבַר־",
+      "kjvText": "Therefore, O ye shepherds, hear",
+      "highlightedWord": "Therefore, O ye shepherds,"
+    },
+    {
+      "reference": "Ezekiel 34:10",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 10,
+      "hebrewText": "הִנְנִ֨י אֶֽל־  הָרֹעִ֜ים   וְֽדָרַשְׁתִּ֧י אֶת־",
+      "kjvText": "GOD; Behold, I [am] against the shepherds; and I will require",
+      "highlightedWord": "Behold, I [am] against the shepherds;"
+    },
+    {
+      "reference": "Ezekiel 34:10",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 10,
+      "hebrewText": "מִיָּדָ֗ם וְהִשְׁבַּתִּים֙  מֵרְע֣וֹת   צֹ֔אן וְלֹא־",
+      "kjvText": "and cause them to cease from feeding the flock;",
+      "highlightedWord": "from feeding"
+    },
+    {
+      "reference": "Ezekiel 34:10",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 10,
+      "hebrewText": "צֹ֔אן וְלֹא־  יִרְע֥וּ   ע֛וֹד הָרֹעִ֖ים",
+      "kjvText": "the flock; neither shall the shepherds feed",
+      "highlightedWord": "neither shall the shepherds"
+    },
+    {
+      "reference": "Ezekiel 34:10",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 10,
+      "hebrewText": "יִרְע֥וּ ע֛וֹד  הָרֹעִ֖ים   אוֹתָ֑ם וְהִצַּלְתִּ֤י",
+      "kjvText": "neither shall the shepherds feed themselves any more; for I will deliver",
+      "highlightedWord": "feed"
+    },
+    {
+      "reference": "Ezekiel 34:12",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 12,
+      "hebrewText": "כְּבַקָּרַת֩  רֹעֶ֨ה   עֶדְר֜וֹ בְּיוֹם־",
+      "kjvText": "As a shepherd seeketh out his flock",
+      "highlightedWord": "As a shepherd"
+    },
+    {
+      "reference": "Ezekiel 34:13",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 13,
+      "hebrewText": "אֶל־ אַדְמָתָ֑ם  וּרְעִיתִים֙   אֶל־ הָרֵ֣י",
+      "kjvText": "them to their own land, and feed them upon the mountains",
+      "highlightedWord": "and feed"
+    },
+    {
+      "reference": "Ezekiel 34:14",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 14,
+      "hebrewText": "בְּמִרְעֶה־ טּוֹב֙  אֶרְעֶ֣ה   אֹתָ֔ם וּבְהָרֵ֥י",
+      "kjvText": "I will feed them in a good pasture,",
+      "highlightedWord": "I will feed"
+    },
+    {
+      "reference": "Ezekiel 34:14",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 14,
+      "hebrewText": "וּמִרְעֶ֥ה שָׁמֵ֛ן  תִּרְעֶ֖ינָה   אֶל־ הָרֵ֥י",
+      "kjvText": "pasture shall they feed upon the mountains",
+      "highlightedWord": "shall they feed"
+    },
+    {
+      "reference": "Ezekiel 34:15",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 15,
+      "hebrewText": "אֲנִ֨י  אֶרְעֶ֤ה   צֹאנִי֙ וַאֲנִ֣י",
+      "kjvText": "I will feed my flock,",
+      "highlightedWord": "I will feed"
+    },
+    {
+      "reference": "Ezekiel 34:16",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 16,
+      "hebrewText": "הַחֲזָקָ֛ה אַשְׁמִ֖יד  אֶרְעֶ֥נָּה   בְמִשְׁפָּֽט׃",
+      "kjvText": "and the strong; I will feed them with judgment.",
+      "highlightedWord": "I will feed"
+    },
+    {
+      "reference": "Ezekiel 34:18",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 18,
+      "hebrewText": "הַמִּרְעֶ֤ה הַטּוֹב֙  תִּרְע֔וּ   וְיֶ֙תֶר֙ מִרְעֵיכֶ֔ם",
+      "kjvText": "[Seemeth it] a small thing unto you to have eaten up the good",
+      "highlightedWord": "unto you to have eaten up"
+    },
+    {
+      "reference": "Ezekiel 34:19",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 19,
+      "hebrewText": "מִרְמַ֤ס רַגְלֵיכֶם֙  תִּרְעֶ֔ינָה   וּמִרְפַּ֥שׂ רַגְלֵיכֶ֖ם",
+      "kjvText": "And [as for] my flock, they eat that which ye have trodden",
+      "highlightedWord": "they eat"
+    },
+    {
+      "reference": "Ezekiel 34:23",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 23,
+      "hebrewText": "וַהֲקִמֹתִ֨י עֲלֵיהֶ֜ם  רֹעֶ֤ה   אֶחָד֙ וְרָעָ֣ה",
+      "kjvText": "one shepherd over them, and he shall feed",
+      "highlightedWord": "shepherd"
+    },
+    {
+      "reference": "Ezekiel 34:23",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 23,
+      "hebrewText": "רֹעֶ֤ה אֶחָד֙  וְרָעָ֣ה   אֶתְהֶ֔ן אֵ֖ת",
+      "kjvText": "shepherd over them, and he shall feed them, [even] my servant",
+      "highlightedWord": "over them, and he shall feed"
+    },
+    {
+      "reference": "Ezekiel 34:23",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 23,
+      "hebrewText": "דָוִ֑יד ה֚וּא  יִרְעֶ֣ה   אֹתָ֔ם וְהֽוּא־",
+      "kjvText": "David; he shall feed them, and he shall be their shepherd.",
+      "highlightedWord": "he shall feed"
+    },
+    {
+      "reference": "Ezekiel 34:23",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 23,
+      "hebrewText": "יִהְיֶ֥ה לָהֶ֖ן  לְרֹעֶֽה׃",
+      "kjvText": "he shall feed them, and he shall be their shepherd.",
+      "highlightedWord": "them, and he shall be their shepherd."
+    },
+    {
+      "reference": "Ezekiel 37:24",
+      "book": "Ezekiel",
+      "chapter": 37,
+      "verse": 24,
+      "hebrewText": "מֶ֣לֶךְ עֲלֵיהֶ֔ם  וְרוֹעֶ֥ה   אֶחָ֖ד יִהְיֶ֣ה",
+      "kjvText": "over them; and they all shall have one shepherd: they shall also walk",
+      "highlightedWord": "shepherd:"
+    },
+    {
+      "reference": "Hosea 4:16",
+      "book": "Hosea",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "יִשְׂרָאֵ֑ל עַתָּה֙  יִרְעֵ֣ם   יְהוָ֔ה כְּכֶ֖בֶשׂ",
+      "kjvText": "now the LORD will feed them as a lamb",
+      "highlightedWord": "will feed"
+    },
+    {
+      "reference": "Hosea 9:2",
+      "book": "Hosea",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "וָיֶ֖קֶב לֹ֣א  יִרְעֵ֑ם   וְתִיר֖וֹשׁ יְכַ֥חֶשׁ",
+      "kjvText": "and the winepress shall not feed them, and the new wine",
+      "highlightedWord": "shall not feed"
+    },
+    {
+      "reference": "Hosea 12:1",
+      "book": "Hosea",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "אֶפְרַ֜יִם  רֹעֶ֥ה   ר֙וּחַ֙ וְרֹדֵ֣ף",
+      "kjvText": "Ephraim feedeth on wind, and followeth",
+      "highlightedWord": "feedeth"
+    },
+    {
+      "reference": "Amos 1:2",
+      "book": "Amos",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "וְאָֽבְלוּ֙ נְא֣וֹת  הָרֹעִ֔ים   וְיָבֵ֖שׁ רֹ֥אשׁ",
+      "kjvText": "and the habitations of the shepherds shall mourn,",
+      "highlightedWord": "of the shepherds"
+    },
+    {
+      "reference": "Amos 3:12",
+      "book": "Amos",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "כַּאֲשֶׁר֩ יַצִּ֨יל  הָרֹעֶ֜ה   מִפִּ֧י הָאֲרִ֛י",
+      "kjvText": "the LORD; As the shepherd taketh out",
+      "highlightedWord": "As the shepherd"
+    },
+    {
+      "reference": "Jonah 3:7",
+      "book": "Jonah",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "מְא֔וּמָה אַ֨ל־  יִרְע֔וּ   וּמַ֖יִם אַל־",
+      "kjvText": "any thing: let them not feed, nor drink",
+      "highlightedWord": "let them not feed,"
+    },
+    {
+      "reference": "Micah 5:4",
+      "book": "Micah",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "וְעָמַ֗ד  וְרָעָה֙   בְּעֹ֣ז יְהוָ֔ה",
+      "kjvText": "And he shall stand and feed in the strength",
+      "highlightedWord": "and feed"
+    },
+    {
+      "reference": "Micah 5:5",
+      "book": "Micah",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "עָלָיו֙ שִׁבְעָ֣ה  רֹעִ֔ים   וּשְׁמֹנָ֖ה נְסִיכֵ֥י",
+      "kjvText": "against him seven shepherds, and eight",
+      "highlightedWord": "shepherds,"
+    },
+    {
+      "reference": "Micah 7:14",
+      "book": "Micah",
+      "chapter": 7,
+      "verse": 14,
+      "hebrewText": "רְעֵ֧ה   עַמְּךָ֣ בְשִׁבְטֶ֗ךָ",
+      "kjvText": "Feed thy people with thy rod,",
+      "highlightedWord": "Feed"
+    },
+    {
+      "reference": "Micah 7:14",
+      "book": "Micah",
+      "chapter": 7,
+      "verse": 14,
+      "hebrewText": "בְּת֣וֹךְ כַּרְמֶ֑ל  יִרְע֥וּ   בָשָׁ֛ן וְגִלְעָ֖ד",
+      "kjvText": "of Carmel: let them feed [in] Bashan",
+      "highlightedWord": "let them feed"
+    },
+    {
+      "reference": "Nahum 3:18",
+      "book": "Nahum",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "נָמ֤וּ  רֹעֶ֙יךָ֙   מֶ֣לֶךְ אַשּׁ֔וּר",
+      "kjvText": "Thy shepherds slumber, O king",
+      "highlightedWord": "Thy shepherds"
+    },
+    {
+      "reference": "Zephaniah 2:6",
+      "book": "Zephaniah",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "נְוֹ֛ת כְּרֹ֥ת  רֹעִ֖ים   וְגִדְר֥וֹת צֹֽאן׃",
+      "kjvText": "[and] cottages for shepherds, and folds",
+      "highlightedWord": "for shepherds,"
+    },
+    {
+      "reference": "Zephaniah 2:7",
+      "book": "Zephaniah",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "יְהוּדָ֖ה עֲלֵיהֶ֣ם  יִרְע֑וּן   בְּבָתֵּ֣י אַשְׁקְל֗וֹן",
+      "kjvText": "of Judah; they shall feed thereupon: in the houses",
+      "highlightedWord": "they shall feed"
+    },
+    {
+      "reference": "Zephaniah 3:13",
+      "book": "Zephaniah",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "כִּֽי־ הֵ֛מָּה  יִרְע֥וּ   וְרָבְצ֖וּ וְאֵ֥ין",
+      "kjvText": "in their mouth: for they shall feed and lie down,",
+      "highlightedWord": "for they shall feed"
+    },
+    {
+      "reference": "Zechariah 10:2",
+      "book": "Zechariah",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "כִּֽי־ אֵ֥ין  רֹעֶֽה׃   פ",
+      "kjvText": "they were troubled, because [there was] no shepherd.",
+      "highlightedWord": "because [there was] no shepherd."
+    },
+    {
+      "reference": "Zechariah 10:3",
+      "book": "Zechariah",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "עַל־  הָֽרֹעִים֙   חָרָ֣ה אַפִּ֔י",
+      "kjvText": "was kindled against the shepherds, and I punished",
+      "highlightedWord": "against the shepherds,"
+    },
+    {
+      "reference": "Zechariah 11:3",
+      "book": "Zechariah",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "ק֚וֹל יִֽלְלַ֣ת  הָרֹעִ֔ים   כִּ֥י שֻׁדְּדָ֖ה",
+      "kjvText": "of the howling of the shepherds; for their glory",
+      "highlightedWord": "of the shepherds;"
+    },
+    {
+      "reference": "Zechariah 11:4",
+      "book": "Zechariah",
+      "chapter": 11,
+      "verse": 4,
+      "hebrewText": "יְהוָ֣ה אֱלֹהָ֑י  רְעֵ֖ה   אֶת־ צֹ֥אן",
+      "kjvText": "my God; Feed the flock",
+      "highlightedWord": "Feed"
+    },
+    {
+      "reference": "Zechariah 11:5",
+      "book": "Zechariah",
+      "chapter": 11,
+      "verse": 5,
+      "hebrewText": "יְהוָ֖ה וַאעְשִׁ֑ר  וְרֹ֣עֵיהֶ֔ם   לֹ֥א יַחְמ֖וֹל",
+      "kjvText": "for I am rich: and their own shepherds pity",
+      "highlightedWord": "and their own shepherds"
+    },
+    {
+      "reference": "Zechariah 11:7",
+      "book": "Zechariah",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "וָֽאֶרְעֶה֙   אֶת־ צֹ֣אן",
+      "kjvText": "And I will feed the flock",
+      "highlightedWord": "And I will feed"
+    },
+    {
+      "reference": "Zechariah 11:7",
+      "book": "Zechariah",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "קָרָ֣אתִי חֹֽבְלִ֔ים  וָאֶרְעֶ֖ה   אֶת־ הַצֹּֽאן׃",
+      "kjvText": "I called Bands; and I fed the flock.",
+      "highlightedWord": "and I fed"
+    },
+    {
+      "reference": "Zechariah 11:8",
+      "book": "Zechariah",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "אֶת־ שְׁלֹ֥שֶׁת  הָרֹעִ֖ים   בְּיֶ֣רַח אֶחָ֑ד",
+      "kjvText": "Three shepherds also I cut off in one",
+      "highlightedWord": "shepherds"
+    },
+    {
+      "reference": "Zechariah 11:9",
+      "book": "Zechariah",
+      "chapter": 11,
+      "verse": 9,
+      "hebrewText": "וָאֹמַ֕ר לֹ֥א  אֶרְעֶ֖ה   אֶתְכֶ֑ם הַמֵּתָ֣ה",
+      "kjvText": "Then said I, I will not feed you: that that dieth,",
+      "highlightedWord": "I, I will not feed"
+    },
+    {
+      "reference": "Zechariah 11:15",
+      "book": "Zechariah",
+      "chapter": 11,
+      "verse": 15,
+      "hebrewText": "לְךָ֔ כְּלִ֖י  רֹעֶ֥ה   אֱוִלִֽי׃",
+      "kjvText": "of a foolish shepherd.",
+      "highlightedWord": "shepherd."
+    },
+    {
+      "reference": "Zechariah 11:16",
+      "book": "Zechariah",
+      "chapter": 11,
+      "verse": 16,
+      "hebrewText": "אָנֹכִי֩ מֵקִ֨ים  רֹעֶ֜ה   בָּאָ֗רֶץ הַנִּכְחָד֤וֹת",
+      "kjvText": "For, lo, I will raise up a shepherd in the land,",
+      "highlightedWord": "a shepherd"
+    },
+    {
+      "reference": "Zechariah 13:7",
+      "book": "Zechariah",
+      "chapter": 13,
+      "verse": 7,
+      "hebrewText": "הַ֤ךְ אֶת־  הָֽרֹעֶה֙   וּתְפוּצֶ֣יןָ הַצֹּ֔אן",
+      "kjvText": "O sword, against my shepherd, and against the man",
+      "highlightedWord": "against my shepherd,"
+    }
+  ]
+}

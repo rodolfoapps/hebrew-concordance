@@ -1,0 +1,62 @@
+{
+  "number": "H8257",
+  "lemma": "שָׁקַע",
+  "translit": "shaqa",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Numbers 11:2",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 2,
+      "hebrewText": "אֶל־ יְהוָ֔ה  וַתִּשְׁקַ֖ע   הָאֵֽשׁ׃",
+      "kjvText": "unto the LORD, the fire was quenched.",
+      "highlightedWord": "was quenched."
+    },
+    {
+      "reference": "Job 41:1",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 1,
+      "hebrewText": "בְּחַכָּ֑ה וּ֝בְחֶ֗בֶל  תַּשְׁקִ֥יעַ   לְשֹׁנֽוֹ׃",
+      "kjvText": "with a cord [which] thou lettest down?",
+      "highlightedWord": "[which] thou lettest down?"
+    },
+    {
+      "reference": "Jeremiah 51:64",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 64,
+      "hebrewText": "וְאָמַרְתָּ֗ כָּ֠כָה  תִּשְׁקַ֨ע   בָּבֶ֤ל וְלֹֽא־",
+      "kjvText": "Thus shall Babylon sink, and shall not rise",
+      "highlightedWord": "sink,"
+    },
+    {
+      "reference": "Ezekiel 32:14",
+      "book": "Ezekiel",
+      "chapter": 32,
+      "verse": 14,
+      "hebrewText": "אָ֚ז  אַשְׁקִ֣יעַ   מֵֽימֵיהֶ֔ם וְנַהֲרוֹתָ֖ם",
+      "kjvText": "Then will I make their waters deep, and cause their rivers",
+      "highlightedWord": "deep,"
+    },
+    {
+      "reference": "Amos 8:8",
+      "book": "Amos",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "[וְנִשְׁקָה כ]  (וְנִשְׁקְעָ֖ה   ק) כִּיא֥וֹר",
+      "kjvText": "and it shall be cast out and drowned, as [by] the flood",
+      "highlightedWord": "and drowned,"
+    },
+    {
+      "reference": "Amos 9:5",
+      "book": "Amos",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "כַיְאֹר֙ כֻּלָּ֔הּ  וְשָׁקְעָ֖ה   כִּיאֹ֥ר מִצְרָֽיִם׃",
+      "kjvText": "wholly like a flood; and shall be drowned, as [by] the flood",
+      "highlightedWord": "and shall be drowned,"
+    }
+  ]
+}

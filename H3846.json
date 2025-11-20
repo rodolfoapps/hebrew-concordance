@@ -1,0 +1,26 @@
+{
+  "number": "H3846",
+  "lemma": "לִבְנִי",
+  "translit": "Libniy",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 3:21",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 21,
+      "hebrewText": "לְגֵ֣רְשׁ֔וֹן מִשְׁפַּ֙חַת֙  הַלִּבְנִ֔י   וּמִשְׁפַּ֖חַת הַשִּׁמְעִ֑י",
+      "kjvText": "[was] the family of the Libnites, and the family",
+      "highlightedWord": "of the Libnites,"
+    },
+    {
+      "reference": "Numbers 26:58",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 58,
+      "hebrewText": "לֵוִ֗י מִשְׁפַּ֨חַת  הַלִּבְנִ֜י   מִשְׁפַּ֤חַת הַֽחֶבְרֹנִי֙",
+      "kjvText": "the family of the Libnites, the family",
+      "highlightedWord": "of the Libnites,"
+    }
+  ]
+}

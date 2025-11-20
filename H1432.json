@@ -1,0 +1,35 @@
+{
+  "number": "H1432",
+  "lemma": "גָּדֵל",
+  "translit": "gadel",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 2:26",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 26,
+      "hebrewText": "שְׁמוּאֵ֔ל הֹלֵ֥ךְ  וְגָדֵ֖ל   וָט֑וֹב גַּ֚ם",
+      "kjvText": "Samuel grew on,",
+      "highlightedWord": "grew"
+    },
+    {
+      "reference": "2 Chronicles 17:12",
+      "book": "2 Chronicles",
+      "chapter": 17,
+      "verse": 12,
+      "hebrewText": "יְהוֹשָׁפָ֛ט הֹלֵ֥ךְ  וְגָדֵ֖ל   עַד־ לְמָ֑עְלָה",
+      "kjvText": "waxed great exceedingly;",
+      "highlightedWord": "great"
+    },
+    {
+      "reference": "Ezekiel 16:26",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 26,
+      "hebrewText": "מִצְרַ֛יִם שְׁכֵנַ֖יִךְ  גִּדְלֵ֣י   בָשָׂ֑ר וַתַּרְבִּ֥י",
+      "kjvText": "thy neighbours, great of flesh;",
+      "highlightedWord": "great"
+    }
+  ]
+}

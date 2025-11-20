@@ -1,0 +1,26 @@
+{
+  "number": "H2639",
+  "lemma": "חֶ֫סֶר",
+  "translit": "cheser",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 30:3",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 3,
+      "hebrewText": "בְּחֶ֥סֶר   וּבְכָפָ֗ן גַּ֫לְמ֥וּד",
+      "kjvText": "For want and famine",
+      "highlightedWord": "For want"
+    },
+    {
+      "reference": "Proverbs 28:22",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 22,
+      "hebrewText": "יֵ֝דַע כִּי־  חֶ֥סֶר   יְבֹאֶֽנּוּ׃",
+      "kjvText": "and considereth not that poverty shall come",
+      "highlightedWord": "not that poverty"
+    }
+  ]
+}

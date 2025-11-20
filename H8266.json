@@ -1,0 +1,62 @@
+{
+  "number": "H8266",
+  "lemma": "שָׁקַר",
+  "translit": "shaqar",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Genesis 21:23",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 23,
+      "hebrewText": "הֵ֔נָּה אִם־  תִּשְׁקֹ֣ר   לִ֔י וּלְנִינִ֖י",
+      "kjvText": "by God that thou wilt not deal falsely with me, nor with my son,",
+      "highlightedWord": "that thou wilt not deal falsely"
+    },
+    {
+      "reference": "Leviticus 19:11",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 11,
+      "hebrewText": "תְכַחֲשׁ֥וּ וְלֹֽא־  תְשַׁקְּר֖וּ   אִ֥ישׁ בַּעֲמִיתֽוֹ׃",
+      "kjvText": "neither deal falsely, neither lie one",
+      "highlightedWord": "neither lie"
+    },
+    {
+      "reference": "1 Samuel 15:29",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 29,
+      "hebrewText": "יִשְׂרָאֵ֔ל לֹ֥א  יְשַׁקֵּ֖ר   וְלֹ֣א יִנָּחֵ֑ם",
+      "kjvText": "of Israel will not lie nor repent:",
+      "highlightedWord": "will not lie"
+    },
+    {
+      "reference": "Psalm 44:17",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 17,
+      "hebrewText": "שְׁכַחֲנ֑וּךָ וְלֹֽא־  שִׁ֝קַּ֗רְנוּ   בִּבְרִיתֶֽךָ׃",
+      "kjvText": "upon us; yet have we not forgotten thee, neither have we dealt falsely in thy covenant.",
+      "highlightedWord": "thee, neither have we dealt falsely"
+    },
+    {
+      "reference": "Psalm 89:33",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 33,
+      "hebrewText": "מֵֽעִמּ֑וֹ וְלֹֽא־  אֲ֝שַׁקֵּ֗ר   בֶּאֱמוּנָתִֽי׃",
+      "kjvText": "from him, nor suffer my faithfulness to fail.",
+      "highlightedWord": "to fail."
+    },
+    {
+      "reference": "Isaiah 63:8",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 8,
+      "hebrewText": "בָּנִ֖ים לֹ֣א  יְשַׁקֵּ֑רוּ   וַיְהִ֥י לָהֶ֖ם",
+      "kjvText": "children [that] will not lie: so he was their Saviour.",
+      "highlightedWord": "[that] will not lie:"
+    }
+  ]
+}

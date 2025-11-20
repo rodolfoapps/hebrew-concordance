@@ -1,0 +1,35 @@
+{
+  "number": "H6331",
+  "lemma": "פּוּר",
+  "translit": "pur",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 33:10",
+      "book": "Psalm",
+      "chapter": 33,
+      "verse": 10,
+      "hebrewText": "יְֽהוָ֗ה  הֵפִ֥יר   עֲצַת־ גּוֹיִ֑ם",
+      "kjvText": "of the heathen to nought: he maketh",
+      "highlightedWord": "to nought:"
+    },
+    {
+      "reference": "Psalm 89:33",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 33,
+      "hebrewText": "וְ֭חַסְדִּי לֹֽא־  אָפִ֣יר   מֵֽעִמּ֑וֹ וְלֹֽא־",
+      "kjvText": "Nevertheless my lovingkindness will I not utterly take from him, nor suffer my faithfulness",
+      "highlightedWord": "will I not utterly take"
+    },
+    {
+      "reference": "Ezekiel 17:19",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 19,
+      "hebrewText": "וּבְרִיתִ֖י אֲשֶׁ֣ר  הֵפִ֑יר   וּנְתַתִּ֖יו בְּרֹאשֽׁוֹ׃",
+      "kjvText": "and my covenant that he hath broken, even it will I recompense",
+      "highlightedWord": "that he hath broken,"
+    }
+  ]
+}

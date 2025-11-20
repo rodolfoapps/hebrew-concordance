@@ -1,0 +1,35 @@
+{
+  "number": "H0167",
+  "lemma": "אָהַל",
+  "translit": "ahal",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 13:12",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 12,
+      "hebrewText": "בְּעָרֵ֣י הַכִּכָּ֔ר  וַיֶּאֱהַ֖ל   עַד־ סְדֹֽם׃",
+      "kjvText": "of the plain, and pitched [his] tent toward",
+      "highlightedWord": "and pitched [his] tent"
+    },
+    {
+      "reference": "Genesis 13:18",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 18,
+      "hebrewText": "וַיֶּאֱהַ֣ל   אַבְרָ֗ם וַיָּבֹ֛א",
+      "kjvText": "Then Abram removed [his] tent, and came",
+      "highlightedWord": "removed [his] tent,"
+    },
+    {
+      "reference": "Isaiah 13:20",
+      "book": "Isaiah",
+      "chapter": 13,
+      "verse": 20,
+      "hebrewText": "וָד֑וֹר וְלֹֽא־  יַהֵ֥ל   שָׁם֙ עֲרָבִ֔י",
+      "kjvText": "neither shall the Arabian pitch tent there; neither shall the shepherds",
+      "highlightedWord": "pitch tent"
+    }
+  ]
+}

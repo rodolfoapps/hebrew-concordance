@@ -1,0 +1,35 @@
+{
+  "number": "H6121",
+  "lemma": "עָקֹב",
+  "translit": "aqob",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 40:4",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 4,
+      "hebrewText": "יִשְׁפָּ֑לוּ וְהָיָ֤ה  הֶֽעָקֹב֙   לְמִישׁ֔וֹר וְהָרְכָסִ֖ים",
+      "kjvText": "shall be made low: and the crooked shall be made straight,",
+      "highlightedWord": "and the crooked"
+    },
+    {
+      "reference": "Jeremiah 17:9",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 9,
+      "hebrewText": "עָקֹ֥ב   הַלֵּ֛ב מִכֹּ֖ל",
+      "kjvText": "The heart [is] deceitful above all [things], and desperately wicked:",
+      "highlightedWord": "[is] deceitful"
+    },
+    {
+      "reference": "Hosea 6:8",
+      "book": "Hosea",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "פֹּ֣עֲלֵי אָ֑וֶן  עֲקֻבָּ֖ה   מִדָּֽם׃",
+      "kjvText": "iniquity, [and is] polluted with blood.",
+      "highlightedWord": "[and is] polluted"
+    }
+  ]
+}

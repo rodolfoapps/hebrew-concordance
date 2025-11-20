@@ -1,0 +1,26 @@
+{
+  "number": "H4887",
+  "lemma": "מְשַׁח",
+  "translit": "meshach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:9",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "מְלַ֣ח ׀ חֲמַ֣ר  וּמְשַׁ֗ח   כְּמֵאמַ֨ר כָּהֲנַיָּ֤א",
+      "kjvText": "wine, and oil, according to the appointment",
+      "highlightedWord": "and oil,"
+    },
+    {
+      "reference": "Ezra 7:22",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 22,
+      "hebrewText": "וְעַד־ בַּתִּ֥ין  מְשַׁ֖ח   מְאָ֑ה וּמְלַ֖ח",
+      "kjvText": "baths of oil, and salt",
+      "highlightedWord": "of oil,"
+    }
+  ]
+}

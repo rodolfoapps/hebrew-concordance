@@ -1,0 +1,35 @@
+{
+  "number": "H6981",
+  "lemma": "קוֹרֵא",
+  "translit": "Qore",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 9:19",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 19,
+      "hebrewText": "וְשַׁלּ֣וּם בֶּן־  ק֠וֹרֵא   בֶּן־ אֶבְיָסָ֨ף",
+      "kjvText": "the son of Kore, the son",
+      "highlightedWord": "of Kore,"
+    },
+    {
+      "reference": "1 Chronicles 26:1",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 1,
+      "hebrewText": "מְשֶֽׁלֶמְיָ֥הוּ בֶן־  קֹרֵ֖א   מִן־ בְּנֵ֥י",
+      "kjvText": "the son of Kore, of the sons",
+      "highlightedWord": "of Kore,"
+    },
+    {
+      "reference": "2 Chronicles 31:14",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 14,
+      "hebrewText": "וְקוֹרֵ֨א   בֶן־ יִמְנָ֤ה",
+      "kjvText": "And Kore the son of Imnah",
+      "highlightedWord": "And Kore"
+    }
+  ]
+}

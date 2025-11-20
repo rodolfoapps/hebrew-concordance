@@ -1,0 +1,53 @@
+{
+  "number": "H6071",
+  "lemma": "עָסִיס",
+  "translit": "asis",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Songs 8:2",
+      "book": "Songs",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "מִיַּ֣יִן הָרֶ֔קַח  מֵעֲסִ֖יס   רִמֹּנִֽי׃",
+      "kjvText": "wine of the juice of my pomegranate.",
+      "highlightedWord": "of the juice"
+    },
+    {
+      "reference": "Isaiah 49:26",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 26,
+      "hebrewText": "אֶת־ בְּשָׂרָ֔ם  וְכֶעָסִ֖יס   דָּמָ֣ם יִשְׁכָּר֑וּן",
+      "kjvText": "with their own blood, as with sweet wine: and all flesh",
+      "highlightedWord": "as with sweet wine:"
+    },
+    {
+      "reference": "Joel 1:5",
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "יָ֑יִן עַל־  עָסִ֕יס   כִּ֥י נִכְרַ֖ת",
+      "kjvText": "of wine, because of the new wine; for it is cut off",
+      "highlightedWord": "because of the new wine;"
+    },
+    {
+      "reference": "Joel 3:18",
+      "book": "Joel",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "יִטְּפ֧וּ הֶהָרִ֣ים  עָסִ֗יס   וְהַגְּבָעוֹת֙ תֵּלַ֣כְנָה",
+      "kjvText": "shall drop down new wine, and the hills",
+      "highlightedWord": "new wine,"
+    },
+    {
+      "reference": "Amos 9:13",
+      "book": "Amos",
+      "chapter": 9,
+      "verse": 13,
+      "hebrewText": "וְהִטִּ֤יפוּ הֶֽהָרִים֙  עָסִ֔יס   וְכָל־ הַגְּבָע֖וֹת",
+      "kjvText": "shall drop sweet wine, and all the hills",
+      "highlightedWord": "sweet wine,"
+    }
+  ]
+}

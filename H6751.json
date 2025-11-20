@@ -1,0 +1,26 @@
+{
+  "number": "H6751",
+  "lemma": "צָלַל",
+  "translit": "tsalal",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 13:19",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 19,
+      "hebrewText": "וַיְהִ֡י כַּאֲשֶׁ֣ר  צָֽלֲלוּ֩   שַׁעֲרֵ֨י יְרוּשָׁלִַ֜ם",
+      "kjvText": "of Jerusalem began to be dark before",
+      "highlightedWord": "began to be dark"
+    },
+    {
+      "reference": "Ezekiel 31:3",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 3,
+      "hebrewText": "עָנָ֛ף וְחֹ֥רֶשׁ  מֵצַ֖ל   וּגְבַ֣הּ קוֹמָ֑ה",
+      "kjvText": "branches, and with a shadowing shroud,",
+      "highlightedWord": "and with a shadowing"
+    }
+  ]
+}

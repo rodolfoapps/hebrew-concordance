@@ -1,0 +1,26 @@
+{
+  "number": "H0337",
+  "lemma": "אּי",
+  "translit": "i",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ecclesiastes 4:10",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "אֶת־ חֲבֵר֑וֹ  וְאִ֣יל֗וֹ   הָֽאֶחָד֙ שֶׁיִּפּ֔וֹל",
+      "kjvText": "his fellow: but woe to him [that is] alone",
+      "highlightedWord": "but woe"
+    },
+    {
+      "reference": "Ecclesiastes 10:16",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "אִֽי־   לָ֣ךְ אֶ֔רֶץ",
+      "kjvText": "Woe to thee, O land, when thy king",
+      "highlightedWord": "Woe"
+    }
+  ]
+}

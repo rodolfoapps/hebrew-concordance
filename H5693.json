@@ -1,0 +1,26 @@
+{
+  "number": "H5693",
+  "lemma": "עָגוּר",
+  "translit": "agur",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 38:14",
+      "book": "Isaiah",
+      "chapter": 38,
+      "verse": 14,
+      "hebrewText": "כְּס֤וּס  עָגוּר֙   כֵּ֣ן אֲצַפְצֵ֔ף",
+      "kjvText": "Like a crane [or] a swallow, so did I chatter:",
+      "highlightedWord": "[or] a swallow,"
+    },
+    {
+      "reference": "Jeremiah 8:7",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "(וְסִיס֙ ק)  וְעָג֔וּר   שָׁמְר֖וּ אֶת־",
+      "kjvText": "and the crane and the swallow observe",
+      "highlightedWord": "and the swallow"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H2855",
+  "lemma": "חֶתְלֹן",
+  "translit": "Chethlon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 47:15",
+      "book": "Ezekiel",
+      "chapter": 47,
+      "verse": 15,
+      "hebrewText": "הַגָּד֛וֹל הַדֶּ֥רֶךְ  חֶתְלֹ֖ן   לְב֥וֹא צְדָֽדָה׃",
+      "kjvText": "the way of Hethlon, as men go",
+      "highlightedWord": "of Hethlon,"
+    },
+    {
+      "reference": "Ezekiel 48:1",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 1,
+      "hebrewText": "יַ֣ד דֶּֽרֶךְ־  חֶתְלֹ֣ן ׀   לְֽבוֹא־ חֲמָ֡ת",
+      "kjvText": "of the way of Hethlon, as one goeth",
+      "highlightedWord": "of Hethlon,"
+    }
+  ]
+}

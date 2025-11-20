@@ -1,0 +1,26 @@
+{
+  "number": "H6282",
+  "lemma": "עָתָר",
+  "translit": "athar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 8:11",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "מִקְטַרְתּ֖וֹ בְּיָד֑וֹ  וַעֲתַ֥ר   עֲנַֽן־ הַקְּטֹ֖רֶת",
+      "kjvText": "in his hand; and a thick cloud",
+      "highlightedWord": "and a thick"
+    },
+    {
+      "reference": "Zephaniah 3:10",
+      "book": "Zephaniah",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "לְנַֽהֲרֵי־ כ֑וּשׁ  עֲתָרַי֙   בַּת־ פּוּצַ֔י",
+      "kjvText": "of Ethiopia my suppliants, [even] the daughter",
+      "highlightedWord": "my suppliants,"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H5372",
+  "lemma": "נִרְגָּן",
+  "translit": "nirgan",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Proverbs 16:28",
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 28,
+      "hebrewText": "יְשַׁלַּ֣ח מָד֑וֹן  וְ֝נִרְגָּ֗ seg type='small'>ן seg>   מַפְרִ֥יד אַלּֽוּף׃",
+      "kjvText": "strife: and a whisperer separateth",
+      "highlightedWord": "and a whisperer"
+    },
+    {
+      "reference": "Proverbs 18:8",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 8,
+      "hebrewText": "דִּבְרֵ֣י  נִ֭רְגָּן   כְּמִֽתְלַהֲמִ֑ים וְ֝הֵ֗ם",
+      "kjvText": "The words of a talebearer [are] as wounds,",
+      "highlightedWord": "of a talebearer"
+    },
+    {
+      "reference": "Proverbs 26:20",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 20,
+      "hebrewText": "אֵ֑שׁ וּבְאֵ֥ין  נִ֝רְגָּ֗ן   יִשְׁתֹּ֥ק מָדֽוֹן׃",
+      "kjvText": "goeth out: so where [there is] no talebearer, the strife",
+      "highlightedWord": "so where [there is] no talebearer,"
+    },
+    {
+      "reference": "Proverbs 26:22",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 22,
+      "hebrewText": "דִּבְרֵ֣י  נִ֭רְגָּן   כְּמִֽתְלַהֲמִ֑ים וְ֝הֵ֗ם",
+      "kjvText": "The words of a talebearer [are] as wounds,",
+      "highlightedWord": "of a talebearer"
+    }
+  ]
+}

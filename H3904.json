@@ -1,0 +1,35 @@
+{
+  "number": "H3904",
+  "lemma": "לְחֵנָת",
+  "translit": "lechenah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 5:2",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "וְרַבְרְבָנ֔וֹהִי שֵׁגְלָתֵ֖הּ  וּלְחֵנָתֵֽהּ׃",
+      "kjvText": "his wives, and his concubines, might drink",
+      "highlightedWord": "and his concubines,"
+    },
+    {
+      "reference": "Daniel 5:3",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "וְרַבְרְבָנ֔וֹהִי שֵׁגְלָתֵ֖הּ  וּלְחֵנָתֵֽהּ׃",
+      "kjvText": "his wives, and his concubines, drank",
+      "highlightedWord": "and his concubines,"
+    },
+    {
+      "reference": "Daniel 5:23",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 23,
+      "hebrewText": "ק) שֵֽׁגְלָתָ֣ךְ  וּלְחֵנָתָךְ֮   חַמְרָא֮ שָׁתַ֣יִן",
+      "kjvText": "thy wives, and thy concubines, have drunk",
+      "highlightedWord": "and thy concubines,"
+    }
+  ]
+}

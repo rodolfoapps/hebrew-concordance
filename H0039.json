@@ -1,0 +1,26 @@
+{
+  "number": "H0039",
+  "lemma": "אֲבִימָאֵל",
+  "translit": "Abimael",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:28",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 28,
+      "hebrewText": "עוֹבָ֥ל וְאֶת־  אֲבִֽימָאֵ֖ל   וְאֶת־ שְׁבָֽא׃",
+      "kjvText": "And Obal, and Abimael, and Sheba,",
+      "highlightedWord": "and Abimael,"
+    },
+    {
+      "reference": "1 Chronicles 1:22",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 22,
+      "hebrewText": "עֵיבָ֥ל וְאֶת־  אֲבִימָאֵ֖ל   וְאֶת־ שְׁבָֽא׃",
+      "kjvText": "And Ebal, and Abimael, and Sheba,",
+      "highlightedWord": "and Abimael,"
+    }
+  ]
+}

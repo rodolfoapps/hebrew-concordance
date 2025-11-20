@@ -1,0 +1,71 @@
+{
+  "number": "H7032",
+  "lemma": "קָל",
+  "translit": "qal",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:5",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "דִּֽי־ תִשְׁמְע֡וּן  קָ֣ל   קַרְנָ֣א מַ֠שְׁרוֹקִיתָא",
+      "kjvText": "ye hear the sound of the cornet,",
+      "highlightedWord": "the sound"
+    },
+    {
+      "reference": "Daniel 3:7",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "כָּֽל־ עַמְמַיָּ֡א  קָ֣ל   קַרְנָא֩ מַשְׁר֨וֹקִיתָ֜א",
+      "kjvText": "heard the sound of the cornet,",
+      "highlightedWord": "the sound"
+    },
+    {
+      "reference": "Daniel 3:10",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "דִּֽי־ יִשְׁמַ֡ע  קָ֣ל   קַרְנָ֣א מַ֠שְׁרֹקִיתָא",
+      "kjvText": "that shall hear the sound of the cornet,",
+      "highlightedWord": "the sound"
+    },
+    {
+      "reference": "Daniel 3:15",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "דִּֽי־ תִשְׁמְע֡וּן  קָ֣ל   קַרְנָ֣א מַשְׁרוֹקִיתָ֣א",
+      "kjvText": "ye hear the sound of the cornet,",
+      "highlightedWord": "the sound"
+    },
+    {
+      "reference": "Daniel 4:31",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 31,
+      "hebrewText": "בְּפֻ֣ם מַלְכָּ֔א  קָ֖ל   מִן־ שְׁמַיָּ֣א",
+      "kjvText": "mouth, there fell a voice from heaven,",
+      "highlightedWord": "a voice"
+    },
+    {
+      "reference": "Daniel 6:20",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "לְגֻבָּ֔א לְדָ֣נִיֵּ֔אל  בְּקָ֥ל   עֲצִ֖יב זְעִ֑ק",
+      "kjvText": "with a lamentable voice unto Daniel:",
+      "highlightedWord": "voice"
+    },
+    {
+      "reference": "Daniel 7:11",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "בֵּאדַ֗יִן מִן־  קָל֙   מִלַּיָּ֣א רַבְרְבָתָ֔א",
+      "kjvText": "because of the voice of the great",
+      "highlightedWord": "of the voice"
+    }
+  ]
+}

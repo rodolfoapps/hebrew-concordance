@@ -1,0 +1,26 @@
+{
+  "number": "H7072",
+  "lemma": "קַנּוֹא",
+  "translit": "qanno",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 24:19",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 19,
+      "hebrewText": "ה֑וּא אֵֽל־  קַנּ֣וֹא   ה֔וּא לֹֽא־",
+      "kjvText": "God; he [is] a jealous God;",
+      "highlightedWord": "he [is] a jealous"
+    },
+    {
+      "reference": "Nahum 1:2",
+      "book": "Nahum",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "אֵ֣ל  קַנּ֤וֹא   וְנֹקֵם֙ יְהוָ֔ה",
+      "kjvText": "God [is] jealous, and the LORD",
+      "highlightedWord": "[is] jealous,"
+    }
+  ]
+}

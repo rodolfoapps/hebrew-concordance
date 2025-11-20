@@ -1,0 +1,44 @@
+{
+  "number": "H5883",
+  "lemma": "עֵין",
+  "translit": "En Rogel",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:7",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 7,
+      "hebrewText": "אֶל־ עֵ֥ין  רֹגֵֽל׃",
+      "kjvText": "and the goings out thereof were at Enrogel:",
+      "highlightedWord": "thereof were at Enrogel:"
+    },
+    {
+      "reference": "Joshua 18:16",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "וְיָרַ֖ד עֵ֥ין  רֹגֵֽל׃",
+      "kjvText": "and descended to Enrogel,",
+      "highlightedWord": "to Enrogel,"
+    },
+    {
+      "reference": "2 Samuel 17:17",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 17,
+      "hebrewText": "עֹמְדִ֣ים בְּעֵין־  רֹגֵ֗ל   וְהָלְכָ֤ה הַשִּׁפְחָה֙",
+      "kjvText": "stayed by Enrogel; for they might",
+      "highlightedWord": "by Enrogel;"
+    },
+    {
+      "reference": "1 Kings 1:9",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "אֵ֖צֶל עֵ֣ין  רֹגֵ֑ל   וַיִּקְרָ֗א אֶת־",
+      "kjvText": "which [is] by Enrogel, and called",
+      "highlightedWord": "Enrogel,"
+    }
+  ]
+}

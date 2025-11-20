@@ -1,0 +1,53 @@
+{
+  "number": "H5378",
+  "lemma": "נָשָׁא",
+  "translit": "nasha",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 22:2",
+      "book": "1 Samuel",
+      "chapter": 22,
+      "verse": 2,
+      "hebrewText": "אֲשֶׁר־ ל֤וֹ  נֹשֶׁא֙   וְכָל־ אִ֣ישׁ",
+      "kjvText": "and every one that [was] in debt, and every one",
+      "highlightedWord": "that [was] in debt,"
+    },
+    {
+      "reference": "1 Kings 8:31",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 31,
+      "hebrewText": "אִישׁ֙ לְרֵעֵ֔הוּ  וְנָֽשָׁא־   ב֥וֹ אָלָ֖ה",
+      "kjvText": "and said unto them, Ye exact usury,",
+      "highlightedWord": "unto them, Ye exact"
+    },
+    {
+      "reference": "Nehemiah 5:7",
+      "book": "Nehemiah",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "וָאֹמְרָ֣ה לָהֶ֔ם  מַשָּׁ֥א   אִישׁ־ בְּאָחִ֖יו",
+      "kjvText": "and said unto them, Ye exact usury,",
+      "highlightedWord": "unto them, Ye exact"
+    },
+    {
+      "reference": "Psalm 89:22",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 22,
+      "hebrewText": "לֹֽא־  יַשִּׁ֣א   אוֹיֵ֣ב בּ֑וֹ",
+      "kjvText": "The enemy shall not exact upon him; nor the son",
+      "highlightedWord": "shall not exact"
+    },
+    {
+      "reference": "Isaiah 24:2",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 2,
+      "hebrewText": "כַּנֹּשֶׁ֕ה כַּאֲשֶׁ֖ר  נֹשֶׁ֥א   בֽוֹ׃",
+      "kjvText": "so with the giver of usury to him.",
+      "highlightedWord": "with the giver of usury"
+    }
+  ]
+}

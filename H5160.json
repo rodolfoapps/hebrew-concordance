@@ -1,0 +1,26 @@
+{
+  "number": "H5160",
+  "lemma": "נַחֲלִיאֵל",
+  "translit": "Nachaliel",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 21:19",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 19,
+      "hebrewText": "וּמִמַּתָּנָ֖ה  נַחֲלִיאֵ֑ל   וּמִנַּחֲלִיאֵ֖ל בָּמֽוֹת׃",
+      "kjvText": "And from Mattanah to Nahaliel: and from Nahaliel",
+      "highlightedWord": "to Nahaliel:"
+    },
+    {
+      "reference": "Numbers 21:19",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 19,
+      "hebrewText": "וּמִמַּתָּנָ֖ה נַחֲלִיאֵ֑ל  וּמִנַּחֲלִיאֵ֖ל   בָּמֽוֹת׃",
+      "kjvText": "to Nahaliel: and from Nahaliel to Bamoth:",
+      "highlightedWord": "and from Nahaliel"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H4348",
+  "lemma": "מִכְוָה",
+  "translit": "mikvah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Leviticus 13:24",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 24,
+      "hebrewText": "יִהְיֶ֥ה בְעֹר֖וֹ  מִכְוַת־   אֵ֑שׁ וְֽהָיְתָ֞ה",
+      "kjvText": "whereof [there is] a hot burning, and the quick",
+      "highlightedWord": "burning,"
+    },
+    {
+      "reference": "Leviticus 13:24",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 24,
+      "hebrewText": "וְֽהָיְתָ֞ה מִֽחְיַ֣ת  הַמִּכְוָ֗ה   בַּהֶ֛רֶת לְבָנָ֥ה",
+      "kjvText": "and the quick [flesh] that burneth have a white",
+      "highlightedWord": "[flesh] that burneth"
+    },
+    {
+      "reference": "Leviticus 13:25",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 25,
+      "hebrewText": "צָרַ֣עַת הִ֔וא  בַּמִּכְוָ֖ה   פָּרָ֑חָה וְטִמֵּ֤א",
+      "kjvText": "broken out of the burning: wherefore the priest",
+      "highlightedWord": "out of the burning:"
+    },
+    {
+      "reference": "Leviticus 13:28",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 28,
+      "hebrewText": "כֵהָ֔ה שְׂאֵ֥ת  הַמִּכְוָ֖ה   הִ֑וא וְטִֽהֲרוֹ֙",
+      "kjvText": "it [is] a rising of the burning, and the priest",
+      "highlightedWord": "of the burning,"
+    },
+    {
+      "reference": "Leviticus 13:28",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 28,
+      "hebrewText": "כִּֽי־ צָרֶ֥בֶת  הַמִּכְוָ֖ה   הִֽוא׃ פ",
+      "kjvText": "for it [is] an inflammation of the burning.",
+      "highlightedWord": "of the burning."
+    }
+  ]
+}

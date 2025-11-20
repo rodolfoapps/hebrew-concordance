@@ -1,0 +1,35 @@
+{
+  "number": "H3287",
+  "lemma": "יָעֵף;",
+  "translit": "yaeph",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 16:2",
+      "book": "2 Samuel",
+      "chapter": 16,
+      "verse": 2,
+      "hebrewText": "וְהַיַּ֕יִן לִשְׁתּ֥וֹת  הַיָּעֵ֖ף   בַּמִּדְבָּֽר׃",
+      "kjvText": "and the wine, that such as be faint in the wilderness",
+      "highlightedWord": "that such as be faint"
+    },
+    {
+      "reference": "Isaiah 40:29",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 29,
+      "hebrewText": "נֹתֵ֥ן  לַיָּעֵ֖ף   כֹּ֑חַ וּלְאֵ֥ין",
+      "kjvText": "power to the faint; and to [them that have] no might",
+      "highlightedWord": "to the faint;"
+    },
+    {
+      "reference": "Isaiah 50:4",
+      "book": "Isaiah",
+      "chapter": 50,
+      "verse": 4,
+      "hebrewText": "לָע֥וּת אֶת־  יָעֵ֖ף   דָּבָ֑ר יָעִ֣יר ׀",
+      "kjvText": "a word in season to [him that is] weary: he wakeneth",
+      "highlightedWord": "in season to [him that is] weary:"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H3404",
+  "lemma": "יְרִיָּה",
+  "translit": "Yeriyyah or Yeriyyahu",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 23:19",
+      "book": "1 Chronicles",
+      "chapter": 23,
+      "verse": 19,
+      "hebrewText": "בְּנֵ֖י חֶבְר֑וֹן  יְרִיָּ֤הוּ   הָרֹאשׁ֙ אֲמַרְיָ֣ה",
+      "kjvText": "of Hebron; Jeriah the first,",
+      "highlightedWord": "Jeriah"
+    },
+    {
+      "reference": "1 Chronicles 24:23",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 23,
+      "hebrewText": "וּבְנָ֖י  יְרִיָּ֑הוּ   אֲמַרְיָ֙הוּ֙ הַשֵּׁנִ֔י",
+      "kjvText": "And the sons [of Hebron]; Jeriah [the first], Amariah",
+      "highlightedWord": "[of Hebron]; Jeriah"
+    },
+    {
+      "reference": "1 Chronicles 26:31",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 31,
+      "hebrewText": "לַֽחֶבְרוֹנִי֙  יְרִיָּ֣ה   הָרֹ֔אשׁ לַֽחֶבְרוֹנִ֥י",
+      "kjvText": "Among the Hebronites [was] Jerijah the chief,",
+      "highlightedWord": "[was] Jerijah"
+    }
+  ]
+}

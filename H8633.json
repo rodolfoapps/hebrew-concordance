@@ -1,0 +1,35 @@
+{
+  "number": "H8633",
+  "lemma": "תֹּ֫קֶף",
+  "translit": "toqeph",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Esther 9:29",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 29,
+      "hebrewText": "אֶת־ כָּל־  תֹּ֑קֶף   לְקַיֵּ֗ם אֵ֣ת",
+      "kjvText": "wrote with all authority, to confirm",
+      "highlightedWord": "with all authority,"
+    },
+    {
+      "reference": "Esther 10:2",
+      "book": "Esther",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "וְכָל־ מַעֲשֵׂ֤ה  תָקְפּוֹ֙   וּגְב֣וּרָת֔וֹ וּפָרָשַׁת֙",
+      "kjvText": "And all the acts of his power and of his might,",
+      "highlightedWord": "of his power"
+    },
+    {
+      "reference": "Daniel 11:17",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "פָּ֠נָיו לָב֞וֹא  בְּתֹ֧קֶף   כָּל־ מַלְכוּת֛וֹ",
+      "kjvText": "to enter with the strength of his whole kingdom,",
+      "highlightedWord": "with the strength"
+    }
+  ]
+}

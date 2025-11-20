@@ -1,0 +1,44 @@
+{
+  "number": "H5939",
+  "lemma": "עֲלָטָה",
+  "translit": "alatah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 15:17",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 17,
+      "hebrewText": "הַשֶּׁ֙מֶשׁ֙ בָּ֔אָה  וַעֲלָטָ֖ה   הָיָ֑ה וְהִנֵּ֨ה",
+      "kjvText": "went down, and it was dark, behold a smoking",
+      "highlightedWord": "and it was dark,"
+    },
+    {
+      "reference": "Ezekiel 12:6",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "כָּתֵ֤ף תִּשָּׂא֙  בָּעֲלָטָ֣ה   תוֹצִ֔יא פָּנֶ֣יךָ",
+      "kjvText": "[and] carry [it] forth in the twilight: thou shalt cover",
+      "highlightedWord": "in the twilight:"
+    },
+    {
+      "reference": "Ezekiel 12:7",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "בַקִּ֖יר בְּיָ֑ד  בָּעֲלָטָ֥ה   הוֹצֵ֛אתִי עַל־",
+      "kjvText": "I brought [it] forth in the twilight, [and] I bare",
+      "highlightedWord": "in the twilight,"
+    },
+    {
+      "reference": "Ezekiel 12:12",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "verse": 12,
+      "hebrewText": "כָּתֵ֤ף יִשָּׂא֙  בָּעֲלָטָ֣ה   וְיֵצֵ֔א בַּקִּ֥יר",
+      "kjvText": "upon [his] shoulder in the twilight, and shall go forth:",
+      "highlightedWord": "in the twilight,"
+    }
+  ]
+}

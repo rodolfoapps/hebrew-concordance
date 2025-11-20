@@ -1,0 +1,26 @@
+{
+  "number": "H8411",
+  "lemma": "תְּדִירָא",
+  "translit": "tedira",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 6:16",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 16,
+      "hebrewText": "פָּֽלַֽח־ לֵהּ֙  בִּתְדִירָ֔א   ה֖וּא יְשֵׁיזְבִנָּֽךְ׃",
+      "kjvText": "servest continually, he will deliver",
+      "highlightedWord": "continually,"
+    },
+    {
+      "reference": "Daniel 6:20",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "פָּֽלַֽח־ לֵהּ֙  בִּתְדִירָ֔א   הַיְכִ֥ל לְשֵׁיזָבוּתָ֖ךְ",
+      "kjvText": "whom thou servest continually, able",
+      "highlightedWord": "continually,"
+    }
+  ]
+}

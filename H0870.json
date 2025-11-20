@@ -1,0 +1,80 @@
+{
+  "number": "H0870",
+  "lemma": "אֲתַר",
+  "translit": "athar",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:15",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "יִתְבְּנֵ֥א עַל־  אַתְרֵֽהּ׃   ס",
+      "kjvText": "be builded in his place.",
+      "highlightedWord": "his place."
+    },
+    {
+      "reference": "Ezra 6:3",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "בַּיְתָ֣א יִתְבְּנֵ֔א  אֲתַר֙   דִּֽי־ דָבְחִ֣ין",
+      "kjvText": "be builded, the place where they offered",
+      "highlightedWord": "the place"
+    },
+    {
+      "reference": "Ezra 6:5",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "דִי־ בִירֽוּשְׁלֶם֙  לְאַתְרֵ֔הּ   וְתַחֵ֖ת בְּבֵ֥ית",
+      "kjvText": "which [is] at Jerusalem, [every one] to his place, and place",
+      "highlightedWord": "[every one] to his place,"
+    },
+    {
+      "reference": "Ezra 6:7",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "יִבְנ֥וֹן עַל־  אַתְרֵֽהּ׃",
+      "kjvText": "of God in his place.",
+      "highlightedWord": "his place."
+    },
+    {
+      "reference": "Daniel 2:35",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 35,
+      "hebrewText": "רוּחָ֔א וְכָל־  אֲתַ֖ר   לָא־ הִשְׁתֲּכַ֣ח",
+      "kjvText": "no place was found",
+      "highlightedWord": "place"
+    },
+    {
+      "reference": "Daniel 2:39",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 39,
+      "hebrewText": "וּבָתְרָ֗ךְ   תְּק֛וּם מַלְכ֥וּ",
+      "kjvText": "And after thee shall arise another",
+      "highlightedWord": "And after"
+    },
+    {
+      "reference": "Daniel 7:6",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "בָּאתַ֨ר   דְּנָ֜ה חָזֵ֣ה",
+      "kjvText": "After this I beheld,",
+      "highlightedWord": "After"
+    },
+    {
+      "reference": "Daniel 7:7",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 7,
+      "hebrewText": "בָּאתַ֣ר   דְּנָה֩ חָזֵ֨ה",
+      "kjvText": "After this I saw",
+      "highlightedWord": "After"
+    }
+  ]
+}

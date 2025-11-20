@@ -1,0 +1,80 @@
+{
+  "number": "H0024",
+  "lemma": "אָבִיב",
+  "translit": "abib",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Exodus 9:31",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 31,
+      "hebrewText": "כִּ֤י הַשְּׂעֹרָה֙  אָבִ֔יב   וְהַפִּשְׁתָּ֖ה גִּבְעֹֽל׃",
+      "kjvText": "for the barley [was] in the ear, and the flax",
+      "highlightedWord": "[was] in the ear,"
+    },
+    {
+      "reference": "Exodus 13:4",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "יֹצְאִ֑ים בְּחֹ֖דֶשׁ  הָאָבִֽיב׃",
+      "kjvText": "came ye out in the month Abib.",
+      "highlightedWord": "Abib."
+    },
+    {
+      "reference": "Exodus 23:15",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "לְמוֹעֵד֙ חֹ֣דֶשׁ  הָֽאָבִ֔יב   כִּי־ ב֖וֹ",
+      "kjvText": "of the month Abib; for in it thou camest out",
+      "highlightedWord": "Abib;"
+    },
+    {
+      "reference": "Exodus 34:18",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 18,
+      "hebrewText": "לְמוֹעֵ֖ד חֹ֣דֶשׁ  הָאָבִ֑יב   כִּ֚י בְּחֹ֣דֶשׁ",
+      "kjvText": "of the month Abib: for in the month",
+      "highlightedWord": "Abib:"
+    },
+    {
+      "reference": "Exodus 34:18",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 18,
+      "hebrewText": "כִּ֚י בְּחֹ֣דֶשׁ  הָֽאָבִ֔יב   יָצָ֖אתָ מִמִּצְרָֽיִם׃",
+      "kjvText": "for in the month Abib thou camest out",
+      "highlightedWord": "Abib"
+    },
+    {
+      "reference": "Leviticus 2:14",
+      "book": "Leviticus",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "בִּכּוּרִ֖ים לַיהוָ֑ה  אָבִ֞יב   קָל֤וּי בָּאֵשׁ֙",
+      "kjvText": "of thy firstfruits green ears of corn dried",
+      "highlightedWord": "green ears"
+    },
+    {
+      "reference": "Deuteronomy 16:1",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "אֶת־ חֹ֣דֶשׁ  הָאָבִ֔יב   וְעָשִׂ֣יתָ פֶּ֔סַח",
+      "kjvText": "the month of Abib, and keep",
+      "highlightedWord": "of Abib,"
+    },
+    {
+      "reference": "Deuteronomy 16:1",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "כִּ֞י בְּחֹ֣דֶשׁ  הָֽאָבִ֗יב   הוֹצִ֨יאֲךָ֜ יְהוָ֧ה",
+      "kjvText": "for in the month of Abib the LORD",
+      "highlightedWord": "of Abib"
+    }
+  ]
+}

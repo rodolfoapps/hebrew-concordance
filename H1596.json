@@ -1,0 +1,35 @@
+{
+  "number": "H1596",
+  "lemma": "גִּנְזֵי",
+  "translit": "genaz",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:17",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "יִ֠תְבַּקַּר בְּבֵ֨ית  גִּנְזַיָּ֜א   דִּי־ מַלְכָּ֣א",
+      "kjvText": "made in the king's treasure house,",
+      "highlightedWord": "treasure"
+    },
+    {
+      "reference": "Ezra 6:1",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "סִפְרַיָּ֗א דִּ֧י  גִנְזַיָּ֛א   מְהַחֲתִ֥ין תַּמָּ֖ה",
+      "kjvText": "where the treasures were laid up",
+      "highlightedWord": "the treasures"
+    },
+    {
+      "reference": "Ezra 7:20",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "מִן־ בֵּ֖ית  גִּנְזֵ֥י   מַלְכָּֽא׃",
+      "kjvText": "[it] out of the king's treasure house.",
+      "highlightedWord": "treasure"
+    }
+  ]
+}

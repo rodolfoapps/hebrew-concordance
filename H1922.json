@@ -1,0 +1,35 @@
+{
+  "number": "H1922",
+  "lemma": "הֲדַר",
+  "translit": "hadar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:34",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 34,
+      "hebrewText": "עָלְמָ֖א שַׁבְּחֵ֣ת  וְהַדְּרֵ֑ת   דִּ֤י שָׁלְטָנֵהּ֙",
+      "kjvText": "and I praised and honoured him that liveth",
+      "highlightedWord": "and honoured"
+    },
+    {
+      "reference": "Daniel 4:37",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 37,
+      "hebrewText": "מְשַׁבַּ֨ח וּמְרוֹמֵ֤ם  וּמְהַדַּר֙   לְמֶ֣לֶךְ שְׁמַיָּ֔א",
+      "kjvText": "and extol and honour the King",
+      "highlightedWord": "and honour"
+    },
+    {
+      "reference": "Daniel 5:23",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 23,
+      "hebrewText": "לֵ֖הּ לָ֥א  הַדַּֽרְתָּ׃",
+      "kjvText": "thy ways, hast thou not glorified:",
+      "highlightedWord": "glorified:"
+    }
+  ]
+}

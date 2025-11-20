@@ -1,0 +1,26 @@
+{
+  "number": "H3859",
+  "lemma": "לָהַם",
+  "translit": "laham",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 18:8",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 8,
+      "hebrewText": "דִּבְרֵ֣י נִ֭רְגָּן  כְּמִֽתְלַהֲמִ֑ים   וְ֝הֵ֗ם יָרְד֥וּ",
+      "kjvText": "of a talebearer [are] as wounds, and they go down",
+      "highlightedWord": "[are] as wounds,"
+    },
+    {
+      "reference": "Proverbs 26:22",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 22,
+      "hebrewText": "דִּבְרֵ֣י נִ֭רְגָּן  כְּמִֽתְלַהֲמִ֑ים   וְ֝הֵ֗ם יָרְד֥וּ",
+      "kjvText": "of a talebearer [are] as wounds, and they go down",
+      "highlightedWord": "[are] as wounds,"
+    }
+  ]
+}

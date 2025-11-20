@@ -1,0 +1,35 @@
+{
+  "number": "H8604",
+  "lemma": "תִּפְלָה",
+  "translit": "tiphlah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 1:22",
+      "book": "Job",
+      "chapter": 1,
+      "verse": 22,
+      "hebrewText": "וְלֹא־ נָתַ֥ן  תִּפְלָ֖ה   לֵאלֹהִֽים׃ פ",
+      "kjvText": "not, nor charged God foolishly.",
+      "highlightedWord": "foolishly."
+    },
+    {
+      "reference": "Job 24:12",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 12,
+      "hebrewText": "לֹא־ יָשִׂ֥ים  תִּפְלָֽה׃",
+      "kjvText": "yet God layeth not folly [to them].",
+      "highlightedWord": "not folly"
+    },
+    {
+      "reference": "Jeremiah 23:13",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "שֹׁמְר֖וֹן רָאִ֣יתִי  תִפְלָ֑ה   הִנַּבְּא֣וּ בַבַּ֔עַל",
+      "kjvText": "And I have seen folly in the prophets",
+      "highlightedWord": "folly"
+    }
+  ]
+}

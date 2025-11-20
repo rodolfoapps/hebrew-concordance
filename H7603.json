@@ -1,0 +1,53 @@
+{
+  "number": "H7603",
+  "lemma": "שְׂאֹר",
+  "translit": "seor",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 12:15",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "הָרִאשׁ֔וֹן תַּשְׁבִּ֥יתוּ  שְּׂאֹ֖ר   מִבָּתֵּיכֶ֑ם כִּ֣י ׀",
+      "kjvText": "ye shall put away leaven out of your houses:",
+      "highlightedWord": "leaven"
+    },
+    {
+      "reference": "Exodus 12:19",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 19,
+      "hebrewText": "שִׁבְעַ֣ת יָמִ֔ים  שְׂאֹ֕ר   לֹ֥א יִמָּצֵ֖א",
+      "kjvText": "days shall there be no leaven found",
+      "highlightedWord": "shall there be no leaven"
+    },
+    {
+      "reference": "Exodus 13:7",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 7,
+      "hebrewText": "יֵרָאֶ֥ה לְךָ֛  שְׂאֹ֖ר   בְּכָל־ גְּבֻלֶֽךָ׃",
+      "kjvText": "be seen with thee, neither shall there be leaven seen",
+      "highlightedWord": "with thee, neither shall there be leaven"
+    },
+    {
+      "reference": "Leviticus 2:11",
+      "book": "Leviticus",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "כִּ֤י כָל־  שְׂאֹר֙   וְכָל־ דְּבַ֔שׁ",
+      "kjvText": "for ye shall burn no leaven, nor any honey,",
+      "highlightedWord": "no leaven,"
+    },
+    {
+      "reference": "Deuteronomy 16:4",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "יֵרָאֶ֨ה לְךָ֥  שְׂאֹ֛ר   בְּכָל־ גְּבֻלְךָ֖",
+      "kjvText": "And there shall be no leavened bread seen",
+      "highlightedWord": "And there shall be no leavened bread"
+    }
+  ]
+}

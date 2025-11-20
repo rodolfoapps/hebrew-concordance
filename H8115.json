@@ -1,0 +1,26 @@
+{
+  "number": "H8115",
+  "lemma": "שָׁמְרַ֫יִן",
+  "translit": "Shomrayin",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:10",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "בְּקִרְיָ֖ה דִּ֣י  שָׁמְרָ֑יִן   וּשְׁאָ֥ר עֲבַֽר־",
+      "kjvText": "in the cities of Samaria, and the rest",
+      "highlightedWord": "of Samaria,"
+    },
+    {
+      "reference": "Ezra 4:17",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "דִּ֥י יָתְבִ֖ין  בְּשָֽׁמְרָ֑יִן   וּשְׁאָ֧ר עֲבַֽר־",
+      "kjvText": "that dwell in Samaria, and [unto] the rest",
+      "highlightedWord": "in Samaria,"
+    }
+  ]
+}

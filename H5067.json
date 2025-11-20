@@ -1,0 +1,62 @@
+{
+  "number": "H5067",
+  "lemma": "נֵד",
+  "translit": "ned",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 15:8",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 8,
+      "hebrewText": "נִצְּב֥וּ כְמוֹ־  נֵ֖ד   נֹזְלִ֑ים קָֽפְא֥וּ",
+      "kjvText": "stood upright as an heap, [and] the depths",
+      "highlightedWord": "as an heap,"
+    },
+    {
+      "reference": "Joshua 3:13",
+      "book": "Joshua",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "מִלְמָ֑עְלָה וְיַעַמְד֖וּ  נֵ֥ד   אֶחָֽד׃",
+      "kjvText": "and they shall stand upon an heap.",
+      "highlightedWord": "heap."
+    },
+    {
+      "reference": "Joshua 3:16",
+      "book": "Joshua",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "מִלְמַ֜עְלָה קָ֣מוּ  נֵד־   אֶחָ֗ד הַרְחֵ֨ק",
+      "kjvText": "[and] rose up upon an heap very far",
+      "highlightedWord": "heap"
+    },
+    {
+      "reference": "Psalm 33:7",
+      "book": "Psalm",
+      "chapter": 33,
+      "verse": 7,
+      "hebrewText": "כֹּנֵ֣ס  כַּ֭נֵּד   מֵ֣י הַיָּ֑ם",
+      "kjvText": "of the sea together as an heap: he layeth up",
+      "highlightedWord": "together as an heap:"
+    },
+    {
+      "reference": "Psalm 78:13",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 13,
+      "hebrewText": "מַ֥יִם כְּמוֹ־  נֵֽד׃",
+      "kjvText": "to stand as an heap.",
+      "highlightedWord": "as an heap."
+    },
+    {
+      "reference": "Isaiah 17:11",
+      "book": "Isaiah",
+      "chapter": 17,
+      "verse": 11,
+      "hebrewText": "זַרְעֵ֣ךְ תַּפְרִ֑יחִי  נֵ֥ד   קָצִ֛יר בְּי֥וֹם",
+      "kjvText": "[but] the harvest [shall be] a heap in the day",
+      "highlightedWord": "[shall be] a heap"
+    }
+  ]
+}

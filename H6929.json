@@ -1,0 +1,26 @@
+{
+  "number": "H6929",
+  "lemma": "קֵ֫דְמָה",
+  "translit": "Qedemah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 25:15",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 15,
+      "hebrewText": "יְט֥וּר נָפִ֖ישׁ  וָקֵֽדְמָה׃",
+      "kjvText": "Jetur, Naphish, and Kedemah:",
+      "highlightedWord": "and Kedemah:"
+    },
+    {
+      "reference": "1 Chronicles 1:31",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 31,
+      "hebrewText": "יְט֥וּר נָפִ֖ישׁ  וָקֵ֑דְמָה   אֵ֥לֶּה הֵ֖ם",
+      "kjvText": "Naphish, and Kedemah. These are the sons",
+      "highlightedWord": "and Kedemah."
+    }
+  ]
+}

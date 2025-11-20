@@ -1,0 +1,53 @@
+{
+  "number": "H7951",
+  "lemma": "שָׁלָה",
+  "translit": "shalah or shale",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Job 3:26",
+      "book": "Job",
+      "chapter": 3,
+      "verse": 26,
+      "hebrewText": "לֹ֤א  שָׁלַ֨וְתִּי ׀   וְלֹ֖א שָׁקַ֥טְתִּי",
+      "kjvText": "I was not in safety, neither had I rest,",
+      "highlightedWord": "I was not in safety,"
+    },
+    {
+      "reference": "Job 12:6",
+      "book": "Job",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "יִשְׁלָ֤יוּ   אֹֽהָלִ֨ים ׀ לְשֹׁ֥דְדִ֗ים",
+      "kjvText": "of robbers prosper, and they that provoke",
+      "highlightedWord": "prosper,"
+    },
+    {
+      "reference": "Psalm 122:6",
+      "book": "Psalm",
+      "chapter": 122,
+      "verse": 6,
+      "hebrewText": "שְׁל֣וֹם יְרוּשָׁלִָ֑ם  יִ֝שְׁלָ֗יוּ   אֹהֲבָֽיִךְ׃",
+      "kjvText": "of Jerusalem: they shall prosper that love",
+      "highlightedWord": "they shall prosper"
+    },
+    {
+      "reference": "Jeremiah 12:1",
+      "book": "Jeremiah",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "רְשָׁעִים֙ צָלֵ֔חָה  שָׁל֖וּ   כָּל־ בֹּ֥גְדֵי",
+      "kjvText": "prosper? [wherefore] are all they happy that deal very",
+      "highlightedWord": "[wherefore] are all they happy"
+    },
+    {
+      "reference": "Lamentations 1:5",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "לְרֹאשׁ֙ אֹיְבֶ֣יהָ  שָׁל֔וּ   כִּֽי־ יְהוָ֥ה",
+      "kjvText": "her enemies prosper; for the LORD",
+      "highlightedWord": "prosper;"
+    }
+  ]
+}

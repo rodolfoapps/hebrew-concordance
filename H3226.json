@@ -1,0 +1,62 @@
+{
+  "number": "H3226",
+  "lemma": "יָמִין",
+  "translit": "Yamin",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:10",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 10,
+      "hebrewText": "שִׁמְע֗וֹן יְמוּאֵ֧ל  וְיָמִ֛ין   וְאֹ֖הַד וְיָכִ֣ין",
+      "kjvText": "Jemuel, and Jamin, and Ohad,",
+      "highlightedWord": "and Jamin,"
+    },
+    {
+      "reference": "Exodus 6:15",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "שִׁמְע֗וֹן יְמוּאֵ֨ל  וְיָמִ֤ין   וְאֹ֙הַד֙ וְיָכִ֣ין",
+      "kjvText": "Jemuel, and Jamin, and Ohad,",
+      "highlightedWord": "and Jamin,"
+    },
+    {
+      "reference": "Numbers 26:12",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 12,
+      "hebrewText": "מִשְׁפַּ֙חַת֙ הַנְּמ֣וּאֵלִ֔י  לְיָמִ֕ין   מִשְׁפַּ֖חַת הַיָּמִינִ֑י",
+      "kjvText": "of the Nemuelites: of Jamin, the family",
+      "highlightedWord": "of Jamin,"
+    },
+    {
+      "reference": "1 Chronicles 2:27",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 27,
+      "hebrewText": "יְרַחְמְאֵ֑ל מַ֥עַץ  וְיָמִ֖ין   וָעֵֽקֶר׃",
+      "kjvText": "were, Maaz, and Jamin, and Eker.",
+      "highlightedWord": "and Jamin,"
+    },
+    {
+      "reference": "1 Chronicles 4:24",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 24,
+      "hebrewText": "שִׁמְע֑וֹן נְמוּאֵ֣ל  וְיָמִ֔ין   יָרִ֖יב זֶ֥רַח",
+      "kjvText": "[were], Nemuel, and Jamin, Jarib,",
+      "highlightedWord": "and Jamin,"
+    },
+    {
+      "reference": "Nehemiah 8:7",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "וּבָנִ֡י וְשֵׁרֵ֥בְיָ֣ה ׀  יָמִ֡ין   עַקּ֡וּב שַׁבְּתַ֣י ׀",
+      "kjvText": "and Sherebiah, Jamin, Akkub,",
+      "highlightedWord": "Jamin,"
+    }
+  ]
+}

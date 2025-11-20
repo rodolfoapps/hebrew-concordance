@@ -1,0 +1,845 @@
+{
+  "number": "H3754",
+  "lemma": "כָּ֫רֶם",
+  "translit": "kerem",
+  "totalOccurrences": 93,
+  "occurrences": [
+    {
+      "reference": "Genesis 9:20",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 20,
+      "hebrewText": "הָֽאֲדָמָ֑ה וַיִּטַּ֖ע  כָּֽרֶם׃",
+      "kjvText": "and he planted a vineyard:",
+      "highlightedWord": "a vineyard:"
+    },
+    {
+      "reference": "Exodus 22:5",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "שָׂדֶ֣ה אוֹ־  כֶ֔רֶם   וְשִׁלַּח֙ אֶת־",
+      "kjvText": "shall cause a field or vineyard to be eaten,",
+      "highlightedWord": "or vineyard"
+    },
+    {
+      "reference": "Exodus 22:5",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "שָׂדֵ֛הוּ וּמֵיטַ֥ב  כַּרְמ֖וֹ   יְשַׁלֵּֽם׃ ס",
+      "kjvText": "and of the best of his own vineyard, shall he make restitution.",
+      "highlightedWord": "of his own vineyard,"
+    },
+    {
+      "reference": "Exodus 23:11",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 11,
+      "hebrewText": "כֵּֽן־ תַּעֲשֶׂ֥ה  לְכַרְמְךָ֖   לְזֵיתֶֽךָ׃",
+      "kjvText": "In like manner thou shalt deal with thy vineyard, [and] with thy oliveyard.",
+      "highlightedWord": "with thy vineyard,"
+    },
+    {
+      "reference": "Leviticus 19:10",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "וְכַרְמְךָ֙   לֹ֣א תְעוֹלֵ֔ל",
+      "kjvText": "And thou shalt not glean thy vineyard, neither shalt thou gather",
+      "highlightedWord": "thy vineyard,"
+    },
+    {
+      "reference": "Leviticus 19:10",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "תְעוֹלֵ֔ל וּפֶ֥רֶט  כַּרְמְךָ֖   לֹ֣א תְלַקֵּ֑ט",
+      "kjvText": "[every] grape of thy vineyard; thou shalt leave",
+      "highlightedWord": "of thy vineyard;"
+    },
+    {
+      "reference": "Leviticus 25:3",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 3,
+      "hebrewText": "שָׁנִ֖ים תִּזְמֹ֣ר  כַּרְמֶ֑ךָ   וְאָסַפְתָּ֖ אֶת־",
+      "kjvText": "thou shalt prune thy vineyard, and gather",
+      "highlightedWord": "thy vineyard,"
+    },
+    {
+      "reference": "Leviticus 25:4",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 4,
+      "hebrewText": "לֹ֣א תִזְרָ֔ע  וְכַרְמְךָ֖   לֹ֥א תִזְמֹֽר׃",
+      "kjvText": "thy field, nor prune thy vineyard.",
+      "highlightedWord": "thy vineyard."
+    },
+    {
+      "reference": "Numbers 16:14",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 14,
+      "hebrewText": "נַחֲלַ֖ת שָׂדֶ֣ה  וָכָ֑רֶם   הַעֵינֵ֞י הָאֲנָשִׁ֥ים",
+      "kjvText": "of fields and vineyards: wilt thou put out",
+      "highlightedWord": "and vineyards:"
+    },
+    {
+      "reference": "Numbers 20:17",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 17,
+      "hebrewText": "נַעֲבֹר֙ בְּשָׂדֶ֣ה  וּבְכֶ֔רֶם   וְלֹ֥א נִשְׁתֶּ֖ה",
+      "kjvText": "through the fields, or through the vineyards, neither will we drink",
+      "highlightedWord": "or through the vineyards,"
+    },
+    {
+      "reference": "Numbers 21:22",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 22,
+      "hebrewText": "נִטֶּה֙ בְּשָׂדֶ֣ה  וּבְכֶ֔רֶם   לֹ֥א נִשְׁתֶּ֖ה",
+      "kjvText": "into the fields, or into the vineyards; we will not drink",
+      "highlightedWord": "or into the vineyards;"
+    },
+    {
+      "reference": "Numbers 22:24",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 24,
+      "hebrewText": "יְהוָ֔ה בְּמִשְׁע֖וֹל  הַכְּרָמִ֑ים   גָּדֵ֥ר מִזֶּ֖ה",
+      "kjvText": "in a path of the vineyards, a wall",
+      "highlightedWord": "of the vineyards,"
+    },
+    {
+      "reference": "Deuteronomy 6:11",
+      "book": "Deuteronomy",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "לֹא־ חָצַ֔בְתָּ  כְּרָמִ֥ים   וְזֵיתִ֖ים אֲשֶׁ֣ר",
+      "kjvText": "which thou diggedst not, vineyards and olive trees,",
+      "highlightedWord": "not, vineyards"
+    },
+    {
+      "reference": "Deuteronomy 20:6",
+      "book": "Deuteronomy",
+      "chapter": 20,
+      "verse": 6,
+      "hebrewText": "אֲשֶׁר־ נָטַ֥ע  כֶּ֙רֶם֙   וְלֹ֣א חִלְּל֔וֹ",
+      "kjvText": "[is he] that hath planted a vineyard, and hath not [yet] eaten",
+      "highlightedWord": "a vineyard,"
+    },
+    {
+      "reference": "Deuteronomy 22:9",
+      "book": "Deuteronomy",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "לֹא־ תִזְרַ֥ע  כַּרְמְךָ֖   כִּלְאָ֑יִם פֶּן־",
+      "kjvText": "Thou shalt not sow thy vineyard with divers seeds:",
+      "highlightedWord": "thy vineyard"
+    },
+    {
+      "reference": "Deuteronomy 22:9",
+      "book": "Deuteronomy",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "תִּזְרָ֔ע וּתְבוּאַ֖ת  הַכָּֽרֶם׃   ס",
+      "kjvText": "and the fruit of thy vineyard, be defiled.",
+      "highlightedWord": "of thy vineyard,"
+    },
+    {
+      "reference": "Deuteronomy 23:24",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 24,
+      "hebrewText": "כִּ֤י תָבֹא֙  בְּכֶ֣רֶם   רֵעֶ֔ךָ וְאָכַלְתָּ֧",
+      "kjvText": "into thy neighbour's vineyard, then thou mayest eat",
+      "highlightedWord": "vineyard,"
+    },
+    {
+      "reference": "Deuteronomy 24:21",
+      "book": "Deuteronomy",
+      "chapter": 24,
+      "verse": 21,
+      "hebrewText": "כִּ֤י תִבְצֹר֙  כַּרְמְךָ֔   לֹ֥א תְעוֹלֵ֖ל",
+      "kjvText": "When thou gatherest the grapes of thy vineyard, thou shalt not glean",
+      "highlightedWord": "the grapes of thy vineyard,"
+    },
+    {
+      "reference": "Deuteronomy 28:30",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 30,
+      "hebrewText": "תֵשֵׁ֣ב בּ֑וֹ  כֶּ֥רֶם   תִּטַּ֖ע וְלֹ֥א",
+      "kjvText": "therein: thou shalt plant a vineyard, and shalt not gather the grapes",
+      "highlightedWord": "a vineyard,"
+    },
+    {
+      "reference": "Deuteronomy 28:39",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 39,
+      "hebrewText": "כְּרָמִ֥ים   תִּטַּ֖ע וְעָבָ֑דְתָּ",
+      "kjvText": "Thou shalt plant vineyards, and dress",
+      "highlightedWord": "vineyards,"
+    },
+    {
+      "reference": "Joshua 24:13",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 13,
+      "hebrewText": "וַתֵּשְׁב֖וּ בָּהֶ֑ם  כְּרָמִ֤ים   וְזֵיתִים֙ אֲשֶׁ֣ר",
+      "kjvText": "not, and ye dwell in them; of the vineyards and oliveyards",
+      "highlightedWord": "in them; of the vineyards"
+    },
+    {
+      "reference": "Judges 9:27",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 27,
+      "hebrewText": "וַֽיִּבְצְר֤וּ אֶת־  כַּרְמֵיהֶם֙   וַֽיִּדְרְכ֔וּ וַֽיַּעֲשׂ֖וּ",
+      "kjvText": "and gathered their vineyards, and trode",
+      "highlightedWord": "their vineyards,"
+    },
+    {
+      "reference": "Judges 11:33",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 33,
+      "hebrewText": "וְעַד֙ אָבֵ֣ל  כְּרָמִ֔ים   מַכָּ֖ה גְּדוֹלָ֣ה",
+      "kjvText": "and unto the plain of the vineyards, with a very",
+      "highlightedWord": "of the vineyards,"
+    },
+    {
+      "reference": "Judges 14:5",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 5,
+      "hebrewText": "וַיָּבֹ֙אוּ֙ עַד־  כַּרְמֵ֣י   תִמְנָ֔תָה וְהִנֵּה֙",
+      "kjvText": "and came to the vineyards of Timnath:",
+      "highlightedWord": "to the vineyards"
+    },
+    {
+      "reference": "Judges 15:5",
+      "book": "Judges",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "קָמָ֖ה וְעַד־  כֶּ֥רֶם   זָֽיִת׃",
+      "kjvText": "and also the standing corn, with the vineyards [and] olives.",
+      "highlightedWord": "with the vineyards"
+    },
+    {
+      "reference": "Judges 21:20",
+      "book": "Judges",
+      "chapter": 21,
+      "verse": 20,
+      "hebrewText": "לְכ֖וּ וַאֲרַבְתֶּ֥ם  בַּכְּרָמִֽים׃",
+      "kjvText": "Go and lie in wait in the vineyards;",
+      "highlightedWord": "in the vineyards;"
+    },
+    {
+      "reference": "Judges 21:21",
+      "book": "Judges",
+      "chapter": 21,
+      "verse": 21,
+      "hebrewText": "וִֽיצָאתֶם֙ מִן־  הַכְּרָמִ֔ים   וַחֲטַפְתֶּ֥ם לָכֶ֛ם",
+      "kjvText": "then come ye out of the vineyards, and catch",
+      "highlightedWord": "of the vineyards,"
+    },
+    {
+      "reference": "1 Samuel 8:14",
+      "book": "1 Samuel",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "שְׂ֠דֽוֹתֵיכֶם וְאֶת־  כַּרְמֵיכֶ֧ם   וְזֵיתֵיכֶ֛ם הַטּוֹבִ֖ים",
+      "kjvText": "your fields, and your vineyards, and your oliveyards,",
+      "highlightedWord": "and your vineyards,"
+    },
+    {
+      "reference": "1 Samuel 8:15",
+      "book": "1 Samuel",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "וְזַרְעֵיכֶ֥ם  וְכַרְמֵיכֶ֖ם   יַעְשֹׂ֑ר וְנָתַ֥ן",
+      "kjvText": "of your seed, and of your vineyards, and give",
+      "highlightedWord": "and of your vineyards,"
+    },
+    {
+      "reference": "1 Samuel 22:7",
+      "book": "1 Samuel",
+      "chapter": 22,
+      "verse": 7,
+      "hebrewText": "יִשַׁי֙ שָׂד֣וֹת  וּכְרָמִ֔ים   לְכֻלְּכֶ֣ם יָשִׂ֔ים",
+      "kjvText": "every one of you fields and vineyards, [and] make",
+      "highlightedWord": "and vineyards,"
+    },
+    {
+      "reference": "1 Kings 21:1",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 1,
+      "hebrewText": "הַדְּבָרִ֣ים הָאֵ֔לֶּה  כֶּ֧רֶם   הָיָ֛ה לְנָב֥וֹת",
+      "kjvText": "the Jezreelite had a vineyard, which [was] in Jezreel,",
+      "highlightedWord": "had a vineyard,"
+    },
+    {
+      "reference": "1 Kings 21:2",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 2,
+      "hebrewText": "לִּ֨י אֶֽת־  כַּרְמְךָ֜   וִֽיהִי־ לִ֣י",
+      "kjvText": "Give me thy vineyard, that I may have it for a garden",
+      "highlightedWord": "me thy vineyard,"
+    },
+    {
+      "reference": "1 Kings 21:2",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 2,
+      "hebrewText": "לְךָ֙ תַּחְתָּ֔יו  כֶּ֖רֶם   ט֣וֹב מִמֶּ֑נּוּ",
+      "kjvText": "thee for it a better vineyard than it; [or], if it seem good",
+      "highlightedWord": "vineyard"
+    },
+    {
+      "reference": "1 Kings 21:6",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 6,
+      "hebrewText": "לִּ֤י אֶֽת־  כַּרְמְךָ֙   בְּכֶ֔סֶף א֚וֹ",
+      "kjvText": "unto him, Give me thy vineyard for money;",
+      "highlightedWord": "me thy vineyard"
+    },
+    {
+      "reference": "1 Kings 21:6",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 6,
+      "hebrewText": "אֶתְּנָה־ לְךָ֥  כֶ֖רֶם   תַּחְתָּ֑יו וַיֹּ֕אמֶר",
+      "kjvText": "thee, I will give thee [another] vineyard for it: and he answered,",
+      "highlightedWord": "thee [another] vineyard"
+    },
+    {
+      "reference": "1 Kings 21:6",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 6,
+      "hebrewText": "לְךָ֖ אֶת־  כַּרְמִֽי׃",
+      "kjvText": "I will not give thee my vineyard.",
+      "highlightedWord": "thee my vineyard."
+    },
+    {
+      "reference": "1 Kings 21:7",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 7,
+      "hebrewText": "לְךָ֔ אֶת־  כֶּ֖רֶם   נָב֥וֹת הַיִּזְרְעֵאלִֽי׃",
+      "kjvText": "I will give thee the vineyard of Naboth",
+      "highlightedWord": "thee the vineyard"
+    },
+    {
+      "reference": "1 Kings 21:15",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 15,
+      "hebrewText": "רֵ֞שׁ אֶת־  כֶּ֣רֶם ׀   נָב֣וֹת הַיִּזְרְעֵאלִ֗י",
+      "kjvText": "take possession of the vineyard of Naboth",
+      "highlightedWord": "of the vineyard"
+    },
+    {
+      "reference": "1 Kings 21:16",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 16,
+      "hebrewText": "לָרֶ֛דֶת אֶל־  כֶּ֛רֶם   נָב֥וֹת הַיִּזְרְעֵאלִ֖י",
+      "kjvText": "to go down to the vineyard of Naboth",
+      "highlightedWord": "to the vineyard"
+    },
+    {
+      "reference": "1 Kings 21:18",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 18,
+      "hebrewText": "בְּשֹׁמְר֑וֹן הִנֵּה֙  בְּכֶ֣רֶם   נָב֔וֹת אֲשֶׁר־",
+      "kjvText": "which [is] in Samaria: behold, [he is] in the vineyard of Naboth,",
+      "highlightedWord": "behold, [he is] in the vineyard"
+    },
+    {
+      "reference": "2 Kings 5:26",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 26,
+      "hebrewText": "בְּגָדִ֔ים וְזֵיתִ֤ים  וּכְרָמִים֙   וְצֹ֣אן וּבָקָ֔ר",
+      "kjvText": "and oliveyards, and vineyards, and sheep,",
+      "highlightedWord": "and vineyards,"
+    },
+    {
+      "reference": "2 Kings 18:32",
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 32,
+      "hebrewText": "אֶ֧רֶץ לֶ֣חֶם  וּכְרָמִ֗ים   אֶ֣רֶץ זֵ֤ית",
+      "kjvText": "of bread and vineyards, a land",
+      "highlightedWord": "and vineyards,"
+    },
+    {
+      "reference": "2 Kings 19:29",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 29,
+      "hebrewText": "וְקִצְר֛וּ וְנִטְע֥וּ  כְרָמִ֖ים   וְאִכְל֥וּ פִרְיָֽם׃",
+      "kjvText": "and plant vineyards, and eat",
+      "highlightedWord": "vineyards,"
+    },
+    {
+      "reference": "1 Chronicles 27:27",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 27,
+      "hebrewText": "וְעַל־  הַ֨כְּרָמִ֔ים   שִׁמְעִ֖י הָרָֽמָתִ֑י",
+      "kjvText": "And over the vineyards [was] Shimei",
+      "highlightedWord": "And over the vineyards"
+    },
+    {
+      "reference": "1 Chronicles 27:27",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 27,
+      "hebrewText": "הָרָֽמָתִ֑י וְעַ֤ל  שֶׁבַּכְּרָמִים֙   לְאֹצְר֣וֹת הַיַּ֔יִן",
+      "kjvText": "the Ramathite: over the increase of the vineyards for the wine",
+      "highlightedWord": "over the increase of the vineyards"
+    },
+    {
+      "reference": "Nehemiah 5:3",
+      "book": "Nehemiah",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "אֹמְרִ֔ים שְׂדֹתֵ֛ינוּ  וּכְרָמֵ֥ינוּ   וּבָתֵּ֖ינוּ אֲנַ֣חְנוּ",
+      "kjvText": "our lands, vineyards, and houses,",
+      "highlightedWord": "vineyards,"
+    },
+    {
+      "reference": "Nehemiah 5:4",
+      "book": "Nehemiah",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "הַמֶּ֑לֶךְ שְׂדֹתֵ֖ינוּ  וּכְרָמֵֽינוּ׃",
+      "kjvText": "[and that upon] our lands and vineyards.",
+      "highlightedWord": "and vineyards."
+    },
+    {
+      "reference": "Nehemiah 5:5",
+      "book": "Nehemiah",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "יָדֵ֔נוּ וּשְׂדֹתֵ֥ינוּ  וּכְרָמֵ֖ינוּ   לַאֲחֵרִֽים׃",
+      "kjvText": "have our lands and vineyards.",
+      "highlightedWord": "and vineyards."
+    },
+    {
+      "reference": "Nehemiah 5:11",
+      "book": "Nehemiah",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "כְּהַיּ֗וֹם שְׂדֹתֵיהֶ֛ם  כַּרְמֵיהֶ֥ם   זֵיתֵיהֶ֖ם וּבָתֵּיהֶ֑ם",
+      "kjvText": "their lands, their vineyards, their oliveyards,",
+      "highlightedWord": "their vineyards,"
+    },
+    {
+      "reference": "Nehemiah 9:25",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 25,
+      "hebrewText": "בֹּר֨וֹת חֲצוּבִ֜ים  כְּרָמִ֧ים   וְזֵיתִ֛ים וְעֵ֥ץ",
+      "kjvText": "digged, vineyards, and oliveyards,",
+      "highlightedWord": "vineyards,"
+    },
+    {
+      "reference": "Job 24:6",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "(יִקְצֹ֑ורוּ ק)  וְכֶ֖רֶם   רָשָׁ֣ע יְלַקֵּֽשׁוּ׃",
+      "kjvText": "and they gather the vintage of the wicked.",
+      "highlightedWord": "the vintage"
+    },
+    {
+      "reference": "Job 24:18",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 18,
+      "hebrewText": "יִ֝פְנֶה דֶּ֣רֶךְ  כְּרָמִֽים׃",
+      "kjvText": "not the way of the vineyards.",
+      "highlightedWord": "of the vineyards."
+    },
+    {
+      "reference": "Psalm 107:37",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 37,
+      "hebrewText": "שָׂ֭דוֹת וַיִּטְּע֣וּ  כְרָמִ֑ים   וַ֝יַּעֲשׂ֗וּ פְּרִ֣י",
+      "kjvText": "and plant vineyards, which may yield",
+      "highlightedWord": "vineyards,"
+    },
+    {
+      "reference": "Proverbs 24:30",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 30,
+      "hebrewText": "עָבַ֑רְתִּי וְעַל־  כֶּ֝֗רֶם   אָדָ֥ם חֲסַר־",
+      "kjvText": "of the slothful, and by the vineyard of the man",
+      "highlightedWord": "and by the vineyard"
+    },
+    {
+      "reference": "Proverbs 31:16",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 16,
+      "hebrewText": "(נָ֣טְעָה ק)  כָּֽרֶם׃",
+      "kjvText": "of her hands she planteth a vineyard.",
+      "highlightedWord": "a vineyard."
+    },
+    {
+      "reference": "Ecclesiastes 2:4",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "נָטַ֥עְתִּי לִ֖י  כְּרָמִֽים׃",
+      "kjvText": "me houses; I planted me vineyards:",
+      "highlightedWord": "me vineyards:"
+    },
+    {
+      "reference": "Songs 1:6",
+      "book": "Songs",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "נֹטֵרָ֣ה אֶת־  הַכְּרָמִ֔ים   כַּרְמִ֥י שֶׁלִּ֖י",
+      "kjvText": "me the keeper of the vineyards; [but] mine own vineyard",
+      "highlightedWord": "of the vineyards;"
+    },
+    {
+      "reference": "Songs 1:6",
+      "book": "Songs",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "אֶת־ הַכְּרָמִ֔ים  כַּרְמִ֥י   שֶׁלִּ֖י לֹ֥א",
+      "kjvText": "of the vineyards; [but] mine own vineyard have I not kept.",
+      "highlightedWord": "[but] mine own vineyard"
+    },
+    {
+      "reference": "Songs 1:14",
+      "book": "Songs",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "דּוֹדִי֙ לִ֔י  בְּכַרְמֵ֖י   עֵ֥ין גֶּֽדִי׃",
+      "kjvText": "of camphire in the vineyards of Engedi.",
+      "highlightedWord": "in the vineyards"
+    },
+    {
+      "reference": "Songs 2:15",
+      "book": "Songs",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "קְטַנִּ֖ים מְחַבְּלִ֣ים  כְּרָמִ֑ים   וּכְרָמֵ֖ינוּ סְמָדַֽר׃",
+      "kjvText": "that spoil the vines: for our vines",
+      "highlightedWord": "the vines:"
+    },
+    {
+      "reference": "Songs 2:15",
+      "book": "Songs",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "מְחַבְּלִ֣ים כְּרָמִ֑ים  וּכְרָמֵ֖ינוּ   סְמָדַֽר׃",
+      "kjvText": "the vines: for our vines [have] tender grapes.",
+      "highlightedWord": "for our vines"
+    },
+    {
+      "reference": "Songs 7:12",
+      "book": "Songs",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "נַשְׁכִּ֙ימָה֙  לַכְּרָמִ֔ים   נִרְאֶ֞ה אִם",
+      "kjvText": "Let us get up early to the vineyards; let us see",
+      "highlightedWord": "to the vineyards;"
+    },
+    {
+      "reference": "Songs 8:11",
+      "book": "Songs",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "כֶּ֣רֶם   הָיָ֤ה לִשְׁלֹמֹה֙",
+      "kjvText": "Solomon had a vineyard at Baalhamon;",
+      "highlightedWord": "had a vineyard"
+    },
+    {
+      "reference": "Songs 8:11",
+      "book": "Songs",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "נָתַ֥ן אֶת־  הַכֶּ֖רֶם   לַנֹּטְרִ֑ים אִ֛ישׁ",
+      "kjvText": "he let out the vineyard unto keepers;",
+      "highlightedWord": "the vineyard"
+    },
+    {
+      "reference": "Songs 8:12",
+      "book": "Songs",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "כַּרְמִ֥י   שֶׁלִּ֖י לְפָנָ֑י",
+      "kjvText": "My vineyard, which [is] mine, [is] before",
+      "highlightedWord": "My vineyard,"
+    },
+    {
+      "reference": "Isaiah 1:8",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "צִיּ֖וֹן כְּסֻכָּ֣ה  בְכָ֑רֶם   כִּמְלוּנָ֥ה בְמִקְשָׁ֖ה",
+      "kjvText": "as a cottage in a vineyard, as a lodge",
+      "highlightedWord": "in a vineyard,"
+    },
+    {
+      "reference": "Isaiah 3:14",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "וְאַתֶּם֙ בִּֽעַרְתֶּ֣ם  הַכֶּ֔רֶם   גְּזֵלַ֥ת הֶֽעָנִ֖י",
+      "kjvText": "thereof: for ye have eaten up the vineyard; the spoil",
+      "highlightedWord": "the vineyard;"
+    },
+    {
+      "reference": "Isaiah 5:1",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "שִׁירַ֥ת דּוֹדִ֖י  לְכַרְמ֑וֹ   כֶּ֛רֶם הָיָ֥ה",
+      "kjvText": "of my beloved touching his vineyard. My wellbeloved",
+      "highlightedWord": "touching his vineyard."
+    },
+    {
+      "reference": "Isaiah 5:1",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "דּוֹדִ֖י לְכַרְמ֑וֹ  כֶּ֛רֶם   הָיָ֥ה לִֽידִידִ֖י",
+      "kjvText": "My wellbeloved hath a vineyard in a very fruitful",
+      "highlightedWord": "hath a vineyard"
+    },
+    {
+      "reference": "Isaiah 5:3",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "בֵּינִ֖י וּבֵ֥ין  כַּרְמִֽי׃",
+      "kjvText": "judge, I pray you, betwixt me and my vineyard.",
+      "highlightedWord": "I pray you, betwixt me and my vineyard."
+    },
+    {
+      "reference": "Isaiah 5:4",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "לַּעֲשׂ֥וֹת עוֹד֙  לְכַרְמִ֔י   וְלֹ֥א עָשִׂ֖יתִי",
+      "kjvText": "What could have been done more to my vineyard, that I have not done",
+      "highlightedWord": "more to my vineyard,"
+    },
+    {
+      "reference": "Isaiah 5:5",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "אֲנִ֥י עֹשֶׂ֖ה  לְכַרְמִ֑י   הָסֵ֤ר מְשׂוּכָּתוֹ֙",
+      "kjvText": "you what I will do to my vineyard: I will take away",
+      "highlightedWord": "to my vineyard:"
+    },
+    {
+      "reference": "Isaiah 5:7",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "כִּ֣י  כֶ֜רֶם   יְהוָ֤ה צְבָאוֹת֙",
+      "kjvText": "For the vineyard of the LORD of hosts",
+      "highlightedWord": "For the vineyard"
+    },
+    {
+      "reference": "Isaiah 5:10",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "עֲשֶׂ֙רֶת֙ צִמְדֵּי־  כֶ֔רֶם   יַעֲשׂ֖וּ בַּ֣ת",
+      "kjvText": "ten acres of vineyard shall yield one",
+      "highlightedWord": "of vineyard"
+    },
+    {
+      "reference": "Isaiah 16:10",
+      "book": "Isaiah",
+      "chapter": 16,
+      "verse": 10,
+      "hebrewText": "מִן־ הַכַּרְמֶ֔ל  וּבַכְּרָמִ֥ים   לֹֽא־ יְרֻנָּ֖ן",
+      "kjvText": "out of the plentiful field; and in the vineyards there shall be no singing,",
+      "highlightedWord": "and in the vineyards"
+    },
+    {
+      "reference": "Isaiah 27:2",
+      "book": "Isaiah",
+      "chapter": 27,
+      "verse": 2,
+      "hebrewText": "בַּיּ֖וֹם הַה֑וּא  כֶּ֥רֶם   חֶ֖מֶד עַנּוּ־",
+      "kjvText": "sing ye unto her, A vineyard of red wine.",
+      "highlightedWord": "ye unto her, A vineyard"
+    },
+    {
+      "reference": "Isaiah 36:17",
+      "book": "Isaiah",
+      "chapter": 36,
+      "verse": 17,
+      "hebrewText": "אֶ֥רֶץ לֶ֖חֶם  וּכְרָמִֽים׃",
+      "kjvText": "a land of bread and vineyards.",
+      "highlightedWord": "and vineyards."
+    },
+    {
+      "reference": "Isaiah 37:30",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 30,
+      "hebrewText": "וְקִצְר֛וּ וְנִטְע֥וּ  כְרָמִ֖ים   [וְאָכֹול כ]",
+      "kjvText": "and plant vineyards, and eat",
+      "highlightedWord": "vineyards,"
+    },
+    {
+      "reference": "Isaiah 65:21",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 21,
+      "hebrewText": "וְיָשָׁ֑בוּ וְנָטְע֣וּ  כְרָמִ֔ים   וְאָכְל֖וּ פִּרְיָֽם׃",
+      "kjvText": "[them]; and they shall plant vineyards, and eat",
+      "highlightedWord": "vineyards,"
+    },
+    {
+      "reference": "Jeremiah 12:10",
+      "book": "Jeremiah",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "רַבִּים֙ שִֽׁחֲת֣וּ  כַרְמִ֔י   בֹּסְס֖וּ אֶת־",
+      "kjvText": "have destroyed my vineyard, they have trodden",
+      "highlightedWord": "my vineyard,"
+    },
+    {
+      "reference": "Jeremiah 31:5",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 5,
+      "hebrewText": "ע֚וֹד תִּטְּעִ֣י  כְרָמִ֔ים   בְּהָרֵ֖י שֹֽׁמְר֑וֹן",
+      "kjvText": "Thou shalt yet plant vines upon the mountains",
+      "highlightedWord": "vines"
+    },
+    {
+      "reference": "Jeremiah 32:15",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 15,
+      "hebrewText": "בָתִּ֛ים וְשָׂד֥וֹת  וּכְרָמִ֖ים   בָּאָ֥רֶץ הַזֹּֽאת׃",
+      "kjvText": "and fields and vineyards shall be possessed again",
+      "highlightedWord": "and vineyards"
+    },
+    {
+      "reference": "Jeremiah 35:7",
+      "book": "Jeremiah",
+      "chapter": 35,
+      "verse": 7,
+      "hebrewText": "לֹֽא־ תִזְרָ֙עוּ֙  וְכֶ֣רֶם   לֹֽא־ תִטָּ֔עוּ",
+      "kjvText": "nor plant vineyard, nor have [any]: but all your days",
+      "highlightedWord": "vineyard,"
+    },
+    {
+      "reference": "Jeremiah 35:9",
+      "book": "Jeremiah",
+      "chapter": 35,
+      "verse": 9,
+      "hebrewText": "בָּתִּ֖ים לְשִׁבְתֵּ֑נוּ  וְכֶ֧רֶם   וְשָׂדֶ֛ה וָזֶ֖רַע",
+      "kjvText": "for us to dwell in: neither have we vineyard, nor field,",
+      "highlightedWord": "neither have we vineyard,"
+    },
+    {
+      "reference": "Jeremiah 39:10",
+      "book": "Jeremiah",
+      "chapter": 39,
+      "verse": 10,
+      "hebrewText": "וַיִּתֵּ֥ן לָהֶ֛ם  כְּרָמִ֥ים   וִֽיגֵבִ֖ים בַּיּ֥וֹם",
+      "kjvText": "and gave them vineyards and fields",
+      "highlightedWord": "them vineyards"
+    },
+    {
+      "reference": "Ezekiel 28:26",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 26,
+      "hebrewText": "בָתִּים֙ וְנָטְע֣וּ  כְרָמִ֔ים   וְיָשְׁב֖וּ לָבֶ֑טַח",
+      "kjvText": "and plant vineyards; yea, they shall dwell",
+      "highlightedWord": "vineyards;"
+    },
+    {
+      "reference": "Hosea 2:15",
+      "book": "Hosea",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "לָ֤הּ אֶת־  כְּרָמֶ֙יהָ֙   מִשָּׁ֔ם וְאֶת־",
+      "kjvText": "And I will give her her vineyards from thence, and the valley",
+      "highlightedWord": "her her vineyards"
+    },
+    {
+      "reference": "Amos 4:9",
+      "book": "Amos",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "הַרְבּ֨וֹת גַּנּוֹתֵיכֶ֧ם  וְכַרְמֵיכֶ֛ם   וּתְאֵנֵיכֶ֥ם וְזֵיתֵיכֶ֖ם",
+      "kjvText": "when your gardens and your vineyards and your fig trees",
+      "highlightedWord": "and your vineyards"
+    },
+    {
+      "reference": "Amos 5:11",
+      "book": "Amos",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "תֵ֣שְׁבוּ בָ֑ם  כַּרְמֵי־   חֶ֣מֶד נְטַעְתֶּ֔ם",
+      "kjvText": "pleasant vineyards, but ye shall not drink",
+      "highlightedWord": "vineyards,"
+    },
+    {
+      "reference": "Amos 5:17",
+      "book": "Amos",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "וּבְכָל־  כְּרָמִ֖ים   מִסְפֵּ֑ד כִּֽי־",
+      "kjvText": "And in all vineyards [shall be] wailing:",
+      "highlightedWord": "And in all vineyards"
+    },
+    {
+      "reference": "Amos 9:14",
+      "book": "Amos",
+      "chapter": 9,
+      "verse": 14,
+      "hebrewText": "וְיָשָׁ֔בוּ וְנָטְע֣וּ  כְרָמִ֔ים   וְשָׁת֖וּ אֶת־",
+      "kjvText": "[them]; and they shall plant vineyards, and drink",
+      "highlightedWord": "vineyards,"
+    },
+    {
+      "reference": "Micah 1:6",
+      "book": "Micah",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "הַשָּׂדֶ֖ה לְמַטָּ֣עֵי  כָ֑רֶם   וְהִגַּרְתִּ֤י לַגַּי֙",
+      "kjvText": "[and] as plantings of a vineyard: and I will pour down",
+      "highlightedWord": "of a vineyard:"
+    },
+    {
+      "reference": "Zephaniah 1:13",
+      "book": "Zephaniah",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "יֵשֵׁ֔בוּ וְנָטְע֣וּ  כְרָמִ֔ים   וְלֹ֥א יִשְׁתּ֖וּ",
+      "kjvText": "[them]; and they shall plant vineyards, but not drink",
+      "highlightedWord": "vineyards,"
+    }
+  ]
+}

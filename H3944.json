@@ -1,0 +1,35 @@
+{
+  "number": "H3944",
+  "lemma": "לָצוֹן",
+  "translit": "latson",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Proverbs 1:22",
+      "book": "Proverbs",
+      "chapter": 1,
+      "verse": 22,
+      "hebrewText": "פֶ֥תִי וְלֵצִ֗ים  לָ֭צוֹן   חָמְד֣וּ לָהֶ֑ם",
+      "kjvText": "delight in their scorning, and fools",
+      "highlightedWord": "in their scorning,"
+    },
+    {
+      "reference": "Proverbs 29:8",
+      "book": "Proverbs",
+      "chapter": 29,
+      "verse": 8,
+      "hebrewText": "אַנְשֵׁ֣י  לָ֭צוֹן   יָפִ֣יחוּ קִרְיָ֑ה",
+      "kjvText": "Scornful men bring",
+      "highlightedWord": "Scornful"
+    },
+    {
+      "reference": "Isaiah 28:14",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 14,
+      "hebrewText": "יְהוָ֖ה אַנְשֵׁ֣י  לָצ֑וֹן   מֹֽשְׁלֵי֙ הָעָ֣ם",
+      "kjvText": "of the LORD, ye scornful men,",
+      "highlightedWord": "ye scornful"
+    }
+  ]
+}

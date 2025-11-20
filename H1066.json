@@ -1,0 +1,26 @@
+{
+  "number": "H1066",
+  "lemma": "בֹּכִים",
+  "translit": "Bokim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 2:1",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "הַגִּלְגָּ֖ל אֶל־  הַבֹּכִ֑ים   פ וַיֹּאמֶר֩",
+      "kjvText": "from Gilgal to Bochim, and said,",
+      "highlightedWord": "to Bochim,"
+    },
+    {
+      "reference": "Judges 2:5",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "הַמָּק֥וֹם הַה֖וּא  בֹּכִ֑ים   וַיִּזְבְּחוּ־ שָׁ֖ם",
+      "kjvText": "of that place Bochim: and they sacrificed",
+      "highlightedWord": "Bochim:"
+    }
+  ]
+}

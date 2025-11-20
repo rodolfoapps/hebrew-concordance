@@ -1,0 +1,62 @@
+{
+  "number": "H2750",
+  "lemma": "חֳרִי",
+  "translit": "chori",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 11:8",
+      "book": "Exodus",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "מֵֽעִם־ פַּרְעֹ֖ה  בָּחֳרִי־   אָֽף׃ ס",
+      "kjvText": "from Pharaoh in a great anger.",
+      "highlightedWord": "in a great"
+    },
+    {
+      "reference": "Deuteronomy 29:24",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 24,
+      "hebrewText": "הַזֹּ֑את מֶ֥ה  חֳרִ֛י   הָאַ֥ף הַגָּד֖וֹל",
+      "kjvText": "thus unto this land? what [meaneth] the heat of this great",
+      "highlightedWord": "what [meaneth] the heat"
+    },
+    {
+      "reference": "1 Samuel 20:34",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 34,
+      "hebrewText": "מֵעִ֥ם הַשֻּׁלְחָ֖ן  בָּחֳרִי־   אָ֑ף וְלֹא־",
+      "kjvText": "from the table in fierce anger,",
+      "highlightedWord": "in fierce"
+    },
+    {
+      "reference": "2 Chronicles 25:10",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 10,
+      "hebrewText": "וַיָּשׁ֥וּבוּ לִמְקוֹמָ֖ם  בָּחֳרִי־   אָֽף׃ פ",
+      "kjvText": "and they returned home in great anger.",
+      "highlightedWord": "in great"
+    },
+    {
+      "reference": "Isaiah 7:4",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "הָעֲשֵׁנִ֖ים הָאֵ֑לֶּה  בָּחֳרִי־   אַ֛ף רְצִ֥ין",
+      "kjvText": "firebrands, for the fierce anger",
+      "highlightedWord": "for the fierce"
+    },
+    {
+      "reference": "Lamentations 2:3",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "גָּדַ֣ע  בָּֽחֳרִי־   אַ֗ף כֹּ֚ל",
+      "kjvText": "He hath cut off in [his] fierce anger",
+      "highlightedWord": "in [his] fierce"
+    }
+  ]
+}

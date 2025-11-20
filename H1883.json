@@ -1,0 +1,26 @@
+{
+  "number": "H1883",
+  "lemma": "דִּתְאָא",
+  "translit": "dethe",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:15",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "פַרְזֶ֣ל וּנְחָ֔שׁ  בְּדִתְאָ֖א   דִּ֣י בָרָ֑א",
+      "kjvText": "and brass, in the tender grass of the field;",
+      "highlightedWord": "in the tender grass"
+    },
+    {
+      "reference": "Daniel 4:23",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "פַרְזֶ֣ל וּנְחָ֔שׁ  בְּדִתְאָ֖א   דִּ֣י בָרָ֑א",
+      "kjvText": "and brass, in the tender grass of the field;",
+      "highlightedWord": "in the tender grass"
+    }
+  ]
+}

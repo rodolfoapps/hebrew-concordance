@@ -1,0 +1,26 @@
+{
+  "number": "H1527",
+  "lemma": "גִּינַת",
+  "translit": "Ginath",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 16:21",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 21,
+      "hebrewText": "תִבְנִ֤י בֶן־  גִּינַת֙   לְהַמְלִיכ֔וֹ וְהַחֲצִ֖י",
+      "kjvText": "the son of Ginath, to make him king;",
+      "highlightedWord": "of Ginath,"
+    },
+    {
+      "reference": "1 Kings 16:22",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 22,
+      "hebrewText": "תִּבְנִ֣י בֶן־  גִּינַ֑ת   וַיָּ֣מָת תִּבְנִ֔י",
+      "kjvText": "the son of Ginath: so Tibni",
+      "highlightedWord": "of Ginath:"
+    }
+  ]
+}

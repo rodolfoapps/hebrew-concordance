@@ -1,0 +1,26 @@
+{
+  "number": "H2235",
+  "lemma": "זֵרֹעִים",
+  "translit": "zeroa'",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 1:12",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "לָ֜נוּ מִן־  הַזֵּרֹעִ֛ים   וְנֹאכְלָ֖ה וּמַ֥יִם",
+      "kjvText": "and let them give us pulse to eat,",
+      "highlightedWord": "us pulse"
+    },
+    {
+      "reference": "Daniel 1:16",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "וְנֹתֵ֥ן לָהֶ֖ם  זֵרְעֹנִֽים׃",
+      "kjvText": "and gave them pulse.",
+      "highlightedWord": "them pulse."
+    }
+  ]
+}

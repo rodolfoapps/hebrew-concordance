@@ -1,0 +1,26 @@
+{
+  "number": "H8340",
+  "lemma": "שֵׁשְׁבַּצַּר",
+  "translit": "Sheshbatstsar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:14",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "בָבֶ֔ל וִיהִ֙יבוּ֙  לְשֵׁשְׁבַּצַּ֣ר   שְׁמֵ֔הּ דִּ֥י",
+      "kjvText": "unto [one], whose name [was] Sheshbazzar, whom he had made",
+      "highlightedWord": "[was] Sheshbazzar,"
+    },
+    {
+      "reference": "Ezra 5:16",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "אֱדַ֙יִן֙  שֵׁשְׁבַּצַּ֣ר   דֵּ֔ךְ אֲתָ֗א",
+      "kjvText": "the same Sheshbazzar, [and] laid",
+      "highlightedWord": "Sheshbazzar,"
+    }
+  ]
+}

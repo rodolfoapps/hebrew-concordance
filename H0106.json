@@ -1,0 +1,26 @@
+{
+  "number": "H0106",
+  "lemma": "אֶגְרֹף",
+  "translit": "egroph",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 21:18",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 18,
+      "hebrewText": "בְּאֶ֖בֶן א֣וֹ  בְאֶגְרֹ֑ף   וְלֹ֥א יָמ֖וּת",
+      "kjvText": "or with [his] fist, and he die",
+      "highlightedWord": "with [his] fist,"
+    },
+    {
+      "reference": "Isaiah 58:4",
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 4,
+      "hebrewText": "תָּצ֔וּמוּ וּלְהַכּ֖וֹת  בְּאֶגְרֹ֣ף   רֶ֑שַׁע לֹא־",
+      "kjvText": "and to smite with the fist of wickedness:",
+      "highlightedWord": "with the fist"
+    }
+  ]
+}

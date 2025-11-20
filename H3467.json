@@ -1,0 +1,1862 @@
+{
+  "number": "H3467",
+  "lemma": "יָשַׁע",
+  "translit": "yasha",
+  "totalOccurrences": 206,
+  "occurrences": [
+    {
+      "reference": "Exodus 2:17",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "וַיָּ֤קָם מֹשֶׁה֙  וַיּ֣וֹשִׁעָ֔ן   וַיַּ֖שְׁקְ אֶת־",
+      "kjvText": "stood up and helped them, and watered",
+      "highlightedWord": "and helped"
+    },
+    {
+      "reference": "Exodus 14:30",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 30,
+      "hebrewText": "וַיּ֨וֹשַׁע   יְהוָ֜ה בַּיּ֥וֹם",
+      "kjvText": "Thus the LORD saved Israel that day",
+      "highlightedWord": "saved"
+    },
+    {
+      "reference": "Numbers 10:9",
+      "book": "Numbers",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "יְהוָ֣ה אֱלֹֽהֵיכֶ֔ם  וְנוֹשַׁעְתֶּ֖ם   מֵאֹיְבֵיכֶֽם׃",
+      "kjvText": "your God, and ye shall be saved from your enemies.",
+      "highlightedWord": "and ye shall be saved"
+    },
+    {
+      "reference": "Deuteronomy 20:4",
+      "book": "Deuteronomy",
+      "chapter": 20,
+      "verse": 4,
+      "hebrewText": "עִם־ אֹיְבֵיכֶ֖ם  לְהוֹשִׁ֥יעַ   אֶתְכֶֽם׃",
+      "kjvText": "for you against your enemies, to save you.",
+      "highlightedWord": "to save"
+    },
+    {
+      "reference": "Deuteronomy 22:27",
+      "book": "Deuteronomy",
+      "chapter": 22,
+      "verse": 27,
+      "hebrewText": "הַמְאֹ֣רָשָׂ֔ה וְאֵ֥ין  מוֹשִׁ֖יעַ   לָֽהּ׃ ס",
+      "kjvText": "cried, and [there was] none to save her.",
+      "highlightedWord": "and [there was] none to save"
+    },
+    {
+      "reference": "Deuteronomy 28:29",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 29,
+      "hebrewText": "הַיָּמִ֖ים וְאֵ֥ין  מוֹשִֽׁיעַ׃",
+      "kjvText": "evermore, and no man shall save [thee].",
+      "highlightedWord": "and no man shall save"
+    },
+    {
+      "reference": "Deuteronomy 28:31",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 31,
+      "hebrewText": "וְאֵ֥ין לְךָ֖  מוֹשִֽׁיעַ׃",
+      "kjvText": "unto thine enemies, and thou shalt have none to rescue [them].",
+      "highlightedWord": "and thou shalt have none to rescue"
+    },
+    {
+      "reference": "Deuteronomy 33:29",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 29,
+      "hebrewText": "כָמ֗וֹךָ עַ֚ם  נוֹשַׁ֣ע   בַּֽיהוָ֔ה מָגֵ֣ן",
+      "kjvText": "who [is] like unto thee, O people saved by the LORD,",
+      "highlightedWord": "saved"
+    },
+    {
+      "reference": "Joshua 10:6",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "אֵלֵ֣ינוּ מְהֵרָ֗ה  וְהוֹשִׁ֤יעָה   לָּ֙נוּ֙ וְעָזְרֵ֔נוּ",
+      "kjvText": "to us quickly, and save us, and help",
+      "highlightedWord": "and save"
+    },
+    {
+      "reference": "Joshua 22:22",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 22,
+      "hebrewText": "בַּֽיהוָ֔ה אַל־  תּוֹשִׁיעֵ֖נוּ   הַיּ֥וֹם הַזֶּֽה׃",
+      "kjvText": "against the LORD, (save us not this day,)",
+      "highlightedWord": "(save"
+    },
+    {
+      "reference": "Judges 2:16",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "יְהוָ֖ה שֹֽׁפְטִ֑ים  וַיּ֣וֹשִׁיע֔וּם   מִיַּ֖ד שֹׁסֵיהֶֽם׃",
+      "kjvText": "judges, which delivered them out of the hand",
+      "highlightedWord": "which delivered"
+    },
+    {
+      "reference": "Judges 2:18",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "עִם־ הַשֹּׁפֵ֔ט  וְהֽוֹשִׁיעָם֙   מִיַּ֣ד אֹֽיְבֵיהֶ֔ם",
+      "kjvText": "was with the judge, and delivered them out of the hand",
+      "highlightedWord": "and delivered"
+    },
+    {
+      "reference": "Judges 3:9",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "וַיָּ֨קֶם יְהוָ֥ה  מוֹשִׁ֛יעַ   לִבְנֵ֥י יִשְׂרָאֵ֖ל",
+      "kjvText": "raised up a deliverer to the children",
+      "highlightedWord": "a deliverer"
+    },
+    {
+      "reference": "Judges 3:9",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "לִבְנֵ֥י יִשְׂרָאֵ֖ל  וַיּֽוֹשִׁיעֵ֑ם   אֵ֚ת עָתְנִיאֵ֣ל",
+      "kjvText": "of Israel, who delivered them, [even] Othniel",
+      "highlightedWord": "who delivered"
+    },
+    {
+      "reference": "Judges 3:15",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "יְהוָ֨ה לָהֶ֜ם  מוֹשִׁ֗יעַ   אֶת־ אֵה֤וּד",
+      "kjvText": "raised them up a deliverer, Ehud",
+      "highlightedWord": "a deliverer,"
+    },
+    {
+      "reference": "Judges 3:31",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 31,
+      "hebrewText": "בְּמַלְמַ֖ד הַבָּקָ֑ר  וַיֹּ֥שַׁע   גַּם־ ה֖וּא",
+      "kjvText": "goad: and he also delivered Israel.",
+      "highlightedWord": "and he also delivered"
+    },
+    {
+      "reference": "Judges 6:14",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 14,
+      "hebrewText": "בְּכֹחֲךָ֣ זֶ֔ה  וְהוֹשַׁעְתָּ֥   אֶת־ יִשְׂרָאֵ֖ל",
+      "kjvText": "in this thy might, and thou shalt save Israel",
+      "highlightedWord": "and thou shalt save"
+    },
+    {
+      "reference": "Judges 6:15",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "אֲדֹנָ֔י בַּמָּ֥ה  אוֹשִׁ֖יעַ   אֶת־ יִשְׂרָאֵ֑ל",
+      "kjvText": "wherewith shall I save Israel?",
+      "highlightedWord": "shall I save"
+    },
+    {
+      "reference": "Judges 6:31",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 31,
+      "hebrewText": "אִם־ אַתֶּם֙  תּוֹשִׁיע֣וּן   אוֹת֔וֹ אֲשֶׁ֨ר",
+      "kjvText": "for Baal? will ye save him? he that will plead",
+      "highlightedWord": "will ye save"
+    },
+    {
+      "reference": "Judges 6:36",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 36,
+      "hebrewText": "אִם־ יֶשְׁךָ֞  מוֹשִׁ֧יעַ   בְּיָדִ֛י אֶת־",
+      "kjvText": "If thou wilt save Israel",
+      "highlightedWord": "save"
+    },
+    {
+      "reference": "Judges 6:37",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 37,
+      "hebrewText": "וְיָדַעְתִּ֗י כִּֽי־  תוֹשִׁ֧יעַ   בְּיָדִ֛י אֶת־",
+      "kjvText": "[beside], then shall I know that thou wilt save Israel",
+      "highlightedWord": "that thou wilt save"
+    },
+    {
+      "reference": "Judges 7:2",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "לֵאמֹ֔ר יָדִ֖י  הוֹשִׁ֥יעָה   לִּֽי׃",
+      "kjvText": "Mine own hand hath saved me.",
+      "highlightedWord": "hath saved"
+    },
+    {
+      "reference": "Judges 7:7",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 7,
+      "hebrewText": "הָאִ֤ישׁ הַֽמֲלַקְקִים֙  אוֹשִׁ֣יעַ   אֶתְכֶ֔ם וְנָתַתִּ֥י",
+      "kjvText": "that lapped will I save you, and deliver",
+      "highlightedWord": "will I save"
+    },
+    {
+      "reference": "Judges 8:22",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 22,
+      "hebrewText": "בְּנֶ֑ךָ כִּ֥י  הוֹשַׁעְתָּ֖נוּ   מִיַּ֥ד מִדְיָֽן׃",
+      "kjvText": "son also: for thou hast delivered us from the hand",
+      "highlightedWord": "also: for thou hast delivered"
+    },
+    {
+      "reference": "Judges 10:1",
+      "book": "Judges",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "אַחֲרֵ֨י אֲבִימֶ֜לֶךְ  לְהוֹשִׁ֣יעַ   אֶת־ יִשְׂרָאֵ֗ל",
+      "kjvText": "there arose to defend Israel",
+      "highlightedWord": "to defend"
+    },
+    {
+      "reference": "Judges 10:12",
+      "book": "Judges",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "וַתִּצְעֲק֣וּ אֵלַ֔י  וָאוֹשִׁ֥יעָה   אֶתְכֶ֖ם מִיָּדָֽם׃",
+      "kjvText": "you; and ye cried to me, and I delivered you out of their hand.",
+      "highlightedWord": "to me, and I delivered"
+    },
+    {
+      "reference": "Judges 10:13",
+      "book": "Judges",
+      "chapter": 10,
+      "verse": 13,
+      "hebrewText": "לֹֽא־ אוֹסִ֖יף  לְהוֹשִׁ֥יעַ   אֶתְכֶֽם׃",
+      "kjvText": "gods: wherefore I will deliver you no more.",
+      "highlightedWord": "wherefore I will deliver"
+    },
+    {
+      "reference": "Judges 10:14",
+      "book": "Judges",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "בָּ֑ם הֵ֛מָּה  יוֹשִׁ֥יעוּ   לָכֶ֖ם בְּעֵ֥ת",
+      "kjvText": "let them deliver you in the time",
+      "highlightedWord": "deliver"
+    },
+    {
+      "reference": "Judges 12:2",
+      "book": "Judges",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "אֶתְכֶ֔ם וְלֹֽא־  הוֹשַׁעְתֶּ֥ם   אוֹתִ֖י מִיָּדָֽם׃",
+      "kjvText": "and when I called you, ye delivered me not out of their hands.",
+      "highlightedWord": "you, ye delivered"
+    },
+    {
+      "reference": "Judges 12:3",
+      "book": "Judges",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "כִּֽי־ אֵינְךָ֣  מוֹשִׁ֗יעַ   וָאָשִׂ֨ימָה נַפְשִׁ֤י",
+      "kjvText": "And when I saw that ye delivered [me] not, I put",
+      "highlightedWord": "that ye delivered"
+    },
+    {
+      "reference": "Judges 13:5",
+      "book": "Judges",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "וְה֗וּא יָחֵ֛ל  לְהוֹשִׁ֥יעַ   אֶת־ יִשְׂרָאֵ֖ל",
+      "kjvText": "and he shall begin to deliver Israel",
+      "highlightedWord": "to deliver"
+    },
+    {
+      "reference": "1 Samuel 4:3",
+      "book": "1 Samuel",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "וְיָבֹ֣א בְקִרְבֵּ֔נוּ  וְיֹשִׁעֵ֖נוּ   מִכַּ֥ף אֹיְבֵֽינוּ׃",
+      "kjvText": "among us, it may save us out of the hand",
+      "highlightedWord": "us, it may save"
+    },
+    {
+      "reference": "1 Samuel 7:8",
+      "book": "1 Samuel",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "יְהוָ֣ה אֱלֹהֵ֑ינוּ  וְיֹשִׁעֵ֖נוּ   מִיַּ֥ד פְּלִשְׁתִּֽים׃",
+      "kjvText": "our God for us, that he will save us out of the hand",
+      "highlightedWord": "for us, that he will save"
+    },
+    {
+      "reference": "1 Samuel 9:16",
+      "book": "1 Samuel",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "עַמִּ֣י יִשְׂרָאֵ֔ל  וְהוֹשִׁ֥יעַ   אֶת־ עַמִּ֖י",
+      "kjvText": "Israel, that he may save my people",
+      "highlightedWord": "that he may save"
+    },
+    {
+      "reference": "1 Samuel 10:19",
+      "book": "1 Samuel",
+      "chapter": 10,
+      "verse": 19,
+      "hebrewText": "אֲשֶׁר־ ה֣וּא  מוֹשִׁ֣יעַ   לָכֶם֮ מִכָּל־",
+      "kjvText": "your God, who himself saved you out of all your adversities",
+      "highlightedWord": "who himself saved"
+    },
+    {
+      "reference": "1 Samuel 10:27",
+      "book": "1 Samuel",
+      "chapter": 10,
+      "verse": 27,
+      "hebrewText": "אָמְר֗וּ מַה־  יֹּשִׁעֵ֙נוּ֙   זֶ֔ה וַיִּבְזֻ֕הוּ",
+      "kjvText": "said, How shall this man save us? And they despised",
+      "highlightedWord": "How shall this man save"
+    },
+    {
+      "reference": "1 Samuel 11:3",
+      "book": "1 Samuel",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "וְאִם־ אֵ֥ין  מוֹשִׁ֛יעַ   אֹתָ֖נוּ וְיָצָ֥אנוּ",
+      "kjvText": "of Israel: and then, if [there be] no man to save us, we will come out",
+      "highlightedWord": "and then, if [there be] no man to save"
+    },
+    {
+      "reference": "1 Samuel 14:6",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 6,
+      "hebrewText": "לַֽיהוָה֙ מַעְצ֔וֹר  לְהוֹשִׁ֥יעַ   בְּרַ֖ב א֥וֹ",
+      "kjvText": "to the LORD to save by many",
+      "highlightedWord": "to save"
+    },
+    {
+      "reference": "1 Samuel 14:23",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 23,
+      "hebrewText": "וַיּ֧וֹשַׁע   יְהוָ֛ה בַּיּ֥וֹם",
+      "kjvText": "So the LORD saved Israel that day:",
+      "highlightedWord": "saved"
+    },
+    {
+      "reference": "1 Samuel 14:39",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 39,
+      "hebrewText": "חַי־ יְהוָ֗ה  הַמּוֹשִׁ֙יעַ֙   אֶת־ יִשְׂרָאֵ֔ל",
+      "kjvText": "liveth, which saveth Israel,",
+      "highlightedWord": "which saveth"
+    },
+    {
+      "reference": "1 Samuel 17:47",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 47,
+      "hebrewText": "בְּחֶ֥רֶב וּבַחֲנִ֖ית  יְהוֹשִׁ֣יעַ   יְהוָ֑ה כִּ֤י",
+      "kjvText": "that the LORD saveth not with sword",
+      "highlightedWord": "saveth"
+    },
+    {
+      "reference": "1 Samuel 23:2",
+      "book": "1 Samuel",
+      "chapter": 23,
+      "verse": 2,
+      "hebrewText": "וְהִכִּ֣יתָ בַפְּלִשְׁתִּ֔ים  וְהוֹשַׁעְתָּ֖   אֶת־ קְעִילָֽה׃",
+      "kjvText": "the Philistines, and save Keilah.",
+      "highlightedWord": "and save"
+    },
+    {
+      "reference": "1 Samuel 23:5",
+      "book": "1 Samuel",
+      "chapter": 23,
+      "verse": 5,
+      "hebrewText": "מַכָּ֣ה גְדוֹלָ֑ה  וַיֹּ֣שַׁע   דָּוִ֔ד אֵ֖ת",
+      "kjvText": "So David saved the inhabitants",
+      "highlightedWord": "saved"
+    },
+    {
+      "reference": "1 Samuel 25:26",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 26,
+      "hebrewText": "מִבּ֣וֹא בְדָמִ֔ים  וְהוֹשֵׁ֥עַ   יָדְךָ֖ לָ֑ךְ",
+      "kjvText": "to [shed] blood, and from avenging thyself with thine own hand,",
+      "highlightedWord": "and from avenging"
+    },
+    {
+      "reference": "1 Samuel 25:31",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 31,
+      "hebrewText": "דָּם֙ חִנָּ֔ם  וּלְהוֹשִׁ֥יעַ   אֲדֹנִ֖י ל֑וֹ",
+      "kjvText": "or that my lord hath avenged himself: but when the LORD",
+      "highlightedWord": "hath avenged"
+    },
+    {
+      "reference": "1 Samuel 25:33",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 33,
+      "hebrewText": "מִבּ֣וֹא בְדָמִ֔ים  וְהֹשֵׁ֥עַ   יָדִ֖י לִֽי׃",
+      "kjvText": "to [shed] blood, and from avenging myself with mine own hand.",
+      "highlightedWord": "and from avenging"
+    },
+    {
+      "reference": "2 Samuel 3:18",
+      "book": "2 Samuel",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "דָּוִ֣ד עַבְדִּ֗י  הוֹשִׁ֜יעַ   אֶת־ עַמִּ֤י",
+      "kjvText": "David I will save my people",
+      "highlightedWord": "I will save"
+    },
+    {
+      "reference": "2 Samuel 8:6",
+      "book": "2 Samuel",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "נוֹשְׂאֵ֣י מִנְחָ֑ה  וַיֹּ֤שַׁע   יְהוָה֙ אֶת־",
+      "kjvText": "And the LORD preserved David",
+      "highlightedWord": "preserved"
+    },
+    {
+      "reference": "2 Samuel 8:14",
+      "book": "2 Samuel",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "עֲבָדִ֣ים לְדָוִ֑ד  וַיּ֤וֹשַׁע   יְהוָה֙ אֶת־",
+      "kjvText": "And the LORD preserved David",
+      "highlightedWord": "preserved"
+    },
+    {
+      "reference": "2 Samuel 10:11",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "וְהָיִ֥תָה לִּ֖י  לִֽישׁוּעָ֑ה   וְאִם־ בְּנֵ֤י",
+      "kjvText": "for thee, then I will come and help thee.",
+      "highlightedWord": "and help"
+    },
+    {
+      "reference": "2 Samuel 10:11",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "מִמְּךָ֔ וְהָלַכְתִּ֖י  לְהוֹשִׁ֥יעַֽ   לָֽךְ׃",
+      "kjvText": "feared to help the children",
+      "highlightedWord": "to help"
+    },
+    {
+      "reference": "2 Samuel 10:19",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 19,
+      "hebrewText": "וַיִּֽרְא֣וּ אֲרָ֔ם  לְהוֹשִׁ֥יעַ   ע֖וֹד אֶת־",
+      "kjvText": "feared to help the children",
+      "highlightedWord": "to help"
+    },
+    {
+      "reference": "2 Samuel 14:4",
+      "book": "2 Samuel",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "וַתִּשְׁתָּ֑חוּ וַתֹּ֖אמֶר  הוֹשִׁ֥עָה   הַמֶּֽלֶךְ׃ ס",
+      "kjvText": "and said, Help, O king.",
+      "highlightedWord": "Help,"
+    },
+    {
+      "reference": "2 Samuel 22:3",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 3,
+      "hebrewText": "מִשְׂגַּבִּי֙ וּמְנוּסִ֔י  מֹשִׁעִ֕י   מֵחָמָ֖ס תֹּשִׁעֵֽנִי׃",
+      "kjvText": "and my refuge, my saviour; thou savest",
+      "highlightedWord": "my saviour;"
+    },
+    {
+      "reference": "2 Samuel 22:3",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 3,
+      "hebrewText": "מֹשִׁעִ֕י מֵחָמָ֖ס  תֹּשִׁעֵֽנִי׃",
+      "kjvText": "my saviour; thou savest me from violence.",
+      "highlightedWord": "thou savest"
+    },
+    {
+      "reference": "2 Samuel 22:4",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 4,
+      "hebrewText": "יְהוָ֑ה וּמֵאֹיְבַ֖י  אִוָּשֵֽׁעַ׃",
+      "kjvText": "[who is] worthy to be praised: so shall I be saved from mine enemies.",
+      "highlightedWord": "so shall I be saved"
+    },
+    {
+      "reference": "2 Samuel 22:28",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 28,
+      "hebrewText": "עַ֥ם עָנִ֖י  תּוֹשִׁ֑יעַ   וְעֵינֶ֖יךָ עַל־",
+      "kjvText": "people thou wilt save: but thine eyes",
+      "highlightedWord": "thou wilt save:"
+    },
+    {
+      "reference": "2 Samuel 22:42",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 42,
+      "hebrewText": "יִשְׁע֖וּ וְאֵ֣ין  מֹשִׁ֑יעַ   אֶל־ יְהוָ֖ה",
+      "kjvText": "They looked, but [there was] none to save; [even] unto the LORD,",
+      "highlightedWord": "but [there was] none to save;"
+    },
+    {
+      "reference": "2 Kings 6:26",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 26,
+      "hebrewText": "אֵלָיו֙ לֵאמֹ֔ר  הוֹשִׁ֖יעָה   אֲדֹנִ֥י הַמֶּֽלֶךְ׃",
+      "kjvText": "unto him, saying, Help, my lord,",
+      "highlightedWord": "Help,"
+    },
+    {
+      "reference": "2 Kings 6:27",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 27,
+      "hebrewText": "וַיֹּ֙אמֶר֙ אַל־  יוֹשִׁעֵ֣ךְ   יְהוָ֔ה מֵאַ֖יִן",
+      "kjvText": "If the LORD do not help thee, whence",
+      "highlightedWord": "do not help"
+    },
+    {
+      "reference": "2 Kings 6:27",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 27,
+      "hebrewText": "יְהוָ֔ה מֵאַ֖יִן  אֽוֹשִׁיעֵ֑ךְ   הֲמִן־ הַגֹּ֖רֶן",
+      "kjvText": "thee, whence shall I help thee? out of the barnfloor,",
+      "highlightedWord": "shall I help"
+    },
+    {
+      "reference": "2 Kings 13:5",
+      "book": "2 Kings",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "יְהוָ֤ה לְיִשְׂרָאֵל֙  מוֹשִׁ֔יעַ   וַיֵּ֣צְא֔וּ מִתַּ֖חַת",
+      "kjvText": "Israel a saviour, so that they went out",
+      "highlightedWord": "a saviour,"
+    },
+    {
+      "reference": "2 Kings 14:27",
+      "book": "2 Kings",
+      "chapter": 14,
+      "verse": 27,
+      "hebrewText": "מִתַּ֖חַת הַשָּׁמָ֑יִם  וַיּ֣וֹשִׁיעֵ֔ם   בְּיַ֖ד יָרָבְעָ֥ם",
+      "kjvText": "from under heaven: but he saved them by the hand",
+      "highlightedWord": "but he saved"
+    },
+    {
+      "reference": "2 Kings 16:7",
+      "book": "2 Kings",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "אָ֑נִי עֲלֵ֨ה  וְהוֹשִׁעֵ֜נִי   מִכַּ֣ף מֶֽלֶךְ־",
+      "kjvText": "come up, and save me out of the hand",
+      "highlightedWord": "and save"
+    },
+    {
+      "reference": "2 Kings 19:19",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 19,
+      "hebrewText": "יְהוָ֣ה אֱלֹהֵ֔ינוּ  הוֹשִׁיעֵ֥נוּ   נָ֖א מִיָּד֑וֹ",
+      "kjvText": "our God, I beseech thee, save thou us out of his hand,",
+      "highlightedWord": "I beseech thee, save"
+    },
+    {
+      "reference": "2 Kings 19:34",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 34,
+      "hebrewText": "הָעִ֥יר הַזֹּ֖את  לְהֽוֹשִׁיעָ֑הּ   לְמַֽעֲנִ֔י וּלְמַ֖עַן",
+      "kjvText": "this city, to save it, for mine own sake, and for my servant",
+      "highlightedWord": "to save"
+    },
+    {
+      "reference": "1 Chronicles 11:14",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 14,
+      "hebrewText": "אֶת־ פְּלִשְׁתִּ֑ים  וַיּ֥וֹשַׁע   יְהוָ֖ה תְּשׁוּעָ֥ה",
+      "kjvText": "and the LORD saved [them] by a great",
+      "highlightedWord": "saved"
+    },
+    {
+      "reference": "1 Chronicles 16:35",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 35,
+      "hebrewText": "וְאִמְר֕וּ  הוֹשִׁיעֵ֙נוּ֙   אֱלֹהֵ֣י יִשְׁעֵ֔נוּ",
+      "kjvText": "And say ye, Save us, O God",
+      "highlightedWord": "ye, Save"
+    },
+    {
+      "reference": "1 Chronicles 18:6",
+      "book": "1 Chronicles",
+      "chapter": 18,
+      "verse": 6,
+      "hebrewText": "נֹשְׂאֵ֣י מִנְחָ֑ה  וַיּ֤וֹשַׁע   יְהוָה֙ לְדָוִ֔יד",
+      "kjvText": "Thus the LORD preserved David",
+      "highlightedWord": "preserved"
+    },
+    {
+      "reference": "1 Chronicles 18:13",
+      "book": "1 Chronicles",
+      "chapter": 18,
+      "verse": 13,
+      "hebrewText": "עֲבָדִ֣ים לְדָוִ֑יד  וַיּ֤וֹשַׁע   יְהוָה֙ אֶת־",
+      "kjvText": "Thus the LORD preserved David",
+      "highlightedWord": "preserved"
+    },
+    {
+      "reference": "1 Chronicles 19:12",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "יֶֽחֶזְק֥וּ מִמְּךָ֖  וְהוֹשַׁעְתִּֽיךָ׃",
+      "kjvText": "be too strong for thee, then I will help thee.",
+      "highlightedWord": "for thee, then I will help"
+    },
+    {
+      "reference": "1 Chronicles 19:19",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 19,
+      "hebrewText": "אָבָ֣ה אֲרָ֔ם  לְהוֹשִׁ֥יעַ   אֶת־ בְּנֵי־",
+      "kjvText": "the Syrians help the children",
+      "highlightedWord": "help"
+    },
+    {
+      "reference": "2 Chronicles 20:9",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 9,
+      "hebrewText": "מִצָּרָתֵ֖נוּ וְתִשְׁמַ֥ע  וְתוֹשִֽׁיעַ׃",
+      "kjvText": "then thou wilt hear and help.",
+      "highlightedWord": "and help."
+    },
+    {
+      "reference": "2 Chronicles 32:22",
+      "book": "2 Chronicles",
+      "chapter": 32,
+      "verse": 22,
+      "hebrewText": "וַיּוֹשַׁע֩   יְהוָ֨ה אֶת־",
+      "kjvText": "Thus the LORD saved Hezekiah",
+      "highlightedWord": "saved"
+    },
+    {
+      "reference": "Nehemiah 9:27",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 27,
+      "hebrewText": "תִּתֵּ֤ן לָהֶם֙  מֽוֹשִׁיעִ֔ים   וְיוֹשִׁיע֖וּם מִיַּ֥ד",
+      "kjvText": "thou gavest them saviours, who saved",
+      "highlightedWord": "them saviours,"
+    },
+    {
+      "reference": "Nehemiah 9:27",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 27,
+      "hebrewText": "לָהֶם֙ מֽוֹשִׁיעִ֔ים  וְיוֹשִׁיע֖וּם   מִיַּ֥ד צָרֵיהֶֽם׃",
+      "kjvText": "them saviours, who saved them out of the hand",
+      "highlightedWord": "who saved"
+    },
+    {
+      "reference": "Job 5:15",
+      "book": "Job",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "וַיֹּ֣שַׁע   מֵ֭חֶרֶב מִפִּיהֶ֑ם",
+      "kjvText": "But he saveth the poor from the sword,",
+      "highlightedWord": "But he saveth"
+    },
+    {
+      "reference": "Job 22:29",
+      "book": "Job",
+      "chapter": 22,
+      "verse": 29,
+      "hebrewText": "וְשַׁ֖ח עֵינַ֣יִם  יוֹשִֽׁעַ׃",
+      "kjvText": "[There is] lifting up; and he shall save the humble",
+      "highlightedWord": "and he shall save"
+    },
+    {
+      "reference": "Job 26:2",
+      "book": "Job",
+      "chapter": 26,
+      "verse": 2,
+      "hebrewText": "לְלֹא־ כֹ֑חַ  ה֝וֹשַׁ֗עְתָּ   זְר֣וֹעַ לֹא־",
+      "kjvText": "[him that is] without power? [how] savest thou the arm",
+      "highlightedWord": "[how] savest"
+    },
+    {
+      "reference": "Job 40:14",
+      "book": "Job",
+      "chapter": 40,
+      "verse": 14,
+      "hebrewText": "אוֹדֶ֑ךָּ כִּֽי־  תוֹשִׁ֖עַ   לְךָ֣ יְמִינֶֽךָ׃",
+      "kjvText": "unto thee that thine own right hand can save thee.",
+      "highlightedWord": "can save"
+    },
+    {
+      "reference": "Psalm 3:7",
+      "book": "Psalm",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "ק֘וּמָ֤ה יְהוָ֨ה ׀  הוֹשִׁ֘יעֵ֤נִי   אֱלֹהַ֗י כִּֽי־",
+      "kjvText": "O LORD; save me, O my God:",
+      "highlightedWord": "save"
+    },
+    {
+      "reference": "Psalm 6:4",
+      "book": "Psalm",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "חַלְּצָ֣ה נַפְשִׁ֑י  ה֝וֹשִׁיעֵ֗נִי   לְמַ֣עַן חַסְדֶּֽךָ׃",
+      "kjvText": "my soul: oh save me for thy mercies'",
+      "highlightedWord": "oh save"
+    },
+    {
+      "reference": "Psalm 7:1",
+      "book": "Psalm",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "בְּךָ֣ חָסִ֑יתִי  הוֹשִׁיעֵ֥נִי   מִכָּל־ רֹ֝דְפַ֗י",
+      "kjvText": "in thee do I put my trust: save me from all them that persecute",
+      "highlightedWord": "save"
+    },
+    {
+      "reference": "Psalm 7:10",
+      "book": "Psalm",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "עַל־ אֱלֹהִ֑ים  מ֝וֹשִׁ֗יעַ   יִשְׁרֵי־ לֵֽב׃",
+      "kjvText": "[is] of God, which saveth the upright",
+      "highlightedWord": "which saveth"
+    },
+    {
+      "reference": "Psalm 12:1",
+      "book": "Psalm",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "מִזְמ֥וֹר לְדָוִֽד׃  הוֹשִׁ֣יעָה   יְ֭הוָה כִּי־",
+      "kjvText": "Help, LORD; for the godly man",
+      "highlightedWord": "Help,"
+    },
+    {
+      "reference": "Psalm 17:7",
+      "book": "Psalm",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "הַפְלֵ֣ה חֲ֭סָדֶיךָ  מוֹשִׁ֣יעַ   חוֹסִ֑ים מִ֝מִּתְקוֹמְמִ֗ים",
+      "kjvText": "lovingkindness, O thou that savest by thy right hand",
+      "highlightedWord": "O thou that savest"
+    },
+    {
+      "reference": "Psalm 18:3",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 3,
+      "hebrewText": "וּמִן־ אֹ֝יְבַ֗י  אִוָּשֵֽׁעַ׃",
+      "kjvText": "[who is worthy] to be praised: so shall I be saved from mine enemies.",
+      "highlightedWord": "so shall I be saved"
+    },
+    {
+      "reference": "Psalm 18:27",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 27,
+      "hebrewText": "עַם־ עָנִ֣י  תוֹשִׁ֑יעַ   וְעֵינַ֖יִם רָמ֣וֹת",
+      "kjvText": "For thou wilt save the afflicted",
+      "highlightedWord": "For thou wilt save"
+    },
+    {
+      "reference": "Psalm 18:41",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 41,
+      "hebrewText": "יְשַׁוְּע֥וּ וְאֵין־  מוֹשִׁ֑יעַ   עַל־ יְ֝הוָ֗ה",
+      "kjvText": "They cried, but [there was] none to save [them: even] unto the LORD,",
+      "highlightedWord": "but [there was] none to save"
+    },
+    {
+      "reference": "Psalm 20:6",
+      "book": "Psalm",
+      "chapter": 20,
+      "verse": 6,
+      "hebrewText": "יָדַ֗עְתִּי כִּ֤י  הוֹשִׁ֥יעַ ׀   יְהוָ֗ה מְשִׁ֫יח֥וֹ",
+      "kjvText": "I that the LORD saveth his anointed;",
+      "highlightedWord": "saveth"
+    },
+    {
+      "reference": "Psalm 20:9",
+      "book": "Psalm",
+      "chapter": 20,
+      "verse": 9,
+      "hebrewText": "יְהוָ֥ה  הוֹשִׁ֑יעָה   הַ֝מֶּ֗לֶךְ יַעֲנֵ֥נוּ",
+      "kjvText": "Save, LORD: let the king",
+      "highlightedWord": "Save,"
+    },
+    {
+      "reference": "Psalm 22:21",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 21,
+      "hebrewText": "ה֭וֹשִׁיעֵנִי   מִפִּ֣י אַרְיֵ֑ה",
+      "kjvText": "Save me from the lion's mouth:",
+      "highlightedWord": "Save"
+    },
+    {
+      "reference": "Psalm 28:9",
+      "book": "Psalm",
+      "chapter": 28,
+      "verse": 9,
+      "hebrewText": "הוֹשִׁ֤יעָה ׀   אֶת־ עַמֶּ֗ךָ",
+      "kjvText": "Save thy people, and bless",
+      "highlightedWord": "Save"
+    },
+    {
+      "reference": "Psalm 31:2",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 2,
+      "hebrewText": "לְבֵ֥ית מְצוּד֗וֹת  לְהוֹשִׁיעֵֽנִי׃",
+      "kjvText": "for an house of defence to save me.",
+      "highlightedWord": "to save"
+    },
+    {
+      "reference": "Psalm 31:16",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 16,
+      "hebrewText": "עַל־ עַבְדֶּ֑ךָ  ה֖וֹשִׁיעֵ֣נִי   בְחַסְדֶּֽךָ׃",
+      "kjvText": "upon thy servant: save me for thy mercies'",
+      "highlightedWord": "save"
+    },
+    {
+      "reference": "Psalm 33:16",
+      "book": "Psalm",
+      "chapter": 33,
+      "verse": 16,
+      "hebrewText": "אֵֽין־ הַ֭מֶּלֶךְ  נוֹשָׁ֣ע   בְּרָב־ חָ֑יִל",
+      "kjvText": "There is no king saved by the multitude",
+      "highlightedWord": "saved"
+    },
+    {
+      "reference": "Psalm 34:6",
+      "book": "Psalm",
+      "chapter": 34,
+      "verse": 6,
+      "hebrewText": "וּמִכָּל־ צָ֝רוֹתָ֗יו  הוֹשִׁיעֽוֹ׃",
+      "kjvText": "heard [him], and saved him out of all his troubles.",
+      "highlightedWord": "[him], and saved"
+    },
+    {
+      "reference": "Psalm 34:18",
+      "book": "Psalm",
+      "chapter": 34,
+      "verse": 18,
+      "hebrewText": "דַּכְּאֵי־ ר֥וּחַ  יוֹשִֽׁיעַ׃",
+      "kjvText": "heart; and saveth such as be of a contrite",
+      "highlightedWord": "and saveth"
+    },
+    {
+      "reference": "Psalm 36:6",
+      "book": "Psalm",
+      "chapter": 36,
+      "verse": 6,
+      "hebrewText": "אָ֤דָֽם־ וּבְהֵמָ֖ה  תוֹשִׁ֣יעַ   יְהוָֽה׃",
+      "kjvText": "O LORD, thou preservest man",
+      "highlightedWord": "thou preservest"
+    },
+    {
+      "reference": "Psalm 37:40",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 40,
+      "hebrewText": "יְפַלְּטֵ֣ם מֵ֭רְשָׁעִים  וְיוֹשִׁיעֵ֑ם   כִּי־ חָ֥סוּ",
+      "kjvText": "them from the wicked, and save them, because they trust",
+      "highlightedWord": "and save"
+    },
+    {
+      "reference": "Psalm 44:3",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 3,
+      "hebrewText": "וּזְרוֹעָם֮ לֹא־  הוֹשִׁ֪יעָ֫ה   לָּ֥מוֹ כִּֽי־",
+      "kjvText": "neither did their own arm save them: but thy right hand,",
+      "highlightedWord": "save"
+    },
+    {
+      "reference": "Psalm 44:6",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 6,
+      "hebrewText": "וְ֝חַרְבִּ֗י לֹ֣א  תוֹשִׁיעֵֽנִי׃",
+      "kjvText": "neither shall my sword save me.",
+      "highlightedWord": "save"
+    },
+    {
+      "reference": "Psalm 44:7",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 7,
+      "hebrewText": "כִּ֣י  ה֭וֹשַׁעְתָּנוּ   מִצָּרֵ֑ינוּ וּמְשַׂנְאֵ֥ינוּ",
+      "kjvText": "But thou hast saved us from our enemies,",
+      "highlightedWord": "But thou hast saved"
+    },
+    {
+      "reference": "Psalm 54:1",
+      "book": "Psalm",
+      "chapter": 54,
+      "verse": 1,
+      "hebrewText": "אֱ֭לֹהִים בְּשִׁמְךָ֣  הוֹשִׁיעֵ֑נִי   וּבִגְבוּרָתְךָ֥ תְדִינֵֽנִי׃",
+      "kjvText": "Save me, O God,",
+      "highlightedWord": "Save"
+    },
+    {
+      "reference": "Psalm 55:16",
+      "book": "Psalm",
+      "chapter": 55,
+      "verse": 16,
+      "hebrewText": "אֶקְרָ֑א וַ֝יהוָ֗ה  יוֹשִׁיעֵֽנִי׃",
+      "kjvText": "upon God; and the LORD shall save me.",
+      "highlightedWord": "shall save"
+    },
+    {
+      "reference": "Psalm 57:3",
+      "book": "Psalm",
+      "chapter": 57,
+      "verse": 3,
+      "hebrewText": "יִשְׁלַ֤ח מִשָּׁמַ֨יִם ׀  וְֽיוֹשִׁיעֵ֗נִי   חֵרֵ֣ף שֹׁאֲפִ֣י",
+      "kjvText": "from heaven, and save me [from] the reproach",
+      "highlightedWord": "and save"
+    },
+    {
+      "reference": "Psalm 59:2",
+      "book": "Psalm",
+      "chapter": 59,
+      "verse": 2,
+      "hebrewText": "וּֽמֵאַנְשֵׁ֥י דָ֝מִ֗ים  הוֹשִׁיעֵֽנִי׃",
+      "kjvText": "of iniquity, and save me from bloody",
+      "highlightedWord": "and save"
+    },
+    {
+      "reference": "Psalm 60:5",
+      "book": "Psalm",
+      "chapter": 60,
+      "verse": 5,
+      "hebrewText": "יֵחָלְצ֣וּן יְדִידֶ֑יךָ  הוֹשִׁ֖יעָה   יְמִֽינְךָ֣ [וַעֲנֵנוּ",
+      "kjvText": "may be delivered; save [with] thy right hand,",
+      "highlightedWord": "save"
+    },
+    {
+      "reference": "Psalm 69:1",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 1,
+      "hebrewText": "שׁוֹשַׁנִּ֬ים לְדָוִֽד׃  הוֹשִׁיעֵ֥נִי   אֱלֹהִ֑ים כִּ֤י",
+      "kjvText": "Save me, O God; for the waters",
+      "highlightedWord": "Save"
+    },
+    {
+      "reference": "Psalm 69:35",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 35,
+      "hebrewText": "כִּ֤י אֱלֹהִ֨ים ׀  י֘וֹשִׁ֤יעַ   צִיּ֗וֹן וְ֭יִבְנֶה",
+      "kjvText": "For God will save Zion,",
+      "highlightedWord": "will save"
+    },
+    {
+      "reference": "Psalm 71:2",
+      "book": "Psalm",
+      "chapter": 71,
+      "verse": 2,
+      "hebrewText": "אֵלַ֥י אָ֝זְנְךָ֗  וְהוֹשִׁיעֵֽנִי׃",
+      "kjvText": "thine ear unto me, and save me.",
+      "highlightedWord": "unto me, and save"
+    },
+    {
+      "reference": "Psalm 71:3",
+      "book": "Psalm",
+      "chapter": 71,
+      "verse": 3,
+      "hebrewText": "תָּמִ֗יד צִוִּ֥יתָ  לְהוֹשִׁיעֵ֑נִי   כִּֽי־ סַלְעִ֖י",
+      "kjvText": "thou hast given commandment to save me; for thou [art] my rock",
+      "highlightedWord": "to save"
+    },
+    {
+      "reference": "Psalm 72:4",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 4,
+      "hebrewText": "עֲ‍ֽנִיֵּי־ עָ֗ם  י֭וֹשִׁיעַ   לִבְנֵ֣י אֶבְי֑וֹן",
+      "kjvText": "of the people, he shall save the children",
+      "highlightedWord": "he shall save"
+    },
+    {
+      "reference": "Psalm 72:13",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 13,
+      "hebrewText": "וְנַפְשׁ֖וֹת אֶבְיוֹנִ֣ים  יוֹשִֽׁיעַ׃",
+      "kjvText": "and needy, and shall save the souls",
+      "highlightedWord": "and shall save"
+    },
+    {
+      "reference": "Psalm 76:9",
+      "book": "Psalm",
+      "chapter": 76,
+      "verse": 9,
+      "hebrewText": "לַמִּשְׁפָּ֥ט אֱלֹהִ֑ים  לְהוֹשִׁ֖יעַ   כָּל־ עַנְוֵי־",
+      "kjvText": "to judgment, to save all the meek",
+      "highlightedWord": "to save"
+    },
+    {
+      "reference": "Psalm 80:3",
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 3,
+      "hebrewText": "וְהָאֵ֥ר פָּ֝נֶ֗יךָ  וְנִוָּשֵֽׁעָה׃",
+      "kjvText": "to shine; and we shall be saved.",
+      "highlightedWord": "and we shall be saved."
+    },
+    {
+      "reference": "Psalm 80:7",
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 7,
+      "hebrewText": "וְהָאֵ֥ר פָּ֝נֶ֗יךָ  וְנִוָּשֵֽׁעָה׃",
+      "kjvText": "to shine; and we shall be saved.",
+      "highlightedWord": "and we shall be saved."
+    },
+    {
+      "reference": "Psalm 80:19",
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 19,
+      "hebrewText": "הָאֵ֥ר פָּ֝נֶ֗יךָ  וְנִוָּשֵֽׁעָה׃",
+      "kjvText": "to shine; and we shall be saved.",
+      "highlightedWord": "and we shall be saved."
+    },
+    {
+      "reference": "Psalm 86:2",
+      "book": "Psalm",
+      "chapter": 86,
+      "verse": 2,
+      "hebrewText": "חָסִ֪יד אָ֥נִי  הוֹשַׁ֣ע   עַ֭בְדְּךָ אַתָּ֣ה",
+      "kjvText": "O thou my God, save thy servant",
+      "highlightedWord": "save"
+    },
+    {
+      "reference": "Psalm 86:16",
+      "book": "Psalm",
+      "chapter": 86,
+      "verse": 16,
+      "hebrewText": "עֻזְּךָ֥ לְעַבְדֶּ֑ךָ  וְ֝הוֹשִׁ֗יעָה   לְבֶן־ אֲמָתֶֽךָ׃",
+      "kjvText": "unto thy servant, and save the son",
+      "highlightedWord": "and save"
+    },
+    {
+      "reference": "Psalm 98:1",
+      "book": "Psalm",
+      "chapter": 98,
+      "verse": 1,
+      "hebrewText": "נִפְלָא֣וֹת עָשָׂ֑ה  הוֹשִֽׁיעָה־   לּ֥וֹ יְ֝מִינ֗וֹ",
+      "kjvText": "arm, hath gotten him the victory.",
+      "highlightedWord": "hath gotten him the victory."
+    },
+    {
+      "reference": "Psalm 106:8",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 8,
+      "hebrewText": "וַֽ֭יּוֹשִׁיעֵם   לְמַ֣עַן שְׁמ֑וֹ",
+      "kjvText": "Nevertheless he saved them for his name's",
+      "highlightedWord": "Nevertheless he saved"
+    },
+    {
+      "reference": "Psalm 106:10",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 10,
+      "hebrewText": "וַֽ֭יּוֹשִׁיעֵם   מִיַּ֣ד שׂוֹנֵ֑א",
+      "kjvText": "And he saved them from the hand",
+      "highlightedWord": "And he saved"
+    },
+    {
+      "reference": "Psalm 106:21",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 21,
+      "hebrewText": "שָׁ֭כְחוּ אֵ֣ל  מוֹשִׁיעָ֑ם   עֹשֶׂ֖ה גְדֹל֣וֹת",
+      "kjvText": "God their saviour, which had done",
+      "highlightedWord": "their saviour,"
+    },
+    {
+      "reference": "Psalm 106:47",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 47,
+      "hebrewText": "הוֹשִׁיעֵ֨נוּ ׀   יְה֘וָ֤ה אֱלֹהֵ֗ינוּ",
+      "kjvText": "Save us, O LORD our God,",
+      "highlightedWord": "Save"
+    },
+    {
+      "reference": "Psalm 107:13",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 13,
+      "hebrewText": "לָהֶ֑ם מִ֝מְּצֻֽקוֹתֵיהֶ֗ם  יוֹשִׁיעֵֽם׃",
+      "kjvText": "in their trouble, [and] he saved them out of their distresses.",
+      "highlightedWord": "[and] he saved"
+    },
+    {
+      "reference": "Psalm 107:19",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 19,
+      "hebrewText": "לָהֶ֑ם מִ֝מְּצֻֽקוֹתֵיהֶ֗ם  יוֹשִׁיעֵֽם׃",
+      "kjvText": "in their trouble, [and] he saveth them out of their distresses.",
+      "highlightedWord": "[and] he saveth"
+    },
+    {
+      "reference": "Psalm 108:6",
+      "book": "Psalm",
+      "chapter": 108,
+      "verse": 6,
+      "hebrewText": "יֵחָלְצ֣וּן יְדִידֶ֑יךָ  הוֹשִׁ֖יעָה   יְמִֽינְךָ֣ וַעֲנֵֽנִי׃",
+      "kjvText": "may be delivered: save [with] thy right hand,",
+      "highlightedWord": "save"
+    },
+    {
+      "reference": "Psalm 109:26",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 26,
+      "hebrewText": "יְהוָ֣ה אֱלֹהָ֑י  ה֭וֹשִׁיעֵ֣נִי   כְחַסְדֶּֽךָ׃",
+      "kjvText": "my God: O save me according to thy mercy:",
+      "highlightedWord": "O save"
+    },
+    {
+      "reference": "Psalm 109:31",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 31,
+      "hebrewText": "לִימִ֣ין אֶבְי֑וֹן  לְ֝הוֹשִׁ֗יעַ   מִשֹּׁפְטֵ֥י נַפְשֽׁוֹ׃",
+      "kjvText": "of the poor, to save [him] from those that condemn",
+      "highlightedWord": "to save"
+    },
+    {
+      "reference": "Psalm 116:6",
+      "book": "Psalm",
+      "chapter": 116,
+      "verse": 6,
+      "hebrewText": "דַּ֝לּוֹתִ֗י וְלִ֣י  יְהוֹשִֽׁיעַ׃",
+      "kjvText": "I was brought low, and he helped me.",
+      "highlightedWord": "and he helped"
+    },
+    {
+      "reference": "Psalm 118:25",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 25,
+      "hebrewText": "אָנָּ֣א יְ֭הוָה  הוֹשִׁ֘יעָ֥ה   נָּ֑א אָֽנָּ֥א",
+      "kjvText": "Save now, I beseech thee, O LORD:",
+      "highlightedWord": "Save"
+    },
+    {
+      "reference": "Psalm 119:94",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 94,
+      "hebrewText": "לְֽךָ־ אֲ֭נִי  הוֹשִׁיעֵ֑נִי   כִּ֖י פִקּוּדֶ֣יךָ",
+      "kjvText": "I [am] thine, save me; for I have sought",
+      "highlightedWord": "I [am] thine, save"
+    },
+    {
+      "reference": "Psalm 119:117",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 117,
+      "hebrewText": "סְעָדֵ֥נִי  וְאִוָּשֵׁ֑עָה   וְאֶשְׁעָ֖ה בְחֻקֶּ֣יךָ",
+      "kjvText": "Hold thou me up, and I shall be safe: and I will have respect",
+      "highlightedWord": "and I shall be safe:"
+    },
+    {
+      "reference": "Psalm 119:146",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 146,
+      "hebrewText": "קְרָאתִ֥יךָ  הוֹשִׁיעֵ֑נִי   וְ֝אֶשְׁמְרָ֗ה עֵדֹתֶֽיךָ׃",
+      "kjvText": "I cried unto thee; save me, and I shall keep",
+      "highlightedWord": "unto thee; save"
+    },
+    {
+      "reference": "Psalm 138:7",
+      "book": "Psalm",
+      "chapter": 138,
+      "verse": 7,
+      "hebrewText": "תִּשְׁלַ֣ח יָדֶ֑ךָ  וְת֖וֹשִׁיעֵ֣נִי   יְמִינֶֽךָ׃",
+      "kjvText": "and thy right hand shall save me.",
+      "highlightedWord": "shall save"
+    },
+    {
+      "reference": "Psalm 145:19",
+      "book": "Psalm",
+      "chapter": 145,
+      "verse": 19,
+      "hebrewText": "שַׁוְעָתָ֥ם יִ֝שְׁמַ֗ע  וְיוֹשִׁיעֵֽם׃",
+      "kjvText": "their cry, and will save them.",
+      "highlightedWord": "and will save"
+    },
+    {
+      "reference": "Proverbs 20:22",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 22,
+      "hebrewText": "קַוֵּ֥ה לַֽ֝יהוָ֗ה  וְיֹ֣שַֽׁע   לָֽךְ׃",
+      "kjvText": "the LORD, and he shall save thee.",
+      "highlightedWord": "and he shall save"
+    },
+    {
+      "reference": "Proverbs 28:18",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 18,
+      "hebrewText": "הוֹלֵ֣ךְ תָּ֭מִים  יִוָּשֵׁ֑עַ   וְנֶעְקַ֥שׁ דְּ֝רָכַ֗יִם",
+      "kjvText": "uprightly shall be saved: but [he that is] perverse",
+      "highlightedWord": "shall be saved:"
+    },
+    {
+      "reference": "Isaiah 19:20",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 20,
+      "hebrewText": "וְיִשְׁלַ֥ח לָהֶ֛ם  מוֹשִׁ֥יעַ   וָרָ֖ב וְהִצִּילָֽם׃",
+      "kjvText": "and he shall send them a saviour, and a great one,",
+      "highlightedWord": "them a saviour,"
+    },
+    {
+      "reference": "Isaiah 25:9",
+      "book": "Isaiah",
+      "chapter": 25,
+      "verse": 9,
+      "hebrewText": "קִוִּ֥ינוּ ל֖וֹ  וְיֽוֹשִׁיעֵ֑נוּ   זֶ֤ה יְהוָה֙",
+      "kjvText": "we have waited for him, and he will save us: this [is] the LORD;",
+      "highlightedWord": "for him, and he will save"
+    },
+    {
+      "reference": "Isaiah 30:15",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 15,
+      "hebrewText": "בְּשׁוּבָ֤ה וָנַ֙חַת֙  תִּוָּ֣שֵׁע֔וּן   בְּהַשְׁקֵט֙ וּבְבִטְחָ֔ה",
+      "kjvText": "and rest shall ye be saved; in quietness",
+      "highlightedWord": "shall ye be saved;"
+    },
+    {
+      "reference": "Isaiah 33:22",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 22,
+      "hebrewText": "מַלְכֵּ֖נוּ ה֥וּא  יוֹשִׁיעֵֽנוּ׃",
+      "kjvText": "[is] our king; he will save us.",
+      "highlightedWord": "he will save"
+    },
+    {
+      "reference": "Isaiah 35:4",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 4,
+      "hebrewText": "ה֥וּא יָב֖וֹא  וְיֹשַׁעֲכֶֽם׃",
+      "kjvText": "he will come and save you.",
+      "highlightedWord": "and save"
+    },
+    {
+      "reference": "Isaiah 37:20",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 20,
+      "hebrewText": "יְהוָ֣ה אֱלֹהֵ֔ינוּ  הוֹשִׁיעֵ֖נוּ   מִיָד֑וֹ וְיֵֽדְעוּ֙",
+      "kjvText": "our God, save us from his hand,",
+      "highlightedWord": "save"
+    },
+    {
+      "reference": "Isaiah 37:35",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 35,
+      "hebrewText": "הָעִ֥יר הַזֹּ֖את  לְהֽוֹשִׁיעָ֑הּ   לְמַֽעֲנִ֔י וּלְמַ֖עַן",
+      "kjvText": "this city to save it for mine own sake, and for my servant",
+      "highlightedWord": "to save"
+    },
+    {
+      "reference": "Isaiah 38:20",
+      "book": "Isaiah",
+      "chapter": 38,
+      "verse": 20,
+      "hebrewText": "יְהוָ֖ה  לְהוֹשִׁיעֵ֑נִי   וּנְגִנוֹתַ֧י נְנַגֵּ֛ן",
+      "kjvText": "The LORD [was ready] to save me: therefore we will sing my songs",
+      "highlightedWord": "[was ready] to save"
+    },
+    {
+      "reference": "Isaiah 43:3",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 3,
+      "hebrewText": "קְד֥וֹשׁ יִשְׂרָאֵ֖ל  מוֹשִׁיעֶ֑ךָ   נָתַ֤תִּי כָפְרְךָ֙",
+      "kjvText": "of Israel, thy Saviour: I gave",
+      "highlightedWord": "thy Saviour:"
+    },
+    {
+      "reference": "Isaiah 43:11",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 11,
+      "hebrewText": "וְאֵ֥ין מִבַּלְעָדַ֖י  מוֹשִֽׁיעַ׃",
+      "kjvText": "and beside me [there is] no saviour.",
+      "highlightedWord": "me [there is] no saviour."
+    },
+    {
+      "reference": "Isaiah 43:12",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 12,
+      "hebrewText": "אָנֹכִ֞י הִגַּ֤דְתִּי  וְהוֹשַׁ֙עְתִּי֙   וְהִשְׁמַ֔עְתִּי וְאֵ֥ין",
+      "kjvText": "I have declared, and have saved, and I have shewed,",
+      "highlightedWord": "and have saved,"
+    },
+    {
+      "reference": "Isaiah 45:15",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 15,
+      "hebrewText": "אֱלֹהֵ֥י יִשְׂרָאֵ֖ל  מוֹשִֽׁיעַ׃",
+      "kjvText": "thyself, O God of Israel, the Saviour.",
+      "highlightedWord": "the Saviour."
+    },
+    {
+      "reference": "Isaiah 45:17",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 17,
+      "hebrewText": "יִשְׂרָאֵל֙  נוֹשַׁ֣ע   בַּיהוָ֔ה תְּשׁוּעַ֖ת",
+      "kjvText": "[But] Israel shall be saved in the LORD",
+      "highlightedWord": "shall be saved"
+    },
+    {
+      "reference": "Isaiah 45:20",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 20,
+      "hebrewText": "אֵ֖ל לֹ֥א  יוֹשִֽׁיעַ׃",
+      "kjvText": "unto a god [that] cannot save.",
+      "highlightedWord": "[that] cannot save."
+    },
+    {
+      "reference": "Isaiah 45:21",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 21,
+      "hebrewText": "אֵֽל־ צַדִּ֣יק  וּמוֹשִׁ֔יעַ   אַ֖יִן זוּלָתִֽי׃",
+      "kjvText": "God and a Saviour; [there is] none",
+      "highlightedWord": "and a Saviour;"
+    },
+    {
+      "reference": "Isaiah 45:22",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 22,
+      "hebrewText": "פְּנוּ־ אֵלַ֥י  וְהִוָּשְׁע֖וּ   כָּל־ אַפְסֵי־",
+      "kjvText": "Look unto me, and be ye saved, all the ends",
+      "highlightedWord": "unto me, and be ye saved,"
+    },
+    {
+      "reference": "Isaiah 46:7",
+      "book": "Isaiah",
+      "chapter": 46,
+      "verse": 7,
+      "hebrewText": "מִצָּרָת֖וֹ לֹ֥א  יוֹשִׁיעֶֽנּוּ׃   ס",
+      "kjvText": "unto him, yet can he not answer, nor save him out of his trouble.",
+      "highlightedWord": "nor save"
+    },
+    {
+      "reference": "Isaiah 47:13",
+      "book": "Isaiah",
+      "chapter": 47,
+      "verse": 13,
+      "hebrewText": "יַעַמְדוּ־ נָ֨א  וְיוֹשִׁיעֻ֜ךְ   [הָבְרוּ כ]",
+      "kjvText": "stand up, and save thee from [these things] that shall come",
+      "highlightedWord": "and save"
+    },
+    {
+      "reference": "Isaiah 47:15",
+      "book": "Isaiah",
+      "chapter": 47,
+      "verse": 15,
+      "hebrewText": "תָּע֔וּ אֵ֖ין  מוֹשִׁיעֵֽךְ׃   ס",
+      "kjvText": "to his quarter; none shall save thee.",
+      "highlightedWord": "none shall save"
+    },
+    {
+      "reference": "Isaiah 49:25",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 25,
+      "hebrewText": "בָּנַ֖יִךְ אָנֹכִ֥י  אוֹשִֽׁיעַ׃",
+      "kjvText": "with him that contendeth with thee, and I will save thy children.",
+      "highlightedWord": "with thee, and I will save"
+    },
+    {
+      "reference": "Isaiah 49:26",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 26,
+      "hebrewText": "אֲנִ֤י יְהוָה֙  מֽוֹשִׁיעֵ֔ךְ   וְגֹאֲלֵ֖ךְ אֲבִ֥יר",
+      "kjvText": "that I the LORD [am] thy Saviour and thy Redeemer,",
+      "highlightedWord": "[am] thy Saviour"
+    },
+    {
+      "reference": "Isaiah 59:1",
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 1,
+      "hebrewText": "יַד־ יְהוָ֖ה  מֵֽהוֹשִׁ֑יעַ   וְלֹא־ כָבְדָ֥ה",
+      "kjvText": "is not shortened, that it cannot save; neither his ear",
+      "highlightedWord": "that it cannot save;"
+    },
+    {
+      "reference": "Isaiah 59:16",
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 16,
+      "hebrewText": "אֵ֣ין מַפְגִּ֑יעַ  וַתּ֤וֹשַֽׁע   לוֹ֙ זְרֹע֔וֹ",
+      "kjvText": "therefore his arm brought salvation unto him; and his righteousness,",
+      "highlightedWord": "brought salvation"
+    },
+    {
+      "reference": "Isaiah 60:16",
+      "book": "Isaiah",
+      "chapter": 60,
+      "verse": 16,
+      "hebrewText": "אֲנִ֤י יְהוָה֙  מֽוֹשִׁיעֵ֔ךְ   וְגֹאֲלֵ֖ךְ אֲבִ֥יר",
+      "kjvText": "that I the LORD [am] thy Saviour and thy Redeemer,",
+      "highlightedWord": "[am] thy Saviour"
+    },
+    {
+      "reference": "Isaiah 63:1",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 1,
+      "hebrewText": "בִּצְדָקָ֖ה רַ֥ב  לְהוֹשִֽׁיעַ׃",
+      "kjvText": "in righteousness, mighty to save.",
+      "highlightedWord": "to save."
+    },
+    {
+      "reference": "Isaiah 63:5",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 5,
+      "hebrewText": "וְאֵ֣ין סוֹמֵ֑ךְ  וַתּ֤וֹשַֽׁע   לִי֙ זְרֹעִ֔י",
+      "kjvText": "therefore mine own arm brought salvation unto me; and my fury,",
+      "highlightedWord": "brought salvation"
+    },
+    {
+      "reference": "Isaiah 63:8",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 8,
+      "hebrewText": "וַיְהִ֥י לָהֶ֖ם  לְמוֹשִֽׁיעַ׃",
+      "kjvText": "[that] will not lie: so he was their Saviour.",
+      "highlightedWord": "so he was their Saviour."
+    },
+    {
+      "reference": "Isaiah 63:9",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 9,
+      "hebrewText": "וּמַלְאַ֤ךְ פָּנָיו֙  הֽוֹשִׁיעָ֔ם   בְּאַהֲבָת֥וֹ וּבְחֶמְלָת֖וֹ",
+      "kjvText": "of his presence saved them: in his love",
+      "highlightedWord": "saved"
+    },
+    {
+      "reference": "Isaiah 64:5",
+      "book": "Isaiah",
+      "chapter": 64,
+      "verse": 5,
+      "hebrewText": "בָּהֶ֥ם עוֹלָ֖ם  וְנִוָּשֵֽׁעַ׃",
+      "kjvText": "in those is continuance, and we shall be saved.",
+      "highlightedWord": "and we shall be saved."
+    },
+    {
+      "reference": "Jeremiah 2:27",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 27,
+      "hebrewText": "יֹֽאמְר֔וּ ק֖וּמָה  וְהוֹשִׁיעֵֽנוּ׃",
+      "kjvText": "they will say, Arise, and save us.",
+      "highlightedWord": "and save"
+    },
+    {
+      "reference": "Jeremiah 2:28",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 28,
+      "hebrewText": "יָק֕וּמוּ אִם־  יוֹשִׁיע֖וּךָ   בְּעֵ֣ת רָעָתֶ֑ךָ",
+      "kjvText": "thee? let them arise, if they can save thee in the time",
+      "highlightedWord": "if they can save"
+    },
+    {
+      "reference": "Jeremiah 4:14",
+      "book": "Jeremiah",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "יְר֣וּשָׁלִַ֔ם לְמַ֖עַן  תִּוָּשֵׁ֑עִי   עַד־ מָתַ֛י",
+      "kjvText": "from wickedness, that thou mayest be saved. How long shall thy vain",
+      "highlightedWord": "that thou mayest be saved."
+    },
+    {
+      "reference": "Jeremiah 8:20",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 20,
+      "hebrewText": "וַאֲנַ֖חְנוּ ל֥וֹא  נוֹשָֽׁעְנוּ׃",
+      "kjvText": "is ended, and we are not saved.",
+      "highlightedWord": "and we are not saved."
+    },
+    {
+      "reference": "Jeremiah 11:12",
+      "book": "Jeremiah",
+      "chapter": 11,
+      "verse": 12,
+      "hebrewText": "מְקַטְּרִ֖ים לָהֶ֑ם  וְהוֹשֵׁ֛עַ   לֹֽא־ יוֹשִׁ֥יעוּ",
+      "kjvText": "unto whom they offer incense: but they shall not save them at all",
+      "highlightedWord": "but they shall not save"
+    },
+    {
+      "reference": "Jeremiah 11:12",
+      "book": "Jeremiah",
+      "chapter": 11,
+      "verse": 12,
+      "hebrewText": "וְהוֹשֵׁ֛עַ לֹֽא־  יוֹשִׁ֥יעוּ   לָהֶ֖ם בְּעֵ֥ת",
+      "kjvText": "but they shall not save them at all in the time",
+      "highlightedWord": "them at all"
+    },
+    {
+      "reference": "Jeremiah 14:8",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "מִקְוֵה֙ יִשְׂרָאֵ֔ל  מֽוֹשִׁיע֖וֹ   בְּעֵ֣ת צָרָ֑ה",
+      "kjvText": "of Israel, the saviour thereof in time",
+      "highlightedWord": "the saviour"
+    },
+    {
+      "reference": "Jeremiah 14:9",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 9,
+      "hebrewText": "לֹא־ יוּכַ֣ל  לְהוֹשִׁ֑יעַ   וְאַתָּ֧ה בְקִרְבֵּ֣נוּ",
+      "kjvText": "[that] cannot save? yet thou, O LORD,",
+      "highlightedWord": "save?"
+    },
+    {
+      "reference": "Jeremiah 15:20",
+      "book": "Jeremiah",
+      "chapter": 15,
+      "verse": 20,
+      "hebrewText": "אִתְּךָ֥ אֲנִ֛י  לְהוֹשִֽׁיעֲךָ֥   וּלְהַצִּילֶ֖ךָ נְאֻם־",
+      "kjvText": "against thee, but they shall not prevail against thee: for I [am] with thee to save thee and to deliver",
+      "highlightedWord": "against thee: for I [am] with thee to save"
+    },
+    {
+      "reference": "Jeremiah 17:14",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 14,
+      "hebrewText": "יְהוָה֙ וְאֵ֣רָפֵ֔א  הוֹשִׁיעֵ֖נִי   וְאִוָּשֵׁ֑עָה כִּ֥י",
+      "kjvText": "and I shall be healed; save me, and I shall be saved:",
+      "highlightedWord": "save"
+    },
+    {
+      "reference": "Jeremiah 17:14",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 14,
+      "hebrewText": "וְאֵ֣רָפֵ֔א הוֹשִׁיעֵ֖נִי  וְאִוָּשֵׁ֑עָה   כִּ֥י תְהִלָּתִ֖י",
+      "kjvText": "save me, and I shall be saved: for thou [art] my praise.",
+      "highlightedWord": "me, and I shall be saved:"
+    },
+    {
+      "reference": "Jeremiah 23:6",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 6,
+      "hebrewText": "בְּיָמָיו֙  תִּוָּשַׁ֣ע   יְהוּדָ֔ה וְיִשְׂרָאֵ֖ל",
+      "kjvText": "Judah shall be saved, and Israel",
+      "highlightedWord": "shall be saved,"
+    },
+    {
+      "reference": "Jeremiah 30:7",
+      "book": "Jeremiah",
+      "chapter": 30,
+      "verse": 7,
+      "hebrewText": "לְיַֽעֲקֹ֔ב וּמִמֶּ֖נָּה  יִוָּשֵֽׁעַ׃",
+      "kjvText": "trouble; but he shall be saved out of it.",
+      "highlightedWord": "but he shall be saved"
+    },
+    {
+      "reference": "Jeremiah 30:10",
+      "book": "Jeremiah",
+      "chapter": 30,
+      "verse": 10,
+      "hebrewText": "כִּ֠י הִנְנִ֤י  מוֹשִֽׁיעֲךָ֙   מֵֽרָח֔וֹק וְאֶֽת־",
+      "kjvText": "O Israel: for, lo, I will save thee from afar,",
+      "highlightedWord": "for, lo, I will save"
+    },
+    {
+      "reference": "Jeremiah 30:11",
+      "book": "Jeremiah",
+      "chapter": 30,
+      "verse": 11,
+      "hebrewText": "נְאֻם־ יְהוָ֖ה  לְהֽוֹשִׁיעֶ֑ךָ   כִּי֩ אֶעֱשֶׂ֨ה",
+      "kjvText": "the LORD, to save thee: though I make",
+      "highlightedWord": "to save"
+    },
+    {
+      "reference": "Jeremiah 31:7",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 7,
+      "hebrewText": "הַֽלְלוּ֙ וְאִמְר֔וּ  הוֹשַׁ֤ע   יְהוָה֙ אֶֽת־",
+      "kjvText": "O LORD, save thy people,",
+      "highlightedWord": "save"
+    },
+    {
+      "reference": "Jeremiah 33:16",
+      "book": "Jeremiah",
+      "chapter": 33,
+      "verse": 16,
+      "hebrewText": "בַּיָּמִ֤ים הָהֵם֙  תִּוָּשַׁ֣ע   יְהוּדָ֔ה וִירוּשָׁלִַ֖ם",
+      "kjvText": "shall Judah be saved, and Jerusalem",
+      "highlightedWord": "be saved,"
+    },
+    {
+      "reference": "Jeremiah 42:11",
+      "book": "Jeremiah",
+      "chapter": 42,
+      "verse": 11,
+      "hebrewText": "אִתְּכֶ֣ם אָ֔נִי  לְהוֹשִׁ֧יעַ   אֶתְכֶ֛ם וּלְהַצִּ֥יל",
+      "kjvText": "the LORD: for I [am] with you to save you, and to deliver",
+      "highlightedWord": "for I [am] with you to save"
+    },
+    {
+      "reference": "Jeremiah 46:27",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 27,
+      "hebrewText": "כִּ֠י הִנְנִ֤י  מוֹשִֽׁעֲךָ֙   מֵֽרָח֔וֹק וְאֶֽת־",
+      "kjvText": "O Israel: for, behold, I will save thee from afar off,",
+      "highlightedWord": "for, behold, I will save"
+    },
+    {
+      "reference": "Lamentations 4:17",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "גּ֖וֹי לֹ֥א  יוֹשִֽׁעַ׃   ס",
+      "kjvText": "for a nation [that] could not save [us].",
+      "highlightedWord": "[that] could not save"
+    },
+    {
+      "reference": "Ezekiel 34:22",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 22,
+      "hebrewText": "וְהוֹשַׁעְתִּ֣י   לְצֹאנִ֔י וְלֹֽא־",
+      "kjvText": "Therefore will I save my flock,",
+      "highlightedWord": "Therefore will I save"
+    },
+    {
+      "reference": "Ezekiel 36:29",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 29,
+      "hebrewText": "וְהוֹשַׁעְתִּ֣י   אֶתְכֶ֔ם מִכֹּ֖ל",
+      "kjvText": "I will also save you from all your uncleannesses:",
+      "highlightedWord": "I will also save"
+    },
+    {
+      "reference": "Ezekiel 37:23",
+      "book": "Ezekiel",
+      "chapter": 37,
+      "verse": 23,
+      "hebrewText": "וּבְכֹ֖ל פִּשְׁעֵיהֶ֑ם  וְהוֹשַׁעְתִּ֣י   אֹתָ֗ם מִכֹּ֤ל",
+      "kjvText": "nor with any of their transgressions: but I will save them out of all their dwellingplaces,",
+      "highlightedWord": "but I will save"
+    },
+    {
+      "reference": "Hosea 1:7",
+      "book": "Hosea",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "יְהוּדָה֙ אֲרַחֵ֔ם  וְהֽוֹשַׁעְתִּ֖ים   בַּיהוָ֣ה אֱלֹֽהֵיהֶ֑ם",
+      "kjvText": "of Judah, and will save them by the LORD",
+      "highlightedWord": "and will save"
+    },
+    {
+      "reference": "Hosea 1:7",
+      "book": "Hosea",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "אֱלֹֽהֵיהֶ֑ם וְלֹ֣א  אֽוֹשִׁיעֵ֗ם   בְּקֶ֤שֶׁת וּבְחֶ֙רֶב֙",
+      "kjvText": "their God, and will not save them by bow,",
+      "highlightedWord": "and will not save"
+    },
+    {
+      "reference": "Hosea 13:4",
+      "book": "Hosea",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "לֹ֣א תֵדָ֔ע  וּמוֹשִׁ֥יעַ   אַ֖יִן בִּלְתִּֽי׃",
+      "kjvText": "but me: for [there is] no saviour beside me.",
+      "highlightedWord": "for [there is] no saviour"
+    },
+    {
+      "reference": "Hosea 13:10",
+      "book": "Hosea",
+      "chapter": 13,
+      "verse": 10,
+      "hebrewText": "מַלְכְּךָ֙ אֵפ֔וֹא  וְיוֹשִֽׁיעֲךָ֖   בְּכָל־ עָרֶ֑יךָ",
+      "kjvText": "where [is any other] that may save thee in all thy cities?",
+      "highlightedWord": "[is any other] that may save"
+    },
+    {
+      "reference": "Hosea 14:3",
+      "book": "Hosea",
+      "chapter": 14,
+      "verse": 3,
+      "hebrewText": "אַשּׁ֣וּר ׀ לֹ֣א  יוֹשִׁיעֵ֗נוּ   עַל־ סוּס֙",
+      "kjvText": "Asshur shall not save us; we will not ride",
+      "highlightedWord": "shall not save"
+    },
+    {
+      "reference": "Obadiah 1:21",
+      "book": "Obadiah",
+      "chapter": 1,
+      "verse": 21,
+      "hebrewText": "וְעָל֤וּ  מֽוֹשִׁעִים֙   בְּהַ֣ר צִיּ֔וֹן",
+      "kjvText": "And saviours shall come up on mount",
+      "highlightedWord": "And saviours"
+    },
+    {
+      "reference": "Habakkuk 1:2",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "חָמָ֖ס וְלֹ֥א  תוֹשִֽׁיעַ׃",
+      "kjvText": "unto thee [of] violence, and thou wilt not save!",
+      "highlightedWord": "and thou wilt not save!"
+    },
+    {
+      "reference": "Zephaniah 3:17",
+      "book": "Zephaniah",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "בְּקִרְבֵּ֖ך גִּבּ֣וֹר  יוֹשִׁ֑יעַ   יָשִׂ֨ישׂ עָלַ֜יִךְ",
+      "kjvText": "of thee [is] mighty; he will save, he will rejoice",
+      "highlightedWord": "he will save,"
+    },
+    {
+      "reference": "Zephaniah 3:19",
+      "book": "Zephaniah",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "בָּעֵ֣ת הַהִ֑יא  וְהוֹשַׁעְתִּ֣י   אֶת־ הַצֹּלֵעָ֗ה",
+      "kjvText": "all that afflict thee: and I will save her that halteth,",
+      "highlightedWord": "thee: and I will save"
+    },
+    {
+      "reference": "Zechariah 8:7",
+      "book": "Zechariah",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "צְבָא֔וֹת הִנְנִ֥י  מוֹשִׁ֛יעַ   אֶת־ עַמִּ֖י",
+      "kjvText": "of hosts; Behold, I will save my people",
+      "highlightedWord": "Behold, I will save"
+    },
+    {
+      "reference": "Zechariah 8:13",
+      "book": "Zechariah",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "יִשְׂרָאֵ֔ל כֵּ֚ן  אוֹשִׁ֣יעַ   אֶתְכֶ֔ם וִהְיִיתֶ֖ם",
+      "kjvText": "of Israel; so will I save you, and ye shall be a blessing:",
+      "highlightedWord": "so will I save"
+    },
+    {
+      "reference": "Zechariah 9:9",
+      "book": "Zechariah",
+      "chapter": 9,
+      "verse": 9,
+      "hebrewText": "לָ֔ךְ צַדִּ֥יק  וְנוֹשָׁ֖ע   ה֑וּא עָנִי֙",
+      "kjvText": "unto thee: he [is] just, and having salvation; lowly,",
+      "highlightedWord": "and having salvation;"
+    },
+    {
+      "reference": "Zechariah 9:16",
+      "book": "Zechariah",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "וְֽהוֹשִׁיעָ֞ם   יְהוָ֧ה אֱלֹהֵיהֶ֛ם",
+      "kjvText": "their God shall save them in that day",
+      "highlightedWord": "shall save"
+    },
+    {
+      "reference": "Zechariah 10:6",
+      "book": "Zechariah",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "בֵּ֤ית יוֹסֵף֙  אוֹשִׁ֔יעַ   וְהֽוֹשְׁבוֹתִים֙ כִּ֣י",
+      "kjvText": "of Judah, and I will save the house",
+      "highlightedWord": "and I will save"
+    },
+    {
+      "reference": "Zechariah 12:7",
+      "book": "Zechariah",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "וְהוֹשִׁ֧יעַ   יְהוָ֛ה אֶת־",
+      "kjvText": "The LORD also shall save the tents",
+      "highlightedWord": "also shall save"
+    }
+  ]
+}

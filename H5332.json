@@ -1,0 +1,26 @@
+{
+  "number": "H5332",
+  "lemma": "נֵ֫צַח",
+  "translit": "netsach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 63:3",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 3,
+      "hebrewText": "בַּחֲמָתִ֑י וְיֵ֤ז  נִצְחָם֙   עַל־ בְּגָדַ֔י",
+      "kjvText": "them in my fury; and their blood shall be sprinkled",
+      "highlightedWord": "and their blood"
+    },
+    {
+      "reference": "Isaiah 63:6",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 6,
+      "hebrewText": "וְאוֹרִ֥יד לָאָ֖רֶץ  נִצְחָֽם׃   ס",
+      "kjvText": "and I will bring down their strength to the earth.",
+      "highlightedWord": "their strength"
+    }
+  ]
+}

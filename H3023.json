@@ -1,0 +1,35 @@
+{
+  "number": "H3023",
+  "lemma": "יָגֵ֫עַ",
+  "translit": "yagea",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 25:18",
+      "book": "Deuteronomy",
+      "chapter": 25,
+      "verse": 18,
+      "hebrewText": "וְאַתָּ֖ה עָיֵ֣ף  וְיָגֵ֑עַ   וְלֹ֥א יָרֵ֖א",
+      "kjvText": "thee, when thou [wast] faint and weary; and he feared",
+      "highlightedWord": "and weary;"
+    },
+    {
+      "reference": "2 Samuel 17:2",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 2,
+      "hebrewText": "עָלָ֗יו וְה֤וּא  יָגֵ֙עַ֙   וּרְפֵ֣ה יָדַ֔יִם",
+      "kjvText": "And I will come upon him while he [is] weary and weak",
+      "highlightedWord": "upon him while he [is] weary"
+    },
+    {
+      "reference": "Ecclesiastes 1:8",
+      "book": "Ecclesiastes",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "כָּל־ הַדְּבָרִ֣ים  יְגֵעִ֔ים   לֹא־ יוּכַ֥ל",
+      "kjvText": "All things [are] full of labour; man",
+      "highlightedWord": "[are] full of labour;"
+    }
+  ]
+}

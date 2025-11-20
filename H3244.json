@@ -1,0 +1,35 @@
+{
+  "number": "H3244",
+  "lemma": "יַנְשׁוֹף",
+  "translit": "yanshuph or yanshoph",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:17",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "הַשָּׁלָ֖ךְ וְאֶת־  הַיַּנְשֽׁוּף׃",
+      "kjvText": "and the cormorant, and the great owl,",
+      "highlightedWord": "and the great owl,"
+    },
+    {
+      "reference": "Deuteronomy 14:16",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 16,
+      "hebrewText": "הַכּ֥וֹס וְאֶת־  הַיַּנְשׁ֖וּף   וְהַתִּנְשָֽׁמֶת׃",
+      "kjvText": "The little owl, and the great owl, and the swan,",
+      "highlightedWord": "and the great owl,"
+    },
+    {
+      "reference": "Isaiah 34:11",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 11,
+      "hebrewText": "קָאַ֣ת וְקִפּ֔וֹד  וְיַנְשׁ֥וֹף   וְעֹרֵ֖ב יִשְׁכְּנוּ־",
+      "kjvText": "shall possess it; the owl also and the raven",
+      "highlightedWord": "it; the owl"
+    }
+  ]
+}

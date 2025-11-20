@@ -1,0 +1,35 @@
+{
+  "number": "H1595",
+  "lemma": "גִּנְזֵי",
+  "translit": "genez",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Esther 3:9",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "לְהָבִ֖יא אֶל־  גִּנְזֵ֥י   הַמֶּֽלֶךְ׃",
+      "kjvText": "[it] into the king's treasuries.",
+      "highlightedWord": "treasuries."
+    },
+    {
+      "reference": "Esther 4:7",
+      "book": "Esther",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "לִ֠שְׁקוֹל עַל־  גִּנְזֵ֥י   הַמֶּ֛לֶךְ [בַּיְּהוּדִיִּים",
+      "kjvText": "to the king's treasuries for the Jews,",
+      "highlightedWord": "treasuries"
+    },
+    {
+      "reference": "Ezekiel 27:24",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 24,
+      "hebrewText": "תְּכֵ֣לֶת וְרִקְמָ֔ה  וּבְגִנְזֵ֖י   בְּרֹמִ֑ים בַּחֲבָלִ֧ים",
+      "kjvText": "and broidered work, and in chests of rich apparel,",
+      "highlightedWord": "and in chests"
+    }
+  ]
+}

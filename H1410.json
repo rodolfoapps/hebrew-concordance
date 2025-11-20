@@ -1,0 +1,665 @@
+{
+  "number": "H1410",
+  "lemma": "גָּד",
+  "translit": "Gad",
+  "totalOccurrences": 73,
+  "occurrences": [
+    {
+      "reference": "Genesis 30:11",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 11,
+      "hebrewText": "אֶת־ שְׁמ֖וֹ  גָּֽד׃",
+      "kjvText": "and she called his name Gad.",
+      "highlightedWord": "Gad."
+    },
+    {
+      "reference": "Genesis 35:26",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 26,
+      "hebrewText": "שִׁפְחַ֥ת לֵאָ֖ה  גָּ֣ד   וְאָשֵׁ֑ר אֵ֚לֶּה",
+      "kjvText": "handmaid; Gad, and Asher:",
+      "highlightedWord": "Gad,"
+    },
+    {
+      "reference": "Genesis 46:16",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 16,
+      "hebrewText": "וּבְנֵ֣י  גָ֔ד   צִפְי֥וֹן וְחַגִּ֖י",
+      "kjvText": "And the sons of Gad; Ziphion,",
+      "highlightedWord": "of Gad;"
+    },
+    {
+      "reference": "Genesis 49:19",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 19,
+      "hebrewText": "גָּ֖ד   גְּד֣וּד יְגוּדֶ֑נּוּ",
+      "kjvText": "Gad, a troop shall overcome",
+      "highlightedWord": "Gad,"
+    },
+    {
+      "reference": "Exodus 1:4",
+      "book": "Exodus",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "דָּ֥ן וְנַפְתָּלִ֖י  גָּ֥ד   וְאָשֵֽׁר׃",
+      "kjvText": "Dan, and Naphtali, Gad, and Asher.",
+      "highlightedWord": "Gad,"
+    },
+    {
+      "reference": "Numbers 1:14",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "לְגָ֕ד   אֶלְיָסָ֖ף בֶּן־",
+      "kjvText": "Of Gad; Eliasaph the son",
+      "highlightedWord": "Of Gad;"
+    },
+    {
+      "reference": "Numbers 1:24",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 24,
+      "hebrewText": "לִבְנֵ֣י  גָ֔ד   תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם",
+      "kjvText": "Of the children of Gad, by their generations,",
+      "highlightedWord": "of Gad,"
+    },
+    {
+      "reference": "Numbers 1:25",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 25,
+      "hebrewText": "פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה  גָ֑ד   חֲמִשָּׁ֤ה וְאַרְבָּעִים֙",
+      "kjvText": "of them, [even] of the tribe of Gad, [were] forty",
+      "highlightedWord": "of Gad,"
+    },
+    {
+      "reference": "Numbers 2:14",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "וְמַטֵּ֖ה  גָּ֑ד   וְנָשִׂיא֙ לִבְנֵ֣י",
+      "kjvText": "Then the tribe of Gad: and the captain",
+      "highlightedWord": "of Gad:"
+    },
+    {
+      "reference": "Numbers 2:14",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "וְנָשִׂיא֙ לִבְנֵ֣י  גָ֔ד   אֶלְיָסָ֖ף בֶּן־",
+      "kjvText": "of the sons of Gad [shall be] Eliasaph",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "Numbers 7:42",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 42,
+      "hebrewText": "נָשִׂ֖יא לִבְנֵ֣י  גָ֑ד   אֶלְיָסָ֖ף בֶּן־",
+      "kjvText": "of the children of Gad, [offered]:",
+      "highlightedWord": "of Gad,"
+    },
+    {
+      "reference": "Numbers 10:20",
+      "book": "Numbers",
+      "chapter": 10,
+      "verse": 20,
+      "hebrewText": "מַטֵּ֣ה בְנֵי־  גָ֑ד   אֶלְיָסָ֖ף בֶּן־",
+      "kjvText": "of the children of Gad [was] Eliasaph",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "Numbers 13:15",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 15,
+      "hebrewText": "לְמַטֵּ֣ה  גָ֔ד   גְּאוּאֵ֖ל בֶּן־",
+      "kjvText": "Of the tribe of Gad, Geuel the son",
+      "highlightedWord": "of Gad,"
+    },
+    {
+      "reference": "Numbers 26:15",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 15,
+      "hebrewText": "בְּנֵ֣י  גָד֮   לְמִשְׁפְּחֹתָם֒ לִצְפ֗וֹן",
+      "kjvText": "The children of Gad after their families:",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "Numbers 26:18",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 18,
+      "hebrewText": "מִשְׁפְּחֹ֥ת בְּנֵֽי־  גָ֖ד   לִפְקֻדֵיהֶ֑ם אַרְבָּעִ֥ים",
+      "kjvText": "of the children of Gad according to those that were numbered",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "Numbers 32:1",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 1,
+      "hebrewText": "רְאוּבֵ֛ן וְלִבְנֵי־  גָ֖ד   עָצ֣וּם מְאֹ֑ד",
+      "kjvText": "and the children of Gad had a very",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "Numbers 32:2",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 2,
+      "hebrewText": "וַיָּבֹ֥אוּ בְנֵֽי־  גָ֖ד   וּבְנֵ֣י רְאוּבֵ֑ן",
+      "kjvText": "The children of Gad and the children",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "Numbers 32:6",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 6,
+      "hebrewText": "מֹשֶׁ֔ה לִבְנֵי־  גָ֖ד   וְלִבְנֵ֣י רְאוּבֵ֑ן",
+      "kjvText": "unto the children of Gad and to the children",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "Numbers 32:25",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 25,
+      "hebrewText": "וַיֹּ֤אמֶר בְּנֵי־  גָד֙   וּבְנֵ֣י רְאוּבֵ֔ן",
+      "kjvText": "And the children of Gad and the children",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "Numbers 32:29",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 29,
+      "hebrewText": "יַעַבְר֣וּ בְנֵי־  גָ֣ד   וּבְנֵי־ רְאוּבֵ֣ן ׀",
+      "kjvText": "unto them, If the children of Gad and the children",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "Numbers 32:31",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 31,
+      "hebrewText": "וַיַּֽעֲנ֧וּ בְנֵי־  גָ֛ד   וּבְנֵ֥י רְאוּבֵ֖ן",
+      "kjvText": "And the children of Gad and the children",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "Numbers 32:33",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 33,
+      "hebrewText": "מֹשֶׁ֡ה לִבְנֵי־  גָד֩   וְלִבְנֵ֨י רְאוּבֵ֜ן",
+      "kjvText": "unto them, [even] to the children of Gad, and to the children",
+      "highlightedWord": "of Gad,"
+    },
+    {
+      "reference": "Numbers 32:34",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 34,
+      "hebrewText": "וַיִּבְנ֣וּ בְנֵי־  גָ֔ד   אֶת־ דִּיבֹ֖ן",
+      "kjvText": "And the children of Gad built Dibon,",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "Numbers 33:45",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 45,
+      "hebrewText": "וַֽיַּחֲנ֖וּ בְּדִיבֹ֥ן  גָּֽד׃",
+      "kjvText": "Reuben, Gad, and Asher,",
+      "highlightedWord": "Gad,"
+    },
+    {
+      "reference": "Numbers 33:46",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 46,
+      "hebrewText": "וַיִּסְע֖וּ מִדִּיבֹ֣ן  גָּ֑ד   וַֽיַּחֲנ֖וּ בְּעַלְמֹ֥ן",
+      "kjvText": "Reuben, Gad, and Asher,",
+      "highlightedWord": "Gad,"
+    },
+    {
+      "reference": "Numbers 34:14",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 14,
+      "hebrewText": "וּמַטֵּ֥ה בְנֵֽי־  הַגָּדִ֖י   לְבֵ֣ית אֲבֹתָ֑ם",
+      "kjvText": "Reuben, Gad, and Asher,",
+      "highlightedWord": "Gad,"
+    },
+    {
+      "reference": "Deuteronomy 27:13",
+      "book": "Deuteronomy",
+      "chapter": 27,
+      "verse": 13,
+      "hebrewText": "עֵיבָ֑ל רְאוּבֵן֙  גָּ֣ד   וְאָשֵׁ֔ר וּזְבוּלֻ֖ן",
+      "kjvText": "Reuben, Gad, and Asher,",
+      "highlightedWord": "Gad,"
+    },
+    {
+      "reference": "Deuteronomy 33:20",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 20,
+      "hebrewText": "וּלְגָ֣ד   אָמַ֔ר בָּר֖וּךְ",
+      "kjvText": "And of Gad he said, Blessed",
+      "highlightedWord": "And of Gad"
+    },
+    {
+      "reference": "Deuteronomy 33:20",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 20,
+      "hebrewText": "בָּר֖וּךְ מַרְחִ֣יב  גָּ֑ד   כְּלָבִ֣יא שָׁכֵ֔ן",
+      "kjvText": "[be] he that enlargeth Gad: he dwelleth",
+      "highlightedWord": "Gad:"
+    },
+    {
+      "reference": "Joshua 4:12",
+      "book": "Joshua",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "רְאוּבֵ֨ן וּבְנֵי־  גָ֜ד   וַחֲצִ֨י שֵׁ֤בֶט",
+      "kjvText": "and the children of Gad, and half",
+      "highlightedWord": "of Gad,"
+    },
+    {
+      "reference": "Joshua 13:24",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 24,
+      "hebrewText": "מֹשֶׁה֙ לְמַטֵּה־  גָ֔ד   לִבְנֵי־ גָ֖ד",
+      "kjvText": "[inheritance] unto the tribe of Gad, [even] unto the children",
+      "highlightedWord": "of Gad,"
+    },
+    {
+      "reference": "Joshua 13:24",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 24,
+      "hebrewText": "גָ֔ד לִבְנֵי־  גָ֖ד   לְמִשְׁפְּחֹתָֽם׃",
+      "kjvText": "[even] unto the children of Gad according to their families.",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "Joshua 13:28",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 28,
+      "hebrewText": "נַחֲלַ֥ת בְּנֵי־  גָ֖ד   לְמִשְׁפְּחֹתָ֑ם הֶעָרִ֖ים",
+      "kjvText": "of the children of Gad after their families,",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "Joshua 18:7",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "יְהוָ֖ה נַחֲלָת֑וֹ  וְגָ֡ד   וּרְאוּבֵ֡ן וַחֲצִי֩",
+      "kjvText": "[is] their inheritance: and Gad, and Reuben,",
+      "highlightedWord": "and Gad,"
+    },
+    {
+      "reference": "Joshua 20:8",
+      "book": "Joshua",
+      "chapter": 20,
+      "verse": 8,
+      "hebrewText": "בַּגִּלְעָד֙ מִמַּטֵּה־  גָ֔ד   וְאֶת־ [גָּלֹון",
+      "kjvText": "out of the tribe of Gad, and Golan",
+      "highlightedWord": "of Gad,"
+    },
+    {
+      "reference": "Joshua 21:7",
+      "book": "Joshua",
+      "chapter": 21,
+      "verse": 7,
+      "hebrewText": "רְאוּבֵ֤ן וּמִמַּטֵּה־  גָד֙   וּמִמַּטֵּ֣ה זְבוּלֻ֔ן",
+      "kjvText": "and out of the tribe of Gad, and out of the tribe",
+      "highlightedWord": "of Gad,"
+    },
+    {
+      "reference": "Joshua 21:38",
+      "book": "Joshua",
+      "chapter": 21,
+      "verse": 38,
+      "hebrewText": "וּמִמַּטֵּה־  גָ֗ד   אֶת־ עִיר֙",
+      "kjvText": "And out of the tribe of Gad, Ramoth",
+      "highlightedWord": "of Gad,"
+    },
+    {
+      "reference": "Joshua 22:9",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "רְאוּבֵ֨ן וּבְנֵי־  גָ֜ד   וַחֲצִ֣י ׀ שֵׁ֣בֶט",
+      "kjvText": "and the children of Gad and the half",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "Joshua 22:10",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 10,
+      "hebrewText": "רְאוּבֵ֣ן וּבְנֵי־  גָ֡ד   וַחֲצִ֣י שֵׁבֶט֩",
+      "kjvText": "and the children of Gad and the half",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "Joshua 22:11",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 11,
+      "hebrewText": "רְאוּבֵ֣ן וּבְנֵי־  גָ֡ד   וַחֲצִי֩ שֵׁ֨בֶט",
+      "kjvText": "and the children of Gad and the half",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "Joshua 22:13",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 13,
+      "hebrewText": "וְאֶל־ בְּנֵי־  גָ֛ד   וְאֶל־ חֲצִ֥י",
+      "kjvText": "and to the children of Gad, and to the half",
+      "highlightedWord": "of Gad,"
+    },
+    {
+      "reference": "Joshua 22:15",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 15,
+      "hebrewText": "וְאֶל־ בְּנֵי־  גָ֛ד   וְאֶל־ חֲצִ֥י",
+      "kjvText": "and to the children of Gad, and to the half",
+      "highlightedWord": "of Gad,"
+    },
+    {
+      "reference": "Joshua 22:21",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 21,
+      "hebrewText": "רְאוּבֵ֣ן וּבְנֵי־  גָ֔ד   וַחֲצִ֖י שֵׁ֣בֶט",
+      "kjvText": "and the children of Gad and the half",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "Joshua 22:25",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 25,
+      "hebrewText": "רְאוּבֵ֤ן וּבְנֵי־  גָד֙   אֶת־ הַיַּרְדֵּ֔ן",
+      "kjvText": "and children of Gad; ye have no part",
+      "highlightedWord": "of Gad;"
+    },
+    {
+      "reference": "Joshua 22:30",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 30,
+      "hebrewText": "רְאוּבֵ֥ן וּבְנֵי־  גָ֖ד   וּבְנֵ֣י מְנַשֶּׁ֑ה",
+      "kjvText": "and the children of Gad and the children",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "Joshua 22:31",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 31,
+      "hebrewText": "וְאֶל־ בְּנֵי־  גָ֜ד   וְאֶל־ בְּנֵ֣י",
+      "kjvText": "and to the children of Gad, and to the children",
+      "highlightedWord": "of Gad,"
+    },
+    {
+      "reference": "Joshua 22:32",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 32,
+      "hebrewText": "וּמֵאֵ֨ת בְּנֵי־  גָ֜ד   מֵאֶ֧רֶץ הַגִּלְעָ֛ד",
+      "kjvText": "and from the children of Gad, out of the land",
+      "highlightedWord": "of Gad,"
+    },
+    {
+      "reference": "Joshua 22:33",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 33,
+      "hebrewText": "רְאוּבֵ֥ן וּבְנֵי־  גָ֖ד   יֹשְׁבִ֥ים בָּֽהּ׃",
+      "kjvText": "of Reuben and Gad dwelt.",
+      "highlightedWord": "and Gad"
+    },
+    {
+      "reference": "Joshua 22:34",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 34,
+      "hebrewText": "רְאוּבֵ֥ן וּבְנֵי־  גָ֖ד   לַמִּזְבֵּ֑חַ כִּ֣י",
+      "kjvText": "and the children of Gad called",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "1 Samuel 13:7",
+      "book": "1 Samuel",
+      "chapter": 13,
+      "verse": 7,
+      "hebrewText": "הַיַּרְדֵּ֔ן אֶ֥רֶץ  גָּ֖ד   וְגִלְעָ֑ד וְשָׁאוּל֙",
+      "kjvText": "to the land of Gad and Gilead.",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "1 Samuel 22:5",
+      "book": "1 Samuel",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "וַיֹּאמֶר֩  גָּ֨ד   הַנָּבִ֜יא אֶל־",
+      "kjvText": "And the prophet Gad said unto David,",
+      "highlightedWord": "Gad"
+    },
+    {
+      "reference": "2 Samuel 24:5",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 5,
+      "hebrewText": "בְּתוֹךְ־ הַנַּ֥חַל  הַגָּ֖ד   וְאֶל־ יַעְזֵֽר׃",
+      "kjvText": "of the river of Gad, and toward Jazer:",
+      "highlightedWord": "of Gad,"
+    },
+    {
+      "reference": "2 Samuel 24:11",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 11,
+      "hebrewText": "הָיָה֙ אֶל־  גָּ֣ד   הַנָּבִ֔יא חֹזֵ֥ה",
+      "kjvText": "came unto the prophet Gad, David's",
+      "highlightedWord": "Gad,"
+    },
+    {
+      "reference": "2 Samuel 24:13",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 13,
+      "hebrewText": "וַיָּבֹא־  גָ֥ד   אֶל־ דָּוִ֖ד",
+      "kjvText": "So Gad came to David,",
+      "highlightedWord": "So Gad"
+    },
+    {
+      "reference": "2 Samuel 24:14",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 14,
+      "hebrewText": "דָּוִ֛ד אֶל־  גָּ֖ד   צַר־ לִ֣י",
+      "kjvText": "said unto Gad, I am in a great",
+      "highlightedWord": "unto Gad,"
+    },
+    {
+      "reference": "2 Samuel 24:18",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 18,
+      "hebrewText": "וַיָּבֹא־  גָ֥ד   אֶל־ דָּוִ֖ד",
+      "kjvText": "And Gad came that day",
+      "highlightedWord": "And Gad"
+    },
+    {
+      "reference": "2 Samuel 24:19",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 19,
+      "hebrewText": "דָּוִד֙ כִּדְבַר־  גָּ֔ד   כַּאֲשֶׁ֖ר צִוָּ֥ה",
+      "kjvText": "according to the saying of Gad, went up",
+      "highlightedWord": "of Gad,"
+    },
+    {
+      "reference": "1 Chronicles 2:2",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "וּבִנְיָמִ֔ן נַפְתָּלִ֖י  גָּ֥ד   וְאָשֵֽׁר׃ ס",
+      "kjvText": "Naphtali, Gad, and Asher.",
+      "highlightedWord": "Gad,"
+    },
+    {
+      "reference": "1 Chronicles 5:11",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "וּבְנֵי־  גָ֣ד   לְנֶגְדָּ֗ם יָֽשְׁב֛וּ",
+      "kjvText": "And the children of Gad dwelt",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "1 Chronicles 6:63",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 63,
+      "hebrewText": "רְ֠אוּבֵן וּֽמִמַּטֵּה־  גָ֞ד   וּמִמַּטֵּ֤ה זְבוּלֻן֙",
+      "kjvText": "and out of the tribe of Gad, and out of the tribe",
+      "highlightedWord": "of Gad,"
+    },
+    {
+      "reference": "1 Chronicles 6:80",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 80,
+      "hebrewText": "וּמִ֨מַּטֵּה־  גָ֔ד   אֶת־ רָאמ֥וֹת",
+      "kjvText": "And out of the tribe of Gad; Ramoth",
+      "highlightedWord": "of Gad;"
+    },
+    {
+      "reference": "1 Chronicles 12:15",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "אֵ֥לֶּה מִבְּנֵי־  גָ֖ד   רָאשֵׁ֣י הַצָּבָ֑א",
+      "kjvText": "spake unto Gad, David's",
+      "highlightedWord": "unto Gad,"
+    },
+    {
+      "reference": "1 Chronicles 21:9",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 9,
+      "hebrewText": "יְהוָה֙ אֶל־  גָּ֔ד   חֹזֵ֥ה דָוִ֖יד",
+      "kjvText": "spake unto Gad, David's",
+      "highlightedWord": "unto Gad,"
+    },
+    {
+      "reference": "1 Chronicles 21:11",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 11,
+      "hebrewText": "וַיָּ֥בֹא  גָ֖ד   אֶל־ דָּוִ֑יד",
+      "kjvText": "So Gad came to David,",
+      "highlightedWord": "So Gad"
+    },
+    {
+      "reference": "1 Chronicles 21:13",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 13,
+      "hebrewText": "דָּוִ֛יד אֶל־  גָּ֖ד   צַר־ לִ֣י",
+      "kjvText": "said unto Gad, I am in a great",
+      "highlightedWord": "unto Gad,"
+    },
+    {
+      "reference": "1 Chronicles 21:18",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 18,
+      "hebrewText": "אָמַ֥ר אֶל־  גָּ֖ד   לֵאמֹ֣ר לְדָוִ֑יד",
+      "kjvText": "commanded Gad to say",
+      "highlightedWord": "Gad"
+    },
+    {
+      "reference": "1 Chronicles 21:19",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 19,
+      "hebrewText": "דָּוִיד֙ בִּדְבַר־  גָּ֔ד   אֲשֶׁ֥ר דִּבֶּ֖ר",
+      "kjvText": "at the saying of Gad, which he spake",
+      "highlightedWord": "of Gad,"
+    },
+    {
+      "reference": "1 Chronicles 29:29",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 29,
+      "hebrewText": "וְעַל־ דִּבְרֵ֖י  גָּ֥ד   הַחֹזֶֽה׃",
+      "kjvText": "and in the book of Gad the seer,",
+      "highlightedWord": "of Gad"
+    },
+    {
+      "reference": "2 Chronicles 29:25",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 25,
+      "hebrewText": "בְּמִצְוַ֥ת דָּוִ֛יד  וְגָ֥ד   חֹזֵֽה־ הַמֶּ֖לֶךְ",
+      "kjvText": "of David, and of Gad the king's",
+      "highlightedWord": "and of Gad"
+    },
+    {
+      "reference": "Jeremiah 49:1",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 1,
+      "hebrewText": "מַלְכָּם֙ אֶת־  גָּ֔ד   וְעַמּ֖וֹ בְּעָרָ֥יו",
+      "kjvText": "inherit Gad, and his people",
+      "highlightedWord": "Gad,"
+    },
+    {
+      "reference": "Ezekiel 48:27",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 27,
+      "hebrewText": "פְּאַת־ יָ֖מָּה  גָּ֥ד   אֶחָֽד׃",
+      "kjvText": "unto the west side, Gad a [portion].",
+      "highlightedWord": "Gad"
+    },
+    {
+      "reference": "Ezekiel 48:28",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 28,
+      "hebrewText": "וְעַל֙ גְּב֣וּל  גָּ֔ד   אֶל־ פְּאַ֖ת",
+      "kjvText": "And by the border of Gad, at the south",
+      "highlightedWord": "of Gad,"
+    },
+    {
+      "reference": "Ezekiel 48:34",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 34,
+      "hebrewText": "שְׁלֹשָׁ֑ה שַׁ֣עַר  גָּ֞ד   אֶחָ֗ד שַׁ֤עַר",
+      "kjvText": "one gate of Gad, one gate",
+      "highlightedWord": "of Gad,"
+    }
+  ]
+}

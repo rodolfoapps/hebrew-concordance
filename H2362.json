@@ -1,0 +1,26 @@
+{
+  "number": "H2362",
+  "lemma": "חַוְרָן",
+  "translit": "Chavran",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 47:16",
+      "book": "Ezekiel",
+      "chapter": 47,
+      "verse": 16,
+      "hebrewText": "אֶל־ גְּב֥וּל  חַוְרָֽן׃",
+      "kjvText": "which [is] by the coast of Hauran.",
+      "highlightedWord": "of Hauran."
+    },
+    {
+      "reference": "Ezekiel 47:18",
+      "book": "Ezekiel",
+      "chapter": 47,
+      "verse": 18,
+      "hebrewText": "קָדִ֡ים מִבֵּ֣ין  חַוְרָ֣ן   וּמִבֵּין־ דַּמֶּשֶׂק֩",
+      "kjvText": "from Hauran, and from",
+      "highlightedWord": "Hauran,"
+    }
+  ]
+}

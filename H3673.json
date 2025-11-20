@@ -1,0 +1,35 @@
+{
+  "number": "H3673",
+  "lemma": "כָּנַשׁ",
+  "translit": "kenash",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:2",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "מַלְכָּ֡א שְׁלַ֡ח  לְמִכְנַ֣שׁ ׀   לַֽאֲחַשְׁדַּרְפְּנַיָּ֡א סִגְנַיָּ֣א",
+      "kjvText": "sent to gather together the princes,",
+      "highlightedWord": "to gather together"
+    },
+    {
+      "reference": "Daniel 3:3",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "בֵּאדַ֡יִן  מִֽתְכַּנְּשִׁ֡ין   אֲחַשְׁדַּרְפְּנַיָּ֡א סִגְנַיָּ֣א",
+      "kjvText": "of the provinces, were gathered together unto the dedication",
+      "highlightedWord": "were gathered together"
+    },
+    {
+      "reference": "Daniel 3:27",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 27,
+      "hebrewText": "וּ֠מִֽתְכַּנְּשִׁין   אֲחַשְׁדַּרְפְּנַיָּ֞א סִגְנַיָּ֣א",
+      "kjvText": "counsellors, being gathered together, saw",
+      "highlightedWord": "being gathered together,"
+    }
+  ]
+}

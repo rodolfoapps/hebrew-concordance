@@ -1,0 +1,35 @@
+{
+  "number": "H4484",
+  "lemma": "מְנֵא",
+  "translit": "mene",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 5:25",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 25,
+      "hebrewText": "דִּ֣י רְשִׁ֑ים  מְנֵ֥א   מְנֵ֖א תְּקֵ֥ל",
+      "kjvText": "that was written, MENE, MENE,",
+      "highlightedWord": "MENE,"
+    },
+    {
+      "reference": "Daniel 5:25",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 25,
+      "hebrewText": "רְשִׁ֑ים מְנֵ֥א  מְנֵ֖א   תְּקֵ֥ל וּפַרְסִֽין׃",
+      "kjvText": "MENE, MENE, TEKEL,",
+      "highlightedWord": "MENE,"
+    },
+    {
+      "reference": "Daniel 5:26",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 26,
+      "hebrewText": "פְּשַֽׁר־ מִלְּתָ֑א  מְנֵ֕א   מְנָֽה־ אֱלָהָ֥א",
+      "kjvText": "of the thing: MENE; God",
+      "highlightedWord": "MENE;"
+    }
+  ]
+}

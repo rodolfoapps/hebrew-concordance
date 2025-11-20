@@ -1,0 +1,26 @@
+{
+  "number": "H6188",
+  "lemma": "עָרֵל",
+  "translit": "aral",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 19:23",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 23,
+      "hebrewText": "עֵ֣ץ מַאֲכָ֔ל  וַעֲרַלְתֶּ֥ם   עָרְלָת֖וֹ אֶת־",
+      "kjvText": "the fruit thereof as uncircumcised: three",
+      "highlightedWord": "thereof as uncircumcised:"
+    },
+    {
+      "reference": "Habakkuk 2:16",
+      "book": "Habakkuk",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "גַם־ אַ֖תָּה  וְהֵֽעָרֵ֑ל   תִּסּ֣וֹב עָלֶ֗יךָ",
+      "kjvText": "drink thou also, and let thy foreskin be uncovered: the cup",
+      "highlightedWord": "thou also, and let thy foreskin be uncovered:"
+    }
+  ]
+}

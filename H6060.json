@@ -1,0 +1,35 @@
+{
+  "number": "H6060",
+  "lemma": "עֲנָק",
+  "translit": "anaq",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Judges 8:26",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 26,
+      "hebrewText": "וּלְבַד֙ מִן־  הָ֣עֲנָק֔וֹת   אֲשֶׁ֖ר בְּצַוְּארֵ֥י",
+      "kjvText": "of Midian, and beside the chains that [were] about their camels'",
+      "highlightedWord": "and beside the chains"
+    },
+    {
+      "reference": "Proverbs 1:9",
+      "book": "Proverbs",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "הֵ֬ם לְרֹאשֶׁ֑ךָ  וַ֝עֲנָקִ֗ים   לְגַרְגְּרֹתֶֽיךָ׃",
+      "kjvText": "unto thy head, and chains about thy neck.",
+      "highlightedWord": "and chains"
+    },
+    {
+      "reference": "Songs 4:9",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "מֵעֵינַ֔יִךְ בְּאַחַ֥ד  עֲנָ֖ק   מִצַּוְּרֹנָֽיִךְ׃",
+      "kjvText": "with one chain of thy neck.",
+      "highlightedWord": "chain"
+    }
+  ]
+}

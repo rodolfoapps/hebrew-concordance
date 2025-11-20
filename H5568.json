@@ -1,0 +1,26 @@
+{
+  "number": "H5568",
+  "lemma": "סָמַר",
+  "translit": "samar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 4:15",
+      "book": "Job",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "פָּנַ֣י יַחֲלֹ֑ף  תְּ֝סַמֵּ֗ר   שַֽׂעֲרַ֥ת בְּשָׂרִֽי׃",
+      "kjvText": "the hair of my flesh stood up:",
+      "highlightedWord": "stood up:"
+    },
+    {
+      "reference": "Psalm 119:120",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 120,
+      "hebrewText": "סָמַ֣ר   מִפַּחְדְּךָ֣ בְשָׂרִ֑י",
+      "kjvText": "My flesh trembleth for fear",
+      "highlightedWord": "trembleth"
+    }
+  ]
+}

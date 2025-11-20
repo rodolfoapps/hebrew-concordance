@@ -1,0 +1,26 @@
+{
+  "number": "H8234",
+  "lemma": "שָׁ֫פֶר",
+  "translit": "Shepher",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 33:23",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 23,
+      "hebrewText": "וַֽיַּחֲנ֖וּ בְּהַר־  שָֽׁפֶר׃",
+      "kjvText": "and pitched in mount Shapher.",
+      "highlightedWord": "Shapher."
+    },
+    {
+      "reference": "Numbers 33:24",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 24,
+      "hebrewText": "וַיִּסְע֖וּ מֵֽהַר־  שָׁ֑פֶר   וַֽיַּחֲנ֖וּ בַּחֲרָדָֽה׃",
+      "kjvText": "from mount Shapher, and encamped",
+      "highlightedWord": "Shapher,"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "H7400",
+  "lemma": "רָכִיל",
+  "translit": "rakil",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Leviticus 19:16",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 16,
+      "hebrewText": "לֹא־ תֵלֵ֤ךְ  רָכִיל֙   בְּעַמֶּ֔יךָ לֹ֥א",
+      "kjvText": "Thou shalt not go up and down [as] a talebearer among thy people:",
+      "highlightedWord": "up and down [as] a talebearer"
+    },
+    {
+      "reference": "Proverbs 11:13",
+      "book": "Proverbs",
+      "chapter": 11,
+      "verse": 13,
+      "hebrewText": "הוֹלֵ֣ךְ  רָ֭כִיל   מְגַלֶּה־ סּ֑וֹד",
+      "kjvText": "He that goeth about [as] a talebearer revealeth",
+      "highlightedWord": "[as] a talebearer"
+    },
+    {
+      "reference": "Proverbs 20:19",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 19,
+      "hebrewText": "סּ֭וֹד הוֹלֵ֣ךְ  רָכִ֑יל   וּלְפֹתֶ֥ה שְׂ֝פָתָ֗יו",
+      "kjvText": "He that goeth about [as] a talebearer revealeth",
+      "highlightedWord": "[as] a talebearer"
+    },
+    {
+      "reference": "Jeremiah 6:28",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 28,
+      "hebrewText": "סֽוֹרְרִ֔ים הֹלְכֵ֥י  רָכִ֖יל   נְחֹ֣שֶׁת וּבַרְזֶ֑ל",
+      "kjvText": "walking with slanders: [they are] brass",
+      "highlightedWord": "with slanders:"
+    },
+    {
+      "reference": "Jeremiah 9:4",
+      "book": "Jeremiah",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "וְכָל־ רֵ֖עַ  רָכִ֥יל   יַהֲלֹֽךְ׃",
+      "kjvText": "will walk with slanders.",
+      "highlightedWord": "with slanders."
+    },
+    {
+      "reference": "Ezekiel 22:9",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "אַנְשֵׁ֥י  רָכִ֛יל   הָ֥יוּ בָ֖ךְ",
+      "kjvText": "In thee are men that carry tales to shed",
+      "highlightedWord": "that carry tales"
+    }
+  ]
+}

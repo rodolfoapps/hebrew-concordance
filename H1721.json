@@ -1,0 +1,26 @@
+{
+  "number": "H1721",
+  "lemma": "דֹּדָנִים",
+  "translit": "Dodanim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:4",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 4,
+      "hebrewText": "וְתַרְשִׁ֑ישׁ כִּתִּ֖ים  וְדֹדָנִֽים׃",
+      "kjvText": "and Tarshish, Kittim, and Dodanim.",
+      "highlightedWord": "and Dodanim."
+    },
+    {
+      "reference": "1 Chronicles 1:7",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "וְתַרְשִׁ֑ישָׁה כִּתִּ֖ים  וְרוֹדָנִֽים׃   ס",
+      "kjvText": "and Tarshish, Kittim, and Dodanim.",
+      "highlightedWord": "and Dodanim."
+    }
+  ]
+}

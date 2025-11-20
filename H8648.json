@@ -1,0 +1,44 @@
+{
+  "number": "H8648",
+  "lemma": "תְּרֵי",
+  "translit": "teren",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:24",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 24,
+      "hebrewText": "עַ֚ד שְׁנַ֣ת  תַּרְתֵּ֔ין   לְמַלְכ֖וּת דָּרְיָ֥וֶשׁ",
+      "kjvText": "unto the second year",
+      "highlightedWord": "the second"
+    },
+    {
+      "reference": "Ezra 6:17",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 17,
+      "hebrewText": "כָּל־ יִשְׂרָאֵל֙  תְּרֵֽי־   עֲשַׂ֔ר לְמִנְיָ֖ן",
+      "kjvText": "[being] about threescore and two years",
+      "highlightedWord": "and two"
+    },
+    {
+      "reference": "Daniel 4:29",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 29,
+      "hebrewText": "לִקְצָ֥ת יַרְחִ֖ין  תְּרֵֽי־   עֲשַׂ֑ר עַל־",
+      "kjvText": "[being] about threescore and two years",
+      "highlightedWord": "and two"
+    },
+    {
+      "reference": "Daniel 5:31",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 31,
+      "hebrewText": "שְׁנִ֖ין שִׁתִּ֥ין  וְתַרְתֵּֽין׃",
+      "kjvText": "[being] about threescore and two years",
+      "highlightedWord": "and two"
+    }
+  ]
+}

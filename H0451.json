@@ -1,0 +1,53 @@
+{
+  "number": "H0451",
+  "lemma": "אַלְיָה",
+  "translit": "alyah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 29:22",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 22,
+      "hebrewText": "הָ֠אַיִל הַחֵ֨לֶב  וְהָֽאַלְיָ֜ה   וְאֶת־ הַחֵ֣לֶב ׀",
+      "kjvText": "the fat and the rump, and the fat",
+      "highlightedWord": "and the rump,"
+    },
+    {
+      "reference": "Leviticus 3:9",
+      "book": "Leviticus",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "לַיהוָה֒ חֶלְבּוֹ֙  הָאַלְיָ֣ה   תְמִימָ֔ה לְעֻמַּ֥ת",
+      "kjvText": "thereof, [and] the whole rump, it shall he take off",
+      "highlightedWord": "rump,"
+    },
+    {
+      "reference": "Leviticus 7:3",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "מִמֶּ֑נּוּ אֵ֚ת  הָֽאַלְיָ֔ה   וְאֶת־ הַחֵ֖לֶב",
+      "kjvText": "of it all the fat thereof; the rump, and the fat",
+      "highlightedWord": "thereof; the rump,"
+    },
+    {
+      "reference": "Leviticus 8:25",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 25,
+      "hebrewText": "הַחֵ֣לֶב וְאֶת־  הָֽאַלְיָ֗ה   וְאֶֽת־ כָּל־",
+      "kjvText": "the fat, and the rump, and all the fat",
+      "highlightedWord": "and the rump,"
+    },
+    {
+      "reference": "Leviticus 9:19",
+      "book": "Leviticus",
+      "chapter": 9,
+      "verse": 19,
+      "hebrewText": "וּמִן־ הָאַ֔יִל  הָֽאַלְיָ֤ה   וְהַֽמְכַסֶּה֙ וְהַכְּלָיֹ֔ת",
+      "kjvText": "and of the ram, the rump, and that which covereth",
+      "highlightedWord": "the rump,"
+    }
+  ]
+}

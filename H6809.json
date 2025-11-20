@@ -1,0 +1,35 @@
+{
+  "number": "H6809",
+  "lemma": "צָעִיף",
+  "translit": "tsaiph",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 24:65",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 65,
+      "hebrewText": "אֲדֹנִ֑י וַתִּקַּ֥ח  הַצָּעִ֖יף   וַתִּתְכָּֽס׃",
+      "kjvText": "therefore she took a vail, and covered herself.",
+      "highlightedWord": "a vail,"
+    },
+    {
+      "reference": "Genesis 38:14",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 14,
+      "hebrewText": "מֵֽעָלֶ֗יהָ וַתְּכַ֤ס  בַּצָּעִיף֙   וַתִּתְעַלָּ֔ף וַתֵּ֙שֶׁב֙",
+      "kjvText": "from her, and covered her with a vail, and wrapped herself,",
+      "highlightedWord": "with a vail,"
+    },
+    {
+      "reference": "Genesis 38:19",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 19,
+      "hebrewText": "וַתֵּ֔לֶךְ וַתָּ֥סַר  צְעִיפָ֖הּ   מֵעָלֶ֑יהָ וַתִּלְבַּ֖שׁ",
+      "kjvText": "and laid by her vail from her, and put on",
+      "highlightedWord": "her vail"
+    }
+  ]
+}

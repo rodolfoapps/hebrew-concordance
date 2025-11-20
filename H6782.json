@@ -1,0 +1,26 @@
+{
+  "number": "H6782",
+  "lemma": "צַמִּים",
+  "translit": "tsammim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 5:5",
+      "book": "Job",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "יִקָּחֵ֑הוּ וְשָׁאַ֖ף  צַמִּ֣ים   חֵילָֽם׃",
+      "kjvText": "of the thorns, and the robber swalloweth up",
+      "highlightedWord": "and the robber"
+    },
+    {
+      "reference": "Job 18:9",
+      "book": "Job",
+      "chapter": 18,
+      "verse": 9,
+      "hebrewText": "יַחֲזֵ֖ק עָלָ֣יו  צַמִּֽים׃",
+      "kjvText": "[him] by the heel, [and] the robber shall prevail",
+      "highlightedWord": "[and] the robber"
+    }
+  ]
+}

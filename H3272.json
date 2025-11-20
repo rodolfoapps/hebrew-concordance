@@ -1,0 +1,35 @@
+{
+  "number": "H3272",
+  "lemma": "יְעַט",
+  "translit": "y'at,",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 7:14",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 14,
+      "hebrewText": "מַלְכָּ֜א וְשִׁבְעַ֤ת  יָעֲטֹ֙הִי֙   שְׁלִ֔יחַ לְבַקָּרָ֥א",
+      "kjvText": "and of his seven counsellors, to enquire",
+      "highlightedWord": "counsellors,"
+    },
+    {
+      "reference": "Ezra 7:15",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "דִּֽי־ מַלְכָּ֣א  וְיָעֲט֗וֹהִי   הִתְנַדַּ֙בוּ֙ לֶאֱלָ֣הּ",
+      "kjvText": "which the king and his counsellors have freely offered",
+      "highlightedWord": "and his counsellors"
+    },
+    {
+      "reference": "Daniel 6:7",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "אִתְיָעַ֜טוּ   כֹּ֣ל ׀ סָרְכֵ֣י",
+      "kjvText": "and the captains, have consulted together to establish",
+      "highlightedWord": "have consulted together"
+    }
+  ]
+}

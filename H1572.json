@@ -1,0 +1,26 @@
+{
+  "number": "H1572",
+  "lemma": "גָּמָא",
+  "translit": "gama",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 24:17",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 17,
+      "hebrewText": "לִקְרָאתָ֑הּ וַיֹּ֕אמֶר  הַגְמִיאִ֥ינִי   נָ֛א מְעַט־",
+      "kjvText": "and said, Let me, I pray thee, drink a little",
+      "highlightedWord": "Let me, I pray thee, drink"
+    },
+    {
+      "reference": "Job 39:24",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 24,
+      "hebrewText": "בְּרַ֣עַשׁ וְ֭רֹגֶז  יְגַמֶּא־   אָ֑רֶץ וְלֹֽא־",
+      "kjvText": "He swalloweth the ground",
+      "highlightedWord": "He swalloweth"
+    }
+  ]
+}

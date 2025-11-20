@@ -1,0 +1,35 @@
+{
+  "number": "H1069",
+  "lemma": "בָּכַר",
+  "translit": "bakar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Leviticus 27:26",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 26,
+      "hebrewText": "בְּכ֞וֹר אֲשֶׁר־  יְבֻכַּ֤ר   לַֽיהוָה֙ בִּבְהֵמָ֔ה",
+      "kjvText": "which should be the LORD'S firstling, no man",
+      "highlightedWord": "firstling,"
+    },
+    {
+      "reference": "Jeremiah 4:31",
+      "book": "Jeremiah",
+      "chapter": 4,
+      "verse": 31,
+      "hebrewText": "שָׁמַ֗עְתִּי צָרָה֙  כְּמַבְכִּירָ֔ה   ק֧וֹל בַּת־",
+      "kjvText": "[and] the anguish as of her that bringeth forth her first child, the voice",
+      "highlightedWord": "as of her that bringeth forth her first child,"
+    },
+    {
+      "reference": "Ezekiel 47:12",
+      "book": "Ezekiel",
+      "chapter": 47,
+      "verse": 12,
+      "hebrewText": "פִּרְי֗וֹ לָֽחֳדָשָׁיו֙  יְבַכֵּ֔ר   כִּ֣י מֵימָ֔יו",
+      "kjvText": "thereof be consumed: it shall bring forth new fruit according to his months,",
+      "highlightedWord": "it shall bring forth new fruit"
+    }
+  ]
+}

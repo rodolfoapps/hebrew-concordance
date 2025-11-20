@@ -1,0 +1,791 @@
+{
+  "number": "H6924",
+  "lemma": "קֶ֫דֶם",
+  "translit": "qedem",
+  "totalOccurrences": 87,
+  "occurrences": [
+    {
+      "reference": "Genesis 2:8",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "גַּן־ בְעֵ֖דֶן  מִקֶּ֑דֶם   וַיָּ֣שֶׂם שָׁ֔ם",
+      "kjvText": "a garden eastward in Eden;",
+      "highlightedWord": "eastward"
+    },
+    {
+      "reference": "Genesis 3:24",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 24,
+      "hebrewText": "הָֽאָדָ֑ם וַיַּשְׁכֵּן֩  מִקֶּ֨דֶם   לְגַן־ עֵ֜דֶן",
+      "kjvText": "and he placed at the east of the garden",
+      "highlightedWord": "at the east"
+    },
+    {
+      "reference": "Genesis 10:30",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 30,
+      "hebrewText": "סְפָ֖רָה הַ֥ר  הַקֶּֽדֶם׃",
+      "kjvText": "unto Sephar a mount of the east.",
+      "highlightedWord": "of the east."
+    },
+    {
+      "reference": "Genesis 11:2",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 2,
+      "hebrewText": "וַֽיְהִ֖י בְּנָסְעָ֣ם  מִקֶּ֑דֶם   וַֽיִּמְצְא֥וּ בִקְעָ֛ה",
+      "kjvText": "And it came to pass, as they journeyed from the east, that they found",
+      "highlightedWord": "from the east,"
+    },
+    {
+      "reference": "Genesis 12:8",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 8,
+      "hebrewText": "מִשָּׁ֜ם הָהָ֗רָה  מִקֶּ֛דֶם   לְבֵֽית־ אֵ֖ל",
+      "kjvText": "from thence unto a mountain on the east of Bethel,",
+      "highlightedWord": "on the east"
+    },
+    {
+      "reference": "Genesis 12:8",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 8,
+      "hebrewText": "מִיָּם֙ וְהָעַ֣י  מִקֶּ֔דֶם   וַיִּֽבֶן־ שָׁ֤ם",
+      "kjvText": "and Hai on the east: and there he builded",
+      "highlightedWord": "on the east:"
+    },
+    {
+      "reference": "Genesis 13:11",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 11,
+      "hebrewText": "וַיִּסַּ֥ע ל֖וֹט  מִקֶּ֑דֶם   וַיִּפָּ֣רְד֔וּ אִ֖ישׁ",
+      "kjvText": "journeyed east: and they separated themselves",
+      "highlightedWord": "east:"
+    },
+    {
+      "reference": "Genesis 13:14",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 14,
+      "hebrewText": "צָפֹ֥נָה וָנֶ֖גְבָּה  וָקֵ֥דְמָה   וָיָֽמָּה׃",
+      "kjvText": "and southward, and eastward, and westward:",
+      "highlightedWord": "and eastward,"
+    },
+    {
+      "reference": "Genesis 25:6",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 6,
+      "hebrewText": "בְּעוֹדֶ֣נּוּ חַ֔י  קֵ֖דְמָה   אֶל־ אֶ֥רֶץ",
+      "kjvText": "while he yet lived, eastward, unto the east",
+      "highlightedWord": "eastward,"
+    },
+    {
+      "reference": "Genesis 25:6",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 6,
+      "hebrewText": "אֶל־ אֶ֥רֶץ  קֶֽדֶם׃",
+      "kjvText": "eastward, unto the east country.",
+      "highlightedWord": "unto the east"
+    },
+    {
+      "reference": "Genesis 28:14",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 14,
+      "hebrewText": "וּפָרַצְתָּ֛ יָ֥מָּה  וָקֵ֖דְמָה   וְצָפֹ֣נָה וָנֶ֑גְבָּה",
+      "kjvText": "to the west, and to the east, and to the north,",
+      "highlightedWord": "and to the east,"
+    },
+    {
+      "reference": "Genesis 29:1",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 1,
+      "hebrewText": "אַ֥רְצָה בְנֵי־  קֶֽדֶם׃",
+      "kjvText": "of the people of the east.",
+      "highlightedWord": "of the east."
+    },
+    {
+      "reference": "Exodus 27:13",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 13,
+      "hebrewText": "הֶֽחָצֵ֗ר לִפְאַ֛ת  קֵ֥דְמָה   מִזְרָ֖חָה חֲמִשִּׁ֥ים",
+      "kjvText": "of the court on the east side",
+      "highlightedWord": "on the east"
+    },
+    {
+      "reference": "Exodus 38:13",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 13,
+      "hebrewText": "וְלִפְאַ֛ת  קֵ֥דְמָה   מִזְרָ֖חָה חֲמִשִּׁ֥ים",
+      "kjvText": "And for the east side eastward",
+      "highlightedWord": "And for the east"
+    },
+    {
+      "reference": "Leviticus 1:16",
+      "book": "Leviticus",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "אֵ֤צֶל הַמִּזְבֵּ֙חַ֙  קֵ֔דְמָה   אֶל־ מְק֖וֹם",
+      "kjvText": "the altar on the east part, by the place",
+      "highlightedWord": "on the east part,"
+    },
+    {
+      "reference": "Leviticus 16:14",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 14,
+      "hebrewText": "פְּנֵ֥י הַכַּפֹּ֖רֶת  קֵ֑דְמָה   וְלִפְנֵ֣י הַכַּפֹּ֗רֶת",
+      "kjvText": "upon the mercy seat eastward; and before",
+      "highlightedWord": "eastward;"
+    },
+    {
+      "reference": "Numbers 2:3",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "וְהַחֹנִים֙  קֵ֣דְמָה   מִזְרָ֔חָה דֶּ֛גֶל",
+      "kjvText": "And on the east side toward the rising",
+      "highlightedWord": "And on the east side"
+    },
+    {
+      "reference": "Numbers 3:38",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 38,
+      "hebrewText": "לִפְנֵ֣י הַמִּשְׁכָּ֡ן  קֵ֣דְמָה   לִפְנֵי֩ אֹֽהֶל־",
+      "kjvText": "the tabernacle toward the east, [even] before",
+      "highlightedWord": "toward the east,"
+    },
+    {
+      "reference": "Numbers 10:5",
+      "book": "Numbers",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "הַֽמַּחֲנ֔וֹת הַחֹנִ֖ים  קֵֽדְמָה׃",
+      "kjvText": "that lie on the east parts shall go forward.",
+      "highlightedWord": "on the east parts"
+    },
+    {
+      "reference": "Numbers 23:7",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 7,
+      "hebrewText": "מוֹאָב֙ מֵֽהַרְרֵי־  קֶ֔דֶם   לְכָה֙ אָֽרָה־",
+      "kjvText": "out of the mountains of the east, [saying], Come,",
+      "highlightedWord": "of the east,"
+    },
+    {
+      "reference": "Numbers 34:3",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 3,
+      "hebrewText": "יָם־ הַמֶּ֖לַח  קֵֽדְמָה׃",
+      "kjvText": "of the salt sea eastward:",
+      "highlightedWord": "eastward:"
+    },
+    {
+      "reference": "Numbers 34:10",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 10,
+      "hebrewText": "לָכֶ֖ם לִגְב֣וּל  קֵ֑דְמָה   מֵחֲצַ֥ר עֵינָ֖ן",
+      "kjvText": "And ye shall point out your east border",
+      "highlightedWord": "your east"
+    },
+    {
+      "reference": "Numbers 34:11",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 11,
+      "hebrewText": "מִשְּׁפָ֛ם הָרִבְלָ֖ה  מִקֶּ֣דֶם   לָעָ֑יִן וְיָרַ֣ד",
+      "kjvText": "to Riblah, on the east side of Ain;",
+      "highlightedWord": "on the east side"
+    },
+    {
+      "reference": "Numbers 34:11",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 11,
+      "hebrewText": "יָם־ כִּנֶּ֖רֶת  קֵֽדְמָה׃",
+      "kjvText": "of the sea of Chinnereth eastward:",
+      "highlightedWord": "eastward:"
+    },
+    {
+      "reference": "Numbers 34:15",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 15,
+      "hebrewText": "לְיַרְדֵּ֥ן יְרֵח֖וֹ  קֵ֥דְמָה   מִזְרָֽחָה׃ פ",
+      "kjvText": "[near] Jericho eastward, toward the sunrising.",
+      "highlightedWord": "eastward,"
+    },
+    {
+      "reference": "Numbers 35:5",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 5,
+      "hebrewText": "אֶת־ פְּאַת־  קֵ֣דְמָה   אַלְפַּ֪יִם בָּֽאַמָּ֟ה",
+      "kjvText": "the city on the east side",
+      "highlightedWord": "on the east"
+    },
+    {
+      "reference": "Deuteronomy 33:15",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 15,
+      "hebrewText": "וּמֵרֹ֖אשׁ הַרְרֵי־  קֶ֑דֶם   וּמִמֶּ֖גֶד גִּבְע֥וֹת",
+      "kjvText": "And for the chief things of the ancient mountains,",
+      "highlightedWord": "of the ancient"
+    },
+    {
+      "reference": "Deuteronomy 33:27",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 27,
+      "hebrewText": "מְעֹנָה֙ אֱלֹ֣הֵי  קֶ֔דֶם   וּמִתַּ֖חַת זְרֹעֹ֣ת",
+      "kjvText": "The eternal God [is thy] refuge,",
+      "highlightedWord": "The eternal"
+    },
+    {
+      "reference": "Joshua 7:2",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "בֵּ֥ית אָ֙וֶן֙  מִקֶּ֣דֶם   לְבֵֽית־ אֵ֔ל",
+      "kjvText": "Bethaven, on the east side of Bethel,",
+      "highlightedWord": "on the east side"
+    },
+    {
+      "reference": "Joshua 15:5",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "וּגְב֥וּל  קֵ֙דְמָה֙   יָ֣ם הַמֶּ֔לַח",
+      "kjvText": "And the east border [was] the salt",
+      "highlightedWord": "And the east"
+    },
+    {
+      "reference": "Joshua 18:20",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 20,
+      "hebrewText": "אֹת֖וֹ לִפְאַת־  קֵ֑דְמָה   זֹ֡את נַחֲלַת֩",
+      "kjvText": "was the border of it on the east side.",
+      "highlightedWord": "of it on the east"
+    },
+    {
+      "reference": "Joshua 19:12",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "וְשָׁ֣ב מִשָּׂרִ֗יד  קֵ֚דְמָה   מִזְרַ֣ח הַשֶּׁ֔מֶשׁ",
+      "kjvText": "from Sarid eastward toward the sunrising",
+      "highlightedWord": "eastward"
+    },
+    {
+      "reference": "Joshua 19:13",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 13,
+      "hebrewText": "וּמִשָּׁ֤ם עָבַר֙  קֵ֣דְמָה   מִזְרָ֔חָה גִּתָּ֥ה",
+      "kjvText": "and the children of the east, even they came up",
+      "highlightedWord": "of the east,"
+    },
+    {
+      "reference": "Judges 6:3",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "וַֽעֲמָלֵ֛ק וּבְנֵי־  קֶ֖דֶם   וְעָל֥וּ עָלָֽיו׃",
+      "kjvText": "and the children of the east, even they came up",
+      "highlightedWord": "of the east,"
+    },
+    {
+      "reference": "Judges 6:33",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 33,
+      "hebrewText": "וַעֲמָלֵ֛ק וּבְנֵי־  קֶ֖דֶם   נֶאֶסְפ֣וּ יַחְדָּ֑ו",
+      "kjvText": "and the children of the east were gathered",
+      "highlightedWord": "of the east"
+    },
+    {
+      "reference": "Judges 7:12",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "וְכָל־ בְּנֵי־  קֶ֙דֶם֙   נֹפְלִ֣ים בָּעֵ֔מֶק",
+      "kjvText": "and all the children of the east lay",
+      "highlightedWord": "of the east"
+    },
+    {
+      "reference": "Judges 8:10",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "מַחֲנֵ֣ה בְנֵי־  קֶ֑דֶם   וְהַנֹּ֣פְלִ֔ים מֵאָ֨ה",
+      "kjvText": "of the children of the east: for there fell",
+      "highlightedWord": "of the east:"
+    },
+    {
+      "reference": "Judges 8:11",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "הַשְּׁכוּנֵ֣י בָֽאֳהָלִ֔ים  מִקֶּ֥דֶם   לְנֹ֖בַח וְיָגְבֳּהָ֑ה",
+      "kjvText": "in tents on the east of Nobah",
+      "highlightedWord": "on the east"
+    },
+    {
+      "reference": "1 Kings 4:30",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 30,
+      "hebrewText": "כָּל־ בְּנֵי־  קֶ֑דֶם   וּמִכֹּ֖ל חָכְמַ֥ת",
+      "kjvText": "of all the children of the east country, and all the wisdom",
+      "highlightedWord": "of the east country,"
+    },
+    {
+      "reference": "1 Kings 7:39",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 39,
+      "hebrewText": "הַבַּ֧יִת הַיְמָנִ֛ית  קֵ֖דְמָה   מִמּ֥וּל נֶֽגֶב׃",
+      "kjvText": "of the house eastward over against",
+      "highlightedWord": "eastward"
+    },
+    {
+      "reference": "1 Kings 17:3",
+      "book": "1 Kings",
+      "chapter": 17,
+      "verse": 3,
+      "hebrewText": "וּפָנִ֥יתָ לְּךָ֖  קֵ֑דְמָה   וְנִסְתַּרְתָּ֙ בְּנַ֣חַל",
+      "kjvText": "thee hence, and turn thee eastward, and hide",
+      "highlightedWord": "thee eastward,"
+    },
+    {
+      "reference": "2 Kings 13:17",
+      "book": "2 Kings",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "פְּתַ֧ח הַחַלּ֛וֹן  קֵ֖דְמָה   וַיִּפְתָּ֑ח וַיֹּ֤אמֶר",
+      "kjvText": "the window eastward. And he opened",
+      "highlightedWord": "eastward."
+    },
+    {
+      "reference": "2 Kings 19:25",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 25,
+      "hebrewText": "עָשִׂ֔יתִי לְמִ֥ימֵי  קֶ֖דֶם   וִֽיצַרְתִּ֑יהָ עַתָּ֣ה",
+      "kjvText": "[how] I have done it, [and] of ancient times",
+      "highlightedWord": "it, [and] of ancient"
+    },
+    {
+      "reference": "2 Chronicles 4:10",
+      "book": "2 Chronicles",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "מִכֶּ֧תֶף הַיְמָנִ֛ית  קֵ֖דְמָה   מִמּ֥וּל נֶֽגְבָּה׃",
+      "kjvText": "side of the east end, over against",
+      "highlightedWord": "of the east end,"
+    },
+    {
+      "reference": "Nehemiah 12:46",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 46,
+      "hebrewText": "דָוִ֛יד וְאָסָ֖ף  מִקֶּ֑דֶם   [רֹאשׁ כ]",
+      "kjvText": "and Asaph of old [there were] chief",
+      "highlightedWord": "of old"
+    },
+    {
+      "reference": "Job 1:3",
+      "book": "Job",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "מִכָּל־ בְּנֵי־  קֶֽדֶם׃",
+      "kjvText": "of all the men of the east.",
+      "highlightedWord": "of the east."
+    },
+    {
+      "reference": "Job 23:8",
+      "book": "Job",
+      "chapter": 23,
+      "verse": 8,
+      "hebrewText": "הֵ֤ן  קֶ֣דֶם   אֶהֱלֹ֣ךְ וְאֵינֶ֑נּוּ",
+      "kjvText": "Behold, I go forward, but he [is] not [there]; and backward,",
+      "highlightedWord": "forward,"
+    },
+    {
+      "reference": "Job 29:2",
+      "book": "Job",
+      "chapter": 29,
+      "verse": 2,
+      "hebrewText": "יִתְּנֵ֥נִי כְיַרְחֵי־  קֶ֑דֶם   כִּ֝ימֵ֗י אֱל֣וֹהַּ",
+      "kjvText": "I were as [in] months past, as [in] the days",
+      "highlightedWord": "past,"
+    },
+    {
+      "reference": "Psalm 44:1",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 1,
+      "hebrewText": "בִֽ֝ימֵיהֶ֗ם בִּ֣ימֵי  קֶֽדֶם׃",
+      "kjvText": "in their days, in the times of old.",
+      "highlightedWord": "of old."
+    },
+    {
+      "reference": "Psalm 55:19",
+      "book": "Psalm",
+      "chapter": 55,
+      "verse": 19,
+      "hebrewText": "וְֽיַעֲנֵם֮ וְיֹ֤שֵׁ֥ב  קֶ֗דֶם   סֶ֥לָה אֲשֶׁ֤ר",
+      "kjvText": "them, even he that abideth of old. Selah.",
+      "highlightedWord": "of old."
+    },
+    {
+      "reference": "Psalm 68:33",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 33,
+      "hebrewText": "בִּשְׁמֵ֣י שְׁמֵי־  קֶ֑דֶם   הֵ֥ן יִתֵּ֥ן",
+      "kjvText": "of heavens, [which were] of old; lo, he doth send out",
+      "highlightedWord": "[which were] of old;"
+    },
+    {
+      "reference": "Psalm 74:2",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 2,
+      "hebrewText": "עֲדָתְךָ֨ ׀ קָ֘נִ֤יתָ  קֶּ֗דֶם   גָּ֭אַלְתָּ שֵׁ֣בֶט",
+      "kjvText": "[which] thou hast purchased of old; the rod",
+      "highlightedWord": "of old;"
+    },
+    {
+      "reference": "Psalm 74:12",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 12,
+      "hebrewText": "וֵ֭אלֹהִים מַלְכִּ֣י  מִקֶּ֑דֶם   פֹּעֵ֥ל יְ֝שׁוּע֗וֹת",
+      "kjvText": "[is] my King of old, working",
+      "highlightedWord": "of old,"
+    },
+    {
+      "reference": "Psalm 77:5",
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 5,
+      "hebrewText": "חִשַּׁ֣בְתִּי יָמִ֣ים  מִקֶּ֑דֶם   שְׁ֝נ֗וֹת עוֹלָמִֽים׃",
+      "kjvText": "the days of old, the years",
+      "highlightedWord": "of old,"
+    },
+    {
+      "reference": "Psalm 77:11",
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 11,
+      "hebrewText": "כִּֽי־ אֶזְכְּרָ֖ה  מִקֶּ֣דֶם   פִּלְאֶֽךָ׃",
+      "kjvText": "thy wonders of old.",
+      "highlightedWord": "of old."
+    },
+    {
+      "reference": "Psalm 78:2",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 2,
+      "hebrewText": "חִ֝יד֗וֹת מִנִּי־  קֶֽדֶם׃",
+      "kjvText": "I will utter dark sayings of old:",
+      "highlightedWord": "of old:"
+    },
+    {
+      "reference": "Psalm 119:152",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 152,
+      "hebrewText": "קֶ֣דֶם   יָ֭דַעְתִּי מֵעֵדֹתֶ֑יךָ",
+      "kjvText": "I have known of old that thou hast founded",
+      "highlightedWord": "of old"
+    },
+    {
+      "reference": "Psalm 139:5",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 5,
+      "hebrewText": "אָח֣וֹר  וָקֶ֣דֶם   צַרְתָּ֑נִי וַתָּ֖שֶׁת",
+      "kjvText": "me behind and before, and laid",
+      "highlightedWord": "and before,"
+    },
+    {
+      "reference": "Psalm 143:5",
+      "book": "Psalm",
+      "chapter": 143,
+      "verse": 5,
+      "hebrewText": "זָ֘כַ֤רְתִּי יָמִ֨ים ׀  מִקֶּ֗דֶם   הָגִ֥יתִי בְכָל־",
+      "kjvText": "the days of old; I meditate",
+      "highlightedWord": "of old;"
+    },
+    {
+      "reference": "Proverbs 8:22",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 22,
+      "hebrewText": "רֵאשִׁ֣ית דַּרְכּ֑וֹ  קֶ֖דֶם   מִפְעָלָ֣יו מֵאָֽז׃",
+      "kjvText": "of his way, before his works",
+      "highlightedWord": "before"
+    },
+    {
+      "reference": "Proverbs 8:23",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 23,
+      "hebrewText": "נִסַּ֥כְתִּי מֵרֹ֗אשׁ  מִקַּדְמֵי־   אָֽרֶץ׃",
+      "kjvText": "from the beginning, or ever the earth",
+      "highlightedWord": "or ever"
+    },
+    {
+      "reference": "Isaiah 2:6",
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "כִּ֤י מָלְאוּ֙  מִקֶּ֔דֶם   וְעֹֽנְנִ֖ים כַּפְּלִשְׁתִּ֑ים",
+      "kjvText": "because they be replenished from the east, and [are] soothsayers",
+      "highlightedWord": "from the east,"
+    },
+    {
+      "reference": "Isaiah 9:12",
+      "book": "Isaiah",
+      "chapter": 9,
+      "verse": 12,
+      "hebrewText": "אֲרָ֣ם  מִקֶּ֗דֶם   וּפְלִשְׁתִּים֙ מֵֽאָח֔וֹר",
+      "kjvText": "The Syrians before, and the Philistines",
+      "highlightedWord": "before,"
+    },
+    {
+      "reference": "Isaiah 11:14",
+      "book": "Isaiah",
+      "chapter": 11,
+      "verse": 14,
+      "hebrewText": "אֶת־ בְּנֵי־  קֶ֑דֶם   אֱד֤וֹם וּמוֹאָב֙",
+      "kjvText": "them of the east together:",
+      "highlightedWord": "of the east"
+    },
+    {
+      "reference": "Isaiah 19:11",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 11,
+      "hebrewText": "בֶּן־ מַלְכֵי־  קֶֽדֶם׃",
+      "kjvText": "of the wise, the son of ancient kings?",
+      "highlightedWord": "of ancient"
+    },
+    {
+      "reference": "Isaiah 23:7",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 7,
+      "hebrewText": "עַלִּיזָ֑ה מִֽימֵי־  קֶ֤דֶם   קַדְמָתָהּ֙ יֹבִל֣וּהָ",
+      "kjvText": "[city], whose antiquity [is] of ancient days?",
+      "highlightedWord": "[is] of ancient"
+    },
+    {
+      "reference": "Isaiah 37:26",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 26,
+      "hebrewText": "עָשִׂ֔יתִי מִ֥ימֵי  קֶ֖דֶם   וִיצַרְתִּ֑יהָ עַתָּ֣ה",
+      "kjvText": "[how] I have done it; [and] of ancient times,",
+      "highlightedWord": "it; [and] of ancient"
+    },
+    {
+      "reference": "Isaiah 45:21",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 21,
+      "hebrewText": "הִשְׁמִיעַ֩ זֹ֨את  מִקֶּ֜דֶם   מֵאָ֣ז הִגִּידָ֗הּ",
+      "kjvText": "who hath declared this from ancient time? [who] hath told",
+      "highlightedWord": "this from ancient time?"
+    },
+    {
+      "reference": "Isaiah 46:10",
+      "book": "Isaiah",
+      "chapter": 46,
+      "verse": 10,
+      "hebrewText": "מֵֽרֵאשִׁית֙ אַחֲרִ֔ית  וּמִקֶּ֖דֶם   אֲשֶׁ֣ר לֹא־",
+      "kjvText": "from the beginning, and from ancient times [the things] that are not [yet] done,",
+      "highlightedWord": "and from ancient times"
+    },
+    {
+      "reference": "Isaiah 51:9",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 9,
+      "hebrewText": "ע֚וּרִי כִּ֣ימֵי  קֶ֔דֶם   דֹּר֖וֹת עוֹלָמִ֑ים",
+      "kjvText": "awake, as in the ancient days,",
+      "highlightedWord": "as in the ancient"
+    },
+    {
+      "reference": "Jeremiah 30:20",
+      "book": "Jeremiah",
+      "chapter": 30,
+      "verse": 20,
+      "hebrewText": "וְהָי֤וּ בָנָיו֙  כְּקֶ֔דֶם   וַעֲדָת֖וֹ לְפָנַ֣י",
+      "kjvText": "Their children also shall be as aforetime, and their congregation",
+      "highlightedWord": "also shall be as aforetime,"
+    },
+    {
+      "reference": "Jeremiah 46:26",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 26,
+      "hebrewText": "תִּשְׁכֹּ֥ן כִּֽימֵי־  קֶ֖דֶם   נְאֻם־ יְהוָֽה׃",
+      "kjvText": "as in the days of old, saith",
+      "highlightedWord": "of old,"
+    },
+    {
+      "reference": "Jeremiah 49:28",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 28,
+      "hebrewText": "אֶת־ בְּנֵי־  קֶֽדֶם׃",
+      "kjvText": "and spoil the men of the east.",
+      "highlightedWord": "of the east."
+    },
+    {
+      "reference": "Lamentations 1:7",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "הָי֖וּ מִ֣ימֵי  קֶ֑דֶם   בִּנְפֹ֧ל עַמָּ֣הּ",
+      "kjvText": "that she had in the days of old, when her people",
+      "highlightedWord": "of old,"
+    },
+    {
+      "reference": "Lamentations 2:17",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "צִוָּ֣ה מִֽימֵי־  קֶ֔דֶם   הָרַ֖ס וְלֹ֣א",
+      "kjvText": "in the days of old: he hath thrown down,",
+      "highlightedWord": "of old:"
+    },
+    {
+      "reference": "Lamentations 5:21",
+      "book": "Lamentations",
+      "chapter": 5,
+      "verse": 21,
+      "hebrewText": "חַדֵּ֥שׁ יָמֵ֖ינוּ  כְּקֶֽדֶם׃",
+      "kjvText": "renew our days as of old.",
+      "highlightedWord": "as of old."
+    },
+    {
+      "reference": "Ezekiel 8:16",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "יְהוָה֙ וּפְנֵיהֶ֣ם  קֵ֔דְמָה   וְהֵ֛מָּה מִשְׁתַּחֲוִיתֶ֥ם",
+      "kjvText": "and their faces toward the east; and they worshipped",
+      "highlightedWord": "toward the east;"
+    },
+    {
+      "reference": "Ezekiel 8:16",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "וְהֵ֛מָּה מִשְׁתַּחֲוִיתֶ֥ם  קֵ֖דְמָה   לַשָּֽׁמֶשׁ׃",
+      "kjvText": "the sun toward the east.",
+      "highlightedWord": "toward the east."
+    },
+    {
+      "reference": "Ezekiel 11:23",
+      "book": "Ezekiel",
+      "chapter": 11,
+      "verse": 23,
+      "hebrewText": "הָהָ֔ר אֲשֶׁ֖ר  מִקֶּ֥דֶם   לָעִֽיר׃",
+      "kjvText": "upon the mountain which [is] on the east side of the city.",
+      "highlightedWord": "which [is] on the east side"
+    },
+    {
+      "reference": "Ezekiel 25:4",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 4,
+      "hebrewText": "נֹתְנָ֨ךְ לִבְנֵי־  קֶ֜דֶם   לְמֽוֹרָשָׁ֗ה וְיִשְּׁב֤וּ",
+      "kjvText": "thee to the men of the east for a possession,",
+      "highlightedWord": "of the east"
+    },
+    {
+      "reference": "Ezekiel 25:10",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 10,
+      "hebrewText": "לִבְנֵי־  קֶ֙דֶם֙   עַל־ בְּנֵ֣י",
+      "kjvText": "Unto the men of the east with the Ammonites,",
+      "highlightedWord": "of the east"
+    },
+    {
+      "reference": "Ezekiel 45:7",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 7,
+      "hebrewText": "יָ֔מָּה וּמִפְּאַת־  קֵ֖דְמָה   קָדִ֑ימָה וְאֹ֗רֶךְ",
+      "kjvText": "westward, and from the east side",
+      "highlightedWord": "and from the east"
+    },
+    {
+      "reference": "Jonah 4:5",
+      "book": "Jonah",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "הָעִ֔יר וַיֵּ֖שֶׁב  מִקֶּ֣דֶם   לָעִ֑יר וַיַּעַשׂ֩",
+      "kjvText": "and sat on the east side of the city,",
+      "highlightedWord": "on the east side"
+    },
+    {
+      "reference": "Micah 5:2",
+      "book": "Micah",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "בְּיִשְׂרָאֵ֑ל וּמוֹצָאֹתָ֥יו  מִקֶּ֖דֶם   מִימֵ֥י עוֹלָֽם׃",
+      "kjvText": "whose goings forth [have been] from of old, from everlasting.",
+      "highlightedWord": "[have been] from of old,"
+    },
+    {
+      "reference": "Micah 7:20",
+      "book": "Micah",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "לַאֲבֹתֵ֖ינוּ מִ֥ימֵי  קֶֽדֶם׃",
+      "kjvText": "unto our fathers from the days of old.",
+      "highlightedWord": "of old."
+    },
+    {
+      "reference": "Habakkuk 1:12",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "הֲל֧וֹא אַתָּ֣ה  מִקֶּ֗דֶם   יְהוָ֧ה אֱלֹהַ֛י",
+      "kjvText": "[Art] thou not from everlasting, O LORD",
+      "highlightedWord": "[Art] thou not from everlasting,"
+    },
+    {
+      "reference": "Zechariah 14:4",
+      "book": "Zechariah",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "פְּנֵ֥י יְרוּשָׁלִַם֮  מִקֶּדֶם֒   וְנִבְקַע֩ הַ֨ר",
+      "kjvText": "Jerusalem on the east, and the mount",
+      "highlightedWord": "on the east,"
+    }
+  ]
+}

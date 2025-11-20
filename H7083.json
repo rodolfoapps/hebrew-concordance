@@ -1,0 +1,35 @@
+{
+  "number": "H7083",
+  "lemma": "קֶ֫סֶת",
+  "translit": "qeseth",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 9:2",
+      "book": "Ezekiel",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "לָבֻ֣שׁ בַּדִּ֔ים  וְקֶ֥סֶת   הַסֹּפֵ֖ר בְּמָתְנָ֑יו",
+      "kjvText": "with a writer's inkhorn by his side:",
+      "highlightedWord": "inkhorn"
+    },
+    {
+      "reference": "Ezekiel 9:3",
+      "book": "Ezekiel",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "הַבַּדִּ֔ים אֲשֶׁ֛ר  קֶ֥סֶת   הַסֹּפֵ֖ר בְּמָתְנָֽיו׃",
+      "kjvText": "which [had] the writer's inkhorn by his side;",
+      "highlightedWord": "inkhorn"
+    },
+    {
+      "reference": "Ezekiel 9:11",
+      "book": "Ezekiel",
+      "chapter": 9,
+      "verse": 11,
+      "hebrewText": "הַבַּדִּ֗ים אֲשֶׁ֤ר  הַקֶּ֙סֶת֙   בְּמָתְנָ֔יו מֵשִׁ֥יב",
+      "kjvText": "with linen, which [had] the inkhorn by his side,",
+      "highlightedWord": "which [had] the inkhorn"
+    }
+  ]
+}

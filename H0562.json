@@ -1,0 +1,62 @@
+{
+  "number": "H0562",
+  "lemma": "אֹ֫מֶר",
+  "translit": "omer",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Job 22:28",
+      "book": "Job",
+      "chapter": 22,
+      "verse": 28,
+      "hebrewText": "וְֽתִגְזַר־  א֭וֹמֶר   וְיָ֣קָם לָ֑ךְ",
+      "kjvText": "Thou shalt also decree a thing, and it shall be established",
+      "highlightedWord": "a thing,"
+    },
+    {
+      "reference": "Psalm 19:2",
+      "book": "Psalm",
+      "chapter": 19,
+      "verse": 2,
+      "hebrewText": "לְ֭יוֹם יַבִּ֣יעַֽ  אֹ֑מֶר   וְלַ֥יְלָה לְּ֝לַ֗יְלָה",
+      "kjvText": "uttereth speech, and night",
+      "highlightedWord": "speech,"
+    },
+    {
+      "reference": "Psalm 19:3",
+      "book": "Psalm",
+      "chapter": 19,
+      "verse": 3,
+      "hebrewText": "אֵֽין־  אֹ֭מֶר   וְאֵ֣ין דְּבָרִ֑ים",
+      "kjvText": "[There is] no speech nor language,",
+      "highlightedWord": "[There is] no speech"
+    },
+    {
+      "reference": "Psalm 68:11",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 11,
+      "hebrewText": "אֲדֹנָ֥י יִתֶּן־  אֹ֑מֶר   הַֽ֝מְבַשְּׂר֗וֹת צָבָ֥א",
+      "kjvText": "gave the word: great",
+      "highlightedWord": "the word:"
+    },
+    {
+      "reference": "Psalm 77:8",
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 8,
+      "hebrewText": "חַסְדּ֑וֹ גָּ֥מַר  אֹ֝֗מֶר   לְדֹ֣ר וָדֹֽר׃",
+      "kjvText": "for ever? doth [his] promise fail",
+      "highlightedWord": "doth [his] promise"
+    },
+    {
+      "reference": "Habakkuk 3:9",
+      "book": "Habakkuk",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "שְׁבֻע֥וֹת מַטּ֖וֹת  אֹ֣מֶר   סֶ֑לָה נְהָר֖וֹת",
+      "kjvText": "of the tribes, [even thy] word. Selah.",
+      "highlightedWord": "[even thy] word."
+    }
+  ]
+}

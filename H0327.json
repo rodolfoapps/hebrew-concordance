@@ -1,0 +1,26 @@
+{
+  "number": "H0327",
+  "lemma": "אֲחַשְׁתְּרָנִים",
+  "translit": "achashteran",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Esther 8:10",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "רֹכְבֵ֤י הָרֶ֙כֶשׁ֙  הָֽאֲחַשְׁתְּרָנִ֔ים   בְּנֵ֖י הָֽרַמָּכִֽים׃",
+      "kjvText": "on mules, camels, [and] young",
+      "highlightedWord": "camels,"
+    },
+    {
+      "reference": "Esther 8:14",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "רֹכְבֵ֤י הָרֶ֙כֶשׁ֙  הָֽאֲחַשְׁתְּרָנִ֔ים   יָֽצְא֛וּ מְבֹהָלִ֥ים",
+      "kjvText": "upon mules [and] camels went out,",
+      "highlightedWord": "[and] camels"
+    }
+  ]
+}

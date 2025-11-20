@@ -1,0 +1,26 @@
+{
+  "number": "H1863",
+  "lemma": "דַּרְדַּר",
+  "translit": "dardar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 3:18",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "וְק֥וֹץ  וְדַרְדַּ֖ר   תַּצְמִ֣יחַֽ לָ֑ךְ",
+      "kjvText": "Thorns also and thistles shall it bring forth",
+      "highlightedWord": "and thistles"
+    },
+    {
+      "reference": "Hosea 10:8",
+      "book": "Hosea",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "יִשְׂרָאֵ֔ל ק֣וֹץ  וְדַרְדַּ֔ר   יַעֲלֶ֖ה עַל־",
+      "kjvText": "the thorn and the thistle shall come up",
+      "highlightedWord": "and the thistle"
+    }
+  ]
+}

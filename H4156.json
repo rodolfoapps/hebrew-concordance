@@ -1,0 +1,71 @@
+{
+  "number": "H4156",
+  "lemma": "מוֹעֵצוֹת",
+  "translit": "moetsah",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Psalm 5:10",
+      "book": "Psalm",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "אֱ‍ֽלֹהִ֗ים יִפְּלוּ֮  מִֽמֹּעֲצ֪וֹתֵ֫יהֶ֥ם   בְּרֹ֣ב פִּ֭שְׁעֵיהֶם",
+      "kjvText": "let them fall by their own counsels; cast them out",
+      "highlightedWord": "by their own counsels;"
+    },
+    {
+      "reference": "Psalm 81:12",
+      "book": "Psalm",
+      "chapter": 81,
+      "verse": 12,
+      "hebrewText": "לִבָּ֑ם יֵ֝לְכ֗וּ  בְּֽמוֹעֲצוֹתֵיהֶֽם׃",
+      "kjvText": "[and] they walked in their own counsels.",
+      "highlightedWord": "in their own counsels."
+    },
+    {
+      "reference": "Proverbs 1:31",
+      "book": "Proverbs",
+      "chapter": 1,
+      "verse": 31,
+      "hebrewText": "מִפְּרִ֣י דַרְכָּ֑ם  וּֽמִמֹּעֲצֹ֖תֵיהֶ֣ם   יִשְׂבָּֽעוּ׃",
+      "kjvText": "and be filled with their own devices.",
+      "highlightedWord": "with their own devices."
+    },
+    {
+      "reference": "Proverbs 22:20",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 20,
+      "hebrewText": "(שָׁלִישִׁ֑ים ק)  בְּמ֖וֹעֵצֹ֣ת   וָדָֽעַת׃",
+      "kjvText": "excellent things in counsels and knowledge,",
+      "highlightedWord": "in counsels"
+    },
+    {
+      "reference": "Jeremiah 7:24",
+      "book": "Jeremiah",
+      "chapter": 7,
+      "verse": 24,
+      "hebrewText": "אָזְנָ֔ם וַיֵּֽלְכוּ֙  בְּמֹ֣עֵצ֔וֹת   בִּשְׁרִר֖וּת לִבָּ֣ם",
+      "kjvText": "but walked in the counsels [and] in the imagination",
+      "highlightedWord": "in the counsels"
+    },
+    {
+      "reference": "Hosea 11:6",
+      "book": "Hosea",
+      "chapter": 11,
+      "verse": 6,
+      "hebrewText": "בַדָּ֖יו וְאָכָ֑לָה  מִֽמֹּעֲצ֖וֹתֵיהֶֽם׃",
+      "kjvText": "and devour [them], because of their own counsels.",
+      "highlightedWord": "[them], because of their own counsels."
+    },
+    {
+      "reference": "Micah 6:16",
+      "book": "Micah",
+      "chapter": 6,
+      "verse": 16,
+      "hebrewText": "אַחְאָ֔ב וַתֵּלְכ֖וּ  בְּמֹֽעֲצוֹתָ֑ם   לְמַעַן֩ תִּתִּ֨י",
+      "kjvText": "and ye walk in their counsels; that I should make",
+      "highlightedWord": "in their counsels;"
+    }
+  ]
+}

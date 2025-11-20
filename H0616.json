@@ -1,0 +1,44 @@
+{
+  "number": "H0616",
+  "lemma": "אַסִּיר",
+  "translit": "assir",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 79:11",
+      "book": "Psalm",
+      "chapter": 79,
+      "verse": 11,
+      "hebrewText": "לְפָנֶיךָ֮ אֶנְקַ֪ת  אָ֫סִ֥יר   כְּגֹ֥דֶל זְרוֹעֲךָ֑",
+      "kjvText": "bow down under the prisoners, and they shall fall",
+      "highlightedWord": "under the prisoners,"
+    },
+    {
+      "reference": "Isaiah 10:4",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 4,
+      "hebrewText": "כָרַע֙ תַּ֣חַת  אַסִּ֔יר   וְתַ֥חַת הֲרוּגִ֖ים",
+      "kjvText": "bow down under the prisoners, and they shall fall",
+      "highlightedWord": "under the prisoners,"
+    },
+    {
+      "reference": "Isaiah 24:22",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 22,
+      "hebrewText": "וְאֻסְּפ֨וּ אֲסֵפָ֤ה  אַסִּיר֙   עַל־ בּ֔וֹר",
+      "kjvText": "And they shall be gathered together, [as] prisoners are gathered",
+      "highlightedWord": "[as] prisoners"
+    },
+    {
+      "reference": "Isaiah 42:7",
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 7,
+      "hebrewText": "לְהוֹצִ֤יא מִמַּסְגֵּר֙  אַסִּ֔יר   מִבֵּ֥ית כֶּ֖לֶא",
+      "kjvText": "to bring out the prisoners from the prison,",
+      "highlightedWord": "the prisoners"
+    }
+  ]
+}

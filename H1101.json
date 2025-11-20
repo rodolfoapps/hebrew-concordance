@@ -1,0 +1,395 @@
+{
+  "number": "H1101",
+  "lemma": "בָּלַל",
+  "translit": "balal",
+  "totalOccurrences": 43,
+  "occurrences": [
+    {
+      "reference": "Genesis 11:7",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "הָ֚בָה נֵֽרְדָ֔ה  וְנָבְלָ֥ה   שָׁ֖ם שְׂפָתָ֑ם",
+      "kjvText": "let us go down, and there confound their language,",
+      "highlightedWord": "and there confound"
+    },
+    {
+      "reference": "Genesis 11:9",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 9,
+      "hebrewText": "כִּי־ שָׁ֛ם  בָּלַ֥ל   יְהוָ֖ה שְׂפַ֣ת",
+      "kjvText": "because the LORD did there confound the language",
+      "highlightedWord": "did there confound"
+    },
+    {
+      "reference": "Exodus 29:2",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 2,
+      "hebrewText": "וְחַלֹּ֤ת מַצֹּת֙  בְּלוּלֹ֣ת   בַּשֶּׁ֔מֶן וּרְקִיקֵ֥י",
+      "kjvText": "unleavened tempered with oil,",
+      "highlightedWord": "tempered"
+    },
+    {
+      "reference": "Exodus 29:40",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 40,
+      "hebrewText": "וְעִשָּׂרֹ֨ן סֹ֜לֶת  בָּל֨וּל   בְּשֶׁ֤מֶן כָּתִית֙",
+      "kjvText": "deal of flour mingled with the fourth part",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Leviticus 2:4",
+      "book": "Leviticus",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "חַלּ֤וֹת מַצֹּת֙  בְּלוּלֹ֣ת   בַּשֶּׁ֔מֶן וּרְקִיקֵ֥י",
+      "kjvText": "of fine flour mingled with oil,",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Leviticus 2:5",
+      "book": "Leviticus",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "קָרְבָּנֶ֑ךָ סֹ֛לֶת  בְּלוּלָ֥ה   בַשֶּׁ֖מֶן מַצָּ֥ה",
+      "kjvText": "unleavened, mingled with oil.",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Leviticus 7:10",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "וְכָל־ מִנְחָ֥ה  בְלוּלָֽה־   בַשֶּׁ֖מֶן וַחֲרֵבָ֑ה",
+      "kjvText": "And every meat offering, mingled with oil,",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Leviticus 7:12",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "חַלּ֤וֹת מַצּוֹת֙  בְּלוּלֹ֣ת   בַּשֶּׁ֔מֶן וּרְקִיקֵ֥י",
+      "kjvText": "cakes mingled with oil,",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Leviticus 7:12",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "מֻרְבֶּ֔כֶת חַלֹּ֖ת  בְּלוּלֹ֥ת   בַּשָּֽׁמֶן׃",
+      "kjvText": "and cakes mingled with oil,",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Leviticus 9:4",
+      "book": "Leviticus",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "יְהוָ֔ה וּמִנְחָ֖ה  בְּלוּלָ֣ה   בַשָּׁ֑מֶן כִּ֣י",
+      "kjvText": "and a meat offering mingled with oil:",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Leviticus 14:10",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 10,
+      "hebrewText": "סֹ֤לֶת מִנְחָה֙  בְּלוּלָ֣ה   בַשֶּׁ֔מֶן וְלֹ֥ג",
+      "kjvText": "[for] a meat offering, mingled with oil,",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Leviticus 14:21",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 21,
+      "hebrewText": "סֹ֜לֶת אֶחָ֨ד  בָּל֥וּל   בַּשֶּׁ֛מֶן לְמִנְחָ֖ה",
+      "kjvText": "of fine flour mingled with oil",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Leviticus 23:13",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "עֶשְׂרֹנִ֜ים סֹ֣לֶת  בְּלוּלָ֥ה   בַשֶּׁ֛מֶן אִשֶּׁ֥ה",
+      "kjvText": "of fine flour mingled with oil,",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 6:15",
+      "book": "Numbers",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "סֹ֤לֶת חַלֹּת֙  בְּלוּלֹ֣ת   בַּשֶּׁ֔מֶן וּרְקִיקֵ֥י",
+      "kjvText": "of fine flour mingled with oil,",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 7:13",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "מְלֵאִ֗ים סֹ֛לֶת  בְּלוּלָ֥ה   בַשֶּׁ֖מֶן לְמִנְחָֽה׃",
+      "kjvText": "of fine flour mingled with oil",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 7:19",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "מְלֵאִ֗ים סֹ֛לֶת  בְּלוּלָ֥ה   בַשֶּׁ֖מֶן לְמִנְחָֽה׃",
+      "kjvText": "of fine flour mingled with oil",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 7:25",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 25,
+      "hebrewText": "מְלֵאִ֗ים סֹ֛לֶת  בְּלוּלָ֥ה   בַשֶּׁ֖מֶן לְמִנְחָֽה׃",
+      "kjvText": "of fine flour mingled with oil",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 7:31",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 31,
+      "hebrewText": "מְלֵאִ֗ים סֹ֛לֶת  בְּלוּלָ֥ה   בַשֶּׁ֖מֶן לְמִנְחָֽה׃",
+      "kjvText": "of fine flour mingled with oil",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 7:37",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 37,
+      "hebrewText": "מְלֵאִ֗ים סֹ֛לֶת  בְּלוּלָ֥ה   בַשֶּׁ֖מֶן לְמִנְחָֽה׃",
+      "kjvText": "of fine flour mingled with oil",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 7:43",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 43,
+      "hebrewText": "מְלֵאִ֗ים סֹ֛לֶת  בְּלוּלָ֥ה   בַשֶּׁ֖מֶן לְמִנְחָֽה׃",
+      "kjvText": "of fine flour mingled with oil",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 7:49",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 49,
+      "hebrewText": "מְלֵאִ֗ים סֹ֛לֶת  בְּלוּלָ֥ה   בַשֶּׁ֖מֶן לְמִנְחָֽה׃",
+      "kjvText": "of fine flour mingled with oil",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 7:55",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 55,
+      "hebrewText": "מְלֵאִ֗ים סֹ֛לֶת  בְּלוּלָ֥ה   בַשֶּׁ֖מֶן לְמִנְחָֽה",
+      "kjvText": "of fine flour mingled with oil",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 7:61",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 61,
+      "hebrewText": "מְלֵאִ֗ים סֹ֛לֶת  בְּלוּלָ֥ה   בַשֶּׁ֖מֶן לְמִנְחָֽה׃",
+      "kjvText": "of fine flour mingled with oil",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 7:67",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 67,
+      "hebrewText": "מְלֵאִ֗ים סֹ֛לֶת  בְּלוּלָ֥ה   בַשֶּׁ֖מֶן לְמִנְחָֽה׃",
+      "kjvText": "of fine flour mingled with oil",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 7:73",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 73,
+      "hebrewText": "מְלֵאִ֗ים סֹ֛לֶת  בְּלוּלָ֥ה   בַשֶּׁ֖מֶן לְמִנְחָֽה׃",
+      "kjvText": "of fine flour mingled with oil",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 7:79",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 79,
+      "hebrewText": "מְלֵאִ֗ים סֹ֛לֶת  בְּלוּלָ֥ה   בַשֶּׁ֖מֶן לְמִנְחָֽה׃",
+      "kjvText": "of fine flour mingled with oil",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 8:8",
+      "book": "Numbers",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "וּמִנְחָת֔וֹ סֹ֖לֶת  בְּלוּלָ֣ה   בַשָּׁ֑מֶן וּפַר־",
+      "kjvText": "[even] fine flour mingled with oil,",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 15:4",
+      "book": "Numbers",
+      "chapter": 15,
+      "verse": 4,
+      "hebrewText": "סֹ֣לֶת עִשָּׂר֔וֹן  בָּל֕וּל   בִּרְבִעִ֥ית הַהִ֖ין",
+      "kjvText": "of flour mingled with the fourth",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 15:6",
+      "book": "Numbers",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "שְׁנֵ֣י עֶשְׂרֹנִ֑ים  בְּלוּלָ֥ה   בַשֶּׁ֖מֶן שְׁלִשִׁ֥ית",
+      "kjvText": "of flour mingled with the third",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 15:9",
+      "book": "Numbers",
+      "chapter": 15,
+      "verse": 9,
+      "hebrewText": "שְׁלֹשָׁ֣ה עֶשְׂרֹנִ֑ים  בָּל֥וּל   בַּשֶּׁ֖מֶן חֲצִ֥י",
+      "kjvText": "of flour mingled with half",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 28:5",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 5,
+      "hebrewText": "סֹ֖לֶת לְמִנְחָ֑ה  בְּלוּלָ֛ה   בְּשֶׁ֥מֶן כָּתִ֖ית",
+      "kjvText": "for a meat offering, mingled with the fourth",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 28:9",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 9,
+      "hebrewText": "סֹ֧לֶת מִנְחָ֛ה  בְּלוּלָ֥ה   בַשֶּׁ֖מֶן וְנִסְכּֽוֹ׃",
+      "kjvText": "[for] a meat offering, mingled with oil,",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 28:12",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 12,
+      "hebrewText": "סֹ֤לֶת מִנְחָה֙  בְּלוּלָ֣ה   בַשֶּׁ֔מֶן לַפָּ֖ר",
+      "kjvText": "[for] a meat offering, mingled with oil,",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 28:12",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 12,
+      "hebrewText": "סֹ֤לֶת מִנְחָה֙  בְּלוּלָ֣ה   בַשֶּׁ֔מֶן לָאַ֖יִל",
+      "kjvText": "[for] a meat offering, mingled with oil,",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 28:13",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 13,
+      "hebrewText": "סֹ֤לֶת מִנְחָה֙  בְּלוּלָ֣ה   בַשֶּׁ֔מֶן לַכֶּ֖בֶשׂ",
+      "kjvText": "of flour mingled with oil",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 28:20",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 20,
+      "hebrewText": "וּמִ֨נְחָתָ֔ם סֹ֖לֶת  בְּלוּלָ֣ה   בַשָּׁ֑מֶן שְׁלֹשָׁ֨ה",
+      "kjvText": "[shall be of] flour mingled with oil:",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 28:28",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 28,
+      "hebrewText": "וּמִנְחָתָ֔ם סֹ֖לֶת  בְּלוּלָ֣ה   בַשָּׁ֑מֶן שְׁלֹשָׁ֤ה",
+      "kjvText": "of flour mingled with oil,",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 29:3",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 3,
+      "hebrewText": "וּמִנְחָתָ֔ם סֹ֖לֶת  בְּלוּלָ֣ה   בַשָּׁ֑מֶן שְׁלֹשָׁ֤ה",
+      "kjvText": "[shall be of] flour mingled with oil,",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 29:9",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 9,
+      "hebrewText": "וּמִנְחָתָ֔ם סֹ֖לֶת  בְּלוּלָ֣ה   בַשָּׁ֑מֶן שְׁלֹשָׁ֤ה",
+      "kjvText": "[shall be of] flour mingled with oil,",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Numbers 29:14",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 14,
+      "hebrewText": "וּמִנְחָתָ֔ם סֹ֖לֶת  בְּלוּלָ֣ה   בַשָּׁ֑מֶן שְׁלֹשָׁ֨ה",
+      "kjvText": "[shall be of] flour mingled with oil,",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Judges 19:21",
+      "book": "Judges",
+      "chapter": 19,
+      "verse": 21,
+      "hebrewText": "[וַיִּבֹּול כ]  (וַיָּ֖בָל   ק) לַחֲמוֹרִ֑ים",
+      "kjvText": "him into his house, and gave provender unto the asses:",
+      "highlightedWord": "and gave provender"
+    },
+    {
+      "reference": "Psalm 92:10",
+      "book": "Psalm",
+      "chapter": 92,
+      "verse": 10,
+      "hebrewText": "כִּרְאֵ֣ים קַרְנִ֑י  בַּ֝לֹּתִ֗י   בְּשֶׁ֣מֶן רַעֲנָֽן׃",
+      "kjvText": "like [the horn of] an unicorn: I shall be anointed with fresh",
+      "highlightedWord": "I shall be anointed"
+    },
+    {
+      "reference": "Hosea 7:8",
+      "book": "Hosea",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "בָּעַמִּ֖ים ה֣וּא  יִתְבּוֹלָ֑ל   אֶפְרַ֛יִם הָיָ֥ה",
+      "kjvText": "Ephraim, he hath mixed himself among the people;",
+      "highlightedWord": "he hath mixed"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H4590",
+  "lemma": "מַעַזְיָה",
+  "translit": "Maazyah or Maazyahu",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 24:18",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 18,
+      "hebrewText": "שְׁלֹשָׁ֣ה וְעֶשְׂרִ֔ים  לְמַֽעַזְיָ֖הוּ   אַרְבָּעָ֥ה וְעֶשְׂרִֽים׃",
+      "kjvText": "the four and twentieth to Maaziah.",
+      "highlightedWord": "to Maaziah."
+    },
+    {
+      "reference": "Nehemiah 10:8",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "מַֽעַזְיָ֥ה   בִלְגַּ֖י שְׁמַֽעְיָ֑ה",
+      "kjvText": "Maaziah, Bilgai, Shemaiah:",
+      "highlightedWord": "Maaziah,"
+    }
+  ]
+}

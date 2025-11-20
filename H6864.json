@@ -1,0 +1,26 @@
+{
+  "number": "H6864",
+  "lemma": "צֹר",
+  "translit": "tsor",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 4:25",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 25,
+      "hebrewText": "וַתִּקַּ֨ח צִפֹּרָ֜ה  צֹ֗ר   וַתִּכְרֹת֙ אֶת־",
+      "kjvText": "took a sharp stone, and cut off",
+      "highlightedWord": "a sharp stone,"
+    },
+    {
+      "reference": "Ezekiel 3:9",
+      "book": "Ezekiel",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "כְּשָׁמִ֛יר חָזָ֥ק  מִצֹּ֖ר   נָתַ֣תִּי מִצְחֶ֑ךָ",
+      "kjvText": "harder than flint have I made",
+      "highlightedWord": "than flint"
+    }
+  ]
+}

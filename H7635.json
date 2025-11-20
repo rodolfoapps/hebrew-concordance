@@ -1,0 +1,26 @@
+{
+  "number": "H7635",
+  "lemma": "שְׁבִילֵי",
+  "translit": "shebil or shebul",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 77:19",
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 19,
+      "hebrewText": "[וּשְׁבִילֶיךָ כ]  (וּֽ֭שְׁבִֽילְךָ   ק) בְּמַ֣יִם",
+      "kjvText": "[is] in the sea, and thy path in the great",
+      "highlightedWord": "and thy path"
+    },
+    {
+      "reference": "Jeremiah 18:15",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 15,
+      "hebrewText": "וַיַּכְשִׁל֤וּם בְּדַרְכֵיהֶם֙  שְׁבִילֵ֣י   עוֹלָ֔ם לָלֶ֣כֶת",
+      "kjvText": "[from] the ancient paths, to walk",
+      "highlightedWord": "paths,"
+    }
+  ]
+}

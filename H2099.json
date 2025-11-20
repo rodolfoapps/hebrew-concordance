@@ -1,0 +1,26 @@
+{
+  "number": "H2099",
+  "lemma": "זִו",
+  "translit": "Ziv",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 6:1",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "הָרְבִיעִ֜ית בְּחֹ֣דֶשׁ  זִ֗ו   ה֚וּא הַחֹ֣דֶשׁ",
+      "kjvText": "in the month Zif, which [is] the second",
+      "highlightedWord": "Zif,"
+    },
+    {
+      "reference": "1 Kings 6:37",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 37,
+      "hebrewText": "יְהוָ֑ה בְּיֶ֖רַח  זִֽו׃",
+      "kjvText": "laid, in the month Zif:",
+      "highlightedWord": "Zif:"
+    }
+  ]
+}

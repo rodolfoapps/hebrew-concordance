@@ -1,0 +1,26 @@
+{
+  "number": "H0419",
+  "lemma": "אֶלְדָּד",
+  "translit": "Eldad",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 11:26",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 26,
+      "hebrewText": "שֵׁ֣ם הָאֶחָ֣ד ׀  אֶלְדָּ֡ד   וְשֵׁם֩ הַשֵּׁנִ֨י",
+      "kjvText": "of the one [was] Eldad, and the name",
+      "highlightedWord": "[was] Eldad,"
+    },
+    {
+      "reference": "Numbers 11:27",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 27,
+      "hebrewText": "לְמֹשֶׁ֖ה וַיֹּאמַ֑ר  אֶלְדָּ֣ד   וּמֵידָ֔ד מִֽתְנַבְּאִ֖ים",
+      "kjvText": "and said, Eldad and Medad",
+      "highlightedWord": "Eldad"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H2813",
+  "lemma": "חֲשַׁבְנְיָה",
+  "translit": "Chashabneyah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 3:10",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "חַטּ֖וּשׁ בֶּן־  חֲשַׁבְנְיָֽה׃",
+      "kjvText": "Hattush the son of Hashabniah.",
+      "highlightedWord": "of Hashabniah."
+    },
+    {
+      "reference": "Nehemiah 9:5",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "וְ֠קַדְמִיאֵל בָּנִ֨י  חֲשַׁבְנְיָ֜ה   שֵׁרֵֽבְיָ֤ה הֽוֹדִיָּה֙",
+      "kjvText": "Bani, Hashabniah, Sherebiah,",
+      "highlightedWord": "Hashabniah,"
+    }
+  ]
+}

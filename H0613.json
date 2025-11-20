@@ -1,0 +1,35 @@
+{
+  "number": "H0613",
+  "lemma": "אֱסוּר",
+  "translit": "esur",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 7:26",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 26,
+      "hebrewText": "לַעֲנָ֥שׁ נִכְסִ֖ין  וְלֶאֱסוּרִֽין׃   פ",
+      "kjvText": "of goods, or to imprisonment.",
+      "highlightedWord": "or to imprisonment."
+    },
+    {
+      "reference": "Daniel 4:15",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "בְּאַרְעָ֣א שְׁבֻ֔קוּ  וּבֶֽאֱסוּר֙   דִּֽי־ פַרְזֶ֣ל",
+      "kjvText": "in the earth, even with a band of iron",
+      "highlightedWord": "even with a band"
+    },
+    {
+      "reference": "Daniel 4:23",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "בְּאַרְעָ֣א שְׁבֻ֔קוּ  וּבֶאֱסוּר֙   דִּֽי־ פַרְזֶ֣ל",
+      "kjvText": "thereof in the earth, even with a band of iron",
+      "highlightedWord": "even with a band"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H8240",
+  "lemma": "שְׁפַתָּ֫יִם",
+  "translit": "shaphath",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 68:13",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 13,
+      "hebrewText": "תִּשְׁכְּבוּן֮ בֵּ֪ין  שְׁפַ֫תָּ֥יִם   כַּנְפֵ֣י י֭וֹנָה",
+      "kjvText": "Though ye have lien among the pots, [yet shall ye be as] the wings",
+      "highlightedWord": "among the pots,"
+    },
+    {
+      "reference": "Ezekiel 40:43",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 43,
+      "hebrewText": "וְהַֽשְׁפַתַּ֗יִם   טֹ֧פַח אֶחָ֛ד",
+      "kjvText": "And within [were] hooks, an hand",
+      "highlightedWord": "[were] hooks,"
+    }
+  ]
+}

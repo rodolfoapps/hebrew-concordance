@@ -1,0 +1,26 @@
+{
+  "number": "H8232",
+  "lemma": "שְׁפַר",
+  "translit": "shephar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:2",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "(עִלָּאָ֑ה ק)  שְׁפַ֥ר   קָֽדָמַ֖י לְהַחֲוָיָֽה׃",
+      "kjvText": "I thought it good to shew",
+      "highlightedWord": "it good"
+    },
+    {
+      "reference": "Daniel 4:27",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 27,
+      "hebrewText": "מַלְכָּ֗א מִלְכִּי֙  יִשְׁפַּ֣ר   [עֲלַיִךְ כ]",
+      "kjvText": "let my counsel be acceptable unto thee,",
+      "highlightedWord": "be acceptable"
+    }
+  ]
+}

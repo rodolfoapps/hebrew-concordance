@@ -1,0 +1,44 @@
+{
+  "number": "H0344",
+  "lemma": "אַיָּה",
+  "translit": "ayyah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:14",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 14,
+      "hebrewText": "הַ֨דָּאָ֔ה וְאֶת־  הָאַיָּ֖ה   לְמִינָֽהּ׃",
+      "kjvText": "And the vulture, and the kite after his kind;",
+      "highlightedWord": "and the kite"
+    },
+    {
+      "reference": "Deuteronomy 14:13",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "וְהָרָאָה֙ וְאֶת־  הָ֣אַיָּ֔ה   וְהַדַּיָּ֖ה לְמִינָֽהּ׃",
+      "kjvText": "And the glede, and the kite, and the vulture",
+      "highlightedWord": "and the kite,"
+    },
+    {
+      "reference": "Job 15:23",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 23,
+      "hebrewText": "ה֣וּא לַלֶּ֣חֶם  אַיֵּ֑ה   יָדַ֓ע ׀ כִּֽי־",
+      "kjvText": "knoweth, and which the vulture's eye",
+      "highlightedWord": "and which the vulture's"
+    },
+    {
+      "reference": "Job 28:7",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 7,
+      "hebrewText": "שְׁ֝זָפַ֗תּוּ עֵ֣ין  אַיָּֽה׃",
+      "kjvText": "knoweth, and which the vulture's eye",
+      "highlightedWord": "and which the vulture's"
+    }
+  ]
+}

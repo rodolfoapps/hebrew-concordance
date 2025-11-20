@@ -1,0 +1,44 @@
+{
+  "number": "H4109",
+  "lemma": "מַהֲלָך",
+  "translit": "mahalak",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 2:6",
+      "book": "Nehemiah",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "מָתַ֛י יִהְיֶ֥ה  מַֽהֲלָכֲךָ֖   וּמָתַ֣י תָּשׁ֑וּב",
+      "kjvText": "by him,) For how long shall thy journey be? and when wilt thou return?",
+      "highlightedWord": "For how long shall thy journey"
+    },
+    {
+      "reference": "Ezekiel 42:4",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 4,
+      "hebrewText": "וְלִפְנֵ֨י הַלְּשָׁכ֜וֹת  מַהֲלַךְ֩   עֶ֨שֶׂר אַמּ֥וֹת",
+      "kjvText": "the chambers [was] a walk of ten",
+      "highlightedWord": "[was] a walk"
+    },
+    {
+      "reference": "Jonah 3:3",
+      "book": "Jonah",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "גְּדוֹלָה֙ לֵֽאלֹהִ֔ים  מַהֲלַ֖ךְ   שְׁלֹ֥שֶׁת יָמִֽים׃",
+      "kjvText": "of three days' journey.",
+      "highlightedWord": "journey."
+    },
+    {
+      "reference": "Jonah 3:4",
+      "book": "Jonah",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "לָב֣וֹא בָעִ֔יר  מַהֲלַ֖ךְ   י֣וֹם אֶחָ֑ד",
+      "kjvText": "day's journey, and he cried,",
+      "highlightedWord": "journey,"
+    }
+  ]
+}

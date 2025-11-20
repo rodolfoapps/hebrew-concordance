@@ -1,0 +1,35 @@
+{
+  "number": "H1695",
+  "lemma": "דָּבֵק",
+  "translit": "dabeq",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 4:4",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "וְאַתֶּם֙  הַדְּבֵקִ֔ים   בַּיהוָ֖ה אֱלֹהֵיכֶ֑ם",
+      "kjvText": "But ye that did cleave unto the LORD",
+      "highlightedWord": "But ye that did cleave"
+    },
+    {
+      "reference": "2 Chronicles 3:12",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "אַמּ֣וֹת חָמֵ֔שׁ  דְּבֵקָ֕ה   לִכְנַ֖ף הַכְּר֥וּב",
+      "kjvText": "cubits [also], joining to the wing",
+      "highlightedWord": "[also], joining"
+    },
+    {
+      "reference": "Proverbs 18:24",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 24,
+      "hebrewText": "וְיֵ֥שׁ אֹ֝הֵ֗ב  דָּבֵ֥ק   מֵאָֽח׃",
+      "kjvText": "a friend [that] sticketh closer than a brother.",
+      "highlightedWord": "[that] sticketh closer"
+    }
+  ]
+}

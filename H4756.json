@@ -1,0 +1,44 @@
+{
+  "number": "H4756",
+  "lemma": "מָרֵא",
+  "translit": "mare",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:47",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 47,
+      "hebrewText": "אֱלָ֧הּ אֱלָהִ֛ין  וּמָרֵ֥א   מַלְכִ֖ין וְגָלֵ֣ה",
+      "kjvText": "of gods, and a Lord of kings,",
+      "highlightedWord": "and a Lord"
+    },
+    {
+      "reference": "Daniel 4:19",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 19,
+      "hebrewText": "[מָרְאִי כ]  (מָרִ֕י   ק) חֶלְמָ֥א",
+      "kjvText": "and said, My lord, the dream",
+      "highlightedWord": "My lord,"
+    },
+    {
+      "reference": "Daniel 4:24",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 24,
+      "hebrewText": "[מַרְאִי כ]  (מָרִ֥י   ק) מַלְכָּֽא׃",
+      "kjvText": "which is come upon my lord the king:",
+      "highlightedWord": "my lord"
+    },
+    {
+      "reference": "Daniel 5:23",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 23,
+      "hebrewText": "וְעַ֣ל  מָרֵֽא־   שְׁמַיָּ֣א ׀ הִתְרוֹמַ֡מְתָּ",
+      "kjvText": "thyself against the Lord of heaven;",
+      "highlightedWord": "the Lord"
+    }
+  ]
+}

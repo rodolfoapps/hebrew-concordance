@@ -1,0 +1,44 @@
+{
+  "number": "H7119",
+  "lemma": "קַר",
+  "translit": "qar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Proverbs 17:27",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 27,
+      "hebrewText": "[וְקַר־ כ]  (יְקַר־   ק)",
+      "kjvText": "[As] cold waters to a thirsty",
+      "highlightedWord": "[As] cold"
+    },
+    {
+      "reference": "Proverbs 17:27",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 27,
+      "hebrewText": "(יְקַר־   ק)   אִ֣ישׁ תְּבוּנָֽה׃",
+      "kjvText": "[As] cold waters to a thirsty",
+      "highlightedWord": "[As] cold"
+    },
+    {
+      "reference": "Proverbs 25:25",
+      "book": "Proverbs",
+      "chapter": 25,
+      "verse": 25,
+      "hebrewText": "מַ֣יִם  קָ֭רִים   עַל־ נֶ֣פֶשׁ",
+      "kjvText": "[As] cold waters to a thirsty",
+      "highlightedWord": "[As] cold"
+    },
+    {
+      "reference": "Jeremiah 18:14",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 14,
+      "hebrewText": "מַ֛יִם זָרִ֥ים  קָרִ֖ים   נוֹזְלִֽים׃",
+      "kjvText": "of the field? [or] shall the cold flowing",
+      "highlightedWord": "[or] shall the cold"
+    }
+  ]
+}

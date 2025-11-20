@@ -1,0 +1,26 @@
+{
+  "number": "H4824",
+  "lemma": "מֵרֹנֹתִי",
+  "translit": "Meronothi",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 27:30",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 30,
+      "hebrewText": "הָ֣אֲתֹנ֔וֹת יֶחְדְּיָ֖הוּ  הַמֵּרֹנֹתִֽי׃   ס",
+      "kjvText": "[was] Jehdeiah the Meronothite:",
+      "highlightedWord": "the Meronothite:"
+    },
+    {
+      "reference": "Nehemiah 3:7",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "הַגִּבְעֹנִ֗י וְיָדוֹן֙  הַמֵּרֹ֣נֹתִ֔י   אַנְשֵׁ֥י גִבְע֖וֹן",
+      "kjvText": "and Jadon the Meronothite, the men",
+      "highlightedWord": "the Meronothite,"
+    }
+  ]
+}

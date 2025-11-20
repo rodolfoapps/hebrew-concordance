@@ -1,0 +1,44 @@
+{
+  "number": "H2479",
+  "lemma": "חַלְחָלָה",
+  "translit": "chalchalah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Isaiah 21:3",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 3,
+      "hebrewText": "מָלְא֤וּ מָתְנַי֙  חַלְחָלָ֔ה   צִירִ֣ים אֲחָז֔וּנִי",
+      "kjvText": "filled with pain: pangs",
+      "highlightedWord": "with pain:"
+    },
+    {
+      "reference": "Ezekiel 30:4",
+      "book": "Ezekiel",
+      "chapter": 30,
+      "verse": 4,
+      "hebrewText": "בְּמִצְרַ֔יִם וְהָיְתָ֤ה  חַלְחָלָה֙   בְּכ֔וּשׁ בִּנְפֹ֥ל",
+      "kjvText": "upon Egypt, and great pain shall be in Ethiopia,",
+      "highlightedWord": "and great pain"
+    },
+    {
+      "reference": "Ezekiel 30:9",
+      "book": "Ezekiel",
+      "chapter": 30,
+      "verse": 9,
+      "hebrewText": "בֶּ֑טַח וְהָיְתָ֨ה  חַלְחָלָ֤ה   בָהֶם֙ בְּי֣וֹם",
+      "kjvText": "afraid, and great pain shall come upon them, as in the day",
+      "highlightedWord": "and great pain"
+    },
+    {
+      "reference": "Nahum 2:10",
+      "book": "Nahum",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "וּפִ֣ק בִּרְכַּ֗יִם  וְחַלְחָלָה֙   בְּכָל־ מָתְנַ֔יִם",
+      "kjvText": "smite together, and much pain [is] in all loins,",
+      "highlightedWord": "and much pain"
+    }
+  ]
+}

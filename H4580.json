@@ -1,0 +1,26 @@
+{
+  "number": "H4580",
+  "lemma": "מָעוֹג",
+  "translit": "maog",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 17:12",
+      "book": "1 Kings",
+      "chapter": 17,
+      "verse": 12,
+      "hebrewText": "יֶשׁ־ לִ֣י  מָע֔וֹג   כִּ֣י אִם־",
+      "kjvText": "I have not a cake, but an handful",
+      "highlightedWord": "not a cake,"
+    },
+    {
+      "reference": "Psalm 35:16",
+      "book": "Psalm",
+      "chapter": 35,
+      "verse": 16,
+      "hebrewText": "בְּ֭חַנְפֵי לַעֲגֵ֣י  מָע֑וֹג   חָרֹ֖ק עָלַ֣י",
+      "kjvText": "mockers in feasts, they gnashed",
+      "highlightedWord": "in feasts,"
+    }
+  ]
+}

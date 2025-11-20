@@ -1,0 +1,638 @@
+{
+  "number": "H3684",
+  "lemma": "כְּסִיל",
+  "translit": "kesil",
+  "totalOccurrences": 70,
+  "occurrences": [
+    {
+      "reference": "Psalm 49:10",
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 10,
+      "hebrewText": "יָמ֗וּתוּ יַ֤חַד  כְּסִ֣יל   וָבַ֣עַר יֹאבֵ֑דוּ",
+      "kjvText": "likewise the fool and the brutish person",
+      "highlightedWord": "the fool"
+    },
+    {
+      "reference": "Psalm 92:6",
+      "book": "Psalm",
+      "chapter": 92,
+      "verse": 6,
+      "hebrewText": "לֹ֣א יֵדָ֑ע  וּ֝כְסִ֗יל   לֹא־ יָבִ֥ין",
+      "kjvText": "knoweth not; neither doth a fool understand",
+      "highlightedWord": "not; neither doth a fool"
+    },
+    {
+      "reference": "Psalm 94:8",
+      "book": "Psalm",
+      "chapter": 94,
+      "verse": 8,
+      "hebrewText": "בֹּעֲרִ֣ים בָּעָ֑ם  וּ֝כְסִילִ֗ים   מָתַ֥י תַּשְׂכִּֽילוּ׃",
+      "kjvText": "among the people: and [ye] fools, when will ye be wise?",
+      "highlightedWord": "and [ye] fools,"
+    },
+    {
+      "reference": "Proverbs 1:22",
+      "book": "Proverbs",
+      "chapter": 1,
+      "verse": 22,
+      "hebrewText": "חָמְד֣וּ לָהֶ֑ם  וּ֝כְסִילִ֗ים   יִשְׂנְאוּ־ דָֽעַת׃",
+      "kjvText": "in their scorning, and fools hate",
+      "highlightedWord": "and fools"
+    },
+    {
+      "reference": "Proverbs 1:32",
+      "book": "Proverbs",
+      "chapter": 1,
+      "verse": 32,
+      "hebrewText": "תַּֽהַרְגֵ֑ם וְשַׁלְוַ֖ת  כְּסִילִ֣ים   תְּאַבְּדֵֽם׃",
+      "kjvText": "them, and the prosperity of fools shall destroy",
+      "highlightedWord": "of fools"
+    },
+    {
+      "reference": "Proverbs 3:35",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 35,
+      "hebrewText": "חֲכָמִ֣ים יִנְחָ֑לוּ  וּ֝כְסִילִ֗ים   מֵרִ֥ים קָלֽוֹן׃",
+      "kjvText": "shall be the promotion of fools.",
+      "highlightedWord": "of fools."
+    },
+    {
+      "reference": "Proverbs 8:5",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "פְתָאיִ֣ם עָרְמָ֑ה  וּ֝כְסִילִ֗ים   הָבִ֥ינוּ לֵֽב׃",
+      "kjvText": "wisdom: and, ye fools, be ye of an understanding",
+      "highlightedWord": "and, ye fools,"
+    },
+    {
+      "reference": "Proverbs 10:1",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "אָ֑ב וּבֵ֥ן  כְּ֝סִ֗יל   תּוּגַ֥ת אִמּֽוֹ׃",
+      "kjvText": "father: but a foolish son",
+      "highlightedWord": "but a foolish"
+    },
+    {
+      "reference": "Proverbs 10:18",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 18,
+      "hebrewText": "דִ֝בָּ֗ה ה֣וּא  כְסִֽיל׃",
+      "kjvText": "a slander, [is] a fool.",
+      "highlightedWord": "[is] a fool."
+    },
+    {
+      "reference": "Proverbs 10:23",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 23,
+      "hebrewText": "כִּשְׂח֣וֹק  לִ֭כְסִיל   עֲשׂ֣וֹת זִמָּ֑ה",
+      "kjvText": "[It is] as sport to a fool to do",
+      "highlightedWord": "to a fool"
+    },
+    {
+      "reference": "Proverbs 12:23",
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 23,
+      "hebrewText": "דָּ֑עַת וְלֵ֥ב  כְּ֝סִילִ֗ים   יִקְרָ֥א אִוֶּֽלֶת׃",
+      "kjvText": "but the heart of fools proclaimeth",
+      "highlightedWord": "of fools"
+    },
+    {
+      "reference": "Proverbs 13:16",
+      "book": "Proverbs",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "יַעֲשֶׂ֣ה בְדָ֑עַת  וּ֝כְסִ֗יל   יִפְרֹ֥שׂ אִוֶּֽלֶת׃",
+      "kjvText": "with knowledge: but a fool layeth open",
+      "highlightedWord": "but a fool"
+    },
+    {
+      "reference": "Proverbs 13:19",
+      "book": "Proverbs",
+      "chapter": 13,
+      "verse": 19,
+      "hebrewText": "לְנָ֑פֶשׁ וְתוֹעֲבַ֥ת  כְּ֝סִילִ֗ים   ס֣וּר מֵרָֽע׃",
+      "kjvText": "but [it is] abomination to fools to depart",
+      "highlightedWord": "to fools"
+    },
+    {
+      "reference": "Proverbs 13:20",
+      "book": "Proverbs",
+      "chapter": 13,
+      "verse": 20,
+      "hebrewText": "ק) וְרֹעֶ֖ה  כְסִילִ֣ים   יֵרֽוֹעַ׃",
+      "kjvText": "but a companion of fools shall be destroyed.",
+      "highlightedWord": "of fools"
+    },
+    {
+      "reference": "Proverbs 14:7",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "מִ֭נֶּגֶד לְאִ֣ישׁ  כְּסִ֑יל   וּבַל־ יָ֝דַ֗עְתָּ",
+      "kjvText": "from the presence of a foolish man,",
+      "highlightedWord": "of a foolish"
+    },
+    {
+      "reference": "Proverbs 14:8",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "דַּרְכּ֑וֹ וְאִוֶּ֖לֶת  כְּסִילִ֣ים   מִרְמָֽה׃",
+      "kjvText": "but the folly of fools [is] deceit.",
+      "highlightedWord": "of fools"
+    },
+    {
+      "reference": "Proverbs 14:16",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 16,
+      "hebrewText": "וְסָ֣ר מֵרָ֑ע  וּ֝כְסִ֗יל   מִתְעַבֵּ֥ר וּבוֹטֵֽחַ׃",
+      "kjvText": "from evil: but the fool rageth,",
+      "highlightedWord": "but the fool"
+    },
+    {
+      "reference": "Proverbs 14:24",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 24,
+      "hebrewText": "עָשְׁרָ֑ם אִוֶּ֖לֶת  כְּסִילִ֣ים   אִוֶּֽלֶת׃",
+      "kjvText": "[but] the foolishness of fools [is] folly.",
+      "highlightedWord": "of fools"
+    },
+    {
+      "reference": "Proverbs 14:33",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 33,
+      "hebrewText": "חָכְמָ֑ה וּבְקֶ֥רֶב  כְּ֝סִילִ֗ים   תִּוָּדֵֽעַ׃",
+      "kjvText": "but [that which is] in the midst of fools is made known.",
+      "highlightedWord": "of fools"
+    },
+    {
+      "reference": "Proverbs 15:2",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "דָּ֑עַת וּפִ֥י  כְ֝סִילִ֗ים   יַבִּ֥יעַ אִוֶּֽלֶת׃",
+      "kjvText": "but the mouth of fools poureth out",
+      "highlightedWord": "of fools"
+    },
+    {
+      "reference": "Proverbs 15:7",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 7,
+      "hebrewText": "דָ֑עַת וְלֵ֖ב  כְּסִילִ֣ים   לֹא־ כֵֽן׃",
+      "kjvText": "but the heart of the foolish [doeth] not so.",
+      "highlightedWord": "of the foolish"
+    },
+    {
+      "reference": "Proverbs 15:14",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 14,
+      "hebrewText": "(וּפִ֥י ק)  כְ֝סִילִ֗ים   יִרְעֶ֥ה אִוֶּֽלֶת׃",
+      "kjvText": "but the mouth of fools feedeth",
+      "highlightedWord": "of fools"
+    },
+    {
+      "reference": "Proverbs 15:20",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 20,
+      "hebrewText": "יְשַׂמַּח־ אָ֑ב  וּכְסִ֥יל   אָ֝דָ֗ם בּוֹזֶ֥ה",
+      "kjvText": "father: but a foolish man",
+      "highlightedWord": "but a foolish"
+    },
+    {
+      "reference": "Proverbs 17:10",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "בְמֵבִ֑ין מֵהַכּ֖וֹת  כְּסִ֣יל   מֵאָֽה׃",
+      "kjvText": "than an hundred stripes into a fool.",
+      "highlightedWord": "into a fool."
+    },
+    {
+      "reference": "Proverbs 17:12",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 12,
+      "hebrewText": "בְּאִ֑ישׁ וְאַל־  כְּ֝סִ֗יל   בְּאִוַּלְתּֽוֹ׃",
+      "kjvText": "rather than a fool in his folly.",
+      "highlightedWord": "a fool"
+    },
+    {
+      "reference": "Proverbs 17:16",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 16,
+      "hebrewText": "מְחִ֣יר בְּיַד־  כְּסִ֑יל   לִקְנ֖וֹת חָכְמָ֣ה",
+      "kjvText": "in the hand of a fool to get",
+      "highlightedWord": "of a fool"
+    },
+    {
+      "reference": "Proverbs 17:21",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 21,
+      "hebrewText": "יֹלֵ֣ד  כְּ֭סִיל   לְת֣וּגָה ל֑וֹ",
+      "kjvText": "He that begetteth a fool [doeth it] to his sorrow:",
+      "highlightedWord": "a fool"
+    },
+    {
+      "reference": "Proverbs 17:24",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 24,
+      "hebrewText": "חָכְמָ֑ה וְעֵינֵ֥י  כְ֝סִ֗יל   בִּקְצֵה־ אָֽרֶץ׃",
+      "kjvText": "but the eyes of a fool [are] in the ends",
+      "highlightedWord": "of a fool"
+    },
+    {
+      "reference": "Proverbs 17:25",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 25,
+      "hebrewText": "לְ֭אָבִיו בֵּ֣ן  כְּסִ֑יל   וּ֝מֶ֗מֶר לְיוֹלַדְתּֽוֹ׃",
+      "kjvText": "A foolish son [is] a grief",
+      "highlightedWord": "A foolish"
+    },
+    {
+      "reference": "Proverbs 18:2",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "לֹֽא־ יַחְפֹּ֣ץ  כְּ֭סִיל   בִּתְבוּנָ֑ה כִּ֝֗י",
+      "kjvText": "A fool hath no delight",
+      "highlightedWord": "A fool"
+    },
+    {
+      "reference": "Proverbs 18:6",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 6,
+      "hebrewText": "שִׂפְתֵ֣י  כְ֭סִיל   יָבֹ֣אֽוּ בְרִ֑יב",
+      "kjvText": "A fool's lips enter",
+      "highlightedWord": "A fool's"
+    },
+    {
+      "reference": "Proverbs 18:7",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "פִּֽי־  כְ֭סִיל   מְחִתָּה־ ל֑וֹ",
+      "kjvText": "A fool's mouth [is] his destruction,",
+      "highlightedWord": "A fool's"
+    },
+    {
+      "reference": "Proverbs 19:1",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 1,
+      "hebrewText": "שְׂ֝פָתָ֗יו וְה֣וּא  כְסִֽיל׃",
+      "kjvText": "in his lips, and is a fool.",
+      "highlightedWord": "and is a fool."
+    },
+    {
+      "reference": "Proverbs 19:10",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "לֹֽא־ נָאוֶ֣ה  לִכְסִ֣יל   תַּעֲנ֑וּג אַ֝֗ף",
+      "kjvText": "is not seemly for a fool; much less for a servant",
+      "highlightedWord": "for a fool;"
+    },
+    {
+      "reference": "Proverbs 19:13",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 13,
+      "hebrewText": "לְ֭אָבִיו בֵּ֣ן  כְּסִ֑יל   וְדֶ֥לֶף טֹ֝רֵ֗ד",
+      "kjvText": "A foolish son [is] the calamity",
+      "highlightedWord": "A foolish"
+    },
+    {
+      "reference": "Proverbs 19:29",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 29,
+      "hebrewText": "וּ֝מַהֲלֻמ֗וֹת לְגֵ֣ו  כְּסִילִֽים׃",
+      "kjvText": "and stripes for the back of fools.",
+      "highlightedWord": "of fools."
+    },
+    {
+      "reference": "Proverbs 21:20",
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 20,
+      "hebrewText": "בִּנְוֵ֣ה חָכָ֑ם  וּכְסִ֖יל   אָדָ֣ם יְבַלְּעֶֽנּוּ׃",
+      "kjvText": "of the wise; but a foolish man",
+      "highlightedWord": "but a foolish"
+    },
+    {
+      "reference": "Proverbs 23:9",
+      "book": "Proverbs",
+      "chapter": 23,
+      "verse": 9,
+      "hebrewText": "בְּאָזְנֵ֣י  כְ֭סִיל   אַל־ תְּדַבֵּ֑ר",
+      "kjvText": "not in the ears of a fool: for he will despise",
+      "highlightedWord": "of a fool:"
+    },
+    {
+      "reference": "Proverbs 26:1",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 1,
+      "hebrewText": "לֹא־ נָאוֶ֖ה  לִכְסִ֣יל   כָּבֽוֹד׃",
+      "kjvText": "so honour is not seemly for a fool.",
+      "highlightedWord": "for a fool."
+    },
+    {
+      "reference": "Proverbs 26:3",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 3,
+      "hebrewText": "וְ֝שֵׁ֗בֶט לְגֵ֣ו  כְּסִילִֽים׃",
+      "kjvText": "and a rod for the fool's back.",
+      "highlightedWord": "for the fool's"
+    },
+    {
+      "reference": "Proverbs 26:4",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 4,
+      "hebrewText": "אַל־ תַּ֣עַן  כְּ֭סִיל   כְּאִוַּלְתּ֑וֹ פֶּֽן־",
+      "kjvText": "Answer not a fool according to his folly,",
+      "highlightedWord": "not a fool"
+    },
+    {
+      "reference": "Proverbs 26:5",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 5,
+      "hebrewText": "עֲנֵ֣ה  כְ֭סִיל   כְּאִוַּלְתּ֑וֹ פֶּן־",
+      "kjvText": "Answer a fool according to his folly,",
+      "highlightedWord": "a fool"
+    },
+    {
+      "reference": "Proverbs 26:6",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 6,
+      "hebrewText": "דְּבָרִ֣ים בְּיַד־  כְּסִֽיל׃",
+      "kjvText": "by the hand of a fool cutteth off",
+      "highlightedWord": "of a fool"
+    },
+    {
+      "reference": "Proverbs 26:7",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 7,
+      "hebrewText": "וּ֝מָשָׁ֗ל בְּפִ֣י  כְסִילִֽים׃",
+      "kjvText": "in the mouth of fools.",
+      "highlightedWord": "of fools."
+    },
+    {
+      "reference": "Proverbs 26:8",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 8,
+      "hebrewText": "כֵּן־ נוֹתֵ֖ן  לִכְסִ֣יל   כָּבֽוֹד׃",
+      "kjvText": "honour to a fool.",
+      "highlightedWord": "to a fool."
+    },
+    {
+      "reference": "Proverbs 26:9",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 9,
+      "hebrewText": "וּ֝מָשָׁ֗ל בְּפִ֣י  כְסִילִֽים׃",
+      "kjvText": "in the mouth of fools.",
+      "highlightedWord": "of fools."
+    },
+    {
+      "reference": "Proverbs 26:10",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 10,
+      "hebrewText": "כֹּ֑ל וְשֹׂכֵ֥ר  כְּ֝סִ֗יל   וְשֹׂכֵ֥ר עֹבְרִֽים׃",
+      "kjvText": "all [things] both rewardeth the fool, and rewardeth",
+      "highlightedWord": "the fool,"
+    },
+    {
+      "reference": "Proverbs 26:11",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 11,
+      "hebrewText": "עַל־ קֵא֑וֹ  כְּ֝סִ֗יל   שׁוֹנֶ֥ה בְאִוַּלְתּֽוֹ׃",
+      "kjvText": "to his vomit, [so] a fool returneth",
+      "highlightedWord": "[so] a fool"
+    },
+    {
+      "reference": "Proverbs 26:12",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 12,
+      "hebrewText": "בְּעֵינָ֑יו תִּקְוָ֖ה  לִכְסִ֣יל   מִמֶּֽנּוּ׃",
+      "kjvText": "[there is] more hope of a fool than of him.",
+      "highlightedWord": "of a fool"
+    },
+    {
+      "reference": "Proverbs 28:26",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 26,
+      "hebrewText": "בְּ֭לִבּוֹ ה֣וּא  כְסִ֑יל   וְהוֹלֵ֥ךְ בְּ֝חָכְמָ֗ה",
+      "kjvText": "in his own heart is a fool: but whoso walketh",
+      "highlightedWord": "is a fool:"
+    },
+    {
+      "reference": "Proverbs 29:11",
+      "book": "Proverbs",
+      "chapter": 29,
+      "verse": 11,
+      "hebrewText": "ר֭וּחוֹ יוֹצִ֣יא  כְסִ֑יל   וְ֝חָכָ֗ם בְּאָח֥וֹר",
+      "kjvText": "A fool uttereth all his mind:",
+      "highlightedWord": "A fool"
+    },
+    {
+      "reference": "Proverbs 29:20",
+      "book": "Proverbs",
+      "chapter": 29,
+      "verse": 20,
+      "hebrewText": "בִּדְבָרָ֑יו תִּקְוָ֖ה  לִכְסִ֣יל   מִמֶּֽנּוּ׃",
+      "kjvText": "[there is] more hope of a fool than of him.",
+      "highlightedWord": "of a fool"
+    },
+    {
+      "reference": "Ecclesiastes 2:14",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "עֵינָ֣יו בְּרֹאשׁ֔וֹ  וְהַכְּסִ֖יל   בַּחֹ֣שֶׁךְ הוֹלֵ֑ךְ",
+      "kjvText": "[are] in his head; but the fool walketh",
+      "highlightedWord": "but the fool"
+    },
+    {
+      "reference": "Ecclesiastes 2:15",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "בְּלִבִּ֗י כְּמִקְרֵ֤ה  הַכְּסִיל֙   גַּם־ אֲנִ֣י",
+      "kjvText": "As it happeneth to the fool, so it happeneth",
+      "highlightedWord": "to the fool,"
+    },
+    {
+      "reference": "Ecclesiastes 2:16",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "לֶחָכָ֛ם עִֽם־  הַכְּסִ֖יל   לְעוֹלָ֑ם בְּשֶׁכְּבָ֞ר",
+      "kjvText": "more than of the fool for ever;",
+      "highlightedWord": "of the fool"
+    },
+    {
+      "reference": "Ecclesiastes 2:16",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "הֶחָכָ֖ם עִֽם־  הַכְּסִֽיל׃",
+      "kjvText": "the wise [man]? as the fool.",
+      "highlightedWord": "[man]? as the fool."
+    },
+    {
+      "reference": "Ecclesiastes 4:5",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "הַכְּסִיל֙   חֹבֵ֣ק אֶת־",
+      "kjvText": "The fool foldeth his hands",
+      "highlightedWord": "The fool"
+    },
+    {
+      "reference": "Ecclesiastes 4:13",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "מִמֶּ֤לֶךְ זָקֵן֙  וּכְסִ֔יל   אֲשֶׁ֛ר לֹא־",
+      "kjvText": "than an old and foolish king,",
+      "highlightedWord": "and foolish"
+    },
+    {
+      "reference": "Ecclesiastes 5:1",
+      "book": "Ecclesiastes",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "לִשְׁמֹ֔עַ מִתֵּ֥ת  הַכְּסִילִ֖ים   זָ֑בַח כִּֽי־",
+      "kjvText": "the sacrifice of fools: for they consider",
+      "highlightedWord": "of fools:"
+    },
+    {
+      "reference": "Ecclesiastes 5:3",
+      "book": "Ecclesiastes",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "עִנְיָ֑ן וְק֥וֹל  כְּסִ֖יל   בְּרֹ֥ב דְּבָרִֽים׃",
+      "kjvText": "of business; and a fool's voice",
+      "highlightedWord": "and a fool's"
+    },
+    {
+      "reference": "Ecclesiastes 5:4",
+      "book": "Ecclesiastes",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "אֵ֥ין חֵ֖פֶץ  בַּכְּסִילִ֑ים   אֵ֥ת אֲשֶׁר־",
+      "kjvText": "it; for [he hath] no pleasure in fools: pay",
+      "highlightedWord": "in fools:"
+    },
+    {
+      "reference": "Ecclesiastes 6:8",
+      "book": "Ecclesiastes",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "לֶחָכָ֖ם מִֽן־  הַכְּסִ֑יל   מַה־ לֶּעָנִ֣י",
+      "kjvText": "more than the fool? what hath the poor,",
+      "highlightedWord": "than the fool?"
+    },
+    {
+      "reference": "Ecclesiastes 7:4",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "אֵ֔בֶל וְלֵ֥ב  כְּסִילִ֖ים   בְּבֵ֥ית שִׂמְחָֽה׃",
+      "kjvText": "but the heart of fools [is] in the house",
+      "highlightedWord": "of fools"
+    },
+    {
+      "reference": "Ecclesiastes 7:5",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "שֹׁמֵ֖עַ שִׁ֥יר  כְּסִילִֽים׃",
+      "kjvText": "to hear the song of fools.",
+      "highlightedWord": "of fools."
+    },
+    {
+      "reference": "Ecclesiastes 7:6",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "כֵּ֖ן שְׂחֹ֣ק  הַכְּסִ֑יל   וְגַם־ זֶ֖ה",
+      "kjvText": "so [is] the laughter of the fool: this also [is] vanity.",
+      "highlightedWord": "of the fool:"
+    },
+    {
+      "reference": "Ecclesiastes 7:9",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "כַ֔עַס בְּחֵ֥יק  כְּסִילִ֖ים   יָנֽוּחַ׃",
+      "kjvText": "resteth in the bosom of fools.",
+      "highlightedWord": "of fools."
+    },
+    {
+      "reference": "Ecclesiastes 9:17",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "מִזַּעֲקַ֥ת מוֹשֵׁ֖ל  בַּכְּסִילִֽים׃",
+      "kjvText": "of him that ruleth among fools.",
+      "highlightedWord": "among fools."
+    },
+    {
+      "reference": "Ecclesiastes 10:2",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "לִֽימִינ֔וֹ וְלֵ֥ב  כְּסִ֖יל   לִשְׂמֹאלֽוֹ׃",
+      "kjvText": "[is] at his right hand; but a fool's heart",
+      "highlightedWord": "but a fool's"
+    },
+    {
+      "reference": "Ecclesiastes 10:12",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "חֵ֑ן וְשִׂפְת֥וֹת  כְּסִ֖יל   תְּבַלְּעֶֽנּוּ׃",
+      "kjvText": "but the lips of a fool will swallow up",
+      "highlightedWord": "of a fool"
+    },
+    {
+      "reference": "Ecclesiastes 10:15",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "עֲמַ֥ל  הַכְּסִילִ֖ים   תְּיַגְּעֶ֑נּוּ אֲשֶׁ֥ר",
+      "kjvText": "The labour of the foolish wearieth",
+      "highlightedWord": "of the foolish"
+    }
+  ]
+}

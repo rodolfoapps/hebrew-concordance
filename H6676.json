@@ -1,0 +1,35 @@
+{
+  "number": "H6676",
+  "lemma": "צַוַּאר",
+  "translit": "tsavvar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 5:7",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "דַהֲבָא֙ עַֽל־  צַוְּארֵ֔הּ   וְתַלְתִּ֥י בְמַלְכוּתָ֖א",
+      "kjvText": "about his neck, and shall be the third",
+      "highlightedWord": "his neck,"
+    },
+    {
+      "reference": "Daniel 5:16",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "דַהֲבָא֙ עַֽל־  צַוְּארָ֔ךְ   וְתַלְתָּ֥א בְמַלְכוּתָ֖א",
+      "kjvText": "about thy neck, and shalt be the third",
+      "highlightedWord": "thy neck,"
+    },
+    {
+      "reference": "Daniel 5:29",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 29,
+      "hebrewText": "דַהֲבָ֖א עַֽל־  צַוְּארֵ֑הּ   וְהַכְרִ֣זֽוּ עֲל֔וֹהִי",
+      "kjvText": "about his neck, and made a proclamation",
+      "highlightedWord": "his neck,"
+    }
+  ]
+}

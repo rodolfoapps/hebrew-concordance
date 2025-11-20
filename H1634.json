@@ -1,0 +1,53 @@
+{
+  "number": "H1634",
+  "lemma": "גָּ֫רֶם",
+  "translit": "gerem",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 49:14",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 14,
+      "hebrewText": "יִשָּׂשכָ֖ר חֲמֹ֣ר  גָּ֑רֶם   רֹבֵ֖ץ בֵּ֥ין",
+      "kjvText": "Issachar [is] a strong ass",
+      "highlightedWord": "[is] a strong"
+    },
+    {
+      "reference": "2 Kings 9:13",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 13,
+      "hebrewText": "תַחְתָּ֖יו אֶל־  גֶּ֣רֶם   הַֽמַּעֲל֑וֹת וַֽיִּתְקְעוּ֙",
+      "kjvText": "and put [it] under him on the top of the stairs,",
+      "highlightedWord": "[it] under him on the top"
+    },
+    {
+      "reference": "Job 40:18",
+      "book": "Job",
+      "chapter": 40,
+      "verse": 18,
+      "hebrewText": "אֲפִיקֵ֣י נְחוּשָׁ֑ה  גְּ֝רָמָ֗יו   כִּמְטִ֥יל בַּרְזֶֽל׃",
+      "kjvText": "pieces of brass; his bones [are] like bars",
+      "highlightedWord": "his bones"
+    },
+    {
+      "reference": "Proverbs 17:22",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 22,
+      "hebrewText": "נְ֝כֵאָ֗ה תְּיַבֶּשׁ־  גָּֽרֶם׃",
+      "kjvText": "spirit drieth the bones.",
+      "highlightedWord": "the bones."
+    },
+    {
+      "reference": "Proverbs 25:15",
+      "book": "Proverbs",
+      "chapter": 25,
+      "verse": 15,
+      "hebrewText": "רַ֝כָּ֗ה תִּשְׁבָּר־  גָּֽרֶם׃",
+      "kjvText": "tongue breaketh the bone.",
+      "highlightedWord": "the bone."
+    }
+  ]
+}

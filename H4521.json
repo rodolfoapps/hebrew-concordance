@@ -1,0 +1,71 @@
+{
+  "number": "H4521",
+  "lemma": "מְנָת",
+  "translit": "menath",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 31:3",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 3,
+      "hebrewText": "וּמְנָת֩   הַמֶּ֨לֶךְ מִן־",
+      "kjvText": "[He appointed] also the king's portion of his substance",
+      "highlightedWord": "portion"
+    },
+    {
+      "reference": "2 Chronicles 31:4",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 4,
+      "hebrewText": "יְרוּשָׁלִַ֔ם לָתֵ֕ת  מְנָ֥ת   הַכֹּהֲנִ֖ים וְהַלְוִיִּ֑ם",
+      "kjvText": "to give the portion of the priests",
+      "highlightedWord": "the portion"
+    },
+    {
+      "reference": "Nehemiah 12:44",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 44,
+      "hebrewText": "לִשְׂדֵ֤י הֶעָרִים֙  מְנָא֣וֹת   הַתּוֹרָ֔ה לַכֹּהֲנִ֖ים",
+      "kjvText": "of the cities the portions of the law",
+      "highlightedWord": "the portions"
+    },
+    {
+      "reference": "Nehemiah 12:47",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 47,
+      "hebrewText": "נְחֶמְיָ֗ה נֹֽתְנִ֛ים  מְנָי֛וֹת   הַמְשֹׁרְרִ֥ים וְהַשֹּׁעֲרִ֖ים",
+      "kjvText": "gave the portions of the singers",
+      "highlightedWord": "the portions"
+    },
+    {
+      "reference": "Nehemiah 13:10",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 10,
+      "hebrewText": "וָאֵ֣דְעָ֔ה כִּֽי־  מְנָי֥וֹת   הַלְוִיִּ֖ם לֹ֣א",
+      "kjvText": "And I perceived that the portions of the Levites",
+      "highlightedWord": "that the portions"
+    },
+    {
+      "reference": "Psalm 11:6",
+      "book": "Psalm",
+      "chapter": 11,
+      "verse": 6,
+      "hebrewText": "וְר֥וּחַ זִלְעָפ֗וֹת  מְנָ֣ת   כּוֹסָֽם׃",
+      "kjvText": "tempest: [this shall be] the portion of their cup.",
+      "highlightedWord": "[this shall be] the portion"
+    },
+    {
+      "reference": "Psalm 63:10",
+      "book": "Psalm",
+      "chapter": 63,
+      "verse": 10,
+      "hebrewText": "יְדֵי־ חָ֑רֶב  מְנָ֖ת   שֻׁעָלִ֣ים יִהְיֽוּ׃",
+      "kjvText": "by the sword: they shall be a portion for foxes.",
+      "highlightedWord": "they shall be a portion"
+    }
+  ]
+}

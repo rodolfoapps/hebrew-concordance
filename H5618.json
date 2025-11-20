@@ -1,0 +1,26 @@
+{
+  "number": "H5618",
+  "lemma": "סֹפֶ֫רֶת",
+  "translit": "Sophereth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:55",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 55,
+      "hebrewText": "סֹטַ֥י בְּנֵי־  הַסֹּפֶ֖רֶת   בְּנֵ֥י פְרוּדָֽא׃",
+      "kjvText": "the children of Sophereth, the children",
+      "highlightedWord": "of Sophereth,"
+    },
+    {
+      "reference": "Nehemiah 7:57",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 57,
+      "hebrewText": "סוֹטַ֥י בְּנֵי־  סוֹפֶ֖רֶת   בְּנֵ֥י פְרִידָֽא׃",
+      "kjvText": "the children of Sophereth, the children",
+      "highlightedWord": "of Sophereth,"
+    }
+  ]
+}

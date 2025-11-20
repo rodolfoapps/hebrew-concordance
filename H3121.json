@@ -1,0 +1,26 @@
+{
+  "number": "H3121",
+  "lemma": "יָוֵן",
+  "translit": "yaven",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 40:2",
+      "book": "Psalm",
+      "chapter": 40,
+      "verse": 2,
+      "hebrewText": "שָׁאוֹן֮ מִטִּ֪יט  הַיָּ֫וֵ֥ן   וַיָּ֖קֶם עַל־",
+      "kjvText": "pit, out of the miry clay,",
+      "highlightedWord": "out of the miry"
+    },
+    {
+      "reference": "Psalm 69:2",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 2,
+      "hebrewText": "טָבַ֤עְתִּי ׀  בִּיוֵ֣ן   מְ֭צוּלָה וְאֵ֣ין",
+      "kjvText": "in deep mire, where [there is] no standing:",
+      "highlightedWord": "mire,"
+    }
+  ]
+}

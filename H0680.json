@@ -1,0 +1,53 @@
+{
+  "number": "H0680",
+  "lemma": "אָצַל",
+  "translit": "atsal",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 27:36",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 36,
+      "hebrewText": "וַיֹּאמַ֕ר הֲלֹא־  אָצַ֥לְתָּ   לִּ֖י בְּרָכָֽה׃",
+      "kjvText": "And he said, Hast thou not reserved a blessing",
+      "highlightedWord": "Hast thou not reserved"
+    },
+    {
+      "reference": "Numbers 11:17",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "עִמְּךָ֮ שָׁם֒  וְאָצַלְתִּ֗י   מִן־ הָר֛וּחַ",
+      "kjvText": "and talk with thee there: and I will take of the spirit",
+      "highlightedWord": "with thee there: and I will take"
+    },
+    {
+      "reference": "Numbers 11:25",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 25,
+      "hebrewText": "וַיְדַבֵּ֣ר אֵלָיו֒  וַיָּ֗אצֶל   מִן־ הָר֙וּחַ֙",
+      "kjvText": "and spake unto him, and took of the spirit",
+      "highlightedWord": "unto him, and took"
+    },
+    {
+      "reference": "Ecclesiastes 2:10",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "עֵינַ֔י לֹ֥א  אָצַ֖לְתִּי   מֵהֶ֑ם לֹֽא־",
+      "kjvText": "desired I kept not from them, I withheld",
+      "highlightedWord": "I kept"
+    },
+    {
+      "reference": "Ezekiel 42:6",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 6,
+      "hebrewText": "עַל־ כֵּ֣ן  נֶאֱצַ֗ל   מֵהַתַּחְתּוֹנ֛וֹת וּמֵהַתִּֽיכֹנ֖וֹת",
+      "kjvText": "of the courts: therefore [the building] was straitened more than the lowest",
+      "highlightedWord": "therefore [the building] was straitened"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H4105",
+  "lemma": "מְהֵיטַבְאֵל",
+  "translit": "Mehetabel",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:39",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 39,
+      "hebrewText": "וְשֵׁ֨ם אִשְׁתּ֤וֹ  מְהֵֽיטַבְאֵל֙   בַּת־ מַטְרֵ֔ד",
+      "kjvText": "name [was] Mehetabel, the daughter",
+      "highlightedWord": "[was] Mehetabel,"
+    },
+    {
+      "reference": "1 Chronicles 1:50",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 50,
+      "hebrewText": "וְשֵׁ֨ם אִשְׁתּ֤וֹ  מְהֵיטַבְאֵל֙   בַּת־ מַטְרֵ֔ד",
+      "kjvText": "name [was] Mehetabel, the daughter",
+      "highlightedWord": "[was] Mehetabel,"
+    },
+    {
+      "reference": "Nehemiah 6:10",
+      "book": "Nehemiah",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "דְּלָיָ֛ה בֶּן־  מְהֵֽיטַבְאֵ֖ל   וְה֣וּא עָצ֑וּר",
+      "kjvText": "the son of Mehetabeel, who [was] shut up;",
+      "highlightedWord": "of Mehetabeel,"
+    }
+  ]
+}

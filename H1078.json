@@ -1,0 +1,35 @@
+{
+  "number": "H1078",
+  "lemma": "בֵּל",
+  "translit": "Bel",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 46:1",
+      "book": "Isaiah",
+      "chapter": 46,
+      "verse": 1,
+      "hebrewText": "כָּרַ֥ע  בֵּל֙   קֹרֵ֣ס נְב֔וֹ",
+      "kjvText": "Bel boweth down, Nebo",
+      "highlightedWord": "Bel"
+    },
+    {
+      "reference": "Jeremiah 50:2",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 2,
+      "hebrewText": "בָבֶ֜ל הֹבִ֥ישׁ  בֵּל֙   חַ֣ת מְרֹדָ֔ךְ",
+      "kjvText": "is taken, Bel is confounded,",
+      "highlightedWord": "Bel"
+    },
+    {
+      "reference": "Jeremiah 51:44",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 44,
+      "hebrewText": "וּפָקַדְתִּ֨י עַל־  בֵּ֜ל   בְּבָבֶ֗ל וְהֹצֵאתִ֤י",
+      "kjvText": "And I will punish Bel in Babylon,",
+      "highlightedWord": "Bel"
+    }
+  ]
+}

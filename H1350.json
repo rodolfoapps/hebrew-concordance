@@ -1,0 +1,953 @@
+{
+  "number": "H1350",
+  "lemma": "גָּאַל",
+  "translit": "gaal",
+  "totalOccurrences": 105,
+  "occurrences": [
+    {
+      "reference": "Genesis 48:16",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 16,
+      "hebrewText": "הַמַּלְאָךְ֩  הַגֹּאֵ֨ל   אֹתִ֜י מִכָּל־",
+      "kjvText": "The Angel which redeemed me from all evil,",
+      "highlightedWord": "which redeemed"
+    },
+    {
+      "reference": "Exodus 6:6",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "אֶתְכֶ֖ם מֵעֲבֹדָתָ֑ם  וְגָאַלְתִּ֤י   אֶתְכֶם֙ בִּזְר֣וֹעַ",
+      "kjvText": "you out of their bondage, and I will redeem you with a stretched",
+      "highlightedWord": "and I will redeem"
+    },
+    {
+      "reference": "Exodus 15:13",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 13,
+      "hebrewText": "עַם־ ז֣וּ  גָּאָ֑לְתָּ   נֵהַ֥לְתָּ בְעָזְּךָ֖",
+      "kjvText": "[which] thou hast redeemed: thou hast guided",
+      "highlightedWord": "thou hast redeemed:"
+    },
+    {
+      "reference": "Leviticus 25:25",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 25,
+      "hebrewText": "מֵאֲחֻזָּת֑וֹ וּבָ֤א  גֹֽאֲלוֹ֙   הַקָּרֹ֣ב אֵלָ֔יו",
+      "kjvText": "come to redeem it, then shall he redeem",
+      "highlightedWord": "to redeem"
+    },
+    {
+      "reference": "Leviticus 25:25",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 25,
+      "hebrewText": "הַקָּרֹ֣ב אֵלָ֔יו  וְגָאַ֕ל   אֵ֖ת מִמְכַּ֥ר",
+      "kjvText": "to redeem it, then shall he redeem that which his brother",
+      "highlightedWord": "it, then shall he redeem"
+    },
+    {
+      "reference": "Leviticus 25:26",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 26,
+      "hebrewText": "יִֽהְיֶה־ לּ֖וֹ  גֹּאֵ֑ל   וְהִשִּׂ֣יגָה יָד֔וֹ",
+      "kjvText": "And if the man have none to redeem it, and himself",
+      "highlightedWord": "have none to redeem"
+    },
+    {
+      "reference": "Leviticus 25:30",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 30,
+      "hebrewText": "וְאִ֣ם לֹֽא־  יִגָּאֵ֗ל   עַד־ מְלֹ֣את",
+      "kjvText": "And if it be not redeemed within the space",
+      "highlightedWord": "And if it be not redeemed"
+    },
+    {
+      "reference": "Leviticus 25:33",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 33,
+      "hebrewText": "וַאֲשֶׁ֤ר  יִגְאַל֙   מִן־ הַלְוִיִּ֔ם",
+      "kjvText": "And if a man purchase of the Levites,",
+      "highlightedWord": "And if a man purchase"
+    },
+    {
+      "reference": "Leviticus 25:48",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 48,
+      "hebrewText": "אֶחָ֥ד מֵאֶחָ֖יו  יִגְאָלֶֽנּוּ׃",
+      "kjvText": "one of his brethren may redeem him:",
+      "highlightedWord": "may redeem"
+    },
+    {
+      "reference": "Leviticus 25:49",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 49,
+      "hebrewText": "בֶן־ דֹּדוֹ֙  יִגְאָלֶ֔נּוּ   אֽוֹ־ מִשְּׁאֵ֧ר",
+      "kjvText": "son, may redeem him, or [any] that is nigh",
+      "highlightedWord": "may redeem"
+    },
+    {
+      "reference": "Leviticus 25:49",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 49,
+      "hebrewText": "בְּשָׂר֛וֹ מִמִּשְׁפַּחְתּ֖וֹ  יִגְאָלֶ֑נּוּ   אֽוֹ־ הִשִּׂ֥יגָה",
+      "kjvText": "unto him of his family may redeem him; or if he be able,",
+      "highlightedWord": "may redeem"
+    },
+    {
+      "reference": "Leviticus 25:49",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 49,
+      "hebrewText": "הִשִּׂ֥יגָה יָד֖וֹ  וְנִגְאָֽל׃",
+      "kjvText": "him; or if he be able, he may redeem himself.",
+      "highlightedWord": "he may redeem"
+    },
+    {
+      "reference": "Leviticus 25:54",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 54,
+      "hebrewText": "וְאִם־ לֹ֥א  יִגָּאֵ֖ל   בְּאֵ֑לֶּה וְיָצָא֙",
+      "kjvText": "And if he be not redeemed in these [years], then he shall go out",
+      "highlightedWord": "And if he be not redeemed"
+    },
+    {
+      "reference": "Leviticus 27:13",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 13,
+      "hebrewText": "וְאִם־  גָּאֹ֖ל   יִגְאָלֶ֑נָּה וְיָסַ֥ף",
+      "kjvText": "But if he will at all redeem",
+      "highlightedWord": "But if he will at all"
+    },
+    {
+      "reference": "Leviticus 27:13",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 13,
+      "hebrewText": "וְאִם־ גָּאֹ֖ל  יִגְאָלֶ֑נָּה   וְיָסַ֥ף חֲמִישִׁת֖וֹ",
+      "kjvText": "But if he will at all redeem it, then he shall add",
+      "highlightedWord": "redeem"
+    },
+    {
+      "reference": "Leviticus 27:15",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 15,
+      "hebrewText": "וְאִ֨ם־ הַמַּקְדִּ֔ישׁ  יִגְאַ֖ל   אֶת־ בֵּית֑וֹ",
+      "kjvText": "And if he that sanctified it will redeem his house,",
+      "highlightedWord": "it will redeem"
+    },
+    {
+      "reference": "Leviticus 27:19",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 19,
+      "hebrewText": "וְאִם־  גָּאֹ֤ל   יִגְאַל֙ אֶת־",
+      "kjvText": "the field will in any wise redeem",
+      "highlightedWord": "will in any wise"
+    },
+    {
+      "reference": "Leviticus 27:19",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 19,
+      "hebrewText": "וְאִם־ גָּאֹ֤ל  יִגְאַל֙   אֶת־ הַשָּׂדֶ֔ה",
+      "kjvText": "will in any wise redeem it, then he shall add",
+      "highlightedWord": "redeem"
+    },
+    {
+      "reference": "Leviticus 27:20",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 20,
+      "hebrewText": "וְאִם־ לֹ֤א  יִגְאַל֙   אֶת־ הַשָּׂדֶ֔ה",
+      "kjvText": "And if he will not redeem the field,",
+      "highlightedWord": "And if he will not redeem"
+    },
+    {
+      "reference": "Leviticus 27:20",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 20,
+      "hebrewText": "אַחֵ֑ר לֹ֥א  יִגָּאֵ֖ל   עֽוֹד׃",
+      "kjvText": "man, it shall not be redeemed any more.",
+      "highlightedWord": "it shall not be redeemed"
+    },
+    {
+      "reference": "Leviticus 27:27",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 27,
+      "hebrewText": "וְאִם־ לֹ֥א  יִגָּאֵ֖ל   וְנִמְכַּ֥ר בְּעֶרְכֶּֽךָ׃",
+      "kjvText": "a fifth [part] of it thereto: or if it be not redeemed, then it shall be sold",
+      "highlightedWord": "[part] of it thereto: or if it be not redeemed,"
+    },
+    {
+      "reference": "Leviticus 27:28",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 28,
+      "hebrewText": "יִמָּכֵ֖ר וְלֹ֣א  יִגָּאֵ֑ל   כָּל־ חֵ֕רֶם",
+      "kjvText": "shall be sold or redeemed: every devoted thing",
+      "highlightedWord": "or redeemed:"
+    },
+    {
+      "reference": "Leviticus 27:31",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 31,
+      "hebrewText": "וְאִם־  גָּאֹ֥ל   יִגְאַ֛ל אִ֖ישׁ",
+      "kjvText": "And if a man will at all redeem",
+      "highlightedWord": "will at all"
+    },
+    {
+      "reference": "Leviticus 27:31",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 31,
+      "hebrewText": "וְאִם־ גָּאֹ֥ל  יִגְאַ֛ל   אִ֖ישׁ מִמַּֽעַשְׂר֑וֹ",
+      "kjvText": "will at all redeem [ought] of his tithes,",
+      "highlightedWord": "redeem"
+    },
+    {
+      "reference": "Leviticus 27:33",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 33,
+      "hebrewText": "קֹ֖דֶשׁ לֹ֥א  יִגָּאֵֽל׃",
+      "kjvText": "thereof shall be holy; it shall not be redeemed.",
+      "highlightedWord": "it shall not be redeemed."
+    },
+    {
+      "reference": "Numbers 5:8",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "אֵ֨ין לָאִ֜ישׁ  גֹּאֵ֗ל   לְהָשִׁ֤יב הָאָשָׁם֙",
+      "kjvText": "But if the man have no kinsman to recompense",
+      "highlightedWord": "have no kinsman"
+    },
+    {
+      "reference": "Numbers 35:12",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 12,
+      "hebrewText": "הֶעָרִ֛ים לְמִקְלָ֖ט  מִגֹּאֵ֑ל   וְלֹ֤א יָמוּת֙",
+      "kjvText": "for refuge from the avenger; that the manslayer",
+      "highlightedWord": "from the avenger;"
+    },
+    {
+      "reference": "Numbers 35:19",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 19,
+      "hebrewText": "גֹּאֵ֣ל   הַדָּ֔ם ה֥וּא",
+      "kjvText": "The revenger of blood",
+      "highlightedWord": "The revenger"
+    },
+    {
+      "reference": "Numbers 35:21",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 21,
+      "hebrewText": "רֹצֵ֣חַֽ ה֑וּא  גֹּאֵ֣ל   הַדָּ֗ם יָמִ֛ית",
+      "kjvText": "[for] he [is] a murderer: the revenger of blood",
+      "highlightedWord": "the revenger"
+    },
+    {
+      "reference": "Numbers 35:24",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 24,
+      "hebrewText": "הַמַּכֶּ֔ה וּבֵ֖ין  גֹּאֵ֣ל   הַדָּ֑ם עַ֥ל",
+      "kjvText": "between the slayer and the revenger of blood",
+      "highlightedWord": "and the revenger"
+    },
+    {
+      "reference": "Numbers 35:25",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 25,
+      "hebrewText": "הָרֹצֵ֗חַ מִיַּד֮  גֹּאֵ֣ל   הַדָּם֒ וְהֵשִׁ֤יבוּ",
+      "kjvText": "out of the hand of the revenger of blood,",
+      "highlightedWord": "of the revenger"
+    },
+    {
+      "reference": "Numbers 35:27",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 27,
+      "hebrewText": "וּמָצָ֤א אֹתוֹ֙  גֹּאֵ֣ל   הַדָּ֔ם מִח֕וּץ",
+      "kjvText": "And the revenger of blood find",
+      "highlightedWord": "And the revenger"
+    },
+    {
+      "reference": "Numbers 35:27",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 27,
+      "hebrewText": "מִקְלָט֑וֹ וְרָצַ֞ח  גֹּאֵ֤ל   הַדָּם֙ אֶת־",
+      "kjvText": "of his refuge, and the revenger of blood",
+      "highlightedWord": "and the revenger"
+    },
+    {
+      "reference": "Deuteronomy 19:6",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "פֶּן־ יִרְדֹּף֩  גֹּאֵ֨ל   הַדָּ֜ם אַחֲרֵ֣י",
+      "kjvText": "Lest the avenger of the blood pursue",
+      "highlightedWord": "Lest the avenger"
+    },
+    {
+      "reference": "Deuteronomy 19:12",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "אֹת֗וֹ בְּיַ֛ד  גֹּאֵ֥ל   הַדָּ֖ם וָמֵֽת׃",
+      "kjvText": "him into the hand of the avenger of blood,",
+      "highlightedWord": "of the avenger"
+    },
+    {
+      "reference": "Joshua 20:3",
+      "book": "Joshua",
+      "chapter": 20,
+      "verse": 3,
+      "hebrewText": "לָכֶם֙ לְמִקְלָ֔ט  מִגֹּאֵ֖ל   הַדָּֽם׃",
+      "kjvText": "thither: and they shall be your refuge from the avenger of blood.",
+      "highlightedWord": "from the avenger"
+    },
+    {
+      "reference": "Joshua 20:5",
+      "book": "Joshua",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "וְכִ֨י יִרְדֹּ֜ף  גֹּאֵ֤ל   הַדָּם֙ אַֽחֲרָ֔יו",
+      "kjvText": "And if the avenger of blood pursue",
+      "highlightedWord": "And if the avenger"
+    },
+    {
+      "reference": "Joshua 20:9",
+      "book": "Joshua",
+      "chapter": 20,
+      "verse": 9,
+      "hebrewText": "יָמ֗וּת בְּיַד֙  גֹּאֵ֣ל   הַדָּ֔ם עַד־",
+      "kjvText": "by the hand of the avenger of blood,",
+      "highlightedWord": "of the avenger"
+    },
+    {
+      "reference": "Ruth 2:20",
+      "book": "Ruth",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "לָ֙נוּ֙ הָאִ֔ישׁ  מִֽגֹּאֲלֵ֖נוּ   הֽוּא׃",
+      "kjvText": "[is] near of kin unto us, one of our next kinsmen.",
+      "highlightedWord": "unto us, one of our next kinsmen."
+    },
+    {
+      "reference": "Ruth 3:9",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "אֲמָ֣תְךָ֔ כִּ֥י  גֹאֵ֖ל   אָֽתָּה׃",
+      "kjvText": "over thine handmaid; for thou [art] a near kinsman.",
+      "highlightedWord": "for thou [art] a near kinsman."
+    },
+    {
+      "reference": "Ruth 3:12",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "[אִם כ]  גֹאֵ֖ל   אָנֹ֑כִי וְגַ֛ם",
+      "kjvText": "And now it is true that I [am thy] near kinsman: howbeit there is",
+      "highlightedWord": "that I [am thy] near kinsman:"
+    },
+    {
+      "reference": "Ruth 3:12",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "וְגַ֛ם יֵ֥שׁ  גֹּאֵ֖ל   קָר֥וֹב מִמֶּֽנִּי׃",
+      "kjvText": "howbeit there is a kinsman nearer",
+      "highlightedWord": "a kinsman"
+    },
+    {
+      "reference": "Ruth 3:13",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "בַבֹּ֙קֶר֙ אִם־  יִגְאָלֵ֥ךְ   טוֹב֙ יִגְאָ֔ל",
+      "kjvText": "and it shall be in the morning, [that] if he will perform unto thee the part of a kinsman, well;",
+      "highlightedWord": "[that] if he will perform unto thee the part of a kinsman,"
+    },
+    {
+      "reference": "Ruth 3:13",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "יִגְאָלֵ֥ךְ טוֹב֙  יִגְאָ֔ל   וְאִם־ לֹ֨א",
+      "kjvText": "well; let him do the kinsman's part: but if he will",
+      "highlightedWord": "let him do the kinsman's part:"
+    },
+    {
+      "reference": "Ruth 3:13",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "לֹ֨א יַחְפֹּ֧ץ  לְגָֽאֳלֵ֛ךְ   וּגְאַלְתִּ֥יךְ אָנֹ֖כִי",
+      "kjvText": "but if he will not do the part of a kinsman to thee, then will I do the part of a kinsman",
+      "highlightedWord": "not do the part of a kinsman"
+    },
+    {
+      "reference": "Ruth 3:13",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "יַחְפֹּ֧ץ לְגָֽאֳלֵ֛ךְ  וּגְאַלְתִּ֥יךְ   אָנֹ֖כִי חַי־",
+      "kjvText": "not do the part of a kinsman to thee, then will I do the part of a kinsman to thee, [as] the LORD",
+      "highlightedWord": "to thee, then will I do the part of a kinsman"
+    },
+    {
+      "reference": "Ruth 4:1",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "שָׁם֒ וְהִנֵּ֨ה  הַגֹּאֵ֤ל   עֹבֵר֙ אֲשֶׁ֣ר",
+      "kjvText": "and sat him down there: and, behold, the kinsman of whom Boaz",
+      "highlightedWord": "there: and, behold, the kinsman"
+    },
+    {
+      "reference": "Ruth 4:3",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "וַיֹּ֙אמֶר֙  לַגֹּאֵ֔ל   חֶלְקַת֙ הַשָּׂדֶ֔ה",
+      "kjvText": "And he said unto the kinsman, Naomi,",
+      "highlightedWord": "unto the kinsman,"
+    },
+    {
+      "reference": "Ruth 4:4",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "עַמִּי֒ אִם־  תִּגְאַל֙   גְּאָ֔ל וְאִם־",
+      "kjvText": "of my people. If thou wilt redeem [it], redeem",
+      "highlightedWord": "If thou wilt redeem"
+    },
+    {
+      "reference": "Ruth 4:4",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "אִם־ תִּגְאַל֙  גְּאָ֔ל   וְאִם־ לֹ֨א",
+      "kjvText": "If thou wilt redeem [it], redeem [it]: but if thou wilt not redeem",
+      "highlightedWord": "[it], redeem"
+    },
+    {
+      "reference": "Ruth 4:4",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "וְאִם־ לֹ֨א  יִגְאַ֜ל   הַגִּ֣ידָה לִּ֗י",
+      "kjvText": "[it], redeem [it]: but if thou wilt not redeem [it, then] tell",
+      "highlightedWord": "[it]: but if thou wilt not redeem"
+    },
+    {
+      "reference": "Ruth 4:4",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "אֵ֤ין זוּלָֽתְךָ֙  לִגְא֔וֹל   וְאָנֹכִ֖י אַחֲרֶ֑יךָ",
+      "kjvText": "me, that I may know: for [there is] none to redeem [it] beside",
+      "highlightedWord": "for [there is] none to redeem"
+    },
+    {
+      "reference": "Ruth 4:4",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "וַיֹּ֖אמֶר אָנֹכִ֥י  אֶגְאָֽל׃",
+      "kjvText": "thee. And he said, I will redeem [it].",
+      "highlightedWord": "I will redeem"
+    },
+    {
+      "reference": "Ruth 4:6",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "וַיֹּ֣אמֶר  הַגֹּאֵ֗ל   לֹ֤א אוּכַל֙",
+      "kjvText": "And the kinsman said, I cannot",
+      "highlightedWord": "And the kinsman"
+    },
+    {
+      "reference": "Ruth 4:6",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "[לִגְאֹול־ כ]  (לִגְאָל־   ק)",
+      "kjvText": "I cannot redeem [it] for myself, lest I mar",
+      "highlightedWord": "redeem"
+    },
+    {
+      "reference": "Ruth 4:6",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "(לִגְאָל־   ק)   פֶּן־ אַשְׁחִ֖ית",
+      "kjvText": "I cannot redeem [it] for myself, lest I mar",
+      "highlightedWord": "redeem"
+    },
+    {
+      "reference": "Ruth 4:6",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "אֶת־ נַחֲלָתִ֑י  גְּאַל־   לְךָ֤ אַתָּה֙",
+      "kjvText": "mine own inheritance: redeem thou my right",
+      "highlightedWord": "redeem"
+    },
+    {
+      "reference": "Ruth 4:6",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "לֹא־ אוּכַ֖ל  לִגְאֹֽל׃",
+      "kjvText": "to thyself; for I cannot redeem [it].",
+      "highlightedWord": "redeem"
+    },
+    {
+      "reference": "Ruth 4:8",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "וַיֹּ֧אמֶר  הַגֹּאֵ֛ל   לְבֹ֖עַז קְנֵה־",
+      "kjvText": "Therefore the kinsman said unto Boaz,",
+      "highlightedWord": "Therefore the kinsman"
+    },
+    {
+      "reference": "Ruth 4:14",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "הִשְׁבִּ֥ית לָ֛ךְ  גֹּאֵ֖ל   הַיּ֑וֹם וְיִקָּרֵ֥א",
+      "kjvText": "thee this day without a kinsman, that his name",
+      "highlightedWord": "without a kinsman,"
+    },
+    {
+      "reference": "2 Samuel 14:11",
+      "book": "2 Samuel",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "(מֵהַרְבַּ֞ת ק)  גֹּאֵ֤ל   הַדָּם֙ לְשַׁחֵ֔ת",
+      "kjvText": "thy God, that thou wouldest not suffer the revengers of blood",
+      "highlightedWord": "that thou wouldest not suffer the revengers"
+    },
+    {
+      "reference": "1 Kings 16:11",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 11,
+      "hebrewText": "מַשְׁתִּ֣ין בְּקִ֑יר  וְגֹאֲלָ֖יו   וְרֵעֵֽהוּ׃",
+      "kjvText": "against a wall, neither of his kinsfolks, nor of his friends.",
+      "highlightedWord": "neither of his kinsfolks,"
+    },
+    {
+      "reference": "Job 3:5",
+      "book": "Job",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "יִגְאָלֻ֡הוּ   חֹ֣שֶׁךְ וְ֭צַלְמָוֶת",
+      "kjvText": "and the shadow of death stain it; let a cloud",
+      "highlightedWord": "stain"
+    },
+    {
+      "reference": "Job 19:25",
+      "book": "Job",
+      "chapter": 19,
+      "verse": 25,
+      "hebrewText": "וַאֲנִ֣י יָ֭דַעְתִּי  גֹּ֣אֲלִי   חָ֑י וְ֝אַחֲר֗וֹן",
+      "kjvText": "For I know [that] my redeemer liveth,",
+      "highlightedWord": "[that] my redeemer"
+    },
+    {
+      "reference": "Psalm 19:14",
+      "book": "Psalm",
+      "chapter": 19,
+      "verse": 14,
+      "hebrewText": "יְ֝הוָ֗ה צוּרִ֥י  וְגֹאֲלִֽי׃",
+      "kjvText": "O LORD, my strength, and my redeemer.",
+      "highlightedWord": "and my redeemer."
+    },
+    {
+      "reference": "Psalm 69:18",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 18,
+      "hebrewText": "אֶל־ נַפְשִׁ֣י  גְאָלָ֑הּ   לְמַ֖עַן אֹיְבַ֣י",
+      "kjvText": "unto my soul, [and] redeem it: deliver",
+      "highlightedWord": "[and] redeem"
+    },
+    {
+      "reference": "Psalm 72:14",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 14,
+      "hebrewText": "מִתּ֣וֹךְ וּ֭מֵחָמָס  יִגְאַ֣ל   נַפְשָׁ֑ם וְיֵיקַ֖ר",
+      "kjvText": "He shall redeem their soul from deceit",
+      "highlightedWord": "He shall redeem"
+    },
+    {
+      "reference": "Psalm 74:2",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 2,
+      "hebrewText": "קָ֘נִ֤יתָ קֶּ֗דֶם  גָּ֭אַלְתָּ   שֵׁ֣בֶט נַחֲלָתֶ֑ךָ",
+      "kjvText": "of thine inheritance, [which] thou hast redeemed; this mount",
+      "highlightedWord": "[which] thou hast redeemed;"
+    },
+    {
+      "reference": "Psalm 77:15",
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 15,
+      "hebrewText": "גָּאַ֣לְתָּ   בִּזְר֣וֹעַ עַמֶּ֑ךָ",
+      "kjvText": "Thou hast with [thine] arm redeemed thy people,",
+      "highlightedWord": "redeemed"
+    },
+    {
+      "reference": "Psalm 78:35",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 35,
+      "hebrewText": "וְאֵ֥ל עֶ֝לְיוֹן  גֹּאֲלָֽם׃",
+      "kjvText": "and the high God their redeemer.",
+      "highlightedWord": "their redeemer."
+    },
+    {
+      "reference": "Psalm 103:4",
+      "book": "Psalm",
+      "chapter": 103,
+      "verse": 4,
+      "hebrewText": "הַגּוֹאֵ֣ל   מִשַּׁ֣חַת חַיָּ֑יְכִי",
+      "kjvText": "Who redeemeth thy life",
+      "highlightedWord": "Who redeemeth"
+    },
+    {
+      "reference": "Psalm 106:10",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 10,
+      "hebrewText": "מִיַּ֣ד שׂוֹנֵ֑א  וַ֝יִּגְאָלֵ֗ם   מִיַּ֥ד אוֹיֵֽב׃",
+      "kjvText": "of him that hated [them], and redeemed them from the hand",
+      "highlightedWord": "[them], and redeemed"
+    },
+    {
+      "reference": "Psalm 107:2",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 2,
+      "hebrewText": "יֹ֭אמְרוּ  גְּאוּלֵ֣י   יְהוָ֑ה אֲשֶׁ֥ר",
+      "kjvText": "Let the redeemed of the LORD say",
+      "highlightedWord": "Let the redeemed"
+    },
+    {
+      "reference": "Psalm 107:2",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 2,
+      "hebrewText": "יְהוָ֑ה אֲשֶׁ֥ר  גְּ֝אָלָ֗ם   מִיַּד־ צָֽר׃",
+      "kjvText": "say [so], whom he hath redeemed from the hand",
+      "highlightedWord": "[so], whom he hath redeemed"
+    },
+    {
+      "reference": "Psalm 119:154",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 154,
+      "hebrewText": "רִיבָ֣ה רִ֭יבִי  וּגְאָלֵ֑נִי   לְאִמְרָתְךָ֥ חַיֵּֽנִי׃",
+      "kjvText": "my cause, and deliver me: quicken",
+      "highlightedWord": "and deliver"
+    },
+    {
+      "reference": "Proverbs 23:11",
+      "book": "Proverbs",
+      "chapter": 23,
+      "verse": 11,
+      "hebrewText": "כִּֽי־  גֹאֲלָ֥ם   חָזָ֑ק הֽוּא־",
+      "kjvText": "For their redeemer [is] mighty;",
+      "highlightedWord": "For their redeemer"
+    },
+    {
+      "reference": "Isaiah 35:9",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 9,
+      "hebrewText": "שָׁ֑ם וְהָלְכ֖וּ  גְּאוּלִֽים׃",
+      "kjvText": "thereon, it shall not be found there; but the redeemed shall walk",
+      "highlightedWord": "there; but the redeemed"
+    },
+    {
+      "reference": "Isaiah 41:14",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 14,
+      "hebrewText": "נְאֻם־ יְהוָ֔ה  וְגֹאֲלֵ֖ךְ   קְד֥וֹשׁ יִשְׂרָאֵֽל׃",
+      "kjvText": "the LORD, and thy redeemer, the Holy One",
+      "highlightedWord": "and thy redeemer,"
+    },
+    {
+      "reference": "Isaiah 43:1",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 1,
+      "hebrewText": "תִּירָא֙ כִּ֣י  גְאַלְתִּ֔יךָ   קָרָ֥אתִי בְשִׁמְךָ֖",
+      "kjvText": "Fear not: for I have redeemed thee, I have called",
+      "highlightedWord": "not: for I have redeemed"
+    },
+    {
+      "reference": "Isaiah 43:14",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 14,
+      "hebrewText": "אָמַ֧ר יְהוָ֛ה  גֹּאַלְכֶ֖ם   קְד֣וֹשׁ יִשְׂרָאֵ֑ל",
+      "kjvText": "the LORD, your redeemer, the Holy One",
+      "highlightedWord": "your redeemer,"
+    },
+    {
+      "reference": "Isaiah 44:6",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 6,
+      "hebrewText": "מֶֽלֶךְ־ יִשְׂרָאֵ֛ל  וְגֹאֲל֖וֹ   יְהוָ֣ה צְבָא֑וֹת",
+      "kjvText": "of Israel, and his redeemer the LORD",
+      "highlightedWord": "and his redeemer"
+    },
+    {
+      "reference": "Isaiah 44:22",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 22,
+      "hebrewText": "אֵלַ֖י כִּ֥י  גְאַלְתִּֽיךָ׃",
+      "kjvText": "return unto me; for I have redeemed thee.",
+      "highlightedWord": "unto me; for I have redeemed"
+    },
+    {
+      "reference": "Isaiah 44:23",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 23,
+      "hebrewText": "בּ֑וֹ כִּֽי־  גָאַ֤ל   יְהוָה֙ יַֽעֲקֹ֔ב",
+      "kjvText": "therein: for the LORD hath redeemed Jacob,",
+      "highlightedWord": "hath redeemed"
+    },
+    {
+      "reference": "Isaiah 44:24",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 24,
+      "hebrewText": "אָמַ֤ר יְהוָה֙  גֹּאֲלֶ֔ךָ   וְיֹצֶרְךָ֖ מִבָּ֑טֶן",
+      "kjvText": "the LORD, thy redeemer, and he that formed",
+      "highlightedWord": "thy redeemer,"
+    },
+    {
+      "reference": "Isaiah 47:4",
+      "book": "Isaiah",
+      "chapter": 47,
+      "verse": 4,
+      "hebrewText": "גֹּאֲלֵ֕נוּ   יְהוָ֥ה צְבָא֖וֹת",
+      "kjvText": "[As for] our redeemer, the LORD",
+      "highlightedWord": "[As for] our redeemer,"
+    },
+    {
+      "reference": "Isaiah 48:17",
+      "book": "Isaiah",
+      "chapter": 48,
+      "verse": 17,
+      "hebrewText": "אָמַ֧ר יְהוָ֛ה  גֹּאַלְךָ֖   קְד֣וֹשׁ יִשְׂרָאֵ֑ל",
+      "kjvText": "the LORD, thy Redeemer, the Holy One",
+      "highlightedWord": "thy Redeemer,"
+    },
+    {
+      "reference": "Isaiah 48:20",
+      "book": "Isaiah",
+      "chapter": 48,
+      "verse": 20,
+      "hebrewText": "הָאָ֑רֶץ אִמְר֕וּ  גָּאַ֥ל   יְהוָ֖ה עַבְדּ֥וֹ",
+      "kjvText": "ye, The LORD hath redeemed his servant",
+      "highlightedWord": "hath redeemed"
+    },
+    {
+      "reference": "Isaiah 49:7",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 7,
+      "hebrewText": "אָֽמַר־ יְהוָה֩  גֹּאֵ֨ל   יִשְׂרָאֵ֜ל קְדוֹשׁ֗וֹ",
+      "kjvText": "the LORD, the Redeemer of Israel,",
+      "highlightedWord": "the Redeemer"
+    },
+    {
+      "reference": "Isaiah 49:26",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 26,
+      "hebrewText": "יְהוָה֙ מֽוֹשִׁיעֵ֔ךְ  וְגֹאֲלֵ֖ךְ   אֲבִ֥יר יַעֲקֹֽב׃",
+      "kjvText": "[am] thy Saviour and thy Redeemer, the mighty One",
+      "highlightedWord": "and thy Redeemer,"
+    },
+    {
+      "reference": "Isaiah 51:10",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 10,
+      "hebrewText": "דֶּ֖רֶךְ לַעֲבֹ֥ר  גְּאוּלִֽים׃",
+      "kjvText": "a way for the ransomed to pass over?",
+      "highlightedWord": "for the ransomed"
+    },
+    {
+      "reference": "Isaiah 52:3",
+      "book": "Isaiah",
+      "chapter": 52,
+      "verse": 3,
+      "hebrewText": "וְלֹ֥א בְכֶ֖סֶף  תִּגָּאֵֽלוּ׃",
+      "kjvText": "yourselves for nought; and ye shall be redeemed without money.",
+      "highlightedWord": "and ye shall be redeemed"
+    },
+    {
+      "reference": "Isaiah 52:9",
+      "book": "Isaiah",
+      "chapter": 52,
+      "verse": 9,
+      "hebrewText": "יְהוָה֙ עַמּ֔וֹ  גָּאַ֖ל   יְרוּשָׁלִָֽם׃",
+      "kjvText": "his people, he hath redeemed Jerusalem.",
+      "highlightedWord": "he hath redeemed"
+    },
+    {
+      "reference": "Isaiah 54:5",
+      "book": "Isaiah",
+      "chapter": 54,
+      "verse": 5,
+      "hebrewText": "צְבָא֖וֹת שְׁמ֑וֹ  וְגֹֽאֲלֵךְ֙   קְד֣וֹשׁ יִשְׂרָאֵ֔ל",
+      "kjvText": "[is] his name; and thy Redeemer the Holy One",
+      "highlightedWord": "and thy Redeemer"
+    },
+    {
+      "reference": "Isaiah 54:8",
+      "book": "Isaiah",
+      "chapter": 54,
+      "verse": 8,
+      "hebrewText": "רִֽחַמְתִּ֑יךְ אָמַ֥ר  גֹּאֲלֵ֖ךְ   יְהוָֽה׃ ס",
+      "kjvText": "on thee, saith the LORD thy Redeemer.",
+      "highlightedWord": "thy Redeemer."
+    },
+    {
+      "reference": "Isaiah 59:20",
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 20,
+      "hebrewText": "וּבָ֤א לְצִיּוֹן֙  גּוֹאֵ֔ל   וּלְשָׁבֵ֥י פֶ֖שַׁע",
+      "kjvText": "And the Redeemer shall come to Zion,",
+      "highlightedWord": "And the Redeemer"
+    },
+    {
+      "reference": "Isaiah 60:16",
+      "book": "Isaiah",
+      "chapter": 60,
+      "verse": 16,
+      "hebrewText": "יְהוָה֙ מֽוֹשִׁיעֵ֔ךְ  וְגֹאֲלֵ֖ךְ   אֲבִ֥יר יַעֲקֹֽב׃",
+      "kjvText": "[am] thy Saviour and thy Redeemer, the mighty One",
+      "highlightedWord": "and thy Redeemer,"
+    },
+    {
+      "reference": "Isaiah 62:12",
+      "book": "Isaiah",
+      "chapter": 62,
+      "verse": 12,
+      "hebrewText": "עַם־ הַקֹּ֖דֶשׁ  גְּאוּלֵ֣י   יְהוָ֑ה וְלָךְ֙",
+      "kjvText": "people, The redeemed of the LORD:",
+      "highlightedWord": "The redeemed"
+    },
+    {
+      "reference": "Isaiah 63:4",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 4,
+      "hebrewText": "בְּלִבִּ֑י וּשְׁנַ֥ת  גְּאוּלַ֖י   בָּֽאָה׃",
+      "kjvText": "and the year of my redeemed is come.",
+      "highlightedWord": "of my redeemed"
+    },
+    {
+      "reference": "Isaiah 63:9",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 9,
+      "hebrewText": "וּבְחֶמְלָת֖וֹ ה֣וּא  גְאָלָ֑ם   וַֽיְנַטְּלֵ֥ם וַֽיְנַשְּׂאֵ֖ם",
+      "kjvText": "and in his pity he redeemed them; and he bare",
+      "highlightedWord": "he redeemed"
+    },
+    {
+      "reference": "Isaiah 63:16",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 16,
+      "hebrewText": "יְהוָה֙ אָבִ֔ינוּ  גֹּאֲלֵ֥נוּ   מֵֽעוֹלָ֖ם שְׁמֶֽךָ׃",
+      "kjvText": "[art] our father, our redeemer; thy name",
+      "highlightedWord": "our redeemer;"
+    },
+    {
+      "reference": "Jeremiah 31:11",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 11,
+      "hebrewText": "אֶֽת־ יַעֲקֹ֑ב  וּגְאָל֕וֹ   מִיַּ֖ד חָזָ֥ק",
+      "kjvText": "Jacob, and ransomed him from the hand",
+      "highlightedWord": "and ransomed"
+    },
+    {
+      "reference": "Jeremiah 50:34",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 34,
+      "hebrewText": "גֹּאֲלָ֣ם ׀   חָזָ֗ק יְהוָ֤ה",
+      "kjvText": "Their Redeemer [is] strong; the LORD",
+      "highlightedWord": "Their Redeemer"
+    },
+    {
+      "reference": "Lamentations 3:58",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 58,
+      "hebrewText": "רִיבֵ֥י נַפְשִׁ֖י  גָּאַ֥לְתָּ   חַיָּֽי׃",
+      "kjvText": "of my soul; thou hast redeemed my life.",
+      "highlightedWord": "thou hast redeemed"
+    },
+    {
+      "reference": "Hosea 13:14",
+      "book": "Hosea",
+      "chapter": 13,
+      "verse": 14,
+      "hebrewText": "אֶפְדֵּ֔ם מִמָּ֖וֶת  אֶגְאָלֵ֑ם   אֱהִ֨י דְבָרֶיךָ֜",
+      "kjvText": "of the grave; I will redeem them from death:",
+      "highlightedWord": "I will redeem"
+    },
+    {
+      "reference": "Micah 4:10",
+      "book": "Micah",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "תִּנָּצֵ֔לִי שָׁ֚ם  יִגְאָלֵ֣ךְ   יְהוָ֔ה מִכַּ֖ף",
+      "kjvText": "there the LORD shall redeem thee from the hand",
+      "highlightedWord": "shall redeem"
+    }
+  ]
+}

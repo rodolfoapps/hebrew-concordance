@@ -1,0 +1,53 @@
+{
+  "number": "H8572",
+  "lemma": "תְּנוּמָה",
+  "translit": "tenumah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Job 33:15",
+      "book": "Job",
+      "chapter": 33,
+      "verse": 15,
+      "hebrewText": "עַל־ אֲנָשִׁ֑ים  בִּ֝תְנוּמ֗וֹת   עֲלֵ֣י מִשְׁכָּֽב׃",
+      "kjvText": "upon men, in slumberings upon the bed;",
+      "highlightedWord": "in slumberings"
+    },
+    {
+      "reference": "Psalm 132:4",
+      "book": "Psalm",
+      "chapter": 132,
+      "verse": 4,
+      "hebrewText": "לְעֵינָ֑י לְֽעַפְעַפַּ֥י  תְּנוּמָֽה׃",
+      "kjvText": "to mine eyes, [or] slumber to mine eyelids,",
+      "highlightedWord": "[or] slumber"
+    },
+    {
+      "reference": "Proverbs 6:4",
+      "book": "Proverbs",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "שֵׁנָ֣ה לְעֵינֶ֑יךָ  וּ֝תְנוּמָ֗ה   לְעַפְעַפֶּֽיךָ׃",
+      "kjvText": "to thine eyes, nor slumber to thine eyelids.",
+      "highlightedWord": "nor slumber"
+    },
+    {
+      "reference": "Proverbs 6:10",
+      "book": "Proverbs",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "שֵׁ֭נוֹת מְעַ֣ט  תְּנוּמ֑וֹת   מְעַ֓ט ׀ חִבֻּ֖ק",
+      "kjvText": "a little slumber, a little",
+      "highlightedWord": "slumber,"
+    },
+    {
+      "reference": "Proverbs 24:33",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 33,
+      "hebrewText": "שֵׁ֭נוֹת מְעַ֣ט  תְּנוּמ֑וֹת   מְעַ֓ט ׀ חִבֻּ֖ק",
+      "kjvText": "a little slumber, a little",
+      "highlightedWord": "slumber,"
+    }
+  ]
+}

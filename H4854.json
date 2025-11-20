@@ -1,0 +1,26 @@
+{
+  "number": "H4854",
+  "lemma": "מַשָּׂא",
+  "translit": "Massa",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 25:14",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 14,
+      "hebrewText": "וּמִשְׁמָ֥ע וְדוּמָ֖ה  וּמַשָּֽׂא׃",
+      "kjvText": "And Mishma, and Dumah, and Massa,",
+      "highlightedWord": "and Massa,"
+    },
+    {
+      "reference": "1 Chronicles 1:30",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 30,
+      "hebrewText": "מִשְׁמָ֣ע וְדוּמָ֔ה  מַשָּׂ֖א   חֲדַ֥ד וְתֵימָֽא׃",
+      "kjvText": "and Dumah, Massa, Hadad,",
+      "highlightedWord": "Massa,"
+    }
+  ]
+}

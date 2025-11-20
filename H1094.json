@@ -1,0 +1,44 @@
+{
+  "number": "H1094",
+  "lemma": "בְּלוֹאֵי",
+  "translit": "belo",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 2:11",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "הֵמִ֥יר כְּבוֹד֖וֹ  בְּל֥וֹא   יוֹעִֽיל׃",
+      "kjvText": "and took thence old cast clouts",
+      "highlightedWord": "thence old"
+    },
+    {
+      "reference": "Jeremiah 38:11",
+      "book": "Jeremiah",
+      "chapter": 38,
+      "verse": 11,
+      "hebrewText": "וַיִּקַּ֤ח מִשָּׁם֙  בְּלוֹיֵ֣   [הַסְּחָבֹות כ]",
+      "kjvText": "and took thence old cast clouts",
+      "highlightedWord": "thence old"
+    },
+    {
+      "reference": "Jeremiah 38:11",
+      "book": "Jeremiah",
+      "chapter": 38,
+      "verse": 11,
+      "hebrewText": "(סְחָבֹ֔ות ק)  וּבְלוֹיֵ֖   מְלָחִ֑ים וַיְשַׁלְּחֵ֧ם",
+      "kjvText": "cast clouts and old rotten rags,",
+      "highlightedWord": "and old"
+    },
+    {
+      "reference": "Jeremiah 38:12",
+      "book": "Jeremiah",
+      "chapter": 38,
+      "verse": 12,
+      "hebrewText": "שִׂ֣ים נָ֠א  בְּלוֹאֵ֨י   הַסְּחָב֤וֹת וְהַמְּלָחִים֙",
+      "kjvText": "Put now [these] old cast clouts",
+      "highlightedWord": "now [these] old"
+    }
+  ]
+}

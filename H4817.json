@@ -1,0 +1,35 @@
+{
+  "number": "H4817",
+  "lemma": "מֶרְכָּב",
+  "translit": "merkab",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Leviticus 15:9",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 9,
+      "hebrewText": "וְכָל־  הַמֶּרְכָּ֗ב   אֲשֶׁ֨ר יִרְכַּ֥ב",
+      "kjvText": "And what saddle soever he rideth",
+      "highlightedWord": "And what saddle"
+    },
+    {
+      "reference": "1 Kings 4:26",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 26,
+      "hebrewText": "אֻרְוֹ֥ת סוּסִ֖ים  לְמֶרְכָּב֑וֹ   וּשְׁנֵים־ עָשָׂ֥ר",
+      "kjvText": "of horses for his chariots, and twelve",
+      "highlightedWord": "for his chariots,"
+    },
+    {
+      "reference": "Songs 3:10",
+      "book": "Songs",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "רְפִידָת֣וֹ זָהָ֔ב  מֶרְכָּב֖וֹ   אַרְגָּמָ֑ן תּוֹכוֹ֙",
+      "kjvText": "thereof [of] gold, the covering of it [of] purple,",
+      "highlightedWord": "the covering"
+    }
+  ]
+}

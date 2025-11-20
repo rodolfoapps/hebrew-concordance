@@ -1,0 +1,62 @@
+{
+  "number": "H0363",
+  "lemma": "אּילָן",
+  "translit": "ilan",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:10",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "הֲוֵ֔ית וַאֲל֥וּ  אִילָ֛ן   בְּג֥וֹא אַרְעָ֖א",
+      "kjvText": "and behold a tree in the midst",
+      "highlightedWord": "a tree"
+    },
+    {
+      "reference": "Daniel 4:11",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "רְבָ֥ה  אִֽילָנָ֖א   וּתְקִ֑ף וְרוּמֵהּ֙",
+      "kjvText": "The tree grew, and was strong,",
+      "highlightedWord": "The tree"
+    },
+    {
+      "reference": "Daniel 4:14",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "אָמַ֗ר גֹּ֤דּוּ  אִֽילָנָא֙   וְקַצִּ֣צוּ עַנְפ֔וֹהִי",
+      "kjvText": "Hew down the tree, and cut off",
+      "highlightedWord": "the tree,"
+    },
+    {
+      "reference": "Daniel 4:20",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 20,
+      "hebrewText": "אִֽילָנָא֙   דִּ֣י חֲזַ֔יְתָ",
+      "kjvText": "The tree that thou sawest, which grew,",
+      "highlightedWord": "The tree"
+    },
+    {
+      "reference": "Daniel 4:23",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "וְאָמַר֩ גֹּ֨דּוּ  אִֽילָנָ֜א   וְחַבְּל֗וּהִי בְּרַ֨ם",
+      "kjvText": "Hew the tree down,",
+      "highlightedWord": "the tree"
+    },
+    {
+      "reference": "Daniel 4:26",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 26,
+      "hebrewText": "שָׁרְשׁ֙וֹהִי֙ דִּ֣י  אִֽילָנָ֔א   מַלְכוּתָ֖ךְ לָ֣ךְ",
+      "kjvText": "the stump of the tree roots;",
+      "highlightedWord": "of the tree"
+    }
+  ]
+}

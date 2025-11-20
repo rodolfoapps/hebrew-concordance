@@ -1,0 +1,35 @@
+{
+  "number": "H2738",
+  "lemma": "חָרוּל",
+  "translit": "charul",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 30:7",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 7,
+      "hebrewText": "יִנְהָ֑קוּ תַּ֖חַת  חָר֣וּל   יְסֻפָּֽחוּ׃",
+      "kjvText": "they brayed; under the nettles they were gathered together.",
+      "highlightedWord": "under the nettles"
+    },
+    {
+      "reference": "Proverbs 24:31",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 31,
+      "hebrewText": "עָ֘לָ֤ה כֻלּ֨וֹ ׀  קִמְּשֹׂנִ֗ים   כָּסּ֣וּ פָנָ֣יו",
+      "kjvText": "with thorns, [and] nettles had covered",
+      "highlightedWord": "[and] nettles"
+    },
+    {
+      "reference": "Zephaniah 2:9",
+      "book": "Zephaniah",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "כַּֽעֲמֹרָ֔ה מִמְשַׁ֥ק  חָר֛וּל   וּמִכְרֵה־ מֶ֥לַח",
+      "kjvText": "[even] the breeding of nettles, and saltpits,",
+      "highlightedWord": "of nettles,"
+    }
+  ]
+}

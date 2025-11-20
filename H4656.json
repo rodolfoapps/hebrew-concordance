@@ -1,0 +1,44 @@
+{
+  "number": "H4656",
+  "lemma": "מִפְלָ֫צֶת",
+  "translit": "miphletseth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Kings 15:13",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 13,
+      "hebrewText": "אֲשֶׁר־ עָשְׂתָ֥ה  מִפְלֶ֖צֶת   לָאֲשֵׁרָ֑ה וַיִּכְרֹ֤ת",
+      "kjvText": "because she had made an idol in a grove;",
+      "highlightedWord": "an idol"
+    },
+    {
+      "reference": "1 Kings 15:13",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 13,
+      "hebrewText": "אָסָא֙ אֶת־  מִפְלַצְתָּ֔הּ   וַיִּשְׂרֹ֖ף בְּנַ֥חַל",
+      "kjvText": "destroyed her idol, and burnt",
+      "highlightedWord": "her idol,"
+    },
+    {
+      "reference": "2 Chronicles 15:16",
+      "book": "2 Chronicles",
+      "chapter": 15,
+      "verse": 16,
+      "hebrewText": "עָשְׂתָ֥ה לַאֲשֵׁרָ֖ה  מִפְלָ֑צֶת   וַיִּכְרֹ֤ת אָסָא֙",
+      "kjvText": "because she had made an idol in a grove:",
+      "highlightedWord": "an idol"
+    },
+    {
+      "reference": "2 Chronicles 15:16",
+      "book": "2 Chronicles",
+      "chapter": 15,
+      "verse": 16,
+      "hebrewText": "אָסָא֙ אֶת־  מִפְלַצְתָּ֔הּ   וַיָּ֕דֶק וַיִּשְׂרֹ֖ף",
+      "kjvText": "cut down her idol, and stamped",
+      "highlightedWord": "her idol,"
+    }
+  ]
+}

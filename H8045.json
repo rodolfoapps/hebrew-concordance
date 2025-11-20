@@ -1,0 +1,818 @@
+{
+  "number": "H8045",
+  "lemma": "שָׁמַד",
+  "translit": "shamad",
+  "totalOccurrences": 90,
+  "occurrences": [
+    {
+      "reference": "Genesis 34:30",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 30,
+      "hebrewText": "עָלַי֙ וְהִכּ֔וּנִי  וְנִשְׁמַדְתִּ֖י   אֲנִ֥י וּבֵיתִֽי׃",
+      "kjvText": "against me, and slay me; and I shall be destroyed, I and my house.",
+      "highlightedWord": "and I shall be destroyed,"
+    },
+    {
+      "reference": "Leviticus 26:30",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 30,
+      "hebrewText": "וְהִשְׁמַדְתִּ֞י   אֶת־ בָּמֹֽתֵיכֶ֗ם",
+      "kjvText": "And I will destroy your high places,",
+      "highlightedWord": "And I will destroy"
+    },
+    {
+      "reference": "Numbers 33:52",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 52,
+      "hebrewText": "כָּל־ בָּמֹתָ֖ם  תַּשְׁמִֽידוּ׃",
+      "kjvText": "images, and quite pluck down all their high places:",
+      "highlightedWord": "and quite pluck down"
+    },
+    {
+      "reference": "Deuteronomy 1:27",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 27,
+      "hebrewText": "בְּיַ֥ד הָאֱמֹרִ֖י  לְהַשְׁמִידֵֽנוּ׃",
+      "kjvText": "of the Amorites, to destroy us.",
+      "highlightedWord": "to destroy"
+    },
+    {
+      "reference": "Deuteronomy 2:12",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "עֵשָׂ֣ו יִֽירָשׁ֗וּם  וַיַּשְׁמִידוּם֙   מִפְּנֵיהֶ֔ם וַיֵּשְׁב֖וּ",
+      "kjvText": "succeeded them, when they had destroyed them from before",
+      "highlightedWord": "them, when they had destroyed"
+    },
+    {
+      "reference": "Deuteronomy 2:21",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "וָרָ֖ם כָּעֲנָקִ֑ים  וַיַּשְׁמִידֵ֤ם   יְהוָה֙ מִפְּנֵיהֶ֔ם",
+      "kjvText": "but the LORD destroyed them before",
+      "highlightedWord": "destroyed"
+    },
+    {
+      "reference": "Deuteronomy 2:22",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 22,
+      "hebrewText": "בְּשֵׂעִ֑יר אֲשֶׁ֨ר  הִשְׁמִ֤יד   אֶת־ הַחֹרִי֙",
+      "kjvText": "in Seir, when he destroyed the Horims",
+      "highlightedWord": "when he destroyed"
+    },
+    {
+      "reference": "Deuteronomy 2:23",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "הַיֹּצְאִ֣ים מִכַּפְתּ֔וֹר  הִשְׁמִידֻ֖ם   וַיֵּשְׁב֥וּ תַחְתָּֽם׃",
+      "kjvText": "out of Caphtor, destroyed them, and dwelt",
+      "highlightedWord": "destroyed"
+    },
+    {
+      "reference": "Deuteronomy 4:3",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "בַֽעַל־ פְּע֔וֹר  הִשְׁמִיד֛וֹ   יְהוָ֥ה אֱלֹהֶ֖יךָ",
+      "kjvText": "thy God hath destroyed them from among",
+      "highlightedWord": "hath destroyed"
+    },
+    {
+      "reference": "Deuteronomy 4:26",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 26,
+      "hebrewText": "עָלֶ֔יהָ כִּ֥י  הִשָּׁמֵ֖ד   תִּשָּׁמֵדֽוּן׃",
+      "kjvText": "[your] days upon it, but shall utterly be destroyed.",
+      "highlightedWord": "upon it, but shall utterly"
+    },
+    {
+      "reference": "Deuteronomy 4:26",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 26,
+      "hebrewText": "כִּ֥י הִשָּׁמֵ֖ד  תִּשָּׁמֵדֽוּן׃",
+      "kjvText": "upon it, but shall utterly be destroyed.",
+      "highlightedWord": "be destroyed."
+    },
+    {
+      "reference": "Deuteronomy 6:15",
+      "book": "Deuteronomy",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "אֱלֹהֶ֙יךָ֙ בָּ֔ךְ  וְהִשְׁמִ֣ידְךָ֔   מֵעַ֖ל פְּנֵ֥י",
+      "kjvText": "be kindled against thee, and destroy thee from off the face",
+      "highlightedWord": "against thee, and destroy"
+    },
+    {
+      "reference": "Deuteronomy 7:4",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "יְהוָה֙ בָּכֶ֔ם  וְהִשְׁמִידְךָ֖   מַהֵֽר׃",
+      "kjvText": "be kindled against you, and destroy thee suddenly.",
+      "highlightedWord": "against you, and destroy"
+    },
+    {
+      "reference": "Deuteronomy 7:23",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 23,
+      "hebrewText": "גְדֹלָ֔ה עַ֖ד  הִשָּׁמְדָֽם׃",
+      "kjvText": "destruction, until they be destroyed.",
+      "highlightedWord": "until they be destroyed."
+    },
+    {
+      "reference": "Deuteronomy 7:24",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 24,
+      "hebrewText": "בְּפָנֶ֔יךָ עַ֥ד  הִשְׁמִֽדְךָ֖   אֹתָֽם׃",
+      "kjvText": "before thee, until thou have destroyed them.",
+      "highlightedWord": "thee, until thou have destroyed"
+    },
+    {
+      "reference": "Deuteronomy 9:3",
+      "book": "Deuteronomy",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "אֹֽכְלָ֔ה ה֧וּא  יַשְׁמִידֵ֛ם   וְה֥וּא יַכְנִיעֵ֖ם",
+      "kjvText": "fire he shall destroy them, and he shall bring them down",
+      "highlightedWord": "he shall destroy"
+    },
+    {
+      "reference": "Deuteronomy 9:8",
+      "book": "Deuteronomy",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "יְהוָ֛ה בָּכֶ֖ם  לְהַשְׁמִ֥יד   אֶתְכֶֽם׃",
+      "kjvText": "was angry with you to have destroyed you.",
+      "highlightedWord": "with you to have destroyed"
+    },
+    {
+      "reference": "Deuteronomy 9:14",
+      "book": "Deuteronomy",
+      "chapter": 9,
+      "verse": 14,
+      "hebrewText": "הֶ֤רֶף מִמֶּ֙נִּי֙  וְאַשְׁמִידֵ֔ם   וְאֶמְחֶ֣ה אֶת־",
+      "kjvText": "Let me alone, that I may destroy them, and blot out",
+      "highlightedWord": "that I may destroy"
+    },
+    {
+      "reference": "Deuteronomy 9:19",
+      "book": "Deuteronomy",
+      "chapter": 9,
+      "verse": 19,
+      "hebrewText": "יְהוָ֛ה עֲלֵיכֶ֖ם  לְהַשְׁמִ֣יד   אֶתְכֶ֑ם וַיִּשְׁמַ֤ע",
+      "kjvText": "was wroth against you to destroy you. But the LORD",
+      "highlightedWord": "against you to destroy"
+    },
+    {
+      "reference": "Deuteronomy 9:20",
+      "book": "Deuteronomy",
+      "chapter": 9,
+      "verse": 20,
+      "hebrewText": "יְהוָ֛ה מְאֹ֖ד  לְהַשְׁמִיד֑וֹ   וָֽאֶתְפַּלֵּ֛ל גַּם־",
+      "kjvText": "with Aaron to have destroyed him: and I prayed",
+      "highlightedWord": "to have destroyed"
+    },
+    {
+      "reference": "Deuteronomy 9:25",
+      "book": "Deuteronomy",
+      "chapter": 9,
+      "verse": 25,
+      "hebrewText": "אָמַ֥ר יְהוָ֖ה  לְהַשְׁמִ֥יד   אֶתְכֶֽם׃",
+      "kjvText": "had said he would destroy you.",
+      "highlightedWord": "he would destroy"
+    },
+    {
+      "reference": "Deuteronomy 12:30",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 30,
+      "hebrewText": "אַחֲרֵיהֶ֔ם אַחֲרֵ֖י  הִשָּׁמְדָ֣ם   מִפָּנֶ֑יךָ וּפֶן־",
+      "kjvText": "them, after that they be destroyed from before",
+      "highlightedWord": "that they be destroyed"
+    },
+    {
+      "reference": "Deuteronomy 28:20",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 20,
+      "hebrewText": "תַּעֲשֶׂ֑ה עַ֣ד  הִשָּֽׁמֶדְךָ֤   וְעַד־ אֲבָדְךָ֙",
+      "kjvText": "unto for to do, until thou be destroyed, and until thou perish",
+      "highlightedWord": "until thou be destroyed,"
+    },
+    {
+      "reference": "Deuteronomy 28:24",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 24,
+      "hebrewText": "עָלֶ֔יךָ עַ֖ד  הִשָּׁמְדָֽךְ׃",
+      "kjvText": "shall it come down upon thee, until thou be destroyed.",
+      "highlightedWord": "upon thee, until thou be destroyed."
+    },
+    {
+      "reference": "Deuteronomy 28:45",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 45,
+      "hebrewText": "וְהִשִּׂיג֔וּךָ עַ֖ד  הִשָּֽׁמְדָ֑ךְ   כִּי־ לֹ֣א",
+      "kjvText": "thee, and overtake thee, till thou be destroyed; because thou hearkenedst",
+      "highlightedWord": "thee, till thou be destroyed;"
+    },
+    {
+      "reference": "Deuteronomy 28:48",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 48,
+      "hebrewText": "צַוָּארֶ֔ךָ עַ֥ד  הִשְׁמִיד֖וֹ   אֹתָֽךְ׃",
+      "kjvText": "upon thy neck, until he have destroyed thee.",
+      "highlightedWord": "until he have destroyed"
+    },
+    {
+      "reference": "Deuteronomy 28:51",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 51,
+      "hebrewText": "אַדְמָתְךָ֮ עַ֣ד  הִשָּֽׁמְדָךְ֒   אֲשֶׁ֨ר לֹֽא־",
+      "kjvText": "of thy land, until thou be destroyed: which [also] shall not leave",
+      "highlightedWord": "until thou be destroyed:"
+    },
+    {
+      "reference": "Deuteronomy 28:61",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 61,
+      "hebrewText": "עָלֶ֔יךָ עַ֖ד  הִשָּׁמְדָֽךְ׃",
+      "kjvText": "bring upon thee, until thou be destroyed.",
+      "highlightedWord": "upon thee, until thou be destroyed."
+    },
+    {
+      "reference": "Deuteronomy 28:63",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 63,
+      "hebrewText": "לְהַאֲבִ֥יד אֶתְכֶ֖ם  וּלְהַשְׁמִ֣יד   אֶתְכֶ֑ם וְנִסַּחְתֶּם֙",
+      "kjvText": "over you to destroy you, and to bring you to nought; and ye shall be plucked",
+      "highlightedWord": "you, and to bring you to nought;"
+    },
+    {
+      "reference": "Deuteronomy 31:3",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 3,
+      "hebrewText": "לְפָנֶ֗יךָ הֽוּא־  יַשְׁמִ֞יד   אֶת־ הַגּוֹיִ֥ם",
+      "kjvText": "before thee, [and] he will destroy these nations",
+      "highlightedWord": "thee, [and] he will destroy"
+    },
+    {
+      "reference": "Deuteronomy 31:4",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 4,
+      "hebrewText": "וּלְאַרְצָ֑ם אֲשֶׁ֥ר  הִשְׁמִ֖יד   אֹתָֽם׃",
+      "kjvText": "and unto the land of them, whom he destroyed.",
+      "highlightedWord": "of them, whom he destroyed."
+    },
+    {
+      "reference": "Deuteronomy 33:27",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 27,
+      "hebrewText": "אוֹיֵ֖ב וַיֹּ֥אמֶר  הַשְׁמֵֽד׃",
+      "kjvText": "thee; and shall say, Destroy [them].",
+      "highlightedWord": "Destroy"
+    },
+    {
+      "reference": "Joshua 7:12",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "אִם־ לֹ֥א  תַשְׁמִ֛ידוּ   הַחֵ֖רֶם מִֽקִּרְבְּכֶֽם׃",
+      "kjvText": "except ye destroy the accursed",
+      "highlightedWord": "ye destroy"
+    },
+    {
+      "reference": "Joshua 9:24",
+      "book": "Joshua",
+      "chapter": 9,
+      "verse": 24,
+      "hebrewText": "כָּל־ הָאָ֔רֶץ  וּלְהַשְׁמִ֛יד   אֶת־ כָּל־",
+      "kjvText": "you all the land, and to destroy all the inhabitants",
+      "highlightedWord": "and to destroy"
+    },
+    {
+      "reference": "Joshua 11:14",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 14,
+      "hebrewText": "חֶ֗רֶב עַד־  הִשְׁמִדָם֙   אוֹתָ֔ם לֹ֥א",
+      "kjvText": "of the sword, until they had destroyed them, neither left",
+      "highlightedWord": "until they had destroyed"
+    },
+    {
+      "reference": "Joshua 11:20",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 20,
+      "hebrewText": "כִּ֚י לְמַ֣עַן  הַשְׁמִידָ֔ם   כַּאֲשֶׁ֛ר צִוָּ֥ה",
+      "kjvText": "[and] that they might have no favour, but that he might destroy them, as the LORD",
+      "highlightedWord": "but that he might destroy"
+    },
+    {
+      "reference": "Joshua 23:15",
+      "book": "Joshua",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "הָרָ֔ע עַד־  הַשְׁמִיד֣וֹ   אוֹתְכֶ֗ם מֵ֠עַל",
+      "kjvText": "things, until he have destroyed you from off this good",
+      "highlightedWord": "until he have destroyed"
+    },
+    {
+      "reference": "Joshua 24:8",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 8,
+      "hebrewText": "אֶת־ אַרְצָ֔ם  וָאַשְׁמִידֵ֖ם   מִפְּנֵיכֶֽם׃",
+      "kjvText": "their land; and I destroyed them from before",
+      "highlightedWord": "and I destroyed"
+    },
+    {
+      "reference": "Judges 21:16",
+      "book": "Judges",
+      "chapter": 21,
+      "verse": 16,
+      "hebrewText": "לְנָשִׁ֑ים כִּֽי־  נִשְׁמְדָ֥ה   מִבִּנְיָמִ֖ן אִשָּֽׁה׃",
+      "kjvText": "seeing the women are destroyed out of Benjamin?",
+      "highlightedWord": "are destroyed"
+    },
+    {
+      "reference": "1 Samuel 24:21",
+      "book": "1 Samuel",
+      "chapter": 24,
+      "verse": 21,
+      "hebrewText": "אַֽחֲרָ֑י וְאִם־  תַּשְׁמִ֥יד   אֶת־ שְׁמִ֖י",
+      "kjvText": "after me, and that thou wilt not destroy my name",
+      "highlightedWord": "me, and that thou wilt not destroy"
+    },
+    {
+      "reference": "2 Samuel 14:7",
+      "book": "2 Samuel",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "אֲשֶׁ֣ר הָרָ֔ג  וְנַשְׁמִ֖ידָה   גַּ֣ם אֶת־",
+      "kjvText": "whom he slew; and we will destroy the heir",
+      "highlightedWord": "and we will destroy"
+    },
+    {
+      "reference": "2 Samuel 14:11",
+      "book": "2 Samuel",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "לְשַׁחֵ֔ת וְלֹ֥א  יַשְׁמִ֖ידוּ   אֶת־ בְּנִ֑י",
+      "kjvText": "any more, lest they destroy my son.",
+      "highlightedWord": "lest they destroy"
+    },
+    {
+      "reference": "2 Samuel 14:16",
+      "book": "2 Samuel",
+      "chapter": 14,
+      "verse": 16,
+      "hebrewText": "מִכַּ֣ף הָאִ֑ישׁ  לְהַשְׁמִ֨יד   אֹתִ֤י וְאֶת־",
+      "kjvText": "of the man [that would] destroy me and my son",
+      "highlightedWord": "[that would] destroy"
+    },
+    {
+      "reference": "2 Samuel 21:5",
+      "book": "2 Samuel",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "דִּמָּה־ לָ֑נוּ  נִשְׁמַ֕דְנוּ   מֵֽהִתְיַצֵּ֖ב בְּכָל־",
+      "kjvText": "us, and that devised against us [that] we should be destroyed from remaining",
+      "highlightedWord": "against us [that] we should be destroyed"
+    },
+    {
+      "reference": "2 Samuel 22:38",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 38,
+      "hebrewText": "אֶרְדְּפָ֥ה אֹיְבַ֖י  וָאַשְׁמִידֵ֑ם   וְלֹ֥א אָשׁ֖וּב",
+      "kjvText": "mine enemies, and destroyed them; and turned not again",
+      "highlightedWord": "and destroyed"
+    },
+    {
+      "reference": "1 Kings 13:34",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 34,
+      "hebrewText": "יָרָבְעָ֑ם וּלְהַכְחִיד֙  וּלְהַשְׁמִ֔יד   מֵעַ֖ל פְּנֵ֥י",
+      "kjvText": "even to cut [it] off, and to destroy [it] from off the face",
+      "highlightedWord": "and to destroy"
+    },
+    {
+      "reference": "1 Kings 15:29",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 29,
+      "hebrewText": "לְיָרָבְעָ֖ם עַד־  הִשְׁמִד֑וֹ   כִּדְבַ֣ר יְהוָ֔ה",
+      "kjvText": "any that breathed, until he had destroyed him, according unto the saying",
+      "highlightedWord": "until he had destroyed"
+    },
+    {
+      "reference": "1 Kings 16:12",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 12,
+      "hebrewText": "וַיַּשְׁמֵ֣ד   זִמְרִ֔י אֵ֖ת",
+      "kjvText": "Thus did Zimri destroy all the house",
+      "highlightedWord": "destroy"
+    },
+    {
+      "reference": "2 Kings 10:17",
+      "book": "2 Kings",
+      "chapter": 10,
+      "verse": 17,
+      "hebrewText": "בְּשֹׁמְר֖וֹן עַד־  הִשְׁמִיד֑וֹ   כִּדְבַ֣ר יְהוָ֔ה",
+      "kjvText": "in Samaria, till he had destroyed him, according to the saying",
+      "highlightedWord": "till he had destroyed"
+    },
+    {
+      "reference": "2 Kings 10:28",
+      "book": "2 Kings",
+      "chapter": 10,
+      "verse": 28,
+      "hebrewText": "וַיַּשְׁמֵ֥ד   יֵה֛וּא אֶת־",
+      "kjvText": "Thus Jehu destroyed Baal",
+      "highlightedWord": "destroyed"
+    },
+    {
+      "reference": "2 Kings 21:9",
+      "book": "2 Kings",
+      "chapter": 21,
+      "verse": 9,
+      "hebrewText": "הַ֨גּוֹיִ֔ם אֲשֶׁר֙  הִשְׁמִ֣יד   יְהוָ֔ה מִפְּנֵ֖י",
+      "kjvText": "whom the LORD destroyed before",
+      "highlightedWord": "destroyed"
+    },
+    {
+      "reference": "1 Chronicles 5:25",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 25,
+      "hebrewText": "הָאָ֔רֶץ אֲשֶׁר־  הִשְׁמִ֥יד   אֱלֹהִ֖ים מִפְּנֵיהֶֽם׃",
+      "kjvText": "whom God destroyed before",
+      "highlightedWord": "destroyed"
+    },
+    {
+      "reference": "2 Chronicles 20:10",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 10,
+      "hebrewText": "מֵעֲלֵיהֶ֖ם וְלֹ֥א  הִשְׁמִידֽוּם׃",
+      "kjvText": "but they turned from them, and destroyed them not;",
+      "highlightedWord": "from them, and destroyed"
+    },
+    {
+      "reference": "2 Chronicles 20:23",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 23,
+      "hebrewText": "שֵׂעִ֖יר לְהַחֲרִ֣ים  וּלְהַשְׁמִ֑יד   וּכְכַלּוֹתָם֙ בְּיוֹשְׁבֵ֣י",
+      "kjvText": "utterly to slay and destroy [them]: and when they had made an end",
+      "highlightedWord": "and destroy"
+    },
+    {
+      "reference": "2 Chronicles 33:9",
+      "book": "2 Chronicles",
+      "chapter": 33,
+      "verse": 9,
+      "hebrewText": "הַ֨גּוֹיִ֔ם אֲשֶׁר֙  הִשְׁמִ֣יד   יְהוָ֔ה מִפְּנֵ֖י",
+      "kjvText": "whom the LORD had destroyed before",
+      "highlightedWord": "had destroyed"
+    },
+    {
+      "reference": "Esther 3:6",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "וַיְבַקֵּ֣שׁ הָמָ֗ן  לְהַשְׁמִ֧יד   אֶת־ כָּל־",
+      "kjvText": "sought to destroy all the Jews",
+      "highlightedWord": "to destroy"
+    },
+    {
+      "reference": "Esther 3:13",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "מְדִינ֣וֹת הַמֶּלֶךְ֒  לְהַשְׁמִ֡יד   לַהֲרֹ֣ג וּלְאַבֵּ֣ד",
+      "kjvText": "provinces, to destroy, to kill,",
+      "highlightedWord": "to destroy,"
+    },
+    {
+      "reference": "Esther 4:8",
+      "book": "Esther",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "נִתַּ֨ן בְּשׁוּשָׁ֤ן  לְהַשְׁמִידָם֙   נָ֣תַן ל֔וֹ",
+      "kjvText": "at Shushan to destroy them, to shew",
+      "highlightedWord": "to destroy"
+    },
+    {
+      "reference": "Esther 7:4",
+      "book": "Esther",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "אֲנִ֣י וְעַמִּ֔י  לְהַשְׁמִ֖יד   לַהֲר֣וֹג וּלְאַבֵּ֑ד",
+      "kjvText": "I and my people, to be destroyed, to be slain,",
+      "highlightedWord": "to be destroyed,"
+    },
+    {
+      "reference": "Esther 8:11",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "עַל־ נַפְשָׁם֒  לְהַשְׁמִיד֩   וְלַהֲרֹ֨ג וּלְאַבֵּ֜ד",
+      "kjvText": "for their life, to destroy, to slay,",
+      "highlightedWord": "to destroy,"
+    },
+    {
+      "reference": "Psalm 37:38",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 38,
+      "hebrewText": "וּֽ֭פֹשְׁעִים  נִשְׁמְד֣וּ   יַחְדָּ֑ו אַחֲרִ֖ית",
+      "kjvText": "But the transgressors shall be destroyed together:",
+      "highlightedWord": "shall be destroyed"
+    },
+    {
+      "reference": "Psalm 83:10",
+      "book": "Psalm",
+      "chapter": 83,
+      "verse": 10,
+      "hebrewText": "נִשְׁמְד֥וּ   בְֽעֵין־ דֹּ֑אר",
+      "kjvText": "[Which] perished at Endor:",
+      "highlightedWord": "[Which] perished"
+    },
+    {
+      "reference": "Psalm 92:7",
+      "book": "Psalm",
+      "chapter": 92,
+      "verse": 7,
+      "hebrewText": "פֹּ֣עֲלֵי אָ֑וֶן  לְהִשָּֽׁמְדָ֥ם   עֲדֵי־ עַֽד׃",
+      "kjvText": "do flourish; [it is] that they shall be destroyed for ever:",
+      "highlightedWord": "[it is] that they shall be destroyed"
+    },
+    {
+      "reference": "Psalm 106:23",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 23,
+      "hebrewText": "וַיֹּ֗אמֶר  לְֽהַשְׁמִ֫ידָ֥ם   לוּלֵ֡י מֹ֘שֶׁ֤ה",
+      "kjvText": "Therefore he said that he would destroy them, had not",
+      "highlightedWord": "that he would destroy"
+    },
+    {
+      "reference": "Psalm 106:34",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 34,
+      "hebrewText": "לֹֽא־  הִ֭שְׁמִידוּ   אֶת־ הָֽעַמִּ֑ים",
+      "kjvText": "They did not destroy the nations,",
+      "highlightedWord": "They did not destroy"
+    },
+    {
+      "reference": "Psalm 145:20",
+      "book": "Psalm",
+      "chapter": 145,
+      "verse": 20,
+      "hebrewText": "כָּל־ הָרְשָׁעִ֣ים  יַשְׁמִֽיד׃",
+      "kjvText": "him: but all the wicked will he destroy.",
+      "highlightedWord": "will he destroy."
+    },
+    {
+      "reference": "Proverbs 14:11",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "בֵּ֣ית רְ֭שָׁעִים  יִשָּׁמֵ֑ד   וְאֹ֖הֶל יְשָׁרִ֣ים",
+      "kjvText": "of the wicked shall be overthrown: but the tabernacle",
+      "highlightedWord": "shall be overthrown:"
+    },
+    {
+      "reference": "Isaiah 10:7",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "יַחְשֹׁ֑ב כִּ֚י  לְהַשְׁמִ֣יד   בִּלְבָב֔וֹ וּלְהַכְרִ֥ית",
+      "kjvText": "so; but [it is] in his heart to destroy and cut off",
+      "highlightedWord": "to destroy"
+    },
+    {
+      "reference": "Isaiah 13:9",
+      "book": "Isaiah",
+      "chapter": 13,
+      "verse": 9,
+      "hebrewText": "לְשַׁמָּ֔ה וְחַטָּאֶ֖יהָ  יַשְׁמִ֥יד   מִמֶּֽנָּה׃",
+      "kjvText": "desolate: and he shall destroy the sinners",
+      "highlightedWord": "and he shall destroy"
+    },
+    {
+      "reference": "Isaiah 14:23",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 23,
+      "hebrewText": "וְטֵֽאטֵאתִ֙יהָ֙ בְּמַטְאֲטֵ֣א  הַשְׁמֵ֔ד   נְאֻ֖ם יְהוָ֥ה",
+      "kjvText": "it with the besom of destruction, saith",
+      "highlightedWord": "of destruction,"
+    },
+    {
+      "reference": "Isaiah 23:11",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 11,
+      "hebrewText": "אֶל־ כְּנַ֔עַן  לַשְׁמִ֖ד   מָעֻזְנֶֽיהָ׃",
+      "kjvText": "against the merchant [city], to destroy the strong",
+      "highlightedWord": "[city], to destroy"
+    },
+    {
+      "reference": "Isaiah 26:14",
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 14,
+      "hebrewText": "לָכֵ֤ן פָּקַ֙דְתָּ֙  וַתַּשְׁמִידֵ֔ם   וַתְּאַבֵּ֥ד כָּל־",
+      "kjvText": "therefore hast thou visited and destroyed them, and made all their memory",
+      "highlightedWord": "and destroyed"
+    },
+    {
+      "reference": "Isaiah 48:19",
+      "book": "Isaiah",
+      "chapter": 48,
+      "verse": 19,
+      "hebrewText": "יִכָּרֵ֧ת וְֽלֹא־  יִשָּׁמֵ֛ד   שְׁמ֖וֹ מִלְּפָנָֽי׃",
+      "kjvText": "should not have been cut off nor destroyed from before",
+      "highlightedWord": "nor destroyed"
+    },
+    {
+      "reference": "Jeremiah 48:8",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 8,
+      "hebrewText": "וְאָבַ֥ד הָעֵ֖מֶק  וְנִשְׁמַ֣ד   הַמִּישֹׁ֑ר אֲשֶׁ֖ר",
+      "kjvText": "and the plain shall be destroyed, as the LORD",
+      "highlightedWord": "shall be destroyed,"
+    },
+    {
+      "reference": "Jeremiah 48:42",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 42,
+      "hebrewText": "וְנִשְׁמַ֥ד   מוֹאָ֖ב מֵעָ֑ם",
+      "kjvText": "And Moab shall be destroyed from [being] a people,",
+      "highlightedWord": "shall be destroyed"
+    },
+    {
+      "reference": "Lamentations 3:66",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 66,
+      "hebrewText": "תִּרְדֹּ֤ף בְּאַף֙  וְתַשְׁמִידֵ֔ם   מִתַּ֖חַת שְׁמֵ֥י",
+      "kjvText": "Persecute and destroy them in anger",
+      "highlightedWord": "and destroy"
+    },
+    {
+      "reference": "Ezekiel 14:9",
+      "book": "Ezekiel",
+      "chapter": 14,
+      "verse": 9,
+      "hebrewText": "יָדִי֙ עָלָ֔יו  וְהִ֨שְׁמַדְתִּ֔יו   מִתּ֖וֹךְ עַמִּ֥י",
+      "kjvText": "my hand upon him, and will destroy him from the midst",
+      "highlightedWord": "upon him, and will destroy"
+    },
+    {
+      "reference": "Ezekiel 25:7",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 7,
+      "hebrewText": "מִן־ הָאֲרָצ֑וֹת  אַשְׁמִ֣ידְךָ֔   וְיָדַעְתָּ֖ כִּֽי־",
+      "kjvText": "out of the countries: I will destroy thee; and thou shalt know",
+      "highlightedWord": "I will destroy"
+    },
+    {
+      "reference": "Ezekiel 32:12",
+      "book": "Ezekiel",
+      "chapter": 32,
+      "verse": 12,
+      "hebrewText": "גְּא֣וֹן מִצְרַ֔יִם  וְנִשְׁמַ֖ד   כָּל־ הֲמוֹנָֽהּ׃",
+      "kjvText": "and all the multitude thereof shall be destroyed.",
+      "highlightedWord": "thereof shall be destroyed."
+    },
+    {
+      "reference": "Ezekiel 34:16",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 16,
+      "hebrewText": "וְאֶת־ הַחֲזָקָ֛ה  אַשְׁמִ֖יד   אֶרְעֶ֥נָּה בְמִשְׁפָּֽט׃",
+      "kjvText": "that which was sick: but I will destroy the fat",
+      "highlightedWord": "but I will destroy"
+    },
+    {
+      "reference": "Daniel 11:44",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 44,
+      "hebrewText": "בְּחֵמָ֣א גְדֹלָ֔ה  לְהַשְׁמִ֥יד   וּֽלְהַחֲרִ֖ים רַבִּֽים׃",
+      "kjvText": "fury to destroy, and utterly to make away",
+      "highlightedWord": "to destroy,"
+    },
+    {
+      "reference": "Hosea 10:8",
+      "book": "Hosea",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "וְנִשְׁמְד֞וּ   בָּמ֣וֹת אָ֗וֶן",
+      "kjvText": "of Israel, shall be destroyed: the thorn",
+      "highlightedWord": "shall be destroyed:"
+    },
+    {
+      "reference": "Amos 2:9",
+      "book": "Amos",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "וְאָ֨נֹכִ֜י  הִשְׁמַ֤דְתִּי   אֶת־ הָֽאֱמֹרִי֙",
+      "kjvText": "Yet destroyed I the Amorite before",
+      "highlightedWord": "Yet destroyed"
+    },
+    {
+      "reference": "Amos 2:9",
+      "book": "Amos",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "ה֖וּא כָּֽאַלּוֹנִ֑ים  וָאַשְׁמִ֤יד   פִּרְיוֹ֙ מִמַּ֔עַל",
+      "kjvText": "as the oaks; yet I destroyed his fruit",
+      "highlightedWord": "yet I destroyed"
+    },
+    {
+      "reference": "Amos 9:8",
+      "book": "Amos",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "בַּמַּמְלָכָה֙ הַֽחַטָּאָ֔ה  וְהִשְׁמַדְתִּ֣י   אֹתָ֔הּ מֵעַ֖ל",
+      "kjvText": "kingdom, and I will destroy it from off the face",
+      "highlightedWord": "and I will destroy"
+    },
+    {
+      "reference": "Amos 9:8",
+      "book": "Amos",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "כִּ֠י לֹ֣א  הַשְׁמֵ֥יד   אַשְׁמִ֛יד אֶת־",
+      "kjvText": "saving that I will not utterly destroy",
+      "highlightedWord": "that I will not utterly"
+    },
+    {
+      "reference": "Amos 9:8",
+      "book": "Amos",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "לֹ֣א הַשְׁמֵ֥יד  אַשְׁמִ֛יד   אֶת־ בֵּ֥ית",
+      "kjvText": "that I will not utterly destroy the house",
+      "highlightedWord": "destroy"
+    },
+    {
+      "reference": "Micah 5:14",
+      "book": "Micah",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "אֲשֵׁירֶ֖יךָ מִקִּרְבֶּ֑ךָ  וְהִשְׁמַדְתִּ֖י   עָרֶֽיךָ׃",
+      "kjvText": "out of the midst of thee: so will I destroy thy cities.",
+      "highlightedWord": "of thee: so will I destroy"
+    },
+    {
+      "reference": "Haggai 2:22",
+      "book": "Haggai",
+      "chapter": 2,
+      "verse": 22,
+      "hebrewText": "כִּסֵּ֣א מַמְלָכ֔וֹת  וְהִ֨שְׁמַדְתִּ֔י   חֹ֖זֶק מַמְלְכ֣וֹת",
+      "kjvText": "of kingdoms, and I will destroy the strength",
+      "highlightedWord": "and I will destroy"
+    },
+    {
+      "reference": "Zechariah 12:9",
+      "book": "Zechariah",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "הַה֑וּא אֲבַקֵּ֗שׁ  לְהַשְׁמִיד֙   אֶת־ כָּל־",
+      "kjvText": "[that] I will seek to destroy all the nations",
+      "highlightedWord": "to destroy"
+    }
+  ]
+}

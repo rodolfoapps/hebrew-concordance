@@ -1,0 +1,53 @@
+{
+  "number": "H1552",
+  "lemma": "גְּלִילָה",
+  "translit": "gelilah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Joshua 13:2",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "הַנִּשְׁאָ֑רֶת כָּל־  גְּלִיל֥וֹת   הַפְּלִשְׁתִּ֖ים וְכָל־",
+      "kjvText": "that yet remaineth: all the borders of the Philistines,",
+      "highlightedWord": "all the borders"
+    },
+    {
+      "reference": "Joshua 22:10",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 10,
+      "hebrewText": "וַיָּבֹ֙אוּ֙ אֶל־  גְּלִיל֣וֹת   הַיַּרְדֵּ֔ן אֲשֶׁ֖ר",
+      "kjvText": "And when they came unto the borders of Jordan,",
+      "highlightedWord": "unto the borders"
+    },
+    {
+      "reference": "Joshua 22:11",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 11,
+      "hebrewText": "כְּנַ֔עַן אֶל־  גְּלִילוֹת֙   הַיַּרְדֵּ֔ן אֶל־",
+      "kjvText": "of Canaan, in the borders of Jordan,",
+      "highlightedWord": "in the borders"
+    },
+    {
+      "reference": "Ezekiel 47:8",
+      "book": "Ezekiel",
+      "chapter": 47,
+      "verse": 8,
+      "hebrewText": "יוֹצְאִ֗ים אֶל־  הַגְּלִילָה֙   הַקַּדְמוֹנָ֔ה וְיָרְד֖וּ",
+      "kjvText": "toward the east country, and go down",
+      "highlightedWord": "country,"
+    },
+    {
+      "reference": "Joel 3:4",
+      "book": "Joel",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "וְצִיד֔וֹן וְכֹ֖ל  גְּלִיל֣וֹת   פְּלָ֑שֶׁת הַגְּמ֗וּל",
+      "kjvText": "and Zidon, and all the coasts of Palestine?",
+      "highlightedWord": "and all the coasts"
+    }
+  ]
+}

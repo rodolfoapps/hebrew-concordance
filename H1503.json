@@ -1,0 +1,35 @@
+{
+  "number": "H1503",
+  "lemma": "גֶּ֫זַע",
+  "translit": "geza",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 14:8",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "וּ֝בֶעָפָ֗ר יָמ֥וּת  גִּזְעֽוֹ׃",
+      "kjvText": "in the earth, and the stock thereof die",
+      "highlightedWord": "and the stock"
+    },
+    {
+      "reference": "Isaiah 11:1",
+      "book": "Isaiah",
+      "chapter": 11,
+      "verse": 1,
+      "hebrewText": "וְיָצָ֥א חֹ֖טֶר  מִגֵּ֣זַע   יִשָׁ֑י וְנֵ֖צֶר",
+      "kjvText": "a rod out of the stem of Jesse,",
+      "highlightedWord": "out of the stem"
+    },
+    {
+      "reference": "Isaiah 40:24",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 24,
+      "hebrewText": "שֹׁרֵ֥שׁ בָּאָ֖רֶץ  גִּזְעָ֑ם   וְגַם־ נָשַׁ֤ף",
+      "kjvText": "yea, they shall not be sown: yea, their stock shall not take root",
+      "highlightedWord": "yea, their stock"
+    }
+  ]
+}

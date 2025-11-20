@@ -1,0 +1,44 @@
+{
+  "number": "H3655",
+  "lemma": "כָּנָה",
+  "translit": "kanah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Job 32:21",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 21,
+      "hebrewText": "אָ֝דָ֗ם לֹ֣א  אֲכַנֶּֽה׃",
+      "kjvText": "person, neither let me give flattering titles unto man.",
+      "highlightedWord": "neither let me give flattering titles"
+    },
+    {
+      "reference": "Job 32:22",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 22,
+      "hebrewText": "לֹ֣א יָדַ֣עְתִּי  אֲכַנֶּ֑ה   כִּ֝מְעַ֗ט יִשָּׂאֵ֥נִי",
+      "kjvText": "For I know not to give flattering titles; [in so doing] my maker",
+      "highlightedWord": "not to give flattering titles;"
+    },
+    {
+      "reference": "Isaiah 44:5",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 5,
+      "hebrewText": "וּבְשֵׁ֥ם יִשְׂרָאֵ֖ל  יְכַנֶּֽה׃   פ",
+      "kjvText": "unto the LORD, and surname [himself] by the name",
+      "highlightedWord": "and surname"
+    },
+    {
+      "reference": "Isaiah 45:4",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 4,
+      "hebrewText": "לְךָ֙ בִּשְׁמֶ֔ךָ  אֲכַנְּךָ֖   וְלֹ֥א יְדַעְתָּֽנִי׃",
+      "kjvText": "thee by thy name: I have surnamed thee, though thou hast not known",
+      "highlightedWord": "I have surnamed"
+    }
+  ]
+}

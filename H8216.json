@@ -1,0 +1,26 @@
+{
+  "number": "H8216",
+  "lemma": "שֵׁ֫פֶל",
+  "translit": "shephel",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 136:23",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 23,
+      "hebrewText": "שֶׁ֭בְּשִׁפְלֵנוּ   זָ֣כַר לָ֑נוּ",
+      "kjvText": "Who remembered us in our low estate: for his mercy",
+      "highlightedWord": "us in our low estate:"
+    },
+    {
+      "reference": "Ecclesiastes 10:6",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "רַבִּ֑ים וַעֲשִׁירִ֖ים  בַּשֵּׁ֥פֶל   יֵשֵֽׁבוּ׃",
+      "kjvText": "and the rich sit in low place.",
+      "highlightedWord": "in low place."
+    }
+  ]
+}

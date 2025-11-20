@@ -1,0 +1,53 @@
+{
+  "number": "H1626",
+  "lemma": "גֵּרָה",
+  "translit": "gerah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 30:13",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 13,
+      "hebrewText": "הַקֹּ֑דֶשׁ עֶשְׂרִ֤ים  גֵּרָה֙   הַשֶּׁ֔קֶל מַחֲצִ֣ית",
+      "kjvText": "[is] twenty gerahs:) an half",
+      "highlightedWord": "gerahs:)"
+    },
+    {
+      "reference": "Leviticus 27:25",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 25,
+      "hebrewText": "הַקֹּ֑דֶשׁ עֶשְׂרִ֥ים  גֵּרָ֖ה   יִהְיֶ֥ה הַשָּֽׁקֶל׃",
+      "kjvText": "twenty gerahs shall be the shekel.",
+      "highlightedWord": "gerahs"
+    },
+    {
+      "reference": "Numbers 3:47",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 47,
+      "hebrewText": "תִּקָּ֔ח עֶשְׂרִ֥ים  גֵּרָ֖ה   הַשָּֽׁקֶל׃",
+      "kjvText": "[is] twenty gerahs:)",
+      "highlightedWord": "gerahs:)"
+    },
+    {
+      "reference": "Numbers 18:16",
+      "book": "Numbers",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "הַקֹּ֑דֶשׁ עֶשְׂרִ֥ים  גֵּרָ֖ה   הֽוּא׃",
+      "kjvText": "which [is] twenty gerahs.",
+      "highlightedWord": "gerahs."
+    },
+    {
+      "reference": "Ezekiel 45:12",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 12,
+      "hebrewText": "וְהַשֶּׁ֖קֶל עֶשְׂרִ֣ים  גֵּרָ֑ה   עֶשְׂרִ֨ים שְׁקָלִ֜ים",
+      "kjvText": "[shall be] twenty gerahs: twenty",
+      "highlightedWord": "gerahs:"
+    }
+  ]
+}

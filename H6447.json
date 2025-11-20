@@ -1,0 +1,26 @@
+{
+  "number": "H6447",
+  "lemma": "פַּס",
+  "translit": "pas",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 5:5",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "וּמַלְכָּ֣א חָזֵ֔ה  פַּ֥ס   יְדָ֖ה דִּ֥י",
+      "kjvText": "saw the part of the hand",
+      "highlightedWord": "the part"
+    },
+    {
+      "reference": "Daniel 5:24",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 24,
+      "hebrewText": "קֳדָמ֔וֹהִי שְׁלִ֖יַחַ  פַּסָּ֣א   דִֽי־ יְדָ֑א",
+      "kjvText": "Then was the part of the hand sent",
+      "highlightedWord": "was the part"
+    }
+  ]
+}

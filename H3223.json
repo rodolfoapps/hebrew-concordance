@@ -1,0 +1,26 @@
+{
+  "number": "H3223",
+  "lemma": "יְמוּאֵל",
+  "translit": "Yemuel",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:10",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 10,
+      "hebrewText": "וּבְנֵ֣י שִׁמְע֗וֹן  יְמוּאֵ֧ל   וְיָמִ֛ין וְאֹ֖הַד",
+      "kjvText": "of Simeon; Jemuel, and Jamin,",
+      "highlightedWord": "Jemuel,"
+    },
+    {
+      "reference": "Exodus 6:15",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "וּבְנֵ֣י שִׁמְע֗וֹן  יְמוּאֵ֨ל   וְיָמִ֤ין וְאֹ֙הַד֙",
+      "kjvText": "of Simeon; Jemuel, and Jamin,",
+      "highlightedWord": "Jemuel,"
+    }
+  ]
+}

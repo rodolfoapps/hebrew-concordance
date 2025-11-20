@@ -1,0 +1,35 @@
+{
+  "number": "H6481",
+  "lemma": "פָּצַע",
+  "translit": "patsa",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 23:1",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 1,
+      "hebrewText": "לֹֽא־ יָבֹ֧א  פְצֽוּעַ־   דַּכָּ֛א וּכְר֥וּת",
+      "kjvText": "He that is wounded in the stones, or hath his privy member",
+      "highlightedWord": "He that is wounded in the stones,"
+    },
+    {
+      "reference": "1 Kings 20:37",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 37,
+      "hebrewText": "הָאִ֖ישׁ הַכֵּ֥ה  וּפָצֹֽעַ׃",
+      "kjvText": "him, so that in smiting he wounded [him].",
+      "highlightedWord": "he wounded"
+    },
+    {
+      "reference": "Songs 5:7",
+      "book": "Songs",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "בָּעִ֖יר הִכּ֣וּנִי  פְצָע֑וּנִי   נָשְׂא֤וּ אֶת־",
+      "kjvText": "me, they smote me, they wounded me; the keepers",
+      "highlightedWord": "me, they wounded"
+    }
+  ]
+}

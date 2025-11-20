@@ -1,0 +1,80 @@
+{
+  "number": "H0221",
+  "lemma": "אוּרִי",
+  "translit": "Uri",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Exodus 31:2",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 2,
+      "hebrewText": "בְּצַלְאֵ֛ל בֶּן־  אוּרִ֥י   בֶן־ ח֖וּר",
+      "kjvText": "the son of Uri, the son",
+      "highlightedWord": "of Uri,"
+    },
+    {
+      "reference": "Exodus 35:30",
+      "book": "Exodus",
+      "chapter": 35,
+      "verse": 30,
+      "hebrewText": "בְּצַלְאֵ֛ל בֶּן־  אוּרִ֥י   בֶן־ ח֖וּר",
+      "kjvText": "the son of Uri, the son",
+      "highlightedWord": "of Uri,"
+    },
+    {
+      "reference": "Exodus 38:22",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 22,
+      "hebrewText": "וּבְצַלְאֵ֛ל בֶּן־  אוּרִ֥י   בֶן־ ח֖וּר",
+      "kjvText": "the son of Uri, the son",
+      "highlightedWord": "of Uri,"
+    },
+    {
+      "reference": "1 Kings 4:19",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 19,
+      "hebrewText": "גֶּ֥בֶר בֶּן־  אֻרִ֖י   בְּאֶ֣רֶץ גִּלְעָ֑ד",
+      "kjvText": "the son of Uri [was] in the country",
+      "highlightedWord": "of Uri"
+    },
+    {
+      "reference": "1 Chronicles 2:20",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "הוֹלִ֣יד אֶת־  אוּרִ֔י   וְאוּרִ֖י הוֹלִ֥יד",
+      "kjvText": "And Hur begat Uri, and Uri begat",
+      "highlightedWord": "Uri,"
+    },
+    {
+      "reference": "1 Chronicles 2:20",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "אֶת־ אוּרִ֔י  וְאוּרִ֖י   הוֹלִ֥יד אֶת־",
+      "kjvText": "begat Uri, and Uri begat Bezaleel.",
+      "highlightedWord": "and Uri"
+    },
+    {
+      "reference": "2 Chronicles 1:5",
+      "book": "2 Chronicles",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "בְּצַלְאֵל֙ בֶּן־  אוּרִ֣י   בֶן־ ח֔וּר",
+      "kjvText": "the son of Uri, the son",
+      "highlightedWord": "of Uri,"
+    },
+    {
+      "reference": "Ezra 10:24",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 24,
+      "hebrewText": "שַׁלֻּ֥ם וָטֶ֖לֶם  וְאוּרִֽי׃   ס",
+      "kjvText": "Shallum, and Telem, and Uri.",
+      "highlightedWord": "and Uri."
+    }
+  ]
+}

@@ -1,0 +1,944 @@
+{
+  "number": "H3379",
+  "lemma": "יָרָבְעָם",
+  "translit": "Yarobam",
+  "totalOccurrences": 104,
+  "occurrences": [
+    {
+      "reference": "1 Kings 11:26",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 26,
+      "hebrewText": "וְיָרָבְעָם֩   בֶּן־ נְבָ֨ט",
+      "kjvText": "And Jeroboam the son of Nebat,",
+      "highlightedWord": "And Jeroboam"
+    },
+    {
+      "reference": "1 Kings 11:28",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 28,
+      "hebrewText": "וְהָאִ֥ישׁ  יָרָבְעָ֖ם   גִּבּ֣וֹר חָ֑יִל",
+      "kjvText": "And the man Jeroboam [was] a mighty man",
+      "highlightedWord": "Jeroboam"
+    },
+    {
+      "reference": "1 Kings 11:29",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 29,
+      "hebrewText": "בָּעֵ֣ת הַהִ֔יא  וְיָֽרָבְעָ֖ם   יָצָ֣א מִירוּשָׁלִָ֑ם",
+      "kjvText": "And it came to pass at that time when Jeroboam went out",
+      "highlightedWord": "when Jeroboam"
+    },
+    {
+      "reference": "1 Kings 11:31",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 31,
+      "hebrewText": "וַיֹּ֙אמֶר֙  לְיָֽרָבְעָ֔ם   קַח־ לְךָ֖",
+      "kjvText": "And he said to Jeroboam, Take thee ten",
+      "highlightedWord": "to Jeroboam,"
+    },
+    {
+      "reference": "1 Kings 11:40",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 40,
+      "hebrewText": "לְהָמִ֣ית אֶת־  יָרָבְעָ֑ם   וַיָּ֣קָם יָרָבְעָ֗ם",
+      "kjvText": "therefore to kill Jeroboam. And Jeroboam",
+      "highlightedWord": "Jeroboam."
+    },
+    {
+      "reference": "1 Kings 11:40",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 40,
+      "hebrewText": "יָרָבְעָ֑ם וַיָּ֣קָם  יָרָבְעָ֗ם   וַיִּבְרַ֤ח מִצְרַ֙יִם֙",
+      "kjvText": "Jeroboam. And Jeroboam arose,",
+      "highlightedWord": "And Jeroboam"
+    },
+    {
+      "reference": "1 Kings 12:2",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "וַיְהִ֞י כִּשְׁמֹ֣עַ ׀  יָרָבְעָ֣ם   בֶּן־ נְבָ֗ט",
+      "kjvText": "And it came to pass, when Jeroboam the son",
+      "highlightedWord": "And it came to pass, when Jeroboam"
+    },
+    {
+      "reference": "1 Kings 12:2",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "שְׁלֹמֹ֑ה וַיֵּ֥שֶׁב  יָרָבְעָ֖ם   בְּמִצְרָֽיִם׃",
+      "kjvText": "Solomon, and Jeroboam dwelt",
+      "highlightedWord": "and Jeroboam"
+    },
+    {
+      "reference": "1 Kings 12:3",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "(וַיָּבֹ֥א ק)  יָרָבְעָ֖ם   וְכָל־ קְהַ֣ל",
+      "kjvText": "and called him. And Jeroboam and all the congregation",
+      "highlightedWord": "him. And Jeroboam"
+    },
+    {
+      "reference": "1 Kings 12:12",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 12,
+      "hebrewText": "(וַיָּבֹ֨וא ק)  יָרָבְעָ֧ם   וְכָל־ הָעָ֛ם",
+      "kjvText": "So Jeroboam and all the people came",
+      "highlightedWord": "So Jeroboam"
+    },
+    {
+      "reference": "1 Kings 12:15",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "הַשִּׁילֹנִ֔י אֶל־  יָרָבְעָ֖ם   בֶּן־ נְבָֽט׃",
+      "kjvText": "the Shilonite unto Jeroboam the son",
+      "highlightedWord": "unto Jeroboam"
+    },
+    {
+      "reference": "1 Kings 12:20",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 20,
+      "hebrewText": "כִּֽי־ שָׁ֣ב  יָרָבְעָ֔ם   וַֽיִּשְׁלְח֗וּ וַיִּקְרְא֤וּ",
+      "kjvText": "heard that Jeroboam was come again,",
+      "highlightedWord": "that Jeroboam"
+    },
+    {
+      "reference": "1 Kings 12:25",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 25,
+      "hebrewText": "וַיִּ֨בֶן  יָרָבְעָ֧ם   אֶת־ שְׁכֶ֛ם",
+      "kjvText": "Then Jeroboam built Shechem",
+      "highlightedWord": "Then Jeroboam"
+    },
+    {
+      "reference": "1 Kings 12:26",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 26,
+      "hebrewText": "וַיֹּ֥אמֶר  יָרָבְעָ֖ם   בְּלִבּ֑וֹ עַתָּ֛ה",
+      "kjvText": "And Jeroboam said in his heart,",
+      "highlightedWord": "And Jeroboam"
+    },
+    {
+      "reference": "1 Kings 12:32",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 32,
+      "hebrewText": "וַיַּ֣עַשׂ  יָרָבְעָ֣ם ׀   חָ֡ג בַּחֹ֣דֶשׁ",
+      "kjvText": "And Jeroboam ordained a feast",
+      "highlightedWord": "And Jeroboam"
+    },
+    {
+      "reference": "1 Kings 13:1",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 1,
+      "hebrewText": "בֵּֽית־ אֵ֑ל  וְיָרָבְעָ֛ם   עֹמֵ֥ד עַל־",
+      "kjvText": "unto Bethel: and Jeroboam stood",
+      "highlightedWord": "and Jeroboam"
+    },
+    {
+      "reference": "1 Kings 13:4",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "אֵ֔ל וַיִּשְׁלַ֨ח  יָרָבְעָ֧ם   אֶת־ יָד֛וֹ",
+      "kjvText": "And it came to pass, when king Jeroboam heard",
+      "highlightedWord": "Jeroboam"
+    },
+    {
+      "reference": "1 Kings 13:33",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 33,
+      "hebrewText": "לֹֽא־ שָׁ֥ב  יָרָבְעָ֖ם   מִדַּרְכּ֣וֹ הָרָעָ֑ה",
+      "kjvText": "this thing Jeroboam returned",
+      "highlightedWord": "Jeroboam"
+    },
+    {
+      "reference": "1 Kings 13:34",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 34,
+      "hebrewText": "לְחַטַּ֖את בֵּ֣ית  יָרָבְעָ֑ם   וּלְהַכְחִיד֙ וּלְהַשְׁמִ֔יד",
+      "kjvText": "unto the house of Jeroboam, even to cut [it] off,",
+      "highlightedWord": "of Jeroboam,"
+    },
+    {
+      "reference": "1 Kings 14:1",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 1,
+      "hebrewText": "אֲבִיָּ֥ה בֶן־  יָרָבְעָֽם׃",
+      "kjvText": "Abijah the son of Jeroboam fell sick.",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "1 Kings 14:2",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 2,
+      "hebrewText": "וַיֹּ֨אמֶר  יָרָבְעָ֜ם   לְאִשְׁתּ֗וֹ ק֤וּמִי",
+      "kjvText": "And Jeroboam said to his wife,",
+      "highlightedWord": "And Jeroboam"
+    },
+    {
+      "reference": "1 Kings 14:2",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 2,
+      "hebrewText": "ק) אֵ֣שֶׁת  יָרָבְעָ֑ם   וְהָלַ֣כְתְּ שִׁלֹ֗ה",
+      "kjvText": "to be the wife of Jeroboam; and get",
+      "highlightedWord": "of Jeroboam;"
+    },
+    {
+      "reference": "1 Kings 14:4",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "כֵּן֙ אֵ֣שֶׁת  יָרָבְעָ֔ם   וַתָּ֙קָם֙ וַתֵּ֣לֶךְ",
+      "kjvText": "And Jeroboam's wife did so,",
+      "highlightedWord": "And Jeroboam's"
+    },
+    {
+      "reference": "1 Kings 14:5",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 5,
+      "hebrewText": "הִנֵּ֣ה אֵ֣שֶׁת  יָרָבְעָ֡ם   בָּאָ֣ה לִדְרֹשׁ֩",
+      "kjvText": "Behold, the wife of Jeroboam cometh",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "1 Kings 14:6",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 6,
+      "hebrewText": "בֹּ֖אִי אֵ֣שֶׁת  יָרָבְעָ֑ם   לָ֣מָּה זֶּ֗ה",
+      "kjvText": "thou wife of Jeroboam; why feignest thou thyself [to be] another?",
+      "highlightedWord": "of Jeroboam;"
+    },
+    {
+      "reference": "1 Kings 14:7",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "לְכִ֞י אִמְרִ֣י  לְיָרָבְעָ֗ם   כֹּֽה־ אָמַ֤ר",
+      "kjvText": "Go, tell Jeroboam, Thus saith the LORD",
+      "highlightedWord": "Jeroboam,"
+    },
+    {
+      "reference": "1 Kings 14:10",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 10,
+      "hebrewText": "אֶל־ בֵּ֣ית  יָרָבְעָ֔ם   וְהִכְרַתִּ֤י לְיָֽרָבְעָם֙",
+      "kjvText": "upon the house of Jeroboam, and will cut off",
+      "highlightedWord": "of Jeroboam,"
+    },
+    {
+      "reference": "1 Kings 14:10",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 10,
+      "hebrewText": "יָרָבְעָ֔ם וְהִכְרַתִּ֤י  לְיָֽרָבְעָם֙   מַשְׁתִּ֣ין בְּקִ֔יר",
+      "kjvText": "and will cut off from Jeroboam him that pisseth",
+      "highlightedWord": "from Jeroboam"
+    },
+    {
+      "reference": "1 Kings 14:10",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 10,
+      "hebrewText": "אַחֲרֵ֣י בֵית־  יָרָבְעָ֔ם   כַּאֲשֶׁ֛ר יְבַעֵ֥ר",
+      "kjvText": "of the house of Jeroboam, as a man taketh away",
+      "highlightedWord": "of Jeroboam,"
+    },
+    {
+      "reference": "1 Kings 14:11",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "הַמֵּ֨ת  לְיָֽרָבְעָ֤ם   בָּעִיר֙ יֹאכְל֣וּ",
+      "kjvText": "Him that dieth of Jeroboam in the city",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "1 Kings 14:13",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "לְבַדּ֔וֹ יָבֹ֥א  לְיָרָבְעָ֖ם   אֶל־ קָ֑בֶר",
+      "kjvText": "for him, and bury him: for he only of Jeroboam shall come",
+      "highlightedWord": "him: for he only of Jeroboam"
+    },
+    {
+      "reference": "1 Kings 14:13",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "יִשְׂרָאֵ֖ל בְּבֵ֥ית  יָרָבְעָֽם׃",
+      "kjvText": "of Israel in the house of Jeroboam.",
+      "highlightedWord": "of Jeroboam."
+    },
+    {
+      "reference": "1 Kings 14:14",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 14,
+      "hebrewText": "אֶת־ בֵּ֥ית  יָרָבְעָ֖ם   זֶ֣ה הַיּ֑וֹם",
+      "kjvText": "the house of Jeroboam that day:",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "1 Kings 14:16",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 16,
+      "hebrewText": "בִּגְלַ֞ל חַטֹּ֤אות  יָֽרָבְעָם֙   אֲשֶׁ֣ר חָטָ֔א",
+      "kjvText": "of the sins of Jeroboam, who did sin,",
+      "highlightedWord": "of Jeroboam,"
+    },
+    {
+      "reference": "1 Kings 14:17",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 17,
+      "hebrewText": "וַתָּ֙קָם֙ אֵ֣שֶׁת  יָרָבְעָ֔ם   וַתֵּ֖לֶךְ וַתָּבֹ֣א",
+      "kjvText": "And Jeroboam's wife arose,",
+      "highlightedWord": "And Jeroboam's"
+    },
+    {
+      "reference": "1 Kings 14:19",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "וְיֶ֙תֶר֙ דִּבְרֵ֣י  יָֽרָבְעָ֔ם   אֲשֶׁ֥ר נִלְחַ֖ם",
+      "kjvText": "of the acts of Jeroboam, how he warred,",
+      "highlightedWord": "of Jeroboam,"
+    },
+    {
+      "reference": "1 Kings 14:20",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 20,
+      "hebrewText": "אֲשֶׁ֣ר מָלַ֣ךְ  יָרָבְעָ֔ם   עֶשְׂרִ֥ים וּשְׁתַּ֖יִם",
+      "kjvText": "And the days which Jeroboam reigned",
+      "highlightedWord": "which Jeroboam"
+    },
+    {
+      "reference": "1 Kings 14:30",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 30,
+      "hebrewText": "רְחַבְעָ֛ם וּבֵ֥ין  יָרָבְעָ֖ם   כָּל־ הַיָּמִֽים׃",
+      "kjvText": "between Rehoboam and Jeroboam all [their] days.",
+      "highlightedWord": "and Jeroboam"
+    },
+    {
+      "reference": "1 Kings 15:1",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 1,
+      "hebrewText": "עֶשְׂרֵ֔ה לַמֶּ֖לֶךְ  יָרָבְעָ֣ם   בֶּן־ נְבָ֑ט",
+      "kjvText": "year of king Jeroboam the son of Nebat",
+      "highlightedWord": "Jeroboam"
+    },
+    {
+      "reference": "1 Kings 15:6",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "רְחַבְעָ֛ם וּבֵ֥ין  יָרָבְעָ֖ם   כָּל־ יְמֵ֥י",
+      "kjvText": "between Rehoboam and Jeroboam all the days",
+      "highlightedWord": "and Jeroboam"
+    },
+    {
+      "reference": "1 Kings 15:7",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 7,
+      "hebrewText": "אֲבִיָּ֖ם וּבֵ֥ין  יָרָבְעָֽם׃",
+      "kjvText": "between Abijam and Jeroboam.",
+      "highlightedWord": "and Jeroboam."
+    },
+    {
+      "reference": "1 Kings 15:9",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 9,
+      "hebrewText": "וּבִשְׁנַ֣ת עֶשְׂרִ֔ים  לְיָרָבְעָ֖ם   מֶ֣לֶךְ יִשְׂרָאֵ֑ל",
+      "kjvText": "year of Jeroboam king",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "1 Kings 15:25",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 25,
+      "hebrewText": "וְנָדָ֣ב בֶּן־  יָרָבְעָ֗ם   מָלַךְ֙ עַל־",
+      "kjvText": "the son of Jeroboam began to reign",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "1 Kings 15:29",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 29,
+      "hebrewText": "כָּל־ בֵּ֣ית  יָרָבְעָ֔ם   לֹֽא־ הִשְׁאִ֧יר",
+      "kjvText": "all the house of Jeroboam; he left",
+      "highlightedWord": "of Jeroboam;"
+    },
+    {
+      "reference": "1 Kings 15:29",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 29,
+      "hebrewText": "כָּל־ נְשָׁמָ֛ה  לְיָרָבְעָ֖ם   עַד־ הִשְׁמִד֑וֹ",
+      "kjvText": "he left not to Jeroboam any that breathed,",
+      "highlightedWord": "not to Jeroboam"
+    },
+    {
+      "reference": "1 Kings 15:30",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 30,
+      "hebrewText": "עַל־ חַטֹּ֤אות  יָרָבְעָם֙   אֲשֶׁ֣ר חָטָ֔א",
+      "kjvText": "Because of the sins of Jeroboam which he sinned,",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "1 Kings 15:34",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 34,
+      "hebrewText": "וַיֵּ֙לֶךְ֙ בְּדֶ֣רֶךְ  יָרָבְעָ֔ם   וּ֨בְחַטָּאת֔וֹ אֲשֶׁ֥ר",
+      "kjvText": "in the way of Jeroboam, and in his sin",
+      "highlightedWord": "of Jeroboam,"
+    },
+    {
+      "reference": "1 Kings 16:2",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 2,
+      "hebrewText": "וַתֵּ֣לֶךְ ׀ בְּדֶ֣רֶךְ  יָרָבְעָ֗ם   וַֽתַּחֲטִא֙ אֶת־",
+      "kjvText": "in the way of Jeroboam, and hast made my people",
+      "highlightedWord": "of Jeroboam,"
+    },
+    {
+      "reference": "1 Kings 16:3",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 3,
+      "hebrewText": "בֵּ֣יתְךָ֔ כְּבֵ֖ית  יָרָבְעָ֥ם   בֶּן־ נְבָֽט׃",
+      "kjvText": "like the house of Jeroboam the son",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "1 Kings 16:7",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "לִהְי֖וֹת כְּבֵ֣ית  יָרָבְעָ֑ם   וְעַ֥ל אֲשֶׁר־",
+      "kjvText": "in being like the house of Jeroboam; and because he killed",
+      "highlightedWord": "of Jeroboam;"
+    },
+    {
+      "reference": "1 Kings 16:19",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 19,
+      "hebrewText": "לָלֶ֙כֶת֙ בְּדֶ֣רֶךְ  יָרָבְעָ֔ם   וּבְחַטָּאתוֹ֙ אֲשֶׁ֣ר",
+      "kjvText": "in the way of Jeroboam, and in his sin",
+      "highlightedWord": "of Jeroboam,"
+    },
+    {
+      "reference": "1 Kings 16:26",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 26,
+      "hebrewText": "בְּכָל־ דֶּ֙רֶךְ֙  יָרָבְעָ֣ם   בֶּן־ נְבָ֔ט",
+      "kjvText": "in all the way of Jeroboam the son",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "1 Kings 16:31",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 31,
+      "hebrewText": "לֶכְתּ֔וֹ בְּחַטֹּ֖אות  יָרָבְעָ֣ם   בֶּן־ נְבָ֑ט",
+      "kjvText": "in the sins of Jeroboam the son",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "1 Kings 21:22",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 22,
+      "hebrewText": "בֵּיתְךָ֗ כְּבֵית֙  יָרָבְעָ֣ם   בֶּן־ נְבָ֔ט",
+      "kjvText": "like the house of Jeroboam the son",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "1 Kings 22:52",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 52,
+      "hebrewText": "אִמּ֔וֹ וּבְדֶ֙רֶךְ֙  יָרָבְעָ֣ם   בֶּן־ נְבָ֔ט",
+      "kjvText": "and in the way of Jeroboam the son",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "2 Kings 3:3",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "רַ֠ק בְּחַטֹּ֞אות  יָרָבְעָ֧ם   בֶּֽן־ נְבָ֛ט",
+      "kjvText": "unto the sins of Jeroboam the son",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "2 Kings 9:9",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 9,
+      "hebrewText": "אַחְאָ֔ב כְּבֵ֖ית  יָרָבְעָ֣ם   בֶּן־ נְבָ֑ט",
+      "kjvText": "like the house of Jeroboam the son",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "2 Kings 10:29",
+      "book": "2 Kings",
+      "chapter": 10,
+      "verse": 29,
+      "hebrewText": "רַ֠ק חֲטָאֵ֞י  יָרָבְעָ֤ם   בֶּן־ נְבָט֙",
+      "kjvText": "Howbeit [from] the sins of Jeroboam the son",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "2 Kings 10:31",
+      "book": "2 Kings",
+      "chapter": 10,
+      "verse": 31,
+      "hebrewText": "מֵעַל֙ חַטֹּ֣אות  יָֽרָבְעָ֔ם   אֲשֶׁ֥ר הֶחֱטִ֖יא",
+      "kjvText": "not from the sins of Jeroboam, which made Israel",
+      "highlightedWord": "of Jeroboam,"
+    },
+    {
+      "reference": "2 Kings 13:2",
+      "book": "2 Kings",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "אַחַ֨ר חַטֹּ֜את  יָרָבְעָ֧ם   בֶּן־ נְבָ֛ט",
+      "kjvText": "the sins of Jeroboam the son",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "2 Kings 13:6",
+      "book": "2 Kings",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "מֵחַטֹּ֧אות בֵּית־  יָרָבְעָ֛ם   אֲשֶׁר־ [הֶחֱטִי",
+      "kjvText": "of the house of Jeroboam, who made Israel",
+      "highlightedWord": "of Jeroboam,"
+    },
+    {
+      "reference": "2 Kings 13:11",
+      "book": "2 Kings",
+      "chapter": 13,
+      "verse": 11,
+      "hebrewText": "מִכָּל־ חַטֹּ֞אות  יָרָבְעָ֧ם   בֶּן־ נְבָ֛ט",
+      "kjvText": "not from all the sins of Jeroboam the son",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "2 Kings 13:13",
+      "book": "2 Kings",
+      "chapter": 13,
+      "verse": 13,
+      "hebrewText": "עִם־ אֲבֹתָ֔יו  וְיָרָבְעָ֖ם   יָשַׁ֣ב עַל־",
+      "kjvText": "with his fathers; and Jeroboam sat",
+      "highlightedWord": "and Jeroboam"
+    },
+    {
+      "reference": "2 Kings 14:16",
+      "book": "2 Kings",
+      "chapter": 14,
+      "verse": 16,
+      "hebrewText": "יִשְׂרָאֵ֑ל וַיִּמְלֹ֛ךְ  יָרָבְעָ֥ם   בְּנ֖וֹ תַּחְתָּֽיו׃",
+      "kjvText": "of Israel; and Jeroboam his son",
+      "highlightedWord": "and Jeroboam"
+    },
+    {
+      "reference": "2 Kings 14:23",
+      "book": "2 Kings",
+      "chapter": 14,
+      "verse": 23,
+      "hebrewText": "יְהוּדָ֑ה מָ֠לַךְ  יָרָבְעָ֨ם   בֶּן־ יוֹאָ֤שׁ",
+      "kjvText": "of Judah Jeroboam the son",
+      "highlightedWord": "Jeroboam"
+    },
+    {
+      "reference": "2 Kings 14:24",
+      "book": "2 Kings",
+      "chapter": 14,
+      "verse": 24,
+      "hebrewText": "מִכָּל־ חַטֹּאות֙  יָרָבְעָ֣ם   בֶּן־ נְבָ֔ט",
+      "kjvText": "not from all the sins of Jeroboam the son",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "2 Kings 14:27",
+      "book": "2 Kings",
+      "chapter": 14,
+      "verse": 27,
+      "hebrewText": "וַיּ֣וֹשִׁיעֵ֔ם בְּיַ֖ד  יָרָבְעָ֥ם   בֶּן־ יוֹאָֽשׁ׃",
+      "kjvText": "them by the hand of Jeroboam the son",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "2 Kings 14:28",
+      "book": "2 Kings",
+      "chapter": 14,
+      "verse": 28,
+      "hebrewText": "וְיֶתֶר֩ דִּבְרֵ֨י  יָרָבְעָ֜ם   וְכָל־ אֲשֶׁ֤ר",
+      "kjvText": "of the acts of Jeroboam, and all that he did,",
+      "highlightedWord": "of Jeroboam,"
+    },
+    {
+      "reference": "2 Kings 14:29",
+      "book": "2 Kings",
+      "chapter": 14,
+      "verse": 29,
+      "hebrewText": "וַיִּשְׁכַּ֤ב  יָֽרָבְעָם֙   עִם־ אֲבֹתָ֔יו",
+      "kjvText": "And Jeroboam slept with his fathers,",
+      "highlightedWord": "And Jeroboam"
+    },
+    {
+      "reference": "2 Kings 15:1",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 1,
+      "hebrewText": "וָשֶׁ֙בַע֙ שָׁנָ֔ה  לְיָרָבְעָ֖ם   מֶ֣לֶךְ יִשְׂרָאֵ֑ל",
+      "kjvText": "year of Jeroboam king",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "2 Kings 15:8",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 8,
+      "hebrewText": "זְכַרְיָ֨הוּ בֶן־  יָרָבְעָ֧ם   עַל־ יִשְׂרָאֵ֛ל",
+      "kjvText": "the son of Jeroboam reign",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "2 Kings 15:9",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 9,
+      "hebrewText": "סָ֗ר מֵֽחַטֹּאות֙  יָרָבְעָ֣ם   בֶּן־ נְבָ֔ט",
+      "kjvText": "not from the sins of Jeroboam the son",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "2 Kings 15:18",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 18,
+      "hebrewText": "מֵעַ֨ל חַטֹּ֜אות  יָרָבְעָ֧ם   בֶּן־ נְבָ֛ט",
+      "kjvText": "from the sins of Jeroboam the son",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "2 Kings 15:24",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 24,
+      "hebrewText": "סָ֗ר מֵֽחַטֹּאות֙  יָרָבְעָ֣ם   בֶּן־ נְבָ֔ט",
+      "kjvText": "not from the sins of Jeroboam the son",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "2 Kings 15:28",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 28,
+      "hebrewText": "מִן־ חַטֹּאות֙  יָרָבְעָ֣ם   בֶּן־ נְבָ֔ט",
+      "kjvText": "not from the sins of Jeroboam the son",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "2 Kings 17:21",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 21,
+      "hebrewText": "וַיַּמְלִ֖יכוּ אֶת־  יָרָבְעָ֣ם   בֶּן־ נְבָ֑ט",
+      "kjvText": "of David; and they made Jeroboam the son",
+      "highlightedWord": "and they made Jeroboam"
+    },
+    {
+      "reference": "2 Kings 17:21",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 21,
+      "hebrewText": "(וַיַּדַּ֨ח ק)  יָרָבְעָ֤ם   אֶת־ יִשְׂרָאֵל֙",
+      "kjvText": "king: and Jeroboam drave",
+      "highlightedWord": "and Jeroboam"
+    },
+    {
+      "reference": "2 Kings 17:22",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 22,
+      "hebrewText": "בְּכָל־ חַטֹּ֥אות  יָרָבְעָ֖ם   אֲשֶׁ֣ר עָשָׂ֑ה",
+      "kjvText": "in all the sins of Jeroboam which he did;",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "2 Kings 23:15",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "אֲשֶׁ֨ר עָשָׂ֜ה  יָרָבְעָ֤ם   בֶּן־ נְבָט֙",
+      "kjvText": "[and] the high place which Jeroboam the son",
+      "highlightedWord": "which Jeroboam"
+    },
+    {
+      "reference": "1 Chronicles 5:17",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "יְהוּדָ֑ה וּבִימֵ֖י  יָרָבְעָ֥ם   מֶֽלֶךְ־ יִשְׂרָאֵֽל׃",
+      "kjvText": "and in the days of Jeroboam king",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "2 Chronicles 9:29",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 29,
+      "hebrewText": "הַחֹזֶ֔ה עַל־  יָרָבְעָ֖ם   בֶּן־ נְבָֽט׃",
+      "kjvText": "the seer against Jeroboam the son",
+      "highlightedWord": "against Jeroboam"
+    },
+    {
+      "reference": "2 Chronicles 10:2",
+      "book": "2 Chronicles",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "וַיְהִ֞י כִּשְׁמֹ֨עַ  יָרָבְעָ֤ם   בֶּן־ נְבָט֙",
+      "kjvText": "And it came to pass, when Jeroboam the son",
+      "highlightedWord": "And it came to pass, when Jeroboam"
+    },
+    {
+      "reference": "2 Chronicles 10:2",
+      "book": "2 Chronicles",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "הַמֶּ֑לֶךְ וַיָּ֥שָׁב  יָרָבְעָ֖ם   מִמִּצְרָֽיִם׃",
+      "kjvText": "heard [it], that Jeroboam returned",
+      "highlightedWord": "[it], that Jeroboam"
+    },
+    {
+      "reference": "2 Chronicles 10:3",
+      "book": "2 Chronicles",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "ל֔וֹ וַיָּבֹ֥א  יָרָבְעָ֖ם   וְכָל־ יִשְׂרָאֵ֑ל",
+      "kjvText": "and called him. So Jeroboam and all Israel",
+      "highlightedWord": "him. So Jeroboam"
+    },
+    {
+      "reference": "2 Chronicles 10:12",
+      "book": "2 Chronicles",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "וַיָּבֹ֨א  יָרָבְעָ֧ם   וְכָל־ הָעָ֛ם",
+      "kjvText": "So Jeroboam and all the people came",
+      "highlightedWord": "So Jeroboam"
+    },
+    {
+      "reference": "2 Chronicles 10:15",
+      "book": "2 Chronicles",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "הַשִּֽׁלוֹנִ֔י אֶל־  יָרָבְעָ֖ם   בֶּן־ נְבָֽט׃",
+      "kjvText": "the Shilonite to Jeroboam the son",
+      "highlightedWord": "to Jeroboam"
+    },
+    {
+      "reference": "2 Chronicles 11:4",
+      "book": "2 Chronicles",
+      "chapter": 11,
+      "verse": 4,
+      "hebrewText": "מִלֶּ֥כֶת אֶל־  יָרָבְעָֽם׃   פ",
+      "kjvText": "from going against Jeroboam.",
+      "highlightedWord": "against Jeroboam."
+    },
+    {
+      "reference": "2 Chronicles 11:14",
+      "book": "2 Chronicles",
+      "chapter": 11,
+      "verse": 14,
+      "hebrewText": "כִּֽי־ הִזְנִיחָ֤ם  יָֽרָבְעָם֙   וּבָנָ֔יו מִכַּהֵ֖ן",
+      "kjvText": "and Jerusalem: for Jeroboam and his sons",
+      "highlightedWord": "for Jeroboam"
+    },
+    {
+      "reference": "2 Chronicles 12:15",
+      "book": "2 Chronicles",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "וּמִלְחֲמ֧וֹת רְחַבְעָ֛ם  וְיָרָבְעָ֖ם   כָּל־ הַיָּמִֽים׃",
+      "kjvText": "between Rehoboam and Jeroboam continually.",
+      "highlightedWord": "and Jeroboam"
+    },
+    {
+      "reference": "2 Chronicles 13:1",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 1,
+      "hebrewText": "עֶשְׂרֵ֖ה לַמֶּ֣לֶךְ  יָרָבְעָ֑ם   וַיִּמְלֹ֥ךְ אֲבִיָּ֖ה",
+      "kjvText": "of king Jeroboam began Abijah",
+      "highlightedWord": "Jeroboam"
+    },
+    {
+      "reference": "2 Chronicles 13:2",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "אֲבִיָּ֖ה וּבֵ֥ין  יָרָבְעָֽם׃",
+      "kjvText": "between Abijah and Jeroboam.",
+      "highlightedWord": "and Jeroboam."
+    },
+    {
+      "reference": "2 Chronicles 13:3",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "בָּח֑וּר ס  וְיָרָבְעָ֗ם   עָרַ֤ךְ עִמּוֹ֙",
+      "kjvText": "men: Jeroboam also set the battle",
+      "highlightedWord": "Jeroboam"
+    },
+    {
+      "reference": "2 Chronicles 13:4",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "וַיֹּ֕אמֶר שְׁמָע֖וּנִי  יָרָבְעָ֥ם   וְכָל־ יִשְׂרָאֵֽל׃",
+      "kjvText": "Hear me, thou Jeroboam, and all Israel;",
+      "highlightedWord": "me, thou Jeroboam,"
+    },
+    {
+      "reference": "2 Chronicles 13:6",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "וַיָּ֙קָם֙  יָרָבְעָ֣ם   בֶּן־ נְבָ֔ט",
+      "kjvText": "Yet Jeroboam the son of Nebat,",
+      "highlightedWord": "Yet Jeroboam"
+    },
+    {
+      "reference": "2 Chronicles 13:8",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 8,
+      "hebrewText": "עָשָׂ֥ה לָכֶ֛ם  יָרָבְעָ֖ם   לֵאלֹהִֽים׃",
+      "kjvText": "calves, which Jeroboam made",
+      "highlightedWord": "which Jeroboam"
+    },
+    {
+      "reference": "2 Chronicles 13:13",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 13,
+      "hebrewText": "וְיָֽרָבְעָ֗ם   הֵסֵב֙ אֶת־",
+      "kjvText": "But Jeroboam caused an ambushment",
+      "highlightedWord": "But Jeroboam"
+    },
+    {
+      "reference": "2 Chronicles 13:15",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 15,
+      "hebrewText": "נָגַ֤ף אֶת־  יָֽרָבְעָם֙   וְכָל־ יִשְׂרָאֵ֔ל",
+      "kjvText": "smote Jeroboam and all Israel",
+      "highlightedWord": "Jeroboam"
+    },
+    {
+      "reference": "2 Chronicles 13:19",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 19,
+      "hebrewText": "אֲבִיָּה֮ אַחֲרֵ֣י  יָרָבְעָם֒   וַיִּלְכֹּ֤ד מִמֶּ֙נּוּ֙",
+      "kjvText": "after Jeroboam, and took",
+      "highlightedWord": "Jeroboam,"
+    },
+    {
+      "reference": "2 Chronicles 13:20",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 20,
+      "hebrewText": "עָצַ֧ר כֹּֽחַ־  יָרָבְעָ֛ם   ע֖וֹד בִּימֵ֣י",
+      "kjvText": "Neither did Jeroboam recover strength",
+      "highlightedWord": "Neither did Jeroboam"
+    },
+    {
+      "reference": "Hosea 1:1",
+      "book": "Hosea",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "יְהוּדָ֑ה וּבִימֵ֛י  יָרָבְעָ֥ם   בֶּן־ יוֹאָ֖שׁ",
+      "kjvText": "and in the days of Jeroboam the son",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "Amos 1:1",
+      "book": "Amos",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "יְהוּדָ֗ה וּבִימֵ֞י  יָרָבְעָ֤ם   בֶּן־ יוֹאָשׁ֙",
+      "kjvText": "and in the days of Jeroboam the son",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "Amos 7:9",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "עַל־ בֵּ֥ית  יָרָבְעָ֖ם   בֶּחָֽרֶב׃ פ",
+      "kjvText": "against the house of Jeroboam with the sword.",
+      "highlightedWord": "of Jeroboam"
+    },
+    {
+      "reference": "Amos 7:10",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "אֵ֔ל אֶל־  יָרָבְעָ֥ם   מֶֽלֶךְ־ יִשְׂרָאֵ֖ל",
+      "kjvText": "sent to Jeroboam king",
+      "highlightedWord": "to Jeroboam"
+    },
+    {
+      "reference": "Amos 7:11",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "בַּחֶ֖רֶב יָמ֣וּת  יָרָבְעָ֑ם   וְיִ֨שְׂרָאֵ֔ל גָּלֹ֥ה",
+      "kjvText": "saith, Jeroboam shall die",
+      "highlightedWord": "Jeroboam"
+    }
+  ]
+}

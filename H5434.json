@@ -1,0 +1,44 @@
+{
+  "number": "H5434",
+  "lemma": "סְבָא",
+  "translit": "Seba",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:7",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "וּבְנֵ֣י כ֔וּשׁ  סְבָא֙   וַֽחֲוִילָ֔ה וְסַבְתָּ֥ה",
+      "kjvText": "of Cush; Seba, and Havilah,",
+      "highlightedWord": "Seba,"
+    },
+    {
+      "reference": "1 Chronicles 1:9",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "וּבְנֵ֣י כ֔וּשׁ  סְבָא֙   וַחֲוִילָ֔ה וְסַבְתָּ֥א",
+      "kjvText": "of Cush; Seba, and Havilah,",
+      "highlightedWord": "Seba,"
+    },
+    {
+      "reference": "Psalm 72:10",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 10,
+      "hebrewText": "מַלְכֵ֥י שְׁבָ֥א  וּ֝סְבָ֗א   אֶשְׁכָּ֥ר יַקְרִֽיבוּ׃",
+      "kjvText": "of Sheba and Seba shall offer",
+      "highlightedWord": "and Seba"
+    },
+    {
+      "reference": "Isaiah 43:3",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 3,
+      "hebrewText": "מִצְרַ֔יִם כּ֥וּשׁ  וּסְבָ֖א   תַּחְתֶּֽיךָ׃",
+      "kjvText": "Ethiopia and Seba for thee.",
+      "highlightedWord": "and Seba"
+    }
+  ]
+}

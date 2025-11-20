@@ -1,0 +1,44 @@
+{
+  "number": "H7087",
+  "lemma": "קָפָא",
+  "translit": "qapha'",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 15:8",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 8,
+      "hebrewText": "נֵ֖ד נֹזְלִ֑ים  קָֽפְא֥וּ   תְהֹמֹ֖ת בְּלֶב־",
+      "kjvText": "[and] the depths were congealed in the heart",
+      "highlightedWord": "were congealed"
+    },
+    {
+      "reference": "Job 10:10",
+      "book": "Job",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "תַּתִּיכֵ֑נִי וְ֝כַגְּבִנָּ֗ה  תַּקְפִּיאֵֽנִי׃",
+      "kjvText": "as milk, and curdled me like cheese?",
+      "highlightedWord": "and curdled"
+    },
+    {
+      "reference": "Zephaniah 1:12",
+      "book": "Zephaniah",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "עַל־ הָאֲנָשִׁ֗ים  הַקֹּֽפְאִים֙   עַל־ שִׁמְרֵיהֶ֔ם",
+      "kjvText": "the men that are settled on their lees:",
+      "highlightedWord": "that are settled"
+    },
+    {
+      "reference": "Zechariah 14:6",
+      "book": "Zechariah",
+      "chapter": 14,
+      "verse": 6,
+      "hebrewText": "[יִקְפְּאוּן כ]  (וְקִפָּאֹֽון׃   ק)",
+      "kjvText": "shall not be clear, [nor] dark:",
+      "highlightedWord": "[nor] dark:"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "number": "H1517",
+  "lemma": "גִּיד",
+  "translit": "gid",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Genesis 32:32",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 32,
+      "hebrewText": "יִשְׂרָאֵ֜ל אֶת־  גִּ֣יד   הַנָּשֶׁ֗ה אֲשֶׁר֙",
+      "kjvText": "eat not [of] the sinew which shrank,",
+      "highlightedWord": "not [of] the sinew"
+    },
+    {
+      "reference": "Genesis 32:32",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 32,
+      "hebrewText": "יֶ֣רֶךְ יַעֲקֹ֔ב  בְּגִ֖יד   הַנָּשֶֽׁה׃",
+      "kjvText": "thigh in the sinew that shrank.",
+      "highlightedWord": "in the sinew"
+    },
+    {
+      "reference": "Job 10:11",
+      "book": "Job",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "תַּלְבִּישֵׁ֑נִי וּֽבַעֲצָמ֥וֹת  וְ֝גִידִ֗ים   תְּסֹכְכֵֽנִי׃",
+      "kjvText": "me with bones and sinews.",
+      "highlightedWord": "and sinews."
+    },
+    {
+      "reference": "Job 40:17",
+      "book": "Job",
+      "chapter": 40,
+      "verse": 17,
+      "hebrewText": "כְמוֹ־ אָ֑רֶז  גִּידֵ֖י   [פַחֲדֹו כ]",
+      "kjvText": "like a cedar: the sinews of his stones",
+      "highlightedWord": "the sinews"
+    },
+    {
+      "reference": "Isaiah 48:4",
+      "book": "Isaiah",
+      "chapter": 48,
+      "verse": 4,
+      "hebrewText": "קָשֶׁ֖ה אָ֑תָּה  וְגִ֤יד   בַּרְזֶל֙ עָרְפֶּ֔ךָ",
+      "kjvText": "[is] an iron sinew, and thy brow",
+      "highlightedWord": "sinew,"
+    },
+    {
+      "reference": "Ezekiel 37:6",
+      "book": "Ezekiel",
+      "chapter": 37,
+      "verse": 6,
+      "hebrewText": "וְנָתַתִּי֩ עֲלֵיכֶ֨ם  גִּדִ֜ים   וְֽהַעֲלֵתִ֧י עֲלֵיכֶ֣ם",
+      "kjvText": "And I will lay sinews upon you, and will bring up",
+      "highlightedWord": "sinews"
+    },
+    {
+      "reference": "Ezekiel 37:8",
+      "book": "Ezekiel",
+      "chapter": 37,
+      "verse": 8,
+      "hebrewText": "וְהִנֵּֽה־ עֲלֵיהֶ֤ם  גִּדִים֙   וּבָשָׂ֣ר עָלָ֔ה",
+      "kjvText": "And when I beheld, lo, the sinews and the flesh",
+      "highlightedWord": "lo, the sinews"
+    }
+  ]
+}

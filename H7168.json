@@ -1,0 +1,44 @@
+{
+  "number": "H7168",
+  "lemma": "קְרָעִים",
+  "translit": "qera",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Kings 11:30",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 30,
+      "hebrewText": "שְׁנֵ֥ים עָשָׂ֖ר  קְרָעִֽים׃",
+      "kjvText": "it [in] twelve pieces:",
+      "highlightedWord": "pieces:"
+    },
+    {
+      "reference": "1 Kings 11:31",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 31,
+      "hebrewText": "לְךָ֖ עֲשָׂרָ֣ה  קְרָעִ֑ים   כִּ֣י כֹה֩",
+      "kjvText": "thee ten pieces: for thus saith",
+      "highlightedWord": "pieces:"
+    },
+    {
+      "reference": "2 Kings 2:12",
+      "book": "2 Kings",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "וַיִּקְרָעֵ֖ם לִשְׁנַ֥יִם  קְרָעִֽים׃",
+      "kjvText": "and rent them in two pieces.",
+      "highlightedWord": "pieces."
+    },
+    {
+      "reference": "Proverbs 23:21",
+      "book": "Proverbs",
+      "chapter": 23,
+      "verse": 21,
+      "hebrewText": "וְ֭זוֹלֵל יִוָּרֵ֑שׁ  וּ֝קְרָעִ֗ים   תַּלְבִּ֥ישׁ נוּמָֽה׃",
+      "kjvText": "shall clothe [a man] with rags.",
+      "highlightedWord": "[a man] with rags."
+    }
+  ]
+}

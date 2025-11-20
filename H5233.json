@@ -1,0 +1,53 @@
+{
+  "number": "H5233",
+  "lemma": "נְכָסִים",
+  "translit": "nekes",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Joshua 22:8",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 8,
+      "hebrewText": "אֲלֵיהֶ֜ם לֵאמֹ֗ר  בִּנְכָסִ֨ים   רַבִּ֜ים שׁ֤וּבוּ",
+      "kjvText": "with much riches unto your tents,",
+      "highlightedWord": "riches"
+    },
+    {
+      "reference": "2 Chronicles 1:11",
+      "book": "2 Chronicles",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "שָׁ֠אַלְתָּ עֹ֣שֶׁר  נְכָסִ֤ים   וְכָבוֹד֙ וְאֵת֙",
+      "kjvText": "riches, wealth, or honour,",
+      "highlightedWord": "wealth,"
+    },
+    {
+      "reference": "2 Chronicles 1:12",
+      "book": "2 Chronicles",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "לָ֑ךְ וְעֹ֨שֶׁר  וּנְכָסִ֤ים   וְכָבוֹד֙ אֶתֶּן־",
+      "kjvText": "thee riches, and wealth, and honour,",
+      "highlightedWord": "and wealth,"
+    },
+    {
+      "reference": "Ecclesiastes 5:19",
+      "book": "Ecclesiastes",
+      "chapter": 5,
+      "verse": 19,
+      "hebrewText": "הָאֱלֹהִים֩ עֹ֨שֶׁר  וּנְכָסִ֜ים   וְהִשְׁלִיט֨וֹ לֶאֱכֹ֤ל",
+      "kjvText": "riches and wealth, and hath given him power",
+      "highlightedWord": "and wealth,"
+    },
+    {
+      "reference": "Ecclesiastes 6:2",
+      "book": "Ecclesiastes",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "הָאֱלֹהִ֡ים עֹשֶׁר֩  וּנְכָסִ֨ים   וְכָב֜וֹד וְֽאֵינֶ֨נּוּ",
+      "kjvText": "riches, wealth, and honour,",
+      "highlightedWord": "wealth,"
+    }
+  ]
+}

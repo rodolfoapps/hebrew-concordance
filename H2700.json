@@ -1,0 +1,26 @@
+{
+  "number": "H2700",
+  "lemma": "חֲצַרְמָ֫וֶת",
+  "translit": "Chatsarmaveth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:26",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 26,
+      "hebrewText": "שָׁ֑לֶף וְאֶת־  חֲצַרְמָ֖וֶת   וְאֶת־ יָֽרַח׃",
+      "kjvText": "and Sheleph, and Hazarmaveth, and Jerah,",
+      "highlightedWord": "and Hazarmaveth,"
+    },
+    {
+      "reference": "1 Chronicles 1:20",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 20,
+      "hebrewText": "שָׁ֑לֶף וְאֶת־  חֲצַרְמָ֖וֶת   וְאֶת־ יָֽרַח׃",
+      "kjvText": "and Sheleph, and Hazarmaveth, and Jerah,",
+      "highlightedWord": "and Hazarmaveth,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H5115",
+  "lemma": "נָוָה",
+  "translit": "navah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 15:2",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "זֶ֤ה אֵלִי֙  וְאַנְוֵ֔הוּ   אֱלֹהֵ֥י אָבִ֖י",
+      "kjvText": "[is] my God, and I will prepare him an habitation; my father's",
+      "highlightedWord": "and I will prepare him an habitation;"
+    },
+    {
+      "reference": "Habakkuk 2:5",
+      "book": "Habakkuk",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "יָהִ֖יר וְלֹ֣א  יִנְוֶ֑ה   אֲשֶׁר֩ הִרְחִ֨יב",
+      "kjvText": "man, neither keepeth at home, who enlargeth",
+      "highlightedWord": "neither keepeth at home,"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H8222",
+  "lemma": "שָׂפָם",
+  "translit": "sapham",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Leviticus 13:45",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 45,
+      "hebrewText": "פָר֔וּעַ וְעַל־  שָׂפָ֖ם   יַעְטֶ֑ה וְטָמֵ֥א ׀",
+      "kjvText": "and he shall put a covering upon his upper lip, and shall cry,",
+      "highlightedWord": "upon his upper lip,"
+    },
+    {
+      "reference": "2 Samuel 19:24",
+      "book": "2 Samuel",
+      "chapter": 19,
+      "verse": 24,
+      "hebrewText": "וְלֹא־ עָשָׂ֣ה  שְׂפָמ֗וֹ   וְאֶת־ בְּגָדָיו֙",
+      "kjvText": "nor trimmed his beard, nor washed",
+      "highlightedWord": "his beard,"
+    },
+    {
+      "reference": "Ezekiel 24:17",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 17,
+      "hebrewText": "תַעְטֶה֙ עַל־  שָׂפָ֔ם   וְלֶ֥חֶם אֲנָשִׁ֖ים",
+      "kjvText": "and cover not [thy] lips, and eat",
+      "highlightedWord": "not [thy] lips,"
+    },
+    {
+      "reference": "Ezekiel 24:22",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 22,
+      "hebrewText": "עָשִׂ֑יתִי עַל־  שָׂפָם֙   לֹ֣א תַעְט֔וּ",
+      "kjvText": "ye shall not cover [your] lips, nor eat",
+      "highlightedWord": "[your] lips,"
+    },
+    {
+      "reference": "Micah 3:7",
+      "book": "Micah",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "וְעָט֥וּ עַל־  שָׂפָ֖ם   כֻּלָּ֑ם כִּ֛י",
+      "kjvText": "yea, they shall all cover their lips; for [there is] no answer",
+      "highlightedWord": "their lips;"
+    }
+  ]
+}

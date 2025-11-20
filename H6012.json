@@ -1,0 +1,44 @@
+{
+  "number": "H6012",
+  "lemma": "עִמְקֵי",
+  "translit": "ameq",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Proverbs 9:18",
+      "book": "Proverbs",
+      "chapter": 9,
+      "verse": 18,
+      "hebrewText": "רְפָאִ֣ים שָׁ֑ם  בְּעִמְקֵ֖י   שְׁא֣וֹל קְרֻאֶֽיהָ׃",
+      "kjvText": "[are] there; [and that] her guests [are] in the depths of hell.",
+      "highlightedWord": "[are] in the depths"
+    },
+    {
+      "reference": "Isaiah 33:19",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 19,
+      "hebrewText": "תִרְאֶ֑ה עַ֣ם  עִמְקֵ֤י   שָׂפָה֙ מִשְּׁמ֔וֹעַ",
+      "kjvText": "a people of a deeper speech",
+      "highlightedWord": "of a deeper"
+    },
+    {
+      "reference": "Ezekiel 3:5",
+      "book": "Ezekiel",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "אֶל־ עַ֨ם  עִמְקֵ֥י   שָׂפָ֛ה וְכִבְדֵ֥י",
+      "kjvText": "to a people of a strange speech",
+      "highlightedWord": "of a strange"
+    },
+    {
+      "reference": "Ezekiel 3:6",
+      "book": "Ezekiel",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "עַמִּ֣ים רַבִּ֗ים  עִמְקֵ֤י   שָׂפָה֙ וְכִבְדֵ֣י",
+      "kjvText": "people of a strange speech",
+      "highlightedWord": "of a strange"
+    }
+  ]
+}

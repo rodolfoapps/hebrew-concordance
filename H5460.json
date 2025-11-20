@@ -1,0 +1,53 @@
+{
+  "number": "H5460",
+  "lemma": "סִגְנִין",
+  "translit": "segan",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:48",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 48,
+      "hebrewText": "בָּבֶ֑ל וְרַב־  סִגְנִ֔ין   עַ֖ל כָּל־",
+      "kjvText": "and chief of the governors over",
+      "highlightedWord": "of the governors"
+    },
+    {
+      "reference": "Daniel 3:2",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "לְמִכְנַ֣שׁ ׀ לַֽאֲחַשְׁדַּרְפְּנַיָּ֡א  סִגְנַיָּ֣א   וּֽפַחֲוָתָ֡א אֲדַרְגָּזְרַיָּא֩",
+      "kjvText": "the princes, the governors, and the captains,",
+      "highlightedWord": "the governors,"
+    },
+    {
+      "reference": "Daniel 3:3",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "מִֽתְכַּנְּשִׁ֡ין אֲחַשְׁדַּרְפְּנַיָּ֡א  סִגְנַיָּ֣א   וּֽפַחֲוָתָ֡א אֲדַרְגָּזְרַיָּ֣א",
+      "kjvText": "the princes, the governors, and captains,",
+      "highlightedWord": "the governors,"
+    },
+    {
+      "reference": "Daniel 3:27",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 27,
+      "hebrewText": "וּ֠מִֽתְכַּנְּשִׁין אֲחַשְׁדַּרְפְּנַיָּ֞א  סִגְנַיָּ֣א   וּפַחֲוָתָא֮ וְהַדָּבְרֵ֣י",
+      "kjvText": "And the princes, governors, and captains,",
+      "highlightedWord": "governors,"
+    },
+    {
+      "reference": "Daniel 6:7",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "סָרְכֵ֣י מַלְכוּתָ֗א  סִגְנַיָּ֤א   וַֽאֲחַשְׁדַּרְפְּנַיָּא֙ הַדָּֽבְרַיָּ֣א",
+      "kjvText": "of the kingdom, the governors, and the princes,",
+      "highlightedWord": "the governors,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H2712",
+  "lemma": "חוּקֹּק",
+  "translit": "Chuqoq or Chuqoq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 19:34",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 34,
+      "hebrewText": "וְיָצָ֥א מִשָּׁ֖ם  חוּקֹ֑קָה   וּפָגַ֨ע בִּזְבֻל֜וּן",
+      "kjvText": "and goeth out from thence to Hukkok, and reacheth",
+      "highlightedWord": "from thence to Hukkok,"
+    },
+    {
+      "reference": "1 Chronicles 6:75",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 75,
+      "hebrewText": "וְאֶת־  חוּקֹק֙   וְאֶת־ מִגְרָשֶׁ֔יהָ",
+      "kjvText": "And Hukok with her suburbs, and Rehob",
+      "highlightedWord": "And Hukok"
+    }
+  ]
+}

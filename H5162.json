@@ -1,0 +1,980 @@
+{
+  "number": "H5162",
+  "lemma": "נָחַם",
+  "translit": "nacham",
+  "totalOccurrences": 108,
+  "occurrences": [
+    {
+      "reference": "Genesis 5:29",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 29,
+      "hebrewText": "לֵאמֹ֑ר זֶ֞ה֠  יְנַחֲמֵ֤נוּ   מִֽמַּעֲשֵׂ֙נוּ֙ וּמֵעִצְּב֣וֹן",
+      "kjvText": "saying, This [same] shall comfort us concerning our work",
+      "highlightedWord": "This [same] shall comfort"
+    },
+    {
+      "reference": "Genesis 6:6",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "וַיִּנָּ֣חֶם   יְהוָ֔ה כִּֽי־",
+      "kjvText": "And it repented the LORD",
+      "highlightedWord": "And it repented"
+    },
+    {
+      "reference": "Genesis 6:7",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "הַשָּׁמָ֑יִם כִּ֥י  נִחַ֖מְתִּי   כִּ֥י עֲשִׂיתִֽם׃",
+      "kjvText": "of the air; for it repenteth me that I have made",
+      "highlightedWord": "for it repenteth"
+    },
+    {
+      "reference": "Genesis 24:67",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 67,
+      "hebrewText": "לְאִשָּׁ֖ה וַיֶּאֱהָבֶ֑הָ  וַיִּנָּחֵ֥ם   יִצְחָ֖ק אַחֲרֵ֥י",
+      "kjvText": "her: and Isaac was comforted after",
+      "highlightedWord": "was comforted"
+    },
+    {
+      "reference": "Genesis 27:42",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 42,
+      "hebrewText": "עֵשָׂ֣ו אָחִ֔יךָ  מִתְנַחֵ֥ם   לְךָ֖ לְהָרְגֶֽךָ׃",
+      "kjvText": "Esau, as touching thee, doth comfort himself, [purposing] to kill",
+      "highlightedWord": "as touching thee, doth comfort"
+    },
+    {
+      "reference": "Genesis 37:35",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 35,
+      "hebrewText": "וְכָל־ בְּנֹתָ֜יו  לְנַחֲמ֗וֹ   וַיְמָאֵן֙ לְהִתְנַחֵ֔ם",
+      "kjvText": "rose up to comfort him; but he refused",
+      "highlightedWord": "to comfort"
+    },
+    {
+      "reference": "Genesis 37:35",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 35,
+      "hebrewText": "לְנַחֲמ֗וֹ וַיְמָאֵן֙  לְהִתְנַחֵ֔ם   וַיֹּ֕אמֶר כִּֽי־",
+      "kjvText": "him; but he refused to be comforted; and he said,",
+      "highlightedWord": "to be comforted;"
+    },
+    {
+      "reference": "Genesis 38:12",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 12,
+      "hebrewText": "אֵֽשֶׁת־ יְהוּדָ֑ה  וַיִּנָּ֣חֶם   יְהוּדָ֗ה וַיַּ֜עַל",
+      "kjvText": "and Judah was comforted, and went up",
+      "highlightedWord": "was comforted,"
+    },
+    {
+      "reference": "Genesis 50:21",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 21,
+      "hebrewText": "וְאֶֽת־ טַפְּכֶ֑ם  וַיְנַחֵ֣ם   אוֹתָ֔ם וַיְדַבֵּ֖ר",
+      "kjvText": "you, and your little ones. And he comforted them, and spake",
+      "highlightedWord": "And he comforted"
+    },
+    {
+      "reference": "Exodus 13:17",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "אֱלֹהִ֗ים פֶּֽן־  יִנָּחֵ֥ם   הָעָ֛ם בִּרְאֹתָ֥ם",
+      "kjvText": "Lest peradventure the people repent when they see",
+      "highlightedWord": "repent"
+    },
+    {
+      "reference": "Exodus 32:12",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 12,
+      "hebrewText": "מֵחֲר֣וֹן אַפֶּ֔ךָ  וְהִנָּחֵ֥ם   עַל־ הָרָעָ֖ה",
+      "kjvText": "wrath, and repent of this evil",
+      "highlightedWord": "and repent"
+    },
+    {
+      "reference": "Exodus 32:14",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 14,
+      "hebrewText": "וַיִּנָּ֖חֶם   יְהוָ֑ה עַל־",
+      "kjvText": "And the LORD repented of the evil",
+      "highlightedWord": "repented"
+    },
+    {
+      "reference": "Numbers 23:19",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 19,
+      "hebrewText": "וּבֶן־ אָדָ֖ם  וְיִתְנֶחָ֑ם   הַה֤וּא אָמַר֙",
+      "kjvText": "of man, that he should repent: hath he said,",
+      "highlightedWord": "that he should repent:"
+    },
+    {
+      "reference": "Deuteronomy 32:36",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 36,
+      "hebrewText": "וְעַל־ עֲבָדָ֖יו  יִתְנֶחָ֑ם   כִּ֤י יִרְאֶה֙",
+      "kjvText": "his people, and repent himself for his servants,",
+      "highlightedWord": "and repent"
+    },
+    {
+      "reference": "Judges 2:18",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "הַשּׁוֹפֵ֑ט כִּֽי־  יִנָּחֵ֤ם   יְהוָה֙ מִנַּֽאֲקָתָ֔ם",
+      "kjvText": "of the judge: for it repented the LORD",
+      "highlightedWord": "for it repented"
+    },
+    {
+      "reference": "Judges 21:6",
+      "book": "Judges",
+      "chapter": 21,
+      "verse": 6,
+      "hebrewText": "וַיִּנָּֽחֲמוּ֙   בְּנֵ֣י יִשְׂרָאֵ֔ל",
+      "kjvText": "of Israel repented them for Benjamin",
+      "highlightedWord": "repented"
+    },
+    {
+      "reference": "Judges 21:15",
+      "book": "Judges",
+      "chapter": 21,
+      "verse": 15,
+      "hebrewText": "וְהָעָ֥ם  נִחָ֖ם   לְבִנְיָמִ֑ן כִּֽי־",
+      "kjvText": "And the people repented them for Benjamin,",
+      "highlightedWord": "repented"
+    },
+    {
+      "reference": "Ruth 2:13",
+      "book": "Ruth",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "אֲדֹנִי֙ כִּ֣י  נִֽחַמְתָּ֔נִי   וְכִ֥י דִבַּ֖רְתָּ",
+      "kjvText": "my lord; for that thou hast comforted me, and for that thou hast spoken",
+      "highlightedWord": "for that thou hast comforted"
+    },
+    {
+      "reference": "1 Samuel 15:11",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 11,
+      "hebrewText": "נִחַ֗מְתִּי   כִּֽי־ הִמְלַ֤כְתִּי",
+      "kjvText": "It repenteth me that I have set up",
+      "highlightedWord": "It repenteth"
+    },
+    {
+      "reference": "1 Samuel 15:29",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 29,
+      "hebrewText": "יְשַׁקֵּ֖ר וְלֹ֣א  יִנָּחֵ֑ם   כִּ֣י לֹ֥א",
+      "kjvText": "will not lie nor repent: for he [is] not a man,",
+      "highlightedWord": "nor repent:"
+    },
+    {
+      "reference": "1 Samuel 15:29",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 29,
+      "hebrewText": "אָדָ֛ם ה֖וּא  לְהִנָּחֵֽם׃",
+      "kjvText": "for he [is] not a man, that he should repent.",
+      "highlightedWord": "that he should repent."
+    },
+    {
+      "reference": "1 Samuel 15:35",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 35,
+      "hebrewText": "שָׁא֑וּל וַיהוָ֣ה  נִחָ֔ם   כִּֽי־ הִמְלִ֥יךְ",
+      "kjvText": "and the LORD repented that he had made Saul",
+      "highlightedWord": "repented"
+    },
+    {
+      "reference": "2 Samuel 10:2",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "וַיִּשְׁלַ֨ח דָּוִ֧ד  לְנַחֲמ֛וֹ   בְּיַד־ עֲבָדָ֖יו",
+      "kjvText": "sent to comfort him by the hand",
+      "highlightedWord": "to comfort"
+    },
+    {
+      "reference": "2 Samuel 10:3",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "שָׁלַ֥ח לְךָ֖  מְנַֽחֲמִ֑ים   הֲ֠לוֹא בַּעֲב֞וּר",
+      "kjvText": "that he hath sent comforters unto thee? hath not David",
+      "highlightedWord": "comforters"
+    },
+    {
+      "reference": "2 Samuel 12:24",
+      "book": "2 Samuel",
+      "chapter": 12,
+      "verse": 24,
+      "hebrewText": "וַיְנַחֵ֣ם   דָּוִ֗ד אֵ֚ת",
+      "kjvText": "And David comforted Bathsheba",
+      "highlightedWord": "comforted"
+    },
+    {
+      "reference": "2 Samuel 13:39",
+      "book": "2 Samuel",
+      "chapter": 13,
+      "verse": 39,
+      "hebrewText": "אַבְשָׁל֑וֹם כִּֽי־  נִחַ֥ם   עַל־ אַמְנ֖וֹן",
+      "kjvText": "unto Absalom: for he was comforted concerning Amnon,",
+      "highlightedWord": "for he was comforted"
+    },
+    {
+      "reference": "2 Samuel 24:16",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 16,
+      "hebrewText": "יְרֽוּשָׁלִַם֮ לְשַׁחֲתָהּ֒  וַיִּנָּ֤חֶם   יְהוָה֙ אֶל־",
+      "kjvText": "it, the LORD repented him of the evil,",
+      "highlightedWord": "repented"
+    },
+    {
+      "reference": "1 Chronicles 7:22",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 22,
+      "hebrewText": "וַיָּבֹ֥אוּ אֶחָ֖יו  לְנַחֲמֽוֹ׃",
+      "kjvText": "and his brethren came to comfort him.",
+      "highlightedWord": "to comfort"
+    },
+    {
+      "reference": "1 Chronicles 19:2",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 2,
+      "hebrewText": "דָּוִ֛יד מַלְאָכִ֖ים  לְנַחֲמ֣וֹ   עַל־ אָבִ֑יו",
+      "kjvText": "messengers to comfort him concerning his father.",
+      "highlightedWord": "to comfort"
+    },
+    {
+      "reference": "1 Chronicles 19:2",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 2,
+      "hebrewText": "אֶל־ חָנ֖וּן  לְנַחֲמֽוֹ׃",
+      "kjvText": "of Ammon to Hanun, to comfort him.",
+      "highlightedWord": "to comfort"
+    },
+    {
+      "reference": "1 Chronicles 19:3",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 3,
+      "hebrewText": "שָׁלַ֥ח לְךָ֖  מְנַחֲמִ֑ים   הֲלֹ֡א בַּ֠עֲבוּר",
+      "kjvText": "that he hath sent comforters unto thee? are not his servants",
+      "highlightedWord": "comforters"
+    },
+    {
+      "reference": "1 Chronicles 21:15",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 15,
+      "hebrewText": "רָאָ֤ה יְהוָה֙  וַיִּנָּ֣חֶם   עַל־ הָֽרָעָ֔ה",
+      "kjvText": "beheld, and he repented him of the evil,",
+      "highlightedWord": "and he repented"
+    },
+    {
+      "reference": "Job 2:11",
+      "book": "Job",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "לָנֽוּד־ ל֖וֹ  וּֽלְנַחֲמֽוֹ׃",
+      "kjvText": "to mourn with him and to comfort him.",
+      "highlightedWord": "with him and to comfort"
+    },
+    {
+      "reference": "Job 7:13",
+      "book": "Job",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "כִּֽי־ אָ֭מַרְתִּי  תְּנַחֲמֵ֣נִי   עַרְשִׂ֑י יִשָּׂ֥א",
+      "kjvText": "My bed shall comfort me, my couch",
+      "highlightedWord": "shall comfort"
+    },
+    {
+      "reference": "Job 16:2",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 2,
+      "hebrewText": "כְאֵ֣לֶּה רַבּ֑וֹת  מְנַחֲמֵ֖י   עָמָ֣ל כֻּלְּכֶֽם׃",
+      "kjvText": "miserable comforters [are] ye all.",
+      "highlightedWord": "comforters"
+    },
+    {
+      "reference": "Job 21:34",
+      "book": "Job",
+      "chapter": 21,
+      "verse": 34,
+      "hebrewText": "וְ֭אֵיךְ  תְּנַחֲמ֣וּנִי   הָ֑בֶל וּ֝תְשֽׁוּבֹתֵיכֶ֗ם",
+      "kjvText": "How then comfort ye me in vain,",
+      "highlightedWord": "How then comfort"
+    },
+    {
+      "reference": "Job 29:25",
+      "book": "Job",
+      "chapter": 29,
+      "verse": 25,
+      "hebrewText": "כַּאֲשֶׁ֖ר אֲבֵלִ֣ים  יְנַחֵֽם׃",
+      "kjvText": "in the army, as one [that] comforteth the mourners.",
+      "highlightedWord": "as one [that] comforteth"
+    },
+    {
+      "reference": "Job 42:6",
+      "book": "Job",
+      "chapter": 42,
+      "verse": 6,
+      "hebrewText": "כֵּ֭ן אֶמְאַ֣ס  וְנִחַ֑מְתִּי   עַל־ עָפָ֥ר",
+      "kjvText": "Wherefore I abhor [myself], and repent in dust",
+      "highlightedWord": "[myself], and repent"
+    },
+    {
+      "reference": "Job 42:11",
+      "book": "Job",
+      "chapter": 42,
+      "verse": 11,
+      "hebrewText": "וַיָּנֻ֤דוּ לוֹ֙  וַיְנַחֲמ֣וּ   אֹת֔וֹ עַ֚ל",
+      "kjvText": "and they bemoaned him, and comforted him over all the evil",
+      "highlightedWord": "him, and comforted"
+    },
+    {
+      "reference": "Psalm 23:4",
+      "book": "Psalm",
+      "chapter": 23,
+      "verse": 4,
+      "hebrewText": "וּ֝מִשְׁעַנְתֶּ֗ךָ הֵ֣מָּה  יְנַֽחֲמֻֽנִי׃",
+      "kjvText": "and thy staff they comfort me.",
+      "highlightedWord": "they comfort"
+    },
+    {
+      "reference": "Psalm 69:20",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 20,
+      "hebrewText": "לָנ֣וּד וָאַ֑יִן  וְ֝לַמְנַחֲמִ֗ים   וְלֹ֣א מָצָֽאתִי׃",
+      "kjvText": "[for some] to take pity, but [there was] none; and for comforters, but I found",
+      "highlightedWord": "but [there was] none; and for comforters,"
+    },
+    {
+      "reference": "Psalm 71:21",
+      "book": "Psalm",
+      "chapter": 71,
+      "verse": 21,
+      "hebrewText": "גְּֽדֻלָּתִ֗י וְתִסֹּ֥ב  תְּֽנַחֲמֵֽנִי׃",
+      "kjvText": "my greatness, and comfort me on every side.",
+      "highlightedWord": "and comfort"
+    },
+    {
+      "reference": "Psalm 77:2",
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 2,
+      "hebrewText": "תָפ֑וּג מֵאֲנָ֖ה  הִנָּחֵ֣ם   נַפְשִֽׁי׃",
+      "kjvText": "not: my soul refused to be comforted.",
+      "highlightedWord": "to be comforted."
+    },
+    {
+      "reference": "Psalm 86:17",
+      "book": "Psalm",
+      "chapter": 86,
+      "verse": 17,
+      "hebrewText": "יְ֝הוָ֗ה עֲזַרְתַּ֥נִי  וְנִחַמְתָּֽנִי׃",
+      "kjvText": "hast holpen me, and comforted me.",
+      "highlightedWord": "me, and comforted"
+    },
+    {
+      "reference": "Psalm 90:13",
+      "book": "Psalm",
+      "chapter": 90,
+      "verse": 13,
+      "hebrewText": "עַד־ מָתָ֑י  וְ֝הִנָּחֵ֗ם   עַל־ עֲבָדֶֽיךָ׃",
+      "kjvText": "O LORD, how long? and let it repent thee concerning thy servants.",
+      "highlightedWord": "how long? and let it repent"
+    },
+    {
+      "reference": "Psalm 106:45",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 45,
+      "hebrewText": "לָהֶ֣ם בְּרִית֑וֹ  וַ֝יִּנָּחֵ֗ם   כְּרֹ֣ב [חַסְדֹּו",
+      "kjvText": "for them his covenant, and repented according to the multitude",
+      "highlightedWord": "and repented"
+    },
+    {
+      "reference": "Psalm 110:4",
+      "book": "Psalm",
+      "chapter": 110,
+      "verse": 4,
+      "hebrewText": "יְהוָ֨ה ׀ וְלֹ֥א  יִנָּחֵ֗ם   אַתָּֽה־ כֹהֵ֥ן",
+      "kjvText": "hath sworn, and will not repent, Thou [art] a priest",
+      "highlightedWord": "and will not repent,"
+    },
+    {
+      "reference": "Psalm 119:52",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 52,
+      "hebrewText": "מֵעוֹלָ֥ם ׀ יְהוָ֗ה  וָֽאֶתְנֶחָֽם׃",
+      "kjvText": "O LORD; and have comforted myself.",
+      "highlightedWord": "and have comforted"
+    },
+    {
+      "reference": "Psalm 119:76",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 76,
+      "hebrewText": "נָ֣א חַסְדְּךָ֣  לְנַחֲמֵ֑נִי   כְּאִמְרָתְךָ֥ לְעַבְדֶּֽךָ׃",
+      "kjvText": "Let, I pray thee, thy merciful kindness be for my comfort, according to thy word",
+      "highlightedWord": "be for my comfort,"
+    },
+    {
+      "reference": "Psalm 119:82",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 82,
+      "hebrewText": "לֵ֝אמֹ֗ר מָתַ֥י  תְּֽנַחֲמֵֽנִי׃",
+      "kjvText": "saying, When wilt thou comfort me?",
+      "highlightedWord": "When wilt thou comfort"
+    },
+    {
+      "reference": "Psalm 135:14",
+      "book": "Psalm",
+      "chapter": 135,
+      "verse": 14,
+      "hebrewText": "וְעַל־ עֲ֝בָדָ֗יו  יִתְנֶחָֽם׃",
+      "kjvText": "his people, and he will repent himself concerning his servants.",
+      "highlightedWord": "and he will repent"
+    },
+    {
+      "reference": "Ecclesiastes 4:1",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "וְאֵ֤ין לָהֶם֙  מְנַחֵ֔ם   וּמִיַּ֤ד עֹֽשְׁקֵיהֶם֙",
+      "kjvText": "of [such as were] oppressed, and they had no comforter; and on the side",
+      "highlightedWord": "and they had no comforter;"
+    },
+    {
+      "reference": "Ecclesiastes 4:1",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "וְאֵ֥ין לָהֶ֖ם  מְנַחֵֽם׃",
+      "kjvText": "[there was] power; but they had no comforter.",
+      "highlightedWord": "but they had no comforter."
+    },
+    {
+      "reference": "Isaiah 1:24",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 24,
+      "hebrewText": "יִשְׂרָאֵ֑ל ה֚וֹי  אֶנָּחֵ֣ם   מִצָּרַ֔י וְאִנָּקְמָ֖ה",
+      "kjvText": "Ah, I will ease me of mine adversaries,",
+      "highlightedWord": "I will ease"
+    },
+    {
+      "reference": "Isaiah 12:1",
+      "book": "Isaiah",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "יָשֹׁ֥ב אַפְּךָ֖  וּֽתְנַחֲמֵֽנִי׃",
+      "kjvText": "is turned away, and thou comfortedst me.",
+      "highlightedWord": "and thou comfortedst"
+    },
+    {
+      "reference": "Isaiah 22:4",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 4,
+      "hebrewText": "אַל־ תָּאִ֣יצוּ  לְנַֽחֲמֵ֔נִי   עַל־ שֹׁ֖ד",
+      "kjvText": "labour not to comfort me, because of the spoiling",
+      "highlightedWord": "not to comfort"
+    },
+    {
+      "reference": "Isaiah 40:1",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 1,
+      "hebrewText": "נַחֲמ֥וּ   נַחֲמ֖וּ עַמִּ֑י",
+      "kjvText": "Comfort ye, comfort ye my people,",
+      "highlightedWord": "Comfort"
+    },
+    {
+      "reference": "Isaiah 40:1",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 1,
+      "hebrewText": "נַחֲמ֥וּ  נַחֲמ֖וּ   עַמִּ֑י יֹאמַ֖ר",
+      "kjvText": "Comfort ye, comfort ye my people,",
+      "highlightedWord": "ye, comfort"
+    },
+    {
+      "reference": "Isaiah 49:13",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 13,
+      "hebrewText": "רִנָּ֑ה כִּֽי־  נִחַ֤ם   יְהוָה֙ עַמּ֔וֹ",
+      "kjvText": "for the LORD hath comforted his people,",
+      "highlightedWord": "hath comforted"
+    },
+    {
+      "reference": "Isaiah 51:3",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 3,
+      "hebrewText": "כִּֽי־  נִחַ֨ם   יְהוָ֜ה צִיּ֗וֹן",
+      "kjvText": "For the LORD shall comfort Zion:",
+      "highlightedWord": "shall comfort"
+    },
+    {
+      "reference": "Isaiah 51:3",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 3,
+      "hebrewText": "יְהוָ֜ה צִיּ֗וֹן  נִחַם֙   כָּל־ חָרְבֹתֶ֔יהָ",
+      "kjvText": "Zion: he will comfort all her waste places;",
+      "highlightedWord": "he will comfort"
+    },
+    {
+      "reference": "Isaiah 51:12",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 12,
+      "hebrewText": "אָנֹכִ֛י ה֖וּא  מְנַחֶמְכֶ֑ם   מִֽי־ אַ֤תְּ",
+      "kjvText": "I, [even] I, [am] he that comforteth you: who [art] thou, that thou shouldest be afraid",
+      "highlightedWord": "I, [even] I, [am] he that comforteth"
+    },
+    {
+      "reference": "Isaiah 51:19",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 19,
+      "hebrewText": "וְהַחֶ֖רֶב מִ֥י  אֲנַחֲמֵֽךְ׃",
+      "kjvText": "and the sword: by whom shall I comfort thee?",
+      "highlightedWord": "by whom shall I comfort"
+    },
+    {
+      "reference": "Isaiah 52:9",
+      "book": "Isaiah",
+      "chapter": 52,
+      "verse": 9,
+      "hebrewText": "יְרוּשָׁלִָ֑ם כִּֽי־  נִחַ֤ם   יְהוָה֙ עַמּ֔וֹ",
+      "kjvText": "for the LORD hath comforted his people,",
+      "highlightedWord": "hath comforted"
+    },
+    {
+      "reference": "Isaiah 54:11",
+      "book": "Isaiah",
+      "chapter": 54,
+      "verse": 11,
+      "hebrewText": "סֹעֲרָ֖ה לֹ֣א  נֻחָ֑מָה   הִנֵּ֨ה אָנֹכִ֜י",
+      "kjvText": "tossed with tempest, [and] not comforted, behold, I will lay",
+      "highlightedWord": "[and] not comforted,"
+    },
+    {
+      "reference": "Isaiah 57:6",
+      "book": "Isaiah",
+      "chapter": 57,
+      "verse": 6,
+      "hebrewText": "הַ֥עַל אֵ֖לֶּה  אֶנָּחֵֽם׃",
+      "kjvText": "a meat offering. Should I receive comfort in these?",
+      "highlightedWord": "Should I receive comfort"
+    },
+    {
+      "reference": "Isaiah 61:2",
+      "book": "Isaiah",
+      "chapter": 61,
+      "verse": 2,
+      "hebrewText": "נָקָ֖ם לֵאלֹהֵ֑ינוּ  לְנַחֵ֖ם   כָּל־ אֲבֵלִֽים׃",
+      "kjvText": "of our God; to comfort all that mourn;",
+      "highlightedWord": "to comfort"
+    },
+    {
+      "reference": "Isaiah 66:13",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 13,
+      "hebrewText": "אֲשֶׁ֥ר אִמּ֖וֹ  תְּנַחֲמֶ֑נּוּ   כֵּ֤ן אָֽנֹכִי֙",
+      "kjvText": "whom his mother comforteth, so will I comfort",
+      "highlightedWord": "comforteth,"
+    },
+    {
+      "reference": "Isaiah 66:13",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 13,
+      "hebrewText": "כֵּ֤ן אָֽנֹכִי֙  אֲנַ֣חֶמְכֶ֔ם   וּבִירֽוּשָׁלִַ֖ם תְּנֻחָֽמוּ׃",
+      "kjvText": "comforteth, so will I comfort you; and ye shall be comforted",
+      "highlightedWord": "so will I comfort"
+    },
+    {
+      "reference": "Isaiah 66:13",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 13,
+      "hebrewText": "אֲנַ֣חֶמְכֶ֔ם וּבִירֽוּשָׁלִַ֖ם  תְּנֻחָֽמוּ׃",
+      "kjvText": "so will I comfort you; and ye shall be comforted in Jerusalem.",
+      "highlightedWord": "you; and ye shall be comforted"
+    },
+    {
+      "reference": "Jeremiah 4:28",
+      "book": "Jeremiah",
+      "chapter": 4,
+      "verse": 28,
+      "hebrewText": "זַמֹּ֔תִי וְלֹ֥א  נִחַ֖מְתִּי   וְלֹא־ אָשׁ֥וּב",
+      "kjvText": "[it], I have purposed [it], and will not repent, neither will I turn back",
+      "highlightedWord": "[it], and will not repent,"
+    },
+    {
+      "reference": "Jeremiah 8:6",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "אֵ֣ין אִ֗ישׁ  נִחָם֙   עַל־ רָ֣עָת֔וֹ",
+      "kjvText": "no man repented him of",
+      "highlightedWord": "repented"
+    },
+    {
+      "reference": "Jeremiah 15:6",
+      "book": "Jeremiah",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "וָֽאַשְׁחִיתֵ֔ךְ נִלְאֵ֖יתִי  הִנָּחֵֽם׃",
+      "kjvText": "thee; I am weary with repenting.",
+      "highlightedWord": "with repenting."
+    },
+    {
+      "reference": "Jeremiah 16:7",
+      "book": "Jeremiah",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "עַל־ אֵ֖בֶל  לְנַחֲמ֣וֹ   עַל־ מֵ֑ת",
+      "kjvText": "[themselves] for them in mourning, to comfort them for the dead;",
+      "highlightedWord": "to comfort"
+    },
+    {
+      "reference": "Jeremiah 18:8",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 8,
+      "hebrewText": "דִּבַּ֖רְתִּי עָלָ֑יו  וְנִֽחַמְתִּי֙   עַל־ הָ֣רָעָ֔ה",
+      "kjvText": "from their evil, I will repent of the evil",
+      "highlightedWord": "I will repent"
+    },
+    {
+      "reference": "Jeremiah 18:10",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 10,
+      "hebrewText": "שְׁמֹ֣עַ בְּקוֹלִ֑י  וְנִֽחַמְתִּי֙   עַל־ הַטּוֹבָ֔ה",
+      "kjvText": "not my voice, then I will repent of the good,",
+      "highlightedWord": "then I will repent"
+    },
+    {
+      "reference": "Jeremiah 20:16",
+      "book": "Jeremiah",
+      "chapter": 20,
+      "verse": 16,
+      "hebrewText": "יְהוָ֖ה וְלֹ֣א  נִחָ֑ם   וְשָׁמַ֤ע זְעָקָה֙",
+      "kjvText": "overthrew, and repented not: and let him hear",
+      "highlightedWord": "and repented"
+    },
+    {
+      "reference": "Jeremiah 26:3",
+      "book": "Jeremiah",
+      "chapter": 26,
+      "verse": 3,
+      "hebrewText": "מִדַּרְכּ֣וֹ הָרָעָ֑ה  וְנִחַמְתִּ֣י   אֶל־ הָרָעָ֗ה",
+      "kjvText": "way, that I may repent me of the evil,",
+      "highlightedWord": "that I may repent"
+    },
+    {
+      "reference": "Jeremiah 26:13",
+      "book": "Jeremiah",
+      "chapter": 26,
+      "verse": 13,
+      "hebrewText": "יְהוָ֣ה אֱלֹהֵיכֶ֑ם  וְיִנָּחֵ֣ם   יְהוָ֔ה אֶל־",
+      "kjvText": "and the LORD will repent him of the evil",
+      "highlightedWord": "will repent"
+    },
+    {
+      "reference": "Jeremiah 26:19",
+      "book": "Jeremiah",
+      "chapter": 26,
+      "verse": 19,
+      "hebrewText": "פְּנֵ֣י יְהוָ֔ה  וַיִּנָּ֣חֶם   יְהוָ֔ה אֶל־",
+      "kjvText": "and the LORD repented him of the evil",
+      "highlightedWord": "repented"
+    },
+    {
+      "reference": "Jeremiah 31:13",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 13,
+      "hebrewText": "אֶבְלָ֤ם לְשָׂשׂוֹן֙  וְנִ֣חַמְתִּ֔ים   וְשִׂמַּחְתִּ֖ים מִיגוֹנָֽם׃",
+      "kjvText": "into joy, and will comfort them, and make them rejoice",
+      "highlightedWord": "and will comfort"
+    },
+    {
+      "reference": "Jeremiah 31:15",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 15,
+      "hebrewText": "בָּנֶ֑יהָ מֵאֲנָ֛ה  לְהִנָּחֵ֥ם   עַל־ בָּנֶ֖יהָ",
+      "kjvText": "refused to be comforted for her children,",
+      "highlightedWord": "to be comforted"
+    },
+    {
+      "reference": "Jeremiah 31:19",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 19,
+      "hebrewText": "אַחֲרֵ֤י שׁוּבִי֙  נִחַ֔מְתִּי   וְאַֽחֲרֵי֙ הִוָּ֣דְעִ֔י",
+      "kjvText": "that I was turned, I repented; and after",
+      "highlightedWord": "I repented;"
+    },
+    {
+      "reference": "Jeremiah 42:10",
+      "book": "Jeremiah",
+      "chapter": 42,
+      "verse": 10,
+      "hebrewText": "אֶתּ֑וֹשׁ כִּ֤י  נִחַ֙מְתִּי֙   אֶל־ הָ֣רָעָ֔ה",
+      "kjvText": "you, and not pluck [you] up: for I repent me of the evil",
+      "highlightedWord": "for I repent"
+    },
+    {
+      "reference": "Lamentations 1:2",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "אֵֽין־ לָ֥הּ  מְנַחֵ֖ם   מִכָּל־ אֹהֲבֶ֑יהָ",
+      "kjvText": "among all her lovers she hath none to comfort [her]: all her friends",
+      "highlightedWord": "she hath none to comfort"
+    },
+    {
+      "reference": "Lamentations 1:9",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "פְּלָאִ֔ים אֵ֥ין  מְנַחֵ֖ם   לָ֑הּ רְאֵ֤ה",
+      "kjvText": "wonderfully: she had no comforter. O LORD,",
+      "highlightedWord": "she had no comforter."
+    },
+    {
+      "reference": "Lamentations 1:16",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "רָחַ֥ק מִמֶּ֛נִּי  מְנַחֵ֖ם   מֵשִׁ֣יב נַפְשִׁ֑י",
+      "kjvText": "with water, because the comforter that should relieve",
+      "highlightedWord": "because the comforter"
+    },
+    {
+      "reference": "Lamentations 1:17",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "בְּיָדֶ֗יהָ אֵ֤ין  מְנַחֵם֙   לָ֔הּ צִוָּ֧ה",
+      "kjvText": "her hands, [and there is] none to comfort her: the LORD",
+      "highlightedWord": "[and there is] none to comfort"
+    },
+    {
+      "reference": "Lamentations 1:21",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 21,
+      "hebrewText": "אָ֗נִי אֵ֤ין  מְנַחֵם֙   לִ֔י כָּל־",
+      "kjvText": "that I sigh: [there is] none to comfort me: all mine enemies",
+      "highlightedWord": "[there is] none to comfort"
+    },
+    {
+      "reference": "Lamentations 2:13",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "אַשְׁוֶה־ לָּךְ֙  וַאֲנַֽחֲמֵ֔ךְ   בְּתוּלַ֖ת בַּת־",
+      "kjvText": "what shall I equal to thee, that I may comfort thee, O virgin",
+      "highlightedWord": "to thee, that I may comfort"
+    },
+    {
+      "reference": "Ezekiel 5:13",
+      "book": "Ezekiel",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "חֲמָתִ֛י בָּ֖ם  וְהִנֶּחָ֑מְתִּי   וְֽיָדְע֞וּ כִּי־",
+      "kjvText": "to rest upon them, and I will be comforted: and they shall know",
+      "highlightedWord": "upon them, and I will be comforted:"
+    },
+    {
+      "reference": "Ezekiel 14:22",
+      "book": "Ezekiel",
+      "chapter": 14,
+      "verse": 22,
+      "hebrewText": "וְאֶת־ עֲלִֽילוֹתָ֑ם  וְנִחַמְתֶּ֗ם   עַל־ הָֽרָעָה֙",
+      "kjvText": "and their doings: and ye shall be comforted concerning the evil",
+      "highlightedWord": "and ye shall be comforted"
+    },
+    {
+      "reference": "Ezekiel 14:23",
+      "book": "Ezekiel",
+      "chapter": 14,
+      "verse": 23,
+      "hebrewText": "וְנִחֲמ֣וּ   אֶתְכֶ֔ם כִּֽי־",
+      "kjvText": "And they shall comfort you, when ye see",
+      "highlightedWord": "And they shall comfort"
+    },
+    {
+      "reference": "Ezekiel 16:54",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 54,
+      "hebrewText": "אֲשֶׁ֣ר עָשִׂ֑ית  בְּנַחֲמֵ֖ךְ   אֹתָֽן׃",
+      "kjvText": "in all that thou hast done, in that thou art a comfort unto them.",
+      "highlightedWord": "in that thou art a comfort"
+    },
+    {
+      "reference": "Ezekiel 24:14",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 14,
+      "hebrewText": "אָח֖וּס וְלֹ֣א  אֶנָּחֵ֑ם   כִּדְרָכַ֤יִךְ וְכַעֲלִילוֹתַ֙יִךְ֙",
+      "kjvText": "neither will I spare, neither will I repent; according to thy ways,",
+      "highlightedWord": "neither will I repent;"
+    },
+    {
+      "reference": "Ezekiel 31:16",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 16,
+      "hebrewText": "י֣וֹרְדֵי ב֑וֹר  וַיִּנָּ֨חֲמ֜וּ   בְּאֶ֤רֶץ תַּחְתִּית֙",
+      "kjvText": "water, shall be comforted in the nether parts",
+      "highlightedWord": "shall be comforted"
+    },
+    {
+      "reference": "Ezekiel 32:31",
+      "book": "Ezekiel",
+      "chapter": 32,
+      "verse": 31,
+      "hebrewText": "יִרְאֶ֣ה פַרְעֹ֔ה  וְנִחַ֖ם   עַל־ כָּל־",
+      "kjvText": "shall see them, and shall be comforted over all his multitude,",
+      "highlightedWord": "them, and shall be comforted"
+    },
+    {
+      "reference": "Joel 2:13",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "וְרַב־ חֶ֔סֶד  וְנִחָ֖ם   עַל־ הָרָעָֽה׃",
+      "kjvText": "kindness, and repenteth him of the evil.",
+      "highlightedWord": "and repenteth"
+    },
+    {
+      "reference": "Joel 2:14",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "יוֹדֵ֖עַ יָשׁ֣וּב  וְנִחָ֑ם   וְהִשְׁאִ֤יר אַֽחֲרָיו֙",
+      "kjvText": "[if] he will return and repent, and leave",
+      "highlightedWord": "and repent,"
+    },
+    {
+      "reference": "Amos 7:3",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "נִחַ֥ם   יְהוָ֖ה עַל־",
+      "kjvText": "The LORD repented for this: It shall not be, saith",
+      "highlightedWord": "repented"
+    },
+    {
+      "reference": "Amos 7:6",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "נִחַ֥ם   יְהוָ֖ה עַל־",
+      "kjvText": "The LORD repented for this: This also shall not be, saith",
+      "highlightedWord": "repented"
+    },
+    {
+      "reference": "Jonah 3:9",
+      "book": "Jonah",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "יוֹדֵ֣עַ יָשׁ֔וּב  וְנִחַ֖ם   הָאֱלֹהִ֑ים וְשָׁ֛ב",
+      "kjvText": "will turn and repent, and turn away",
+      "highlightedWord": "and repent,"
+    },
+    {
+      "reference": "Jonah 3:10",
+      "book": "Jonah",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "מִדַּרְכָּ֣ם הָרָעָ֑ה  וַיִּנָּ֣חֶם   הָאֱלֹהִ֗ים עַל־",
+      "kjvText": "and God repented of the evil,",
+      "highlightedWord": "repented"
+    },
+    {
+      "reference": "Jonah 4:2",
+      "book": "Jonah",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "וְרַב־ חֶ֔סֶד  וְנִחָ֖ם   עַל־ הָרָעָֽה׃",
+      "kjvText": "kindness, and repentest thee of the evil.",
+      "highlightedWord": "and repentest"
+    },
+    {
+      "reference": "Nahum 3:7",
+      "book": "Nahum",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "מֵאַ֛יִן אֲבַקֵּ֥שׁ  מְנַחֲמִ֖ים   לָֽךְ׃",
+      "kjvText": "shall I seek comforters for thee?",
+      "highlightedWord": "comforters"
+    },
+    {
+      "reference": "Zechariah 1:17",
+      "book": "Zechariah",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "עָרַ֖י מִטּ֑וֹב  וְנִחַ֨ם   יְהוָ֥ה עוֹד֙",
+      "kjvText": "and the LORD shall yet comfort Zion,",
+      "highlightedWord": "shall yet comfort"
+    },
+    {
+      "reference": "Zechariah 8:14",
+      "book": "Zechariah",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "צְבָא֑וֹת וְלֹ֖א  נִחָֽמְתִּי׃",
+      "kjvText": "the LORD of hosts, and I repented not:",
+      "highlightedWord": "and I repented"
+    },
+    {
+      "reference": "Zechariah 10:2",
+      "book": "Zechariah",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "יְדַבֵּ֔רוּ הֶ֖בֶל  יְנַֽחֵמ֑וּן   עַל־ כֵּן֙",
+      "kjvText": "dreams; they comfort in vain:",
+      "highlightedWord": "they comfort"
+    }
+  ]
+}

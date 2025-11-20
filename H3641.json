@@ -1,0 +1,35 @@
+{
+  "number": "H3641",
+  "lemma": "כַּלְנוֹ",
+  "translit": "Kalneh",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:10",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "וְאֶ֖רֶךְ וְאַכַּ֣ד  וְכַלְנֵ֑ה   בְּאֶ֖רֶץ שִׁנְעָֽר׃",
+      "kjvText": "and Accad, and Calneh, in the land",
+      "highlightedWord": "and Calneh,"
+    },
+    {
+      "reference": "Isaiah 10:9",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "הֲלֹ֥א כְּכַרְכְּמִ֖ישׁ  כַּלְנ֑וֹ   אִם־ לֹ֤א",
+      "kjvText": "[Is] not Calno as Carchemish?",
+      "highlightedWord": "[Is] not Calno"
+    },
+    {
+      "reference": "Amos 6:2",
+      "book": "Amos",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "עִבְר֤וּ  כַֽלְנֵה֙   וּרְא֔וּ וּלְכ֥וּ",
+      "kjvText": "Pass ye unto Calneh, and see;",
+      "highlightedWord": "ye unto Calneh,"
+    }
+  ]
+}

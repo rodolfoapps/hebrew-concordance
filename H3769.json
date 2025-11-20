@@ -1,0 +1,26 @@
+{
+  "number": "H3769",
+  "lemma": "כָּרַר",
+  "translit": "karar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 6:14",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 14,
+      "hebrewText": "וְדָוִ֛ד  מְכַרְכֵּ֥ר   בְּכָל־ עֹ֖ז",
+      "kjvText": "And David danced before the LORD",
+      "highlightedWord": "danced"
+    },
+    {
+      "reference": "2 Samuel 6:16",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 16,
+      "hebrewText": "דָּוִד֙ מְפַזֵּ֤ז  וּמְכַרְכֵּר֙   לִפְנֵ֣י יְהוָ֔ה",
+      "kjvText": "leaping and dancing before",
+      "highlightedWord": "and dancing"
+    }
+  ]
+}

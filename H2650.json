@@ -1,0 +1,35 @@
+{
+  "number": "H2650",
+  "lemma": "חֻפִּים",
+  "translit": "Chuppim",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:21",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 21,
+      "hebrewText": "וָרֹ֑אשׁ מֻפִּ֥ים  וְחֻפִּ֖ים   וָאָֽרְדְּ׃",
+      "kjvText": "and Rosh, Muppim, and Huppim, and Ard.",
+      "highlightedWord": "and Huppim,"
+    },
+    {
+      "reference": "1 Chronicles 7:12",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "וְשֻׁפִּ֤ם  וְחֻפִּם֙   בְּנֵ֣י עִ֔יר",
+      "kjvText": "Shuppim also, and Huppim, the children",
+      "highlightedWord": "also, and Huppim,"
+    },
+    {
+      "reference": "1 Chronicles 7:15",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "לָקַ֤ח אִשָּׁה֙  לְחֻפִּ֣ים   וּלְשֻׁפִּ֔ים וְשֵׁ֤ם",
+      "kjvText": "to wife [the sister] of Huppim and Shuppim,",
+      "highlightedWord": "[the sister] of Huppim"
+    }
+  ]
+}

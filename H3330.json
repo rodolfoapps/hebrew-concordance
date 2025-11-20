@@ -1,0 +1,53 @@
+{
+  "number": "H3330",
+  "lemma": "יַצִּיב",
+  "translit": "yatstsiyb",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:8",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "וְאָמַ֔ר מִן־  יַצִּיב֙   יָדַ֣ע אֲנָ֔ה",
+      "kjvText": "know of certainty that ye would gain",
+      "highlightedWord": "certainty"
+    },
+    {
+      "reference": "Daniel 2:45",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 45,
+      "hebrewText": "אַחֲרֵ֣י דְנָ֑ה  וְיַצִּ֥יב   חֶלְמָ֖א וּמְהֵימַ֥ן",
+      "kjvText": "and the dream [is] certain, and the interpretation",
+      "highlightedWord": "[is] certain,"
+    },
+    {
+      "reference": "Daniel 3:24",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 24,
+      "hebrewText": "וְאָמְרִין֙ לְמַלְכָּ֔א  יַצִּיבָ֖א   מַלְכָּֽא׃",
+      "kjvText": "and said unto the king, True, O king.",
+      "highlightedWord": "True,"
+    },
+    {
+      "reference": "Daniel 6:12",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "מַלְכָּ֜א וְאָמַ֗ר  יַצִּיבָ֧א   מִלְּתָ֛א כְּדָת־",
+      "kjvText": "The thing [is] true, according to the law",
+      "highlightedWord": "[is] true,"
+    },
+    {
+      "reference": "Daniel 7:16",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "מִן־ קָ֣אֲמַיָּ֔א  וְיַצִּיבָ֥א   אֶבְעֵֽא־ מִנֵּ֖הּ",
+      "kjvText": "and asked him the truth of all this.",
+      "highlightedWord": "the truth"
+    }
+  ]
+}

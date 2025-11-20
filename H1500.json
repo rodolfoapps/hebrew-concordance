@@ -1,0 +1,53 @@
+{
+  "number": "H1500",
+  "lemma": "גְּזֵלָה",
+  "translit": "gezelah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Isaiah 3:14",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "בִּֽעַרְתֶּ֣ם הַכֶּ֔רֶם  גְּזֵלַ֥ת   הֶֽעָנִ֖י בְּבָתֵּיכֶֽם׃",
+      "kjvText": "the vineyard; the spoil of the poor",
+      "highlightedWord": "the spoil"
+    },
+    {
+      "reference": "Ezekiel 18:7",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "חוֹב֙ יָשִׁ֔יב  גְּזֵלָ֖ה   לֹ֣א יִגְזֹ֑ל",
+      "kjvText": "hath spoiled none by violence, hath given",
+      "highlightedWord": "none by violence,"
+    },
+    {
+      "reference": "Ezekiel 18:12",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "verse": 12,
+      "hebrewText": "וְאֶבְיוֹן֙ הוֹנָ֔ה  גְּזֵל֣וֹת   גָּזָ֔ל חֲבֹ֖ל",
+      "kjvText": "hath spoiled by violence, hath not restored",
+      "highlightedWord": "by violence,"
+    },
+    {
+      "reference": "Ezekiel 18:16",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "לֹ֣א חָבָ֔ל  וּגְזֵלָ֖ה   לֹ֣א גָזָ֑ל",
+      "kjvText": "neither hath spoiled by violence, [but] hath given",
+      "highlightedWord": "by violence,"
+    },
+    {
+      "reference": "Ezekiel 33:15",
+      "book": "Ezekiel",
+      "chapter": 33,
+      "verse": 15,
+      "hebrewText": "יָשִׁ֤יב רָשָׁע֙  גְּזֵלָ֣ה   יְשַׁלֵּ֔ם בְּחֻקּ֤וֹת",
+      "kjvText": "give again that he had robbed, walk",
+      "highlightedWord": "that he had robbed,"
+    }
+  ]
+}

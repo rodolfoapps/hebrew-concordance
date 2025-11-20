@@ -1,0 +1,17 @@
+{
+  "number": "H0853",
+  "lemma": "אוֹת",
+  "translit": "eth",
+  "totalOccurrences": 11050,
+  "occurrences": [
+    {
+      "reference": "Genesis 1:1",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "בָּרָ֣א אֱלֹהִ֑ים  אֵ֥ת   הַשָּׁמַ֖יִם וְאֵ֥ת",
+      "kjvText": "created the heaven and the earth.",
+      "highlightedWord": "and"
+    }
+  ]
+}

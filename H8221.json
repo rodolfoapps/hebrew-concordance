@@ -1,0 +1,26 @@
+{
+  "number": "H8221",
+  "lemma": "שְׁפָם",
+  "translit": "Shepham",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 34:10",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 10,
+      "hebrewText": "מֵחֲצַ֥ר עֵינָ֖ן  שְׁפָֽמָה׃",
+      "kjvText": "border from Hazarenan to Shepham:",
+      "highlightedWord": "to Shepham:"
+    },
+    {
+      "reference": "Numbers 34:11",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 11,
+      "hebrewText": "וְיָרַ֨ד הַגְּבֻ֧ל  מִשְּׁפָ֛ם   הָרִבְלָ֖ה מִקֶּ֣דֶם",
+      "kjvText": "shall go down from Shepham to Riblah,",
+      "highlightedWord": "from Shepham"
+    }
+  ]
+}

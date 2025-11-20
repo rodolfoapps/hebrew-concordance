@@ -1,0 +1,26 @@
+{
+  "number": "H3424",
+  "lemma": "יְרֵשָׁה",
+  "translit": "yereshah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 24:18",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 18,
+      "hebrewText": "וְהָיָ֨ה אֱד֜וֹם  יְרֵשָׁ֗ה   וְהָיָ֧ה יְרֵשָׁ֛ה",
+      "kjvText": "And Edom shall be a possession, Seir",
+      "highlightedWord": "shall be a possession,"
+    },
+    {
+      "reference": "Numbers 24:18",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 18,
+      "hebrewText": "יְרֵשָׁ֗ה וְהָיָ֧ה  יְרֵשָׁ֛ה   שֵׂעִ֖יר אֹיְבָ֑יו",
+      "kjvText": "Seir also shall be a possession for his enemies;",
+      "highlightedWord": "also shall be a possession"
+    }
+  ]
+}

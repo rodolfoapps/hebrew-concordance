@@ -1,0 +1,35 @@
+{
+  "number": "H3718",
+  "lemma": "כֶּ֫פֶל",
+  "translit": "kephel",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 11:6",
+      "book": "Job",
+      "chapter": 11,
+      "verse": 6,
+      "hebrewText": "חָכְמָה֮ כִּֽי־  כִפְלַ֪יִם   לְֽת֫וּשִׁיָּ֥ה וְדַ֡ע",
+      "kjvText": "of wisdom, that [they are] double to that which is!",
+      "highlightedWord": "that [they are] double"
+    },
+    {
+      "reference": "Job 41:13",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 13,
+      "hebrewText": "פְּנֵ֣י לְבוּשׁ֑וֹ  בְּכֶ֥פֶל   רִ֝סְנ֗וֹ מִ֣י",
+      "kjvText": "[or] who can come [to him] with his double bridle?",
+      "highlightedWord": "[to him] with his double"
+    },
+    {
+      "reference": "Isaiah 40:2",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 2,
+      "hebrewText": "מִיַּ֣ד יְהוָ֔ה  כִּפְלַ֖יִם   בְּכָל־ חַטֹּאתֶֽיהָ׃",
+      "kjvText": "hand double for all her sins.",
+      "highlightedWord": "double"
+    }
+  ]
+}

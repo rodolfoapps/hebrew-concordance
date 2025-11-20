@@ -1,0 +1,26 @@
+{
+  "number": "H2870",
+  "lemma": "טָבְאֵל",
+  "translit": "tab'el",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:7",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "בִּשְׁלָ֜ם מִתְרְדָ֤ת  טָֽבְאֵל֙   וּשְׁאָ֣ר [כְּנָוֹתֹו",
+      "kjvText": "Mithredath, Tabeel, and the rest",
+      "highlightedWord": "Tabeel,"
+    },
+    {
+      "reference": "Isaiah 7:6",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "אֵ֖ת בֶּן־  טָֽבְאַֽל׃   ס",
+      "kjvText": "of it, [even] the son of Tabeal:",
+      "highlightedWord": "of Tabeal:"
+    }
+  ]
+}

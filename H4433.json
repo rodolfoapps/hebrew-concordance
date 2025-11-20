@@ -1,0 +1,26 @@
+{
+  "number": "H4433",
+  "lemma": "מַלְכְּתָא",
+  "translit": "malka or malkah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 5:10",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "מַלְכְּתָ֕א   לָקֳבֵ֨ל מִלֵּ֤י",
+      "kjvText": "[Now] the queen, by reason",
+      "highlightedWord": "[Now] the queen,"
+    },
+    {
+      "reference": "Daniel 5:10",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "ק) עֲנָ֨ת  מַלְכְּתָ֜א   וַאֲמֶ֗רֶת מַלְכָּא֙",
+      "kjvText": "house: [and] the queen spake",
+      "highlightedWord": "[and] the queen"
+    }
+  ]
+}

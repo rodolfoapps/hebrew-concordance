@@ -1,0 +1,62 @@
+{
+  "number": "H4093",
+  "lemma": "מַדָּע",
+  "translit": "madda or madda",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 1:10",
+      "book": "2 Chronicles",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "עַתָּ֗ה חָכְמָ֤ה  וּמַדָּע֙   תֶּן־ לִ֔י",
+      "kjvText": "me now wisdom and knowledge, that I may go out",
+      "highlightedWord": "and knowledge,"
+    },
+    {
+      "reference": "2 Chronicles 1:11",
+      "book": "2 Chronicles",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "לְךָ֙ חָכְמָ֣ה  וּמַדָּ֔ע   אֲשֶׁ֤ר תִּשְׁפּוֹט֙",
+      "kjvText": "wisdom and knowledge for thyself, that thou mayest judge",
+      "highlightedWord": "and knowledge"
+    },
+    {
+      "reference": "2 Chronicles 1:12",
+      "book": "2 Chronicles",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "הַֽחָכְמָ֥ה  וְהַמַּדָּ֖ע   נָת֣וּן לָ֑ךְ",
+      "kjvText": "Wisdom and knowledge [is] granted",
+      "highlightedWord": "and knowledge"
+    },
+    {
+      "reference": "Ecclesiastes 10:20",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 20,
+      "hebrewText": "גַּ֣ם  בְּמַדָּֽעֲךָ֗   מֶ֚לֶךְ אַל־",
+      "kjvText": "not the king, no not in thy thought; and curse",
+      "highlightedWord": "no not in thy thought;"
+    },
+    {
+      "reference": "Daniel 1:4",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "דַ֙עַת֙ וּמְבִינֵ֣י  מַדָּ֔ע   וַאֲשֶׁר֙ כֹּ֣חַ",
+      "kjvText": "and understanding science, and such as [had] ability",
+      "highlightedWord": "science,"
+    },
+    {
+      "reference": "Daniel 1:17",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "לָהֶ֧ם הָֽאֱלֹהִ֛ים  מַדָּ֥ע   וְהַשְׂכֵּ֖ל בְּכָל־",
+      "kjvText": "gave them knowledge and skill",
+      "highlightedWord": "them knowledge"
+    }
+  ]
+}

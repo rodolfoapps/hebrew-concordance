@@ -1,0 +1,35 @@
+{
+  "number": "H4002",
+  "lemma": "מַבּ֫וּעַ",
+  "translit": "mabbua",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ecclesiastes 12:6",
+      "book": "Ecclesiastes",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "כַּד֙ עַל־  הַמַּבּ֔וּעַ   וְנָרֹ֥ץ הַגַּלְגַּ֖ל",
+      "kjvText": "be broken at the fountain, or the wheel",
+      "highlightedWord": "at the fountain,"
+    },
+    {
+      "reference": "Isaiah 35:7",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 7,
+      "hebrewText": "לַאֲגַ֔ם וְצִמָּא֖וֹן  לְמַבּ֣וּעֵי   מָ֑יִם בִּנְוֵ֤ה",
+      "kjvText": "and the thirsty land springs of water:",
+      "highlightedWord": "springs"
+    },
+    {
+      "reference": "Isaiah 49:10",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 10,
+      "hebrewText": "יְנַהֲגֵ֔ם וְעַל־  מַבּ֥וּעֵי   מַ֖יִם יְנַהֲלֵֽם׃",
+      "kjvText": "on them shall lead them, even by the springs of water",
+      "highlightedWord": "them, even by the springs"
+    }
+  ]
+}

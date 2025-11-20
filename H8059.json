@@ -1,0 +1,53 @@
+{
+  "number": "H8059",
+  "lemma": "שְׁמִטָּה",
+  "translit": "shemittah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 15:1",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 1,
+      "hebrewText": "שָׁנִ֖ים תַּעֲשֶׂ֥ה  שְׁמִטָּֽה׃",
+      "kjvText": "years thou shalt make a release.",
+      "highlightedWord": "a release."
+    },
+    {
+      "reference": "Deuteronomy 15:2",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "וְזֶה֮ דְּבַ֣ר  הַשְּׁמִטָּה֒   שָׁמ֗וֹט כָּל־",
+      "kjvText": "And this [is] the manner of the release: Every creditor",
+      "highlightedWord": "of the release:"
+    },
+    {
+      "reference": "Deuteronomy 15:2",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "כִּֽי־ קָרָ֥א  שְׁמִטָּ֖ה   לַֽיהוָֽה׃",
+      "kjvText": "the LORD'S release.",
+      "highlightedWord": "release."
+    },
+    {
+      "reference": "Deuteronomy 15:9",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 9,
+      "hebrewText": "הַשֶּׁבַע֮ שְׁנַ֣ת  הַשְּׁמִטָּה֒   וְרָעָ֣ה עֵֽינְךָ֗",
+      "kjvText": "the year of release, is at hand;",
+      "highlightedWord": "of release,"
+    },
+    {
+      "reference": "Deuteronomy 31:10",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 10,
+      "hebrewText": "בְּמֹעֵ֛ד שְׁנַ֥ת  הַשְּׁמִטָּ֖ה   בְּחַ֥ג הַסֻּכּֽוֹת׃",
+      "kjvText": "of the year of release, in the feast",
+      "highlightedWord": "of release,"
+    }
+  ]
+}

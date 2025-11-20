@@ -1,0 +1,44 @@
+{
+  "number": "H6926",
+  "lemma": "קִדְמַת",
+  "translit": "qidmah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 2:14",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "ה֥וּא הַֽהֹלֵ֖ךְ  קִדְמַ֣ת   אַשּׁ֑וּר וְהַנָּהָ֥ר",
+      "kjvText": "that [is] it which goeth toward the east of Assyria.",
+      "highlightedWord": "the east"
+    },
+    {
+      "reference": "Genesis 4:16",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "בְּאֶֽרֶץ־ נ֖וֹד  קִדְמַת־   עֵֽדֶן׃",
+      "kjvText": "of Nod, on the east of Eden.",
+      "highlightedWord": "on the east"
+    },
+    {
+      "reference": "1 Samuel 13:5",
+      "book": "1 Samuel",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "וַיַּחֲנ֣וּ בְמִכְמָ֔שׂ  קִדְמַ֖ת   בֵּ֥ית אָֽוֶן׃",
+      "kjvText": "in Michmash, eastward from Bethaven.",
+      "highlightedWord": "eastward"
+    },
+    {
+      "reference": "Ezekiel 39:11",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 11,
+      "hebrewText": "גֵּ֤י הָעֹֽבְרִים֙  קִדְמַ֣ת   הַיָּ֔ם וְחֹסֶ֥מֶת",
+      "kjvText": "of the passengers on the east of the sea:",
+      "highlightedWord": "on the east"
+    }
+  ]
+}

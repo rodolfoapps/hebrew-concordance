@@ -1,0 +1,26 @@
+{
+  "number": "H4312",
+  "lemma": "מֵידָד",
+  "translit": "Medad",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 11:26",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 26,
+      "hebrewText": "וְשֵׁם֩ הַשֵּׁנִ֨י  מֵידָ֜ד   וַתָּ֧נַח עֲלֵיהֶ֣ם",
+      "kjvText": "of the other Medad: and the spirit",
+      "highlightedWord": "Medad:"
+    },
+    {
+      "reference": "Numbers 11:27",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 27,
+      "hebrewText": "וַיֹּאמַ֑ר אֶלְדָּ֣ד  וּמֵידָ֔ד   מִֽתְנַבְּאִ֖ים בַּֽמַּחֲנֶֽה׃",
+      "kjvText": "Eldad and Medad do prophesy",
+      "highlightedWord": "and Medad"
+    }
+  ]
+}

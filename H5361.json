@@ -1,0 +1,35 @@
+{
+  "number": "H5361",
+  "lemma": "נָקַע",
+  "translit": "naqa",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 23:18",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 18,
+      "hebrewText": "מֵֽעָלֶ֔יהָ כַּאֲשֶׁ֛ר  נָקְעָ֥ה   נַפְשִׁ֖י מֵעַ֥ל",
+      "kjvText": "from her, like as my mind was alienated from her sister.",
+      "highlightedWord": "was alienated"
+    },
+    {
+      "reference": "Ezekiel 23:22",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 22,
+      "hebrewText": "אֵ֛ת אֲשֶׁר־  נָקְעָ֥ה   נַפְשֵׁ֖ךְ מֵהֶ֑ם",
+      "kjvText": "against thee, from whom thy mind is alienated, and I will bring",
+      "highlightedWord": "is alienated,"
+    },
+    {
+      "reference": "Ezekiel 23:28",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 28,
+      "hebrewText": "בְּיַ֛ד אֲשֶׁר־  נָקְעָ֥ה   נַפְשֵׁ֖ךְ מֵהֶֽם׃",
+      "kjvText": "[of them] from whom thy mind is alienated:",
+      "highlightedWord": "is alienated:"
+    }
+  ]
+}

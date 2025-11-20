@@ -1,0 +1,26 @@
+{
+  "number": "H0684",
+  "lemma": "אֹ֫צֶם",
+  "translit": "Otsem",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 2:15",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "אֹ֚צֶם   הַשִּׁשִּׁ֔י דָּוִ֖יד",
+      "kjvText": "Ozem the sixth, David",
+      "highlightedWord": "Ozem"
+    },
+    {
+      "reference": "1 Chronicles 2:25",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 25,
+      "hebrewText": "וּבוּנָ֥ה וָאֹ֛רֶן  וָאֹ֖צֶם   אֲחִיָּֽה׃",
+      "kjvText": "and Oren, and Ozem, [and] Ahijah.",
+      "highlightedWord": "and Ozem,"
+    }
+  ]
+}

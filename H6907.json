@@ -1,0 +1,26 @@
+{
+  "number": "H6907",
+  "lemma": "קֻבַּ֫עַת",
+  "translit": "qubbaath",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 51:17",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 17,
+      "hebrewText": "חֲמָת֑וֹ אֶת־  קֻבַּ֜עַת   כּ֧וֹס הַתַּרְעֵלָ֛ה",
+      "kjvText": "thou hast drunken the dregs of the cup",
+      "highlightedWord": "the dregs"
+    },
+    {
+      "reference": "Isaiah 51:22",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 22,
+      "hebrewText": "הַתַּרְעֵלָ֑ה אֶת־  קֻבַּ֙עַת֙   כּ֣וֹס חֲמָתִ֔י",
+      "kjvText": "of trembling, [even] the dregs of the cup",
+      "highlightedWord": "[even] the dregs"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H4469",
+  "lemma": "מִמְסָך",
+  "translit": "mimsak",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 23:30",
+      "book": "Proverbs",
+      "chapter": 23,
+      "verse": 30,
+      "hebrewText": "לַ֝בָּאִ֗ים לַחְקֹ֥ר  מִמְסָֽךְ׃",
+      "kjvText": "they that go to seek mixed wine.",
+      "highlightedWord": "mixed wine."
+    },
+    {
+      "reference": "Isaiah 65:11",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 11,
+      "hebrewText": "וְהַֽמְמַלְאִ֖ים לַמְנִ֥י  מִמְסָֽךְ׃",
+      "kjvText": "and that furnish the drink offering unto that number.",
+      "highlightedWord": "the drink offering"
+    }
+  ]
+}

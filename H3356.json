@@ -1,0 +1,26 @@
+{
+  "number": "H3356",
+  "lemma": "יָקִים",
+  "translit": "Yaqim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 8:19",
+      "book": "1 Chronicles",
+      "chapter": 8,
+      "verse": 19,
+      "hebrewText": "וְיָקִ֥ים   וְזִכְרִ֖י וְזַבְדִּֽי׃",
+      "kjvText": "And Jakim, and Zichri, and Zabdi,",
+      "highlightedWord": "And Jakim,"
+    },
+    {
+      "reference": "1 Chronicles 24:12",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 12,
+      "hebrewText": "עַשְׁתֵּ֣י עָשָׂ֔ר  לְיָקִ֖ים   שְׁנֵ֥ים עָשָֽׂר׃",
+      "kjvText": "to Eliashib, the twelfth to Jakim,",
+      "highlightedWord": "to Jakim,"
+    }
+  ]
+}

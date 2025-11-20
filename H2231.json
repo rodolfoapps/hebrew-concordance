@@ -1,0 +1,26 @@
+{
+  "number": "H2231",
+  "lemma": "זִרְמַת",
+  "translit": "zirmah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 23:20",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 20,
+      "hebrewText": "חֲמוֹרִים֙ בְּשָׂרָ֔ם  וְזִרְמַ֥ת   סוּסִ֖ים זִרְמָתָֽם׃",
+      "kjvText": "of asses, and whose issue [is like] the issue",
+      "highlightedWord": "and whose issue"
+    },
+    {
+      "reference": "Ezekiel 23:20",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 20,
+      "hebrewText": "וְזִרְמַ֥ת סוּסִ֖ים  זִרְמָתָֽם׃",
+      "kjvText": "and whose issue [is like] the issue of horses.",
+      "highlightedWord": "[is like] the issue"
+    }
+  ]
+}

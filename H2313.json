@@ -1,0 +1,26 @@
+{
+  "number": "H2313",
+  "lemma": "חִדָּ֫קֶל",
+  "translit": "Chiddeqel",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 2:14",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "הַנָּהָ֤ר הַשְּׁלִישִׁי֙  חִדֶּ֔קֶל   ה֥וּא הַֽהֹלֵ֖ךְ",
+      "kjvText": "river [is] Hiddekel: that [is] it which goeth toward",
+      "highlightedWord": "[is] Hiddekel:"
+    },
+    {
+      "reference": "Daniel 10:4",
+      "book": "Daniel",
+      "chapter": 10,
+      "verse": 4,
+      "hebrewText": "הַגָּד֖וֹל ה֥וּא  חִדָּֽקֶל׃",
+      "kjvText": "river, which [is] Hiddekel;",
+      "highlightedWord": "which [is] Hiddekel;"
+    }
+  ]
+}

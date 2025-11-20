@@ -1,0 +1,35 @@
+{
+  "number": "H4042",
+  "lemma": "מָגַן",
+  "translit": "magan",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 14:20",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 20,
+      "hebrewText": "עֶלְי֔וֹן אֲשֶׁר־  מִגֵּ֥ן   צָרֶ֖יךָ בְּיָדֶ֑ךָ",
+      "kjvText": "God, which hath delivered thine enemies",
+      "highlightedWord": "which hath delivered"
+    },
+    {
+      "reference": "Proverbs 4:9",
+      "book": "Proverbs",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "עֲטֶ֖רֶת תִּפְאֶ֣רֶת  תְּמַגְּנֶֽךָּ׃",
+      "kjvText": "of glory shall she deliver to thee.",
+      "highlightedWord": "shall she deliver"
+    },
+    {
+      "reference": "Hosea 11:8",
+      "book": "Hosea",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "אֶתֶּנְךָ֣ אֶפְרַ֗יִם  אֲמַגֶּנְךָ֙   יִשְׂרָאֵ֔ל אֵ֚יךְ",
+      "kjvText": "Ephraim? [how] shall I deliver thee, Israel?",
+      "highlightedWord": "[how] shall I deliver"
+    }
+  ]
+}

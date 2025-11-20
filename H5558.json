@@ -1,0 +1,26 @@
+{
+  "number": "H5558",
+  "lemma": "סֶ֫לֶף",
+  "translit": "seleph",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 11:3",
+      "book": "Proverbs",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "יְשָׁרִ֣ים תַּנְחֵ֑ם  וְסֶ֖לֶף   בּוֹגְדִ֣ים [וְשַׁדָּם",
+      "kjvText": "shall guide them: but the perverseness of transgressors",
+      "highlightedWord": "them: but the perverseness"
+    },
+    {
+      "reference": "Proverbs 15:4",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 4,
+      "hebrewText": "עֵ֣ץ חַיִּ֑ים  וְסֶ֥לֶף   בָּ֝֗הּ שֶׁ֣בֶר",
+      "kjvText": "of life: but perverseness therein [is] a breach",
+      "highlightedWord": "but perverseness"
+    }
+  ]
+}

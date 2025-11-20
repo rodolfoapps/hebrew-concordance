@@ -1,0 +1,26 @@
+{
+  "number": "H2390",
+  "lemma": "חָזֵק",
+  "translit": "chazeq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 19:19",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 19,
+      "hebrewText": "הַשּׁוֹפָ֔ר הוֹלֵ֖ךְ  וְחָזֵ֣ק   מְאֹ֑ד מֹשֶׁ֣ה",
+      "kjvText": "long, and waxed louder and louder,",
+      "highlightedWord": "and waxed louder"
+    },
+    {
+      "reference": "2 Samuel 3:1",
+      "book": "2 Samuel",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "וְדָוִד֙ הֹלֵ֣ךְ  וְחָזֵ֔ק   וּבֵ֥ית שָׁא֖וּל",
+      "kjvText": "waxed stronger and stronger,",
+      "highlightedWord": "stronger"
+    }
+  ]
+}

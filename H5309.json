@@ -1,0 +1,35 @@
+{
+  "number": "H5309",
+  "lemma": "נָ֫פֶל",
+  "translit": "nephel or nephel",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 3:16",
+      "book": "Job",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "א֤וֹ  כְנֵ֣פֶל   טָ֭מוּן לֹ֣א",
+      "kjvText": "Or as an hidden untimely birth I had not been; as infants",
+      "highlightedWord": "untimely birth"
+    },
+    {
+      "reference": "Psalm 58:8",
+      "book": "Psalm",
+      "chapter": 58,
+      "verse": 8,
+      "hebrewText": "תֶּ֣מֶס יַהֲלֹ֑ךְ  נֵ֥פֶל   אֵ֝֗שֶׁת בַּל־",
+      "kjvText": "let [every one of them] pass away: [like] the untimely birth of a woman,",
+      "highlightedWord": "[like] the untimely birth"
+    },
+    {
+      "reference": "Ecclesiastes 6:3",
+      "book": "Ecclesiastes",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "ט֥וֹב מִמֶּ֖נּוּ  הַנָּֽפֶל׃",
+      "kjvText": "I say, [that] an untimely birth [is] better",
+      "highlightedWord": "[that] an untimely birth"
+    }
+  ]
+}

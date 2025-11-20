@@ -1,0 +1,35 @@
+{
+  "number": "H5025",
+  "lemma": "נֹ֫בַח",
+  "translit": "Nobach",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Numbers 32:42",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 42,
+      "hebrewText": "וְנֹ֣בַח   הָלַ֔ךְ וַיִּלְכֹּ֥ד",
+      "kjvText": "And Nobah went and took",
+      "highlightedWord": "And Nobah"
+    },
+    {
+      "reference": "Numbers 32:42",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 42,
+      "hebrewText": "וַיִּקְרָ֧א לָ֦ה  נֹ֖בַח   בִּשְׁמֽוֹ׃ פ",
+      "kjvText": "thereof, and called it Nobah, after his own name.",
+      "highlightedWord": "it Nobah,"
+    },
+    {
+      "reference": "Judges 8:11",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "בָֽאֳהָלִ֔ים מִקֶּ֥דֶם  לְנֹ֖בַח   וְיָגְבֳּהָ֑ה וַיַּךְ֙",
+      "kjvText": "on the east of Nobah and Jogbehah,",
+      "highlightedWord": "of Nobah"
+    }
+  ]
+}

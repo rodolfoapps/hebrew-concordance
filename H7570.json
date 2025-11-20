@@ -1,0 +1,35 @@
+{
+  "number": "H7570",
+  "lemma": "רָתַח",
+  "translit": "rathach",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 30:27",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 27,
+      "hebrewText": "מֵעַ֖י  רֻתְּח֥וּ   וְלֹא־ דָ֗מּוּ",
+      "kjvText": "My bowels boiled, and rested",
+      "highlightedWord": "boiled,"
+    },
+    {
+      "reference": "Job 41:31",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 31,
+      "hebrewText": "יַרְתִּ֣יחַ   כַּסִּ֣יר מְצוּלָ֑ה",
+      "kjvText": "He maketh the deep to boil like a pot:",
+      "highlightedWord": "to boil"
+    },
+    {
+      "reference": "Ezekiel 24:5",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 5,
+      "hebrewText": "תַּחְתֶּ֑יהָ רַתַּ֣ח  רְתָחֶ֔יהָ   גַּם־ בָּשְׁל֥וּ",
+      "kjvText": "also the bones under it, [and] make it boil well,",
+      "highlightedWord": "under it, [and] make it boil"
+    }
+  ]
+}

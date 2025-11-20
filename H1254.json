@@ -1,0 +1,503 @@
+{
+  "number": "H1254",
+  "lemma": "בָּרָא",
+  "translit": "bara'",
+  "totalOccurrences": 55,
+  "occurrences": [
+    {
+      "reference": "Genesis 1:1",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "בְּרֵאשִׁ֖ית  בָּרָ֣א   אֱלֹהִ֑ים אֵ֥ת",
+      "kjvText": "God created the heaven",
+      "highlightedWord": "created"
+    },
+    {
+      "reference": "Genesis 1:21",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 21,
+      "hebrewText": "וַיִּבְרָ֣א   אֱלֹהִ֔ים אֶת־",
+      "kjvText": "And God created great whales,",
+      "highlightedWord": "created"
+    },
+    {
+      "reference": "Genesis 1:27",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 27,
+      "hebrewText": "וַיִּבְרָ֨א   אֱלֹהִ֤ים ׀ אֶת־",
+      "kjvText": "So God created man in his [own] image,",
+      "highlightedWord": "created"
+    },
+    {
+      "reference": "Genesis 1:27",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 27,
+      "hebrewText": "בְּצֶ֥לֶם אֱלֹהִ֖ים  בָּרָ֣א   אֹת֑וֹ זָכָ֥ר",
+      "kjvText": "of God created he him; male",
+      "highlightedWord": "created"
+    },
+    {
+      "reference": "Genesis 1:27",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 27,
+      "hebrewText": "זָכָ֥ר וּנְקֵבָ֖ה  בָּרָ֥א   אֹתָֽם׃",
+      "kjvText": "and female created he them.",
+      "highlightedWord": "created"
+    },
+    {
+      "reference": "Genesis 2:3",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "מְלַאכְתּ֔וֹ אֲשֶׁר־  בָּרָ֥א   אֱלֹהִ֖ים לַעֲשֽׂוֹת׃",
+      "kjvText": "which God created and made.",
+      "highlightedWord": "created"
+    },
+    {
+      "reference": "Genesis 2:4",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "הַשָּׁמַ֛יִם וְהָאָ֖רֶץ  בְּהִבָּֽרְאָ֑ם   בְּי֗וֹם עֲשׂ֛וֹת",
+      "kjvText": "and of the earth when they were created, in the day",
+      "highlightedWord": "when they were created,"
+    },
+    {
+      "reference": "Genesis 5:1",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "אָדָ֑ם בְּי֗וֹם  בְּרֹ֤א   אֱלֹהִים֙ אָדָ֔ם",
+      "kjvText": "that God created man,",
+      "highlightedWord": "created"
+    },
+    {
+      "reference": "Genesis 5:2",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "זָכָ֥ר וּנְקֵבָ֖ה  בְּרָאָ֑ם   וַיְבָ֣רֶךְ אֹתָ֗ם",
+      "kjvText": "and female created he them; and blessed",
+      "highlightedWord": "created"
+    },
+    {
+      "reference": "Genesis 5:2",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "אָדָ֔ם בְּי֖וֹם  הִבָּֽרְאָֽם׃   ס",
+      "kjvText": "in the day when they were created.",
+      "highlightedWord": "when they were created."
+    },
+    {
+      "reference": "Genesis 6:7",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "הָאָדָ֤ם אֲשֶׁר־  בָּרָ֙אתִי֙   מֵעַל֙ פְּנֵ֣י",
+      "kjvText": "man whom I have created from the face",
+      "highlightedWord": "whom I have created"
+    },
+    {
+      "reference": "Exodus 34:10",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 10,
+      "hebrewText": "אֲשֶׁ֛ר לֹֽא־  נִבְרְא֥וּ   בְכָל־ הָאָ֖רֶץ",
+      "kjvText": "marvels, such as have not been done in all the earth,",
+      "highlightedWord": "such as have not been done"
+    },
+    {
+      "reference": "Numbers 16:30",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 30,
+      "hebrewText": "וְאִם־ בְּרִיאָ֞ה  יִבְרָ֣א   יְהוָ֗ה וּפָצְתָ֨ה",
+      "kjvText": "But if the LORD make a new thing,",
+      "highlightedWord": "make"
+    },
+    {
+      "reference": "Deuteronomy 4:32",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 32,
+      "hebrewText": "הַיּוֹם֙ אֲשֶׁר֩  בָּרָ֨א   אֱלֹהִ֤ים ׀ אָדָם֙",
+      "kjvText": "that God created man",
+      "highlightedWord": "created"
+    },
+    {
+      "reference": "Joshua 17:15",
+      "book": "Joshua",
+      "chapter": 17,
+      "verse": 15,
+      "hebrewText": "לְךָ֣ הַיַּ֔עְרָה  וּבֵרֵאתָ֤   לְךָ֙ שָׁ֔ם",
+      "kjvText": "to the wood [country], and cut down for thyself there in the land",
+      "highlightedWord": "[country], and cut down"
+    },
+    {
+      "reference": "Joshua 17:18",
+      "book": "Joshua",
+      "chapter": 17,
+      "verse": 18,
+      "hebrewText": "יַ֣עַר ה֔וּא  וּבֵ֣רֵאת֔וֹ   וְהָיָ֥ה לְךָ֖",
+      "kjvText": "shall be thine; for it [is] a wood, and thou shalt cut it down: and the outgoings",
+      "highlightedWord": "and thou shalt cut it down:"
+    },
+    {
+      "reference": "1 Samuel 2:29",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 29,
+      "hebrewText": "בָּנֶ֙יךָ֙ מִמֶּ֔נִּי  לְהַבְרִֽיאֲכֶ֗ם   מֵרֵאשִׁ֛ית כָּל־",
+      "kjvText": "thy sons above me, to make yourselves fat with the chiefest",
+      "highlightedWord": "above me, to make yourselves fat"
+    },
+    {
+      "reference": "2 Samuel 12:17",
+      "book": "2 Samuel",
+      "chapter": 12,
+      "verse": 17,
+      "hebrewText": "אָבָ֔ה וְלֹֽא־  בָרָ֥א   אִתָּ֖ם לָֽחֶם׃",
+      "kjvText": "Create in me a clean heart,",
+      "highlightedWord": "Create"
+    },
+    {
+      "reference": "Psalm 51:10",
+      "book": "Psalm",
+      "chapter": 51,
+      "verse": 10,
+      "hebrewText": "לֵ֣ב טָ֭הוֹר  בְּרָא־   לִ֣י אֱלֹהִ֑ים",
+      "kjvText": "Create in me a clean heart,",
+      "highlightedWord": "Create"
+    },
+    {
+      "reference": "Psalm 89:12",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 12,
+      "hebrewText": "וְ֭יָמִין אַתָּ֣ה  בְרָאתָ֑ם   תָּב֥וֹר וְ֝חֶרְמ֗וֹן",
+      "kjvText": "and the south thou hast created them: Tabor",
+      "highlightedWord": "thou hast created"
+    },
+    {
+      "reference": "Psalm 89:47",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 47,
+      "hebrewText": "מַה־ שָּׁ֝֗וְא  בָּרָ֥אתָ   כָל־ בְּנֵי־",
+      "kjvText": "how short my time is: wherefore hast thou made all men",
+      "highlightedWord": "my time is: wherefore hast thou made"
+    },
+    {
+      "reference": "Psalm 102:18",
+      "book": "Psalm",
+      "chapter": 102,
+      "verse": 18,
+      "hebrewText": "אַחֲר֑וֹן וְעַ֥ם  נִ֝בְרָ֗א   יְהַלֶּל־ יָֽהּ׃",
+      "kjvText": "and the people which shall be created shall praise",
+      "highlightedWord": "which shall be created"
+    },
+    {
+      "reference": "Psalm 104:30",
+      "book": "Psalm",
+      "chapter": 104,
+      "verse": 30,
+      "hebrewText": "תְּשַׁלַּ֣ח ר֭וּחֲךָ  יִבָּרֵא֑וּן   וּ֝תְחַדֵּ֗שׁ פְּנֵ֣י",
+      "kjvText": "forth thy spirit, they are created: and thou renewest",
+      "highlightedWord": "they are created:"
+    },
+    {
+      "reference": "Psalm 148:5",
+      "book": "Psalm",
+      "chapter": 148,
+      "verse": 5,
+      "hebrewText": "ה֭וּא צִוָּ֣ה  וְנִבְרָֽאוּ׃",
+      "kjvText": "for he commanded, and they were created.",
+      "highlightedWord": "and they were created."
+    },
+    {
+      "reference": "Ecclesiastes 12:1",
+      "book": "Ecclesiastes",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "וּזְכֹר֙ אֶת־  בּ֣וֹרְאֶ֔יךָ   בִּימֵ֖י בְּחוּרֹתֶ֑יךָ",
+      "kjvText": "Remember now thy Creator in the days",
+      "highlightedWord": "now thy Creator"
+    },
+    {
+      "reference": "Isaiah 4:5",
+      "book": "Isaiah",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "וּבָרָ֣א   יְהוָ֡ה עַל֩",
+      "kjvText": "And the LORD will create upon every dwelling place",
+      "highlightedWord": "will create"
+    },
+    {
+      "reference": "Isaiah 40:26",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 26,
+      "hebrewText": "וּרְאוּ֙ מִי־  בָרָ֣א   אֵ֔לֶּה הַמּוֹצִ֥יא",
+      "kjvText": "and behold who hath created these [things], that bringeth out",
+      "highlightedWord": "who hath created"
+    },
+    {
+      "reference": "Isaiah 40:28",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 28,
+      "hebrewText": "עוֹלָ֤ם ׀ יְהוָה֙  בּוֹרֵא֙   קְצ֣וֹת הָאָ֔רֶץ",
+      "kjvText": "the LORD, the Creator of the ends",
+      "highlightedWord": "the Creator"
+    },
+    {
+      "reference": "Isaiah 41:20",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 20,
+      "hebrewText": "וּקְד֥וֹשׁ יִשְׂרָאֵ֖ל  בְּרָאָֽהּ׃   פ",
+      "kjvText": "of Israel hath created it.",
+      "highlightedWord": "hath created"
+    },
+    {
+      "reference": "Isaiah 42:5",
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 5,
+      "hebrewText": "הָאֵ֣ל ׀ יְהוָ֗ה  בּוֹרֵ֤א   הַשָּׁמַ֙יִם֙ וְנ֣וֹטֵיהֶ֔ם",
+      "kjvText": "the LORD, he that created the heavens,",
+      "highlightedWord": "he that created"
+    },
+    {
+      "reference": "Isaiah 43:1",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 1,
+      "hebrewText": "אָמַ֤ר יְהוָה֙  בֹּרַאֲךָ֣   יַעֲקֹ֔ב וְיֹצֶרְךָ֖",
+      "kjvText": "the LORD that created thee, O Jacob,",
+      "highlightedWord": "that created"
+    },
+    {
+      "reference": "Isaiah 43:7",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 7,
+      "hebrewText": "בִשְׁמִ֔י וְלִכְבוֹדִ֖י  בְּרָאתִ֑יו   יְצַרְתִּ֖יו אַף־",
+      "kjvText": "by my name: for I have created him for my glory,",
+      "highlightedWord": "for I have created"
+    },
+    {
+      "reference": "Isaiah 43:15",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 15,
+      "hebrewText": "יְהוָ֖ה קְדֽוֹשְׁכֶ֑ם  בּוֹרֵ֥א   יִשְׂרָאֵ֖ל מַלְכְּכֶֽם׃",
+      "kjvText": "your Holy One, the creator of Israel,",
+      "highlightedWord": "the creator"
+    },
+    {
+      "reference": "Isaiah 45:7",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 7,
+      "hebrewText": "יוֹצֵ֥ר אוֹר֙  וּבוֹרֵ֣א   חֹ֔שֶׁךְ עֹשֶׂ֥ה",
+      "kjvText": "the light, and create darkness:",
+      "highlightedWord": "and create"
+    },
+    {
+      "reference": "Isaiah 45:7",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 7,
+      "hebrewText": "עֹשֶׂ֥ה שָׁל֖וֹם  וּב֣וֹרֵא   רָ֑ע אֲנִ֥י",
+      "kjvText": "peace, and create evil:",
+      "highlightedWord": "and create"
+    },
+    {
+      "reference": "Isaiah 45:8",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 8,
+      "hebrewText": "אֲנִ֥י יְהוָ֖ה  בְּרָאתִֽיו׃   ס",
+      "kjvText": "together; I the LORD have created it.",
+      "highlightedWord": "have created"
+    },
+    {
+      "reference": "Isaiah 45:12",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 12,
+      "hebrewText": "וְאָדָ֖ם עָלֶ֣יהָ  בָרָ֑אתִי   אֲנִ֗י יָדַי֙",
+      "kjvText": "the earth, and created man",
+      "highlightedWord": "and created"
+    },
+    {
+      "reference": "Isaiah 45:18",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 18,
+      "hebrewText": "אָֽמַר־ יְ֠הוָה  בּוֹרֵ֨א   הַשָּׁמַ֜יִם ה֣וּא",
+      "kjvText": "the LORD that created the heavens;",
+      "highlightedWord": "that created"
+    },
+    {
+      "reference": "Isaiah 45:18",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 18,
+      "hebrewText": "לֹא־ תֹ֥הוּ  בְרָאָ֖הּ   לָשֶׁ֣בֶת יְצָרָ֑הּ",
+      "kjvText": "it; he hath established it, he created it not in vain,",
+      "highlightedWord": "it, he created"
+    },
+    {
+      "reference": "Isaiah 48:7",
+      "book": "Isaiah",
+      "chapter": 48,
+      "verse": 7,
+      "hebrewText": "עַתָּ֤ה  נִבְרְאוּ֙   וְלֹ֣א מֵאָ֔ז",
+      "kjvText": "They are created now, and not from the beginning; even before",
+      "highlightedWord": "They are created"
+    },
+    {
+      "reference": "Isaiah 54:16",
+      "book": "Isaiah",
+      "chapter": 54,
+      "verse": 16,
+      "hebrewText": "ק) אָֽנֹכִי֙  בָּרָ֣אתִי   חָרָ֔שׁ נֹפֵ֙חַ֙",
+      "kjvText": "Behold, I have created the smith",
+      "highlightedWord": "Behold, I have created"
+    },
+    {
+      "reference": "Isaiah 54:16",
+      "book": "Isaiah",
+      "chapter": 54,
+      "verse": 16,
+      "hebrewText": "לְמַעֲשֵׂ֑הוּ וְאָנֹכִ֛י  בָּרָ֥אתִי   מַשְׁחִ֖ית לְחַבֵּֽל׃",
+      "kjvText": "for his work; and I have created the waster",
+      "highlightedWord": "and I have created"
+    },
+    {
+      "reference": "Isaiah 57:19",
+      "book": "Isaiah",
+      "chapter": 57,
+      "verse": 19,
+      "hebrewText": "בּוֹרֵ֖א   [נוּב כ]",
+      "kjvText": "I create the fruit of the lips;",
+      "highlightedWord": "I create"
+    },
+    {
+      "reference": "Isaiah 65:17",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 17,
+      "hebrewText": "כִּֽי־ הִנְנִ֥י  בוֹרֵ֛א   שָׁמַ֥יִם חֲדָשִׁ֖ים",
+      "kjvText": "For, behold, I create new heavens",
+      "highlightedWord": "For, behold, I create"
+    },
+    {
+      "reference": "Isaiah 65:18",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 18,
+      "hebrewText": "אֲשֶׁ֖ר אֲנִ֣י  בוֹרֵ֑א   כִּי֩ הִנְנִ֨י",
+      "kjvText": "for ever [in that] which I create: for, behold, I create",
+      "highlightedWord": "[in that] which I create:"
+    },
+    {
+      "reference": "Isaiah 65:18",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 18,
+      "hebrewText": "כִּי֩ הִנְנִ֨י  בוֹרֵ֧א   אֶת־ יְרוּשָׁלִַ֛ם",
+      "kjvText": "[in that] which I create: for, behold, I create Jerusalem",
+      "highlightedWord": "for, behold, I create"
+    },
+    {
+      "reference": "Jeremiah 31:22",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 22,
+      "hebrewText": "הַשּֽׁוֹבֵבָ֑ה כִּֽי־  בָרָ֨א   יְהוָ֤ה חֲדָשָׁה֙",
+      "kjvText": "for the LORD hath created a new thing",
+      "highlightedWord": "hath created"
+    },
+    {
+      "reference": "Ezekiel 21:19",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 19,
+      "hebrewText": "שְׁנֵיהֶ֑ם וְיָ֣ד  בָּרֵ֔א   בְּרֹ֥אשׁ דֶּֽרֶךְ־",
+      "kjvText": "land: and choose thou a place,",
+      "highlightedWord": "and choose"
+    },
+    {
+      "reference": "Ezekiel 21:19",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 19,
+      "hebrewText": "דֶּֽרֶךְ־ עִ֖יר  בָּרֵֽא׃",
+      "kjvText": "thou a place, choose [it] at the head",
+      "highlightedWord": "choose"
+    },
+    {
+      "reference": "Ezekiel 21:30",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 30,
+      "hebrewText": "בִּמְק֧וֹם אֲשֶׁר־  נִבְרֵ֛את   בְּאֶ֥רֶץ מְכֻרוֹתַ֖יִךְ",
+      "kjvText": "thee in the place where thou wast created, in the land",
+      "highlightedWord": "where thou wast created,"
+    },
+    {
+      "reference": "Ezekiel 23:47",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 47,
+      "hebrewText": "אֶ֙בֶן֙ קָהָ֔ל  וּבָרֵ֥א   אוֹתְהֶ֖ן בְּחַרְבוֹתָ֑ם",
+      "kjvText": "them with stones, and dispatch them with their swords;",
+      "highlightedWord": "and dispatch"
+    },
+    {
+      "reference": "Ezekiel 28:13",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 13,
+      "hebrewText": "בָּ֔ךְ בְּי֥וֹם  הִבָּרַאֲךָ֖   כּוֹנָֽנוּ׃",
+      "kjvText": "in thee in the day that thou wast created.",
+      "highlightedWord": "that thou wast created."
+    },
+    {
+      "reference": "Ezekiel 28:15",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 15,
+      "hebrewText": "בִּדְרָכֶ֔יךָ מִיּ֖וֹם  הִבָּֽרְאָ֑ךְ   עַד־ נִמְצָ֥א",
+      "kjvText": "from the day that thou wast created, till iniquity",
+      "highlightedWord": "that thou wast created,"
+    },
+    {
+      "reference": "Amos 4:13",
+      "book": "Amos",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "יוֹצֵ֨ר הָרִ֜ים  וּבֹרֵ֣א   ר֗וּחַ וּמַגִּ֤יד",
+      "kjvText": "the mountains, and createth the wind,",
+      "highlightedWord": "and createth"
+    },
+    {
+      "reference": "Malachi 2:10",
+      "book": "Malachi",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "אֵ֥ל אֶֽחָ֖ד  בְּרָאָ֑נוּ   מַדּ֗וּעַ נִבְגַּד֙",
+      "kjvText": "God created us? why do we deal treacherously",
+      "highlightedWord": "created"
+    }
+  ]
+}

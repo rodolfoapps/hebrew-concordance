@@ -1,0 +1,44 @@
+{
+  "number": "H5504",
+  "lemma": "סַ֫חַר",
+  "translit": "sachar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Proverbs 3:14",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "כִּ֤י ט֣וֹב  סַ֭חְרָהּ   מִסְּחַר־ כָּ֑סֶף",
+      "kjvText": "For the merchandise of it [is] better",
+      "highlightedWord": "For the merchandise"
+    },
+    {
+      "reference": "Proverbs 31:18",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 18,
+      "hebrewText": "כִּי־ ט֣וֹב  סַחְרָ֑הּ   לֹֽא־ יִכְבֶּ֖ה",
+      "kjvText": "She perceiveth that her merchandise [is] good:",
+      "highlightedWord": "that her merchandise"
+    },
+    {
+      "reference": "Isaiah 23:18",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 18,
+      "hebrewText": "וְהָיָ֨ה  סַחְרָ֜הּ   וְאֶתְנַנָּ֗הּ קֹ֚דֶשׁ",
+      "kjvText": "And her merchandise and her hire",
+      "highlightedWord": "And her merchandise"
+    },
+    {
+      "reference": "Isaiah 23:18",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 18,
+      "hebrewText": "יְהוָה֙ יִֽהְיֶ֣ה  סַחְרָ֔הּ   לֶאֱכֹ֥ל לְשָׂבְעָ֖ה",
+      "kjvText": "nor laid up; for her merchandise shall be for them that dwell",
+      "highlightedWord": "for her merchandise"
+    }
+  ]
+}

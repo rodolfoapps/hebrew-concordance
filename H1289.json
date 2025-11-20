@@ -1,0 +1,53 @@
+{
+  "number": "H1289",
+  "lemma": "בְּרַך",
+  "translit": "berak",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:19",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "אֱדַ֙יִן֙ דָּֽנִיֵּ֔אל  בָּרִ֖ךְ   לֶאֱלָ֥הּ שְׁמַיָּֽא׃",
+      "kjvText": "Then Daniel blessed the God of heaven.",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Daniel 2:20",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "דִּֽי־ אֱלָהָא֙  מְבָרַ֔ךְ   מִן־ עָלְמָ֖א",
+      "kjvText": "answered and said, Blessed be the name",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Daniel 3:28",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 28,
+      "hebrewText": "נְבֽוּכַדְנֶצַּ֜ר וְאָמַ֗ר  בְּרִ֤יךְ   אֱלָהֲהוֹן֙ דִּֽי־",
+      "kjvText": "and said, Blessed [be] the God",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Daniel 4:34",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 34,
+      "hebrewText": "(וּלְעִלָּאָה֙ ק)  בָּרְכֵ֔ת   וּלְחַ֥י עָלְמָ֖א",
+      "kjvText": "unto me, and I blessed the most High,",
+      "highlightedWord": "and I blessed"
+    },
+    {
+      "reference": "Daniel 6:10",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "בְיוֹמָ֜א ה֣וּא ׀  בָּרֵ֣ךְ   עַל־ בִּרְכ֗וֹהִי",
+      "kjvText": "Jerusalem, he kneeled upon",
+      "highlightedWord": "he kneeled"
+    }
+  ]
+}

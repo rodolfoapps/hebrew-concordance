@@ -1,0 +1,26 @@
+{
+  "number": "H2906",
+  "lemma": "טוּר",
+  "translit": "tur",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:35",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 35,
+      "hebrewText": "לְצַלְמָ֗א הֲוָ֛ת  לְט֥וּר   רַ֖ב וּמְלָ֥ת",
+      "kjvText": "a great mountain, and filled",
+      "highlightedWord": "mountain,"
+    },
+    {
+      "reference": "Daniel 2:45",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 45,
+      "hebrewText": "חֲזַ֡יְתָ דִּ֣י  מִטּוּרָא֩   אִתְגְּזֶ֨רֶת אֶ֜בֶן",
+      "kjvText": "was cut out of the mountain without",
+      "highlightedWord": "of the mountain"
+    }
+  ]
+}

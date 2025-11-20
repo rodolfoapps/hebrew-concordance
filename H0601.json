@@ -1,0 +1,26 @@
+{
+  "number": "H0601",
+  "lemma": "אֲנָפָה",
+  "translit": "anaphah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:19",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 19,
+      "hebrewText": "וְאֵת֙ הַחֲסִידָ֔ה  הָאֲנָפָ֖ה   לְמִינָ֑הּ וְאֶת־",
+      "kjvText": "And the stork, the heron after her kind,",
+      "highlightedWord": "the heron"
+    },
+    {
+      "reference": "Deuteronomy 14:18",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 18,
+      "hebrewText": "וְהַ֣חֲסִידָ֔ה  וְהָאֲנָפָ֖ה   לְמִינָ֑הּ וְהַדּוּכִיפַ֖ת",
+      "kjvText": "And the stork, and the heron after her kind,",
+      "highlightedWord": "and the heron"
+    }
+  ]
+}

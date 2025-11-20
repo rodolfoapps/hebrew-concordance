@@ -1,0 +1,26 @@
+{
+  "number": "H3016",
+  "lemma": "יָגוֹר",
+  "translit": "yagor",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 22:25",
+      "book": "Jeremiah",
+      "chapter": 22,
+      "verse": 25,
+      "hebrewText": "אֲשֶׁר־ אַתָּ֥ה  יָג֖וֹר   מִפְּנֵיהֶ֑ם וּבְיַ֛ד",
+      "kjvText": "[of them] whose face thou fearest, even into the hand",
+      "highlightedWord": "thou fearest,"
+    },
+    {
+      "reference": "Jeremiah 39:17",
+      "book": "Jeremiah",
+      "chapter": 39,
+      "verse": 17,
+      "hebrewText": "אֲשֶׁר־ אַתָּ֥ה  יָג֖וֹר   מִפְּנֵיהֶֽם׃",
+      "kjvText": "of the men of whom thou [art] afraid.",
+      "highlightedWord": "thou [art] afraid."
+    }
+  ]
+}

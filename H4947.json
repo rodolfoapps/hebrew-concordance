@@ -1,0 +1,35 @@
+{
+  "number": "H4947",
+  "lemma": "מַשְׁקוֹף",
+  "translit": "mashqoph",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 12:7",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "הַמְּזוּזֹ֖ת וְעַל־  הַמַּשְׁק֑וֹף   עַ֚ל הַבָּ֣תִּ֔ים",
+      "kjvText": "side posts and on the upper door post of the houses,",
+      "highlightedWord": "and on the upper door post"
+    },
+    {
+      "reference": "Exodus 12:22",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 22,
+      "hebrewText": "וְהִגַּעְתֶּ֤ם אֶל־  הַמַּשְׁקוֹף֙   וְאֶל־ שְׁתֵּ֣י",
+      "kjvText": "and strike the lintel and the two",
+      "highlightedWord": "the lintel"
+    },
+    {
+      "reference": "Exodus 12:23",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 23,
+      "hebrewText": "הַדָּם֙ עַל־  הַמַּשְׁק֔וֹף   וְעַ֖ל שְׁתֵּ֣י",
+      "kjvText": "the blood upon the lintel, and on the two",
+      "highlightedWord": "upon the lintel,"
+    }
+  ]
+}

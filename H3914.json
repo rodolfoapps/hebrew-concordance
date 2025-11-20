@@ -1,0 +1,35 @@
+{
+  "number": "H3914",
+  "lemma": "לֹיוֹת",
+  "translit": "loyah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 7:29",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 29,
+      "hebrewText": "לַאֲרָי֣וֹת וְלַבָּקָ֔ר  לֹי֖וֹת   מַעֲשֵׂ֥ה מוֹרָֽד׃",
+      "kjvText": "and oxen [were] certain additions made of thin",
+      "highlightedWord": "[were] certain additions"
+    },
+    {
+      "reference": "1 Kings 7:30",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 30,
+      "hebrewText": "מֵעֵ֥בֶר אִ֖ישׁ  לֹיֽוֹת׃",
+      "kjvText": "at the side of every addition.",
+      "highlightedWord": "addition."
+    },
+    {
+      "reference": "1 Kings 7:36",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 36,
+      "hebrewText": "כְּמַֽעַר־ אִ֥ישׁ  וְלֹי֖וֹת   סָבִֽיב׃",
+      "kjvText": "of every one, and additions round about.",
+      "highlightedWord": "and additions"
+    }
+  ]
+}

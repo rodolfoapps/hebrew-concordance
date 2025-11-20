@@ -1,0 +1,26 @@
+{
+  "number": "H3626",
+  "lemma": "כָּל־חֹזֶה",
+  "translit": "Kol-chozeh",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 3:15",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "בֶּן־ כָּל־  חֹזֶה֮   שַׂ֣ר פֶּ֣לֶךְ",
+      "kjvText": "the son of Colhozeh, the ruler",
+      "highlightedWord": "of Colhozeh,"
+    },
+    {
+      "reference": "Nehemiah 11:5",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 5,
+      "hebrewText": "בֶּן־ כָּל־  חֹ֠זֶה   בֶּן־ חֲזָיָ֨ה",
+      "kjvText": "the son of Colhozeh, the son",
+      "highlightedWord": "of Colhozeh,"
+    }
+  ]
+}

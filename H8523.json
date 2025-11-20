@@ -1,0 +1,26 @@
+{
+  "number": "H8523",
+  "lemma": "תַּלְתִּי",
+  "translit": "telithay",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:39",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 39,
+      "hebrewText": "[תְלִיתָיָא כ]  (תְלִיתָאָ֤ה   ק) אָחֳרִי֙",
+      "kjvText": "and another third kingdom",
+      "highlightedWord": "third"
+    },
+    {
+      "reference": "Daniel 5:7",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "עַֽל־ צַוְּארֵ֔הּ  וְתַלְתִּ֥י   בְמַלְכוּתָ֖א יִשְׁלַֽט׃",
+      "kjvText": "his neck, and shall be the third ruler",
+      "highlightedWord": "and shall be the third"
+    }
+  ]
+}

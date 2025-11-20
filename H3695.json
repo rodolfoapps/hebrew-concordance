@@ -1,0 +1,26 @@
+{
+  "number": "H3695",
+  "lemma": "כַּסְלֻחִים",
+  "translit": "Kasluchim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:14",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "פַּתְרֻסִ֞ים וְאֶת־  כַּסְלֻחִ֗ים   אֲשֶׁ֨ר יָצְא֥וּ",
+      "kjvText": "And Pathrusim, and Casluhim, (out of whom came",
+      "highlightedWord": "and Casluhim,"
+    },
+    {
+      "reference": "1 Chronicles 1:12",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "פַּתְרֻסִ֞ים וְאֶת־  כַּסְלֻחִ֗ים   אֲשֶׁ֨ר יָצְא֥וּ",
+      "kjvText": "And Pathrusim, and Casluhim, (of whom came",
+      "highlightedWord": "and Casluhim,"
+    }
+  ]
+}

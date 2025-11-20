@@ -1,0 +1,26 @@
+{
+  "number": "H3217",
+  "lemma": "יַלֶּ֫פֶת",
+  "translit": "yallepheth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 21:20",
+      "book": "Leviticus",
+      "chapter": 21,
+      "verse": 20,
+      "hebrewText": "גָרָב֙ א֣וֹ  יַלֶּ֔פֶת   א֖וֹ מְר֥וֹחַ",
+      "kjvText": "or be scurvy, or scabbed, or hath his stones",
+      "highlightedWord": "or scabbed,"
+    },
+    {
+      "reference": "Leviticus 22:22",
+      "book": "Leviticus",
+      "chapter": 22,
+      "verse": 22,
+      "hebrewText": "גָרָב֙ א֣וֹ  יַלֶּ֔פֶת   לֹא־ תַקְרִ֥יבוּ",
+      "kjvText": "or scurvy, or scabbed, ye shall not offer",
+      "highlightedWord": "or scabbed,"
+    }
+  ]
+}

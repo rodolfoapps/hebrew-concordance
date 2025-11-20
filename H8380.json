@@ -1,0 +1,44 @@
+{
+  "number": "H8380",
+  "lemma": "תְאוֹמִים",
+  "translit": "taom",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 25:24",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 24,
+      "hebrewText": "לָלֶ֑דֶת וְהִנֵּ֥ה  תוֹמִ֖ם   בְּבִטְנָֽהּ׃",
+      "kjvText": "were fulfilled, behold, [there were] twins in her womb.",
+      "highlightedWord": "behold, [there were] twins"
+    },
+    {
+      "reference": "Genesis 38:27",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 27,
+      "hebrewText": "לִדְתָּ֑הּ וְהִנֵּ֥ה  תְאוֹמִ֖ים   בְּבִטְנָֽהּ׃",
+      "kjvText": "of her travail, that, behold, twins [were] in her womb.",
+      "highlightedWord": "that, behold, twins"
+    },
+    {
+      "reference": "Songs 4:5",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "כִּשְׁנֵ֥י עֳפָרִ֖ים  תְּאוֹמֵ֣י   צְבִיָּ֑ה הָרוֹעִ֖ים",
+      "kjvText": "roes that are twins, which feed",
+      "highlightedWord": "that are twins,"
+    },
+    {
+      "reference": "Songs 7:3",
+      "book": "Songs",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "כִּשְׁנֵ֥י עֳפָרִ֖ים  תָּאֳמֵ֥י   צְבִיָּֽה׃",
+      "kjvText": "young roes [that are] twins.",
+      "highlightedWord": "[that are] twins."
+    }
+  ]
+}

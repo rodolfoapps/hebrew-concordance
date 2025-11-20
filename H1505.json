@@ -1,0 +1,62 @@
+{
+  "number": "H1505",
+  "lemma": "גְּזַר",
+  "translit": "gezar",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:27",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 27,
+      "hebrewText": "אָֽשְׁפִ֗ין חַרְטֻמִּין֙  גָּזְרִ֔ין   יָכְלִ֖ין לְהַֽחֲוָיָ֥ה",
+      "kjvText": "the magicians, the soothsayers, shew",
+      "highlightedWord": "the soothsayers,"
+    },
+    {
+      "reference": "Daniel 2:34",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 34,
+      "hebrewText": "עַ֠ד דִּ֣י  הִתְגְּזֶ֤רֶת   אֶ֙בֶן֙ דִּי־",
+      "kjvText": "that a stone was cut out without",
+      "highlightedWord": "was cut out"
+    },
+    {
+      "reference": "Daniel 2:45",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 45,
+      "hebrewText": "דִּ֣י מִטּוּרָא֩  אִתְגְּזֶ֨רֶת   אֶ֜בֶן דִּי־",
+      "kjvText": "that the stone was cut out of the mountain",
+      "highlightedWord": "was cut out"
+    },
+    {
+      "reference": "Daniel 4:7",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "(כַּשְׂדָּאֵ֖י ק)  וְגָזְרַיָּ֑א   וְחֶלְמָ֗א אָמַ֤ר",
+      "kjvText": "the Chaldeans, and the soothsayers: and I",
+      "highlightedWord": "and the soothsayers:"
+    },
+    {
+      "reference": "Daniel 5:7",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "(כַּשְׂדָּאֵ֖י ק)  וְגָזְרַיָּ֑א   עָנֵ֨ה מַלְכָּ֜א",
+      "kjvText": "the Chaldeans, and the soothsayers. [And] the king",
+      "highlightedWord": "and the soothsayers."
+    },
+    {
+      "reference": "Daniel 5:11",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "אָֽשְׁפִ֗ין כַּשְׂדָּאִין֙  גָּזְרִ֔ין   הֲקִימֵ֖הּ אֲב֥וּךְ",
+      "kjvText": "Chaldeans, [and] soothsayers;",
+      "highlightedWord": "[and] soothsayers;"
+    }
+  ]
+}

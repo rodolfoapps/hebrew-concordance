@@ -1,0 +1,35 @@
+{
+  "number": "H3562",
+  "lemma": "כָּונַנְיָ֫הוּ",
+  "translit": "Konanyahu",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 31:12",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 12,
+      "hebrewText": "[כֹּונַנְיָהוּ כ]  (כָּֽנַנְיָ֣הוּ   ק) הַלֵּוִ֔י",
+      "kjvText": "[things] faithfully: over which Cononiah the Levite",
+      "highlightedWord": "over which Cononiah"
+    },
+    {
+      "reference": "2 Chronicles 31:13",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 13,
+      "hebrewText": "[כָּונַנְיָהוּ כ]  (כָּֽנַנְיָ֙הוּ֙   ק) וְשִׁמְעִ֣י",
+      "kjvText": "under the hand of Cononiah and Shimei",
+      "highlightedWord": "of Cononiah"
+    },
+    {
+      "reference": "2 Chronicles 35:9",
+      "book": "2 Chronicles",
+      "chapter": 35,
+      "verse": 9,
+      "hebrewText": "[וְכָונַנְיָהוּ כ]  (וְ֠כָֽנַנְיָהוּ   ק) וּשְׁמַֽעְיָ֨הוּ",
+      "kjvText": "Conaniah also, and Shemaiah",
+      "highlightedWord": "Conaniah"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H1923",
+  "lemma": "הַדְרָה",
+  "translit": "hadar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:30",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 30,
+      "hebrewText": "חִסְנִ֖י וְלִיקָ֥ר  הַדְרִֽי׃",
+      "kjvText": "and for the honour of my majesty?",
+      "highlightedWord": "of my majesty?"
+    },
+    {
+      "reference": "Daniel 4:36",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 36,
+      "hebrewText": "וְלִיקַ֨ר מַלְכוּתִ֜י  הַדְרִ֤י   וְזִוִי֙ יְת֣וּב",
+      "kjvText": "of my kingdom, mine honour and brightness",
+      "highlightedWord": "mine honour"
+    },
+    {
+      "reference": "Daniel 5:18",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 18,
+      "hebrewText": "וּרְבוּתָא֙ וִיקָרָ֣א  וְהַדְרָ֔ה   יְהַ֖ב לִנְבֻכַדְנֶצַּ֥ר",
+      "kjvText": "and majesty, and glory, and honour:",
+      "highlightedWord": "and honour:"
+    }
+  ]
+}

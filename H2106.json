@@ -1,0 +1,26 @@
+{
+  "number": "H2106",
+  "lemma": "זָוִיּוֹת",
+  "translit": "zavith",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 144:12",
+      "book": "Psalm",
+      "chapter": 144,
+      "verse": 12,
+      "hebrewText": "בִּֽנְעוּרֵ֫יהֶ֥ם בְּנוֹתֵ֥ינוּ  כְזָוִיֹּ֑ת   מְ֝חֻטָּב֗וֹת תַּבְנִ֥ית",
+      "kjvText": "[that] our daughters [may be] as corner stones, polished",
+      "highlightedWord": "[may be] as corner stones,"
+    },
+    {
+      "reference": "Zechariah 9:15",
+      "book": "Zechariah",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "וּמָֽלְאוּ֙ כַּמִּזְרָ֔ק  כְּזָוִיּ֖וֹת   מִזְבֵּֽחַ׃",
+      "kjvText": "like bowls, [and] as the corners of the altar.",
+      "highlightedWord": "[and] as the corners"
+    }
+  ]
+}

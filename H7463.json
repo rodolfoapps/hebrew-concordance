@@ -1,0 +1,35 @@
+{
+  "number": "H7463",
+  "lemma": "רֵעֶה",
+  "translit": "re'eh",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 15:37",
+      "book": "2 Samuel",
+      "chapter": 15,
+      "verse": 37,
+      "hebrewText": "וַיָּבֹ֥א חוּשַׁ֛י  רֵעֶ֥ה   דָוִ֖ד הָעִ֑יר",
+      "kjvText": "David's friend came",
+      "highlightedWord": "friend"
+    },
+    {
+      "reference": "2 Samuel 16:16",
+      "book": "2 Samuel",
+      "chapter": 16,
+      "verse": 16,
+      "hebrewText": "חוּשַׁ֧י הָאַרְכִּ֛י  רֵעֶ֥ה   דָוִ֖ד אֶל־",
+      "kjvText": "David's friend, was come",
+      "highlightedWord": "friend,"
+    },
+    {
+      "reference": "1 Kings 4:5",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "נָתָ֛ן כֹּהֵ֖ן  רֵעֶ֥ה   הַמֶּֽלֶךְ׃",
+      "kjvText": "[and] the king's friend:",
+      "highlightedWord": "friend:"
+    }
+  ]
+}

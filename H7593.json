@@ -1,0 +1,62 @@
+{
+  "number": "H7593",
+  "lemma": "שְׁאֵל",
+  "translit": "sheel",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:9",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 9,
+      "hebrewText": "אֱדַ֗יִן  שְׁאֵ֙לְנָא֙   לְשָׂבַיָּ֣א אִלֵּ֔ךְ",
+      "kjvText": "Then asked we those elders,",
+      "highlightedWord": "asked"
+    },
+    {
+      "reference": "Ezra 5:10",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "וְאַ֧ף שְׁמָהָתְהֹ֛ם  שְׁאֵ֥לְנָא   לְּהֹ֖ם לְהוֹדָעוּתָ֑ךְ",
+      "kjvText": "We asked their names also,",
+      "highlightedWord": "We asked"
+    },
+    {
+      "reference": "Ezra 7:21",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 21,
+      "hebrewText": "כָל־ דִּ֣י  יִ֠שְׁאֲלֶנְכוֹן   עֶזְרָ֨א כָהֲנָ֜ה",
+      "kjvText": "of heaven, shall require of you, it be done",
+      "highlightedWord": "shall require"
+    },
+    {
+      "reference": "Daniel 2:10",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "כִדְנָה֙ לָ֣א  שְׁאֵ֔ל   לְכָל־ חַרְטֹּ֖ם",
+      "kjvText": "nor ruler, [that] asked such",
+      "highlightedWord": "[that] asked"
+    },
+    {
+      "reference": "Daniel 2:11",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "דִֽי־ מַלְכָּ֤ה  שָׁאֵל֙   יַקִּירָ֔ה וְאָחֳרָן֙",
+      "kjvText": "that the king requireth, and there is",
+      "highlightedWord": "requireth,"
+    },
+    {
+      "reference": "Daniel 2:27",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 27,
+      "hebrewText": "דִּֽי־ מַלְכָּ֣א  שָׁאֵ֔ל   לָ֧א חַכִּימִ֣ין",
+      "kjvText": "which the king hath demanded cannot",
+      "highlightedWord": "hath demanded"
+    }
+  ]
+}

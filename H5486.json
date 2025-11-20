@@ -1,0 +1,53 @@
+{
+  "number": "H5486",
+  "lemma": "סוּף",
+  "translit": "suph",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Esther 9:28",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 28,
+      "hebrewText": "וְזִכְרָ֖ם לֹא־  יָס֥וּף   מִזַּרְעָֽם׃ ס",
+      "kjvText": "nor the memorial of them perish from their seed.",
+      "highlightedWord": "of them perish"
+    },
+    {
+      "reference": "Psalm 73:19",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 19,
+      "hebrewText": "לְשַׁמָּ֣ה כְרָ֑גַע  סָ֥פוּ   תַ֝֗מּוּ מִן־",
+      "kjvText": "as in a moment! they are utterly consumed",
+      "highlightedWord": "they are utterly"
+    },
+    {
+      "reference": "Isaiah 66:17",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 17,
+      "hebrewText": "וְהָעַכְבָּ֑ר יַחְדָּ֥ו  יָסֻ֖פוּ   נְאֻם־ יְהוָֽה׃",
+      "kjvText": "and the mouse, shall be consumed together,",
+      "highlightedWord": "shall be consumed"
+    },
+    {
+      "reference": "Jeremiah 8:13",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "אָסֹ֥ף  אֲסִיפֵ֖ם   נְאֻם־ יְהֹוָ֑ה",
+      "kjvText": "I will surely consume them, saith",
+      "highlightedWord": "consume"
+    },
+    {
+      "reference": "Amos 3:15",
+      "book": "Amos",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "בָּתֵּ֣י הַשֵּׁ֗ן  וְסָפ֛וּ   בָּתִּ֥ים רַבִּ֖ים",
+      "kjvText": "houses shall have an end, saith",
+      "highlightedWord": "shall have an end,"
+    }
+  ]
+}

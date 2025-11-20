@@ -1,0 +1,35 @@
+{
+  "number": "H8299",
+  "lemma": "שָׂרִיגִים",
+  "translit": "sarig",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 40:10",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 10,
+      "hebrewText": "וּבַגֶּ֖פֶן שְׁלֹשָׁ֣ה  שָׂרִיגִ֑ם   וְהִ֤יא כְפֹרַ֙חַת֙",
+      "kjvText": "[were] three branches: and it [was] as though it budded,",
+      "highlightedWord": "branches:"
+    },
+    {
+      "reference": "Genesis 40:12",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 12,
+      "hebrewText": "פִּתְרֹנ֑וֹ שְׁלֹ֙שֶׁת֙  הַשָּׂ֣רִגִ֔ים   שְׁלֹ֥שֶׁת יָמִ֖ים",
+      "kjvText": "of it: The three branches [are] three",
+      "highlightedWord": "branches"
+    },
+    {
+      "reference": "Joel 1:7",
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "וְהִשְׁלִ֔יךְ הִלְבִּ֖ינוּ  שָׂרִיגֶֽיהָ׃",
+      "kjvText": "and cast [it] away; the branches thereof are made white.",
+      "highlightedWord": "the branches"
+    }
+  ]
+}

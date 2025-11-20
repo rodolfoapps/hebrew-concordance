@@ -1,0 +1,26 @@
+{
+  "number": "H7940",
+  "lemma": "שָׂכָר",
+  "translit": "Sakar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 11:35",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 35,
+      "hebrewText": "אֲחִיאָ֧ם בֶּן־  שָׂכָ֛ר   הַהֲרָרִ֖י אֱלִיפַ֥ל",
+      "kjvText": "the son of Sacar the Hararite,",
+      "highlightedWord": "of Sacar"
+    },
+    {
+      "reference": "1 Chronicles 26:4",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 4,
+      "hebrewText": "יוֹאָ֤ח הַשְּׁלִשִׁי֙  וְשָׂכָ֣ר   הָרְבִיעִ֔י וּנְתַנְאֵ֖ל",
+      "kjvText": "the third, and Sacar the fourth,",
+      "highlightedWord": "and Sacar"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H5403",
+  "lemma": "נְשַׁר",
+  "translit": "neshar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:33",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 33,
+      "hebrewText": "דִּ֥י שַׂעְרֵ֛הּ  כְּנִשְׁרִ֥ין   רְבָ֖ה וְטִפְר֥וֹהִי",
+      "kjvText": "were grown like eagles' [feathers], and his nails",
+      "highlightedWord": "like eagles'"
+    },
+    {
+      "reference": "Daniel 7:4",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "וְגַפִּ֥ין דִּֽי־  נְשַׁ֖ר   לַ֑הּ חָזֵ֣ה",
+      "kjvText": "[was] like a lion, and had eagle's wings:",
+      "highlightedWord": "and had eagle's"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H8570",
+  "lemma": "תְּנוּבָה",
+  "translit": "tenubah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 32:13",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 13,
+      "hebrewText": "אָ֔רֶץ וַיֹּאכַ֖ל  תְּנוּבֹ֣ת   שָׂדָ֑י וַיֵּנִקֵ֤הֽוּ",
+      "kjvText": "that he might eat the increase of the fields;",
+      "highlightedWord": "the increase"
+    },
+    {
+      "reference": "Judges 9:11",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 11,
+      "hebrewText": "מָתְקִ֔י וְאֶת־  תְּנוּבָתִ֖י   הַטּוֹבָ֑ה וְהָ֣לַכְתִּ֔י",
+      "kjvText": "and my good fruit, and go",
+      "highlightedWord": "fruit,"
+    },
+    {
+      "reference": "Isaiah 27:6",
+      "book": "Isaiah",
+      "chapter": 27,
+      "verse": 6,
+      "hebrewText": "פְנֵי־ תֵבֵ֖ל  תְּנוּבָֽה׃   ס",
+      "kjvText": "the face of the world with fruit.",
+      "highlightedWord": "with fruit."
+    },
+    {
+      "reference": "Lamentations 4:9",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "יָז֙וּבוּ֙ מְדֻקָּרִ֔ים  מִתְּנוּבֹ֖ת   שָׂדָֽי׃ ס",
+      "kjvText": "stricken through for [want of] the fruits of the field.",
+      "highlightedWord": "through for [want of] the fruits"
+    },
+    {
+      "reference": "Ezekiel 36:30",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 30,
+      "hebrewText": "פְּרִ֣י הָעֵ֔ץ  וּתְנוּבַ֖ת   הַשָּׂדֶ֑ה לְמַ֗עַן",
+      "kjvText": "of the tree, and the increase of the field,",
+      "highlightedWord": "and the increase"
+    }
+  ]
+}

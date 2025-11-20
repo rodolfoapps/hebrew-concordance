@@ -1,0 +1,26 @@
+{
+  "number": "H6520",
+  "lemma": "פְּרָזוֹן",
+  "translit": "perazon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 5:7",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "חָדְל֧וּ  פְרָז֛וֹן   בְּיִשְׂרָאֵ֖ל חָדֵ֑לּוּ",
+      "kjvText": "[The inhabitants of] the villages ceased,",
+      "highlightedWord": "[The inhabitants of] the villages"
+    },
+    {
+      "reference": "Judges 5:11",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "יְהוָ֔ה צִדְקֹ֥ת  פִּרְזֹנ֖וֹ   בְּיִשְׂרָאֵ֑ל אָ֛ז",
+      "kjvText": "[even] the righteous acts [toward the inhabitants] of his villages in Israel:",
+      "highlightedWord": "[toward the inhabitants] of his villages"
+    }
+  ]
+}

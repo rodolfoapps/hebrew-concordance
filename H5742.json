@@ -1,0 +1,44 @@
+{
+  "number": "H5742",
+  "lemma": "עֲדָשִׁים",
+  "translit": "adashah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 25:34",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 34,
+      "hebrewText": "לֶ֚חֶם וּנְזִ֣יד  עֲדָשִׁ֔ים   וַיֹּ֣אכַל וַיֵּ֔שְׁתְּ",
+      "kjvText": "and pottage of lentiles; and he did eat",
+      "highlightedWord": "of lentiles;"
+    },
+    {
+      "reference": "2 Samuel 17:28",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 28,
+      "hebrewText": "וְקָלִ֑י וּפ֥וֹל  וַעֲדָשִׁ֖ים   וְקָלִֽי׃",
+      "kjvText": "[corn], and beans, and lentiles, and parched",
+      "highlightedWord": "and lentiles,"
+    },
+    {
+      "reference": "2 Samuel 23:11",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 11,
+      "hebrewText": "הַשָּׂדֶה֙ מְלֵאָ֣ה  עֲדָשִׁ֔ים   וְהָעָ֥ם נָ֖ס",
+      "kjvText": "full of lentiles: and the people",
+      "highlightedWord": "of lentiles:"
+    },
+    {
+      "reference": "Ezekiel 4:9",
+      "book": "Ezekiel",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "וּ֠שְׂעֹרִים וּפ֨וֹל  וַעֲדָשִׁ֜ים   וְדֹ֣חַן וְכֻסְּמִ֗ים",
+      "kjvText": "and beans, and lentiles, and millet,",
+      "highlightedWord": "and lentiles,"
+    }
+  ]
+}

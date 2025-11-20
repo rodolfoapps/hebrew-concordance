@@ -1,0 +1,26 @@
+{
+  "number": "H1024",
+  "lemma": "בֵּית",
+  "translit": "Beth Hammarkaboth or Beth Markaboth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 19:5",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "וְצִֽקְלַ֥ג וּבֵית־  הַמַּרְכָּב֖וֹת   וַחֲצַ֥ר סוּסָֽה׃",
+      "kjvText": "And Ziklag, and Bethmarcaboth, and Hazarsusah,",
+      "highlightedWord": "and Bethmarcaboth,"
+    },
+    {
+      "reference": "1 Chronicles 4:31",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 31,
+      "hebrewText": "וּבְבֵ֤ית  מַרְכָּבוֹת֙   וּבַחֲצַ֣ר סוּסִ֔ים",
+      "kjvText": "And at Bethmarcaboth, and Hazarsusim,",
+      "highlightedWord": "And at Bethmarcaboth,"
+    }
+  ]
+}

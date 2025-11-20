@@ -1,0 +1,26 @@
+{
+  "number": "H0600",
+  "lemma": "אַנְפַּ֫יִם",
+  "translit": "anaph",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:46",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 46,
+      "hebrewText": "נְפַ֣ל עַל־  אַנְפּ֔וֹהִי   וּלְדָנִיֵּ֖אל סְגִ֑ד",
+      "kjvText": "upon his face, and worshipped",
+      "highlightedWord": "his face,"
+    },
+    {
+      "reference": "Daniel 3:19",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "חֱמָ֗א וּצְלֵ֤ם  אַנְפּ֙וֹהִי֙   [אֶשְׁתַּנּוּ כ]",
+      "kjvText": "and the form of his visage was changed",
+      "highlightedWord": "of his visage"
+    }
+  ]
+}

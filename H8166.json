@@ -1,0 +1,26 @@
+{
+  "number": "H8166",
+  "lemma": "שְׂעִירַת",
+  "translit": "seirah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 4:28",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 28,
+      "hebrewText": "וְהֵבִ֨יא קָרְבָּנ֜וֹ  שְׂעִירַ֤ת   עִזִּים֙ תְּמִימָ֣ה",
+      "kjvText": "his offering, a kid of the goats,",
+      "highlightedWord": "a kid"
+    },
+    {
+      "reference": "Leviticus 5:6",
+      "book": "Leviticus",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "כִּשְׂבָּ֛ה אֽוֹ־  שְׂעִירַ֥ת   עִזִּ֖ים לְחַטָּ֑את",
+      "kjvText": "a lamb or a kid of the goats,",
+      "highlightedWord": "or a kid"
+    }
+  ]
+}

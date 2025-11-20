@@ -1,0 +1,44 @@
+{
+  "number": "H3546",
+  "lemma": "כְּהַל",
+  "translit": "kehal",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:26",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 26,
+      "hebrewText": "(הַֽאִיתָ֣ךְ ק)  כָּהֵ֗ל   לְהוֹדָעֻתַ֛נִי חֶלְמָ֥א",
+      "kjvText": "Art thou able to make known",
+      "highlightedWord": "thou able"
+    },
+    {
+      "reference": "Daniel 4:18",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 18,
+      "hebrewText": "(וְאַ֣נְתְּ ק)  כָּהֵ֔ל   דִּ֛י רֽוּחַ־",
+      "kjvText": "but thou [art] able; for the spirit",
+      "highlightedWord": "[art] able;"
+    },
+    {
+      "reference": "Daniel 5:8",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "מַלְכָּ֑א וְלָֽא־  כָהֲלִ֤ין   כְּתָבָא֙ לְמִקְרֵ֔א",
+      "kjvText": "wise [men]: but they could not",
+      "highlightedWord": "[men]: but they could"
+    },
+    {
+      "reference": "Daniel 5:15",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "לְהוֹדָעֻתַ֑נִי וְלָֽא־  כָהֲלִ֥ין   פְּשַֽׁר־ מִלְּתָ֖א",
+      "kjvText": "unto me the interpretation thereof: but they could not",
+      "highlightedWord": "thereof: but they could"
+    }
+  ]
+}

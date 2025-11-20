@@ -1,0 +1,44 @@
+{
+  "number": "H6892",
+  "lemma": "קֵא",
+  "translit": "qe",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Proverbs 26:11",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 11,
+      "hebrewText": "שָׁ֣ב עַל־  קֵא֑וֹ   כְּ֝סִ֗יל שׁוֹנֶ֥ה",
+      "kjvText": "returneth to his vomit, [so] a fool",
+      "highlightedWord": "to his vomit,"
+    },
+    {
+      "reference": "Isaiah 19:14",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 14,
+      "hebrewText": "כְּהִתָּע֥וֹת שִׁכּ֖וֹר  בְּקִיאֽוֹ׃",
+      "kjvText": "[man] staggereth in his vomit.",
+      "highlightedWord": "in his vomit."
+    },
+    {
+      "reference": "Isaiah 28:8",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 8,
+      "hebrewText": "שֻׁלְחָנ֔וֹת מָלְא֖וּ  קִ֣יא   צֹאָ֑ה בְּלִ֖י",
+      "kjvText": "are full of vomit [and] filthiness,",
+      "highlightedWord": "of vomit"
+    },
+    {
+      "reference": "Jeremiah 48:26",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 26,
+      "hebrewText": "וְסָפַ֤ק מוֹאָב֙  בְּקִיא֔וֹ   וְהָיָ֥ה לִשְׂחֹ֖ק",
+      "kjvText": "also shall wallow in his vomit, and he also shall be in derision.",
+      "highlightedWord": "in his vomit,"
+    }
+  ]
+}

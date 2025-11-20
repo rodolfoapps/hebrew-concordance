@@ -1,0 +1,35 @@
+{
+  "number": "H3698",
+  "lemma": "כֻּסְּמִים",
+  "translit": "kussemeth",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 9:32",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 32,
+      "hebrewText": "וְהַחִטָּ֥ה  וְהַכֻּסֶּ֖מֶת   לֹ֣א נֻכּ֑וּ",
+      "kjvText": "But the wheat and the rie were not smitten:",
+      "highlightedWord": "and the rie"
+    },
+    {
+      "reference": "Isaiah 28:25",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 25,
+      "hebrewText": "וּשְׂעֹרָ֣ה נִסְמָ֔ן  וְכֻסֶּ֖מֶת   גְּבֻלָתֽוֹ׃",
+      "kjvText": "barley and the rie in their place?",
+      "highlightedWord": "and the rie"
+    },
+    {
+      "reference": "Ezekiel 4:9",
+      "book": "Ezekiel",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "וַעֲדָשִׁ֜ים וְדֹ֣חַן  וְכֻסְּמִ֗ים   וְנָתַתָּ֤ה אוֹתָם֙",
+      "kjvText": "and millet, and fitches, and put",
+      "highlightedWord": "and fitches,"
+    }
+  ]
+}

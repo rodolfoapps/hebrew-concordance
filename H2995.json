@@ -1,0 +1,26 @@
+{
+  "number": "H2995",
+  "lemma": "יַבְנְאֵל",
+  "translit": "Yabneel",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:11",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 11,
+      "hebrewText": "הַֽבַּעֲלָ֖ה וְיָצָ֣א  יַבְנְאֵ֑ל   וְהָי֛וּ תֹּצְא֥וֹת",
+      "kjvText": "and went out unto Jabneel; and the goings out",
+      "highlightedWord": "unto Jabneel;"
+    },
+    {
+      "reference": "Joshua 19:33",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 33,
+      "hebrewText": "וַאֲדָמִ֥י הַנֶּ֛קֶב  וְיַבְנְאֵ֖ל   עַד־ לַקּ֑וּם",
+      "kjvText": "Nekeb, and Jabneel, unto Lakum;",
+      "highlightedWord": "and Jabneel,"
+    }
+  ]
+}

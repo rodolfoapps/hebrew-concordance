@@ -1,0 +1,35 @@
+{
+  "number": "H4017",
+  "lemma": "מִבְשָׂם",
+  "translit": "Mibsam",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 25:13",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 13,
+      "hebrewText": "וְקֵדָ֥ר וְאַדְבְּאֵ֖ל  וּמִבְשָֽׂם׃",
+      "kjvText": "and Kedar, and Adbeel, and Mibsam,",
+      "highlightedWord": "and Mibsam,"
+    },
+    {
+      "reference": "1 Chronicles 1:29",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 29,
+      "hebrewText": "וְקֵדָ֥ר וְאַדְבְּאֵ֖ל  וּמִבְשָֽׂם׃",
+      "kjvText": "then Kedar, and Adbeel, and Mibsam,",
+      "highlightedWord": "and Mibsam,"
+    },
+    {
+      "reference": "1 Chronicles 4:25",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 25,
+      "hebrewText": "שַׁלֻּ֥ם בְּנ֛וֹ  מִבְשָׂ֥ם   בְּנ֖וֹ מִשְׁמָ֥ע",
+      "kjvText": "his son, Mibsam his son,",
+      "highlightedWord": "Mibsam"
+    }
+  ]
+}

@@ -1,0 +1,845 @@
+{
+  "number": "H8057",
+  "lemma": "שִׂמְחָה",
+  "translit": "simchah",
+  "totalOccurrences": 93,
+  "occurrences": [
+    {
+      "reference": "Genesis 31:27",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 27,
+      "hebrewText": "לִּ֔י וָֽאֲשַׁלֵּחֲךָ֛  בְּשִׂמְחָ֥ה   וּבְשִׁרִ֖ים בְּתֹ֥ף",
+      "kjvText": "me, that I might have sent thee away with mirth, and with songs,",
+      "highlightedWord": "with mirth,"
+    },
+    {
+      "reference": "Numbers 10:10",
+      "book": "Numbers",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "וּבְי֨וֹם  שִׂמְחַתְכֶ֥ם   וּֽבְמוֹעֲדֵיכֶם֮ וּבְרָאשֵׁ֣י",
+      "kjvText": "Also in the day of your gladness, and in your solemn days,",
+      "highlightedWord": "of your gladness,"
+    },
+    {
+      "reference": "Deuteronomy 28:47",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 47,
+      "hebrewText": "יְהוָ֣ה אֱלֹהֶ֔יךָ  בְּשִׂמְחָ֖ה   וּבְט֣וּב לֵבָ֑ב",
+      "kjvText": "thy God with joyfulness, and with gladness",
+      "highlightedWord": "with joyfulness,"
+    },
+    {
+      "reference": "Judges 16:23",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 23,
+      "hebrewText": "לְדָג֥וֹן אֱלֹהֵיהֶ֖ם  וּלְשִׂמְחָ֑ה   וַיֹּ֣אמְר֔וּ נָתַ֤ן",
+      "kjvText": "their god, and to rejoice: for they said,",
+      "highlightedWord": "and to rejoice:"
+    },
+    {
+      "reference": "1 Samuel 18:6",
+      "book": "1 Samuel",
+      "chapter": 18,
+      "verse": 6,
+      "hebrewText": "הַמֶּ֑לֶךְ בְּתֻפִּ֥ים  בְּשִׂמְחָ֖ה   וּבְשָׁלִשִֽׁים׃",
+      "kjvText": "with tabrets, with joy, and with instruments",
+      "highlightedWord": "with joy,"
+    },
+    {
+      "reference": "2 Samuel 6:12",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "עִ֥יר דָּוִ֖ד  בְּשִׂמְחָֽה׃",
+      "kjvText": "into the city of David with gladness.",
+      "highlightedWord": "with gladness."
+    },
+    {
+      "reference": "1 Kings 1:40",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 40,
+      "hebrewText": "בַּחֲלִלִ֔ים וּשְׂמֵחִ֖ים  שִׂמְחָ֣ה   גְדוֹלָ֑ה וַתִּבָּקַ֥ע",
+      "kjvText": "with great joy, so that the earth",
+      "highlightedWord": "joy,"
+    },
+    {
+      "reference": "1 Chronicles 12:40",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 40,
+      "hebrewText": "לָרֹ֑ב כִּ֥י  שִׂמְחָ֖ה   בְּיִשְׂרָאֵֽל׃ פ",
+      "kjvText": "abundantly: for [there was] joy in Israel.",
+      "highlightedWord": "for [there was] joy"
+    },
+    {
+      "reference": "1 Chronicles 15:16",
+      "book": "1 Chronicles",
+      "chapter": 15,
+      "verse": 16,
+      "hebrewText": "לְהָרִֽים־ בְּק֖וֹל  לְשִׂמְחָֽה׃   פ",
+      "kjvText": "by lifting up the voice with joy.",
+      "highlightedWord": "with joy."
+    },
+    {
+      "reference": "1 Chronicles 15:25",
+      "book": "1 Chronicles",
+      "chapter": 15,
+      "verse": 25,
+      "hebrewText": "עֹבֵֽד־ אֱדֹ֖ם  בְּשִׂמְחָֽה׃   ס",
+      "kjvText": "out of the house of Obededom with joy.",
+      "highlightedWord": "with joy."
+    },
+    {
+      "reference": "1 Chronicles 29:9",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 9,
+      "hebrewText": "הַמֶּ֔לֶךְ שָׂמַ֖ח  שִׂמְחָ֥ה   גְדוֹלָֽה׃ פ",
+      "kjvText": "also rejoiced with great joy.",
+      "highlightedWord": "joy."
+    },
+    {
+      "reference": "1 Chronicles 29:17",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 17,
+      "hebrewText": "פֹ֔ה רָאִ֥יתִי  בְשִׂמְחָ֖ה   לְהִֽתְנַדֶּב־ לָֽךְ׃",
+      "kjvText": "all these things: and now have I seen with joy thy people,",
+      "highlightedWord": "with joy"
+    },
+    {
+      "reference": "1 Chronicles 29:22",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 22,
+      "hebrewText": "בַּיּ֥וֹם הַה֖וּא  בְּשִׂמְחָ֣ה   גְדוֹלָ֑ה וַיַּמְלִ֤יכוּ",
+      "kjvText": "with great gladness. And they made Solomon",
+      "highlightedWord": "gladness."
+    },
+    {
+      "reference": "2 Chronicles 20:27",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 27,
+      "hebrewText": "אֶל־ יְרוּשָׁלִַ֖ם  בְּשִׂמְחָ֑ה   כִּֽי־ שִׂמְּחָ֥ם",
+      "kjvText": "to Jerusalem with joy; for the LORD",
+      "highlightedWord": "with joy;"
+    },
+    {
+      "reference": "2 Chronicles 23:18",
+      "book": "2 Chronicles",
+      "chapter": 23,
+      "verse": 18,
+      "hebrewText": "בְּתוֹרַ֥ת מֹשֶׁ֖ה  בְּשִׂמְחָ֣ה   וּבְשִׁ֑יר עַ֖ל",
+      "kjvText": "of Moses, with rejoicing and with singing,",
+      "highlightedWord": "with rejoicing"
+    },
+    {
+      "reference": "2 Chronicles 29:30",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 30,
+      "hebrewText": "וַֽיְהַלְלוּ֙ עַד־  לְשִׂמְחָ֔ה   וַֽיִּקְּד֖וּ וַיִּֽשְׁתַּחֲוֽוּ׃",
+      "kjvText": "And they sang praises with gladness, and they bowed their heads",
+      "highlightedWord": "with gladness,"
+    },
+    {
+      "reference": "2 Chronicles 30:21",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 21,
+      "hebrewText": "שִׁבְעַ֥ת יָמִ֖ים  בְּשִׂמְחָ֣ה   גְדוֹלָ֑ה וּֽמְהַלְלִ֣ים",
+      "kjvText": "with great gladness: and the Levites",
+      "highlightedWord": "gladness:"
+    },
+    {
+      "reference": "2 Chronicles 30:23",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 23,
+      "hebrewText": "שִׁבְעַת־ יָמִ֖ים  שִׂמְחָֽה׃",
+      "kjvText": "[other] seven days with gladness.",
+      "highlightedWord": "with gladness."
+    },
+    {
+      "reference": "2 Chronicles 30:26",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 26,
+      "hebrewText": "וַתְּהִ֥י  שִׂמְחָֽה־   גְדוֹלָ֖ה בִּֽירוּשָׁלִָ֑ם",
+      "kjvText": "So there was great joy in Jerusalem:",
+      "highlightedWord": "joy"
+    },
+    {
+      "reference": "Ezra 3:12",
+      "book": "Ezra",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "וְרַבִּ֛ים בִּתְרוּעָ֥ה  בְשִׂמְחָ֖ה   לְהָרִ֥ים קֽוֹל׃",
+      "kjvText": "shouted aloud for joy:",
+      "highlightedWord": "for joy:"
+    },
+    {
+      "reference": "Ezra 3:13",
+      "book": "Ezra",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "ק֚וֹל תְּרוּעַ֣ת  הַשִּׂמְחָ֔ה   לְק֖וֹל בְּכִ֣י",
+      "kjvText": "of the shout of joy from the noise",
+      "highlightedWord": "of joy"
+    },
+    {
+      "reference": "Ezra 6:22",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 22,
+      "hebrewText": "שִׁבְעַ֥ת יָמִ֖ים  בְּשִׂמְחָ֑ה   כִּ֣י ׀ שִׂמְּחָ֣ם",
+      "kjvText": "days with joy: for the LORD",
+      "highlightedWord": "with joy:"
+    },
+    {
+      "reference": "Nehemiah 8:12",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "מָנ֔וֹת וְלַעֲשׂ֖וֹת  שִׂמְחָ֣ה   גְדוֹלָ֑ה כִּ֤י",
+      "kjvText": "great mirth, because they had understood",
+      "highlightedWord": "mirth,"
+    },
+    {
+      "reference": "Nehemiah 8:17",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "הַה֑וּא וַתְּהִ֥י  שִׂמְחָ֖ה   גְּדוֹלָ֥ה מְאֹֽד׃",
+      "kjvText": "And there was very great gladness.",
+      "highlightedWord": "gladness."
+    },
+    {
+      "reference": "Nehemiah 12:27",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 27,
+      "hebrewText": "לַעֲשֹׂ֨ת חֲנֻכָּ֤ה  וְשִׂמְחָה֙   וּבְתוֹד֣וֹת וּבְשִׁ֔יר",
+      "kjvText": "the dedication with gladness, both with thanksgivings,",
+      "highlightedWord": "with gladness,"
+    },
+    {
+      "reference": "Nehemiah 12:43",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 43,
+      "hebrewText": "הָאֱלֹהִים֙ שִׂמְּחָם֙  שִׂמְחָ֣ה   גְדוֹלָ֔ה וְגַ֧ם",
+      "kjvText": "with great joy: the wives",
+      "highlightedWord": "joy:"
+    },
+    {
+      "reference": "Nehemiah 12:43",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 43,
+      "hebrewText": "שָׂמֵ֑חוּ וַתִּשָּׁמַ֛ע  שִׂמְחַ֥ת   יְרוּשָׁלִַ֖ם מֵרָחֽוֹק׃",
+      "kjvText": "rejoiced: so that the joy of Jerusalem",
+      "highlightedWord": "so that the joy"
+    },
+    {
+      "reference": "Nehemiah 12:44",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 44,
+      "hebrewText": "וְלַלְוִיִּ֑ם כִּ֚י  שִׂמְחַ֣ת   יְהוּדָ֔ה עַל־",
+      "kjvText": "for Judah rejoiced for the priests",
+      "highlightedWord": "rejoiced"
+    },
+    {
+      "reference": "Esther 8:16",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "הָֽיְתָ֥ה אוֹרָ֖ה  וְשִׂמְחָ֑ה   וְשָׂשֹׂ֖ן וִיקָֽר׃",
+      "kjvText": "had light, and gladness, and joy,",
+      "highlightedWord": "and gladness,"
+    },
+    {
+      "reference": "Esther 8:17",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "וְדָתוֹ֙ מַגִּ֔יעַ  שִׂמְחָ֤ה   וְשָׂשׂוֹן֙ לַיְּהוּדִ֔ים",
+      "kjvText": "the Jews had joy and gladness,",
+      "highlightedWord": "had joy"
+    },
+    {
+      "reference": "Esther 9:17",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "י֖וֹם מִשְׁתֶּ֥ה  וְשִׂמְחָֽה׃",
+      "kjvText": "it a day of feasting and gladness.",
+      "highlightedWord": "and gladness."
+    },
+    {
+      "reference": "Esther 9:18",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 18,
+      "hebrewText": "י֖וֹם מִשְׁתֶּ֥ה  וְשִׂמְחָֽה׃",
+      "kjvText": "it a day of feasting and gladness.",
+      "highlightedWord": "and gladness."
+    },
+    {
+      "reference": "Esther 9:19",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 19,
+      "hebrewText": "לְחֹ֣דֶשׁ אֲדָ֔ר  שִׂמְחָ֥ה   וּמִשְׁתֶּ֖ה וְי֣וֹם",
+      "kjvText": "Adar [a day of] gladness and feasting,",
+      "highlightedWord": "[a day of] gladness"
+    },
+    {
+      "reference": "Esther 9:22",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 22,
+      "hebrewText": "לָהֶ֤ם מִיָּגוֹן֙  לְשִׂמְחָ֔ה   וּמֵאֵ֖בֶל לְי֣וֹם",
+      "kjvText": "unto them from sorrow to joy, and from mourning",
+      "highlightedWord": "to joy,"
+    },
+    {
+      "reference": "Esther 9:22",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 22,
+      "hebrewText": "יְמֵי֙ מִשְׁתֶּ֣ה  וְשִׂמְחָ֔ה   וּמִשְׁל֤וֹחַ מָנוֹת֙",
+      "kjvText": "of feasting and joy, and of sending",
+      "highlightedWord": "and joy,"
+    },
+    {
+      "reference": "Job 20:5",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "רְ֭שָׁעִים מִקָּר֑וֹב  וְשִׂמְחַ֖ת   חָנֵ֣ף עֲדֵי־",
+      "kjvText": "[is] short, and the joy of the hypocrite",
+      "highlightedWord": "and the joy"
+    },
+    {
+      "reference": "Psalm 4:7",
+      "book": "Psalm",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "נָתַ֣תָּה  שִׂמְחָ֣ה   בְלִבִּ֑י מֵעֵ֬ת",
+      "kjvText": "Thou hast put gladness in my heart,",
+      "highlightedWord": "gladness"
+    },
+    {
+      "reference": "Psalm 16:11",
+      "book": "Psalm",
+      "chapter": 16,
+      "verse": 11,
+      "hebrewText": "חַ֫יִּ֥ים שֹׂ֣בַע  שְׂ֭מָחוֹת   אֶת־ פָּנֶ֑יךָ",
+      "kjvText": "[is] fulness of joy; at thy right hand",
+      "highlightedWord": "of joy;"
+    },
+    {
+      "reference": "Psalm 21:6",
+      "book": "Psalm",
+      "chapter": 21,
+      "verse": 6,
+      "hebrewText": "לָעַ֑ד תְּחַדֵּ֥הוּ  בְ֝שִׂמְחָ֗ה   אֶת־ פָּנֶֽיךָ׃",
+      "kjvText": "thou hast made him exceeding glad with thy countenance.",
+      "highlightedWord": "him exceeding glad"
+    },
+    {
+      "reference": "Psalm 30:11",
+      "book": "Psalm",
+      "chapter": 30,
+      "verse": 11,
+      "hebrewText": "שַׂקִּ֑י וַֽתְּאַזְּרֵ֥נִי  שִׂמְחָֽה׃",
+      "kjvText": "and girded me with gladness;",
+      "highlightedWord": "me with gladness;"
+    },
+    {
+      "reference": "Psalm 43:4",
+      "book": "Psalm",
+      "chapter": 43,
+      "verse": 4,
+      "hebrewText": "אֶל־ אֵל֮  שִׂמְחַ֪ת   גִּ֫ילִ֥י וְאוֹדְךָ֥",
+      "kjvText": "unto God my exceeding joy:",
+      "highlightedWord": "my exceeding"
+    },
+    {
+      "reference": "Psalm 45:15",
+      "book": "Psalm",
+      "chapter": 45,
+      "verse": 15,
+      "hebrewText": "תּ֭וּבַלְנָה  בִּשְׂמָחֹ֣ת   וָגִ֑יל תְּ֝בֹאֶ֗ינָה",
+      "kjvText": "With gladness and rejoicing",
+      "highlightedWord": "With gladness"
+    },
+    {
+      "reference": "Psalm 51:8",
+      "book": "Psalm",
+      "chapter": 51,
+      "verse": 8,
+      "hebrewText": "תַּ֭שְׁמִיעֵנִי שָׂשׂ֣וֹן  וְשִׂמְחָ֑ה   תָּ֝גֵ֗לְנָה עֲצָמ֥וֹת",
+      "kjvText": "joy and gladness; [that] the bones",
+      "highlightedWord": "and gladness;"
+    },
+    {
+      "reference": "Psalm 68:3",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 3,
+      "hebrewText": "אֱלֹהִ֗ים וְיָשִׂ֥ישׂוּ  בְשִׂמְחָֽה׃",
+      "kjvText": "God: yea, let them exceedingly rejoice.",
+      "highlightedWord": "yea, let them exceedingly"
+    },
+    {
+      "reference": "Psalm 97:11",
+      "book": "Psalm",
+      "chapter": 97,
+      "verse": 11,
+      "hebrewText": "וּֽלְיִשְׁרֵי־ לֵ֥ב  שִׂמְחָֽה׃",
+      "kjvText": "for the righteous, and gladness for the upright",
+      "highlightedWord": "and gladness"
+    },
+    {
+      "reference": "Psalm 100:2",
+      "book": "Psalm",
+      "chapter": 100,
+      "verse": 2,
+      "hebrewText": "אֶת־ יְהוָ֣ה  בְּשִׂמְחָ֑ה   בֹּ֥אוּ לְ֝פָנָ֗יו",
+      "kjvText": "the LORD with gladness: come",
+      "highlightedWord": "with gladness:"
+    },
+    {
+      "reference": "Psalm 106:5",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 5,
+      "hebrewText": "בְּחִירֶ֗יךָ לִ֭שְׂמֹחַ  בְּשִׂמְחַ֣ת   גּוֹיֶ֑ךָ לְ֝הִתְהַלֵּ֗ל",
+      "kjvText": "that I may rejoice in the gladness of thy nation,",
+      "highlightedWord": "in the gladness"
+    },
+    {
+      "reference": "Psalm 137:3",
+      "book": "Psalm",
+      "chapter": 137,
+      "verse": 3,
+      "hebrewText": "שִׁ֭יר וְתוֹלָלֵ֣ינוּ  שִׂמְחָ֑ה   שִׁ֥ירוּ לָ֝֗נוּ",
+      "kjvText": "and they that wasted us [required of us] mirth, [saying], Sing",
+      "highlightedWord": "us [required of us] mirth,"
+    },
+    {
+      "reference": "Psalm 137:6",
+      "book": "Psalm",
+      "chapter": 137,
+      "verse": 6,
+      "hebrewText": "עַ֝֗ל רֹ֣אשׁ  שִׂמְחָתִֽי׃",
+      "kjvText": "not Jerusalem above my chief joy.",
+      "highlightedWord": "joy."
+    },
+    {
+      "reference": "Proverbs 10:28",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 28,
+      "hebrewText": "תּוֹחֶ֣לֶת צַדִּיקִ֣ים  שִׂמְחָ֑ה   וְתִקְוַ֖ת רְשָׁעִ֣ים",
+      "kjvText": "of the righteous [shall be] gladness: but the expectation",
+      "highlightedWord": "[shall be] gladness:"
+    },
+    {
+      "reference": "Proverbs 12:20",
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 20,
+      "hebrewText": "וּֽלְיֹעֲצֵ֖י שָׁל֣וֹם  שִׂמְחָֽה׃",
+      "kjvText": "of peace [is] joy.",
+      "highlightedWord": "[is] joy."
+    },
+    {
+      "reference": "Proverbs 14:10",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 10,
+      "hebrewText": "מָרַּ֣ת נַפְשׁ֑וֹ  וּ֝בְשִׂמְחָת֗וֹ   לֹא־ יִתְעָ֥רַב",
+      "kjvText": "doth not intermeddle with his joy.",
+      "highlightedWord": "with his joy."
+    },
+    {
+      "reference": "Proverbs 14:13",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "לֵ֑ב וְאַחֲרִיתָ֖הּ  שִׂמְחָ֣ה   תוּגָֽה׃",
+      "kjvText": "and the end of that mirth [is] heaviness.",
+      "highlightedWord": "of that mirth"
+    },
+    {
+      "reference": "Proverbs 15:21",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 21,
+      "hebrewText": "אִ֭וֶּלֶת  שִׂמְחָ֣ה   לַחֲסַר־ לֵ֑ב",
+      "kjvText": "Folly [is] joy to [him that is] destitute",
+      "highlightedWord": "[is] joy"
+    },
+    {
+      "reference": "Proverbs 15:23",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 23,
+      "hebrewText": "שִׂמְחָ֣ה   לָ֭אִישׁ בְּמַעֲנֵה־",
+      "kjvText": "A man hath joy by the answer",
+      "highlightedWord": "hath joy"
+    },
+    {
+      "reference": "Proverbs 21:15",
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 15,
+      "hebrewText": "שִׂמְחָ֣ה   לַ֭צַּדִּיק עֲשׂ֣וֹת",
+      "kjvText": "[It is] joy to the just to do",
+      "highlightedWord": "[It is] joy"
+    },
+    {
+      "reference": "Proverbs 21:17",
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 17,
+      "hebrewText": "מַ֭חְסוֹר אֹהֵ֣ב  שִׂמְחָ֑ה   אֹהֵ֥ב יַֽיִן־",
+      "kjvText": "He that loveth pleasure [shall be] a poor",
+      "highlightedWord": "pleasure"
+    },
+    {
+      "reference": "Ecclesiastes 2:1",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "נָּ֛א אֲנַסְּכָ֛ה  בְשִׂמְחָ֖ה   וּרְאֵ֣ה בְט֑וֹב",
+      "kjvText": "I will prove thee with mirth, therefore enjoy",
+      "highlightedWord": "thee with mirth,"
+    },
+    {
+      "reference": "Ecclesiastes 2:2",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "אָמַ֣רְתִּי מְהוֹלָ֑ל  וּלְשִׂמְחָ֖ה   מַה־ זֹּ֥ה",
+      "kjvText": "[It is] mad: and of mirth, What",
+      "highlightedWord": "and of mirth,"
+    },
+    {
+      "reference": "Ecclesiastes 2:10",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "לִבִּ֜י מִכָּל־  שִׂמְחָ֗ה   כִּֽי־ לִבִּ֤י",
+      "kjvText": "not my heart from any joy; for my heart",
+      "highlightedWord": "from any joy;"
+    },
+    {
+      "reference": "Ecclesiastes 2:26",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 26,
+      "hebrewText": "חָכְמָ֥ה וְדַ֖עַת  וְשִׂמְחָ֑ה   וְלַחוֹטֶא֩ נָתַ֨ן",
+      "kjvText": "and knowledge, and joy: but to the sinner",
+      "highlightedWord": "and joy:"
+    },
+    {
+      "reference": "Ecclesiastes 5:20",
+      "book": "Ecclesiastes",
+      "chapter": 5,
+      "verse": 20,
+      "hebrewText": "הָאֱלֹהִ֛ים מַעֲנֶ֖ה  בְּשִׂמְחַ֥ת   לִבּֽוֹ׃",
+      "kjvText": "answereth [him] in the joy of his heart.",
+      "highlightedWord": "[him] in the joy"
+    },
+    {
+      "reference": "Ecclesiastes 7:4",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "כְּסִילִ֖ים בְּבֵ֥ית  שִׂמְחָֽה׃",
+      "kjvText": "of fools [is] in the house of mirth.",
+      "highlightedWord": "of mirth."
+    },
+    {
+      "reference": "Ecclesiastes 8:15",
+      "book": "Ecclesiastes",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "אֲנִי֙ אֶת־  הַשִּׂמְחָ֔ה   אֲשֶׁ֨ר אֵֽין־",
+      "kjvText": "Then I commended mirth, because a man",
+      "highlightedWord": "mirth,"
+    },
+    {
+      "reference": "Ecclesiastes 9:7",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "לֵ֣ךְ אֱכֹ֤ל  בְּשִׂמְחָה֙   לַחְמֶ֔ךָ וּֽשֲׁתֵ֥ה",
+      "kjvText": "thy bread with joy, and drink",
+      "highlightedWord": "with joy,"
+    },
+    {
+      "reference": "Songs 3:11",
+      "book": "Songs",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "חֲתֻנָּת֔וֹ וּבְי֖וֹם  שִׂמְחַ֥ת   לִבּֽוֹ׃ ס",
+      "kjvText": "and in the day of the gladness of his heart.",
+      "highlightedWord": "of the gladness"
+    },
+    {
+      "reference": "Isaiah 9:3",
+      "book": "Isaiah",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "ק) הִגְדַּ֣לְתָּ  הַשִּׂמְחָ֑ה   שָׂמְח֤וּ לְפָנֶ֙יךָ֙",
+      "kjvText": "[and] not increased the joy: they joy",
+      "highlightedWord": "the joy:"
+    },
+    {
+      "reference": "Isaiah 9:3",
+      "book": "Isaiah",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "שָׂמְח֤וּ לְפָנֶ֙יךָ֙  כְּשִׂמְחַ֣ת   בַּקָּצִ֔יר כַּאֲשֶׁ֥ר",
+      "kjvText": "before thee according to the joy in harvest,",
+      "highlightedWord": "thee according to the joy"
+    },
+    {
+      "reference": "Isaiah 16:10",
+      "book": "Isaiah",
+      "chapter": 16,
+      "verse": 10,
+      "hebrewText": "וְנֶאֱסַ֨ף  שִׂמְחָ֤ה   וָגִיל֙ מִן־",
+      "kjvText": "And gladness is taken away, and joy",
+      "highlightedWord": "And gladness"
+    },
+    {
+      "reference": "Isaiah 22:13",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 13,
+      "hebrewText": "וְהִנֵּ֣ה ׀ שָׂשׂ֣וֹן  וְשִׂמְחָ֗ה   הָרֹ֤ג ׀ בָּקָר֙",
+      "kjvText": "And behold joy and gladness, slaying",
+      "highlightedWord": "and gladness,"
+    },
+    {
+      "reference": "Isaiah 24:11",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 11,
+      "hebrewText": "עָֽרְבָה֙ כָּל־  שִׂמְחָ֔ה   גָּלָ֖ה מְשׂ֥וֹשׂ",
+      "kjvText": "in the streets; all joy is darkened,",
+      "highlightedWord": "all joy"
+    },
+    {
+      "reference": "Isaiah 29:19",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 19,
+      "hebrewText": "עֲנָוִ֛ים בַּֽיהוָ֖ה  שִׂמְחָ֑ה   וְאֶבְיוֹנֵ֣י אָדָ֔ם",
+      "kjvText": "also shall increase [their] joy in the LORD,",
+      "highlightedWord": "[their] joy"
+    },
+    {
+      "reference": "Isaiah 30:29",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 29,
+      "hebrewText": "הִתְקַדֶּשׁ־ חָ֑ג  וְשִׂמְחַ֣ת   לֵבָ֗ב כַּֽהוֹלֵךְ֙",
+      "kjvText": "is kept; and gladness of heart,",
+      "highlightedWord": "and gladness"
+    },
+    {
+      "reference": "Isaiah 35:10",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 10,
+      "hebrewText": "צִיּוֹן֙ בְּרִנָּ֔ה  וְשִׂמְחַ֥ת   עוֹלָ֖ם עַל־",
+      "kjvText": "and everlasting joy upon their heads:",
+      "highlightedWord": "joy"
+    },
+    {
+      "reference": "Isaiah 35:10",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 10,
+      "hebrewText": "רֹאשָׁ֑ם שָׂשׂ֤וֹן  וְשִׂמְחָה֙   יַשִּׂ֔יגוּ וְנָ֖סוּ",
+      "kjvText": "they shall obtain joy and gladness,",
+      "highlightedWord": "joy"
+    },
+    {
+      "reference": "Isaiah 51:3",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 3,
+      "hebrewText": "יְהוָ֑ה שָׂשׂ֤וֹן  וְשִׂמְחָה֙   יִמָּ֣צֵא בָ֔הּ",
+      "kjvText": "joy and gladness shall be found",
+      "highlightedWord": "and gladness"
+    },
+    {
+      "reference": "Isaiah 51:11",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 11,
+      "hebrewText": "צִיּוֹן֙ בְּרִנָּ֔ה  וְשִׂמְחַ֥ת   עוֹלָ֖ם עַל־",
+      "kjvText": "and everlasting joy [shall be] upon their head:",
+      "highlightedWord": "joy"
+    },
+    {
+      "reference": "Isaiah 51:11",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 11,
+      "hebrewText": "רֹאשָׁ֑ם שָׂשׂ֤וֹן  וְשִׂמְחָה֙   יַשִּׂיג֔וּן נָ֖סוּ",
+      "kjvText": "gladness and joy; [and] sorrow",
+      "highlightedWord": "and joy;"
+    },
+    {
+      "reference": "Isaiah 55:12",
+      "book": "Isaiah",
+      "chapter": 55,
+      "verse": 12,
+      "hebrewText": "כִּֽי־  בְשִׂמְחָ֣ה   תֵצֵ֔אוּ וּבְשָׁל֖וֹם",
+      "kjvText": "For ye shall go out with joy, and be led forth",
+      "highlightedWord": "with joy,"
+    },
+    {
+      "reference": "Isaiah 61:7",
+      "book": "Isaiah",
+      "chapter": 61,
+      "verse": 7,
+      "hebrewText": "מִשְׁנֶ֣ה יִירָ֔שׁוּ  שִׂמְחַ֥ת   עוֹלָ֖ם תִּהְיֶ֥ה",
+      "kjvText": "everlasting joy shall be unto them.",
+      "highlightedWord": "joy"
+    },
+    {
+      "reference": "Isaiah 66:5",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 5,
+      "hebrewText": "יְהוָ֔ה וְנִרְאֶ֥ה  בְשִׂמְחַתְכֶ֖ם   וְהֵ֥ם יֵבֹֽשׁוּ׃",
+      "kjvText": "but he shall appear to your joy, and they shall be ashamed.",
+      "highlightedWord": "to your joy,"
+    },
+    {
+      "reference": "Jeremiah 7:34",
+      "book": "Jeremiah",
+      "chapter": 7,
+      "verse": 34,
+      "hebrewText": "שָׂשׂוֹן֙ וְק֣וֹל  שִׂמְחָ֔ה   ק֥וֹל חָתָ֖ן",
+      "kjvText": "and the voice of gladness, the voice",
+      "highlightedWord": "of gladness,"
+    },
+    {
+      "reference": "Jeremiah 15:16",
+      "book": "Jeremiah",
+      "chapter": 15,
+      "verse": 16,
+      "hebrewText": "לִ֔י לְשָׂשׂ֖וֹן  וּלְשִׂמְחַ֣ת   לְבָבִ֑י כִּֽי־",
+      "kjvText": "was unto me the joy and rejoicing of mine heart:",
+      "highlightedWord": "and rejoicing"
+    },
+    {
+      "reference": "Jeremiah 16:9",
+      "book": "Jeremiah",
+      "chapter": 16,
+      "verse": 9,
+      "hebrewText": "שָׂשׂוֹן֙ וְק֣וֹל  שִׂמְחָ֔ה   ק֥וֹל חָתָ֖ן",
+      "kjvText": "and the voice of gladness, the voice",
+      "highlightedWord": "of gladness,"
+    },
+    {
+      "reference": "Jeremiah 25:10",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 10,
+      "hebrewText": "שָׂשׂוֹן֙ וְק֣וֹל  שִׂמְחָ֔ה   ק֥וֹל חָתָ֖ן",
+      "kjvText": "and the voice of gladness, the voice",
+      "highlightedWord": "of gladness,"
+    },
+    {
+      "reference": "Jeremiah 31:7",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 7,
+      "hebrewText": "רָנּ֤וּ לְיַֽעֲקֹב֙  שִׂמְחָ֔ה   וְצַהֲל֖וּ בְּרֹ֣אשׁ",
+      "kjvText": "Sing with gladness for Jacob,",
+      "highlightedWord": "with gladness"
+    },
+    {
+      "reference": "Jeremiah 33:11",
+      "book": "Jeremiah",
+      "chapter": 33,
+      "verse": 11,
+      "hebrewText": "שָׂשׂ֞וֹן וְק֣וֹל  שִׂמְחָ֗ה   ק֣וֹל חָתָן֮",
+      "kjvText": "and the voice of gladness, the voice",
+      "highlightedWord": "of gladness,"
+    },
+    {
+      "reference": "Jeremiah 48:33",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 33,
+      "hebrewText": "וְנֶאֶסְפָ֨ה  שִׂמְחָ֥ה   וָגִ֛יל מִכַּרְמֶ֖ל",
+      "kjvText": "And joy and gladness is taken",
+      "highlightedWord": "And joy"
+    },
+    {
+      "reference": "Ezekiel 35:15",
+      "book": "Ezekiel",
+      "chapter": 35,
+      "verse": 15,
+      "hebrewText": "כְּשִׂמְחָ֨תְךָ֜   לְנַחְלַ֧ת בֵּֽית־",
+      "kjvText": "As thou didst rejoice at the inheritance",
+      "highlightedWord": "As thou didst rejoice"
+    },
+    {
+      "reference": "Ezekiel 36:5",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 5,
+      "hebrewText": "לָ֠הֶם לְמ֨וֹרָשָׁ֜ה  בְּשִׂמְחַ֤ת   כָּל־ לֵבָב֙",
+      "kjvText": "into their possession with the joy of all [their] heart,",
+      "highlightedWord": "with the joy"
+    },
+    {
+      "reference": "Joel 1:16",
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "מִבֵּ֥ית אֱלֹהֵ֖ינוּ  שִׂמְחָ֥ה   וָגִֽיל׃",
+      "kjvText": "before our eyes, [yea], joy and gladness",
+      "highlightedWord": "[yea], joy"
+    },
+    {
+      "reference": "Zephaniah 3:17",
+      "book": "Zephaniah",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "יָשִׂ֨ישׂ עָלַ֜יִךְ  בְּשִׂמְחָ֗ה   יַחֲרִישׁ֙ בְּאַ֣הֲבָת֔וֹ",
+      "kjvText": "he will rejoice over thee with joy; he will rest",
+      "highlightedWord": "over thee with joy;"
+    },
+    {
+      "reference": "Zechariah 8:19",
+      "book": "Zechariah",
+      "chapter": 8,
+      "verse": 19,
+      "hebrewText": "יְהוּדָה֙ לְשָׂשׂ֣וֹן  וּלְשִׂמְחָ֔ה   וּֽלְמֹעֲדִ֖ים טוֹבִ֑ים",
+      "kjvText": "joy and gladness, and cheerful",
+      "highlightedWord": "and gladness,"
+    }
+  ]
+}

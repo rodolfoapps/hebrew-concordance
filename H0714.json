@@ -1,0 +1,26 @@
+{
+  "number": "H0714",
+  "lemma": "אָרְדְּ",
+  "translit": "Ard",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:21",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 21,
+      "hebrewText": "מֻפִּ֥ים וְחֻפִּ֖ים  וָאָֽרְדְּ׃",
+      "kjvText": "Muppim, and Huppim, and Ard.",
+      "highlightedWord": "and Ard."
+    },
+    {
+      "reference": "Numbers 26:40",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 40,
+      "hebrewText": "בְנֵי־ בֶ֖לַע  אַ֣רְדְּ   וְנַעֲמָ֑ן מִשְׁפַּ֙חַת֙",
+      "kjvText": "of Bela were Ard and Naaman:",
+      "highlightedWord": "were Ard"
+    }
+  ]
+}

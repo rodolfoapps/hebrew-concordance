@@ -1,0 +1,26 @@
+{
+  "number": "H8044",
+  "lemma": "שַׁמְגַּר",
+  "translit": "Shamgar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 3:31",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 31,
+      "hebrewText": "וְאַחֲרָ֤יו הָיָה֙  שַׁמְגַּ֣ר   בֶּן־ עֲנָ֔ת",
+      "kjvText": "And after him was Shamgar the son",
+      "highlightedWord": "him was Shamgar"
+    },
+    {
+      "reference": "Judges 5:6",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "בִּימֵ֞י  שַׁמְגַּ֤ר   בֶּן־ עֲנָת֙",
+      "kjvText": "In the days of Shamgar the son",
+      "highlightedWord": "of Shamgar"
+    }
+  ]
+}

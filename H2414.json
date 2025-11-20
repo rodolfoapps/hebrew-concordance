@@ -1,0 +1,35 @@
+{
+  "number": "H2414",
+  "lemma": "חָטַף",
+  "translit": "chataph",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Judges 21:21",
+      "book": "Judges",
+      "chapter": 21,
+      "verse": 21,
+      "hebrewText": "מִן־ הַכְּרָמִ֔ים  וַחֲטַפְתֶּ֥ם   לָכֶ֛ם אִ֥ישׁ",
+      "kjvText": "of the vineyards, and catch you every man",
+      "highlightedWord": "and catch"
+    },
+    {
+      "reference": "Psalm 10:9",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "בְסֻכֹּ֗ה יֶ֭אֱרֹב  לַחֲט֣וֹף   עָנִ֑י יַחְטֹ֥ף",
+      "kjvText": "he lieth in wait to catch the poor:",
+      "highlightedWord": "to catch"
+    },
+    {
+      "reference": "Psalm 10:9",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "לַחֲט֣וֹף עָנִ֑י  יַחְטֹ֥ף   עָ֝נִ֗י בְּמָשְׁכ֥וֹ",
+      "kjvText": "the poor: he doth catch the poor,",
+      "highlightedWord": "he doth catch"
+    }
+  ]
+}

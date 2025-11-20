@@ -1,0 +1,35 @@
+{
+  "number": "H6537",
+  "lemma": "פְּרַס",
+  "translit": "prac",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 5:25",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 25,
+      "hebrewText": "מְנֵ֖א תְּקֵ֥ל  וּפַרְסִֽין׃",
+      "kjvText": "MENE, TEKEL, UPHARSIN.",
+      "highlightedWord": "UPHARSIN."
+    },
+    {
+      "reference": "Daniel 5:28",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 28,
+      "hebrewText": "פְּרֵ֑ס   פְּרִיסַת֙ מַלְכוּתָ֔ךְ",
+      "kjvText": "PERES; Thy kingdom is divided,",
+      "highlightedWord": "PERES;"
+    },
+    {
+      "reference": "Daniel 5:28",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 28,
+      "hebrewText": "פְּרֵ֑ס  פְּרִיסַת֙   מַלְכוּתָ֔ךְ וִיהִיבַ֖ת",
+      "kjvText": "Thy kingdom is divided, and given",
+      "highlightedWord": "is divided,"
+    }
+  ]
+}

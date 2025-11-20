@@ -1,0 +1,53 @@
+{
+  "number": "H2392",
+  "lemma": "חֹ֫זֶק",
+  "translit": "chozeq",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 13:3",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "עֲבָדִ֔ים כִּ֚י  בְּחֹ֣זֶק   יָ֔ד הוֹצִ֧יא",
+      "kjvText": "of bondage; for by strength of hand",
+      "highlightedWord": "for by strength"
+    },
+    {
+      "reference": "Exodus 13:14",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 14,
+      "hebrewText": "וְאָמַרְתָּ֣ אֵלָ֔יו  בְּחֹ֣זֶק   יָ֗ד הוֹצִיאָ֧נוּ",
+      "kjvText": "What [is] this? that thou shalt say unto him, By strength of hand",
+      "highlightedWord": "unto him, By strength"
+    },
+    {
+      "reference": "Exodus 13:16",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "עֵינֶ֑יךָ כִּ֚י  בְּחֹ֣זֶק   יָ֔ד הוֹצִיאָ֥נוּ",
+      "kjvText": "between thine eyes: for by strength of hand",
+      "highlightedWord": "for by strength"
+    },
+    {
+      "reference": "Amos 6:13",
+      "book": "Amos",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "הָאֹ֣מְרִ֔ים הֲל֣וֹא  בְחָזְקֵ֔נוּ   לָקַ֥חְנוּ לָ֖נוּ",
+      "kjvText": "to us horns by our own strength?",
+      "highlightedWord": "by our own strength?"
+    },
+    {
+      "reference": "Haggai 2:22",
+      "book": "Haggai",
+      "chapter": 2,
+      "verse": 22,
+      "hebrewText": "מַמְלָכ֔וֹת וְהִ֨שְׁמַדְתִּ֔י  חֹ֖זֶק   מַמְלְכ֣וֹת הַגּוֹיִ֑ם",
+      "kjvText": "and I will destroy the strength of the kingdoms",
+      "highlightedWord": "the strength"
+    }
+  ]
+}

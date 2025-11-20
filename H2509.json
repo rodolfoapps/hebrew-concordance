@@ -1,0 +1,44 @@
+{
+  "number": "H2509",
+  "lemma": "חָלָק",
+  "translit": "chalaq",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 27:11",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 11,
+      "hebrewText": "וְאָנֹכִ֖י אִ֥ישׁ  חָלָֽק׃",
+      "kjvText": "man, and I [am] a smooth man:",
+      "highlightedWord": "and I [am] a smooth"
+    },
+    {
+      "reference": "Proverbs 5:3",
+      "book": "Proverbs",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "שִׂפְתֵ֣י זָרָ֑ה  וְחָלָ֖ק   מִשֶּׁ֣מֶן חִכָּֽהּ׃",
+      "kjvText": "and her mouth [is] smoother than oil:",
+      "highlightedWord": "[is] smoother"
+    },
+    {
+      "reference": "Proverbs 26:28",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 28,
+      "hebrewText": "דַכָּ֑יו וּפֶ֥ה  חָ֝לָ֗ק   יַעֲשֶׂ֥ה מִדְחֶֽה׃",
+      "kjvText": "[those that are] afflicted by it; and a flattering mouth",
+      "highlightedWord": "by it; and a flattering"
+    },
+    {
+      "reference": "Ezekiel 12:24",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "verse": 24,
+      "hebrewText": "שָׁ֖וְא וּמִקְסַ֣ם  חָלָ֑ק   בְּת֖וֹךְ בֵּ֥ית",
+      "kjvText": "vision nor flattering divination",
+      "highlightedWord": "nor flattering"
+    }
+  ]
+}

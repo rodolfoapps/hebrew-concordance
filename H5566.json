@@ -1,0 +1,53 @@
+{
+  "number": "H5566",
+  "lemma": "סֵ֫מֶל",
+  "translit": "semel or semel",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 4:16",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "תְּמוּנַ֣ת כָּל־  סָ֑מֶל   תַּבְנִ֥ית זָכָ֖ר",
+      "kjvText": "the similitude of any figure, the likeness",
+      "highlightedWord": "of any figure,"
+    },
+    {
+      "reference": "2 Chronicles 33:7",
+      "book": "2 Chronicles",
+      "chapter": 33,
+      "verse": 7,
+      "hebrewText": "אֶת־ פֶּ֥סֶל  הַסֶּ֖מֶל   אֲשֶׁ֣ר עָשָׂ֑ה",
+      "kjvText": "a carved image, the idol which he had made,",
+      "highlightedWord": "the idol"
+    },
+    {
+      "reference": "2 Chronicles 33:15",
+      "book": "2 Chronicles",
+      "chapter": 33,
+      "verse": 15,
+      "hebrewText": "הַנֵּכָ֤ר וְאֶת־  הַסֶּ֙מֶל֙   מִבֵּ֣ית יְהוָ֔ה",
+      "kjvText": "gods, and the idol out of the house",
+      "highlightedWord": "and the idol"
+    },
+    {
+      "reference": "Ezekiel 8:3",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "שָׁ֣ם מוֹשַׁ֔ב  סֵ֖מֶל   הַקִּנְאָ֥ה הַמַּקְנֶֽה׃",
+      "kjvText": "where [was] the seat of the image of jealousy,",
+      "highlightedWord": "of the image"
+    },
+    {
+      "reference": "Ezekiel 8:5",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "לְשַׁ֣עַר הַמִּזְבֵּ֔חַ  סֵ֛מֶל   הַקִּנְאָ֥ה הַזֶּ֖ה",
+      "kjvText": "of the altar this image of jealousy",
+      "highlightedWord": "this image"
+    }
+  ]
+}

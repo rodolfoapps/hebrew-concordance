@@ -1,0 +1,62 @@
+{
+  "number": "H5102",
+  "lemma": "נָהַר",
+  "translit": "nahar",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Psalm 34:5",
+      "book": "Psalm",
+      "chapter": 34,
+      "verse": 5,
+      "hebrewText": "הִבִּ֣יטוּ אֵלָ֣יו  וְנָהָ֑רוּ   וּ֝פְנֵיהֶ֗ם אַל־",
+      "kjvText": "They looked unto him, and were lightened: and their faces",
+      "highlightedWord": "unto him, and were lightened:"
+    },
+    {
+      "reference": "Isaiah 2:2",
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "וְנִשָּׂ֖א מִגְּבָע֑וֹת  וְנָהֲר֥וּ   אֵלָ֖יו כָּל־",
+      "kjvText": "and all nations shall flow unto it.",
+      "highlightedWord": "shall flow"
+    },
+    {
+      "reference": "Isaiah 60:5",
+      "book": "Isaiah",
+      "chapter": 60,
+      "verse": 5,
+      "hebrewText": "אָ֤ז תִּרְאִי֙  וְנָהַ֔רְתְּ   וּפָחַ֥ד וְרָחַ֖ב",
+      "kjvText": "Then thou shalt see, and flow together, and thine heart",
+      "highlightedWord": "and flow together,"
+    },
+    {
+      "reference": "Jeremiah 31:12",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 12,
+      "hebrewText": "בִמְרוֹם־ צִיּוֹן֒  וְנָהֲר֞וּ   אֶל־ ט֣וּב",
+      "kjvText": "of Zion, and shall flow together to the goodness",
+      "highlightedWord": "and shall flow together"
+    },
+    {
+      "reference": "Jeremiah 51:44",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 44,
+      "hebrewText": "מִפִּ֔יו וְלֹֽא־  יִנְהֲר֥וּ   אֵלָ֛יו ע֖וֹד",
+      "kjvText": "and the nations shall not flow together any more unto him: yea, the wall",
+      "highlightedWord": "shall not flow together"
+    },
+    {
+      "reference": "Micah 4:1",
+      "book": "Micah",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "ה֖וּא מִגְּבָע֑וֹת  וְנָהֲר֥וּ   עָלָ֖יו עַמִּֽים׃",
+      "kjvText": "and people shall flow unto it.",
+      "highlightedWord": "shall flow"
+    }
+  ]
+}

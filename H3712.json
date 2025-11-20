@@ -1,0 +1,35 @@
+{
+  "number": "H3712",
+  "lemma": "כִּפָּה",
+  "translit": "kippah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 15:32",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 32,
+      "hebrewText": "י֭וֹמוֹ תִּמָּלֵ֑א  וְ֝כִפָּת֗וֹ   לֹ֣א רַעֲנָֽנָה׃",
+      "kjvText": "his time, and his branch shall not be green.",
+      "highlightedWord": "and his branch"
+    },
+    {
+      "reference": "Isaiah 9:14",
+      "book": "Isaiah",
+      "chapter": 9,
+      "verse": 14,
+      "hebrewText": "רֹ֧אשׁ וְזָנָ֛ב  כִּפָּ֥ה   וְאַגְמ֖וֹן י֥וֹם",
+      "kjvText": "head and tail, branch and rush, in one",
+      "highlightedWord": "branch"
+    },
+    {
+      "reference": "Isaiah 19:15",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 15,
+      "hebrewText": "רֹ֥אשׁ וְזָנָ֖ב  כִּפָּ֥ה   וְאַגְמֽוֹן׃ ס",
+      "kjvText": "or tail, branch or rush,",
+      "highlightedWord": "branch"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H1567",
+  "lemma": "גַּלְעֵד",
+  "translit": "Galed",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 31:47",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 47,
+      "hebrewText": "קָ֥רָא ל֖וֹ  גַּלְעֵֽד׃",
+      "kjvText": "but Jacob called it Galeed.",
+      "highlightedWord": "it Galeed."
+    },
+    {
+      "reference": "Genesis 31:48",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 48,
+      "hebrewText": "קָרָֽא־ שְׁמ֖וֹ  גַּלְעֵֽד׃",
+      "kjvText": "of it called Galeed;",
+      "highlightedWord": "Galeed;"
+    }
+  ]
+}

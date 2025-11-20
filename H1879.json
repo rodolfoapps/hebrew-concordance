@@ -1,0 +1,35 @@
+{
+  "number": "H1879",
+  "lemma": "דָּשֵׁן",
+  "translit": "dashen",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 22:29",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 29,
+      "hebrewText": "וַיִּֽשְׁתַּחֲוּ֨וּ ׀ כָּֽל־  דִּשְׁנֵי־   אֶ֗רֶץ לְפָנָ֣יו",
+      "kjvText": "All [they that be] fat upon earth",
+      "highlightedWord": "All [they that be] fat"
+    },
+    {
+      "reference": "Psalm 92:14",
+      "book": "Psalm",
+      "chapter": 92,
+      "verse": 14,
+      "hebrewText": "יְנוּב֣וּן בְּשֵׂיבָ֑ה  דְּשֵׁנִ֖ים   וְרַֽעֲנַנִּ֣ים יִהְיֽוּ׃",
+      "kjvText": "in old age; they shall be fat and flourishing;",
+      "highlightedWord": "they shall be fat"
+    },
+    {
+      "reference": "Isaiah 30:23",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 23,
+      "hebrewText": "הָֽאֲדָמָ֔ה וְהָיָ֥ה  דָשֵׁ֖ן   וְשָׁמֵ֑ן יִרְעֶ֥ה",
+      "kjvText": "of the earth, and it shall be fat and plenteous:",
+      "highlightedWord": "and it shall be fat"
+    }
+  ]
+}

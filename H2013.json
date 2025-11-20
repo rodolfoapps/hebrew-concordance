@@ -1,0 +1,80 @@
+{
+  "number": "H2013",
+  "lemma": "הָסָה",
+  "translit": "has or has",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Numbers 13:30",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 30,
+      "hebrewText": "וַיַּ֧הַס   כָּלֵ֛ב אֶת־",
+      "kjvText": "And Caleb stilled the people",
+      "highlightedWord": "stilled"
+    },
+    {
+      "reference": "Judges 3:19",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "הַמֶּ֑לֶךְ וַיֹּ֣אמֶר  הָ֔ס   וַיֵּֽצְאוּ֙ מֵֽעָלָ֔יו",
+      "kjvText": "who said, Keep silence. And all that stood",
+      "highlightedWord": "Keep silence."
+    },
+    {
+      "reference": "Nehemiah 8:11",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "הָעָם֙ לֵאמֹ֣ר  הַ֔סּוּ   כִּ֥י הַיּ֖וֹם",
+      "kjvText": "saying, Hold your peace, for the day",
+      "highlightedWord": "Hold your peace,"
+    },
+    {
+      "reference": "Amos 6:10",
+      "book": "Amos",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "אָ֑פֶס וְאָמַ֣ר  הָ֔ס   כִּ֛י לֹ֥א",
+      "kjvText": "Then shall he say, Hold thy tongue: for we may not make mention",
+      "highlightedWord": "Hold thy tongue:"
+    },
+    {
+      "reference": "Amos 8:3",
+      "book": "Amos",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "מָק֖וֹם הִשְׁלִ֥יךְ  הָֽס׃   פ",
+      "kjvText": "they shall cast [them] forth with silence.",
+      "highlightedWord": "with silence."
+    },
+    {
+      "reference": "Habakkuk 2:20",
+      "book": "Habakkuk",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "בְּהֵיכַ֣ל קָדְשׁ֑וֹ  הַ֥ס   מִפָּנָ֖יו כָּל־",
+      "kjvText": "let all the earth keep silence before",
+      "highlightedWord": "keep silence"
+    },
+    {
+      "reference": "Zephaniah 1:7",
+      "book": "Zephaniah",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "הַ֕ס   מִפְּנֵ֖י אֲדֹנָ֣י",
+      "kjvText": "Hold thy peace at the presence",
+      "highlightedWord": "Hold thy peace"
+    },
+    {
+      "reference": "Zechariah 2:13",
+      "book": "Zechariah",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "הַ֥ס   כָּל־ בָּשָׂ֖ר",
+      "kjvText": "Be silent, O all flesh, before",
+      "highlightedWord": "Be silent,"
+    }
+  ]
+}

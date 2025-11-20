@@ -1,0 +1,908 @@
+{
+  "number": "H0123",
+  "lemma": "אֱדוֹם",
+  "translit": "edom",
+  "totalOccurrences": 100,
+  "occurrences": [
+    {
+      "reference": "Genesis 25:30",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 30,
+      "hebrewText": "קָרָֽא־ שְׁמ֖וֹ  אֱדֽוֹם׃",
+      "kjvText": "therefore was his name called Edom.",
+      "highlightedWord": "Edom."
+    },
+    {
+      "reference": "Genesis 32:3",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 3,
+      "hebrewText": "שֵׂעִ֖יר שְׂדֵ֥ה  אֱדֽוֹם׃",
+      "kjvText": "of Seir, the country of Edom.",
+      "highlightedWord": "of Edom."
+    },
+    {
+      "reference": "Genesis 36:1",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 1,
+      "hebrewText": "עֵשָׂ֖ו ה֥וּא  אֱדֽוֹם׃",
+      "kjvText": "of Esau, who [is] Edom.",
+      "highlightedWord": "who [is] Edom."
+    },
+    {
+      "reference": "Genesis 36:8",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 8,
+      "hebrewText": "עֵשָׂ֖ו ה֥וּא  אֱדֽוֹם׃",
+      "kjvText": "Seir: Esau [is] Edom.",
+      "highlightedWord": "[is] Edom."
+    },
+    {
+      "reference": "Genesis 36:9",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 9,
+      "hebrewText": "עֵשָׂ֖ו אֲבִ֣י  אֱד֑וֹם   בְּהַ֖ר שֵׂעִֽיר׃",
+      "kjvText": "the father of the Edomites in mount",
+      "highlightedWord": "of the Edomites"
+    },
+    {
+      "reference": "Genesis 36:16",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 16,
+      "hebrewText": "אֱלִיפַז֙ בְּאֶ֣רֶץ  אֱד֔וֹם   אֵ֖לֶּה בְּנֵ֥י",
+      "kjvText": "in the land of Edom; these [were] the sons",
+      "highlightedWord": "of Edom;"
+    },
+    {
+      "reference": "Genesis 36:17",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 17,
+      "hebrewText": "רְעוּאֵל֙ בְּאֶ֣רֶץ  אֱד֔וֹם   אֵ֕לֶּה בְּנֵ֥י",
+      "kjvText": "in the land of Edom; these [are] the sons",
+      "highlightedWord": "of Edom;"
+    },
+    {
+      "reference": "Genesis 36:19",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 19,
+      "hebrewText": "אַלּוּפֵיהֶ֖ם ה֥וּא  אֱדֽוֹם׃   ס",
+      "kjvText": "of Esau, who [is] Edom, and these [are] their dukes.",
+      "highlightedWord": "who [is] Edom,"
+    },
+    {
+      "reference": "Genesis 36:21",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 21,
+      "hebrewText": "שֵׂעִ֖יר בְּאֶ֥רֶץ  אֱדֽוֹם׃",
+      "kjvText": "of Seir in the land of Edom.",
+      "highlightedWord": "of Edom."
+    },
+    {
+      "reference": "Genesis 36:31",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 31,
+      "hebrewText": "מָלְכ֖וּ בְּאֶ֣רֶץ  אֱד֑וֹם   לִפְנֵ֥י מְלָךְ־",
+      "kjvText": "in the land of Edom, before",
+      "highlightedWord": "of Edom,"
+    },
+    {
+      "reference": "Genesis 36:32",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 32,
+      "hebrewText": "וַיִּמְלֹ֣ךְ  בֶּאֱד֔וֹם   בֶּ֖לַע בֶּן־",
+      "kjvText": "reigned in Edom: and the name",
+      "highlightedWord": "in Edom:"
+    },
+    {
+      "reference": "Genesis 36:43",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 43,
+      "hebrewText": "אֵ֣לֶּה ׀ אַלּוּפֵ֣י  אֱד֗וֹם   לְמֹֽשְׁבֹתָם֙ בְּאֶ֣רֶץ",
+      "kjvText": "these [be] the dukes of Edom, according to their habitations",
+      "highlightedWord": "of Edom,"
+    },
+    {
+      "reference": "Genesis 36:43",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 43,
+      "hebrewText": "עֵשָׂ֖ו אֲבִ֥י  אֱדֽוֹם׃   פ",
+      "kjvText": "the father of the Edomites.",
+      "highlightedWord": "of the Edomites."
+    },
+    {
+      "reference": "Exodus 15:15",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 15,
+      "hebrewText": "נִבְהֲלוּ֙ אַלּוּפֵ֣י  אֱד֔וֹם   אֵילֵ֣י מוֹאָ֔ב",
+      "kjvText": "the dukes of Edom shall be amazed;",
+      "highlightedWord": "of Edom"
+    },
+    {
+      "reference": "Numbers 20:14",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 14,
+      "hebrewText": "אֶל־ מֶ֣לֶךְ  אֱד֑וֹם   כֹּ֤ה אָמַר֙",
+      "kjvText": "unto the king of Edom, Thus saith",
+      "highlightedWord": "of Edom,"
+    },
+    {
+      "reference": "Numbers 20:18",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 18,
+      "hebrewText": "וַיֹּ֤אמֶר אֵלָיו֙  אֱד֔וֹם   לֹ֥א תַעֲבֹ֖ר",
+      "kjvText": "And Edom said",
+      "highlightedWord": "And Edom"
+    },
+    {
+      "reference": "Numbers 20:20",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 20,
+      "hebrewText": "תַעֲבֹ֑ר וַיֵּצֵ֤א  אֱדוֹם֙   לִקְרָאת֔וֹ בְּעַ֥ם",
+      "kjvText": "Thou shalt not go through. And Edom came out",
+      "highlightedWord": "And Edom"
+    },
+    {
+      "reference": "Numbers 20:21",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 21,
+      "hebrewText": "וַיְמָאֵ֣ן ׀  אֱד֗וֹם   נְתֹן֙ אֶת־",
+      "kjvText": "Thus Edom refused to give",
+      "highlightedWord": "Thus Edom"
+    },
+    {
+      "reference": "Numbers 20:23",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 23,
+      "hebrewText": "גְּב֥וּל אֶֽרֶץ־  אֱד֖וֹם   לֵאמֹֽר׃",
+      "kjvText": "of the land of Edom, saying,",
+      "highlightedWord": "of Edom,"
+    },
+    {
+      "reference": "Numbers 21:4",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 4,
+      "hebrewText": "אֶת־ אֶ֣רֶץ  אֱד֑וֹם   וַתִּקְצַ֥ר נֶֽפֶשׁ־",
+      "kjvText": "the land of Edom: and the soul",
+      "highlightedWord": "of Edom:"
+    },
+    {
+      "reference": "Numbers 24:18",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 18,
+      "hebrewText": "וְהָיָ֨ה  אֱד֜וֹם   יְרֵשָׁ֗ה וְהָיָ֧ה",
+      "kjvText": "And Edom shall be a possession, Seir",
+      "highlightedWord": "And Edom"
+    },
+    {
+      "reference": "Numbers 33:37",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 37,
+      "hebrewText": "בִּקְצֵ֖ה אֶ֥רֶץ  אֱדֽוֹם׃",
+      "kjvText": "in the edge of the land of Edom.",
+      "highlightedWord": "of Edom."
+    },
+    {
+      "reference": "Numbers 34:3",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 3,
+      "hebrewText": "עַל־ יְדֵ֣י  אֱד֑וֹם   וְהָיָ֤ה לָכֶם֙",
+      "kjvText": "along by the coast of Edom, and your south",
+      "highlightedWord": "of Edom,"
+    },
+    {
+      "reference": "Joshua 15:1",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 1,
+      "hebrewText": "אֶל־ גְּב֨וּל  אֱד֧וֹם   מִדְבַּר־ צִ֛ן",
+      "kjvText": "[even] to the border of Edom the wilderness",
+      "highlightedWord": "of Edom"
+    },
+    {
+      "reference": "Joshua 15:21",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 21,
+      "hebrewText": "אֶל־ גְּב֥וּל  אֱד֖וֹם   בַּנֶּ֑גְבָּה קַבְצְאֵ֥ל",
+      "kjvText": "toward the coast of Edom southward",
+      "highlightedWord": "of Edom"
+    },
+    {
+      "reference": "Judges 5:4",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "בְּצַעְדְּךָ֙ מִשְּׂדֵ֣ה  אֱד֔וֹם   אֶ֣רֶץ רָעָ֔שָׁה",
+      "kjvText": "of the field of Edom, the earth",
+      "highlightedWord": "of Edom,"
+    },
+    {
+      "reference": "Judges 11:17",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "אֶל־ מֶלֶךְ֩  אֱד֨וֹם ׀   לֵאמֹ֜ר אֶעְבְּרָה־",
+      "kjvText": "unto the king of Edom, saying,",
+      "highlightedWord": "of Edom,"
+    },
+    {
+      "reference": "Judges 11:17",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "שָׁמַע֙ מֶ֣לֶךְ  אֱד֔וֹם   וְגַ֨ם אֶל־",
+      "kjvText": "but the king of Edom would not hearken",
+      "highlightedWord": "of Edom"
+    },
+    {
+      "reference": "Judges 11:18",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 18,
+      "hebrewText": "אֶת־ אֶ֤רֶץ  אֱדוֹם֙   וְאֶת־ אֶ֣רֶץ",
+      "kjvText": "the land of Edom, and the land",
+      "highlightedWord": "of Edom,"
+    },
+    {
+      "reference": "1 Samuel 14:47",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 47,
+      "hebrewText": "וּבִבְנֵי־ עַמּ֨וֹן  וּבֶאֱד֜וֹם   וּבְמַלְכֵ֤י צוֹבָה֙",
+      "kjvText": "of Ammon, and against Edom, and against the kings",
+      "highlightedWord": "and against Edom,"
+    },
+    {
+      "reference": "2 Samuel 8:14",
+      "book": "2 Samuel",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "וַיָּ֨שֶׂם  בֶּאֱד֜וֹם   נְצִבִ֗ים בְּכָל־",
+      "kjvText": "garrisons in Edom; throughout all Edom",
+      "highlightedWord": "in Edom;"
+    },
+    {
+      "reference": "2 Samuel 8:14",
+      "book": "2 Samuel",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "נְצִבִ֗ים בְּכָל־  אֱדוֹם֙   שָׂ֣ם נְצִבִ֔ים",
+      "kjvText": "in Edom; throughout all Edom put",
+      "highlightedWord": "throughout all Edom"
+    },
+    {
+      "reference": "2 Samuel 8:14",
+      "book": "2 Samuel",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "וַיְהִ֥י כָל־  אֱד֖וֹם   עֲבָדִ֣ים לְדָוִ֑ד",
+      "kjvText": "he garrisons, and all they of Edom became David's",
+      "highlightedWord": "and all they of Edom"
+    },
+    {
+      "reference": "1 Kings 9:26",
+      "book": "1 Kings",
+      "chapter": 9,
+      "verse": 26,
+      "hebrewText": "ס֖וּף בְּאֶ֥רֶץ  אֱדֽוֹם׃",
+      "kjvText": "sea, in the land of Edom.",
+      "highlightedWord": "of Edom."
+    },
+    {
+      "reference": "1 Kings 11:14",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 14,
+      "hebrewText": "הַמֶּ֛לֶךְ ה֖וּא  בֶּאֱדֽוֹם׃",
+      "kjvText": "he [was] of the king's seed in Edom.",
+      "highlightedWord": "in Edom."
+    },
+    {
+      "reference": "1 Kings 11:15",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 15,
+      "hebrewText": "דָּוִד֙ אֶת־  אֱד֔וֹם   בַּעֲל֗וֹת יוֹאָב֙",
+      "kjvText": "For it came to pass, when David was in Edom, and Joab",
+      "highlightedWord": "was in Edom,"
+    },
+    {
+      "reference": "1 Kings 11:15",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 15,
+      "hebrewText": "כָּל־ זָכָ֖ר  בֶּאֱדֽוֹם׃",
+      "kjvText": "every male in Edom;",
+      "highlightedWord": "in Edom;"
+    },
+    {
+      "reference": "1 Kings 11:16",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 16,
+      "hebrewText": "כָּל־ זָכָ֖ר  בֶּאֱדֽוֹם׃",
+      "kjvText": "every male in Edom:)",
+      "highlightedWord": "in Edom:)"
+    },
+    {
+      "reference": "1 Kings 22:47",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 47,
+      "hebrewText": "וּמֶ֥לֶךְ אֵ֛ין  בֶּאֱד֖וֹם   נִצָּ֥ב מֶֽלֶךְ׃",
+      "kjvText": "[There was] then no king in Edom: a deputy",
+      "highlightedWord": "in Edom:"
+    },
+    {
+      "reference": "2 Kings 3:8",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "דֶּ֖רֶךְ מִדְבַּ֥ר  אֱדֽוֹם׃",
+      "kjvText": "through the wilderness of Edom.",
+      "highlightedWord": "of Edom."
+    },
+    {
+      "reference": "2 Kings 3:9",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "יְהוּדָה֙ וּמֶ֣לֶךְ  אֱד֔וֹם   וַיָּסֹ֕בּוּ דֶּ֖רֶךְ",
+      "kjvText": "and the king of Edom: and they fetched a compass",
+      "highlightedWord": "of Edom:"
+    },
+    {
+      "reference": "2 Kings 3:12",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "וִיהוֹשָׁפָ֖ט וּמֶ֥לֶךְ  אֱדֽוֹם׃",
+      "kjvText": "and the king of Edom went down",
+      "highlightedWord": "of Edom"
+    },
+    {
+      "reference": "2 Kings 3:20",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 20,
+      "hebrewText": "בָּאִ֖ים מִדֶּ֣רֶךְ  אֱד֑וֹם   וַתִּמָּלֵ֥א הָאָ֖רֶץ",
+      "kjvText": "by the way of Edom, and the country",
+      "highlightedWord": "of Edom,"
+    },
+    {
+      "reference": "2 Kings 3:26",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 26,
+      "hebrewText": "אֶל־ מֶ֥לֶךְ  אֱד֖וֹם   וְלֹ֥א יָכֹֽלוּ׃",
+      "kjvText": "[even] unto the king of Edom: but they could",
+      "highlightedWord": "of Edom:"
+    },
+    {
+      "reference": "2 Kings 8:20",
+      "book": "2 Kings",
+      "chapter": 8,
+      "verse": 20,
+      "hebrewText": "בְּיָמָיו֙ פָּשַׁ֣ע  אֱד֔וֹם   מִתַּ֖חַת יַד־",
+      "kjvText": "In his days Edom revolted",
+      "highlightedWord": "Edom"
+    },
+    {
+      "reference": "2 Kings 8:21",
+      "book": "2 Kings",
+      "chapter": 8,
+      "verse": 21,
+      "hebrewText": "וַיַּכֶּ֨ה אֶת־  אֱד֜וֹם   הַסֹּבֵ֤יב אֵלָיו֙",
+      "kjvText": "and smote the Edomites which compassed him about,",
+      "highlightedWord": "the Edomites"
+    },
+    {
+      "reference": "2 Kings 8:22",
+      "book": "2 Kings",
+      "chapter": 8,
+      "verse": 22,
+      "hebrewText": "וַיִּפְשַׁ֣ע  אֱד֗וֹם   מִתַּ֙חַת֙ יַד־",
+      "kjvText": "Yet Edom revolted from under the hand",
+      "highlightedWord": "Yet Edom"
+    },
+    {
+      "reference": "2 Kings 14:7",
+      "book": "2 Kings",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "הִכָּ֨ה אֶת־  אֱד֤וֹם   בְּגֵיא־ [הַמֶּלַח",
+      "kjvText": "He slew of Edom in the valley of salt",
+      "highlightedWord": "of Edom"
+    },
+    {
+      "reference": "2 Kings 14:10",
+      "book": "2 Kings",
+      "chapter": 14,
+      "verse": 10,
+      "hebrewText": "הִכִּ֙יתָ֙ אֶת־  אֱד֔וֹם   וּֽנְשָׂאֲךָ֖ לִבֶּ֑ךָ",
+      "kjvText": "smitten Edom, and thine heart",
+      "highlightedWord": "Edom,"
+    },
+    {
+      "reference": "1 Chronicles 1:43",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 43,
+      "hebrewText": "מָלְכוּ֙ בְּאֶ֣רֶץ  אֱד֔וֹם   לִפְנֵ֥י מְלָךְ־",
+      "kjvText": "in the land of Edom before",
+      "highlightedWord": "of Edom"
+    },
+    {
+      "reference": "1 Chronicles 1:51",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 51,
+      "hebrewText": "וַיִּהְיוּ֙ אַלּוּפֵ֣י  אֱד֔וֹם   אַלּ֥וּף תִּמְנָ֛ע",
+      "kjvText": "also. And the dukes of Edom were; duke",
+      "highlightedWord": "of Edom"
+    },
+    {
+      "reference": "1 Chronicles 1:54",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 54,
+      "hebrewText": "אֵ֖לֶּה אַלּוּפֵ֥י  אֱדֽוֹם׃   פ",
+      "kjvText": "Iram. These [are] the dukes of Edom.",
+      "highlightedWord": "of Edom."
+    },
+    {
+      "reference": "1 Chronicles 18:11",
+      "book": "1 Chronicles",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "מִכָּל־ הַגּוֹיִ֑ם  מֵֽאֱד֤וֹם   וּמִמּוֹאָב֙ וּמִבְּנֵ֣י",
+      "kjvText": "from all [these] nations; from Edom, and from Moab,",
+      "highlightedWord": "from Edom,"
+    },
+    {
+      "reference": "1 Chronicles 18:12",
+      "book": "1 Chronicles",
+      "chapter": 18,
+      "verse": 12,
+      "hebrewText": "הִכָּ֤ה אֶת־  אֱדוֹם֙   בְּגֵ֣יא הַמֶּ֔לַח",
+      "kjvText": "slew of the Edomites in the valley",
+      "highlightedWord": "of the Edomites"
+    },
+    {
+      "reference": "1 Chronicles 18:13",
+      "book": "1 Chronicles",
+      "chapter": 18,
+      "verse": 13,
+      "hebrewText": "וַיָּ֤שֶׂם  בֶּֽאֱדוֹם֙   נְצִיבִ֔ים וַיִּהְי֥וּ",
+      "kjvText": "garrisons in Edom; and all the Edomites",
+      "highlightedWord": "in Edom;"
+    },
+    {
+      "reference": "1 Chronicles 18:13",
+      "book": "1 Chronicles",
+      "chapter": 18,
+      "verse": 13,
+      "hebrewText": "וַיִּהְי֥וּ כָל־  אֱד֖וֹם   עֲבָדִ֣ים לְדָוִ֑יד",
+      "kjvText": "in Edom; and all the Edomites became David's",
+      "highlightedWord": "and all the Edomites"
+    },
+    {
+      "reference": "2 Chronicles 8:17",
+      "book": "2 Chronicles",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "הַיָּ֖ם בְּאֶ֥רֶץ  אֱדֽוֹם׃",
+      "kjvText": "side in the land of Edom.",
+      "highlightedWord": "of Edom."
+    },
+    {
+      "reference": "2 Chronicles 21:8",
+      "book": "2 Chronicles",
+      "chapter": 21,
+      "verse": 8,
+      "hebrewText": "בְּיָמָיו֙ פָּשַׁ֣ע  אֱד֔וֹם   מִתַּ֖חַת יַד־",
+      "kjvText": "In his days the Edomites revolted",
+      "highlightedWord": "the Edomites"
+    },
+    {
+      "reference": "2 Chronicles 21:9",
+      "book": "2 Chronicles",
+      "chapter": 21,
+      "verse": 9,
+      "hebrewText": "וַיַּ֗ךְ אֶת־  אֱדוֹם֙   הַסּוֹבֵ֣ב אֵלָ֔יו",
+      "kjvText": "and smote the Edomites which compassed him in,",
+      "highlightedWord": "the Edomites"
+    },
+    {
+      "reference": "2 Chronicles 21:10",
+      "book": "2 Chronicles",
+      "chapter": 21,
+      "verse": 10,
+      "hebrewText": "וַיִּפְשַׁ֨ע  אֱד֜וֹם   מִתַּ֣חַת יַד־",
+      "kjvText": "So the Edomites revolted",
+      "highlightedWord": "So the Edomites"
+    },
+    {
+      "reference": "2 Chronicles 25:19",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 19,
+      "hebrewText": "הִכִּ֙יתָ֙ אֶת־  אֱד֔וֹם   וּנְשָׂאֲךָ֥ לִבְּךָ֖",
+      "kjvText": "Lo, thou hast smitten the Edomites; and thine heart",
+      "highlightedWord": "the Edomites;"
+    },
+    {
+      "reference": "2 Chronicles 25:20",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 20,
+      "hebrewText": "אֵ֖ת אֱלֹהֵ֥י  אֱדֽוֹם׃",
+      "kjvText": "after the gods of Edom.",
+      "highlightedWord": "of Edom."
+    },
+    {
+      "reference": "Psalm 60:1",
+      "book": "Psalm",
+      "chapter": 60,
+      "verse": 1,
+      "hebrewText": "וַיַּ֣ךְ אֶת־  אֱד֣וֹם   בְּגֵיא־ מֶ֑לַח",
+      "kjvText": "and smote of Edom in the valley",
+      "highlightedWord": "of Edom"
+    },
+    {
+      "reference": "Psalm 60:8",
+      "book": "Psalm",
+      "chapter": 60,
+      "verse": 8,
+      "hebrewText": "רַחְצִ֗י עַל־  אֱ֭דוֹם   אַשְׁלִ֣יךְ נַעֲלִ֑י",
+      "kjvText": "[is] my washpot; over Edom will I cast out",
+      "highlightedWord": "over Edom"
+    },
+    {
+      "reference": "Psalm 60:9",
+      "book": "Psalm",
+      "chapter": 60,
+      "verse": 9,
+      "hebrewText": "נָחַ֣נִי עַד־  אֱדֽוֹם׃",
+      "kjvText": "city? who will lead me into Edom?",
+      "highlightedWord": "me into Edom?"
+    },
+    {
+      "reference": "Psalm 83:6",
+      "book": "Psalm",
+      "chapter": 83,
+      "verse": 6,
+      "hebrewText": "אָהֳלֵ֣י  אֱ֭דוֹם   וְיִשְׁמְעֵאלִ֗ים מוֹאָ֥ב",
+      "kjvText": "The tabernacles of Edom, and the Ishmaelites;",
+      "highlightedWord": "of Edom,"
+    },
+    {
+      "reference": "Psalm 108:9",
+      "book": "Psalm",
+      "chapter": 108,
+      "verse": 9,
+      "hebrewText": "רַחְצִ֗י עַל־  אֱ֭דוֹם   אַשְׁלִ֣יךְ נַעֲלִ֑י",
+      "kjvText": "[is] my washpot; over Edom will I cast out",
+      "highlightedWord": "over Edom"
+    },
+    {
+      "reference": "Psalm 108:10",
+      "book": "Psalm",
+      "chapter": 108,
+      "verse": 10,
+      "hebrewText": "נָחַ֣נִי עַד־  אֱדֽוֹם׃",
+      "kjvText": "city? who will lead me into Edom?",
+      "highlightedWord": "me into Edom?"
+    },
+    {
+      "reference": "Psalm 137:7",
+      "book": "Psalm",
+      "chapter": 137,
+      "verse": 7,
+      "hebrewText": "יְהוָ֨ה ׀ לִבְנֵ֬י  אֱד֗וֹם   אֵת֮ י֤וֹם",
+      "kjvText": "the children of Edom in the day",
+      "highlightedWord": "of Edom"
+    },
+    {
+      "reference": "Isaiah 11:14",
+      "book": "Isaiah",
+      "chapter": 11,
+      "verse": 14,
+      "hebrewText": "בְּנֵי־ קֶ֑דֶם  אֱד֤וֹם   וּמוֹאָב֙ מִשְׁל֣וֹח",
+      "kjvText": "their hand upon Edom and Moab;",
+      "highlightedWord": "upon Edom"
+    },
+    {
+      "reference": "Isaiah 34:5",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 5,
+      "hebrewText": "הִנֵּה֙ עַל־  אֱד֣וֹם   תֵּרֵ֔ד וְעַל־",
+      "kjvText": "behold, it shall come down upon Idumea, and upon the people",
+      "highlightedWord": "upon Idumea,"
+    },
+    {
+      "reference": "Isaiah 34:6",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 6,
+      "hebrewText": "גָּד֖וֹל בְּאֶ֥רֶץ  אֱדֽוֹם׃",
+      "kjvText": "slaughter in the land of Idumea.",
+      "highlightedWord": "of Idumea."
+    },
+    {
+      "reference": "Isaiah 63:1",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 1,
+      "hebrewText": "זֶ֣ה ׀ בָּ֣א  מֵאֱד֗וֹם   חֲמ֤וּץ בְּגָדִים֙",
+      "kjvText": "Who [is] this that cometh from Edom, with dyed",
+      "highlightedWord": "from Edom,"
+    },
+    {
+      "reference": "Jeremiah 9:26",
+      "book": "Jeremiah",
+      "chapter": 9,
+      "verse": 26,
+      "hebrewText": "יְהוּדָ֗ה וְעַל־  אֱד֞וֹם   וְעַל־ בְּנֵ֤י",
+      "kjvText": "and Judah, and Edom, and the children",
+      "highlightedWord": "and Edom,"
+    },
+    {
+      "reference": "Jeremiah 25:21",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 21,
+      "hebrewText": "אֶת־  אֱד֥וֹם   וְאֶת־ מוֹאָ֖ב",
+      "kjvText": "Edom, and Moab, and the children",
+      "highlightedWord": "Edom,"
+    },
+    {
+      "reference": "Jeremiah 27:3",
+      "book": "Jeremiah",
+      "chapter": 27,
+      "verse": 3,
+      "hebrewText": "אֶל־ מֶ֨לֶךְ  אֱד֜וֹם   וְאֶל־ מֶ֣לֶךְ",
+      "kjvText": "them to the king of Edom, and to the king",
+      "highlightedWord": "of Edom,"
+    },
+    {
+      "reference": "Jeremiah 40:11",
+      "book": "Jeremiah",
+      "chapter": 40,
+      "verse": 11,
+      "hebrewText": "וּבִבְנֵֽי־ עַמּ֨וֹן  וּבֶאֱד֜וֹם   וַאֲשֶׁ֤ר בְּכָל־",
+      "kjvText": "and among the Ammonites, and in Edom, and that [were] in all the countries,",
+      "highlightedWord": "and in Edom,"
+    },
+    {
+      "reference": "Jeremiah 49:7",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 7,
+      "hebrewText": "לֶאֱד֗וֹם   כֹּ֤ה אָמַר֙",
+      "kjvText": "Concerning Edom, thus saith the LORD",
+      "highlightedWord": "Concerning Edom,"
+    },
+    {
+      "reference": "Jeremiah 49:17",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 17,
+      "hebrewText": "וְהָיְתָ֥ה  אֱד֖וֹם   לְשַׁמָּ֑ה כֹּ֚ל",
+      "kjvText": "Also Edom shall be a desolation:",
+      "highlightedWord": "Also Edom"
+    },
+    {
+      "reference": "Jeremiah 49:20",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 20,
+      "hebrewText": "יָעַץ֙ אֶל־  אֱד֔וֹם   וּמַ֨חְשְׁבוֹתָ֔יו אֲשֶׁ֥ר",
+      "kjvText": "that he hath taken against Edom; and his purposes,",
+      "highlightedWord": "against Edom;"
+    },
+    {
+      "reference": "Jeremiah 49:22",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 22,
+      "hebrewText": "לֵ֞ב גִּבּוֹרֵ֤י  אֱדוֹם֙   בַּיּ֣וֹם הַה֔וּא",
+      "kjvText": "of the mighty men of Edom be as the heart",
+      "highlightedWord": "of Edom"
+    },
+    {
+      "reference": "Lamentations 4:21",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 21,
+      "hebrewText": "וְשִׂמְחִי֙ בַּת־  אֱד֔וֹם   [יֹושַׁבְתִּי כ]",
+      "kjvText": "O daughter of Edom, that dwellest",
+      "highlightedWord": "of Edom,"
+    },
+    {
+      "reference": "Lamentations 4:22",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 22,
+      "hebrewText": "עֲוֹנֵךְ֙ בַּת־  אֱד֔וֹם   גִּלָּ֖ה עַל־",
+      "kjvText": "O daughter of Edom; he will discover",
+      "highlightedWord": "of Edom;"
+    },
+    {
+      "reference": "Ezekiel 25:12",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 12,
+      "hebrewText": "יַ֣עַן עֲשׂ֥וֹת  אֱד֛וֹם   בִּנְקֹ֥ם נָקָ֖ם",
+      "kjvText": "GOD; Because that Edom hath dealt",
+      "highlightedWord": "Because that Edom"
+    },
+    {
+      "reference": "Ezekiel 25:13",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 13,
+      "hebrewText": "יָדִי֙ עַל־  אֱד֔וֹם   וְהִכְרַתִּ֥י מִמֶּ֖נָּה",
+      "kjvText": "mine hand upon Edom, and will cut off",
+      "highlightedWord": "upon Edom,"
+    },
+    {
+      "reference": "Ezekiel 25:14",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 14,
+      "hebrewText": "אֶת־ נִקְמָתִ֜י  בֶּאֱד֗וֹם   בְּיַד֙ עַמִּ֣י",
+      "kjvText": "my vengeance upon Edom by the hand",
+      "highlightedWord": "upon Edom"
+    },
+    {
+      "reference": "Ezekiel 25:14",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 14,
+      "hebrewText": "יִשְׂרָאֵ֔ל וְעָשׂ֣וּ  בֶאֱד֔וֹם   כְּאַפִּ֖י וְכַחֲמָתִ֑י",
+      "kjvText": "and they shall do in Edom according to mine anger",
+      "highlightedWord": "in Edom"
+    },
+    {
+      "reference": "Ezekiel 32:29",
+      "book": "Ezekiel",
+      "chapter": 32,
+      "verse": 29,
+      "hebrewText": "שָׁ֣מָּה  אֱד֗וֹם   מְלָכֶ֙יהָ֙ וְכָל־",
+      "kjvText": "There [is] Edom, her kings,",
+      "highlightedWord": "There [is] Edom,"
+    },
+    {
+      "reference": "Ezekiel 35:15",
+      "book": "Ezekiel",
+      "chapter": 35,
+      "verse": 15,
+      "hebrewText": "שֵׂעִיר֙ וְכָל־  אֱד֣וֹם   כֻּלָּ֔הּ וְיָדְע֖וּ",
+      "kjvText": "Seir, and all Idumea, [even] all of it: and they shall know",
+      "highlightedWord": "and all Idumea,"
+    },
+    {
+      "reference": "Ezekiel 36:5",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 5,
+      "hebrewText": "הַגּוֹיִ֖ם וְעַל־  אֱד֣וֹם   כֻּלָּ֑א אֲשֶׁ֣ר",
+      "kjvText": "of the heathen, and against all Idumea, which have appointed",
+      "highlightedWord": "and against all Idumea,"
+    },
+    {
+      "reference": "Daniel 11:41",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 41,
+      "hebrewText": "יִמָּלְט֣וּ מִיָּד֔וֹ  אֱד֣וֹם   וּמוֹאָ֔ב וְרֵאשִׁ֖ית",
+      "kjvText": "out of his hand, [even] Edom, and Moab,",
+      "highlightedWord": "[even] Edom,"
+    },
+    {
+      "reference": "Joel 3:19",
+      "book": "Joel",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "לִשְׁמָמָ֣ה תִֽהְיֶ֔ה  וֶאֱד֕וֹם   לְמִדְבַּ֥ר שְׁמָמָ֖ה",
+      "kjvText": "shall be a desolation, and Edom shall be a desolate",
+      "highlightedWord": "and Edom"
+    },
+    {
+      "reference": "Amos 1:6",
+      "book": "Amos",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "שְׁלֵמָ֖ה לְהַסְגִּ֥יר  לֶאֱדֽוֹם׃",
+      "kjvText": "to deliver [them] up to Edom:",
+      "highlightedWord": "to Edom:"
+    },
+    {
+      "reference": "Amos 1:9",
+      "book": "Amos",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "גָּל֤וּת שְׁלֵמָה֙  לֶאֱד֔וֹם   וְלֹ֥א זָכְר֖וּ",
+      "kjvText": "captivity to Edom, and remembered",
+      "highlightedWord": "to Edom,"
+    },
+    {
+      "reference": "Amos 1:11",
+      "book": "Amos",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "שְׁלֹשָׁה֙ פִּשְׁעֵ֣י  אֱד֔וֹם   וְעַל־ אַרְבָּעָ֖ה",
+      "kjvText": "transgressions of Edom, and for four,",
+      "highlightedWord": "of Edom,"
+    },
+    {
+      "reference": "Amos 2:1",
+      "book": "Amos",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "עַצְמ֥וֹת מֶֽלֶךְ־  אֱד֖וֹם   לַשִּֽׂיד׃",
+      "kjvText": "of the king of Edom into lime:",
+      "highlightedWord": "of Edom"
+    },
+    {
+      "reference": "Amos 9:12",
+      "book": "Amos",
+      "chapter": 9,
+      "verse": 12,
+      "hebrewText": "אֶת־ שְׁאֵרִ֤ית  אֱדוֹם֙   וְכָל־ הַגּוֹיִ֔ם",
+      "kjvText": "the remnant of Edom, and of all the heathen,",
+      "highlightedWord": "of Edom,"
+    },
+    {
+      "reference": "Obadiah 1:1",
+      "book": "Obadiah",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "אֲדֹנָ֨י יְהוִ֜ה  לֶאֱד֗וֹם   שְׁמוּעָ֨ה שָׁמַ֜עְנוּ",
+      "kjvText": "GOD concerning Edom; We have heard",
+      "highlightedWord": "concerning Edom;"
+    },
+    {
+      "reference": "Obadiah 1:8",
+      "book": "Obadiah",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "וְהַאֲבַדְתִּ֤י חֲכָמִים֙  מֵֽאֱד֔וֹם   וּתְבוּנָ֖ה מֵהַ֥ר",
+      "kjvText": "the wise [men] out of Edom, and understanding",
+      "highlightedWord": "[men] out of Edom,"
+    },
+    {
+      "reference": "Malachi 1:4",
+      "book": "Malachi",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "כִּֽי־ תֹאמַ֨ר  אֱד֜וֹם   רֻשַּׁ֗שְׁנוּ וְנָשׁוּב֙",
+      "kjvText": "Whereas Edom saith,",
+      "highlightedWord": "Whereas Edom"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H4412",
+  "lemma": "מְלוּנָה",
+  "translit": "melunah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 1:8",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "כְּסֻכָּ֣ה בְכָ֑רֶם  כִּמְלוּנָ֥ה   בְמִקְשָׁ֖ה כְּעִ֥יר",
+      "kjvText": "in a vineyard, as a lodge in a garden of cucumbers,",
+      "highlightedWord": "as a lodge"
+    },
+    {
+      "reference": "Isaiah 24:20",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 20,
+      "hebrewText": "כַּשִּׁכּ֔וֹר וְהִֽתְנוֹדְדָ֖ה  כַּמְּלוּנָ֑ה   וְכָבַ֤ד עָלֶ֙יהָ֙",
+      "kjvText": "and shall be removed like a cottage; and the transgression",
+      "highlightedWord": "like a cottage;"
+    }
+  ]
+}

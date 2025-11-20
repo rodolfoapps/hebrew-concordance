@@ -1,0 +1,629 @@
+{
+  "number": "H5027",
+  "lemma": "נָבַט",
+  "translit": "nabat",
+  "totalOccurrences": 69,
+  "occurrences": [
+    {
+      "reference": "Genesis 15:5",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "הַח֗וּצָה וַיֹּ֙אמֶר֙  הַבֶּט־   נָ֣א הַשָּׁמַ֗יְמָה",
+      "kjvText": "and said, Look now toward heaven,",
+      "highlightedWord": "Look"
+    },
+    {
+      "reference": "Genesis 19:17",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 17,
+      "hebrewText": "נַפְשֶׁ֔ךָ אַל־  תַּבִּ֣יט   אַחֲרֶ֔יךָ וְאַֽל־",
+      "kjvText": "thy life; look not behind thee,",
+      "highlightedWord": "look"
+    },
+    {
+      "reference": "Genesis 19:26",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 26,
+      "hebrewText": "וַתַּבֵּ֥ט   אִשְׁתּ֖וֹ מֵאַחֲרָ֑יו",
+      "kjvText": "But his wife looked back from behind him,",
+      "highlightedWord": "looked back"
+    },
+    {
+      "reference": "Exodus 3:6",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "כִּ֣י יָרֵ֔א  מֵהַבִּ֖יט   אֶל־ הָאֱלֹהִֽים׃",
+      "kjvText": "for he was afraid to look upon God.",
+      "highlightedWord": "to look"
+    },
+    {
+      "reference": "Exodus 33:8",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 8,
+      "hebrewText": "פֶּ֣תַח אָהֳל֑וֹ  וְהִבִּ֙יטוּ֙   אַחֲרֵ֣י מֹשֶׁ֔ה",
+      "kjvText": "door, and looked after",
+      "highlightedWord": "and looked"
+    },
+    {
+      "reference": "Numbers 12:8",
+      "book": "Numbers",
+      "chapter": 12,
+      "verse": 8,
+      "hebrewText": "וּתְמֻנַ֥ת יְהוָ֖ה  יַבִּ֑יט   וּמַדּ֙וּעַ֙ לֹ֣א",
+      "kjvText": "of the LORD shall he behold: wherefore then were ye not afraid",
+      "highlightedWord": "shall he behold:"
+    },
+    {
+      "reference": "Numbers 21:9",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 9,
+      "hebrewText": "אֶת־ אִ֔ישׁ  וְהִבִּ֛יט   אֶל־ נְחַ֥שׁ",
+      "kjvText": "any man, when he beheld the serpent",
+      "highlightedWord": "when he beheld"
+    },
+    {
+      "reference": "Numbers 23:21",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 21,
+      "hebrewText": "לֹֽא־  הִבִּ֥יט   אָ֙וֶן֙ בְּיַעֲקֹ֔ב",
+      "kjvText": "He hath not beheld iniquity in Jacob,",
+      "highlightedWord": "He hath not beheld"
+    },
+    {
+      "reference": "1 Samuel 2:32",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 32,
+      "hebrewText": "וְהִבַּטְתָּ֙   צַ֣ר מָע֔וֹן",
+      "kjvText": "And thou shalt see an enemy",
+      "highlightedWord": "And thou shalt see"
+    },
+    {
+      "reference": "1 Samuel 16:7",
+      "book": "1 Samuel",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "שְׁמוּאֵ֗ל אַל־  תַּבֵּ֧ט   אֶל־ מַרְאֵ֛הוּ",
+      "kjvText": "unto Samuel, Look not on his countenance,",
+      "highlightedWord": "Look"
+    },
+    {
+      "reference": "1 Samuel 17:42",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 42,
+      "hebrewText": "וַיַּבֵּ֧ט   הַפְּלִשְׁתִּ֛י וַיִּרְאֶ֥ה",
+      "kjvText": "And when the Philistine looked about, and saw",
+      "highlightedWord": "looked about,"
+    },
+    {
+      "reference": "1 Samuel 24:8",
+      "book": "1 Samuel",
+      "chapter": 24,
+      "verse": 8,
+      "hebrewText": "אֲדֹנִ֣י הַמֶּ֑לֶךְ  וַיַּבֵּ֤ט   שָׁאוּל֙ אַֽחֲרָ֔יו",
+      "kjvText": "And when Saul looked behind",
+      "highlightedWord": "looked"
+    },
+    {
+      "reference": "1 Kings 18:43",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 43,
+      "hebrewText": "עֲלֵֽה־ נָא֙  הַבֵּ֣ט   דֶּֽרֶךְ־ יָ֔ם",
+      "kjvText": "Go up now, look toward",
+      "highlightedWord": "now, look"
+    },
+    {
+      "reference": "1 Kings 18:43",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 43,
+      "hebrewText": "יָ֔ם וַיַּ֙עַל֙  וַיַּבֵּ֔ט   וַיֹּ֖אמֶר אֵ֣ין",
+      "kjvText": "And he went up, and looked, and said,",
+      "highlightedWord": "and looked,"
+    },
+    {
+      "reference": "1 Kings 19:6",
+      "book": "1 Kings",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "וַיַּבֵּ֕ט   וְהִנֵּ֧ה מְרַאֲשֹׁתָ֛יו",
+      "kjvText": "And he looked, and, behold, [there was] a cake",
+      "highlightedWord": "And he looked,"
+    },
+    {
+      "reference": "2 Kings 3:14",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "נֹשֵׂ֑א אִם־  אַבִּ֥יט   אֵלֶ֖יךָ וְאִם־",
+      "kjvText": "of Judah, I would not look toward thee, nor see",
+      "highlightedWord": "I would not look"
+    },
+    {
+      "reference": "1 Chronicles 21:21",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 21,
+      "hebrewText": "עַד־ אָרְנָ֑ן  וַיַּבֵּ֤ט   אָרְנָן֙ וַיַּ֣רְא",
+      "kjvText": "to Ornan, Ornan looked and saw David,",
+      "highlightedWord": "looked"
+    },
+    {
+      "reference": "Job 6:19",
+      "book": "Job",
+      "chapter": 6,
+      "verse": 19,
+      "hebrewText": "הִ֭בִּיטוּ   אָרְח֣וֹת תֵּמָ֑א",
+      "kjvText": "of Tema looked, the companies",
+      "highlightedWord": "looked,"
+    },
+    {
+      "reference": "Job 28:24",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 24,
+      "hebrewText": "לִקְצוֹת־ הָאָ֣רֶץ  יַבִּ֑יט   תַּ֖חַת כָּל־",
+      "kjvText": "For he looketh to the ends",
+      "highlightedWord": "For he looketh"
+    },
+    {
+      "reference": "Job 35:5",
+      "book": "Job",
+      "chapter": 35,
+      "verse": 5,
+      "hebrewText": "הַבֵּ֣ט   שָׁמַ֣יִם וּרְאֵ֑ה",
+      "kjvText": "Look unto the heavens, and see;",
+      "highlightedWord": "Look"
+    },
+    {
+      "reference": "Job 36:25",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 25,
+      "hebrewText": "ב֑וֹ אֱ֝נ֗וֹשׁ  יַבִּ֥יט   מֵרָחֽוֹק׃",
+      "kjvText": "it; man may behold [it] afar off.",
+      "highlightedWord": "may behold"
+    },
+    {
+      "reference": "Job 39:29",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 29,
+      "hebrewText": "לְ֝מֵרָח֗וֹק עֵינָ֥יו  יַבִּֽיטוּ׃",
+      "kjvText": "[and] her eyes behold afar off.",
+      "highlightedWord": "behold"
+    },
+    {
+      "reference": "Psalm 10:14",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "עָ֘מָ֤ל וָכַ֨עַס ׀  תַּבִּיט֮   לָתֵ֪ת בְּיָ֫דֶ֥ךָ",
+      "kjvText": "Thou hast seen [it]; for thou beholdest mischief",
+      "highlightedWord": "[it]; for thou beholdest"
+    },
+    {
+      "reference": "Psalm 13:3",
+      "book": "Psalm",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "הַבִּ֣יטָֽה   עֲ֭נֵנִי יְהוָ֣ה",
+      "kjvText": "Consider [and] hear me, O LORD",
+      "highlightedWord": "Consider"
+    },
+    {
+      "reference": "Psalm 22:17",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 17,
+      "hebrewText": "עַצְמוֹתָ֑י הֵ֥מָּה  יַ֝בִּ֗יטוּ   יִרְאוּ־ בִֽי׃",
+      "kjvText": "all my bones: they look [and] stare",
+      "highlightedWord": "they look"
+    },
+    {
+      "reference": "Psalm 33:13",
+      "book": "Psalm",
+      "chapter": 33,
+      "verse": 13,
+      "hebrewText": "מִ֭שָּׁמַיִם  הִבִּ֣יט   יְהוָ֑ה רָ֝אָ֗ה",
+      "kjvText": "The LORD looketh from heaven;",
+      "highlightedWord": "looketh"
+    },
+    {
+      "reference": "Psalm 34:5",
+      "book": "Psalm",
+      "chapter": 34,
+      "verse": 5,
+      "hebrewText": "הִבִּ֣יטוּ   אֵלָ֣יו וְנָהָ֑רוּ",
+      "kjvText": "They looked unto him, and were lightened:",
+      "highlightedWord": "They looked"
+    },
+    {
+      "reference": "Psalm 74:20",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 20,
+      "hebrewText": "הַבֵּ֥ט   לַבְּרִ֑ית כִּ֥י",
+      "kjvText": "Have respect unto the covenant:",
+      "highlightedWord": "Have respect"
+    },
+    {
+      "reference": "Psalm 80:14",
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 14,
+      "hebrewText": "שֽׁ֫וּב־ נָ֥א  הַבֵּ֣ט   מִשָּׁמַ֣יִם וּרְאֵ֑ה",
+      "kjvText": "of hosts: look down from heaven,",
+      "highlightedWord": "look down"
+    },
+    {
+      "reference": "Psalm 84:9",
+      "book": "Psalm",
+      "chapter": 84,
+      "verse": 9,
+      "hebrewText": "רְאֵ֣ה אֱלֹהִ֑ים  וְ֝הַבֵּ֗ט   פְּנֵ֣י מְשִׁיחֶֽךָ׃",
+      "kjvText": "our shield, and look upon the face",
+      "highlightedWord": "and look"
+    },
+    {
+      "reference": "Psalm 91:8",
+      "book": "Psalm",
+      "chapter": 91,
+      "verse": 8,
+      "hebrewText": "רַ֭ק בְּעֵינֶ֣יךָ  תַבִּ֑יט   וְשִׁלֻּמַ֖ת רְשָׁעִ֣ים",
+      "kjvText": "Only with thine eyes shalt thou behold and see",
+      "highlightedWord": "shalt thou behold"
+    },
+    {
+      "reference": "Psalm 92:11",
+      "book": "Psalm",
+      "chapter": 92,
+      "verse": 11,
+      "hebrewText": "וַתַּבֵּ֥ט   עֵינִ֗י בְּשׁ֫וּרָ֥י",
+      "kjvText": "Mine eye also shall see [my desire] on mine enemies,",
+      "highlightedWord": "also shall see"
+    },
+    {
+      "reference": "Psalm 94:9",
+      "book": "Psalm",
+      "chapter": 94,
+      "verse": 9,
+      "hebrewText": "עַ֝֗יִן הֲלֹ֣א  יַבִּֽיט׃",
+      "kjvText": "the eye, shall he not see?",
+      "highlightedWord": "shall he not see?"
+    },
+    {
+      "reference": "Psalm 102:19",
+      "book": "Psalm",
+      "chapter": 102,
+      "verse": 19,
+      "hebrewText": "אֶל־ אֶ֬רֶץ  הִבִּֽיט׃",
+      "kjvText": "did the LORD behold the earth;",
+      "highlightedWord": "behold"
+    },
+    {
+      "reference": "Psalm 104:32",
+      "book": "Psalm",
+      "chapter": 104,
+      "verse": 32,
+      "hebrewText": "הַמַּבִּ֣יט   לָ֭אָרֶץ וַתִּרְעָ֑ד",
+      "kjvText": "He looketh on the earth,",
+      "highlightedWord": "He looketh"
+    },
+    {
+      "reference": "Psalm 119:6",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 6,
+      "hebrewText": "לֹא־ אֵב֑וֹשׁ  בְּ֝הַבִּיטִ֗י   אֶל־ כָּל־",
+      "kjvText": "Then shall I not be ashamed, when I have respect unto all thy commandments.",
+      "highlightedWord": "when I have respect"
+    },
+    {
+      "reference": "Psalm 119:15",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 15,
+      "hebrewText": "בְּפִקֻּדֶ֥יךָ אָשִׂ֑יחָה  וְ֝אַבִּ֗יטָה   אֹרְחֹתֶֽיךָ׃",
+      "kjvText": "in thy precepts, and have respect unto thy ways.",
+      "highlightedWord": "and have respect"
+    },
+    {
+      "reference": "Psalm 119:18",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 18,
+      "hebrewText": "גַּל־ עֵינַ֥י  וְאַבִּ֑יטָה   נִ֝פְלָא֗וֹת מִתּוֹרָתֶֽךָ׃",
+      "kjvText": "thou mine eyes, that I may behold wondrous things",
+      "highlightedWord": "that I may behold"
+    },
+    {
+      "reference": "Psalm 142:4",
+      "book": "Psalm",
+      "chapter": 142,
+      "verse": 4,
+      "hebrewText": "הַבֵּ֤יט   יָמִ֨ין ׀ וּרְאֵה֮",
+      "kjvText": "I looked on [my] right hand,",
+      "highlightedWord": "I looked"
+    },
+    {
+      "reference": "Proverbs 4:25",
+      "book": "Proverbs",
+      "chapter": 4,
+      "verse": 25,
+      "hebrewText": "עֵ֭ינֶיךָ לְנֹ֣כַח  יַבִּ֑יטוּ   וְ֝עַפְעַפֶּ֗יךָ יַיְשִׁ֥רוּ",
+      "kjvText": "Let thine eyes look right on,",
+      "highlightedWord": "look"
+    },
+    {
+      "reference": "Isaiah 5:12",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "יְהוָה֙ לֹ֣א  יַבִּ֔יטוּ   וּמַעֲשֵׂ֥ה יָדָ֖יו",
+      "kjvText": "are in their feasts: but they regard not the work",
+      "highlightedWord": "but they regard"
+    },
+    {
+      "reference": "Isaiah 5:30",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 30,
+      "hebrewText": "כְּנַהֲמַת־ יָ֑ם  וְנִבַּ֤ט   לָאָ֙רֶץ֙ וְהִנֵּה־",
+      "kjvText": "of the sea: and if [one] look unto the land,",
+      "highlightedWord": "and if [one] look"
+    },
+    {
+      "reference": "Isaiah 8:22",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 22,
+      "hebrewText": "וְאֶל־ אֶ֖רֶץ  יַבִּ֑יט   וְהִנֵּ֨ה צָרָ֤ה",
+      "kjvText": "And they shall look unto the earth;",
+      "highlightedWord": "And they shall look"
+    },
+    {
+      "reference": "Isaiah 18:4",
+      "book": "Isaiah",
+      "chapter": 18,
+      "verse": 4,
+      "hebrewText": "(אֶשְׁקֳטָ֖ה ק)  וְאַבִּ֣יטָה   בִמְכוֹנִ֑י כְּחֹ֥ם",
+      "kjvText": "unto me, I will take my rest, and I will consider in my dwelling place",
+      "highlightedWord": "and I will consider"
+    },
+    {
+      "reference": "Isaiah 22:8",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 8,
+      "hebrewText": "מָסַ֣ךְ יְהוּדָ֑ה  וַתַּבֵּט֙   בַּיּ֣וֹם הַה֔וּא",
+      "kjvText": "of Judah, and thou didst look in that day",
+      "highlightedWord": "and thou didst look"
+    },
+    {
+      "reference": "Isaiah 22:11",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 11,
+      "hebrewText": "הַיְשָׁנָ֑ה וְלֹ֤א  הִבַּטְתֶּם֙   אֶל־ עֹשֶׂ֔יהָ",
+      "kjvText": "pool: but ye have not looked unto the maker",
+      "highlightedWord": "but ye have not looked"
+    },
+    {
+      "reference": "Isaiah 38:11",
+      "book": "Isaiah",
+      "chapter": 38,
+      "verse": 11,
+      "hebrewText": "הַחַיִּ֑ים לֹא־  אַבִּ֥יט   אָדָ֛ם ע֖וֹד",
+      "kjvText": "of the living: I shall behold man",
+      "highlightedWord": "I shall behold"
+    },
+    {
+      "reference": "Isaiah 42:18",
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 18,
+      "hebrewText": "שְׁמָ֑עוּ וְהַעִוְרִ֖ים  הַבִּ֥יטוּ   לִרְאֽוֹת׃",
+      "kjvText": "ye deaf; and look, ye blind,",
+      "highlightedWord": "and look,"
+    },
+    {
+      "reference": "Isaiah 51:1",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 1,
+      "hebrewText": "מְבַקְשֵׁ֣י יְהוָ֑ה  הַבִּ֙יטוּ֙   אֶל־ צ֣וּר",
+      "kjvText": "the LORD: look unto the rock",
+      "highlightedWord": "look"
+    },
+    {
+      "reference": "Isaiah 51:2",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 2,
+      "hebrewText": "הַבִּ֙יטוּ֙   אֶל־ אַבְרָהָ֣ם",
+      "kjvText": "Look unto Abraham your father,",
+      "highlightedWord": "Look"
+    },
+    {
+      "reference": "Isaiah 51:6",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 6,
+      "hebrewText": "לַשָּׁמַ֨יִם עֵֽינֵיכֶ֜ם  וְֽהַבִּ֧יטוּ   אֶל־ הָאָ֣רֶץ",
+      "kjvText": "to the heavens, and look upon the earth",
+      "highlightedWord": "and look"
+    },
+    {
+      "reference": "Isaiah 63:5",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 5,
+      "hebrewText": "וְאַבִּיט֙   וְאֵ֣ין עֹזֵ֔ר",
+      "kjvText": "And I looked, and [there was] none to help;",
+      "highlightedWord": "And I looked,"
+    },
+    {
+      "reference": "Isaiah 63:15",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 15,
+      "hebrewText": "הַבֵּ֤ט   מִשָּׁמַ֙יִם֙ וּרְאֵ֔ה",
+      "kjvText": "Look down from heaven, and behold",
+      "highlightedWord": "Look down"
+    },
+    {
+      "reference": "Isaiah 64:9",
+      "book": "Isaiah",
+      "chapter": 64,
+      "verse": 9,
+      "hebrewText": "עָוֹ֑ן הֵ֥ן  הַבֶּט־   נָ֖א עַמְּךָ֥",
+      "kjvText": "for ever: behold, see, we beseech thee, we [are] all thy people.",
+      "highlightedWord": "behold, see,"
+    },
+    {
+      "reference": "Isaiah 66:2",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 2,
+      "hebrewText": "וְאֶל־ זֶ֣ה  אַבִּ֔יט   אֶל־ עָנִי֙",
+      "kjvText": "the LORD: but to this [man] will I look, [even] to [him that is] poor",
+      "highlightedWord": "but to this [man] will I look,"
+    },
+    {
+      "reference": "Lamentations 1:11",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "רְאֵ֤ה יְהוָה֙  וְֽהַבִּ֔יטָה   כִּ֥י הָיִ֖יתִי",
+      "kjvText": "O LORD, and consider; for I am become vile.",
+      "highlightedWord": "and consider;"
+    },
+    {
+      "reference": "Lamentations 1:12",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "עֹ֣בְרֵי דֶרֶךְ֒  הַבִּ֣יטוּ   וּרְא֗וּ אִם־",
+      "kjvText": "by? behold, and see",
+      "highlightedWord": "behold,"
+    },
+    {
+      "reference": "Lamentations 2:20",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "רְאֵ֤ה יְהוָה֙  וְֽהַבִּ֔יטָה   לְמִ֖י עוֹלַ֣לְתָּ",
+      "kjvText": "O LORD, and consider to whom thou hast done",
+      "highlightedWord": "and consider"
+    },
+    {
+      "reference": "Lamentations 3:63",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 63,
+      "hebrewText": "שִׁבְתָּ֤ם וְקִֽימָתָם֙  הַבִּ֔יטָה   אֲנִ֖י מַנְגִּינָתָֽם׃",
+      "kjvText": "Behold their sitting down,",
+      "highlightedWord": "Behold"
+    },
+    {
+      "reference": "Lamentations 4:16",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "לֹ֥א יוֹסִ֖יף  לְהַבִּיטָ֑ם   פְּנֵ֤י כֹהֲנִים֙",
+      "kjvText": "them; he will no more regard them: they respected",
+      "highlightedWord": "regard"
+    },
+    {
+      "reference": "Lamentations 5:1",
+      "book": "Lamentations",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "[הַבֵּיט כ]  (הַבִּ֖יטָה   ק) וּרְאֵ֥ה",
+      "kjvText": "O LORD, what is come upon us: consider, and behold",
+      "highlightedWord": "what is come upon us: consider,"
+    },
+    {
+      "reference": "Amos 5:22",
+      "book": "Amos",
+      "chapter": 5,
+      "verse": 22,
+      "hebrewText": "מְרִיאֵיכֶ֖ם לֹ֥א  אַבִּֽיט׃",
+      "kjvText": "I will not accept [them]: neither will I regard the peace offerings",
+      "highlightedWord": "[them]: neither will I regard"
+    },
+    {
+      "reference": "Jonah 2:4",
+      "book": "Jonah",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "אַ֚ךְ אוֹסִ֣יף  לְהַבִּ֔יט   אֶל־ הֵיכַ֖ל",
+      "kjvText": "of thy sight; yet I will look again",
+      "highlightedWord": "yet I will look"
+    },
+    {
+      "reference": "Habakkuk 1:3",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "אָ֙וֶן֙ וְעָמָ֣ל  תַּבִּ֔יט   וְשֹׁ֥ד וְחָמָ֖ס",
+      "kjvText": "me iniquity, and cause [me] to behold grievance?",
+      "highlightedWord": "and cause [me] to behold"
+    },
+    {
+      "reference": "Habakkuk 1:5",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "רְא֤וּ בַגּוֹיִם֙  וְֽהַבִּ֔יטוּ   וְהִֽתַּמְּה֖וּ תְּמָ֑הוּ",
+      "kjvText": "ye among the heathen, and regard, and wonder",
+      "highlightedWord": "and regard,"
+    },
+    {
+      "reference": "Habakkuk 1:13",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "מֵרְא֣וֹת רָ֔ע  וְהַבִּ֥יט   אֶל־ עָמָ֖ל",
+      "kjvText": "and canst not look on iniquity:",
+      "highlightedWord": "not look"
+    },
+    {
+      "reference": "Habakkuk 1:13",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "תוּכָ֑ל לָ֤מָּה  תַבִּיט֙   בּֽוֹגְדִ֔ים תַּחֲרִ֕ישׁ",
+      "kjvText": "on iniquity: wherefore lookest thou upon them that deal treacherously,",
+      "highlightedWord": "wherefore lookest"
+    },
+    {
+      "reference": "Habakkuk 2:15",
+      "book": "Habakkuk",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "שַׁכֵּ֑ר לְמַ֥עַן  הַבִּ֖יט   עַל־ מְעוֹרֵיהֶֽם׃",
+      "kjvText": "to [him], and makest [him] drunken also, that thou mayest look on their nakedness!",
+      "highlightedWord": "also, that thou mayest look"
+    },
+    {
+      "reference": "Zechariah 12:10",
+      "book": "Zechariah",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "חֵן֙ וְתַ֣חֲנוּנִ֔ים  וְהִבִּ֥יטוּ   אֵלַ֖י אֵ֣ת",
+      "kjvText": "and of supplications: and they shall look upon me whom they have pierced,",
+      "highlightedWord": "and they shall look"
+    }
+  ]
+}

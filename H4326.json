@@ -1,0 +1,44 @@
+{
+  "number": "H4326",
+  "lemma": "מִיָּמִין",
+  "translit": "Miyyamin",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 24:9",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 9,
+      "hebrewText": "לְמַלְכִּיָּה֙ הַחֲמִישִׁ֔י  לְמִיָּמִ֖ן   הַשִּׁשִּֽׁי׃",
+      "kjvText": "to Malchijah, the sixth to Mijamin,",
+      "highlightedWord": "to Mijamin,"
+    },
+    {
+      "reference": "Ezra 10:25",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 25,
+      "hebrewText": "וְיִזִּיָּ֤ה וּמַלְכִּיָּה֙  וּמִיָּמִ֣ן   וְאֶלְעָזָ֔ר וּמַלְכִּיָּ֖ה",
+      "kjvText": "and Malchiah, and Miamin, and Eleazar,",
+      "highlightedWord": "and Miamin,"
+    },
+    {
+      "reference": "Nehemiah 10:7",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "מְשֻׁלָּ֥ם אֲבִיָּ֖ה  מִיָּמִֽן׃",
+      "kjvText": "Meshullam, Abijah, Mijamin,",
+      "highlightedWord": "Mijamin,"
+    },
+    {
+      "reference": "Nehemiah 12:5",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "מִיָּמִ֥ין   מַֽעַדְיָ֖ה בִּלְגָּֽה׃",
+      "kjvText": "Miamin, Maadiah, Bilgah,",
+      "highlightedWord": "Miamin,"
+    }
+  ]
+}

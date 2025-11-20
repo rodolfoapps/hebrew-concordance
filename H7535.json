@@ -1,0 +1,863 @@
+{
+  "number": "H7535",
+  "lemma": "רַק",
+  "translit": "raq",
+  "totalOccurrences": 109,
+  "occurrences": [
+    {
+      "reference": "Genesis 6:5",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "מַחְשְׁבֹ֣ת לִבּ֔וֹ  רַ֥ק   רַ֖ע כָּל־",
+      "kjvText": "of his heart [was] only evil",
+      "highlightedWord": "[was] only"
+    },
+    {
+      "reference": "Genesis 14:24",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 24,
+      "hebrewText": "בִּלְעָדַ֗י  רַ֚ק   אֲשֶׁ֣ר אָֽכְל֣וּ",
+      "kjvText": "Because I thought, Surely the fear",
+      "highlightedWord": "Surely"
+    },
+    {
+      "reference": "Genesis 19:8",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 8,
+      "hebrewText": "כַּטּ֖וֹב בְּעֵינֵיכֶ֑ם  רַ֠ק   לָֽאֲנָשִׁ֤ים הָאֵל֙",
+      "kjvText": "Because I thought, Surely the fear",
+      "highlightedWord": "Surely"
+    },
+    {
+      "reference": "Genesis 20:11",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 11,
+      "hebrewText": "כִּ֣י אָמַ֗רְתִּי  רַ֚ק   אֵין־ יִרְאַ֣ת",
+      "kjvText": "Because I thought, Surely the fear",
+      "highlightedWord": "Surely"
+    },
+    {
+      "reference": "Genesis 24:8",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 8,
+      "hebrewText": "מִשְּׁבֻעָתִ֖י זֹ֑את  רַ֣ק   אֶת־ בְּנִ֔י",
+      "kjvText": "thee, and as we have done unto thee nothing but good,",
+      "highlightedWord": "unto thee nothing but"
+    },
+    {
+      "reference": "Genesis 26:29",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 29,
+      "hebrewText": "עָשִׂ֤ינוּ עִמְּךָ֙  רַק־   ט֔וֹב וַנְּשַׁלֵּֽחֲךָ֖",
+      "kjvText": "thee, and as we have done unto thee nothing but good,",
+      "highlightedWord": "unto thee nothing but"
+    },
+    {
+      "reference": "Genesis 41:40",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 40,
+      "hebrewText": "כָּל־ עַמִּ֑י  רַ֥ק   הַכִּסֵּ֖א אֶגְדַּ֥ל",
+      "kjvText": "should have the fifth [part]; except the land",
+      "highlightedWord": "[part]; except"
+    },
+    {
+      "reference": "Genesis 47:22",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 22,
+      "hebrewText": "רַ֛ק   אַדְמַ֥ת הַכֹּהֲנִ֖ים",
+      "kjvText": "should have the fifth [part]; except the land",
+      "highlightedWord": "[part]; except"
+    },
+    {
+      "reference": "Genesis 47:26",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 26,
+      "hebrewText": "לְפַרְעֹ֖ה לַחֹ֑מֶשׁ  רַ֞ק   אַדְמַ֤ת הַכֹּֽהֲנִים֙",
+      "kjvText": "should have the fifth [part]; except the land",
+      "highlightedWord": "[part]; except"
+    },
+    {
+      "reference": "Genesis 50:8",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 8,
+      "hebrewText": "וּבֵ֣ית אָבִ֑יו  רַ֗ק   טַפָּם֙ וְצֹאנָ֣ם",
+      "kjvText": "to morrow: but let not Pharaoh",
+      "highlightedWord": "but"
+    },
+    {
+      "reference": "Exodus 8:9",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "מִמְּךָ֖ וּמִבָּתֶּ֑יךָ  רַ֥ק   בַּיְאֹ֖ר תִּשָּׁאַֽרְנָה׃",
+      "kjvText": "to morrow: but let not Pharaoh",
+      "highlightedWord": "but"
+    },
+    {
+      "reference": "Exodus 8:11",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "וּמֵעֲבָדֶ֖יךָ וּמֵעַמֶּ֑ךָ  רַ֥ק   בַּיְאֹ֖ר תִּשָּׁאַֽרְנָה׃",
+      "kjvText": "to morrow: but let not Pharaoh",
+      "highlightedWord": "but"
+    },
+    {
+      "reference": "Exodus 8:28",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 28,
+      "hebrewText": "אֱלֹֽהֵיכֶם֙ בַּמִּדְבָּ֔ר  רַ֛ק   הַרְחֵ֥ק לֹא־",
+      "kjvText": "to morrow: but let not Pharaoh",
+      "highlightedWord": "but"
+    },
+    {
+      "reference": "Exodus 8:29",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 29,
+      "hebrewText": "וּמֵעַמּ֖וֹ מָחָ֑ר  רַ֗ק   אַל־ יֹסֵ֤ף",
+      "kjvText": "to morrow: but let not Pharaoh",
+      "highlightedWord": "but"
+    },
+    {
+      "reference": "Exodus 9:26",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 26,
+      "hebrewText": "רַ֚ק   בְּאֶ֣רֶץ גֹּ֔שֶׁן",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Exodus 10:17",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 17,
+      "hebrewText": "וְיָסֵר֙ מֵֽעָלַ֔י  רַ֖ק   אֶת־ הַמָּ֥וֶת",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Exodus 10:24",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 24,
+      "hebrewText": "אֶת־ יְהוָ֔ה  רַ֛ק   צֹאנְכֶ֥ם וּבְקַרְכֶ֖ם",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Exodus 21:19",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 19,
+      "hebrewText": "וְנִקָּ֣ה הַמַּכֶּ֑ה  רַ֥ק   שִׁבְתּ֛וֹ יִתֵּ֖ן",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Numbers 12:2",
+      "book": "Numbers",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "וַיֹּאמְר֗וּ  הֲרַ֤ק   אַךְ־ בְּמֹשֶׁה֙",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Numbers 20:19",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 19,
+      "hebrewText": "וְנָתַתִּ֖י מִכְרָ֑ם  רַ֥ק   אֵין־ דָּבָ֖ר",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 2:28",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 28,
+      "hebrewText": "לִ֖י וְשָׁתִ֑יתִי  רַ֖ק   אֶעְבְּרָ֥ה בְרַגְלָֽי׃",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 2:35",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 35,
+      "hebrewText": "רַ֥ק   הַבְּהֵמָ֖ה בָּזַ֣זְנוּ",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 2:37",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 37,
+      "hebrewText": "רַ֛ק   אֶל־ אֶ֥רֶץ",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 3:11",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "כִּ֣י  רַק־   ע֞וֹג מֶ֣לֶךְ",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 3:19",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "רַ֠ק   נְשֵׁיכֶ֣ם וְטַפְּכֶם֮",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 4:6",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "הָאֵ֔לֶּה וְאָמְר֗וּ  רַ֚ק   עַם־ חָכָ֣ם",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 4:9",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "רַ֡ק   הִשָּׁ֣מֶר לְךָ֩",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 10:15",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "רַ֧ק   בַּאֲבֹתֶ֛יךָ חָשַׁ֥ק",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 12:15",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "רַק֩   בְּכָל־ אַוַּ֨ת",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 12:16",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 16,
+      "hebrewText": "רַ֥ק   הַדָּ֖ם לֹ֣א",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 12:23",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 23,
+      "hebrewText": "רַ֣ק   חֲזַ֗ק לְבִלְתִּי֙",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 12:26",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 26,
+      "hebrewText": "רַ֧ק   קָֽדָשֶׁ֛יךָ אֲשֶׁר־",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 15:5",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "רַ֚ק   אִם־ שָׁמ֣וֹעַ",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 15:23",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 23,
+      "hebrewText": "רַ֥ק   אֶת־ דָּמ֖וֹ",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 17:16",
+      "book": "Deuteronomy",
+      "chapter": 17,
+      "verse": 16,
+      "hebrewText": "רַק֮   לֹא־ יַרְבֶּה־",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 20:14",
+      "book": "Deuteronomy",
+      "chapter": 20,
+      "verse": 14,
+      "hebrewText": "רַ֣ק   הַ֠נָּשִׁים וְהַטַּ֨ף",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 20:16",
+      "book": "Deuteronomy",
+      "chapter": 20,
+      "verse": 16,
+      "hebrewText": "רַ֗ק   מֵעָרֵ֤י הָֽעַמִּים֙",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 20:20",
+      "book": "Deuteronomy",
+      "chapter": 20,
+      "verse": 20,
+      "hebrewText": "רַ֞ק   עֵ֣ץ אֲשֶׁר־",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 28:13",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 13,
+      "hebrewText": "לְזָנָ֔ב וְהָיִ֙יתָ֙  רַ֣ק   לְמַ֔עְלָה וְלֹ֥א",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Deuteronomy 28:33",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 33,
+      "hebrewText": "יָדָ֑עְתָּ וְהָיִ֗יתָ  רַ֛ק   עָשׁ֥וּק וְרָצ֖וּץ",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Joshua 1:7",
+      "book": "Joshua",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "רַק֩   חֲזַ֨ק וֶֽאֱמַ֜ץ",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Joshua 1:17",
+      "book": "Joshua",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "נִשְׁמַ֣ע אֵלֶ֑יךָ  רַ֠ק   יִֽהְיֶ֞ה יְהוָ֤ה",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Joshua 1:18",
+      "book": "Joshua",
+      "chapter": 1,
+      "verse": 18,
+      "hebrewText": "תְּצַוֶּ֖נּוּ יוּמָ֑ת  רַ֖ק   חֲזַ֥ק וֶאֱמָֽץ׃",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Joshua 6:15",
+      "book": "Joshua",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "שֶׁ֣בַע פְּעָמִ֑ים  רַ֚ק   בַּיּ֣וֹם הַה֔וּא",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Joshua 6:17",
+      "book": "Joshua",
+      "chapter": 6,
+      "verse": 17,
+      "hebrewText": "בָּ֖הּ לַֽיהוָ֑ה  רַק֩   רָחָ֨ב הַזּוֹנָ֜ה",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Joshua 6:18",
+      "book": "Joshua",
+      "chapter": 6,
+      "verse": 18,
+      "hebrewText": "וְרַק־   אַתֶּם֙ שִׁמְר֣וּ",
+      "kjvText": "And ye, in any wise keep",
+      "highlightedWord": "And ye, in any wise"
+    },
+    {
+      "reference": "Joshua 6:24",
+      "book": "Joshua",
+      "chapter": 6,
+      "verse": 24,
+      "hebrewText": "אֲשֶׁר־ בָּ֑הּ  רַ֣ק ׀   הַכֶּ֣סֶף וְהַזָּהָ֗ב",
+      "kjvText": "Only that the generations",
+      "highlightedWord": "Only that"
+    },
+    {
+      "reference": "Joshua 8:2",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "לִֽירִיחוֹ֙ וּלְמַלְכָּ֔הּ  רַק־   שְׁלָלָ֥הּ וּבְהֶמְתָּ֖הּ",
+      "kjvText": "Only that the generations",
+      "highlightedWord": "Only that"
+    },
+    {
+      "reference": "Joshua 8:27",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 27,
+      "hebrewText": "רַ֣ק   הַבְּהֵמָ֗ה וּשְׁלַל֙",
+      "kjvText": "Only that the generations",
+      "highlightedWord": "Only that"
+    },
+    {
+      "reference": "Joshua 11:13",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 13,
+      "hebrewText": "רַ֣ק   כָּל־ הֶעָרִ֗ים",
+      "kjvText": "Only that the generations",
+      "highlightedWord": "Only that"
+    },
+    {
+      "reference": "Joshua 11:14",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 14,
+      "hebrewText": "בְּנֵ֣י יִשְׂרָאֵ֑ל  רַ֣ק   אֶֽת־ כָּל־",
+      "kjvText": "Only that the generations",
+      "highlightedWord": "Only that"
+    },
+    {
+      "reference": "Joshua 11:22",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 22,
+      "hebrewText": "בְּנֵ֣י יִשְׂרָאֵ֑ל  רַ֗ק   בְּעַזָּ֛ה בְּגַ֥ת",
+      "kjvText": "Only that the generations",
+      "highlightedWord": "Only that"
+    },
+    {
+      "reference": "Joshua 13:6",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "בְּנֵ֣י יִשְׂרָאֵ֑ל  רַ֠ק   הַפִּלֶ֤הָ לְיִשְׂרָאֵל֙",
+      "kjvText": "Only that the generations",
+      "highlightedWord": "Only that"
+    },
+    {
+      "reference": "Joshua 13:14",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 14,
+      "hebrewText": "רַ֚ק   לְשֵׁ֣בֶט הַלֵּוִ֔י",
+      "kjvText": "Only that the generations",
+      "highlightedWord": "Only that"
+    },
+    {
+      "reference": "Joshua 22:5",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "רַ֣ק ׀   שִׁמְר֣וּ מְאֹ֗ד",
+      "kjvText": "Only that the generations",
+      "highlightedWord": "Only that"
+    },
+    {
+      "reference": "Judges 3:2",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "רַ֗ק   לְמַ֙עַן֙ דַּ֚עַת",
+      "kjvText": "Only that the generations",
+      "highlightedWord": "Only that"
+    },
+    {
+      "reference": "Judges 3:2",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "לְלַמְּדָ֖ם מִלְחָמָ֑ה  רַ֥ק   אֲשֶׁר־ לְפָנִ֖ים",
+      "kjvText": "Peace [be] with thee; howsoever [let] all thy wants",
+      "highlightedWord": "[be] with thee; howsoever"
+    },
+    {
+      "reference": "Judges 6:39",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 39,
+      "hebrewText": "אֲנַסֶּ֤ה נָּא־  רַק־   הַפַּ֙עַם֙ בַּגִּזָּ֔ה",
+      "kjvText": "Peace [be] with thee; howsoever [let] all thy wants",
+      "highlightedWord": "[be] with thee; howsoever"
+    },
+    {
+      "reference": "Judges 11:34",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 34,
+      "hebrewText": "בְתֻפִּ֖ים וּבִמְחֹל֑וֹת  וְרַק֙   הִ֣יא יְחִידָ֔ה",
+      "kjvText": "Peace [be] with thee; howsoever [let] all thy wants",
+      "highlightedWord": "[be] with thee; howsoever"
+    },
+    {
+      "reference": "Judges 14:16",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 16,
+      "hebrewText": "עָלָ֗יו וַתֹּ֙אמֶר֙  רַק־   שְׂנֵאתַ֙נִי֙ וְלֹ֣א",
+      "kjvText": "Peace [be] with thee; howsoever [let] all thy wants",
+      "highlightedWord": "[be] with thee; howsoever"
+    },
+    {
+      "reference": "Judges 19:20",
+      "book": "Judges",
+      "chapter": 19,
+      "verse": 20,
+      "hebrewText": "שָׁל֣וֹם לָ֔ךְ  רַ֥ק   כָּל־ מַחְסוֹרְךָ֖",
+      "kjvText": "Peace [be] with thee; howsoever [let] all thy wants",
+      "highlightedWord": "[be] with thee; howsoever"
+    },
+    {
+      "reference": "Judges 19:20",
+      "book": "Judges",
+      "chapter": 19,
+      "verse": 20,
+      "hebrewText": "מַחְסוֹרְךָ֖ עָלָ֑י  רַ֥ק   בָּרְח֖וֹב אַל־",
+      "kjvText": "[There was] nothing in the ark save the two",
+      "highlightedWord": "save"
+    },
+    {
+      "reference": "1 Samuel 1:13",
+      "book": "1 Samuel",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "עַל־ לִבָּ֔הּ  רַ֚ק   שְׂפָתֶ֣יהָ נָּע֔וֹת",
+      "kjvText": "[There was] nothing in the ark save the two",
+      "highlightedWord": "save"
+    },
+    {
+      "reference": "1 Samuel 5:4",
+      "book": "1 Samuel",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "אֶל־ הַמִּפְתָּ֔ן  רַ֥ק   דָּג֖וֹן נִשְׁאַ֥ר",
+      "kjvText": "[There was] nothing in the ark save the two",
+      "highlightedWord": "save"
+    },
+    {
+      "reference": "1 Kings 3:2",
+      "book": "1 Kings",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "רַ֣ק   הָעָ֔ם מְזַבְּחִ֖ים",
+      "kjvText": "[There was] nothing in the ark save the two",
+      "highlightedWord": "save"
+    },
+    {
+      "reference": "1 Kings 3:3",
+      "book": "1 Kings",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "דָּוִ֣ד אָבִ֑יו  רַ֚ק   בַּבָּמ֔וֹת ה֥וּא",
+      "kjvText": "[There was] nothing in the ark save the two",
+      "highlightedWord": "save"
+    },
+    {
+      "reference": "1 Kings 8:9",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "אֵ֚ין בָּֽאָר֔וֹן  רַ֗ק   שְׁנֵי֙ לֻח֣וֹת",
+      "kjvText": "[There was] nothing in the ark save the two",
+      "highlightedWord": "save"
+    },
+    {
+      "reference": "1 Kings 8:19",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 19,
+      "hebrewText": "רַ֣ק   אַתָּ֔ה לֹ֥א",
+      "kjvText": "Nevertheless thou shalt not build",
+      "highlightedWord": "Nevertheless"
+    },
+    {
+      "reference": "1 Kings 8:25",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 25,
+      "hebrewText": "כִּסֵּ֣א יִשְׂרָאֵ֑ל  רַ֠ק   אִם־ יִשְׁמְר֨וּ",
+      "kjvText": "of Israel; so that thy children",
+      "highlightedWord": "so"
+    },
+    {
+      "reference": "1 Kings 11:13",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 13,
+      "hebrewText": "רַ֤ק   אֶת־ כָּל־",
+      "kjvText": "Howbeit I will not rend away",
+      "highlightedWord": "Howbeit"
+    },
+    {
+      "reference": "1 Kings 14:8",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "לְבָב֔וֹ לַעֲשׂ֕וֹת  רַ֖ק   הַיָּשָׁ֥ר בְּעֵינָֽי׃",
+      "kjvText": "of the LORD, yet not like David",
+      "highlightedWord": "yet"
+    },
+    {
+      "reference": "1 Kings 15:5",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "יְמֵ֣י חַיָּ֔יו  רַ֕ק   בִּדְבַ֖ר אוּרִיָּ֥ה",
+      "kjvText": "of the LORD, yet not like David",
+      "highlightedWord": "yet"
+    },
+    {
+      "reference": "1 Kings 15:14",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 14,
+      "hebrewText": "לֹא־ סָ֑רוּ  רַ֣ק   לְבַב־ אָסָ֗א",
+      "kjvText": "of the LORD, yet not like David",
+      "highlightedWord": "yet"
+    },
+    {
+      "reference": "1 Kings 15:23",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 23,
+      "hebrewText": "לְמַלְכֵ֣י יְהוּדָ֑ה  רַ֚ק   לְעֵ֣ת זִקְנָת֔וֹ",
+      "kjvText": "of the LORD, yet not like David",
+      "highlightedWord": "yet"
+    },
+    {
+      "reference": "1 Kings 21:25",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 25,
+      "hebrewText": "רַ֚ק   לֹֽא־ הָיָ֣ה",
+      "kjvText": "of the LORD, yet not like David",
+      "highlightedWord": "yet"
+    },
+    {
+      "reference": "1 Kings 22:16",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 16,
+      "hebrewText": "תְדַבֵּ֥ר אֵלַ֛י  רַק־   אֱמֶ֖ת בְּשֵׁ֥ם",
+      "kjvText": "of the LORD, yet not like David",
+      "highlightedWord": "yet"
+    },
+    {
+      "reference": "2 Kings 3:2",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "בְּעֵינֵ֣י יְהוָ֔ה  רַ֕ק   לֹ֥א כְאָבִ֖יו",
+      "kjvText": "of the LORD, yet not like David",
+      "highlightedWord": "yet"
+    },
+    {
+      "reference": "2 Kings 3:3",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "רַ֠ק   בְּחַטֹּ֞אות יָרָבְעָ֧ם",
+      "kjvText": "of the LORD, yet not like David",
+      "highlightedWord": "yet"
+    },
+    {
+      "reference": "2 Kings 10:29",
+      "book": "2 Kings",
+      "chapter": 10,
+      "verse": 29,
+      "hebrewText": "רַ֠ק   חֲטָאֵ֞י יָרָבְעָ֤ם",
+      "kjvText": "of the LORD, yet not like David",
+      "highlightedWord": "yet"
+    },
+    {
+      "reference": "2 Kings 12:3",
+      "book": "2 Kings",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "רַ֥ק   הַבָּמ֖וֹת לֹא־",
+      "kjvText": "of the LORD, yet not like David",
+      "highlightedWord": "yet"
+    },
+    {
+      "reference": "2 Kings 14:3",
+      "book": "2 Kings",
+      "chapter": 14,
+      "verse": 3,
+      "hebrewText": "בְּעֵינֵ֣י יְהוָ֔ה  רַ֕ק   לֹ֖א כְּדָוִ֣ד",
+      "kjvText": "of the LORD, yet not like David",
+      "highlightedWord": "yet"
+    },
+    {
+      "reference": "2 Kings 14:4",
+      "book": "2 Kings",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "רַ֥ק   הַבָּמ֖וֹת לֹא־",
+      "kjvText": "Notwithstanding thou shalt not build",
+      "highlightedWord": "Notwithstanding"
+    },
+    {
+      "reference": "2 Kings 15:4",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 4,
+      "hebrewText": "רַ֥ק   הַבָּמ֖וֹת לֹא־",
+      "kjvText": "Notwithstanding thou shalt not build",
+      "highlightedWord": "Notwithstanding"
+    },
+    {
+      "reference": "2 Kings 15:35",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 35,
+      "hebrewText": "רַ֤ק   הַבָּמוֹת֙ לֹ֣א",
+      "kjvText": "Notwithstanding thou shalt not build",
+      "highlightedWord": "Notwithstanding"
+    },
+    {
+      "reference": "2 Kings 17:2",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 2,
+      "hebrewText": "בְּעֵינֵ֣י יְהוָ֑ה  רַ֗ק   לֹ֚א כְּמַלְכֵ֣י",
+      "kjvText": "Notwithstanding thou shalt not build",
+      "highlightedWord": "Notwithstanding"
+    },
+    {
+      "reference": "2 Kings 17:18",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 18,
+      "hebrewText": "לֹ֣א נִשְׁאַ֔ר  רַ֛ק   שֵׁ֥בֶט יְהוּדָ֖ה",
+      "kjvText": "Notwithstanding thou shalt not build",
+      "highlightedWord": "Notwithstanding"
+    },
+    {
+      "reference": "2 Kings 21:8",
+      "book": "2 Kings",
+      "chapter": 21,
+      "verse": 8,
+      "hebrewText": "נָתַ֖תִּי לַֽאֲבוֹתָ֑ם  רַ֣ק ׀   אִם־ יִשְׁמְר֣וּ",
+      "kjvText": "Notwithstanding thou shalt not build",
+      "highlightedWord": "Notwithstanding"
+    },
+    {
+      "reference": "2 Chronicles 5:10",
+      "book": "2 Chronicles",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "אֵ֚ין בָּֽאָר֔וֹן  רַ֚ק   שְׁנֵ֣י הַלֻּח֔וֹת",
+      "kjvText": "Notwithstanding thou shalt not build",
+      "highlightedWord": "Notwithstanding"
+    },
+    {
+      "reference": "2 Chronicles 6:9",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "רַ֣ק   אַתָּ֔ה לֹ֥א",
+      "kjvText": "Notwithstanding thou shalt not build",
+      "highlightedWord": "Notwithstanding"
+    },
+    {
+      "reference": "2 Chronicles 6:16",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 16,
+      "hebrewText": "כִּסֵּ֣א יִשְׂרָאֵ֑ל  רַ֠ק   אִם־ יִשְׁמְר֨וּ",
+      "kjvText": "of Israel; yet so that thy children",
+      "highlightedWord": "yet so"
+    },
+    {
+      "reference": "2 Chronicles 15:17",
+      "book": "2 Chronicles",
+      "chapter": 15,
+      "verse": 17,
+      "hebrewText": "סָ֖רוּ מִיִּשְׂרָאֵ֑ל  רַ֧ק   לְבַב־ אָסָ֛א",
+      "kjvText": "and bondwomen unto you: [but are there] not with you, even with you, sins",
+      "highlightedWord": "unto you: [but are there] not with you, even"
+    },
+    {
+      "reference": "2 Chronicles 18:15",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 15,
+      "hebrewText": "תְדַבֵּ֥ר אֵלַ֛י  רַק־   אֱמֶ֖ת בְּשֵׁ֥ם",
+      "kjvText": "and bondwomen unto you: [but are there] not with you, even with you, sins",
+      "highlightedWord": "unto you: [but are there] not with you, even"
+    },
+    {
+      "reference": "2 Chronicles 25:2",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 2,
+      "hebrewText": "בְּעֵינֵ֣י יְהוָ֑ה  רַ֕ק   לֹ֖א בְּלֵבָ֥ב",
+      "kjvText": "and bondwomen unto you: [but are there] not with you, even with you, sins",
+      "highlightedWord": "unto you: [but are there] not with you, even"
+    },
+    {
+      "reference": "2 Chronicles 27:2",
+      "book": "2 Chronicles",
+      "chapter": 27,
+      "verse": 2,
+      "hebrewText": "עֻזִּיָּ֣הוּ אָבִ֔יו  רַ֕ק   לֹא־ בָ֖א",
+      "kjvText": "and bondwomen unto you: [but are there] not with you, even with you, sins",
+      "highlightedWord": "unto you: [but are there] not with you, even"
+    },
+    {
+      "reference": "2 Chronicles 28:10",
+      "book": "2 Chronicles",
+      "chapter": 28,
+      "verse": 10,
+      "hebrewText": "לָכֶ֑ם הֲלֹ֤א  רַק־   אַתֶּם֙ עִמָּכֶ֣ם",
+      "kjvText": "and bondwomen unto you: [but are there] not with you, even with you, sins",
+      "highlightedWord": "unto you: [but are there] not with you, even"
+    }
+  ]
+}

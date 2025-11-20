@@ -1,0 +1,35 @@
+{
+  "number": "H7964",
+  "lemma": "שִׁלּוּחִים",
+  "translit": "shilluchim",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 18:2",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "מֹשֶׁ֑ה אַחַ֖ר  שִׁלּוּחֶֽיהָ׃",
+      "kjvText": "wife, after he had sent her back,",
+      "highlightedWord": "he had sent her back,"
+    },
+    {
+      "reference": "1 Kings 9:16",
+      "book": "1 Kings",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "הָרָ֑ג וַֽיִּתְּנָהּ֙  שִׁלֻּחִ֔ים   לְבִתּ֖וֹ אֵ֥שֶׁת",
+      "kjvText": "and given it [for] a present unto his daughter,",
+      "highlightedWord": "it [for] a present"
+    },
+    {
+      "reference": "Micah 1:14",
+      "book": "Micah",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "לָכֵן֙ תִּתְּנִ֣י  שִׁלּוּחִ֔ים   עַ֖ל מוֹרֶ֣שֶׁת",
+      "kjvText": "Therefore shalt thou give presents to Moreshethgath:",
+      "highlightedWord": "presents"
+    }
+  ]
+}

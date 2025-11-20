@@ -1,0 +1,53 @@
+{
+  "number": "H1221",
+  "lemma": "בֶּ֫צֶר",
+  "translit": "Betser",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 4:43",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 43,
+      "hebrewText": "אֶת־  בֶּ֧צֶר   בַּמִּדְבָּ֛ר בְּאֶ֥רֶץ",
+      "kjvText": "[Namely], Bezer in the wilderness,",
+      "highlightedWord": "[Namely], Bezer"
+    },
+    {
+      "reference": "Joshua 20:8",
+      "book": "Joshua",
+      "chapter": 20,
+      "verse": 8,
+      "hebrewText": "נָתְנ֞וּ אֶת־  בֶּ֧צֶר   בַּמִּדְבָּ֛ר בַּמִּישֹׁ֖ר",
+      "kjvText": "they assigned Bezer in the wilderness",
+      "highlightedWord": "Bezer"
+    },
+    {
+      "reference": "Joshua 21:36",
+      "book": "Joshua",
+      "chapter": 21,
+      "verse": 36,
+      "hebrewText": "רְאוּבֵ֔ן אֶת־  בֶּ֖צֶר   וְאֶת־ מִגְרָשֶׁ֑הָ",
+      "kjvText": "And out of the tribe of Reuben, Bezer with her suburbs, and Jahazah",
+      "highlightedWord": "Bezer"
+    },
+    {
+      "reference": "1 Chronicles 6:78",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 78,
+      "hebrewText": "רְאוּבֵ֔ן אֶת־  בֶּ֥צֶר   בַּמִּדְבָּ֖ר וְאֶת־",
+      "kjvText": "of Reuben, Bezer in the wilderness",
+      "highlightedWord": "Bezer"
+    },
+    {
+      "reference": "1 Chronicles 7:37",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 37,
+      "hebrewText": "בֶּ֣צֶר   וָה֗וֹד וְשַׁמָּ֧א",
+      "kjvText": "Bezer, and Hod, and Shamma,",
+      "highlightedWord": "Bezer,"
+    }
+  ]
+}

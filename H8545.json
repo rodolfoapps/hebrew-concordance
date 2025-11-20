@@ -1,0 +1,62 @@
+{
+  "number": "H8545",
+  "lemma": "תְּמוּרָה",
+  "translit": "temurah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Leviticus 27:10",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 10,
+      "hebrewText": "וְהָֽיָה־ ה֥וּא  וּתְמוּרָת֖וֹ   יִֽהְיֶה־ קֹּֽדֶשׁ׃",
+      "kjvText": "for beast, then it and the exchange thereof shall be holy.",
+      "highlightedWord": "then it and the exchange"
+    },
+    {
+      "reference": "Leviticus 27:33",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 33,
+      "hebrewText": "וְהָֽיָה־ ה֧וּא  וּתְמוּרָת֛וֹ   יִֽהְיֶה־ קֹ֖דֶשׁ",
+      "kjvText": "it at all, then both it and the change thereof shall be holy;",
+      "highlightedWord": "then both it and the change"
+    },
+    {
+      "reference": "Ruth 4:7",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "הַגְּאוּלָּ֤ה וְעַל־  הַתְּמוּרָה֙   לְקַיֵּ֣ם כָּל־",
+      "kjvText": "concerning redeeming and concerning changing, for to confirm",
+      "highlightedWord": "and concerning changing,"
+    },
+    {
+      "reference": "Job 15:31",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 31,
+      "hebrewText": "שָׁ֝֗וְא תִּהְיֶ֥ה  תְמוּרָתֽוֹ׃",
+      "kjvText": "for vanity shall be his recompence.",
+      "highlightedWord": "shall be his recompence."
+    },
+    {
+      "reference": "Job 20:18",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 18,
+      "hebrewText": "יִבְלָ֑ע כְּחֵ֥יל  תְּ֝מוּרָת֗וֹ   וְלֹ֣א יַעֲלֹֽס׃",
+      "kjvText": "according to [his] substance [shall] the restitution [be], and he shall not rejoice",
+      "highlightedWord": "[shall] the restitution"
+    },
+    {
+      "reference": "Job 28:17",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 17,
+      "hebrewText": "זָ֭הָב וּזְכוֹכִ֑ית  וּתְמ֖וּרָתָ֣הּ   כְּלִי־ פָֽז׃",
+      "kjvText": "cannot equal it: and the exchange of it [shall not be for] jewels",
+      "highlightedWord": "it: and the exchange"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H1110",
+  "lemma": "בָּלַק",
+  "translit": "balaq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 24:1",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 1,
+      "hebrewText": "בּוֹקֵ֥ק הָאָ֖רֶץ  וּבֽוֹלְקָ֑הּ   וְעִוָּ֣ה פָנֶ֔יהָ",
+      "kjvText": "empty, and maketh it waste, and turneth",
+      "highlightedWord": "and maketh it waste,"
+    },
+    {
+      "reference": "Nahum 2:10",
+      "book": "Nahum",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "בּוּקָ֥ה וּמְבוּקָ֖ה  וּמְבֻלָּקָ֑ה   וְלֵ֨ב נָמֵ֜ס",
+      "kjvText": "and void, and waste: and the heart",
+      "highlightedWord": "and waste:"
+    }
+  ]
+}

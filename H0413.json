@@ -1,0 +1,2177 @@
+{
+  "number": "H0413",
+  "lemma": "אֶל",
+  "translit": "el",
+  "totalOccurrences": 5504,
+  "occurrences": [
+    {
+      "reference": "Genesis 1:9",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "מִתַּ֤חַת הַשָּׁמַ֙יִם֙  אֶל־   מָק֣וֹם אֶחָ֔ד",
+      "kjvText": "be gathered together unto one",
+      "highlightedWord": "unto"
+    },
+    {
+      "reference": "Genesis 2:19",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "הַשָּׁמַ֔יִם וַיָּבֵא֙  אֶל־   הָ֣אָדָ֔ם לִרְא֖וֹת",
+      "kjvText": "And Cain talked with Abel his brother:",
+      "highlightedWord": "with"
+    },
+    {
+      "reference": "Genesis 2:22",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 22,
+      "hebrewText": "לְאִשָּׁ֑ה וַיְבִאֶ֖הָ  אֶל־   הָֽאָדָֽם׃",
+      "kjvText": "And Cain talked with Abel his brother:",
+      "highlightedWord": "with"
+    },
+    {
+      "reference": "Genesis 3:1",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "אֱלֹהִ֑ים וַיֹּ֙אמֶר֙  אֶל־   הָ֣אִשָּׁ֔ה אַ֚ף",
+      "kjvText": "And Cain talked with Abel his brother:",
+      "highlightedWord": "with"
+    },
+    {
+      "reference": "Genesis 3:2",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "וַתֹּ֥אמֶר הָֽאִשָּׁ֖ה  אֶל־   הַנָּחָ֑שׁ מִפְּרִ֥י",
+      "kjvText": "And Cain talked with Abel his brother:",
+      "highlightedWord": "with"
+    },
+    {
+      "reference": "Genesis 3:4",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "וַיֹּ֥אמֶר הַנָּחָ֖שׁ  אֶל־   הָֽאִשָּׁ֑ה לֹֽא־",
+      "kjvText": "And Cain talked with Abel his brother:",
+      "highlightedWord": "with"
+    },
+    {
+      "reference": "Genesis 3:9",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "יְהוָ֥ה אֱלֹהִ֖ים  אֶל־   הָֽאָדָ֑ם וַיֹּ֥אמֶר",
+      "kjvText": "And Cain talked with Abel his brother:",
+      "highlightedWord": "with"
+    },
+    {
+      "reference": "Genesis 3:14",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "יְהֹוָ֨ה אֱלֹהִ֥ים ׀  אֶֽל־   הַנָּחָשׁ֮ כִּ֣י",
+      "kjvText": "And Cain talked with Abel his brother:",
+      "highlightedWord": "with"
+    },
+    {
+      "reference": "Genesis 3:16",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "אֶֽל־   הָאִשָּׁ֣ה אָמַ֗ר",
+      "kjvText": "And Cain talked with Abel his brother:",
+      "highlightedWord": "with"
+    },
+    {
+      "reference": "Genesis 3:16",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "תֵּֽלְדִ֣י בָנִ֑ים  וְאֶל־   אִישֵׁךְ֙ תְּשׁ֣וּקָתֵ֔ךְ",
+      "kjvText": "And Cain talked with Abel his brother:",
+      "highlightedWord": "with"
+    },
+    {
+      "reference": "Genesis 3:19",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "עַ֤ד שֽׁוּבְךָ֙  אֶל־   הָ֣אֲדָמָ֔ה כִּ֥י",
+      "kjvText": "And Cain talked with Abel his brother:",
+      "highlightedWord": "with"
+    },
+    {
+      "reference": "Genesis 3:19",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "עָפָ֣ר אַ֔תָּה  וְאֶל־   עָפָ֖ר תָּשֽׁוּב׃",
+      "kjvText": "And Cain talked with Abel his brother:",
+      "highlightedWord": "with"
+    },
+    {
+      "reference": "Genesis 4:4",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "וַיִּ֣שַׁע יְהוָ֔ה  אֶל־   הֶ֖בֶל וְאֶל־",
+      "kjvText": "And Cain talked with Abel his brother:",
+      "highlightedWord": "with"
+    },
+    {
+      "reference": "Genesis 4:4",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "אֶל־ הֶ֖בֶל  וְאֶל־   מִנְחָתֽוֹ׃",
+      "kjvText": "And Cain talked with Abel his brother:",
+      "highlightedWord": "with"
+    },
+    {
+      "reference": "Genesis 4:5",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "וְאֶל־   קַ֥יִן וְאֶל־",
+      "kjvText": "And Cain talked with Abel his brother:",
+      "highlightedWord": "with"
+    },
+    {
+      "reference": "Genesis 4:5",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "וְאֶל־ קַ֥יִן  וְאֶל־   מִנְחָת֖וֹ לֹ֣א",
+      "kjvText": "And Cain talked with Abel his brother:",
+      "highlightedWord": "with"
+    },
+    {
+      "reference": "Genesis 4:6",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "וַיֹּ֥אמֶר יְהוָ֖ה  אֶל־   קָ֑יִן לָ֚מָּה",
+      "kjvText": "And Cain talked with Abel his brother:",
+      "highlightedWord": "with"
+    },
+    {
+      "reference": "Genesis 4:7",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "חַטָּ֣את רֹבֵ֑ץ  וְאֵלֶ֙יךָ֙   תְּשׁ֣וּקָת֔וֹ וְאַתָּ֖ה",
+      "kjvText": "And Cain talked with Abel his brother:",
+      "highlightedWord": "with"
+    },
+    {
+      "reference": "Genesis 4:8",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "וַיֹּ֥אמֶר קַ֖יִן  אֶל־   הֶ֣בֶל אָחִ֑יו",
+      "kjvText": "And Cain talked with Abel his brother:",
+      "highlightedWord": "with"
+    },
+    {
+      "reference": "Genesis 4:8",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "וַיָּ֥קָם קַ֛יִן  אֶל־   הֶ֥בֶל אָחִ֖יו",
+      "kjvText": "rose up against Abel",
+      "highlightedWord": "against"
+    },
+    {
+      "reference": "Genesis 4:9",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "וַיֹּ֤אמֶר יְהוָה֙  אֶל־   קַ֔יִן אֵ֖י",
+      "kjvText": "and it grieved him at his heart.",
+      "highlightedWord": "him at"
+    },
+    {
+      "reference": "Genesis 4:10",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "אָחִ֔יךָ צֹעֲקִ֥ים  אֵלַ֖י   מִן־ הָֽאֲדָמָֽה׃",
+      "kjvText": "and it grieved him at his heart.",
+      "highlightedWord": "him at"
+    },
+    {
+      "reference": "Genesis 4:13",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "וַיֹּ֥אמֶר קַ֖יִן  אֶל־   יְהוָ֑ה גָּד֥וֹל",
+      "kjvText": "and it grieved him at his heart.",
+      "highlightedWord": "him at"
+    },
+    {
+      "reference": "Genesis 6:4",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "בְּנֵ֤י הָֽאֱלֹהִים֙  אֶל־   בְּנ֣וֹת הָֽאָדָ֔ם",
+      "kjvText": "and it grieved him at his heart.",
+      "highlightedWord": "him at"
+    },
+    {
+      "reference": "Genesis 6:6",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "בָּאָ֑רֶץ וַיִּתְעַצֵּ֖ב  אֶל־   לִבּֽוֹ׃",
+      "kjvText": "and it grieved him at his heart.",
+      "highlightedWord": "him at"
+    },
+    {
+      "reference": "Genesis 6:16",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 16,
+      "hebrewText": "תַּעֲשֶׂ֣ה לַתֵּבָ֗ה  וְאֶל־   אַמָּה֙ תְּכַלֶ֣נָּה",
+      "kjvText": "and thou shalt come into the ark,",
+      "highlightedWord": "into"
+    },
+    {
+      "reference": "Genesis 6:18",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 18,
+      "hebrewText": "אִתָּ֑ךְ וּבָאתָ֙  אֶל־   הַתֵּבָ֔ה אַתָּ֕ה",
+      "kjvText": "and thou shalt come into the ark,",
+      "highlightedWord": "into"
+    },
+    {
+      "reference": "Genesis 6:19",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 19,
+      "hebrewText": "מִכֹּ֛ל תָּבִ֥יא  אֶל־   הַתֵּבָ֖ה לְהַחֲיֹ֣ת",
+      "kjvText": "said in his heart,",
+      "highlightedWord": "in"
+    },
+    {
+      "reference": "Genesis 6:20",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "מִכֹּ֛ל יָבֹ֥אוּ  אֵלֶ֖יךָ   לְהַֽחֲיֽוֹת׃",
+      "kjvText": "said in his heart,",
+      "highlightedWord": "in"
+    },
+    {
+      "reference": "Genesis 6:21",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 21,
+      "hebrewText": "יֵֽאָכֵ֔ל וְאָסַפְתָּ֖  אֵלֶ֑יךָ   וְהָיָ֥ה לְךָ֛",
+      "kjvText": "said in his heart,",
+      "highlightedWord": "in"
+    },
+    {
+      "reference": "Genesis 7:1",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "וְכָל־ בֵּיתְךָ֖  אֶל־   הַתֵּבָ֑ה כִּֽי־",
+      "kjvText": "said in his heart,",
+      "highlightedWord": "in"
+    },
+    {
+      "reference": "Genesis 7:7",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 7,
+      "hebrewText": "בָנָ֛יו אִתּ֖וֹ  אֶל־   הַתֵּבָ֑ה מִפְּנֵ֖י",
+      "kjvText": "said in his heart,",
+      "highlightedWord": "in"
+    },
+    {
+      "reference": "Genesis 7:9",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "שְׁנַ֜יִם בָּ֧אוּ  אֶל־   נֹ֛חַ אֶל־",
+      "kjvText": "said in his heart,",
+      "highlightedWord": "in"
+    },
+    {
+      "reference": "Genesis 7:9",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "אֶל־ נֹ֛חַ  אֶל־   הַתֵּבָ֖ה זָכָ֣ר",
+      "kjvText": "said in his heart,",
+      "highlightedWord": "in"
+    },
+    {
+      "reference": "Genesis 7:13",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "בָנָ֛יו אִתָּ֖ם  אֶל־   הַתֵּבָֽה׃",
+      "kjvText": "said in his heart,",
+      "highlightedWord": "in"
+    },
+    {
+      "reference": "Genesis 7:15",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "וַיָּבֹ֥אוּ  אֶל־   נֹ֖חַ אֶל־",
+      "kjvText": "said in his heart,",
+      "highlightedWord": "in"
+    },
+    {
+      "reference": "Genesis 7:15",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "אֶל־ נֹ֖חַ  אֶל־   הַתֵּבָ֑ה שְׁנַ֤יִם",
+      "kjvText": "said in his heart,",
+      "highlightedWord": "in"
+    },
+    {
+      "reference": "Genesis 8:9",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "רַגְלָ֗הּ וַתָּ֤שָׁב  אֵלָיו֙   אֶל־ הַתֵּבָ֔ה",
+      "kjvText": "said in his heart,",
+      "highlightedWord": "in"
+    },
+    {
+      "reference": "Genesis 8:9",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "וַתָּ֤שָׁב אֵלָיו֙  אֶל־   הַתֵּבָ֔ה כִּי־",
+      "kjvText": "said in his heart,",
+      "highlightedWord": "in"
+    },
+    {
+      "reference": "Genesis 8:9",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "וַיָּבֵ֥א אֹתָ֛הּ  אֵלָ֖יו   אֶל־ הַתֵּבָֽה׃",
+      "kjvText": "said in his heart,",
+      "highlightedWord": "in"
+    },
+    {
+      "reference": "Genesis 8:9",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "אֹתָ֛הּ אֵלָ֖יו  אֶל־   הַתֵּבָֽה׃",
+      "kjvText": "said in his heart,",
+      "highlightedWord": "in"
+    },
+    {
+      "reference": "Genesis 8:11",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "וַתָּבֹ֨א  אֵלָ֤יו   הַיּוֹנָה֙ לְעֵ֣ת",
+      "kjvText": "said in his heart,",
+      "highlightedWord": "in"
+    },
+    {
+      "reference": "Genesis 8:12",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "יָסְפָ֥ה שׁוּב־  אֵלָ֖יו   עֽוֹד׃",
+      "kjvText": "said in his heart,",
+      "highlightedWord": "in"
+    },
+    {
+      "reference": "Genesis 8:15",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "וַיְדַבֵּ֥ר אֱלֹהִ֖ים  אֶל־   נֹ֥חַ לֵאמֹֽר׃",
+      "kjvText": "said in his heart,",
+      "highlightedWord": "in"
+    },
+    {
+      "reference": "Genesis 8:21",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 21,
+      "hebrewText": "וַיֹּ֨אמֶר יְהוָ֜ה  אֶל־   לִבּ֗וֹ לֹֽא־",
+      "kjvText": "said in his heart,",
+      "highlightedWord": "in"
+    },
+    {
+      "reference": "Genesis 9:8",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "וַיֹּ֤אמֶר אֱלֹהִים֙  אֶל־   נֹ֔חַ וְאֶל־",
+      "kjvText": "her, and commended her before Pharaoh:",
+      "highlightedWord": "her before"
+    },
+    {
+      "reference": "Genesis 9:8",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "אֶל־ נֹ֔חַ  וְאֶל־   בָּנָ֥יו אִתּ֖וֹ",
+      "kjvText": "her, and commended her before Pharaoh:",
+      "highlightedWord": "her before"
+    },
+    {
+      "reference": "Genesis 9:17",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "וַיֹּ֥אמֶר אֱלֹהִ֖ים  אֶל־   נֹ֑חַ זֹ֤את",
+      "kjvText": "her, and commended her before Pharaoh:",
+      "highlightedWord": "her before"
+    },
+    {
+      "reference": "Genesis 11:3",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "וַיֹּאמְר֞וּ אִ֣ישׁ  אֶל־   רֵעֵ֗הוּ הָ֚בָה",
+      "kjvText": "her, and commended her before Pharaoh:",
+      "highlightedWord": "her before"
+    },
+    {
+      "reference": "Genesis 12:1",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "וַיֹּ֤אמֶר יְהוָה֙  אֶל־   אַבְרָ֔ם לֶךְ־",
+      "kjvText": "her, and commended her before Pharaoh:",
+      "highlightedWord": "her before"
+    },
+    {
+      "reference": "Genesis 12:1",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "וּמִבֵּ֣ית אָבִ֑יךָ  אֶל־   הָאָ֖רֶץ אֲשֶׁ֥ר",
+      "kjvText": "her, and commended her before Pharaoh:",
+      "highlightedWord": "her before"
+    },
+    {
+      "reference": "Genesis 12:4",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "כַּאֲשֶׁ֨ר דִּבֶּ֤ר  אֵלָיו֙   יְהוָ֔ה וַיֵּ֥לֶךְ",
+      "kjvText": "her, and commended her before Pharaoh:",
+      "highlightedWord": "her before"
+    },
+    {
+      "reference": "Genesis 12:7",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "וַיֵּרָ֤א יְהוָה֙  אֶל־   אַבְרָ֔ם וַיֹּ֕אמֶר",
+      "kjvText": "her, and commended her before Pharaoh:",
+      "highlightedWord": "her before"
+    },
+    {
+      "reference": "Genesis 12:7",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "לַיהוָ֖ה הַנִּרְאֶ֥ה  אֵלָֽיו׃",
+      "kjvText": "her, and commended her before Pharaoh:",
+      "highlightedWord": "her before"
+    },
+    {
+      "reference": "Genesis 12:11",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 11,
+      "hebrewText": "מִצְרָ֑יְמָה וַיֹּ֙אמֶר֙  אֶל־   שָׂרַ֣י אִשְׁתּ֔וֹ",
+      "kjvText": "her, and commended her before Pharaoh:",
+      "highlightedWord": "her before"
+    },
+    {
+      "reference": "Genesis 12:15",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "וַיְהַֽלְל֥וּ אֹתָ֖הּ  אֶל־   פַּרְעֹ֑ה וַתֻּקַּ֥ח",
+      "kjvText": "her, and commended her before Pharaoh:",
+      "highlightedWord": "her before"
+    },
+    {
+      "reference": "Genesis 13:4",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "אֶל־   מְקוֹם֙ הַמִּזְבֵּ֔חַ",
+      "kjvText": "and came to Enmishpat,",
+      "highlightedWord": "to"
+    },
+    {
+      "reference": "Genesis 13:8",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 8,
+      "hebrewText": "וַיֹּ֨אמֶר אַבְרָ֜ם  אֶל־   ל֗וֹט אַל־",
+      "kjvText": "and came to Enmishpat,",
+      "highlightedWord": "to"
+    },
+    {
+      "reference": "Genesis 13:14",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 14,
+      "hebrewText": "וַֽיהוָ֞ה אָמַ֣ר  אֶל־   אַבְרָ֗ם אַחֲרֵי֙",
+      "kjvText": "and came to Enmishpat,",
+      "highlightedWord": "to"
+    },
+    {
+      "reference": "Genesis 14:3",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 3,
+      "hebrewText": "אֵ֙לֶּה֙ חָֽבְר֔וּ  אֶל־   עֵ֖מֶק הַשִּׂדִּ֑ים",
+      "kjvText": "and came to Enmishpat,",
+      "highlightedWord": "to"
+    },
+    {
+      "reference": "Genesis 14:7",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "וַ֠יָּשֻׁבוּ וַיָּבֹ֜אוּ  אֶל־   עֵ֤ין מִשְׁפָּט֙",
+      "kjvText": "and came to Enmishpat,",
+      "highlightedWord": "to"
+    },
+    {
+      "reference": "Genesis 14:17",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 17,
+      "hebrewText": "אֲשֶׁ֣ר אִתּ֑וֹ  אֶל־   עֵ֣מֶק שָׁוֵ֔ה",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 14:21",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 21,
+      "hebrewText": "מֶֽלֶךְ־ סְדֹ֖ם  אֶל־   אַבְרָ֑ם תֶּן־",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 14:22",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 22,
+      "hebrewText": "וַיֹּ֥אמֶר אַבְרָ֖ם  אֶל־   מֶ֣לֶךְ סְדֹ֑ם",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 14:22",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 22,
+      "hebrewText": "הֲרִימֹ֨תִי יָדִ֤י  אֶל־   יְהוָה֙ אֵ֣ל",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 15:1",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 1,
+      "hebrewText": "דְבַר־ יְהוָה֙  אֶל־   אַבְרָ֔ם בַּֽמַּחֲזֶ֖ה",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 15:4",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 4,
+      "hebrewText": "דְבַר־ יְהוָ֤ה  אֵלָיו֙   לֵאמֹ֔ר לֹ֥א",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 15:7",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 7,
+      "hebrewText": "וַיֹּ֖אמֶר  אֵלָ֑יו   אֲנִ֣י יְהוָ֗ה",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 15:9",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 9,
+      "hebrewText": "וַיֹּ֣אמֶר  אֵלָ֗יו   קְחָ֥ה לִי֙",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 15:15",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 15,
+      "hebrewText": "וְאַתָּ֛ה תָּב֥וֹא  אֶל־   אֲבֹתֶ֖יךָ בְּשָׁל֑וֹם",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 16:2",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 2,
+      "hebrewText": "וַתֹּ֨אמֶר שָׂרַ֜י  אֶל־   אַבְרָ֗ם הִנֵּה־",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 16:2",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 2,
+      "hebrewText": "בֹּא־ נָא֙  אֶל־   שִׁפְחָתִ֔י אוּלַ֥י",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 16:4",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "וַיָּבֹ֥א  אֶל־   הָגָ֖ר וַתַּ֑הַר",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 16:5",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "וַתֹּ֨אמֶר שָׂרַ֣י  אֶל־   אַבְרָם֮ חֲמָסִ֣י",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 16:6",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 6,
+      "hebrewText": "וַיֹּ֨אמֶר אַבְרָ֜ם  אֶל־   שָׂרַ֗י הִנֵּ֤ה",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 16:9",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 9,
+      "hebrewText": "יְהוָ֔ה שׁ֖וּבִי  אֶל־   גְּבִרְתֵּ֑ךְ וְהִתְעַנִּ֖י",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 16:11",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 11,
+      "hebrewText": "שָׁמַ֥ע יְהוָ֖ה  אֶל־   עָנְיֵֽךְ׃",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 16:13",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 13,
+      "hebrewText": "יְהוָה֙ הַדֹּבֵ֣ר  אֵלֶ֔יהָ   אַתָּ֖ה אֵ֣ל",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 17:1",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 1,
+      "hebrewText": "וַיֵּרָ֨א יְהוָ֜ה  אֶל־   אַבְרָ֗ם וַיֹּ֤אמֶר",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 17:1",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 1,
+      "hebrewText": "אַבְרָ֗ם וַיֹּ֤אמֶר  אֵלָיו֙   אֲנִי־ אֵ֣ל",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 17:9",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 9,
+      "hebrewText": "וַיֹּ֤אמֶר אֱלֹהִים֙  אֶל־   אַבְרָהָ֔ם וְאַתָּ֖ה",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 17:15",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 15,
+      "hebrewText": "וַיֹּ֤אמֶר אֱלֹהִים֙  אֶל־   אַבְרָהָ֔ם שָׂרַ֣י",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 17:18",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 18,
+      "hebrewText": "וַיֹּ֥אמֶר אַבְרָהָ֖ם  אֶל־   הָֽאֱלֹהִ֑ים ל֥וּ",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 18:1",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 1,
+      "hebrewText": "וַיֵּרָ֤א  אֵלָיו֙   יְהוָ֔ה בְּאֵלֹנֵ֖י",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 18:6",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 6,
+      "hebrewText": "אַבְרָהָ֛ם הָאֹ֖הֱלָה  אֶל־   שָׂרָ֑ה וַיֹּ֗אמֶר",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 18:7",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "וְאֶל־   הַבָּקָ֖ר רָ֣ץ",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 18:7",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "וָטוֹב֙ וַיִּתֵּ֣ן  אֶל־   הַנַּ֔עַר וַיְמַהֵ֖ר",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 18:9",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 9,
+      "hebrewText": "וַיֹּאמְר֣וּ  אֵׅלָׅ֔יׅוׅ   אַיֵּ֖ה שָׂרָ֣ה",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 18:10",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 10,
+      "hebrewText": "שׁ֣וֹב אָשׁ֤וּב  אֵלֶ֙יךָ֙   כָּעֵ֣ת חַיָּ֔ה",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 18:13",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 13,
+      "hebrewText": "וַיֹּ֥אמֶר יְהוָ֖ה  אֶל־   אַבְרָהָ֑ם לָ֣מָּה",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 18:14",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 14,
+      "hebrewText": "לַמּוֹעֵ֞ד אָשׁ֥וּב  אֵלֶ֛יךָ   כָּעֵ֥ת חַיָּ֖ה",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 18:21",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 21,
+      "hebrewText": "הַכְּצַעֲקָתָ֛הּ הַבָּ֥אָה  אֵלַ֖י   עָשׂ֣וּ ׀ כָּלָ֑ה",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 18:27",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 27,
+      "hebrewText": "הוֹאַ֙לְתִּי֙ לְדַבֵּ֣ר  אֶל־   אֲדֹנָ֔י וְאָנֹכִ֖י",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 18:29",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 29,
+      "hebrewText": "ע֜וֹד לְדַבֵּ֤ר  אֵלָיו֙   וַיֹּאמַ֔ר אוּלַ֛י",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 18:31",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 31,
+      "hebrewText": "הוֹאַ֙לְתִּי֙ לְדַבֵּ֣ר  אֶל־   אֲדֹנָ֔י אוּלַ֛י",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 18:33",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 33,
+      "hebrewText": "כִּלָּ֔ה לְדַבֵּ֖ר  אֶל־   אַבְרָהָ֑ם וְאַבְרָהָ֖ם",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 19:2",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 2,
+      "hebrewText": "ס֣וּרוּ נָ֠א  אֶל־   בֵּ֨ית עַבְדְּכֶ֤ם",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 19:3",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 3,
+      "hebrewText": "מְאֹ֔ד וַיָּסֻ֣רוּ  אֵלָ֔יו   וַיָּבֹ֖אוּ אֶל־",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 19:3",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 3,
+      "hebrewText": "אֵלָ֔יו וַיָּבֹ֖אוּ  אֶל־   בֵּית֑וֹ וַיַּ֤עַשׂ",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 19:5",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "וַיִּקְרְא֤וּ  אֶל־   לוֹט֙ וַיֹּ֣אמְרוּ",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 19:5",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "אֲשֶׁר־ בָּ֥אוּ  אֵלֶ֖יךָ   הַלָּ֑יְלָה הוֹצִיאֵ֣ם",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 19:5",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "הַלָּ֑יְלָה הוֹצִיאֵ֣ם  אֵלֵ֔ינוּ   וְנֵדְעָ֖ה אֹתָֽם׃",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 19:6",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "וַיֵּצֵ֧א  אֲלֵהֶ֛ם   ל֖וֹט הַפֶּ֑תְחָה",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 19:8",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 8,
+      "hebrewText": "נָּ֤א אֶתְהֶן֙  אֲלֵיכֶ֔ם   וַעֲשׂ֣וּ לָהֶ֔ן",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 19:10",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "אֶת־ ל֛וֹט  אֲלֵיהֶ֖ם   הַבָּ֑יְתָה וְאֶת־",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 19:12",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "וַיֹּאמְר֨וּ הָאֲנָשִׁ֜ים  אֶל־   ל֗וֹט עֹ֚ד",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 19:14",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 14,
+      "hebrewText": "ל֜וֹט וַיְדַבֵּ֣ר ׀  אֶל־   חֲתָנָ֣יו ׀ לֹקְחֵ֣י",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 19:18",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 18,
+      "hebrewText": "וַיֹּ֥אמֶר ל֖וֹט  אֲלֵהֶ֑ם   אַל־ נָ֖א",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 19:21",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 21,
+      "hebrewText": "וַיֹּ֣אמֶר  אֵלָ֔יו   הִנֵּה֙ נָשָׂ֣אתִי",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 19:27",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 27,
+      "hebrewText": "אַבְרָהָ֖ם בַּבֹּ֑קֶר  אֶל־   הַ֨מָּק֔וֹם אֲשֶׁר־",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 19:31",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 31,
+      "hebrewText": "וַתֹּ֧אמֶר הַבְּכִירָ֛ה  אֶל־   הַצְּעִירָ֖ה אָבִ֣ינוּ",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 19:34",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 34,
+      "hebrewText": "וַתֹּ֤אמֶר הַבְּכִירָה֙  אֶל־   הַצְּעִירָ֔ה הֵן־",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 20:2",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 2,
+      "hebrewText": "וַיֹּ֧אמֶר אַבְרָהָ֛ם  אֶל־   שָׂרָ֥ה אִשְׁתּ֖וֹ",
+      "kjvText": "And Abraham said of Sarah his wife,",
+      "highlightedWord": "of"
+    },
+    {
+      "reference": "Genesis 20:3",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 3,
+      "hebrewText": "וַיָּבֹ֧א אֱלֹהִ֛ים  אֶל־   אֲבִימֶ֖לֶךְ בַּחֲל֣וֹם",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 20:4",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 4,
+      "hebrewText": "לֹ֥א קָרַ֖ב  אֵלֶ֑יהָ   וַיֹּאמַ֕ר אֲדֹנָ֕י",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 20:6",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 6,
+      "hebrewText": "וַיֹּאמֶר֩  אֵלָ֨יו   הָֽאֱלֹהִ֜ים בַּחֲלֹ֗ם",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 20:6",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 6,
+      "hebrewText": "נְתַתִּ֖יךָ לִנְגֹּ֥עַ  אֵלֶֽיהָ׃",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 20:10",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 10,
+      "hebrewText": "וַיֹּ֥אמֶר אֲבִימֶ֖לֶךְ  אֶל־   אַבְרָהָ֑ם מָ֣ה",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 20:13",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 13,
+      "hebrewText": "תַּעֲשִׂ֖י עִמָּדִ֑י  אֶ֤ל   כָּל־ הַמָּקוֹם֙",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 20:17",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 17,
+      "hebrewText": "וַיִּתְפַּלֵּ֥ל אַבְרָהָ֖ם  אֶל־   הָאֱלֹהִ֑ים וַיִּרְפָּ֨א",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 21:12",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 12,
+      "hebrewText": "וַיֹּ֨אמֶר אֱלֹהִ֜ים  אֶל־   אַבְרָהָ֗ם אַל־",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 21:12",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 12,
+      "hebrewText": "אֲשֶׁ֨ר תֹּאמַ֥ר  אֵלֶ֛יךָ   שָׂרָ֖ה שְׁמַ֣ע",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 21:14",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 14,
+      "hebrewText": "מַ֜יִם וַיִּתֵּ֣ן  אֶל־   הָ֠גָר שָׂ֧ם",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 21:17",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 17,
+      "hebrewText": "מַלְאַ֨ךְ אֱלֹהִ֤ים ׀  אֶל־   הָגָר֙ מִן־",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 21:17",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 17,
+      "hebrewText": "שָׁמַ֧ע אֱלֹהִ֛ים  אֶל־   ק֥וֹל הַנַּ֖עַר",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 21:22",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 22,
+      "hebrewText": "שַׂר־ צְבָא֔וֹ  אֶל־   אַבְרָהָ֖ם לֵאמֹ֑ר",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 21:29",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 29,
+      "hebrewText": "וַיֹּ֥אמֶר אֲבִימֶ֖לֶךְ  אֶל־   אַבְרָהָ֑ם מָ֣ה",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 21:32",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 32,
+      "hebrewText": "צְבָא֔וֹ וַיָּשֻׁ֖בוּ  אֶל־   אֶ֥רֶץ פְּלִשְׁתִּֽים׃",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 22:1",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 1,
+      "hebrewText": "אַבְרָהָ֑ם וַיֹּ֣אמֶר  אֵלָ֔יו   אַבְרָהָ֖ם וַיֹּ֥אמֶר",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 22:2",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 2,
+      "hebrewText": "וְלֶךְ־ לְךָ֔  אֶל־   אֶ֖רֶץ הַמֹּרִיָּ֑ה",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 22:2",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 2,
+      "hebrewText": "אֲשֶׁ֖ר אֹמַ֥ר  אֵלֶֽיךָ׃",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 22:3",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 3,
+      "hebrewText": "וַיָּ֣קָם וַיֵּ֔לֶךְ  אֶל־   הַמָּק֖וֹם אֲשֶׁר־",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 22:5",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "וַיֹּ֨אמֶר אַבְרָהָ֜ם  אֶל־   נְעָרָ֗יו שְׁבוּ־",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 22:5",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "וְנִֽשְׁתַּחֲוֶ֖ה וְנָשׁ֥וּבָה  אֲלֵיכֶֽם׃",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 22:7",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 7,
+      "hebrewText": "וַיֹּ֨אמֶר יִצְחָ֜ק  אֶל־   אַבְרָהָ֤ם אָבִיו֙",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 22:9",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "וַיָּבֹ֗אוּ  אֶֽל־   הַמָּקוֹם֮ אֲשֶׁ֣ר",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 22:11",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 11,
+      "hebrewText": "וַיִּקְרָ֨א  אֵלָ֜יו   מַלְאַ֤ךְ יְהוָה֙",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 22:12",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 12,
+      "hebrewText": "תִּשְׁלַ֤ח יָֽדְךָ֙  אֶל־   הַנַּ֔עַר וְאַל־",
+      "kjvText": "not thine hand upon the lad,",
+      "highlightedWord": "upon"
+    },
+    {
+      "reference": "Genesis 22:15",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 15,
+      "hebrewText": "מַלְאַ֥ךְ יְהוָ֖ה  אֶל־   אַבְרָהָ֑ם שֵׁנִ֖ית",
+      "kjvText": "without the city by a well of water",
+      "highlightedWord": "by"
+    },
+    {
+      "reference": "Genesis 22:19",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 19,
+      "hebrewText": "וַיָּ֤שָׁב אַבְרָהָם֙  אֶל־   נְעָרָ֔יו וַיָּקֻ֛מוּ",
+      "kjvText": "without the city by a well of water",
+      "highlightedWord": "by"
+    },
+    {
+      "reference": "Genesis 22:19",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 19,
+      "hebrewText": "וַיֵּלְכ֥וּ יַחְדָּ֖ו  אֶל־   בְּאֵ֣ר שָׁ֑בַע",
+      "kjvText": "without the city by a well of water",
+      "highlightedWord": "by"
+    },
+    {
+      "reference": "Genesis 23:3",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 3,
+      "hebrewText": "מֵת֑וֹ וַיְדַבֵּ֥ר  אֶל־   בְּנֵי־ חֵ֖ת",
+      "kjvText": "without the city by a well of water",
+      "highlightedWord": "by"
+    },
+    {
+      "reference": "Genesis 23:13",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "וַיְדַבֵּ֨ר  אֶל־   עֶפְר֜וֹן בְּאָזְנֵ֤י",
+      "kjvText": "without the city by a well of water",
+      "highlightedWord": "by"
+    },
+    {
+      "reference": "Genesis 23:16",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 16,
+      "hebrewText": "וַיִּשְׁמַ֣ע אַבְרָהָם֮  אֶל־   עֶפְרוֹן֒ וַיִּשְׁקֹ֤ל",
+      "kjvText": "without the city by a well of water",
+      "highlightedWord": "by"
+    },
+    {
+      "reference": "Genesis 23:19",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 19,
+      "hebrewText": "שָׂרָ֣ה אִשְׁתּ֗וֹ  אֶל־   מְעָרַ֞ת שְׂדֵ֧ה",
+      "kjvText": "without the city by a well of water",
+      "highlightedWord": "by"
+    },
+    {
+      "reference": "Genesis 24:2",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 2,
+      "hebrewText": "וַיֹּ֣אמֶר אַבְרָהָ֗ם  אֶל־   עַבְדּוֹ֙ זְקַ֣ן",
+      "kjvText": "without the city by a well of water",
+      "highlightedWord": "by"
+    },
+    {
+      "reference": "Genesis 24:4",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 4,
+      "hebrewText": "כִּ֧י  אֶל־   אַרְצִ֛י וְאֶל־",
+      "kjvText": "without the city by a well of water",
+      "highlightedWord": "by"
+    },
+    {
+      "reference": "Genesis 24:4",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 4,
+      "hebrewText": "אֶל־ אַרְצִ֛י  וְאֶל־   מוֹלַדְתִּ֖י תֵּלֵ֑ךְ",
+      "kjvText": "without the city by a well of water",
+      "highlightedWord": "by"
+    },
+    {
+      "reference": "Genesis 24:5",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 5,
+      "hebrewText": "וַיֹּ֤אמֶר  אֵלָיו֙   הָעֶ֔בֶד אוּלַי֙",
+      "kjvText": "without the city by a well of water",
+      "highlightedWord": "by"
+    },
+    {
+      "reference": "Genesis 24:5",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 5,
+      "hebrewText": "לָלֶ֥כֶת אַחֲרַ֖י  אֶל־   הָאָ֣רֶץ הַזֹּ֑את",
+      "kjvText": "without the city by a well of water",
+      "highlightedWord": "by"
+    },
+    {
+      "reference": "Genesis 24:5",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 5,
+      "hebrewText": "אֶת־ בִּנְךָ֔  אֶל־   הָאָ֖רֶץ אֲשֶׁר־",
+      "kjvText": "without the city by a well of water",
+      "highlightedWord": "by"
+    },
+    {
+      "reference": "Genesis 24:6",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "וַיֹּ֥אמֶר  אֵלָ֖יו   אַבְרָהָ֑ם הִשָּׁ֣מֶר",
+      "kjvText": "without the city by a well of water",
+      "highlightedWord": "by"
+    },
+    {
+      "reference": "Genesis 24:10",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "וַיָּ֗קָם וַיֵּ֛לֶךְ  אֶל־   אֲרַ֥ם נַֽהֲרַ֖יִם",
+      "kjvText": "without the city by a well of water",
+      "highlightedWord": "by"
+    },
+    {
+      "reference": "Genesis 24:10",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "אֲרַ֥ם נַֽהֲרַ֖יִם  אֶל־   עִ֥יר נָחֽוֹר׃",
+      "kjvText": "without the city by a well of water",
+      "highlightedWord": "by"
+    },
+    {
+      "reference": "Genesis 24:11",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 11,
+      "hebrewText": "מִח֥וּץ לָעִ֖יר  אֶל־   בְּאֵ֣ר הַמָּ֑יִם",
+      "kjvText": "without the city by a well of water",
+      "highlightedWord": "by"
+    },
+    {
+      "reference": "Genesis 24:14",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 14,
+      "hebrewText": "אֲשֶׁ֨ר אֹמַ֤ר  אֵלֶ֙יהָ֙   הַטִּי־ נָ֤א",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:20",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 20,
+      "hebrewText": "וַתְּעַ֤ר כַּדָּהּ֙  אֶל־   הַשֹּׁ֔קֶת וַתָּ֥רָץ",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:20",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 20,
+      "hebrewText": "וַתָּ֥רָץ ע֛וֹד  אֶֽל־   הַבְּאֵ֖ר לִשְׁאֹ֑ב",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:24",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 24,
+      "hebrewText": "וַתֹּ֣אמֶר  אֵלָ֔יו   בַּת־ בְּתוּאֵ֖ל",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:25",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 25,
+      "hebrewText": "וַתֹּ֣אמֶר  אֵלָ֔יו   גַּם־ תֶּ֥בֶן",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:29",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 29,
+      "hebrewText": "וַיָּ֨רָץ לָבָ֧ן  אֶל־   הָאִ֛ישׁ הַח֖וּצָה",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:29",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 29,
+      "hebrewText": "הָאִ֛ישׁ הַח֖וּצָה  אֶל־   הָעָֽיִן׃",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:30",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 30,
+      "hebrewText": "כֹּֽה־ דִבֶּ֥ר  אֵלַ֖י   הָאִ֑ישׁ וַיָּבֹא֙",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:30",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 30,
+      "hebrewText": "הָאִ֑ישׁ וַיָּבֹא֙  אֶל־   הָאִ֔ישׁ וְהִנֵּ֛ה",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:38",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 38,
+      "hebrewText": "אִם־ לֹ֧א  אֶל־   בֵּית־ אָבִ֛י",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:38",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 38,
+      "hebrewText": "אָבִ֛י תֵּלֵ֖ךְ  וְאֶל־   מִשְׁפַּחְתִּ֑י וְלָקַחְתָּ֥",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:39",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 39,
+      "hebrewText": "וָאֹמַ֖ר  אֶל־   אֲדֹנִ֑י אֻלַ֛י",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:40",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 40,
+      "hebrewText": "וַיֹּ֖אמֶר  אֵלָ֑י   יְהוָ֞ה אֲשֶׁר־",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:41",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 41,
+      "hebrewText": "כִּ֥י תָב֖וֹא  אֶל־   מִשְׁפַּחְתִּ֑י וְאִם־",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:42",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 42,
+      "hebrewText": "וָאָבֹ֥א הַיּ֖וֹם  אֶל־   הָעָ֑יִן וָאֹמַ֗ר",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:43",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 43,
+      "hebrewText": "לִשְׁאֹ֔ב וְאָמַרְתִּ֣י  אֵלֶ֔יהָ   הַשְׁקִֽינִי־ נָ֥א",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:44",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 44,
+      "hebrewText": "וְאָמְרָ֤ה  אֵלַי֙   גַּם־ אַתָּ֣ה",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:45",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 45,
+      "hebrewText": "אֲכַלֶּ֜ה לְדַבֵּ֣ר  אֶל־   לִבִּ֗י וְהִנֵּ֨ה",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:45",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 45,
+      "hebrewText": "וַתִּשְׁאָ֑ב וָאֹמַ֥ר  אֵלֶ֖יהָ   הַשְׁקִ֥ינִי נָֽא׃",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:50",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 50,
+      "hebrewText": "נוּכַ֛ל דַּבֵּ֥ר  אֵלֶ֖יךָ   רַ֥ע אוֹ־",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:56",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 56,
+      "hebrewText": "וַיֹּ֤אמֶר  אֲלֵהֶם֙   אַל־ תְּאַחֲר֣וּ",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:58",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 58,
+      "hebrewText": "לְרִבְקָה֙ וַיֹּאמְר֣וּ  אֵלֶ֔יהָ   הֲתֵלְכִ֖י עִם־",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 24:65",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 65,
+      "hebrewText": "וַתֹּ֣אמֶר  אֶל־   הָעֶ֗בֶד מִֽי־",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 25:6",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 6,
+      "hebrewText": "חַ֔י קֵ֖דְמָה  אֶל־   אֶ֥רֶץ קֶֽדֶם׃",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 25:8",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 8,
+      "hebrewText": "וְשָׂבֵ֑עַ וַיֵּאָ֖סֶף  אֶל־   עַמָּֽיו׃",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 25:9",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 9,
+      "hebrewText": "וְיִשְׁמָעֵאל֙ בָּנָ֔יו  אֶל־   מְעָרַ֖ת הַמַּכְפֵּלָ֑ה",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 25:9",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 9,
+      "hebrewText": "מְעָרַ֖ת הַמַּכְפֵּלָ֑ה  אֶל־   שְׂדֵ֞ה עֶפְרֹ֤ן",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 25:17",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 17,
+      "hebrewText": "וַיָּ֔מָת וַיֵּאָ֖סֶף  אֶל־   עַמָּֽיו׃",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 25:30",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 30,
+      "hebrewText": "וַיֹּ֨אמֶר עֵשָׂ֜ו  אֶֽל־   יַעֲקֹ֗ב הַלְעִיטֵ֤נִי",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 26:1",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 1,
+      "hebrewText": "וַיֵּ֧לֶךְ יִצְחָ֛ק  אֶל־   אֲבִימֶּ֥לֶךְ מֶֽלֶךְ־",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 26:2",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 2,
+      "hebrewText": "וַיֵּרָ֤א  אֵלָיו֙   יְהוָ֔ה וַיֹּ֖אמֶר",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 26:2",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 2,
+      "hebrewText": "אֲשֶׁ֖ר אֹמַ֥ר  אֵלֶֽיךָ׃",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 26:9",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 9,
+      "hebrewText": "הִ֑וא וַיֹּ֤אמֶר  אֵלָיו֙   יִצְחָ֔ק כִּ֣י",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 26:16",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 16,
+      "hebrewText": "וַיֹּ֥אמֶר אֲבִימֶ֖לֶךְ  אֶל־   יִצְחָ֑ק לֵ֚ךְ",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 26:24",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 24,
+      "hebrewText": "וַיֵּרָ֨א  אֵלָ֤יו   יְהוָה֙ בַּלַּ֣יְלָה",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 26:26",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 26,
+      "hebrewText": "וַאֲבִימֶ֕לֶךְ הָלַ֥ךְ  אֵלָ֖יו   מִגְּרָ֑ר וַאֲחֻזַּת֙",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 26:27",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 27,
+      "hebrewText": "וַיֹּ֤אמֶר  אֲלֵהֶם֙   יִצְחָ֔ק מַדּ֖וּעַ",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 26:27",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 27,
+      "hebrewText": "מַדּ֖וּעַ בָּאתֶ֣ם  אֵלָ֑י   וְאַתֶּם֙ שְׂנֵאתֶ֣ם",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 27:1",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 1,
+      "hebrewText": "הַגָּדֹ֗ל וַיֹּ֤אמֶר  אֵלָיו֙   בְּנִ֔י וַיֹּ֥אמֶר",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 27:1",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 1,
+      "hebrewText": "בְּנִ֔י וַיֹּ֥אמֶר  אֵלָ֖יו   הִנֵּֽנִי׃",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 27:5",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 5,
+      "hebrewText": "בְּדַבֵּ֣ר יִצְחָ֔ק  אֶל־   עֵשָׂ֖ו בְּנ֑וֹ",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 27:6",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 6,
+      "hebrewText": "וְרִבְקָה֙ אָֽמְרָ֔ה  אֶל־   יַעֲקֹ֥ב בְּנָ֖הּ",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 27:6",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 6,
+      "hebrewText": "אָבִ֔יךָ מְדַבֵּ֛ר  אֶל־   עֵשָׂ֥ו אָחִ֖יךָ",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 27:9",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 9,
+      "hebrewText": "לֶךְ־ נָא֙  אֶל־   הַצֹּ֔אן וְקַֽח־",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 27:11",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 11,
+      "hebrewText": "וַיֹּ֣אמֶר יַעֲקֹ֔ב  אֶל־   רִבְקָ֖ה אִמּ֑וֹ",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 27:18",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 18,
+      "hebrewText": "וַיָּבֹ֥א  אֶל־   אָבִ֖יו וַיֹּ֣אמֶר",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 27:19",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 19,
+      "hebrewText": "וַיֹּ֨אמֶר יַעֲקֹ֜ב  אֶל־   אָבִ֗יו אָנֹכִי֙",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 27:19",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 19,
+      "hebrewText": "כַּאֲשֶׁ֥ר דִּבַּ֖רְתָּ  אֵלָ֑י   קֽוּם־ נָ֣א",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 27:20",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 20,
+      "hebrewText": "וַיֹּ֤אמֶר יִצְחָק֙  אֶל־   בְּנ֔וֹ מַה־",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 27:21",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 21,
+      "hebrewText": "וַיֹּ֤אמֶר יִצְחָק֙  אֶֽל־   יַעֲקֹ֔ב גְּשָׁה־",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 27:22",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 22,
+      "hebrewText": "וַיִּגַּ֧שׁ יַעֲקֹ֛ב  אֶל־   יִצְחָ֥ק אָבִ֖יו",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 27:26",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 26,
+      "hebrewText": "וַיֹּ֥אמֶר  אֵלָ֖יו   יִצְחָ֣ק אָבִ֑יו",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 27:38",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 38,
+      "hebrewText": "וַיֹּ֨אמֶר עֵשָׂ֜ו  אֶל־   אָבִ֗יו הַֽבְרָכָ֨ה",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 27:39",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 39,
+      "hebrewText": "אָבִ֖יו וַיֹּ֣אמֶר  אֵלָ֑יו   הִנֵּ֞ה מִשְׁמַנֵּ֤י",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 27:42",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 42,
+      "hebrewText": "הַקָּטָ֔ן וַתֹּ֣אמֶר  אֵלָ֔יו   הִנֵּה֙ עֵשָׂ֣ו",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 27:43",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 43,
+      "hebrewText": "בְּרַח־ לְךָ֛  אֶל־   לָבָ֥ן אָחִ֖י",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 27:46",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 46,
+      "hebrewText": "וַתֹּ֤אמֶר רִבְקָה֙  אֶל־   יִצְחָ֔ק קַ֣צְתִּי",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 28:1",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 1,
+      "hebrewText": "וַיִּקְרָ֥א יִצְחָ֛ק  אֶֽל־   יַעֲקֹ֖ב וַיְבָ֣רֶךְ",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 28:5",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 5,
+      "hebrewText": "פַּדֶּ֣נָֽה אֲרָ֑ם  אֶל־   לָבָ֤ן בֶּן־",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 28:7",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 7,
+      "hebrewText": "וַיִּשְׁמַ֣ע יַעֲקֹ֔ב  אֶל־   אָבִ֖יו וְאֶל־",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 28:7",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 7,
+      "hebrewText": "אֶל־ אָבִ֖יו  וְאֶל־   אִמּ֑וֹ וַיֵּ֖לֶךְ",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 28:9",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 9,
+      "hebrewText": "וַיֵּ֥לֶךְ עֵשָׂ֖ו  אֶל־   יִשְׁמָעֵ֑אל וַיִּקַּ֡ח",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 28:15",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 15,
+      "hebrewText": "תֵּלֵ֔ךְ וַהֲשִׁ֣בֹתִ֔יךָ  אֶל־   הָאֲדָמָ֖ה הַזֹּ֑את",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 28:21",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 21,
+      "hebrewText": "וְשַׁבְתִּ֥י בְשָׁל֖וֹם  אֶל־   בֵּ֣ית אָבִ֑י",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 29:13",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 13,
+      "hebrewText": "ל֔וֹ וַיְבִיאֵ֖הוּ  אֶל־   בֵּית֑וֹ וַיְסַפֵּ֣ר",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 29:21",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 21,
+      "hebrewText": "וַיֹּ֨אמֶר יַעֲקֹ֤ב  אֶל־   לָבָן֙ הָבָ֣ה",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 29:21",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 21,
+      "hebrewText": "יָמָ֑י וְאָב֖וֹאָה  אֵלֶֽיהָ׃",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 29:23",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 23,
+      "hebrewText": "וַיָּבֵ֥א אֹתָ֖הּ  אֵלָ֑יו   וַיָּבֹ֖א אֵלֶֽיהָ׃",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 29:23",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 23,
+      "hebrewText": "אֵלָ֑יו וַיָּבֹ֖א  אֵלֶֽיהָ׃",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 29:25",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 25,
+      "hebrewText": "לֵאָ֑ה וַיֹּ֣אמֶר  אֶל־   לָבָ֗ן מַה־",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 29:30",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 30,
+      "hebrewText": "וַיָּבֹא֙ גַּ֣ם  אֶל־   רָחֵ֔ל וַיֶּאֱהַ֥ב",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 29:34",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 34,
+      "hebrewText": "יִלָּוֶ֤ה אִישִׁי֙  אֵלַ֔י   כִּֽי־ יָלַ֥דְתִּי",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 30:1",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 1,
+      "hebrewText": "בַּאֲחֹתָ֑הּ וַתֹּ֤אמֶר  אֶֽל־   יַעֲקֹב֙ הָֽבָה־",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 30:3",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 3,
+      "hebrewText": "בִלְהָ֖ה בֹּ֣א  אֵלֶ֑יהָ   וְתֵלֵד֙ עַל־",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 30:4",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 4,
+      "hebrewText": "לְאִשָּׁ֑ה וַיָּבֹ֥א  אֵלֶ֖יהָ   יַעֲקֹֽב׃",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 30:14",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 14,
+      "hebrewText": "וַיָּבֵ֣א אֹתָ֔ם  אֶל־   לֵאָ֖ה אִמּ֑וֹ",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 30:14",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 14,
+      "hebrewText": "וַתֹּ֤אמֶר רָחֵל֙  אֶל־   לֵאָ֔ה תְּנִי־",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 30:16",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 16,
+      "hebrewText": "לִקְרָאת֗וֹ וַתֹּ֙אמֶר֙  אֵלַ֣י   תָּב֔וֹא כִּ֚י",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 30:17",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 17,
+      "hebrewText": "וַיִּשְׁמַ֥ע אֱלֹהִ֖ים  אֶל־   לֵאָ֑ה וַתַּ֛הַר",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 30:22",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 22,
+      "hebrewText": "רָחֵ֑ל וַיִּשְׁמַ֤ע  אֵלֶ֙יהָ֙   אֱלֹהִ֔ים וַיִּפְתַּ֖ח",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 30:25",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 25,
+      "hebrewText": "וַיֹּ֤אמֶר יַעֲקֹב֙  אֶל־   לָבָ֔ן שַׁלְּחֵ֙נִי֙",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 30:25",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 25,
+      "hebrewText": "שַׁלְּחֵ֙נִי֙ וְאֵ֣לְכָ֔ה  אֶל־   מְקוֹמִ֖י וּלְאַרְצִֽי׃",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 30:27",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 27,
+      "hebrewText": "וַיֹּ֤אמֶר  אֵלָיו֙   לָבָ֔ן אִם־",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 30:29",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 29,
+      "hebrewText": "וַיֹּ֣אמֶר  אֵלָ֔יו   אַתָּ֣ה יָדַ֔עְתָּ",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 30:39",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 39,
+      "hebrewText": "וַיֶּחֱמ֥וּ הַצֹּ֖אן  אֶל־   הַמַּקְל֑וֹת וַתֵּלַ֣דְןָ",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    },
+    {
+      "reference": "Genesis 30:40",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 40,
+      "hebrewText": "פְּנֵ֨י הַצֹּ֧אן  אֶל־   עָקֹ֛ד וְכָל־",
+      "kjvText": "of the flocks toward the ringstraked,",
+      "highlightedWord": "toward"
+    }
+  ]
+}

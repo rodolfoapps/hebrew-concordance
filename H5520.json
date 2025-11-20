@@ -1,0 +1,44 @@
+{
+  "number": "H5520",
+  "lemma": "סֹך",
+  "translit": "sok",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 10:9",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "בַּמִּסְתָּ֨ר ׀ כְּאַרְיֵ֬ה  בְסֻכֹּ֗ה   יֶ֭אֱרֹב לַחֲט֣וֹף",
+      "kjvText": "as a lion in his den: he lieth in wait",
+      "highlightedWord": "in his den:"
+    },
+    {
+      "reference": "Psalm 27:5",
+      "book": "Psalm",
+      "chapter": 27,
+      "verse": 5,
+      "hebrewText": "כִּ֤י יִצְפְּנֵ֨נִי ׀  בְּסֻכֹּה֮   בְּי֪וֹם רָ֫עָ֥ה",
+      "kjvText": "he shall hide me in his pavilion: in the secret",
+      "highlightedWord": "me in his pavilion:"
+    },
+    {
+      "reference": "Psalm 76:2",
+      "book": "Psalm",
+      "chapter": 76,
+      "verse": 2,
+      "hebrewText": "וַיְהִ֣י בְשָׁלֵ֣ם  סֻכּ֑וֹ   וּמְע֖וֹנָת֣וֹ בְצִיּֽוֹן׃",
+      "kjvText": "In Salem also is his tabernacle, and his dwelling place",
+      "highlightedWord": "also is his tabernacle,"
+    },
+    {
+      "reference": "Jeremiah 25:38",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 38,
+      "hebrewText": "עָזַ֥ב כַּכְּפִ֖יר  סֻכּ֑וֹ   כִּֽי־ הָיְתָ֤ה",
+      "kjvText": "He hath forsaken his covert, as the lion:",
+      "highlightedWord": "his covert,"
+    }
+  ]
+}

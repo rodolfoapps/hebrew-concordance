@@ -1,0 +1,26 @@
+{
+  "number": "H1220",
+  "lemma": "בָּ֫צֶר",
+  "translit": "betser",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 22:24",
+      "book": "Job",
+      "chapter": 22,
+      "verse": 24,
+      "hebrewText": "עָפָ֥ר  בָּ֑צֶר   וּבְצ֖וּר נְחָלִ֣ים",
+      "kjvText": "Then shalt thou lay up gold as dust,",
+      "highlightedWord": "gold"
+    },
+    {
+      "reference": "Job 22:25",
+      "book": "Job",
+      "chapter": 22,
+      "verse": 25,
+      "hebrewText": "וְהָיָ֣ה שַׁדַּ֣י  בְּצָרֶ֑יךָ   וְכֶ֖סֶף תּוֹעָפ֣וֹת",
+      "kjvText": "Yea, the Almighty shall be thy defence, and thou shalt have plenty",
+      "highlightedWord": "shall be thy defence,"
+    }
+  ]
+}

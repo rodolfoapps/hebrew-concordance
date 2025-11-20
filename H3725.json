@@ -1,0 +1,62 @@
+{
+  "number": "H3725",
+  "lemma": "כִּפֻּרִים",
+  "translit": "kippur",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 30:10",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 10,
+      "hebrewText": "מִדַּ֞ם חַטַּ֣את  הַכִּפֻּרִ֗ים   אַחַ֤ת בַּשָּׁנָה֙",
+      "kjvText": "of the sin offering of atonements: once",
+      "highlightedWord": "of atonements:"
+    },
+    {
+      "reference": "Leviticus 23:27",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 27,
+      "hebrewText": "הַזֶּ֜ה י֧וֹם  הַכִּפֻּרִ֣ים   ה֗וּא מִֽקְרָא־",
+      "kjvText": "[there shall be] a day of atonement: it shall be an holy",
+      "highlightedWord": "of atonement:"
+    },
+    {
+      "reference": "Leviticus 23:28",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 28,
+      "hebrewText": "כִּ֣י י֤וֹם  כִּפֻּרִים֙   ה֔וּא לְכַפֵּ֣ר",
+      "kjvText": "for it [is] a day of atonement, to make an atonement",
+      "highlightedWord": "of atonement,"
+    },
+    {
+      "reference": "Leviticus 25:9",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 9,
+      "hebrewText": "לַחֹ֑דֶשׁ בְּיוֹם֙  הַכִּפֻּרִ֔ים   תַּעֲבִ֥ירוּ שׁוֹפָ֖ר",
+      "kjvText": "in the day of atonement shall ye make the trumpet",
+      "highlightedWord": "of atonement"
+    },
+    {
+      "reference": "Numbers 5:8",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "מִלְּבַ֗ד אֵ֚יל  הַכִּפֻּרִ֔ים   אֲשֶׁ֥ר יְכַפֶּר־",
+      "kjvText": "beside the ram of the atonement, whereby an atonement shall be made",
+      "highlightedWord": "of the atonement,"
+    },
+    {
+      "reference": "Numbers 29:11",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 11,
+      "hebrewText": "מִלְּבַ֞ד חַטַּ֤את  הַכִּפֻּרִים֙   וְעֹלַ֣ת הַתָּמִ֔יד",
+      "kjvText": "beside the sin offering of atonement, and the continual",
+      "highlightedWord": "of atonement,"
+    }
+  ]
+}

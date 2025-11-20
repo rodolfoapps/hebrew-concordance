@@ -1,0 +1,44 @@
+{
+  "number": "H6716",
+  "lemma": "צִי",
+  "translit": "tsiy",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Numbers 24:24",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 24,
+      "hebrewText": "וְצִים֙   מִיַּ֣ד כִּתִּ֔ים",
+      "kjvText": "And ships [shall come] from the coast",
+      "highlightedWord": "And ships"
+    },
+    {
+      "reference": "Isaiah 33:21",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 21,
+      "hebrewText": "אֳנִי־ שַׁ֔יִט  וְצִ֥י   אַדִּ֖יר לֹ֥א",
+      "kjvText": "neither shall gallant ship pass",
+      "highlightedWord": "ship"
+    },
+    {
+      "reference": "Ezekiel 30:9",
+      "book": "Ezekiel",
+      "chapter": 30,
+      "verse": 9,
+      "hebrewText": "מַלְאָכִ֤ים מִלְּפָנַי֙  בַּצִּ֔ים   לְהַחֲרִ֖יד אֶת־",
+      "kjvText": "from me in ships to make the careless",
+      "highlightedWord": "in ships"
+    },
+    {
+      "reference": "Daniel 11:30",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 30,
+      "hebrewText": "וּבָ֨אוּ ב֜וֹ  צִיִּ֤ים   כִּתִּים֙ וְנִכְאָ֔ה",
+      "kjvText": "For the ships of Chittim shall come",
+      "highlightedWord": "For the ships"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H8533",
+  "lemma": "תְּלָתִין",
+  "translit": "tlathiyn",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 6:7",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "עַד־ יוֹמִ֣ין  תְּלָתִ֗ין   לָהֵן֙ מִנָּ֣ךְ",
+      "kjvText": "or man for thirty days, save",
+      "highlightedWord": "thirty"
+    },
+    {
+      "reference": "Daniel 6:12",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "עַד־ יוֹמִ֣ין  תְּלָתִ֗ין   לָהֵן֙ מִנָּ֣ךְ",
+      "kjvText": "or man within thirty days, save",
+      "highlightedWord": "thirty"
+    }
+  ]
+}

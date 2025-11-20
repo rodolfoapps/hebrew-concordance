@@ -1,0 +1,26 @@
+{
+  "number": "H1876",
+  "lemma": "דָּשָׁא",
+  "translit": "dasha",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 1:11",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "וַיֹּ֣אמֶר אֱלֹהִ֗ים  תַּֽדְשֵׁ֤א   הָאָ֙רֶץ֙ דֶּ֔שֶׁא",
+      "kjvText": "Let the earth bring forth grass,",
+      "highlightedWord": "bring forth"
+    },
+    {
+      "reference": "Joel 2:22",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 22,
+      "hebrewText": "שָׂדַ֔י כִּ֥י  דָשְׁא֖וּ   נְא֣וֹת מִדְבָּ֑ר",
+      "kjvText": "of the wilderness do spring, for the tree",
+      "highlightedWord": "do spring,"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H4420",
+  "lemma": "מְלֵחָה",
+  "translit": "melechah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 39:6",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 6,
+      "hebrewText": "בֵית֑וֹ וּֽמִשְׁכְּנוֹתָ֥יו  מְלֵֽחָה׃",
+      "kjvText": "the wilderness, and the barren land his dwellings.",
+      "highlightedWord": "and the barren"
+    },
+    {
+      "reference": "Psalm 107:34",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 34,
+      "hebrewText": "אֶ֣רֶץ פְּ֭רִי  לִמְלֵחָ֑ה   מֵ֝רָעַ֗ת יֹ֣שְׁבֵי",
+      "kjvText": "land into barrenness, for the wickedness",
+      "highlightedWord": "into barrenness,"
+    },
+    {
+      "reference": "Jeremiah 17:6",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 6,
+      "hebrewText": "בַּמִּדְבָּ֔ר אֶ֥רֶץ  מְלֵחָ֖ה   וְלֹ֥א תֵשֵֽׁב׃",
+      "kjvText": "in the wilderness, [in] a salt land",
+      "highlightedWord": "[in] a salt"
+    }
+  ]
+}

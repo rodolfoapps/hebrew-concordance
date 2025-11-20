@@ -1,0 +1,26 @@
+{
+  "number": "H0513",
+  "lemma": "אֶלְתּוֹלַד",
+  "translit": "Eltolad",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:30",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 30,
+      "hebrewText": "וְאֶלְתּוֹלַ֥ד   וּכְסִ֖יל וְחָרְמָֽה׃",
+      "kjvText": "And Eltolad, and Chesil, and Hormah,",
+      "highlightedWord": "And Eltolad,"
+    },
+    {
+      "reference": "Joshua 19:4",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 4,
+      "hebrewText": "וְאֶלְתּוֹלַ֥ד   וּבְת֖וּל וְחָרְמָֽה׃",
+      "kjvText": "And Eltolad, and Bethul, and Hormah,",
+      "highlightedWord": "And Eltolad,"
+    }
+  ]
+}

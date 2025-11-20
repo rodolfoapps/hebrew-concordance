@@ -1,0 +1,917 @@
+{
+  "number": "H7458",
+  "lemma": "רָעָב",
+  "translit": "raab",
+  "totalOccurrences": 101,
+  "occurrences": [
+    {
+      "reference": "Genesis 12:10",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "וַיְהִ֥י  רָעָ֖ב   בָּאָ֑רֶץ וַיֵּ֨רֶד",
+      "kjvText": "And there was a famine in the land:",
+      "highlightedWord": "And there was a famine"
+    },
+    {
+      "reference": "Genesis 12:10",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "כִּֽי־ כָבֵ֥ד  הָרָעָ֖ב   בָּאָֽרֶץ׃",
+      "kjvText": "to sojourn there; for the famine [was] grievous",
+      "highlightedWord": "there; for the famine"
+    },
+    {
+      "reference": "Genesis 26:1",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 1,
+      "hebrewText": "וַיְהִ֤י  רָעָב֙   בָּאָ֔רֶץ מִלְּבַד֙",
+      "kjvText": "And there was a famine in the land,",
+      "highlightedWord": "And there was a famine"
+    },
+    {
+      "reference": "Genesis 26:1",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 1,
+      "hebrewText": "בָּאָ֔רֶץ מִלְּבַד֙  הָרָעָ֣ב   הָרִאשׁ֔וֹן אֲשֶׁ֥ר",
+      "kjvText": "the first famine that was in the days",
+      "highlightedWord": "famine"
+    },
+    {
+      "reference": "Genesis 41:27",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 27,
+      "hebrewText": "שֶׁ֖בַע שְׁנֵ֥י  רָעָֽב׃",
+      "kjvText": "shall be seven years of famine.",
+      "highlightedWord": "of famine."
+    },
+    {
+      "reference": "Genesis 41:30",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 30,
+      "hebrewText": "שֶׁ֨בַע שְׁנֵ֤י  רָעָב֙   אַחֲרֵיהֶ֔ן וְנִשְׁכַּ֥ח",
+      "kjvText": "years of famine; and all the plenty",
+      "highlightedWord": "of famine;"
+    },
+    {
+      "reference": "Genesis 41:30",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 30,
+      "hebrewText": "מִצְרָ֑יִם וְכִלָּ֥ה  הָרָעָ֖ב   אֶת־ הָאָֽרֶץ׃",
+      "kjvText": "of Egypt; and the famine shall consume",
+      "highlightedWord": "and the famine"
+    },
+    {
+      "reference": "Genesis 41:31",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 31,
+      "hebrewText": "בָּאָ֔רֶץ מִפְּנֵ֛י  הָרָעָ֥ב   הַה֖וּא אַחֲרֵי־",
+      "kjvText": "by reason of that famine following;",
+      "highlightedWord": "of that famine"
+    },
+    {
+      "reference": "Genesis 41:36",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 36,
+      "hebrewText": "לְשֶׁ֙בַע֙ שְׁנֵ֣י  הָרָעָ֔ב   אֲשֶׁ֥ר תִּהְיֶ֖יןָ",
+      "kjvText": "years of famine, which shall be in the land",
+      "highlightedWord": "of famine,"
+    },
+    {
+      "reference": "Genesis 41:36",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 36,
+      "hebrewText": "תִכָּרֵ֥ת הָאָ֖רֶץ  בָּרָעָֽב׃",
+      "kjvText": "perish not through the famine.",
+      "highlightedWord": "not through the famine."
+    },
+    {
+      "reference": "Genesis 41:50",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 50,
+      "hebrewText": "תָּב֖וֹא שְׁנַ֣ת  הָרָעָ֑ב   אֲשֶׁ֤ר יָֽלְדָה־",
+      "kjvText": "before the years of famine came,",
+      "highlightedWord": "of famine"
+    },
+    {
+      "reference": "Genesis 41:54",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 54,
+      "hebrewText": "שֶׁ֣בַע שְׁנֵ֤י  הָרָעָב֙   לָב֔וֹא כַּאֲשֶׁ֖ר",
+      "kjvText": "years of dearth began",
+      "highlightedWord": "of dearth"
+    },
+    {
+      "reference": "Genesis 41:54",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 54,
+      "hebrewText": "יוֹסֵ֑ף וַיְהִ֤י  רָעָב֙   בְּכָל־ הָ֣אֲרָצ֔וֹת",
+      "kjvText": "had said: and the dearth was in all lands;",
+      "highlightedWord": "and the dearth"
+    },
+    {
+      "reference": "Genesis 41:56",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 56,
+      "hebrewText": "וְהָרָעָ֣ב   הָיָ֔ה עַ֖ל",
+      "kjvText": "And the famine was over all the face",
+      "highlightedWord": "And the famine"
+    },
+    {
+      "reference": "Genesis 41:56",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 56,
+      "hebrewText": "לְמִצְרַ֔יִם וַיֶּחֱזַ֥ק  הָֽרָעָ֖ב   בְּאֶ֥רֶץ מִצְרָֽיִם׃",
+      "kjvText": "unto the Egyptians; and the famine waxed sore",
+      "highlightedWord": "and the famine"
+    },
+    {
+      "reference": "Genesis 41:57",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 57,
+      "hebrewText": "כִּֽי־ חָזַ֥ק  הָרָעָ֖ב   בְּכָל־ הָאָֽרֶץ׃",
+      "kjvText": "for to buy [corn]; because that the famine was [so] sore",
+      "highlightedWord": "[corn]; because that the famine"
+    },
+    {
+      "reference": "Genesis 42:5",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 5,
+      "hebrewText": "כִּֽי־ הָיָ֥ה  הָרָעָ֖ב   בְּאֶ֥רֶץ כְּנָֽעַן׃",
+      "kjvText": "those that came: for the famine was in the land",
+      "highlightedWord": "for the famine"
+    },
+    {
+      "reference": "Genesis 43:1",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 1,
+      "hebrewText": "וְהָרָעָ֖ב   כָּבֵ֥ד בָּאָֽרֶץ׃",
+      "kjvText": "And the famine [was] sore in the land.",
+      "highlightedWord": "And the famine"
+    },
+    {
+      "reference": "Genesis 45:6",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 6,
+      "hebrewText": "זֶ֛ה שְׁנָתַ֥יִם  הָרָעָ֖ב   בְּקֶ֣רֶב הָאָ֑רֶץ",
+      "kjvText": "For these two years [hath] the famine [been] in",
+      "highlightedWord": "[hath] the famine"
+    },
+    {
+      "reference": "Genesis 45:11",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 11,
+      "hebrewText": "חָמֵ֥שׁ שָׁנִ֖ים  רָעָ֑ב   פֶּן־ תִּוָּרֵ֛שׁ",
+      "kjvText": "years of famine; lest thou, and thy household,",
+      "highlightedWord": "of famine;"
+    },
+    {
+      "reference": "Genesis 47:4",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 4,
+      "hebrewText": "כִּֽי־ כָבֵ֥ד  הָרָעָ֖ב   בְּאֶ֣רֶץ כְּנָ֑עַן",
+      "kjvText": "for their flocks; for the famine [is] sore",
+      "highlightedWord": "for the famine"
+    },
+    {
+      "reference": "Genesis 47:13",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 13,
+      "hebrewText": "כִּֽי־ כָבֵ֥ד  הָרָעָ֖ב   מְאֹ֑ד וַתֵּ֜לַהּ",
+      "kjvText": "in all the land; for the famine [was] very",
+      "highlightedWord": "for the famine"
+    },
+    {
+      "reference": "Genesis 47:13",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 13,
+      "hebrewText": "כְּנַ֔עַן מִפְּנֵ֖י  הָרָעָֽב׃",
+      "kjvText": "fainted by reason of the famine.",
+      "highlightedWord": "of the famine."
+    },
+    {
+      "reference": "Genesis 47:20",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 20,
+      "hebrewText": "חָזַ֥ק עֲלֵהֶ֖ם  הָרָעָ֑ב   וַתְּהִ֥י הָאָ֖רֶץ",
+      "kjvText": "his field, because the famine prevailed",
+      "highlightedWord": "because the famine"
+    },
+    {
+      "reference": "Exodus 16:3",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 3,
+      "hebrewText": "הַקָּהָ֥ל הַזֶּ֖ה  בָּרָעָֽב׃   ס",
+      "kjvText": "this whole assembly with hunger.",
+      "highlightedWord": "with hunger."
+    },
+    {
+      "reference": "Deuteronomy 28:48",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 48,
+      "hebrewText": "יְהוָה֙ בָּ֔ךְ  בְּרָעָ֧ב   וּבְצָמָ֛א וּבְעֵירֹ֖ם",
+      "kjvText": "shall send against thee, in hunger, and in thirst,",
+      "highlightedWord": "against thee, in hunger,"
+    },
+    {
+      "reference": "Deuteronomy 32:24",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 24,
+      "hebrewText": "מְזֵ֥י  רָעָ֛ב   וּלְחֻ֥מֵי רֶ֖שֶׁף",
+      "kjvText": "[They shall be] burnt with hunger, and devoured",
+      "highlightedWord": "with hunger,"
+    },
+    {
+      "reference": "Ruth 1:1",
+      "book": "Ruth",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "הַשֹּׁפְטִ֔ים וַיְהִ֥י  רָעָ֖ב   בָּאָ֑רֶץ וַיֵּ֨לֶךְ",
+      "kjvText": "ruled, that there was a famine in the land.",
+      "highlightedWord": "that there was a famine"
+    },
+    {
+      "reference": "2 Samuel 21:1",
+      "book": "2 Samuel",
+      "chapter": 21,
+      "verse": 1,
+      "hebrewText": "וַיְהִ֣י  רָעָב֩   בִּימֵ֨י דָוִ֜ד",
+      "kjvText": "Then there was a famine in the days",
+      "highlightedWord": "Then there was a famine"
+    },
+    {
+      "reference": "2 Samuel 24:13",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 13,
+      "hebrewText": "שֶֽׁבַע שָׁנִ֣ים ׀  רָעָ֣ב ׀   בְּאַרְצֶ֡ךָ אִם־",
+      "kjvText": "years of famine come",
+      "highlightedWord": "of famine"
+    },
+    {
+      "reference": "1 Kings 8:37",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 37,
+      "hebrewText": "רָעָ֞ב   כִּֽי־ יִהְיֶ֣ה",
+      "kjvText": "If there be in the land famine, if there be pestilence,",
+      "highlightedWord": "famine,"
+    },
+    {
+      "reference": "1 Kings 18:2",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "אֶל־ אַחְאָ֑ב  וְהָרָעָ֖ב   חָזָ֥ק בְּשֹׁמְרֽוֹן׃",
+      "kjvText": "And [there was] a sore famine in Samaria.",
+      "highlightedWord": "famine"
+    },
+    {
+      "reference": "2 Kings 4:38",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 38,
+      "hebrewText": "שָׁ֤ב הַגִּלְגָּ֙לָה֙  וְהָרָעָ֣ב   בָּאָ֔רֶץ וּבְנֵי֙",
+      "kjvText": "to Gilgal: and [there was] a dearth in the land;",
+      "highlightedWord": "and [there was] a dearth"
+    },
+    {
+      "reference": "2 Kings 6:25",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 25,
+      "hebrewText": "וַיְהִ֨י  רָעָ֤ב   גָּדוֹל֙ בְּשֹׁ֣מְר֔וֹן",
+      "kjvText": "And there was a great famine in Samaria:",
+      "highlightedWord": "famine"
+    },
+    {
+      "reference": "2 Kings 7:4",
+      "book": "2 Kings",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "נָב֨וֹא הָעִ֜יר  וְהָרָעָ֤ב   בָּעִיר֙ וָמַ֣תְנוּ",
+      "kjvText": "into the city, then the famine [is] in the city,",
+      "highlightedWord": "then the famine"
+    },
+    {
+      "reference": "2 Kings 8:1",
+      "book": "2 Kings",
+      "chapter": 8,
+      "verse": 1,
+      "hebrewText": "קָרָ֤א יְהוָה֙  לָֽרָעָ֔ב   וְגַם־ בָּ֥א",
+      "kjvText": "hath called for a famine; and it shall also come",
+      "highlightedWord": "for a famine;"
+    },
+    {
+      "reference": "2 Kings 25:3",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 3,
+      "hebrewText": "לַחֹ֔דֶשׁ וַיֶּחֱזַ֥ק  הָרָעָ֖ב   בָּעִ֑יר וְלֹא־",
+      "kjvText": "[day] of the [fourth] month the famine prevailed",
+      "highlightedWord": "the famine"
+    },
+    {
+      "reference": "1 Chronicles 21:12",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 12,
+      "hebrewText": "שָׁל֨וֹשׁ שָׁנִ֜ים  רָעָ֗ב   וְאִם־ שְׁלֹשָׁ֨ה",
+      "kjvText": "years' famine; or three",
+      "highlightedWord": "famine;"
+    },
+    {
+      "reference": "2 Chronicles 6:28",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 28,
+      "hebrewText": "רָעָ֞ב   כִּֽי־ יִהְיֶ֣ה",
+      "kjvText": "If there be dearth in the land,",
+      "highlightedWord": "If there be dearth"
+    },
+    {
+      "reference": "2 Chronicles 20:9",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 9,
+      "hebrewText": "שְׁפוֹט֮ וְדֶ֣בֶר  וְרָעָב֒   נַֽעַמְדָ֞ה לִפְנֵ֨י",
+      "kjvText": "or pestilence, or famine, we stand",
+      "highlightedWord": "or famine,"
+    },
+    {
+      "reference": "2 Chronicles 32:11",
+      "book": "2 Chronicles",
+      "chapter": 32,
+      "verse": 11,
+      "hebrewText": "אֶתְכֶ֔ם לָמ֛וּת  בְּרָעָ֥ב   וּבְצָמָ֖א לֵאמֹ֑ר",
+      "kjvText": "over yourselves to die by famine and by thirst,",
+      "highlightedWord": "by famine"
+    },
+    {
+      "reference": "Nehemiah 5:3",
+      "book": "Nehemiah",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "וְנִקְחָ֥ה דָגָ֖ן  בָּרָעָֽב׃",
+      "kjvText": "corn, because of the dearth.",
+      "highlightedWord": "because of the dearth."
+    },
+    {
+      "reference": "Nehemiah 9:15",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "נָתַ֤תָּה לָהֶם֙  לִרְעָבָ֔ם   וּמַ֗יִם מִסֶּ֛לַע",
+      "kjvText": "from heaven for their hunger, and broughtest forth",
+      "highlightedWord": "for their hunger,"
+    },
+    {
+      "reference": "Job 5:20",
+      "book": "Job",
+      "chapter": 5,
+      "verse": 20,
+      "hebrewText": "בְּ֭רָעָב   פָּֽדְךָ֣ מִמָּ֑וֶת",
+      "kjvText": "In famine he shall redeem",
+      "highlightedWord": "In famine"
+    },
+    {
+      "reference": "Psalm 33:19",
+      "book": "Psalm",
+      "chapter": 33,
+      "verse": 19,
+      "hebrewText": "נַפְשָׁ֑ם וּ֝לְחַיּוֹתָ֗ם  בָּרָעָֽב׃",
+      "kjvText": "and to keep them alive in famine.",
+      "highlightedWord": "in famine."
+    },
+    {
+      "reference": "Psalm 105:16",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 16,
+      "hebrewText": "וַיִּקְרָ֣א  רָ֭עָב   עַל־ הָאָ֑רֶץ",
+      "kjvText": "Moreover he called for a famine upon the land:",
+      "highlightedWord": "for a famine"
+    },
+    {
+      "reference": "Isaiah 5:13",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "וּכְבוֹדוֹ֙ מְתֵ֣י  רָעָ֔ב   וַהֲמוֹנ֖וֹ צִחֵ֥ה",
+      "kjvText": "men [are] famished, and their multitude",
+      "highlightedWord": "[are] famished,"
+    },
+    {
+      "reference": "Isaiah 14:30",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 30,
+      "hebrewText": "יִרְבָּ֑צוּ וְהֵמַתִּ֤י  בָֽרָעָב֙   שָׁרְשֵׁ֔ךְ וּשְׁאֵרִיתֵ֖ךְ",
+      "kjvText": "thy root with famine, and he shall slay",
+      "highlightedWord": "with famine,"
+    },
+    {
+      "reference": "Isaiah 51:19",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 19,
+      "hebrewText": "הַשֹּׁ֧ד וְהַשֶּׁ֛בֶר  וְהָרָעָ֥ב   וְהַחֶ֖רֶב מִ֥י",
+      "kjvText": "and destruction, and the famine, and the sword:",
+      "highlightedWord": "and the famine,"
+    },
+    {
+      "reference": "Jeremiah 5:12",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "רָעָ֔ה וְחֶ֥רֶב  וְרָעָ֖ב   ל֥וֹא נִרְאֶֽה׃",
+      "kjvText": "sword nor famine:",
+      "highlightedWord": "nor famine:"
+    },
+    {
+      "reference": "Jeremiah 11:22",
+      "book": "Jeremiah",
+      "chapter": 11,
+      "verse": 22,
+      "hebrewText": "וּבְנ֣וֹתֵיהֶ֔ם יָמֻ֖תוּ  בָּרָעָֽב׃",
+      "kjvText": "shall die by famine:",
+      "highlightedWord": "by famine:"
+    },
+    {
+      "reference": "Jeremiah 14:12",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 12,
+      "hebrewText": "כִּ֗י בַּחֶ֙רֶב֙  וּבָרָעָ֣ב   וּבַדֶּ֔בֶר אָנֹכִ֖י",
+      "kjvText": "them by the sword, and by the famine, and by the pestilence.",
+      "highlightedWord": "and by the famine,"
+    },
+    {
+      "reference": "Jeremiah 14:13",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "תִרְא֣וּ חֶ֔רֶב  וְרָעָ֖ב   לֹֽא־ יִהְיֶ֣ה",
+      "kjvText": "the sword, neither shall ye have famine; but I will give",
+      "highlightedWord": "neither shall ye have famine;"
+    },
+    {
+      "reference": "Jeremiah 14:15",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 15,
+      "hebrewText": "אֹֽמְרִ֔ים חֶ֣רֶב  וְרָעָ֔ב   לֹ֥א יִהְיֶ֖ה",
+      "kjvText": "Sword and famine shall not be in this land;",
+      "highlightedWord": "and famine"
+    },
+    {
+      "reference": "Jeremiah 14:15",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 15,
+      "hebrewText": "הַזֹּ֑את בַּחֶ֤רֶב  וּבָֽרָעָב֙   יִתַּ֔מּוּ הַנְּבִאִ֖ים",
+      "kjvText": "By sword and famine shall those prophets",
+      "highlightedWord": "and famine"
+    },
+    {
+      "reference": "Jeremiah 14:16",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 16,
+      "hebrewText": "יְרוּשָׁלִַ֜ם מִפְּנֵ֣י ׀  הָרָעָ֣ב   וְהַחֶ֗רֶב וְאֵ֤ין",
+      "kjvText": "because of the famine and the sword;",
+      "highlightedWord": "of the famine"
+    },
+    {
+      "reference": "Jeremiah 14:18",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 18,
+      "hebrewText": "וְהִנֵּ֖ה תַּחֲלוּאֵ֣י  רָעָ֑ב   כִּֽי־ גַם־",
+      "kjvText": "then behold them that are sick with famine! yea, both the prophet",
+      "highlightedWord": "with famine!"
+    },
+    {
+      "reference": "Jeremiah 15:2",
+      "book": "Jeremiah",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "לַחֶ֔רֶב וַאֲשֶׁ֤ר  לָֽרָעָב֙   לָֽרָעָ֔ב וַאֲשֶׁ֥ר",
+      "kjvText": "to the sword; and such as [are] for the famine, to the famine;",
+      "highlightedWord": "and such as [are] for the famine,"
+    },
+    {
+      "reference": "Jeremiah 15:2",
+      "book": "Jeremiah",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "וַאֲשֶׁ֤ר לָֽרָעָב֙  לָֽרָעָ֔ב   וַאֲשֶׁ֥ר לַשְּׁבִ֖י",
+      "kjvText": "and such as [are] for the famine, to the famine; and such as [are] for the captivity,",
+      "highlightedWord": "to the famine;"
+    },
+    {
+      "reference": "Jeremiah 16:4",
+      "book": "Jeremiah",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "יִֽהְי֑וּ וּבַחֶ֤רֶב  וּבָֽרָעָב֙   יִכְל֔וּ וְהָיְתָ֤ה",
+      "kjvText": "by the sword, and by famine; and their carcases",
+      "highlightedWord": "and by famine;"
+    },
+    {
+      "reference": "Jeremiah 18:21",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 21,
+      "hebrewText": "אֶת־ בְּנֵיהֶ֜ם  לָרָעָ֗ב   וְהַגִּרֵם֮ עַל־",
+      "kjvText": "their children to the famine, and pour out",
+      "highlightedWord": "to the famine,"
+    },
+    {
+      "reference": "Jeremiah 21:7",
+      "book": "Jeremiah",
+      "chapter": 21,
+      "verse": 7,
+      "hebrewText": "הַחֶ֣רֶב וּמִן־  הָרָעָ֗ב   בְּיַד֙ נְבוּכַדְרֶאצַּ֣ר",
+      "kjvText": "from the sword, and from the famine, into the hand",
+      "highlightedWord": "and from the famine,"
+    },
+    {
+      "reference": "Jeremiah 21:9",
+      "book": "Jeremiah",
+      "chapter": 21,
+      "verse": 9,
+      "hebrewText": "יָמ֕וּת בַּחֶ֖רֶב  וּבָרָעָ֣ב   וּבַדָּ֑בֶר וְהַיּוֹצֵא֩",
+      "kjvText": "by the sword, and by the famine, and by the pestilence:",
+      "highlightedWord": "and by the famine,"
+    },
+    {
+      "reference": "Jeremiah 24:10",
+      "book": "Jeremiah",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "הַחֶ֖רֶב אֶת־  הָרָעָ֣ב   וְאֶת־ הַדָּ֑בֶר",
+      "kjvText": "the sword, the famine, and the pestilence,",
+      "highlightedWord": "the famine,"
+    },
+    {
+      "reference": "Jeremiah 27:8",
+      "book": "Jeremiah",
+      "chapter": 27,
+      "verse": 8,
+      "hebrewText": "בָּבֶ֑ל בַּחֶרֶב֩  וּבָרָעָ֨ב   וּבַדֶּ֜בֶר אֶפְקֹ֨ד",
+      "kjvText": "with the sword, and with the famine, and with the pestilence,",
+      "highlightedWord": "and with the famine,"
+    },
+    {
+      "reference": "Jeremiah 27:13",
+      "book": "Jeremiah",
+      "chapter": 27,
+      "verse": 13,
+      "hebrewText": "וְעַמֶּ֔ךָ בַּחֶ֖רֶב  בָּרָעָ֣ב   וּבַדָּ֑בֶר֙ כַּֽאֲשֶׁר֙",
+      "kjvText": "by the sword, by the famine, and by the pestilence,",
+      "highlightedWord": "by the famine,"
+    },
+    {
+      "reference": "Jeremiah 29:17",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 17,
+      "hebrewText": "הַחֶ֖רֶב אֶת־  הָרָעָ֣ב   וְאֶת־ הַדָּ֑בֶר",
+      "kjvText": "upon them the sword, the famine, and the pestilence,",
+      "highlightedWord": "the famine,"
+    },
+    {
+      "reference": "Jeremiah 29:18",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 18,
+      "hebrewText": "אַֽחֲרֵיהֶ֔ם בַּחֶ֖רֶב  בָּרָעָ֣ב   וּבַדָּ֑בֶר וּנְתַתִּ֨ים",
+      "kjvText": "with the sword, with the famine, and with the pestilence,",
+      "highlightedWord": "with the famine,"
+    },
+    {
+      "reference": "Jeremiah 32:24",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 24,
+      "hebrewText": "מִפְּנֵ֛י הַחֶ֥רֶב  וְהָרָעָ֖ב   וְהַדָּ֑בֶר וַאֲשֶׁ֥ר",
+      "kjvText": "of the sword, and of the famine, and of the pestilence:",
+      "highlightedWord": "and of the famine,"
+    },
+    {
+      "reference": "Jeremiah 32:36",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 36,
+      "hebrewText": "בָּבֶ֔ל בַּחֶ֖רֶב  וּבָרָעָ֥ב   וּבַדָּֽבֶר׃",
+      "kjvText": "by the sword, and by the famine, and by the pestilence;",
+      "highlightedWord": "and by the famine,"
+    },
+    {
+      "reference": "Jeremiah 34:17",
+      "book": "Jeremiah",
+      "chapter": 34,
+      "verse": 17,
+      "hebrewText": "הַדֶּ֣בֶר וְאֶל־  הָרָעָ֔ב   וְנָתַתִּ֤י אֶתְכֶם֙",
+      "kjvText": "to the pestilence, and to the famine; and I will make",
+      "highlightedWord": "and to the famine;"
+    },
+    {
+      "reference": "Jeremiah 38:2",
+      "book": "Jeremiah",
+      "chapter": 38,
+      "verse": 2,
+      "hebrewText": "יָמ֕וּת בַּחֶ֖רֶב  בָּרָעָ֣ב   וּבַדָּ֑בֶר וְהַיֹּצֵ֤א",
+      "kjvText": "by the sword, by the famine, and by the pestilence:",
+      "highlightedWord": "by the famine,"
+    },
+    {
+      "reference": "Jeremiah 38:9",
+      "book": "Jeremiah",
+      "chapter": 38,
+      "verse": 9,
+      "hebrewText": "תַּחְתָּיו֙ מִפְּנֵ֣י  הָֽרָעָ֔ב   כִּ֣י אֵ֥ין",
+      "kjvText": "for hunger in the place",
+      "highlightedWord": "hunger"
+    },
+    {
+      "reference": "Jeremiah 42:16",
+      "book": "Jeremiah",
+      "chapter": 42,
+      "verse": 16,
+      "hebrewText": "בְּאֶ֣רֶץ מִצְרָ֑יִם  וְהָרָעָ֞ב   אֲשֶׁר־ אַתֶּ֣ם ׀",
+      "kjvText": "of Egypt, and the famine, whereof ye were afraid,",
+      "highlightedWord": "and the famine,"
+    },
+    {
+      "reference": "Jeremiah 42:17",
+      "book": "Jeremiah",
+      "chapter": 42,
+      "verse": 17,
+      "hebrewText": "יָמ֕וּתוּ בַּחֶ֖רֶב  בָּרָעָ֣ב   וּבַדָּ֑בֶר וְלֹֽא־",
+      "kjvText": "by the sword, by the famine, and by the pestilence:",
+      "highlightedWord": "by the famine,"
+    },
+    {
+      "reference": "Jeremiah 42:22",
+      "book": "Jeremiah",
+      "chapter": 42,
+      "verse": 22,
+      "hebrewText": "כִּ֗י בַּחֶ֛רֶב  בָּרָעָ֥ב   וּבַדֶּ֖בֶר תָּמ֑וּתוּ",
+      "kjvText": "by the sword, by the famine, and by the pestilence,",
+      "highlightedWord": "by the famine,"
+    },
+    {
+      "reference": "Jeremiah 44:12",
+      "book": "Jeremiah",
+      "chapter": 44,
+      "verse": 12,
+      "hebrewText": "יִפֹּ֗לוּ בַּחֶ֤רֶב  בָּֽרָעָב֙   יִתַּ֔מּוּ מִקָּטֹן֙",
+      "kjvText": "by the sword [and] by the famine: they shall die,",
+      "highlightedWord": "[and] by the famine:"
+    },
+    {
+      "reference": "Jeremiah 44:12",
+      "book": "Jeremiah",
+      "chapter": 44,
+      "verse": 12,
+      "hebrewText": "גָּד֔וֹל בַּחֶ֥רֶב  וּבָרָעָ֖ב   יָמֻ֑תוּ וְהָיוּ֙",
+      "kjvText": "by the sword and by the famine: and they shall be an execration,",
+      "highlightedWord": "and by the famine:"
+    },
+    {
+      "reference": "Jeremiah 44:13",
+      "book": "Jeremiah",
+      "chapter": 44,
+      "verse": 13,
+      "hebrewText": "יְרֽוּשָׁלִָ֑ם בַּחֶ֥רֶב  בָּרָעָ֖ב   וּבַדָּֽבֶר׃",
+      "kjvText": "by the sword, by the famine, and by the pestilence:",
+      "highlightedWord": "by the famine,"
+    },
+    {
+      "reference": "Jeremiah 44:18",
+      "book": "Jeremiah",
+      "chapter": 44,
+      "verse": 18,
+      "hebrewText": "כֹ֑ל וּבַחֶ֥רֶב  וּבָרָעָ֖ב   תָּֽמְנוּ׃",
+      "kjvText": "by the sword and by the famine.",
+      "highlightedWord": "and by the famine."
+    },
+    {
+      "reference": "Jeremiah 44:27",
+      "book": "Jeremiah",
+      "chapter": 44,
+      "verse": 27,
+      "hebrewText": "מִצְרַ֛יִם בַּחֶ֥רֶב  וּבָרָעָ֖ב   עַד־ כְּלוֹתָֽם׃",
+      "kjvText": "by the sword and by the famine, until there be an end",
+      "highlightedWord": "and by the famine,"
+    },
+    {
+      "reference": "Jeremiah 52:6",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 6,
+      "hebrewText": "לַחֹ֔דֶשׁ וַיֶּחֱזַ֥ק  הָרָעָ֖ב   בָּעִ֑יר וְלֹא־",
+      "kjvText": "[day] of the month, the famine was sore",
+      "highlightedWord": "the famine"
+    },
+    {
+      "reference": "Lamentations 2:19",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "עֽוֹלָלַ֔יִךְ הָעֲטוּפִ֥ים  בְּרָעָ֖ב   בְּרֹ֥אשׁ כָּל־",
+      "kjvText": "that faint for hunger in the top",
+      "highlightedWord": "for hunger"
+    },
+    {
+      "reference": "Lamentations 4:9",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "חֶ֔רֶב מֵֽחַלְלֵ֖י  רָעָ֑ב   שֶׁ֣הֵ֤ם יָז֙וּבוּ֙",
+      "kjvText": "than [they that be] slain with hunger: for these",
+      "highlightedWord": "with hunger:"
+    },
+    {
+      "reference": "Lamentations 5:10",
+      "book": "Lamentations",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "מִפְּנֵ֖י זַלְעֲפ֥וֹת  רָעָֽב׃",
+      "kjvText": "because of the terrible famine.",
+      "highlightedWord": "famine."
+    },
+    {
+      "reference": "Ezekiel 5:12",
+      "book": "Ezekiel",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "בַּדֶּ֣בֶר יָמ֗וּתוּ  וּבָֽרָעָב֙   יִכְל֣וּ בְתוֹכֵ֔ךְ",
+      "kjvText": "with the pestilence, and with famine shall they be consumed",
+      "highlightedWord": "and with famine"
+    },
+    {
+      "reference": "Ezekiel 5:16",
+      "book": "Ezekiel",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "אֶת־ חִצֵּי֩  הָרָעָ֨ב   הָרָעִ֤ים בָּהֶם֙",
+      "kjvText": "arrows of famine, which shall be for [their] destruction,",
+      "highlightedWord": "of famine,"
+    },
+    {
+      "reference": "Ezekiel 5:16",
+      "book": "Ezekiel",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "אוֹתָ֖ם לְשַֽׁחֶתְכֶ֑ם  וְרָעָב֙   אֹסֵ֣ף עֲלֵיכֶ֔ם",
+      "kjvText": "you: and I will increase the famine upon you, and will break",
+      "highlightedWord": "the famine"
+    },
+    {
+      "reference": "Ezekiel 5:17",
+      "book": "Ezekiel",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "וְשִׁלַּחְתִּ֣י עֲ֠לֵיכֶם  רָעָ֞ב   וְחַיָּ֤ה רָעָה֙",
+      "kjvText": "So will I send upon you famine and evil",
+      "highlightedWord": "upon you famine"
+    },
+    {
+      "reference": "Ezekiel 6:11",
+      "book": "Ezekiel",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "אֲשֶׁ֗ר בַּחֶ֛רֶב  בָּרָעָ֥ב   וּבַדֶּ֖בֶר יִפֹּֽלוּ׃",
+      "kjvText": "by the sword, by the famine, and by the pestilence.",
+      "highlightedWord": "by the famine,"
+    },
+    {
+      "reference": "Ezekiel 6:12",
+      "book": "Ezekiel",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "וְהַנִּשְׁאָר֙ וְהַנָּצ֔וּר  בָּרָעָ֖ב   יָמ֑וּת וְכִלֵּיתִ֥י",
+      "kjvText": "shall die by the famine: thus will I accomplish",
+      "highlightedWord": "by the famine:"
+    },
+    {
+      "reference": "Ezekiel 7:15",
+      "book": "Ezekiel",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "בַּח֔וּץ וְהַדֶּ֥בֶר  וְהָרָעָ֖ב   מִבָּ֑יִת אֲשֶׁ֤ר",
+      "kjvText": "and the pestilence and the famine within:",
+      "highlightedWord": "and the famine"
+    },
+    {
+      "reference": "Ezekiel 7:15",
+      "book": "Ezekiel",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "וַאֲשֶׁ֣ר בָּעִ֔יר  רָעָ֥ב   וָדֶ֖בֶר יֹאכֲלֶֽנּוּ׃",
+      "kjvText": "and he that [is] in the city, famine and pestilence",
+      "highlightedWord": "famine"
+    },
+    {
+      "reference": "Ezekiel 12:16",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "verse": 16,
+      "hebrewText": "מִסְפָּ֔ר מֵחֶ֖רֶב  מֵרָעָ֣ב   וּמִדָּ֑בֶר לְמַ֨עַן",
+      "kjvText": "of them from the sword, from the famine, and from the pestilence;",
+      "highlightedWord": "from the famine,"
+    },
+    {
+      "reference": "Ezekiel 14:13",
+      "book": "Ezekiel",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "וְהִשְׁלַחְתִּי־ בָ֣הּ  רָעָ֔ב   וְהִכְרַתִּ֥י מִמֶּ֖נָּה",
+      "kjvText": "thereof, and will send famine upon it, and will cut off",
+      "highlightedWord": "famine"
+    },
+    {
+      "reference": "Ezekiel 14:21",
+      "book": "Ezekiel",
+      "chapter": 14,
+      "verse": 21,
+      "hebrewText": "הָרָעִ֡ים חֶ֠רֶב  וְרָעָ֞ב   וְחַיָּ֤ה רָעָה֙",
+      "kjvText": "the sword, and the famine, and the noisome",
+      "highlightedWord": "and the famine,"
+    },
+    {
+      "reference": "Ezekiel 34:29",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 29,
+      "hebrewText": "ע֜וֹד אֲסֻפֵ֤י  רָעָב֙   בָּאָ֔רֶץ וְלֹֽא־",
+      "kjvText": "and they shall be no more consumed with hunger in the land,",
+      "highlightedWord": "with hunger"
+    },
+    {
+      "reference": "Ezekiel 36:29",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 29,
+      "hebrewText": "אֶתֵּ֥ן עֲלֵיכֶ֖ם  רָעָֽב׃",
+      "kjvText": "it, and lay no famine upon you.",
+      "highlightedWord": "no famine"
+    },
+    {
+      "reference": "Ezekiel 36:30",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 30,
+      "hebrewText": "ע֛וֹד חֶרְפַּ֥ת  רָעָ֖ב   בַּגּוֹיִֽם׃",
+      "kjvText": "no more reproach of famine among the heathen.",
+      "highlightedWord": "of famine"
+    },
+    {
+      "reference": "Amos 8:11",
+      "book": "Amos",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "יְהוִ֔ה וְהִשְׁלַחְתִּ֥י  רָעָ֖ב   בָּאָ֑רֶץ לֹֽא־",
+      "kjvText": "that I will send a famine in the land,",
+      "highlightedWord": "a famine"
+    },
+    {
+      "reference": "Amos 8:11",
+      "book": "Amos",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "בָּאָ֑רֶץ לֹֽא־  רָעָ֤ב   לַלֶּ֙חֶם֙ וְלֹֽא־",
+      "kjvText": "in the land, not a famine of bread,",
+      "highlightedWord": "not a famine"
+    }
+  ]
+}

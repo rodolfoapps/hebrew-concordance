@@ -1,0 +1,44 @@
+{
+  "number": "H7574",
+  "lemma": "רֹ֫תֶם",
+  "translit": "rethem or rothem",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Kings 19:4",
+      "book": "1 Kings",
+      "chapter": 19,
+      "verse": 4,
+      "hebrewText": "וַיֵּ֕שֶׁב תַּ֖חַת  רֹ֣תֶם   [אֶחָת כ]",
+      "kjvText": "under a juniper tree: and he requested",
+      "highlightedWord": "juniper tree:"
+    },
+    {
+      "reference": "1 Kings 19:5",
+      "book": "1 Kings",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "וַיִּישַׁ֔ן תַּ֖חַת  רֹ֣תֶם   אֶחָ֑ד וְהִנֵּֽה־",
+      "kjvText": "under a juniper tree, behold, then an angel",
+      "highlightedWord": "juniper tree,"
+    },
+    {
+      "reference": "Job 30:4",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 4,
+      "hebrewText": "שִׂ֑יחַ וְשֹׁ֖רֶשׁ  רְתָמִ֣ים   לַחְמָֽם׃",
+      "kjvText": "by the bushes, and juniper roots",
+      "highlightedWord": "and juniper"
+    },
+    {
+      "reference": "Psalm 120:4",
+      "book": "Psalm",
+      "chapter": 120,
+      "verse": 4,
+      "hebrewText": "עִ֝֗ם גַּחֲלֵ֥י  רְתָמִֽים׃",
+      "kjvText": "of the mighty, with coals of juniper.",
+      "highlightedWord": "of juniper."
+    }
+  ]
+}

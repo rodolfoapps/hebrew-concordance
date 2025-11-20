@@ -1,0 +1,26 @@
+{
+  "number": "H5906",
+  "lemma": "עָשׁ",
+  "translit": "Ayish or Ash",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 9:9",
+      "book": "Job",
+      "chapter": 9,
+      "verse": 9,
+      "hebrewText": "עֹֽשֶׂה־  עָ֭שׁ   כְּסִ֥יל וְכִימָ֗ה",
+      "kjvText": "Which maketh Arcturus, Orion,",
+      "highlightedWord": "Arcturus,"
+    },
+    {
+      "reference": "Job 38:32",
+      "book": "Job",
+      "chapter": 38,
+      "verse": 32,
+      "hebrewText": "מַזָּר֣וֹת בְּעִתּ֑וֹ  וְ֝עַ֗יִשׁ   עַל־ בָּנֶ֥יהָ",
+      "kjvText": "or canst thou guide Arcturus with his sons?",
+      "highlightedWord": "Arcturus"
+    }
+  ]
+}

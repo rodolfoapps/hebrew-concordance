@@ -1,0 +1,53 @@
+{
+  "number": "H8105",
+  "lemma": "שְׁמָרִים",
+  "translit": "shemer",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Psalm 75:8",
+      "book": "Psalm",
+      "chapter": 75,
+      "verse": 8,
+      "hebrewText": "מִ֫זֶּ֥ה אַךְ־  שְׁ֭מָרֶיהָ   יִמְצ֣וּ יִשְׁתּ֑וּ",
+      "kjvText": "of the same: but the dregs thereof, all the wicked",
+      "highlightedWord": "but the dregs"
+    },
+    {
+      "reference": "Isaiah 25:6",
+      "book": "Isaiah",
+      "chapter": 25,
+      "verse": 6,
+      "hebrewText": "שְׁמָנִ֖ים מִשְׁתֵּ֣ה  שְׁמָרִ֑ים   שְׁמָנִים֙ מְמֻ֣חָיִ֔ם",
+      "kjvText": "a feast of wines on the lees, of fat things",
+      "highlightedWord": "of wines on the lees,"
+    },
+    {
+      "reference": "Isaiah 25:6",
+      "book": "Isaiah",
+      "chapter": 25,
+      "verse": 6,
+      "hebrewText": "שְׁמָנִים֙ מְמֻ֣חָיִ֔ם  שְׁמָרִ֖ים   מְזֻקָּקִֽים׃",
+      "kjvText": "full of marrow, of wines on the lees well refined.",
+      "highlightedWord": "of wines on the lees"
+    },
+    {
+      "reference": "Jeremiah 48:11",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 11,
+      "hebrewText": "הוּא֙ אֶל־  שְׁמָרָ֔יו   וְלֹֽא־ הוּרַ֤ק",
+      "kjvText": "and he hath settled on his lees, and hath not been emptied",
+      "highlightedWord": "on his lees,"
+    },
+    {
+      "reference": "Zephaniah 1:12",
+      "book": "Zephaniah",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "הַקֹּֽפְאִים֙ עַל־  שִׁמְרֵיהֶ֔ם   הָאֹֽמְרִים֙ בִּלְבָבָ֔ם",
+      "kjvText": "that are settled on their lees: that say",
+      "highlightedWord": "on their lees:"
+    }
+  ]
+}

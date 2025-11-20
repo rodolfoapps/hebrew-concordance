@@ -1,0 +1,26 @@
+{
+  "number": "H2711",
+  "lemma": "חִקְקֵי",
+  "translit": "cheqeq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 5:15",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "רְאוּבֵ֔ן גְּדֹלִ֖ים  חִקְקֵי־   לֵֽב׃",
+      "kjvText": "[there were] great thoughts of heart.",
+      "highlightedWord": "thoughts"
+    },
+    {
+      "reference": "Isaiah 10:1",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "ה֥וֹי הַחֹֽקְקִ֖ים  חִקְקֵי־   אָ֑וֶן וּֽמְכַתְּבִ֥ים",
+      "kjvText": "unrighteous decrees, and that write",
+      "highlightedWord": "decrees,"
+    }
+  ]
+}

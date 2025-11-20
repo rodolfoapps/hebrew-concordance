@@ -1,0 +1,35 @@
+{
+  "number": "H2987",
+  "lemma": "יְבַל",
+  "translit": "yebal",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:14",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "דִּ֣י בִֽירוּשְׁלֶ֔ם  וְהֵיבֵ֣ל   הִמּ֔וֹ לְהֵיכְלָ֖א",
+      "kjvText": "that [was] in Jerusalem, and brought them into the temple",
+      "highlightedWord": "and brought"
+    },
+    {
+      "reference": "Ezra 6:5",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "דִי־ בִירוּשְׁלֶ֖ם  וְהֵיבֵ֣ל   לְבָבֶ֑ל יַהֲתִיב֗וּן",
+      "kjvText": "which [is] at Jerusalem, and brought unto Babylon,",
+      "highlightedWord": "and brought"
+    },
+    {
+      "reference": "Ezra 7:15",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "וּלְהֵיבָלָ֖ה   כְּסַ֣ף וּדְהַ֑ב",
+      "kjvText": "And to carry the silver and gold,",
+      "highlightedWord": "And to carry"
+    }
+  ]
+}

@@ -1,0 +1,998 @@
+{
+  "number": "H6083",
+  "lemma": "עָפָר",
+  "translit": "aphar",
+  "totalOccurrences": 110,
+  "occurrences": [
+    {
+      "reference": "Genesis 2:7",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "אֶת־ הָֽאָדָ֗ם  עָפָר֙   מִן־ הָ֣אֲדָמָ֔ה",
+      "kjvText": "man [of] the dust of",
+      "highlightedWord": "[of] the dust"
+    },
+    {
+      "reference": "Genesis 3:14",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "גְּחֹנְךָ֣ תֵלֵ֔ךְ  וְעָפָ֥ר   תֹּאכַ֖ל כָּל־",
+      "kjvText": "shalt thou go, and dust shalt thou eat",
+      "highlightedWord": "and dust"
+    },
+    {
+      "reference": "Genesis 3:19",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "לֻקָּ֑חְתָּ כִּֽי־  עָפָ֣ר   אַ֔תָּה וְאֶל־",
+      "kjvText": "for out of it wast thou taken: for dust thou",
+      "highlightedWord": "for dust"
+    },
+    {
+      "reference": "Genesis 3:19",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "אַ֔תָּה וְאֶל־  עָפָ֖ר   תָּשֽׁוּב׃",
+      "kjvText": "thou [art], and unto dust shalt thou return.",
+      "highlightedWord": "[art], and unto dust"
+    },
+    {
+      "reference": "Genesis 13:16",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "אֶֽת־ זַרְעֲךָ֖  כַּעֲפַ֣ר   הָאָ֑רֶץ אֲשֶׁ֣ר ׀",
+      "kjvText": "thy seed as the dust of the earth:",
+      "highlightedWord": "as the dust"
+    },
+    {
+      "reference": "Genesis 13:16",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "לִמְנוֹת֙ אֶת־  עֲפַ֣ר   הָאָ֔רֶץ גַּֽם־",
+      "kjvText": "number the dust of the earth,",
+      "highlightedWord": "the dust"
+    },
+    {
+      "reference": "Genesis 18:27",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 27,
+      "hebrewText": "אֲדֹנָ֔י וְאָנֹכִ֖י  עָפָ֥ר   וָאֵֽפֶר׃",
+      "kjvText": "which [am but] dust and ashes:",
+      "highlightedWord": "[am but] dust"
+    },
+    {
+      "reference": "Genesis 26:15",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 15,
+      "hebrewText": "פְּלִשְׁתִּ֔ים וַיְמַלְא֖וּם  עָפָֽר׃",
+      "kjvText": "them, and filled them with earth.",
+      "highlightedWord": "them with earth."
+    },
+    {
+      "reference": "Genesis 28:14",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 14,
+      "hebrewText": "וְהָיָ֤ה זַרְעֲךָ֙  כַּעֲפַ֣ר   הָאָ֔רֶץ וּפָרַצְתָּ֛",
+      "kjvText": "And thy seed shall be as the dust of the earth,",
+      "highlightedWord": "shall be as the dust"
+    },
+    {
+      "reference": "Exodus 8:16",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "וְהַ֖ךְ אֶת־  עֲפַ֣ר   הָאָ֑רֶץ וְהָיָ֥ה",
+      "kjvText": "and smite the dust of the land,",
+      "highlightedWord": "the dust"
+    },
+    {
+      "reference": "Exodus 8:17",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "וַיַּךְ֙ אֶת־  עֲפַ֣ר   הָאָ֔רֶץ וַתְּהִי֙",
+      "kjvText": "and smote the dust of the earth,",
+      "highlightedWord": "the dust"
+    },
+    {
+      "reference": "Exodus 8:17",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "וּבַבְּהֵמָ֑ה כָּל־  עֲפַ֥ר   הָאָ֛רֶץ הָיָ֥ה",
+      "kjvText": "and in beast; all the dust of the land",
+      "highlightedWord": "all the dust"
+    },
+    {
+      "reference": "Leviticus 14:41",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 41,
+      "hebrewText": "וְשָׁפְכ֗וּ אֶת־  הֶֽעָפָר֙   אֲשֶׁ֣ר הִקְצ֔וּ",
+      "kjvText": "and they shall pour out the dust that they scrape",
+      "highlightedWord": "out the dust"
+    },
+    {
+      "reference": "Leviticus 14:42",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 42,
+      "hebrewText": "תַּ֣חַת הָאֲבָנִ֑ים  וְעָפָ֥ר   אַחֵ֛ר יִקַּ֖ח",
+      "kjvText": "other morter, and shall plaister",
+      "highlightedWord": "morter,"
+    },
+    {
+      "reference": "Leviticus 14:45",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 45,
+      "hebrewText": "וְאֵ֖ת כָּל־  עֲפַ֣ר   הַבָּ֑יִת וְהוֹצִיא֙",
+      "kjvText": "of it, and the timber thereof, and all the morter of the house;",
+      "highlightedWord": "thereof, and all the morter"
+    },
+    {
+      "reference": "Leviticus 17:13",
+      "book": "Leviticus",
+      "chapter": 17,
+      "verse": 13,
+      "hebrewText": "דָּמ֔וֹ וְכִסָּ֖הוּ  בֶּעָפָֽר׃",
+      "kjvText": "thereof, and cover it with dust.",
+      "highlightedWord": "it with dust."
+    },
+    {
+      "reference": "Numbers 5:17",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "חָ֑רֶשׂ וּמִן־  הֶֽעָפָ֗ר   אֲשֶׁ֤ר יִהְיֶה֙",
+      "kjvText": "vessel; and of the dust that is in the floor",
+      "highlightedWord": "and of the dust"
+    },
+    {
+      "reference": "Numbers 19:17",
+      "book": "Numbers",
+      "chapter": 19,
+      "verse": 17,
+      "hebrewText": "וְלָֽקְחוּ֙ לַטָּמֵ֔א  מֵעֲפַ֖ר   שְׂרֵפַ֣ת הַֽחַטָּ֑את",
+      "kjvText": "[person] they shall take of the ashes of the burnt heifer",
+      "highlightedWord": "of the ashes"
+    },
+    {
+      "reference": "Numbers 23:10",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 10,
+      "hebrewText": "מִ֤י מָנָה֙  עֲפַ֣ר   יַעֲקֹ֔ב וּמִסְפָּ֖ר",
+      "kjvText": "Who can count the dust of Jacob,",
+      "highlightedWord": "the dust"
+    },
+    {
+      "reference": "Deuteronomy 9:21",
+      "book": "Deuteronomy",
+      "chapter": 9,
+      "verse": 21,
+      "hebrewText": "אֲשֶׁר־ דַּ֖ק  לְעָפָ֑ר   וָֽאַשְׁלִךְ֙ אֶת־",
+      "kjvText": "[even] until it was as small as dust: and I cast",
+      "highlightedWord": "as dust:"
+    },
+    {
+      "reference": "Deuteronomy 9:21",
+      "book": "Deuteronomy",
+      "chapter": 9,
+      "verse": 21,
+      "hebrewText": "וָֽאַשְׁלִךְ֙ אֶת־  עֲפָר֔וֹ   אֶל־ הַנַּ֖חַל",
+      "kjvText": "and I cast the dust thereof into the brook",
+      "highlightedWord": "the dust"
+    },
+    {
+      "reference": "Deuteronomy 28:24",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 24,
+      "hebrewText": "אַרְצְךָ֖ אָבָ֣ק  וְעָפָ֑ר   מִן־ הַשָּׁמַ֙יִם֙",
+      "kjvText": "powder and dust: from heaven",
+      "highlightedWord": "and dust:"
+    },
+    {
+      "reference": "Deuteronomy 32:24",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 24,
+      "hebrewText": "חֲמַ֖ת זֹחֲלֵ֥י  עָפָֽר׃",
+      "kjvText": "of serpents of the dust.",
+      "highlightedWord": "of the dust."
+    },
+    {
+      "reference": "Joshua 7:6",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "יִשְׂרָאֵ֑ל וַיַּעֲל֥וּ  עָפָ֖ר   עַל־ רֹאשָֽׁם׃",
+      "kjvText": "and put dust upon their heads.",
+      "highlightedWord": "dust"
+    },
+    {
+      "reference": "1 Samuel 2:8",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "מֵקִ֨ים  מֵעָפָ֜ר   דָּ֗ל מֵֽאַשְׁפֹּת֙",
+      "kjvText": "the poor out of the dust, [and] lifteth up",
+      "highlightedWord": "out of the dust,"
+    },
+    {
+      "reference": "2 Samuel 16:13",
+      "book": "2 Samuel",
+      "chapter": 16,
+      "verse": 13,
+      "hebrewText": "לְעֻמָּת֔וֹ וְעִפַּ֖ר  בֶּעָפָֽר׃   פ",
+      "kjvText": "at him, and cast dust.",
+      "highlightedWord": "dust."
+    },
+    {
+      "reference": "2 Samuel 22:43",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 43,
+      "hebrewText": "וְאֶשְׁחָקֵ֖ם  כַּעֲפַר־   אָ֑רֶץ כְּטִיט־",
+      "kjvText": "Then did I beat them as small as the dust of the earth,",
+      "highlightedWord": "them as small as the dust"
+    },
+    {
+      "reference": "1 Kings 16:2",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 2,
+      "hebrewText": "הֲרִימֹתִ֙יךָ֙ מִן־  הֶ֣עָפָ֔ר   וָאֶתֶּנְךָ֣ נָגִ֔יד",
+      "kjvText": "Forasmuch as I exalted thee out of the dust, and made",
+      "highlightedWord": "thee out of the dust,"
+    },
+    {
+      "reference": "1 Kings 18:38",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 38,
+      "hebrewText": "הָאֲבָנִ֖ים וְאֶת־  הֶעָפָ֑ר   וְאֶת־ הַמַּ֥יִם",
+      "kjvText": "and the stones, and the dust, and licked up",
+      "highlightedWord": "and the dust,"
+    },
+    {
+      "reference": "1 Kings 20:10",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 10,
+      "hebrewText": "אִם־ יִשְׂפֹּק֙  עֲפַ֣ר   שֹׁמְר֔וֹן לִשְׁעָלִ֕ים",
+      "kjvText": "unto me, and more also, if the dust of Samaria",
+      "highlightedWord": "if the dust"
+    },
+    {
+      "reference": "2 Kings 13:7",
+      "book": "2 Kings",
+      "chapter": 13,
+      "verse": 7,
+      "hebrewText": "אֲרָ֔ם וַיְשִׂמֵ֥ם  כֶּֽעָפָ֖ר   לָדֻֽשׁ׃",
+      "kjvText": "them, and had made them like the dust by threshing.",
+      "highlightedWord": "them like the dust"
+    },
+    {
+      "reference": "2 Kings 23:4",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 4,
+      "hebrewText": "וְנָשָׂ֥א אֶת־  עֲפָרָ֖ם   בֵּֽית־ אֵֽל׃",
+      "kjvText": "and carried the ashes of them unto Bethel.",
+      "highlightedWord": "the ashes"
+    },
+    {
+      "reference": "2 Kings 23:6",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 6,
+      "hebrewText": "קִדְר֖וֹן וַיָּ֣דֶק  לְעָפָ֑ר   וַיַּשְׁלֵךְ֙ אֶת־",
+      "kjvText": "and stamped [it] small to powder, and cast",
+      "highlightedWord": "to powder,"
+    },
+    {
+      "reference": "2 Kings 23:6",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 6,
+      "hebrewText": "וַיַּשְׁלֵךְ֙ אֶת־  עֲפָרָ֔הּ   עַל־ קֶ֖בֶר",
+      "kjvText": "and cast the powder thereof upon the graves",
+      "highlightedWord": "the powder"
+    },
+    {
+      "reference": "2 Kings 23:12",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 12,
+      "hebrewText": "וְהִשְׁלִ֥יךְ אֶת־  עֲפָרָ֖ם   אֶל־ נַ֥חַל",
+      "kjvText": "from thence, and cast the dust of them into the brook",
+      "highlightedWord": "the dust"
+    },
+    {
+      "reference": "2 Kings 23:15",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "הַבָּמָ֛ה הֵדַ֥ק  לְעָפָ֖ר   וְשָׂרַ֥ף אֲשֵׁרָֽה׃",
+      "kjvText": "[and] stamped [it] small to powder, and burned",
+      "highlightedWord": "[it] small to powder,"
+    },
+    {
+      "reference": "2 Chronicles 1:9",
+      "book": "2 Chronicles",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "עַ֕ם רַ֖ב  כַּעֲפַ֥ר   הָאָֽרֶץ׃",
+      "kjvText": "over a people like the dust of the earth",
+      "highlightedWord": "like the dust"
+    },
+    {
+      "reference": "Nehemiah 4:2",
+      "book": "Nehemiah",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "הָאֲבָנִ֛ים מֵעֲרֵמ֥וֹת  הֶעָפָ֖ר   וְהֵ֥מָּה שְׂרוּפֽוֹת׃",
+      "kjvText": "out of the heaps of the rubbish which are burned?",
+      "highlightedWord": "of the rubbish"
+    },
+    {
+      "reference": "Nehemiah 4:10",
+      "book": "Nehemiah",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "כֹּ֣חַ הַסַּבָּ֔ל  וְהֶעָפָ֖ר   הַרְבֵּ֑ה וַאֲנַ֙חְנוּ֙",
+      "kjvText": "and [there is] much rubbish; so that we are not able",
+      "highlightedWord": "rubbish;"
+    },
+    {
+      "reference": "Job 2:12",
+      "book": "Job",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "מְעִל֔וֹ וַיִּזְרְק֥וּ  עָפָ֛ר   עַל־ רָאשֵׁיהֶ֖ם",
+      "kjvText": "and sprinkled dust upon their heads",
+      "highlightedWord": "dust"
+    },
+    {
+      "reference": "Job 4:19",
+      "book": "Job",
+      "chapter": 4,
+      "verse": 19,
+      "hebrewText": "חֹ֗מֶר אֲשֶׁר־  בֶּעָפָ֥ר   יְסוֹדָ֑ם יְ֝דַכְּא֗וּם",
+      "kjvText": "whose foundation [is] in the dust, [which] are crushed",
+      "highlightedWord": "[is] in the dust,"
+    },
+    {
+      "reference": "Job 5:6",
+      "book": "Job",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "לֹא־ יֵצֵ֣א  מֵעָפָ֣ר   אָ֑וֶן וּ֝מֵאֲדָמָ֗ה",
+      "kjvText": "cometh not forth of the dust, neither doth trouble",
+      "highlightedWord": "of the dust,"
+    },
+    {
+      "reference": "Job 7:5",
+      "book": "Job",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "(וְג֣וּשׁ ק)  עָפָ֑ר   עוֹרִ֥י רָ֝גַ֗ע",
+      "kjvText": "and clods of dust; my skin",
+      "highlightedWord": "of dust;"
+    },
+    {
+      "reference": "Job 7:21",
+      "book": "Job",
+      "chapter": 7,
+      "verse": 21,
+      "hebrewText": "כִּֽי־ עַ֭תָּה  לֶעָפָ֣ר   אֶשְׁכָּ֑ב וְשִׁ֖חֲרְתַּ֣נִי",
+      "kjvText": "for now shall I sleep in the dust; and thou shalt seek me in the morning,",
+      "highlightedWord": "in the dust;"
+    },
+    {
+      "reference": "Job 8:19",
+      "book": "Job",
+      "chapter": 8,
+      "verse": 19,
+      "hebrewText": "מְשׂ֣וֹשׂ דַּרְכּ֑וֹ  וּ֝מֵעָפָ֗ר   אַחֵ֥ר יִצְמָֽחוּ׃",
+      "kjvText": "of his way, and out of the earth shall others",
+      "highlightedWord": "and out of the earth"
+    },
+    {
+      "reference": "Job 10:9",
+      "book": "Job",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "עֲשִׂיתָ֑נִי וְֽאֶל־  עָפָ֥ר   תְּשִׁיבֵֽנִי׃",
+      "kjvText": "and wilt thou bring me into dust again?",
+      "highlightedWord": "me into dust"
+    },
+    {
+      "reference": "Job 14:8",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "בָּאָ֣רֶץ שָׁרְשׁ֑וֹ  וּ֝בֶעָפָ֗ר   יָמ֥וּת גִּזְעֽוֹ׃",
+      "kjvText": "thereof die in the ground;",
+      "highlightedWord": "in the ground;"
+    },
+    {
+      "reference": "Job 14:19",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "תִּשְׁטֹֽף־ סְפִיחֶ֥יהָ  עֲפַר־   אָ֑רֶץ וְתִקְוַ֖ת",
+      "kjvText": "the things which grow [out] of the dust of the earth;",
+      "highlightedWord": "[out] of the dust"
+    },
+    {
+      "reference": "Job 16:15",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 15,
+      "hebrewText": "גִלְדִּ֑י וְעֹלַ֖לְתִּי  בֶעָפָ֣ר   קַרְנִֽי׃",
+      "kjvText": "and defiled my horn in the dust.",
+      "highlightedWord": "in the dust."
+    },
+    {
+      "reference": "Job 17:16",
+      "book": "Job",
+      "chapter": 17,
+      "verse": 16,
+      "hebrewText": "יַ֖חַד עַל־  עָפָ֣ר   נָֽחַת׃ ס",
+      "kjvText": "together [is] in the dust.",
+      "highlightedWord": "[is] in the dust."
+    },
+    {
+      "reference": "Job 19:25",
+      "book": "Job",
+      "chapter": 19,
+      "verse": 25,
+      "hebrewText": "וְ֝אַחֲר֗וֹן עַל־  עָפָ֥ר   יָקֽוּם׃",
+      "kjvText": "at the latter [day] upon the earth:",
+      "highlightedWord": "[day] upon the earth:"
+    },
+    {
+      "reference": "Job 20:11",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 11,
+      "hebrewText": "וְ֝עִמּ֗וֹ עַל־  עָפָ֥ר   תִּשְׁכָּֽב׃",
+      "kjvText": "which shall lie down with him in the dust.",
+      "highlightedWord": "with him in the dust."
+    },
+    {
+      "reference": "Job 21:26",
+      "book": "Job",
+      "chapter": 21,
+      "verse": 26,
+      "hebrewText": "יַ֭חַד עַל־  עָפָ֣ר   יִשְׁכָּ֑בוּ וְ֝רִמָּ֗ה",
+      "kjvText": "alike in the dust, and the worms",
+      "highlightedWord": "in the dust,"
+    },
+    {
+      "reference": "Job 22:24",
+      "book": "Job",
+      "chapter": 22,
+      "verse": 24,
+      "hebrewText": "עָפָ֥ר   בָּ֑צֶר וּבְצ֖וּר",
+      "kjvText": "as dust, and the [gold] of Ophir",
+      "highlightedWord": "dust,"
+    },
+    {
+      "reference": "Job 27:16",
+      "book": "Job",
+      "chapter": 27,
+      "verse": 16,
+      "hebrewText": "אִם־ יִצְבֹּ֣ר  כֶּעָפָ֣ר   כָּ֑סֶף וְ֝כַחֹ֗מֶר",
+      "kjvText": "silver as the dust, and prepare",
+      "highlightedWord": "as the dust,"
+    },
+    {
+      "reference": "Job 28:2",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 2,
+      "hebrewText": "בַּ֭רְזֶל  מֵעָפָ֣ר   יֻקָּ֑ח וְ֝אֶ֗בֶן",
+      "kjvText": "is taken out of the earth, and brass",
+      "highlightedWord": "out of the earth,"
+    },
+    {
+      "reference": "Job 28:6",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 6,
+      "hebrewText": "סַפִּ֥יר אֲבָנֶ֑יהָ  וְעַפְרֹ֖ת   זָהָ֣ב לֽוֹ׃",
+      "kjvText": "of sapphires: and it hath dust of gold.",
+      "highlightedWord": "and it hath dust"
+    },
+    {
+      "reference": "Job 30:6",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 6,
+      "hebrewText": "לִשְׁכֹּ֑ן חֹרֵ֖י  עָפָ֣ר   וְכֵפִֽים׃",
+      "kjvText": "[in] caves of the earth, and [in] the rocks.",
+      "highlightedWord": "of the earth,"
+    },
+    {
+      "reference": "Job 30:19",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 19,
+      "hebrewText": "לַחֹ֑מֶר וָ֝אֶתְמַשֵּׁ֗ל  כֶּעָפָ֥ר   וָאֵֽפֶר׃",
+      "kjvText": "and I am become like dust and ashes.",
+      "highlightedWord": "dust"
+    },
+    {
+      "reference": "Job 34:15",
+      "book": "Job",
+      "chapter": 34,
+      "verse": 15,
+      "hebrewText": "וְ֝אָדָ֗ם עַל־  עָפָ֥ר   יָשֽׁוּב׃",
+      "kjvText": "and man shall turn again unto dust.",
+      "highlightedWord": "unto dust."
+    },
+    {
+      "reference": "Job 38:38",
+      "book": "Job",
+      "chapter": 38,
+      "verse": 38,
+      "hebrewText": "בְּצֶ֣קֶת  עָ֭פָר   לַמּוּצָ֑ק וּרְגָבִ֥ים",
+      "kjvText": "When the dust groweth into hardness,",
+      "highlightedWord": "When the dust"
+    },
+    {
+      "reference": "Job 39:14",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 14,
+      "hebrewText": "בֵּצֶ֑יהָ וְֽעַל־  עָפָ֥ר   תְּחַמֵּֽם׃",
+      "kjvText": "and warmeth them in dust,",
+      "highlightedWord": "them in dust,"
+    },
+    {
+      "reference": "Job 40:13",
+      "book": "Job",
+      "chapter": 40,
+      "verse": 13,
+      "hebrewText": "טָמְנֵ֣ם  בֶּעָפָ֣ר   יָ֑חַד פְּ֝נֵיהֶ֗ם",
+      "kjvText": "Hide them in the dust together;",
+      "highlightedWord": "them in the dust"
+    },
+    {
+      "reference": "Job 41:33",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 33,
+      "hebrewText": "עָפָ֥ר   מָשְׁל֑וֹ הֶ֝עָשׂ֗וּ",
+      "kjvText": "Upon earth there is not his like,",
+      "highlightedWord": "Upon earth"
+    },
+    {
+      "reference": "Job 42:6",
+      "book": "Job",
+      "chapter": 42,
+      "verse": 6,
+      "hebrewText": "וְנִחַ֑מְתִּי עַל־  עָפָ֥ר   וָאֵֽפֶר׃ פ",
+      "kjvText": "[myself], and repent in dust and ashes.",
+      "highlightedWord": "in dust"
+    },
+    {
+      "reference": "Psalm 7:5",
+      "book": "Psalm",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "חַיָּ֑י וּכְבוֹדִ֓י ׀  לֶעָפָ֖ר   יַשְׁכֵּ֣ן סֶֽלָה׃",
+      "kjvText": "mine honour in the dust. Selah.",
+      "highlightedWord": "in the dust."
+    },
+    {
+      "reference": "Psalm 18:42",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 42,
+      "hebrewText": "וְֽאֶשְׁחָקֵ֗ם  כְּעָפָ֥ר   עַל־ פְּנֵי־",
+      "kjvText": "Then did I beat them small as the dust before",
+      "highlightedWord": "them small as the dust"
+    },
+    {
+      "reference": "Psalm 22:15",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 15,
+      "hebrewText": "מֻדְבָּ֣ק מַלְקוֹחָ֑י  וְֽלַעֲפַר־   מָ֥וֶת תִּשְׁפְּתֵֽנִי׃",
+      "kjvText": "and thou hast brought me into the dust of death.",
+      "highlightedWord": "me into the dust"
+    },
+    {
+      "reference": "Psalm 22:29",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 29,
+      "hebrewText": "כָּל־ יוֹרְדֵ֣י  עָפָ֑ר   וְ֝נַפְשׁ֗וֹ לֹ֣א",
+      "kjvText": "all they that go down to the dust shall bow",
+      "highlightedWord": "to the dust"
+    },
+    {
+      "reference": "Psalm 30:9",
+      "book": "Psalm",
+      "chapter": 30,
+      "verse": 9,
+      "hebrewText": "שָׁ֥חַת הֲיוֹדְךָ֥  עָפָ֑ר   הֲיַגִּ֥יד אֲמִתֶּֽךָ׃",
+      "kjvText": "to the pit? Shall the dust praise",
+      "highlightedWord": "Shall the dust"
+    },
+    {
+      "reference": "Psalm 44:25",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 25,
+      "hebrewText": "כִּ֤י שָׁ֣חָה  לֶעָפָ֣ר   נַפְשֵׁ֑נוּ דָּבְקָ֖ה",
+      "kjvText": "is bowed down to the dust: our belly",
+      "highlightedWord": "to the dust:"
+    },
+    {
+      "reference": "Psalm 72:9",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 9,
+      "hebrewText": "צִיִּ֑ים וְ֝אֹיְבָ֗יו  עָפָ֥ר   יְלַחֵֽכוּ׃",
+      "kjvText": "shall lick the dust.",
+      "highlightedWord": "the dust."
+    },
+    {
+      "reference": "Psalm 78:27",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 27,
+      "hebrewText": "וַיַּמְטֵ֬ר עֲלֵיהֶ֣ם  כֶּעָפָ֣ר   שְׁאֵ֑ר וּֽכְח֥וֹל",
+      "kjvText": "flesh also upon them as dust, and feathered",
+      "highlightedWord": "also upon them as dust,"
+    },
+    {
+      "reference": "Psalm 102:14",
+      "book": "Psalm",
+      "chapter": 102,
+      "verse": 14,
+      "hebrewText": "אֲבָנֶ֑יהָ וְֽאֶת־  עֲפָרָ֥הּ   יְחֹנֵֽנוּ׃",
+      "kjvText": "and favour the dust thereof.",
+      "highlightedWord": "the dust"
+    },
+    {
+      "reference": "Psalm 103:14",
+      "book": "Psalm",
+      "chapter": 103,
+      "verse": 14,
+      "hebrewText": "זָ֝כ֗וּר כִּי־  עָפָ֥ר   אֲנָֽחְנוּ׃",
+      "kjvText": "he remembereth that we [are] dust.",
+      "highlightedWord": "that we [are] dust."
+    },
+    {
+      "reference": "Psalm 104:29",
+      "book": "Psalm",
+      "chapter": 104,
+      "verse": 29,
+      "hebrewText": "יִגְוָע֑וּן וְֽאֶל־  עֲפָרָ֥ם   יְשׁוּבֽוּן׃",
+      "kjvText": "they die, and return to their dust.",
+      "highlightedWord": "to their dust."
+    },
+    {
+      "reference": "Psalm 113:7",
+      "book": "Psalm",
+      "chapter": 113,
+      "verse": 7,
+      "hebrewText": "מְקִֽימִ֣י  מֵעָפָ֣ר   דָּ֑ל מֵֽ֝אַשְׁפֹּ֗ת",
+      "kjvText": "the poor out of the dust, [and] lifteth",
+      "highlightedWord": "out of the dust,"
+    },
+    {
+      "reference": "Psalm 119:25",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 25,
+      "hebrewText": "דָּֽבְקָ֣ה  לֶעָפָ֣ר   נַפְשִׁ֑י חַ֝יֵּ֗נִי",
+      "kjvText": "cleaveth unto the dust: quicken",
+      "highlightedWord": "unto the dust:"
+    },
+    {
+      "reference": "Proverbs 8:26",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 26,
+      "hebrewText": "וְחוּצ֑וֹת וְ֝רֹ֗אשׁ  עָפְר֥וֹת   תֵּבֵֽל׃",
+      "kjvText": "nor the highest part of the dust of the world.",
+      "highlightedWord": "of the dust"
+    },
+    {
+      "reference": "Ecclesiastes 3:20",
+      "book": "Ecclesiastes",
+      "chapter": 3,
+      "verse": 20,
+      "hebrewText": "הָיָ֣ה מִן־  הֶֽעָפָ֔ר   וְהַכֹּ֖ל שָׁ֥ב",
+      "kjvText": "place; all are of the dust, and all turn",
+      "highlightedWord": "all are of the dust,"
+    },
+    {
+      "reference": "Ecclesiastes 3:20",
+      "book": "Ecclesiastes",
+      "chapter": 3,
+      "verse": 20,
+      "hebrewText": "שָׁ֥ב אֶל־  הֶעָפָֽר׃",
+      "kjvText": "and all turn to dust again.",
+      "highlightedWord": "to dust"
+    },
+    {
+      "reference": "Ecclesiastes 12:7",
+      "book": "Ecclesiastes",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "וְיָשֹׁ֧ב  הֶעָפָ֛ר   עַל־ הָאָ֖רֶץ",
+      "kjvText": "Then shall the dust return",
+      "highlightedWord": "Then shall the dust"
+    },
+    {
+      "reference": "Isaiah 2:10",
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "בַצּ֔וּר וְהִטָּמֵ֖ן  בֶּֽעָפָ֑ר   מִפְּנֵי֙ פַּ֣חַד",
+      "kjvText": "and hide thee in the dust, for",
+      "highlightedWord": "thee in the dust,"
+    },
+    {
+      "reference": "Isaiah 2:19",
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "צֻרִ֔ים וּבִמְחִלּ֖וֹת  עָפָ֑ר   מִפְּנֵ֞י פַּ֤חַד",
+      "kjvText": "and into the caves of the earth, for",
+      "highlightedWord": "of the earth,"
+    },
+    {
+      "reference": "Isaiah 25:12",
+      "book": "Isaiah",
+      "chapter": 25,
+      "verse": 12,
+      "hebrewText": "לָאָ֖רֶץ עַד־  עָפָֽר׃   ס",
+      "kjvText": "to the ground, [even] to the dust.",
+      "highlightedWord": "[even] to the dust."
+    },
+    {
+      "reference": "Isaiah 26:5",
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 5,
+      "hebrewText": "יַגִּיעֶ֖נָּה עַד־  עָפָֽר׃",
+      "kjvText": "he bringeth it [even] to the dust.",
+      "highlightedWord": "it [even] to the dust."
+    },
+    {
+      "reference": "Isaiah 26:19",
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 19,
+      "hebrewText": "וְרַנְּנ֜וּ שֹׁכְנֵ֣י  עָפָ֗ר   כִּ֣י טַ֤ל",
+      "kjvText": "ye that dwell in dust: for thy dew",
+      "highlightedWord": "in dust:"
+    },
+    {
+      "reference": "Isaiah 29:4",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 4,
+      "hebrewText": "מֵאֶ֣רֶץ תְּדַבֵּ֔רִי  וּמֵֽעָפָ֖ר   תִּשַּׁ֣ח אִמְרָתֵ֑ךְ",
+      "kjvText": "shall be low out of the dust, and thy voice",
+      "highlightedWord": "out of the dust,"
+    },
+    {
+      "reference": "Isaiah 29:4",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 4,
+      "hebrewText": "מֵאֶ֙רֶץ֙ קוֹלֵ֔ךְ  וּמֵעָפָ֖ר   אִמְרָתֵ֥ךְ תְּצַפְצֵֽף׃",
+      "kjvText": "shall whisper out of the dust.",
+      "highlightedWord": "out of the dust."
+    },
+    {
+      "reference": "Isaiah 34:7",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 7,
+      "hebrewText": "אַרְצָם֙ מִדָּ֔ם  וַעֲפָרָ֖ם   מֵחֵ֥לֶב יְדֻשָּֽׁן׃",
+      "kjvText": "with blood, and their dust made fat",
+      "highlightedWord": "and their dust"
+    },
+    {
+      "reference": "Isaiah 34:9",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 9,
+      "hebrewText": "נְחָלֶ֙יהָ֙ לְזֶ֔פֶת  וַעֲפָרָ֖הּ   לְגָפְרִ֑ית וְהָיְתָ֣ה",
+      "kjvText": "into pitch, and the dust thereof into brimstone,",
+      "highlightedWord": "and the dust"
+    },
+    {
+      "reference": "Isaiah 40:12",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 12,
+      "hebrewText": "וְכָ֥ל בַּשָּׁלִ֖שׁ  עֲפַ֣ר   הָאָ֑רֶץ וְשָׁקַ֤ל",
+      "kjvText": "and comprehended the dust of the earth",
+      "highlightedWord": "the dust"
+    },
+    {
+      "reference": "Isaiah 41:2",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 2,
+      "hebrewText": "יַ֔רְדְּ יִתֵּ֤ן  כֶּֽעָפָר֙   חַרְבּ֔וֹ כְּקַ֥שׁ",
+      "kjvText": "he gave [them] as the dust to his sword,",
+      "highlightedWord": "[them] as the dust"
+    },
+    {
+      "reference": "Isaiah 47:1",
+      "book": "Isaiah",
+      "chapter": 47,
+      "verse": 1,
+      "hebrewText": "וּשְׁבִ֣י עַל־  עָפָ֗ר   בְּתוּלַת֙ בַּת־",
+      "kjvText": "and sit in the dust, O virgin",
+      "highlightedWord": "in the dust,"
+    },
+    {
+      "reference": "Isaiah 49:23",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 23,
+      "hebrewText": "יִשְׁתַּ֣חֲווּ לָ֔ךְ  וַעֲפַ֥ר   רַגְלַ֖יִךְ יְלַחֵ֑כוּ",
+      "kjvText": "and lick up the dust of thy feet;",
+      "highlightedWord": "the dust"
+    },
+    {
+      "reference": "Isaiah 52:2",
+      "book": "Isaiah",
+      "chapter": 52,
+      "verse": 2,
+      "hebrewText": "הִתְנַעֲרִ֧י  מֵעָפָ֛ר   ק֥וּמִי שְּׁבִ֖י",
+      "kjvText": "Shake thyself from the dust; arise,",
+      "highlightedWord": "thyself from the dust;"
+    },
+    {
+      "reference": "Isaiah 65:25",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 25,
+      "hebrewText": "תֶּ֔בֶן וְנָחָ֖שׁ  עָפָ֣ר   לַחְמ֑וֹ לֹֽא־",
+      "kjvText": "like the bullock: and dust [shall be] the serpent's",
+      "highlightedWord": "and dust"
+    },
+    {
+      "reference": "Lamentations 2:10",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "צִיּ֔וֹן הֶֽעֱל֤וּ  עָפָר֙   עַל־ רֹאשָׁ֔ם",
+      "kjvText": "they have cast up dust upon their heads;",
+      "highlightedWord": "dust"
+    },
+    {
+      "reference": "Lamentations 3:29",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 29,
+      "hebrewText": "יִתֵּ֤ן  בֶּֽעָפָר֙   פִּ֔יהוּ אוּלַ֖י",
+      "kjvText": "his mouth in the dust; if so be there may be",
+      "highlightedWord": "in the dust;"
+    },
+    {
+      "reference": "Ezekiel 24:7",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 7,
+      "hebrewText": "לְכַסּ֥וֹת עָלָ֖יו  עָפָֽר׃",
+      "kjvText": "to cover it with dust;",
+      "highlightedWord": "it with dust;"
+    },
+    {
+      "reference": "Ezekiel 26:4",
+      "book": "Ezekiel",
+      "chapter": 26,
+      "verse": 4,
+      "hebrewText": "מִגְדָּלֶ֔יהָ וְסִֽחֵיתִ֥י  עֲפָרָ֖הּ   מִמֶּ֑נָּה וְנָתַתִּ֥י",
+      "kjvText": "I will also scrape her dust from her, and make",
+      "highlightedWord": "her dust"
+    },
+    {
+      "reference": "Ezekiel 26:12",
+      "book": "Ezekiel",
+      "chapter": 26,
+      "verse": 12,
+      "hebrewText": "וַאֲבָנַ֤יִךְ וְעֵצַ֙יִךְ֙  וַֽעֲפָרֵ֔ךְ   בְּת֥וֹךְ מַ֖יִם",
+      "kjvText": "and thy timber and thy dust in the midst",
+      "highlightedWord": "and thy dust"
+    },
+    {
+      "reference": "Ezekiel 27:30",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 30,
+      "hebrewText": "מָרָ֑ה וְיַעֲל֤וּ  עָֽפָר֙   עַל־ רָ֣אשֵׁיהֶ֔ם",
+      "kjvText": "and shall cast up dust upon their heads,",
+      "highlightedWord": "dust"
+    },
+    {
+      "reference": "Daniel 12:2",
+      "book": "Daniel",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "מִיְּשֵׁנֵ֥י אַדְמַת־  עָפָ֖ר   יָקִ֑יצוּ אֵ֚לֶּה",
+      "kjvText": "of them that sleep in the dust of the earth",
+      "highlightedWord": "in the dust"
+    },
+    {
+      "reference": "Amos 2:7",
+      "book": "Amos",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "הַשֹּׁאֲפִ֤ים עַל־  עֲפַר־   אֶ֙רֶץ֙ בְּרֹ֣אשׁ",
+      "kjvText": "That pant after the dust of the earth",
+      "highlightedWord": "after the dust"
+    },
+    {
+      "reference": "Micah 1:10",
+      "book": "Micah",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "בְּבֵ֣ית לְעַפְרָ֔ה  עָפָ֖ר   [הִתְפַּלָּשְׁתִּי כ]",
+      "kjvText": "roll thyself in the dust.",
+      "highlightedWord": "thyself in the dust."
+    },
+    {
+      "reference": "Micah 7:17",
+      "book": "Micah",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "יְלַחֲכ֤וּ  עָפָר֙   כַּנָּחָ֔שׁ כְּזֹחֲלֵ֣י",
+      "kjvText": "They shall lick the dust like a serpent,",
+      "highlightedWord": "the dust"
+    },
+    {
+      "reference": "Habakkuk 1:10",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "יִשְׂחָ֔ק וַיִּצְבֹּ֥ר  עָפָ֖ר   וַֽיִּלְכְּדָֽהּ׃",
+      "kjvText": "for they shall heap dust, and take",
+      "highlightedWord": "dust,"
+    },
+    {
+      "reference": "Zephaniah 1:17",
+      "book": "Zephaniah",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "וְשֻׁפַּ֤ךְ דָּמָם֙  כֶּֽעָפָ֔ר   וּלְחֻמָ֖ם כַּגְּלָלִֽים׃",
+      "kjvText": "shall be poured out as dust, and their flesh",
+      "highlightedWord": "as dust,"
+    },
+    {
+      "reference": "Zechariah 9:3",
+      "book": "Zechariah",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "וַתִּצְבָּר־ כֶּ֙סֶף֙  כֶּֽעָפָ֔ר   וְחָר֖וּץ כְּטִ֥יט",
+      "kjvText": "silver as the dust, and fine gold",
+      "highlightedWord": "as the dust,"
+    }
+  ]
+}

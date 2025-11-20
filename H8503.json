@@ -1,0 +1,53 @@
+{
+  "number": "H8503",
+  "lemma": "תַּכְלִית",
+  "translit": "taklith",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 3:21",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 21,
+      "hebrewText": "אֶלְיָשִׁ֔יב וְעַד־  תַּכְלִ֖ית   בֵּ֥ית אֶלְיָשִֽׁיב׃",
+      "kjvText": "of Eliashib even to the end of the house",
+      "highlightedWord": "even to the end"
+    },
+    {
+      "reference": "Job 11:7",
+      "book": "Job",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "אִ֤ם עַד־  תַּכְלִ֖ית   שַׁדַּ֣י תִּמְצָֽא׃",
+      "kjvText": "out the Almighty unto perfection?",
+      "highlightedWord": "unto perfection?"
+    },
+    {
+      "reference": "Job 26:10",
+      "book": "Job",
+      "chapter": 26,
+      "verse": 10,
+      "hebrewText": "מָ֑יִם עַד־  תַּכְלִ֖ית   א֣וֹר עִם־",
+      "kjvText": "and night come to an end.",
+      "highlightedWord": "come to an end."
+    },
+    {
+      "reference": "Job 28:3",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 3,
+      "hebrewText": "לַחֹ֗שֶׁךְ וּֽלְכָל־  תַּ֭כְלִית   ה֣וּא חוֹקֵ֑ר",
+      "kjvText": "and searcheth out all perfection: the stones",
+      "highlightedWord": "all perfection:"
+    },
+    {
+      "reference": "Psalm 139:22",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 22,
+      "hebrewText": "תַּכְלִ֣ית   שִׂנְאָ֣ה שְׂנֵאתִ֑ים",
+      "kjvText": "I hate them with perfect hatred:",
+      "highlightedWord": "them with perfect"
+    }
+  ]
+}

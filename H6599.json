@@ -1,0 +1,26 @@
+{
+  "number": "H6599",
+  "lemma": "פִּתְגָם",
+  "translit": "pithgam",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Esther 1:20",
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 20,
+      "hebrewText": "וְנִשְׁמַע֩  פִּתְגָ֨ם   הַמֶּ֤לֶךְ אֲשֶֽׁר־",
+      "kjvText": "And when the king's decree which he shall make",
+      "highlightedWord": "decree"
+    },
+    {
+      "reference": "Ecclesiastes 8:11",
+      "book": "Ecclesiastes",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "אֵין־ נַעֲשָׂ֣ה  פִתְגָ֔ם   מַעֲשֵׂ֥ה הָרָעָ֖ה",
+      "kjvText": "Because sentence against an evil work",
+      "highlightedWord": "Because sentence"
+    }
+  ]
+}

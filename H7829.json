@@ -1,0 +1,26 @@
+{
+  "number": "H7829",
+  "lemma": "שַׁחֶ֫פֶת",
+  "translit": "shachepheth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 26:16",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 16,
+      "hebrewText": "בֶּֽהָלָה֙ אֶת־  הַשַּׁחֶ֣פֶת   וְאֶת־ הַקַּדַּ֔חַת",
+      "kjvText": "over you terror, consumption, and the burning ague,",
+      "highlightedWord": "consumption,"
+    },
+    {
+      "reference": "Deuteronomy 28:22",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 22,
+      "hebrewText": "יַכְּכָ֣ה יְ֠הוָה  בַּשַּׁחֶ֨פֶת   וּבַקַּדַּ֜חַת וּבַדַּלֶּ֗קֶת",
+      "kjvText": "shall smite thee with a consumption, and with a fever,",
+      "highlightedWord": "thee with a consumption,"
+    }
+  ]
+}

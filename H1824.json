@@ -1,0 +1,44 @@
+{
+  "number": "H1824",
+  "lemma": "דְּמִי",
+  "translit": "domi",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 83:1",
+      "book": "Psalm",
+      "chapter": 83,
+      "verse": 1,
+      "hebrewText": "אֱלֹהִ֥ים אַל־  דֳּמִי־   לָ֑ךְ אַל־",
+      "kjvText": "Keep not thou silence, O God:",
+      "highlightedWord": "Keep not thou silence,"
+    },
+    {
+      "reference": "Isaiah 38:10",
+      "book": "Isaiah",
+      "chapter": 38,
+      "verse": 10,
+      "hebrewText": "אֲנִ֣י אָמַ֗רְתִּי  בִּדְמִ֥י   יָמַ֛י אֵלֵ֖כָה",
+      "kjvText": "I said in the cutting off of my days,",
+      "highlightedWord": "in the cutting off"
+    },
+    {
+      "reference": "Isaiah 62:6",
+      "book": "Isaiah",
+      "chapter": 62,
+      "verse": 6,
+      "hebrewText": "יְהוָ֔ה אַל־  דֳּמִ֖י   לָכֶֽם׃",
+      "kjvText": "of the LORD, keep not silence,",
+      "highlightedWord": "keep not silence,"
+    },
+    {
+      "reference": "Isaiah 62:7",
+      "book": "Isaiah",
+      "chapter": 62,
+      "verse": 7,
+      "hebrewText": "וְאַֽל־ תִּתְּנ֥וּ  דֳמִ֖י   ל֑וֹ עַד־",
+      "kjvText": "And give him no rest, till he establish,",
+      "highlightedWord": "him no rest,"
+    }
+  ]
+}

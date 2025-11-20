@@ -1,0 +1,26 @@
+{
+  "number": "H5690",
+  "lemma": "עֲגָבִים",
+  "translit": "agab",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 33:31",
+      "book": "Ezekiel",
+      "chapter": 33,
+      "verse": 31,
+      "hebrewText": "יַֽעֲשׂ֑וּ כִּֽי־  עֲגָבִ֤ים   בְּפִיהֶם֙ הֵ֣מָּה",
+      "kjvText": "they shew much love, [but] their heart",
+      "highlightedWord": "much love,"
+    },
+    {
+      "reference": "Ezekiel 33:32",
+      "book": "Ezekiel",
+      "chapter": 33,
+      "verse": 32,
+      "hebrewText": "לָהֶם֙ כְּשִׁ֣יר  עֲגָבִ֔ים   יְפֵ֥ה ק֖וֹל",
+      "kjvText": "And, lo, thou [art] unto them as a very lovely song",
+      "highlightedWord": "And, lo, thou [art] unto them as a very lovely"
+    }
+  ]
+}

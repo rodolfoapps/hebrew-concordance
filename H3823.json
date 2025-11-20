@@ -1,0 +1,53 @@
+{
+  "number": "H3823",
+  "lemma": "לָבַב",
+  "translit": "labab",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 13:6",
+      "book": "2 Samuel",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "תָּמָ֣ר אֲחֹתִ֗י  וּתְלַבֵּ֤ב   לְעֵינַי֙ שְׁתֵּ֣י",
+      "kjvText": "come, and make me a couple",
+      "highlightedWord": "and make"
+    },
+    {
+      "reference": "2 Samuel 13:8",
+      "book": "2 Samuel",
+      "chapter": 13,
+      "verse": 8,
+      "hebrewText": "(וַתָּ֙לָשׁ֙ ק)  וַתְּלַבֵּ֣ב   לְעֵינָ֔יו וַתְּבַשֵּׁ֖ל",
+      "kjvText": "and kneaded [it], and made cakes in his sight,",
+      "highlightedWord": "[it], and made cakes"
+    },
+    {
+      "reference": "Job 11:12",
+      "book": "Job",
+      "chapter": 11,
+      "verse": 12,
+      "hebrewText": "וְאִ֣ישׁ נָ֭בוּב  יִלָּבֵ֑ב   וְעַ֥יִר פֶּ֝֗רֶא",
+      "kjvText": "man would be wise, though man",
+      "highlightedWord": "would be wise,"
+    },
+    {
+      "reference": "Songs 4:9",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "לִבַּבְתִּ֖נִי   אֲחֹתִ֣י כַלָּ֑ה",
+      "kjvText": "Thou hast ravished my heart, my sister,",
+      "highlightedWord": "Thou hast ravished my heart,"
+    },
+    {
+      "reference": "Songs 4:9",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "אֲחֹתִ֣י כַלָּ֑ה  לִבַּבְתִּ֙ינִי֙   [בְּאַחַד כ]",
+      "kjvText": "[my] spouse; thou hast ravished my heart with one",
+      "highlightedWord": "thou hast ravished my heart"
+    }
+  ]
+}

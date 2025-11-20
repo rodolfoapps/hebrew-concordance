@@ -1,0 +1,44 @@
+{
+  "number": "H7779",
+  "lemma": "שׁוּף",
+  "translit": "shuph",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 3:15",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "זַרְעָ֑הּ ה֚וּא  יְשׁוּפְךָ֣   רֹ֔אשׁ וְאַתָּ֖ה",
+      "kjvText": "and her seed; it shall bruise thy head,",
+      "highlightedWord": "it shall bruise"
+    },
+    {
+      "reference": "Genesis 3:15",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "רֹ֔אשׁ וְאַתָּ֖ה  תְּשׁוּפֶ֥נּוּ   עָקֵֽב׃ ס",
+      "kjvText": "thy head, and thou shalt bruise his heel.",
+      "highlightedWord": "and thou shalt bruise"
+    },
+    {
+      "reference": "Job 9:17",
+      "book": "Job",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "אֲשֶׁר־ בִּשְׂעָרָ֥ה  יְשׁוּפֵ֑נִי   וְהִרְבָּ֖ה פְצָעַ֣י",
+      "kjvText": "For he breaketh me with a tempest,",
+      "highlightedWord": "For he breaketh"
+    },
+    {
+      "reference": "Psalm 139:11",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 11,
+      "hebrewText": "אַךְ־ חֹ֣שֶׁךְ  יְשׁוּפֵ֑נִי   וְ֝לַ֗יְלָה א֣וֹר",
+      "kjvText": "Surely the darkness shall cover me; even the night",
+      "highlightedWord": "shall cover"
+    }
+  ]
+}

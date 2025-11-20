@@ -1,0 +1,44 @@
+{
+  "number": "H2208",
+  "lemma": "זְקֻנִים",
+  "translit": "zaqun",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 21:2",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 2,
+      "hebrewText": "לְאַבְרָהָ֛ם בֵּ֖ן  לִזְקֻנָ֑יו   לַמּוֹעֵ֕ד אֲשֶׁר־",
+      "kjvText": "a son in his old age, at the set time",
+      "highlightedWord": "in his old age,"
+    },
+    {
+      "reference": "Genesis 21:7",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 7,
+      "hebrewText": "יָלַ֥דְתִּי בֵ֖ן  לִזְקֻנָֽיו׃",
+      "kjvText": "[him] a son in his old age.",
+      "highlightedWord": "in his old age."
+    },
+    {
+      "reference": "Genesis 37:3",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 3,
+      "hebrewText": "כִּֽי־ בֶן־  זְקֻנִ֥ים   ה֖וּא ל֑וֹ",
+      "kjvText": "because he [was] the son of his old age: and he made",
+      "highlightedWord": "of his old age:"
+    },
+    {
+      "reference": "Genesis 44:20",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 20,
+      "hebrewText": "זָקֵ֔ן וְיֶ֥לֶד  זְקֻנִ֖ים   קָטָ֑ן וְאָחִ֨יו",
+      "kjvText": "and a child of his old age, a little one;",
+      "highlightedWord": "of his old age,"
+    }
+  ]
+}

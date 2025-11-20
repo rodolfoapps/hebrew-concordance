@@ -1,0 +1,26 @@
+{
+  "number": "H1170",
+  "lemma": "בַּ֫עַל",
+  "translit": "Baal Berith",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 8:33",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 33,
+      "hebrewText": "לָהֶ֛ם בַּ֥עַל  בְּרִ֖ית   לֵאלֹהִֽים׃",
+      "kjvText": "Baalim, and made Baalberith their god.",
+      "highlightedWord": "Baalberith"
+    },
+    {
+      "reference": "Judges 9:4",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "מִבֵּ֖ית בַּ֣עַל  בְּרִ֑ית   וַיִּשְׂכֹּ֨ר בָּהֶ֜ם",
+      "kjvText": "out of the house of Baalberith, wherewith Abimelech",
+      "highlightedWord": "of Baalberith,"
+    }
+  ]
+}

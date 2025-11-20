@@ -1,0 +1,53 @@
+{
+  "number": "H4488",
+  "lemma": "מָנֶה",
+  "translit": "maneh",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "1 Kings 10:17",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 17,
+      "hebrewText": "שָׁח֔וּט שְׁלֹ֤שֶׁת  מָנִים֙   זָהָ֔ב יַעֲלֶ֖ה",
+      "kjvText": "gold; three pound of gold went",
+      "highlightedWord": "pound"
+    },
+    {
+      "reference": "Ezra 2:69",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 69,
+      "hebrewText": "ס וְכֶ֕סֶף  מָנִ֖ים   חֲמֵ֣שֶׁת אֲלָפִ֑ים",
+      "kjvText": "thousand pound of silver,",
+      "highlightedWord": "pound"
+    },
+    {
+      "reference": "Nehemiah 7:71",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 71,
+      "hebrewText": "רִבּ֑וֹת וְכֶ֕סֶף  מָנִ֖ים   אַלְפַּ֥יִם וּמָאתָֽיִם׃",
+      "kjvText": "and two hundred pound of silver.",
+      "highlightedWord": "pound"
+    },
+    {
+      "reference": "Nehemiah 7:72",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 72,
+      "hebrewText": "רִבּ֔וֹא וְכֶ֖סֶף  מָנִ֣ים   אַלְפָּ֑יִם וְכָתְנֹ֥ת",
+      "kjvText": "and two thousand pound of silver,",
+      "highlightedWord": "pound"
+    },
+    {
+      "reference": "Ezekiel 45:12",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 12,
+      "hebrewText": "וַחֲמִשָּׁה֙ שֶׁ֔קֶל  הַמָּנֶ֖ה   יִֽהְיֶ֥ה לָכֶֽם׃",
+      "kjvText": "fifteen shekels, shall be your maneh.",
+      "highlightedWord": "shall be your maneh."
+    }
+  ]
+}

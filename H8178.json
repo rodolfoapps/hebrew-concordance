@@ -1,0 +1,44 @@
+{
+  "number": "H8178",
+  "lemma": "שָׂ֫עַר",
+  "translit": "sa'ar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Job 18:20",
+      "book": "Job",
+      "chapter": 18,
+      "verse": 20,
+      "hebrewText": "וְ֝קַדְמֹנִ֗ים אָ֣חֲזוּ  שָֽׂעַר׃",
+      "kjvText": "[and] a destroying storm, as a flood",
+      "highlightedWord": "storm,"
+    },
+    {
+      "reference": "Isaiah 28:2",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 2,
+      "hebrewText": "כְּזֶ֥רֶם בָּרָ֖ד  שַׂ֣עַר   קָ֑טֶב כְּ֠זֶרֶם",
+      "kjvText": "[and] a destroying storm, as a flood",
+      "highlightedWord": "storm,"
+    },
+    {
+      "reference": "Ezekiel 27:35",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 35,
+      "hebrewText": "וּמַלְכֵיהֶם֙ שָׂ֣עֲרוּ  שַׂ֔עַר   רָעֲמ֖וּ פָּנִֽים׃",
+      "kjvText": "at thee, and their kings shall be sore afraid,",
+      "highlightedWord": "shall be sore"
+    },
+    {
+      "reference": "Ezekiel 32:10",
+      "book": "Ezekiel",
+      "chapter": 32,
+      "verse": 10,
+      "hebrewText": "יִשְׂעֲר֤וּ עָלֶ֙יךָ֙  שַׂ֔עַר   בְּעוֹפְפִ֥י חַרְבִּ֖י",
+      "kjvText": "at thee, and their kings shall be horribly afraid",
+      "highlightedWord": "shall be horribly"
+    }
+  ]
+}

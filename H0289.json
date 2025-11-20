@@ -1,0 +1,44 @@
+{
+  "number": "H0289",
+  "lemma": "אֲחִימַן",
+  "translit": "Achiman",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Numbers 13:22",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 22,
+      "hebrewText": "חֶבְרוֹן֒ וְשָׁ֤ם  אֲחִימַן֙   שֵׁשַׁ֣י וְתַלְמַ֔י",
+      "kjvText": "unto Hebron; where Ahiman, Sheshai,",
+      "highlightedWord": "where Ahiman,"
+    },
+    {
+      "reference": "Joshua 15:14",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 14,
+      "hebrewText": "שֵׁשַׁ֤י וְאֶת־  אֲחִימַן֙   וְאֶת־ תַּלְמַ֔י",
+      "kjvText": "Sheshai, and Ahiman, and Talmai,",
+      "highlightedWord": "and Ahiman,"
+    },
+    {
+      "reference": "Judges 1:10",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "שֵׁשַׁ֥י וְאֶת־  אֲחִימַ֖ן   וְאֶת־ תַּלְמָֽי׃",
+      "kjvText": "Sheshai, and Ahiman, and Talmai.",
+      "highlightedWord": "and Ahiman,"
+    },
+    {
+      "reference": "1 Chronicles 9:17",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "וְעַקּ֔וּב וְטַלְמֹ֖ן  וַאֲחִימָ֑ן   וַאֲחִיהֶ֥ם שַׁלּ֖וּם",
+      "kjvText": "and Talmon, and Ahiman, and their brethren:",
+      "highlightedWord": "and Ahiman,"
+    }
+  ]
+}

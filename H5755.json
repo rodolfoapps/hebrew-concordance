@@ -1,0 +1,44 @@
+{
+  "number": "H5755",
+  "lemma": "עַוָּא",
+  "translit": "Ivvah or Avva",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "2 Kings 17:24",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 24,
+      "hebrewText": "מִבָּבֶ֡ל וּ֠מִ֠כּוּתָה  וּמֵעַוָּ֤א   וּמֵֽחֲמָת֙ וּסְפַרְוַ֔יִם",
+      "kjvText": "and from Cuthah, and from Ava, and from Hamath,",
+      "highlightedWord": "and from Ava,"
+    },
+    {
+      "reference": "2 Kings 18:34",
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 34,
+      "hebrewText": "סְפַרְוַ֖יִם הֵנַ֣ע  וְעִוָּ֑ה   כִּֽי־ הִצִּ֥ילוּ",
+      "kjvText": "Hena, and Ivah? have they delivered",
+      "highlightedWord": "and Ivah?"
+    },
+    {
+      "reference": "2 Kings 19:13",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 13,
+      "hebrewText": "סְפַרְוָ֑יִם הֵנַ֖ע  וְעִוָּֽה׃",
+      "kjvText": "of Sepharvaim, of Hena, and Ivah?",
+      "highlightedWord": "and Ivah?"
+    },
+    {
+      "reference": "Isaiah 37:13",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 13,
+      "hebrewText": "סְפַרְוָ֑יִם הֵנַ֖ע  וְעִוָּֽה׃",
+      "kjvText": "of Sepharvaim, Hena, and Ivah?",
+      "highlightedWord": "and Ivah?"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H1227",
+  "lemma": "בַּקְבּוּק",
+  "translit": "Baqbuq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:51",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 51,
+      "hebrewText": "בְּנֵי־  בַקְבּ֥וּק   בְּנֵי־ חֲקוּפָ֖א",
+      "kjvText": "The children of Bakbuk, the children",
+      "highlightedWord": "of Bakbuk,"
+    },
+    {
+      "reference": "Nehemiah 7:53",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 53,
+      "hebrewText": "בְּנֵי־  בַקְבּ֥וּק   בְּנֵֽי־ חֲקוּפָ֖א",
+      "kjvText": "The children of Bakbuk, the children",
+      "highlightedWord": "of Bakbuk,"
+    }
+  ]
+}

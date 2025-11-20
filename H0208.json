@@ -1,0 +1,44 @@
+{
+  "number": "H0208",
+  "lemma": "אוֹנָם",
+  "translit": "Onam",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:23",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 23,
+      "hebrewText": "וְעֵיבָ֑ל שְׁפ֖וֹ  וְאוֹנָֽם׃",
+      "kjvText": "and Ebal, Shepho, and Onam.",
+      "highlightedWord": "and Onam."
+    },
+    {
+      "reference": "1 Chronicles 1:40",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 40,
+      "hebrewText": "וְעֵיבָ֖ל שְׁפִ֣י  וְאוֹנָ֑ם   ס וּבְנֵ֥י",
+      "kjvText": "Shephi, and Onam. And the sons",
+      "highlightedWord": "and Onam."
+    },
+    {
+      "reference": "1 Chronicles 2:26",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 26,
+      "hebrewText": "הִ֖יא אֵ֥ם  אוֹנָֽם׃   ס",
+      "kjvText": "she [was] the mother of Onam.",
+      "highlightedWord": "of Onam."
+    },
+    {
+      "reference": "1 Chronicles 2:28",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 28,
+      "hebrewText": "וַיִּהְי֥וּ בְנֵי־  אוֹנָ֖ם   שַׁמַּ֣י וְיָדָ֑ע",
+      "kjvText": "And the sons of Onam were, Shammai,",
+      "highlightedWord": "of Onam"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "H6927",
+  "lemma": "קַדְמַת",
+  "translit": "qadmah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Psalm 129:6",
+      "book": "Psalm",
+      "chapter": 129,
+      "verse": 6,
+      "hebrewText": "כַּחֲצִ֣יר גַּגּ֑וֹת  שֶׁקַּדְמַ֖ת   שָׁלַ֣ף יָבֵֽשׁ׃",
+      "kjvText": "which withereth afore it groweth up:",
+      "highlightedWord": "afore"
+    },
+    {
+      "reference": "Isaiah 23:7",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 7,
+      "hebrewText": "מִֽימֵי־ קֶ֤דֶם  קַדְמָתָהּ֙   יֹבִל֣וּהָ רַגְלֶ֔יהָ",
+      "kjvText": "[Is] this your joyous [city], whose antiquity [is] of ancient",
+      "highlightedWord": "[city], whose antiquity"
+    },
+    {
+      "reference": "Ezekiel 16:55",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 55,
+      "hebrewText": "וּבְנוֹתֶ֙יהָ֙ תָּשֹׁ֣בְןָ  לְקַדְמָתָ֔ן   וְשֹֽׁמְרוֹן֙ וּבְנוֹתֶ֔יהָ",
+      "kjvText": "shall return to their former estate, and Samaria",
+      "highlightedWord": "to their former estate,"
+    },
+    {
+      "reference": "Ezekiel 16:55",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 55,
+      "hebrewText": "וּבְנוֹתֶ֔יהָ תָּשֹׁ֖בְןָ  לְקַדְמָתָ֑ן   וְאַתְּ֙ וּבְנוֹתַ֔יִךְ",
+      "kjvText": "shall return to their former estate, then thou and thy daughters",
+      "highlightedWord": "to their former estate,"
+    },
+    {
+      "reference": "Ezekiel 16:55",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 55,
+      "hebrewText": "וּבְנוֹתַ֔יִךְ תְּשֻׁבֶ֖ינָה  לְקַדְמַתְכֶֽן׃",
+      "kjvText": "shall return to your former estate.",
+      "highlightedWord": "to your former estate."
+    },
+    {
+      "reference": "Ezekiel 36:11",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 11,
+      "hebrewText": "וְהוֹשַׁבְתִּ֨י אֶתְכֶ֜ם  כְּקַדְמֽוֹתֵיכֶ֗ם   וְהֵטִֽבֹתִי֙ מֵרִאשֹׁ֣תֵיכֶ֔ם",
+      "kjvText": "and I will settle you after your old estates, and will do better",
+      "highlightedWord": "you after your old estates,"
+    }
+  ]
+}

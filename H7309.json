@@ -1,0 +1,26 @@
+{
+  "number": "H7309",
+  "lemma": "רְוָחָה",
+  "translit": "revachah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 8:15",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "כִּ֤י הָֽיְתָה֙  הָֽרְוָחָ֔ה   וְהַכְבֵּד֙ אֶת־",
+      "kjvText": "saw that there was respite, he hardened",
+      "highlightedWord": "that there was respite,"
+    },
+    {
+      "reference": "Lamentations 3:56",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 56,
+      "hebrewText": "תַּעְלֵ֧ם אָזְנְךָ֛  לְרַוְחָתִ֖י   לְשַׁוְעָתִֽי׃",
+      "kjvText": "not thine ear at my breathing, at my cry.",
+      "highlightedWord": "at my breathing,"
+    }
+  ]
+}

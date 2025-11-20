@@ -1,0 +1,26 @@
+{
+  "number": "H4122",
+  "lemma": "מַהֵר",
+  "translit": "Maher Shalal Chash Baz",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 8:1",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 1,
+      "hebrewText": "שָׁלָ֖ל חָ֥שׁ  בַּֽז׃",
+      "kjvText": "pen concerning Mahershalalhashbaz.",
+      "highlightedWord": "concerning Mahershalalhashbaz."
+    },
+    {
+      "reference": "Isaiah 8:3",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "שָׁלָ֖ל חָ֥שׁ  בַּֽז׃",
+      "kjvText": "his name Mahershalalhashbaz.",
+      "highlightedWord": "Mahershalalhashbaz."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H6800",
+  "lemma": "צָנַע",
+  "translit": "tsana",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 11:2",
+      "book": "Proverbs",
+      "chapter": 11,
+      "verse": 2,
+      "hebrewText": "קָל֑וֹן וְֽאֶת־  צְנוּעִ֥ים   חָכְמָֽה׃",
+      "kjvText": "shame: but with the lowly [is] wisdom.",
+      "highlightedWord": "but with the lowly"
+    },
+    {
+      "reference": "Micah 6:8",
+      "book": "Micah",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "וְאַ֣הֲבַת חֶ֔סֶד  וְהַצְנֵ֥עַ   לֶ֖כֶת עִם־",
+      "kjvText": "and to walk humbly with thy God?",
+      "highlightedWord": "humbly"
+    }
+  ]
+}

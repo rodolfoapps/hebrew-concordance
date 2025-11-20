@@ -1,0 +1,26 @@
+{
+  "number": "H1480",
+  "lemma": "גּוּפַת",
+  "translit": "guphah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 10:12",
+      "book": "1 Chronicles",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "וַיִּשְׂא֞וּ אֶת־  גּוּפַ֣ת   שָׁא֗וּל וְאֵת֙",
+      "kjvText": "and took away the body of Saul,",
+      "highlightedWord": "the body"
+    },
+    {
+      "reference": "1 Chronicles 10:12",
+      "book": "1 Chronicles",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "שָׁא֗וּל וְאֵת֙  גּוּפֹ֣ת   בָּנָ֔יו וַיְבִיא֖וּם",
+      "kjvText": "of Saul, and the bodies of his sons,",
+      "highlightedWord": "and the bodies"
+    }
+  ]
+}

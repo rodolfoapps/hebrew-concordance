@@ -1,0 +1,53 @@
+{
+  "number": "H0218",
+  "lemma": "אוּר",
+  "translit": "Uwr",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 11:28",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 28,
+      "hebrewText": "בְּאֶ֥רֶץ מוֹלַדְתּ֖וֹ  בְּא֥וּר   כַּשְׂדִּֽים׃",
+      "kjvText": "of his nativity, in Ur of the Chaldees.",
+      "highlightedWord": "in Ur"
+    },
+    {
+      "reference": "Genesis 11:31",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 31,
+      "hebrewText": "וַיֵּצְא֨וּ אִתָּ֜ם  מֵא֣וּר   כַּשְׂדִּ֗ים לָלֶ֙כֶת֙",
+      "kjvText": "and they went forth with them from Ur of the Chaldees,",
+      "highlightedWord": "with them from Ur"
+    },
+    {
+      "reference": "Genesis 15:7",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 7,
+      "hebrewText": "אֲשֶׁ֤ר הוֹצֵאתִ֙יךָ֙  מֵא֣וּר   כַּשְׂדִּ֔ים לָ֧תֶת",
+      "kjvText": "that brought thee out of Ur of the Chaldees,",
+      "highlightedWord": "of Ur"
+    },
+    {
+      "reference": "1 Chronicles 11:35",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 35,
+      "hebrewText": "אֱלִיפַ֥ל בֶּן־  אֽוּר׃   ס",
+      "kjvText": "Eliphal the son of Ur,",
+      "highlightedWord": "of Ur,"
+    },
+    {
+      "reference": "Nehemiah 9:7",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "בְּאַבְרָ֔ם וְהוֹצֵאת֖וֹ  מֵא֣וּר   כַּשְׂדִּ֑ים וְשַׂ֥מְתָּ",
+      "kjvText": "and broughtest him forth out of Ur of the Chaldees,",
+      "highlightedWord": "out of Ur"
+    }
+  ]
+}

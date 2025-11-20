@@ -1,0 +1,26 @@
+{
+  "number": "H4038",
+  "lemma": "מַגָּל",
+  "translit": "maggal",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 50:16",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 16,
+      "hebrewText": "מִבָּבֶ֔ל וְתֹפֵ֥שׂ  מַגָּ֖ל   בְּעֵ֣ת קָצִ֑יר",
+      "kjvText": "and him that handleth the sickle in the time",
+      "highlightedWord": "the sickle"
+    },
+    {
+      "reference": "Joel 3:13",
+      "book": "Joel",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "שִׁלְח֣וּ  מַגָּ֔ל   כִּ֥י בָשַׁ֖ל",
+      "kjvText": "Put ye in the sickle, for the harvest",
+      "highlightedWord": "ye in the sickle,"
+    }
+  ]
+}

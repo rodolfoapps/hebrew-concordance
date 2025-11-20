@@ -1,0 +1,62 @@
+{
+  "number": "H5955",
+  "lemma": "עוֹלֵלוֹת",
+  "translit": "oleloth or oleloth",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Judges 8:2",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "הֲל֗וֹא ט֛וֹב  עֹלְל֥וֹת   אֶפְרַ֖יִם מִבְצִ֥יר",
+      "kjvText": "unto them, What have I done now in comparison of you? [Is] not the gleaning of the grapes of Ephraim",
+      "highlightedWord": "now in comparison of you? [Is] not the gleaning"
+    },
+    {
+      "reference": "Isaiah 17:6",
+      "book": "Isaiah",
+      "chapter": 17,
+      "verse": 6,
+      "hebrewText": "וְנִשְׁאַר־ בּ֤וֹ  עֽוֹלֵלֹת֙   כְּנֹ֣קֶף זַ֔יִת",
+      "kjvText": "Yet gleaning grapes shall be left",
+      "highlightedWord": "Yet gleaning grapes"
+    },
+    {
+      "reference": "Isaiah 24:13",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 13,
+      "hebrewText": "כְּנֹ֣קֶף זַ֔יִת  כְּעוֹלֵלֹ֖ת   אִם־ כָּלָ֥ה",
+      "kjvText": "of an olive tree, [and] as the gleaning grapes when the vintage",
+      "highlightedWord": "[and] as the gleaning grapes"
+    },
+    {
+      "reference": "Jeremiah 49:9",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 9,
+      "hebrewText": "לֹ֥א יַשְׁאִ֖רוּ  עֽוֹלֵל֑וֹת   אִם־ גַּנָּבִ֥ים",
+      "kjvText": "to thee, would they not leave [some] gleaning grapes? if thieves",
+      "highlightedWord": "[some] gleaning grapes?"
+    },
+    {
+      "reference": "Obadiah 1:5",
+      "book": "Obadiah",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "הֲל֖וֹא יַשְׁאִ֥ירוּ  עֹלֵלֽוֹת׃",
+      "kjvText": "to thee, would they not leave [some] grapes?",
+      "highlightedWord": "[some] grapes?"
+    },
+    {
+      "reference": "Micah 7:1",
+      "book": "Micah",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "כְּאָסְפֵּי־ קַ֔יִץ  כְּעֹלְלֹ֖ת   בָּצִ֑יר אֵין־",
+      "kjvText": "the summer fruits, as the grapegleanings of the vintage:",
+      "highlightedWord": "as the grapegleanings"
+    }
+  ]
+}

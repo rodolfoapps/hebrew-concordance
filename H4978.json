@@ -1,0 +1,35 @@
+{
+  "number": "H4978",
+  "lemma": "מַתְּנָא",
+  "translit": "mattena",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:6",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "וּפִשְׁרֵהּ֙ תְּֽהַחֲוֹ֔ן  מַתְּנָ֤ן   וּנְבִזְבָּה֙ וִיקָ֣ר",
+      "kjvText": "of me gifts and rewards and great",
+      "highlightedWord": "gifts"
+    },
+    {
+      "reference": "Daniel 2:48",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 48,
+      "hebrewText": "לְדָנִיֵּ֣אל רַבִּ֗י  וּמַתְּנָ֨ן   רַבְרְבָ֤ן שַׂגִּיאָן֙",
+      "kjvText": "great gifts, and made him ruler",
+      "highlightedWord": "gifts,"
+    },
+    {
+      "reference": "Daniel 5:17",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "קֳדָ֣ם מַלְכָּ֔א  מַתְּנָתָךְ֙   לָ֣ךְ לֶֽהֶוְיָ֔ן",
+      "kjvText": "the king, Let thy gifts be",
+      "highlightedWord": "Let thy gifts"
+    }
+  ]
+}

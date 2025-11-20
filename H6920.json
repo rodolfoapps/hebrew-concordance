@@ -1,0 +1,26 @@
+{
+  "number": "H6920",
+  "lemma": "קַדַּ֫חַת",
+  "translit": "qaddachath",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 26:16",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 16,
+      "hebrewText": "הַשַּׁחֶ֣פֶת וְאֶת־  הַקַּדַּ֔חַת   מְכַלּ֥וֹת עֵינַ֖יִם",
+      "kjvText": "consumption, and the burning ague, that shall consume",
+      "highlightedWord": "and the burning ague,"
+    },
+    {
+      "reference": "Deuteronomy 28:22",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 22,
+      "hebrewText": "יְ֠הוָה בַּשַּׁחֶ֨פֶת  וּבַקַּדַּ֜חַת   וּבַדַּלֶּ֗קֶת וּבַֽחַרְחֻר֙",
+      "kjvText": "thee with a consumption, and with a fever, and with an inflammation,",
+      "highlightedWord": "and with a fever,"
+    }
+  ]
+}

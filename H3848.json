@@ -1,0 +1,35 @@
+{
+  "number": "H3848",
+  "lemma": "לְבַשׁ",
+  "translit": "lebesh",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 5:7",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "יְחַוִּנַּ֔נִי אַרְגְּוָנָ֣א  יִלְבַּ֗שׁ   [וְהַמֹּונְכָא כ]",
+      "kjvText": "me the interpretation thereof, shall be clothed with scarlet,",
+      "highlightedWord": "thereof, shall be clothed"
+    },
+    {
+      "reference": "Daniel 5:16",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "לְהוֹדָ֣עֻתַ֔נִי אַרְגְּוָנָ֣א  תִלְבַּ֗שׁ   [וְהַמֹּונְכָא כ]",
+      "kjvText": "to me the interpretation thereof, thou shalt be clothed with scarlet,",
+      "highlightedWord": "thereof, thou shalt be clothed"
+    },
+    {
+      "reference": "Daniel 5:29",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 29,
+      "hebrewText": "אֲמַ֣ר בֵּלְשַׁאצַּ֗ר  וְהַלְבִּ֤ישׁוּ   לְדָֽנִיֵּאל֙ אַרְגְּוָנָ֔א",
+      "kjvText": "Belshazzar, and they clothed Daniel",
+      "highlightedWord": "and they clothed"
+    }
+  ]
+}

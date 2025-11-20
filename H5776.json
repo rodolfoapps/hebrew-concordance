@@ -1,0 +1,26 @@
+{
+  "number": "H5776",
+  "lemma": "עוֹף",
+  "translit": "oph",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:38",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 38,
+      "hebrewText": "חֵיוַ֨ת בָּרָ֤א  וְעוֹף־   שְׁמַיָּא֙ יְהַ֣ב",
+      "kjvText": "of the field and the fowls of the heaven",
+      "highlightedWord": "and the fowls"
+    },
+    {
+      "reference": "Daniel 7:6",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "אַרְבַּ֛ע דִּי־  ע֖וֹף   עַל־ [גַּבַּיַּהּ",
+      "kjvText": "wings of a fowl; the beast",
+      "highlightedWord": "of a fowl;"
+    }
+  ]
+}

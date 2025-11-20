@@ -1,0 +1,35 @@
+{
+  "number": "H6727",
+  "lemma": "צִיחָא",
+  "translit": "Tsicha",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:43",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 43,
+      "hebrewText": "הַנְּתִינִ֑ים בְּנֵי־  צִיחָ֥א   בְנֵי־ חֲשׂוּפָ֖א",
+      "kjvText": "the children of Ziha, the children",
+      "highlightedWord": "of Ziha,"
+    },
+    {
+      "reference": "Nehemiah 7:46",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 46,
+      "hebrewText": "הַנְּתִינִ֑ים בְּנֵי־  צִחָ֥א   בְנֵי־ חֲשֻׂפָ֖א",
+      "kjvText": "the children of Ziha, the children",
+      "highlightedWord": "of Ziha,"
+    },
+    {
+      "reference": "Nehemiah 11:21",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 21,
+      "hebrewText": "יֹשְׁבִ֣ים בָּעֹ֑פֶל  וְצִיחָ֥א   וְגִשְׁפָּ֖א עַל־",
+      "kjvText": "in Ophel: and Ziha and Gispa",
+      "highlightedWord": "and Ziha"
+    }
+  ]
+}

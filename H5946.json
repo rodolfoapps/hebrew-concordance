@@ -1,0 +1,44 @@
+{
+  "number": "H5946",
+  "lemma": "עֶלְיוֹנִין",
+  "translit": "Elyon",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 7:18",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 18,
+      "hebrewText": "מַלְכוּתָ֔א קַדִּישֵׁ֖י  עֶלְיוֹנִ֑ין   וְיַחְסְנ֤וּן מַלְכוּתָא֙",
+      "kjvText": "But the saints of the most High shall take",
+      "highlightedWord": "of the most High"
+    },
+    {
+      "reference": "Daniel 7:22",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 22,
+      "hebrewText": "יְהִ֔ב לְקַדִּישֵׁ֖י  עֶלְיוֹנִ֑ין   וְזִמְנָ֣א מְטָ֔ה",
+      "kjvText": "to the saints of the most High; and the time",
+      "highlightedWord": "of the most High;"
+    },
+    {
+      "reference": "Daniel 7:25",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 25,
+      "hebrewText": "יְמַלִּ֔ל וּלְקַדִּישֵׁ֥י  עֶלְיוֹנִ֖ין   יְבַלֵּ֑א וְיִסְבַּ֗ר",
+      "kjvText": "the saints of the most High, and think",
+      "highlightedWord": "of the most High,"
+    },
+    {
+      "reference": "Daniel 7:27",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 27,
+      "hebrewText": "לְעַ֖ם קַדִּישֵׁ֣י  עֶלְיוֹנִ֑ין   מַלְכוּתֵהּ֙ מַלְכ֣וּת",
+      "kjvText": "of the saints of the most High, whose kingdom",
+      "highlightedWord": "of the most High,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H6267",
+  "lemma": "עַתִּיקִים",
+  "translit": "attiq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 4:22",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 22,
+      "hebrewText": "לָ֑חֶם וְהַדְּבָרִ֖ים  עַתִּיקִֽים׃",
+      "kjvText": "and Jashubilehem. And [these are] ancient things.",
+      "highlightedWord": "And [these are] ancient"
+    },
+    {
+      "reference": "Isaiah 28:9",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 9,
+      "hebrewText": "גְּמוּלֵי֙ מֵֽחָלָ֔ב  עַתִּיקֵ֖י   מִשָּׁדָֽיִם׃",
+      "kjvText": "from the milk, [and] drawn from the breasts.",
+      "highlightedWord": "[and] drawn"
+    }
+  ]
+}

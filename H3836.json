@@ -1,0 +1,269 @@
+{
+  "number": "H3836",
+  "lemma": "לָבָן",
+  "translit": "laban",
+  "totalOccurrences": 29,
+  "occurrences": [
+    {
+      "reference": "Genesis 30:35",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 35,
+      "hebrewText": "כֹּ֤ל אֲשֶׁר־  לָבָן֙   בּ֔וֹ וְכָל־",
+      "kjvText": "and spotted, [and] every one that had [some] white in it, and all the brown",
+      "highlightedWord": "[and] every one that had [some] white"
+    },
+    {
+      "reference": "Genesis 30:37",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 37,
+      "hebrewText": "בָּהֵן֙ פְּצָל֣וֹת  לְבָנ֔וֹת   מַחְשֹׂף֙ הַלָּבָ֔ן",
+      "kjvText": "and pilled white strakes",
+      "highlightedWord": "white"
+    },
+    {
+      "reference": "Genesis 30:37",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 37,
+      "hebrewText": "לְבָנ֔וֹת מַחְשֹׂף֙  הַלָּבָ֔ן   אֲשֶׁ֖ר עַל־",
+      "kjvText": "strakes in them, and made the white appear",
+      "highlightedWord": "in them, and made the white"
+    },
+    {
+      "reference": "Genesis 49:12",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 12,
+      "hebrewText": "עֵינַ֖יִם מִיָּ֑יִן  וּלְבֶן־   שִׁנַּ֖יִם מֵחָלָֽב׃",
+      "kjvText": "and his teeth white with milk.",
+      "highlightedWord": "white"
+    },
+    {
+      "reference": "Exodus 16:31",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 31,
+      "hebrewText": "כְּזֶ֤רַע גַּד֙  לָבָ֔ן   וְטַעְמ֖וֹ כְּצַפִּיחִ֥ת",
+      "kjvText": "seed, white; and the taste",
+      "highlightedWord": "white;"
+    },
+    {
+      "reference": "Leviticus 13:3",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "בַּנֶּ֜גַע הָפַ֣ךְ ׀  לָבָ֗ן   וּמַרְאֵ֤ה הַנֶּ֙גַע֙",
+      "kjvText": "is turned white, and the plague",
+      "highlightedWord": "white,"
+    },
+    {
+      "reference": "Leviticus 13:4",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "וְאִם־ בַּהֶרֶת֩  לְבָנָ֨ה   הִ֜וא בְּע֣וֹר",
+      "kjvText": "If the bright spot [be] white in the skin",
+      "highlightedWord": "[be] white"
+    },
+    {
+      "reference": "Leviticus 13:4",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "לֹא־ הָפַ֣ךְ  לָבָ֑ן   וְהִסְגִּ֧יר הַכֹּהֵ֛ן",
+      "kjvText": "thereof be not turned white; then the priest",
+      "highlightedWord": "white;"
+    },
+    {
+      "reference": "Leviticus 13:10",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 10,
+      "hebrewText": "וְהִנֵּ֤ה שְׂאֵת־  לְבָנָה֙   בָּע֔וֹר וְהִ֕יא",
+      "kjvText": "[him]: and, behold, [if] the rising [be] white in the skin,",
+      "highlightedWord": "[be] white"
+    },
+    {
+      "reference": "Leviticus 13:10",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 10,
+      "hebrewText": "הָפְכָ֖ה שֵׂעָ֣ר  לָבָ֑ן   וּמִֽחְיַ֛ת בָּשָׂ֥ר",
+      "kjvText": "the hair white, and [there be] quick",
+      "highlightedWord": "white,"
+    },
+    {
+      "reference": "Leviticus 13:13",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 13,
+      "hebrewText": "כֻּלּ֛וֹ הָפַ֥ךְ  לָבָ֖ן   טָה֥וֹר הֽוּא׃",
+      "kjvText": "it is all turned white: he [is] clean.",
+      "highlightedWord": "white:"
+    },
+    {
+      "reference": "Leviticus 13:16",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "הַחַ֖י וְנֶהְפַּ֣ךְ  לְלָבָ֑ן   וּבָ֖א אֶל־",
+      "kjvText": "and be changed unto white, he shall come",
+      "highlightedWord": "unto white,"
+    },
+    {
+      "reference": "Leviticus 13:17",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "נֶהְפַּ֥ךְ הַנֶּ֖גַע  לְלָבָ֑ן   וְטִהַ֧ר הַכֹּהֵ֛ן",
+      "kjvText": "be turned into white; then the priest",
+      "highlightedWord": "into white;"
+    },
+    {
+      "reference": "Leviticus 13:19",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 19,
+      "hebrewText": "הַשְּׁחִין֙ שְׂאֵ֣ת  לְבָנָ֔ה   א֥וֹ בַהֶ֖רֶת",
+      "kjvText": "of the boil there be a white rising,",
+      "highlightedWord": "there be a white"
+    },
+    {
+      "reference": "Leviticus 13:19",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 19,
+      "hebrewText": "א֥וֹ בַהֶ֖רֶת  לְבָנָ֣ה   אֲדַמְדָּ֑מֶת וְנִרְאָ֖ה",
+      "kjvText": "or a bright spot, white, and somewhat reddish,",
+      "highlightedWord": "white,"
+    },
+    {
+      "reference": "Leviticus 13:20",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 20,
+      "hebrewText": "וּשְׂעָרָ֖הּ הָפַ֣ךְ  לָבָ֑ן   וְטִמְּא֧וֹ הַכֹּהֵ֛ן",
+      "kjvText": "thereof be turned white; the priest",
+      "highlightedWord": "white;"
+    },
+    {
+      "reference": "Leviticus 13:21",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 21,
+      "hebrewText": "בָּהּ֙ שֵׂעָ֣ר  לָבָ֔ן   וּשְׁפָלָ֥ה אֵינֶ֛נָּה",
+      "kjvText": "look on it, and, behold, [there be] no white hairs",
+      "highlightedWord": "on it, and, behold, [there be] no white"
+    },
+    {
+      "reference": "Leviticus 13:24",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 24,
+      "hebrewText": "הַמִּכְוָ֗ה בַּהֶ֛רֶת  לְבָנָ֥ה   אֲדַמְדֶּ֖מֶת א֥וֹ",
+      "kjvText": "[flesh] that burneth have a white bright spot,",
+      "highlightedWord": "have a white"
+    },
+    {
+      "reference": "Leviticus 13:24",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 24,
+      "hebrewText": "אֲדַמְדֶּ֖מֶת א֥וֹ  לְבָנָֽה׃",
+      "kjvText": "somewhat reddish, or white;",
+      "highlightedWord": "or white;"
+    },
+    {
+      "reference": "Leviticus 13:25",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 25,
+      "hebrewText": "נֶהְפַּךְ֩ שֵׂעָ֨ר  לָבָ֜ן   בַּבַּהֶ֗רֶת וּמַרְאֶ֙הָ֙",
+      "kjvText": "be turned white, and it [be in] sight",
+      "highlightedWord": "white,"
+    },
+    {
+      "reference": "Leviticus 13:26",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 26,
+      "hebrewText": "בַּבֶּהֶ֙רֶת֙ שֵׂעָ֣ר  לָבָ֔ן   וּשְׁפָלָ֥ה אֵינֶ֛נָּה",
+      "kjvText": "look on it, and, behold, [there be] no white hair",
+      "highlightedWord": "on it, and, behold, [there be] no white"
+    },
+    {
+      "reference": "Leviticus 13:38",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 38,
+      "hebrewText": "בֶּהָרֹ֑ת בֶּהָרֹ֖ת  לְבָנֹֽת׃",
+      "kjvText": "bright spots, [even] white bright spots;",
+      "highlightedWord": "[even] white"
+    },
+    {
+      "reference": "Leviticus 13:39",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 39,
+      "hebrewText": "בֶּהָרֹ֖ת כֵּה֣וֹת  לְבָנֹ֑ת   בֹּ֥הַק ה֛וּא",
+      "kjvText": "[be] darkish white; it [is] a freckled spot",
+      "highlightedWord": "white;"
+    },
+    {
+      "reference": "Leviticus 13:42",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 42,
+      "hebrewText": "בַגַּבַּ֔חַת נֶ֖גַע  לָבָ֣ן   אֲדַמְדָּ֑ם צָרַ֤עַת",
+      "kjvText": "or bald forehead, a white reddish",
+      "highlightedWord": "a white"
+    },
+    {
+      "reference": "Leviticus 13:43",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 43,
+      "hebrewText": "שְׂאֵת־ הַנֶּ֙גַע֙  לְבָנָ֣ה   אֲדַמְדֶּ֔מֶת בְּקָרַחְתּ֖וֹ",
+      "kjvText": "of the sore [be] white reddish",
+      "highlightedWord": "[be] white"
+    },
+    {
+      "reference": "Ecclesiastes 9:8",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "יִהְי֥וּ בְגָדֶ֖יךָ  לְבָנִ֑ים   וְשֶׁ֖מֶן עַל־",
+      "kjvText": "be always white; and let thy head",
+      "highlightedWord": "white;"
+    },
+    {
+      "reference": "Zechariah 1:8",
+      "book": "Zechariah",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "אֲדֻמִּ֔ים שְׂרֻקִּ֖ים  וּלְבָנִֽים׃",
+      "kjvText": "horses, speckled, and white.",
+      "highlightedWord": "and white."
+    },
+    {
+      "reference": "Zechariah 6:3",
+      "book": "Zechariah",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "הַשְּׁלִשִׁ֖ית סוּסִ֣ים  לְבָנִ֑ים   וּבַמֶּרְכָּבָה֙ הָרְבִעִ֔ית",
+      "kjvText": "chariot white horses;",
+      "highlightedWord": "white"
+    },
+    {
+      "reference": "Zechariah 6:6",
+      "book": "Zechariah",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "אֶ֣רֶץ צָפ֔וֹן  וְהַלְּבָנִ֔ים   יָצְא֖וּ אֶל־",
+      "kjvText": "country; and the white go forth",
+      "highlightedWord": "and the white"
+    }
+  ]
+}

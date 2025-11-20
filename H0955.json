@@ -1,0 +1,44 @@
+{
+  "number": "H0955",
+  "lemma": "בּוּשָׁה",
+  "translit": "bushah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 89:45",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 45,
+      "hebrewText": "הֶֽעֱטִ֨יתָ עָלָ֖יו  בּוּשָׁ֣ה   סֶֽלָה׃",
+      "kjvText": "thou hast covered him with shame. Selah.",
+      "highlightedWord": "him with shame."
+    },
+    {
+      "reference": "Ezekiel 7:18",
+      "book": "Ezekiel",
+      "chapter": 7,
+      "verse": 18,
+      "hebrewText": "כָּל־ פָּנִים֙  בּוּשָׁ֔ה   וּבְכָל־ רָאשֵׁיהֶ֖ם",
+      "kjvText": "shall cover them; and shame [shall be] upon all faces,",
+      "highlightedWord": "them; and shame"
+    },
+    {
+      "reference": "Obadiah 1:10",
+      "book": "Obadiah",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "יַעֲקֹ֖ב תְּכַסְּךָ֣  בוּשָׁ֑ה   וְנִכְרַ֖תָּ לְעוֹלָֽם׃",
+      "kjvText": "Jacob shame shall cover",
+      "highlightedWord": "shame"
+    },
+    {
+      "reference": "Micah 7:10",
+      "book": "Micah",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "אֹיַ֙בְתִּי֙ וּתְכַסֶּ֣הָ  בוּשָׁ֔ה   הָאֹמְרָ֣ה אֵלַ֔י",
+      "kjvText": "shall see [it], and shame shall cover",
+      "highlightedWord": "[it], and shame"
+    }
+  ]
+}

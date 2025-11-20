@@ -1,0 +1,1583 @@
+{
+  "number": "H8193",
+  "lemma": "שָׂפָה",
+  "translit": "saphah",
+  "totalOccurrences": 175,
+  "occurrences": [
+    {
+      "reference": "Genesis 11:1",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 1,
+      "hebrewText": "כָל־ הָאָ֖רֶץ  שָׂפָ֣ה   אֶחָ֑ת וּדְבָרִ֖ים",
+      "kjvText": "was of one language, and of one",
+      "highlightedWord": "language,"
+    },
+    {
+      "reference": "Genesis 11:6",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 6,
+      "hebrewText": "עַ֤ם אֶחָד֙  וְשָׂפָ֤ה   אַחַת֙ לְכֻלָּ֔ם",
+      "kjvText": "and they have all one language; and this they begin",
+      "highlightedWord": "language;"
+    },
+    {
+      "reference": "Genesis 11:7",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "וְנָבְלָ֥ה שָׁ֖ם  שְׂפָתָ֑ם   אֲשֶׁר֙ לֹ֣א",
+      "kjvText": "and there confound their language, that",
+      "highlightedWord": "their language,"
+    },
+    {
+      "reference": "Genesis 11:7",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "יִשְׁמְע֔וּ אִ֖ישׁ  שְׂפַ֥ת   רֵעֵֽהוּ׃",
+      "kjvText": "one another's speech.",
+      "highlightedWord": "speech."
+    },
+    {
+      "reference": "Genesis 11:9",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 9,
+      "hebrewText": "בָּלַ֥ל יְהוָ֖ה  שְׂפַ֣ת   כָּל־ הָאָ֑רֶץ",
+      "kjvText": "did there confound the language of all the earth:",
+      "highlightedWord": "the language"
+    },
+    {
+      "reference": "Genesis 22:17",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 17,
+      "hebrewText": "אֲשֶׁ֖ר עַל־  שְׂפַ֣ת   הַיָּ֑ם וְיִרַ֣שׁ",
+      "kjvText": "which [is] upon the sea shore; and thy seed",
+      "highlightedWord": "shore;"
+    },
+    {
+      "reference": "Genesis 41:3",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 3,
+      "hebrewText": "הַפָּר֖וֹת עַל־  שְׂפַ֥ת   הַיְאֹֽר׃",
+      "kjvText": "the [other] kine upon the brink of the river.",
+      "highlightedWord": "upon the brink"
+    },
+    {
+      "reference": "Genesis 41:17",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 17,
+      "hebrewText": "עֹמֵ֖ד עַל־  שְׂפַ֥ת   הַיְאֹֽר׃",
+      "kjvText": "behold, I stood upon the bank of the river:",
+      "highlightedWord": "upon the bank"
+    },
+    {
+      "reference": "Exodus 2:3",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "בַּסּ֖וּף עַל־  שְׂפַ֥ת   הַיְאֹֽר׃",
+      "kjvText": "by the river's brink.",
+      "highlightedWord": "brink."
+    },
+    {
+      "reference": "Exodus 6:12",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "וַאֲנִ֖י עֲרַ֥ל  שְׂפָתָֽיִם׃   פ",
+      "kjvText": "me, who [am] of uncircumcised lips?",
+      "highlightedWord": "lips?"
+    },
+    {
+      "reference": "Exodus 6:30",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 30,
+      "hebrewText": "אֲנִי֙ עֲרַ֣ל  שְׂפָתַ֔יִם   וְאֵ֕יךְ יִשְׁמַ֥ע",
+      "kjvText": "Behold, I [am] of uncircumcised lips, and how shall Pharaoh",
+      "highlightedWord": "lips,"
+    },
+    {
+      "reference": "Exodus 7:15",
+      "book": "Exodus",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "לִקְרָאת֖וֹ עַל־  שְׂפַ֣ת   הַיְאֹ֑ר וְהַמַּטֶּ֛ה",
+      "kjvText": "by the river's brink against he come;",
+      "highlightedWord": "brink"
+    },
+    {
+      "reference": "Exodus 14:30",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 30,
+      "hebrewText": "מֵ֖ת עַל־  שְׂפַ֥ת   הַיָּֽם׃",
+      "kjvText": "dead upon the sea shore.",
+      "highlightedWord": "shore."
+    },
+    {
+      "reference": "Exodus 26:4",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 4,
+      "hebrewText": "תְּכֵ֗לֶת עַ֣ל  שְׂפַ֤ת   הַיְרִיעָה֙ הָאֶחָ֔ת",
+      "kjvText": "of blue upon the edge of the one",
+      "highlightedWord": "upon the edge"
+    },
+    {
+      "reference": "Exodus 26:4",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 4,
+      "hebrewText": "וְכֵ֤ן תַּעֲשֶׂה֙  בִּשְׂפַ֣ת   הַיְרִיעָ֔ה הַקִּ֣יצוֹנָ֔ה",
+      "kjvText": "in the uttermost edge of [another] curtain,",
+      "highlightedWord": "edge"
+    },
+    {
+      "reference": "Exodus 26:10",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 10,
+      "hebrewText": "לֻֽלָאֹ֗ת עַ֣ל  שְׂפַ֤ת   הַיְרִיעָה֙ הָֽאֶחָ֔ת",
+      "kjvText": "loops on the edge of the one",
+      "highlightedWord": "on the edge"
+    },
+    {
+      "reference": "Exodus 26:10",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 10,
+      "hebrewText": "לֻֽלָאֹ֗ת עַ֚ל  שְׂפַ֣ת   הַיְרִיעָ֔ה הַחֹבֶ֖רֶת",
+      "kjvText": "loops in the edge of the curtain",
+      "highlightedWord": "in the edge"
+    },
+    {
+      "reference": "Exodus 28:26",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 26,
+      "hebrewText": "הַחֹ֑שֶׁן עַל־  שְׂפָת֕וֹ   אֲשֶׁ֛ר אֶל־",
+      "kjvText": "of the breastplate in the border thereof, which [is] in the side",
+      "highlightedWord": "in the border"
+    },
+    {
+      "reference": "Exodus 28:32",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 32,
+      "hebrewText": "רֹאשׁ֖וֹ בְּתוֹכ֑וֹ  שָׂפָ֡ה   יִֽהְיֶה֩ לְפִ֨יו",
+      "kjvText": "of it, in the midst thereof: it shall have a binding of woven",
+      "highlightedWord": "thereof: it shall have a binding"
+    },
+    {
+      "reference": "Exodus 36:11",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 11,
+      "hebrewText": "תְּכֵ֗לֶת עַ֣ל  שְׂפַ֤ת   הַיְרִיעָה֙ הָֽאֶחָ֔ת",
+      "kjvText": "of blue on the edge of one",
+      "highlightedWord": "on the edge"
+    },
+    {
+      "reference": "Exodus 36:11",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 11,
+      "hebrewText": "כֵּ֤ן עָשָׂה֙  בִּשְׂפַ֣ת   הַיְרִיעָ֔ה הַקִּ֣יצוֹנָ֔ה",
+      "kjvText": "in the uttermost side of [another] curtain,",
+      "highlightedWord": "side"
+    },
+    {
+      "reference": "Exodus 36:17",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 17,
+      "hebrewText": "חֲמִשִּׁ֗ים עַ֚ל  שְׂפַ֣ת   הַיְרִיעָ֔ה הַקִּיצֹנָ֖ה",
+      "kjvText": "upon the uttermost edge of the curtain",
+      "highlightedWord": "edge"
+    },
+    {
+      "reference": "Exodus 36:17",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 17,
+      "hebrewText": "עָשָׂה֙ עַל־  שְׂפַ֣ת   הַיְרִיעָ֔ה הַחֹבֶ֖רֶת",
+      "kjvText": "made he upon the edge of the curtain",
+      "highlightedWord": "he upon the edge"
+    },
+    {
+      "reference": "Exodus 39:19",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 19,
+      "hebrewText": "הַחֹ֑שֶׁן עַל־  שְׂפָת֕וֹ   אֲשֶׁ֛ר אֶל־",
+      "kjvText": "of the breastplate, upon the border of it, which [was] on the side",
+      "highlightedWord": "upon the border"
+    },
+    {
+      "reference": "Exodus 39:23",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 23,
+      "hebrewText": "כְּפִ֣י תַחְרָ֑א  שָׂפָ֥ה   לְפִ֛יו סָבִ֖יב",
+      "kjvText": "of an habergeon, [with] a band round about",
+      "highlightedWord": "[with] a band"
+    },
+    {
+      "reference": "Leviticus 5:4",
+      "book": "Leviticus",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "תִשָּׁבַע֩ לְבַטֵּ֨א  בִשְׂפָתַ֜יִם   לְהָרַ֣ע ׀ א֣וֹ",
+      "kjvText": "pronouncing with [his] lips to do evil,",
+      "highlightedWord": "with [his] lips"
+    },
+    {
+      "reference": "Numbers 30:6",
+      "book": "Numbers",
+      "chapter": 30,
+      "verse": 6,
+      "hebrewText": "א֚וֹ מִבְטָ֣א  שְׂפָתֶ֔יהָ   אֲשֶׁ֥ר אָסְרָ֖ה",
+      "kjvText": "or uttered ought out of her lips, wherewith she bound",
+      "highlightedWord": "ought out of her lips,"
+    },
+    {
+      "reference": "Numbers 30:8",
+      "book": "Numbers",
+      "chapter": 30,
+      "verse": 8,
+      "hebrewText": "וְאֵת֙ מִבְטָ֣א  שְׂפָתֶ֔יהָ   אֲשֶׁ֥ר אָסְרָ֖ה",
+      "kjvText": "and that which she uttered with her lips, wherewith she bound",
+      "highlightedWord": "with her lips,"
+    },
+    {
+      "reference": "Numbers 30:12",
+      "book": "Numbers",
+      "chapter": 30,
+      "verse": 12,
+      "hebrewText": "כָּל־ מוֹצָ֨א  שְׂפָתֶ֧יהָ   לִנְדָרֶ֛יהָ וּלְאִסַּ֥ר",
+      "kjvText": "[them; then] whatsoever proceeded out of her lips concerning her vows,",
+      "highlightedWord": "out of her lips"
+    },
+    {
+      "reference": "Deuteronomy 2:36",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 36,
+      "hebrewText": "אֲשֶׁר֩ עַל־  שְׂפַת־   נַ֨חַל אַרְנֹ֜ן",
+      "kjvText": "From Aroer, which [is] by the brink of the river",
+      "highlightedWord": "which [is] by the brink"
+    },
+    {
+      "reference": "Deuteronomy 4:48",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 48,
+      "hebrewText": "אֲשֶׁ֨ר עַל־  שְׂפַת־   נַ֧חַל אַרְנֹ֛ן",
+      "kjvText": "From Aroer, which [is] by the bank of the river",
+      "highlightedWord": "which [is] by the bank"
+    },
+    {
+      "reference": "Deuteronomy 23:23",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 23,
+      "hebrewText": "מוֹצָ֥א  שְׂפָתֶ֖יךָ   תִּשְׁמֹ֣ר וְעָשִׂ֑יתָ",
+      "kjvText": "That which is gone out of thy lips thou shalt keep",
+      "highlightedWord": "of thy lips"
+    },
+    {
+      "reference": "Joshua 11:4",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 4,
+      "hebrewText": "אֲשֶׁ֥ר עַל־  שְׂפַת־   הַיָּ֖ם לָרֹ֑ב",
+      "kjvText": "that [is] upon the sea shore in multitude,",
+      "highlightedWord": "shore"
+    },
+    {
+      "reference": "Joshua 12:2",
+      "book": "Joshua",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "אֲשֶׁר֩ עַל־  שְׂפַת־   נַ֨חַל אַרְנ֜וֹן",
+      "kjvText": "from Aroer, which [is] upon the bank of the river",
+      "highlightedWord": "which [is] upon the bank"
+    },
+    {
+      "reference": "Joshua 13:9",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 9,
+      "hebrewText": "אֲשֶׁר֩ עַל־  שְׂפַת־   נַ֨חַל אַרְנ֜וֹן",
+      "kjvText": "From Aroer, that [is] upon the bank of the river",
+      "highlightedWord": "that [is] upon the bank"
+    },
+    {
+      "reference": "Joshua 13:16",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "אֲשֶׁר֩ עַל־  שְׂפַת־   נַ֨חַל אַרְנ֜וֹן",
+      "kjvText": "was from Aroer, that [is] on the bank of the river",
+      "highlightedWord": "that [is] on the bank"
+    },
+    {
+      "reference": "Judges 7:12",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "כַּח֛וֹל שֶׁעַל־  שְׂפַ֥ת   הַיָּ֖ם לָרֹֽב׃",
+      "kjvText": "by the sea side for multitude.",
+      "highlightedWord": "side"
+    },
+    {
+      "reference": "Judges 7:22",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 22,
+      "hebrewText": "צְֽרֵרָ֔תָה עַ֛ד  שְׂפַת־   אָבֵ֥ל מְחוֹלָ֖ה",
+      "kjvText": "in Zererath, [and] to the border of Abelmeholah,",
+      "highlightedWord": "[and] to the border"
+    },
+    {
+      "reference": "1 Samuel 1:13",
+      "book": "1 Samuel",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "לִבָּ֔הּ רַ֚ק  שְׂפָתֶ֣יהָ   נָּע֔וֹת וְקוֹלָ֖הּ",
+      "kjvText": "in her heart; only her lips moved,",
+      "highlightedWord": "only her lips"
+    },
+    {
+      "reference": "1 Samuel 13:5",
+      "book": "1 Samuel",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "אֲשֶׁ֥ר עַל־  שְׂפַֽת־   הַיָּ֖ם לָרֹ֑ב",
+      "kjvText": "which [is] on the sea shore in multitude:",
+      "highlightedWord": "shore"
+    },
+    {
+      "reference": "1 Kings 4:29",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 29,
+      "hebrewText": "אֲשֶׁ֖ר עַל־  שְׂפַ֥ת   הַיָּֽם׃",
+      "kjvText": "that [is] on the sea shore.",
+      "highlightedWord": "shore."
+    },
+    {
+      "reference": "1 Kings 7:23",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 23,
+      "hebrewText": "עֶ֣שֶׂר בָּ֠אַמָּה  מִשְּׂפָת֨וֹ   עַד־ שְׂפָת֜וֹ",
+      "kjvText": "cubits from the one brim to the other:",
+      "highlightedWord": "from the one brim"
+    },
+    {
+      "reference": "1 Kings 7:24",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 24,
+      "hebrewText": "וּפְקָעִים֩ מִתַּ֨חַת  לִשְׂפָת֤וֹ ׀   סָבִיב֙ סֹבְבִ֣ים",
+      "kjvText": "And under the brim of it round about",
+      "highlightedWord": "And under the brim"
+    },
+    {
+      "reference": "1 Kings 7:26",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 26,
+      "hebrewText": "וְעָבְי֣וֹ טֶ֔פַח  וּשְׂפָת֛וֹ   כְּמַעֲשֵׂ֥ה שְׂפַת־",
+      "kjvText": "thick, and the brim thereof was wrought",
+      "highlightedWord": "and the brim"
+    },
+    {
+      "reference": "1 Kings 7:26",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 26,
+      "hebrewText": "וּשְׂפָת֛וֹ כְּמַעֲשֵׂ֥ה  שְׂפַת־   כּ֖וֹס פֶּ֣רַח",
+      "kjvText": "thereof was wrought like the brim of a cup,",
+      "highlightedWord": "like the brim"
+    },
+    {
+      "reference": "1 Kings 9:26",
+      "book": "1 Kings",
+      "chapter": 9,
+      "verse": 26,
+      "hebrewText": "אֵל֛וֹת עַל־  שְׂפַ֥ת   יַם־ ס֖וּף",
+      "kjvText": "which [is] beside Eloth, on the shore of the Red",
+      "highlightedWord": "on the shore"
+    },
+    {
+      "reference": "2 Kings 2:13",
+      "book": "2 Kings",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "וַֽיַּעֲמֹ֖ד עַל־  שְׂפַ֥ת   הַיַּרְדֵּֽן׃",
+      "kjvText": "and stood by the bank of Jordan;",
+      "highlightedWord": "by the bank"
+    },
+    {
+      "reference": "2 Kings 18:20",
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 20,
+      "hebrewText": "אַךְ־ דְּבַר־  שְׂפָתַ֔יִם   עֵצָ֥ה וּגְבוּרָ֖ה",
+      "kjvText": "Thou sayest, (but [they are but] vain words,)",
+      "highlightedWord": "(but [they are but] vain"
+    },
+    {
+      "reference": "2 Kings 19:28",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 28,
+      "hebrewText": "בְּאַפֶּ֗ךָ וּמִתְגִּי֙  בִּשְׂפָתֶ֔יךָ   וַהֲשִׁ֣בֹתִ֔יךָ בַּדֶּ֖רֶךְ",
+      "kjvText": "and my bridle in thy lips, and I will turn thee back",
+      "highlightedWord": "in thy lips,"
+    },
+    {
+      "reference": "2 Chronicles 4:2",
+      "book": "2 Chronicles",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "עֶ֣שֶׂר בָּֽ֠אַמָּה  מִשְּׂפָת֨וֹ   אֶל־ שְׂפָת֜וֹ",
+      "kjvText": "of ten cubits from brim to brim, round",
+      "highlightedWord": "from brim"
+    },
+    {
+      "reference": "2 Chronicles 4:2",
+      "book": "2 Chronicles",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "מִשְּׂפָת֨וֹ אֶל־  שְׂפָת֜וֹ   עָג֣וֹל ׀ סָבִ֗יב",
+      "kjvText": "from brim to brim, round",
+      "highlightedWord": "to brim,"
+    },
+    {
+      "reference": "2 Chronicles 4:5",
+      "book": "2 Chronicles",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "וְעָבְי֣וֹ טֶ֔פַח  וּשְׂפָתוֹ֙   כְּמַעֲשֵׂ֣ה שְׂפַת־",
+      "kjvText": "of it [was] an handbreadth, and the brim of it like the work",
+      "highlightedWord": "and the brim"
+    },
+    {
+      "reference": "2 Chronicles 4:5",
+      "book": "2 Chronicles",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "וּשְׂפָתוֹ֙ כְּמַעֲשֵׂ֣ה  שְׂפַת־   כּ֔וֹס פֶּ֖רַח",
+      "kjvText": "of it like the work of the brim of a cup,",
+      "highlightedWord": "of the brim"
+    },
+    {
+      "reference": "2 Chronicles 8:17",
+      "book": "2 Chronicles",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "אֵיל֛וֹת עַל־  שְׂפַ֥ת   הַיָּ֖ם בְּאֶ֥רֶץ",
+      "kjvText": "at the sea side in the land",
+      "highlightedWord": "side"
+    },
+    {
+      "reference": "Job 2:10",
+      "book": "Job",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "חָטָ֥א אִיּ֖וֹב  בִּשְׂפָתָֽיו׃   פ",
+      "kjvText": "sin with his lips.",
+      "highlightedWord": "with his lips."
+    },
+    {
+      "reference": "Job 8:21",
+      "book": "Job",
+      "chapter": 8,
+      "verse": 21,
+      "hebrewText": "שְׂח֣וֹק פִּ֑יךָ  וּשְׂפָתֶ֥יךָ   תְרוּעָֽה׃",
+      "kjvText": "with laughing, and thy lips with rejoicing.",
+      "highlightedWord": "and thy lips"
+    },
+    {
+      "reference": "Job 11:2",
+      "book": "Job",
+      "chapter": 11,
+      "verse": 2,
+      "hebrewText": "וְאִם־ אִ֖ישׁ  שְׂפָתַ֣יִם   יִצְדָּֽק׃",
+      "kjvText": "and should a man full of talk be justified?",
+      "highlightedWord": "full of talk"
+    },
+    {
+      "reference": "Job 11:5",
+      "book": "Job",
+      "chapter": 11,
+      "verse": 5,
+      "hebrewText": "דַּבֵּ֑ר וְיִפְתַּ֖ח  שְׂפָתָ֣יו   עִמָּֽךְ׃",
+      "kjvText": "and open his lips against thee;",
+      "highlightedWord": "his lips"
+    },
+    {
+      "reference": "Job 12:20",
+      "book": "Job",
+      "chapter": 12,
+      "verse": 20,
+      "hebrewText": "מֵסִ֣יר  שָׂ֭פָה   לְנֶאֱמָנִ֑ים וְטַ֖עַם",
+      "kjvText": "He removeth away the speech of the trusty,",
+      "highlightedWord": "the speech"
+    },
+    {
+      "reference": "Job 13:6",
+      "book": "Job",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "תוֹכַחְתִּ֑י וְרִב֖וֹת  שְׂפָתַ֣י   הַקְשִֽׁיבוּ׃",
+      "kjvText": "to the pleadings of my lips.",
+      "highlightedWord": "of my lips."
+    },
+    {
+      "reference": "Job 15:6",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "וְלֹא־ אָ֑נִי  וּ֝שְׂפָתֶ֗יךָ   יַעֲנוּ־ בָֽךְ׃",
+      "kjvText": "condemneth thee, and not I: yea, thine own lips testify",
+      "highlightedWord": "thee, and not I: yea, thine own lips"
+    },
+    {
+      "reference": "Job 16:5",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "פִ֑י וְנִ֖יד  שְׂפָתַ֣י   יַחְשֹֽׂךְ׃",
+      "kjvText": "and the moving of my lips should asswage",
+      "highlightedWord": "of my lips"
+    },
+    {
+      "reference": "Job 23:12",
+      "book": "Job",
+      "chapter": 23,
+      "verse": 12,
+      "hebrewText": "מִצְוַ֣ת  שְׂ֭פָתָיו   וְלֹ֣א אָמִ֑ישׁ",
+      "kjvText": "from the commandment of his lips; I have esteemed",
+      "highlightedWord": "of his lips;"
+    },
+    {
+      "reference": "Job 27:4",
+      "book": "Job",
+      "chapter": 27,
+      "verse": 4,
+      "hebrewText": "אִם־ תְּדַבֵּ֣רְנָה  שְׂפָתַ֣י   עַוְלָ֑ה וּ֝לְשׁוֹנִ֗י",
+      "kjvText": "My lips shall not speak wickedness,",
+      "highlightedWord": "My lips"
+    },
+    {
+      "reference": "Job 32:20",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 20,
+      "hebrewText": "לִ֑י אֶפְתַּ֖ח  שְׂפָתַ֣י   וְאֶֽעֱנֶֽה׃",
+      "kjvText": "I will open my lips and answer.",
+      "highlightedWord": "my lips"
+    },
+    {
+      "reference": "Job 33:3",
+      "book": "Job",
+      "chapter": 33,
+      "verse": 3,
+      "hebrewText": "אֲמָרָ֑י וְדַ֥עַת  שְׂ֝פָתַ֗י   בָּר֥וּר מִלֵּֽלוּ׃",
+      "kjvText": "of my heart: and my lips shall utter",
+      "highlightedWord": "and my lips"
+    },
+    {
+      "reference": "Psalm 12:2",
+      "book": "Psalm",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "אֶת־ רֵ֫עֵ֥הוּ  שְׂפַ֥ת   חֲלָק֑וֹת בְּלֵ֖ב",
+      "kjvText": "[with] flattering lips [and] with a double",
+      "highlightedWord": "lips"
+    },
+    {
+      "reference": "Psalm 12:3",
+      "book": "Psalm",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "יְ֭הוָה כָּל־  שִׂפְתֵ֣י   חֲלָק֑וֹת לָ֝שׁ֗וֹן",
+      "kjvText": "all flattering lips, [and] the tongue",
+      "highlightedWord": "lips,"
+    },
+    {
+      "reference": "Psalm 12:4",
+      "book": "Psalm",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "לִלְשֹׁנֵ֣נוּ נַ֭גְבִּיר  שְׂפָתֵ֣ינוּ   אִתָּ֑נוּ מִ֖י",
+      "kjvText": "will we prevail; our lips [are] our own: who [is] lord",
+      "highlightedWord": "our lips"
+    },
+    {
+      "reference": "Psalm 16:4",
+      "book": "Psalm",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "שְׁ֝מוֹתָ֗ם עַל־  שְׂפָתָֽי׃",
+      "kjvText": "take up their names into my lips.",
+      "highlightedWord": "into my lips."
+    },
+    {
+      "reference": "Psalm 17:1",
+      "book": "Psalm",
+      "chapter": 17,
+      "verse": 1,
+      "hebrewText": "תְפִלָּתִ֑י בְּ֝לֹ֗א  שִׂפְתֵ֥י   מִרְמָֽה׃",
+      "kjvText": "[that goeth] not out of feigned lips.",
+      "highlightedWord": "lips."
+    },
+    {
+      "reference": "Psalm 17:4",
+      "book": "Psalm",
+      "chapter": 17,
+      "verse": 4,
+      "hebrewText": "אָ֭דָם בִּדְבַ֣ר  שְׂפָתֶ֑יךָ   אֲנִ֥י שָׁ֝מַ֗רְתִּי",
+      "kjvText": "by the word of thy lips I have kept",
+      "highlightedWord": "of thy lips"
+    },
+    {
+      "reference": "Psalm 21:2",
+      "book": "Psalm",
+      "chapter": 21,
+      "verse": 2,
+      "hebrewText": "לּ֑וֹ וַאֲרֶ֥שֶׁת  שְׂ֝פָתָ֗יו   בַּל־ מָנַ֥עְתָּ",
+      "kjvText": "the request of his lips. Selah.",
+      "highlightedWord": "of his lips."
+    },
+    {
+      "reference": "Psalm 22:7",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 7,
+      "hebrewText": "לִ֑י יַפְטִ֥ירוּ  בְ֝שָׂפָ֗ה   יָנִ֥יעוּ רֹֽאשׁ׃",
+      "kjvText": "they shoot out the lip, they shake",
+      "highlightedWord": "the lip,"
+    },
+    {
+      "reference": "Psalm 31:18",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 18,
+      "hebrewText": "תֵּ֥אָלַ֗מְנָה  שִׂפְתֵ֫י   שָׁ֥קֶר הַדֹּבְר֖וֹת",
+      "kjvText": "Let the lying lips be put to silence;",
+      "highlightedWord": "lips"
+    },
+    {
+      "reference": "Psalm 34:13",
+      "book": "Psalm",
+      "chapter": 34,
+      "verse": 13,
+      "hebrewText": "לְשׁוֹנְךָ֣ מֵרָ֑ע  וּ֝שְׂפָתֶ֗יךָ   מִדַּבֵּ֥ר מִרְמָֽה׃",
+      "kjvText": "from evil, and thy lips from speaking",
+      "highlightedWord": "and thy lips"
+    },
+    {
+      "reference": "Psalm 40:9",
+      "book": "Psalm",
+      "chapter": 40,
+      "verse": 9,
+      "hebrewText": "רָ֗ב הִנֵּ֣ה  שְׂ֭פָתַי   לֹ֣א אֶכְלָ֑א",
+      "kjvText": "lo, I have not refrained my lips, O LORD,",
+      "highlightedWord": "my lips,"
+    },
+    {
+      "reference": "Psalm 45:2",
+      "book": "Psalm",
+      "chapter": 45,
+      "verse": 2,
+      "hebrewText": "ה֣וּצַק חֵ֭ן  בְּשְׂפְתוֹתֶ֑יךָ   עַל־ כֵּ֤ן",
+      "kjvText": "is poured into thy lips: therefore God",
+      "highlightedWord": "into thy lips:"
+    },
+    {
+      "reference": "Psalm 51:15",
+      "book": "Psalm",
+      "chapter": 51,
+      "verse": 15,
+      "hebrewText": "אֲ֭דֹנָי  שְׂפָתַ֣י   תִּפְתָּ֑ח וּ֝פִ֗י",
+      "kjvText": "open thou my lips; and my mouth",
+      "highlightedWord": "thou my lips;"
+    },
+    {
+      "reference": "Psalm 59:7",
+      "book": "Psalm",
+      "chapter": 59,
+      "verse": 7,
+      "hebrewText": "בְּפִיהֶ֗ם חֲ֭רָבוֹת  בְּשִׂפְתוֹתֵיהֶ֑ם   כִּי־ מִ֥י",
+      "kjvText": "swords [are] in their lips: for who, [say they], doth hear?",
+      "highlightedWord": "[are] in their lips:"
+    },
+    {
+      "reference": "Psalm 59:12",
+      "book": "Psalm",
+      "chapter": 59,
+      "verse": 12,
+      "hebrewText": "פִּ֗ימוֹ דְּֽבַר־  שְׂפָ֫תֵ֥ימוֹ   וְיִלָּכְד֥וּ בִגְאוֹנָ֑ם",
+      "kjvText": "[and] the words of their lips let them even be taken",
+      "highlightedWord": "of their lips"
+    },
+    {
+      "reference": "Psalm 63:3",
+      "book": "Psalm",
+      "chapter": 63,
+      "verse": 3,
+      "hebrewText": "חַ֭סְדְּךָ מֵֽחַיִּ֗ים  שְׂפָתַ֥י   יְשַׁבְּחֽוּנְךָ׃",
+      "kjvText": "than life, my lips shall praise",
+      "highlightedWord": "my lips"
+    },
+    {
+      "reference": "Psalm 63:5",
+      "book": "Psalm",
+      "chapter": 63,
+      "verse": 5,
+      "hebrewText": "תִּשְׂבַּ֣ע נַפְשִׁ֑י  וְשִׂפְתֵ֥י   רְ֝נָנ֗וֹת יְהַלֶּל־",
+      "kjvText": "shall praise [thee] with joyful lips:",
+      "highlightedWord": "lips:"
+    },
+    {
+      "reference": "Psalm 66:14",
+      "book": "Psalm",
+      "chapter": 66,
+      "verse": 14,
+      "hebrewText": "אֲשֶׁר־ פָּצ֥וּ  שְׂפָתָ֑י   וְדִבֶּר־ פִּ֝֗י",
+      "kjvText": "Which my lips have uttered,",
+      "highlightedWord": "Which my lips"
+    },
+    {
+      "reference": "Psalm 71:23",
+      "book": "Psalm",
+      "chapter": 71,
+      "verse": 23,
+      "hebrewText": "תְּרַנֵּ֣נָּ֣ה  שְׂ֭פָתַי   כִּ֣י אֲזַמְּרָה־",
+      "kjvText": "My lips shall greatly rejoice",
+      "highlightedWord": "My lips"
+    },
+    {
+      "reference": "Psalm 81:5",
+      "book": "Psalm",
+      "chapter": 81,
+      "verse": 5,
+      "hebrewText": "אֶ֣רֶץ מִצְרָ֑יִם  שְׂפַ֖ת   לֹא־ יָדַ֣עְתִּי",
+      "kjvText": "[where] I heard a language [that] I understood",
+      "highlightedWord": "a language"
+    },
+    {
+      "reference": "Psalm 89:34",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 34,
+      "hebrewText": "בְּרִיתִ֑י וּמוֹצָ֥א  שְׂ֝פָתַ֗י   לֹ֣א אֲשַׁנֶּֽה׃",
+      "kjvText": "the thing that is gone out of my lips.",
+      "highlightedWord": "of my lips."
+    },
+    {
+      "reference": "Psalm 106:33",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 33,
+      "hebrewText": "רוּח֑וֹ וַ֝יְבַטֵּ֗א  בִּשְׂפָתָֽיו׃",
+      "kjvText": "so that he spake unadvisedly with his lips.",
+      "highlightedWord": "with his lips."
+    },
+    {
+      "reference": "Psalm 119:13",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 13,
+      "hebrewText": "בִּשְׂפָתַ֥י   סִפַּ֑רְתִּי כֹּ֝֗ל",
+      "kjvText": "With my lips have I declared",
+      "highlightedWord": "With my lips"
+    },
+    {
+      "reference": "Psalm 119:171",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 171,
+      "hebrewText": "תַּבַּ֣עְנָה  שְׂפָתַ֣י   תְּהִלָּ֑ה כִּ֖י",
+      "kjvText": "My lips shall utter praise,",
+      "highlightedWord": "My lips"
+    },
+    {
+      "reference": "Psalm 120:2",
+      "book": "Psalm",
+      "chapter": 120,
+      "verse": 2,
+      "hebrewText": "הַצִּ֣ילָה נַ֭פְשִׁי  מִשְּׂפַת־   שֶׁ֑קֶר מִלָּשׁ֥וֹן",
+      "kjvText": "from lying lips, [and] from a deceitful",
+      "highlightedWord": "lips,"
+    },
+    {
+      "reference": "Psalm 140:3",
+      "book": "Psalm",
+      "chapter": 140,
+      "verse": 3,
+      "hebrewText": "עַכְשׁ֑וּב תַּ֖חַת  שְׂפָתֵ֣ימוֹ   סֶֽלָה׃",
+      "kjvText": "poison [is] under their lips. Selah.",
+      "highlightedWord": "[is] under their lips."
+    },
+    {
+      "reference": "Psalm 140:9",
+      "book": "Psalm",
+      "chapter": 140,
+      "verse": 9,
+      "hebrewText": "מְסִבָּ֑י עֲמַ֖ל  שְׂפָתֵ֣ימוֹ   [יְכַסּוּמֹו כ]",
+      "kjvText": "let the mischief of their own lips cover",
+      "highlightedWord": "of their own lips"
+    },
+    {
+      "reference": "Psalm 141:3",
+      "book": "Psalm",
+      "chapter": 141,
+      "verse": 3,
+      "hebrewText": "עַל־ דַּ֥ל  שְׂפָתָֽי׃   אַל־ תַּט־",
+      "kjvText": "keep the door of my lips.",
+      "highlightedWord": "of my lips."
+    },
+    {
+      "reference": "Proverbs 4:24",
+      "book": "Proverbs",
+      "chapter": 4,
+      "verse": 24,
+      "hebrewText": "פֶּ֑ה וּלְז֥וּת  שְׂ֝פָתַ֗יִם   הַרְחֵ֥ק מִמֶּֽךָּ׃",
+      "kjvText": "and perverse lips put far",
+      "highlightedWord": "lips"
+    },
+    {
+      "reference": "Proverbs 5:2",
+      "book": "Proverbs",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "מְזִמּ֑וֹת וְ֝דַ֗עַת  שְׂפָתֶ֥יךָ   יִנְצֹֽרוּ׃",
+      "kjvText": "discretion, and [that] thy lips may keep",
+      "highlightedWord": "and [that] thy lips"
+    },
+    {
+      "reference": "Proverbs 5:3",
+      "book": "Proverbs",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "נֹ֣פֶת תִּ֭טֹּפְנָה  שִׂפְתֵ֣י   זָרָ֑ה וְחָלָ֖ק",
+      "kjvText": "For the lips of a strange woman drop",
+      "highlightedWord": "For the lips"
+    },
+    {
+      "reference": "Proverbs 7:21",
+      "book": "Proverbs",
+      "chapter": 7,
+      "verse": 21,
+      "hebrewText": "לִקְחָ֑הּ בְּחֵ֥לֶק  שְׂ֝פָתֶ֗יהָ   תַּדִּיחֶֽנּוּ׃",
+      "kjvText": "with the flattering of her lips she forced",
+      "highlightedWord": "of her lips"
+    },
+    {
+      "reference": "Proverbs 8:6",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "אֲדַבֵּ֑ר וּמִפְתַּ֥ח  שְׂ֝פָתַ֗י   מֵישָׁרִֽים׃",
+      "kjvText": "and the opening of my lips [shall be] right things.",
+      "highlightedWord": "of my lips"
+    },
+    {
+      "reference": "Proverbs 8:7",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "חִכִּ֑י וְתוֹעֲבַ֖ת  שְׂפָתַ֣י   רֶֽשַׁע׃",
+      "kjvText": "[is] an abomination to my lips.",
+      "highlightedWord": "to my lips."
+    },
+    {
+      "reference": "Proverbs 10:8",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "מִצְוֹ֑ת וֶאֱוִ֥יל  שְׂ֝פָתַ֗יִם   יִלָּבֵֽט׃",
+      "kjvText": "commandments: but a prating fool",
+      "highlightedWord": "but a prating"
+    },
+    {
+      "reference": "Proverbs 10:10",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "עַצָּ֑בֶת וֶאֱוִ֥יל  שְׂ֝פָתַ֗יִם   יִלָּבֵֽט׃",
+      "kjvText": "sorrow: but a prating fool",
+      "highlightedWord": "but a prating"
+    },
+    {
+      "reference": "Proverbs 10:13",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 13,
+      "hebrewText": "בְּשִׂפְתֵ֣י   נָ֭בוֹן תִּמָּצֵ֣א",
+      "kjvText": "In the lips of him that hath understanding",
+      "highlightedWord": "In the lips"
+    },
+    {
+      "reference": "Proverbs 10:18",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 18,
+      "hebrewText": "מְכַסֶּ֣ה שִׂ֭נְאָה  שִׂפְתֵי־   שָׁ֑קֶר וּמוֹצִ֥א",
+      "kjvText": "[with] lying lips, and he that uttereth",
+      "highlightedWord": "lips,"
+    },
+    {
+      "reference": "Proverbs 10:19",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 19,
+      "hebrewText": "פָּ֑שַׁע וְחֹשֵׂ֖ךְ  שְׂפָתָ֣יו   מַשְׂכִּֽיל׃",
+      "kjvText": "but he that refraineth his lips [is] wise.",
+      "highlightedWord": "his lips"
+    },
+    {
+      "reference": "Proverbs 10:21",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 21,
+      "hebrewText": "שִׂפְתֵ֣י   צַ֭דִּיק יִרְע֣וּ",
+      "kjvText": "The lips of the righteous feed",
+      "highlightedWord": "The lips"
+    },
+    {
+      "reference": "Proverbs 10:32",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 32,
+      "hebrewText": "שִׂפְתֵ֣י   צַ֭דִּיק יֵדְע֣וּן",
+      "kjvText": "The lips of the righteous know",
+      "highlightedWord": "The lips"
+    },
+    {
+      "reference": "Proverbs 12:13",
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 13,
+      "hebrewText": "בְּפֶ֣שַׁע  שְׂ֭פָתַיִם   מוֹקֵ֣שׁ רָ֑ע",
+      "kjvText": "by the transgression of [his] lips: but the just",
+      "highlightedWord": "of [his] lips:"
+    },
+    {
+      "reference": "Proverbs 12:19",
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 19,
+      "hebrewText": "שְֽׂפַת־   אֱ֭מֶת תִּכּ֣וֹן",
+      "kjvText": "The lip of truth shall be established",
+      "highlightedWord": "The lip"
+    },
+    {
+      "reference": "Proverbs 12:22",
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 22,
+      "hebrewText": "תּוֹעֲבַ֣ת יְ֭הוָה  שִׂפְתֵי־   שָׁ֑קֶר וְעֹשֵׂ֖י",
+      "kjvText": "Lying lips [are] abomination",
+      "highlightedWord": "lips"
+    },
+    {
+      "reference": "Proverbs 13:3",
+      "book": "Proverbs",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "נַפְשׁ֑וֹ פֹּשֵׂ֥ק  שְׂ֝פָתָ֗יו   מְחִתָּה־ לֽוֹ׃",
+      "kjvText": "[but] he that openeth wide his lips shall have destruction.",
+      "highlightedWord": "his lips"
+    },
+    {
+      "reference": "Proverbs 14:3",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 3,
+      "hebrewText": "חֹ֣טֶר גַּאֲוָ֑ה  וְשִׂפְתֵ֥י   חֲ֝כָמִ֗ים תִּשְׁמוּרֵֽם׃",
+      "kjvText": "of pride: but the lips of the wise",
+      "highlightedWord": "but the lips"
+    },
+    {
+      "reference": "Proverbs 14:7",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "וּבַל־ יָ֝דַ֗עְתָּ  שִׂפְתֵי־   דָֽעַת׃",
+      "kjvText": "when thou perceivest not [in him] the lips of knowledge.",
+      "highlightedWord": "not [in him] the lips"
+    },
+    {
+      "reference": "Proverbs 14:23",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 23,
+      "hebrewText": "מוֹתָ֑ר וּדְבַר־  שְׂ֝פָתַ֗יִם   אַךְ־ לְמַחְסֽוֹר׃",
+      "kjvText": "but the talk of the lips [tendeth] only to penury.",
+      "highlightedWord": "of the lips"
+    },
+    {
+      "reference": "Proverbs 15:7",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 7,
+      "hebrewText": "שִׂפְתֵ֣י   חֲ֭כָמִים יְזָ֣רוּ",
+      "kjvText": "The lips of the wise disperse",
+      "highlightedWord": "The lips"
+    },
+    {
+      "reference": "Proverbs 16:10",
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 10,
+      "hebrewText": "קֶ֤סֶם ׀ עַֽל־  שִׂפְתֵי־   מֶ֑לֶךְ בְּ֝מִשְׁפָּ֗ט",
+      "kjvText": "A divine sentence [is] in the lips of the king:",
+      "highlightedWord": "[is] in the lips"
+    },
+    {
+      "reference": "Proverbs 16:13",
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 13,
+      "hebrewText": "רְצ֣וֹן מְ֭לָכִים  שִׂפְתֵי־   צֶ֑דֶק וְדֹבֵ֖ר",
+      "kjvText": "Righteous lips [are] the delight",
+      "highlightedWord": "lips"
+    },
+    {
+      "reference": "Proverbs 16:21",
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 21,
+      "hebrewText": "נָב֑וֹן וּמֶ֥תֶק  שְׂ֝פָתַ֗יִם   יֹסִ֥יף לֶֽקַח׃",
+      "kjvText": "and the sweetness of the lips increaseth",
+      "highlightedWord": "of the lips"
+    },
+    {
+      "reference": "Proverbs 16:23",
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 23,
+      "hebrewText": "פִּ֑יהוּ וְעַל־  שְׂ֝פָתָ֗יו   יֹסִ֥יף לֶֽקַח׃",
+      "kjvText": "and addeth learning to his lips.",
+      "highlightedWord": "to his lips."
+    },
+    {
+      "reference": "Proverbs 16:27",
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 27,
+      "hebrewText": "[שְׂפָתָיו כ]  (פָתֹ֗ו   ק) כְּאֵ֣שׁ",
+      "kjvText": "evil: and in his lips [there is] as a burning",
+      "highlightedWord": "and in his lips"
+    },
+    {
+      "reference": "Proverbs 16:30",
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 30,
+      "hebrewText": "תַּהְפֻּכ֑וֹת קֹרֵ֥ץ  שְׂ֝פָתָ֗יו   כִּלָּ֥ה רָעָֽה׃",
+      "kjvText": "moving his lips he bringeth",
+      "highlightedWord": "his lips"
+    },
+    {
+      "reference": "Proverbs 17:4",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 4,
+      "hebrewText": "מַקְשִׁ֣יב עַל־  שְׂפַת־   אָ֑וֶן שֶׁ֥קֶר",
+      "kjvText": "to false lips; [and] a liar",
+      "highlightedWord": "lips;"
+    },
+    {
+      "reference": "Proverbs 17:7",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "נָאוָ֣ה לְנָבָ֣ל  שְׂפַת־   יֶ֑תֶר אַ֝֗ף",
+      "kjvText": "Excellent speech becometh not a fool:",
+      "highlightedWord": "speech"
+    },
+    {
+      "reference": "Proverbs 17:7",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "כִּֽי־ לְנָדִ֥יב  שְׂפַת־   שָֽׁקֶר׃",
+      "kjvText": "much less do lying lips a prince.",
+      "highlightedWord": "lips"
+    },
+    {
+      "reference": "Proverbs 17:28",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 28,
+      "hebrewText": "יֵחָשֵׁ֑ב אֹטֵ֖ם  שְׂפָתָ֣יו   נָבֽוֹן׃",
+      "kjvText": "[and] he that shutteth his lips [is esteemed] a man of understanding.",
+      "highlightedWord": "his lips"
+    },
+    {
+      "reference": "Proverbs 18:6",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 6,
+      "hebrewText": "שִׂפְתֵ֣י   כְ֭סִיל יָבֹ֣אֽוּ",
+      "kjvText": "A fool's lips enter into contention,",
+      "highlightedWord": "lips"
+    },
+    {
+      "reference": "Proverbs 18:7",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "מְחִתָּה־ ל֑וֹ  וּ֝שְׂפָתָ֗יו   מוֹקֵ֥שׁ נַפְשֽׁוֹ׃",
+      "kjvText": "[is] his destruction, and his lips [are] the snare",
+      "highlightedWord": "and his lips"
+    },
+    {
+      "reference": "Proverbs 18:20",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 20,
+      "hebrewText": "בִּטְנ֑וֹ תְּבוּאַ֖ת  שְׂפָתָ֣יו   יִשְׂבָּֽע׃",
+      "kjvText": "[and] with the increase of his lips shall he be filled.",
+      "highlightedWord": "of his lips"
+    },
+    {
+      "reference": "Proverbs 19:1",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 1,
+      "hebrewText": "בְּתֻמּ֑וֹ מֵעִקֵּ֥שׁ  שְׂ֝פָתָ֗יו   וְה֣וּא כְסִֽיל׃",
+      "kjvText": "than [he that is] perverse in his lips, and is a fool.",
+      "highlightedWord": "in his lips,"
+    },
+    {
+      "reference": "Proverbs 20:15",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 15,
+      "hebrewText": "וּכְלִ֥י יְ֝קָ֗ר  שִׂפְתֵי־   דָֽעַת׃",
+      "kjvText": "of rubies: but the lips of knowledge",
+      "highlightedWord": "but the lips"
+    },
+    {
+      "reference": "Proverbs 20:19",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 19,
+      "hebrewText": "רָכִ֑יל וּלְפֹתֶ֥ה  שְׂ֝פָתָ֗יו   לֹ֣א תִתְעָרָֽב׃",
+      "kjvText": "not with him that flattereth with his lips.",
+      "highlightedWord": "with his lips."
+    },
+    {
+      "reference": "Proverbs 22:11",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 11,
+      "hebrewText": "ק) חֵ֥ן  שְׂ֝פָתָ֗יו   רֵעֵ֥הוּ מֶֽלֶךְ׃",
+      "kjvText": "[for] the grace of his lips the king",
+      "highlightedWord": "of his lips"
+    },
+    {
+      "reference": "Proverbs 22:18",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 18,
+      "hebrewText": "יַ֝חְדָּ֗ו עַל־  שְׂפָתֶֽיךָ׃",
+      "kjvText": "be fitted in thy lips.",
+      "highlightedWord": "in thy lips."
+    },
+    {
+      "reference": "Proverbs 23:16",
+      "book": "Proverbs",
+      "chapter": 23,
+      "verse": 16,
+      "hebrewText": "כִלְיוֹתָ֑י בְּדַבֵּ֥ר  שְׂ֝פָתֶ֗יךָ   מֵישָׁרִֽים׃",
+      "kjvText": "shall rejoice, when thy lips speak",
+      "highlightedWord": "when thy lips"
+    },
+    {
+      "reference": "Proverbs 24:2",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 2,
+      "hebrewText": "לִבָּ֑ם וְ֝עָמָ֗ל  שִׂפְתֵיהֶ֥ם   תְּדַבֵּֽרְנָה׃",
+      "kjvText": "destruction, and their lips talk",
+      "highlightedWord": "and their lips"
+    },
+    {
+      "reference": "Proverbs 24:26",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 26,
+      "hebrewText": "שְׂפָתַ֥יִם   יִשָּׁ֑ק מֵ֝שִׁ֗יב",
+      "kjvText": "[Every man] shall kiss [his] lips that giveth",
+      "highlightedWord": "[his] lips"
+    },
+    {
+      "reference": "Proverbs 24:28",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 28,
+      "hebrewText": "בְּרֵעֶ֑ךָ וַ֝הֲפִתִּ֗יתָ  בִּשְׂפָתֶֽיךָ׃",
+      "kjvText": "and deceive [not] with thy lips.",
+      "highlightedWord": "[not] with thy lips."
+    },
+    {
+      "reference": "Proverbs 26:23",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 23,
+      "hebrewText": "עַל־ חָ֑רֶשׂ  שְׂפָתַ֖יִם   דֹּלְקִ֣ים וְלֶב־",
+      "kjvText": "Burning lips and a wicked heart",
+      "highlightedWord": "lips"
+    },
+    {
+      "reference": "Proverbs 26:24",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 24,
+      "hebrewText": "[בִּשְׂפָתֹו כ]  (בִּ֭שְׂפָתָיו   ק) יִנָּכֵ֣ר",
+      "kjvText": "dissembleth with his lips, and layeth up",
+      "highlightedWord": "with his lips,"
+    },
+    {
+      "reference": "Proverbs 27:2",
+      "book": "Proverbs",
+      "chapter": 27,
+      "verse": 2,
+      "hebrewText": "נָ֝כְרִ֗י וְאַל־  שְׂפָתֶֽיךָ׃",
+      "kjvText": "a stranger, and not thine own lips.",
+      "highlightedWord": "and not thine own lips."
+    },
+    {
+      "reference": "Ecclesiastes 10:12",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "חָכָ֖ם חֵ֑ן  וְשִׂפְת֥וֹת   כְּסִ֖יל תְּבַלְּעֶֽנּוּ׃",
+      "kjvText": "[are] gracious; but the lips of a fool",
+      "highlightedWord": "but the lips"
+    },
+    {
+      "reference": "Songs 4:3",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "כְּח֤וּט הַשָּׁנִי֙  שִׂפְתֹתַ֔יִךְ   וּמִדְבָּרֵ֖יךְ נָאוֶ֑ה",
+      "kjvText": "Thy lips [are] like a thread",
+      "highlightedWord": "Thy lips"
+    },
+    {
+      "reference": "Songs 4:11",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "נֹ֛פֶת תִּטֹּ֥פְנָה  שִׂפְתוֹתַ֖יִךְ   כַּלָּ֑ה דְּבַ֤שׁ",
+      "kjvText": "Thy lips, O [my] spouse, drop",
+      "highlightedWord": "Thy lips,"
+    },
+    {
+      "reference": "Songs 5:13",
+      "book": "Songs",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "מִגְדְּל֖וֹת מֶרְקָחִ֑ים  שִׂפְתוֹתָיו֙   שֽׁוֹשַׁנִּ֔ים נֹטְפ֖וֹת",
+      "kjvText": "flowers: his lips [like] lilies,",
+      "highlightedWord": "his lips"
+    },
+    {
+      "reference": "Songs 7:9",
+      "book": "Songs",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "לְמֵישָׁרִ֑ים דּוֹבֵ֖ב  שִׂפְתֵ֥י   יְשֵׁנִֽים׃",
+      "kjvText": "[down] sweetly, causing the lips of those that are asleep",
+      "highlightedWord": "causing the lips"
+    },
+    {
+      "reference": "Isaiah 6:5",
+      "book": "Isaiah",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "אִ֤ישׁ טְמֵֽא־  שְׂפָתַ֙יִם֙   אָנֹ֔כִי וּבְתוֹךְ֙",
+      "kjvText": "of unclean lips, and I dwell",
+      "highlightedWord": "lips,"
+    },
+    {
+      "reference": "Isaiah 6:5",
+      "book": "Isaiah",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "עַם־ טְמֵ֣א  שְׂפָתַ֔יִם   אָנֹכִ֖י יוֹשֵׁ֑ב",
+      "kjvText": "of unclean lips: for mine eyes",
+      "highlightedWord": "lips:"
+    },
+    {
+      "reference": "Isaiah 6:7",
+      "book": "Isaiah",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "זֶ֖ה עַל־  שְׂפָתֶ֑יךָ   וְסָ֣ר עֲוֹנֶ֔ךָ",
+      "kjvText": "Lo, this hath touched thy lips; and thine iniquity",
+      "highlightedWord": "thy lips;"
+    },
+    {
+      "reference": "Isaiah 11:4",
+      "book": "Isaiah",
+      "chapter": 11,
+      "verse": 4,
+      "hebrewText": "פִּ֔יו וּבְר֥וּחַ  שְׂפָתָ֖יו   יָמִ֥ית רָשָֽׁע׃",
+      "kjvText": "and with the breath of his lips shall he slay",
+      "highlightedWord": "of his lips"
+    },
+    {
+      "reference": "Isaiah 19:18",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 18,
+      "hebrewText": "מִצְרַ֗יִם מְדַבְּרוֹת֙  שְׂפַ֣ת   כְּנַ֔עַן וְנִשְׁבָּע֖וֹת",
+      "kjvText": "speak the language of Canaan,",
+      "highlightedWord": "the language"
+    },
+    {
+      "reference": "Isaiah 28:11",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 11,
+      "hebrewText": "כִּ֚י בְּלַעֲגֵ֣י  שָׂפָ֔ה   וּבְלָשׁ֖וֹן אַחֶ֑רֶת",
+      "kjvText": "For with stammering lips and another",
+      "highlightedWord": "lips"
+    },
+    {
+      "reference": "Isaiah 29:13",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 13,
+      "hebrewText": "הַזֶּ֔ה בְּפִ֤יו  וּבִשְׂפָתָיו֙   כִּבְּד֔וּנִי וְלִבּ֖וֹ",
+      "kjvText": "[me] with their mouth, and with their lips do honour",
+      "highlightedWord": "and with their lips"
+    },
+    {
+      "reference": "Isaiah 30:27",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 27,
+      "hebrewText": "וְכֹ֖בֶד מַשָּׂאָ֑ה  שְׂפָתָיו֙   מָ֣לְאוּ זַ֔עַם",
+      "kjvText": "[thereof is] heavy: his lips are full",
+      "highlightedWord": "his lips"
+    },
+    {
+      "reference": "Isaiah 33:19",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 19,
+      "hebrewText": "עַ֣ם עִמְקֵ֤י  שָׂפָה֙   מִשְּׁמ֔וֹעַ נִלְעַ֥ג",
+      "kjvText": "of a deeper speech than thou canst perceive;",
+      "highlightedWord": "speech"
+    },
+    {
+      "reference": "Isaiah 36:5",
+      "book": "Isaiah",
+      "chapter": 36,
+      "verse": 5,
+      "hebrewText": "אַךְ־ דְּבַר־  שְׂפָתַ֔יִם   עֵצָ֥ה וּגְבוּרָ֖ה",
+      "kjvText": "I say, [sayest thou], (but [they are but] vain words)",
+      "highlightedWord": "[sayest thou], (but [they are but] vain"
+    },
+    {
+      "reference": "Isaiah 37:29",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 29,
+      "hebrewText": "בְּאַפֶּ֗ךָ וּמִתְגִּי֙  בִּשְׂפָתֶ֔יךָ   וַהֲשִׁ֣יבֹתִ֔יךָ בַּדֶּ֖רֶךְ",
+      "kjvText": "and my bridle in thy lips, and I will turn thee back",
+      "highlightedWord": "in thy lips,"
+    },
+    {
+      "reference": "Isaiah 57:19",
+      "book": "Isaiah",
+      "chapter": 57,
+      "verse": 19,
+      "hebrewText": "(נִ֣יב ק)  שְׂפָתָ֑יִם   שָׁל֨וֹם ׀ שָׁל֜וֹם",
+      "kjvText": "the fruit of the lips; Peace,",
+      "highlightedWord": "of the lips;"
+    },
+    {
+      "reference": "Isaiah 59:3",
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 3,
+      "hebrewText": "וְאֶצְבְּעוֹתֵיכֶ֖ם בֶּֽעָוֹ֑ן  שִׂפְתֽוֹתֵיכֶם֙   דִּבְּרוּ־ שֶׁ֔קֶר",
+      "kjvText": "with iniquity; your lips have spoken",
+      "highlightedWord": "your lips"
+    },
+    {
+      "reference": "Jeremiah 17:16",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 16,
+      "hebrewText": "יָדָ֑עְתָּ מוֹצָ֣א  שְׂפָתַ֔י   נֹ֥כַח פָּנֶ֖יךָ",
+      "kjvText": "that which came out of my lips was [right] before",
+      "highlightedWord": "of my lips"
+    },
+    {
+      "reference": "Lamentations 3:62",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 62,
+      "hebrewText": "שִׂפְתֵ֤י   קָמַי֙ וְהֶגְיוֹנָ֔ם",
+      "kjvText": "The lips of those that rose up",
+      "highlightedWord": "The lips"
+    },
+    {
+      "reference": "Ezekiel 3:5",
+      "book": "Ezekiel",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "עַ֨ם עִמְקֵ֥י  שָׂפָ֛ה   וְכִבְדֵ֥י לָשׁ֖וֹן",
+      "kjvText": "of a strange speech and of an hard",
+      "highlightedWord": "speech"
+    },
+    {
+      "reference": "Ezekiel 3:6",
+      "book": "Ezekiel",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "רַבִּ֗ים עִמְקֵ֤י  שָׂפָה֙   וְכִבְדֵ֣י לָשׁ֔וֹן",
+      "kjvText": "of a strange speech and of an hard",
+      "highlightedWord": "speech"
+    },
+    {
+      "reference": "Ezekiel 36:3",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 3,
+      "hebrewText": "וַתֵּֽעֲל֛וּ עַל־  שְׂפַ֥ת   לָשׁ֖וֹן וְדִבַּת־",
+      "kjvText": "and ye are taken up in the lips of talkers,",
+      "highlightedWord": "in the lips"
+    },
+    {
+      "reference": "Ezekiel 43:13",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 13,
+      "hebrewText": "וּגְבוּלָ֨הּ אֶל־  שְׂפָתָ֤הּ   סָבִיב֙ זֶ֣רֶת",
+      "kjvText": "and the border thereof by the edge thereof round about",
+      "highlightedWord": "thereof by the edge"
+    },
+    {
+      "reference": "Ezekiel 47:6",
+      "book": "Ezekiel",
+      "chapter": 47,
+      "verse": 6,
+      "hebrewText": "וַיּוֹלִכֵ֥נִי וַיְשִׁבֵ֖נִי  שְׂפַ֥ת   הַנָּֽחַל׃",
+      "kjvText": "me, and caused me to return to the brink of the river.",
+      "highlightedWord": "to the brink"
+    },
+    {
+      "reference": "Ezekiel 47:7",
+      "book": "Ezekiel",
+      "chapter": 47,
+      "verse": 7,
+      "hebrewText": "וְהִנֵּה֙ אֶל־  שְׂפַ֣ת   הַנַּ֔חַל עֵ֖ץ",
+      "kjvText": "Now when I had returned, behold, at the bank of the river",
+      "highlightedWord": "behold, at the bank"
+    },
+    {
+      "reference": "Ezekiel 47:12",
+      "book": "Ezekiel",
+      "chapter": 47,
+      "verse": 12,
+      "hebrewText": "יַעֲלֶ֣ה עַל־  שְׂפָת֣וֹ   מִזֶּ֣ה ׀ וּמִזֶּ֣ה ׀",
+      "kjvText": "And by the river upon the bank thereof, on this side and on that side, shall grow",
+      "highlightedWord": "upon the bank"
+    },
+    {
+      "reference": "Daniel 10:16",
+      "book": "Daniel",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "נֹגֵ֖עַ עַל־  שְׂפָתָ֑י   וָאֶפְתַּח־ פִּ֗י",
+      "kjvText": "touched my lips: then I opened",
+      "highlightedWord": "my lips:"
+    },
+    {
+      "reference": "Daniel 12:5",
+      "book": "Daniel",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "אֶחָ֥ד הֵ֙נָּה֙  לִשְׂפַ֣ת   הַיְאֹ֔ר וְאֶחָ֥ד",
+      "kjvText": "on this side of the bank of the river,",
+      "highlightedWord": "of the bank"
+    },
+    {
+      "reference": "Daniel 12:5",
+      "book": "Daniel",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "וְאֶחָ֥ד הֵ֖נָּה  לִשְׂפַ֥ת   הַיְאֹֽר׃",
+      "kjvText": "and the other on that side of the bank of the river.",
+      "highlightedWord": "on that side of the bank"
+    },
+    {
+      "reference": "Hosea 14:2",
+      "book": "Hosea",
+      "chapter": 14,
+      "verse": 2,
+      "hebrewText": "וּֽנְשַׁלְּמָ֥ה פָרִ֖ים  שְׂפָתֵֽינוּ׃",
+      "kjvText": "the calves of our lips.",
+      "highlightedWord": "of our lips."
+    },
+    {
+      "reference": "Habakkuk 3:16",
+      "book": "Habakkuk",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "לְקוֹל֙ צָלֲל֣וּ  שְׂפָתַ֔י   יָב֥וֹא רָקָ֛ב",
+      "kjvText": "trembled; my lips quivered",
+      "highlightedWord": "my lips"
+    },
+    {
+      "reference": "Zephaniah 3:9",
+      "book": "Zephaniah",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "אֶל־ עַמִּ֖ים  שָׂפָ֣ה   בְרוּרָ֑ה לִקְרֹ֤א",
+      "kjvText": "a pure language, that they may all call",
+      "highlightedWord": "language,"
+    },
+    {
+      "reference": "Malachi 2:6",
+      "book": "Malachi",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "לֹא־ נִמְצָ֣א  בִשְׂפָתָ֑יו   בְּשָׁל֤וֹם וּבְמִישׁוֹר֙",
+      "kjvText": "was not found in his lips: he walked",
+      "highlightedWord": "in his lips:"
+    },
+    {
+      "reference": "Malachi 2:7",
+      "book": "Malachi",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "כִּֽי־  שִׂפְתֵ֤י   כֹהֵן֙ יִשְׁמְרוּ־",
+      "kjvText": "For the priest's lips should keep",
+      "highlightedWord": "lips"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H6165",
+  "lemma": "עָרַג",
+  "translit": "arag",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 42:1",
+      "book": "Psalm",
+      "chapter": 42,
+      "verse": 1,
+      "hebrewText": "קֹֽרַח׃ כְּאַיָּ֗ל  תַּעֲרֹ֥ג   עַל־ אֲפִֽיקֵי־",
+      "kjvText": "As the hart panteth after the water",
+      "highlightedWord": "panteth"
+    },
+    {
+      "reference": "Psalm 42:1",
+      "book": "Psalm",
+      "chapter": 42,
+      "verse": 1,
+      "hebrewText": "כֵּ֤ן נַפְשִׁ֨י  תַעֲרֹ֖ג   אֵלֶ֣יךָ אֱלֹהִֽים׃",
+      "kjvText": "brooks, so panteth my soul",
+      "highlightedWord": "so panteth"
+    },
+    {
+      "reference": "Joel 1:20",
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 20,
+      "hebrewText": "בַּהֲמ֥וֹת שָׂדֶ֖ה  תַּעֲר֣וֹג   אֵלֶ֑יךָ כִּ֤י",
+      "kjvText": "of the field cry also unto thee: for the rivers",
+      "highlightedWord": "cry"
+    }
+  ]
+}

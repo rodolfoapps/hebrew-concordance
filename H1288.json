@@ -1,0 +1,2708 @@
+{
+  "number": "H1288",
+  "lemma": "בָּרַך",
+  "translit": "barak",
+  "totalOccurrences": 330,
+  "occurrences": [
+    {
+      "reference": "Genesis 1:22",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 22,
+      "hebrewText": "וַיְבָ֧רֶךְ   אֹתָ֛ם אֱלֹהִ֖ים",
+      "kjvText": "And God blessed them, saying,",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Genesis 1:28",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 28,
+      "hebrewText": "וַיְבָ֣רֶךְ   אֹתָם֮ אֱלֹהִים֒",
+      "kjvText": "And God blessed them, and God",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Genesis 2:3",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "וַיְבָ֤רֶךְ   אֱלֹהִים֙ אֶת־",
+      "kjvText": "And God blessed the seventh day,",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Genesis 5:2",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "וּנְקֵבָ֖ה בְּרָאָ֑ם  וַיְבָ֣רֶךְ   אֹתָ֗ם וַיִּקְרָ֤א",
+      "kjvText": "created he them; and blessed them, and called",
+      "highlightedWord": "he them; and blessed"
+    },
+    {
+      "reference": "Genesis 9:1",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "וַיְבָ֣רֶךְ   אֱלֹהִ֔ים אֶת־",
+      "kjvText": "And God blessed Noah and his sons,",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Genesis 9:26",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 26,
+      "hebrewText": "וַיֹּ֕אמֶר  בָּר֥וּךְ   יְהֹוָ֖ה אֱלֹ֣הֵי",
+      "kjvText": "And he said, Blessed [be] the LORD God",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Genesis 12:2",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "לְג֣וֹי גָּד֔וֹל  וַאֲבָ֣רֶכְךָ֔   וַאֲגַדְּלָ֖ה שְׁמֶ֑ךָ",
+      "kjvText": "nation, and I will bless thee, and make",
+      "highlightedWord": "and I will bless"
+    },
+    {
+      "reference": "Genesis 12:3",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "וַאֲבָֽרֲכָה֙   מְבָ֣רְכֶ֔יךָ וּמְקַלֶּלְךָ֖",
+      "kjvText": "And I will bless them that bless",
+      "highlightedWord": "And I will bless"
+    },
+    {
+      "reference": "Genesis 12:3",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "וַאֲבָֽרֲכָה֙  מְבָ֣רְכֶ֔יךָ   וּמְקַלֶּלְךָ֖ אָאֹ֑ר",
+      "kjvText": "And I will bless them that bless thee, and curse",
+      "highlightedWord": "them that bless"
+    },
+    {
+      "reference": "Genesis 12:3",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "וּמְקַלֶּלְךָ֖ אָאֹ֑ר  וְנִבְרְכ֣וּ   בְךָ֔ כֹּ֖ל",
+      "kjvText": "of the earth be blessed.",
+      "highlightedWord": "be blessed."
+    },
+    {
+      "reference": "Genesis 14:19",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "וַֽיְבָרְכֵ֖הוּ   וַיֹּאמַ֑ר בָּר֤וּךְ",
+      "kjvText": "And he blessed him, and said, Blessed",
+      "highlightedWord": "And he blessed"
+    },
+    {
+      "reference": "Genesis 14:19",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "וַֽיְבָרְכֵ֖הוּ וַיֹּאמַ֑ר  בָּר֤וּךְ   אַבְרָם֙ לְאֵ֣ל",
+      "kjvText": "him, and said, Blessed [be] Abram",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Genesis 14:20",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 20,
+      "hebrewText": "וּבָרוּךְ֙   אֵ֣ל עֶלְי֔וֹן",
+      "kjvText": "And blessed be the most high God,",
+      "highlightedWord": "And blessed"
+    },
+    {
+      "reference": "Genesis 17:16",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 16,
+      "hebrewText": "וּבֵרַכְתִּ֣י   אֹתָ֔הּ וְגַ֨ם",
+      "kjvText": "And I will bless her, and give",
+      "highlightedWord": "And I will bless"
+    },
+    {
+      "reference": "Genesis 17:16",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 16,
+      "hebrewText": "לְךָ֖ בֵּ֑ן  וּבֵֽרַכְתִּ֙יהָ֙   וְהָֽיְתָ֣ה לְגוֹיִ֔ם",
+      "kjvText": "thee a son also of her: yea, I will bless her, and she shall be [a mother] of nations;",
+      "highlightedWord": "also of her: yea, I will bless"
+    },
+    {
+      "reference": "Genesis 17:20",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 20,
+      "hebrewText": "שְׁמַעְתִּיךָ֒ הִנֵּ֣ה ׀  בֵּרַ֣כְתִּי   אֹת֗וֹ וְהִפְרֵיתִ֥י",
+      "kjvText": "I have heard thee: Behold, I have blessed him, and will make him fruitful,",
+      "highlightedWord": "Behold, I have blessed"
+    },
+    {
+      "reference": "Genesis 18:18",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 18,
+      "hebrewText": "גָּד֖וֹל וְעָצ֑וּם  וְנִ֨בְרְכוּ   ב֔וֹ כֹּ֖ל",
+      "kjvText": "of the earth shall be blessed in him?",
+      "highlightedWord": "shall be blessed"
+    },
+    {
+      "reference": "Genesis 22:17",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 17,
+      "hebrewText": "כִּֽי־  בָרֵ֣ךְ   אֲבָרֶכְךָ֗ וְהַרְבָּ֨ה",
+      "kjvText": "That in blessing I will bless",
+      "highlightedWord": "That in blessing"
+    },
+    {
+      "reference": "Genesis 22:17",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 17,
+      "hebrewText": "כִּֽי־ בָרֵ֣ךְ  אֲבָרֶכְךָ֗   וְהַרְבָּ֨ה אַרְבֶּ֤ה",
+      "kjvText": "That in blessing I will bless thee, and in multiplying",
+      "highlightedWord": "I will bless"
+    },
+    {
+      "reference": "Genesis 22:18",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 18,
+      "hebrewText": "וְהִתְבָּרֲכ֣וּ   בְזַרְעֲךָ֔ כֹּ֖ל",
+      "kjvText": "of the earth be blessed; because",
+      "highlightedWord": "be blessed;"
+    },
+    {
+      "reference": "Genesis 24:1",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 1,
+      "hebrewText": "בַּיָּמִ֑ים וַֽיהוָ֛ה  בֵּרַ֥ךְ   אֶת־ אַבְרָהָ֖ם",
+      "kjvText": "and the LORD had blessed Abraham",
+      "highlightedWord": "had blessed"
+    },
+    {
+      "reference": "Genesis 24:11",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 11,
+      "hebrewText": "וַיַּבְרֵ֧ךְ   הַגְּמַלִּ֛ים מִח֥וּץ",
+      "kjvText": "his camels to kneel down without",
+      "highlightedWord": "to kneel down"
+    },
+    {
+      "reference": "Genesis 24:27",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 27,
+      "hebrewText": "וַיֹּ֗אמֶר  בָּר֤וּךְ   יְהוָה֙ אֱלֹהֵי֙",
+      "kjvText": "And he said, Blessed [be] the LORD God",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Genesis 24:31",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 31,
+      "hebrewText": "וַיֹּ֕אמֶר בּ֖וֹא  בְּר֣וּךְ   יְהוָ֑ה לָ֤מָּה",
+      "kjvText": "Come in, thou blessed of the LORD;",
+      "highlightedWord": "thou blessed"
+    },
+    {
+      "reference": "Genesis 24:35",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 35,
+      "hebrewText": "וַיהוָ֞ה  בֵּרַ֧ךְ   אֶת־ אֲדֹנִ֛י",
+      "kjvText": "And the LORD hath blessed my master",
+      "highlightedWord": "hath blessed"
+    },
+    {
+      "reference": "Genesis 24:48",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 48,
+      "hebrewText": "וָֽאֶשְׁתַּחֲוֶ֖ה לַיהוָ֑ה  וָאֲבָרֵ֗ךְ   אֶת־ יְהוָה֙",
+      "kjvText": "the LORD, and blessed the LORD",
+      "highlightedWord": "and blessed"
+    },
+    {
+      "reference": "Genesis 24:60",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 60,
+      "hebrewText": "וַיְבָרֲכ֤וּ   אֶת־ רִבְקָה֙",
+      "kjvText": "And they blessed Rebekah, and said",
+      "highlightedWord": "And they blessed"
+    },
+    {
+      "reference": "Genesis 25:11",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 11,
+      "hebrewText": "מ֣וֹת אַבְרָהָ֔ם  וַיְבָ֥רֶךְ   אֱלֹהִ֖ים אֶת־",
+      "kjvText": "that God blessed his son",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Genesis 26:3",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 3,
+      "hebrewText": "וְאֶֽהְיֶ֥ה עִמְּךָ֖  וַאֲבָרְכֶ֑ךָּ   כִּֽי־ לְךָ֣",
+      "kjvText": "in this land, and I will be with thee, and will bless thee; for unto thee, and unto thy seed,",
+      "highlightedWord": "and I will be with thee, and will bless"
+    },
+    {
+      "reference": "Genesis 26:4",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 4,
+      "hebrewText": "הָאֲרָצֹ֖ת הָאֵ֑ל  וְהִתְבָּרֲכ֣וּ   בְזַרְעֲךָ֔ כֹּ֖ל",
+      "kjvText": "of the earth be blessed;",
+      "highlightedWord": "be blessed;"
+    },
+    {
+      "reference": "Genesis 26:12",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 12,
+      "hebrewText": "מֵאָ֣ה שְׁעָרִ֑ים  וַֽיְבָרֲכֵ֖הוּ   יְהוָֽה׃",
+      "kjvText": "and the LORD blessed him.",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Genesis 26:24",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 24,
+      "hebrewText": "אִתְּךָ֣ אָנֹ֔כִי  וּבֵֽרַכְתִּ֙יךָ֙   וְהִרְבֵּיתִ֣י אֶֽת־",
+      "kjvText": "not, for I [am] with thee, and will bless thee, and multiply",
+      "highlightedWord": "thee, and will bless"
+    },
+    {
+      "reference": "Genesis 26:29",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 29,
+      "hebrewText": "אַתָּ֥ה עַתָּ֖ה  בְּר֥וּךְ   יְהוָֽה׃",
+      "kjvText": "thou [art] now the blessed of the LORD.",
+      "highlightedWord": "the blessed"
+    },
+    {
+      "reference": "Genesis 27:4",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 4,
+      "hebrewText": "וְאֹכֵ֑לָה בַּעֲב֛וּר  תְּבָרֶכְךָ֥   נַפְשִׁ֖י בְּטֶ֥רֶם",
+      "kjvText": "that my soul may bless thee before",
+      "highlightedWord": "may bless"
+    },
+    {
+      "reference": "Genesis 27:7",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 7,
+      "hebrewText": "מַטְעַמִּ֖ים וְאֹכֵ֑לָה  וַאֲבָרֶכְכָ֛ה   לִפְנֵ֥י יְהוָ֖ה",
+      "kjvText": "that I may eat, and bless thee before",
+      "highlightedWord": "and bless"
+    },
+    {
+      "reference": "Genesis 27:10",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 10,
+      "hebrewText": "בַּעֲבֻ֛ר אֲשֶׁ֥ר  יְבָרֶכְךָ֖   לִפְנֵ֥י מוֹתֽוֹ׃",
+      "kjvText": "and that he may bless thee before",
+      "highlightedWord": "he may bless"
+    },
+    {
+      "reference": "Genesis 27:19",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 19,
+      "hebrewText": "מִצֵּידִ֔י בַּעֲב֖וּר  תְּבָרֲכַ֥נִּי   נַפְשֶֽׁךָ׃",
+      "kjvText": "that thy soul may bless me.",
+      "highlightedWord": "may bless"
+    },
+    {
+      "reference": "Genesis 27:23",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 23,
+      "hebrewText": "אָחִ֖יו שְׂעִרֹ֑ת  וַֽיְבָרְכֵֽהוּ׃",
+      "kjvText": "Esau's hands: so he blessed him.",
+      "highlightedWord": "so he blessed"
+    },
+    {
+      "reference": "Genesis 27:25",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 25,
+      "hebrewText": "בְּנִ֔י לְמַ֥עַן  תְּבָֽרֶכְךָ֖   נַפְשִׁ֑י וַיַּגֶּשׁ־",
+      "kjvText": "that my soul may bless thee. And he brought [it] near",
+      "highlightedWord": "may bless"
+    },
+    {
+      "reference": "Genesis 27:27",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 27,
+      "hebrewText": "רֵ֥יחַ בְּגָדָ֖יו  וַֽיְבָרֲכֵ֑הוּ   וַיֹּ֗אמֶר רְאֵה֙",
+      "kjvText": "of his raiment, and blessed him, and said,",
+      "highlightedWord": "and blessed"
+    },
+    {
+      "reference": "Genesis 27:27",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 27,
+      "hebrewText": "שָׂדֶ֔ה אֲשֶׁ֥ר  בֵּרֲכ֖וֹ   יְהוָֽה׃",
+      "kjvText": "which the LORD hath blessed:",
+      "highlightedWord": "hath blessed:"
+    },
+    {
+      "reference": "Genesis 27:29",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 29,
+      "hebrewText": "אֹרְרֶ֣יךָ אָר֔וּר  וּֽמְבָרֲכֶ֖יךָ   בָּרֽוּךְ׃",
+      "kjvText": "[be] every one that curseth thee, and blessed [be] he that blesseth",
+      "highlightedWord": "thee, and blessed"
+    },
+    {
+      "reference": "Genesis 27:29",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 29,
+      "hebrewText": "אָר֔וּר וּֽמְבָרֲכֶ֖יךָ  בָּרֽוּךְ׃",
+      "kjvText": "thee, and blessed [be] he that blesseth thee.",
+      "highlightedWord": "[be] he that blesseth"
+    },
+    {
+      "reference": "Genesis 27:30",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 30,
+      "hebrewText": "כִּלָּ֣ה יִצְחָק֮  לְבָרֵ֣ךְ   אֶֽת־ יַעֲקֹב֒",
+      "kjvText": "had made an end of blessing Jacob,",
+      "highlightedWord": "of blessing"
+    },
+    {
+      "reference": "Genesis 27:31",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 31,
+      "hebrewText": "בְּנ֔וֹ בַּעֲב֖וּר  תְּבָרֲכַ֥נִּי   נַפְשֶֽׁךָ׃",
+      "kjvText": "venison, that thy soul may bless me.",
+      "highlightedWord": "may bless"
+    },
+    {
+      "reference": "Genesis 27:33",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 33,
+      "hebrewText": "בְּטֶ֥רֶם תָּב֖וֹא  וָאֲבָרֲכֵ֑הוּ   גַּם־ בָּר֖וּךְ",
+      "kjvText": "of all before thou camest, and have blessed him? yea, [and] he shall be blessed.",
+      "highlightedWord": "and have blessed"
+    },
+    {
+      "reference": "Genesis 27:33",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 33,
+      "hebrewText": "וָאֲבָרֲכֵ֑הוּ גַּם־  בָּר֖וּךְ   יִהְיֶֽה׃",
+      "kjvText": "and have blessed him? yea, [and] he shall be blessed.",
+      "highlightedWord": "him? yea, [and] he shall be blessed."
+    },
+    {
+      "reference": "Genesis 27:34",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 34,
+      "hebrewText": "וַיֹּ֣אמֶר לְאָבִ֔יו  בָּרֲכֵ֥נִי   גַם־ אָ֖נִי",
+      "kjvText": "unto his father, Bless me, [even] me also, O my father.",
+      "highlightedWord": "Bless"
+    },
+    {
+      "reference": "Genesis 27:38",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 38,
+      "hebrewText": "לְךָ֙ אָבִ֔י  בָּרֲכֵ֥נִי   גַם־ אָ֖נִי",
+      "kjvText": "my father? bless me, [even] me also, O my father.",
+      "highlightedWord": "bless"
+    },
+    {
+      "reference": "Genesis 27:41",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 41,
+      "hebrewText": "הַ֨בְּרָכָ֔ה אֲשֶׁ֥ר  בֵּרֲכ֖וֹ   אָבִ֑יו וַיֹּ֨אמֶר",
+      "kjvText": "his father blessed him: and Esau",
+      "highlightedWord": "blessed him:"
+    },
+    {
+      "reference": "Genesis 28:1",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 1,
+      "hebrewText": "אֶֽל־ יַעֲקֹ֖ב  וַיְבָ֣רֶךְ   אֹת֑וֹ וַיְצַוֵּ֙הוּ֙",
+      "kjvText": "Jacob, and blessed him, and charged",
+      "highlightedWord": "and blessed"
+    },
+    {
+      "reference": "Genesis 28:3",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 3,
+      "hebrewText": "וְאֵ֤ל שַׁדַּי֙  יְבָרֵ֣ךְ   אֹֽתְךָ֔ וְיַפְרְךָ֖",
+      "kjvText": "Almighty bless thee, and make thee fruitful,",
+      "highlightedWord": "bless"
+    },
+    {
+      "reference": "Genesis 28:6",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 6,
+      "hebrewText": "עֵשָׂ֗ו כִּֽי־  בֵרַ֣ךְ   יִצְחָק֮ אֶֽת־",
+      "kjvText": "that Isaac had blessed Jacob,",
+      "highlightedWord": "had blessed"
+    },
+    {
+      "reference": "Genesis 28:6",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 6,
+      "hebrewText": "מִשָּׁ֖ם אִשָּׁ֑ה  בְּבָרֲכ֣וֹ   אֹת֔וֹ וַיְצַ֤ו",
+      "kjvText": "him a wife from thence; and that as he blessed him he gave him a charge,",
+      "highlightedWord": "from thence; and that as he blessed"
+    },
+    {
+      "reference": "Genesis 28:14",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 14,
+      "hebrewText": "וְצָפֹ֣נָה וָנֶ֑גְבָּה  וְנִבְרֲכ֥וּ   בְךָ֛ כָּל־",
+      "kjvText": "of the earth be blessed.",
+      "highlightedWord": "be blessed."
+    },
+    {
+      "reference": "Genesis 30:27",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 27,
+      "hebrewText": "בְּעֵינֶ֑יךָ נִחַ֕שְׁתִּי  וַיְבָרֲכֵ֥נִי   יְהוָ֖ה בִּגְלָלֶֽךָ׃",
+      "kjvText": "that the LORD hath blessed me for thy sake.",
+      "highlightedWord": "hath blessed"
+    },
+    {
+      "reference": "Genesis 30:30",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 30,
+      "hebrewText": "וַיִּפְרֹ֣ץ לָרֹ֔ב  וַיְבָ֧רֶךְ   יְהוָ֛ה אֹתְךָ֖",
+      "kjvText": "and the LORD hath blessed thee since my coming:",
+      "highlightedWord": "hath blessed"
+    },
+    {
+      "reference": "Genesis 31:55",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 55,
+      "hebrewText": "לְבָנָ֛יו וְלִבְנוֹתָ֖יו  וַיְבָ֣רֶךְ   אֶתְהֶ֑ם וַיֵּ֛לֶךְ",
+      "kjvText": "and his daughters, and blessed them: and Laban",
+      "highlightedWord": "and blessed"
+    },
+    {
+      "reference": "Genesis 32:26",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 26,
+      "hebrewText": "כִּ֖י אִם־  בֵּרַכְתָּֽנִי׃",
+      "kjvText": "except thou bless me.",
+      "highlightedWord": "thou bless"
+    },
+    {
+      "reference": "Genesis 32:29",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 29,
+      "hebrewText": "תִּשְׁאַ֣ל לִשְׁמִ֑י  וַיְבָ֥רֶךְ   אֹת֖וֹ שָֽׁם׃",
+      "kjvText": "after my name? And he blessed him there.",
+      "highlightedWord": "And he blessed"
+    },
+    {
+      "reference": "Genesis 35:9",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 9,
+      "hebrewText": "מִפַּדַּ֣ן אֲרָ֑ם  וַיְבָ֖רֶךְ   אֹתֽוֹ׃",
+      "kjvText": "out of Padanaram, and blessed him.",
+      "highlightedWord": "and blessed"
+    },
+    {
+      "reference": "Genesis 39:5",
+      "book": "Genesis",
+      "chapter": 39,
+      "verse": 5,
+      "hebrewText": "יֶשׁ־ ל֔וֹ  וַיְבָ֧רֶךְ   יְהוָ֛ה אֶת־",
+      "kjvText": "that the LORD blessed the Egyptian's",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Genesis 47:7",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 7,
+      "hebrewText": "לִפְנֵ֣י פַרְעֹ֑ה  וַיְבָ֥רֶךְ   יַעֲקֹ֖ב אֶת־",
+      "kjvText": "Pharaoh: and Jacob blessed Pharaoh.",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Genesis 47:10",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 10,
+      "hebrewText": "וַיְבָ֥רֶךְ   יַעֲקֹ֖ב אֶת־",
+      "kjvText": "And Jacob blessed Pharaoh,",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Genesis 48:3",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 3,
+      "hebrewText": "בְּאֶ֣רֶץ כְּנָ֑עַן  וַיְבָ֖רֶךְ   אֹתִֽי׃",
+      "kjvText": "in the land of Canaan, and blessed me,",
+      "highlightedWord": "and blessed"
+    },
+    {
+      "reference": "Genesis 48:9",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 9,
+      "hebrewText": "נָ֥א אֵלַ֖י  וַאֲבָרֲכֵֽם׃",
+      "kjvText": "Bring them, I pray thee, unto me, and I will bless them.",
+      "highlightedWord": "I pray thee, unto me, and I will bless"
+    },
+    {
+      "reference": "Genesis 48:15",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 15,
+      "hebrewText": "וַיְבָ֥רֶךְ   אֶת־ יוֹסֵ֖ף",
+      "kjvText": "And he blessed Joseph, and said,",
+      "highlightedWord": "And he blessed"
+    },
+    {
+      "reference": "Genesis 48:16",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 16,
+      "hebrewText": "מִכָּל־ רָ֗ע  יְבָרֵךְ֮   אֶת־ הַנְּעָרִים֒",
+      "kjvText": "me from all evil, bless the lads;",
+      "highlightedWord": "bless"
+    },
+    {
+      "reference": "Genesis 48:20",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 20,
+      "hebrewText": "וַיְבָ֨רֲכֵ֜ם   בַּיּ֣וֹם הַהוּא֮",
+      "kjvText": "And he blessed them that day, saying,",
+      "highlightedWord": "And he blessed"
+    },
+    {
+      "reference": "Genesis 48:20",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 20,
+      "hebrewText": "לֵאמוֹר֒ בְּךָ֗  יְבָרֵ֤ךְ   יִשְׂרָאֵל֙ לֵאמֹ֔ר",
+      "kjvText": "In thee shall Israel bless, saying,",
+      "highlightedWord": "bless,"
+    },
+    {
+      "reference": "Genesis 49:25",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 25,
+      "hebrewText": "וְאֵ֤ת שַׁדַּי֙  וִיבָ֣רְכֶ֔ךָּ   בִּרְכֹ֤ת שָׁמַ֙יִם֙",
+      "kjvText": "the Almighty, who shall bless thee with blessings",
+      "highlightedWord": "who shall bless"
+    },
+    {
+      "reference": "Genesis 49:28",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 28,
+      "hebrewText": "לָהֶ֤ם אֲבִיהֶם֙  וַיְבָ֣רֶךְ   אוֹתָ֔ם אִ֛ישׁ",
+      "kjvText": "spake unto them, and blessed them; every",
+      "highlightedWord": "unto them, and blessed"
+    },
+    {
+      "reference": "Genesis 49:28",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 28,
+      "hebrewText": "אֲשֶׁ֥ר כְּבִרְכָת֖וֹ  בֵּרַ֥ךְ   אֹתָֽם׃",
+      "kjvText": "according to his blessing he blessed them.",
+      "highlightedWord": "he blessed"
+    },
+    {
+      "reference": "Exodus 12:32",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 32,
+      "hebrewText": "דִּבַּרְתֶּ֖ם וָלֵ֑כוּ  וּבֵֽרַכְתֶּ֖ם   גַּם־ אֹתִֽי׃",
+      "kjvText": "and be gone; and bless me also.",
+      "highlightedWord": "and bless"
+    },
+    {
+      "reference": "Exodus 18:10",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 10,
+      "hebrewText": "וַיֹּאמֶר֮ יִתְרוֹ֒  בָּר֣וּךְ   יְהוָ֔ה אֲשֶׁ֨ר",
+      "kjvText": "said, Blessed [be] the LORD,",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Exodus 20:11",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 11,
+      "hebrewText": "עַל־ כֵּ֗ן  בֵּרַ֧ךְ   יְהוָ֛ה אֶת־",
+      "kjvText": "wherefore the LORD blessed the sabbath",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Exodus 20:24",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 24,
+      "hebrewText": "אָב֥וֹא אֵלֶ֖יךָ  וּבֵרַכְתִּֽיךָ׃",
+      "kjvText": "I will come unto thee, and I will bless thee.",
+      "highlightedWord": "unto thee, and I will bless"
+    },
+    {
+      "reference": "Exodus 23:25",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 25,
+      "hebrewText": "יְהוָ֣ה אֱלֹֽהֵיכֶ֔ם  וּבֵרַ֥ךְ   אֶֽת־ לַחְמְךָ֖",
+      "kjvText": "your God, and he shall bless thy bread,",
+      "highlightedWord": "and he shall bless"
+    },
+    {
+      "reference": "Exodus 39:43",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 43,
+      "hebrewText": "כֵּ֣ן עָשׂ֑וּ  וַיְבָ֥רֶךְ   אֹתָ֖ם מֹשֶֽׁה׃",
+      "kjvText": "it: and Moses blessed them.",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Leviticus 9:22",
+      "book": "Leviticus",
+      "chapter": 9,
+      "verse": 22,
+      "hebrewText": "אֶל־ הָעָ֖ם  וַֽיְבָרְכֵ֑ם   וַיֵּ֗רֶד מֵעֲשֹׂ֧ת",
+      "kjvText": "toward the people, and blessed them, and came down",
+      "highlightedWord": "and blessed"
+    },
+    {
+      "reference": "Leviticus 9:23",
+      "book": "Leviticus",
+      "chapter": 9,
+      "verse": 23,
+      "hebrewText": "מוֹעֵ֔ד וַיֵּ֣צְא֔וּ  וַֽיְבָרֲכ֖וּ   אֶת־ הָעָ֑ם",
+      "kjvText": "and came out, and blessed the people:",
+      "highlightedWord": "and blessed"
+    },
+    {
+      "reference": "Numbers 6:23",
+      "book": "Numbers",
+      "chapter": 6,
+      "verse": 23,
+      "hebrewText": "לֵאמֹ֔ר כֹּ֥ה  תְבָרֲכ֖וּ   אֶת־ בְּנֵ֣י",
+      "kjvText": "On this wise ye shall bless the children",
+      "highlightedWord": "ye shall bless"
+    },
+    {
+      "reference": "Numbers 6:24",
+      "book": "Numbers",
+      "chapter": 6,
+      "verse": 24,
+      "hebrewText": "יְבָרֶכְךָ֥   יְהוָ֖ה וְיִשְׁמְרֶֽךָ׃",
+      "kjvText": "The LORD bless thee, and keep",
+      "highlightedWord": "bless"
+    },
+    {
+      "reference": "Numbers 6:27",
+      "book": "Numbers",
+      "chapter": 6,
+      "verse": 27,
+      "hebrewText": "יִשְׂרָאֵ֑ל וַאֲנִ֖י  אֲבָרֲכֵֽם׃   פ",
+      "kjvText": "of Israel; and I will bless them.",
+      "highlightedWord": "and I will bless"
+    },
+    {
+      "reference": "Numbers 22:6",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "אֵ֤ת אֲשֶׁר־  תְּבָרֵךְ֙   מְבֹרָ֔ךְ וַאֲשֶׁ֥ר",
+      "kjvText": "for I wot that he whom thou blessest [is] blessed,",
+      "highlightedWord": "that he whom thou blessest"
+    },
+    {
+      "reference": "Numbers 22:6",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "אֲשֶׁר־ תְּבָרֵךְ֙  מְבֹרָ֔ךְ   וַאֲשֶׁ֥ר תָּאֹ֖ר",
+      "kjvText": "that he whom thou blessest [is] blessed, and he whom thou cursest",
+      "highlightedWord": "[is] blessed,"
+    },
+    {
+      "reference": "Numbers 22:12",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 12,
+      "hebrewText": "הָעָ֔ם כִּ֥י  בָר֖וּךְ   הֽוּא׃",
+      "kjvText": "the people: for they [are] blessed.",
+      "highlightedWord": "for they [are] blessed."
+    },
+    {
+      "reference": "Numbers 23:11",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 11,
+      "hebrewText": "לְקַחְתִּ֔יךָ וְהִנֵּ֖ה  בֵּרַ֥כְתָּ   בָרֵֽךְ׃",
+      "kjvText": "mine enemies, and, behold, thou hast blessed [them] altogether.",
+      "highlightedWord": "and, behold, thou hast blessed"
+    },
+    {
+      "reference": "Numbers 23:11",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 11,
+      "hebrewText": "וְהִנֵּ֖ה בֵּרַ֥כְתָּ  בָרֵֽךְ׃",
+      "kjvText": "and, behold, thou hast blessed [them] altogether.",
+      "highlightedWord": "[them] altogether."
+    },
+    {
+      "reference": "Numbers 23:20",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 20,
+      "hebrewText": "הִנֵּ֥ה  בָרֵ֖ךְ   לָקָ֑חְתִּי וּבֵרֵ֖ךְ",
+      "kjvText": "Behold, I have received [commandment] to bless: and he hath blessed;",
+      "highlightedWord": "[commandment] to bless:"
+    },
+    {
+      "reference": "Numbers 23:20",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 20,
+      "hebrewText": "בָרֵ֖ךְ לָקָ֑חְתִּי  וּבֵרֵ֖ךְ   וְלֹ֥א אֲשִׁיבֶֽנָּה׃",
+      "kjvText": "[commandment] to bless: and he hath blessed; and I cannot reverse",
+      "highlightedWord": "and he hath blessed;"
+    },
+    {
+      "reference": "Numbers 23:25",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 25,
+      "hebrewText": "תִקֳּבֶ֑נּוּ גַּם־  בָּרֵ֖ךְ   לֹ֥א תְבָרֲכֶֽנּוּ׃",
+      "kjvText": "them at all, nor bless them at all.",
+      "highlightedWord": "nor bless"
+    },
+    {
+      "reference": "Numbers 23:25",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 25,
+      "hebrewText": "בָּרֵ֖ךְ לֹ֥א  תְבָרֲכֶֽנּוּ׃",
+      "kjvText": "them at all, nor bless them at all.",
+      "highlightedWord": "them at all."
+    },
+    {
+      "reference": "Numbers 24:1",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 1,
+      "hebrewText": "בְּעֵינֵ֤י יְהוָה֙  לְבָרֵ֣ךְ   אֶת־ יִשְׂרָאֵ֔ל",
+      "kjvText": "the LORD to bless Israel,",
+      "highlightedWord": "to bless"
+    },
+    {
+      "reference": "Numbers 24:9",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 9,
+      "hebrewText": "מִ֣י יְקִימֶ֑נּוּ  מְבָרֲכֶ֣יךָ   בָר֔וּךְ וְאֹרְרֶ֖יךָ",
+      "kjvText": "who shall stir him up? Blessed [is] he that blesseth",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Numbers 24:9",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 9,
+      "hebrewText": "יְקִימֶ֑נּוּ מְבָרֲכֶ֣יךָ  בָר֔וּךְ   וְאֹרְרֶ֖יךָ אָרֽוּר׃",
+      "kjvText": "Blessed [is] he that blesseth thee, and cursed",
+      "highlightedWord": "[is] he that blesseth"
+    },
+    {
+      "reference": "Numbers 24:10",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "קְרָאתִ֔יךָ וְהִנֵּה֙  בֵּרַ֣כְתָּ   בָרֵ֔ךְ זֶ֖ה",
+      "kjvText": "mine enemies, and, behold, thou hast altogether blessed",
+      "highlightedWord": "and, behold, thou hast altogether"
+    },
+    {
+      "reference": "Numbers 24:10",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "וְהִנֵּה֙ בֵּרַ֣כְתָּ  בָרֵ֔ךְ   זֶ֖ה שָׁלֹ֥שׁ",
+      "kjvText": "and, behold, thou hast altogether blessed [them] these three",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Deuteronomy 1:11",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "אֶ֣לֶף פְּעָמִ֑ים  וִיבָרֵ֣ךְ   אֶתְכֶ֔ם כַּאֲשֶׁ֖ר",
+      "kjvText": "so many more as ye [are], and bless you, as he hath promised",
+      "highlightedWord": "ye [are], and bless"
+    },
+    {
+      "reference": "Deuteronomy 2:7",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "יְהוָ֨ה אֱלֹהֶ֜יךָ  בֵּֽרַכְךָ֗   בְּכֹל֙ מַעֲשֵׂ֣ה",
+      "kjvText": "thy God hath blessed thee in all the works",
+      "highlightedWord": "hath blessed"
+    },
+    {
+      "reference": "Deuteronomy 7:13",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "וַאֲהֵ֣בְךָ֔  וּבֵרַכְךָ֖   וְהִרְבֶּ֑ךָ וּבֵרַ֣ךְ",
+      "kjvText": "And he will love thee, and bless thee, and multiply",
+      "highlightedWord": "thee, and bless"
+    },
+    {
+      "reference": "Deuteronomy 7:13",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "וּבֵרַכְךָ֖ וְהִרְבֶּ֑ךָ  וּבֵרַ֣ךְ   פְּרִֽי־ בִטְנְךָ֣",
+      "kjvText": "thee, and multiply thee: he will also bless the fruit",
+      "highlightedWord": "thee: he will also bless"
+    },
+    {
+      "reference": "Deuteronomy 7:14",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 14,
+      "hebrewText": "בָּר֥וּךְ   תִּֽהְיֶ֖ה מִכָּל־",
+      "kjvText": "Thou shalt be blessed above all people:",
+      "highlightedWord": "Thou shalt be blessed"
+    },
+    {
+      "reference": "Deuteronomy 8:10",
+      "book": "Deuteronomy",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "וְאָכַלְתָּ֖ וְשָׂבָ֑עְתָּ  וּבֵֽרַכְתָּ֙   אֶת־ יְהוָ֣ה",
+      "kjvText": "and art full, then thou shalt bless the LORD",
+      "highlightedWord": "then thou shalt bless"
+    },
+    {
+      "reference": "Deuteronomy 10:8",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "יְהוָ֤ה לְשָֽׁרְתוֹ֙  וּלְבָרֵ֣ךְ   בִּשְׁמ֔וֹ עַ֖ד",
+      "kjvText": "to minister unto him, and to bless in his name,",
+      "highlightedWord": "unto him, and to bless"
+    },
+    {
+      "reference": "Deuteronomy 12:7",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "וּבָתֵּיכֶ֑ם אֲשֶׁ֥ר  בֵּֽרַכְךָ֖   יְהוָ֥ה אֱלֹהֶֽיךָ׃",
+      "kjvText": "thy God hath blessed thee.",
+      "highlightedWord": "hath blessed"
+    },
+    {
+      "reference": "Deuteronomy 14:24",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 24,
+      "hebrewText": "שָׁ֑ם כִּ֥י  יְבָרֶכְךָ֖   יְהוָ֥ה אֱלֹהֶֽיךָ׃",
+      "kjvText": "thy God hath blessed thee:",
+      "highlightedWord": "hath blessed"
+    },
+    {
+      "reference": "Deuteronomy 14:29",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 29,
+      "hebrewText": "וְשָׂבֵ֑עוּ לְמַ֤עַן  יְבָרֶכְךָ֙   יְהוָ֣ה אֱלֹהֶ֔יךָ",
+      "kjvText": "thy God may bless thee in all the work",
+      "highlightedWord": "may bless"
+    },
+    {
+      "reference": "Deuteronomy 15:4",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 4,
+      "hebrewText": "אֶבְי֑וֹן כִּֽי־  בָרֵ֤ךְ   יְבָֽרֶכְךָ֙ יְהוָ֔ה",
+      "kjvText": "among you; for the LORD shall greatly bless",
+      "highlightedWord": "shall greatly"
+    },
+    {
+      "reference": "Deuteronomy 15:4",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 4,
+      "hebrewText": "כִּֽי־ בָרֵ֤ךְ  יְבָֽרֶכְךָ֙   יְהוָ֔ה בָּאָ֕רֶץ",
+      "kjvText": "shall greatly bless thee in the land",
+      "highlightedWord": "bless"
+    },
+    {
+      "reference": "Deuteronomy 15:6",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "יְהוָ֤ה אֱלֹהֶ֙יךָ֙  בֵּֽרַכְךָ֔   כַּאֲשֶׁ֖ר דִּבֶּר־",
+      "kjvText": "thy God blesseth thee, as he promised",
+      "highlightedWord": "blesseth"
+    },
+    {
+      "reference": "Deuteronomy 15:10",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 10,
+      "hebrewText": "הַדָּבָ֣ר הַזֶּ֗ה  יְבָרֶכְךָ֙   יְהוָ֣ה אֱלֹהֶ֔יךָ",
+      "kjvText": "thy God shall bless thee in all thy works,",
+      "highlightedWord": "shall bless"
+    },
+    {
+      "reference": "Deuteronomy 15:14",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 14,
+      "hebrewText": "וּמִיִּקְבֶ֑ךָ אֲשֶׁ֧ר  בֵּרַכְךָ֛   יְהוָ֥ה אֱלֹהֶ֖יךָ",
+      "kjvText": "thy God hath blessed thee thou shalt give",
+      "highlightedWord": "hath blessed"
+    },
+    {
+      "reference": "Deuteronomy 15:18",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 18,
+      "hebrewText": "שֵׁ֣שׁ שָׁנִ֑ים  וּבֵֽרַכְךָ֙   יְהוָ֣ה אֱלֹהֶ֔יךָ",
+      "kjvText": "thy God shall bless thee in all that thou doest.",
+      "highlightedWord": "shall bless"
+    },
+    {
+      "reference": "Deuteronomy 16:10",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 10,
+      "hebrewText": "תִּתֵּ֑ן כַּאֲשֶׁ֥ר  יְבָרֶכְךָ֖   יְהוָ֥ה אֱלֹהֶֽיךָ׃",
+      "kjvText": "thy God hath blessed thee:",
+      "highlightedWord": "hath blessed"
+    },
+    {
+      "reference": "Deuteronomy 16:15",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 15,
+      "hebrewText": "יְהוָ֑ה כִּ֣י  יְבָרֶכְךָ֞   יְהוָ֣ה אֱלֹהֶ֗יךָ",
+      "kjvText": "thy God shall bless thee in all thine increase,",
+      "highlightedWord": "shall bless"
+    },
+    {
+      "reference": "Deuteronomy 21:5",
+      "book": "Deuteronomy",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "אֱלֹהֶ֙יךָ֙ לְשָׁ֣רְת֔וֹ  וּלְבָרֵ֖ךְ   בְּשֵׁ֣ם יְהוָ֑ה",
+      "kjvText": "to minister unto him, and to bless in the name",
+      "highlightedWord": "unto him, and to bless"
+    },
+    {
+      "reference": "Deuteronomy 23:20",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 20,
+      "hebrewText": "תַשִּׁ֑יךְ לְמַ֨עַן  יְבָרֶכְךָ֜   יְהוָ֣ה אֱלֹהֶ֗יךָ",
+      "kjvText": "thy God may bless thee in all that thou settest",
+      "highlightedWord": "may bless"
+    },
+    {
+      "reference": "Deuteronomy 24:13",
+      "book": "Deuteronomy",
+      "chapter": 24,
+      "verse": 13,
+      "hebrewText": "וְשָׁכַ֥ב בְּשַׂלְמָת֖וֹ  וּבֵֽרֲכֶ֑ךָּ   וּלְךָ֙ תִּהְיֶ֣ה",
+      "kjvText": "in his own raiment, and bless thee: and it shall be righteousness",
+      "highlightedWord": "and bless"
+    },
+    {
+      "reference": "Deuteronomy 24:19",
+      "book": "Deuteronomy",
+      "chapter": 24,
+      "verse": 19,
+      "hebrewText": "יִהְיֶ֑ה לְמַ֤עַן  יְבָרֶכְךָ֙   יְהוָ֣ה אֱלֹהֶ֔יךָ",
+      "kjvText": "thy God may bless thee in all the work",
+      "highlightedWord": "may bless"
+    },
+    {
+      "reference": "Deuteronomy 26:15",
+      "book": "Deuteronomy",
+      "chapter": 26,
+      "verse": 15,
+      "hebrewText": "מִן־ הַשָּׁמַ֗יִם  וּבָרֵ֤ךְ   אֶֽת־ עַמְּךָ֙",
+      "kjvText": "from heaven, and bless thy people",
+      "highlightedWord": "and bless"
+    },
+    {
+      "reference": "Deuteronomy 27:12",
+      "book": "Deuteronomy",
+      "chapter": 27,
+      "verse": 12,
+      "hebrewText": "אֵ֠לֶּה יַֽעַמְד֞וּ  לְבָרֵ֤ךְ   אֶת־ הָעָם֙",
+      "kjvText": "Gerizim to bless the people,",
+      "highlightedWord": "to bless"
+    },
+    {
+      "reference": "Deuteronomy 28:3",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 3,
+      "hebrewText": "בָּר֥וּךְ   אַתָּ֖ה בָּעִ֑יר",
+      "kjvText": "Blessed [shalt] thou [be] in the city,",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Deuteronomy 28:3",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 3,
+      "hebrewText": "אַתָּ֖ה בָּעִ֑יר  וּבָר֥וּךְ   אַתָּ֖ה בַּשָּׂדֶֽה׃",
+      "kjvText": "[shalt] thou [be] in the city, and blessed [shalt] thou [be] in the field.",
+      "highlightedWord": "and blessed"
+    },
+    {
+      "reference": "Deuteronomy 28:4",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 4,
+      "hebrewText": "בָּר֧וּךְ   פְּרִֽי־ בִטְנְךָ֛",
+      "kjvText": "Blessed [shall be] the fruit",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Deuteronomy 28:5",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 5,
+      "hebrewText": "בָּר֥וּךְ   טַנְאֲךָ֖ וּמִשְׁאַרְתֶּֽךָ׃",
+      "kjvText": "Blessed [shall be] thy basket",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Deuteronomy 28:6",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 6,
+      "hebrewText": "בָּר֥וּךְ   אַתָּ֖ה בְּבֹאֶ֑ךָ",
+      "kjvText": "Blessed [shalt] thou [be] when thou comest in,",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Deuteronomy 28:6",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 6,
+      "hebrewText": "אַתָּ֖ה בְּבֹאֶ֑ךָ  וּבָר֥וּךְ   אַתָּ֖ה בְּצֵאתֶֽךָ׃",
+      "kjvText": "[shalt] thou [be] when thou comest in, and blessed [shalt] thou [be] when thou goest out.",
+      "highlightedWord": "and blessed"
+    },
+    {
+      "reference": "Deuteronomy 28:8",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 8,
+      "hebrewText": "מִשְׁלַ֣ח יָדֶ֑ךָ  וּבֵ֣רַכְךָ֔   בָּאָ֕רֶץ אֲשֶׁר־",
+      "kjvText": "thine hand unto; and he shall bless thee in the land",
+      "highlightedWord": "unto; and he shall bless"
+    },
+    {
+      "reference": "Deuteronomy 28:12",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 12,
+      "hebrewText": "אַרְצְךָ֙ בְּעִתּ֔וֹ  וּלְבָרֵ֕ךְ   אֵ֖ת כָּל־",
+      "kjvText": "in his season, and to bless all the work",
+      "highlightedWord": "and to bless"
+    },
+    {
+      "reference": "Deuteronomy 29:19",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 19,
+      "hebrewText": "הָֽאָלָ֜ה הַזֹּ֗את  וְהִתְבָּרֵ֨ךְ   בִּלְבָב֤וֹ לֵאמֹר֙",
+      "kjvText": "of this curse, that he bless himself in his heart,",
+      "highlightedWord": "that he bless"
+    },
+    {
+      "reference": "Deuteronomy 30:16",
+      "book": "Deuteronomy",
+      "chapter": 30,
+      "verse": 16,
+      "hebrewText": "וְחָיִ֣יתָ וְרָבִ֔יתָ  וּבֵֽרַכְךָ֙   יְהוָ֣ה אֱלֹהֶ֔יךָ",
+      "kjvText": "thy God shall bless thee in the land",
+      "highlightedWord": "shall bless"
+    },
+    {
+      "reference": "Deuteronomy 33:1",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 1,
+      "hebrewText": "הַבְּרָכָ֗ה אֲשֶׁ֨ר  בֵּרַ֥ךְ   מֹשֶׁ֛ה אִ֥ישׁ",
+      "kjvText": "of God blessed the children",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Deuteronomy 33:11",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 11,
+      "hebrewText": "בָּרֵ֤ךְ   יְהוָה֙ חֵיל֔וֹ",
+      "kjvText": "Bless, LORD, his substance,",
+      "highlightedWord": "Bless,"
+    },
+    {
+      "reference": "Deuteronomy 33:13",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 13,
+      "hebrewText": "וּלְיוֹסֵ֣ף אָמַ֔ר  מְבֹרֶ֥כֶת   יְהֹוָ֖ה אַרְצ֑וֹ",
+      "kjvText": "he said, Blessed of the LORD",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Deuteronomy 33:20",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 20,
+      "hebrewText": "וּלְגָ֣ד אָמַ֔ר  בָּר֖וּךְ   מַרְחִ֣יב גָּ֑ד",
+      "kjvText": "he said, Blessed [be] he that enlargeth",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Deuteronomy 33:24",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 24,
+      "hebrewText": "וּלְאָשֵׁ֣ר אָמַ֔ר  בָּר֥וּךְ   מִבָּנִ֖ים אָשֵׁ֑ר",
+      "kjvText": "[Let] Asher [be] blessed with children;",
+      "highlightedWord": "[be] blessed"
+    },
+    {
+      "reference": "Joshua 8:33",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 33,
+      "hebrewText": "עֶֽבֶד־ יְהוָ֗ה  לְבָרֵ֛ךְ   אֶת־ הָעָ֥ם",
+      "kjvText": "before, that they should bless the people",
+      "highlightedWord": "that they should bless"
+    },
+    {
+      "reference": "Joshua 14:13",
+      "book": "Joshua",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "וַֽיְבָרְכֵ֖הוּ   יְהוֹשֻׁ֑עַ וַיִּתֵּ֧ן",
+      "kjvText": "And Joshua blessed him, and gave",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Joshua 17:14",
+      "book": "Joshua",
+      "chapter": 17,
+      "verse": 14,
+      "hebrewText": "עַד־ כֹּ֖ה  בֵּֽרְכַ֥נִי   יְהוָֽה׃",
+      "kjvText": "the LORD hath blessed me hitherto?",
+      "highlightedWord": "hath blessed"
+    },
+    {
+      "reference": "Joshua 22:6",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "וַֽיְבָרְכֵ֖ם   יְהוֹשֻׁ֑עַ וַֽיְשַׁלְּחֵ֔ם",
+      "kjvText": "So Joshua blessed them, and sent them away:",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Joshua 22:7",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 7,
+      "hebrewText": "אֶל־ אָהֳלֵיהֶ֖ם  וַיְבָרֲכֵֽם׃",
+      "kjvText": "also unto their tents, then he blessed them,",
+      "highlightedWord": "then he blessed"
+    },
+    {
+      "reference": "Joshua 22:33",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 33,
+      "hebrewText": "בְּנֵ֣י יִשְׂרָאֵ֔ל  וַיְבָרֲכ֥וּ   אֱלֹהִ֖ים בְּנֵ֣י",
+      "kjvText": "of Israel blessed God,",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Joshua 24:10",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "לִשְׁמֹ֣עַ לְבִלְעָ֑ם  וַיְבָ֤רֶךְ   בָּרוֹךְ֙ אֶתְכֶ֔ם",
+      "kjvText": "unto Balaam; therefore he blessed you still:",
+      "highlightedWord": "therefore he blessed"
+    },
+    {
+      "reference": "Joshua 24:10",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "לְבִלְעָ֑ם וַיְבָ֤רֶךְ  בָּרוֹךְ֙   אֶתְכֶ֔ם וָאַצִּ֥ל",
+      "kjvText": "therefore he blessed you still: so I delivered",
+      "highlightedWord": "you still:"
+    },
+    {
+      "reference": "Judges 5:2",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "בְּהִתְנַדֵּ֖ב עָ֑ם  בָּרֲכ֖וּ   יְהוָֽה׃",
+      "kjvText": "Praise ye the LORD for the avenging",
+      "highlightedWord": "Praise"
+    },
+    {
+      "reference": "Judges 5:9",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 9,
+      "hebrewText": "הַמִּֽתְנַדְּבִ֖ים בָּעָ֑ם  בָּרֲכ֖וּ   יְהוָֽה׃",
+      "kjvText": "among the people. Bless ye the LORD.",
+      "highlightedWord": "Bless"
+    },
+    {
+      "reference": "Judges 5:24",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 24,
+      "hebrewText": "תְּבֹרַךְ֙   מִנָּשִׁ֔ים יָעֵ֕ל",
+      "kjvText": "Blessed above women shall Jael",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Judges 5:24",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 24,
+      "hebrewText": "מִנָּשִׁ֥ים בָּאֹ֖הֶל  תְּבֹרָֽךְ׃",
+      "kjvText": "the Kenite be, blessed shall she be above women",
+      "highlightedWord": "be, blessed"
+    },
+    {
+      "reference": "Judges 13:24",
+      "book": "Judges",
+      "chapter": 13,
+      "verse": 24,
+      "hebrewText": "וַיִּגְדַּ֣ל הַנַּ֔עַר  וַֽיְבָרְכֵ֖הוּ   יְהוָֽה׃",
+      "kjvText": "grew, and the LORD blessed him.",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Judges 17:2",
+      "book": "Judges",
+      "chapter": 17,
+      "verse": 2,
+      "hebrewText": "וַתֹּ֣אמֶר אִמּ֔וֹ  בָּר֥וּךְ   בְּנִ֖י לַיהוָֽה׃",
+      "kjvText": "said, Blessed [be thou] of the LORD,",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Ruth 2:4",
+      "book": "Ruth",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "וַיֹּ֥אמְרוּ ל֖וֹ  יְבָרֶכְךָ֥   יְהוָֽה׃",
+      "kjvText": "him, The LORD bless thee.",
+      "highlightedWord": "bless"
+    },
+    {
+      "reference": "Ruth 2:19",
+      "book": "Ruth",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "יְהִ֥י מַכִּירֵ֖ךְ  בָּר֑וּךְ   וַתַּגֵּ֣ד לַחֲמוֹתָ֗הּ",
+      "kjvText": "wroughtest thou? blessed be he that did take knowledge",
+      "highlightedWord": "thou? blessed"
+    },
+    {
+      "reference": "Ruth 2:20",
+      "book": "Ruth",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "נָעֳמִ֜י לְכַלָּתָ֗הּ  בָּר֥וּךְ   הוּא֙ לַיהוָ֔ה",
+      "kjvText": "unto her daughter in law, Blessed [be] he of the LORD,",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Ruth 3:10",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "וַיֹּ֗אמֶר  בְּרוּכָ֨ה   אַ֤תְּ לַֽיהוָה֙",
+      "kjvText": "And he said, Blessed [be] thou of the LORD,",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Ruth 4:14",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "אֶֽל־ נָעֳמִ֔י  בָּר֣וּךְ   יְהוָ֔ה אֲ֠שֶׁר",
+      "kjvText": "unto Naomi, Blessed [be] the LORD,",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "1 Samuel 2:20",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "וּבֵרַ֨ךְ   עֵלִ֜י אֶת־",
+      "kjvText": "And Eli blessed Elkanah and his wife,",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "1 Samuel 9:13",
+      "book": "1 Samuel",
+      "chapter": 9,
+      "verse": 13,
+      "hebrewText": "כִּֽי־ הוּא֙  יְבָרֵ֣ךְ   הַזֶּ֔בַח אַחֲרֵי־",
+      "kjvText": "until he come, because he doth bless the sacrifice;",
+      "highlightedWord": "because he doth bless"
+    },
+    {
+      "reference": "1 Samuel 13:10",
+      "book": "1 Samuel",
+      "chapter": 13,
+      "verse": 10,
+      "hebrewText": "שָׁא֛וּל לִקְרָאת֖וֹ  לְבָרֲכֽוֹ׃",
+      "kjvText": "to meet him, that he might salute him.",
+      "highlightedWord": "him, that he might salute"
+    },
+    {
+      "reference": "1 Samuel 15:13",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 13,
+      "hebrewText": "ל֣וֹ שָׁא֗וּל  בָּר֤וּךְ   אַתָּה֙ לַֽיהוָ֔ה",
+      "kjvText": "said unto him, Blessed [be] thou of the LORD:",
+      "highlightedWord": "unto him, Blessed"
+    },
+    {
+      "reference": "1 Samuel 23:21",
+      "book": "1 Samuel",
+      "chapter": 23,
+      "verse": 21,
+      "hebrewText": "וַיֹּ֣אמֶר שָׁא֔וּל  בְּרוּכִ֥ים   אַתֶּ֖ם לַֽיהוָ֑ה",
+      "kjvText": "said, Blessed [be] ye of the LORD;",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "1 Samuel 25:14",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 14,
+      "hebrewText": "מַלְאָכִ֧ים ׀ מֵֽהַמִּדְבָּ֛ר  לְבָרֵ֥ךְ   אֶת־ אֲדֹנֵ֖ינוּ",
+      "kjvText": "out of the wilderness to salute our master;",
+      "highlightedWord": "to salute"
+    },
+    {
+      "reference": "1 Samuel 25:32",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 32,
+      "hebrewText": "דָּוִ֖ד לַאֲבִיגַ֑ל  בָּר֤וּךְ   יְהוָה֙ אֱלֹהֵ֣י",
+      "kjvText": "to Abigail, Blessed [be] the LORD",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "1 Samuel 25:33",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 33,
+      "hebrewText": "וּבָר֥וּךְ   טַעְמֵ֖ךְ וּבְרוּכָ֣ה",
+      "kjvText": "And blessed [be] thy advice,",
+      "highlightedWord": "And blessed"
+    },
+    {
+      "reference": "1 Samuel 25:33",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 33,
+      "hebrewText": "וּבָר֥וּךְ טַעְמֵ֖ךְ  וּבְרוּכָ֣ה   אָ֑תְּ אֲשֶׁ֨ר",
+      "kjvText": "[be] thy advice, and blessed [be] thou, which hast kept",
+      "highlightedWord": "and blessed"
+    },
+    {
+      "reference": "1 Samuel 25:39",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 39,
+      "hebrewText": "נָבָל֒ וַיֹּ֡אמֶר  בָּר֣וּךְ   יְהוָ֡ה אֲשֶׁ֣ר",
+      "kjvText": "he said, Blessed [be] the LORD,",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "1 Samuel 26:25",
+      "book": "1 Samuel",
+      "chapter": 26,
+      "verse": 25,
+      "hebrewText": "אֶל־ דָּוִ֗ד  בָּר֤וּךְ   אַתָּה֙ בְּנִ֣י",
+      "kjvText": "to David, Blessed [be] thou, my son",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "2 Samuel 2:5",
+      "book": "2 Samuel",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "וַיֹּ֣אמֶר אֲלֵיהֶ֗ם  בְּרֻכִ֤ים   אַתֶּם֙ לַֽיהוָ֔ה",
+      "kjvText": "and said unto them, Blessed [be] ye of the LORD,",
+      "highlightedWord": "unto them, Blessed"
+    },
+    {
+      "reference": "2 Samuel 6:11",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "שְׁלֹשָׁ֣ה חֳדָשִׁ֑ים  וַיְבָ֧רֶךְ   יְהוָ֛ה אֶת־",
+      "kjvText": "and the LORD blessed Obededom,",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "2 Samuel 6:12",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "דָּוִד֮ לֵאמֹר֒  בֵּרַ֣ךְ   יְהוָ֗ה אֶת־",
+      "kjvText": "The LORD hath blessed the house",
+      "highlightedWord": "hath blessed"
+    },
+    {
+      "reference": "2 Samuel 6:18",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 18,
+      "hebrewText": "הָעוֹלָ֖ה וְהַשְּׁלָמִ֑ים  וַיְבָ֣רֶךְ   אֶת־ הָעָ֔ם",
+      "kjvText": "and peace offerings, he blessed the people",
+      "highlightedWord": "he blessed"
+    },
+    {
+      "reference": "2 Samuel 6:20",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "וַיָּ֥שָׁב דָּוִ֖ד  לְבָרֵ֣ךְ   אֶת־ בֵּית֑וֹ",
+      "kjvText": "returned to bless his household.",
+      "highlightedWord": "to bless"
+    },
+    {
+      "reference": "2 Samuel 7:29",
+      "book": "2 Samuel",
+      "chapter": 7,
+      "verse": 29,
+      "hebrewText": "וְעַתָּ֗ה הוֹאֵל֙  וּבָרֵךְ֙   אֶת־ בֵּ֣ית",
+      "kjvText": "Therefore now let it please thee to bless the house",
+      "highlightedWord": "thee to bless"
+    },
+    {
+      "reference": "2 Samuel 7:29",
+      "book": "2 Samuel",
+      "chapter": 7,
+      "verse": 29,
+      "hebrewText": "דִּבַּ֔רְתָּ וּמִבִּרְכָ֣תְךָ֔  יְבֹרַ֥ךְ   בֵּֽית־ עַבְדְּךָ֖",
+      "kjvText": "of thy servant be blessed for ever.",
+      "highlightedWord": "be blessed"
+    },
+    {
+      "reference": "2 Samuel 8:10",
+      "book": "2 Samuel",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "ל֨וֹ לְשָׁל֜וֹם  וּֽלְבָרֲכ֗וֹ   עַל֩ אֲשֶׁ֨ר",
+      "kjvText": "to salute him, and to bless him, because he had fought",
+      "highlightedWord": "him, and to bless"
+    },
+    {
+      "reference": "2 Samuel 13:25",
+      "book": "2 Samuel",
+      "chapter": 13,
+      "verse": 25,
+      "hebrewText": "אָבָ֥ה לָלֶ֖כֶת  וַֽיְבָרֲכֵֽהוּ׃",
+      "kjvText": "not go, but blessed him.",
+      "highlightedWord": "but blessed"
+    },
+    {
+      "reference": "2 Samuel 14:22",
+      "book": "2 Samuel",
+      "chapter": 14,
+      "verse": 22,
+      "hebrewText": "אַ֛רְצָה וַיִּשְׁתַּ֖חוּ  וַיְבָ֣רֶךְ   אֶת־ הַמֶּ֑לֶךְ",
+      "kjvText": "and bowed himself, and thanked the king:",
+      "highlightedWord": "himself, and thanked"
+    },
+    {
+      "reference": "2 Samuel 18:28",
+      "book": "2 Samuel",
+      "chapter": 18,
+      "verse": 28,
+      "hebrewText": "ס וַיֹּ֗אמֶר  בָּרוּךְ֙   יְהוָ֣ה אֱלֹהֶ֔יךָ",
+      "kjvText": "and said, Blessed [be] the LORD",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "2 Samuel 19:39",
+      "book": "2 Samuel",
+      "chapter": 19,
+      "verse": 39,
+      "hebrewText": "הַמֶּ֤לֶךְ לְבַרְזִלַּי֙  וַיְבָ֣רֲכֵ֔הוּ   וַיָּ֖שָׁב לִמְקֹמֽוֹ׃",
+      "kjvText": "Barzillai, and blessed him; and he returned",
+      "highlightedWord": "and blessed"
+    },
+    {
+      "reference": "2 Samuel 21:3",
+      "book": "2 Samuel",
+      "chapter": 21,
+      "verse": 3,
+      "hebrewText": "וּבַמָּ֣ה אֲכַפֵּ֔ר  וּבָרְכ֖וּ   אֶת־ נַחֲלַ֥ת",
+      "kjvText": "for you? and wherewith shall I make the atonement, that ye may bless the inheritance",
+      "highlightedWord": "that ye may bless"
+    },
+    {
+      "reference": "2 Samuel 22:47",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 47,
+      "hebrewText": "חַי־ יְהוָ֖ה  וּבָר֣וּךְ   צוּרִ֑י וְיָרֻ֕ם",
+      "kjvText": "liveth; and blessed [be] my rock;",
+      "highlightedWord": "and blessed"
+    },
+    {
+      "reference": "1 Kings 1:47",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 47,
+      "hebrewText": "עַבְדֵ֣י הַמֶּ֗לֶךְ  לְ֠בָרֵךְ   אֶת־ אֲדֹנֵ֜ינוּ",
+      "kjvText": "servants came to bless our lord king",
+      "highlightedWord": "to bless"
+    },
+    {
+      "reference": "1 Kings 1:48",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 48,
+      "hebrewText": "אָמַ֣ר הַמֶּ֑לֶךְ  בָּר֨וּךְ   יְהוָ֜ה אֱלֹהֵ֣י",
+      "kjvText": "the king, Blessed [be] the LORD",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "1 Kings 2:45",
+      "book": "1 Kings",
+      "chapter": 2,
+      "verse": 45,
+      "hebrewText": "וְהַמֶּ֥לֶךְ שְׁלֹמֹ֖ה  בָּר֑וּךְ   וְכִסֵּ֣א דָוִ֗ד",
+      "kjvText": "Solomon [shall be] blessed, and the throne",
+      "highlightedWord": "[shall be] blessed,"
+    },
+    {
+      "reference": "1 Kings 5:7",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "מְאֹ֑ד וַיֹּ֗אמֶר  בָּר֤וּךְ   יְהוָה֙ הַיּ֔וֹם",
+      "kjvText": "and said, Blessed [be] the LORD",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "1 Kings 8:14",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "אֶת־ פָּנָ֔יו  וַיְבָ֕רֶךְ   אֵ֖ת כָּל־",
+      "kjvText": "about, and blessed all the congregation",
+      "highlightedWord": "and blessed"
+    },
+    {
+      "reference": "1 Kings 8:15",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "וַיֹּ֗אמֶר  בָּר֤וּךְ   יְהוָה֙ אֱלֹהֵ֣י",
+      "kjvText": "And he said, Blessed [be] the LORD God",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "1 Kings 8:55",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 55,
+      "hebrewText": "וַֽיַּעְמֹ֕ד  וַיְבָ֕רֶךְ   אֵ֖ת כָּל־",
+      "kjvText": "And he stood, and blessed all the congregation",
+      "highlightedWord": "and blessed"
+    },
+    {
+      "reference": "1 Kings 8:56",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 56,
+      "hebrewText": "בָּר֣וּךְ   יְהוָ֗ה אֲשֶׁ֨ר",
+      "kjvText": "Blessed [be] the LORD, that hath given",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "1 Kings 8:66",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 66,
+      "hebrewText": "אֶת־ הָעָ֔ם  וַֽיְבָרֲכ֖וּ   אֶת־ הַמֶּ֑לֶךְ",
+      "kjvText": "away: and they blessed the king,",
+      "highlightedWord": "and they blessed"
+    },
+    {
+      "reference": "1 Kings 10:9",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "יְהוָ֤ה אֱלֹהֶ֙יךָ֙  בָּר֔וּךְ   אֲשֶׁר֙ חָפֵ֣ץ",
+      "kjvText": "Blessed be the LORD thy God,",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "1 Kings 21:10",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 10,
+      "hebrewText": "וִיעִדֻ֣הוּ לֵאמֹ֔ר  בֵּרַ֥כְתָּ   אֱלֹהִ֖ים וָמֶ֑לֶךְ",
+      "kjvText": "against him, saying, Thou didst blaspheme God",
+      "highlightedWord": "Thou didst blaspheme"
+    },
+    {
+      "reference": "1 Kings 21:13",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 13,
+      "hebrewText": "הָעָם֙ לֵאמֹ֔ר  בֵּרַ֥ךְ   נָב֛וֹת אֱלֹהִ֖ים",
+      "kjvText": "Naboth did blaspheme God",
+      "highlightedWord": "did blaspheme"
+    },
+    {
+      "reference": "2 Kings 4:29",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 29,
+      "hebrewText": "אִישׁ֙ לֹ֣א  תְבָרְכֶ֔נּוּ   וְכִֽי־ יְבָרֶכְךָ֥",
+      "kjvText": "any man, salute him not; and if any",
+      "highlightedWord": "salute"
+    },
+    {
+      "reference": "2 Kings 4:29",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 29,
+      "hebrewText": "תְבָרְכֶ֔נּוּ וְכִֽי־  יְבָרֶכְךָ֥   אִ֖ישׁ לֹ֣א",
+      "kjvText": "him not; and if any salute thee, answer him not again:",
+      "highlightedWord": "salute"
+    },
+    {
+      "reference": "2 Kings 10:15",
+      "book": "2 Kings",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "רֵכָ֨ב לִקְרָאת֜וֹ  וַֽיְבָרְכֵ֗הוּ   וַיֹּ֨אמֶר אֵלָ֜יו",
+      "kjvText": "[coming] to meet him: and he saluted him, and said",
+      "highlightedWord": "him: and he saluted"
+    },
+    {
+      "reference": "1 Chronicles 4:10",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "לֵאמֹ֗ר אִם־  בָּרֵ֨ךְ   תְּבָרֲכֵ֜נִי וְהִרְבִּ֤יתָ",
+      "kjvText": "Oh that thou wouldest bless me indeed,",
+      "highlightedWord": "thou wouldest bless"
+    },
+    {
+      "reference": "1 Chronicles 4:10",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "אִם־ בָּרֵ֨ךְ  תְּבָרֲכֵ֜נִי   וְהִרְבִּ֤יתָ אֶת־",
+      "kjvText": "thou wouldest bless me indeed, and enlarge",
+      "highlightedWord": "me indeed,"
+    },
+    {
+      "reference": "1 Chronicles 13:14",
+      "book": "1 Chronicles",
+      "chapter": 13,
+      "verse": 14,
+      "hebrewText": "שְׁלֹשָׁ֣ה חֳדָשִׁ֑ים  וַיְבָ֧רֶךְ   יְהוָ֛ה אֶת־",
+      "kjvText": "And the LORD blessed the house",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "1 Chronicles 16:2",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 2,
+      "hebrewText": "הָעֹלָ֖ה וְהַשְּׁלָמִ֑ים  וַיְבָ֥רֶךְ   אֶת־ הָעָ֖ם",
+      "kjvText": "and the peace offerings, he blessed the people",
+      "highlightedWord": "he blessed"
+    },
+    {
+      "reference": "1 Chronicles 16:36",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 36,
+      "hebrewText": "בָּר֤וּךְ   יְהוָה֙ אֱלֹהֵ֣י",
+      "kjvText": "Blessed [be] the LORD God",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "1 Chronicles 16:43",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 43,
+      "hebrewText": "וַיִּסֹּ֥ב דָּוִ֖יד  לְבָרֵ֥ךְ   אֶת־ בֵּיתֽוֹ׃",
+      "kjvText": "and David returned to bless his house.",
+      "highlightedWord": "to bless"
+    },
+    {
+      "reference": "1 Chronicles 17:27",
+      "book": "1 Chronicles",
+      "chapter": 17,
+      "verse": 27,
+      "hebrewText": "וְעַתָּ֗ה הוֹאַ֙לְתָּ֙  לְבָרֵךְ֙   אֶת־ בֵּ֣ית",
+      "kjvText": "Now therefore let it please thee to bless the house",
+      "highlightedWord": "thee to bless"
+    },
+    {
+      "reference": "1 Chronicles 17:27",
+      "book": "1 Chronicles",
+      "chapter": 17,
+      "verse": 27,
+      "hebrewText": "אַתָּ֤ה יְהוָה֙  בֵּרַ֔כְתָּ   וּמְבֹרָ֖ךְ לְעוֹלָֽם׃",
+      "kjvText": "thee for ever: for thou blessest, O LORD,",
+      "highlightedWord": "for thou blessest,"
+    },
+    {
+      "reference": "1 Chronicles 17:27",
+      "book": "1 Chronicles",
+      "chapter": 17,
+      "verse": 27,
+      "hebrewText": "יְהוָה֙ בֵּרַ֔כְתָּ  וּמְבֹרָ֖ךְ   לְעוֹלָֽם׃ פ",
+      "kjvText": "O LORD, and [it shall be] blessed for ever.",
+      "highlightedWord": "and [it shall be] blessed"
+    },
+    {
+      "reference": "1 Chronicles 18:10",
+      "book": "1 Chronicles",
+      "chapter": 18,
+      "verse": 10,
+      "hebrewText": "ק) לְשָׁל֜וֹם  וּֽלְבָרֲכ֗וֹ   עַל֩ אֲשֶׁ֨ר",
+      "kjvText": "of his welfare, and to congratulate him, because he had fought",
+      "highlightedWord": "and to congratulate"
+    },
+    {
+      "reference": "1 Chronicles 23:13",
+      "book": "1 Chronicles",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "יְהוָ֧ה לְשָׁרְת֛וֹ  וּלְבָרֵ֥ךְ   בִּשְׁמ֖וֹ עַד־",
+      "kjvText": "to minister unto him, and to bless in his name",
+      "highlightedWord": "unto him, and to bless"
+    },
+    {
+      "reference": "1 Chronicles 26:5",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 5,
+      "hebrewText": "הַשְּׁמִינִ֑י כִּ֥י  בֵרֲכ֖וֹ   אֱלֹהִֽים׃ פ",
+      "kjvText": "the eighth: for God blessed him.",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "1 Chronicles 29:10",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 10,
+      "hebrewText": "וַיְבָ֤רֶךְ   דָּוִיד֙ אֶת־",
+      "kjvText": "Wherefore David blessed the LORD",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "1 Chronicles 29:10",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 10,
+      "hebrewText": "וַיֹּ֣אמֶר דָּוִ֗יד  בָּר֨וּךְ   אַתָּ֤ה יְהוָה֙",
+      "kjvText": "said, Blessed [be] thou, LORD",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "1 Chronicles 29:20",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 20,
+      "hebrewText": "לְכָל־ הַקָּהָ֔ל  בָּֽרְכוּ־   נָ֖א אֶת־",
+      "kjvText": "to all the congregation, Now bless the LORD",
+      "highlightedWord": "Now bless"
+    },
+    {
+      "reference": "1 Chronicles 29:20",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 20,
+      "hebrewText": "יְהוָ֣ה אֱלֹהֵיכֶ֑ם  וַיְבָרֲכ֣וּ   כָֽל־ הַקָּהָ֗ל",
+      "kjvText": "And all the congregation blessed the LORD",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "2 Chronicles 2:12",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "וַיֹּאמֶר֮ חוּרָם֒  בָּר֤וּךְ   יְהוָה֙ אֱלֹהֵ֣י",
+      "kjvText": "said moreover, Blessed [be] the LORD",
+      "highlightedWord": "moreover, Blessed"
+    },
+    {
+      "reference": "2 Chronicles 6:3",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "אֶת־ פָּנָ֔יו  וַיְבָ֕רֶךְ   אֵ֖ת כָּל־",
+      "kjvText": "his face, and blessed the whole congregation",
+      "highlightedWord": "and blessed"
+    },
+    {
+      "reference": "2 Chronicles 6:4",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "וַיֹּ֗אמֶר  בָּר֤וּךְ   יְהוָה֙ אֱלֹהֵ֣י",
+      "kjvText": "And he said, Blessed [be] the LORD God",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "2 Chronicles 6:13",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "וַיַּעֲמֹ֣ד עָלָ֗יו  וַיִּבְרַ֤ךְ   עַל־ בִּרְכָּיו֙",
+      "kjvText": "and upon it he stood, and kneeled down upon his knees",
+      "highlightedWord": "and kneeled down"
+    },
+    {
+      "reference": "2 Chronicles 9:8",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "יְהוָ֤ה אֱלֹהֶ֙יךָ֙  בָּר֔וּךְ   אֲשֶׁ֣ר ׀ חָפֵ֣ץ",
+      "kjvText": "Blessed be the LORD thy God,",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "2 Chronicles 20:26",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 26,
+      "hebrewText": "כִּי־ שָׁ֖ם  בֵּרֲכ֣וּ   אֶת־ יְהוָ֑ה",
+      "kjvText": "of Berachah; for there they blessed the LORD:",
+      "highlightedWord": "for there they blessed"
+    },
+    {
+      "reference": "2 Chronicles 30:27",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 27,
+      "hebrewText": "הַכֹּהֲנִ֤ים הַלְוִיִּם֙  וַיְבָרֲכ֣וּ   אֶת־ הָעָ֔ם",
+      "kjvText": "arose and blessed the people:",
+      "highlightedWord": "and blessed"
+    },
+    {
+      "reference": "2 Chronicles 31:8",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 8,
+      "hebrewText": "אֶת־ הָעֲרֵמ֑וֹת  וַֽיְבָרֲכוּ֙   אֶת־ יְהוָ֔ה",
+      "kjvText": "the heaps, they blessed the LORD,",
+      "highlightedWord": "they blessed"
+    },
+    {
+      "reference": "2 Chronicles 31:10",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 10,
+      "hebrewText": "כִּ֤י יְהוָה֙  בֵּרַ֣ךְ   אֶת־ עַמּ֔וֹ",
+      "kjvText": "for the LORD hath blessed his people;",
+      "highlightedWord": "hath blessed"
+    },
+    {
+      "reference": "Ezra 7:27",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 27,
+      "hebrewText": "בָּר֥וּךְ   יְהוָ֖ה אֱלֹהֵ֣י",
+      "kjvText": "Blessed [be] the LORD God",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Nehemiah 8:6",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "וַיְבָ֣רֶךְ   עֶזְרָ֔א אֶת־",
+      "kjvText": "And Ezra blessed the LORD, the great",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Nehemiah 9:5",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "פְתַֽחְיָ֔ה ק֗וּמוּ  בָּרֲכוּ֙   אֶת־ יְהוָ֣ה",
+      "kjvText": "Stand up [and] bless the LORD",
+      "highlightedWord": "[and] bless"
+    },
+    {
+      "reference": "Nehemiah 9:5",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "עַד־ הָעוֹלָ֑ם  וִיבָֽרְכוּ֙   שֵׁ֣ם כְּבוֹדֶ֔ךָ",
+      "kjvText": "and ever: and blessed be thy glorious",
+      "highlightedWord": "and blessed"
+    },
+    {
+      "reference": "Nehemiah 11:2",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 2,
+      "hebrewText": "וַֽיְבָרֲכ֖וּ   הָעָ֑ם לְכֹל֙",
+      "kjvText": "And the people blessed all the men,",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Job 1:5",
+      "book": "Job",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "חָטְא֣וּ בָנַ֔י  וּבֵרֲכ֥וּ   אֱלֹהִ֖ים בִּלְבָבָ֑ם",
+      "kjvText": "have sinned, and cursed God",
+      "highlightedWord": "and cursed"
+    },
+    {
+      "reference": "Job 1:10",
+      "book": "Job",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "מַעֲשֵׂ֤ה יָדָיו֙  בֵּרַ֔כְתָּ   וּמִקְנֵ֖הוּ פָּרַ֥ץ",
+      "kjvText": "and about all that he hath on every side? thou hast blessed the work",
+      "highlightedWord": "thou hast blessed"
+    },
+    {
+      "reference": "Job 1:11",
+      "book": "Job",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "עַל־ פָּנֶ֖יךָ  יְבָרֲכֶֽךָּ׃",
+      "kjvText": "now, and touch all that he hath, and he will curse thee to thy face.",
+      "highlightedWord": "all that he hath, and he will curse"
+    },
+    {
+      "reference": "Job 1:21",
+      "book": "Job",
+      "chapter": 1,
+      "verse": 21,
+      "hebrewText": "שֵׁ֥ם יְהוָ֖ה  מְבֹרָֽךְ׃",
+      "kjvText": "hath taken away; blessed be the name",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Job 2:5",
+      "book": "Job",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "אֶל־ פָּנֶ֖יךָ  יְבָרֲכֶֽךָּ׃",
+      "kjvText": "and his flesh, and he will curse thee to thy face.",
+      "highlightedWord": "and he will curse"
+    },
+    {
+      "reference": "Job 2:9",
+      "book": "Job",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "מַחֲזִ֣יק בְּתֻמָּתֶ֑ךָ  בָּרֵ֥ךְ   אֱלֹהִ֖ים וָמֻֽת׃",
+      "kjvText": "thine integrity? curse God,",
+      "highlightedWord": "curse"
+    },
+    {
+      "reference": "Job 31:20",
+      "book": "Job",
+      "chapter": 31,
+      "verse": 20,
+      "hebrewText": "אִם־ לֹ֣א  בֵרֲכ֣וּנִי   [חֲלָצֹו כ]",
+      "kjvText": "If his loins have not blessed me, and [if] he were [not] warmed",
+      "highlightedWord": "have not blessed"
+    },
+    {
+      "reference": "Job 42:12",
+      "book": "Job",
+      "chapter": 42,
+      "verse": 12,
+      "hebrewText": "וַֽיהוָ֗ה  בֵּרַ֛ךְ   אֶת־ אַחֲרִ֥ית",
+      "kjvText": "So the LORD blessed the latter end",
+      "highlightedWord": "blessed"
+    },
+    {
+      "reference": "Psalm 5:12",
+      "book": "Psalm",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "כִּֽי־ אַתָּה֮  תְּבָרֵ֪ךְ   צַ֫דִּ֥יק יְהוָ֑ה",
+      "kjvText": "For thou, LORD, wilt bless the righteous;",
+      "highlightedWord": "wilt bless"
+    },
+    {
+      "reference": "Psalm 10:3",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "נַפְשׁ֑וֹ וּבֹצֵ֥עַ  בֵּ֝רֵ֗ךְ   נִ֘אֵ֥ץ ׀ יְהוָֽה׃",
+      "kjvText": "desire, and blesseth the covetous,",
+      "highlightedWord": "and blesseth"
+    },
+    {
+      "reference": "Psalm 16:7",
+      "book": "Psalm",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "אֲבָרֵ֗ךְ   אֶת־ יְ֭הוָה",
+      "kjvText": "I will bless the LORD,",
+      "highlightedWord": "I will bless"
+    },
+    {
+      "reference": "Psalm 18:46",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 46,
+      "hebrewText": "חַי־ יְ֭הוָה  וּבָר֣וּךְ   צוּרִ֑י וְ֝יָר֗וּם",
+      "kjvText": "liveth; and blessed [be] my rock;",
+      "highlightedWord": "and blessed"
+    },
+    {
+      "reference": "Psalm 26:12",
+      "book": "Psalm",
+      "chapter": 26,
+      "verse": 12,
+      "hebrewText": "בְמִישׁ֑וֹר בְּ֝מַקְהֵלִ֗ים  אֲבָרֵ֥ךְ   יְהוָֽה׃",
+      "kjvText": "in the congregations will I bless the LORD.",
+      "highlightedWord": "will I bless"
+    },
+    {
+      "reference": "Psalm 28:6",
+      "book": "Psalm",
+      "chapter": 28,
+      "verse": 6,
+      "hebrewText": "בָּר֥וּךְ   יְהוָ֑ה כִּי־",
+      "kjvText": "Blessed [be] the LORD,",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Psalm 28:9",
+      "book": "Psalm",
+      "chapter": 28,
+      "verse": 9,
+      "hebrewText": "אֶת־ עַמֶּ֗ךָ  וּבָרֵ֥ךְ   אֶת־ נַחֲלָתֶ֑ךָ",
+      "kjvText": "thy people, and bless thine inheritance:",
+      "highlightedWord": "and bless"
+    },
+    {
+      "reference": "Psalm 29:11",
+      "book": "Psalm",
+      "chapter": 29,
+      "verse": 11,
+      "hebrewText": "יִתֵּ֑ן יְהוָ֓ה ׀  יְבָרֵ֖ךְ   אֶת־ עַמּ֣וֹ",
+      "kjvText": "the LORD will bless his people",
+      "highlightedWord": "will bless"
+    },
+    {
+      "reference": "Psalm 31:21",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 21,
+      "hebrewText": "בָּר֥וּךְ   יְהוָ֑ה כִּ֥י",
+      "kjvText": "Blessed [be] the LORD:",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Psalm 34:1",
+      "book": "Psalm",
+      "chapter": 34,
+      "verse": 1,
+      "hebrewText": "וַֽ֝יְגָרֲשֵׁ֗הוּ וַיֵּלַֽךְ׃  אֲבָרֲכָ֣ה   אֶת־ יְהוָ֣ה",
+      "kjvText": "I will bless the LORD at all times:",
+      "highlightedWord": "I will bless"
+    },
+    {
+      "reference": "Psalm 37:22",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 22,
+      "hebrewText": "כִּ֣י  מְ֭בֹרָכָיו   יִ֣ירְשׁוּ אָ֑רֶץ",
+      "kjvText": "For [such as be] blessed of him shall inherit",
+      "highlightedWord": "For [such as be] blessed"
+    },
+    {
+      "reference": "Psalm 41:13",
+      "book": "Psalm",
+      "chapter": 41,
+      "verse": 13,
+      "hebrewText": "בָּ֘ר֤וּךְ   יְהוָ֨ה ׀ אֱלֹ֘הֵ֤י",
+      "kjvText": "Blessed [be] the LORD God",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Psalm 45:2",
+      "book": "Psalm",
+      "chapter": 45,
+      "verse": 2,
+      "hebrewText": "עַל־ כֵּ֤ן  בֵּֽרַכְךָ֖   אֱלֹהִ֣ים לְעוֹלָֽם׃",
+      "kjvText": "therefore God hath blessed thee for ever.",
+      "highlightedWord": "hath blessed"
+    },
+    {
+      "reference": "Psalm 49:18",
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 18,
+      "hebrewText": "נַ֭פְשׁוֹ בְּחַיָּ֣יו  יְבָרֵ֑ךְ   וְ֝יוֹדֻ֗ךָ כִּי־",
+      "kjvText": "Though while he lived he blessed his soul:",
+      "highlightedWord": "he blessed"
+    },
+    {
+      "reference": "Psalm 62:4",
+      "book": "Psalm",
+      "chapter": 62,
+      "verse": 4,
+      "hebrewText": "כָ֫זָ֥ב בְּפִ֥יו  יְבָרֵ֑כוּ   וּ֝בְקִרְבָּ֗ם יְקַלְלוּ־",
+      "kjvText": "in lies: they bless with their mouth,",
+      "highlightedWord": "they bless"
+    },
+    {
+      "reference": "Psalm 63:4",
+      "book": "Psalm",
+      "chapter": 63,
+      "verse": 4,
+      "hebrewText": "כֵּ֣ן  אֲבָרֶכְךָ֣   בְחַיָּ֑י בְּ֝שִׁמְךָ",
+      "kjvText": "Thus will I bless thee while I live:",
+      "highlightedWord": "Thus will I bless"
+    },
+    {
+      "reference": "Psalm 65:10",
+      "book": "Psalm",
+      "chapter": 65,
+      "verse": 10,
+      "hebrewText": "תְּ֝מֹגְגֶ֗נָּה צִמְחָ֥הּ  תְּבָרֵֽךְ׃",
+      "kjvText": "with showers: thou blessest the springing",
+      "highlightedWord": "thou blessest"
+    },
+    {
+      "reference": "Psalm 66:8",
+      "book": "Psalm",
+      "chapter": 66,
+      "verse": 8,
+      "hebrewText": "בָּרְכ֖וּ   עַמִּ֥ים ׀ אֱלֹהֵ֑ינוּ",
+      "kjvText": "O bless our God, ye people,",
+      "highlightedWord": "O bless"
+    },
+    {
+      "reference": "Psalm 66:20",
+      "book": "Psalm",
+      "chapter": 66,
+      "verse": 20,
+      "hebrewText": "בָּר֥וּךְ   אֱלֹהִ֑ים אֲשֶׁ֥ר",
+      "kjvText": "Blessed [be] God,",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Psalm 67:1",
+      "book": "Psalm",
+      "chapter": 67,
+      "verse": 1,
+      "hebrewText": "אֱלֹהִ֗ים יְחָנֵּ֥נוּ  וִֽיבָרְכֵ֑נוּ   יָ֤אֵ֥ר פָּנָ֖יו",
+      "kjvText": "be merciful unto us, and bless us; [and] cause his face",
+      "highlightedWord": "unto us, and bless"
+    },
+    {
+      "reference": "Psalm 67:6",
+      "book": "Psalm",
+      "chapter": 67,
+      "verse": 6,
+      "hebrewText": "נָתְנָ֣ה יְבוּלָ֑הּ  יְ֝בָרְכֵ֗נוּ   אֱלֹהִ֥ים אֱלֹהֵֽינוּ׃",
+      "kjvText": "[even] our own God, shall bless us.",
+      "highlightedWord": "shall bless"
+    },
+    {
+      "reference": "Psalm 67:7",
+      "book": "Psalm",
+      "chapter": 67,
+      "verse": 7,
+      "hebrewText": "יְבָרְכֵ֥נוּ   אֱלֹהִ֑ים וְיִֽירְא֥וּ",
+      "kjvText": "God shall bless us; and all the ends",
+      "highlightedWord": "shall bless"
+    },
+    {
+      "reference": "Psalm 68:19",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 19,
+      "hebrewText": "בָּ֤ר֣וּךְ   אֲדֹנָי֮ י֤וֹם ׀",
+      "kjvText": "Blessed [be] the Lord, [who] daily",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Psalm 68:26",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 26,
+      "hebrewText": "בְּֽ֭מַקְהֵלוֹת  בָּרְכ֣וּ   אֱלֹהִ֑ים יְ֝הוָ֗ה",
+      "kjvText": "Bless ye God in the congregations,",
+      "highlightedWord": "Bless"
+    },
+    {
+      "reference": "Psalm 68:35",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 35,
+      "hebrewText": "וְתַעֲצֻמ֥וֹת לָעָ֗ם  בָּר֥וּךְ   אֱלֹהִֽים׃",
+      "kjvText": "unto [his] people. Blessed [be] God.",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Psalm 72:15",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 15,
+      "hebrewText": "כָּל־ הַ֝יּ֗וֹם  יְבָרֲכֶֽנְהֽוּ׃",
+      "kjvText": "[and] daily shall he be praised.",
+      "highlightedWord": "shall he be praised."
+    },
+    {
+      "reference": "Psalm 72:17",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 17,
+      "hebrewText": "ק) שְׁ֫מ֥וֹ  וְיִתְבָּ֥רְכוּ   ב֑וֹ כָּל־",
+      "kjvText": "the sun: and [men] shall be blessed in him: all nations",
+      "highlightedWord": "and [men] shall be blessed"
+    },
+    {
+      "reference": "Psalm 72:18",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 18,
+      "hebrewText": "בָּר֤וּךְ ׀   יְהוָ֣ה אֱ֭לֹהִים",
+      "kjvText": "Blessed [be] the LORD God,",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Psalm 72:19",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 19,
+      "hebrewText": "וּבָר֤וּךְ ׀   שֵׁ֥ם כְּבוֹד֗וֹ",
+      "kjvText": "And blessed [be] his glorious name",
+      "highlightedWord": "And blessed"
+    },
+    {
+      "reference": "Psalm 89:52",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 52,
+      "hebrewText": "בָּר֖וּךְ   יְהוָ֥ה לְ֝עוֹלָ֗ם",
+      "kjvText": "Blessed [be] the LORD for evermore.",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Psalm 95:6",
+      "book": "Psalm",
+      "chapter": 95,
+      "verse": 6,
+      "hebrewText": "נִשְׁתַּחֲוֶ֣ה וְנִכְרָ֑עָה  נִ֝בְרְכָ֗ה   לִֽפְנֵי־ יְהוָ֥ה",
+      "kjvText": "and bow down: let us kneel before",
+      "highlightedWord": "let us kneel"
+    },
+    {
+      "reference": "Psalm 96:2",
+      "book": "Psalm",
+      "chapter": 96,
+      "verse": 2,
+      "hebrewText": "שִׁ֣ירוּ לַ֭יהוָה  בָּרֲכ֣וּ   שְׁמ֑וֹ בַּשְּׂר֥וּ",
+      "kjvText": "unto the LORD, bless his name;",
+      "highlightedWord": "bless"
+    },
+    {
+      "reference": "Psalm 100:4",
+      "book": "Psalm",
+      "chapter": 100,
+      "verse": 4,
+      "hebrewText": "הֽוֹדוּ־ ל֝֗וֹ  בָּרֲכ֥וּ   שְׁמֽוֹ׃",
+      "kjvText": "be thankful unto him, [and] bless his name.",
+      "highlightedWord": "unto him, [and] bless"
+    },
+    {
+      "reference": "Psalm 103:1",
+      "book": "Psalm",
+      "chapter": 103,
+      "verse": 1,
+      "hebrewText": "לְדָוִ֨ד ׀  בָּרֲכִ֣י   נַ֭פְשִׁי אֶת־",
+      "kjvText": "Bless the LORD, O my soul:",
+      "highlightedWord": "Bless"
+    },
+    {
+      "reference": "Psalm 103:2",
+      "book": "Psalm",
+      "chapter": 103,
+      "verse": 2,
+      "hebrewText": "בָּרֲכִ֣י   נַ֭פְשִׁי אֶת־",
+      "kjvText": "Bless the LORD, O my soul,",
+      "highlightedWord": "Bless"
+    },
+    {
+      "reference": "Psalm 103:20",
+      "book": "Psalm",
+      "chapter": 103,
+      "verse": 20,
+      "hebrewText": "בָּרֲכ֥וּ   יְהוָ֗ה מַלְאָ֫כָ֥יו",
+      "kjvText": "Bless the LORD, ye his angels,",
+      "highlightedWord": "Bless"
+    },
+    {
+      "reference": "Psalm 103:21",
+      "book": "Psalm",
+      "chapter": 103,
+      "verse": 21,
+      "hebrewText": "בָּרֲכ֣וּ   יְ֭הוָה כָּל־",
+      "kjvText": "Bless ye the LORD, all [ye] his hosts;",
+      "highlightedWord": "Bless"
+    },
+    {
+      "reference": "Psalm 103:22",
+      "book": "Psalm",
+      "chapter": 103,
+      "verse": 22,
+      "hebrewText": "בָּרֲכ֤וּ   יְהוָ֨ה ׀ כָּֽל־",
+      "kjvText": "Bless the LORD, all his works",
+      "highlightedWord": "Bless"
+    },
+    {
+      "reference": "Psalm 103:22",
+      "book": "Psalm",
+      "chapter": 103,
+      "verse": 22,
+      "hebrewText": "מְקֹמ֥וֹת מֶמְשַׁלְתּ֑וֹ  בָּרֲכִ֥י   נַ֝פְשִׁ֗י אֶת־",
+      "kjvText": "of his dominion: bless the LORD,",
+      "highlightedWord": "bless"
+    },
+    {
+      "reference": "Psalm 104:1",
+      "book": "Psalm",
+      "chapter": 104,
+      "verse": 1,
+      "hebrewText": "בָּרֲכִ֥י   נַפְשִׁ֗י אֶת־",
+      "kjvText": "Bless the LORD, O my soul.",
+      "highlightedWord": "Bless"
+    },
+    {
+      "reference": "Psalm 104:35",
+      "book": "Psalm",
+      "chapter": 104,
+      "verse": 35,
+      "hebrewText": "ע֤וֹד אֵינָ֗ם  בָּרֲכִ֣י   נַ֭פְשִׁי אֶת־",
+      "kjvText": "and let the wicked be no more. Bless thou the LORD,",
+      "highlightedWord": "be no more. Bless"
+    },
+    {
+      "reference": "Psalm 106:48",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 48,
+      "hebrewText": "בָּר֤וּךְ־   יְהוָ֨ה אֱלֹהֵ֪י",
+      "kjvText": "Blessed [be] the LORD God",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Psalm 107:38",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 38,
+      "hebrewText": "וַיְבָרֲכֵ֣ם   וַיִּרְבּ֣וּ מְאֹ֑ד",
+      "kjvText": "He blesseth them also, so that they are multiplied",
+      "highlightedWord": "He blesseth"
+    },
+    {
+      "reference": "Psalm 109:28",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 28,
+      "hebrewText": "הֵמָּה֮ וְאַתָּ֪ה  תְבָ֫רֵ֥ךְ   קָ֤מוּ ׀ וַיֵּבֹ֗שׁוּ",
+      "kjvText": "Let them curse, but bless thou: when they arise,",
+      "highlightedWord": "but bless"
+    },
+    {
+      "reference": "Psalm 112:2",
+      "book": "Psalm",
+      "chapter": 112,
+      "verse": 2,
+      "hebrewText": "דּ֭וֹר יְשָׁרִ֣ים  יְבֹרָֽךְ׃",
+      "kjvText": "of the upright shall be blessed.",
+      "highlightedWord": "shall be blessed."
+    },
+    {
+      "reference": "Psalm 113:2",
+      "book": "Psalm",
+      "chapter": 113,
+      "verse": 2,
+      "hebrewText": "שֵׁ֣ם יְהוָ֣ה  מְבֹרָ֑ךְ   מֵֽ֝עַתָּ֗ה וְעַד־",
+      "kjvText": "Blessed be the name of the LORD",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Psalm 115:12",
+      "book": "Psalm",
+      "chapter": 115,
+      "verse": 12,
+      "hebrewText": "יְהוָה֮ זְכָרָ֪נוּ  יְבָ֫רֵ֥ךְ   יְ֭בָרֵךְ אֶת־",
+      "kjvText": "hath been mindful of us: he will bless [us]; he will bless",
+      "highlightedWord": "of us: he will bless"
+    },
+    {
+      "reference": "Psalm 115:12",
+      "book": "Psalm",
+      "chapter": 115,
+      "verse": 12,
+      "hebrewText": "זְכָרָ֪נוּ יְבָ֫רֵ֥ךְ  יְ֭בָרֵךְ   אֶת־ בֵּ֣ית",
+      "kjvText": "of us: he will bless [us]; he will bless the house",
+      "highlightedWord": "[us]; he will bless"
+    },
+    {
+      "reference": "Psalm 115:12",
+      "book": "Psalm",
+      "chapter": 115,
+      "verse": 12,
+      "hebrewText": "בֵּ֣ית יִשְׂרָאֵ֑ל  יְ֝בָרֵ֗ךְ   אֶת־ בֵּ֥ית",
+      "kjvText": "of Israel; he will bless the house",
+      "highlightedWord": "he will bless"
+    },
+    {
+      "reference": "Psalm 115:13",
+      "book": "Psalm",
+      "chapter": 115,
+      "verse": 13,
+      "hebrewText": "יְ֭בָרֵךְ   יִרְאֵ֣י יְהוָ֑ה",
+      "kjvText": "He will bless them that fear the LORD,",
+      "highlightedWord": "He will bless"
+    },
+    {
+      "reference": "Psalm 115:15",
+      "book": "Psalm",
+      "chapter": 115,
+      "verse": 15,
+      "hebrewText": "בְּרוּכִ֣ים   אַ֭תֶּם לַיהוָ֑ה",
+      "kjvText": "Ye [are] blessed of the LORD",
+      "highlightedWord": "Ye [are] blessed"
+    },
+    {
+      "reference": "Psalm 115:18",
+      "book": "Psalm",
+      "chapter": 115,
+      "verse": 18,
+      "hebrewText": "וַאֲנַ֤חְנוּ ׀  נְבָ֘רֵ֤ךְ   יָ֗הּ מֵֽעַתָּ֥ה",
+      "kjvText": "But we will bless the LORD",
+      "highlightedWord": "But we will bless"
+    },
+    {
+      "reference": "Psalm 118:26",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 26,
+      "hebrewText": "בָּר֣וּךְ   הַ֭בָּא בְּשֵׁ֣ם",
+      "kjvText": "Blessed [be] he that cometh",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Psalm 118:26",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 26,
+      "hebrewText": "בְּשֵׁ֣ם יְהוָ֑ה  בֵּ֝רַֽכְנוּכֶ֗ם   מִבֵּ֥ית יְהוָֽה׃",
+      "kjvText": "of the LORD: we have blessed you out of the house",
+      "highlightedWord": "we have blessed"
+    },
+    {
+      "reference": "Psalm 119:12",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 12,
+      "hebrewText": "בָּר֖וּךְ   אַתָּ֥ה יְהוָ֗ה",
+      "kjvText": "Blessed [art] thou, O LORD: teach",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Psalm 124:6",
+      "book": "Psalm",
+      "chapter": 124,
+      "verse": 6,
+      "hebrewText": "בָּר֥וּךְ   יְהוָ֑ה שֶׁלֹּ֥א",
+      "kjvText": "Blessed [be] the LORD,",
+      "highlightedWord": "Blessed"
+    },
+    {
+      "reference": "Psalm 128:4",
+      "book": "Psalm",
+      "chapter": 128,
+      "verse": 4,
+      "hebrewText": "כִי־ כֵ֭ן  יְבֹ֥רַךְ   גָּ֗בֶר יְרֵ֣א",
+      "kjvText": "Behold, that thus shall the man be blessed that feareth",
+      "highlightedWord": "be blessed"
+    },
+    {
+      "reference": "Psalm 128:5",
+      "book": "Psalm",
+      "chapter": 128,
+      "verse": 5,
+      "hebrewText": "יְבָרֶכְךָ֥   יְהוָ֗ה מִצִּ֫יּ֥וֹן",
+      "kjvText": "The LORD shall bless thee out of Zion:",
+      "highlightedWord": "shall bless"
+    },
+    {
+      "reference": "Psalm 129:8",
+      "book": "Psalm",
+      "chapter": 129,
+      "verse": 8,
+      "hebrewText": "יְהוָ֥ה אֲלֵיכֶ֑ם  בֵּרַ֥כְנוּ   אֶ֝תְכֶ֗ם בְּשֵׁ֣ם",
+      "kjvText": "of the LORD [be] upon you: we bless you in the name",
+      "highlightedWord": "[be] upon you: we bless"
+    },
+    {
+      "reference": "Psalm 132:15",
+      "book": "Psalm",
+      "chapter": 132,
+      "verse": 15,
+      "hebrewText": "צֵ֭ידָהּ  בָּרֵ֣ךְ   אֲבָרֵ֑ךְ אֶ֝בְיוֹנֶ֗יהָ",
+      "kjvText": "I will abundantly bless her provision:",
+      "highlightedWord": "I will abundantly"
+    },
+    {
+      "reference": "Psalm 132:15",
+      "book": "Psalm",
+      "chapter": 132,
+      "verse": 15,
+      "hebrewText": "צֵ֭ידָהּ בָּרֵ֣ךְ  אֲבָרֵ֑ךְ   אֶ֝בְיוֹנֶ֗יהָ אַשְׂבִּ֥יעַֽ",
+      "kjvText": "I will abundantly bless her provision:",
+      "highlightedWord": "bless"
+    },
+    {
+      "reference": "Psalm 134:1",
+      "book": "Psalm",
+      "chapter": 134,
+      "verse": 1,
+      "hebrewText": "הַֽמַּ֫עֲל֥וֹת הִנֵּ֤ה ׀  בָּרֲכ֣וּ   אֶת־ יְ֭הוָה",
+      "kjvText": "Behold, bless ye the LORD,",
+      "highlightedWord": "Behold, bless"
+    },
+    {
+      "reference": "Psalm 134:2",
+      "book": "Psalm",
+      "chapter": 134,
+      "verse": 2,
+      "hebrewText": "יְדֵכֶ֥ם קֹ֑דֶשׁ  וּ֝בָרֲכוּ   אֶת־ יְהוָֽה׃",
+      "kjvText": "[in] the sanctuary, and bless the LORD.",
+      "highlightedWord": "and bless"
+    },
+    {
+      "reference": "Psalm 134:3",
+      "book": "Psalm",
+      "chapter": 134,
+      "verse": 3,
+      "hebrewText": "יְבָרֶכְךָ֣   יְ֭הוָה מִצִּיּ֑וֹן",
+      "kjvText": "and earth bless thee out of Zion.",
+      "highlightedWord": "bless"
+    },
+    {
+      "reference": "Psalm 135:19",
+      "book": "Psalm",
+      "chapter": 135,
+      "verse": 19,
+      "hebrewText": "בֵּ֣ית יִ֭שְׂרָאֵל  בָּרֲכ֣וּ   אֶת־ יְהוָ֑ה",
+      "kjvText": "Bless the LORD, O house",
+      "highlightedWord": "Bless"
+    },
+    {
+      "reference": "Psalm 135:19",
+      "book": "Psalm",
+      "chapter": 135,
+      "verse": 19,
+      "hebrewText": "בֵּ֥ית אַ֝הֲרֹ֗ן  בָּרֲכ֥וּ   אֶת־ יְהוָֽה׃",
+      "kjvText": "of Israel: bless the LORD,",
+      "highlightedWord": "bless"
+    }
+  ]
+}

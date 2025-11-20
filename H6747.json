@@ -1,0 +1,35 @@
+{
+  "number": "H6747",
+  "lemma": "צַלָּ֫חַת",
+  "translit": "tsallachath",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Kings 21:13",
+      "book": "2 Kings",
+      "chapter": 21,
+      "verse": 13,
+      "hebrewText": "יִמְחֶ֤ה אֶת־  הַצַּלַּ֙חַת֙   מָחָ֔ה וְהָפַ֖ךְ",
+      "kjvText": "as [a man] wipeth a dish, wiping",
+      "highlightedWord": "a dish,"
+    },
+    {
+      "reference": "Proverbs 19:24",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 24,
+      "hebrewText": "עָצֵ֣ל יָ֭דוֹ  בַּצַּלָּ֑חַת   גַּם־ אֶל־",
+      "kjvText": "his hand in [his] bosom, and will not so much as bring",
+      "highlightedWord": "in [his] bosom,"
+    },
+    {
+      "reference": "Proverbs 26:15",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 15,
+      "hebrewText": "עָצֵ֣ל יָ֭דוֹ  בַּצַּלָּ֑חַת   נִ֝לְאָ֗ה לַֽהֲשִׁיבָ֥הּ",
+      "kjvText": "his hand in [his] bosom; it grieveth",
+      "highlightedWord": "in [his] bosom;"
+    }
+  ]
+}

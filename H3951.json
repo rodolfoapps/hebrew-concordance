@@ -1,0 +1,26 @@
+{
+  "number": "H3951",
+  "lemma": "לֶ֫קֶט",
+  "translit": "leqet",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 19:9",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 9,
+      "hebrewText": "שָׂדְךָ֖ לִקְצֹ֑ר  וְלֶ֥קֶט   קְצִֽירְךָ֖ לֹ֥א",
+      "kjvText": "neither shalt thou gather the gleanings of thy harvest.",
+      "highlightedWord": "the gleanings"
+    },
+    {
+      "reference": "Leviticus 23:22",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 22,
+      "hebrewText": "שָֽׂדְךָ֙ בְּקֻצְרֶ֔ךָ  וְלֶ֥קֶט   קְצִירְךָ֖ לֹ֣א",
+      "kjvText": "neither shalt thou gather any gleaning of thy harvest:",
+      "highlightedWord": "any gleaning"
+    }
+  ]
+}

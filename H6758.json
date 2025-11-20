@@ -1,0 +1,26 @@
+{
+  "number": "H6758",
+  "lemma": "צַלְמֹנָה",
+  "translit": "Tsalmonah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 33:41",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 41,
+      "hebrewText": "הָהָ֑ר וַֽיַּחֲנ֖וּ  בְּצַלְמֹנָֽה׃",
+      "kjvText": "Hor, and pitched in Zalmonah.",
+      "highlightedWord": "in Zalmonah."
+    },
+    {
+      "reference": "Numbers 33:42",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 42,
+      "hebrewText": "וַיִּסְע֖וּ  מִצַּלְמֹנָ֑ה   וַֽיַּחֲנ֖וּ בְּפוּנֹֽן׃",
+      "kjvText": "And they departed from Zalmonah, and pitched",
+      "highlightedWord": "from Zalmonah,"
+    }
+  ]
+}

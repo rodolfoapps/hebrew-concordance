@@ -1,0 +1,35 @@
+{
+  "number": "H2704",
+  "lemma": "חֲצַר",
+  "translit": "Chatsar Enan",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Numbers 34:9",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 9,
+      "hebrewText": "תוֹצְאֹתָ֖יו חֲצַ֣ר  עֵינָ֑ן   זֶֽה־ יִהְיֶ֥ה",
+      "kjvText": "and the goings out of it shall be at Hazarenan: this shall be your north",
+      "highlightedWord": "of it shall be at Hazarenan:"
+    },
+    {
+      "reference": "Numbers 34:10",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 10,
+      "hebrewText": "קֵ֑דְמָה מֵחֲצַ֥ר  עֵינָ֖ן   שְׁפָֽמָה׃",
+      "kjvText": "border from Hazarenan to Shepham:",
+      "highlightedWord": "from Hazarenan"
+    },
+    {
+      "reference": "Ezekiel 48:1",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 1,
+      "hebrewText": "חֲמָ֡ת חֲצַ֣ר  עֵינָן֩   גְּב֨וּל דַּמֶּ֤שֶׂק",
+      "kjvText": "to Hamath, Hazarenan, the border",
+      "highlightedWord": "Hazarenan,"
+    }
+  ]
+}

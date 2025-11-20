@@ -1,0 +1,26 @@
+{
+  "number": "H8410",
+  "lemma": "תִּדְהָר",
+  "translit": "tidhar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 41:19",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 19,
+      "hebrewText": "בָּעֲרָבָ֗ה בְּר֛וֹשׁ  תִּדְהָ֥ר   וּתְאַשּׁ֖וּר יַחְדָּֽו׃",
+      "kjvText": "the fir tree, [and] the pine, and the box tree",
+      "highlightedWord": "[and] the pine,"
+    },
+    {
+      "reference": "Isaiah 60:13",
+      "book": "Isaiah",
+      "chapter": 60,
+      "verse": 13,
+      "hebrewText": "יָב֔וֹא בְּר֛וֹשׁ  תִּדְהָ֥ר   וּתְאַשּׁ֖וּר יַחְדָּ֑ו",
+      "kjvText": "unto thee, the fir tree, the pine tree, and the box",
+      "highlightedWord": "the pine tree,"
+    }
+  ]
+}

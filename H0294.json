@@ -1,0 +1,35 @@
+{
+  "number": "H0294",
+  "lemma": "אֲחִיסָמָך",
+  "translit": "Achisamak",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 31:6",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 6,
+      "hebrewText": "אָהֳלִיאָ֞ב בֶּן־  אֲחִֽיסָמָךְ֙   לְמַטֵּה־ דָ֔ן",
+      "kjvText": "the son of Ahisamach, of the tribe",
+      "highlightedWord": "of Ahisamach,"
+    },
+    {
+      "reference": "Exodus 35:34",
+      "book": "Exodus",
+      "chapter": 35,
+      "verse": 34,
+      "hebrewText": "וְאָֽהֳלִיאָ֥ב בֶּן־  אֲחִיסָמָ֖ךְ   לְמַטֵּה־ דָֽן׃",
+      "kjvText": "the son of Ahisamach, of the tribe",
+      "highlightedWord": "of Ahisamach,"
+    },
+    {
+      "reference": "Exodus 38:23",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 23,
+      "hebrewText": "אָהֳלִיאָ֞ב בֶּן־  אֲחִיסָמָ֛ךְ   לְמַטֵּה־ דָ֖ן",
+      "kjvText": "son of Ahisamach, of the tribe",
+      "highlightedWord": "of Ahisamach,"
+    }
+  ]
+}

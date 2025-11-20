@@ -1,0 +1,26 @@
+{
+  "number": "H7164",
+  "lemma": "קָרַס",
+  "translit": "qaras",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 46:1",
+      "book": "Isaiah",
+      "chapter": 46,
+      "verse": 1,
+      "hebrewText": "כָּרַ֥ע בֵּל֙  קֹרֵ֣ס   נְב֔וֹ הָיוּ֙",
+      "kjvText": "Nebo stoopeth, their idols",
+      "highlightedWord": "stoopeth,"
+    },
+    {
+      "reference": "Isaiah 46:2",
+      "book": "Isaiah",
+      "chapter": 46,
+      "verse": 2,
+      "hebrewText": "קָרְס֤וּ   כָֽרְעוּ֙ יַחְדָּ֔ו",
+      "kjvText": "They stoop, they bow down together;",
+      "highlightedWord": "They stoop,"
+    }
+  ]
+}

@@ -1,0 +1,737 @@
+{
+  "number": "H4910",
+  "lemma": "מָשַׁל",
+  "translit": "mashal",
+  "totalOccurrences": 81,
+  "occurrences": [
+    {
+      "reference": "Genesis 1:18",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 18,
+      "hebrewText": "וְלִמְשֹׁל֙   בַּיּ֣וֹם וּבַלַּ֔יְלָה",
+      "kjvText": "And to rule over the day",
+      "highlightedWord": "And to rule"
+    },
+    {
+      "reference": "Genesis 3:16",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "תְּשׁ֣וּקָתֵ֔ךְ וְה֖וּא  יִמְשָׁל־   בָּֽךְ׃ ס",
+      "kjvText": "[shall be] to thy husband, and he shall rule over thee.",
+      "highlightedWord": "and he shall rule"
+    },
+    {
+      "reference": "Genesis 4:7",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "תְּשׁ֣וּקָת֔וֹ וְאַתָּ֖ה  תִּמְשָׁל־   בּֽוֹ׃",
+      "kjvText": "And unto thee [shall be] his desire, and thou shalt rule over him.",
+      "highlightedWord": "and thou shalt rule"
+    },
+    {
+      "reference": "Genesis 24:2",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 2,
+      "hebrewText": "זְקַ֣ן בֵּית֔וֹ  הַמֹּשֵׁ֖ל   בְּכָל־ אֲשֶׁר־",
+      "kjvText": "of his house, that ruled over all that he had, Put,",
+      "highlightedWord": "that ruled over"
+    },
+    {
+      "reference": "Genesis 37:8",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 8,
+      "hebrewText": "עָלֵ֔ינוּ אִם־  מָשׁ֥וֹל   תִּמְשֹׁ֖ל בָּ֑נוּ",
+      "kjvText": "reign over us? or shalt thou indeed have dominion",
+      "highlightedWord": "over us? or shalt thou indeed"
+    },
+    {
+      "reference": "Genesis 37:8",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 8,
+      "hebrewText": "אִם־ מָשׁ֥וֹל  תִּמְשֹׁ֖ל   בָּ֑נוּ וַיּוֹסִ֤פוּ",
+      "kjvText": "over us? or shalt thou indeed have dominion over us? And they hated",
+      "highlightedWord": "have dominion"
+    },
+    {
+      "reference": "Genesis 45:8",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 8,
+      "hebrewText": "לְכָל־ בֵּית֔וֹ  וּמֹשֵׁ֖ל   בְּכָל־ אֶ֥רֶץ",
+      "kjvText": "of all his house, and a ruler throughout all the land",
+      "highlightedWord": "and a ruler"
+    },
+    {
+      "reference": "Genesis 45:26",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 26,
+      "hebrewText": "וְכִֽי־ ה֥וּא  מֹשֵׁ֖ל   בְּכָל־ אֶ֣רֶץ",
+      "kjvText": "[is] yet alive, and he [is] governor over all the land",
+      "highlightedWord": "and he [is] governor"
+    },
+    {
+      "reference": "Exodus 21:8",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 8,
+      "hebrewText": "נָכְרִ֛י לֹא־  יִמְשֹׁ֥ל   לְמָכְרָ֖הּ בְּבִגְדוֹ־",
+      "kjvText": "nation he shall have no power, seeing he hath dealt deceitfully",
+      "highlightedWord": "he shall have no power,"
+    },
+    {
+      "reference": "Deuteronomy 15:6",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "לֹ֣א תַעֲבֹ֔ט  וּמָֽשַׁלְתָּ֙   בְּגוֹיִ֣ם רַבִּ֔ים",
+      "kjvText": "but thou shalt not borrow; and thou shalt reign over many",
+      "highlightedWord": "and thou shalt reign"
+    },
+    {
+      "reference": "Deuteronomy 15:6",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "וּבְךָ֖ לֹ֥א  יִמְשֹֽׁלוּ׃   ס",
+      "kjvText": "nations, but they shall not reign over thee.",
+      "highlightedWord": "but they shall not reign"
+    },
+    {
+      "reference": "Joshua 12:2",
+      "book": "Joshua",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "הַיּוֹשֵׁ֖ב בְּחֶשְׁבּ֑וֹן  מֹשֵׁ֡ל   מֵעֲרוֹעֵ֡ר אֲשֶׁר֩",
+      "kjvText": "in Heshbon, [and] ruled from Aroer,",
+      "highlightedWord": "[and] ruled"
+    },
+    {
+      "reference": "Joshua 12:5",
+      "book": "Joshua",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "וּ֠מֹשֵׁל   בְּהַ֨ר חֶרְמ֤וֹן",
+      "kjvText": "And reigned in mount Hermon,",
+      "highlightedWord": "And reigned"
+    },
+    {
+      "reference": "Judges 8:22",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 22,
+      "hebrewText": "אֶל־ גִּדְע֔וֹן  מְשָׁל־   בָּ֙נוּ֙ גַּם־",
+      "kjvText": "unto Gideon, Rule thou over us, both thou, and thy son,",
+      "highlightedWord": "Rule"
+    },
+    {
+      "reference": "Judges 8:23",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 23,
+      "hebrewText": "גִּדְע֔וֹן לֹֽא־  אֶמְשֹׁ֤ל   אֲנִי֙ בָּכֶ֔ם",
+      "kjvText": "said unto them, I will not rule over you, neither shall my son",
+      "highlightedWord": "unto them, I will not rule"
+    },
+    {
+      "reference": "Judges 8:23",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 23,
+      "hebrewText": "בָּכֶ֔ם וְלֹֽא־  יִמְשֹׁ֥ל   בְּנִ֖י בָּכֶ֑ם",
+      "kjvText": "over you, neither shall my son rule over you: the LORD",
+      "highlightedWord": "rule"
+    },
+    {
+      "reference": "Judges 8:23",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 23,
+      "hebrewText": "בָּכֶ֑ם יְהוָ֖ה  יִמְשֹׁ֥ל   בָּכֶֽם׃",
+      "kjvText": "over you: the LORD shall rule over you.",
+      "highlightedWord": "shall rule"
+    },
+    {
+      "reference": "Judges 9:2",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "טּ֣וֹב לָכֶם֒  הַמְשֹׁ֨ל   בָּכֶ֜ם שִׁבְעִ֣ים",
+      "kjvText": "persons, reign over you, or that one",
+      "highlightedWord": "reign"
+    },
+    {
+      "reference": "Judges 9:2",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "יְרֻבַּ֔עַל אִם־  מְשֹׁ֥ל   בָּכֶ֖ם אִ֣ישׁ",
+      "kjvText": "over you, or that one reign over you? remember",
+      "highlightedWord": "reign"
+    },
+    {
+      "reference": "Judges 14:4",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "הַהִ֔יא פְּלִשְׁתִּ֖ים  מֹשְׁלִ֥ים   בְּיִשְׂרָאֵֽל׃ פ",
+      "kjvText": "the Philistines had dominion over Israel.",
+      "highlightedWord": "had dominion"
+    },
+    {
+      "reference": "Judges 15:11",
+      "book": "Judges",
+      "chapter": 15,
+      "verse": 11,
+      "hebrewText": "יָדַ֙עְתָּ֙ כִּֽי־  מֹשְׁלִ֥ים   בָּ֙נוּ֙ פְּלִשְׁתִּ֔ים",
+      "kjvText": "thou not that the Philistines [are] rulers over us? what [is] this [that] thou hast done",
+      "highlightedWord": "[are] rulers"
+    },
+    {
+      "reference": "2 Samuel 23:3",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 3,
+      "hebrewText": "צ֣וּר יִשְׂרָאֵ֑ל  מוֹשֵׁל֙   בָּאָדָ֔ם צַדִּ֕יק",
+      "kjvText": "spake to me, He that ruleth over men",
+      "highlightedWord": "to me, He that ruleth"
+    },
+    {
+      "reference": "2 Samuel 23:3",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 3,
+      "hebrewText": "בָּאָדָ֔ם צַדִּ֕יק  מוֹשֵׁ֖ל   יִרְאַ֥ת אֱלֹהִֽים׃",
+      "kjvText": "[must be] just, ruling in the fear",
+      "highlightedWord": "ruling"
+    },
+    {
+      "reference": "1 Kings 4:21",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 21,
+      "hebrewText": "וּשְׁלֹמֹ֗ה הָיָ֤ה  מוֹשֵׁל֙   בְּכָל־ הַמַּמְלָכ֔וֹת",
+      "kjvText": "And Solomon reigned over all kingdoms",
+      "highlightedWord": "reigned"
+    },
+    {
+      "reference": "1 Chronicles 29:12",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 12,
+      "hebrewText": "מִלְּפָנֶ֔יךָ וְאַתָּה֙  מוֹשֵׁ֣ל   בַּכֹּ֔ל וּבְיָדְךָ֖",
+      "kjvText": "[come] of thee, and thou reignest over all; and in thine hand",
+      "highlightedWord": "and thou reignest"
+    },
+    {
+      "reference": "2 Chronicles 7:18",
+      "book": "2 Chronicles",
+      "chapter": 7,
+      "verse": 18,
+      "hebrewText": "לְךָ֙ אִ֔ישׁ  מוֹשֵׁ֖ל   בְּיִשְׂרָאֵֽל׃",
+      "kjvText": "thee a man [to be] ruler in Israel.",
+      "highlightedWord": "[to be] ruler"
+    },
+    {
+      "reference": "2 Chronicles 9:26",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 26,
+      "hebrewText": "וַיְהִ֥י  מוֹשֵׁ֖ל   בְּכָל־ הַמְּלָכִ֑ים",
+      "kjvText": "And he reigned over all the kings",
+      "highlightedWord": "And he reigned"
+    },
+    {
+      "reference": "2 Chronicles 20:6",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 6,
+      "hebrewText": "בַּשָּׁמַ֔יִם וְאַתָּ֣ה  מוֹשֵׁ֔ל   בְּכֹ֖ל מַמְלְכ֣וֹת",
+      "kjvText": "in heaven? and rulest [not] thou over all the kingdoms",
+      "highlightedWord": "and rulest"
+    },
+    {
+      "reference": "2 Chronicles 23:20",
+      "book": "2 Chronicles",
+      "chapter": 23,
+      "verse": 20,
+      "hebrewText": "הָֽאַדִּירִים֩ וְאֶת־  הַמּֽוֹשְׁלִ֨ים   בָּעָ֜ם וְאֵ֣ת ׀",
+      "kjvText": "and the nobles, and the governors of the people,",
+      "highlightedWord": "and the governors"
+    },
+    {
+      "reference": "Nehemiah 9:37",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 37,
+      "hebrewText": "וְעַ֣ל גְּ֠וִיֹּתֵינוּ  מֹשְׁלִ֤ים   וּבִבְהֶמְתֵּ֙נוּ֙ כִּרְצוֹנָ֔ם",
+      "kjvText": "over us because of our sins: also they have dominion over our bodies,",
+      "highlightedWord": "also they have dominion"
+    },
+    {
+      "reference": "Job 25:2",
+      "book": "Job",
+      "chapter": 25,
+      "verse": 2,
+      "hebrewText": "הַמְשֵׁ֣ל   וָפַ֣חַד עִמּ֑וֹ",
+      "kjvText": "Dominion and fear",
+      "highlightedWord": "Dominion"
+    },
+    {
+      "reference": "Psalm 8:6",
+      "book": "Psalm",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "תַּ֭מְשִׁילֵהוּ   בְּמַעֲשֵׂ֣י יָדֶ֑יךָ",
+      "kjvText": "Thou madest him to have dominion over the works",
+      "highlightedWord": "Thou madest him to have dominion"
+    },
+    {
+      "reference": "Psalm 19:13",
+      "book": "Psalm",
+      "chapter": 19,
+      "verse": 13,
+      "hebrewText": "עַבְדֶּ֗ךָ אַֽל־  יִמְשְׁלוּ־   בִ֣י אָ֣ז",
+      "kjvText": "also from presumptuous [sins]; let them not have dominion over me: then shall I be upright,",
+      "highlightedWord": "[sins]; let them not have dominion"
+    },
+    {
+      "reference": "Psalm 22:28",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 28,
+      "hebrewText": "לַ֭יהוָה הַמְּלוּכָ֑ה  וּ֝מֹשֵׁ֗ל   בַּגּוֹיִֽם׃",
+      "kjvText": "[is] the LORD'S: and he [is] the governor among the nations.",
+      "highlightedWord": "and he [is] the governor"
+    },
+    {
+      "reference": "Psalm 59:13",
+      "book": "Psalm",
+      "chapter": 59,
+      "verse": 13,
+      "hebrewText": "כִּֽי־ אֱ֭לֹהִים  מֹשֵׁ֣ל   בְּיַעֲקֹ֑ב לְאַפְסֵ֖י",
+      "kjvText": "that God ruleth in Jacob",
+      "highlightedWord": "ruleth"
+    },
+    {
+      "reference": "Psalm 66:7",
+      "book": "Psalm",
+      "chapter": 66,
+      "verse": 7,
+      "hebrewText": "מֹ֘שֵׁ֤ל   בִּגְבוּרָת֨וֹ ׀ עוֹלָ֗ם",
+      "kjvText": "He ruleth by his power for ever;",
+      "highlightedWord": "He ruleth"
+    },
+    {
+      "reference": "Psalm 89:9",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 9,
+      "hebrewText": "אַתָּ֣ה  מ֭וֹשֵׁל   בְּגֵא֣וּת הַיָּ֑ם",
+      "kjvText": "Thou rulest the raging of the sea:",
+      "highlightedWord": "Thou rulest"
+    },
+    {
+      "reference": "Psalm 103:19",
+      "book": "Psalm",
+      "chapter": 103,
+      "verse": 19,
+      "hebrewText": "וּ֝מַלְכוּת֗וֹ בַּכֹּ֥ל  מָשָֽׁלָה׃",
+      "kjvText": "and his kingdom ruleth over all.",
+      "highlightedWord": "ruleth"
+    },
+    {
+      "reference": "Psalm 105:20",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 20,
+      "hebrewText": "מֶ֭לֶךְ וַיַּתִּירֵ֑הוּ  מֹשֵׁ֥ל   עַ֝מִּ֗ים וַֽיְפַתְּחֵֽהוּ׃",
+      "kjvText": "and loosed him; [even] the ruler of the people,",
+      "highlightedWord": "him; [even] the ruler"
+    },
+    {
+      "reference": "Psalm 105:21",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 21,
+      "hebrewText": "אָד֣וֹן לְבֵית֑וֹ  וּ֝מֹשֵׁ֗ל   בְּכָל־ קִנְיָנֽוֹ׃",
+      "kjvText": "of his house, and ruler of all his substance:",
+      "highlightedWord": "and ruler"
+    },
+    {
+      "reference": "Psalm 106:41",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 41,
+      "hebrewText": "בְּיַד־ גּוֹיִ֑ם  וַֽיִּמְשְׁל֥וּ   בָ֝הֶ֗ם שֹׂנְאֵיהֶֽם׃",
+      "kjvText": "and they that hated them ruled over them.",
+      "highlightedWord": "them ruled"
+    },
+    {
+      "reference": "Proverbs 6:7",
+      "book": "Proverbs",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "קָצִ֗ין שֹׁטֵ֥ר  וּמֹשֵֽׁל׃",
+      "kjvText": "overseer, or ruler,",
+      "highlightedWord": "or ruler,"
+    },
+    {
+      "reference": "Proverbs 12:24",
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 24,
+      "hebrewText": "יַד־ חָרוּצִ֥ים  תִּמְשׁ֑וֹל   וּ֝רְמִיָּ֗ה תִּהְיֶ֥ה",
+      "kjvText": "of the diligent shall bear rule: but the slothful",
+      "highlightedWord": "shall bear rule:"
+    },
+    {
+      "reference": "Proverbs 16:32",
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 32,
+      "hebrewText": "אַ֭פַּיִם מִגִּבּ֑וֹר  וּמֹשֵׁ֥ל   בְּ֝רוּח֗וֹ מִלֹּכֵ֥ד",
+      "kjvText": "than the mighty; and he that ruleth his spirit",
+      "highlightedWord": "and he that ruleth"
+    },
+    {
+      "reference": "Proverbs 17:2",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 2,
+      "hebrewText": "עֶֽבֶד־ מַשְׂכִּ֗יל  יִ֭מְשֹׁל   בְּבֵ֣ן מֵבִ֑ישׁ",
+      "kjvText": "servant shall have rule over a son",
+      "highlightedWord": "shall have rule"
+    },
+    {
+      "reference": "Proverbs 19:10",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "כִּֽי־ לְעֶ֤בֶד ׀  מְשֹׁ֬ל   בְּשָׂרִֽים׃",
+      "kjvText": "much less for a servant to have rule over princes.",
+      "highlightedWord": "to have rule"
+    },
+    {
+      "reference": "Proverbs 22:7",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 7,
+      "hebrewText": "עָ֭שִׁיר בְּרָשִׁ֣ים  יִמְשׁ֑וֹל   וְעֶ֥בֶד לֹ֝וֶ֗ה",
+      "kjvText": "The rich ruleth over the poor,",
+      "highlightedWord": "ruleth"
+    },
+    {
+      "reference": "Proverbs 23:1",
+      "book": "Proverbs",
+      "chapter": 23,
+      "verse": 1,
+      "hebrewText": "לִלְח֣וֹם אֶת־  מוֹשֵׁ֑ל   בִּ֥ין תָּ֝בִ֗ין",
+      "kjvText": "to eat with a ruler, consider",
+      "highlightedWord": "with a ruler,"
+    },
+    {
+      "reference": "Proverbs 28:15",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 15,
+      "hebrewText": "וְדֹ֣ב שׁוֹקֵ֑ק  מֹשֵׁ֥ל   רָ֝שָׁ֗ע עַ֣ל",
+      "kjvText": "[so is] a wicked ruler over the poor",
+      "highlightedWord": "ruler"
+    },
+    {
+      "reference": "Proverbs 29:2",
+      "book": "Proverbs",
+      "chapter": 29,
+      "verse": 2,
+      "hebrewText": "יִשְׂמַ֣ח הָעָ֑ם  וּבִמְשֹׁ֥ל   רָ֝שָׁ֗ע יֵאָ֥נַֽח",
+      "kjvText": "but when the wicked beareth rule, the people",
+      "highlightedWord": "beareth rule,"
+    },
+    {
+      "reference": "Proverbs 29:12",
+      "book": "Proverbs",
+      "chapter": 29,
+      "verse": 12,
+      "hebrewText": "מֹ֭שֵׁל   מַקְשִׁ֣יב עַל־",
+      "kjvText": "If a ruler hearken to lies,",
+      "highlightedWord": "If a ruler"
+    },
+    {
+      "reference": "Proverbs 29:26",
+      "book": "Proverbs",
+      "chapter": 29,
+      "verse": 26,
+      "hebrewText": "מְבַקְשִׁ֣ים פְּנֵי־  מוֹשֵׁ֑ל   וּ֝מֵיְהוָ֗ה מִשְׁפַּט־",
+      "kjvText": "seek the ruler's favour;",
+      "highlightedWord": "the ruler's"
+    },
+    {
+      "reference": "Ecclesiastes 9:17",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "נִשְׁמָעִ֑ים מִזַּעֲקַ֥ת  מוֹשֵׁ֖ל   בַּכְּסִילִֽים׃",
+      "kjvText": "more than the cry of him that ruleth among fools.",
+      "highlightedWord": "of him that ruleth"
+    },
+    {
+      "reference": "Ecclesiastes 10:4",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 4,
+      "hebrewText": "אִם־ ר֤וּחַ  הַמּוֹשֵׁל֙   תַּעֲלֶ֣ה עָלֶ֔יךָ",
+      "kjvText": "If the spirit of the ruler rise up",
+      "highlightedWord": "of the ruler"
+    },
+    {
+      "reference": "Isaiah 3:4",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "שָׂרֵיהֶ֑ם וְתַעֲלוּלִ֖ים  יִמְשְׁלוּ־   בָֽם׃",
+      "kjvText": "and babes shall rule over them.",
+      "highlightedWord": "shall rule"
+    },
+    {
+      "reference": "Isaiah 3:12",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "מְעוֹלֵ֔ל וְנָשִׁ֖ים  מָ֣שְׁלוּ   ב֑וֹ עַמִּי֙",
+      "kjvText": "and women rule over them. O my people,",
+      "highlightedWord": "rule"
+    },
+    {
+      "reference": "Isaiah 14:5",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 5,
+      "hebrewText": "רְשָׁעִ֑ים שֵׁ֖בֶט  מֹשְׁלִֽים׃",
+      "kjvText": "[and] the sceptre of the rulers.",
+      "highlightedWord": "of the rulers."
+    },
+    {
+      "reference": "Isaiah 16:1",
+      "book": "Isaiah",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "שִׁלְחוּ־ כַ֥ר  מֹשֵֽׁל־   אֶ֖רֶץ מִסֶּ֣לַע",
+      "kjvText": "ye the lamb to the ruler of the land",
+      "highlightedWord": "to the ruler"
+    },
+    {
+      "reference": "Isaiah 19:4",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 4,
+      "hebrewText": "וּמֶ֤לֶךְ עַז֙  יִמְשָׁל־   בָּ֔ם נְאֻ֥ם",
+      "kjvText": "king shall rule over them, saith",
+      "highlightedWord": "shall rule"
+    },
+    {
+      "reference": "Isaiah 28:14",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 14,
+      "hebrewText": "אַנְשֵׁ֣י לָצ֑וֹן  מֹֽשְׁלֵי֙   הָעָ֣ם הַזֶּ֔ה",
+      "kjvText": "men, that rule this people",
+      "highlightedWord": "that rule"
+    },
+    {
+      "reference": "Isaiah 40:10",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 10,
+      "hebrewText": "יָב֔וֹא וּזְרֹע֖וֹ  מֹ֣שְׁלָה   ל֑וֹ הִנֵּ֤ה",
+      "kjvText": "[hand], and his arm shall rule for him: behold, his reward",
+      "highlightedWord": "shall rule"
+    },
+    {
+      "reference": "Isaiah 49:7",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 7,
+      "hebrewText": "גּוֹי֙ לְעֶ֣בֶד  מֹשְׁלִ֔ים   מְלָכִים֙ יִרְא֣וּ",
+      "kjvText": "to a servant of rulers, Kings",
+      "highlightedWord": "of rulers,"
+    },
+    {
+      "reference": "Isaiah 52:5",
+      "book": "Isaiah",
+      "chapter": 52,
+      "verse": 5,
+      "hebrewText": "[מֹשְׁלֹו כ]  (מֹשְׁלָ֤יו   ק) יְהֵילִ֙ילוּ֙",
+      "kjvText": "for nought? they that rule over them make them to howl,",
+      "highlightedWord": "they that rule"
+    },
+    {
+      "reference": "Isaiah 63:19",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 19,
+      "hebrewText": "מֵֽעוֹלָם֙ לֹֽא־  מָשַׁ֣לְתָּ   בָּ֔ם לֹֽא־",
+      "kjvText": "We are [thine]: thou never barest rule over them; they were not called",
+      "highlightedWord": "barest rule"
+    },
+    {
+      "reference": "Jeremiah 22:30",
+      "book": "Jeremiah",
+      "chapter": 22,
+      "verse": 30,
+      "hebrewText": "כִּסֵּ֣א דָוִ֔ד  וּמֹשֵׁ֥ל   ע֖וֹד בִּיהוּדָֽה׃",
+      "kjvText": "of David, and ruling any more in Judah.",
+      "highlightedWord": "and ruling"
+    },
+    {
+      "reference": "Jeremiah 30:21",
+      "book": "Jeremiah",
+      "chapter": 30,
+      "verse": 21,
+      "hebrewText": "אַדִּיר֜וֹ מִמֶּ֗נּוּ  וּמֹֽשְׁלוֹ֙   מִקִּרְבּ֣וֹ יֵצֵ֔א",
+      "kjvText": "And their nobles shall be of themselves, and their governor shall proceed",
+      "highlightedWord": "shall be of themselves, and their governor"
+    },
+    {
+      "reference": "Jeremiah 33:26",
+      "book": "Jeremiah",
+      "chapter": 33,
+      "verse": 26,
+      "hebrewText": "מִקַּ֤חַת מִזַּרְעוֹ֙  מֹֽשְׁלִ֔ים   אֶל־ זֶ֥רַע",
+      "kjvText": "[any] of his seed [to be] rulers over the seed",
+      "highlightedWord": "[to be] rulers"
+    },
+    {
+      "reference": "Jeremiah 51:46",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 46,
+      "hebrewText": "וְחָמָ֣ס בָּאָ֔רֶץ  וּמֹשֵׁ֖ל   עַל־ מֹשֵֽׁל׃",
+      "kjvText": "in the land, ruler against ruler.",
+      "highlightedWord": "ruler"
+    },
+    {
+      "reference": "Jeremiah 51:46",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 46,
+      "hebrewText": "וּמֹשֵׁ֖ל עַל־  מֹשֵֽׁל׃",
+      "kjvText": "in the land, ruler against ruler.",
+      "highlightedWord": "against ruler."
+    },
+    {
+      "reference": "Lamentations 5:8",
+      "book": "Lamentations",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "עֲבָדִים֙  מָ֣שְׁלוּ   בָ֔נוּ פֹּרֵ֖ק",
+      "kjvText": "Servants have ruled over us: [there is] none that doth deliver",
+      "highlightedWord": "have ruled"
+    },
+    {
+      "reference": "Ezekiel 19:11",
+      "book": "Ezekiel",
+      "chapter": 19,
+      "verse": 11,
+      "hebrewText": "אֶל־ שִׁבְטֵי֙  מֹֽשְׁלִ֔ים   וַתִּגְבַּ֥הּ קֽוֹמָת֖וֹ",
+      "kjvText": "for the sceptres of them that bare rule, and her stature",
+      "highlightedWord": "of them that bare rule,"
+    },
+    {
+      "reference": "Ezekiel 19:14",
+      "book": "Ezekiel",
+      "chapter": 19,
+      "verse": 14,
+      "hebrewText": "עֹ֖ז שֵׁ֣בֶט  לִמְשׁ֑וֹל   קִ֥ינָה הִ֖יא",
+      "kjvText": "[to be] a sceptre to rule. This [is] a lamentation,",
+      "highlightedWord": "to rule."
+    },
+    {
+      "reference": "Daniel 11:3",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "מֶ֣לֶךְ גִּבּ֑וֹר  וּמָשַׁל֙   מִמְשָׁ֣ל רַ֔ב",
+      "kjvText": "shall stand up, that shall rule with great",
+      "highlightedWord": "that shall rule"
+    },
+    {
+      "reference": "Daniel 11:4",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 4,
+      "hebrewText": "כְמָשְׁלוֹ֙ אֲשֶׁ֣ר  מָשָׁ֔ל   כִּ֤י תִנָּתֵשׁ֙",
+      "kjvText": "nor according to his dominion which he ruled: for his kingdom",
+      "highlightedWord": "which he ruled:"
+    },
+    {
+      "reference": "Daniel 11:5",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 5,
+      "hebrewText": "וְיֶחֱזַ֤ק עָלָיו֙  וּמָשָׁ֔ל   מִמְשָׁ֥ל רַ֖ב",
+      "kjvText": "and he shall be strong above him, and have dominion; his dominion",
+      "highlightedWord": "above him, and have dominion;"
+    },
+    {
+      "reference": "Daniel 11:39",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 39,
+      "hebrewText": "יַרְבֶּ֣ה כָב֑וֹד  וְהִמְשִׁילָם֙   בָּֽרַבִּ֔ים וַאֲדָמָ֖ה",
+      "kjvText": "with glory: and he shall cause them to rule over many,",
+      "highlightedWord": "and he shall cause them to rule"
+    },
+    {
+      "reference": "Daniel 11:43",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 43,
+      "hebrewText": "וּמָשַׁ֗ל   בְּמִכְמַנֵּי֙ הַזָּהָ֣ב",
+      "kjvText": "But he shall have power over the treasures",
+      "highlightedWord": "But he shall have power"
+    },
+    {
+      "reference": "Joel 2:17",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "נַחֲלָתְךָ֤ לְחֶרְפָּה֙  לִמְשָׁל־   בָּ֣ם גּוֹיִ֔ם",
+      "kjvText": "that the heathen should rule over them: wherefore should they say",
+      "highlightedWord": "should rule over"
+    },
+    {
+      "reference": "Micah 5:2",
+      "book": "Micah",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "יֵצֵ֔א לִֽהְי֥וֹת  מוֹשֵׁ֖ל   בְּיִשְׂרָאֵ֑ל וּמוֹצָאֹתָ֥יו",
+      "kjvText": "[yet] out of thee shall he come forth unto me [that is] to be ruler in Israel;",
+      "highlightedWord": "unto me [that is] to be ruler"
+    },
+    {
+      "reference": "Habakkuk 1:14",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "כְּרֶ֖מֶשׂ לֹא־  מֹשֵׁ֥ל   בּֽוֹ׃",
+      "kjvText": "as the creeping things, [that have] no ruler over them?",
+      "highlightedWord": "[that have] no ruler"
+    },
+    {
+      "reference": "Zechariah 6:13",
+      "book": "Zechariah",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "ה֔וֹד וְיָשַׁ֥ב  וּמָשַׁ֖ל   עַל־ כִּסְא֑וֹ",
+      "kjvText": "and shall sit and rule upon his throne;",
+      "highlightedWord": "and rule"
+    }
+  ]
+}

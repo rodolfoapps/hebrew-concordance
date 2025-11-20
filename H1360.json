@@ -1,0 +1,26 @@
+{
+  "number": "H1360",
+  "lemma": "גֶּ֫בֶא",
+  "translit": "gebe",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 30:14",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 14,
+      "hebrewText": "וְלַחְשֹׂ֥ף מַ֖יִם  מִגֶּֽבֶא׃   פ",
+      "kjvText": "water [withal] out of the pit.",
+      "highlightedWord": "[withal] out of the pit."
+    },
+    {
+      "reference": "Ezekiel 47:11",
+      "book": "Ezekiel",
+      "chapter": 47,
+      "verse": 11,
+      "hebrewText": "(בִּצֹּאתָ֧יו ק)  וּגְבָאָ֛יו   וְלֹ֥א יֵרָפְא֖וּ",
+      "kjvText": "But the miry places thereof and the marishes thereof shall not be healed;",
+      "highlightedWord": "thereof and the marishes"
+    }
+  ]
+}

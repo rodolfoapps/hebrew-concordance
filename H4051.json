@@ -1,0 +1,26 @@
+{
+  "number": "H4051",
+  "lemma": "מִגְרוֹן",
+  "translit": "Migron",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 14:2",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 2,
+      "hebrewText": "הָרִמּ֖וֹן אֲשֶׁ֣ר  בְּמִגְר֑וֹן   וְהָעָם֙ אֲשֶׁ֣ר",
+      "kjvText": "under a pomegranate tree which [is] in Migron: and the people",
+      "highlightedWord": "which [is] in Migron:"
+    },
+    {
+      "reference": "Isaiah 10:28",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 28,
+      "hebrewText": "עַיַּ֖ת עָבַ֣ר  בְּמִגְר֑וֹן   לְמִכְמָ֖שׂ יַפְקִ֥יד",
+      "kjvText": "he is passed to Migron; at Michmash",
+      "highlightedWord": "to Migron;"
+    }
+  ]
+}

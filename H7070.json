@@ -1,0 +1,566 @@
+{
+  "number": "H7070",
+  "lemma": "קָנֶה",
+  "translit": "qaneh",
+  "totalOccurrences": 62,
+  "occurrences": [
+    {
+      "reference": "Genesis 41:5",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 5,
+      "hebrewText": "שִׁבֳּלִ֗ים עֹל֛וֹת  בְּקָנֶ֥ה   אֶחָ֖ד בְּרִיא֥וֹת",
+      "kjvText": "came up upon one stalk, rank and good.",
+      "highlightedWord": "stalk,"
+    },
+    {
+      "reference": "Genesis 41:22",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 22,
+      "hebrewText": "שִׁבֳּלִ֗ים עֹלֹ֛ת  בְּקָנֶ֥ה   אֶחָ֖ד מְלֵאֹ֥ת",
+      "kjvText": "came up in one stalk, full and good:",
+      "highlightedWord": "stalk,"
+    },
+    {
+      "reference": "Exodus 25:31",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 31,
+      "hebrewText": "הַמְּנוֹרָה֙ יְרֵכָ֣הּ  וְקָנָ֔הּ   גְּבִיעֶ֛יהָ כַּפְתֹּרֶ֥יהָ",
+      "kjvText": "his shaft, and his branches, his bowls,",
+      "highlightedWord": "and his branches,"
+    },
+    {
+      "reference": "Exodus 25:32",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 32,
+      "hebrewText": "וְשִׁשָּׁ֣ה  קָנִ֔ים   יֹצְאִ֖ים מִצִּדֶּ֑יהָ",
+      "kjvText": "And six branches shall come",
+      "highlightedWord": "branches"
+    },
+    {
+      "reference": "Exodus 25:32",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 32,
+      "hebrewText": "מִצִּדֶּ֑יהָ שְׁלֹשָׁ֣ה ׀  קְנֵ֣י   מְנֹרָ֗ה מִצִּדָּהּ֙",
+      "kjvText": "of it; three branches of the candlestick",
+      "highlightedWord": "branches"
+    },
+    {
+      "reference": "Exodus 25:32",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 32,
+      "hebrewText": "הָאֶחָ֔ד וּשְׁלֹשָׁה֙  קְנֵ֣י   מְנֹרָ֔ה מִצִּדָּ֖הּ",
+      "kjvText": "and three branches of the candlestick",
+      "highlightedWord": "branches"
+    },
+    {
+      "reference": "Exodus 25:33",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 33,
+      "hebrewText": "גְ֠בִעִים מְֽשֻׁקָּדִ֞ים  בַּקָּנֶ֣ה   הָאֶחָד֮ כַּפְתֹּ֣ר",
+      "kjvText": "in one branch; and three",
+      "highlightedWord": "branch;"
+    },
+    {
+      "reference": "Exodus 25:33",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 33,
+      "hebrewText": "גְבִעִ֗ים מְשֻׁקָּדִ֛ים  בַּקָּנֶ֥ה   הָאֶחָ֖ד כַּפְתֹּ֣ר",
+      "kjvText": "in the other branch, [with] a knop",
+      "highlightedWord": "branch,"
+    },
+    {
+      "reference": "Exodus 25:33",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 33,
+      "hebrewText": "כֵּ֚ן לְשֵׁ֣שֶׁת  הַקָּנִ֔ים   הַיֹּצְאִ֖ים מִן־",
+      "kjvText": "so in the six branches that come",
+      "highlightedWord": "branches"
+    },
+    {
+      "reference": "Exodus 25:35",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 35,
+      "hebrewText": "תַּחַת֩ שְׁנֵ֨י  הַקָּנִ֜ים   מִמֶּ֗נָּה וְכַפְתֹּר֙",
+      "kjvText": "under two branches of the same, and a knop",
+      "highlightedWord": "branches"
+    },
+    {
+      "reference": "Exodus 25:35",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 35,
+      "hebrewText": "תַּ֣חַת שְׁנֵ֤י  הַקָּנִים֙   מִמֶּ֔נָּה וְכַפְתֹּ֕ר",
+      "kjvText": "under two branches of the same, and a knop",
+      "highlightedWord": "branches"
+    },
+    {
+      "reference": "Exodus 25:35",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 35,
+      "hebrewText": "תַּחַת־ שְׁנֵ֥י  הַקָּנִ֖ים   מִמֶּ֑נָּה לְשֵׁ֙שֶׁת֙",
+      "kjvText": "under two branches of the same, according to the six",
+      "highlightedWord": "branches"
+    },
+    {
+      "reference": "Exodus 25:35",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 35,
+      "hebrewText": "מִמֶּ֑נָּה לְשֵׁ֙שֶׁת֙  הַקָּנִ֔ים   הַיֹּצְאִ֖ים מִן־",
+      "kjvText": "of the same, according to the six branches that proceed",
+      "highlightedWord": "branches"
+    },
+    {
+      "reference": "Exodus 25:36",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 36,
+      "hebrewText": "כַּפְתֹּרֵיהֶ֥ם  וּקְנֹתָ֖ם   מִמֶּ֣נָּה יִהְי֑וּ",
+      "kjvText": "Their knops and their branches shall be of the same: all it [shall be] one",
+      "highlightedWord": "and their branches"
+    },
+    {
+      "reference": "Exodus 30:23",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 23,
+      "hebrewText": "חֲמִשִּׁ֣ים וּמָאתָ֑יִם  וּקְנֵה־   בֹ֖שֶׂם חֲמִשִּׁ֥ים",
+      "kjvText": "[shekels], and of sweet calamus two hundred",
+      "highlightedWord": "calamus"
+    },
+    {
+      "reference": "Exodus 37:17",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 17,
+      "hebrewText": "הַמְּנֹרָה֙ יְרֵכָ֣הּ  וְקָנָ֔הּ   גְּבִיעֶ֛יהָ כַּפְתֹּרֶ֥יהָ",
+      "kjvText": "his shaft, and his branch, his bowls,",
+      "highlightedWord": "and his branch,"
+    },
+    {
+      "reference": "Exodus 37:18",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 18,
+      "hebrewText": "וְשִׁשָּׁ֣ה  קָנִ֔ים   יֹצְאִ֖ים מִצִּדֶּ֑יהָ",
+      "kjvText": "And six branches going out",
+      "highlightedWord": "branches"
+    },
+    {
+      "reference": "Exodus 37:18",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 18,
+      "hebrewText": "מִצִּדֶּ֑יהָ שְׁלֹשָׁ֣ה ׀  קְנֵ֣י   מְנֹרָ֗ה מִצִּדָּהּ֙",
+      "kjvText": "thereof; three branches of the candlestick",
+      "highlightedWord": "branches"
+    },
+    {
+      "reference": "Exodus 37:18",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 18,
+      "hebrewText": "הָֽאֶחָ֔ד וּשְׁלֹשָׁה֙  קְנֵ֣י   מְנֹרָ֔ה מִצִּדָּ֖הּ",
+      "kjvText": "thereof, and three branches of the candlestick",
+      "highlightedWord": "branches"
+    },
+    {
+      "reference": "Exodus 37:19",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 19,
+      "hebrewText": "גְ֠בִעִים מְֽשֻׁקָּדִ֞ים  בַּקָּנֶ֣ה   הָאֶחָד֮ כַּפְתֹּ֣ר",
+      "kjvText": "in one branch, a knop",
+      "highlightedWord": "branch,"
+    },
+    {
+      "reference": "Exodus 37:19",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 19,
+      "hebrewText": "גְבִעִ֗ים מְשֻׁקָּדִ֛ים  בְּקָנֶ֥ה   אֶחָ֖ד כַּפְתֹּ֣ר",
+      "kjvText": "in another branch, a knop",
+      "highlightedWord": "branch,"
+    },
+    {
+      "reference": "Exodus 37:19",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 19,
+      "hebrewText": "כֵּ֚ן לְשֵׁ֣שֶׁת  הַקָּנִ֔ים   הַיֹּצְאִ֖ים מִן־",
+      "kjvText": "so throughout the six branches going out",
+      "highlightedWord": "branches"
+    },
+    {
+      "reference": "Exodus 37:21",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 21,
+      "hebrewText": "תַּחַת֩ שְׁנֵ֨י  הַקָּנִ֜ים   מִמֶּ֗נָּה וְכַפְתֹּר֙",
+      "kjvText": "under two branches of the same, and a knop",
+      "highlightedWord": "branches"
+    },
+    {
+      "reference": "Exodus 37:21",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 21,
+      "hebrewText": "תַּ֣חַת שְׁנֵ֤י  הַקָּנִים֙   מִמֶּ֔נָּה וְכַפְתֹּ֕ר",
+      "kjvText": "under two branches of the same, and a knop",
+      "highlightedWord": "branches"
+    },
+    {
+      "reference": "Exodus 37:21",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 21,
+      "hebrewText": "תַּֽחַת־ שְׁנֵ֥י  הַקָּנִ֖ים   מִמֶּ֑נָּה לְשֵׁ֙שֶׁת֙",
+      "kjvText": "under two branches of the same, according to the six",
+      "highlightedWord": "branches"
+    },
+    {
+      "reference": "Exodus 37:21",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 21,
+      "hebrewText": "מִמֶּ֑נָּה לְשֵׁ֙שֶׁת֙  הַקָּנִ֔ים   הַיֹּצְאִ֖ים מִמֶּֽנָּה׃",
+      "kjvText": "of the same, according to the six branches going out",
+      "highlightedWord": "branches"
+    },
+    {
+      "reference": "Exodus 37:22",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 22,
+      "hebrewText": "כַּפְתֹּרֵיהֶ֥ם  וּקְנֹתָ֖ם   מִמֶּ֣נָּה הָי֑וּ",
+      "kjvText": "Their knops and their branches were of the same: all of it [was] one",
+      "highlightedWord": "and their branches"
+    },
+    {
+      "reference": "1 Kings 14:15",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 15,
+      "hebrewText": "כַּאֲשֶׁ֨ר יָנ֣וּד  הַקָּנֶה֮   בַּמַּיִם֒ וְנָתַ֣שׁ",
+      "kjvText": "Israel, as a reed is shaken",
+      "highlightedWord": "as a reed"
+    },
+    {
+      "reference": "2 Kings 18:21",
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 21,
+      "hebrewText": "עַל־ מִשְׁעֶנֶת֩  הַקָּנֶ֨ה   הָרָצ֤וּץ הַזֶּה֙",
+      "kjvText": "of this bruised reed, [even] upon Egypt,",
+      "highlightedWord": "reed,"
+    },
+    {
+      "reference": "Job 31:22",
+      "book": "Job",
+      "chapter": 31,
+      "verse": 22,
+      "hebrewText": "תִפּ֑וֹל וְ֝אֶזְרֹעִ֗י  מִקָּנָ֥ה   תִשָּׁבֵֽר׃",
+      "kjvText": "and mine arm be broken from the bone.",
+      "highlightedWord": "from the bone."
+    },
+    {
+      "reference": "Job 40:21",
+      "book": "Job",
+      "chapter": 40,
+      "verse": 21,
+      "hebrewText": "יִשְׁכָּ֑ב בְּסֵ֖תֶר  קָנֶ֣ה   וּבִצָּֽה׃",
+      "kjvText": "in the covert of the reed, and fens.",
+      "highlightedWord": "of the reed,"
+    },
+    {
+      "reference": "Psalm 68:30",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 30,
+      "hebrewText": "גְּעַ֨ר חַיַּ֪ת  קָנֶ֡ה   עֲדַ֤ת אַבִּירִ֨ים ׀",
+      "kjvText": "the company of spearmen, the multitude",
+      "highlightedWord": "of spearmen,"
+    },
+    {
+      "reference": "Songs 4:14",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "נֵ֣רְדְּ ׀ וְכַרְכֹּ֗ם  קָנֶה֙   וְקִנָּמ֔וֹן עִ֖ם",
+      "kjvText": "and saffron; calamus and cinnamon,",
+      "highlightedWord": "calamus"
+    },
+    {
+      "reference": "Isaiah 19:6",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "יְאֹרֵ֣י מָצ֑וֹר  קָנֶ֥ה   וָס֖וּף קָמֵֽלוּ׃",
+      "kjvText": "and dried up: the reeds and flags",
+      "highlightedWord": "the reeds"
+    },
+    {
+      "reference": "Isaiah 35:7",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 7,
+      "hebrewText": "רִבְצָ֔הּ חָצִ֖יר  לְקָנֶ֥ה   וָגֹֽמֶא׃",
+      "kjvText": "[shall be] grass with reeds and rushes.",
+      "highlightedWord": "with reeds"
+    },
+    {
+      "reference": "Isaiah 36:6",
+      "book": "Isaiah",
+      "chapter": 36,
+      "verse": 6,
+      "hebrewText": "עַל־ מִשְׁעֶנֶת֩  הַקָּנֶ֨ה   הָרָצ֤וּץ הַזֶּה֙",
+      "kjvText": "of this broken reed, on Egypt;",
+      "highlightedWord": "reed,"
+    },
+    {
+      "reference": "Isaiah 42:3",
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 3,
+      "hebrewText": "קָנֶ֤ה   רָצוּץ֙ לֹ֣א",
+      "kjvText": "A bruised reed shall he not break,",
+      "highlightedWord": "reed"
+    },
+    {
+      "reference": "Isaiah 43:24",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 24,
+      "hebrewText": "לִּ֤י בַכֶּ֙סֶף֙  קָנֶ֔ה   וְחֵ֥לֶב זְבָחֶ֖יךָ",
+      "kjvText": "Thou hast bought me no sweet cane with money,",
+      "highlightedWord": "me no sweet cane"
+    },
+    {
+      "reference": "Isaiah 46:6",
+      "book": "Isaiah",
+      "chapter": 46,
+      "verse": 6,
+      "hebrewText": "מִכִּ֔יס וְכֶ֖סֶף  בַּקָּנֶ֣ה   יִשְׁקֹ֑לוּ יִשְׂכְּר֤וּ",
+      "kjvText": "silver in the balance, [and] hire",
+      "highlightedWord": "in the balance,"
+    },
+    {
+      "reference": "Jeremiah 6:20",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "מִשְּׁבָ֣א תָב֔וֹא  וְקָנֶ֥ה   הַטּ֖וֹב מֵאֶ֣רֶץ",
+      "kjvText": "and the sweet cane from a far",
+      "highlightedWord": "cane"
+    },
+    {
+      "reference": "Ezekiel 27:19",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 19,
+      "hebrewText": "עָשׁוֹת֙ קִדָּ֣ה  וְקָנֶ֔ה   בְּמַעֲרָבֵ֖ךְ הָיָֽה׃",
+      "kjvText": "cassia, and calamus, were in thy market.",
+      "highlightedWord": "and calamus,"
+    },
+    {
+      "reference": "Ezekiel 29:6",
+      "book": "Ezekiel",
+      "chapter": 29,
+      "verse": 6,
+      "hebrewText": "הֱיוֹתָ֛ם מִשְׁעֶ֥נֶת  קָנֶ֖ה   לְבֵ֥ית יִשְׂרָאֵֽל׃",
+      "kjvText": "because they have been a staff of reed to the house",
+      "highlightedWord": "of reed"
+    },
+    {
+      "reference": "Ezekiel 40:3",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 3,
+      "hebrewText": "פִּשְׁתִּ֥ים בְּיָד֖וֹ  וּקְנֵ֣ה   הַמִּדָּ֑ה וְה֥וּא",
+      "kjvText": "and a measuring reed; and he stood",
+      "highlightedWord": "reed;"
+    },
+    {
+      "reference": "Ezekiel 40:5",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 5,
+      "hebrewText": "וּבְיַ֨ד הָאִ֜ישׁ  קְנֵ֣ה   הַמִּדָּ֗ה שֵׁשׁ־",
+      "kjvText": "hand a measuring reed of six cubits",
+      "highlightedWord": "reed"
+    },
+    {
+      "reference": "Ezekiel 40:5",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 5,
+      "hebrewText": "רֹ֤חַב הַבִּנְיָן֙  קָנֶ֣ה   אֶחָ֔ד וְקוֹמָ֖ה",
+      "kjvText": "one reed; and the height,",
+      "highlightedWord": "reed;"
+    },
+    {
+      "reference": "Ezekiel 40:5",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 5,
+      "hebrewText": "אֶחָ֔ד וְקוֹמָ֖ה  קָנֶ֥ה   אֶחָֽד׃",
+      "kjvText": "and the height, one reed.",
+      "highlightedWord": "reed."
+    },
+    {
+      "reference": "Ezekiel 40:6",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 6,
+      "hebrewText": "סַ֣ף הַשַּׁ֗עַר  קָנֶ֤ה   אֶחָד֙ רֹ֔חַב",
+      "kjvText": "[which was] one reed broad;",
+      "highlightedWord": "reed"
+    },
+    {
+      "reference": "Ezekiel 40:6",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 6,
+      "hebrewText": "סַ֣ף אֶחָ֔ד  קָנֶ֥ה   אֶחָ֖ד רֹֽחַב׃",
+      "kjvText": "[of the gate, which was] one reed broad.",
+      "highlightedWord": "reed"
+    },
+    {
+      "reference": "Ezekiel 40:7",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 7,
+      "hebrewText": "וְהַתָּ֗א  קָנֶ֨ה   אֶחָ֥ד אֹ֙רֶךְ֙",
+      "kjvText": "[was] one reed long,",
+      "highlightedWord": "reed"
+    },
+    {
+      "reference": "Ezekiel 40:7",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 7,
+      "hebrewText": "אֶחָ֥ד אֹ֙רֶךְ֙  וְקָנֶ֤ה   אֶחָד֙ רֹ֔חַב",
+      "kjvText": "and one reed broad;",
+      "highlightedWord": "reed"
+    },
+    {
+      "reference": "Ezekiel 40:7",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 7,
+      "hebrewText": "הַשַּׁ֛עַר מֵֽהַבַּ֖יִת  קָנֶ֥ה   אֶחָֽד׃",
+      "kjvText": "within [was] one reed.",
+      "highlightedWord": "reed."
+    },
+    {
+      "reference": "Ezekiel 40:8",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 8,
+      "hebrewText": "הַשַּׁ֛עַר מֵהַבַּ֖יִת  קָנֶ֥ה   אֶחָֽד׃",
+      "kjvText": "within, one reed.",
+      "highlightedWord": "reed."
+    },
+    {
+      "reference": "Ezekiel 41:8",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 8,
+      "hebrewText": "הַצְּלָעוֹת֙ מְל֣וֹ  הַקָּנֶ֔ה   שֵׁ֥שׁ אַמּ֖וֹת",
+      "kjvText": "[were] a full reed of six",
+      "highlightedWord": "reed"
+    },
+    {
+      "reference": "Ezekiel 42:16",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 16,
+      "hebrewText": "ר֥וּחַ הַקָּדִ֖ים  בִּקְנֵ֣ה   הַמִּדָּ֑ה חֲמֵשׁ־",
+      "kjvText": "with the measuring reed, five",
+      "highlightedWord": "reed,"
+    },
+    {
+      "reference": "Ezekiel 42:16",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 16,
+      "hebrewText": "(מֵאֹ֥ות ק)  קָנִ֛ים   בִּקְנֵ֥ה הַמִּדָּ֖ה",
+      "kjvText": "hundred reeds, with the measuring",
+      "highlightedWord": "reeds,"
+    },
+    {
+      "reference": "Ezekiel 42:16",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 16,
+      "hebrewText": "ק) קָנִ֛ים  בִּקְנֵ֥ה   הַמִּדָּ֖ה סָבִֽיב׃",
+      "kjvText": "with the measuring reed round about.",
+      "highlightedWord": "reed"
+    },
+    {
+      "reference": "Ezekiel 42:17",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 17,
+      "hebrewText": "חֲמֵשׁ־ מֵא֥וֹת  קָנִ֛ים   בִּקְנֵ֥ה הַמִּדָּ֖ה",
+      "kjvText": "hundred reeds, with the measuring",
+      "highlightedWord": "reeds,"
+    },
+    {
+      "reference": "Ezekiel 42:17",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 17,
+      "hebrewText": "מֵא֥וֹת קָנִ֛ים  בִּקְנֵ֥ה   הַמִּדָּ֖ה סָבִֽיב׃",
+      "kjvText": "with the measuring reed round about.",
+      "highlightedWord": "reed"
+    },
+    {
+      "reference": "Ezekiel 42:18",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 18,
+      "hebrewText": "חֲמֵשׁ־ מֵא֥וֹת  קָנִ֖ים   בִּקְנֵ֥ה הַמִּדָּֽה׃",
+      "kjvText": "hundred reeds, with the measuring",
+      "highlightedWord": "reeds,"
+    },
+    {
+      "reference": "Ezekiel 42:18",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 18,
+      "hebrewText": "מֵא֥וֹת קָנִ֖ים  בִּקְנֵ֥ה   הַמִּדָּֽה׃",
+      "kjvText": "reeds, with the measuring reed.",
+      "highlightedWord": "reed."
+    },
+    {
+      "reference": "Ezekiel 42:19",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 19,
+      "hebrewText": "חֲמֵשׁ־ מֵא֥וֹת  קָנִ֖ים   בִּקְנֵ֥ה הַמִּדָּֽה׃",
+      "kjvText": "hundred reeds with the measuring",
+      "highlightedWord": "reeds"
+    },
+    {
+      "reference": "Ezekiel 42:19",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "verse": 19,
+      "hebrewText": "מֵא֥וֹת קָנִ֖ים  בִּקְנֵ֥ה   הַמִּדָּֽה׃",
+      "kjvText": "reeds with the measuring reed.",
+      "highlightedWord": "reed."
+    }
+  ]
+}

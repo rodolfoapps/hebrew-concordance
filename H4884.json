@@ -1,0 +1,44 @@
+{
+  "number": "H4884",
+  "lemma": "מְשׂוּרָה",
+  "translit": "mesurah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Leviticus 19:35",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 35,
+      "hebrewText": "בַּמִּדָּ֕ה בַּמִּשְׁקָ֖ל  וּבַמְּשׂוּרָֽה׃",
+      "kjvText": "in meteyard, in weight, or in measure.",
+      "highlightedWord": "or in measure."
+    },
+    {
+      "reference": "1 Chronicles 23:29",
+      "book": "1 Chronicles",
+      "chapter": 23,
+      "verse": 29,
+      "hebrewText": "וְלַמֻּרְבָּ֑כֶת וּלְכָל־  מְשׂוּרָ֖ה   וּמִדָּֽה׃",
+      "kjvText": "and for that which is fried, and for all manner of measure and size;",
+      "highlightedWord": "and for all manner of measure"
+    },
+    {
+      "reference": "Ezekiel 4:11",
+      "book": "Ezekiel",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "וּמַ֛יִם  בִּמְשׂוּרָ֥ה   תִשְׁתֶּ֖ה שִׁשִּׁ֣ית",
+      "kjvText": "also water by measure, the sixth part",
+      "highlightedWord": "by measure,"
+    },
+    {
+      "reference": "Ezekiel 4:16",
+      "book": "Ezekiel",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "וּבִדְאָגָ֑ה וּמַ֕יִם  בִּמְשׂוּרָ֥ה   וּבְשִׁמָּמ֖וֹן יִשְׁתּֽוּ׃",
+      "kjvText": "water by measure, and with astonishment:",
+      "highlightedWord": "by measure,"
+    }
+  ]
+}

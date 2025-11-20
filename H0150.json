@@ -1,0 +1,26 @@
+{
+  "number": "H0150",
+  "lemma": "אֲדַרְכֹּנִים",
+  "translit": "adarkon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 29:7",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 7,
+      "hebrewText": "חֲמֵֽשֶׁת־ אֲלָפִים֮  וַאֲדַרְכֹנִ֣ים   רִבּוֹ֒ וְכֶ֗סֶף",
+      "kjvText": "and ten thousand drams, and of silver",
+      "highlightedWord": "drams,"
+    },
+    {
+      "reference": "Ezra 8:27",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 27,
+      "hebrewText": "זָהָב֙ עֶשְׂרִ֔ים  לַאֲדַרְכֹנִ֖ים   אָ֑לֶף וּכְלֵ֨י",
+      "kjvText": "of a thousand drams; and two",
+      "highlightedWord": "drams;"
+    }
+  ]
+}

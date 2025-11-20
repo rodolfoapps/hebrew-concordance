@@ -1,0 +1,530 @@
+{
+  "number": "H2308",
+  "lemma": "חָדַל",
+  "translit": "chadal",
+  "totalOccurrences": 58,
+  "occurrences": [
+    {
+      "reference": "Genesis 11:8",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "כָל־ הָאָ֑רֶץ  וַֽיַּחְדְּל֖וּ   לִבְנֹ֥ת הָעִֽיר׃",
+      "kjvText": "of all the earth: and they left off to build",
+      "highlightedWord": "and they left off"
+    },
+    {
+      "reference": "Genesis 18:11",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "בָּאִ֖ים בַּיָּמִ֑ים  חָדַל֙   לִהְי֣וֹת לְשָׂרָ֔ה",
+      "kjvText": "in age; [and] it ceased to be with Sarah",
+      "highlightedWord": "[and] it ceased"
+    },
+    {
+      "reference": "Genesis 41:49",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 49,
+      "hebrewText": "עַ֛ד כִּי־  חָדַ֥ל   לִסְפֹּ֖ר כִּי־",
+      "kjvText": "much, until he left numbering;",
+      "highlightedWord": "until he left"
+    },
+    {
+      "reference": "Exodus 9:29",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 29,
+      "hebrewText": "יְהוָ֑ה הַקֹּל֣וֹת  יֶחְדָּל֗וּן   וְהַבָּרָד֙ לֹ֣א",
+      "kjvText": "[and] the thunder shall cease, neither shall there be any more hail;",
+      "highlightedWord": "shall cease,"
+    },
+    {
+      "reference": "Exodus 9:33",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 33,
+      "hebrewText": "אֶל־ יְהוָ֑ה  וַֽיַּחְדְּל֤וּ   הַקֹּלוֹת֙ וְהַבָּרָ֔ד",
+      "kjvText": "and hail ceased, and the rain",
+      "highlightedWord": "ceased,"
+    },
+    {
+      "reference": "Exodus 9:34",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 34,
+      "hebrewText": "פַּרְעֹ֗ה כִּֽי־  חָדַ֨ל   הַמָּטָ֧ר וְהַבָּרָ֛ד",
+      "kjvText": "and the thunders were ceased, he sinned",
+      "highlightedWord": "were ceased,"
+    },
+    {
+      "reference": "Exodus 14:12",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 12,
+      "hebrewText": "בְמִצְרַ֙יִם֙ לֵאמֹ֔ר  חֲדַ֥ל   מִמֶּ֖נּוּ וְנַֽעַבְדָ֣ה",
+      "kjvText": "saying, Let us alone, that we may serve",
+      "highlightedWord": "Let us alone,"
+    },
+    {
+      "reference": "Exodus 23:5",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 5,
+      "hebrewText": "תַּ֣חַת מַשָּׂא֔וֹ  וְחָדַלְתָּ֖   מֵעֲזֹ֣ב ל֑וֹ",
+      "kjvText": "under his burden, and wouldest forbear to help",
+      "highlightedWord": "and wouldest forbear"
+    },
+    {
+      "reference": "Numbers 9:13",
+      "book": "Numbers",
+      "chapter": 9,
+      "verse": 13,
+      "hebrewText": "לֹא־ הָיָ֗ה  וְחָדַל֙   לַעֲשׂ֣וֹת הַפֶּ֔סַח",
+      "kjvText": "and is not in a journey, and forbeareth to keep",
+      "highlightedWord": "and forbeareth"
+    },
+    {
+      "reference": "Deuteronomy 15:11",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 11,
+      "hebrewText": "כִּ֛י לֹא־  יֶחְדַּ֥ל   אֶבְי֖וֹן מִקֶּ֣רֶב",
+      "kjvText": "For the poor shall never cease out of",
+      "highlightedWord": "shall never cease"
+    },
+    {
+      "reference": "Deuteronomy 23:22",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 22,
+      "hebrewText": "וְכִ֥י  תֶחְדַּ֖ל   לִנְדֹּ֑ר לֹֽא־",
+      "kjvText": "But if thou shalt forbear to vow,",
+      "highlightedWord": "But if thou shalt forbear"
+    },
+    {
+      "reference": "Judges 5:6",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "בִּימֵ֣י יָעֵ֔ל  חָדְל֖וּ   אֳרָח֑וֹת וְהֹלְכֵ֣י",
+      "kjvText": "the highways were unoccupied, and the travellers",
+      "highlightedWord": "were unoccupied,"
+    },
+    {
+      "reference": "Judges 5:7",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "חָדְל֧וּ   פְרָז֛וֹן בְּיִשְׂרָאֵ֖ל",
+      "kjvText": "[The inhabitants of] the villages ceased, they ceased",
+      "highlightedWord": "ceased,"
+    },
+    {
+      "reference": "Judges 5:7",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "פְרָז֛וֹן בְּיִשְׂרָאֵ֖ל  חָדֵ֑לּוּ   עַ֤ד שַׁקַּ֙מְתִּי֙",
+      "kjvText": "ceased, they ceased in Israel,",
+      "highlightedWord": "they ceased"
+    },
+    {
+      "reference": "Judges 9:9",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 9,
+      "hebrewText": "לָהֶם֙ הַזַּ֔יִת  הֶחֳדַ֙לְתִּי֙   אֶת־ דִּשְׁנִ֔י",
+      "kjvText": "said unto them, Should I leave my fatness,",
+      "highlightedWord": "unto them, Should I leave"
+    },
+    {
+      "reference": "Judges 9:11",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 11,
+      "hebrewText": "לָהֶם֙ הַתְּאֵנָ֔ה  הֶחֳדַ֙לְתִּי֙   אֶת־ מָתְקִ֔י",
+      "kjvText": "said unto them, Should I forsake my sweetness,",
+      "highlightedWord": "unto them, Should I forsake"
+    },
+    {
+      "reference": "Judges 9:13",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 13,
+      "hebrewText": "לָהֶם֙ הַגֶּ֔פֶן  הֶחֳדַ֙לְתִּי֙   אֶת־ תִּ֣ירוֹשִׁ֔י",
+      "kjvText": "said unto them, Should I leave my wine,",
+      "highlightedWord": "unto them, Should I leave"
+    },
+    {
+      "reference": "Judges 15:7",
+      "book": "Judges",
+      "chapter": 15,
+      "verse": 7,
+      "hebrewText": "בָכֶ֖ם וְאַחַ֥ר  אֶחְדָּֽל׃",
+      "kjvText": "of you, and after that I will cease.",
+      "highlightedWord": "that I will cease."
+    },
+    {
+      "reference": "Judges 20:28",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 28,
+      "hebrewText": "אָחִ֖י אִם־  אֶחְדָּ֑ל   וַיֹּ֤אמֶר יְהוָה֙",
+      "kjvText": "my brother, or shall I cease? And the LORD",
+      "highlightedWord": "or shall I cease?"
+    },
+    {
+      "reference": "Ruth 1:18",
+      "book": "Ruth",
+      "chapter": 1,
+      "verse": 18,
+      "hebrewText": "לָלֶ֣כֶת אִתָּ֑הּ  וַתֶּחְדַּ֖ל   לְדַבֵּ֥ר אֵלֶֽיהָ׃",
+      "kjvText": "to go with her, then she left speaking",
+      "highlightedWord": "with her, then she left"
+    },
+    {
+      "reference": "1 Samuel 2:5",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "נִשְׂכָּ֔רוּ וּרְעֵבִ֖ים  חָדֵ֑לּוּ   עַד־ עֲקָרָה֙",
+      "kjvText": "and [they that were] hungry ceased: so that the barren",
+      "highlightedWord": "ceased:"
+    },
+    {
+      "reference": "1 Samuel 9:5",
+      "book": "1 Samuel",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "וְנָשׁ֑וּבָה פֶּן־  יֶחְדַּ֥ל   אָבִ֛י מִן־",
+      "kjvText": "lest my father leave [caring] for the asses,",
+      "highlightedWord": "leave"
+    },
+    {
+      "reference": "1 Samuel 12:23",
+      "book": "1 Samuel",
+      "chapter": 12,
+      "verse": 23,
+      "hebrewText": "מֵחֲטֹ֣א לַֽיהוָ֔ה  מֵחֲדֹ֖ל   לְהִתְפַּלֵּ֣ל בַּעַדְכֶ֑ם",
+      "kjvText": "against the LORD in ceasing to pray",
+      "highlightedWord": "in ceasing"
+    },
+    {
+      "reference": "1 Samuel 23:13",
+      "book": "1 Samuel",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "דָּוִד֙ מִקְּעִילָ֔ה  וַיֶּחְדַּ֖ל   לָצֵֽאת׃",
+      "kjvText": "from Keilah; and he forbare to go forth.",
+      "highlightedWord": "and he forbare"
+    },
+    {
+      "reference": "1 Kings 15:21",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 21,
+      "hebrewText": "כִּשְׁמֹ֣עַ בַּעְשָׁ֔א  וַיֶּחְדַּ֕ל   מִבְּנ֖וֹת אֶת־",
+      "kjvText": "heard [thereof], that he left off building",
+      "highlightedWord": "[thereof], that he left off"
+    },
+    {
+      "reference": "1 Kings 22:6",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "לַמִּלְחָמָ֖ה אִם־  אֶחְדָּ֑ל   וַיֹּאמְר֣וּ עֲלֵ֔ה",
+      "kjvText": "to battle, or shall I forbear? And they said,",
+      "highlightedWord": "or shall I forbear?"
+    },
+    {
+      "reference": "1 Kings 22:15",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 15,
+      "hebrewText": "לַמִּלְחָמָ֖ה אִם־  נֶחְדָּ֑ל   וַיֹּ֤אמֶר אֵלָיו֙",
+      "kjvText": "to battle, or shall we forbear? And he answered",
+      "highlightedWord": "or shall we forbear?"
+    },
+    {
+      "reference": "2 Chronicles 16:5",
+      "book": "2 Chronicles",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "כִּשְׁמֹ֣עַ בַּעְשָׁ֔א  וַיֶּחְדַּ֕ל   מִבְּנ֖וֹת אֶת־",
+      "kjvText": "heard [it], that he left off building",
+      "highlightedWord": "[it], that he left off"
+    },
+    {
+      "reference": "2 Chronicles 18:5",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 5,
+      "hebrewText": "לַמִּלְחָמָ֖ה אִם־  אֶחְדָּ֑ל   וַיֹּאמְר֣וּ עֲלֵ֔ה",
+      "kjvText": "to battle, or shall I forbear? And they said,",
+      "highlightedWord": "or shall I forbear?"
+    },
+    {
+      "reference": "2 Chronicles 18:14",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 14,
+      "hebrewText": "לַמִּלְחָמָ֖ה אִם־  אֶחְדָּ֑ל   וַיֹּ֙אמֶר֙ עֲל֣וּ",
+      "kjvText": "to battle, or shall I forbear? And he said,",
+      "highlightedWord": "or shall I forbear?"
+    },
+    {
+      "reference": "2 Chronicles 25:16",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 16,
+      "hebrewText": "לַמֶּ֙לֶךְ֙ נְתַנּ֔וּךָ  חֲדַל־   לְךָ֖ לָ֣מָּה",
+      "kjvText": "counsel? forbear; why shouldest thou be smitten?",
+      "highlightedWord": "forbear;"
+    },
+    {
+      "reference": "2 Chronicles 25:16",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 16,
+      "hebrewText": "לָ֣מָּה יַכּ֑וּךָ  וַיֶּחְדַּ֣ל   הַנָּבִ֗יא וַיֹּ֙אמֶר֙",
+      "kjvText": "Then the prophet forbare, and said,",
+      "highlightedWord": "forbare,"
+    },
+    {
+      "reference": "2 Chronicles 35:21",
+      "book": "2 Chronicles",
+      "chapter": 35,
+      "verse": 21,
+      "hebrewText": "אָמַ֣ר לְבַֽהֲלֵ֑נִי  חֲדַל־   לְךָ֛ מֵאֱלֹהִ֥ים",
+      "kjvText": "me to make haste: forbear thee from [meddling with] God,",
+      "highlightedWord": "forbear"
+    },
+    {
+      "reference": "Job 3:17",
+      "book": "Job",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "שָׁ֣ם רְ֭שָׁעִים  חָ֣דְלוּ   רֹ֑גֶז וְשָׁ֥ם",
+      "kjvText": "There the wicked cease [from] troubling;",
+      "highlightedWord": "cease"
+    },
+    {
+      "reference": "Job 7:16",
+      "book": "Job",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "לְעֹלָ֣ם אֶֽחְיֶ֑ה  חֲדַ֥ל   מִ֝מֶּ֗נִּי כִּי־",
+      "kjvText": "alway: let me alone; for my days",
+      "highlightedWord": "let me alone;"
+    },
+    {
+      "reference": "Job 10:20",
+      "book": "Job",
+      "chapter": 10,
+      "verse": 20,
+      "hebrewText": "[יֶחְדָּל כ]  (וַחֲדָ֑ל   ק) [יָשִׁית",
+      "kjvText": "few? cease [then, and] let me alone",
+      "highlightedWord": "cease"
+    },
+    {
+      "reference": "Job 14:6",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 6,
+      "hebrewText": "שְׁעֵ֣ה מֵעָלָ֣יו  וְיֶחְדָּ֑ל   עַד־ יִ֝רְצֶ֗ה",
+      "kjvText": "Turn from him, that he may rest, till he shall accomplish,",
+      "highlightedWord": "from him, that he may rest,"
+    },
+    {
+      "reference": "Job 14:7",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "וְ֝יֹֽנַקְתּ֗וֹ לֹ֣א  תֶחְדָּֽל׃",
+      "kjvText": "and that the tender branch thereof will not cease.",
+      "highlightedWord": "thereof will not cease."
+    },
+    {
+      "reference": "Job 16:6",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 6,
+      "hebrewText": "יֵחָשֵׂ֣ךְ כְּאֵבִ֑י  וְ֝אַחְדְּלָ֗ה   מַה־ מִנִּ֥י",
+      "kjvText": "is not asswaged: and [though] I forbear, what am I eased?",
+      "highlightedWord": "and [though] I forbear,"
+    },
+    {
+      "reference": "Job 19:14",
+      "book": "Job",
+      "chapter": 19,
+      "verse": 14,
+      "hebrewText": "חָדְל֥וּ   קְרוֹבָ֑י וּֽמְיֻדָּעַ֥י",
+      "kjvText": "My kinsfolk have failed, and my familiar friends",
+      "highlightedWord": "have failed,"
+    },
+    {
+      "reference": "Psalm 36:3",
+      "book": "Psalm",
+      "chapter": 36,
+      "verse": 3,
+      "hebrewText": "אָ֣וֶן וּמִרְמָ֑ה  חָדַ֖ל   לְהַשְׂכִּ֣יל לְהֵיטִֽיב׃",
+      "kjvText": "and deceit: he hath left off to be wise,",
+      "highlightedWord": "he hath left off"
+    },
+    {
+      "reference": "Psalm 49:8",
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 8,
+      "hebrewText": "פִּדְי֥וֹן נַפְשָׁ֗ם  וְחָדַ֥ל   לְעוֹלָֽם׃",
+      "kjvText": "[is] precious, and it ceaseth for ever:)",
+      "highlightedWord": "and it ceaseth"
+    },
+    {
+      "reference": "Proverbs 10:19",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 19,
+      "hebrewText": "דְּ֭בָרִים לֹ֣א  יֶחְדַּל־   פָּ֑שַׁע וְחֹשֵׂ֖ךְ",
+      "kjvText": "of words there wanteth not sin:",
+      "highlightedWord": "there wanteth"
+    },
+    {
+      "reference": "Proverbs 19:27",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 27,
+      "hebrewText": "חַֽדַל־   בְּ֭נִי לִשְׁמֹ֣עַ",
+      "kjvText": "Cease, my son, to hear",
+      "highlightedWord": "Cease,"
+    },
+    {
+      "reference": "Proverbs 23:4",
+      "book": "Proverbs",
+      "chapter": 23,
+      "verse": 4,
+      "hebrewText": "לְֽהַעֲשִׁ֑יר מִֽבִּינָתְךָ֥  חֲדָֽל׃",
+      "kjvText": "not to be rich: cease from thine own wisdom.",
+      "highlightedWord": "cease"
+    },
+    {
+      "reference": "Isaiah 1:16",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "מִנֶּ֣גֶד עֵינָ֑י  חִדְל֖וּ   הָרֵֽעַ׃",
+      "kjvText": "mine eyes; cease to do evil;",
+      "highlightedWord": "cease"
+    },
+    {
+      "reference": "Isaiah 2:22",
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 22,
+      "hebrewText": "חִדְל֤וּ   לָכֶם֙ מִן־",
+      "kjvText": "Cease ye from man, whose breath",
+      "highlightedWord": "Cease"
+    },
+    {
+      "reference": "Isaiah 24:8",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 8,
+      "hebrewText": "מְשׂ֣וֹשׂ תֻּפִּ֔ים  חָדַ֖ל   שְׁא֣וֹן עַלִּיזִ֑ים",
+      "kjvText": "of them that rejoice endeth, the joy",
+      "highlightedWord": "endeth,"
+    },
+    {
+      "reference": "Jeremiah 40:4",
+      "book": "Jeremiah",
+      "chapter": 40,
+      "verse": 4,
+      "hebrewText": "אִתִּ֥י בָבֶ֖ל  חֲדָ֑ל   רְאֵה֙ כָּל־",
+      "kjvText": "with me into Babylon, forbear: behold,",
+      "highlightedWord": "forbear:"
+    },
+    {
+      "reference": "Jeremiah 41:8",
+      "book": "Jeremiah",
+      "chapter": 41,
+      "verse": 8,
+      "hebrewText": "וְשֶׁ֣מֶן וּדְבָ֑שׁ  וַיֶּחְדַּ֕ל   וְלֹ֥א הֱמִיתָ֖ם",
+      "kjvText": "and of honey. So he forbare, and slew",
+      "highlightedWord": "So he forbare,"
+    },
+    {
+      "reference": "Jeremiah 44:18",
+      "book": "Jeremiah",
+      "chapter": 44,
+      "verse": 18,
+      "hebrewText": "וּמִן־ אָ֡ז  חָדַ֜לְנוּ   לְקַטֵּ֨ר לִמְלֶ֧כֶת",
+      "kjvText": "But since we left off to burn incense",
+      "highlightedWord": "But since we left off"
+    },
+    {
+      "reference": "Jeremiah 51:30",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 30,
+      "hebrewText": "חָדְלוּ֩   גִבּוֹרֵ֨י בָבֶ֜ל",
+      "kjvText": "of Babylon have forborn to fight,",
+      "highlightedWord": "have forborn"
+    },
+    {
+      "reference": "Ezekiel 2:5",
+      "book": "Ezekiel",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "יִשְׁמְע֣וּ וְאִם־  יֶחְדָּ֔לוּ   כִּ֛י בֵּ֥ית",
+      "kjvText": "And they, whether they will hear, or whether they will forbear, (for they [are] a rebellious",
+      "highlightedWord": "or whether they will forbear,"
+    },
+    {
+      "reference": "Ezekiel 2:7",
+      "book": "Ezekiel",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "יִשְׁמְע֖וּ וְאִם־  יֶחְדָּ֑לוּ   כִּ֥י מְרִ֖י",
+      "kjvText": "unto them, whether they will hear, or whether they will forbear: for they [are] most rebellious.",
+      "highlightedWord": "or whether they will forbear:"
+    },
+    {
+      "reference": "Ezekiel 3:11",
+      "book": "Ezekiel",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "יִשְׁמְע֖וּ וְאִם־  יֶחְדָּֽלוּ׃",
+      "kjvText": "whether they will hear, or whether they will forbear.",
+      "highlightedWord": "or whether they will forbear."
+    },
+    {
+      "reference": "Ezekiel 3:27",
+      "book": "Ezekiel",
+      "chapter": 3,
+      "verse": 27,
+      "hebrewText": "יִשְׁמָע֙ וְהֶחָדֵ֣ל ׀  יֶחְדָּ֔ל   כִּ֛י בֵּ֥ית",
+      "kjvText": "and he that forbeareth, let him forbear: for they [are] a rebellious",
+      "highlightedWord": "let him forbear:"
+    },
+    {
+      "reference": "Amos 7:5",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "אֲדֹנָ֤י יְהוִה֙  חֲדַל־   נָ֔א מִ֥י",
+      "kjvText": "GOD, cease, I beseech thee: by whom shall Jacob",
+      "highlightedWord": "cease,"
+    },
+    {
+      "reference": "Zechariah 11:12",
+      "book": "Zechariah",
+      "chapter": 11,
+      "verse": 12,
+      "hebrewText": "וְאִם־ לֹ֣א ׀  חֲדָ֑לוּ   וַיִּשְׁקְל֥וּ אֶת־",
+      "kjvText": "[me] my price; and if not, forbear. So they weighed",
+      "highlightedWord": "and if not, forbear."
+    }
+  ]
+}

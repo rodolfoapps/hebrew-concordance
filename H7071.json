@@ -1,0 +1,35 @@
+{
+  "number": "H7071",
+  "lemma": "קָנָה",
+  "translit": "Qanah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Joshua 16:8",
+      "book": "Joshua",
+      "chapter": 16,
+      "verse": 8,
+      "hebrewText": "יָ֙מָּה֙ נַ֣חַל  קָנָ֔ה   וְהָי֥וּ תֹצְאֹתָ֖יו",
+      "kjvText": "unto the river Kanah; and the goings out",
+      "highlightedWord": "Kanah;"
+    },
+    {
+      "reference": "Joshua 17:9",
+      "book": "Joshua",
+      "chapter": 17,
+      "verse": 9,
+      "hebrewText": "הַגְּבוּל֩ נַ֨חַל  קָנָ֜ה   נֶ֣גְבָּה לַנַּ֗חַל",
+      "kjvText": "unto the river Kanah, southward",
+      "highlightedWord": "Kanah,"
+    },
+    {
+      "reference": "Joshua 19:28",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 28,
+      "hebrewText": "וּרְחֹ֖ב וְחַמּ֣וֹן  וְקָנָ֑ה   עַ֖ד צִיד֥וֹן",
+      "kjvText": "and Hammon, and Kanah, [even] unto great",
+      "highlightedWord": "and Kanah,"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H0065",
+  "lemma": "אָבֵל",
+  "translit": "Abel Mecholah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Judges 7:22",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 22,
+      "hebrewText": "שְׂפַת־ אָבֵ֥ל  מְחוֹלָ֖ה   עַל־ טַבָּֽת׃",
+      "kjvText": "[and] to the border of Abelmeholah, unto Tabbath.",
+      "highlightedWord": "of Abelmeholah,"
+    },
+    {
+      "reference": "1 Kings 4:12",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "עַ֚ד אָבֵ֣ל  מְחוֹלָ֔ה   עַ֖ד מֵעֵ֥בֶר",
+      "kjvText": "from Bethshean to Abelmeholah, [even] unto [the place that is] beyond",
+      "highlightedWord": "to Abelmeholah,"
+    },
+    {
+      "reference": "1 Kings 19:16",
+      "book": "1 Kings",
+      "chapter": 19,
+      "verse": 16,
+      "hebrewText": "שָׁפָט֙ מֵאָבֵ֣ל  מְחוֹלָ֔ה   תִּמְשַׁ֥ח לְנָבִ֖יא",
+      "kjvText": "of Shaphat of Abelmeholah shalt thou anoint",
+      "highlightedWord": "of Abelmeholah"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H7874",
+  "lemma": "שִׂיד",
+  "translit": "sid or sud",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 27:2",
+      "book": "Deuteronomy",
+      "chapter": 27,
+      "verse": 2,
+      "hebrewText": "אֲבָנִ֣ים גְּדֹל֔וֹת  וְשַׂדְתָּ֥   אֹתָ֖ם בַּשִּֽׂיד׃",
+      "kjvText": "stones, and plaister them with plaister:",
+      "highlightedWord": "and plaister"
+    },
+    {
+      "reference": "Deuteronomy 27:2",
+      "book": "Deuteronomy",
+      "chapter": 27,
+      "verse": 2,
+      "hebrewText": "וְשַׂדְתָּ֥ אֹתָ֖ם  בַּשִּֽׂיד׃",
+      "kjvText": "and thou shalt plaister them with plaister.",
+      "highlightedWord": "them with plaister."
+    },
+    {
+      "reference": "Deuteronomy 27:4",
+      "book": "Deuteronomy",
+      "chapter": 27,
+      "verse": 4,
+      "hebrewText": "בְּהַ֣ר עֵיבָ֑ל  וְשַׂדְתָּ֥   אוֹתָ֖ם בַּשִּֽׂיד׃",
+      "kjvText": "and thou shalt plaister them with plaister.",
+      "highlightedWord": "them with plaister."
+    }
+  ]
+}

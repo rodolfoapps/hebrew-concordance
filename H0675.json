@@ -1,0 +1,26 @@
+{
+  "number": "H0675",
+  "lemma": "אֶצְבּוֹן",
+  "translit": "Etsbon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:16",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 16,
+      "hebrewText": "וְחַגִּ֖י שׁוּנִ֣י  וְאֶצְבֹּ֑ן   עֵרִ֥י וַֽאֲרוֹדִ֖י",
+      "kjvText": "Shuni, and Ezbon, Eri,",
+      "highlightedWord": "and Ezbon,"
+    },
+    {
+      "reference": "1 Chronicles 7:7",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 7,
+      "hebrewText": "וּבְנֵ֣י בֶ֗לַע  אֶצְבּ֡וֹן   וְעֻזִּ֡י וְ֠עֻזִּיאֵל",
+      "kjvText": "of Bela; Ezbon, and Uzzi,",
+      "highlightedWord": "Ezbon,"
+    }
+  ]
+}

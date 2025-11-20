@@ -1,0 +1,44 @@
+{
+  "number": "H5299",
+  "lemma": "נָ֫פַת",
+  "translit": "naphah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Joshua 11:2",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 2,
+      "hebrewText": "כִּֽנֲר֖וֹת וּבַשְּׁפֵלָ֑ה  וּבְנָפ֥וֹת   דּ֖וֹר מִיָּֽם׃",
+      "kjvText": "and in the valley, and in the borders of Dor",
+      "highlightedWord": "and in the borders"
+    },
+    {
+      "reference": "Joshua 12:23",
+      "book": "Joshua",
+      "chapter": 12,
+      "verse": 23,
+      "hebrewText": "מֶ֥לֶךְ דּ֛וֹר  לְנָפַ֥ת   דּ֖וֹר אֶחָ֑ד",
+      "kjvText": "of Dor in the coast of Dor,",
+      "highlightedWord": "in the coast"
+    },
+    {
+      "reference": "1 Kings 4:11",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "אֲבִֽינָדָ֖ב כָּל־  נָ֣פַת   דֹּ֑אר טָפַת֙",
+      "kjvText": "The son of Abinadab, in all the region of Dor;",
+      "highlightedWord": "in all the region"
+    },
+    {
+      "reference": "Isaiah 30:28",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 28,
+      "hebrewText": "לַהֲנָפָ֥ה גוֹיִ֖ם  בְּנָ֣פַת   שָׁ֑וְא וְרֶ֣סֶן",
+      "kjvText": "the nations with the sieve of vanity:",
+      "highlightedWord": "with the sieve"
+    }
+  ]
+}

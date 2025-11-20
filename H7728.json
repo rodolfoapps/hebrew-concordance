@@ -1,0 +1,26 @@
+{
+  "number": "H7728",
+  "lemma": "שׁוֹבֵבָה",
+  "translit": "shobeb",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 31:22",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 22,
+      "hebrewText": "תִּתְחַמָּקִ֔ין הַבַּ֖ת  הַשּֽׁוֹבֵבָ֑ה   כִּֽי־ בָרָ֨א",
+      "kjvText": "How long wilt thou go about, O thou backsliding daughter?",
+      "highlightedWord": "O thou backsliding"
+    },
+    {
+      "reference": "Jeremiah 49:4",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 4,
+      "hebrewText": "עִמְקֵ֔ךְ הַבַּ֖ת  הַשּֽׁוֹבֵבָ֑ה   הַבֹּֽטְחָה֙ בְּאֹ֣צְרֹתֶ֔יהָ",
+      "kjvText": "valley, O backsliding daughter?",
+      "highlightedWord": "O backsliding"
+    }
+  ]
+}

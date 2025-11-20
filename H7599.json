@@ -1,0 +1,53 @@
+{
+  "number": "H7599",
+  "lemma": "שָׁאַן",
+  "translit": "shaan",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Job 3:18",
+      "book": "Job",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "יַ֭חַד אֲסִירִ֣ים  שַׁאֲנָ֑נוּ   לֹ֥א שָׁ֝מְע֗וּ",
+      "kjvText": "[There] the prisoners rest together;",
+      "highlightedWord": "rest"
+    },
+    {
+      "reference": "Proverbs 1:33",
+      "book": "Proverbs",
+      "chapter": 1,
+      "verse": 33,
+      "hebrewText": "יִשְׁכָּן־ בֶּ֑טַח  וְ֝שַׁאֲנַ֗ן   מִפַּ֥חַד רָעָֽה׃",
+      "kjvText": "safely, and shall be quiet from fear",
+      "highlightedWord": "and shall be quiet"
+    },
+    {
+      "reference": "Jeremiah 30:10",
+      "book": "Jeremiah",
+      "chapter": 30,
+      "verse": 10,
+      "hebrewText": "יַעֲקֹ֛ב וְשָׁקַ֥ט  וְשַׁאֲנַ֖ן   וְאֵ֥ין מַחֲרִֽיד׃",
+      "kjvText": "and shall be in rest, and be quiet, and none shall make [him] afraid.",
+      "highlightedWord": "and be quiet,"
+    },
+    {
+      "reference": "Jeremiah 46:27",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 27,
+      "hebrewText": "יַעֲק֛וֹב וְשָׁקַ֥ט  וְשַׁאֲנַ֖ן   וְאֵ֥ין מַחֲרִֽיד׃",
+      "kjvText": "and be in rest and at ease, and none shall make [him] afraid.",
+      "highlightedWord": "and at ease,"
+    },
+    {
+      "reference": "Jeremiah 48:11",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 11,
+      "hebrewText": "שַׁאֲנַ֨ן   מוֹאָ֜ב מִנְּעוּרָ֗יו",
+      "kjvText": "Moab hath been at ease from his youth,",
+      "highlightedWord": "hath been at ease"
+    }
+  ]
+}

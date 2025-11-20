@@ -1,0 +1,26 @@
+{
+  "number": "H8490",
+  "lemma": "תִּימֲרוֹת",
+  "translit": "timarah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Songs 3:6",
+      "book": "Songs",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "מִן־ הַמִּדְבָּ֔ר  כְּתִֽימֲר֖וֹת   עָשָׁ֑ן מְקֻטֶּ֤רֶת",
+      "kjvText": "out of the wilderness like pillars of smoke,",
+      "highlightedWord": "like pillars"
+    },
+    {
+      "reference": "Joel 2:30",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 30,
+      "hebrewText": "דָּ֣ם וָאֵ֔שׁ  וְתִֽימֲר֖וֹת   עָשָֽׁן׃",
+      "kjvText": "blood, and fire, and pillars of smoke.",
+      "highlightedWord": "and pillars"
+    }
+  ]
+}

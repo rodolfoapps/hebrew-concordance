@@ -1,0 +1,26 @@
+{
+  "number": "H3398",
+  "lemma": "יַרְחָע",
+  "translit": "Yarcha",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 2:34",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 34,
+      "hebrewText": "מִצְרִ֖י וּשְׁמ֥וֹ  יַרְחָֽע׃",
+      "kjvText": "an Egyptian, whose name [was] Jarha.",
+      "highlightedWord": "[was] Jarha."
+    },
+    {
+      "reference": "1 Chronicles 2:35",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 35,
+      "hebrewText": "אֶת־ בִּתּ֛וֹ  לְיַרְחָ֥ע   עַבְדּ֖וֹ לְאִשָּׁ֑ה",
+      "kjvText": "his daughter to Jarha his servant",
+      "highlightedWord": "to Jarha"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H0189",
+  "lemma": "אֱוִי",
+  "translit": "Evi",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 31:8",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 8,
+      "hebrewText": "חַלְלֵיהֶ֗ם אֶת־  אֱוִ֤י   וְאֶת־ רֶ֙קֶם֙",
+      "kjvText": "the rest of them that were slain; [namely], Evi, and Rekem,",
+      "highlightedWord": "[namely], Evi,"
+    },
+    {
+      "reference": "Joshua 13:21",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 21,
+      "hebrewText": "מִדְיָ֗ן אֶת־  אֱוִ֤י   וְאֶת־ רֶ֙קֶם֙",
+      "kjvText": "of Midian, Evi, and Rekem,",
+      "highlightedWord": "Evi,"
+    }
+  ]
+}

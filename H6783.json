@@ -1,0 +1,26 @@
+{
+  "number": "H6783",
+  "lemma": "צְמִיתֻת",
+  "translit": "tsemithuth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 25:23",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 23,
+      "hebrewText": "לֹ֤א תִמָּכֵר֙  לִצְמִתֻ֔ת   כִּי־ לִ֖י",
+      "kjvText": "shall not be sold for ever: for the land",
+      "highlightedWord": "for ever:"
+    },
+    {
+      "reference": "Leviticus 25:30",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 30,
+      "hebrewText": "ק) חֹמָ֗ה  לַצְּמִיתֻ֛ת   לַקֹּנֶ֥ה אֹת֖וֹ",
+      "kjvText": "shall be established for ever to him that bought",
+      "highlightedWord": "for ever"
+    }
+  ]
+}

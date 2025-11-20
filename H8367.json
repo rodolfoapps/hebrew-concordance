@@ -1,0 +1,44 @@
+{
+  "number": "H8367",
+  "lemma": "שָׁתַק",
+  "translit": "shathaq",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 107:30",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 30,
+      "hebrewText": "וַיִּשְׂמְח֥וּ כִֽי־  יִשְׁתֹּ֑קוּ   וַ֝יַּנְחֵ֗ם אֶל־",
+      "kjvText": "Then are they glad because they be quiet; so he bringeth",
+      "highlightedWord": "because they be quiet;"
+    },
+    {
+      "reference": "Proverbs 26:20",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 20,
+      "hebrewText": "וּבְאֵ֥ין נִ֝רְגָּ֗ן  יִשְׁתֹּ֥ק   מָדֽוֹן׃",
+      "kjvText": "the strife ceaseth.",
+      "highlightedWord": "ceaseth."
+    },
+    {
+      "reference": "Jonah 1:11",
+      "book": "Jonah",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "נַּ֣עֲשֶׂה לָּ֔ךְ  וְיִשְׁתֹּ֥ק   הַיָּ֖ם מֵֽעָלֵ֑ינוּ",
+      "kjvText": "unto thee, that the sea may be calm unto us? for the sea",
+      "highlightedWord": "may be calm"
+    },
+    {
+      "reference": "Jonah 1:12",
+      "book": "Jonah",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "אֶל־ הַיָּ֔ם  וְיִשְׁתֹּ֥ק   הַיָּ֖ם מֵֽעֲלֵיכֶ֑ם",
+      "kjvText": "so shall the sea be calm unto you: for I know",
+      "highlightedWord": "be calm"
+    }
+  ]
+}

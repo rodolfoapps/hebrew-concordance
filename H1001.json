@@ -1,0 +1,17 @@
+{
+  "number": "H1001",
+  "lemma": "בִּירְתָא",
+  "translit": "bira",
+  "totalOccurrences": 1,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:2",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "וְהִשְׁתְּכַ֣ח בְּאַחְמְתָ֗א  בְּבִֽירְתָ֛א   דִּ֛י בְּמָדַ֥י",
+      "kjvText": "at Achmetha, in the palace that [is] in the province",
+      "highlightedWord": "in the palace"
+    }
+  ]
+}

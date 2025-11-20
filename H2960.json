@@ -1,0 +1,26 @@
+{
+  "number": "H2960",
+  "lemma": "טֹ֫רַח",
+  "translit": "torach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 1:12",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "אֶשָּׂ֖א לְבַדִּ֑י  טָרְחֲכֶ֥ם   וּמַֽשַּׂאֲכֶ֖ם וְרִֽיבְכֶֽם׃",
+      "kjvText": "can I myself alone bear your cumbrance, and your burden,",
+      "highlightedWord": "your cumbrance,"
+    },
+    {
+      "reference": "Isaiah 1:14",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "הָי֥וּ עָלַ֖י  לָטֹ֑רַח   נִלְאֵ֖יתִי נְשֹֽׂא׃",
+      "kjvText": "hateth: they are a trouble unto me; I am weary",
+      "highlightedWord": "they are a trouble"
+    }
+  ]
+}

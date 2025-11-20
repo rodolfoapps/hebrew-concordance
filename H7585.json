@@ -1,0 +1,602 @@
+{
+  "number": "H7585",
+  "lemma": "שְׁאוֹל",
+  "translit": "sheol or sheol",
+  "totalOccurrences": 66,
+  "occurrences": [
+    {
+      "reference": "Genesis 37:35",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 35,
+      "hebrewText": "בְּנִ֛י אָבֵ֖ל  שְׁאֹ֑לָה   וַיֵּ֥בְךְּ אֹת֖וֹ",
+      "kjvText": "For I will go down into the grave unto my son",
+      "highlightedWord": "into the grave"
+    },
+    {
+      "reference": "Genesis 42:38",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 38,
+      "hebrewText": "שֵׂיבָתִ֛י בְּיָג֖וֹן  שְׁאֽוֹלָה׃",
+      "kjvText": "with sorrow to the grave.",
+      "highlightedWord": "to the grave."
+    },
+    {
+      "reference": "Genesis 44:29",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 29,
+      "hebrewText": "שֵׂיבָתִ֛י בְּרָעָ֖ה  שְׁאֹֽלָה׃",
+      "kjvText": "with sorrow to the grave.",
+      "highlightedWord": "to the grave."
+    },
+    {
+      "reference": "Genesis 44:31",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 31,
+      "hebrewText": "אָבִ֛ינוּ בְּיָג֖וֹן  שְׁאֹֽלָה׃",
+      "kjvText": "our father with sorrow to the grave.",
+      "highlightedWord": "to the grave."
+    },
+    {
+      "reference": "Numbers 16:30",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 30,
+      "hebrewText": "וְיָרְד֥וּ חַיִּ֖ים  שְׁאֹ֑לָה   וִֽידַעְתֶּ֕ם כִּ֧י",
+      "kjvText": "quick into the pit; then ye shall understand",
+      "highlightedWord": "into the pit;"
+    },
+    {
+      "reference": "Numbers 16:33",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 33,
+      "hebrewText": "לָהֶ֛ם חַיִּ֖ים  שְׁאֹ֑לָה   וַתְּכַ֤ס עֲלֵיהֶם֙",
+      "kjvText": "alive into the pit, and the earth",
+      "highlightedWord": "into the pit,"
+    },
+    {
+      "reference": "Deuteronomy 32:22",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 22,
+      "hebrewText": "וַתִּיקַ֖ד עַד־  שְׁא֣וֹל   תַּחְתִּ֑ית וַתֹּ֤אכַל",
+      "kjvText": "unto the lowest hell, and shall consume",
+      "highlightedWord": "hell,"
+    },
+    {
+      "reference": "1 Samuel 2:6",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "וּמְחַיֶּ֑ה מוֹרִ֥יד  שְׁא֖וֹל   וַיָּֽעַל׃",
+      "kjvText": "he bringeth down to the grave, and bringeth up.",
+      "highlightedWord": "to the grave,"
+    },
+    {
+      "reference": "2 Samuel 22:6",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "חֶבְלֵ֥י  שְׁא֖וֹל   סַבֻּ֑נִי קִדְּמֻ֖נִי",
+      "kjvText": "The sorrows of hell compassed me about;",
+      "highlightedWord": "of hell"
+    },
+    {
+      "reference": "1 Kings 2:6",
+      "book": "1 Kings",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "שֵׂיבָת֛וֹ בְּשָׁלֹ֖ם  שְׁאֹֽל׃   ס",
+      "kjvText": "go down to the grave in peace.",
+      "highlightedWord": "to the grave"
+    },
+    {
+      "reference": "1 Kings 2:9",
+      "book": "1 Kings",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "שֵׂיבָת֛וֹ בְּדָ֖ם  שְׁאֽוֹל׃",
+      "kjvText": "bring thou down to the grave with blood.",
+      "highlightedWord": "to the grave"
+    },
+    {
+      "reference": "Job 7:9",
+      "book": "Job",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "כֵּ֥ן יוֹרֵ֥ד  שְׁ֝א֗וֹל   לֹ֣א יַעֲלֶֽה׃",
+      "kjvText": "so he that goeth down to the grave shall come up",
+      "highlightedWord": "to the grave"
+    },
+    {
+      "reference": "Job 11:8",
+      "book": "Job",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "תִּפְעָ֑ל עֲמֻקָּ֥ה  מִ֝שְּׁא֗וֹל   מַה־ תֵּדָֽע׃",
+      "kjvText": "deeper than hell; what canst thou know?",
+      "highlightedWord": "than hell;"
+    },
+    {
+      "reference": "Job 14:13",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "מִ֤י יִתֵּ֨ן ׀  בִּשְׁא֬וֹל   תַּצְפִּנֵ֗נִי תַּ֭סְתִּירֵנִי",
+      "kjvText": "thou wouldest hide me in the grave, that thou wouldest keep me secret,",
+      "highlightedWord": "me in the grave,"
+    },
+    {
+      "reference": "Job 17:13",
+      "book": "Job",
+      "chapter": 17,
+      "verse": 13,
+      "hebrewText": "אִם־ אֲ֭קַוֶּה  שְׁא֣וֹל   בֵּיתִ֑י בַּ֝חֹ֗שֶׁךְ",
+      "kjvText": "If I wait, the grave [is] mine house:",
+      "highlightedWord": "the grave"
+    },
+    {
+      "reference": "Job 17:16",
+      "book": "Job",
+      "chapter": 17,
+      "verse": 16,
+      "hebrewText": "בַּדֵּ֣י  שְׁאֹ֣ל   תֵּרַ֑דְנָה אִם־",
+      "kjvText": "to the bars of the pit, when [our] rest",
+      "highlightedWord": "of the pit,"
+    },
+    {
+      "reference": "Job 21:13",
+      "book": "Job",
+      "chapter": 21,
+      "verse": 13,
+      "hebrewText": "יְמֵיהֶ֑ם וּ֝בְרֶ֗גַע  שְׁא֣וֹל   יֵחָֽתּוּ׃",
+      "kjvText": "and in a moment go down to the grave.",
+      "highlightedWord": "to the grave."
+    },
+    {
+      "reference": "Job 24:19",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 19,
+      "hebrewText": "מֵֽימֵי־ שֶׁ֗לֶג  שְׁא֣וֹל   חָטָֽאוּ׃",
+      "kjvText": "waters: [so doth] the grave [those which] have sinned.",
+      "highlightedWord": "[so doth] the grave"
+    },
+    {
+      "reference": "Job 26:6",
+      "book": "Job",
+      "chapter": 26,
+      "verse": 6,
+      "hebrewText": "עָר֣וֹם  שְׁא֣וֹל   נֶגְדּ֑וֹ וְאֵ֥ין",
+      "kjvText": "Hell [is] naked",
+      "highlightedWord": "Hell"
+    },
+    {
+      "reference": "Psalm 6:5",
+      "book": "Psalm",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "בַּמָּ֣וֶת זִכְרֶ֑ךָ  בִּ֝שְׁא֗וֹל   מִ֣י יֽוֹדֶה־",
+      "kjvText": "[there is] no remembrance of thee: in the grave who shall give thee thanks?",
+      "highlightedWord": "of thee: in the grave"
+    },
+    {
+      "reference": "Psalm 9:17",
+      "book": "Psalm",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "יָשׁ֣וּבוּ רְשָׁעִ֣ים  לִשְׁא֑וֹלָה   כָּל־ גּ֝וֹיִ֗ם",
+      "kjvText": "shall be turned into hell, [and] all the nations",
+      "highlightedWord": "into hell,"
+    },
+    {
+      "reference": "Psalm 16:10",
+      "book": "Psalm",
+      "chapter": 16,
+      "verse": 10,
+      "hebrewText": "תַעֲזֹ֣ב נַפְשִׁ֣י  לִשְׁא֑וֹל   לֹֽא־ תִתֵּ֥ן",
+      "kjvText": "my soul in hell; neither wilt thou suffer",
+      "highlightedWord": "in hell;"
+    },
+    {
+      "reference": "Psalm 18:5",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 5,
+      "hebrewText": "חֶבְלֵ֣י  שְׁא֣וֹל   סְבָב֑וּנִי קִ֝דְּמ֗וּנִי",
+      "kjvText": "The sorrows of hell compassed me about:",
+      "highlightedWord": "of hell"
+    },
+    {
+      "reference": "Psalm 30:3",
+      "book": "Psalm",
+      "chapter": 30,
+      "verse": 3,
+      "hebrewText": "הֶֽעֱלִ֣יתָ מִן־  שְׁא֣וֹל   נַפְשִׁ֑י חִ֝יִּיתַ֗נִי",
+      "kjvText": "my soul from the grave: thou hast kept me alive,",
+      "highlightedWord": "from the grave:"
+    },
+    {
+      "reference": "Psalm 31:17",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 17,
+      "hebrewText": "רְ֝שָׁעִ֗ים יִדְּמ֥וּ  לִשְׁאֽוֹל׃",
+      "kjvText": "[and] let them be silent in the grave.",
+      "highlightedWord": "in the grave."
+    },
+    {
+      "reference": "Psalm 49:14",
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 14,
+      "hebrewText": "כַּצֹּ֤אן ׀  לִֽשְׁא֣וֹל   שַׁתּוּ֮ מָ֤וֶת",
+      "kjvText": "they are laid in the grave; death",
+      "highlightedWord": "in the grave;"
+    },
+    {
+      "reference": "Psalm 49:14",
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 14,
+      "hebrewText": "ק) לְבַלּ֥וֹת  שְׁא֗וֹל   מִזְּבֻ֥ל לֽוֹ׃",
+      "kjvText": "shall consume in the grave from their dwelling.",
+      "highlightedWord": "in the grave"
+    },
+    {
+      "reference": "Psalm 49:15",
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 15,
+      "hebrewText": "נַ֭פְשִׁי מִֽיַּד־  שְׁא֑וֹל   כִּ֖י יִקָּחֵ֣נִי",
+      "kjvText": "from the power of the grave: for he shall receive",
+      "highlightedWord": "of the grave:"
+    },
+    {
+      "reference": "Psalm 55:15",
+      "book": "Psalm",
+      "chapter": 55,
+      "verse": 15,
+      "hebrewText": "עָלֵ֗ימוֹ יֵרְד֣וּ  שְׁא֣וֹל   חַיִּ֑ים כִּֽי־",
+      "kjvText": "quick into hell: for wickedness",
+      "highlightedWord": "into hell:"
+    },
+    {
+      "reference": "Psalm 86:13",
+      "book": "Psalm",
+      "chapter": 86,
+      "verse": 13,
+      "hebrewText": "וְהִצַּ֥לְתָּ נַ֝פְשִׁ֗י  מִשְּׁא֥וֹל   תַּחְתִּיָּֽה׃",
+      "kjvText": "my soul from the lowest hell.",
+      "highlightedWord": "hell."
+    },
+    {
+      "reference": "Psalm 88:3",
+      "book": "Psalm",
+      "chapter": 88,
+      "verse": 3,
+      "hebrewText": "נַפְשִׁ֑י וְחַיַּ֗י  לִשְׁא֥וֹל   הִגִּֽיעוּ׃",
+      "kjvText": "draweth nigh unto the grave.",
+      "highlightedWord": "unto the grave."
+    },
+    {
+      "reference": "Psalm 89:48",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 48,
+      "hebrewText": "נַפְשׁ֖וֹ מִיַּד־  שְׁא֣וֹל   סֶֽלָה׃",
+      "kjvText": "from the hand of the grave? Selah.",
+      "highlightedWord": "of the grave?"
+    },
+    {
+      "reference": "Psalm 116:3",
+      "book": "Psalm",
+      "chapter": 116,
+      "verse": 3,
+      "hebrewText": "מָ֗וֶת וּמְצָרֵ֣י  שְׁא֣וֹל   מְצָא֑וּנִי צָרָ֖ה",
+      "kjvText": "me, and the pains of hell gat hold",
+      "highlightedWord": "of hell"
+    },
+    {
+      "reference": "Psalm 139:8",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 8,
+      "hebrewText": "אָ֑תָּה וְאַצִּ֖יעָה  שְּׁא֣וֹל   הִנֶּֽךָּ׃",
+      "kjvText": "thou [art] there: if I make my bed in hell, behold, thou [art there].",
+      "highlightedWord": "in hell,"
+    },
+    {
+      "reference": "Psalm 141:7",
+      "book": "Psalm",
+      "chapter": 141,
+      "verse": 7,
+      "hebrewText": "עֲ֝צָמֵ֗ינוּ לְפִ֣י  שְׁאֽוֹל׃",
+      "kjvText": "are scattered at the grave's mouth,",
+      "highlightedWord": "at the grave's"
+    },
+    {
+      "reference": "Proverbs 1:12",
+      "book": "Proverbs",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "נִ֭בְלָעֵם  כִּשְׁא֣וֹל   חַיִּ֑ים וּ֝תְמִימִ֗ים",
+      "kjvText": "alive as the grave; and whole,",
+      "highlightedWord": "as the grave;"
+    },
+    {
+      "reference": "Proverbs 5:5",
+      "book": "Proverbs",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "יֹרְד֣וֹת מָ֑וֶת  שְׁ֝א֗וֹל   צְעָדֶ֥יהָ יִתְמֹֽכוּ׃",
+      "kjvText": "her steps take hold on hell.",
+      "highlightedWord": "on hell."
+    },
+    {
+      "reference": "Proverbs 7:27",
+      "book": "Proverbs",
+      "chapter": 7,
+      "verse": 27,
+      "hebrewText": "דַּרְכֵ֣י  שְׁא֣וֹל   בֵּיתָ֑הּ יֹ֝רְד֗וֹת",
+      "kjvText": "[is] the way to hell, going down",
+      "highlightedWord": "to hell,"
+    },
+    {
+      "reference": "Proverbs 9:18",
+      "book": "Proverbs",
+      "chapter": 9,
+      "verse": 18,
+      "hebrewText": "שָׁ֑ם בְּעִמְקֵ֖י  שְׁא֣וֹל   קְרֻאֶֽיהָ׃ פ",
+      "kjvText": "[are] in the depths of hell.",
+      "highlightedWord": "of hell."
+    },
+    {
+      "reference": "Proverbs 15:11",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 11,
+      "hebrewText": "שְׁא֣וֹל   וַ֭אֲבַדּוֹן נֶ֣גֶד",
+      "kjvText": "Hell and destruction",
+      "highlightedWord": "Hell"
+    },
+    {
+      "reference": "Proverbs 15:24",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 24,
+      "hebrewText": "לְמַ֥עַן ס֝֗וּר  מִשְּׁא֥וֹל   מָֽטָּה׃",
+      "kjvText": "that he may depart from hell beneath.",
+      "highlightedWord": "from hell"
+    },
+    {
+      "reference": "Proverbs 23:14",
+      "book": "Proverbs",
+      "chapter": 23,
+      "verse": 14,
+      "hebrewText": "תַּכֶּ֑נּוּ וְ֝נַפְשׁ֗וֹ  מִשְּׁא֥וֹל   תַּצִּֽיל׃",
+      "kjvText": "and shalt deliver his soul from hell.",
+      "highlightedWord": "from hell."
+    },
+    {
+      "reference": "Proverbs 27:20",
+      "book": "Proverbs",
+      "chapter": 27,
+      "verse": 20,
+      "hebrewText": "שְׁא֣וֹל   [וַאֲבַדֹּה כ]",
+      "kjvText": "Hell and destruction are never",
+      "highlightedWord": "Hell"
+    },
+    {
+      "reference": "Proverbs 30:16",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 16,
+      "hebrewText": "שְׁאוֹל֮   וְעֹ֪צֶ֫ר רָ֥חַם",
+      "kjvText": "The grave; and the barren womb;",
+      "highlightedWord": "The grave;"
+    },
+    {
+      "reference": "Ecclesiastes 9:10",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "וְדַ֣עַת וְחָכְמָ֔ה  בִּשְׁא֕וֹל   אֲשֶׁ֥ר אַתָּ֖ה",
+      "kjvText": "nor wisdom, in the grave, whither thou goest.",
+      "highlightedWord": "in the grave,"
+    },
+    {
+      "reference": "Songs 8:6",
+      "book": "Songs",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "אַהֲבָ֔ה קָשָׁ֥ה  כִשְׁא֖וֹל   קִנְאָ֑ה רְשָׁפֶ֕יהָ",
+      "kjvText": "[is] cruel as the grave: the coals",
+      "highlightedWord": "as the grave:"
+    },
+    {
+      "reference": "Isaiah 5:14",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "לָכֵ֗ן הִרְחִ֤יבָה  שְּׁאוֹל֙   נַפְשָׁ֔הּ וּפָעֲרָ֥ה",
+      "kjvText": "Therefore hell hath enlarged herself,",
+      "highlightedWord": "Therefore hell"
+    },
+    {
+      "reference": "Isaiah 7:11",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "אֱלֹהֶ֑יךָ הַעְמֵ֣ק  שְׁאָ֔לָה   א֖וֹ הַגְבֵּ֥הַּ",
+      "kjvText": "Hell from beneath is moved",
+      "highlightedWord": "Hell"
+    },
+    {
+      "reference": "Isaiah 14:9",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 9,
+      "hebrewText": "שְׁא֗וֹל   מִתַּ֛חַת רָגְזָ֥ה",
+      "kjvText": "Hell from beneath is moved",
+      "highlightedWord": "Hell"
+    },
+    {
+      "reference": "Isaiah 14:11",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "הוּרַ֥ד  שְׁא֛וֹל   גְּאוֹנֶ֖ךָ הֶמְיַ֣ת",
+      "kjvText": "is brought down to the grave, [and] the noise",
+      "highlightedWord": "to the grave,"
+    },
+    {
+      "reference": "Isaiah 14:15",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 15,
+      "hebrewText": "אַ֧ךְ אֶל־  שְׁא֛וֹל   תּוּרָ֖ד אֶל־",
+      "kjvText": "Yet thou shalt be brought down to hell, to the sides",
+      "highlightedWord": "to hell,"
+    },
+    {
+      "reference": "Isaiah 28:15",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 15,
+      "hebrewText": "מָ֔וֶת וְעִם־  שְׁא֖וֹל   עָשִׂ֣ינוּ חֹזֶ֑ה",
+      "kjvText": "with death, and with hell are we",
+      "highlightedWord": "and with hell"
+    },
+    {
+      "reference": "Isaiah 28:18",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 18,
+      "hebrewText": "וְחָזוּתְכֶ֥ם אֶת־  שְׁא֖וֹל   לֹ֣א תָק֑וּם",
+      "kjvText": "and your agreement with hell shall not stand;",
+      "highlightedWord": "with hell"
+    },
+    {
+      "reference": "Isaiah 38:10",
+      "book": "Isaiah",
+      "chapter": 38,
+      "verse": 10,
+      "hebrewText": "אֵלֵ֖כָה בְּשַׁעֲרֵ֣י  שְׁא֑וֹל   פֻּקַּ֖דְתִּי יֶ֥תֶר",
+      "kjvText": "to the gates of the grave: I am deprived",
+      "highlightedWord": "of the grave:"
+    },
+    {
+      "reference": "Isaiah 38:18",
+      "book": "Isaiah",
+      "chapter": 38,
+      "verse": 18,
+      "hebrewText": "כִּ֣י לֹ֥א  שְׁא֛וֹל   תּוֹדֶ֖ךָּ מָ֣וֶת",
+      "kjvText": "For the grave cannot praise",
+      "highlightedWord": "For the grave"
+    },
+    {
+      "reference": "Isaiah 57:9",
+      "book": "Isaiah",
+      "chapter": 57,
+      "verse": 9,
+      "hebrewText": "וַתַּשְׁפִּ֖ילִי עַד־  שְׁאֽוֹל׃",
+      "kjvText": "and didst debase [thyself even] unto hell.",
+      "highlightedWord": "[thyself even] unto hell."
+    },
+    {
+      "reference": "Ezekiel 31:15",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 15,
+      "hebrewText": "בְּי֨וֹם רִדְתּ֤וֹ  שְׁא֙וֹלָה֙   הֶאֱבַ֜לְתִּי כִּסֵּ֤תִי",
+      "kjvText": "when he went down to the grave I caused a mourning:",
+      "highlightedWord": "to the grave"
+    },
+    {
+      "reference": "Ezekiel 31:16",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 16,
+      "hebrewText": "בְּהוֹרִדִ֥י אֹת֛וֹ  שְׁא֖וֹלָה   אֶת־ י֣וֹרְדֵי",
+      "kjvText": "when I cast him down to hell with them that descend",
+      "highlightedWord": "to hell"
+    },
+    {
+      "reference": "Ezekiel 31:17",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 17,
+      "hebrewText": "אִתּ֛וֹ יָרְד֥וּ  שְׁא֖וֹלָה   אֶל־ חַלְלֵי־",
+      "kjvText": "They also went down into hell with him unto [them that be] slain",
+      "highlightedWord": "into hell"
+    },
+    {
+      "reference": "Ezekiel 32:21",
+      "book": "Ezekiel",
+      "chapter": 32,
+      "verse": 21,
+      "hebrewText": "גִבּוֹרִ֛ים מִתּ֥וֹךְ  שְׁא֖וֹל   אֶת־ עֹֽזְרָ֑יו",
+      "kjvText": "to him out of the midst of hell with them that help",
+      "highlightedWord": "of hell"
+    },
+    {
+      "reference": "Ezekiel 32:27",
+      "book": "Ezekiel",
+      "chapter": 32,
+      "verse": 27,
+      "hebrewText": "אֲשֶׁ֣ר יָרְדֽוּ־  שְׁא֣וֹל   בִּכְלֵֽי־ מִלְחַמְתָּם֩",
+      "kjvText": "which are gone down to hell with their weapons",
+      "highlightedWord": "to hell"
+    },
+    {
+      "reference": "Hosea 13:14",
+      "book": "Hosea",
+      "chapter": 13,
+      "verse": 14,
+      "hebrewText": "מִיַּ֤ד  שְׁאוֹל֙   אֶפְדֵּ֔ם מִמָּ֖וֶת",
+      "kjvText": "them from the power of the grave; I will redeem",
+      "highlightedWord": "of the grave;"
+    },
+    {
+      "reference": "Hosea 13:14",
+      "book": "Hosea",
+      "chapter": 13,
+      "verse": 14,
+      "hebrewText": "אֱהִ֤י קָֽטָבְךָ֙  שְׁא֔וֹל   נֹ֖חַם יִסָּתֵ֥ר",
+      "kjvText": "be thy plagues; O grave, I will",
+      "highlightedWord": "O grave,"
+    },
+    {
+      "reference": "Amos 9:2",
+      "book": "Amos",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "אִם־ יַחְתְּר֣וּ  בִשְׁא֔וֹל   מִשָּׁ֖ם יָדִ֣י",
+      "kjvText": "Though they dig into hell, thence shall mine hand",
+      "highlightedWord": "into hell,"
+    },
+    {
+      "reference": "Jonah 2:2",
+      "book": "Jonah",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "וַֽיַּעֲנֵ֑נִי מִבֶּ֧טֶן  שְׁא֛וֹל   שִׁוַּ֖עְתִּי שָׁמַ֥עְתָּ",
+      "kjvText": "me; out of the belly of hell cried",
+      "highlightedWord": "of hell"
+    },
+    {
+      "reference": "Habakkuk 2:5",
+      "book": "Habakkuk",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "אֲשֶׁר֩ הִרְחִ֨יב  כִּשְׁא֜וֹל   נַפְשׁ֗וֹ וְה֤וּא",
+      "kjvText": "his desire as hell, and [is] as death,",
+      "highlightedWord": "as hell,"
+    }
+  ]
+}

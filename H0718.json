@@ -1,0 +1,53 @@
+{
+  "number": "H0718",
+  "lemma": "אֲרוּ",
+  "translit": "aru",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Daniel 7:2",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "עִם־ לֵֽילְיָ֑א  וַאֲר֗וּ   אַרְבַּע֙ רוּחֵ֣י",
+      "kjvText": "by night, and, behold, the four winds",
+      "highlightedWord": "and, behold,"
+    },
+    {
+      "reference": "Daniel 7:5",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "וַאֲר֣וּ   חֵיוָה֩ אָחֳרִ֨י",
+      "kjvText": "And behold another beast,",
+      "highlightedWord": "And behold"
+    },
+    {
+      "reference": "Daniel 7:6",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "חָזֵ֣ה הֲוֵ֗ית  וַאֲר֤וּ   אָֽחֳרִי֙ כִּנְמַ֔ר",
+      "kjvText": "I beheld, and lo another,",
+      "highlightedWord": "and lo"
+    },
+    {
+      "reference": "Daniel 7:7",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 7,
+      "hebrewText": "בְּחֶזְוֵ֣י לֵֽילְיָ֗א  וַאֲר֣וּ   חֵיוָ֣ה [רְבִיעָיָה",
+      "kjvText": "visions, and behold a fourth",
+      "highlightedWord": "and behold"
+    },
+    {
+      "reference": "Daniel 7:13",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "בְּחֶזְוֵ֣י לֵֽילְיָ֔א  וַאֲרוּ֙   עִם־ עֲנָנֵ֣י",
+      "kjvText": "visions, and, behold, [one] like the Son",
+      "highlightedWord": "and, behold,"
+    }
+  ]
+}

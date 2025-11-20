@@ -1,0 +1,80 @@
+{
+  "number": "H3199",
+  "lemma": "יָכִין",
+  "translit": "Yakin",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:10",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 10,
+      "hebrewText": "וְיָמִ֛ין וְאֹ֖הַד  וְיָכִ֣ין   וְצֹ֑חַר וְשָׁא֖וּל",
+      "kjvText": "and Ohad, and Jachin, and Zohar,",
+      "highlightedWord": "and Jachin,"
+    },
+    {
+      "reference": "Exodus 6:15",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "וְיָמִ֤ין וְאֹ֙הַד֙  וְיָכִ֣ין   וְצֹ֔חַר וְשָׁא֖וּל",
+      "kjvText": "and Ohad, and Jachin, and Zohar,",
+      "highlightedWord": "and Jachin,"
+    },
+    {
+      "reference": "Numbers 26:12",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 12,
+      "hebrewText": "מִשְׁפַּ֖חַת הַיָּמִינִ֑י  לְיָכִ֕ין   מִשְׁפַּ֖חַת הַיָּכִינִֽי׃",
+      "kjvText": "of the Jaminites: of Jachin, the family",
+      "highlightedWord": "of Jachin,"
+    },
+    {
+      "reference": "1 Kings 7:21",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 21,
+      "hebrewText": "אֶת־ שְׁמוֹ֙  יָכִ֔ין   וַיָּ֙קֶם֙ אֶת־",
+      "kjvText": "the name thereof Jachin: and he set up",
+      "highlightedWord": "thereof Jachin:"
+    },
+    {
+      "reference": "1 Chronicles 9:10",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "יְדַֽעְיָ֥ה וִיהוֹיָרִ֖יב  וְיָכִֽין׃",
+      "kjvText": "Jedaiah, and Jehoiarib, and Jachin,",
+      "highlightedWord": "and Jachin,"
+    },
+    {
+      "reference": "1 Chronicles 24:17",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 17,
+      "hebrewText": "לְיָכִין֙   אֶחָ֣ד וְעֶשְׂרִ֔ים",
+      "kjvText": "and twentieth to Jachin, the two",
+      "highlightedWord": "to Jachin,"
+    },
+    {
+      "reference": "2 Chronicles 3:17",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "(הַיְמָנִי֙ ק)  יָכִ֔ין   וְשֵׁ֥ם הַשְּׂמָאלִ֖י",
+      "kjvText": "of that on the right hand Jachin, and the name",
+      "highlightedWord": "Jachin,"
+    },
+    {
+      "reference": "Nehemiah 11:10",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 10,
+      "hebrewText": "בֶן־ יוֹיָרִ֖יב  יָכִֽין׃",
+      "kjvText": "the son of Joiarib, Jachin.",
+      "highlightedWord": "Jachin."
+    }
+  ]
+}

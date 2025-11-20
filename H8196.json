@@ -1,0 +1,26 @@
+{
+  "number": "H8196",
+  "lemma": "שְׁפוֹט",
+  "translit": "shephot",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 20:9",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 9,
+      "hebrewText": "רָעָ֗ה חֶרֶב֮  שְׁפוֹט֮   וְדֶ֣בֶר וְרָעָב֒",
+      "kjvText": "upon us, [as] the sword, judgment, or pestilence,",
+      "highlightedWord": "judgment,"
+    },
+    {
+      "reference": "Ezekiel 23:10",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 10,
+      "hebrewText": "שֵׁם֙ לַנָּשִׁ֔ים  וּשְׁפוּטִ֖ים   עָ֥שׂוּ בָֽהּ׃",
+      "kjvText": "for they had executed judgment upon her.",
+      "highlightedWord": "judgment"
+    }
+  ]
+}

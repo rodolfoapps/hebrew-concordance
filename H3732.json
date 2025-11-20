@@ -1,0 +1,35 @@
+{
+  "number": "H3732",
+  "lemma": "כַּפְתֹּרִים",
+  "translit": "Kaphtori",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:14",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "פְּלִשְׁתִּ֖ים וְאֶת־  כַּפְתֹּרִֽים׃   ס",
+      "kjvText": "Philistim,) and Caphtorim.",
+      "highlightedWord": "and Caphtorim."
+    },
+    {
+      "reference": "Deuteronomy 2:23",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "עַד־ עַזָּ֑ה  כַּפְתֹּרִים֙   הַיֹּצְאִ֣ים מִכַּפְתּ֔וֹר",
+      "kjvText": "[even] unto Azzah, the Caphtorims, which came forth",
+      "highlightedWord": "the Caphtorims,"
+    },
+    {
+      "reference": "1 Chronicles 1:12",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "פְּלִשְׁתִּ֖ים וְאֶת־  כַּפְתֹּרִֽים׃   ס",
+      "kjvText": "the Philistines,) and Caphthorim.",
+      "highlightedWord": "and Caphthorim."
+    }
+  ]
+}

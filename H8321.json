@@ -1,0 +1,35 @@
+{
+  "number": "H8321",
+  "lemma": "שֹׂרֵק",
+  "translit": "soreq",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 49:11",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 11,
+      "hebrewText": "(עִירֹ֔ו ק)  וְלַשֹּׂרֵקָ֖ה   בְּנִ֣י אֲתֹנ֑וֹ",
+      "kjvText": "colt unto the choice vine; he washed",
+      "highlightedWord": "unto the choice vine;"
+    },
+    {
+      "reference": "Isaiah 5:2",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "וַֽיְסַקְּלֵ֗הוּ וַיִּטָּעֵ֙הוּ֙  שֹׂרֵ֔ק   וַיִּ֤בֶן מִגְדָּל֙",
+      "kjvText": "thereof, and planted it with the choicest vine, and built",
+      "highlightedWord": "it with the choicest vine,"
+    },
+    {
+      "reference": "Jeremiah 2:21",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "וְאָֽנֹכִי֙ נְטַעְתִּ֣יךְ  שֹׂרֵ֔ק   כֻּלֹּ֖ה זֶ֣רַע",
+      "kjvText": "Yet I had planted thee a noble vine, wholly a right",
+      "highlightedWord": "thee a noble vine,"
+    }
+  ]
+}

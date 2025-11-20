@@ -1,0 +1,80 @@
+{
+  "number": "H1598",
+  "lemma": "גָּנַן",
+  "translit": "ganan",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "2 Kings 19:34",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 34,
+      "hebrewText": "וְגַנּוֹתִ֛י   אֶל־ הָעִ֥יר",
+      "kjvText": "For I will defend this city, to save",
+      "highlightedWord": "For I will defend"
+    },
+    {
+      "reference": "2 Kings 20:6",
+      "book": "2 Kings",
+      "chapter": 20,
+      "verse": 6,
+      "hebrewText": "הָעִ֣יר הַזֹּ֑את  וְגַנּוֹתִי֙   עַל־ הָעִ֣יר",
+      "kjvText": "of Assyria; and I will defend this city",
+      "highlightedWord": "and I will defend"
+    },
+    {
+      "reference": "Isaiah 31:5",
+      "book": "Isaiah",
+      "chapter": 31,
+      "verse": 5,
+      "hebrewText": "עָפ֔וֹת כֵּ֗ן  יָגֵ֛ן   יְהוָ֥ה צְבָא֖וֹת",
+      "kjvText": "of hosts defend Jerusalem;",
+      "highlightedWord": "defend"
+    },
+    {
+      "reference": "Isaiah 31:5",
+      "book": "Isaiah",
+      "chapter": 31,
+      "verse": 5,
+      "hebrewText": "עַל־ יְרֽוּשָׁלִָ֑ם  גָּנ֥וֹן   וְהִצִּ֖יל פָּסֹ֥חַ",
+      "kjvText": "Jerusalem; defending also he will deliver",
+      "highlightedWord": "defending"
+    },
+    {
+      "reference": "Isaiah 37:35",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 35,
+      "hebrewText": "וְגַנּוֹתִ֛י   עַל־ הָעִ֥יר",
+      "kjvText": "For I will defend this city to save",
+      "highlightedWord": "For I will defend"
+    },
+    {
+      "reference": "Isaiah 38:6",
+      "book": "Isaiah",
+      "chapter": 38,
+      "verse": 6,
+      "hebrewText": "הָעִ֣יר הַזֹּ֑את  וְגַנּוֹתִ֖י   עַל־ הָעִ֥יר",
+      "kjvText": "of Assyria: and I will defend this city.",
+      "highlightedWord": "and I will defend"
+    },
+    {
+      "reference": "Zechariah 9:15",
+      "book": "Zechariah",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "יְהוָ֣ה צְבָאוֹת֮  יָגֵ֣ן   עֲלֵיהֶם֒ וְאָכְל֗וּ",
+      "kjvText": "of hosts shall defend them; and they shall devour,",
+      "highlightedWord": "shall defend"
+    },
+    {
+      "reference": "Zechariah 12:8",
+      "book": "Zechariah",
+      "chapter": 12,
+      "verse": 8,
+      "hebrewText": "בַּיּ֣וֹם הַה֗וּא  יָגֵ֤ן   יְהוָה֙ בְּעַד֙",
+      "kjvText": "shall the LORD defend the inhabitants",
+      "highlightedWord": "defend"
+    }
+  ]
+}

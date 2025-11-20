@@ -1,0 +1,26 @@
+{
+  "number": "H2190",
+  "lemma": "זַעֲוָן",
+  "translit": "Zaavan",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:27",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 27,
+      "hebrewText": "אֵ֑צֶר בִּלְהָ֥ן  וְזַעֲוָ֖ן   וַעֲקָֽן׃",
+      "kjvText": "[are] these; Bilhan, and Zaavan, and Akan.",
+      "highlightedWord": "and Zaavan,"
+    },
+    {
+      "reference": "1 Chronicles 1:42",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 42,
+      "hebrewText": "אֵ֔צֶר בִּלְהָ֥ן  וְזַעֲוָ֖ן   יַעֲקָ֑ן בְּנֵ֥י",
+      "kjvText": "Bilhan, and Zavan, [and] Jakan.",
+      "highlightedWord": "and Zavan,"
+    }
+  ]
+}

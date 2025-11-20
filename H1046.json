@@ -1,0 +1,26 @@
+{
+  "number": "H1046",
+  "lemma": "בֵּית",
+  "translit": "Beth Palet",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:27",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 27,
+      "hebrewText": "וְחֶשְׁמ֖וֹן וּבֵ֥ית  פָּֽלֶט׃",
+      "kjvText": "and Heshmon, and Bethpalet,",
+      "highlightedWord": "and Bethpalet,"
+    },
+    {
+      "reference": "Nehemiah 11:26",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 26,
+      "hebrewText": "וּבְמוֹלָדָ֖ה וּבְבֵ֥ית  פָּֽלֶט׃",
+      "kjvText": "and at Moladah, and at Bethphelet,",
+      "highlightedWord": "and at Bethphelet,"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H0418",
+  "lemma": "אַלְגּוּמִּים",
+  "translit": "algummim",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 2:8",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "אֲרָזִ֜ים בְּרוֹשִׁ֣ים  וְאַלְגּוּמִּים֮   מֵֽהַלְּבָנוֹן֒ כִּ֚י",
+      "kjvText": "fir trees, and algum trees, out of Lebanon:",
+      "highlightedWord": "and algum trees,"
+    },
+    {
+      "reference": "2 Chronicles 9:10",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "הֵבִ֛יאוּ עֲצֵ֥י  אַלְגּוּמִּ֖ים   וְאֶ֥בֶן יְקָרָֽה׃",
+      "kjvText": "brought algum trees",
+      "highlightedWord": "algum"
+    },
+    {
+      "reference": "2 Chronicles 9:11",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 11,
+      "hebrewText": "אֶת־ עֲצֵ֨י  הָֽאַלְגּוּמִּ֜ים   מְסִלּ֤וֹת לְבֵית־",
+      "kjvText": "made [of] the algum trees",
+      "highlightedWord": "[of] the algum"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H6590",
+  "lemma": "פְּשַׁר",
+  "translit": "peshar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 5:12",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "וּמַנְדַּ֡ע וְשָׂכְלְתָנ֡וּ  מְפַשַּׁ֣ר   חֶלְמִין֩ וַֽאַֽחֲוָיַ֨ת",
+      "kjvText": "and understanding, interpreting of dreams,",
+      "highlightedWord": "interpreting"
+    },
+    {
+      "reference": "Daniel 5:16",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "ק) פִּשְׁרִ֛ין  לְמִפְשַׁ֖ר   וְקִטְרִ֣ין לְמִשְׁרֵ֑א",
+      "kjvText": "that thou canst make interpretations,",
+      "highlightedWord": "make"
+    }
+  ]
+}

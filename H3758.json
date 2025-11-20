@@ -1,0 +1,35 @@
+{
+  "number": "H3758",
+  "lemma": "כַּרְמִיל",
+  "translit": "karmil",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 2:7",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "וּבַבַּרְזֶ֗ל וּבָֽאַרְגְּוָן֙  וְכַרְמִ֣יל   וּתְכֵ֔לֶת וְיֹדֵ֖עַ",
+      "kjvText": "and in purple, and crimson, and blue,",
+      "highlightedWord": "and crimson,"
+    },
+    {
+      "reference": "2 Chronicles 2:14",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "בַּתְּכֵ֙לֶת֙ וּבַבּ֣וּץ  וּבַכַּרְמִ֔יל   וּלְפַתֵּ֙חַ֙ כָּל־",
+      "kjvText": "and in fine linen, and in crimson; also to grave",
+      "highlightedWord": "and in crimson;"
+    },
+    {
+      "reference": "2 Chronicles 3:14",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "תְּכֵ֥לֶת וְאַרְגָּמָ֖ן  וְכַרְמִ֣יל   וּב֑וּץ וַיַּ֥עַל",
+      "kjvText": "and purple, and crimson, and fine linen,",
+      "highlightedWord": "and crimson,"
+    }
+  ]
+}

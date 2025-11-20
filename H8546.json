@@ -1,0 +1,26 @@
+{
+  "number": "H8546",
+  "lemma": "תְּמוּתָה",
+  "translit": "timuthah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 79:11",
+      "book": "Psalm",
+      "chapter": 79,
+      "verse": 11,
+      "hebrewText": "ה֝וֹתֵ֗ר בְּנֵ֣י  תְמוּתָֽה׃",
+      "kjvText": "thou those that are appointed to die;",
+      "highlightedWord": "to die;"
+    },
+    {
+      "reference": "Psalm 102:20",
+      "book": "Psalm",
+      "chapter": 102,
+      "verse": 20,
+      "hebrewText": "לְ֝פַתֵּ֗חַ בְּנֵ֣י  תְמוּתָֽה׃",
+      "kjvText": "those that are appointed to death;",
+      "highlightedWord": "to death;"
+    }
+  ]
+}

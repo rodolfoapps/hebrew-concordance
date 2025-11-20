@@ -1,0 +1,26 @@
+{
+  "number": "H7289",
+  "lemma": "רְדִיד",
+  "translit": "radid",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Songs 5:7",
+      "book": "Songs",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "נָשְׂא֤וּ אֶת־  רְדִידִי֙   מֵֽעָלַ֔י שֹׁמְרֵ֖י",
+      "kjvText": "took away my veil from me.",
+      "highlightedWord": "my veil"
+    },
+    {
+      "reference": "Isaiah 3:23",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 23,
+      "hebrewText": "וְהַסְּדִינִ֔ים וְהַצְּנִיפ֖וֹת  וְהָרְדִידִֽים׃",
+      "kjvText": "and the hoods, and the vails.",
+      "highlightedWord": "and the vails."
+    }
+  ]
+}

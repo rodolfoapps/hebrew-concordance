@@ -1,0 +1,35 @@
+{
+  "number": "H2508",
+  "lemma": "חֲלָק",
+  "translit": "chalaq",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:16",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "לָקֳבֵ֣ל דְּנָ֔ה  חֲלָק֙   בַּעֲבַ֣ר נַהֲרָ֔א",
+      "kjvText": "no portion on this side",
+      "highlightedWord": "portion"
+    },
+    {
+      "reference": "Daniel 4:15",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "וְעִם־ חֵיוְתָ֥א  חֲלָקֵ֖הּ   בַּעֲשַׂ֥ב אַרְעָֽא׃",
+      "kjvText": "of heaven, and [let] his portion [be] with",
+      "highlightedWord": "and [let] his portion"
+    },
+    {
+      "reference": "Daniel 4:23",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "חֵיוַ֤ת בָּרָא֙  חֲלָקֵ֔הּ   עַ֛ד דִּֽי־",
+      "kjvText": "of heaven, and [let] his portion [be] with",
+      "highlightedWord": "and [let] his portion"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H2385",
+  "lemma": "חֲזִיז",
+  "translit": "chaziz",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 28:26",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 26,
+      "hebrewText": "חֹ֑ק וְ֝דֶ֗רֶךְ  לַחֲזִ֥יז   קֹלֽוֹת׃",
+      "kjvText": "and a way for the lightning of the thunder:",
+      "highlightedWord": "for the lightning"
+    },
+    {
+      "reference": "Job 38:25",
+      "book": "Job",
+      "chapter": 38,
+      "verse": 25,
+      "hebrewText": "תְּעָלָ֑ה וְ֝דֶ֗רֶךְ  לַחֲזִ֥יז   קֹלֽוֹת׃",
+      "kjvText": "or a way for the lightning of thunder;",
+      "highlightedWord": "for the lightning"
+    },
+    {
+      "reference": "Zechariah 10:1",
+      "book": "Zechariah",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "יְהוָ֖ה עֹשֶׂ֣ה  חֲזִיזִ֑ים   וּמְטַר־ גֶּ֙שֶׁם֙",
+      "kjvText": "shall make bright clouds, and give",
+      "highlightedWord": "bright clouds,"
+    }
+  ]
+}

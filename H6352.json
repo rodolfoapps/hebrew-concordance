@@ -1,0 +1,35 @@
+{
+  "number": "H6352",
+  "lemma": "פֶּחָם",
+  "translit": "pecham",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Proverbs 26:21",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 21,
+      "hebrewText": "פֶּחָ֣ם   לְ֭גֶחָלִים וְעֵצִ֣ים",
+      "kjvText": "[As] coals [are] to burning coals,",
+      "highlightedWord": "[As] coals"
+    },
+    {
+      "reference": "Isaiah 44:12",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 12,
+      "hebrewText": "מַֽעֲצָ֔ד וּפָעַל֙  בַּפֶּחָ֔ם   וּבַמַּקָּב֖וֹת יִצְּרֵ֑הוּ",
+      "kjvText": "both worketh in the coals, and fashioneth",
+      "highlightedWord": "in the coals,"
+    },
+    {
+      "reference": "Isaiah 54:16",
+      "book": "Isaiah",
+      "chapter": 54,
+      "verse": 16,
+      "hebrewText": "נֹפֵ֙חַ֙ בְּאֵ֣שׁ  פֶּחָ֔ם   וּמוֹצִ֥יא כְלִ֖י",
+      "kjvText": "that bloweth the coals in the fire,",
+      "highlightedWord": "the coals"
+    }
+  ]
+}

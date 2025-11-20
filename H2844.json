@@ -1,0 +1,53 @@
+{
+  "number": "H2844",
+  "lemma": "חָת",
+  "translit": "chath",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 9:2",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "וּמוֹרַאֲכֶ֤ם  וְחִתְּכֶם֙   יִֽהְיֶ֔ה עַ֚ל",
+      "kjvText": "And the fear of you and the dread of you shall be upon every beast",
+      "highlightedWord": "and the dread of you"
+    },
+    {
+      "reference": "1 Samuel 2:4",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "קֶ֥שֶׁת גִּבֹּרִ֖ים  חַתִּ֑ים   וְנִכְשָׁלִ֖ים אָ֥זְרוּ",
+      "kjvText": "of the mighty men [are] broken, and they that stumbled",
+      "highlightedWord": "[are] broken,"
+    },
+    {
+      "reference": "Job 41:33",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 33,
+      "hebrewText": "הֶ֝עָשׂ֗וּ לִבְלִי־  חָֽת׃   אֵֽת־ כָּל־",
+      "kjvText": "who is made without fear.",
+      "highlightedWord": "fear."
+    },
+    {
+      "reference": "Isaiah 7:8",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "וְחָמֵשׁ֙ שָׁנָ֔ה  יֵחַ֥ת   אֶפְרַ֖יִם מֵעָֽם׃",
+      "kjvText": "Wherefore have I seen them dismayed [and] turned",
+      "highlightedWord": "them dismayed"
+    },
+    {
+      "reference": "Jeremiah 46:5",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 5,
+      "hebrewText": "רָאִ֗יתִי הֵ֣מָּה  חַתִּים֮   נְסֹגִ֣ים אָחוֹר֒",
+      "kjvText": "Wherefore have I seen them dismayed [and] turned",
+      "highlightedWord": "them dismayed"
+    }
+  ]
+}

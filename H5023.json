@@ -1,0 +1,26 @@
+{
+  "number": "H5023",
+  "lemma": "nebizbah",
+  "translit": "1102a",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:6",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "תְּֽהַחֲוֹ֔ן מַתְּנָ֤ן  וּנְבִזְבָּה֙   וִיקָ֣ר שַׂגִּ֔יא",
+      "kjvText": "me gifts and rewards and great honour:",
+      "highlightedWord": "and rewards"
+    },
+    {
+      "reference": "Daniel 5:17",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "לָ֣ךְ לֶֽהֶוְיָ֔ן  וּנְבָ֥זְבְּיָתָ֖ךְ   לְאָחֳרָ֣ן הַ֑ב",
+      "kjvText": "to thyself, and give thy rewards to another;",
+      "highlightedWord": "thy rewards"
+    }
+  ]
+}

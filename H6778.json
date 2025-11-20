@@ -1,0 +1,44 @@
+{
+  "number": "H6778",
+  "lemma": "צִמּוּקִים",
+  "translit": "tsimmuq",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 25:18",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 18,
+      "hebrewText": "קָלִ֔י וּמֵאָ֥ה  צִמֻּקִ֖ים   וּמָאתַ֣יִם דְּבֵלִ֑ים",
+      "kjvText": "[corn], and an hundred clusters of raisins, and two hundred",
+      "highlightedWord": "clusters of raisins,"
+    },
+    {
+      "reference": "1 Samuel 30:12",
+      "book": "1 Samuel",
+      "chapter": 30,
+      "verse": 12,
+      "hebrewText": "דְּבֵלָ֜ה וּשְׁנֵ֤י  צִמֻּקִים֙   וַיֹּ֔אכַל וַתָּ֥שָׁב",
+      "kjvText": "of figs, and two clusters of raisins: and when he had eaten,",
+      "highlightedWord": "clusters of raisins:"
+    },
+    {
+      "reference": "2 Samuel 16:1",
+      "book": "2 Samuel",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "לֶ֜חֶם וּמֵאָ֧ה  צִמּוּקִ֛ים   וּמֵ֥אָה קַ֖יִץ",
+      "kjvText": "and an hundred bunches of raisins, and an hundred",
+      "highlightedWord": "bunches of raisins,"
+    },
+    {
+      "reference": "1 Chronicles 12:40",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 40,
+      "hebrewText": "דְּבֵלִ֨ים וְצִמּוּקִ֧ים  וְיַֽיִן־   וְשֶׁ֛מֶן וּבָקָ֥ר",
+      "kjvText": "cakes of figs, and bunches of raisins, and wine,",
+      "highlightedWord": "of figs, and bunches of raisins,"
+    }
+  ]
+}

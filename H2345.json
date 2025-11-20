@@ -1,0 +1,44 @@
+{
+  "number": "H2345",
+  "lemma": "חוּם",
+  "translit": "chum",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 30:32",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 32,
+      "hebrewText": "וְכָל־ שֶׂה־  חוּם֙   בַּכְּשָׂבִ֔ים וְטָל֥וּא",
+      "kjvText": "cattle, and all the brown cattle",
+      "highlightedWord": "and all the brown"
+    },
+    {
+      "reference": "Genesis 30:33",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 33,
+      "hebrewText": "וְטָל֜וּא בָּֽעִזִּ֗ים  וְחוּם֙   בַּכְּשָׂבִ֔ים גָּנ֥וּב",
+      "kjvText": "among the goats, and brown among the sheep,",
+      "highlightedWord": "and brown"
+    },
+    {
+      "reference": "Genesis 30:35",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 35,
+      "hebrewText": "בּ֔וֹ וְכָל־  ח֖וּם   בַּכְּשָׂבִ֑ים וַיִּתֵּ֖ן",
+      "kjvText": "[and] every one that had [some] white in it, and all the brown among the sheep,",
+      "highlightedWord": "in it, and all the brown"
+    },
+    {
+      "reference": "Genesis 30:40",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 40,
+      "hebrewText": "עָקֹ֛ד וְכָל־  ח֖וּם   בְּצֹ֣אן לָבָ֑ן",
+      "kjvText": "the ringstraked, and all the brown in the flock",
+      "highlightedWord": "and all the brown"
+    }
+  ]
+}

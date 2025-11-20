@@ -1,0 +1,26 @@
+{
+  "number": "H0076",
+  "lemma": "אֲבַעְבֻּעֹת",
+  "translit": "ababuah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 9:9",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 9,
+      "hebrewText": "לִשְׁחִ֥ין פֹּרֵ֛חַ  אֲבַעְבֻּעֹ֖ת   בְּכָל־ אֶ֥רֶץ",
+      "kjvText": "breaking forth [with] blains upon man,",
+      "highlightedWord": "[with] blains"
+    },
+    {
+      "reference": "Exodus 9:10",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "וַיְהִ֗י שְׁחִין֙  אֲבַעְבֻּעֹ֔ת   פֹּרֵ֕חַ בָּאָדָ֖ם",
+      "kjvText": "breaking forth [with] blains upon man,",
+      "highlightedWord": "[with] blains"
+    }
+  ]
+}

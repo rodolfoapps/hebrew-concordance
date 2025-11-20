@@ -1,0 +1,26 @@
+{
+  "number": "H7255",
+  "lemma": "רֹ֫בַע",
+  "translit": "roba",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 23:10",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 10,
+      "hebrewText": "וּמִסְפָּ֖ר אֶת־  רֹ֣בַע   יִשְׂרָאֵ֑ל תָּמֹ֤ת",
+      "kjvText": "and the number of the fourth [part] of Israel?",
+      "highlightedWord": "of the fourth"
+    },
+    {
+      "reference": "2 Kings 6:25",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 25,
+      "hebrewText": "בִּשְׁמֹנִ֣ים כֶּ֔סֶף  וְרֹ֛בַע   הַקַּ֥ב [חֲרֵייֹונִים",
+      "kjvText": "[pieces] of silver, and the fourth part of a cab",
+      "highlightedWord": "and the fourth part"
+    }
+  ]
+}

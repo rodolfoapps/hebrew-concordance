@@ -1,0 +1,44 @@
+{
+  "number": "H6744",
+  "lemma": "צְלַח",
+  "translit": "tselach",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:8",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "אָסְפַּ֥רְנָא מִתְעַבְדָ֖א  וּמַצְלַ֥ח   בְּיֶדְהֹֽם׃ ס",
+      "kjvText": "fast on, and prospereth in their hands.",
+      "highlightedWord": "on, and prospereth"
+    },
+    {
+      "reference": "Ezra 6:14",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 14,
+      "hebrewText": "יְהוּדָיֵא֙ בָּנַ֣יִן  וּמַצְלְחִ֔ין   בִּנְבוּאַת֙ חַגַּ֣י",
+      "kjvText": "builded, and they prospered through the prophesying",
+      "highlightedWord": "and they prospered"
+    },
+    {
+      "reference": "Daniel 3:30",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 30,
+      "hebrewText": "בֵּאדַ֣יִן מַלְכָּ֗א  הַצְלַ֛ח   לְשַׁדְרַ֥ךְ מֵישַׁ֛ךְ",
+      "kjvText": "the king promoted Shadrach,",
+      "highlightedWord": "promoted"
+    },
+    {
+      "reference": "Daniel 6:28",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 28,
+      "hebrewText": "וְדָנִיֵּ֣אל דְּנָ֔ה  הַצְלַ֖ח   בְּמַלְכ֣וּת דָּרְיָ֑וֶשׁ",
+      "kjvText": "Daniel prospered in the reign",
+      "highlightedWord": "prospered"
+    }
+  ]
+}

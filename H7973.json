@@ -1,0 +1,80 @@
+{
+  "number": "H7973",
+  "lemma": "שָׁ֫לַח",
+  "translit": "shelach",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 23:10",
+      "book": "2 Chronicles",
+      "chapter": 23,
+      "verse": 10,
+      "hebrewText": "הָעָ֜ם וְאִ֣ישׁ ׀  שִׁלְח֣וֹ   בְיָד֗וֹ מִכֶּ֨תֶף",
+      "kjvText": "every man having his weapon in his hand,",
+      "highlightedWord": "having his weapon"
+    },
+    {
+      "reference": "2 Chronicles 32:5",
+      "book": "2 Chronicles",
+      "chapter": 32,
+      "verse": 5,
+      "hebrewText": "דָּוִ֑יד וַיַּ֥עַשׂ  שֶׁ֛לַח   לָרֹ֖ב וּמָגִנִּֽים׃",
+      "kjvText": "and made darts and shields",
+      "highlightedWord": "darts"
+    },
+    {
+      "reference": "Nehemiah 4:17",
+      "book": "Nehemiah",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "וְאַחַ֖ת מַחֲזֶ֥קֶת  הַשָּֽׁלַח׃",
+      "kjvText": "[hand] held a weapon.",
+      "highlightedWord": "a weapon."
+    },
+    {
+      "reference": "Nehemiah 4:23",
+      "book": "Nehemiah",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "בְּגָדֵ֑ינוּ אִ֖ישׁ  שִׁלְח֥וֹ   הַמָּֽיִם׃ ס",
+      "kjvText": "[saving that] every one put them off for washing.",
+      "highlightedWord": "put them off"
+    },
+    {
+      "reference": "Job 33:18",
+      "book": "Job",
+      "chapter": 33,
+      "verse": 18,
+      "hebrewText": "וְ֝חַיָּת֗וֹ מֵעֲבֹ֥ר  בַּשָּֽׁלַח׃",
+      "kjvText": "from perishing by the sword.",
+      "highlightedWord": "by the sword."
+    },
+    {
+      "reference": "Job 36:12",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 12,
+      "hebrewText": "לֹ֣א יִ֭שְׁמְעוּ  בְּשֶׁ֣לַח   יַעֲבֹ֑רוּ וְ֝יִגְוְע֗וּ",
+      "kjvText": "not, they shall perish by the sword, and they shall die",
+      "highlightedWord": "by the sword,"
+    },
+    {
+      "reference": "Songs 4:13",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "שְׁלָחַ֙יִךְ֙   פַּרְדֵּ֣ס רִמּוֹנִ֔ים",
+      "kjvText": "Thy plants [are] an orchard",
+      "highlightedWord": "Thy plants"
+    },
+    {
+      "reference": "Joel 2:8",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "יֵֽלֵכ֑וּן וּבְעַ֥ד  הַשֶּׁ֛לַח   יִפֹּ֖לוּ לֹ֥א",
+      "kjvText": "and [when] they fall upon the sword, they shall not be wounded.",
+      "highlightedWord": "upon the sword,"
+    }
+  ]
+}

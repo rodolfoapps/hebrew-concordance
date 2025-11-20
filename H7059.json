@@ -1,0 +1,26 @@
+{
+  "number": "H7059",
+  "lemma": "קָמַט",
+  "translit": "qamat",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 16:8",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 8,
+      "hebrewText": "וַֽ֭תִּקְמְטֵנִי   לְעֵ֣ד הָיָ֑ה",
+      "kjvText": "And thou hast filled me with wrinkles, [which] is a witness",
+      "highlightedWord": "And thou hast filled me with wrinkles,"
+    },
+    {
+      "reference": "Job 22:16",
+      "book": "Job",
+      "chapter": 22,
+      "verse": 16,
+      "hebrewText": "אֲשֶֽׁר־  קֻמְּט֥וּ   וְלֹא־ עֵ֑ת",
+      "kjvText": "Which were cut down out of time,",
+      "highlightedWord": "Which were cut down"
+    }
+  ]
+}

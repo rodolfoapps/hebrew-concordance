@@ -1,0 +1,35 @@
+{
+  "number": "H2249",
+  "lemma": "חָבוֹר",
+  "translit": "Chabor",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Kings 17:6",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 6,
+      "hebrewText": "אֹתָ֜ם בַּחְלַ֧ח  וּבְחָב֛וֹר   נְהַ֥ר גּוֹזָ֖ן",
+      "kjvText": "them in Halah and in Habor [by] the river",
+      "highlightedWord": "and in Habor"
+    },
+    {
+      "reference": "2 Kings 18:11",
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "וַיַּנְחֵ֞ם בַּחְלַ֧ח  וּבְחָב֛וֹר   נְהַ֥ר גּוֹזָ֖ן",
+      "kjvText": "them in Halah and in Habor [by] the river",
+      "highlightedWord": "and in Habor"
+    },
+    {
+      "reference": "1 Chronicles 5:26",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 26,
+      "hebrewText": "וַ֠יְבִיאֵם לַחְלַ֨ח  וְחָב֤וֹר   וְהָרָא֙ וּנְהַ֣ר",
+      "kjvText": "them unto Halah, and Habor, and Hara,",
+      "highlightedWord": "and Habor,"
+    }
+  ]
+}

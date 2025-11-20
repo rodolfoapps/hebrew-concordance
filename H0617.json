@@ -1,0 +1,53 @@
+{
+  "number": "H0617",
+  "lemma": "אַסִּיר",
+  "translit": "Assir",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 6:24",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 24,
+      "hebrewText": "וּבְנֵ֣י קֹ֔רַח  אַסִּ֥יר   וְאֶלְקָנָ֖ה וַאֲבִיאָסָ֑ף",
+      "kjvText": "of Korah; Assir, and Elkanah,",
+      "highlightedWord": "Assir,"
+    },
+    {
+      "reference": "1 Chronicles 3:17",
+      "book": "1 Chronicles",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "וּבְנֵי֙ יְכָנְיָ֣ה  אַסִּ֔ר   שְׁאַלְתִּיאֵ֖ל בְּנֽוֹ׃",
+      "kjvText": "of Jeconiah; Assir, Salathiel",
+      "highlightedWord": "Assir,"
+    },
+    {
+      "reference": "1 Chronicles 6:22",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 22,
+      "hebrewText": "קֹ֥רַח בְּנ֖וֹ  אַסִּ֥יר   בְּנֽוֹ׃",
+      "kjvText": "Korah his son, Assir his son,",
+      "highlightedWord": "Assir"
+    },
+    {
+      "reference": "1 Chronicles 6:23",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 23,
+      "hebrewText": "וְאֶבְיָסָ֥ף בְּנ֖וֹ  וְאַסִּ֥יר   בְּנֽוֹ׃",
+      "kjvText": "his son, and Assir his son,",
+      "highlightedWord": "and Assir"
+    },
+    {
+      "reference": "1 Chronicles 6:37",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 37,
+      "hebrewText": "תַּ֙חַת֙ בֶּן־  אַסִּ֔יר   בֶּן־ אֶבְיָסָ֖ף",
+      "kjvText": "the son of Assir, the son",
+      "highlightedWord": "of Assir,"
+    }
+  ]
+}

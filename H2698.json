@@ -1,0 +1,62 @@
+{
+  "number": "H2698",
+  "lemma": "חֲצֵרוֹת",
+  "translit": "Chatseroth",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Numbers 11:35",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 35,
+      "hebrewText": "נָסְע֥וּ הָעָ֖ם  חֲצֵר֑וֹת   וַיִּהְי֖וּ בַּחֲצֵרֽוֹת׃",
+      "kjvText": "from Kibrothhattaavah unto Hazeroth; and abode at Hazeroth.",
+      "highlightedWord": "unto Hazeroth;"
+    },
+    {
+      "reference": "Numbers 11:35",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 35,
+      "hebrewText": "חֲצֵר֑וֹת וַיִּהְי֖וּ  בַּחֲצֵרֽוֹת׃   פ",
+      "kjvText": "unto Hazeroth; and abode at Hazeroth.",
+      "highlightedWord": "and abode at Hazeroth."
+    },
+    {
+      "reference": "Numbers 12:16",
+      "book": "Numbers",
+      "chapter": 12,
+      "verse": 16,
+      "hebrewText": "נָסְע֥וּ הָעָ֖ם  מֵחֲצֵר֑וֹת   וַֽיַּחֲנ֖וּ בְּמִדְבַּ֥ר",
+      "kjvText": "removed from Hazeroth, and pitched",
+      "highlightedWord": "from Hazeroth,"
+    },
+    {
+      "reference": "Numbers 33:17",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 17,
+      "hebrewText": "הַֽתַּאֲוָ֑ה וַֽיַּחֲנ֖וּ  בַּחֲצֵרֹֽת׃",
+      "kjvText": "and encamped at Hazeroth.",
+      "highlightedWord": "at Hazeroth."
+    },
+    {
+      "reference": "Numbers 33:18",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 18,
+      "hebrewText": "וַיִּסְע֖וּ  מֵחֲצֵרֹ֑ת   וַֽיַּחֲנ֖וּ בְּרִתְמָֽה׃",
+      "kjvText": "And they departed from Hazeroth, and pitched",
+      "highlightedWord": "from Hazeroth,"
+    },
+    {
+      "reference": "Deuteronomy 1:1",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "תֹּ֛פֶל וְלָבָ֥ן  וַחֲצֵרֹ֖ת   וְדִ֥י זָהָֽב׃",
+      "kjvText": "and Laban, and Hazeroth, and Dizahab.",
+      "highlightedWord": "and Hazeroth,"
+    }
+  ]
+}

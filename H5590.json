@@ -1,0 +1,71 @@
+{
+  "number": "H5590",
+  "lemma": "סָעַר",
+  "translit": "saar",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "2 Kings 6:11",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "וַיִּסָּעֵר֙   לֵ֣ב מֶֽלֶךְ־",
+      "kjvText": "of Syria was sore troubled for this thing;",
+      "highlightedWord": "was sore troubled"
+    },
+    {
+      "reference": "Isaiah 54:11",
+      "book": "Isaiah",
+      "chapter": 54,
+      "verse": 11,
+      "hebrewText": "עֲנִיָּ֥ה  סֹעֲרָ֖ה   לֹ֣א נֻחָ֑מָה",
+      "kjvText": "O thou afflicted, tossed with tempest, [and] not comforted,",
+      "highlightedWord": "tossed with tempest,"
+    },
+    {
+      "reference": "Hosea 13:3",
+      "book": "Hosea",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "הֹלֵ֑ךְ כְּמֹץ֙  יְסֹעֵ֣ר   מִגֹּ֔רֶן וּכְעָשָׁ֖ן",
+      "kjvText": "as the chaff [that] is driven with the whirlwind out of the floor,",
+      "highlightedWord": "[that] is driven with the whirlwind"
+    },
+    {
+      "reference": "Jonah 1:11",
+      "book": "Jonah",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "הַיָּ֖ם הוֹלֵ֥ךְ  וְסֹעֵֽר׃",
+      "kjvText": "wrought, and was tempestuous.",
+      "highlightedWord": "and was tempestuous."
+    },
+    {
+      "reference": "Jonah 1:13",
+      "book": "Jonah",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "הַיָּ֔ם הוֹלֵ֥ךְ  וְסֹעֵ֖ר   עֲלֵיהֶֽם׃",
+      "kjvText": "wrought, and was tempestuous against them.",
+      "highlightedWord": "and was tempestuous"
+    },
+    {
+      "reference": "Habakkuk 3:14",
+      "book": "Habakkuk",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "(פְּרָזָ֔יו ק)  יִסְעֲר֖וּ   לַהֲפִיצֵ֑נִי עֲלִ֣יצֻתָ֔ם",
+      "kjvText": "of his villages: they came out as a whirlwind to scatter",
+      "highlightedWord": "they came out as a whirlwind"
+    },
+    {
+      "reference": "Zechariah 7:14",
+      "book": "Zechariah",
+      "chapter": 7,
+      "verse": 14,
+      "hebrewText": "וְאֵ֣סָעֲרֵ֗ם   עַ֤ל כָּל־",
+      "kjvText": "But I scattered them with a whirlwind among all the nations",
+      "highlightedWord": "But I scattered them with a whirlwind"
+    }
+  ]
+}

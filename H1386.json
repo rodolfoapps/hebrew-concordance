@@ -1,0 +1,26 @@
+{
+  "number": "H1386",
+  "lemma": "גַּבְנֻנִּים",
+  "translit": "gabnon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 68:15",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 15,
+      "hebrewText": "בָּשָׁ֑ן הַ֥ר  גַּ֝בְנֻנִּ֗ים   הַר־ בָּשָֽׁן׃",
+      "kjvText": "of Bashan; an high hill",
+      "highlightedWord": "an high"
+    },
+    {
+      "reference": "Psalm 68:16",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 16,
+      "hebrewText": "תְּֽרַצְּדוּן֮ הָרִ֪ים  גַּבְנֻ֫נִּ֥ים   הָהָ֗ר חָמַ֣ד",
+      "kjvText": "Why leap ye, ye high hills?",
+      "highlightedWord": "ye, ye high"
+    }
+  ]
+}

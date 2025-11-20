@@ -1,0 +1,26 @@
+{
+  "number": "H2179",
+  "lemma": "זָנַב",
+  "translit": "zinneb",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 25:18",
+      "book": "Deuteronomy",
+      "chapter": 25,
+      "verse": 18,
+      "hebrewText": "קָֽרְךָ֜ בַּדֶּ֗רֶךְ  וַיְזַנֵּ֤ב   בְּךָ֙ כָּל־",
+      "kjvText": "thee by the way, and smote the hindmost of thee, [even] all [that were] feeble",
+      "highlightedWord": "and smote the hindmost"
+    },
+    {
+      "reference": "Joshua 10:19",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 19,
+      "hebrewText": "אַחֲרֵ֣י אֹֽיְבֵיכֶ֔ם  וְזִנַּבְתֶּ֖ם   אוֹתָ֑ם אַֽל־",
+      "kjvText": "your enemies, and smite the hindmost of them; suffer",
+      "highlightedWord": "and smite the hindmost"
+    }
+  ]
+}

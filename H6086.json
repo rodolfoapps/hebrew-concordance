@@ -1,0 +1,2708 @@
+{
+  "number": "H6086",
+  "lemma": "עֵץ",
+  "translit": "ets",
+  "totalOccurrences": 329,
+  "occurrences": [
+    {
+      "reference": "Genesis 1:11",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "מַזְרִ֣יעַ זֶ֔רַע  עֵ֣ץ   פְּרִ֞י עֹ֤שֶׂה",
+      "kjvText": "[and] the fruit tree yielding",
+      "highlightedWord": "tree"
+    },
+    {
+      "reference": "Genesis 1:12",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "זֶ֙רַע֙ לְמִינֵ֔הוּ  וְעֵ֧ץ   עֹֽשֶׂה־ פְּרִ֛י",
+      "kjvText": "after his kind, and the tree yielding",
+      "highlightedWord": "and the tree"
+    },
+    {
+      "reference": "Genesis 1:29",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 29,
+      "hebrewText": "וְאֶת־ כָּל־  הָעֵ֛ץ   אֲשֶׁר־ בּ֥וֹ",
+      "kjvText": "of all the earth, and every tree, in the which [is] the fruit",
+      "highlightedWord": "and every tree,"
+    },
+    {
+      "reference": "Genesis 1:29",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 29,
+      "hebrewText": "בּ֥וֹ פְרִי־  עֵ֖ץ   זֹרֵ֣עַ זָ֑רַע",
+      "kjvText": "in the which [is] the fruit of a tree yielding",
+      "highlightedWord": "of a tree"
+    },
+    {
+      "reference": "Genesis 2:9",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "הָ֣אֲדָמָ֔ה כָּל־  עֵ֛ץ   נֶחְמָ֥ד לְמַרְאֶ֖ה",
+      "kjvText": "to grow every tree that is pleasant",
+      "highlightedWord": "every tree"
+    },
+    {
+      "reference": "Genesis 2:9",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "וְט֣וֹב לְמַאֲכָ֑ל  וְעֵ֤ץ   הַֽחַיִּים֙ בְּת֣וֹךְ",
+      "kjvText": "for food; the tree of life",
+      "highlightedWord": "the tree"
+    },
+    {
+      "reference": "Genesis 2:9",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "בְּת֣וֹךְ הַגָּ֔ן  וְעֵ֕ץ   הַדַּ֖עַת ט֥וֹב",
+      "kjvText": "of the garden, and the tree of knowledge",
+      "highlightedWord": "and the tree"
+    },
+    {
+      "reference": "Genesis 2:16",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "לֵאמֹ֑ר מִכֹּ֥ל  עֵֽץ־   הַגָּ֖ן אָכֹ֥ל",
+      "kjvText": "saying, Of every tree of the garden",
+      "highlightedWord": "Of every tree"
+    },
+    {
+      "reference": "Genesis 2:17",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "וּמֵעֵ֗ץ   הַדַּ֙עַת֙ ט֣וֹב",
+      "kjvText": "But of the tree of the knowledge",
+      "highlightedWord": "But of the tree"
+    },
+    {
+      "reference": "Genesis 3:1",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "תֹֽאכְל֔וּ מִכֹּ֖ל  עֵ֥ץ   הַגָּֽן׃",
+      "kjvText": "Ye shall not eat of every tree of the garden?",
+      "highlightedWord": "of every tree"
+    },
+    {
+      "reference": "Genesis 3:2",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "הַנָּחָ֑שׁ מִפְּרִ֥י  עֵֽץ־   הַגָּ֖ן נֹאכֵֽל׃",
+      "kjvText": "of the fruit of the trees of the garden:",
+      "highlightedWord": "of the trees"
+    },
+    {
+      "reference": "Genesis 3:3",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "וּמִפְּרִ֣י  הָעֵץ֮   אֲשֶׁ֣ר בְּתוֹךְ־",
+      "kjvText": "But of the fruit of the tree which [is] in the midst",
+      "highlightedWord": "of the tree"
+    },
+    {
+      "reference": "Genesis 3:6",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "כִּ֣י טוֹב֩  הָעֵ֨ץ   לְמַאֲכָ֜ל וְכִ֧י",
+      "kjvText": "saw that the tree [was] good",
+      "highlightedWord": "that the tree"
+    },
+    {
+      "reference": "Genesis 3:6",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "לָעֵינַ֗יִם וְנֶחְמָ֤ד  הָעֵץ֙   לְהַשְׂכִּ֔יל וַתִּקַּ֥ח",
+      "kjvText": "to the eyes, and a tree to be desired",
+      "highlightedWord": "and a tree"
+    },
+    {
+      "reference": "Genesis 3:8",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "אֱלֹהִ֔ים בְּת֖וֹךְ  עֵ֥ץ   הַגָּֽן׃",
+      "kjvText": "God amongst the trees of the garden.",
+      "highlightedWord": "the trees"
+    },
+    {
+      "reference": "Genesis 3:11",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "אָ֑תָּה הֲמִן־  הָעֵ֗ץ   אֲשֶׁ֧ר צִוִּיתִ֛יךָ",
+      "kjvText": "Hast thou eaten of the tree, whereof I commanded thee",
+      "highlightedWord": "of the tree,"
+    },
+    {
+      "reference": "Genesis 3:12",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "לִּ֥י מִן־  הָעֵ֖ץ   וָאֹכֵֽל׃",
+      "kjvText": "gave me of the tree, and I did eat.",
+      "highlightedWord": "me of the tree,"
+    },
+    {
+      "reference": "Genesis 3:17",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "וַתֹּ֙אכַל֙ מִן־  הָעֵ֔ץ   אֲשֶׁ֤ר צִוִּיתִ֙יךָ֙",
+      "kjvText": "and hast eaten of the tree, of which",
+      "highlightedWord": "of the tree,"
+    },
+    {
+      "reference": "Genesis 3:22",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 22,
+      "hebrewText": "וְלָקַח֙ גַּ֚ם  מֵעֵ֣ץ   הַֽחַיִּ֔ים וְאָכַ֖ל",
+      "kjvText": "and take also of the tree of life,",
+      "highlightedWord": "also of the tree"
+    },
+    {
+      "reference": "Genesis 3:24",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 24,
+      "hebrewText": "אֶת־ דֶּ֖רֶךְ  עֵ֥ץ   הַֽחַיִּֽים׃ ס",
+      "kjvText": "to keep the way of the tree of life.",
+      "highlightedWord": "of the tree"
+    },
+    {
+      "reference": "Genesis 6:14",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 14,
+      "hebrewText": "לְךָ֙ תֵּבַ֣ת  עֲצֵי־   גֹ֔פֶר קִנִּ֖ים",
+      "kjvText": "of gopher wood; rooms",
+      "highlightedWord": "wood;"
+    },
+    {
+      "reference": "Genesis 18:4",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 4,
+      "hebrewText": "וְהִֽשָּׁעֲנ֖וּ תַּ֥חַת  הָעֵֽץ׃",
+      "kjvText": "and rest yourselves under the tree:",
+      "highlightedWord": "under the tree:"
+    },
+    {
+      "reference": "Genesis 18:8",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 8,
+      "hebrewText": "עֲלֵיהֶ֛ם תַּ֥חַת  הָעֵ֖ץ   וַיֹּאכֵֽלוּ׃",
+      "kjvText": "and he stood by them under the tree, and they did eat.",
+      "highlightedWord": "by them under the tree,"
+    },
+    {
+      "reference": "Genesis 22:3",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 3,
+      "hebrewText": "בְּנ֑וֹ וַיְבַקַּע֙  עֲצֵ֣י   עֹלָ֔ה וַיָּ֣קָם",
+      "kjvText": "and clave the wood for the burnt offering,",
+      "highlightedWord": "the wood"
+    },
+    {
+      "reference": "Genesis 22:6",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "אַבְרָהָ֜ם אֶת־  עֲצֵ֣י   הָעֹלָ֗ה וַיָּ֙שֶׂם֙",
+      "kjvText": "took the wood of the burnt offering,",
+      "highlightedWord": "the wood"
+    },
+    {
+      "reference": "Genesis 22:7",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 7,
+      "hebrewText": "הִנֵּ֤ה הָאֵשׁ֙  וְהָ֣עֵצִ֔ים   וְאַיֵּ֥ה הַשֶּׂ֖ה",
+      "kjvText": "Behold the fire and the wood: but where [is] the lamb",
+      "highlightedWord": "and the wood:"
+    },
+    {
+      "reference": "Genesis 22:9",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "וַֽיַּעֲרֹ֖ךְ אֶת־  הָעֵצִ֑ים   וַֽיַּעֲקֹד֙ אֶת־",
+      "kjvText": "there, and laid the wood in order,",
+      "highlightedWord": "the wood"
+    },
+    {
+      "reference": "Genesis 22:9",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "הַמִּזְבֵּ֔חַ מִמַּ֖עַל  לָעֵצִֽים׃",
+      "kjvText": "him on the altar upon the wood.",
+      "highlightedWord": "the wood."
+    },
+    {
+      "reference": "Genesis 23:17",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 17,
+      "hebrewText": "בּ֔וֹ וְכָל־  הָעֵץ֙   אֲשֶׁ֣ר בַּשָּׂדֶ֔ה",
+      "kjvText": "and the cave which [was] therein, and all the trees that [were] in the field,",
+      "highlightedWord": "which [was] therein, and all the trees"
+    },
+    {
+      "reference": "Genesis 40:19",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 19,
+      "hebrewText": "אוֹתְךָ֖ עַל־  עֵ֑ץ   וְאָכַ֥ל הָע֛וֹף",
+      "kjvText": "from off thee, and shall hang thee on a tree; and the birds",
+      "highlightedWord": "thee on a tree;"
+    },
+    {
+      "reference": "Exodus 7:19",
+      "book": "Exodus",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "אֶ֣רֶץ מִצְרַ֔יִם  וּבָעֵצִ֖ים   וּבָאֲבָנִֽים׃",
+      "kjvText": "of Egypt, both in [vessels of] wood, and in [vessels of] stone.",
+      "highlightedWord": "both in [vessels of] wood,"
+    },
+    {
+      "reference": "Exodus 9:25",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 25,
+      "hebrewText": "וְאֶת־ כָּל־  עֵ֥ץ   הַשָּׂדֶ֖ה שִׁבֵּֽר׃",
+      "kjvText": "and brake every tree of the field.",
+      "highlightedWord": "every tree"
+    },
+    {
+      "reference": "Exodus 10:5",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "אֶת־ כָּל־  הָעֵ֔ץ   הַצֹּמֵ֥חַ לָכֶ֖ם",
+      "kjvText": "and shall eat every tree which groweth",
+      "highlightedWord": "every tree"
+    },
+    {
+      "reference": "Exodus 10:15",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "כָּל־ פְּרִ֣י  הָעֵ֔ץ   אֲשֶׁ֥ר הוֹתִ֖יר",
+      "kjvText": "and all the fruit of the trees which the hail",
+      "highlightedWord": "of the trees"
+    },
+    {
+      "reference": "Exodus 10:15",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "כָּל־ יֶ֧רֶק  בָּעֵ֛ץ   וּבְעֵ֥שֶׂב הַשָּׂדֶ֖ה",
+      "kjvText": "not any green thing in the trees, or in the herbs",
+      "highlightedWord": "in the trees,"
+    },
+    {
+      "reference": "Exodus 15:25",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 25,
+      "hebrewText": "וַיּוֹרֵ֤הוּ יְהוָה֙  עֵ֔ץ   וַיַּשְׁלֵךְ֙ אֶל־",
+      "kjvText": "shewed him a tree, [which] when he had cast",
+      "highlightedWord": "him a tree,"
+    },
+    {
+      "reference": "Exodus 25:5",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 5,
+      "hebrewText": "וְעֹרֹ֥ת תְּחָשִׁ֖ים  וַעֲצֵ֥י   שִׁטִּֽים׃",
+      "kjvText": "skins, and shittim wood,",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Exodus 25:10",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 10,
+      "hebrewText": "וְעָשׂ֥וּ אֲר֖וֹן  עֲצֵ֣י   שִׁטִּ֑ים אַמָּתַ֨יִם",
+      "kjvText": "[of] shittim wood: two cubits",
+      "highlightedWord": "wood:"
+    },
+    {
+      "reference": "Exodus 25:13",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 13,
+      "hebrewText": "וְעָשִׂ֥יתָ בַדֵּ֖י  עֲצֵ֣י   שִׁטִּ֑ים וְצִפִּיתָ֥",
+      "kjvText": "[of] shittim wood, and overlay",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Exodus 25:23",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 23,
+      "hebrewText": "וְעָשִׂ֥יתָ שֻׁלְחָ֖ן  עֲצֵ֣י   שִׁטִּ֑ים אַמָּתַ֤יִם",
+      "kjvText": "[of] shittim wood: two cubits",
+      "highlightedWord": "wood:"
+    },
+    {
+      "reference": "Exodus 25:28",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 28,
+      "hebrewText": "אֶת־ הַבַּדִּים֙  עֲצֵ֣י   שִׁטִּ֔ים וְצִפִּיתָ֥",
+      "kjvText": "[of] shittim wood, and overlay",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Exodus 26:15",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 15,
+      "hebrewText": "הַקְּרָשִׁ֖ים לַמִּשְׁכָּ֑ן  עֲצֵ֥י   שִׁטִּ֖ים עֹמְדִֽים׃",
+      "kjvText": "[of] shittim wood standing up.",
+      "highlightedWord": "wood"
+    },
+    {
+      "reference": "Exodus 26:26",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 26,
+      "hebrewText": "וְעָשִׂ֥יתָ בְרִיחִ֖ם  עֲצֵ֣י   שִׁטִּ֑ים חֲמִשָּׁ֕ה",
+      "kjvText": "[of] shittim wood; five",
+      "highlightedWord": "wood;"
+    },
+    {
+      "reference": "Exodus 27:1",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 1,
+      "hebrewText": "אֶת־ הַמִּזְבֵּ֖חַ  עֲצֵ֣י   שִׁטִּ֑ים חָמֵשׁ֩",
+      "kjvText": "[of] shittim wood, five",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Exodus 27:6",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 6,
+      "hebrewText": "לַמִּזְבֵּ֔חַ בַּדֵּ֖י  עֲצֵ֣י   שִׁטִּ֑ים וְצִפִּיתָ֥",
+      "kjvText": "[of] shittim wood, and overlay",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Exodus 30:1",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 1,
+      "hebrewText": "מִקְטַ֣ר קְטֹ֑רֶת  עֲצֵ֥י   שִׁטִּ֖ים תַּעֲשֶׂ֥ה",
+      "kjvText": "upon: [of] shittim wood shalt thou make",
+      "highlightedWord": "wood"
+    },
+    {
+      "reference": "Exodus 30:5",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 5,
+      "hebrewText": "אֶת־ הַבַּדִּ֖ים  עֲצֵ֣י   שִׁטִּ֑ים וְצִפִּיתָ֥",
+      "kjvText": "[of] shittim wood, and overlay",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Exodus 31:5",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 5,
+      "hebrewText": "לְמַלֹּ֖את וּבַחֲרֹ֣שֶׁת  עֵ֑ץ   לַעֲשׂ֖וֹת בְּכָל־",
+      "kjvText": "[them], and in carving of timber, to work",
+      "highlightedWord": "of timber,"
+    },
+    {
+      "reference": "Exodus 35:7",
+      "book": "Exodus",
+      "chapter": 35,
+      "verse": 7,
+      "hebrewText": "וְעֹרֹ֥ת תְּחָשִׁ֖ים  וַעֲצֵ֥י   שִׂטִּֽים׃",
+      "kjvText": "skins, and shittim wood,",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Exodus 35:24",
+      "book": "Exodus",
+      "chapter": 35,
+      "verse": 24,
+      "hebrewText": "נִמְצָ֨א אִתּ֜וֹ  עֲצֵ֥י   שִׁטִּ֛ים לְכָל־",
+      "kjvText": "shittim wood for any work",
+      "highlightedWord": "wood"
+    },
+    {
+      "reference": "Exodus 35:33",
+      "book": "Exodus",
+      "chapter": 35,
+      "verse": 33,
+      "hebrewText": "לְמַלֹּ֖את וּבַחֲרֹ֣שֶׁת  עֵ֑ץ   לַעֲשׂ֖וֹת בְּכָל־",
+      "kjvText": "[them], and in carving of wood, to make",
+      "highlightedWord": "of wood,"
+    },
+    {
+      "reference": "Exodus 36:20",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 20,
+      "hebrewText": "הַקְּרָשִׁ֖ים לַמִּשְׁכָּ֑ן  עֲצֵ֥י   שִׁטִּ֖ים עֹמְדִֽים׃",
+      "kjvText": "[of] shittim wood, standing up.",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Exodus 36:31",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 31,
+      "hebrewText": "וַיַּ֥עַשׂ בְּרִיחֵ֖י  עֲצֵ֣י   שִׁטִּ֑ים חֲמִשָּׁ֕ה",
+      "kjvText": "of shittim wood; five",
+      "highlightedWord": "wood;"
+    },
+    {
+      "reference": "Exodus 37:1",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 1,
+      "hebrewText": "אֶת־ הָאָרֹ֖ן  עֲצֵ֣י   שִׁטִּ֑ים אַמָּתַ֨יִם",
+      "kjvText": "[of] shittim wood: two cubits",
+      "highlightedWord": "wood:"
+    },
+    {
+      "reference": "Exodus 37:4",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 4,
+      "hebrewText": "וַיַּ֥עַשׂ בַּדֵּ֖י  עֲצֵ֣י   שִׁטִּ֑ים וַיְצַ֥ף",
+      "kjvText": "[of] shittim wood, and overlaid",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Exodus 37:10",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 10,
+      "hebrewText": "אֶת־ הַשֻּׁלְחָ֖ן  עֲצֵ֣י   שִׁטִּ֑ים אַמָּתַ֤יִם",
+      "kjvText": "[of] shittim wood: two cubits",
+      "highlightedWord": "wood:"
+    },
+    {
+      "reference": "Exodus 37:15",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 15,
+      "hebrewText": "אֶת־ הַבַּדִּים֙  עֲצֵ֣י   שִׁטִּ֔ים וַיְצַ֥ף",
+      "kjvText": "[of] shittim wood, and overlaid",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Exodus 37:25",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 25,
+      "hebrewText": "מִזְבַּ֥ח הַקְּטֹ֖רֶת  עֲצֵ֣י   שִׁטִּ֑ים אַמָּ֣ה",
+      "kjvText": "[of] shittim wood: the length",
+      "highlightedWord": "wood:"
+    },
+    {
+      "reference": "Exodus 37:28",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 28,
+      "hebrewText": "אֶת־ הַבַּדִּ֖ים  עֲצֵ֣י   שִׁטִּ֑ים וַיְצַ֥ף",
+      "kjvText": "[of] shittim wood, and overlaid",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Exodus 38:1",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 1,
+      "hebrewText": "מִזְבַּ֥ח הָעֹלָ֖ה  עֲצֵ֣י   שִׁטִּ֑ים חָמֵשׁ֩",
+      "kjvText": "[of] shittim wood: five",
+      "highlightedWord": "wood:"
+    },
+    {
+      "reference": "Exodus 38:6",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 6,
+      "hebrewText": "אֶת־ הַבַּדִּ֖ים  עֲצֵ֣י   שִׁטִּ֑ים וַיְצַ֥ף",
+      "kjvText": "[of] shittim wood, and overlaid",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Leviticus 1:7",
+      "book": "Leviticus",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "הַמִּזְבֵּ֑חַ וְעָרְכ֥וּ  עֵצִ֖ים   עַל־ הָאֵֽשׁ׃",
+      "kjvText": "upon the altar, and lay the wood in order",
+      "highlightedWord": "and lay the wood"
+    },
+    {
+      "reference": "Leviticus 1:8",
+      "book": "Leviticus",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "הַפָּ֑דֶר עַל־  הָעֵצִים֙   אֲשֶׁ֣ר עַל־",
+      "kjvText": "in order upon the wood that [is] on the fire",
+      "highlightedWord": "upon the wood"
+    },
+    {
+      "reference": "Leviticus 1:12",
+      "book": "Leviticus",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "אֹתָ֔ם עַל־  הָֽעֵצִים֙   אֲשֶׁ֣ר עַל־",
+      "kjvText": "shall lay them in order on the wood that [is] on the fire",
+      "highlightedWord": "on the wood"
+    },
+    {
+      "reference": "Leviticus 1:17",
+      "book": "Leviticus",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "הַמִּזְבֵּ֔חָה עַל־  הָעֵצִ֖ים   אֲשֶׁ֣ר עַל־",
+      "kjvText": "it upon the altar, upon the wood that [is] upon the fire:",
+      "highlightedWord": "upon the wood"
+    },
+    {
+      "reference": "Leviticus 3:5",
+      "book": "Leviticus",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "אֲשֶׁ֥ר עַל־  הָעֵצִ֖ים   אֲשֶׁ֣ר עַל־",
+      "kjvText": "upon the burnt sacrifice, which [is] upon the wood that [is] on the fire:",
+      "highlightedWord": "which [is] upon the wood"
+    },
+    {
+      "reference": "Leviticus 4:12",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "אֹת֛וֹ עַל־  עֵצִ֖ים   בָּאֵ֑שׁ עַל־",
+      "kjvText": "and burn him on the wood with fire:",
+      "highlightedWord": "him on the wood"
+    },
+    {
+      "reference": "Leviticus 6:12",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "עָלֶ֧יהָ הַכֹּהֵ֛ן  עֵצִ֖ים   בַּבֹּ֣קֶר בַּבֹּ֑קֶר",
+      "kjvText": "shall burn wood on it every morning,",
+      "highlightedWord": "wood"
+    },
+    {
+      "reference": "Leviticus 11:32",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 32,
+      "hebrewText": "מִכָּל־ כְּלִי־  עֵץ֙   א֣וֹ בֶ֤גֶד",
+      "kjvText": "whether [it be] any vessel of wood, or raiment,",
+      "highlightedWord": "of wood,"
+    },
+    {
+      "reference": "Leviticus 14:4",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "חַיּ֖וֹת טְהֹר֑וֹת  וְעֵ֣ץ   אֶ֔רֶז וּשְׁנִ֥י",
+      "kjvText": "and cedar wood, and scarlet,",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Leviticus 14:6",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 6,
+      "hebrewText": "אֹתָ֔הּ וְאֶת־  עֵ֥ץ   הָאֶ֛רֶז וְאֶת־",
+      "kjvText": "it, and the cedar wood, and the scarlet,",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Leviticus 14:45",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 45,
+      "hebrewText": "אֲבָנָיו֙ וְאֶת־  עֵצָ֔יו   וְאֵ֖ת כָּל־",
+      "kjvText": "the stones of it, and the timber thereof, and all the morter",
+      "highlightedWord": "of it, and the timber"
+    },
+    {
+      "reference": "Leviticus 14:49",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 49,
+      "hebrewText": "שְׁתֵּ֣י צִפֳּרִ֑ים  וְעֵ֣ץ   אֶ֔רֶז וּשְׁנִ֥י",
+      "kjvText": "and cedar wood, and scarlet,",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Leviticus 14:51",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 51,
+      "hebrewText": "וְלָקַ֣ח אֶת־  עֵֽץ־   הָ֠אֶרֶז וְאֶת־",
+      "kjvText": "the cedar wood, and the hyssop,",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Leviticus 14:52",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 52,
+      "hebrewText": "וּבַצִּפֹּ֣ר הַחַיָּ֗ה  וּבְעֵ֥ץ   הָאֶ֛רֶז וּבָאֵזֹ֖ב",
+      "kjvText": "and with the cedar wood, and with the hyssop,",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Leviticus 15:12",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 12,
+      "hebrewText": "וְכָל־ כְּלִי־  עֵ֔ץ   יִשָּׁטֵ֖ף בַּמָּֽיִם׃",
+      "kjvText": "and every vessel of wood shall be rinsed",
+      "highlightedWord": "of wood"
+    },
+    {
+      "reference": "Leviticus 19:23",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 23,
+      "hebrewText": "וּנְטַעְתֶּם֙ כָּל־  עֵ֣ץ   מַאֲכָ֔ל וַעֲרַלְתֶּ֥ם",
+      "kjvText": "and shall have planted all manner of trees for food,",
+      "highlightedWord": "all manner of trees"
+    },
+    {
+      "reference": "Leviticus 23:40",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 40,
+      "hebrewText": "הָרִאשׁ֗וֹן פְּרִ֨י  עֵ֤ץ   הָדָר֙ כַּפֹּ֣ת",
+      "kjvText": "of goodly trees, branches",
+      "highlightedWord": "trees,"
+    },
+    {
+      "reference": "Leviticus 23:40",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 40,
+      "hebrewText": "תְּמָרִ֔ים וַעֲנַ֥ף  עֵץ־   עָבֹ֖ת וְעַרְבֵי־",
+      "kjvText": "of thick trees, and willows",
+      "highlightedWord": "trees,"
+    },
+    {
+      "reference": "Leviticus 26:4",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 4,
+      "hebrewText": "הָאָ֙רֶץ֙ יְבוּלָ֔הּ  וְעֵ֥ץ   הַשָּׂדֶ֖ה יִתֵּ֥ן",
+      "kjvText": "her increase, and the trees of the field",
+      "highlightedWord": "and the trees"
+    },
+    {
+      "reference": "Leviticus 26:20",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 20,
+      "hebrewText": "אֶת־ יְבוּלָ֔הּ  וְעֵ֣ץ   הָאָ֔רֶץ לֹ֥א",
+      "kjvText": "her increase, neither shall the trees of the land",
+      "highlightedWord": "neither shall the trees"
+    },
+    {
+      "reference": "Leviticus 27:30",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 30,
+      "hebrewText": "הָאָ֙רֶץ֙ מִפְּרִ֣י  הָעֵ֔ץ   לַיהוָ֖ה ה֑וּא",
+      "kjvText": "[or] of the fruit of the tree, [is] the LORD'S:",
+      "highlightedWord": "of the tree,"
+    },
+    {
+      "reference": "Numbers 13:20",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 20,
+      "hebrewText": "הֲיֵֽשׁ־ בָּ֥הּ  עֵץ֙   אִם־ אַ֔יִן",
+      "kjvText": "whether there be wood therein, or not. And be ye of good courage,",
+      "highlightedWord": "wood"
+    },
+    {
+      "reference": "Numbers 15:32",
+      "book": "Numbers",
+      "chapter": 15,
+      "verse": 32,
+      "hebrewText": "אִ֛ישׁ מְקֹשֵׁ֥שׁ  עֵצִ֖ים   בְּי֥וֹם הַשַּׁבָּֽת׃",
+      "kjvText": "that gathered sticks upon the sabbath",
+      "highlightedWord": "sticks"
+    },
+    {
+      "reference": "Numbers 15:33",
+      "book": "Numbers",
+      "chapter": 15,
+      "verse": 33,
+      "hebrewText": "אֹת֖וֹ מְקֹשֵׁ֣שׁ  עֵצִ֑ים   אֶל־ מֹשֶׁה֙",
+      "kjvText": "him gathering sticks brought",
+      "highlightedWord": "sticks"
+    },
+    {
+      "reference": "Numbers 19:6",
+      "book": "Numbers",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "וְלָקַ֣ח הַכֹּהֵ֗ן  עֵ֥ץ   אֶ֛רֶז וְאֵז֖וֹב",
+      "kjvText": "cedar wood, and hyssop,",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Numbers 31:20",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 20,
+      "hebrewText": "וְכָל־ כְּלִי־  עֵ֑ץ   תִּתְחַטָּֽאוּ׃ ס",
+      "kjvText": "[hair], and all things made of wood.",
+      "highlightedWord": "of wood."
+    },
+    {
+      "reference": "Numbers 35:18",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 18,
+      "hebrewText": "א֡וֹ בִּכְלִ֣י  עֵֽץ־   יָד֩ אֲשֶׁר־",
+      "kjvText": "weapon of wood, wherewith he may die,",
+      "highlightedWord": "of wood,"
+    },
+    {
+      "reference": "Deuteronomy 4:28",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 28,
+      "hebrewText": "יְדֵ֣י אָדָ֑ם  עֵ֣ץ   וָאֶ֔בֶן אֲשֶׁ֤ר",
+      "kjvText": "hands, wood and stone,",
+      "highlightedWord": "wood"
+    },
+    {
+      "reference": "Deuteronomy 10:1",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "לְּךָ֖ אֲר֥וֹן  עֵֽץ׃",
+      "kjvText": "and make thee an ark of wood.",
+      "highlightedWord": "of wood."
+    },
+    {
+      "reference": "Deuteronomy 10:3",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "וָאַ֤עַשׂ אֲרוֹן֙  עֲצֵ֣י   שִׁטִּ֔ים וָאֶפְסֹ֛ל",
+      "kjvText": "[of] shittim wood, and hewed",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Deuteronomy 12:2",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "וְתַ֖חַת כָּל־  עֵ֥ץ   רַעֲנָן׃",
+      "kjvText": "and under every green tree:",
+      "highlightedWord": "tree:"
+    },
+    {
+      "reference": "Deuteronomy 16:21",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 21,
+      "hebrewText": "אֲשֵׁרָ֖ה כָּל־  עֵ֑ץ   אֵ֗צֶל מִזְבַּ֛ח",
+      "kjvText": "thee a grove of any trees near unto",
+      "highlightedWord": "of any trees"
+    },
+    {
+      "reference": "Deuteronomy 19:5",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "בַיַּעַר֮ לַחְטֹ֣ב  עֵצִים֒   וְנִדְּחָ֨ה יָד֤וֹ",
+      "kjvText": "to hew wood, and his hand",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Deuteronomy 19:5",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "בַגַּרְזֶן֙ לִכְרֹ֣ת  הָעֵ֔ץ   וְנָשַׁ֤ל הַבַּרְזֶל֙",
+      "kjvText": "to cut down the tree, and the head",
+      "highlightedWord": "the tree,"
+    },
+    {
+      "reference": "Deuteronomy 19:5",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "הַבַּרְזֶל֙ מִן־  הָעֵ֔ץ   וּמָצָ֥א אֶת־",
+      "kjvText": "slippeth from the helve, and lighteth",
+      "highlightedWord": "from the helve,"
+    },
+    {
+      "reference": "Deuteronomy 20:19",
+      "book": "Deuteronomy",
+      "chapter": 20,
+      "verse": 19,
+      "hebrewText": "תַשְׁחִ֤ית אֶת־  עֵצָהּ֙   לִנְדֹּ֤חַ עָלָיו֙",
+      "kjvText": "it, thou shalt not destroy the trees thereof by forcing",
+      "highlightedWord": "the trees"
+    },
+    {
+      "reference": "Deuteronomy 20:19",
+      "book": "Deuteronomy",
+      "chapter": 20,
+      "verse": 19,
+      "hebrewText": "כִּ֤י הָֽאָדָם֙  עֵ֣ץ   הַשָּׂדֶ֔ה לָבֹ֥א",
+      "kjvText": "of them, and thou shalt not cut them down (for the tree of the field",
+      "highlightedWord": "(for the tree"
+    },
+    {
+      "reference": "Deuteronomy 20:20",
+      "book": "Deuteronomy",
+      "chapter": 20,
+      "verse": 20,
+      "hebrewText": "רַ֞ק  עֵ֣ץ   אֲשֶׁר־ תֵּדַ֗ע",
+      "kjvText": "Only the trees which thou knowest",
+      "highlightedWord": "Only the trees"
+    },
+    {
+      "reference": "Deuteronomy 20:20",
+      "book": "Deuteronomy",
+      "chapter": 20,
+      "verse": 20,
+      "hebrewText": "כִּֽי־ לֹא־  עֵ֤ץ   מַאֲכָל֙ ה֔וּא",
+      "kjvText": "which thou knowest that they [be] not trees for meat,",
+      "highlightedWord": "that they [be] not trees"
+    },
+    {
+      "reference": "Deuteronomy 21:22",
+      "book": "Deuteronomy",
+      "chapter": 21,
+      "verse": 22,
+      "hebrewText": "אֹת֖וֹ עַל־  עֵֽץ׃",
+      "kjvText": "and thou hang him on a tree:",
+      "highlightedWord": "him on a tree:"
+    },
+    {
+      "reference": "Deuteronomy 21:23",
+      "book": "Deuteronomy",
+      "chapter": 21,
+      "verse": 23,
+      "hebrewText": "נִבְלָת֜וֹ עַל־  הָעֵ֗ץ   כִּֽי־ קָב֤וֹר",
+      "kjvText": "shall not remain all night upon the tree, but thou shalt in any wise",
+      "highlightedWord": "upon the tree,"
+    },
+    {
+      "reference": "Deuteronomy 22:6",
+      "book": "Deuteronomy",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "בַּדֶּ֜רֶךְ בְּכָל־  עֵ֣ץ ׀   א֣וֹ עַל־",
+      "kjvText": "thee in the way in any tree, or on the ground,",
+      "highlightedWord": "in any tree,"
+    },
+    {
+      "reference": "Deuteronomy 28:36",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 36,
+      "hebrewText": "אֱלֹהִ֥ים אֲחֵרִ֖ים  עֵ֥ץ   וָאָֽבֶן׃",
+      "kjvText": "other gods, wood and stone.",
+      "highlightedWord": "wood"
+    },
+    {
+      "reference": "Deuteronomy 28:42",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 42,
+      "hebrewText": "כָּל־  עֵצְךָ֖   וּפְרִ֣י אַדְמָתֶ֑ךָ",
+      "kjvText": "All thy trees and fruit of thy land",
+      "highlightedWord": "All thy trees"
+    },
+    {
+      "reference": "Deuteronomy 28:64",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 64,
+      "hebrewText": "אַתָּ֥ה וַאֲבֹתֶ֖יךָ  עֵ֥ץ   וָאָֽבֶן׃",
+      "kjvText": "have known, [even] wood and stone.",
+      "highlightedWord": "[even] wood"
+    },
+    {
+      "reference": "Deuteronomy 29:11",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 11,
+      "hebrewText": "מַחֲנֶ֑יךָ מֵחֹטֵ֣ב  עֵצֶ֔יךָ   עַ֖ד שֹׁאֵ֥ב",
+      "kjvText": "from the hewer of thy wood unto the drawer",
+      "highlightedWord": "of thy wood"
+    },
+    {
+      "reference": "Deuteronomy 29:17",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 17,
+      "hebrewText": "וְאֵ֖ת גִּלֻּלֵיהֶ֑ם  עֵ֣ץ   וָאֶ֔בֶן כֶּ֥סֶף",
+      "kjvText": "and their idols, wood and stone,",
+      "highlightedWord": "wood"
+    },
+    {
+      "reference": "Joshua 2:6",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "וַֽתִּטְמְנֵם֙ בְּפִשְׁתֵּ֣י  הָעֵ֔ץ   הָעֲרֻכ֥וֹת לָ֖הּ",
+      "kjvText": "of the house, and hid them with the stalks of flax,",
+      "highlightedWord": "them with the stalks"
+    },
+    {
+      "reference": "Joshua 8:29",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 29,
+      "hebrewText": "תָּלָ֥ה עַל־  הָעֵ֖ץ   עַד־ עֵ֣ת",
+      "kjvText": "he hanged on a tree until eventide:",
+      "highlightedWord": "on a tree"
+    },
+    {
+      "reference": "Joshua 8:29",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 29,
+      "hebrewText": "נִבְלָת֣וֹ מִן־  הָעֵ֗ץ   וַיַּשְׁלִ֤יכוּ אוֹתָהּ֙",
+      "kjvText": "down from the tree, and cast",
+      "highlightedWord": "from the tree,"
+    },
+    {
+      "reference": "Joshua 9:21",
+      "book": "Joshua",
+      "chapter": 9,
+      "verse": 21,
+      "hebrewText": "וַ֠יִּֽהְיוּ חֹטְבֵ֨י  עֵצִ֤ים   וְשֹֽׁאֲבֵי־ מַ֙יִם֙",
+      "kjvText": "but let them be hewers of wood and drawers",
+      "highlightedWord": "of wood"
+    },
+    {
+      "reference": "Joshua 9:23",
+      "book": "Joshua",
+      "chapter": 9,
+      "verse": 23,
+      "hebrewText": "עֶ֗בֶד וְחֹטְבֵ֥י  עֵצִ֛ים   וְשֹֽׁאֲבֵי־ מַ֖יִם",
+      "kjvText": "and hewers of wood and drawers",
+      "highlightedWord": "of wood"
+    },
+    {
+      "reference": "Joshua 9:27",
+      "book": "Joshua",
+      "chapter": 9,
+      "verse": 27,
+      "hebrewText": "הַה֗וּא חֹטְבֵ֥י  עֵצִ֛ים   וְשֹׁ֥אֲבֵי מַ֖יִם",
+      "kjvText": "hewers of wood and drawers",
+      "highlightedWord": "of wood"
+    },
+    {
+      "reference": "Joshua 10:26",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 26,
+      "hebrewText": "עַ֖ל חֲמִשָּׁ֣ה  עֵצִ֑ים   וַיִּֽהְי֛וּ תְּלוּיִ֥ם",
+      "kjvText": "them on five trees: and they were hanging",
+      "highlightedWord": "trees:"
+    },
+    {
+      "reference": "Joshua 10:26",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 26,
+      "hebrewText": "תְּלוּיִ֥ם עַל־  הָעֵצִ֖ים   עַד־ הָעָֽרֶב׃",
+      "kjvText": "and they were hanging upon the trees until the evening.",
+      "highlightedWord": "upon the trees"
+    },
+    {
+      "reference": "Joshua 10:27",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 27,
+      "hebrewText": "וַיֹּֽרִידוּם֙ מֵעַ֣ל  הָעֵצִ֔ים   וַיַּ֨שְׁלִכֻ֔ם אֶל־",
+      "kjvText": "and they took them down off the trees, and cast",
+      "highlightedWord": "off the trees,"
+    },
+    {
+      "reference": "Judges 6:26",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 26,
+      "hebrewText": "וְהַעֲלִ֣יתָ עוֹלָ֔ה  בַּעֲצֵ֥י   הָאֲשֵׁרָ֖ה אֲשֶׁ֥ר",
+      "kjvText": "a burnt sacrifice with the wood of the grove",
+      "highlightedWord": "with the wood"
+    },
+    {
+      "reference": "Judges 9:8",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "הָל֤וֹךְ הָֽלְכוּ֙  הָעֵצִ֔ים   לִמְשֹׁ֥חַ עֲלֵיהֶ֖ם",
+      "kjvText": "The trees went forth",
+      "highlightedWord": "The trees"
+    },
+    {
+      "reference": "Judges 9:9",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 9,
+      "hebrewText": "לָנ֖וּעַ עַל־  הָעֵצִֽים׃",
+      "kjvText": "and go to be promoted over the trees?",
+      "highlightedWord": "over the trees?"
+    },
+    {
+      "reference": "Judges 9:10",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "וַיֹּאמְר֥וּ  הָעֵצִ֖ים   לַתְּאֵנָ֑ה לְכִי־",
+      "kjvText": "And the trees said to the fig tree,",
+      "highlightedWord": "And the trees"
+    },
+    {
+      "reference": "Judges 9:11",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 11,
+      "hebrewText": "לָנ֖וּעַ עַל־  הָעֵצִֽים׃",
+      "kjvText": "and go to be promoted over the trees?",
+      "highlightedWord": "over the trees?"
+    },
+    {
+      "reference": "Judges 9:12",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 12,
+      "hebrewText": "וַיֹּאמְר֥וּ  הָעֵצִ֖ים   לַגָּ֑פֶן לְכִי־",
+      "kjvText": "Then said the trees unto the vine,",
+      "highlightedWord": "the trees"
+    },
+    {
+      "reference": "Judges 9:13",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 13,
+      "hebrewText": "לָנ֖וּעַ עַל־  הָעֵצִֽים׃",
+      "kjvText": "and go to be promoted over the trees?",
+      "highlightedWord": "over the trees?"
+    },
+    {
+      "reference": "Judges 9:14",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 14,
+      "hebrewText": "וַיֹּאמְר֥וּ כָל־  הָעֵצִ֖ים   אֶל־ הָאָטָ֑ד",
+      "kjvText": "Then said all the trees unto the bramble,",
+      "highlightedWord": "all the trees"
+    },
+    {
+      "reference": "Judges 9:15",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "הָאָטָד֮ אֶל־  הָעֵצִים֒   אִ֡ם בֶּאֱמֶ֣ת",
+      "kjvText": "said unto the trees, If in truth",
+      "highlightedWord": "unto the trees,"
+    },
+    {
+      "reference": "Judges 9:48",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 48,
+      "hebrewText": "וַיִּכְרֹת֙ שׂוֹכַ֣ת  עֵצִ֔ים   וַיִּ֨שָּׂאֶ֔הָ וַיָּ֖שֶׂם",
+      "kjvText": "a bough from the trees, and took",
+      "highlightedWord": "from the trees,"
+    },
+    {
+      "reference": "1 Samuel 6:14",
+      "book": "1 Samuel",
+      "chapter": 6,
+      "verse": 14,
+      "hebrewText": "וַֽיְבַקְּעוּ֙ אֶת־  עֲצֵ֣י   הָעֲגָלָ֔ה וְאֶת־",
+      "kjvText": "and they clave the wood of the cart,",
+      "highlightedWord": "the wood"
+    },
+    {
+      "reference": "2 Samuel 5:11",
+      "book": "2 Samuel",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "אֶל־ דָּוִד֒  וַעֲצֵ֣י   אֲרָזִ֔ים וְחָרָשֵׁ֣י",
+      "kjvText": "and cedar trees, and carpenters,",
+      "highlightedWord": "trees,"
+    },
+    {
+      "reference": "2 Samuel 5:11",
+      "book": "2 Samuel",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "אֲרָזִ֔ים וְחָרָשֵׁ֣י  עֵ֔ץ   וְחָֽרָשֵׁ֖י אֶ֣בֶן",
+      "kjvText": "on all manner of [instruments made of] fir wood, even on harps,",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "2 Samuel 6:5",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "יְהוָ֔ה בְּכֹ֖ל  עֲצֵ֣י   בְרוֹשִׁ֑ים וּבְכִנֹּר֤וֹת",
+      "kjvText": "on all manner of [instruments made of] fir wood, even on harps,",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "2 Samuel 21:19",
+      "book": "2 Samuel",
+      "chapter": 21,
+      "verse": 19,
+      "hebrewText": "גָּלְיָ֣ת הַגִּתִּ֔י  וְעֵ֣ץ   חֲנִית֔וֹ כִּמְנ֖וֹר",
+      "kjvText": "the Gittite, the staff of whose spear",
+      "highlightedWord": "the staff"
+    },
+    {
+      "reference": "2 Samuel 23:7",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 7,
+      "hebrewText": "יִמָּלֵ֥א בַרְזֶ֖ל  וְעֵ֣ץ   חֲנִ֑ית וּבָאֵ֕שׁ",
+      "kjvText": "with iron and the staff of a spear;",
+      "highlightedWord": "and the staff"
+    },
+    {
+      "reference": "2 Samuel 24:22",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 22,
+      "hebrewText": "וּכְלֵ֥י הַבָּקָ֖ר  לָעֵצִֽים׃",
+      "kjvText": "of the oxen for wood.",
+      "highlightedWord": "for wood."
+    },
+    {
+      "reference": "1 Kings 4:33",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 33,
+      "hebrewText": "וַיְדַבֵּר֮ עַל־  הָֽעֵצִים֒   מִן־ הָאֶ֙רֶז֙",
+      "kjvText": "And he spake of trees, from the cedar tree",
+      "highlightedWord": "of trees,"
+    },
+    {
+      "reference": "1 Kings 5:6",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "יֹדֵ֥עַ לִכְרָת־  עֵצִ֖ים   כַּצִּדֹנִֽים׃",
+      "kjvText": "to hew timber like unto the Sidonians.",
+      "highlightedWord": "timber"
+    },
+    {
+      "reference": "1 Kings 5:8",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "כָּל־ חֶפְצְךָ֔  בַּעֲצֵ֥י   אֲרָזִ֖ים וּבַעֲצֵ֥י",
+      "kjvText": "all thy desire concerning timber of cedar,",
+      "highlightedWord": "concerning timber"
+    },
+    {
+      "reference": "1 Kings 5:8",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "בַּעֲצֵ֥י אֲרָזִ֖ים  וּבַעֲצֵ֥י   בְרוֹשִֽׁים׃",
+      "kjvText": "of cedar, and concerning timber of fir.",
+      "highlightedWord": "and concerning timber"
+    },
+    {
+      "reference": "1 Kings 5:10",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "נֹתֵ֣ן לִשְׁלֹמֹ֗ה  עֲצֵ֧י   אֲרָזִ֛ים וַעֲצֵ֥י",
+      "kjvText": "Solomon cedar trees and fir trees",
+      "highlightedWord": "trees"
+    },
+    {
+      "reference": "1 Kings 5:10",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "עֲצֵ֧י אֲרָזִ֛ים  וַעֲצֵ֥י   בְרוֹשִׁ֖ים כָּל־",
+      "kjvText": "and fir trees [according to] all his desire.",
+      "highlightedWord": "trees"
+    },
+    {
+      "reference": "1 Kings 5:18",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 18,
+      "hebrewText": "וְהַגִּבְלִ֑ים וַיָּכִ֛ינוּ  הָעֵצִ֥ים   וְהָאֲבָנִ֖ים לִבְנ֥וֹת",
+      "kjvText": "so they prepared timber and stones",
+      "highlightedWord": "timber"
+    },
+    {
+      "reference": "1 Kings 6:10",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "אֶת־ הַבַּ֖יִת  בַּעֲצֵ֥י   אֲרָזִֽים׃ פ",
+      "kjvText": "on the house [with] timber of cedar.",
+      "highlightedWord": "[with] timber"
+    },
+    {
+      "reference": "1 Kings 6:15",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "הַסִּפֻּ֔ן צִפָּ֥ה  עֵ֖ץ   מִבָּ֑יִת וַיְצַ֛ף",
+      "kjvText": "[them] on the inside with wood, and covered",
+      "highlightedWord": "with wood,"
+    },
+    {
+      "reference": "1 Kings 6:23",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 23,
+      "hebrewText": "שְׁנֵ֥י כְרוּבִ֖ים  עֲצֵי־   שָׁ֑מֶן עֶ֥שֶׂר",
+      "kjvText": "[of] olive tree, [each] ten",
+      "highlightedWord": "tree,"
+    },
+    {
+      "reference": "1 Kings 6:31",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 31,
+      "hebrewText": "עָשָׂ֖ה דַּלְת֣וֹת  עֲצֵי־   שָׁ֑מֶן הָאַ֥יִל",
+      "kjvText": "[of] olive tree: the lintel",
+      "highlightedWord": "tree:"
+    },
+    {
+      "reference": "1 Kings 6:32",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 32,
+      "hebrewText": "וּשְׁתֵּי֮ דַּלְת֣וֹת  עֲצֵי־   שֶׁמֶן֒ וְקָלַ֣ע",
+      "kjvText": "also [were of] olive tree; and he carved",
+      "highlightedWord": "tree;"
+    },
+    {
+      "reference": "1 Kings 6:33",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 33,
+      "hebrewText": "הַֽהֵיכָ֖ל מְזוּז֣וֹת  עֲצֵי־   שָׁ֑מֶן מֵאֵ֖ת",
+      "kjvText": "[of] olive tree, a fourth part",
+      "highlightedWord": "tree,"
+    },
+    {
+      "reference": "1 Kings 6:34",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 34,
+      "hebrewText": "וּשְׁתֵּ֥י דַלְת֖וֹת  עֲצֵ֣י   בְרוֹשִׁ֑ים שְׁנֵ֨י",
+      "kjvText": "[were of] fir tree: the two",
+      "highlightedWord": "tree:"
+    },
+    {
+      "reference": "1 Kings 9:11",
+      "book": "1 Kings",
+      "chapter": 9,
+      "verse": 11,
+      "hebrewText": "אֶת־ שְׁלֹמֹ֜ה  בַּעֲצֵי֩   אֲרָזִ֨ים וּבַעֲצֵ֧י",
+      "kjvText": "with cedar trees and fir",
+      "highlightedWord": "trees"
+    },
+    {
+      "reference": "1 Kings 9:11",
+      "book": "1 Kings",
+      "chapter": 9,
+      "verse": 11,
+      "hebrewText": "בַּעֲצֵי֩ אֲרָזִ֨ים  וּבַעֲצֵ֧י   בְרוֹשִׁ֛ים וּבַזָּהָ֖ב",
+      "kjvText": "and fir trees, and with gold,",
+      "highlightedWord": "trees,"
+    },
+    {
+      "reference": "1 Kings 10:11",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "הֵבִ֨יא מֵאֹפִ֜יר  עֲצֵ֧י   אַלְמֻגִּ֛ים הַרְבֵּ֥ה",
+      "kjvText": "of almug trees, and precious",
+      "highlightedWord": "trees,"
+    },
+    {
+      "reference": "1 Kings 10:12",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "הַ֠מֶּלֶךְ אֶת־  עֲצֵ֨י   הָאַלְמֻגִּ֜ים מִסְעָ֤ד",
+      "kjvText": "of the almug trees pillars",
+      "highlightedWord": "trees"
+    },
+    {
+      "reference": "1 Kings 10:12",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "בָֽא־ כֵ֞ן  עֲצֵ֤י   אַלְמֻגִּים֙ וְלֹ֣א",
+      "kjvText": "no such almug trees, nor were seen",
+      "highlightedWord": "trees,"
+    },
+    {
+      "reference": "1 Kings 14:23",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 23,
+      "hebrewText": "וְתַ֖חַת כָּל־  עֵ֥ץ   רַעֲנָֽן׃",
+      "kjvText": "hill, and under every green tree.",
+      "highlightedWord": "tree."
+    },
+    {
+      "reference": "1 Kings 15:22",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 22,
+      "hebrewText": "הָֽרָמָה֙ וְאֶת־  עֵצֶ֔יהָ   אֲשֶׁ֥ר בָּנָ֖ה",
+      "kjvText": "of Ramah, and the timber thereof, wherewith Baasha",
+      "highlightedWord": "and the timber"
+    },
+    {
+      "reference": "1 Kings 17:10",
+      "book": "1 Kings",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "אַלְמָנָ֖ה מְקֹשֶׁ֣שֶׁת  עֵצִ֑ים   וַיִּקְרָ֤א אֵלֶ֙יהָ֙",
+      "kjvText": "[was] there gathering of sticks: and he called",
+      "highlightedWord": "of sticks:"
+    },
+    {
+      "reference": "1 Kings 17:12",
+      "book": "1 Kings",
+      "chapter": 17,
+      "verse": 12,
+      "hebrewText": "מְקֹשֶׁ֜שֶׁת שְׁנַ֣יִם  עֵצִ֗ים   וּבָ֙אתִי֙ וַעֲשִׂיתִ֙יהוּ֙",
+      "kjvText": "two sticks, that I may go in",
+      "highlightedWord": "sticks,"
+    },
+    {
+      "reference": "1 Kings 18:23",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 23,
+      "hebrewText": "וְיָשִׂ֙ימוּ֙ עַל־  הָ֣עֵצִ֔ים   וְאֵ֖שׁ לֹ֣א",
+      "kjvText": "and lay [it] on wood, and put",
+      "highlightedWord": "[it] on wood,"
+    },
+    {
+      "reference": "1 Kings 18:23",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 23,
+      "hebrewText": "וְנָֽתַתִּי֙ עַל־  הָ֣עֵצִ֔ים   וְאֵ֖שׁ לֹ֥א",
+      "kjvText": "and lay [it] on wood, and put",
+      "highlightedWord": "[it] on wood,"
+    },
+    {
+      "reference": "1 Kings 18:33",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 33,
+      "hebrewText": "וַֽיַּעֲרֹ֖ךְ אֶת־  הָֽעֵצִ֑ים   וַיְנַתַּח֙ אֶת־",
+      "kjvText": "And he put the wood in order, and cut",
+      "highlightedWord": "the wood"
+    },
+    {
+      "reference": "1 Kings 18:33",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 33,
+      "hebrewText": "וַיָּ֖שֶׂם עַל־  הָעֵצִֽים׃",
+      "kjvText": "in pieces, and laid [him] on the wood, and said,",
+      "highlightedWord": "[him] on the wood,"
+    },
+    {
+      "reference": "1 Kings 18:34",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 34,
+      "hebrewText": "הָעֹלָ֖ה וְעַל־  הָעֵצִ֑ים   וַיֹּ֤אמֶר שְׁנוּ֙",
+      "kjvText": "the burnt sacrifice, and the wood, and the stones,",
+      "highlightedWord": "and the wood,"
+    },
+    {
+      "reference": "1 Kings 18:38",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 38,
+      "hebrewText": "הָֽעֹלָה֙ וְאֶת־  הָ֣עֵצִ֔ים   וְאֶת־ הָאֲבָנִ֖ים",
+      "kjvText": "the burnt sacrifice, and the wood, and the stones,",
+      "highlightedWord": "and the wood,"
+    },
+    {
+      "reference": "2 Kings 3:19",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "מִבְח֔וֹר וְכָל־  עֵ֥ץ   טוֹב֙ תַּפִּ֔ילוּ",
+      "kjvText": "every good tree, and stop",
+      "highlightedWord": "tree,"
+    },
+    {
+      "reference": "2 Kings 3:25",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 25,
+      "hebrewText": "יִסְתֹּ֙מוּ֙ וְכָל־  עֵֽץ־   ט֣וֹב יַפִּ֔ילוּ",
+      "kjvText": "all the good trees: only in Kirharaseth",
+      "highlightedWord": "trees:"
+    },
+    {
+      "reference": "2 Kings 6:4",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "הַיַּרְדֵּ֔נָה וַֽיִּגְזְר֖וּ  הָעֵצִֽים׃",
+      "kjvText": "to Jordan, they cut down wood.",
+      "highlightedWord": "wood."
+    },
+    {
+      "reference": "2 Kings 6:6",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "הַמָּק֔וֹם וַיִּקְצָב־  עֵץ֙   וַיַּשְׁלֶךְ־ שָׁ֔מָּה",
+      "kjvText": "And he cut down a stick, and cast",
+      "highlightedWord": "a stick,"
+    },
+    {
+      "reference": "2 Kings 12:11",
+      "book": "2 Kings",
+      "chapter": 12,
+      "verse": 11,
+      "hebrewText": "וַיּוֹצִיאֻ֜הוּ לְחָרָשֵׁ֤י  הָעֵץ֙   וְלַבֹּנִ֔ים הָעֹשִׂ֖ים",
+      "kjvText": "and to buy timber and hewed",
+      "highlightedWord": "timber"
+    },
+    {
+      "reference": "2 Kings 12:12",
+      "book": "2 Kings",
+      "chapter": 12,
+      "verse": 12,
+      "hebrewText": "הָאֶ֔בֶן וְלִקְנ֤וֹת  עֵצִים֙   וְאַבְנֵ֣י מַחְצֵ֔ב",
+      "kjvText": "and to buy timber and hewed",
+      "highlightedWord": "timber"
+    },
+    {
+      "reference": "2 Kings 16:4",
+      "book": "2 Kings",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "וְתַ֖חַת כָּל־  עֵ֥ץ   רַעֲנָֽן׃",
+      "kjvText": "and under every green tree.",
+      "highlightedWord": "tree."
+    },
+    {
+      "reference": "2 Kings 17:10",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "וְתַ֖חַת כָּל־  עֵ֥ץ   רַעֲנָֽן׃",
+      "kjvText": "hill, and under every green tree:",
+      "highlightedWord": "tree:"
+    },
+    {
+      "reference": "2 Kings 19:18",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 18,
+      "hebrewText": "יְדֵֽי־ אָדָ֛ם  עֵ֥ץ   וָאֶ֖בֶן וַֽיְאַבְּדֽוּם׃",
+      "kjvText": "hands, wood and stone:",
+      "highlightedWord": "wood"
+    },
+    {
+      "reference": "2 Kings 22:6",
+      "book": "2 Kings",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "וְלַגֹּֽדְרִ֑ים וְלִקְנ֤וֹת  עֵצִים֙   וְאַבְנֵ֣י מַחְצֵ֔ב",
+      "kjvText": "and to buy timber and hewn",
+      "highlightedWord": "timber"
+    },
+    {
+      "reference": "1 Chronicles 14:1",
+      "book": "1 Chronicles",
+      "chapter": 14,
+      "verse": 1,
+      "hebrewText": "אֶל־ דָּוִיד֒  וַעֲצֵ֣י   אֲרָזִ֔ים וְחָרָשֵׁ֣י",
+      "kjvText": "to David, and timber of cedars,",
+      "highlightedWord": "and timber"
+    },
+    {
+      "reference": "1 Chronicles 14:1",
+      "book": "1 Chronicles",
+      "chapter": 14,
+      "verse": 1,
+      "hebrewText": "קִ֔יר וְחָרָשֵׁ֖י  עֵצִ֑ים   לִבְנ֥וֹת ל֖וֹ",
+      "kjvText": "Then shall the trees of the wood",
+      "highlightedWord": "Then shall the trees"
+    },
+    {
+      "reference": "1 Chronicles 16:33",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 33,
+      "hebrewText": "אָ֥ז יְרַנְּנ֖וּ  עֲצֵ֣י   הַיָּ֑עַר מִלִּפְנֵ֣י",
+      "kjvText": "Then shall the trees of the wood",
+      "highlightedWord": "Then shall the trees"
+    },
+    {
+      "reference": "1 Chronicles 20:5",
+      "book": "1 Chronicles",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "גָּלְיָ֣ת הַגִּתִּ֔י  וְעֵ֣ץ   חֲנִית֔וֹ כִּמְנ֖וֹר",
+      "kjvText": "whose spear staff [was] like a weaver's",
+      "highlightedWord": "staff"
+    },
+    {
+      "reference": "1 Chronicles 21:23",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 23,
+      "hebrewText": "לָֽעֹל֗וֹת וְהַמּוֹרִגִּ֧ים  לָעֵצִ֛ים   וְהַחִטִּ֥ים לַמִּנְחָ֖ה",
+      "kjvText": "and the threshing instruments for wood, and the wheat",
+      "highlightedWord": "for wood,"
+    },
+    {
+      "reference": "1 Chronicles 22:4",
+      "book": "1 Chronicles",
+      "chapter": 22,
+      "verse": 4,
+      "hebrewText": "וַעֲצֵ֥י   אֲרָזִ֖ים לְאֵ֣ין",
+      "kjvText": "Also cedar trees in abundance:",
+      "highlightedWord": "trees"
+    },
+    {
+      "reference": "1 Chronicles 22:4",
+      "book": "1 Chronicles",
+      "chapter": 22,
+      "verse": 4,
+      "hebrewText": "הַצִּֽידֹנִ֨ים וְהַצֹּרִ֜ים  עֲצֵ֧י   אֲרָזִ֛ים לָרֹ֖ב",
+      "kjvText": "much cedar wood to David.",
+      "highlightedWord": "wood"
+    },
+    {
+      "reference": "1 Chronicles 22:14",
+      "book": "1 Chronicles",
+      "chapter": 22,
+      "verse": 14,
+      "hebrewText": "לָרֹ֖ב הָיָ֑ה  וְעֵצִ֤ים   וַאֲבָנִים֙ הֲכִינ֔וֹתִי",
+      "kjvText": "for it is in abundance: timber also and stone",
+      "highlightedWord": "timber"
+    },
+    {
+      "reference": "1 Chronicles 22:15",
+      "book": "1 Chronicles",
+      "chapter": 22,
+      "verse": 15,
+      "hebrewText": "וְחָרָשֵׁ֥י אֶ֖בֶן  וָעֵ֑ץ   וְכָל־ חָכָ֖ם",
+      "kjvText": "of stone and timber, and all manner of cunning men",
+      "highlightedWord": "and timber,"
+    },
+    {
+      "reference": "1 Chronicles 29:2",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 2,
+      "hebrewText": "הַבַּרְזֶל֙ לַבַּרְזֶ֔ל  וְהָעֵצִ֖ים   לָעֵצִ֑ים אַבְנֵי־",
+      "kjvText": "for [things] of iron, and wood for [things] of wood;",
+      "highlightedWord": "and wood"
+    },
+    {
+      "reference": "1 Chronicles 29:2",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 2,
+      "hebrewText": "לַבַּרְזֶ֔ל וְהָעֵצִ֖ים  לָעֵצִ֑ים   אַבְנֵי־ שֹׁ֨הַם",
+      "kjvText": "and wood for [things] of wood; onyx",
+      "highlightedWord": "for [things] of wood;"
+    },
+    {
+      "reference": "2 Chronicles 2:8",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "וּֽשְׁלַֽח־ לִי֩  עֲצֵ֨י   אֲרָזִ֜ים בְּרוֹשִׁ֣ים",
+      "kjvText": "me also cedar trees, fir trees,",
+      "highlightedWord": "trees,"
+    },
+    {
+      "reference": "2 Chronicles 2:8",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "יֽוֹדְעִ֔ים לִכְר֖וֹת  עֲצֵ֣י   לְבָנ֑וֹן וְהִנֵּ֥ה",
+      "kjvText": "to cut timber in Lebanon;",
+      "highlightedWord": "timber"
+    },
+    {
+      "reference": "2 Chronicles 2:9",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "וּלְהָכִ֥ין לִ֛י  עֵצִ֖ים   לָרֹ֑ב כִּ֥י",
+      "kjvText": "Even to prepare me timber in abundance:",
+      "highlightedWord": "me timber"
+    },
+    {
+      "reference": "2 Chronicles 2:10",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "לַֽחֹטְבִ֣ים ׀ לְֽכֹרְתֵ֣י ׀  הָעֵצִ֡ים   נָתַתִּי֩ חִטִּ֨ים ׀",
+      "kjvText": "that cut timber, twenty",
+      "highlightedWord": "timber,"
+    },
+    {
+      "reference": "2 Chronicles 2:14",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "בַּבַּרְזֶ֜ל בָּאֲבָנִ֣ים  וּבָעֵצִ֗ים   בָּאַרְגָּמָ֤ן בַּתְּכֵ֙לֶת֙",
+      "kjvText": "in stone, and in timber, in purple,",
+      "highlightedWord": "and in timber,"
+    },
+    {
+      "reference": "2 Chronicles 2:16",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "וַ֠אֲנַחְנוּ נִכְרֹ֨ת  עֵצִ֤ים   מִן־ הַלְּבָנוֹן֙",
+      "kjvText": "And we will cut wood out of Lebanon,",
+      "highlightedWord": "wood"
+    },
+    {
+      "reference": "2 Chronicles 3:5",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "הַגָּד֗וֹל חִפָּה֙  עֵ֣ץ   בְּרוֹשִׁ֔ים וַיְחַפֵּ֖הוּ",
+      "kjvText": "with fir tree, which he overlaid",
+      "highlightedWord": "tree,"
+    },
+    {
+      "reference": "2 Chronicles 9:10",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "מֵאוֹפִ֑יר הֵבִ֛יאוּ  עֲצֵ֥י   אַלְגּוּמִּ֖ים וְאֶ֥בֶן",
+      "kjvText": "algum trees and precious",
+      "highlightedWord": "trees"
+    },
+    {
+      "reference": "2 Chronicles 9:11",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 11,
+      "hebrewText": "הַ֠מֶּלֶךְ אֶת־  עֲצֵ֨י   הָֽאַלְגּוּמִּ֜ים מְסִלּ֤וֹת",
+      "kjvText": "[of] the algum trees terraces",
+      "highlightedWord": "trees"
+    },
+    {
+      "reference": "2 Chronicles 16:6",
+      "book": "2 Chronicles",
+      "chapter": 16,
+      "verse": 6,
+      "hebrewText": "הָֽרָמָה֙ וְאֶת־  עֵצֶ֔יהָ   אֲשֶׁ֥ר בָּנָ֖ה",
+      "kjvText": "of Ramah, and the timber thereof, wherewith Baasha",
+      "highlightedWord": "and the timber"
+    },
+    {
+      "reference": "2 Chronicles 28:4",
+      "book": "2 Chronicles",
+      "chapter": 28,
+      "verse": 4,
+      "hebrewText": "וְתַ֖חַת כָּל־  עֵ֥ץ   רַעֲנָֽן׃",
+      "kjvText": "and under every green tree.",
+      "highlightedWord": "tree."
+    },
+    {
+      "reference": "2 Chronicles 34:11",
+      "book": "2 Chronicles",
+      "chapter": 34,
+      "verse": 11,
+      "hebrewText": "אַבְנֵ֣י מַחְצֵ֔ב  וְעֵצִ֖ים   לַֽמְחַבְּר֑וֹת וּלְקָרוֹת֙",
+      "kjvText": "stone, and timber for couplings,",
+      "highlightedWord": "and timber"
+    },
+    {
+      "reference": "Ezra 3:7",
+      "book": "Ezra",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "וְלַצֹּרִ֔ים לְהָבִיא֩  עֲצֵ֨י   אֲרָזִ֤ים מִן־",
+      "kjvText": "cedar trees from Lebanon",
+      "highlightedWord": "trees"
+    },
+    {
+      "reference": "Nehemiah 2:8",
+      "book": "Nehemiah",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "יִתֶּן־ לִ֣י  עֵצִ֡ים   לְ֠קָרוֹת אֶת־",
+      "kjvText": "that he may give me timber to make beams",
+      "highlightedWord": "me timber"
+    },
+    {
+      "reference": "Nehemiah 8:4",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "עַֽל־ מִגְדַּל־  עֵץ֮   אֲשֶׁ֣ר עָשׂ֣וּ",
+      "kjvText": "upon a pulpit of wood, which they had made",
+      "highlightedWord": "of wood,"
+    },
+    {
+      "reference": "Nehemiah 8:15",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "זַ֙יִת֙ וַעֲלֵי־  עֵ֣ץ   שֶׁ֔מֶן וַעֲלֵ֤י",
+      "kjvText": "of thick trees, to make",
+      "highlightedWord": "trees,"
+    },
+    {
+      "reference": "Nehemiah 8:15",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "תְמָרִ֔ים וַעֲלֵ֖י  עֵ֣ץ   עָבֹ֑ת לַעֲשֹׂ֥ת",
+      "kjvText": "and fruit trees in abundance:",
+      "highlightedWord": "trees"
+    },
+    {
+      "reference": "Nehemiah 9:25",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 25,
+      "hebrewText": "כְּרָמִ֧ים וְזֵיתִ֛ים  וְעֵ֥ץ   מַאֲכָ֖ל לָרֹ֑ב",
+      "kjvText": "and fruit trees in abundance:",
+      "highlightedWord": "trees"
+    },
+    {
+      "reference": "Nehemiah 10:34",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 34,
+      "hebrewText": "עַל־ קֻרְבַּ֣ן  הָעֵצִ֗ים   הַכֹּהֲנִ֣ים הַלְוִיִּם֮",
+      "kjvText": "and the people, for the wood offering,",
+      "highlightedWord": "for the wood"
+    },
+    {
+      "reference": "Nehemiah 10:35",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 35,
+      "hebrewText": "פְּרִ֥י כָל־  עֵ֖ץ   שָׁנָ֣ה בְשָׁנָ֑ה",
+      "kjvText": "of all fruit of all trees, year",
+      "highlightedWord": "of all trees,"
+    },
+    {
+      "reference": "Nehemiah 10:37",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 37,
+      "hebrewText": "וּפְרִ֨י כָל־  עֵ֜ץ   תִּיר֣וֹשׁ וְיִצְהָ֗ר",
+      "kjvText": "and the fruit of all manner of trees, of wine",
+      "highlightedWord": "of all manner of trees,"
+    },
+    {
+      "reference": "Nehemiah 13:31",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 31,
+      "hebrewText": "וּלְקֻרְבַּ֧ן  הָעֵצִ֛ים   בְּעִתִּ֥ים מְזֻמָּנ֖וֹת",
+      "kjvText": "And for the wood offering, at times",
+      "highlightedWord": "And for the wood"
+    },
+    {
+      "reference": "Esther 2:23",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "שְׁנֵיהֶ֖ם עַל־  עֵ֑ץ   וַיִּכָּתֵ֗ב בְּסֵ֛פֶר",
+      "kjvText": "hanged on a tree: and it was written",
+      "highlightedWord": "on a tree:"
+    },
+    {
+      "reference": "Esther 5:14",
+      "book": "Esther",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "אֹֽהֲבָ֗יו יַֽעֲשׂוּ־  עֵץ֮   גָּבֹ֣הַּ חֲמִשִּׁ֣ים",
+      "kjvText": "and all his friends unto him, Let a gallows be made",
+      "highlightedWord": "unto him, Let a gallows"
+    },
+    {
+      "reference": "Esther 5:14",
+      "book": "Esther",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "הָמָ֖ן וַיַּ֥עַשׂ  הָעֵֽץ׃   פ",
+      "kjvText": "and he caused the gallows to be made.",
+      "highlightedWord": "the gallows"
+    },
+    {
+      "reference": "Esther 6:4",
+      "book": "Esther",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "מָרְדֳּכַ֔י עַל־  הָעֵ֖ץ   אֲשֶׁר־ הֵכִ֥ין",
+      "kjvText": "Mordecai on the gallows that he had prepared",
+      "highlightedWord": "on the gallows"
+    },
+    {
+      "reference": "Esther 7:9",
+      "book": "Esther",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "גַּ֣ם הִנֵּה־  הָעֵ֣ץ   אֲשֶׁר־ עָשָׂ֪ה",
+      "kjvText": "the king, Behold also, the gallows fifty",
+      "highlightedWord": "Behold also, the gallows"
+    },
+    {
+      "reference": "Esther 7:10",
+      "book": "Esther",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "הָמָ֔ן עַל־  הָעֵ֖ץ   אֲשֶׁר־ הֵכִ֣ין",
+      "kjvText": "Haman on the gallows that he had prepared",
+      "highlightedWord": "on the gallows"
+    },
+    {
+      "reference": "Esther 8:7",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "תָּל֣וּ עַל־  הָעֵ֔ץ   עַ֛ל אֲשֶׁר־",
+      "kjvText": "and him they have hanged upon the gallows, because he laid",
+      "highlightedWord": "upon the gallows,"
+    },
+    {
+      "reference": "Esther 9:13",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 13,
+      "hebrewText": "יִתְל֥וּ עַל־  הָעֵֽץ׃",
+      "kjvText": "sons be hanged upon the gallows.",
+      "highlightedWord": "upon the gallows."
+    },
+    {
+      "reference": "Esther 9:25",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 25,
+      "hebrewText": "בָּנָ֖יו עַל־  הָעֵֽץ׃",
+      "kjvText": "should be hanged on the gallows.",
+      "highlightedWord": "on the gallows."
+    },
+    {
+      "reference": "Job 14:7",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "כִּ֤י יֵ֥שׁ  לָעֵ֗ץ   תִּ֫קְוָ֥ה אִֽם־",
+      "kjvText": "hope of a tree, if it be cut down,",
+      "highlightedWord": "of a tree,"
+    },
+    {
+      "reference": "Job 19:10",
+      "book": "Job",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "וָאֵלַ֑ךְ וַיַּסַּ֥ע  כָּ֝עֵ֗ץ   תִּקְוָתִֽי׃",
+      "kjvText": "hath he removed like a tree.",
+      "highlightedWord": "like a tree."
+    },
+    {
+      "reference": "Job 24:20",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 20,
+      "hebrewText": "יִזָּכֵ֑ר וַתִּשָּׁבֵ֖ר  כָּעֵ֣ץ   עַוְלָֽה׃",
+      "kjvText": "shall be broken as a tree.",
+      "highlightedWord": "as a tree."
+    },
+    {
+      "reference": "Job 41:27",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 27,
+      "hebrewText": "לְתֶ֣בֶן בַּרְזֶ֑ל  לְעֵ֖ץ   רִקָּב֣וֹן נְחוּשָֽׁה׃",
+      "kjvText": "[and] brass as rotten wood.",
+      "highlightedWord": "wood."
+    },
+    {
+      "reference": "Psalm 1:3",
+      "book": "Psalm",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "וְֽהָיָ֗ה  כְּעֵץ֮   שָׁת֪וּל עַֽל־",
+      "kjvText": "And he shall be like a tree planted",
+      "highlightedWord": "And he shall be like a tree"
+    },
+    {
+      "reference": "Psalm 74:5",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 5,
+      "hebrewText": "לְמָ֑עְלָה בִּֽסֲבָךְ־  עֵ֝֗ץ   קַרְדֻּמּֽוֹת׃",
+      "kjvText": "axes upon the thick trees.",
+      "highlightedWord": "trees."
+    },
+    {
+      "reference": "Psalm 96:12",
+      "book": "Psalm",
+      "chapter": 96,
+      "verse": 12,
+      "hebrewText": "יְ֝רַנְּנ֗וּ כָּל־  עֲצֵי־   יָֽעַר׃",
+      "kjvText": "be joyful, and all that [is] therein: then shall all the trees of the wood",
+      "highlightedWord": "and all that [is] therein: then shall all the trees"
+    },
+    {
+      "reference": "Psalm 104:16",
+      "book": "Psalm",
+      "chapter": 104,
+      "verse": 16,
+      "hebrewText": "יִ֭שְׂבְּעוּ  עֲצֵ֣י   יְהוָ֑ה אַֽרְזֵ֥י",
+      "kjvText": "The trees of the LORD are full",
+      "highlightedWord": "The trees"
+    },
+    {
+      "reference": "Psalm 105:33",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 33,
+      "hebrewText": "וּתְאֵנָתָ֑ם וַ֝יְשַׁבֵּ֗ר  עֵ֣ץ   גְּבוּלָֽם׃",
+      "kjvText": "and brake the trees of their coasts.",
+      "highlightedWord": "the trees"
+    },
+    {
+      "reference": "Psalm 148:9",
+      "book": "Psalm",
+      "chapter": 148,
+      "verse": 9,
+      "hebrewText": "וְכָל־ גְּבָע֑וֹת  עֵ֥ץ   פְּ֝רִ֗י וְכָל־",
+      "kjvText": "fruitful trees, and all cedars:",
+      "highlightedWord": "trees,"
+    },
+    {
+      "reference": "Proverbs 3:18",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "עֵץ־   חַיִּ֣ים הִ֭יא",
+      "kjvText": "She [is] a tree of life",
+      "highlightedWord": "She [is] a tree"
+    },
+    {
+      "reference": "Proverbs 11:30",
+      "book": "Proverbs",
+      "chapter": 11,
+      "verse": 30,
+      "hebrewText": "פְּֽרִי־ צַ֭דִּיק  עֵ֣ץ   חַיִּ֑ים וְלֹקֵ֖חַ",
+      "kjvText": "of the righteous [is] a tree of life;",
+      "highlightedWord": "[is] a tree"
+    },
+    {
+      "reference": "Proverbs 13:12",
+      "book": "Proverbs",
+      "chapter": 13,
+      "verse": 12,
+      "hebrewText": "מַחֲלָה־ לֵ֑ב  וְעֵ֥ץ   חַ֝יִּ֗ים תַּאֲוָ֥ה",
+      "kjvText": "cometh, [it is] a tree of life.",
+      "highlightedWord": "[it is] a tree"
+    },
+    {
+      "reference": "Proverbs 15:4",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 4,
+      "hebrewText": "מַרְפֵּ֣א לָ֭שׁוֹן  עֵ֣ץ   חַיִּ֑ים וְסֶ֥לֶף",
+      "kjvText": "tongue [is] a tree of life:",
+      "highlightedWord": "[is] a tree"
+    },
+    {
+      "reference": "Proverbs 26:20",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 20,
+      "hebrewText": "בְּאֶ֣פֶס  עֵ֭צִים   תִּכְבֶּה־ אֵ֑שׁ",
+      "kjvText": "Where no wood is, [there] the fire",
+      "highlightedWord": "wood"
+    },
+    {
+      "reference": "Proverbs 26:21",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 21,
+      "hebrewText": "פֶּחָ֣ם לְ֭גֶחָלִים  וְעֵצִ֣ים   לְאֵ֑שׁ וְאִ֥ישׁ",
+      "kjvText": "[are] to burning coals, and wood to fire;",
+      "highlightedWord": "and wood"
+    },
+    {
+      "reference": "Ecclesiastes 2:5",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "וְנָטַ֥עְתִּי בָהֶ֖ם  עֵ֥ץ   כָּל־ פֶּֽרִי׃",
+      "kjvText": "and I planted trees in them of all [kind of] fruits:",
+      "highlightedWord": "trees"
+    },
+    {
+      "reference": "Ecclesiastes 2:6",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "יַ֖עַר צוֹמֵ֥חַ  עֵצִֽים׃",
+      "kjvText": "that bringeth forth trees:",
+      "highlightedWord": "trees:"
+    },
+    {
+      "reference": "Ecclesiastes 10:9",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "בָּהֶ֑ם בּוֹקֵ֥עַ  עֵצִ֖ים   יִסָּ֥כֶן בָּֽם׃",
+      "kjvText": "therewith; [and] he that cleaveth wood shall be endangered",
+      "highlightedWord": "wood"
+    },
+    {
+      "reference": "Ecclesiastes 11:3",
+      "book": "Ecclesiastes",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "וְאִם־ יִפּ֥וֹל  עֵ֛ץ   בַּדָּר֖וֹם וְאִ֣ם",
+      "kjvText": "[themselves] upon the earth: and if the tree fall",
+      "highlightedWord": "and if the tree"
+    },
+    {
+      "reference": "Ecclesiastes 11:3",
+      "book": "Ecclesiastes",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "מְק֛וֹם שֶׁיִּפּ֥וֹל  הָעֵ֖ץ   שָׁ֥ם יְהֽוּא׃",
+      "kjvText": "in the place where the tree falleth,",
+      "highlightedWord": "where the tree"
+    },
+    {
+      "reference": "Songs 2:3",
+      "book": "Songs",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "כְּתַפּ֙וּחַ֙  בַּעֲצֵ֣י   הַיַּ֔עַר כֵּ֥ן",
+      "kjvText": "As the apple tree among the trees of the wood,",
+      "highlightedWord": "among the trees"
+    },
+    {
+      "reference": "Songs 3:9",
+      "book": "Songs",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "הַמֶּ֣לֶךְ שְׁלֹמֹ֔ה  מֵעֲצֵ֖י   הַלְּבָנֽוֹן׃",
+      "kjvText": "himself a chariot of the wood of Lebanon.",
+      "highlightedWord": "of the wood"
+    },
+    {
+      "reference": "Songs 4:14",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "עִ֖ם כָּל־  עֲצֵ֣י   לְבוֹנָ֑ה מֹ֚ר",
+      "kjvText": "and cinnamon, with all trees of frankincense;",
+      "highlightedWord": "with all trees"
+    },
+    {
+      "reference": "Isaiah 7:2",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "עַמּ֔וֹ כְּנ֥וֹעַ  עֲצֵי־   יַ֖עַר מִפְּנֵי־",
+      "kjvText": "of his people, as the trees of the wood",
+      "highlightedWord": "as the trees"
+    },
+    {
+      "reference": "Isaiah 10:15",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "מַטֶּ֖ה לֹא־  עֵֽץ׃",
+      "kjvText": "should lift up [itself, as if it were] no wood.",
+      "highlightedWord": "[itself, as if it were] no wood."
+    },
+    {
+      "reference": "Isaiah 10:19",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 19,
+      "hebrewText": "וּשְׁאָ֥ר  עֵ֛ץ   יַעְר֖וֹ מִסְפָּ֣ר",
+      "kjvText": "And the rest of the trees of his forest",
+      "highlightedWord": "of the trees"
+    },
+    {
+      "reference": "Isaiah 30:33",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 33,
+      "hebrewText": "מְדֻרָתָ֗הּ אֵ֤שׁ  וְעֵצִים֙   הַרְבֵּ֔ה נִשְׁמַ֤ת",
+      "kjvText": "and much wood; the breath",
+      "highlightedWord": "wood;"
+    },
+    {
+      "reference": "Isaiah 37:19",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 19,
+      "hebrewText": "יְדֵֽי־ אָדָ֛ם  עֵ֥ץ   וָאֶ֖בֶן וַֽיְאַבְּדֽוּם׃",
+      "kjvText": "hands, wood and stone:",
+      "highlightedWord": "wood"
+    },
+    {
+      "reference": "Isaiah 40:20",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 20,
+      "hebrewText": "הַֽמְסֻכָּ֣ן תְּרוּמָ֔ה  עֵ֥ץ   לֹֽא־ יִרְקַ֖ב",
+      "kjvText": "chooseth a tree [that] will not rot;",
+      "highlightedWord": "a tree"
+    },
+    {
+      "reference": "Isaiah 41:19",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 19,
+      "hebrewText": "שִׁטָּ֔ה וַהֲדַ֖ס  וְעֵ֣ץ   שָׁ֑מֶן אָשִׂ֣ים",
+      "kjvText": "and the oil tree; I will set",
+      "highlightedWord": "tree;"
+    },
+    {
+      "reference": "Isaiah 44:13",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 13,
+      "hebrewText": "חָרַ֣שׁ  עֵצִים֮   נָ֣טָה קָו֒",
+      "kjvText": "which he strengtheneth for himself among the trees of the forest:",
+      "highlightedWord": "for himself among the trees"
+    },
+    {
+      "reference": "Isaiah 44:14",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 14,
+      "hebrewText": "וַיְאַמֶּץ־ ל֖וֹ  בַּעֲצֵי־   יָ֑עַר נָטַ֥ע",
+      "kjvText": "which he strengtheneth for himself among the trees of the forest:",
+      "highlightedWord": "for himself among the trees"
+    },
+    {
+      "reference": "Isaiah 44:19",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 19,
+      "hebrewText": "אֶעֱשֶׂ֔ה לְב֥וּל  עֵ֖ץ   אֶסְגּֽוֹד׃",
+      "kjvText": "to the stock of a tree?",
+      "highlightedWord": "of a tree?"
+    },
+    {
+      "reference": "Isaiah 44:23",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 23,
+      "hebrewText": "יַ֖עַר וְכָל־  עֵ֣ץ   בּ֑וֹ כִּֽי־",
+      "kjvText": "O forest, and every tree therein: for the LORD",
+      "highlightedWord": "and every tree"
+    },
+    {
+      "reference": "Isaiah 45:20",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 20,
+      "hebrewText": "הַנֹּֽשְׂאִים֙ אֶת־  עֵ֣ץ   פִּסְלָ֔ם וּמִתְפַּלְלִ֔ים",
+      "kjvText": "that set up the wood of their graven image,",
+      "highlightedWord": "the wood"
+    },
+    {
+      "reference": "Isaiah 55:12",
+      "book": "Isaiah",
+      "chapter": 55,
+      "verse": 12,
+      "hebrewText": "רִנָּ֔ה וְכָל־  עֲצֵ֥י   הַשָּׂדֶ֖ה יִמְחֲאוּ־",
+      "kjvText": "you into singing, and all the trees of the field",
+      "highlightedWord": "and all the trees"
+    },
+    {
+      "reference": "Isaiah 56:3",
+      "book": "Isaiah",
+      "chapter": 56,
+      "verse": 3,
+      "hebrewText": "הֵ֥ן אֲנִ֖י  עֵ֥ץ   יָבֵֽשׁ׃ ס",
+      "kjvText": "say, Behold, I [am] a dry tree.",
+      "highlightedWord": "tree."
+    },
+    {
+      "reference": "Isaiah 57:5",
+      "book": "Isaiah",
+      "chapter": 57,
+      "verse": 5,
+      "hebrewText": "תַּ֖חַת כָּל־  עֵ֣ץ   רַעֲנָ֑ן שֹׁחֲטֵ֤י",
+      "kjvText": "under every green tree, slaying",
+      "highlightedWord": "tree,"
+    },
+    {
+      "reference": "Isaiah 60:17",
+      "book": "Isaiah",
+      "chapter": 60,
+      "verse": 17,
+      "hebrewText": "כֶ֔סֶף וְתַ֤חַת  הָֽעֵצִים֙   נְחֹ֔שֶׁת וְתַ֥חַת",
+      "kjvText": "silver, and for wood brass,",
+      "highlightedWord": "and for wood"
+    },
+    {
+      "reference": "Isaiah 65:22",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 22,
+      "hebrewText": "כִּֽי־ כִימֵ֤י  הָעֵץ֙   יְמֵ֣י עַמִּ֔י",
+      "kjvText": "for as the days of a tree [are] the days",
+      "highlightedWord": "of a tree"
+    },
+    {
+      "reference": "Jeremiah 2:20",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "וְתַ֙חַת֙ כָּל־  עֵ֣ץ   רַעֲנָ֔ן אַ֖תְּ",
+      "kjvText": "and under every green tree thou wanderest,",
+      "highlightedWord": "tree"
+    },
+    {
+      "reference": "Jeremiah 2:27",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 27,
+      "hebrewText": "אֹמְרִ֨ים  לָעֵ֜ץ   אָ֣בִי אַ֗תָּה",
+      "kjvText": "Saying to a stock, Thou [art] my father;",
+      "highlightedWord": "to a stock,"
+    },
+    {
+      "reference": "Jeremiah 3:6",
+      "book": "Jeremiah",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "תַּ֛חַת כָּל־  עֵ֥ץ   רַעֲנָ֖ן וַתִּזְנִי־",
+      "kjvText": "every green tree, and there hath played the harlot.",
+      "highlightedWord": "tree,"
+    },
+    {
+      "reference": "Jeremiah 3:9",
+      "book": "Jeremiah",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "הָאֶ֖בֶן וְאֶת־  הָעֵֽץ׃   וְגַם־ בְּכָל־",
+      "kjvText": "with stones and with stocks.",
+      "highlightedWord": "and with stocks."
+    },
+    {
+      "reference": "Jeremiah 3:13",
+      "book": "Jeremiah",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "תַּ֚חַת כָּל־  עֵ֣ץ   רַעֲנָ֔ן וּבְקוֹלִ֥י",
+      "kjvText": "under every green tree, and ye have not obeyed",
+      "highlightedWord": "tree,"
+    },
+    {
+      "reference": "Jeremiah 5:14",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "וְהָעָ֥ם הַזֶּ֛ה  עֵצִ֖ים   וַאֲכָלָֽתַם׃",
+      "kjvText": "and this people wood, and it shall devour",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Jeremiah 7:18",
+      "book": "Jeremiah",
+      "chapter": 7,
+      "verse": 18,
+      "hebrewText": "הַבָּנִ֞ים מְלַקְּטִ֣ים  עֵצִ֗ים   וְהָֽאָבוֹת֙ מְבַעֲרִ֣ים",
+      "kjvText": "gather wood, and the fathers",
+      "highlightedWord": "wood,"
+    },
+    {
+      "reference": "Jeremiah 7:20",
+      "book": "Jeremiah",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "הַבְּהֵמָ֔ה וְעַל־  עֵ֥ץ   הַשָּׂדֶ֖ה וְעַל־",
+      "kjvText": "and upon beast, and upon the trees of the field,",
+      "highlightedWord": "and upon the trees"
+    },
+    {
+      "reference": "Jeremiah 10:3",
+      "book": "Jeremiah",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "ה֑וּא כִּֽי־  עֵץ֙   מִיַּ֣עַר כְּרָת֔וֹ",
+      "kjvText": "for [one] cutteth a tree out of the forest,",
+      "highlightedWord": "a tree"
+    },
+    {
+      "reference": "Jeremiah 10:8",
+      "book": "Jeremiah",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "מוּסַ֥ר הֲבָלִ֖ים  עֵ֥ץ   הֽוּא׃",
+      "kjvText": "and foolish: the stock [is] a doctrine",
+      "highlightedWord": "the stock"
+    },
+    {
+      "reference": "Jeremiah 11:19",
+      "book": "Jeremiah",
+      "chapter": 11,
+      "verse": 19,
+      "hebrewText": "מַחֲשָׁב֗וֹת נַשְׁחִ֨יתָה  עֵ֤ץ   בְּלַחְמוֹ֙ וְנִכְרְתֶ֙נּוּ֙",
+      "kjvText": "against me, [saying], Let us destroy the tree with the fruit",
+      "highlightedWord": "the tree"
+    },
+    {
+      "reference": "Jeremiah 17:2",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 2,
+      "hebrewText": "וַאֲשֵׁרֵיהֶ֖ם עַל־  עֵ֣ץ   רַֽעֲנָ֑ן עַ֖ל",
+      "kjvText": "by the green trees upon the high",
+      "highlightedWord": "trees"
+    },
+    {
+      "reference": "Jeremiah 17:8",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 8,
+      "hebrewText": "וְהָיָ֞ה  כְּעֵ֣ץ ׀   שָׁת֣וּל עַל־",
+      "kjvText": "For he shall be as a tree planted",
+      "highlightedWord": "For he shall be as a tree"
+    },
+    {
+      "reference": "Jeremiah 28:13",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 13,
+      "hebrewText": "יְהוָ֔ה מוֹטֹ֥ת  עֵ֖ץ   שָׁבָ֑רְתָּ וְעָשִׂ֥יתָ",
+      "kjvText": "the yokes of wood; but thou shalt make",
+      "highlightedWord": "of wood;"
+    },
+    {
+      "reference": "Jeremiah 46:22",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 22,
+      "hebrewText": "לָ֔הּ כְּחֹטְבֵ֖י  עֵצִֽים׃",
+      "kjvText": "as hewers of wood.",
+      "highlightedWord": "of wood."
+    },
+    {
+      "reference": "Lamentations 4:8",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "יָבֵ֖שׁ הָיָ֥ה  כָעֵֽץ׃   ס",
+      "kjvText": "it is withered, it is become like a stick.",
+      "highlightedWord": "it is become like a stick."
+    },
+    {
+      "reference": "Lamentations 5:4",
+      "book": "Lamentations",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "בְּכֶ֣סֶף שָׁתִ֔ינוּ  עֵצֵ֖ינוּ   בִּמְחִ֥יר יָבֹֽאוּ׃",
+      "kjvText": "for money; our wood is sold",
+      "highlightedWord": "our wood"
+    },
+    {
+      "reference": "Lamentations 5:13",
+      "book": "Lamentations",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "נָשָׂ֔אוּ וּנְעָרִ֖ים  בָּעֵ֥ץ   כָּשָֽׁלוּ׃",
+      "kjvText": "and the children fell under the wood.",
+      "highlightedWord": "under the wood."
+    },
+    {
+      "reference": "Ezekiel 6:13",
+      "book": "Ezekiel",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "וְתַ֨חַת כָּל־  עֵ֤ץ   רַֽעֲנָן֙ וְתַ֙חַת֙",
+      "kjvText": "and under every green tree, and under every thick",
+      "highlightedWord": "tree,"
+    },
+    {
+      "reference": "Ezekiel 15:2",
+      "book": "Ezekiel",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "מַה־ יִּֽהְיֶ֥ה  עֵץ־   הַגֶּ֖פֶן מִכָּל־",
+      "kjvText": "What is the vine tree more than any tree,",
+      "highlightedWord": "tree"
+    },
+    {
+      "reference": "Ezekiel 15:2",
+      "book": "Ezekiel",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "הַגֶּ֖פֶן מִכָּל־  עֵ֑ץ   הַזְּמוֹרָ֕ה אֲשֶׁ֥ר",
+      "kjvText": "tree more than any tree, [or than] a branch",
+      "highlightedWord": "more than any tree,"
+    },
+    {
+      "reference": "Ezekiel 15:2",
+      "book": "Ezekiel",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "אֲשֶׁ֥ר הָיָ֖ה  בַּעֲצֵ֥י   הַיָּֽעַר׃",
+      "kjvText": "[or than] a branch which is among the trees of the forest?",
+      "highlightedWord": "which is among the trees"
+    },
+    {
+      "reference": "Ezekiel 15:3",
+      "book": "Ezekiel",
+      "chapter": 15,
+      "verse": 3,
+      "hebrewText": "הֲיֻקַּ֤ח מִמֶּ֙נּוּ֙  עֵ֔ץ   לַעֲשׂ֖וֹת לִמְלָאכָ֑ה",
+      "kjvText": "Shall wood be taken thereof to do",
+      "highlightedWord": "Shall wood"
+    },
+    {
+      "reference": "Ezekiel 15:6",
+      "book": "Ezekiel",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "יְהוִ֔ה כַּאֲשֶׁ֤ר  עֵץ־   הַגֶּ֙פֶן֙ בְּעֵ֣ץ",
+      "kjvText": "As the vine tree among the trees",
+      "highlightedWord": "tree"
+    },
+    {
+      "reference": "Ezekiel 15:6",
+      "book": "Ezekiel",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "עֵץ־ הַגֶּ֙פֶן֙  בְּעֵ֣ץ   הַיַּ֔עַר אֲשֶׁר־",
+      "kjvText": "tree among the trees of the forest,",
+      "highlightedWord": "among the trees"
+    },
+    {
+      "reference": "Ezekiel 17:24",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 24,
+      "hebrewText": "וְֽיָדְע֞וּ כָּל־  עֲצֵ֣י   הַשָּׂדֶ֗ה כִּ֣י",
+      "kjvText": "And all the trees of the field",
+      "highlightedWord": "And all the trees"
+    },
+    {
+      "reference": "Ezekiel 17:24",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 24,
+      "hebrewText": "יְהוָה֙ הִשְׁפַּ֣לְתִּי ׀  עֵ֣ץ   גָּבֹ֗הַ הִגְבַּ֙הְתִּי֙",
+      "kjvText": "the high tree, have exalted",
+      "highlightedWord": "tree,"
+    },
+    {
+      "reference": "Ezekiel 17:24",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 24,
+      "hebrewText": "גָּבֹ֗הַ הִגְבַּ֙הְתִּי֙  עֵ֣ץ   שָׁפָ֔ל הוֹבַ֙שְׁתִּי֙",
+      "kjvText": "the low tree, have dried",
+      "highlightedWord": "tree,"
+    },
+    {
+      "reference": "Ezekiel 17:24",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 24,
+      "hebrewText": "שָׁפָ֔ל הוֹבַ֙שְׁתִּי֙  עֵ֣ץ   לָ֔ח וְהִפְרַ֖חְתִּי",
+      "kjvText": "up the green tree, and have made the dry",
+      "highlightedWord": "tree,"
+    },
+    {
+      "reference": "Ezekiel 17:24",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 24,
+      "hebrewText": "לָ֔ח וְהִפְרַ֖חְתִּי  עֵ֣ץ   יָבֵ֑שׁ אֲנִ֥י",
+      "kjvText": "and have made the dry tree to flourish:",
+      "highlightedWord": "tree"
+    },
+    {
+      "reference": "Ezekiel 20:28",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 28,
+      "hebrewText": "רָמָ֜ה וְכָל־  עֵ֣ץ   עָבֹ֗ת וַיִּזְבְּחוּ־",
+      "kjvText": "and all the thick trees, and they offered",
+      "highlightedWord": "trees,"
+    },
+    {
+      "reference": "Ezekiel 20:32",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 32,
+      "hebrewText": "הָאֲרָצ֔וֹת לְשָׁרֵ֖ת  עֵ֥ץ   וָאָֽבֶן׃",
+      "kjvText": "to serve wood and stone.",
+      "highlightedWord": "wood"
+    },
+    {
+      "reference": "Ezekiel 20:47",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 47,
+      "hebrewText": "בְךָ֣ כָל־  עֵֽץ־   לַח֩ וְכָל־",
+      "kjvText": "every green tree in thee, and every dry",
+      "highlightedWord": "tree"
+    },
+    {
+      "reference": "Ezekiel 20:47",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 47,
+      "hebrewText": "לַח֩ וְכָל־  עֵ֨ץ   יָבֵ֤שׁ לֹֽא־",
+      "kjvText": "in thee, and every dry tree: the flaming",
+      "highlightedWord": "tree:"
+    },
+    {
+      "reference": "Ezekiel 21:10",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 10,
+      "hebrewText": "מֹאֶ֥סֶת כָּל־  עֵֽץ׃",
+      "kjvText": "the rod of my son, [as] every tree.",
+      "highlightedWord": "[as] every tree."
+    },
+    {
+      "reference": "Ezekiel 24:10",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "הַרְבֵּ֤ה  הָעֵצִים֙   הַדְלֵ֣ק הָאֵ֔שׁ",
+      "kjvText": "Heap on wood, kindle the fire,",
+      "highlightedWord": "on wood,"
+    },
+    {
+      "reference": "Ezekiel 26:12",
+      "book": "Ezekiel",
+      "chapter": 26,
+      "verse": 12,
+      "hebrewText": "יִתֹּ֑צוּ וַאֲבָנַ֤יִךְ  וְעֵצַ֙יִךְ֙   וַֽעֲפָרֵ֔ךְ בְּת֥וֹךְ",
+      "kjvText": "thy stones and thy timber and thy dust",
+      "highlightedWord": "and thy timber"
+    },
+    {
+      "reference": "Ezekiel 31:4",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 4,
+      "hebrewText": "אֶ֖ל כָּל־  עֲצֵ֥י   הַשָּׂדֶֽה׃",
+      "kjvText": "her little rivers unto all the trees of the field.",
+      "highlightedWord": "unto all the trees"
+    },
+    {
+      "reference": "Ezekiel 31:5",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 5,
+      "hebrewText": "קֹמָת֔וֹ מִכֹּ֖ל  עֲצֵ֣י   הַשָּׂדֶ֑ה וַתִּרְבֶּ֨ינָה",
+      "kjvText": "was exalted above all the trees of the field,",
+      "highlightedWord": "above all the trees"
+    },
+    {
+      "reference": "Ezekiel 31:8",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 8,
+      "hebrewText": "כְּפֹֽארֹתָ֑יו כָּל־  עֵץ֙   בְּגַן־ אֱלֹהִ֔ים",
+      "kjvText": "were not like his branches; nor any tree in the garden",
+      "highlightedWord": "nor any tree"
+    },
+    {
+      "reference": "Ezekiel 31:9",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 9,
+      "hebrewText": "וַיְקַנְאֻ֙הוּ֙ כָּל־  עֲצֵי־   עֵ֔דֶן אֲשֶׁ֖ר",
+      "kjvText": "of his branches: so that all the trees of Eden,",
+      "highlightedWord": "so that all the trees"
+    },
+    {
+      "reference": "Ezekiel 31:14",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 14,
+      "hebrewText": "בְקוֹמָתָ֜ם כָּל־  עֲצֵי־   מַ֗יִם וְלֹֽא־",
+      "kjvText": "To the end that none of all the trees by the waters",
+      "highlightedWord": "To the end that none of all the trees"
+    },
+    {
+      "reference": "Ezekiel 31:15",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 15,
+      "hebrewText": "לְבָנ֔וֹן וְכָל־  עֲצֵ֥י   הַשָּׂדֶ֖ה עָלָ֥יו",
+      "kjvText": "to mourn for him, and all the trees of the field",
+      "highlightedWord": "for him, and all the trees"
+    },
+    {
+      "reference": "Ezekiel 31:16",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 16,
+      "hebrewText": "תַּחְתִּית֙ כָּל־  עֲצֵי־   עֵ֔דֶן מִבְחַ֥ר",
+      "kjvText": "into the pit: and all the trees of Eden,",
+      "highlightedWord": "and all the trees"
+    }
+  ]
+}

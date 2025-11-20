@@ -1,0 +1,44 @@
+{
+  "number": "H0667",
+  "lemma": "אֶפְרֹחִים",
+  "translit": "ephroach",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 22:6",
+      "book": "Deuteronomy",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "עַל־ הָאָ֗רֶץ  אֶפְרֹחִים֙   א֣וֹ בֵיצִ֔ים",
+      "kjvText": "or on the ground, [whether they be] young ones, or eggs,",
+      "highlightedWord": "[whether they be] young ones,"
+    },
+    {
+      "reference": "Deuteronomy 22:6",
+      "book": "Deuteronomy",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "רֹבֶ֙צֶת֙ עַל־  הָֽאֶפְרֹחִ֔ים   א֖וֹ עַל־",
+      "kjvText": "sitting upon the young, or upon the eggs,",
+      "highlightedWord": "upon the young,"
+    },
+    {
+      "reference": "Job 39:30",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 30,
+      "hebrewText": "[וְאֶפְרֹחֹו כ]  (וְאֶפְרֹחָ֥יו   ק) יְעַלְעוּ־",
+      "kjvText": "Her young ones also suck up blood:",
+      "highlightedWord": "Her young ones"
+    },
+    {
+      "reference": "Psalm 84:3",
+      "book": "Psalm",
+      "chapter": 84,
+      "verse": 3,
+      "hebrewText": "אֲשֶׁר־ שָׁ֪תָה  אֶפְרֹ֫חֶ֥יהָ   אֶֽת־ מִ֭זְבְּחוֹתֶיךָ",
+      "kjvText": "for herself, where she may lay her young, [even] thine altars,",
+      "highlightedWord": "her young,"
+    }
+  ]
+}

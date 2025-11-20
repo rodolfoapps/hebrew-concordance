@@ -1,0 +1,35 @@
+{
+  "number": "H8630",
+  "lemma": "תָּקַף",
+  "translit": "taqeph",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Job 14:20",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 20,
+      "hebrewText": "תִּתְקְפֵ֣הוּ   לָ֭נֶצַח וַֽיַּהֲלֹ֑ךְ",
+      "kjvText": "Thou prevailest for ever",
+      "highlightedWord": "Thou prevailest"
+    },
+    {
+      "reference": "Job 15:24",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 24,
+      "hebrewText": "צַ֣ר וּמְצוּקָ֑ה  תִּ֝תְקְפֵ֗הוּ   כְּמֶ֤לֶךְ ׀ עָתִ֬יד",
+      "kjvText": "shall make him afraid; they shall prevail against him, as a king",
+      "highlightedWord": "they shall prevail"
+    },
+    {
+      "reference": "Ecclesiastes 4:12",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "וְאִֽם־  יִתְקְפוֹ֙   הָאֶחָ֔ד הַשְּׁנַ֖יִם",
+      "kjvText": "And if one prevail against him, two",
+      "highlightedWord": "prevail"
+    }
+  ]
+}

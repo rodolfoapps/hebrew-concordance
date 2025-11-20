@@ -1,0 +1,53 @@
+{
+  "number": "H6195",
+  "lemma": "עָרְמָה",
+  "translit": "ormah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 21:14",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 14,
+      "hebrewText": "רֵעֵ֖הוּ לְהָרְג֣וֹ  בְעָרְמָ֑ה   מֵעִ֣ם מִזְבְּחִ֔י",
+      "kjvText": "to slay him with guile; thou shalt take",
+      "highlightedWord": "him with guile;"
+    },
+    {
+      "reference": "Joshua 9:4",
+      "book": "Joshua",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "גַם־ הֵ֙מָּה֙  בְּעָרְמָ֔ה   וַיֵּלְכ֖וּ וַיִּצְטַיָּ֑רוּ",
+      "kjvText": "They did work wilily, and went",
+      "highlightedWord": "wilily,"
+    },
+    {
+      "reference": "Proverbs 1:4",
+      "book": "Proverbs",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "לָתֵ֣ת לִפְתָאיִ֣ם  עָרְמָ֑ה   לְ֝נַ֗עַר דַּ֣עַת",
+      "kjvText": "To give subtilty to the simple,",
+      "highlightedWord": "subtilty"
+    },
+    {
+      "reference": "Proverbs 8:5",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "הָבִ֣ינוּ פְתָאיִ֣ם  עָרְמָ֑ה   וּ֝כְסִילִ֗ים הָבִ֥ינוּ",
+      "kjvText": "understand wisdom: and, ye fools,",
+      "highlightedWord": "wisdom:"
+    },
+    {
+      "reference": "Proverbs 8:12",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "חָ֭כְמָה שָׁכַ֣נְתִּי  עָרְמָ֑ה   וְדַ֖עַת מְזִמּ֣וֹת",
+      "kjvText": "dwell with prudence, and find out",
+      "highlightedWord": "with prudence,"
+    }
+  ]
+}

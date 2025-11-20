@@ -1,0 +1,35 @@
+{
+  "number": "H1186",
+  "lemma": "בַּ֫עַל",
+  "translit": "Baal Meon",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Numbers 32:38",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 38,
+      "hebrewText": "וְאֶת־ בַּ֧עַל  מְע֛וֹן   מֽוּסַבֹּ֥ת שֵׁ֖ם",
+      "kjvText": "And Nebo, and Baalmeon, (their names",
+      "highlightedWord": "and Baalmeon,"
+    },
+    {
+      "reference": "1 Chronicles 5:8",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "נְב֖וֹ וּבַ֥עַל  מְעֽוֹן׃",
+      "kjvText": "in Aroer, even unto Nebo and Baalmeon:",
+      "highlightedWord": "and Baalmeon:"
+    },
+    {
+      "reference": "Ezekiel 25:9",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 9,
+      "hebrewText": "הַיְשִׁימֹ֔ת בַּ֥עַל  מְע֖וֹן   [וְקִרְיָתְמָה כ]",
+      "kjvText": "Bethjeshimoth, Baalmeon, and Kiriathaim,",
+      "highlightedWord": "Baalmeon,"
+    }
+  ]
+}

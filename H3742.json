@@ -1,0 +1,827 @@
+{
+  "number": "H3742",
+  "lemma": "כְּרוּב",
+  "translit": "kerub",
+  "totalOccurrences": 91,
+  "occurrences": [
+    {
+      "reference": "Genesis 3:24",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 24,
+      "hebrewText": "עֵ֜דֶן אֶת־  הַכְּרֻבִ֗ים   וְאֵ֨ת לַ֤הַט",
+      "kjvText": "of Eden Cherubims, and a flaming",
+      "highlightedWord": "Cherubims,"
+    },
+    {
+      "reference": "Exodus 25:18",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 18,
+      "hebrewText": "וְעָשִׂ֛יתָ שְׁנַ֥יִם  כְּרֻבִ֖ים   זָהָ֑ב מִקְשָׁה֙",
+      "kjvText": "two cherubims [of] gold,",
+      "highlightedWord": "cherubims"
+    },
+    {
+      "reference": "Exodus 25:19",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 19,
+      "hebrewText": "וַ֠עֲשֵׂה  כְּר֨וּב   אֶחָ֤ד מִקָּצָה֙",
+      "kjvText": "one cherub on the one end,",
+      "highlightedWord": "cherub"
+    },
+    {
+      "reference": "Exodus 25:19",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 19,
+      "hebrewText": "מִקָּצָה֙ מִזֶּ֔ה  וּכְרוּב־   אֶחָ֥ד מִקָּצָ֖ה",
+      "kjvText": "and the other cherub on the other",
+      "highlightedWord": "cherub"
+    },
+    {
+      "reference": "Exodus 25:19",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 19,
+      "hebrewText": "תַּעֲשׂ֥וּ אֶת־  הַכְּרֻבִ֖ים   עַל־ שְׁנֵ֥י",
+      "kjvText": "shall ye make the cherubims on the two",
+      "highlightedWord": "the cherubims"
+    },
+    {
+      "reference": "Exodus 25:20",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 20,
+      "hebrewText": "וְהָי֣וּ  הַכְּרֻבִים֩   פֹּרְשֵׂ֨י כְנָפַ֜יִם",
+      "kjvText": "And the cherubims shall stretch",
+      "highlightedWord": "And the cherubims"
+    },
+    {
+      "reference": "Exodus 25:20",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 20,
+      "hebrewText": "יִהְי֖וּ פְּנֵ֥י  הַכְּרֻבִֽים׃",
+      "kjvText": "shall the faces of the cherubims be.",
+      "highlightedWord": "of the cherubims"
+    },
+    {
+      "reference": "Exodus 25:22",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 22,
+      "hebrewText": "מִבֵּין֙ שְׁנֵ֣י  הַכְּרֻבִ֔ים   אֲשֶׁ֖ר עַל־",
+      "kjvText": "the two cherubims which [are] upon",
+      "highlightedWord": "cherubims"
+    },
+    {
+      "reference": "Exodus 26:1",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 1,
+      "hebrewText": "וְתֹלַ֣עַת שָׁנִ֔י  כְּרֻבִ֛ים   מַעֲשֵׂ֥ה חֹשֵׁ֖ב",
+      "kjvText": "and scarlet: [with] cherubims of cunning",
+      "highlightedWord": "[with] cherubims"
+    },
+    {
+      "reference": "Exodus 26:31",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 31,
+      "hebrewText": "יַעֲשֶׂ֥ה אֹתָ֖הּ  כְּרֻבִֽים׃",
+      "kjvText": "work: with cherubims shall it be made:",
+      "highlightedWord": "with cherubims"
+    },
+    {
+      "reference": "Exodus 36:8",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 8,
+      "hebrewText": "וְתוֹלַ֣עַת שָׁנִ֔י  כְּרֻבִ֛ים   מַעֲשֵׂ֥ה חֹשֵׁ֖ב",
+      "kjvText": "and scarlet: [with] cherubims of cunning",
+      "highlightedWord": "[with] cherubims"
+    },
+    {
+      "reference": "Exodus 36:35",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 35,
+      "hebrewText": "עָשָׂ֥ה אֹתָ֖הּ  כְּרֻבִֽים׃",
+      "kjvText": "linen: [with] cherubims made",
+      "highlightedWord": "[with] cherubims"
+    },
+    {
+      "reference": "Exodus 37:7",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 7,
+      "hebrewText": "וַיַּ֛עַשׂ שְׁנֵ֥י  כְרֻבִ֖ים   זָהָ֑ב מִקְשָׁה֙",
+      "kjvText": "two cherubims [of] gold,",
+      "highlightedWord": "cherubims"
+    },
+    {
+      "reference": "Exodus 37:8",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 8,
+      "hebrewText": "כְּרוּב־   אֶחָ֤ד מִקָּצָה֙",
+      "kjvText": "One cherub on the end",
+      "highlightedWord": "cherub"
+    },
+    {
+      "reference": "Exodus 37:8",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 8,
+      "hebrewText": "מִקָּצָה֙ מִזֶּ֔ה  וּכְרוּב־   אֶחָ֥ד מִקָּצָ֖ה",
+      "kjvText": "on this side, and another cherub on the [other] end",
+      "highlightedWord": "cherub"
+    },
+    {
+      "reference": "Exodus 37:8",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 8,
+      "hebrewText": "עָשָׂ֥ה אֶת־  הַכְּרֻבִ֖ים   מִשְּׁנֵ֥י [קִצְוֹותֹו",
+      "kjvText": "made he the cherubims on the two",
+      "highlightedWord": "he the cherubims"
+    },
+    {
+      "reference": "Exodus 37:9",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 9,
+      "hebrewText": "וַיִּהְי֣וּ  הַכְּרֻבִים֩   פֹּרְשֵׂ֨י כְנָפַ֜יִם",
+      "kjvText": "And the cherubims spread out",
+      "highlightedWord": "And the cherubims"
+    },
+    {
+      "reference": "Exodus 37:9",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 9,
+      "hebrewText": "הָי֖וּ פְּנֵ֥י  הַכְּרֻבִֽים׃   פ",
+      "kjvText": "were the faces of the cherubims.",
+      "highlightedWord": "of the cherubims."
+    },
+    {
+      "reference": "Numbers 7:89",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 89,
+      "hebrewText": "מִבֵּ֖ין שְׁנֵ֣י  הַכְּרֻבִ֑ים   וַיְדַבֵּ֖ר אֵלָֽיו׃",
+      "kjvText": "from between the two cherubims: and he spake",
+      "highlightedWord": "cherubims:"
+    },
+    {
+      "reference": "1 Samuel 4:4",
+      "book": "1 Samuel",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "צְבָא֖וֹת יֹשֵׁ֣ב  הַכְּרֻבִ֑ים   וְשָׁ֞ם שְׁנֵ֣י",
+      "kjvText": "which dwelleth [between] the cherubims: and the two",
+      "highlightedWord": "[between] the cherubims:"
+    },
+    {
+      "reference": "2 Samuel 6:2",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "צְבָא֛וֹת יֹשֵׁ֥ב  הַכְּרֻבִ֖ים   עָלָֽיו׃",
+      "kjvText": "that dwelleth [between] the cherubims.",
+      "highlightedWord": "[between] the cherubims."
+    },
+    {
+      "reference": "2 Samuel 22:11",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 11,
+      "hebrewText": "וַיִּרְכַּ֥ב עַל־  כְּר֖וּב   וַיָּעֹ֑ף וַיֵּרָ֖א",
+      "kjvText": "And he rode upon a cherub, and did fly:",
+      "highlightedWord": "upon a cherub,"
+    },
+    {
+      "reference": "1 Kings 6:23",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 23,
+      "hebrewText": "בַּדְּבִ֔יר שְׁנֵ֥י  כְרוּבִ֖ים   עֲצֵי־ שָׁ֑מֶן",
+      "kjvText": "he made two cherubims [of] olive tree,",
+      "highlightedWord": "cherubims"
+    },
+    {
+      "reference": "1 Kings 6:24",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 24,
+      "hebrewText": "אַמּ֗וֹת כְּנַ֤ף  הַכְּרוּב֙   הָֽאֶחָ֔ת וְחָמֵ֣שׁ",
+      "kjvText": "wing of the cherub, and five",
+      "highlightedWord": "of the cherub,"
+    },
+    {
+      "reference": "1 Kings 6:24",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 24,
+      "hebrewText": "אַמּ֔וֹת כְּנַ֥ף  הַכְּר֖וּב   הַשֵּׁנִ֑ית עֶ֣שֶׂר",
+      "kjvText": "wing of the cherub: from the uttermost part",
+      "highlightedWord": "of the cherub:"
+    },
+    {
+      "reference": "1 Kings 6:25",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 25,
+      "hebrewText": "וְעֶ֙שֶׂר֙ בָּֽאַמָּ֔ה  הַכְּר֖וּב   הַשֵּׁנִ֑י מִדָּ֥ה",
+      "kjvText": "And the other cherub [was] ten cubits:",
+      "highlightedWord": "cherub"
+    },
+    {
+      "reference": "1 Kings 6:25",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 25,
+      "hebrewText": "אֶחָ֖ד לִשְׁנֵ֥י  הַכְּרֻבִֽים׃",
+      "kjvText": "both the cherubims [were] of one",
+      "highlightedWord": "the cherubims"
+    },
+    {
+      "reference": "1 Kings 6:26",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 26,
+      "hebrewText": "קוֹמַת֙  הַכְּר֣וּב   הָֽאֶחָ֔ד עֶ֖שֶׂר",
+      "kjvText": "of the one cherub [was] ten",
+      "highlightedWord": "cherub"
+    },
+    {
+      "reference": "1 Kings 6:26",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 26,
+      "hebrewText": "בָּֽאַמָּ֑ה וְכֵ֖ן  הַכְּר֥וּב   הַשֵּׁנִֽי׃",
+      "kjvText": "and so [was it] of the other cherub.",
+      "highlightedWord": "cherub."
+    },
+    {
+      "reference": "1 Kings 6:27",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 27,
+      "hebrewText": "וַיִּתֵּ֨ן אֶת־  הַכְּרוּבִ֜ים   בְּת֣וֹךְ ׀ הַבַּ֣יִת",
+      "kjvText": "And he set the cherubims within",
+      "highlightedWord": "the cherubims"
+    },
+    {
+      "reference": "1 Kings 6:27",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 27,
+      "hebrewText": "אֶת־ כַּנְפֵ֣י  הַכְּרֻבִים֒   וַתִּגַּ֤ע כְּנַף־",
+      "kjvText": "the wings of the cherubims, so that the wing",
+      "highlightedWord": "of the cherubims,"
+    },
+    {
+      "reference": "1 Kings 6:27",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 27,
+      "hebrewText": "בַּקִּ֔יר וּכְנַף֙  הַכְּר֣וּב   הַשֵּׁנִ֔י נֹגַ֖עַת",
+      "kjvText": "of the other cherub touched",
+      "highlightedWord": "cherub"
+    },
+    {
+      "reference": "1 Kings 6:28",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 28,
+      "hebrewText": "וַיְצַ֥ף אֶת־  הַכְּרוּבִ֖ים   זָהָֽב׃",
+      "kjvText": "And he overlaid the cherubims with gold.",
+      "highlightedWord": "the cherubims"
+    },
+    {
+      "reference": "1 Kings 6:29",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 29,
+      "hebrewText": "פִּתּוּחֵי֙ מִקְלְעוֹת֙  כְּרוּבִ֣ים   וְתִֽמֹרֹ֔ת וּפְטוּרֵ֖י",
+      "kjvText": "figures of cherubims and palm trees",
+      "highlightedWord": "of cherubims"
+    },
+    {
+      "reference": "1 Kings 6:32",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 32,
+      "hebrewText": "עֲ֠לֵיהֶם מִקְלְע֨וֹת  כְּרוּבִ֧ים   וְתִמֹר֛וֹת וּפְטוּרֵ֥י",
+      "kjvText": "upon them carvings of cherubims and palm trees",
+      "highlightedWord": "of cherubims"
+    },
+    {
+      "reference": "1 Kings 6:32",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 32,
+      "hebrewText": "וַיָּ֛רֶד עַל־  הַכְּרוּבִ֥ים   וְעַל־ הַתִּֽמֹר֖וֹת",
+      "kjvText": "gold upon the cherubims, and upon the palm trees.",
+      "highlightedWord": "upon the cherubims,"
+    },
+    {
+      "reference": "1 Kings 6:35",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 35,
+      "hebrewText": "וְקָלַ֤ע  כְּרוּבִים֙   וְתִ֣מֹר֔וֹת וּפְטֻרֵ֖י",
+      "kjvText": "And he carved [thereon] cherubims and palm trees",
+      "highlightedWord": "[thereon] cherubims"
+    },
+    {
+      "reference": "1 Kings 7:29",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 29,
+      "hebrewText": "אֲרָי֤וֹת ׀ בָּקָר֙  וּכְרוּבִ֔ים   וְעַל־ הַשְׁלַבִּ֖ים",
+      "kjvText": "oxen, and cherubims: and upon the ledges",
+      "highlightedWord": "and cherubims:"
+    },
+    {
+      "reference": "1 Kings 7:36",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 36,
+      "hebrewText": "(מִסְגְּרֹתֶ֔יהָ ק)  כְּרוּבִ֖ים   אֲרָי֣וֹת וְתִמֹרֹ֑ת",
+      "kjvText": "thereof, he graved cherubims, lions,",
+      "highlightedWord": "cherubims,"
+    },
+    {
+      "reference": "1 Kings 8:6",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "תַּ֖חַת כַּנְפֵ֥י  הַכְּרוּבִֽים׃",
+      "kjvText": "[place, even] under the wings of the cherubims.",
+      "highlightedWord": "of the cherubims."
+    },
+    {
+      "reference": "1 Kings 8:7",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "כִּ֤י  הַכְּרוּבִים֙   פֹּרְשִׂ֣ים כְּנָפַ֔יִם",
+      "kjvText": "For the cherubims spread forth",
+      "highlightedWord": "For the cherubims"
+    },
+    {
+      "reference": "1 Kings 8:7",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "הָֽאָר֑וֹן וַיָּסֹ֧כּוּ  הַכְּרֻבִ֛ים   עַל־ הָאָר֥וֹן",
+      "kjvText": "of the ark, and the cherubims covered",
+      "highlightedWord": "and the cherubims"
+    },
+    {
+      "reference": "2 Kings 19:15",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 15,
+      "hebrewText": "יִשְׂרָאֵל֙ יֹשֵׁ֣ב  הַכְּרֻבִ֔ים   אַתָּה־ ה֤וּא",
+      "kjvText": "which dwellest [between] the cherubims, thou art the God,",
+      "highlightedWord": "[between] the cherubims,"
+    },
+    {
+      "reference": "1 Chronicles 13:6",
+      "book": "1 Chronicles",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "יְהוָ֛ה יוֹשֵׁ֥ב  הַכְּרוּבִ֖ים   אֲשֶׁר־ נִקְרָ֥א",
+      "kjvText": "that dwelleth [between] the cherubims, whose name",
+      "highlightedWord": "[between] the cherubims,"
+    },
+    {
+      "reference": "1 Chronicles 28:18",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 18,
+      "hebrewText": "וּלְתַבְנִ֣ית הַמֶּרְכָּבָ֗ה  הַכְּרֻבִ֤ים   זָהָב֙ לְפֹ֣רְשִׂ֔ים",
+      "kjvText": "of the chariot of the cherubims, that spread out",
+      "highlightedWord": "of the cherubims,"
+    },
+    {
+      "reference": "2 Chronicles 3:7",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "זָהָ֑ב וּפִתַּ֥ח  כְּרוּבִ֖ים   עַל־ הַקִּירֽוֹת׃",
+      "kjvText": "and graved cherubims on the walls.",
+      "highlightedWord": "cherubims"
+    },
+    {
+      "reference": "2 Chronicles 3:10",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "קֹ֤דֶשׁ הַקֳּדָשִׁים֙  כְּרוּבִ֣ים   שְׁנַ֔יִם מַעֲשֵׂ֖ה",
+      "kjvText": "he made two cherubims of image work,",
+      "highlightedWord": "cherubims"
+    },
+    {
+      "reference": "2 Chronicles 3:11",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "וְכַנְפֵי֙  הַכְּרוּבִ֔ים   אָרְכָּ֖ם אַמּ֣וֹת",
+      "kjvText": "And the wings of the cherubims [were] twenty",
+      "highlightedWord": "of the cherubims"
+    },
+    {
+      "reference": "2 Chronicles 3:11",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "מַגִּ֕יעַ לִכְנַ֖ף  הַכְּר֥וּב   הָאַחֵֽר׃",
+      "kjvText": "to the wing of the other cherub.",
+      "highlightedWord": "cherub."
+    },
+    {
+      "reference": "2 Chronicles 3:12",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "וּכְנַ֨ף  הַכְּר֤וּב   הָאֶחָד֙ אַמּ֣וֹת",
+      "kjvText": "of the other cherub [was] five",
+      "highlightedWord": "cherub"
+    },
+    {
+      "reference": "2 Chronicles 3:12",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "דְּבֵקָ֕ה לִכְנַ֖ף  הַכְּר֥וּב   הָאַחֵֽר׃",
+      "kjvText": "to the wing of the other cherub.",
+      "highlightedWord": "cherub."
+    },
+    {
+      "reference": "2 Chronicles 3:13",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "כַּנְפֵי֙  הַכְּרוּבִ֣ים   הָאֵ֔לֶּה פֹּֽרְשִׂ֖ים",
+      "kjvText": "The wings of these cherubims spread themselves forth",
+      "highlightedWord": "of these cherubims"
+    },
+    {
+      "reference": "2 Chronicles 3:14",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "וַיַּ֥עַל עָלָ֖יו  כְּרוּבִֽים׃   ס",
+      "kjvText": "and wrought cherubims thereon.",
+      "highlightedWord": "cherubims"
+    },
+    {
+      "reference": "2 Chronicles 5:7",
+      "book": "2 Chronicles",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "תַּ֖חַת כַּנְפֵ֥י  הַכְּרוּבִֽים׃",
+      "kjvText": "[place, even] under the wings of the cherubims:",
+      "highlightedWord": "of the cherubims:"
+    },
+    {
+      "reference": "2 Chronicles 5:8",
+      "book": "2 Chronicles",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "וַיִּהְי֤וּ  הַכְּרוּבִים֙   פֹּרְשִׂ֣ים כְּנָפַ֔יִם",
+      "kjvText": "For the cherubims spread forth",
+      "highlightedWord": "For the cherubims"
+    },
+    {
+      "reference": "2 Chronicles 5:8",
+      "book": "2 Chronicles",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "הָאָר֑וֹן וַיְכַסּ֧וּ  הַכְּרוּבִ֛ים   עַל־ הָאָר֥וֹן",
+      "kjvText": "of the ark, and the cherubims covered",
+      "highlightedWord": "and the cherubims"
+    },
+    {
+      "reference": "Psalm 18:10",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 10,
+      "hebrewText": "וַיִּרְכַּ֣ב עַל־  כְּ֭רוּב   וַיָּעֹ֑ף וַ֝יֵּ֗דֶא",
+      "kjvText": "And he rode upon a cherub, and did fly:",
+      "highlightedWord": "upon a cherub,"
+    },
+    {
+      "reference": "Psalm 80:1",
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 1,
+      "hebrewText": "יוֹסֵ֑ף יֹשֵׁ֖ב  הַכְּרוּבִ֣ים   הוֹפִֽיעָה׃",
+      "kjvText": "thou that dwellest [between] the cherubims, shine forth.",
+      "highlightedWord": "[between] the cherubims,"
+    },
+    {
+      "reference": "Psalm 99:1",
+      "book": "Psalm",
+      "chapter": 99,
+      "verse": 1,
+      "hebrewText": "עַמִּ֑ים יֹשֵׁ֥ב  כְּ֝רוּבִ֗ים   תָּנ֥וּט הָאָֽרֶץ׃",
+      "kjvText": "he sitteth [between] the cherubims; let the earth",
+      "highlightedWord": "[between] the cherubims;"
+    },
+    {
+      "reference": "Isaiah 37:16",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 16,
+      "hebrewText": "יִשְׂרָאֵל֙ יֹשֵׁ֣ב  הַכְּרֻבִ֔ים   אַתָּה־ ה֤וּא",
+      "kjvText": "that dwellest [between] the cherubims, thou [art] the God,",
+      "highlightedWord": "[between] the cherubims,"
+    },
+    {
+      "reference": "Ezekiel 9:3",
+      "book": "Ezekiel",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "נַעֲלָה֙ מֵעַ֤ל  הַכְּרוּב֙   אֲשֶׁ֣ר הָיָ֣ה",
+      "kjvText": "was gone up from the cherub, whereupon he was, to the threshold",
+      "highlightedWord": "from the cherub,"
+    },
+    {
+      "reference": "Ezekiel 10:1",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "עַל־ רֹ֣אשׁ  הַכְּרֻבִ֔ים   כְּאֶ֣בֶן סַפִּ֔יר",
+      "kjvText": "that was above the head of the cherubims there appeared",
+      "highlightedWord": "of the cherubims"
+    },
+    {
+      "reference": "Ezekiel 10:2",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "אֶל־ תַּ֣חַת  לַכְּר֗וּב   וּמַלֵּ֨א חָפְנֶ֤יךָ",
+      "kjvText": "the wheels, [even] under the cherub, and fill",
+      "highlightedWord": "[even] under the cherub,"
+    },
+    {
+      "reference": "Ezekiel 10:2",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "אֵשׁ֙ מִבֵּינ֣וֹת  לַכְּרֻבִ֔ים   וּזְרֹ֖ק עַל־",
+      "kjvText": "from between the cherubims, and scatter",
+      "highlightedWord": "the cherubims,"
+    },
+    {
+      "reference": "Ezekiel 10:3",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "וְהַכְּרֻבִ֗ים   עֹֽמְדִ֛ים מִימִ֥ין",
+      "kjvText": "Now the cherubims stood",
+      "highlightedWord": "Now the cherubims"
+    },
+    {
+      "reference": "Ezekiel 10:4",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 4,
+      "hebrewText": "יְהוָה֙ מֵעַ֣ל  הַכְּר֔וּב   עַ֖ל מִפְתַּ֣ן",
+      "kjvText": "went up from the cherub, [and stood] over the threshold",
+      "highlightedWord": "from the cherub,"
+    },
+    {
+      "reference": "Ezekiel 10:5",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "וְקוֹל֙ כַּנְפֵ֣י  הַכְּרוּבִ֔ים   נִשְׁמַ֕ע עַד־",
+      "kjvText": "And the sound of the cherubims' wings",
+      "highlightedWord": "of the cherubims'"
+    },
+    {
+      "reference": "Ezekiel 10:6",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "לַגַּלְגַּ֔ל מִבֵּינ֖וֹת  לַכְּרוּבִ֑ים   וַיָּבֹא֙ וַֽיַּעֲמֹ֔ד",
+      "kjvText": "from between the wheels, from between the cherubims; then he went in,",
+      "highlightedWord": "from between the cherubims;"
+    },
+    {
+      "reference": "Ezekiel 10:7",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "וַיִּשְׁלַח֩  הַכְּר֨וּב   אֶת־ יָד֜וֹ",
+      "kjvText": "And [one] cherub stretched forth",
+      "highlightedWord": "And [one] cherub"
+    },
+    {
+      "reference": "Ezekiel 10:7",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "יָד֜וֹ מִבֵּינ֣וֹת  לַכְּרוּבִ֗ים   אֶל־ הָאֵשׁ֙",
+      "kjvText": "his hand from between the cherubims unto the fire",
+      "highlightedWord": "from between the cherubims"
+    },
+    {
+      "reference": "Ezekiel 10:7",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "אֲשֶׁר֙ בֵּינ֣וֹת  הַכְּרֻבִ֔ים   וַיִּשָּׂא֙ וַיִּתֵּ֔ן",
+      "kjvText": "unto the fire that [was] between the cherubims, and took",
+      "highlightedWord": "that [was] between the cherubims,"
+    },
+    {
+      "reference": "Ezekiel 10:8",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "וַיֵּרָ֖א  לַכְּרֻבִ֑ים   תַּבְנִית֙ יַד־",
+      "kjvText": "And there appeared in the cherubims the form",
+      "highlightedWord": "in the cherubims"
+    },
+    {
+      "reference": "Ezekiel 10:9",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "אוֹפַנִּים֮ אֵ֣צֶל  הַכְּרוּבִים֒   אוֹפַ֣ן אֶחָ֗ד",
+      "kjvText": "wheels by the cherubims, one wheel",
+      "highlightedWord": "the cherubims,"
+    },
+    {
+      "reference": "Ezekiel 10:9",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "אֶחָ֗ד אֵ֚צֶל  הַכְּר֣וּב   אֶחָ֔ד וְאוֹפַ֣ן",
+      "kjvText": "by one cherub, and another wheel",
+      "highlightedWord": "cherub,"
+    },
+    {
+      "reference": "Ezekiel 10:9",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "אֶחָ֔ד אֵ֖צֶל  הַכְּר֣וּב   אֶחָ֑ד וּמַרְאֵה֙",
+      "kjvText": "another cherub: and the appearance",
+      "highlightedWord": "cherub:"
+    },
+    {
+      "reference": "Ezekiel 10:14",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "הָאֶחָ֜ד פְּנֵ֣י  הַכְּר֗וּב   וּפְנֵ֤י הַשֵּׁנִי֙",
+      "kjvText": "[was] the face of a cherub, and the second",
+      "highlightedWord": "of a cherub,"
+    },
+    {
+      "reference": "Ezekiel 10:15",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "וַיֵּרֹ֖מּוּ  הַכְּרוּבִ֑ים   הִ֣יא הַחַיָּ֔ה",
+      "kjvText": "And the cherubims were lifted up.",
+      "highlightedWord": "And the cherubims"
+    },
+    {
+      "reference": "Ezekiel 10:16",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "וּבְלֶ֙כֶת֙  הַכְּרוּבִ֔ים   יֵלְכ֥וּ הָאוֹפַנִּ֖ים",
+      "kjvText": "And when the cherubims went,",
+      "highlightedWord": "And when the cherubims"
+    },
+    {
+      "reference": "Ezekiel 10:16",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "אֶצְלָ֑ם וּבִשְׂאֵ֨ת  הַכְּרוּבִ֜ים   אֶת־ כַּנְפֵיהֶ֗ם",
+      "kjvText": "by them: and when the cherubims lifted up",
+      "highlightedWord": "and when the cherubims"
+    },
+    {
+      "reference": "Ezekiel 10:18",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 18,
+      "hebrewText": "וַֽיַּעֲמֹ֖ד עַל־  הַכְּרוּבִֽים׃",
+      "kjvText": "and stood over the cherubims.",
+      "highlightedWord": "over the cherubims."
+    },
+    {
+      "reference": "Ezekiel 10:19",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 19,
+      "hebrewText": "וַיִּשְׂא֣וּ  הַכְּרוּבִ֣ים   אֶת־ כַּ֠נְפֵיהֶם",
+      "kjvText": "And the cherubims lifted up",
+      "highlightedWord": "And the cherubims"
+    },
+    {
+      "reference": "Ezekiel 10:20",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 20,
+      "hebrewText": "וָאֵדַ֕ע כִּ֥י  כְרוּבִ֖ים   הֵֽמָּה׃",
+      "kjvText": "and I knew that they [were] the cherubims.",
+      "highlightedWord": "that they [were] the cherubims."
+    },
+    {
+      "reference": "Ezekiel 11:22",
+      "book": "Ezekiel",
+      "chapter": 11,
+      "verse": 22,
+      "hebrewText": "וַיִּשְׂא֤וּ  הַכְּרוּבִים֙   אֶת־ כַּנְפֵיהֶ֔ם",
+      "kjvText": "Then did the cherubims lift up",
+      "highlightedWord": "Then did the cherubims"
+    },
+    {
+      "reference": "Ezekiel 28:14",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 14,
+      "hebrewText": "אַ֨תְּ־  כְּר֔וּב   מִמְשַׁ֖ח הַסּוֹכֵ֑ךְ",
+      "kjvText": "Thou [art] the anointed cherub that covereth;",
+      "highlightedWord": "cherub"
+    },
+    {
+      "reference": "Ezekiel 28:16",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "אֱלֹהִ֤ים וָֽאַבֶּדְךָ֙  כְּר֣וּב   הַסֹּכֵ֔ךְ מִתּ֖וֹךְ",
+      "kjvText": "thee, O covering cherub, from the midst",
+      "highlightedWord": "cherub,"
+    },
+    {
+      "reference": "Ezekiel 41:18",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 18,
+      "hebrewText": "וְעָשׂ֥וּי  כְּרוּבִ֖ים   וְתִֽמֹרִ֑ים וְתִֽמֹרָה֙",
+      "kjvText": "And [it was] made with cherubims and palm trees,",
+      "highlightedWord": "with cherubims"
+    },
+    {
+      "reference": "Ezekiel 41:18",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 18,
+      "hebrewText": "וְתִֽמֹרָה֙ בֵּין־  כְּר֣וּב   לִכְר֔וּב וּשְׁנַ֥יִם",
+      "kjvText": "so that a palm tree [was] between a cherub and a cherub;",
+      "highlightedWord": "[was] between a cherub"
+    },
+    {
+      "reference": "Ezekiel 41:18",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 18,
+      "hebrewText": "בֵּין־ כְּר֣וּב  לִכְר֔וּב   וּשְׁנַ֥יִם פָּנִ֖ים",
+      "kjvText": "[was] between a cherub and a cherub; and [every] cherub",
+      "highlightedWord": "and a cherub;"
+    },
+    {
+      "reference": "Ezekiel 41:18",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 18,
+      "hebrewText": "וּשְׁנַ֥יִם פָּנִ֖ים  לַכְּרֽוּב׃",
+      "kjvText": "and a cherub; and [every] cherub had two",
+      "highlightedWord": "and [every] cherub"
+    },
+    {
+      "reference": "Ezekiel 41:20",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 20,
+      "hebrewText": "מֵעַ֣ל הַפֶּ֔תַח  הַכְּרוּבִ֥ים   וְהַתִּֽמֹרִ֖ים עֲשׂוּיִ֑ם",
+      "kjvText": "unto above the door [were] cherubims and palm trees",
+      "highlightedWord": "[were] cherubims"
+    },
+    {
+      "reference": "Ezekiel 41:25",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 25,
+      "hebrewText": "דַּלְת֤וֹת הַֽהֵיכָל֙  כְּרוּבִ֣ים   וְתִֽמֹרִ֔ים כַּאֲשֶׁ֥ר",
+      "kjvText": "of the temple, cherubims and palm trees,",
+      "highlightedWord": "cherubims"
+    }
+  ]
+}

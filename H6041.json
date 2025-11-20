@@ -1,0 +1,701 @@
+{
+  "number": "H6041",
+  "lemma": "עָנִי",
+  "translit": "ani",
+  "totalOccurrences": 77,
+  "occurrences": [
+    {
+      "reference": "Exodus 22:25",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 25,
+      "hebrewText": "עַמִּ֗י אֶת־  הֶֽעָנִי֙   עִמָּ֔ךְ לֹא־",
+      "kjvText": "to [any of] my people [that is] poor by thee, thou shalt not be to him as an usurer,",
+      "highlightedWord": "[that is] poor"
+    },
+    {
+      "reference": "Leviticus 19:10",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "לֹ֣א תְלַקֵּ֑ט  לֶֽעָנִ֤י   וְלַגֵּר֙ תַּעֲזֹ֣ב",
+      "kjvText": "thou shalt leave them for the poor and stranger:",
+      "highlightedWord": "them for the poor"
+    },
+    {
+      "reference": "Leviticus 23:22",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 22,
+      "hebrewText": "לֹ֣א תְלַקֵּ֑ט  לֶֽעָנִ֤י   וְלַגֵּר֙ תַּעֲזֹ֣ב",
+      "kjvText": "thou shalt leave them unto the poor, and to the stranger:",
+      "highlightedWord": "them unto the poor,"
+    },
+    {
+      "reference": "Deuteronomy 15:11",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 11,
+      "hebrewText": "יָדְךָ֜ לְאָחִ֧יךָ  לַעֲנִיֶּ֛ךָ   וּלְאֶבְיֹנְךָ֖ בְּאַרְצֶֽךָ׃",
+      "kjvText": "unto thy brother, to thy poor, and to thy needy,",
+      "highlightedWord": "to thy poor,"
+    },
+    {
+      "reference": "Deuteronomy 24:12",
+      "book": "Deuteronomy",
+      "chapter": 24,
+      "verse": 12,
+      "hebrewText": "וְאִם־ אִ֥ישׁ  עָנִ֖י   ה֑וּא לֹ֥א",
+      "kjvText": "And if the man [be] poor, thou shalt not sleep",
+      "highlightedWord": "[be] poor,"
+    },
+    {
+      "reference": "Deuteronomy 24:14",
+      "book": "Deuteronomy",
+      "chapter": 24,
+      "verse": 14,
+      "hebrewText": "תַעֲשֹׁ֥ק שָׂכִ֖יר  עָנִ֣י   וְאֶבְי֑וֹן מֵאַחֶ֕יךָ",
+      "kjvText": "an hired servant [that is] poor and needy,",
+      "highlightedWord": "[that is] poor"
+    },
+    {
+      "reference": "Deuteronomy 24:15",
+      "book": "Deuteronomy",
+      "chapter": 24,
+      "verse": 15,
+      "hebrewText": "הַשֶּׁ֗מֶשׁ כִּ֤י  עָנִי֙   ה֔וּא וְאֵלָ֕יו",
+      "kjvText": "go down upon it; for he [is] poor, and setteth",
+      "highlightedWord": "upon it; for he [is] poor,"
+    },
+    {
+      "reference": "2 Samuel 22:28",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 28,
+      "hebrewText": "וְאֶת־ עַ֥ם  עָנִ֖י   תּוֹשִׁ֑יעַ וְעֵינֶ֖יךָ",
+      "kjvText": "And the afflicted people",
+      "highlightedWord": "And the afflicted"
+    },
+    {
+      "reference": "Job 24:9",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 9,
+      "hebrewText": "יָת֑וֹם וְֽעַל־  עָנִ֥י   יַחְבֹּֽלוּ׃",
+      "kjvText": "and take a pledge of the poor.",
+      "highlightedWord": "of the poor."
+    },
+    {
+      "reference": "Job 24:14",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 14,
+      "hebrewText": "רוֹצֵ֗חַ יִֽקְטָל־  עָנִ֥י   וְאֶבְי֑וֹן וּ֝בַלַּ֗יְלָה",
+      "kjvText": "killeth the poor and needy,",
+      "highlightedWord": "the poor"
+    },
+    {
+      "reference": "Job 29:12",
+      "book": "Job",
+      "chapter": 29,
+      "verse": 12,
+      "hebrewText": "כִּֽי־ אֲ֭מַלֵּט  עָנִ֣י   מְשַׁוֵּ֑עַ וְ֝יָת֗וֹם",
+      "kjvText": "Because I delivered the poor that cried,",
+      "highlightedWord": "the poor"
+    },
+    {
+      "reference": "Job 34:28",
+      "book": "Job",
+      "chapter": 34,
+      "verse": 28,
+      "hebrewText": "דָּ֑ל וְצַעֲקַ֖ת  עֲנִיִּ֣ים   יִשְׁמָֽע׃",
+      "kjvText": "the cry of the afflicted.",
+      "highlightedWord": "of the afflicted."
+    },
+    {
+      "reference": "Job 36:6",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 6,
+      "hebrewText": "רָשָׁ֑ע וּמִשְׁפַּ֖ט  עֲנִיִּ֣ים   יִתֵּֽן׃",
+      "kjvText": "but giveth right to the poor.",
+      "highlightedWord": "to the poor."
+    },
+    {
+      "reference": "Job 36:15",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 15,
+      "hebrewText": "יְחַלֵּ֣ץ  עָנִ֣י   בְעָנְי֑וֹ וְיִ֖גֶל",
+      "kjvText": "He delivereth the poor in his affliction,",
+      "highlightedWord": "the poor"
+    },
+    {
+      "reference": "Psalm 9:12",
+      "book": "Psalm",
+      "chapter": 9,
+      "verse": 12,
+      "hebrewText": "[עֲנִיִּים כ]  (עֲנָוִֽים׃   ק)",
+      "kjvText": "doth persecute the poor: let them be taken",
+      "highlightedWord": "the poor:"
+    },
+    {
+      "reference": "Psalm 10:2",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "רָ֭שָׁע יִדְלַ֣ק  עָנִ֑י   יִתָּפְשׂ֓וּ ׀ בִּמְזִמּ֖וֹת",
+      "kjvText": "doth persecute the poor: let them be taken",
+      "highlightedWord": "the poor:"
+    },
+    {
+      "reference": "Psalm 10:9",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "יֶ֭אֱרֹב לַחֲט֣וֹף  עָנִ֑י   יַחְטֹ֥ף עָ֝נִ֗י",
+      "kjvText": "to catch the poor: he doth catch",
+      "highlightedWord": "the poor:"
+    },
+    {
+      "reference": "Psalm 10:9",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "עָנִ֑י יַחְטֹ֥ף  עָ֝נִ֗י   בְּמָשְׁכ֥וֹ בְרִשְׁתּֽוֹ׃",
+      "kjvText": "he doth catch the poor, when he draweth",
+      "highlightedWord": "the poor,"
+    },
+    {
+      "reference": "Psalm 10:12",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "[עֲנִיִּים כ]  (עֲנָוִֽים׃   ק)",
+      "kjvText": "For the oppression of the poor, for the sighing",
+      "highlightedWord": "of the poor,"
+    },
+    {
+      "reference": "Psalm 12:5",
+      "book": "Psalm",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "מִשֹּׁ֥ד  עֲנִיִּים֮   מֵאַנְקַ֪ת אֶבְי֫וֹנִ֥ים",
+      "kjvText": "For the oppression of the poor, for the sighing",
+      "highlightedWord": "of the poor,"
+    },
+    {
+      "reference": "Psalm 14:6",
+      "book": "Psalm",
+      "chapter": 14,
+      "verse": 6,
+      "hebrewText": "עֲצַת־  עָנִ֥י   תָבִ֑ישׁוּ כִּ֖י",
+      "kjvText": "the counsel of the poor, because the LORD",
+      "highlightedWord": "of the poor,"
+    },
+    {
+      "reference": "Psalm 18:27",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 27,
+      "hebrewText": "אַ֭תָּה עַם־  עָנִ֣י   תוֹשִׁ֑יעַ וְעֵינַ֖יִם",
+      "kjvText": "For thou wilt save the afflicted people;",
+      "highlightedWord": "the afflicted"
+    },
+    {
+      "reference": "Psalm 22:24",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 24,
+      "hebrewText": "שִׁקַּ֡ץ עֱנ֬וּת  עָנִ֗י   וְלֹא־ הִסְתִּ֣יר",
+      "kjvText": "the affliction of the afflicted; neither hath he hid",
+      "highlightedWord": "of the afflicted;"
+    },
+    {
+      "reference": "Psalm 25:16",
+      "book": "Psalm",
+      "chapter": 25,
+      "verse": 16,
+      "hebrewText": "כִּֽי־ יָחִ֖יד  וְעָנִ֣י   אָֽנִי׃",
+      "kjvText": "upon me; for I [am] desolate and afflicted.",
+      "highlightedWord": "and afflicted."
+    },
+    {
+      "reference": "Psalm 34:6",
+      "book": "Psalm",
+      "chapter": 34,
+      "verse": 6,
+      "hebrewText": "זֶ֤ה  עָנִ֣י   קָ֭רָא וַיהוָ֣ה",
+      "kjvText": "This poor man cried, and the LORD",
+      "highlightedWord": "This poor man"
+    },
+    {
+      "reference": "Psalm 35:10",
+      "book": "Psalm",
+      "chapter": 35,
+      "verse": 10,
+      "hebrewText": "כָ֫מ֥וֹךָ מַצִּ֣יל  עָ֭נִי   מֵחָזָ֣ק מִמֶּ֑נּוּ",
+      "kjvText": "who [is] like unto thee, which deliverest the poor from him that is too strong",
+      "highlightedWord": "the poor"
+    },
+    {
+      "reference": "Psalm 35:10",
+      "book": "Psalm",
+      "chapter": 35,
+      "verse": 10,
+      "hebrewText": "מֵחָזָ֣ק מִמֶּ֑נּוּ  וְעָנִ֥י   וְ֝אֶבְי֗וֹן מִגֹּזְלֽוֹ׃",
+      "kjvText": "from him that is too strong for him, yea, the poor and the needy",
+      "highlightedWord": "for him, yea, the poor"
+    },
+    {
+      "reference": "Psalm 37:14",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 14,
+      "hebrewText": "קַ֫שְׁתָּ֥ם לְ֭הַפִּיל  עָנִ֣י   וְאֶבְי֑וֹן לִ֝טְב֗וֹחַ",
+      "kjvText": "to cast down the poor and needy,",
+      "highlightedWord": "the poor"
+    },
+    {
+      "reference": "Psalm 40:17",
+      "book": "Psalm",
+      "chapter": 40,
+      "verse": 17,
+      "hebrewText": "וַאֲנִ֤י ׀  עָנִ֣י   וְאֶבְיוֹן֮ אֲדֹנָ֪י",
+      "kjvText": "But I [am] poor and needy;",
+      "highlightedWord": "But I [am] poor"
+    },
+    {
+      "reference": "Psalm 68:10",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 10,
+      "hebrewText": "תָּ֤כִ֥ין בְּטוֹבָתְךָ֖  לֶעָנִ֣י   אֱלֹהִֽים׃",
+      "kjvText": "of thy goodness for the poor.",
+      "highlightedWord": "for the poor."
+    },
+    {
+      "reference": "Psalm 69:29",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 29,
+      "hebrewText": "וַ֭אֲנִי  עָנִ֣י   וְכוֹאֵ֑ב יְשׁוּעָתְךָ֖",
+      "kjvText": "But I [am] poor and sorrowful:",
+      "highlightedWord": "But I [am] poor"
+    },
+    {
+      "reference": "Psalm 70:5",
+      "book": "Psalm",
+      "chapter": 70,
+      "verse": 5,
+      "hebrewText": "וַאֲנִ֤י ׀  עָנִ֣י   וְאֶבְיוֹן֮ אֱלֹהִ֪ים",
+      "kjvText": "But I [am] poor and needy: make haste",
+      "highlightedWord": "But I [am] poor"
+    },
+    {
+      "reference": "Psalm 72:2",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 2,
+      "hebrewText": "עַמְּךָ֣ בְצֶ֑דֶק  וַעֲנִיֶּ֥יךָ   בְמִשְׁפָּֽט׃",
+      "kjvText": "with righteousness, and thy poor with judgment.",
+      "highlightedWord": "and thy poor"
+    },
+    {
+      "reference": "Psalm 72:4",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 4,
+      "hebrewText": "יִשְׁפֹּ֤ט ׀  עֲ‍ֽנִיֵּי־   עָ֗ם י֭וֹשִׁיעַ",
+      "kjvText": "He shall judge the poor of the people,",
+      "highlightedWord": "the poor"
+    },
+    {
+      "reference": "Psalm 72:12",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 12,
+      "hebrewText": "אֶבְי֣וֹן מְשַׁוֵּ֑עַ  וְ֝עָנִ֗י   וְֽאֵין־ עֹזֵ֥ר",
+      "kjvText": "when he crieth; the poor also, and [him] that hath no helper.",
+      "highlightedWord": "the poor"
+    },
+    {
+      "reference": "Psalm 74:19",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 19,
+      "hebrewText": "תּוֹרֶ֑ךָ חַיַּ֥ת  עֲ֝נִיֶּ֗יךָ   אַל־ תִּשְׁכַּ֥ח",
+      "kjvText": "not the congregation of thy poor for ever.",
+      "highlightedWord": "of thy poor"
+    },
+    {
+      "reference": "Psalm 74:21",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 21,
+      "hebrewText": "דַּ֣ךְ נִכְלָ֑ם  עָנִ֥י   וְ֝אֶבְי֗וֹן יְֽהַלְל֥וּ",
+      "kjvText": "ashamed: let the poor and needy",
+      "highlightedWord": "let the poor"
+    },
+    {
+      "reference": "Psalm 82:3",
+      "book": "Psalm",
+      "chapter": 82,
+      "verse": 3,
+      "hebrewText": "דַ֥ל וְיָת֑וֹם  עָנִ֖י   וָרָ֣שׁ הַצְדִּֽיקוּ׃",
+      "kjvText": "do justice to the afflicted and needy.",
+      "highlightedWord": "to the afflicted"
+    },
+    {
+      "reference": "Psalm 86:1",
+      "book": "Psalm",
+      "chapter": 86,
+      "verse": 1,
+      "hebrewText": "עֲנֵ֑נִי כִּֽי־  עָנִ֖י   וְאֶבְי֣וֹן אָֽנִי׃",
+      "kjvText": "hear me: for I [am] poor and needy.",
+      "highlightedWord": "me: for I [am] poor"
+    },
+    {
+      "reference": "Psalm 88:15",
+      "book": "Psalm",
+      "chapter": 88,
+      "verse": 15,
+      "hebrewText": "עָ֘נִ֤י   אֲנִ֣י וְגֹוֵ֣עַ",
+      "kjvText": "I [am] afflicted and ready to die",
+      "highlightedWord": "I [am] afflicted"
+    },
+    {
+      "reference": "Psalm 102:1",
+      "book": "Psalm",
+      "chapter": 102,
+      "verse": 1,
+      "hebrewText": "תְּ֭פִלָּה  לְעָנִ֣י   כִֽי־ יַעֲטֹ֑ף",
+      "kjvText": "<of the afflicted, when he is overwhelmed,",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 109:16",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 16,
+      "hebrewText": "וַיִּרְדֹּ֡ף אִישׁ־  עָנִ֣י   וְ֭אֶבְיוֹן וְנִכְאֵ֨ה",
+      "kjvText": "but persecuted the poor and needy",
+      "highlightedWord": "the poor"
+    },
+    {
+      "reference": "Psalm 109:22",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 22,
+      "hebrewText": "כִּֽי־  עָנִ֣י   וְאֶבְי֣וֹן אָנֹ֑כִי",
+      "kjvText": "For I [am] poor and needy,",
+      "highlightedWord": "For I [am] poor"
+    },
+    {
+      "reference": "Psalm 140:12",
+      "book": "Psalm",
+      "chapter": 140,
+      "verse": 12,
+      "hebrewText": "יְ֭הוָה דִּ֣ין  עָנִ֑י   מִ֝שְׁפַּ֗ט אֶבְיֹנִֽים׃",
+      "kjvText": "the cause of the afflicted, [and] the right",
+      "highlightedWord": "of the afflicted,"
+    },
+    {
+      "reference": "Proverbs 3:34",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 34,
+      "hebrewText": "[וְלַעֲנִיִּים כ]  (וְ֝לַעֲנָוִ֗ים   ק) יִתֶּן־",
+      "kjvText": "All the days of the afflicted [are] evil:",
+      "highlightedWord": "of the afflicted"
+    },
+    {
+      "reference": "Proverbs 14:21",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 21,
+      "hebrewText": "[עֲנָיִים כ]  (עֲנָוִ֣ים   ק) אַשְׁרָֽיו׃",
+      "kjvText": "All the days of the afflicted [are] evil:",
+      "highlightedWord": "of the afflicted"
+    },
+    {
+      "reference": "Proverbs 15:15",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 15,
+      "hebrewText": "כָּל־ יְמֵ֣י  עָנִ֣י   רָעִ֑ים וְטֽוֹב־",
+      "kjvText": "All the days of the afflicted [are] evil:",
+      "highlightedWord": "of the afflicted"
+    },
+    {
+      "reference": "Proverbs 16:19",
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 19,
+      "hebrewText": "[עֲנִיִּים כ]  (עֲנָוִ֑ים   ק) מֵֽחַלֵּ֥ק",
+      "kjvText": "neither oppress the afflicted in the gate:",
+      "highlightedWord": "the afflicted"
+    },
+    {
+      "reference": "Proverbs 22:22",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 22,
+      "hebrewText": "וְאַל־ תְּדַכֵּ֖א  עָנִ֣י   בַשָּֽׁעַר׃",
+      "kjvText": "neither oppress the afflicted in the gate:",
+      "highlightedWord": "the afflicted"
+    },
+    {
+      "reference": "Proverbs 30:14",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 14,
+      "hebrewText": "מְֽתַלְּעֹ֫תָ֥יו לֶאֱכֹ֣ל  עֲנִיִּ֣ים   מֵאֶ֑רֶץ וְ֝אֶבְיוֹנִ֗ים",
+      "kjvText": "to devour the poor from off the earth,",
+      "highlightedWord": "the poor"
+    },
+    {
+      "reference": "Proverbs 31:9",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 9,
+      "hebrewText": "צֶ֑דֶק וְ֝דִ֗ין  עָנִ֥י   וְאֶבְיֽוֹן׃ פ",
+      "kjvText": "and plead the cause of the poor and needy.",
+      "highlightedWord": "the cause of the poor"
+    },
+    {
+      "reference": "Proverbs 31:20",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 20,
+      "hebrewText": "כַּ֭פָּהּ פָּרְשָׂ֣ה  לֶעָנִ֑י   וְ֝יָדֶ֗יהָ שִׁלְּחָ֥ה",
+      "kjvText": "her hand to the poor; yea, she reacheth forth",
+      "highlightedWord": "to the poor;"
+    },
+    {
+      "reference": "Ecclesiastes 6:8",
+      "book": "Ecclesiastes",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "הַכְּסִ֑יל מַה־  לֶּעָנִ֣י   יוֹדֵ֔עַ לַהֲלֹ֖ךְ",
+      "kjvText": "than the fool? what hath the poor, that knoweth",
+      "highlightedWord": "what hath the poor,"
+    },
+    {
+      "reference": "Isaiah 3:14",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "הַכֶּ֔רֶם גְּזֵלַ֥ת  הֶֽעָנִ֖י   בְּבָתֵּיכֶֽם׃",
+      "kjvText": "the spoil of the poor [is] in your houses.",
+      "highlightedWord": "of the poor"
+    },
+    {
+      "reference": "Isaiah 3:15",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "עַמִּ֔י וּפְנֵ֥י  עֲנִיִּ֖ים   תִּטְחָ֑נוּ נְאֻם־",
+      "kjvText": "the faces of the poor? saith",
+      "highlightedWord": "of the poor?"
+    },
+    {
+      "reference": "Isaiah 10:2",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "וְלִגְזֹ֕ל מִשְׁפַּ֖ט  עֲנִיֵּ֣י   עַמִּ֑י לִהְי֤וֹת",
+      "kjvText": "the right from the poor of my people,",
+      "highlightedWord": "from the poor"
+    },
+    {
+      "reference": "Isaiah 10:30",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 30,
+      "hebrewText": "הַקְשִׁ֥יבִי לַ֖יְשָׁה  עֲנִיָּ֥ה   עֲנָתֽוֹת׃",
+      "kjvText": "unto Laish, O poor Anathoth.",
+      "highlightedWord": "O poor"
+    },
+    {
+      "reference": "Isaiah 14:32",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 32,
+      "hebrewText": "וּבָ֥הּ יֶחֱס֖וּ  עֲנִיֵּ֥י   עַמּֽוֹ׃ ס",
+      "kjvText": "Zion, and the poor of his people",
+      "highlightedWord": "and the poor"
+    },
+    {
+      "reference": "Isaiah 26:6",
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 6,
+      "hebrewText": "רָ֑גֶל רַגְלֵ֥י  עָנִ֖י   פַּעֲמֵ֥י דַלִּֽים׃",
+      "kjvText": "[even] the feet of the poor, [and] the steps",
+      "highlightedWord": "of the poor,"
+    },
+    {
+      "reference": "Isaiah 41:17",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 17,
+      "hebrewText": "הָעֲנִיִּ֨ים   וְהָאֶבְיוֹנִ֜ים מְבַקְשִׁ֥ים",
+      "kjvText": "[When] the poor and needy seek",
+      "highlightedWord": "[When] the poor"
+    },
+    {
+      "reference": "Isaiah 49:13",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 13,
+      "hebrewText": "יְהוָה֙ עַמּ֔וֹ  וַעֲנִיָּ֖ו   יְרַחֵֽם׃ ס",
+      "kjvText": "and will have mercy upon his afflicted.",
+      "highlightedWord": "upon his afflicted."
+    },
+    {
+      "reference": "Isaiah 51:21",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 21,
+      "hebrewText": "נָ֥א זֹ֖את  עֲנִיָּ֑ה   וּשְׁכֻרַ֖ת וְלֹ֥א",
+      "kjvText": "Therefore hear now this, thou afflicted, and drunken,",
+      "highlightedWord": "now this, thou afflicted,"
+    },
+    {
+      "reference": "Isaiah 54:11",
+      "book": "Isaiah",
+      "chapter": 54,
+      "verse": 11,
+      "hebrewText": "עֲנִיָּ֥ה   סֹעֲרָ֖ה לֹ֣א",
+      "kjvText": "O thou afflicted, tossed with tempest,",
+      "highlightedWord": "O thou afflicted,"
+    },
+    {
+      "reference": "Isaiah 58:7",
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 7,
+      "hebrewText": "לָֽרָעֵב֙ לַחְמֶ֔ךָ  וַעֲנִיִּ֥ים   מְרוּדִ֖ים תָּ֣בִיא",
+      "kjvText": "and that thou bring the poor that are cast out",
+      "highlightedWord": "the poor"
+    },
+    {
+      "reference": "Isaiah 66:2",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 2,
+      "hebrewText": "אַבִּ֔יט אֶל־  עָנִי֙   וּנְכֵה־ ר֔וּחַ",
+      "kjvText": "but to this [man] will I look, [even] to [him that is] poor and of a contrite",
+      "highlightedWord": "[even] to [him that is] poor"
+    },
+    {
+      "reference": "Jeremiah 22:16",
+      "book": "Jeremiah",
+      "chapter": 22,
+      "verse": 16,
+      "hebrewText": "דָּ֛ן דִּין־  עָנִ֥י   וְאֶבְי֖וֹן אָ֣ז",
+      "kjvText": "the cause of the poor and needy;",
+      "highlightedWord": "of the poor"
+    },
+    {
+      "reference": "Ezekiel 16:49",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 49,
+      "hebrewText": "וְלִבְנוֹתֶ֔יהָ וְיַד־  עָנִ֥י   וְאֶבְי֖וֹן לֹ֥א",
+      "kjvText": "the hand of the poor and needy.",
+      "highlightedWord": "of the poor"
+    },
+    {
+      "reference": "Ezekiel 18:12",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "verse": 12,
+      "hebrewText": "עָנִ֤י   וְאֶבְיוֹן֙ הוֹנָ֔ה",
+      "kjvText": "Hath oppressed the poor and needy,",
+      "highlightedWord": "the poor"
+    },
+    {
+      "reference": "Ezekiel 18:17",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "verse": 17,
+      "hebrewText": "מֵעָנִ֞י   הֵשִׁ֣יב יָד֗וֹ",
+      "kjvText": "his hand from the poor, [that] hath not received",
+      "highlightedWord": "from the poor,"
+    },
+    {
+      "reference": "Ezekiel 22:29",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 29,
+      "hebrewText": "וְגָזְל֖וּ גָּזֵ֑ל  וְעָנִ֤י   וְאֶבְיוֹן֙ הוֹנ֔וּ",
+      "kjvText": "and have vexed the poor and needy:",
+      "highlightedWord": "the poor"
+    },
+    {
+      "reference": "Amos 8:4",
+      "book": "Amos",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "כ] (עֲנִיֵּי־  אָֽרֶץ׃   ק)",
+      "kjvText": "even to make the poor of the land",
+      "highlightedWord": "the poor"
+    },
+    {
+      "reference": "Habakkuk 3:14",
+      "book": "Habakkuk",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "כְּמוֹ־ לֶאֱכֹ֥ל  עָנִ֖י   בַּמִּסְתָּֽר׃",
+      "kjvText": "[was] as to devour the poor secretly.",
+      "highlightedWord": "the poor"
+    },
+    {
+      "reference": "Zephaniah 3:12",
+      "book": "Zephaniah",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "בְקִרְבֵּ֔ךְ עַ֥ם  עָנִ֖י   וָדָ֑ל וְחָס֖וּ",
+      "kjvText": "in the midst of thee an afflicted and poor",
+      "highlightedWord": "of thee an afflicted"
+    },
+    {
+      "reference": "Zechariah 7:10",
+      "book": "Zechariah",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "וְיָת֛וֹם גֵּ֥ר  וְעָנִ֖י   אַֽל־ תַּעֲשֹׁ֑קוּ",
+      "kjvText": "the stranger, nor the poor; and let none of you imagine",
+      "highlightedWord": "nor the poor;"
+    },
+    {
+      "reference": "Zechariah 9:9",
+      "book": "Zechariah",
+      "chapter": 9,
+      "verse": 9,
+      "hebrewText": "וְנוֹשָׁ֖ע ה֑וּא  עָנִי֙   וְרֹכֵ֣ב עַל־",
+      "kjvText": "and having salvation; lowly, and riding",
+      "highlightedWord": "lowly,"
+    },
+    {
+      "reference": "Zechariah 11:7",
+      "book": "Zechariah",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "הַֽהֲרֵגָ֔ה לָכֵ֖ן  עֲנִיֵּ֣י   הַצֹּ֑אן וָאֶקַּֽח־",
+      "kjvText": "[even] you, O poor of the flock.",
+      "highlightedWord": "O poor"
+    },
+    {
+      "reference": "Zechariah 11:11",
+      "book": "Zechariah",
+      "chapter": 11,
+      "verse": 11,
+      "hebrewText": "וַיֵּדְע֨וּ כֵ֜ן  עֲנִיֵּ֤י   הַצֹּאן֙ הַשֹּׁמְרִ֣ים",
+      "kjvText": "in that day: and so the poor of the flock",
+      "highlightedWord": "and so the poor"
+    }
+  ]
+}

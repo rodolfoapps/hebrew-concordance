@@ -1,0 +1,26 @@
+{
+  "number": "H6047",
+  "lemma": "עֲנָמִים",
+  "translit": "Anamim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:13",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 13,
+      "hebrewText": "לוּדִ֧ים וְאֶת־  עֲנָמִ֛ים   וְאֶת־ לְהָבִ֖ים",
+      "kjvText": "Ludim, and Anamim, and Lehabim,",
+      "highlightedWord": "and Anamim,"
+    },
+    {
+      "reference": "1 Chronicles 1:11",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "ק) וְאֶת־  עֲנָמִ֛ים   וְאֶת־ לְהָבִ֖ים",
+      "kjvText": "Ludim, and Anamim, and Lehabim,",
+      "highlightedWord": "and Anamim,"
+    }
+  ]
+}

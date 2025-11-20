@@ -1,0 +1,26 @@
+{
+  "number": "H1179",
+  "lemma": "בַּ֫עַל",
+  "translit": "Baal Chermon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 3:3",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "מֵהַר֙ בַּ֣עַל  חֶרְמ֔וֹן   עַ֖ד לְב֥וֹא",
+      "kjvText": "from mount Baalhermon unto the entering in",
+      "highlightedWord": "Baalhermon"
+    },
+    {
+      "reference": "1 Chronicles 5:23",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 23,
+      "hebrewText": "עַד־ בַּ֧עַל  חֶרְמ֛וֹן   וּשְׂנִ֥יר וְהַר־",
+      "kjvText": "from Bashan unto Baalhermon and Senir,",
+      "highlightedWord": "unto Baalhermon"
+    }
+  ]
+}

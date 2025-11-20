@@ -1,0 +1,35 @@
+{
+  "number": "H1207",
+  "lemma": "בִּצָּה",
+  "translit": "bitstsah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 8:11",
+      "book": "Job",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "גֹּ֭מֶא בְּלֹ֣א  בִצָּ֑ה   יִשְׂגֶּה־ אָ֥חוּ",
+      "kjvText": "grow up without mire? can",
+      "highlightedWord": "without mire?"
+    },
+    {
+      "reference": "Job 40:21",
+      "book": "Job",
+      "chapter": 40,
+      "verse": 21,
+      "hebrewText": "בְּסֵ֖תֶר קָנֶ֣ה  וּבִצָּֽה׃",
+      "kjvText": "in the covert of the reed, and fens.",
+      "highlightedWord": "and fens."
+    },
+    {
+      "reference": "Ezekiel 47:11",
+      "book": "Ezekiel",
+      "chapter": 47,
+      "verse": 11,
+      "hebrewText": "[בִּצֹּאתֹו כ]  (בִּצֹּאתָ֧יו   ק) וּגְבָאָ֛יו",
+      "kjvText": "But the miry places thereof and the marishes",
+      "highlightedWord": "But the miry places"
+    }
+  ]
+}

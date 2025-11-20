@@ -1,0 +1,26 @@
+{
+  "number": "H1941",
+  "lemma": "הוֹדִיָּה",
+  "translit": "Hodiyyah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 8:7",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "עַקּ֡וּב שַׁבְּתַ֣י ׀  הֽוֹדִיָּ֡ה   מַעֲשֵׂיָ֡ה קְלִיטָ֣א",
+      "kjvText": "Shabbethai, Hodijah, Maaseiah,",
+      "highlightedWord": "Hodijah,"
+    },
+    {
+      "reference": "Nehemiah 9:5",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "חֲשַׁבְנְיָ֜ה שֵׁרֵֽבְיָ֤ה  הֽוֹדִיָּה֙   שְׁבַנְיָ֣ה פְתַֽחְיָ֔ה",
+      "kjvText": "Sherebiah, Hodijah, Shebaniah,",
+      "highlightedWord": "Hodijah,"
+    }
+  ]
+}

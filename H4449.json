@@ -1,0 +1,53 @@
+{
+  "number": "H4449",
+  "lemma": "מְלַל",
+  "translit": "melal",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Daniel 6:21",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 21,
+      "hebrewText": "עִם־ מַלְכָּ֖א  מַלִּ֑ל   מַלְכָּ֖א לְעָלְמִ֥ין",
+      "kjvText": "Then said Daniel unto",
+      "highlightedWord": "said"
+    },
+    {
+      "reference": "Daniel 7:8",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "דָ֔א וּפֻ֖ם  מְמַלִּ֥ל   רַבְרְבָֽן׃",
+      "kjvText": "and a mouth speaking great things.",
+      "highlightedWord": "speaking"
+    },
+    {
+      "reference": "Daniel 7:11",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "דִּ֥י קַרְנָ֖א  מְמַלֱּלָ֑ה   חָזֵ֣ה הֲוֵ֡ית",
+      "kjvText": "which the horn spake: I beheld",
+      "highlightedWord": "spake:"
+    },
+    {
+      "reference": "Daniel 7:20",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "לַ֗הּ וְפֻם֙  מְמַלִּ֣ל   רַבְרְבָ֔ן וְחֶזְוַ֖הּ",
+      "kjvText": "and a mouth that spake very great things,",
+      "highlightedWord": "that spake"
+    },
+    {
+      "reference": "Daniel 7:25",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 25,
+      "hebrewText": "(עִלָּאָה֙ ק)  יְמַלִּ֔ל   וּלְקַדִּישֵׁ֥י עֶלְיוֹנִ֖ין",
+      "kjvText": "And he shall speak [great] words",
+      "highlightedWord": "And he shall speak"
+    }
+  ]
+}

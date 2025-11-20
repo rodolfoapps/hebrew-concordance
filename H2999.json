@@ -1,0 +1,71 @@
+{
+  "number": "H2999",
+  "lemma": "יַבֹּק",
+  "translit": "Yabboq",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Genesis 32:22",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 22,
+      "hebrewText": "אֵ֖ת מַעֲבַ֥ר  יַבֹּֽק׃",
+      "kjvText": "and passed over the ford Jabbok.",
+      "highlightedWord": "Jabbok."
+    },
+    {
+      "reference": "Numbers 21:24",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 24,
+      "hebrewText": "מֵֽאַרְנֹ֗ן עַד־  יַבֹּק֙   עַד־ בְּנֵ֣י",
+      "kjvText": "from Arnon unto Jabbok, even unto the children",
+      "highlightedWord": "unto Jabbok,"
+    },
+    {
+      "reference": "Deuteronomy 2:37",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 37,
+      "hebrewText": "יַ֞ד נַ֤חַל  יַבֹּק֙   וְעָרֵ֣י הָהָ֔ר",
+      "kjvText": "of the river Jabbok, nor unto the cities",
+      "highlightedWord": "Jabbok,"
+    },
+    {
+      "reference": "Deuteronomy 3:16",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "וּגְבֻ֑ל וְעַד֙  יַבֹּ֣ק   הַנַּ֔חַל גְּב֖וּל",
+      "kjvText": "even unto the river Jabbok, [which is] the border",
+      "highlightedWord": "Jabbok,"
+    },
+    {
+      "reference": "Joshua 12:2",
+      "book": "Joshua",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "הַגִּלְעָ֔ד וְעַד֙  יַבֹּ֣ק   הַנַּ֔חַל גְּב֖וּל",
+      "kjvText": "even unto the river Jabbok, [which is] the border",
+      "highlightedWord": "Jabbok,"
+    },
+    {
+      "reference": "Judges 11:13",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 13,
+      "hebrewText": "מֵאַרְנ֥וֹן וְעַד־  הַיַּבֹּ֖ק   וְעַד־ הַיַּרְדֵּ֑ן",
+      "kjvText": "from Arnon even unto Jabbok, and unto Jordan:",
+      "highlightedWord": "even unto Jabbok,"
+    },
+    {
+      "reference": "Judges 11:22",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 22,
+      "hebrewText": "מֵֽאַרְנוֹן֙ וְעַד־  הַיַּבֹּ֔ק   וּמִן־ הַמִּדְבָּ֖ר",
+      "kjvText": "from Arnon even unto Jabbok, and from the wilderness",
+      "highlightedWord": "even unto Jabbok,"
+    }
+  ]
+}

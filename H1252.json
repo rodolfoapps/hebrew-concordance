@@ -1,0 +1,53 @@
+{
+  "number": "H1252",
+  "lemma": "בֹּר",
+  "translit": "bor",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 22:21",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 21,
+      "hebrewText": "יְהוָ֖ה כְּצִדְקָתִ֑י  כְּבֹ֥ר   יָדַ֖י יָשִׁ֥יב",
+      "kjvText": "me according to my righteousness: according to the cleanness of my hands",
+      "highlightedWord": "according to the cleanness"
+    },
+    {
+      "reference": "2 Samuel 22:25",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 25,
+      "hebrewText": "לִ֖י כְּצִדְקָתִ֑י  כְּבֹרִ֖י   לְנֶ֥גֶד עֵינָֽיו׃",
+      "kjvText": "me according to my righteousness; according to my cleanness in his eye sight.",
+      "highlightedWord": "according to my cleanness"
+    },
+    {
+      "reference": "Job 22:30",
+      "book": "Job",
+      "chapter": 22,
+      "verse": 30,
+      "hebrewText": "נָקִ֑י וְ֝נִמְלַ֗ט  בְּבֹ֣ר   כַּפֶּֽיךָ׃ פ",
+      "kjvText": "and it is delivered by the pureness of thine hands.",
+      "highlightedWord": "by the pureness"
+    },
+    {
+      "reference": "Psalm 18:20",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 20,
+      "hebrewText": "יְהוָ֣ה כְּצִדְקִ֑י  כְּבֹ֥ר   יָ֝דַ֗י יָשִׁ֥יב",
+      "kjvText": "me according to my righteousness; according to the cleanness of my hands",
+      "highlightedWord": "according to the cleanness"
+    },
+    {
+      "reference": "Psalm 18:24",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 24,
+      "hebrewText": "לִ֣י כְצִדְקִ֑י  כְּבֹ֥ר   יָ֝דַ֗י לְנֶ֣גֶד",
+      "kjvText": "me according to my righteousness, according to the cleanness of my hands",
+      "highlightedWord": "according to the cleanness"
+    }
+  ]
+}

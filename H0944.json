@@ -1,0 +1,26 @@
+{
+  "number": "H0944",
+  "lemma": "בוּל",
+  "translit": "bul",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 40:20",
+      "book": "Job",
+      "chapter": 40,
+      "verse": 20,
+      "hebrewText": "כִּֽי־  ב֭וּל   הָרִ֣ים יִשְׂאוּ־",
+      "kjvText": "bring him forth food, where all the beasts",
+      "highlightedWord": "food,"
+    },
+    {
+      "reference": "Isaiah 44:19",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 19,
+      "hebrewText": "לְתוֹעֵבָ֣ה אֶעֱשֶׂ֔ה  לְב֥וּל   עֵ֖ץ אֶסְגּֽוֹד׃",
+      "kjvText": "shall I fall down to the stock of a tree?",
+      "highlightedWord": "to the stock"
+    }
+  ]
+}

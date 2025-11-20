@@ -1,0 +1,26 @@
+{
+  "number": "H3860",
+  "lemma": "לָהֵן",
+  "translit": "lahen",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ruth 1:13",
+      "book": "Ruth",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "הֲלָהֵ֣ן ׀   תְּשַׂבֵּ֗רְנָה עַ֚ד",
+      "kjvText": "Would ye tarry for them till they were grown?",
+      "highlightedWord": "for them"
+    },
+    {
+      "reference": "Ruth 1:13",
+      "book": "Ruth",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "אֲשֶׁ֣ר יִגְדָּ֔לוּ  הֲלָהֵן֙   תֵּֽעָגֵ֔נָה לְבִלְתִּ֖י",
+      "kjvText": "would ye stay for them from having husbands?",
+      "highlightedWord": "for them"
+    }
+  ]
+}

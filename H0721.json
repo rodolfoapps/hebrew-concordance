@@ -1,0 +1,26 @@
+{
+  "number": "H0721",
+  "lemma": "אַרְוָדִי",
+  "translit": "Arvadi",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:18",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 18,
+      "hebrewText": "וְאֶת־  הָֽאַרְוָדִ֥י   וְאֶת־ הַצְּמָרִ֖י",
+      "kjvText": "And the Arvadite, and the Zemarite,",
+      "highlightedWord": "And the Arvadite,"
+    },
+    {
+      "reference": "1 Chronicles 1:16",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "וְאֶת־  הָאַרְוָדִ֥י   וְאֶת־ הַצְּמָרִ֖י",
+      "kjvText": "And the Arvadite, and the Zemarite,",
+      "highlightedWord": "And the Arvadite,"
+    }
+  ]
+}

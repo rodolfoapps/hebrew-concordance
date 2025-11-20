@@ -1,0 +1,26 @@
+{
+  "number": "H7490",
+  "lemma": "רְעַע",
+  "translit": "rea",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:40",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 40,
+      "hebrewText": "וּֽכְפַרְזְלָ֛א דִּֽי־  מְרָעַ֥ע   כָּל־ אִלֵּ֖ין",
+      "kjvText": "iron that breaketh all",
+      "highlightedWord": "that breaketh"
+    },
+    {
+      "reference": "Daniel 2:40",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 40,
+      "hebrewText": "אִלֵּ֖ין תַּדִּ֥ק  וְתֵרֹֽעַ׃",
+      "kjvText": "shall it break in pieces and bruise.",
+      "highlightedWord": "and bruise."
+    }
+  ]
+}

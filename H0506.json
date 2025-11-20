@@ -1,0 +1,44 @@
+{
+  "number": "H0506",
+  "lemma": "אֲלַף",
+  "translit": "alaph",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 5:1",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "רַ֔ב לְרַבְרְבָנ֖וֹהִי  אֲלַ֑ף   וְלָקֳבֵ֥ל אַלְפָּ֖א",
+      "kjvText": "feast to a thousand of his lords,",
+      "highlightedWord": "to a thousand"
+    },
+    {
+      "reference": "Daniel 5:1",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "אֲלַ֑ף וְלָקֳבֵ֥ל  אַלְפָּ֖א   חַמְרָ֥א שָׁתֵֽה׃",
+      "kjvText": "wine before the thousand.",
+      "highlightedWord": "the thousand."
+    },
+    {
+      "reference": "Daniel 7:10",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "מִן־ קֳדָמ֔וֹהִי  אֶ֤לֶף   [אַלְפַיִם כ]",
+      "kjvText": "before him: thousand thousands",
+      "highlightedWord": "him: thousand"
+    },
+    {
+      "reference": "Daniel 7:10",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "[אַלְפַיִם כ]  (אַלְפִין֙   ק) יְשַׁמְּשׁוּנֵּ֔הּ",
+      "kjvText": "him: thousand thousands ministered",
+      "highlightedWord": "thousands"
+    }
+  ]
+}

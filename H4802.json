@@ -1,0 +1,26 @@
+{
+  "number": "H4802",
+  "lemma": "מַרְחֶ֫שֶׁת",
+  "translit": "marchesheth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 2:7",
+      "book": "Leviticus",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "וְאִם־ מִנְחַ֥ת  מַרְחֶ֖שֶׁת   קָרְבָּנֶ֑ךָ סֹ֥לֶת",
+      "kjvText": "[be] a meat offering [baken] in the fryingpan, it shall be made",
+      "highlightedWord": "[baken] in the fryingpan,"
+    },
+    {
+      "reference": "Leviticus 7:9",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "בַמַּרְחֶ֖שֶׁת וְעַֽל־  מַחֲבַ֑ת   לַכֹּהֵ֛ן הַמַּקְרִ֥יב",
+      "kjvText": "and all that is dressed in the fryingpan, and in the pan,",
+      "highlightedWord": "in the fryingpan,"
+    }
+  ]
+}

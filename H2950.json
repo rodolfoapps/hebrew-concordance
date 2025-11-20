@@ -1,0 +1,35 @@
+{
+  "number": "H2950",
+  "lemma": "טָפַל",
+  "translit": "taphal",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 13:4",
+      "book": "Job",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "וְֽאוּלָ֗ם אַתֶּ֥ם  טֹֽפְלֵי־   שָׁ֑קֶר רֹפְאֵ֖י",
+      "kjvText": "But ye [are] forgers of lies,",
+      "highlightedWord": "ye [are] forgers"
+    },
+    {
+      "reference": "Job 14:17",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 17,
+      "hebrewText": "בִּצְר֣וֹר פִּשְׁעִ֑י  וַ֝תִּטְפֹּ֗ל   עַל־ עֲוֹנִֽי׃",
+      "kjvText": "in a bag, and thou sewest up mine iniquity.",
+      "highlightedWord": "and thou sewest up"
+    },
+    {
+      "reference": "Psalm 119:69",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 69,
+      "hebrewText": "טָפְל֬וּ   עָלַ֣י שֶׁ֣קֶר",
+      "kjvText": "The proud have forged a lie",
+      "highlightedWord": "have forged"
+    }
+  ]
+}

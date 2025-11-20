@@ -1,0 +1,62 @@
+{
+  "number": "H2560",
+  "lemma": "חָמַר",
+  "translit": "chamar",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 2:3",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "תֵּ֣בַת גֹּ֔מֶא  וַתַּחְמְרָ֥ה   בַחֵמָ֖ר וּבַזָּ֑פֶת",
+      "kjvText": "of bulrushes, and daubed it with slime",
+      "highlightedWord": "and daubed"
+    },
+    {
+      "reference": "Job 16:16",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 16,
+      "hebrewText": "[חֳמַרְמְרָה כ]  (חֳ֭מַרְמְרוּ   ק) מִנִּי־",
+      "kjvText": "My face is foul with weeping,",
+      "highlightedWord": "is foul"
+    },
+    {
+      "reference": "Psalm 46:3",
+      "book": "Psalm",
+      "chapter": 46,
+      "verse": 3,
+      "hebrewText": "יֶהֱמ֣וּ  יֶחְמְר֣וּ   מֵימָ֑יו יִֽרְעֲשֽׁוּ־",
+      "kjvText": "thereof roar [and] be troubled, [though] the mountains",
+      "highlightedWord": "[and] be troubled,"
+    },
+    {
+      "reference": "Psalm 75:8",
+      "book": "Psalm",
+      "chapter": 75,
+      "verse": 8,
+      "hebrewText": "יְהוָ֡ה וְיַ֤יִן  חָמַ֨ר ׀   מָ֥לֵא מֶסֶךְ֮",
+      "kjvText": "and the wine is red; it is full",
+      "highlightedWord": "is red;"
+    },
+    {
+      "reference": "Lamentations 1:20",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 20,
+      "hebrewText": "לִי֙ מֵעַ֣י  חֳמַרְמָ֔רוּ   נֶהְפַּ֤ךְ לִבִּי֙",
+      "kjvText": "my bowels are troubled; mine heart",
+      "highlightedWord": "are troubled;"
+    },
+    {
+      "reference": "Lamentations 2:11",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "בַדְּמָע֤וֹת עֵינַי֙  חֳמַרְמְר֣וּ   מֵעַ֔י נִשְׁפַּ֤ךְ",
+      "kjvText": "my bowels are troubled, my liver",
+      "highlightedWord": "are troubled,"
+    }
+  ]
+}

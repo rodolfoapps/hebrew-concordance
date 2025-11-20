@@ -1,0 +1,26 @@
+{
+  "number": "H3203",
+  "lemma": "יְכָלְיָ֫הוּ",
+  "translit": "Yekolyah or Yekolyahu or Yekileyah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Kings 15:2",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "וְשֵׁ֣ם אִמּ֔וֹ  יְכָלְיָ֖הוּ   מִירוּשָׁלִָֽם׃",
+      "kjvText": "name [was] Jecholiah of Jerusalem.",
+      "highlightedWord": "[was] Jecholiah"
+    },
+    {
+      "reference": "2 Chronicles 26:3",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 3,
+      "hebrewText": "[יְכִילְיָה כ]  (יְכָלְיָ֖ה   ק) מִן־",
+      "kjvText": "name also [was] Jecoliah of Jerusalem.",
+      "highlightedWord": "also [was] Jecoliah"
+    }
+  ]
+}

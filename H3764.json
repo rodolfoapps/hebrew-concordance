@@ -1,0 +1,35 @@
+{
+  "number": "H3764",
+  "lemma": "כָּרְסֵא",
+  "translit": "korse",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 5:20",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 20,
+      "hebrewText": "הָנְחַת֙ מִן־  כָּרְסֵ֣א   מַלְכוּתֵ֔הּ וִֽיקָרָ֖ה",
+      "kjvText": "his kingly throne, and they took",
+      "highlightedWord": "throne,"
+    },
+    {
+      "reference": "Daniel 7:9",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "עַ֣ד דִּ֤י  כָרְסָוָן֙   רְמִ֔יו וְעַתִּ֥יק",
+      "kjvText": "till the thrones were cast down,",
+      "highlightedWord": "the thrones"
+    },
+    {
+      "reference": "Daniel 7:9",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "כַּעֲמַ֣ר נְקֵ֔א  כָּרְסְיֵהּ֙   שְׁבִיבִ֣ין דִּי־",
+      "kjvText": "wool: his throne [was like] the fiery",
+      "highlightedWord": "his throne"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H5788",
+  "lemma": "עִוָּרוֹן",
+  "translit": "ivvarown",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Leviticus 22:22",
+      "book": "Leviticus",
+      "chapter": 22,
+      "verse": 22,
+      "hebrewText": "עַוֶּרֶת֩   א֨וֹ שָׁב֜וּר",
+      "kjvText": "Blind, or broken, or maimed,",
+      "highlightedWord": "Blind,"
+    },
+    {
+      "reference": "Deuteronomy 28:28",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 28,
+      "hebrewText": "יְהוָ֔ה בְּשִׁגָּע֖וֹן  וּבְעִוָּר֑וֹן   וּבְתִמְה֖וֹן לֵבָֽב׃",
+      "kjvText": "thee with madness, and blindness, and astonishment",
+      "highlightedWord": "and blindness,"
+    },
+    {
+      "reference": "Zechariah 12:4",
+      "book": "Zechariah",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "הָֽעַמִּ֔ים אַכֶּ֖ה  בַּֽעִוָּרֽוֹן׃",
+      "kjvText": "of the people with blindness.",
+      "highlightedWord": "with blindness."
+    }
+  ]
+}

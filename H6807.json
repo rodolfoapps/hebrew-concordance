@@ -1,0 +1,35 @@
+{
+  "number": "H6807",
+  "lemma": "צְעָדָה",
+  "translit": "ts'adah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 5:24",
+      "book": "2 Samuel",
+      "chapter": 5,
+      "verse": 24,
+      "hebrewText": "אֶת־ ק֧וֹל  צְעָדָ֛ה   בְּרָאשֵׁ֥י הַבְּכָאִ֖ים",
+      "kjvText": "the sound of a going in the tops",
+      "highlightedWord": "of a going"
+    },
+    {
+      "reference": "1 Chronicles 14:15",
+      "book": "1 Chronicles",
+      "chapter": 14,
+      "verse": 15,
+      "hebrewText": "אֶת־ ק֤וֹל  הַצְּעָדָה֙   בְּרָאשֵׁ֣י הַבְּכָאִ֔ים",
+      "kjvText": "a sound of going in the tops",
+      "highlightedWord": "of going"
+    },
+    {
+      "reference": "Isaiah 3:20",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 20,
+      "hebrewText": "הַפְּאֵרִ֤ים  וְהַצְּעָדוֹת֙   וְהַקִּשֻּׁרִ֔ים וּבָתֵּ֥י",
+      "kjvText": "The bonnets, and the ornaments of the legs, and the headbands,",
+      "highlightedWord": "and the ornaments of the legs,"
+    }
+  ]
+}

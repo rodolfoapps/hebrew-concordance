@@ -1,0 +1,53 @@
+{
+  "number": "H3419",
+  "lemma": "יָרָק",
+  "translit": "yaraq",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 11:10",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 10,
+      "hebrewText": "בְרַגְלְךָ֖ כְּגַ֥ן  הַיָּרָֽק׃",
+      "kjvText": "as a garden of herbs:",
+      "highlightedWord": "of herbs:"
+    },
+    {
+      "reference": "1 Kings 21:2",
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 2,
+      "hebrewText": "לִ֣י לְגַן־  יָרָ֗ק   כִּ֣י ה֤וּא",
+      "kjvText": "that I may have it for a garden of herbs, because it [is] near",
+      "highlightedWord": "of herbs,"
+    },
+    {
+      "reference": "2 Kings 19:26",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 26,
+      "hebrewText": "עֵ֤שֶׂב שָׂדֶה֙  וִ֣ירַק   דֶּ֔שֶׁא חֲצִ֣יר",
+      "kjvText": "of the field, and [as] the green herb,",
+      "highlightedWord": "and [as] the green"
+    },
+    {
+      "reference": "Proverbs 15:17",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 17,
+      "hebrewText": "ט֤וֹב אֲרֻחַ֣ת  יָ֭רָק   וְאַהֲבָה־ שָׁ֑ם",
+      "kjvText": "[is] a dinner of herbs where love",
+      "highlightedWord": "of herbs"
+    },
+    {
+      "reference": "Isaiah 37:27",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 27,
+      "hebrewText": "עֵ֤שֶׂב שָׂדֶה֙  וִ֣ירַק   דֶּ֔שֶׁא חֲצִ֣יר",
+      "kjvText": "of the field, and [as] the green herb,",
+      "highlightedWord": "and [as] the green"
+    }
+  ]
+}

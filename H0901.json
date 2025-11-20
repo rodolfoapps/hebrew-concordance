@@ -1,0 +1,35 @@
+{
+  "number": "H0901",
+  "lemma": "בָּגוֹדָה",
+  "translit": "bagod",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 48:8",
+      "book": "Isaiah",
+      "chapter": 48,
+      "verse": 8,
+      "hebrewText": "כִּ֤י יָדַ֙עְתִּי֙  בָּג֣וֹד   תִּבְגּ֔וֹד וּפֹשֵׁ֥עַ",
+      "kjvText": "thou unto me. But she returned not. And her treacherous sister",
+      "highlightedWord": "not. And her treacherous"
+    },
+    {
+      "reference": "Jeremiah 3:7",
+      "book": "Jeremiah",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "(וַתֵּ֛רֶא ק)  בָּגוֹדָ֥ה   אֲחוֹתָ֖הּ יְהוּדָֽה׃",
+      "kjvText": "thou unto me. But she returned not. And her treacherous sister",
+      "highlightedWord": "not. And her treacherous"
+    },
+    {
+      "reference": "Jeremiah 3:10",
+      "book": "Jeremiah",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "שָׁ֨בָה אֵלַ֜י  בָּגוֹדָ֧ה   אֲחוֹתָ֛הּ יְהוּדָ֖ה",
+      "kjvText": "And yet for all this her treacherous sister",
+      "highlightedWord": "And yet for all this her treacherous"
+    }
+  ]
+}

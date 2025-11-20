@@ -1,0 +1,35 @@
+{
+  "number": "H0233",
+  "lemma": "אֲזַי",
+  "translit": "azay",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 124:3",
+      "book": "Psalm",
+      "chapter": 124,
+      "verse": 3,
+      "hebrewText": "אֲ֭זַי   חַיִּ֣ים בְּלָע֑וּנוּ",
+      "kjvText": "Then they had swallowed us up quick,",
+      "highlightedWord": "Then"
+    },
+    {
+      "reference": "Psalm 124:4",
+      "book": "Psalm",
+      "chapter": 124,
+      "verse": 4,
+      "hebrewText": "אֲ֭זַי   הַמַּ֣יִם שְׁטָפ֑וּנוּ",
+      "kjvText": "Then the waters had overwhelmed",
+      "highlightedWord": "Then"
+    },
+    {
+      "reference": "Psalm 124:5",
+      "book": "Psalm",
+      "chapter": 124,
+      "verse": 5,
+      "hebrewText": "אֲ֭זַי   עָבַ֣ר עַל־",
+      "kjvText": "Then the proud waters",
+      "highlightedWord": "Then"
+    }
+  ]
+}

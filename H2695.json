@@ -1,0 +1,26 @@
+{
+  "number": "H2695",
+  "lemma": "חֶצְרוֹ",
+  "translit": "Chetsro",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 23:35",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 35,
+      "hebrewText": "[חֶצְרֹו כ]  (חֶצְרַי֙   ק) הַֽכַּרְמְלִ֔י",
+      "kjvText": "Hezrai the Carmelite, Paarai",
+      "highlightedWord": "Hezrai"
+    },
+    {
+      "reference": "1 Chronicles 11:37",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 37,
+      "hebrewText": "חֶצְרוֹ֙   הַֽכַּרְמְלִ֔י נַעֲרַ֖י",
+      "kjvText": "Hezro the Carmelite, Naarai",
+      "highlightedWord": "Hezro"
+    }
+  ]
+}

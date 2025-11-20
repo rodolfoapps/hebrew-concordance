@@ -1,0 +1,26 @@
+{
+  "number": "H5171",
+  "lemma": "נַחְרַי",
+  "translit": "Nacharay or Nachray",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 23:37",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 37,
+      "hebrewText": "הָעַמֹּנִ֑י ס  נַחְרַי֙   הַבְּאֵ֣רֹתִ֔י [נֹשְׂאֵי",
+      "kjvText": "the Ammonite, Naharai the Beerothite,",
+      "highlightedWord": "Naharai"
+    },
+    {
+      "reference": "1 Chronicles 11:39",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 39,
+      "hebrewText": "צֶ֖לֶק הָעַמּוֹנִ֑י  נַחְרַי֙   הַבֵּ֣רֹתִ֔י נֹשֵׂ֕א",
+      "kjvText": "the Ammonite, Naharai the Berothite,",
+      "highlightedWord": "Naharai"
+    }
+  ]
+}

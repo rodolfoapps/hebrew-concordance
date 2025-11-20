@@ -1,0 +1,44 @@
+{
+  "number": "H1356",
+  "lemma": "גֵּבִים",
+  "translit": "geb",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Kings 6:9",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "אֶת־ הַבַּ֙יִת֙  גֵּבִ֔ים   וּשְׂדֵרֹ֖ת בָּאֲרָזִֽים׃",
+      "kjvText": "the house with beams and boards",
+      "highlightedWord": "with beams"
+    },
+    {
+      "reference": "2 Kings 3:16",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "הַנַּ֥חַל הַזֶּ֖ה  גֵּבִ֥ים ׀   גֵּבִֽים׃",
+      "kjvText": "Make this valley full of ditches.",
+      "highlightedWord": "full of ditches."
+    },
+    {
+      "reference": "2 Kings 3:16",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "הַזֶּ֖ה גֵּבִ֥ים ׀  גֵּבִֽים׃",
+      "kjvText": "they came to the pits, [and] found",
+      "highlightedWord": "to the pits,"
+    },
+    {
+      "reference": "Jeremiah 14:3",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 3,
+      "hebrewText": "בָּ֣אוּ עַל־  גֵּבִ֞ים   לֹא־ מָ֣צְאוּ",
+      "kjvText": "they came to the pits, [and] found",
+      "highlightedWord": "to the pits,"
+    }
+  ]
+}

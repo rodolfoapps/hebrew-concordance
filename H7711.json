@@ -1,0 +1,62 @@
+{
+  "number": "H7711",
+  "lemma": "שְׁדֵפָה",
+  "translit": "shdephah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 28:22",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 22,
+      "hebrewText": "וּבַֽחַרְחֻר֙ וּבַחֶ֔רֶב  וּבַשִּׁדָּפ֖וֹן   וּבַיֵּרָק֑וֹן וּרְדָפ֖וּךָ",
+      "kjvText": "and with the sword, and with blasting, and with mildew;",
+      "highlightedWord": "and with blasting,"
+    },
+    {
+      "reference": "1 Kings 8:37",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 37,
+      "hebrewText": "כִּֽי־ יִ֠הְיֶה  שִׁדָּפ֨וֹן   יֵרָק֜וֹן אַרְבֶּ֤ה",
+      "kjvText": "if there be pestilence, blasting, mildew,",
+      "highlightedWord": "blasting,"
+    },
+    {
+      "reference": "2 Kings 19:26",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 26,
+      "hebrewText": "חֲצִ֣יר גַּגּ֔וֹת  וּשְׁדֵפָ֖ה   לִפְנֵ֥י קָמָֽה׃",
+      "kjvText": "on the housetops, and [as corn] blasted before",
+      "highlightedWord": "and [as corn] blasted"
+    },
+    {
+      "reference": "2 Chronicles 6:28",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 28,
+      "hebrewText": "כִּֽי־ יִֽ֠הְיֶה  שִׁדָּפ֨וֹן   וְיֵרָק֜וֹן אַרְבֶּ֤ה",
+      "kjvText": "if there be pestilence, if there be blasting, or mildew,",
+      "highlightedWord": "if there be blasting,"
+    },
+    {
+      "reference": "Amos 4:9",
+      "book": "Amos",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "הִכֵּ֣יתִי אֶתְכֶם֮  בַּשִּׁדָּפ֣וֹן   וּבַיֵּרָקוֹן֒ הַרְבּ֨וֹת",
+      "kjvText": "I have smitten you with blasting and mildew:",
+      "highlightedWord": "you with blasting"
+    },
+    {
+      "reference": "Haggai 2:17",
+      "book": "Haggai",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "הִכֵּ֨יתִי אֶתְכֶ֜ם  בַּשִּׁדָּפ֤וֹן   וּבַיֵּֽרָקוֹן֙ וּבַבָּרָ֔ד",
+      "kjvText": "I smote you with blasting and with mildew",
+      "highlightedWord": "you with blasting"
+    }
+  ]
+}

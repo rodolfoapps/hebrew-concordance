@@ -1,0 +1,26 @@
+{
+  "number": "H8473",
+  "lemma": "תַּחְרָא",
+  "translit": "tachra",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 28:32",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 32,
+      "hebrewText": "אֹרֵ֗ג כְּפִ֥י  תַחְרָ֛א   יִֽהְיֶה־ לּ֖וֹ",
+      "kjvText": "of it, as it were the hole of an habergeon, that it be not rent.",
+      "highlightedWord": "of an habergeon,"
+    },
+    {
+      "reference": "Exodus 39:23",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 23,
+      "hebrewText": "בְּתוֹכ֖וֹ כְּפִ֣י  תַחְרָ֑א   שָׂפָ֥ה לְפִ֛יו",
+      "kjvText": "as the hole of an habergeon, [with] a band",
+      "highlightedWord": "of an habergeon,"
+    }
+  ]
+}

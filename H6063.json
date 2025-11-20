@@ -1,0 +1,35 @@
+{
+  "number": "H6063",
+  "lemma": "עָנֵר",
+  "translit": "Aner",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 14:13",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "אֶשְׁכֹּל֙ וַאֲחִ֣י  עָנֵ֔ר   וְהֵ֖ם בַּעֲלֵ֥י",
+      "kjvText": "and brother of Aner: and these [were] confederate",
+      "highlightedWord": "of Aner:"
+    },
+    {
+      "reference": "Genesis 14:24",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 24,
+      "hebrewText": "הָלְכ֖וּ אִתִּ֑י  עָנֵר֙   אֶשְׁכֹּ֣ל וּמַמְרֵ֔א",
+      "kjvText": "with me, Aner, Eshcol,",
+      "highlightedWord": "me, Aner,"
+    },
+    {
+      "reference": "1 Chronicles 6:70",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 70,
+      "hebrewText": "מְנַשֶּׁ֔ה אֶת־  עָנֵר֙   וְאֶת־ מִגְרָשֶׁ֔יהָ",
+      "kjvText": "of Manasseh; Aner with her suburbs,",
+      "highlightedWord": "Aner"
+    }
+  ]
+}

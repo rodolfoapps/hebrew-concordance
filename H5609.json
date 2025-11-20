@@ -1,0 +1,53 @@
+{
+  "number": "H5609",
+  "lemma": "סְפַר",
+  "translit": "sephar",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:15",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "דִּ֡י יְבַקַּר֩  בִּֽסְפַר־   דָּכְרָ֨נַיָּ֜א דִּ֣י",
+      "kjvText": "That search may be made in the book of the records",
+      "highlightedWord": "may be made in the book"
+    },
+    {
+      "reference": "Ezra 4:15",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "אֲבָהָתָ֗ךְ וּ֠תְהַשְׁכַּח  בִּסְפַ֣ר   דָּכְרָנַיָּא֮ וְתִנְדַּע֒",
+      "kjvText": "so shalt thou find in the book of the records,",
+      "highlightedWord": "in the book"
+    },
+    {
+      "reference": "Ezra 6:1",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "וּבַקַּ֣רוּ ׀ בְּבֵ֣ית  סִפְרַיָּ֗א   דִּ֧י גִנְזַיָּ֛א",
+      "kjvText": "was made in the house of the rolls, where",
+      "highlightedWord": "of the rolls,"
+    },
+    {
+      "reference": "Ezra 6:18",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 18,
+      "hebrewText": "בִירוּשְׁלֶ֑ם כִּכְתָ֖ב  סְפַ֥ר   מֹשֶֽׁה׃ פ",
+      "kjvText": "as it is written in the book of Moses.",
+      "highlightedWord": "in the book"
+    },
+    {
+      "reference": "Daniel 7:10",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "דִּינָ֥א יְתִ֖ב  וְסִפְרִ֥ין   פְּתִֽיחוּ׃",
+      "kjvText": "was set, and the books were opened.",
+      "highlightedWord": "and the books"
+    }
+  ]
+}

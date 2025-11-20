@@ -1,0 +1,35 @@
+{
+  "number": "H7844",
+  "lemma": "שְׁחַת",
+  "translit": "shechath",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:9",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "וּמִלָּ֨ה כִדְבָ֤ה  וּשְׁחִיתָה֙   [הַזְמִנְתּוּן כ]",
+      "kjvText": "lying and corrupt words",
+      "highlightedWord": "and corrupt"
+    },
+    {
+      "reference": "Daniel 6:4",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "וְכָל־ עִלָּ֨ה  וּשְׁחִיתָ֜ה   לָא־ יָכְלִ֣ין",
+      "kjvText": "nor fault; forasmuch",
+      "highlightedWord": "fault;"
+    },
+    {
+      "reference": "Daniel 6:4",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "וְכָל־ שָׁלוּ֙  וּשְׁחִיתָ֔ה   לָ֥א הִשְׁתְּכַ֖חַת",
+      "kjvText": "error or fault found",
+      "highlightedWord": "or fault"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H8102",
+  "lemma": "שֵׁ֫מֶץ",
+  "translit": "shemets",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 4:12",
+      "book": "Job",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "וַתִּקַּ֥ח אָ֝זְנִ֗י  שֵׁ֣מֶץ   מֶֽנְהֽוּ׃",
+      "kjvText": "received a little thereof.",
+      "highlightedWord": "a little"
+    },
+    {
+      "reference": "Job 26:14",
+      "book": "Job",
+      "chapter": 26,
+      "verse": 14,
+      "hebrewText": "ק) וּמַה־  שֵּׁ֣מֶץ   דָּ֭בָר נִשְׁמַע־",
+      "kjvText": "of his ways: but how little a portion",
+      "highlightedWord": "but how little"
+    }
+  ]
+}

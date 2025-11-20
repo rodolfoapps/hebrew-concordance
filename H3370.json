@@ -1,0 +1,44 @@
+{
+  "number": "H3370",
+  "lemma": "יָקְשָׁן",
+  "translit": "Yoqshan",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 25:2",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 2,
+      "hebrewText": "זִמְרָן֙ וְאֶת־  יָקְשָׁ֔ן   וְאֶת־ מְדָ֖ן",
+      "kjvText": "him Zimran, and Jokshan, and Medan,",
+      "highlightedWord": "and Jokshan,"
+    },
+    {
+      "reference": "Genesis 25:3",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 3,
+      "hebrewText": "וְיָקְשָׁ֣ן   יָלַ֔ד אֶת־",
+      "kjvText": "And Jokshan begat Sheba,",
+      "highlightedWord": "And Jokshan"
+    },
+    {
+      "reference": "1 Chronicles 1:32",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 32,
+      "hebrewText": "אֶת־ זִמְרָ֧ן  וְיָקְשָׁ֛ן   וּמְדָ֥ן וּמִדְיָ֖ן",
+      "kjvText": "Zimran, and Jokshan, and Medan,",
+      "highlightedWord": "and Jokshan,"
+    },
+    {
+      "reference": "1 Chronicles 1:32",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 32,
+      "hebrewText": "וְשׁ֑וּחַ וּבְנֵ֥י  יָקְשָׁ֖ן   שְׁבָ֥א וּדְדָֽן׃",
+      "kjvText": "And the sons of Jokshan; Sheba,",
+      "highlightedWord": "of Jokshan;"
+    }
+  ]
+}

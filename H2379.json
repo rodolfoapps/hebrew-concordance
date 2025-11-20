@@ -1,0 +1,26 @@
+{
+  "number": "H2379",
+  "lemma": "חֲזוֹת",
+  "translit": "chazoth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:11",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "יִמְטֵ֣א לִשְׁמַיָּ֔א  וַחֲזוֹתֵ֖הּ   לְס֥וֹף כָּל־",
+      "kjvText": "unto heaven, and the sight thereof to the end",
+      "highlightedWord": "and the sight"
+    },
+    {
+      "reference": "Daniel 4:20",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 20,
+      "hebrewText": "יִמְטֵ֣א לִשְׁמַיָּ֔א  וַחֲזוֹתֵ֖הּ   לְכָל־ אַרְעָֽא׃",
+      "kjvText": "unto the heaven, and the sight thereof to all",
+      "highlightedWord": "and the sight"
+    }
+  ]
+}

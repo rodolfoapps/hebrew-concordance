@@ -1,0 +1,35 @@
+{
+  "number": "H4355",
+  "lemma": "מָכַך",
+  "translit": "makak",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 24:24",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 24,
+      "hebrewText": "מְּעַ֨ט ׀ וְֽאֵינֶ֗נּוּ  וְֽהֻמְּכ֗וּ   כַּכֹּ֥ל יִקָּפְצ֑וּן",
+      "kjvText": "for a little while, but are gone and brought low; they are taken out",
+      "highlightedWord": "but are gone and brought low;"
+    },
+    {
+      "reference": "Psalm 106:43",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 43,
+      "hebrewText": "יַמְר֣וּ בַעֲצָתָ֑ם  וַ֝יָּמֹ֗כּוּ   בַּעֲוֹנָֽם׃",
+      "kjvText": "[him] with their counsel, and were brought low for their iniquity.",
+      "highlightedWord": "and were brought low"
+    },
+    {
+      "reference": "Ecclesiastes 10:18",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 18,
+      "hebrewText": "בַּעֲצַלְתַּ֖יִם  יִמַּ֣ךְ   הַמְּקָרֶ֑ה וּבְשִׁפְל֥וּת",
+      "kjvText": "the building decayeth; and through idleness",
+      "highlightedWord": "decayeth;"
+    }
+  ]
+}

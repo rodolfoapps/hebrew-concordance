@@ -1,0 +1,26 @@
+{
+  "number": "H2551",
+  "lemma": "חֶמְלַת",
+  "translit": "chemlah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 19:16",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 16,
+      "hebrewText": "שְׁתֵּ֣י בְנֹתָ֔יו  בְּחֶמְלַ֥ת   יְהוָ֖ה עָלָ֑יו",
+      "kjvText": "the LORD being merciful unto him: and they brought him forth,",
+      "highlightedWord": "being merciful"
+    },
+    {
+      "reference": "Isaiah 63:9",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 9,
+      "hebrewText": "הֽוֹשִׁיעָ֔ם בְּאַהֲבָת֥וֹ  וּבְחֶמְלָת֖וֹ   ה֣וּא גְאָלָ֑ם",
+      "kjvText": "them: in his love and in his pity he redeemed",
+      "highlightedWord": "and in his pity"
+    }
+  ]
+}

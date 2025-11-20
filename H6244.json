@@ -1,0 +1,35 @@
+{
+  "number": "H6244",
+  "lemma": "עָשֵׁשׁ",
+  "translit": "ashesh",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 6:7",
+      "book": "Psalm",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "עָֽשְׁשָׁ֣ה   מִכַּ֣עַס עֵינִ֑י",
+      "kjvText": "Mine eye is consumed because of grief;",
+      "highlightedWord": "is consumed"
+    },
+    {
+      "reference": "Psalm 31:9",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 9,
+      "hebrewText": "צַ֫ר־ לִ֥י  עָשְׁשָׁ֖ה   בְכַ֥עַס עֵינִ֗י",
+      "kjvText": "mine eye is consumed with grief,",
+      "highlightedWord": "is consumed"
+    },
+    {
+      "reference": "Psalm 31:10",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 10,
+      "hebrewText": "כֹחִ֑י וַעֲצָמַ֥י  עָשֵֽׁשׁוּ׃",
+      "kjvText": "and my bones are consumed.",
+      "highlightedWord": "are consumed."
+    }
+  ]
+}

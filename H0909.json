@@ -1,0 +1,44 @@
+{
+  "number": "H0909",
+  "lemma": "בָּדַד",
+  "translit": "badad",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Leviticus 13:46",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 46,
+      "hebrewText": "טָמֵ֣א ה֑וּא  בָּדָ֣ד   יֵשֵׁ֔ב מִח֥וּץ",
+      "kjvText": "and am as a sparrow alone upon the house top.",
+      "highlightedWord": "alone"
+    },
+    {
+      "reference": "Psalm 102:7",
+      "book": "Psalm",
+      "chapter": 102,
+      "verse": 7,
+      "hebrewText": "וָאֶֽהְיֶ֑ה כְּ֝צִפּ֗וֹר  בּוֹדֵ֥ד   עַל־ גָּֽג׃",
+      "kjvText": "and am as a sparrow alone upon the house top.",
+      "highlightedWord": "alone"
+    },
+    {
+      "reference": "Isaiah 14:31",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 31,
+      "hebrewText": "בָּ֔א וְאֵ֥ין  בּוֹדֵ֖ד   בְּמוֹעָדָֽיו׃",
+      "kjvText": "a smoke, and none [shall be] alone in his appointed times.",
+      "highlightedWord": "and none [shall be] alone"
+    },
+    {
+      "reference": "Hosea 8:9",
+      "book": "Hosea",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "אַשּׁ֔וּר פֶּ֖רֶא  בּוֹדֵ֣ד   ל֑וֹ אֶפְרַ֖יִם",
+      "kjvText": "a wild ass alone by himself: Ephraim",
+      "highlightedWord": "alone"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H2259",
+  "lemma": "חֹבֵל",
+  "translit": "chobel",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 27:8",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 8,
+      "hebrewText": "בָ֔ךְ הֵ֖מָּה  חֹבְלָֽיִךְ׃",
+      "kjvText": "[men], O Tyrus, [that] were in thee, were thy pilots.",
+      "highlightedWord": "[that] were in thee, were thy pilots."
+    },
+    {
+      "reference": "Ezekiel 27:27",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 27,
+      "hebrewText": "מַעֲרָבֵ֕ךְ מַלָּחַ֖יִךְ  וְחֹבְלָ֑יִךְ   מַחֲזִיקֵ֣י בִדְקֵ֣ך",
+      "kjvText": "thy mariners, and thy pilots, thy calkers,",
+      "highlightedWord": "and thy pilots,"
+    },
+    {
+      "reference": "Ezekiel 27:28",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 28,
+      "hebrewText": "לְק֖וֹל זַעֲקַ֣ת  חֹבְלָ֑יִךְ   יִרְעֲשׁ֖וּ מִגְרֹשֽׁוֹת׃",
+      "kjvText": "at the sound of the cry of thy pilots.",
+      "highlightedWord": "of thy pilots."
+    },
+    {
+      "reference": "Ezekiel 27:29",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 29,
+      "hebrewText": "מַלָּחִ֕ים כֹּ֖ל  חֹבְלֵ֣י   הַיָּ֑ם אֶל־",
+      "kjvText": "the mariners, [and] all the pilots of the sea,",
+      "highlightedWord": "[and] all the pilots"
+    }
+  ]
+}

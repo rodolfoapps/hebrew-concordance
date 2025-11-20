@@ -1,0 +1,44 @@
+{
+  "number": "H1488",
+  "lemma": "גֵּז",
+  "translit": "gez",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 18:4",
+      "book": "Deuteronomy",
+      "chapter": 18,
+      "verse": 4,
+      "hebrewText": "וְיִצְהָרֶ֗ךָ וְרֵאשִׁ֛ית  גֵּ֥ז   צֹאנְךָ֖ תִּתֶּן־",
+      "kjvText": "and the first of the fleece of thy sheep,",
+      "highlightedWord": "of the fleece"
+    },
+    {
+      "reference": "Job 31:20",
+      "book": "Job",
+      "chapter": 31,
+      "verse": 20,
+      "hebrewText": "(חֲלָצָ֑יו ק)  וּמִגֵּ֥ז   כְּ֝בָשַׂי יִתְחַמָּֽם׃",
+      "kjvText": "me, and [if] he were [not] warmed with the fleece of my sheep;",
+      "highlightedWord": "with the fleece"
+    },
+    {
+      "reference": "Psalm 72:6",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 6,
+      "hebrewText": "כְּמָטָ֣ר עַל־  גֵּ֑ז   כִּ֝רְבִיבִ֗ים זַרְזִ֥יף",
+      "kjvText": "like rain upon the mown grass: as showers",
+      "highlightedWord": "upon the mown"
+    },
+    {
+      "reference": "Amos 7:1",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "לֶ֔קֶשׁ אַחַ֖ר  גִּזֵּ֥י   הַמֶּֽלֶךְ׃",
+      "kjvText": "after the king's mowings.",
+      "highlightedWord": "mowings."
+    }
+  ]
+}

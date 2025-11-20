@@ -1,0 +1,44 @@
+{
+  "number": "H2582",
+  "lemma": "חֵנָדָד",
+  "translit": "Chenadad",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 3:9",
+      "book": "Ezra",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "ס בְּנֵי֙  חֵֽנָדָ֔ד   בְּנֵיהֶ֥ם וַאֲחֵיהֶ֖ם",
+      "kjvText": "the sons of Henadad, [with] their sons",
+      "highlightedWord": "of Henadad,"
+    },
+    {
+      "reference": "Nehemiah 3:18",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "בַּוַּ֖י בֶּן־  חֵנָדָ֑ד   שַׂ֕ר חֲצִ֖י",
+      "kjvText": "the son of Henadad, the ruler",
+      "highlightedWord": "of Henadad,"
+    },
+    {
+      "reference": "Nehemiah 3:24",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 24,
+      "hebrewText": "בִּנּ֛וּי בֶּן־  חֵנָדָ֖ד   מִדָּ֣ה שֵׁנִ֑ית",
+      "kjvText": "the son of Henadad another",
+      "highlightedWord": "of Henadad"
+    },
+    {
+      "reference": "Nehemiah 10:9",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "בִּנּ֕וּי מִבְּנֵ֥י  חֵנָדָ֖ד   קַדְמִיאֵֽל׃",
+      "kjvText": "of the sons of Henadad, Kadmiel;",
+      "highlightedWord": "of Henadad,"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H5400",
+  "lemma": "נָשַׂק",
+  "translit": "nasaq",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 78:21",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 21,
+      "hebrewText": "וַֽיִּתְעַבָּ֥ר וְ֭אֵשׁ  נִשְּׂקָ֣ה   בְיַעֲקֹ֑ב וְגַם־",
+      "kjvText": "so a fire was kindled against Jacob,",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "Isaiah 44:15",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 15,
+      "hebrewText": "וַיָּ֔חָם אַף־  יַשִּׂ֖יק   וְאָ֣פָה לָ֑חֶם",
+      "kjvText": "thereof, and warm himself; yea, he kindleth [it], and baketh",
+      "highlightedWord": "himself; yea, he kindleth"
+    },
+    {
+      "reference": "Ezekiel 39:9",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 9,
+      "hebrewText": "יִשְׂרָאֵ֗ל וּבִעֲר֡וּ  וְ֠הִשִּׂיקוּ   בְּנֶ֨שֶׁק וּמָגֵ֤ן",
+      "kjvText": "on fire and burn the weapons,",
+      "highlightedWord": "and burn"
+    }
+  ]
+}

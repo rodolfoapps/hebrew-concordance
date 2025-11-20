@@ -1,0 +1,26 @@
+{
+  "number": "H2842",
+  "lemma": "חֲשַׁשׁ",
+  "translit": "chashash",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 5:24",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 24,
+      "hebrewText": "לְשׁ֣וֹן אֵ֗שׁ  וַחֲשַׁ֤שׁ   לֶֽהָבָה֙ יִרְפֶּ֔ה",
+      "kjvText": "consumeth the chaff, [so] their root",
+      "highlightedWord": "the chaff,"
+    },
+    {
+      "reference": "Isaiah 33:11",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 11,
+      "hebrewText": "תַּהֲר֥וּ  חֲשַׁ֖שׁ   תֵּ֣לְדוּ קַ֑שׁ",
+      "kjvText": "Ye shall conceive chaff, ye shall bring forth",
+      "highlightedWord": "chaff,"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "number": "H8140",
+  "lemma": "שְׁנִין",
+  "translit": "shenah",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:24",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 24,
+      "hebrewText": "בָּֽטְלָ֔א עַ֚ד  שְׁנַ֣ת   תַּרְתֵּ֔ין לְמַלְכ֖וּת",
+      "kjvText": "the second year of the reign",
+      "highlightedWord": "year"
+    },
+    {
+      "reference": "Ezra 5:11",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "מִקַּדְמַ֤ת דְּנָה֙  שְׁנִ֣ין   שַׂגִּיאָ֔ן וּמֶ֤לֶךְ",
+      "kjvText": "these many years ago, which a great",
+      "highlightedWord": "years"
+    },
+    {
+      "reference": "Ezra 5:13",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "בְּרַם֙  בִּשְׁנַ֣ת   חֲדָ֔ה לְכ֥וֹרֶשׁ",
+      "kjvText": "in the first year of Cyrus",
+      "highlightedWord": "year"
+    },
+    {
+      "reference": "Ezra 6:3",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "בִּשְׁנַ֨ת   חֲדָ֜ה לְכ֣וֹרֶשׁ",
+      "kjvText": "In the first year of Cyrus the king",
+      "highlightedWord": "year"
+    },
+    {
+      "reference": "Ezra 6:15",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "דִּי־ הִ֣יא  שְׁנַת־   שֵׁ֔ת לְמַלְכ֖וּת",
+      "kjvText": "in the sixth year of the reign",
+      "highlightedWord": "year"
+    },
+    {
+      "reference": "Daniel 5:31",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 31,
+      "hebrewText": "מַלְכוּתָ֑א כְּבַ֥ר  שְׁנִ֖ין   שִׁתִּ֥ין וְתַרְתֵּֽין׃",
+      "kjvText": "and two years old.",
+      "highlightedWord": "years"
+    },
+    {
+      "reference": "Daniel 7:1",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "בִּשְׁנַ֣ת   חֲדָ֗ה לְבֵלְאשַׁצַּר֙",
+      "kjvText": "In the first year of Belshazzar king",
+      "highlightedWord": "year"
+    }
+  ]
+}

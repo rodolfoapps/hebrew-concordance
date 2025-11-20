@@ -1,0 +1,44 @@
+{
+  "number": "H1631",
+  "lemma": "גַּרְזֶן",
+  "translit": "garzen",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 19:5",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "וְנִדְּחָ֨ה יָד֤וֹ  בַגַּרְזֶן֙   לִכְרֹ֣ת הָעֵ֔ץ",
+      "kjvText": "fetcheth a stroke with the axe to cut down",
+      "highlightedWord": "with the axe"
+    },
+    {
+      "reference": "Deuteronomy 20:19",
+      "book": "Deuteronomy",
+      "chapter": 20,
+      "verse": 19,
+      "hebrewText": "לִנְדֹּ֤חַ עָלָיו֙  גַּרְזֶ֔ן   כִּ֚י מִמֶּ֣נּוּ",
+      "kjvText": "thereof by forcing an axe against them: for thou mayest eat",
+      "highlightedWord": "an axe"
+    },
+    {
+      "reference": "1 Kings 6:7",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "נִבְנָ֑ה וּמַקָּב֤וֹת  וְהַגַּרְזֶן֙   כָּל־ כְּלִ֣י",
+      "kjvText": "thither: so that there was neither hammer nor axe [nor] any tool",
+      "highlightedWord": "nor axe"
+    },
+    {
+      "reference": "Isaiah 10:15",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "הֲיִתְפָּאֵר֙  הַגַּרְזֶ֔ן   עַ֖ל הַחֹצֵ֣ב",
+      "kjvText": "Shall the axe boast",
+      "highlightedWord": "Shall the axe"
+    }
+  ]
+}

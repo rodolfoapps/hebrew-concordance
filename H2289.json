@@ -1,0 +1,26 @@
+{
+  "number": "H2289",
+  "lemma": "חֲגוֹרֵי",
+  "translit": "chagor",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 31:24",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 24,
+      "hebrewText": "עָ֭שְׂתָה וַתִּמְכֹּ֑ר  וַ֝חֲג֗וֹר   נָתְנָ֥ה לַֽכְּנַעֲנִֽי׃",
+      "kjvText": "[it]; and delivereth girdles unto the merchant.",
+      "highlightedWord": "girdles"
+    },
+    {
+      "reference": "Ezekiel 23:15",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "חֲגוֹרֵ֨י   אֵז֜וֹר בְּמָתְנֵיהֶ֗ם",
+      "kjvText": "Girded with girdles upon their loins,",
+      "highlightedWord": "Girded"
+    }
+  ]
+}

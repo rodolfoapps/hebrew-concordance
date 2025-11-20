@@ -1,0 +1,26 @@
+{
+  "number": "H0814",
+  "lemma": "אֶשְׁכָּר",
+  "translit": "eshkar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 72:10",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 10,
+      "hebrewText": "שְׁבָ֥א וּ֝סְבָ֗א  אֶשְׁכָּ֥ר   יַקְרִֽיבוּ׃",
+      "kjvText": "and Seba shall offer gifts.",
+      "highlightedWord": "gifts."
+    },
+    {
+      "reference": "Ezekiel 27:15",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 15,
+      "hebrewText": "ק) הֵשִׁ֖יבוּ  אֶשְׁכָּרֵֽךְ׃",
+      "kjvText": "they brought thee [for] a present horns",
+      "highlightedWord": "thee [for] a present"
+    }
+  ]
+}

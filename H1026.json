@@ -1,0 +1,35 @@
+{
+  "number": "H1026",
+  "lemma": "בֵּית",
+  "translit": "Beth Haarabah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:6",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "מִצְּפ֖וֹן לְבֵ֣ית  הָעֲרָבָ֑ה   וְעָלָ֣ה הַגְּב֔וּל",
+      "kjvText": "along by the north of Betharabah; and the border",
+      "highlightedWord": "of Betharabah;"
+    },
+    {
+      "reference": "Joshua 15:61",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 61,
+      "hebrewText": "בַּמִּדְבָּ֑ר בֵּ֚ית  הָעֲרָבָ֔ה   מִדִּ֖ין וּסְכָכָֽה׃",
+      "kjvText": "In the wilderness, Betharabah, Middin,",
+      "highlightedWord": "Betharabah,"
+    },
+    {
+      "reference": "Joshua 18:22",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 22,
+      "hebrewText": "וּבֵ֧ית  הָֽעֲרָבָ֛ה   וּצְמָרַ֖יִם וּבֵֽית־",
+      "kjvText": "And Betharabah, and Zemaraim,",
+      "highlightedWord": "And Betharabah,"
+    }
+  ]
+}

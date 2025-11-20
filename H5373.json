@@ -1,0 +1,35 @@
+{
+  "number": "H5373",
+  "lemma": "נֵרְדְּ",
+  "translit": "nerd",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Songs 1:12",
+      "book": "Songs",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "שֶׁ֤הַמֶּ֙לֶךְ֙ בִּמְסִבּ֔וֹ  נִרְדִּ֖י   נָתַ֥ן רֵיחֽוֹ׃",
+      "kjvText": "[sitteth] at his table, my spikenard sendeth forth",
+      "highlightedWord": "my spikenard"
+    },
+    {
+      "reference": "Songs 4:13",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "כְּפָרִ֖ים עִם־  נְרָדִֽים׃",
+      "kjvText": "fruits; camphire, with spikenard,",
+      "highlightedWord": "with spikenard,"
+    },
+    {
+      "reference": "Songs 4:14",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "נֵ֣רְדְּ ׀   וְכַרְכֹּ֗ם קָנֶה֙",
+      "kjvText": "Spikenard and saffron; calamus",
+      "highlightedWord": "Spikenard"
+    }
+  ]
+}

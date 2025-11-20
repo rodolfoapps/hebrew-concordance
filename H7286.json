@@ -1,0 +1,44 @@
+{
+  "number": "H7286",
+  "lemma": "רָדַד",
+  "translit": "radad",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Judges 19:11",
+      "book": "Judges",
+      "chapter": 19,
+      "verse": 11,
+      "hebrewText": "יְב֔וּס וְהַיּ֖וֹם  רַ֣ד   מְאֹ֑ד וַיֹּ֨אמֶר",
+      "kjvText": "was far spent; and the servant",
+      "highlightedWord": "spent;"
+    },
+    {
+      "reference": "1 Kings 6:32",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 32,
+      "hebrewText": "וְצִפָּ֣ה זָהָ֑ב  וַיָּ֛רֶד   עַל־ הַכְּרוּבִ֥ים",
+      "kjvText": "[them] with gold, and spread gold",
+      "highlightedWord": "and spread"
+    },
+    {
+      "reference": "Psalm 144:2",
+      "book": "Psalm",
+      "chapter": 144,
+      "verse": 2,
+      "hebrewText": "וּב֣וֹ חָסִ֑יתִי  הָרוֹדֵ֖ד   עַמִּ֣י תַחְתָּֽי׃",
+      "kjvText": "and [he] in whom I trust; who subdueth my people",
+      "highlightedWord": "who subdueth"
+    },
+    {
+      "reference": "Isaiah 45:1",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 1,
+      "hebrewText": "הֶחֱזַ֣קְתִּי בִֽימִינ֗וֹ  לְרַד־   לְפָנָיו֙ גּוֹיִ֔ם",
+      "kjvText": "I have holden, to subdue nations",
+      "highlightedWord": "to subdue"
+    }
+  ]
+}

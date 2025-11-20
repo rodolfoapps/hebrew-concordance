@@ -1,0 +1,26 @@
+{
+  "number": "H1821",
+  "lemma": "דְּמָה",
+  "translit": "demah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:25",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 25,
+      "hebrewText": "(רְֽבִיעָאָ֔ה ק)  דָּמֵ֖ה   לְבַר־ אֱלָהִֽין׃",
+      "kjvText": "of the fourth is like the Son",
+      "highlightedWord": "is like"
+    },
+    {
+      "reference": "Daniel 7:5",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "אָחֳרִ֨י תִנְיָנָ֜ה  דָּמְיָ֣ה   לְדֹ֗ב וְלִשְׂטַר־",
+      "kjvText": "a second, like to a bear,",
+      "highlightedWord": "like"
+    }
+  ]
+}

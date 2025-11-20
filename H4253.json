@@ -1,0 +1,26 @@
+{
+  "number": "H4253",
+  "lemma": "מַחְלְפוֹת",
+  "translit": "machalaphah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 16:13",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 13,
+      "hebrewText": "אֶת־ שֶׁ֛בַע  מַחְלְפ֥וֹת   רֹאשִׁ֖י עִם־",
+      "kjvText": "the seven locks of my head",
+      "highlightedWord": "locks"
+    },
+    {
+      "reference": "Judges 16:19",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 19,
+      "hebrewText": "אֶת־ שֶׁ֖בַע  מַחְלְפ֣וֹת   רֹאשׁ֑וֹ וַתָּ֙חֶל֙",
+      "kjvText": "the seven locks of his head;",
+      "highlightedWord": "locks"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "number": "H1348",
+  "lemma": "גֵּאוּת",
+  "translit": "geuth",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Psalm 17:10",
+      "book": "Psalm",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "פִּ֝֗ימוֹ דִּבְּר֥וּ  בְגֵאֽוּת׃",
+      "kjvText": "with their mouth they speak proudly.",
+      "highlightedWord": "proudly."
+    },
+    {
+      "reference": "Psalm 89:9",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 9,
+      "hebrewText": "אַתָּ֣ה מ֭וֹשֵׁל  בְּגֵא֣וּת   הַיָּ֑ם בְּשׂ֥וֹא",
+      "kjvText": "Thou rulest the raging of the sea:",
+      "highlightedWord": "the raging"
+    },
+    {
+      "reference": "Psalm 93:1",
+      "book": "Psalm",
+      "chapter": 93,
+      "verse": 1,
+      "hebrewText": "יְהוָ֣ה מָלָךְ֮  גֵּא֪וּת   לָ֫בֵ֥שׁ לָבֵ֣שׁ",
+      "kjvText": "he is clothed with majesty; the LORD",
+      "highlightedWord": "with majesty;"
+    },
+    {
+      "reference": "Isaiah 9:18",
+      "book": "Isaiah",
+      "chapter": 9,
+      "verse": 18,
+      "hebrewText": "הַיַּ֔עַר וַיִּֽתְאַבְּכ֖וּ  גֵּא֥וּת   עָשָֽׁן׃",
+      "kjvText": "and they shall mount up [like] the lifting up of smoke.",
+      "highlightedWord": "[like] the lifting up"
+    },
+    {
+      "reference": "Isaiah 12:5",
+      "book": "Isaiah",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "יְהוָ֔ה כִּ֥י  גֵא֖וּת   עָשָׂ֑ה [מְיֻדַּעַת",
+      "kjvText": "for he hath done excellent things: this [is] known",
+      "highlightedWord": "excellent things:"
+    },
+    {
+      "reference": "Isaiah 26:10",
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 10,
+      "hebrewText": "וּבַל־ יִרְאֶ֖ה  גֵּא֥וּת   יְהוָֽה׃ ס",
+      "kjvText": "behold the majesty of the LORD.",
+      "highlightedWord": "the majesty"
+    },
+    {
+      "reference": "Isaiah 28:1",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 1,
+      "hebrewText": "ה֗וֹי עֲטֶ֤רֶת  גֵּאוּת֙   שִׁכֹּרֵ֣י אֶפְרַ֔יִם",
+      "kjvText": "to the crown of pride, to the drunkards",
+      "highlightedWord": "of pride,"
+    },
+    {
+      "reference": "Isaiah 28:3",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 3,
+      "hebrewText": "תֵּֽרָמַ֑סְנָה עֲטֶ֥רֶת  גֵּא֖וּת   שִׁכּוֹרֵ֥י אֶפְרָֽיִם׃",
+      "kjvText": "The crown of pride, the drunkards",
+      "highlightedWord": "of pride,"
+    }
+  ]
+}

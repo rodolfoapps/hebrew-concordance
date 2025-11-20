@@ -1,0 +1,26 @@
+{
+  "number": "H6655",
+  "lemma": "צַד",
+  "translit": "tsad",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 6:4",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "לְהַשְׁכָּחָ֥ה לְדָנִיֵּ֖אל  מִצַּ֣ד   מַלְכוּתָ֑א וְכָל־",
+      "kjvText": "against Daniel concerning the kingdom;",
+      "highlightedWord": "concerning"
+    },
+    {
+      "reference": "Daniel 7:25",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 25,
+      "hebrewText": "וּמִלִּ֗ין  לְצַ֤ד   [עִלָּיָא כ]",
+      "kjvText": "[great] words against the most High,",
+      "highlightedWord": "against"
+    }
+  ]
+}

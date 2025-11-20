@@ -1,0 +1,818 @@
+{
+  "number": "H2734",
+  "lemma": "חָרָה",
+  "translit": "charah",
+  "totalOccurrences": 90,
+  "occurrences": [
+    {
+      "reference": "Genesis 4:5",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "לֹ֣א שָׁעָ֑ה  וַיִּ֤חַר   לְקַ֙יִן֙ מְאֹ֔ד",
+      "kjvText": "was very wroth, and his countenance",
+      "highlightedWord": "wroth,"
+    },
+    {
+      "reference": "Genesis 4:6",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "קָ֑יִן לָ֚מָּה  חָ֣רָה   לָ֔ךְ וְלָ֖מָּה",
+      "kjvText": "unto Cain, Why art thou wroth? and why is thy countenance",
+      "highlightedWord": "Why art thou wroth?"
+    },
+    {
+      "reference": "Genesis 18:30",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 30,
+      "hebrewText": "אַל־ נָ֞א  יִ֤חַר   לַֽאדֹנָי֙ וַאֲדַבֵּ֔רָה",
+      "kjvText": "let not the Lord be angry, and I will speak:",
+      "highlightedWord": "be angry,"
+    },
+    {
+      "reference": "Genesis 18:32",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 32,
+      "hebrewText": "אַל־ נָ֞א  יִ֤חַר   לַֽאדֹנָי֙ וַאֲדַבְּרָ֣ה",
+      "kjvText": "Oh let not the Lord be angry, and I will speak",
+      "highlightedWord": "be angry,"
+    },
+    {
+      "reference": "Genesis 30:2",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 2,
+      "hebrewText": "וַיִּֽחַר־   אַ֥ף יַעֲקֹ֖ב",
+      "kjvText": "anger was kindled against Rachel:",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "Genesis 31:35",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 35,
+      "hebrewText": "אָבִ֗יהָ אַל־  יִ֙חַר֙   בְּעֵינֵ֣י אֲדֹנִ֔י",
+      "kjvText": "to her father, Let it not displease my lord",
+      "highlightedWord": "Let it not displease"
+    },
+    {
+      "reference": "Genesis 31:36",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 36,
+      "hebrewText": "וַיִּ֥חַר   לְיַעֲקֹ֖ב וַיָּ֣רֶב",
+      "kjvText": "And Jacob was wroth, and chode",
+      "highlightedWord": "was wroth,"
+    },
+    {
+      "reference": "Genesis 34:7",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 7,
+      "hebrewText": "וַיִּֽתְעַצְּבוּ֙ הָֽאֲנָשִׁ֔ים  וַיִּ֥חַר   לָהֶ֖ם מְאֹ֑ד",
+      "kjvText": "and they were very wroth, because he had wrought",
+      "highlightedWord": "wroth,"
+    },
+    {
+      "reference": "Genesis 39:19",
+      "book": "Genesis",
+      "chapter": 39,
+      "verse": 19,
+      "hebrewText": "לִ֖י עַבְדֶּ֑ךָ  וַיִּ֖חַר   אַפּֽוֹ׃",
+      "kjvText": "to me; that his wrath was kindled.",
+      "highlightedWord": "was kindled."
+    },
+    {
+      "reference": "Genesis 44:18",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 18,
+      "hebrewText": "אֲדֹנִ֔י וְאַל־  יִ֥חַר   אַפְּךָ֖ בְּעַבְדֶּ֑ךָ",
+      "kjvText": "and let not thine anger burn against thy servant:",
+      "highlightedWord": "burn"
+    },
+    {
+      "reference": "Genesis 45:5",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 5,
+      "hebrewText": "תֵּעָ֣צְב֗וּ וְאַל־  יִ֙חַר֙   בְּעֵ֣ינֵיכֶ֔ם כִּֽי־",
+      "kjvText": "Now therefore be not grieved, nor angry with yourselves,",
+      "highlightedWord": "nor angry"
+    },
+    {
+      "reference": "Exodus 4:14",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "וַיִּֽחַר־   אַ֨ף יְהוָ֜ה",
+      "kjvText": "of the LORD was kindled against Moses,",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "Exodus 22:24",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 24,
+      "hebrewText": "וְחָרָ֣ה   אַפִּ֔י וְהָרַגְתִּ֥י",
+      "kjvText": "And my wrath shall wax hot, and I will kill",
+      "highlightedWord": "shall wax hot,"
+    },
+    {
+      "reference": "Exodus 32:10",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 10,
+      "hebrewText": "הַנִּ֣יחָה לִּ֔י  וְיִֽחַר־   אַפִּ֥י בָהֶ֖ם",
+      "kjvText": "that my wrath may wax hot against them, and that I may consume",
+      "highlightedWord": "may wax hot"
+    },
+    {
+      "reference": "Exodus 32:11",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 11,
+      "hebrewText": "לָמָ֤ה יְהוָה֙  יֶחֱרֶ֤ה   אַפְּךָ֙ בְּעַמֶּ֔ךָ",
+      "kjvText": "why doth thy wrath wax hot against thy people,",
+      "highlightedWord": "wax hot"
+    },
+    {
+      "reference": "Exodus 32:19",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 19,
+      "hebrewText": "הָעֵ֖גֶל וּמְחֹלֹ֑ת  וַיִּֽחַר־   אַ֣ף מֹשֶׁ֗ה",
+      "kjvText": "anger waxed hot, and he cast",
+      "highlightedWord": "waxed hot,"
+    },
+    {
+      "reference": "Exodus 32:22",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 22,
+      "hebrewText": "אַהֲרֹ֔ן אַל־  יִ֥חַר   אַ֖ף אֲדֹנִ֑י",
+      "kjvText": "of my lord wax hot: thou knowest",
+      "highlightedWord": "wax hot:"
+    },
+    {
+      "reference": "Numbers 11:1",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 1,
+      "hebrewText": "וַיִּשְׁמַ֤ע יְהוָה֙  וַיִּ֣חַר   אַפּ֔וֹ וַתִּבְעַר־",
+      "kjvText": "[it]; and his anger was kindled; and the fire",
+      "highlightedWord": "was kindled;"
+    },
+    {
+      "reference": "Numbers 11:10",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 10,
+      "hebrewText": "לְפֶ֣תַח אָהֳל֑וֹ  וַיִּֽחַר־   אַ֤ף יְהוָה֙",
+      "kjvText": "of the LORD was kindled greatly;",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "Numbers 11:33",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 33,
+      "hebrewText": "וְאַ֤ף יְהוָה֙  חָרָ֣ה   בָעָ֔ם וַיַּ֤ךְ",
+      "kjvText": "of the LORD was kindled against the people,",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "Numbers 12:9",
+      "book": "Numbers",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "וַיִּֽחַר   אַ֧ף יְהוָ֛ה",
+      "kjvText": "of the LORD was kindled against them; and he departed.",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "Numbers 16:15",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 15,
+      "hebrewText": "וַיִּ֤חַר   לְמֹשֶׁה֙ מְאֹ֔ד",
+      "kjvText": "was very wroth, and said",
+      "highlightedWord": "wroth,"
+    },
+    {
+      "reference": "Numbers 22:22",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 22,
+      "hebrewText": "וַיִּֽחַר־   אַ֣ף אֱלֹהִים֮",
+      "kjvText": "anger was kindled because he went:",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "Numbers 22:27",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 27,
+      "hebrewText": "תַּ֣חַת בִּלְעָ֑ם  וַיִּֽחַר־   אַ֣ף בִּלְעָ֔ם",
+      "kjvText": "anger was kindled, and he smote",
+      "highlightedWord": "was kindled,"
+    },
+    {
+      "reference": "Numbers 24:10",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "וַיִּֽחַר־   אַ֤ף בָּלָק֙",
+      "kjvText": "anger was kindled against Balaam,",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "Numbers 25:3",
+      "book": "Numbers",
+      "chapter": 25,
+      "verse": 3,
+      "hebrewText": "לְבַ֣עַל פְּע֑וֹר  וַיִּֽחַר־   אַ֥ף יְהוָ֖ה",
+      "kjvText": "of the LORD was kindled against Israel.",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "Numbers 32:10",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 10,
+      "hebrewText": "וַיִּֽחַר־   אַ֥ף יְהוָ֖ה",
+      "kjvText": "anger was kindled the same time,",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "Numbers 32:13",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 13,
+      "hebrewText": "וַיִּֽחַר־   אַ֤ף יְהוָה֙",
+      "kjvText": "anger was kindled against Israel,",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "Deuteronomy 6:15",
+      "book": "Deuteronomy",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "בְּקִרְבֶּ֑ךָ פֶּן־  יֶ֠חֱרֶה   אַף־ יְהוָ֤ה",
+      "kjvText": "thy God be kindled against thee, and destroy",
+      "highlightedWord": "be kindled"
+    },
+    {
+      "reference": "Deuteronomy 7:4",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "אֱלֹהִ֣ים אֲחֵרִ֑ים  וְחָרָ֤ה   אַף־ יְהוָה֙",
+      "kjvText": "of the LORD be kindled against you, and destroy",
+      "highlightedWord": "be kindled"
+    },
+    {
+      "reference": "Deuteronomy 11:17",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "וְחָרָ֨ה   אַף־ יְהוָ֜ה",
+      "kjvText": "wrath be kindled against you, and he shut up",
+      "highlightedWord": "be kindled"
+    },
+    {
+      "reference": "Deuteronomy 29:27",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 27,
+      "hebrewText": "וַיִּֽחַר־   אַ֥ף יְהוָ֖ה",
+      "kjvText": "of the LORD was kindled against this land,",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "Deuteronomy 31:17",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 17,
+      "hebrewText": "וְחָרָ֣ה   אַפִּ֣י ב֣וֹ",
+      "kjvText": "Then my anger shall be kindled against them in that day,",
+      "highlightedWord": "shall be kindled"
+    },
+    {
+      "reference": "Joshua 7:1",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "מִן־ הַחֵ֔רֶם  וַיִּֽחַר־   אַ֥ף יְהוָ֖ה",
+      "kjvText": "of the LORD was kindled against the children",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "Joshua 23:16",
+      "book": "Joshua",
+      "chapter": 23,
+      "verse": 16,
+      "hebrewText": "וְהִשְׁתַּחֲוִיתֶ֖ם לָהֶ֑ם  וְחָרָ֤ה   אַף־ יְהוָה֙",
+      "kjvText": "of the LORD be kindled against you, and ye shall perish",
+      "highlightedWord": "be kindled"
+    },
+    {
+      "reference": "Judges 2:14",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "וַיִּֽחַר־   אַ֤ף יְהוָה֙",
+      "kjvText": "of the LORD was hot against Israel,",
+      "highlightedWord": "was hot"
+    },
+    {
+      "reference": "Judges 2:20",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "וַיִּֽחַר־   אַ֥ף יְהוָ֖ה",
+      "kjvText": "of the LORD was hot against Israel;",
+      "highlightedWord": "was hot"
+    },
+    {
+      "reference": "Judges 3:8",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "וַיִּֽחַר־   אַ֤ף יְהוָה֙",
+      "kjvText": "of the LORD was hot against Israel,",
+      "highlightedWord": "was hot"
+    },
+    {
+      "reference": "Judges 6:39",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 39,
+      "hebrewText": "הָ֣אֱלֹהִ֔ים אַל־  יִ֤חַר   אַפְּךָ֙ בִּ֔י",
+      "kjvText": "Let not thine anger be hot against me, and I will speak",
+      "highlightedWord": "be hot"
+    },
+    {
+      "reference": "Judges 9:30",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 30,
+      "hebrewText": "בֶּן־ עָ֑בֶד  וַיִּ֖חַר   אַפּֽוֹ׃",
+      "kjvText": "of Ebed, his anger was kindled.",
+      "highlightedWord": "was kindled."
+    },
+    {
+      "reference": "Judges 10:7",
+      "book": "Judges",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "וַיִּֽחַר־   אַ֥ף יְהוָ֖ה",
+      "kjvText": "of the LORD was hot against Israel,",
+      "highlightedWord": "was hot"
+    },
+    {
+      "reference": "Judges 14:19",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "לְמַגִּידֵ֖י הַחִידָ֑ה  וַיִּ֣חַר   אַפּ֔וֹ וַיַּ֖עַל",
+      "kjvText": "And his anger was kindled, and he went up",
+      "highlightedWord": "was kindled,"
+    },
+    {
+      "reference": "1 Samuel 11:6",
+      "book": "1 Samuel",
+      "chapter": 11,
+      "verse": 6,
+      "hebrewText": "הַדְּבָרִ֣ים הָאֵ֑לֶּה  וַיִּ֥חַר   אַפּ֖וֹ מְאֹֽד׃",
+      "kjvText": "and his anger was kindled greatly.",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "1 Samuel 15:11",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 11,
+      "hebrewText": "לֹ֣א הֵקִ֑ים  וַיִּ֙חַר֙   לִשְׁמוּאֵ֔ל וַיִּזְעַ֥ק",
+      "kjvText": "my commandments. And it grieved Samuel;",
+      "highlightedWord": "And it grieved"
+    },
+    {
+      "reference": "1 Samuel 17:28",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 28,
+      "hebrewText": "אֶל־ הָאֲנָשִׁ֑ים  וַיִּֽחַר־   אַף֩ אֱלִיאָ֨ב",
+      "kjvText": "anger was kindled against David,",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "1 Samuel 18:8",
+      "book": "1 Samuel",
+      "chapter": 18,
+      "verse": 8,
+      "hebrewText": "וַיִּ֨חַר   לְשָׁא֜וּל מְאֹ֗ד",
+      "kjvText": "was very wroth, and the saying",
+      "highlightedWord": "wroth,"
+    },
+    {
+      "reference": "1 Samuel 20:7",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 7,
+      "hebrewText": "לְעַבְדֶּ֑ךָ וְאִם־  חָרֹ֤ה   יֶֽחֱרֶה֙ ל֔וֹ",
+      "kjvText": "shall have peace: but if he be very wroth,",
+      "highlightedWord": "but if he be very"
+    },
+    {
+      "reference": "1 Samuel 20:7",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 7,
+      "hebrewText": "וְאִם־ חָרֹ֤ה  יֶֽחֱרֶה֙   ל֔וֹ דַּ֕ע",
+      "kjvText": "but if he be very wroth, [then] be sure",
+      "highlightedWord": "wroth,"
+    },
+    {
+      "reference": "1 Samuel 20:30",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 30,
+      "hebrewText": "וַיִּֽחַר־   אַ֤ף שָׁאוּל֙",
+      "kjvText": "anger was kindled against Jonathan,",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "2 Samuel 3:8",
+      "book": "2 Samuel",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "וַיִּחַר֩   לְאַבְנֵ֨ר מְאֹ֜ד",
+      "kjvText": "very wroth for the words",
+      "highlightedWord": "wroth"
+    },
+    {
+      "reference": "2 Samuel 6:7",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "וַיִּֽחַר־   אַ֤ף יְהוָה֙",
+      "kjvText": "of the LORD was kindled against Uzzah;",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "2 Samuel 6:8",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "וַיִּ֣חַר   לְדָוִ֔ד עַל֩",
+      "kjvText": "And David was displeased, because the LORD",
+      "highlightedWord": "was displeased,"
+    },
+    {
+      "reference": "2 Samuel 12:5",
+      "book": "2 Samuel",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "וַיִּֽחַר־   אַ֥ף דָּוִ֛ד",
+      "kjvText": "was greatly kindled against the man;",
+      "highlightedWord": "kindled"
+    },
+    {
+      "reference": "2 Samuel 13:21",
+      "book": "2 Samuel",
+      "chapter": 13,
+      "verse": 21,
+      "hebrewText": "הַדְּבָרִ֖ים הָאֵ֑לֶּה  וַיִּ֥חַר   ל֖וֹ מְאֹֽד׃",
+      "kjvText": "he was very wroth.",
+      "highlightedWord": "wroth."
+    },
+    {
+      "reference": "2 Samuel 19:42",
+      "book": "2 Samuel",
+      "chapter": 19,
+      "verse": 42,
+      "hebrewText": "וְלָ֤מָּה זֶּה֙  חָרָ֣ה   לְךָ֔ עַל־",
+      "kjvText": "[is] near of kin to us: wherefore then be ye angry for this matter?",
+      "highlightedWord": "to us: wherefore then be ye angry"
+    },
+    {
+      "reference": "2 Samuel 22:8",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 8,
+      "hebrewText": "וַיִּֽתְגָּעֲשׁ֖וּ כִּֽי־  חָ֥רָה   לֽוֹ׃",
+      "kjvText": "moved and shook, because he was wroth.",
+      "highlightedWord": "because he was wroth."
+    },
+    {
+      "reference": "2 Samuel 24:1",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 1,
+      "hebrewText": "אַף־ יְהוָ֔ה  לַחֲר֖וֹת   בְּיִשְׂרָאֵ֑ל וַיָּ֨סֶת",
+      "kjvText": "of the LORD was kindled against Israel,",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "2 Kings 13:3",
+      "book": "2 Kings",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "וַיִּֽחַר־   אַ֥ף יְהוָ֖ה",
+      "kjvText": "of the LORD was kindled against Israel,",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "2 Kings 23:26",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 26,
+      "hebrewText": "הַגָּד֔וֹל אֲשֶׁר־  חָרָ֥ה   אַפּ֖וֹ בִּֽיהוּדָ֑ה",
+      "kjvText": "wherewith his anger was kindled against Judah,",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "1 Chronicles 13:10",
+      "book": "1 Chronicles",
+      "chapter": 13,
+      "verse": 10,
+      "hebrewText": "וַיִּֽחַר־   אַ֤ף יְהוָה֙",
+      "kjvText": "of the LORD was kindled against Uzza,",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "1 Chronicles 13:11",
+      "book": "1 Chronicles",
+      "chapter": 13,
+      "verse": 11,
+      "hebrewText": "וַיִּ֣חַר   לְדָוִ֔יד כִּֽי־",
+      "kjvText": "And David was displeased, because the LORD",
+      "highlightedWord": "was displeased,"
+    },
+    {
+      "reference": "2 Chronicles 25:10",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 10,
+      "hebrewText": "לָלֶ֖כֶת לִמְקוֹמָ֑ם  וַיִּ֨חַר   אַפָּ֤ם מְאֹד֙",
+      "kjvText": "was greatly kindled against Judah,",
+      "highlightedWord": "kindled"
+    },
+    {
+      "reference": "2 Chronicles 25:15",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 15,
+      "hebrewText": "וַיִּֽחַר־   אַ֥ף יְהוָ֖ה",
+      "kjvText": "of the LORD was kindled against Amaziah,",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "Nehemiah 3:20",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 20,
+      "hebrewText": "אַחֲרָ֨יו  הֶחֱרָ֧ה   הֶחֱזִ֛יק בָּר֥וּךְ",
+      "kjvText": "of Zabbai earnestly repaired",
+      "highlightedWord": "earnestly"
+    },
+    {
+      "reference": "Nehemiah 4:1",
+      "book": "Nehemiah",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "אֶת־ הַ֣חוֹמָ֔ה  וַיִּ֣חַר   ל֔וֹ וַיִּכְעַ֖ס",
+      "kjvText": "the wall, he was wroth, and took great",
+      "highlightedWord": "he was wroth,"
+    },
+    {
+      "reference": "Nehemiah 4:7",
+      "book": "Nehemiah",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "הַפְּרֻצִ֖ים לְהִסָּתֵ֑ם  וַיִּ֥חַר   לָהֶ֖ם מְאֹֽד׃",
+      "kjvText": "then they were very wroth,",
+      "highlightedWord": "wroth,"
+    },
+    {
+      "reference": "Nehemiah 5:6",
+      "book": "Nehemiah",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "וַיִּ֥חַר   לִ֖י מְאֹ֑ד",
+      "kjvText": "And I was very angry when I heard",
+      "highlightedWord": "angry"
+    },
+    {
+      "reference": "Job 19:11",
+      "book": "Job",
+      "chapter": 19,
+      "verse": 11,
+      "hebrewText": "וַיַּ֣חַר   עָלַ֣י אַפּ֑וֹ",
+      "kjvText": "He hath also kindled his wrath",
+      "highlightedWord": "He hath also kindled"
+    },
+    {
+      "reference": "Job 32:2",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 2,
+      "hebrewText": "וַיִּ֤חַר   אַ֨ף ׀ אֱלִיה֣וּא",
+      "kjvText": "Then was kindled the wrath of Elihu",
+      "highlightedWord": "Then was kindled"
+    },
+    {
+      "reference": "Job 32:2",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 2,
+      "hebrewText": "רָ֥ם בְּ֭אִיּוֹב  חָרָ֣ה   אַפּ֑וֹ עַֽל־",
+      "kjvText": "was his wrath kindled, because he justified",
+      "highlightedWord": "kindled,"
+    },
+    {
+      "reference": "Job 32:3",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 3,
+      "hebrewText": "וּבִשְׁלֹ֣שֶׁת רֵעָיו֮  חָרָ֪ה   אַ֫פּ֥וֹ עַ֤ל",
+      "kjvText": "was his wrath kindled, because they had found",
+      "highlightedWord": "kindled,"
+    },
+    {
+      "reference": "Job 32:5",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 5,
+      "hebrewText": "שְׁלֹ֥שֶׁת הָאֲנָשִׁ֗ים  וַיִּ֥חַר   אַפּֽוֹ׃ פ",
+      "kjvText": "men, then his wrath was kindled.",
+      "highlightedWord": "was kindled."
+    },
+    {
+      "reference": "Job 42:7",
+      "book": "Job",
+      "chapter": 42,
+      "verse": 7,
+      "hebrewText": "אֱלִיפַ֣ז הַתֵּֽימָנִ֗י  חָרָ֨ה   אַפִּ֤י בְךָ֙",
+      "kjvText": "My wrath is kindled against thee, and against thy two",
+      "highlightedWord": "is kindled"
+    },
+    {
+      "reference": "Psalm 18:7",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "וַ֝יִּתְגָּֽעֲשׁ֗וּ כִּי־  חָ֥רָה   לֽוֹ׃",
+      "kjvText": "and were shaken, because he was wroth.",
+      "highlightedWord": "because he was wroth."
+    },
+    {
+      "reference": "Psalm 37:1",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 1,
+      "hebrewText": "לְדָוִ֨ד ׀ אַל־  תִּתְחַ֥ר   בַּמְּרֵעִ֑ים אַל־",
+      "kjvText": "Fret not thyself because of evildoers,",
+      "highlightedWord": "Fret"
+    },
+    {
+      "reference": "Psalm 37:7",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 7,
+      "hebrewText": "ל֥וֹ אַל־  תִּ֭תְחַר   בְּמַצְלִ֣יחַ דַּרְכּ֑וֹ",
+      "kjvText": "and wait patiently for him: fret not thyself because of him who prospereth",
+      "highlightedWord": "for him: fret"
+    },
+    {
+      "reference": "Psalm 37:8",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 8,
+      "hebrewText": "חֵמָ֑ה אַל־  תִּ֝תְחַ֗ר   אַךְ־ לְהָרֵֽעַ׃",
+      "kjvText": "wrath: fret not thyself in any wise",
+      "highlightedWord": "fret"
+    },
+    {
+      "reference": "Psalm 106:40",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 40,
+      "hebrewText": "וַיִּֽחַר־   אַ֣ף יְהוָ֣ה",
+      "kjvText": "of the LORD kindled against his people,",
+      "highlightedWord": "kindled"
+    },
+    {
+      "reference": "Psalm 124:3",
+      "book": "Psalm",
+      "chapter": 124,
+      "verse": 3,
+      "hebrewText": "חַיִּ֣ים בְּלָע֑וּנוּ  בַּחֲר֖וֹת   אַפָּ֣ם בָּֽנוּ׃",
+      "kjvText": "when their wrath was kindled against us:",
+      "highlightedWord": "was kindled"
+    },
+    {
+      "reference": "Proverbs 24:19",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 19,
+      "hebrewText": "אַל־  תִּתְחַ֥ר   בַּמְּרֵעִ֑ים אַל־",
+      "kjvText": "Fret not thyself because of evil",
+      "highlightedWord": "Fret"
+    },
+    {
+      "reference": "Isaiah 5:25",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 25,
+      "hebrewText": "עַל־ כֵּ֡ן  חָרָה֩   אַף־ יְהוָ֨ה",
+      "kjvText": "of the LORD kindled against his people,",
+      "highlightedWord": "kindled"
+    },
+    {
+      "reference": "Isaiah 41:11",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 11,
+      "hebrewText": "וְיִכָּ֣לְמ֔וּ כֹּ֖ל  הַנֶּחֱרִ֣ים   בָּ֑ךְ יִֽהְי֥וּ",
+      "kjvText": "Behold, all they that were incensed against thee shall be ashamed",
+      "highlightedWord": "Behold, all they that were incensed"
+    },
+    {
+      "reference": "Isaiah 45:24",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 24,
+      "hebrewText": "וְיֵבֹ֔שׁוּ כֹּ֖ל  הַנֶּחֱרִ֥ים   בּֽוֹ׃",
+      "kjvText": "[even] to him shall [men] come; and all that are incensed against him shall be ashamed.",
+      "highlightedWord": "and all that are incensed"
+    },
+    {
+      "reference": "Hosea 8:5",
+      "book": "Hosea",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "עֶגְלֵ֣ךְ שֹֽׁמְר֔וֹן  חָרָ֥ה   אַפִּ֖י בָּ֑ם",
+      "kjvText": "[thee] off; mine anger is kindled against them: how long [will it be] ere",
+      "highlightedWord": "is kindled"
+    },
+    {
+      "reference": "Jonah 4:1",
+      "book": "Jonah",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "רָעָ֣ה גְדוֹלָ֑ה  וַיִּ֖חַר   לֽוֹ׃",
+      "kjvText": "exceedingly, and he was very angry.",
+      "highlightedWord": "and he was very angry."
+    },
+    {
+      "reference": "Jonah 4:4",
+      "book": "Jonah",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "יְהוָ֔ה הַהֵיטֵ֖ב  חָ֥רָה   לָֽךְ׃",
+      "kjvText": "the LORD, Doest thou well to be angry?",
+      "highlightedWord": "to be angry?"
+    },
+    {
+      "reference": "Jonah 4:9",
+      "book": "Jonah",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "יוֹנָ֔ה הַהֵיטֵ֥ב  חָרָֽה־   לְךָ֖ עַל־",
+      "kjvText": "Doest thou well to be angry for the gourd?",
+      "highlightedWord": "to be angry"
+    },
+    {
+      "reference": "Jonah 4:9",
+      "book": "Jonah",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "וַיֹּ֕אמֶר הֵיטֵ֥ב  חָֽרָה־   לִ֖י עַד־",
+      "kjvText": "I do well to be angry, [even] unto death.",
+      "highlightedWord": "to be angry,"
+    },
+    {
+      "reference": "Habakkuk 3:8",
+      "book": "Habakkuk",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "הֲבִנְהָרִים֙  חָרָ֣ה   יְהוָ֔ה אִ֤ם",
+      "kjvText": "Was the LORD displeased against the rivers?",
+      "highlightedWord": "displeased"
+    },
+    {
+      "reference": "Zechariah 10:3",
+      "book": "Zechariah",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "עַל־ הָֽרֹעִים֙  חָרָ֣ה   אַפִּ֔י וְעַל־",
+      "kjvText": "Mine anger was kindled against the shepherds,",
+      "highlightedWord": "was kindled"
+    }
+  ]
+}

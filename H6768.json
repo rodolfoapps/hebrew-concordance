@@ -1,0 +1,26 @@
+{
+  "number": "H6768",
+  "lemma": "צֶ֫לֶק",
+  "translit": "Tseleq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 23:37",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 37,
+      "hebrewText": "צֶ֖לֶק   הָעַמֹּנִ֑י ס",
+      "kjvText": "Zelek the Ammonite, Naharai",
+      "highlightedWord": "Zelek"
+    },
+    {
+      "reference": "1 Chronicles 11:39",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 39,
+      "hebrewText": "צֶ֖לֶק   הָעַמּוֹנִ֑י נַחְרַי֙",
+      "kjvText": "Zelek the Ammonite, Naharai",
+      "highlightedWord": "Zelek"
+    }
+  ]
+}

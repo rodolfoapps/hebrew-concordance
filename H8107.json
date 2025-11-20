@@ -1,0 +1,26 @@
+{
+  "number": "H8107",
+  "lemma": "שִׁמֻּרִים",
+  "translit": "shimmur",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 12:42",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 42,
+      "hebrewText": "לֵ֣יל  שִׁמֻּרִ֥ים   הוּא֙ לַֽיהוָ֔ה",
+      "kjvText": "It [is] a night to be much observed unto the LORD",
+      "highlightedWord": "to be much observed"
+    },
+    {
+      "reference": "Exodus 12:42",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 42,
+      "hebrewText": "הַזֶּה֙ לַֽיהוָ֔ה  שִׁמֻּרִ֛ים   לְכָל־ בְּנֵ֥י",
+      "kjvText": "of the LORD to be observed of all the children",
+      "highlightedWord": "to be observed"
+    }
+  ]
+}

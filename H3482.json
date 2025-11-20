@@ -1,0 +1,35 @@
+{
+  "number": "H3482",
+  "lemma": "יִשְׂרְאֵלִית",
+  "translit": "Yisreelith",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Leviticus 24:10",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "בֶּן־ אִשָּׁ֣ה  יִשְׂרְאֵלִ֔ית   וְהוּא֙ בֶּן־",
+      "kjvText": "And the son of an Israelitish woman,",
+      "highlightedWord": "of an Israelitish"
+    },
+    {
+      "reference": "Leviticus 24:10",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "בַּֽמַּחֲנֶ֔ה בֶּ֚ן  הַיִּשְׂרְאֵלִ֔ית   וְאִ֖ישׁ הַיִּשְׂרְאֵלִֽי׃",
+      "kjvText": "and this son of the Israelitish [woman] and a man",
+      "highlightedWord": "of the Israelitish"
+    },
+    {
+      "reference": "Leviticus 24:11",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 11,
+      "hebrewText": "בֶּן־ הָֽאִשָּׁ֨ה  הַיִּשְׂרְאֵלִ֤ית   אֶת־ הַשֵּׁם֙",
+      "kjvText": "And the Israelitish woman's son",
+      "highlightedWord": "And the Israelitish"
+    }
+  ]
+}

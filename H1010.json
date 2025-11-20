@@ -1,0 +1,26 @@
+{
+  "number": "H1010",
+  "lemma": "בֵּית",
+  "translit": "Beth Baal Meon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 13:17",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "וּבֵ֖ית בַּ֥עַל  מְעֽוֹן׃",
+      "kjvText": "and Bamothbaal, and Bethbaalmeon,",
+      "highlightedWord": "and Bethbaalmeon,"
+    },
+    {
+      "reference": "Jeremiah 48:23",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 23,
+      "hebrewText": "וְעַל־ בֵּ֥ית  מְעֽוֹן׃",
+      "kjvText": "and upon Bethgamul, and upon Bethmeon,",
+      "highlightedWord": "and upon Bethmeon,"
+    }
+  ]
+}

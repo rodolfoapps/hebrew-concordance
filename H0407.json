@@ -1,0 +1,35 @@
+{
+  "number": "H0407",
+  "lemma": "אַכְשָׁף",
+  "translit": "Akshaph",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Joshua 11:1",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 1,
+      "hebrewText": "וְאֶל־ מֶ֥לֶךְ  אַכְשָֽׁף׃",
+      "kjvText": "and to the king of Achshaph,",
+      "highlightedWord": "of Achshaph,"
+    },
+    {
+      "reference": "Joshua 12:20",
+      "book": "Joshua",
+      "chapter": 12,
+      "verse": 20,
+      "hebrewText": "אֶחָ֔ד מֶ֥לֶךְ  אַכְשָׁ֖ף   אֶחָֽד׃",
+      "kjvText": "one; the king of Achshaph, one;",
+      "highlightedWord": "of Achshaph,"
+    },
+    {
+      "reference": "Joshua 19:25",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 25,
+      "hebrewText": "וַחֲלִ֖י וָבֶ֥טֶן  וְאַכְשָֽׁף׃",
+      "kjvText": "and Hali, and Beten, and Achshaph,",
+      "highlightedWord": "and Achshaph,"
+    }
+  ]
+}

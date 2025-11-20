@@ -1,0 +1,44 @@
+{
+  "number": "H1020",
+  "lemma": "בֵּית",
+  "translit": "Beth Hayshimoth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Numbers 33:49",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 49,
+      "hebrewText": "הַיַּרְדֵּן֙ מִבֵּ֣ית  הַיְשִׁמֹ֔ת   עַ֖ד אָבֵ֣ל",
+      "kjvText": "by Jordan, from Bethjesimoth [even] unto Abelshittim",
+      "highlightedWord": "from Bethjesimoth"
+    },
+    {
+      "reference": "Joshua 12:3",
+      "book": "Joshua",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "דֶּ֖רֶךְ בֵּ֣ית  הַיְשִׁמ֑וֹת   וּמִ֨תֵּימָ֔ן תַּ֖חַת",
+      "kjvText": "the way to Bethjeshimoth; and from the south,",
+      "highlightedWord": "to Bethjeshimoth;"
+    },
+    {
+      "reference": "Joshua 13:20",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 20,
+      "hebrewText": "הַפִּסְגָּ֖ה וּבֵ֥ית  הַיְשִׁמֽוֹת׃",
+      "kjvText": "and Ashdothpisgah, and Bethjeshimoth,",
+      "highlightedWord": "and Bethjeshimoth,"
+    },
+    {
+      "reference": "Ezekiel 25:9",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 9,
+      "hebrewText": "אֶ֚רֶץ בֵּ֣ית  הַיְשִׁימֹ֔ת   בַּ֥עַל מְע֖וֹן",
+      "kjvText": "of the country, Bethjeshimoth, Baalmeon,",
+      "highlightedWord": "Bethjeshimoth,"
+    }
+  ]
+}

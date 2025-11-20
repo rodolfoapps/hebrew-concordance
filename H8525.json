@@ -1,0 +1,53 @@
+{
+  "number": "H8525",
+  "lemma": "תֶּ֫לֶם",
+  "translit": "telem",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Job 31:38",
+      "book": "Job",
+      "chapter": 31,
+      "verse": 38,
+      "hebrewText": "תִזְעָ֑ק וְ֝יַ֗חַד  תְּלָמֶ֥יהָ   יִבְכָּיֽוּן׃",
+      "kjvText": "cry against me, or that the furrows likewise",
+      "highlightedWord": "against me, or that the furrows"
+    },
+    {
+      "reference": "Job 39:10",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 10,
+      "hebrewText": "הֲ‍ֽתִקְשָׁר־ רֵ֭ים  בְּתֶ֣לֶם   עֲבֹת֑וֹ אִם־",
+      "kjvText": "with his band in the furrow? or will he harrow",
+      "highlightedWord": "in the furrow?"
+    },
+    {
+      "reference": "Psalm 65:10",
+      "book": "Psalm",
+      "chapter": 65,
+      "verse": 10,
+      "hebrewText": "תְּלָמֶ֣יהָ   רַ֭וֵּה נַחֵ֣ת",
+      "kjvText": "Thou waterest the ridges thereof abundantly:",
+      "highlightedWord": "the ridges"
+    },
+    {
+      "reference": "Hosea 10:4",
+      "book": "Hosea",
+      "chapter": 10,
+      "verse": 4,
+      "hebrewText": "מִשְׁפָּ֔ט עַ֖ל  תַּלְמֵ֥י   שָׂדָֽי׃",
+      "kjvText": "as hemlock in the furrows of the field.",
+      "highlightedWord": "in the furrows"
+    },
+    {
+      "reference": "Hosea 12:11",
+      "book": "Hosea",
+      "chapter": 12,
+      "verse": 11,
+      "hebrewText": "כְּגַלִּ֔ים עַ֖ל  תַּלְמֵ֥י   שָׂדָֽי׃",
+      "kjvText": "[are] as heaps in the furrows of the fields.",
+      "highlightedWord": "in the furrows"
+    }
+  ]
+}

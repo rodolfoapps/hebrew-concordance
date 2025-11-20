@@ -1,0 +1,44 @@
+{
+  "number": "H6760",
+  "lemma": "צָלַע",
+  "translit": "tsala",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 32:31",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 31,
+      "hebrewText": "פְּנוּאֵ֑ל וְה֥וּא  צֹלֵ֖עַ   עַל־ יְרֵכֽוֹ׃",
+      "kjvText": "rose upon him, and he halted upon his thigh.",
+      "highlightedWord": "upon him, and he halted"
+    },
+    {
+      "reference": "Micah 4:6",
+      "book": "Micah",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "יְהוָ֗ה אֹֽסְפָה֙  הַצֹּ֣לֵעָ֔ה   וְהַנִּדָּחָ֖ה אֲקַבֵּ֑צָה",
+      "kjvText": "will I assemble her that halteth, and I will gather",
+      "highlightedWord": "her that halteth,"
+    },
+    {
+      "reference": "Micah 4:7",
+      "book": "Micah",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "וְשַׂמְתִּ֤י אֶת־  הַצֹּֽלֵעָה֙   לִשְׁאֵרִ֔ית וְהַנַּהֲלָאָ֖ה",
+      "kjvText": "And I will make her that halted a remnant,",
+      "highlightedWord": "her that halted"
+    },
+    {
+      "reference": "Zephaniah 3:19",
+      "book": "Zephaniah",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "וְהוֹשַׁעְתִּ֣י אֶת־  הַצֹּלֵעָ֗ה   וְהַנִּדָּחָה֙ אֲקַבֵּ֔ץ",
+      "kjvText": "thee: and I will save her that halteth, and gather",
+      "highlightedWord": "her that halteth,"
+    }
+  ]
+}

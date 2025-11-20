@@ -1,0 +1,44 @@
+{
+  "number": "H7211",
+  "lemma": "רְאָיָה",
+  "translit": "Reayah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 4:2",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "וּרְאָיָ֤ה   בֶן־ שׁוֹבָל֙",
+      "kjvText": "And Reaiah the son of Shobal",
+      "highlightedWord": "And Reaiah"
+    },
+    {
+      "reference": "1 Chronicles 5:5",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "מִיכָ֥ה בְנ֛וֹ  רְאָיָ֥ה   בְנ֖וֹ בַּ֥עַל",
+      "kjvText": "Micah his son, Reaia his son, Baal",
+      "highlightedWord": "Reaia"
+    },
+    {
+      "reference": "Ezra 2:47",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 47,
+      "hebrewText": "גַ֖חַר בְּנֵ֥י  רְאָיָֽה׃",
+      "kjvText": "of Gahar, the children of Reaiah,",
+      "highlightedWord": "of Reaiah,"
+    },
+    {
+      "reference": "Nehemiah 7:50",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 50,
+      "hebrewText": "בְּנֵי־  רְאָיָ֥ה   בְנֵי־ רְצִ֖ין",
+      "kjvText": "The children of Reaiah, the children",
+      "highlightedWord": "of Reaiah,"
+    }
+  ]
+}

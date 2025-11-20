@@ -1,0 +1,26 @@
+{
+  "number": "H5860",
+  "lemma": "עִיט",
+  "translit": "iyt",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 15:19",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 19,
+      "hebrewText": "בְּק֣וֹל יְהוָ֑ה  וַתַּ֙עַט֙   אֶל־ הַשָּׁלָ֔ל",
+      "kjvText": "of the LORD, but didst fly upon the spoil,",
+      "highlightedWord": "but didst fly"
+    },
+    {
+      "reference": "1 Samuel 25:14",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 14,
+      "hebrewText": "אֶת־ אֲדֹנֵ֖ינוּ  וַיָּ֥עַט   בָּהֶֽם׃",
+      "kjvText": "our master; and he railed on them.",
+      "highlightedWord": "and he railed"
+    }
+  ]
+}

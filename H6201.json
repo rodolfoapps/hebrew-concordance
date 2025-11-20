@@ -1,0 +1,26 @@
+{
+  "number": "H6201",
+  "lemma": "עָרַף",
+  "translit": "araph",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 32:2",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 2,
+      "hebrewText": "יַעֲרֹ֤ף   כַּמָּטָר֙ לִקְחִ֔י",
+      "kjvText": "My doctrine shall drop as the rain,",
+      "highlightedWord": "shall drop"
+    },
+    {
+      "reference": "Deuteronomy 33:28",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 28,
+      "hebrewText": "אַף־ שָׁמָ֖יו  יַ֥עַרְפוּ   טָֽל׃",
+      "kjvText": "also his heavens shall drop down dew.",
+      "highlightedWord": "shall drop down"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H1240",
+  "lemma": "בְּקַר",
+  "translit": "beqar",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:15",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "דִּ֡י  יְבַקַּר֩   בִּֽסְפַר־ דָּכְרָ֨נַיָּ֜א",
+      "kjvText": "That search may be made in the book",
+      "highlightedWord": "That search"
+    },
+    {
+      "reference": "Ezra 4:19",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 19,
+      "hebrewText": "שִׂ֣ים טְעֵם֒  וּבַקַּ֣רוּ   וְהַשְׁכַּ֔חוּ דִּ֚י",
+      "kjvText": "commanded, and search hath been made, and it is found",
+      "highlightedWord": "and search"
+    },
+    {
+      "reference": "Ezra 5:17",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "מַלְכָּ֣א טָ֗ב  יִ֠תְבַּקַּר   בְּבֵ֨ית גִּנְזַיָּ֜א",
+      "kjvText": "the king, let there be search made in the king's",
+      "highlightedWord": "let there be search"
+    },
+    {
+      "reference": "Ezra 6:1",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "שָׂ֣ם טְעֵ֑ם  וּבַקַּ֣רוּ ׀   בְּבֵ֣ית סִפְרַיָּ֗א",
+      "kjvText": "a decree, and search was made in the house",
+      "highlightedWord": "and search"
+    },
+    {
+      "reference": "Ezra 7:14",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 14,
+      "hebrewText": "יָעֲטֹ֙הִי֙ שְׁלִ֔יחַ  לְבַקָּרָ֥א   עַל־ יְה֖וּד",
+      "kjvText": "counsellors, to enquire concerning",
+      "highlightedWord": "to enquire"
+    }
+  ]
+}

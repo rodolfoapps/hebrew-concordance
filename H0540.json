@@ -1,0 +1,35 @@
+{
+  "number": "H0540",
+  "lemma": "אֲמַן",
+  "translit": "aman",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:45",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 45,
+      "hebrewText": "וְיַצִּ֥יב חֶלְמָ֖א  וּמְהֵימַ֥ן   פִּשְׁרֵֽהּ׃ פ",
+      "kjvText": "and the interpretation thereof sure.",
+      "highlightedWord": "thereof sure."
+    },
+    {
+      "reference": "Daniel 6:4",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "קֳבֵל֙ דִּֽי־  מְהֵימַ֣ן   ה֔וּא וְכָל־",
+      "kjvText": "forasmuch as he [was] faithful, neither",
+      "highlightedWord": "as he [was] faithful,"
+    },
+    {
+      "reference": "Daniel 6:23",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 23,
+      "hebrewText": "בֵּ֔הּ דִּ֖י  הֵימִ֥ן   בֵּאלָהֵֽהּ׃",
+      "kjvText": "was found upon him, because he believed in his God.",
+      "highlightedWord": "upon him, because he believed"
+    }
+  ]
+}

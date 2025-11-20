@@ -1,0 +1,26 @@
+{
+  "number": "H0722",
+  "lemma": "אֲרוֹדִי",
+  "translit": "Arodi",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:16",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 16,
+      "hebrewText": "וְאֶצְבֹּ֑ן עֵרִ֥י  וַֽאֲרוֹדִ֖י   וְאַרְאֵלִֽי׃",
+      "kjvText": "and Ezbon, Eri, and Arodi, and Areli.",
+      "highlightedWord": "and Arodi,"
+    },
+    {
+      "reference": "Numbers 26:17",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 17,
+      "hebrewText": "לַאֲר֕וֹד מִשְׁפַּ֖חַת  הָאֲרוֹדִ֑י   לְאַ֨רְאֵלִ֔י מִשְׁפַּ֖חַת",
+      "kjvText": "the family of the Arodites: of Areli,",
+      "highlightedWord": "of the Arodites:"
+    }
+  ]
+}

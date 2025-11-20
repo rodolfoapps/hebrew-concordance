@@ -1,0 +1,26 @@
+{
+  "number": "H7694",
+  "lemma": "שֵׁגַל",
+  "translit": "shegal",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 2:6",
+      "book": "Nehemiah",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "לִ֨י הַמֶּ֜לֶךְ  וְהַשֵּׁגַ֣ל ׀   יוֹשֶׁ֣בֶת אֶצְל֗וֹ",
+      "kjvText": "said unto me, (the queen also sitting",
+      "highlightedWord": "unto me, (the queen"
+    },
+    {
+      "reference": "Psalm 45:9",
+      "book": "Psalm",
+      "chapter": 45,
+      "verse": 9,
+      "hebrewText": "בְּיִקְּרוֹתֶ֑יךָ נִצְּבָ֥ה  שֵׁגַ֥ל   לִֽ֝ימִינְךָ֗ בְּכֶ֣תֶם",
+      "kjvText": "did stand the queen in gold",
+      "highlightedWord": "the queen"
+    }
+  ]
+}

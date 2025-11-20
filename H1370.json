@@ -1,0 +1,26 @@
+{
+  "number": "H1370",
+  "lemma": "גְּבוּרְתָא",
+  "translit": "geburah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:20",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "דִּ֧י חָכְמְתָ֛א  וּגְבוּרְתָ֖א   דִּ֥י לֵֽהּ־",
+      "kjvText": "for wisdom and might are",
+      "highlightedWord": "and might"
+    },
+    {
+      "reference": "Daniel 2:23",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "דִּ֧י חָכְמְתָ֛א  וּגְבוּרְתָ֖א   יְהַ֣בְתְּ לִ֑י",
+      "kjvText": "me wisdom and might, and hast made known",
+      "highlightedWord": "and might,"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H1430",
+  "lemma": "גָּדִישׁ",
+  "translit": "gadiysh",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 22:6",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "קֹצִים֙ וְנֶאֱכַ֣ל  גָּדִ֔ישׁ   א֥וֹ הַקָּמָ֖ה",
+      "kjvText": "in thorns, so that the stacks of corn, or the standing corn,",
+      "highlightedWord": "so that the stacks of corn,"
+    },
+    {
+      "reference": "Judges 15:5",
+      "book": "Judges",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "פְּלִשְׁתִּ֑ים וַיַּבְעֵ֛ר  מִגָּדִ֥ישׁ   וְעַד־ קָמָ֖ה",
+      "kjvText": "and burnt up both the shocks, and also the standing corn,",
+      "highlightedWord": "both the shocks,"
+    },
+    {
+      "reference": "Job 5:26",
+      "book": "Job",
+      "chapter": 5,
+      "verse": 26,
+      "hebrewText": "קָ֑בֶר כַּעֲל֖וֹת  גָּדִ֣ישׁ   בְּעִתּֽוֹ׃",
+      "kjvText": "in a full age, like as a shock of corn cometh in",
+      "highlightedWord": "like as a shock of corn"
+    },
+    {
+      "reference": "Job 21:32",
+      "book": "Job",
+      "chapter": 21,
+      "verse": 32,
+      "hebrewText": "יוּבָ֑ל וְֽעַל־  גָּדִ֥ישׁ   יִשְׁקֽוֹד׃",
+      "kjvText": "and shall remain in the tomb.",
+      "highlightedWord": "in the tomb."
+    }
+  ]
+}

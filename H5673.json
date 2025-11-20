@@ -1,0 +1,62 @@
+{
+  "number": "H5673",
+  "lemma": "עֲבִידַת",
+  "translit": "abidah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:24",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 24,
+      "hebrewText": "בֵּאדַ֗יִן בְּטֵלַת֙  עֲבִידַ֣ת   בֵּית־ אֱלָהָ֔א",
+      "kjvText": "ceased the work of the house",
+      "highlightedWord": "the work"
+    },
+    {
+      "reference": "Ezra 5:8",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "מִתְּשָׂ֣ם בְּכֻתְלַיָּ֑א  וַעֲבִ֥ידְתָּא   דָ֛ךְ אָסְפַּ֥רְנָא",
+      "kjvText": "in the walls, and this work goeth fast",
+      "highlightedWord": "work"
+    },
+    {
+      "reference": "Ezra 6:7",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "שְׁבֻ֕קוּ  לַעֲבִידַ֖ת   בֵּית־ אֱלָהָ֣א",
+      "kjvText": "Let the work of this house",
+      "highlightedWord": "Let the work"
+    },
+    {
+      "reference": "Ezra 6:18",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 18,
+      "hebrewText": "בְּמַחְלְקָ֣תְה֔וֹן עַל־  עֲבִידַ֥ת   אֱלָהָ֖א דִּ֣י",
+      "kjvText": "for the service of God,",
+      "highlightedWord": "the service"
+    },
+    {
+      "reference": "Daniel 2:49",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 49,
+      "hebrewText": "וּמַנִּ֗י עַ֤ל  עֲבִֽידְתָּא֙   דִּ֚י מְדִינַ֣ת",
+      "kjvText": "over the affairs of the province",
+      "highlightedWord": "the affairs"
+    },
+    {
+      "reference": "Daniel 3:12",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "יָתְהוֹן֙ עַל־  עֲבִידַת֙   מְדִינַ֣ת בָּבֶ֔ל",
+      "kjvText": "over the affairs of the province",
+      "highlightedWord": "the affairs"
+    }
+  ]
+}

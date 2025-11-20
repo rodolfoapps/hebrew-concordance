@@ -1,0 +1,53 @@
+{
+  "number": "H7491",
+  "lemma": "רָעַף",
+  "translit": "raaph",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Job 36:28",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 28,
+      "hebrewText": "יִזְּל֥וּ שְׁחָקִ֑ים  יִ֝רְעֲפ֗וּ   עֲלֵ֤י ׀ אָדָ֬ם",
+      "kjvText": "do drop [and] distil upon man",
+      "highlightedWord": "[and] distil"
+    },
+    {
+      "reference": "Psalm 65:11",
+      "book": "Psalm",
+      "chapter": 65,
+      "verse": 11,
+      "hebrewText": "טוֹבָתֶ֑ךָ וּ֝מַעְגָּלֶ֗יךָ  יִרְעֲפ֥וּן   דָּֽשֶׁן׃",
+      "kjvText": "and thy paths drop fatness.",
+      "highlightedWord": "drop"
+    },
+    {
+      "reference": "Psalm 65:12",
+      "book": "Psalm",
+      "chapter": 65,
+      "verse": 12,
+      "hebrewText": "יִ֭רְעֲפוּ   נְא֣וֹת מִדְבָּ֑ר",
+      "kjvText": "They drop [upon] the pastures",
+      "highlightedWord": "They drop"
+    },
+    {
+      "reference": "Proverbs 3:20",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 20,
+      "hebrewText": "נִבְקָ֑עוּ וּ֝שְׁחָקִ֗ים  יִרְעֲפוּ־   טָֽל׃",
+      "kjvText": "and the clouds drop down the dew.",
+      "highlightedWord": "drop down"
+    },
+    {
+      "reference": "Isaiah 45:8",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 8,
+      "hebrewText": "הַרְעִ֤יפוּ   שָׁמַ֙יִם֙ מִמַּ֔עַל",
+      "kjvText": "Drop down, ye heavens, from above,",
+      "highlightedWord": "Drop down,"
+    }
+  ]
+}

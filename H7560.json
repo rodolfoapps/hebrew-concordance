@@ -1,0 +1,71 @@
+{
+  "number": "H7560",
+  "lemma": "רְשַׁם",
+  "translit": "resham",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Daniel 5:24",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 24,
+      "hebrewText": "וּכְתָבָ֥א דְנָ֖ה  רְשִֽׁים׃",
+      "kjvText": "and this writing was written.",
+      "highlightedWord": "was written."
+    },
+    {
+      "reference": "Daniel 5:25",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 25,
+      "hebrewText": "כְתָבָ֖א דִּ֣י  רְשִׁ֑ים   מְנֵ֥א מְנֵ֖א",
+      "kjvText": "[is] the writing that was written, MENE,",
+      "highlightedWord": "that was written,"
+    },
+    {
+      "reference": "Daniel 6:8",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "תְּקִ֥ים אֱסָרָ֖א  וְתִרְשֻׁ֣ם   כְּתָבָ֑א דִּ֣י",
+      "kjvText": "the decree, and sign the writing,",
+      "highlightedWord": "and sign"
+    },
+    {
+      "reference": "Daniel 6:9",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "מַלְכָּא֙ דָּֽרְיָ֔וֶשׁ  רְשַׁ֥ם   כְּתָבָ֖א וֶאֱסָרָֽא׃",
+      "kjvText": "Darius signed the writing",
+      "highlightedWord": "signed"
+    },
+    {
+      "reference": "Daniel 6:10",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "יְדַ֜ע דִּֽי־  רְשִׁ֤ים   כְּתָבָא֙ עַ֣ל",
+      "kjvText": "that the writing was signed, he went",
+      "highlightedWord": "was signed,"
+    },
+    {
+      "reference": "Daniel 6:12",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "הֲלָ֧א אֱסָ֣ר  רְשַׁ֗מְתָּ   דִּ֣י כָל־",
+      "kjvText": "Hast thou not signed a decree,",
+      "highlightedWord": "signed"
+    },
+    {
+      "reference": "Daniel 6:13",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "אֱסָרָ֖א דִּ֣י  רְשַׁ֑מְתָּ   וְזִמְנִ֤ין תְּלָתָה֙",
+      "kjvText": "nor the decree that thou hast signed, but maketh",
+      "highlightedWord": "that thou hast signed,"
+    }
+  ]
+}

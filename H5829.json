@@ -1,0 +1,44 @@
+{
+  "number": "H5829",
+  "lemma": "עֵ֫זֶר",
+  "translit": "Ezer",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 4:4",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "אֲבִ֣י גְדֹ֔ר  וְעֵ֖זֶר   אֲבִ֣י חוּשָׁ֑ה",
+      "kjvText": "of Gedor, and Ezer the father",
+      "highlightedWord": "and Ezer"
+    },
+    {
+      "reference": "1 Chronicles 12:10",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "עֵ֖זֶר   הָרֹ֑אשׁ עֹבַדְיָה֙",
+      "kjvText": "repaired Ezer the son",
+      "highlightedWord": "Ezer"
+    },
+    {
+      "reference": "Nehemiah 3:19",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "עַל־ יָד֜וֹ  עֵ֧זֶר   בֶּן־ יֵשׁ֛וּעַ",
+      "kjvText": "repaired Ezer the son",
+      "highlightedWord": "Ezer"
+    },
+    {
+      "reference": "Nehemiah 12:42",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 42,
+      "hebrewText": "וּמַלְכִּיָּ֖ה וְעֵילָ֣ם  וָעָ֑זֶר   וַיַּשְׁמִ֙יעוּ֙ הַמְשֹׁ֣רְרִ֔ים",
+      "kjvText": "and Elam, and Ezer. And the singers",
+      "highlightedWord": "and Ezer."
+    }
+  ]
+}

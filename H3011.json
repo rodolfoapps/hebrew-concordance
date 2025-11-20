@@ -1,0 +1,26 @@
+{
+  "number": "H3011",
+  "lemma": "יָגְבְּהָה",
+  "translit": "Yogbehah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 32:35",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 35,
+      "hebrewText": "וְאֶת־ יַעְזֵ֖ר  וְיָגְבֳּהָֽה׃",
+      "kjvText": "and Jaazer, and Jogbehah,",
+      "highlightedWord": "and Jogbehah,"
+    },
+    {
+      "reference": "Judges 8:11",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "מִקֶּ֥דֶם לְנֹ֖בַח  וְיָגְבֳּהָ֑ה   וַיַּךְ֙ אֶת־",
+      "kjvText": "of Nobah and Jogbehah, and smote",
+      "highlightedWord": "and Jogbehah,"
+    }
+  ]
+}

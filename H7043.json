@@ -1,0 +1,746 @@
+{
+  "number": "H7043",
+  "lemma": "קָלַל",
+  "translit": "qalal",
+  "totalOccurrences": 82,
+  "occurrences": [
+    {
+      "reference": "Genesis 8:8",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "מֵאִתּ֑וֹ לִרְאוֹת֙  הֲקַ֣לּוּ   הַמַּ֔יִם מֵעַ֖ל",
+      "kjvText": "if the waters were abated from off the face",
+      "highlightedWord": "were abated"
+    },
+    {
+      "reference": "Genesis 8:11",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "נֹ֔חַ כִּי־  קַ֥לּוּ   הַמַּ֖יִם מֵעַ֥ל",
+      "kjvText": "that the waters were abated from off the earth.",
+      "highlightedWord": "were abated"
+    },
+    {
+      "reference": "Genesis 8:21",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 21,
+      "hebrewText": "לֹֽא־ אֹ֠סִף  לְקַלֵּ֨ל   ע֤וֹד אֶת־",
+      "kjvText": "I will not again curse the ground",
+      "highlightedWord": "curse"
+    },
+    {
+      "reference": "Genesis 12:3",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "וַאֲבָֽרֲכָה֙ מְבָ֣רְכֶ֔יךָ  וּמְקַלֶּלְךָ֖   אָאֹ֑ר וְנִבְרְכ֣וּ",
+      "kjvText": "thee, and curse him that curseth thee: and in thee shall all families",
+      "highlightedWord": "him that curseth"
+    },
+    {
+      "reference": "Genesis 16:4",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "כִּ֣י הָרָ֔תָה  וַתֵּקַ֥ל   גְּבִרְתָּ֖הּ בְּעֵינֶֽיהָ׃",
+      "kjvText": "her mistress was despised in her eyes.",
+      "highlightedWord": "was despised"
+    },
+    {
+      "reference": "Genesis 16:5",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "כִּ֣י הָרָ֔תָה  וָאֵקַ֖ל   בְּעֵינֶ֑יהָ יִשְׁפֹּ֥ט",
+      "kjvText": "that she had conceived, I was despised in her eyes:",
+      "highlightedWord": "I was despised"
+    },
+    {
+      "reference": "Exodus 18:22",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 22,
+      "hebrewText": "יִשְׁפְּטוּ־ הֵ֑ם  וְהָקֵל֙   מֵֽעָלֶ֔יךָ וְנָשְׂא֖וּ",
+      "kjvText": "they shall judge: so shall it be easier for thyself, and they shall bear",
+      "highlightedWord": "so shall it be easier"
+    },
+    {
+      "reference": "Exodus 21:17",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 17,
+      "hebrewText": "וּמְקַלֵּ֥ל   אָבִ֛יו וְאִמּ֖וֹ",
+      "kjvText": "And he that curseth his father,",
+      "highlightedWord": "And he that curseth"
+    },
+    {
+      "reference": "Exodus 22:28",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 28,
+      "hebrewText": "אֱלֹהִ֖ים לֹ֣א  תְקַלֵּ֑ל   וְנָשִׂ֥יא בְעַמְּךָ֖",
+      "kjvText": "Thou shalt not revile the gods,",
+      "highlightedWord": "Thou shalt not revile"
+    },
+    {
+      "reference": "Leviticus 19:14",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 14,
+      "hebrewText": "לֹא־  תְקַלֵּ֣ל   חֵרֵ֔שׁ וְלִפְנֵ֣י",
+      "kjvText": "Thou shalt not curse the deaf, nor put",
+      "highlightedWord": "Thou shalt not curse"
+    },
+    {
+      "reference": "Leviticus 20:9",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 9,
+      "hebrewText": "אִ֗ישׁ אֲשֶׁ֨ר  יְקַלֵּ֧ל   אֶת־ אָבִ֛יו",
+      "kjvText": "one that curseth his father",
+      "highlightedWord": "that curseth"
+    },
+    {
+      "reference": "Leviticus 20:9",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 9,
+      "hebrewText": "אָבִ֧יו וְאִמּ֛וֹ  קִלֵּ֖ל   דָּמָ֥יו בּֽוֹ׃",
+      "kjvText": "put to death: he hath cursed his father",
+      "highlightedWord": "he hath cursed"
+    },
+    {
+      "reference": "Leviticus 24:11",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 11,
+      "hebrewText": "אֶת־ הַשֵּׁם֙  וַיְקַלֵּ֔ל   וַיָּבִ֥יאוּ אֹת֖וֹ",
+      "kjvText": "the name [of the LORD], and cursed. And they brought",
+      "highlightedWord": "[of the LORD], and cursed."
+    },
+    {
+      "reference": "Leviticus 24:14",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 14,
+      "hebrewText": "הוֹצֵ֣א אֶת־  הַֽמְקַלֵּ֗ל   אֶל־ מִחוּץ֙",
+      "kjvText": "Bring forth him that hath cursed without",
+      "highlightedWord": "him that hath cursed"
+    },
+    {
+      "reference": "Leviticus 24:15",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 15,
+      "hebrewText": "אִ֛ישׁ כִּֽי־  יְקַלֵּ֥ל   אֱלֹהָ֖יו וְנָשָׂ֥א",
+      "kjvText": "that they should bring forth him that had cursed out",
+      "highlightedWord": "him that had cursed"
+    },
+    {
+      "reference": "Leviticus 24:23",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 23,
+      "hebrewText": "וַיּוֹצִ֣יאוּ אֶת־  הַֽמְקַלֵּ֗ל   אֶל־ מִחוּץ֙",
+      "kjvText": "that they should bring forth him that had cursed out",
+      "highlightedWord": "him that had cursed"
+    },
+    {
+      "reference": "Deuteronomy 23:4",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 4,
+      "hebrewText": "אֲרַ֥ם נַהֲרַ֖יִם  לְקַֽלְלֶֽךָּ׃",
+      "kjvText": "of Mesopotamia, to curse thee.",
+      "highlightedWord": "to curse"
+    },
+    {
+      "reference": "Joshua 24:9",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 9,
+      "hebrewText": "בֶּן־ בְּע֖וֹר  לְקַלֵּ֥ל   אֶתְכֶֽם׃",
+      "kjvText": "the son of Beor to curse you:",
+      "highlightedWord": "to curse"
+    },
+    {
+      "reference": "Judges 9:27",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 27,
+      "hebrewText": "וַיֹּֽאכְלוּ֙ וַיִּשְׁתּ֔וּ  וַֽיְקַלְל֖וּ   אֶת־ אֲבִימֶֽלֶךְ׃",
+      "kjvText": "and drink, and cursed Abimelech.",
+      "highlightedWord": "and cursed"
+    },
+    {
+      "reference": "1 Samuel 2:30",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 30,
+      "hebrewText": "אֲכַבֵּ֖ד וּבֹזַ֥י  יֵקָֽלּוּ׃",
+      "kjvText": "and they that despise me shall be lightly esteemed.",
+      "highlightedWord": "me shall be lightly esteemed."
+    },
+    {
+      "reference": "1 Samuel 3:13",
+      "book": "1 Samuel",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "יָדַ֗ע כִּֽי־  מְקַֽלְלִ֤ים   לָהֶם֙ בָּנָ֔יו",
+      "kjvText": "because his sons made themselves vile, and he restrained",
+      "highlightedWord": "made themselves vile,"
+    },
+    {
+      "reference": "1 Samuel 6:5",
+      "book": "1 Samuel",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "כָּב֑וֹד אוּלַ֗י  יָקֵ֤ל   אֶת־ יָדוֹ֙",
+      "kjvText": "of Israel: peradventure he will lighten his hand",
+      "highlightedWord": "peradventure he will lighten"
+    },
+    {
+      "reference": "1 Samuel 17:43",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 43,
+      "hebrewText": "אֵלַ֖י בַּמַּקְל֑וֹת  וַיְקַלֵּ֧ל   הַפְּלִשְׁתִּ֛י אֶת־",
+      "kjvText": "And the Philistine cursed David",
+      "highlightedWord": "cursed"
+    },
+    {
+      "reference": "1 Samuel 18:23",
+      "book": "1 Samuel",
+      "chapter": 18,
+      "verse": 23,
+      "hebrewText": "וַיֹּ֣אמֶר דָּוִ֗ד  הַֽנְקַלָּ֤ה   בְעֵֽינֵיכֶם֙ הִתְחַתֵּ֣ן",
+      "kjvText": "Seemeth it to you [a] light [thing] to be a king's",
+      "highlightedWord": "it to you [a] light"
+    },
+    {
+      "reference": "2 Samuel 1:23",
+      "book": "2 Samuel",
+      "chapter": 1,
+      "verse": 23,
+      "hebrewText": "נִפְרָ֑דוּ מִנְּשָׁרִ֣ים  קַ֔לּוּ   מֵאֲרָי֖וֹת גָּבֵֽרוּ׃",
+      "kjvText": "they were not divided: they were swifter than eagles,",
+      "highlightedWord": "they were swifter"
+    },
+    {
+      "reference": "2 Samuel 6:22",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 22,
+      "hebrewText": "וּנְקַלֹּ֤תִי   עוֹד֙ מִזֹּ֔את",
+      "kjvText": "And I will yet be more vile than thus,",
+      "highlightedWord": "And I will yet be more vile"
+    },
+    {
+      "reference": "2 Samuel 16:5",
+      "book": "2 Samuel",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "יֹצֵ֥א יָצ֖וֹא  וּמְקַלֵּֽל׃",
+      "kjvText": "he came forth, and cursed still as he came.",
+      "highlightedWord": "and cursed"
+    },
+    {
+      "reference": "2 Samuel 16:7",
+      "book": "2 Samuel",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "אָמַ֥ר שִׁמְעִ֖י  בְּקַֽלְל֑וֹ   צֵ֥א צֵ֛א",
+      "kjvText": "Shimei when he cursed, Come out,",
+      "highlightedWord": "when he cursed,"
+    },
+    {
+      "reference": "2 Samuel 16:9",
+      "book": "2 Samuel",
+      "chapter": 16,
+      "verse": 9,
+      "hebrewText": "הַמֶּ֔לֶךְ לָ֣מָּה  יְקַלֵּ֞ל   הַכֶּ֤לֶב הַמֵּת֙",
+      "kjvText": "dog curse my lord",
+      "highlightedWord": "curse"
+    },
+    {
+      "reference": "2 Samuel 16:10",
+      "book": "2 Samuel",
+      "chapter": 16,
+      "verse": 10,
+      "hebrewText": "(כֹּ֣ה ק)  יְקַלֵּ֗ל   [וְכִי כ]",
+      "kjvText": "of Zeruiah? so let him curse, because the LORD",
+      "highlightedWord": "so let him curse,"
+    },
+    {
+      "reference": "2 Samuel 16:10",
+      "book": "2 Samuel",
+      "chapter": 16,
+      "verse": 10,
+      "hebrewText": "אָ֤מַר לוֹ֙  קַלֵּ֣ל   אֶת־ דָּוִ֔ד",
+      "kjvText": "hath said unto him, Curse David.",
+      "highlightedWord": "unto him, Curse"
+    },
+    {
+      "reference": "2 Samuel 16:11",
+      "book": "2 Samuel",
+      "chapter": 16,
+      "verse": 11,
+      "hebrewText": "הַנִּ֤חוּ לוֹ֙  וִֽיקַלֵּ֔ל   כִּ֥י אָֽמַר־",
+      "kjvText": "[do it]? let him alone, and let him curse; for the LORD",
+      "highlightedWord": "and let him curse;"
+    },
+    {
+      "reference": "2 Samuel 16:13",
+      "book": "2 Samuel",
+      "chapter": 16,
+      "verse": 13,
+      "hebrewText": "לְעֻמָּת֗וֹ הָלוֹךְ֙  וַיְקַלֵּ֔ל   וַיְסַקֵּ֤ל בָּֽאֲבָנִים֙",
+      "kjvText": "over against him, and cursed as he went,",
+      "highlightedWord": "him, and cursed"
+    },
+    {
+      "reference": "2 Samuel 19:21",
+      "book": "2 Samuel",
+      "chapter": 19,
+      "verse": 21,
+      "hebrewText": "שִׁמְעִ֑י כִּ֥י  קִלֵּ֖ל   אֶת־ מְשִׁ֥יחַ",
+      "kjvText": "be put to death for this, because he cursed the LORD'S",
+      "highlightedWord": "for this, because he cursed"
+    },
+    {
+      "reference": "2 Samuel 19:43",
+      "book": "2 Samuel",
+      "chapter": 19,
+      "verse": 43,
+      "hebrewText": "מִמְּךָ֒ וּמַדּ֙וּעַ֙  הֱקִלֹּתַ֔נִי   וְלֹא־ הָיָ֨ה",
+      "kjvText": "have also more [right] in David than ye: why then did ye despise us, that our advice",
+      "highlightedWord": "than ye: why then did ye despise"
+    },
+    {
+      "reference": "1 Kings 2:8",
+      "book": "1 Kings",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "מִבַּחֻרִים֒ וְה֤וּא  קִֽלְלַ֙נִי֙   קְלָלָ֣ה נִמְרֶ֔צֶת",
+      "kjvText": "of Bahurim, which cursed me with a grievous",
+      "highlightedWord": "which cursed"
+    },
+    {
+      "reference": "1 Kings 12:4",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "וְאַתָּ֡ה עַתָּ֣ה  הָקֵל֩   מֵעֲבֹדַ֨ת אָבִ֜יךָ",
+      "kjvText": "which he put upon us, lighter, and we will serve",
+      "highlightedWord": "upon us, lighter,"
+    },
+    {
+      "reference": "1 Kings 12:9",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "אֵלַי֙ לֵאמֹ֔ר  הָקֵל֙   מִן־ הָעֹ֔ל",
+      "kjvText": "did put upon us lighter?",
+      "highlightedWord": "upon us lighter?"
+    },
+    {
+      "reference": "1 Kings 12:10",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "עֻלֵּ֔נוּ וְאַתָּ֖ה  הָקֵ֣ל   מֵעָלֵ֑ינוּ כֹּ֚ה",
+      "kjvText": "heavy, but make thou [it] lighter unto us; thus shalt thou say",
+      "highlightedWord": "but make thou [it] lighter"
+    },
+    {
+      "reference": "1 Kings 16:31",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 31,
+      "hebrewText": "וַיְהִי֙  הֲנָקֵ֣ל   לֶכְתּ֔וֹ בְּחַטֹּ֖אות",
+      "kjvText": "And it came to pass, as if it had been a light thing for him to walk",
+      "highlightedWord": "And it came to pass, as if it had been a light thing"
+    },
+    {
+      "reference": "2 Kings 2:24",
+      "book": "2 Kings",
+      "chapter": 2,
+      "verse": 24,
+      "hebrewText": "אַֽחֲרָיו֙ וַיִּרְאֵ֔ם  וַֽיְקַלְלֵ֖ם   בְּשֵׁ֣ם יְהוָ֑ה",
+      "kjvText": "and looked on them, and cursed them in the name",
+      "highlightedWord": "on them, and cursed"
+    },
+    {
+      "reference": "2 Kings 3:18",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "וְנָקַ֥ל   זֹ֖את בְּעֵינֵ֣י",
+      "kjvText": "And this is [but] a light thing in the sight",
+      "highlightedWord": "And this is [but] a light thing"
+    },
+    {
+      "reference": "2 Kings 20:10",
+      "book": "2 Kings",
+      "chapter": 20,
+      "verse": 10,
+      "hebrewText": "וַיֹּ֙אמֶר֙ יְחִזְקִיָּ֔הוּ  נָקֵ֣ל   לַצֵּ֔ל לִנְט֖וֹת",
+      "kjvText": "answered, It is a light thing for the shadow",
+      "highlightedWord": "It is a light thing"
+    },
+    {
+      "reference": "2 Chronicles 10:4",
+      "book": "2 Chronicles",
+      "chapter": 10,
+      "verse": 4,
+      "hebrewText": "עֻלֵּ֑נוּ וְעַתָּ֡ה  הָקֵל֩   מֵעֲבֹדַ֨ת אָבִ֜יךָ",
+      "kjvText": "grievous: now therefore ease thou somewhat the grievous",
+      "highlightedWord": "now therefore ease"
+    },
+    {
+      "reference": "2 Chronicles 10:9",
+      "book": "2 Chronicles",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "אֵלַי֙ לֵאמֹ֔ר  הָקֵל֙   מִן־ הָעֹ֔ל",
+      "kjvText": "to me, saying, Ease somewhat the yoke",
+      "highlightedWord": "Ease"
+    },
+    {
+      "reference": "2 Chronicles 10:10",
+      "book": "2 Chronicles",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "עֻלֵּ֔נוּ וְאַתָּ֖ה  הָקֵ֣ל   מֵעָלֵ֑ינוּ כֹּ֚ה",
+      "kjvText": "heavy, but make thou [it] somewhat lighter for us; thus shalt thou say",
+      "highlightedWord": "but make thou [it] somewhat lighter"
+    },
+    {
+      "reference": "Nehemiah 13:2",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "אֶת־ בִּלְעָם֙  לְקַֽלְל֔וֹ   וַיַּהֲפֹ֧ךְ אֱלֹהֵ֛ינוּ",
+      "kjvText": "Balaam against them, that he should curse them: howbeit our God",
+      "highlightedWord": "against them, that he should curse"
+    },
+    {
+      "reference": "Nehemiah 13:25",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 25,
+      "hebrewText": "וָאָרִ֤יב עִמָּם֙  וָאֲקַֽלְלֵ֔ם   וָאַכֶּ֥ה מֵהֶ֛ם",
+      "kjvText": "And I contended with them, and cursed them, and smote",
+      "highlightedWord": "with them, and cursed"
+    },
+    {
+      "reference": "Job 3:1",
+      "book": "Job",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "אֶת־ פִּ֔יהוּ  וַיְקַלֵּ֖ל   אֶת־ יוֹמֽוֹ׃",
+      "kjvText": "Job his mouth, and cursed his day.",
+      "highlightedWord": "and cursed"
+    },
+    {
+      "reference": "Job 7:6",
+      "book": "Job",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "יָמַ֣י  קַ֭לּוּ   מִנִּי־ אָ֑רֶג",
+      "kjvText": "My days are swifter than a weaver's shuttle,",
+      "highlightedWord": "are swifter"
+    },
+    {
+      "reference": "Job 9:25",
+      "book": "Job",
+      "chapter": 9,
+      "verse": 25,
+      "hebrewText": "וְיָמַ֣י  קַ֭לּוּ   מִנִּי־ רָ֑ץ",
+      "kjvText": "Now my days are swifter than a post:",
+      "highlightedWord": "are swifter"
+    },
+    {
+      "reference": "Job 24:18",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 18,
+      "hebrewText": "פְּנֵי־ מַ֗יִם  תְּקֻלַּ֣ל   חֶלְקָתָ֣ם בָּאָ֑רֶץ",
+      "kjvText": "their portion is cursed in the earth:",
+      "highlightedWord": "is cursed"
+    },
+    {
+      "reference": "Job 40:4",
+      "book": "Job",
+      "chapter": 40,
+      "verse": 4,
+      "hebrewText": "הֵ֣ן  קַ֭לֹּתִי   מָ֣ה אֲשִׁיבֶ֑ךָּ",
+      "kjvText": "Behold, I am vile; what shall I answer",
+      "highlightedWord": "Behold, I am vile;"
+    },
+    {
+      "reference": "Psalm 37:22",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 22,
+      "hebrewText": "יִ֣ירְשׁוּ אָ֑רֶץ  וּ֝מְקֻלָּלָ֗יו   יִכָּרֵֽתוּ׃",
+      "kjvText": "the earth; and [they that be] cursed of him shall be cut off.",
+      "highlightedWord": "and [they that be] cursed"
+    },
+    {
+      "reference": "Psalm 62:4",
+      "book": "Psalm",
+      "chapter": 62,
+      "verse": 4,
+      "hebrewText": "יְבָרֵ֑כוּ וּ֝בְקִרְבָּ֗ם  יְקַלְלוּ־   סֶֽלָה׃",
+      "kjvText": "with their mouth, but they curse inwardly.",
+      "highlightedWord": "but they curse"
+    },
+    {
+      "reference": "Psalm 109:28",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 28,
+      "hebrewText": "יְקַֽלְלוּ־   הֵמָּה֮ וְאַתָּ֪ה",
+      "kjvText": "Let them curse, but bless",
+      "highlightedWord": "Let them curse,"
+    },
+    {
+      "reference": "Proverbs 14:6",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 6,
+      "hebrewText": "וְדַ֖עַת לְנָב֣וֹן  נָקָֽל׃",
+      "kjvText": "and [findeth it] not: but knowledge [is] easy unto him that understandeth.",
+      "highlightedWord": "[is] easy"
+    },
+    {
+      "reference": "Proverbs 20:20",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 20,
+      "hebrewText": "מְ֭קַלֵּל   אָבִ֣יו וְאִמּ֑וֹ",
+      "kjvText": "Whoso curseth his father",
+      "highlightedWord": "Whoso curseth"
+    },
+    {
+      "reference": "Proverbs 30:10",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 10,
+      "hebrewText": "ק) פֶּֽן־  יְקַלֶּלְךָ֥   וְאָשָֽׁמְתָּ׃",
+      "kjvText": "unto his master, lest he curse thee, and thou be found guilty.",
+      "highlightedWord": "lest he curse"
+    },
+    {
+      "reference": "Proverbs 30:11",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 11,
+      "hebrewText": "דּ֭וֹר אָבִ֣יו  יְקַלֵּ֑ל   וְאֶת־ אִ֝מּ֗וֹ",
+      "kjvText": "[There is] a generation [that] curseth their father,",
+      "highlightedWord": "[that] curseth"
+    },
+    {
+      "reference": "Ecclesiastes 7:21",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 21,
+      "hebrewText": "אֶֽת־ עַבְדְּךָ֖  מְקַלְלֶֽךָ׃",
+      "kjvText": "lest thou hear thy servant curse thee:",
+      "highlightedWord": "curse"
+    },
+    {
+      "reference": "Ecclesiastes 7:22",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 22,
+      "hebrewText": "(אַתָּ֖ה ק)  קִלַּ֥לְתָּ   אֲחֵרִֽים׃",
+      "kjvText": "knoweth that thou thyself likewise hast cursed others.",
+      "highlightedWord": "that thou thyself likewise hast cursed"
+    },
+    {
+      "reference": "Ecclesiastes 10:10",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "לֹא־ פָנִ֣ים  קִלְקַ֔ל   וַחֲיָלִ֖ים יְגַבֵּ֑ר",
+      "kjvText": "be blunt, and he do not whet the edge,",
+      "highlightedWord": "and he do not whet"
+    },
+    {
+      "reference": "Ecclesiastes 10:20",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 20,
+      "hebrewText": "מֶ֚לֶךְ אַל־  תְּקַלֵּ֔ל   וּבְחַדְרֵי֙ מִשְׁכָּ֣בְךָ֔",
+      "kjvText": "Curse not the king,",
+      "highlightedWord": "Curse"
+    },
+    {
+      "reference": "Ecclesiastes 10:20",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 20,
+      "hebrewText": "מִשְׁכָּ֣בְךָ֔ אַל־  תְּקַלֵּ֖ל   עָשִׁ֑יר כִּ֣י",
+      "kjvText": "no not in thy thought; and curse not the rich",
+      "highlightedWord": "and curse"
+    },
+    {
+      "reference": "Isaiah 8:21",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 21,
+      "hebrewText": "יִרְעַ֜ב וְהִתְקַצַּ֗ף  וְקִלֵּ֧ל   בְּמַלְכּ֛וֹ וּבֵאלֹהָ֖יו",
+      "kjvText": "they shall fret themselves, and curse their king",
+      "highlightedWord": "themselves, and curse"
+    },
+    {
+      "reference": "Isaiah 9:1",
+      "book": "Isaiah",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "כָּעֵ֣ת הָרִאשׁ֗וֹן  הֵקַ֞ל   אַ֤רְצָה זְבֻלוּן֙",
+      "kjvText": "at the first he lightly afflicted the land",
+      "highlightedWord": "he lightly afflicted"
+    },
+    {
+      "reference": "Isaiah 23:9",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 9,
+      "hebrewText": "כָּל־ צְבִ֔י  לְהָקֵ֖ל   כָּל־ נִכְבַּדֵּי־",
+      "kjvText": "of all glory, [and] to bring into contempt all the honourable",
+      "highlightedWord": "[and] to bring into contempt"
+    },
+    {
+      "reference": "Isaiah 30:16",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 16,
+      "hebrewText": "עַל־ כֵּ֖ן  יִקַּ֥לּוּ   רֹדְפֵיכֶֽם׃",
+      "kjvText": "therefore shall they that pursue you be swift.",
+      "highlightedWord": "you be swift."
+    },
+    {
+      "reference": "Isaiah 49:6",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 6,
+      "hebrewText": "וַיֹּ֗אמֶר  נָקֵ֨ל   מִֽהְיוֹתְךָ֥ לִי֙",
+      "kjvText": "And he said, It is a light thing that thou shouldest be my servant",
+      "highlightedWord": "It is a light thing"
+    },
+    {
+      "reference": "Isaiah 65:20",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 20,
+      "hebrewText": "מֵאָ֥ה שָׁנָ֖ה  יְקֻלָּֽל׃",
+      "kjvText": "years old shall be accursed.",
+      "highlightedWord": "shall be accursed."
+    },
+    {
+      "reference": "Jeremiah 4:13",
+      "book": "Jeremiah",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "וְכַסּוּפָה֙ מַרְכְּבוֹתָ֔יו  קַלּ֥וּ   מִנְּשָׁרִ֖ים סוּסָ֑יו",
+      "kjvText": "his horses are swifter than eagles.",
+      "highlightedWord": "are swifter"
+    },
+    {
+      "reference": "Jeremiah 4:24",
+      "book": "Jeremiah",
+      "chapter": 4,
+      "verse": 24,
+      "hebrewText": "וְכָל־ הַגְּבָע֖וֹת  הִתְקַלְקָֽלוּ׃",
+      "kjvText": "and all the hills moved lightly.",
+      "highlightedWord": "moved lightly."
+    },
+    {
+      "reference": "Jeremiah 6:14",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 14,
+      "hebrewText": "עַמִּי֙ עַל־  נְקַלָּ֔ה   לֵאמֹ֖ר שָׁל֣וֹם ׀",
+      "kjvText": "of my people slightly, saying,",
+      "highlightedWord": "slightly,"
+    },
+    {
+      "reference": "Jeremiah 8:11",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "עַמִּי֙ עַל־  נְקַלָּ֔ה   לֵאמֹ֖ר שָׁל֣וֹם ׀",
+      "kjvText": "of my people slightly, saying,",
+      "highlightedWord": "slightly,"
+    },
+    {
+      "reference": "Jeremiah 15:10",
+      "book": "Jeremiah",
+      "chapter": 15,
+      "verse": 10,
+      "hebrewText": "בִ֖י כֻּלֹּ֥ה  מְקַלְלַֽונִי׃   ס",
+      "kjvText": "nor men have lent to me on usury; [yet] every one of them doth curse me.",
+      "highlightedWord": "[yet] every one of them doth curse"
+    },
+    {
+      "reference": "Ezekiel 8:17",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "בֶן־ אָדָם֒  הֲנָקֵל֙   לְבֵ֣ית יְהוּדָ֔ה",
+      "kjvText": "of man? Is it a light thing to the house",
+      "highlightedWord": "Is it a light thing"
+    },
+    {
+      "reference": "Ezekiel 21:21",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 21,
+      "hebrewText": "לִקְסָם־ קָ֑סֶם  קִלְקַ֤ל   בַּֽחִצִּים֙ שָׁאַ֣ל",
+      "kjvText": "he made [his] arrows bright, he consulted",
+      "highlightedWord": "bright,"
+    },
+    {
+      "reference": "Ezekiel 22:7",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 7,
+      "hebrewText": "אָ֤ב וָאֵם֙  הֵקַ֣לּוּ   בָ֔ךְ לַגֵּ֛ר",
+      "kjvText": "In thee have they set light by father",
+      "highlightedWord": "In thee have they set light"
+    },
+    {
+      "reference": "Jonah 1:5",
+      "book": "Jonah",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "אֶל־ הַיָּ֔ם  לְהָקֵ֖ל   מֵֽעֲלֵיהֶ֑ם וְיוֹנָ֗ה",
+      "kjvText": "into the sea, to lighten [it] of them. But Jonah",
+      "highlightedWord": "to lighten"
+    },
+    {
+      "reference": "Nahum 1:14",
+      "book": "Nahum",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "קִבְרֶ֖ךָ כִּ֥י  קַלּֽוֹתָ׃   פ",
+      "kjvText": "thy grave; for thou art vile.",
+      "highlightedWord": "for thou art vile."
+    },
+    {
+      "reference": "Habakkuk 1:8",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "וְקַלּ֨וּ   מִנְּמֵרִ֜ים סוּסָ֗יו",
+      "kjvText": "Their horses also are swifter than the leopards,",
+      "highlightedWord": "also are swifter"
+    }
+  ]
+}

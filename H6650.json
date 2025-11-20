@@ -1,0 +1,26 @@
+{
+  "number": "H6650",
+  "lemma": "צְבֹעִים",
+  "translit": "Tseboim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 13:18",
+      "book": "1 Samuel",
+      "chapter": 13,
+      "verse": 18,
+      "hebrewText": "עַל־ גֵּ֥י  הַצְּבֹעִ֖ים   הַמִּדְבָּֽרָה׃ ס",
+      "kjvText": "to the valley of Zeboim toward the wilderness.",
+      "highlightedWord": "of Zeboim"
+    },
+    {
+      "reference": "Nehemiah 11:34",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 34,
+      "hebrewText": "חָדִ֥יד  צְבֹעִ֖ים   נְבַלָּֽט׃",
+      "kjvText": "Hadid, Zeboim, Neballat,",
+      "highlightedWord": "Zeboim,"
+    }
+  ]
+}

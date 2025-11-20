@@ -1,0 +1,35 @@
+{
+  "number": "H7948",
+  "lemma": "שְׁלַבִּים",
+  "translit": "shelabbim",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 7:28",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 28,
+      "hebrewText": "וּמִסְגְּרֹ֖ת בֵּ֥ין  הַשְׁלַבִּֽים׃",
+      "kjvText": "and the borders [were] between the ledges:",
+      "highlightedWord": "[were] between the ledges:"
+    },
+    {
+      "reference": "1 Kings 7:29",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 29,
+      "hebrewText": "אֲשֶׁ֣ר ׀ בֵּ֣ין  הַשְׁלַבִּ֗ים   אֲרָי֤וֹת ׀ בָּקָר֙",
+      "kjvText": "And on the borders that [were] between the ledges [were] lions,",
+      "highlightedWord": "that [were] between the ledges"
+    },
+    {
+      "reference": "1 Kings 7:29",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 29,
+      "hebrewText": "וּכְרוּבִ֔ים וְעַל־  הַשְׁלַבִּ֖ים   כֵּ֣ן מִמָּ֑עַל",
+      "kjvText": "and cherubims: and upon the ledges [there was] a base",
+      "highlightedWord": "and upon the ledges"
+    }
+  ]
+}

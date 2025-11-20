@@ -1,0 +1,35 @@
+{
+  "number": "H6497",
+  "lemma": "פְּקָעִים",
+  "translit": "peqaim",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 6:18",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 18,
+      "hebrewText": "פְּנִ֔ימָה מִקְלַ֣עַת  פְּקָעִ֔ים   וּפְטוּרֵ֖י צִצִּ֑ים",
+      "kjvText": "[was] carved with knops and open",
+      "highlightedWord": "with knops"
+    },
+    {
+      "reference": "1 Kings 7:24",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 24,
+      "hebrewText": "וּפְקָעִים֩   מִתַּ֨חַת לִשְׂפָת֤וֹ ׀",
+      "kjvText": "of it round about [there were] knops compassing",
+      "highlightedWord": "[there were] knops"
+    },
+    {
+      "reference": "1 Kings 7:24",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 24,
+      "hebrewText": "שְׁנֵ֤י טוּרִים֙  הַפְּקָעִ֔ים   יְצֻקִ֖ים בִּיצֻקָתֽוֹ׃",
+      "kjvText": "round about: the knops [were] cast",
+      "highlightedWord": "the knops"
+    }
+  ]
+}

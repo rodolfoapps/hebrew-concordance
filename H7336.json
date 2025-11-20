@@ -1,0 +1,62 @@
+{
+  "number": "H7336",
+  "lemma": "רָזַן",
+  "translit": "razan",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Judges 5:3",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "מְלָכִ֔ים הַאֲזִ֖ינוּ  רֹֽזְנִ֑ים   אָֽנֹכִ֗י לַֽיהוָה֙",
+      "kjvText": "give ear, O ye princes; I, [even] I, will sing",
+      "highlightedWord": "O ye princes;"
+    },
+    {
+      "reference": "Psalm 2:2",
+      "book": "Psalm",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "מַלְכֵי־ אֶ֗רֶץ  וְרוֹזְנִ֥ים   נֽוֹסְדוּ־ יָ֑חַד",
+      "kjvText": "set themselves, and the rulers take counsel",
+      "highlightedWord": "themselves, and the rulers"
+    },
+    {
+      "reference": "Proverbs 8:15",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "מְלָכִ֣ים יִמְלֹ֑כוּ  וְ֝רוֹזְנִ֗ים   יְחֹ֣קְקוּ צֶֽדֶק׃",
+      "kjvText": "reign, and princes decree",
+      "highlightedWord": "and princes"
+    },
+    {
+      "reference": "Proverbs 31:4",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 4,
+      "hebrewText": "שְׁתוֹ־ יָ֑יִן  וּ֝לְרוֹזְנִ֗ים   [אֹו כ]",
+      "kjvText": "wine; nor for princes strong drink:",
+      "highlightedWord": "princes"
+    },
+    {
+      "reference": "Isaiah 40:23",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 23,
+      "hebrewText": "הַנּוֹתֵ֥ן  רוֹזְנִ֖ים   לְאָ֑יִן שֹׁ֥פְטֵי",
+      "kjvText": "That bringeth the princes to nothing; he maketh",
+      "highlightedWord": "the princes"
+    },
+    {
+      "reference": "Habakkuk 1:10",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "בַּמְּלָכִ֣ים יִתְקַלָּ֔ס  וְרֹזְנִ֖ים   מִשְׂחָ֣ק ל֑וֹ",
+      "kjvText": "at the kings, and the princes shall be a scorn",
+      "highlightedWord": "and the princes"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H7384",
+  "lemma": "רִיפַת",
+  "translit": "Riphath or Diphath",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:3",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "גֹּ֑מֶר אַשְׁכֲּנַ֥ז  וְרִיפַ֖ת   וְתֹגַרְמָֽה׃",
+      "kjvText": "Ashkenaz, and Riphath, and Togarmah.",
+      "highlightedWord": "and Riphath,"
+    },
+    {
+      "reference": "1 Chronicles 1:6",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "גֹּ֑מֶר אַשְׁכֲּנַ֥ז  וְדִיפַ֖ת   וְתוֹגַרְמָֽה׃",
+      "kjvText": "Ashchenaz, and Riphath, and Togarmah.",
+      "highlightedWord": "and Riphath,"
+    }
+  ]
+}

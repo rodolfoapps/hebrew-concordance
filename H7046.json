@@ -1,0 +1,44 @@
+{
+  "number": "H7046",
+  "lemma": "קָלַס",
+  "translit": "qalas",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "2 Kings 2:23",
+      "book": "2 Kings",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "מִן־ הָעִ֔יר  וַיִּתְקַלְּסוּ־   בוֹ֙ וַיֹּ֣אמְרוּ",
+      "kjvText": "out of the city, and mocked him, and said",
+      "highlightedWord": "and mocked"
+    },
+    {
+      "reference": "Ezekiel 16:31",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 31,
+      "hebrewText": "ק) כַּזּוֹנָ֖ה  לְקַלֵּ֥ס   אֶתְנָֽן׃",
+      "kjvText": "and hast not been as an harlot, in that thou scornest hire;",
+      "highlightedWord": "in that thou scornest"
+    },
+    {
+      "reference": "Ezekiel 22:5",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "וְהָרְחֹק֥וֹת מִמֵּ֖ךְ  יִתְקַלְּסוּ־   בָ֑ךְ טְמֵאַ֣ת",
+      "kjvText": "and [those that be] far from thee, shall mock thee, [which art] infamous",
+      "highlightedWord": "from thee, shall mock"
+    },
+    {
+      "reference": "Habakkuk 1:10",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "וְהוּא֙ בַּמְּלָכִ֣ים  יִתְקַלָּ֔ס   וְרֹזְנִ֖ים מִשְׂחָ֣ק",
+      "kjvText": "And they shall scoff at the kings,",
+      "highlightedWord": "And they shall scoff"
+    }
+  ]
+}

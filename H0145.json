@@ -1,0 +1,26 @@
+{
+  "number": "H0145",
+  "lemma": "אֶ֫דֶר",
+  "translit": "eder",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Micah 2:8",
+      "book": "Micah",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "מִמּ֣וּל שַׂלְמָ֔ה  אֶ֖דֶר   תַּפְשִׁט֑וּן מֵעֹבְרִ֣ים",
+      "kjvText": "ye pull off the robe with",
+      "highlightedWord": "the robe"
+    },
+    {
+      "reference": "Zechariah 11:13",
+      "book": "Zechariah",
+      "chapter": 11,
+      "verse": 13,
+      "hebrewText": "אֶל־ הַיּוֹצֵ֔ר  אֶ֣דֶר   הַיְקָ֔ר אֲשֶׁ֥ר",
+      "kjvText": "it unto the potter: a goodly price",
+      "highlightedWord": "a goodly"
+    }
+  ]
+}

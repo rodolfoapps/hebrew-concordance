@@ -1,0 +1,26 @@
+{
+  "number": "H6560",
+  "lemma": "פֶּ֫רֶץ",
+  "translit": "Perets Uzzah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 6:8",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "הַהוּא֙ פֶּ֣רֶץ  עֻזָּ֔ה   עַ֖ד הַיּ֥וֹם",
+      "kjvText": "the name of the place Perezuzzah to this day.",
+      "highlightedWord": "Perezuzzah"
+    },
+    {
+      "reference": "1 Chronicles 13:11",
+      "book": "1 Chronicles",
+      "chapter": 13,
+      "verse": 11,
+      "hebrewText": "הַהוּא֙ פֶּ֣רֶץ  עֻזָּ֔א   עַ֖ד הַיּ֥וֹם",
+      "kjvText": "is called Perezuzza to this day.",
+      "highlightedWord": "Perezuzza"
+    }
+  ]
+}

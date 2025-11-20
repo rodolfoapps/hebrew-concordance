@@ -1,0 +1,1484 @@
+{
+  "number": "H1875",
+  "lemma": "דָּרַשׁ",
+  "translit": "darash",
+  "totalOccurrences": 164,
+  "occurrences": [
+    {
+      "reference": "Genesis 9:5",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "דִּמְכֶ֤ם לְנַפְשֹֽׁתֵיכֶם֙  אֶדְרֹ֔שׁ   מִיַּ֥ד כָּל־",
+      "kjvText": "of your lives will I require; at the hand",
+      "highlightedWord": "will I require;"
+    },
+    {
+      "reference": "Genesis 9:5",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "כָּל־ חַיָּ֖ה  אֶדְרְשֶׁ֑נּוּ   וּמִיַּ֣ד הָֽאָדָ֗ם",
+      "kjvText": "of every beast will I require it, and at the hand",
+      "highlightedWord": "will I require it,"
+    },
+    {
+      "reference": "Genesis 9:5",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "אִ֣ישׁ אָחִ֔יו  אֶדְרֹ֖שׁ   אֶת־ נֶ֥פֶשׁ",
+      "kjvText": "brother will I require the life",
+      "highlightedWord": "will I require"
+    },
+    {
+      "reference": "Genesis 25:22",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 22,
+      "hebrewText": "אָנֹ֑כִי וַתֵּ֖לֶךְ  לִדְרֹ֥שׁ   אֶת־ יְהוָֽה׃",
+      "kjvText": "And she went to enquire of the LORD.",
+      "highlightedWord": "to enquire"
+    },
+    {
+      "reference": "Genesis 42:22",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 22,
+      "hebrewText": "דָּמ֖וֹ הִנֵּ֥ה  נִדְרָֽשׁ׃",
+      "kjvText": "therefore, behold, also his blood is required.",
+      "highlightedWord": "is required."
+    },
+    {
+      "reference": "Exodus 18:15",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 15,
+      "hebrewText": "אֵלַ֛י הָעָ֖ם  לִדְרֹ֥שׁ   אֱלֹהִֽים׃",
+      "kjvText": "come unto me to enquire of God:",
+      "highlightedWord": "unto me to enquire"
+    },
+    {
+      "reference": "Leviticus 10:16",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "שְׂעִ֣יר הַֽחַטָּ֗את  דָּרֹ֥שׁ   דָּרַ֛שׁ מֹשֶׁ֖ה",
+      "kjvText": "And Moses diligently sought the goat",
+      "highlightedWord": "diligently"
+    },
+    {
+      "reference": "Leviticus 10:16",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "הַֽחַטָּ֗את דָּרֹ֥שׁ  דָּרַ֛שׁ   מֹשֶׁ֖ה וְהִנֵּ֣ה",
+      "kjvText": "diligently sought the goat",
+      "highlightedWord": "sought"
+    },
+    {
+      "reference": "Deuteronomy 4:29",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 29,
+      "hebrewText": "וּמָצָ֑אתָ כִּ֣י  תִדְרְשֶׁ֔נּוּ   בְּכָל־ לְבָבְךָ֖",
+      "kjvText": "thou shalt find [him], if thou seek him with all thy heart",
+      "highlightedWord": "[him], if thou seek"
+    },
+    {
+      "reference": "Deuteronomy 11:12",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 12,
+      "hebrewText": "יְהוָ֥ה אֱלֹהֶ֖יךָ  דֹּרֵ֣שׁ   אֹתָ֑הּ תָּמִ֗יד",
+      "kjvText": "thy God careth for: the eyes",
+      "highlightedWord": "careth for:"
+    },
+    {
+      "reference": "Deuteronomy 12:5",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "שָׁ֑ם לְשִׁכְנ֥וֹ  תִדְרְשׁ֖וּ   וּבָ֥אתָ שָֽׁמָּה׃",
+      "kjvText": "there, [even] unto his habitation shall ye seek, and thither thou shalt come:",
+      "highlightedWord": "shall ye seek,"
+    },
+    {
+      "reference": "Deuteronomy 12:30",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 30,
+      "hebrewText": "מִפָּנֶ֑יךָ וּפֶן־  תִּדְרֹ֨שׁ   לֵֽאלֹהֵיהֶ֜ם לֵאמֹ֨ר",
+      "kjvText": "from before thee; and that thou enquire not after their gods,",
+      "highlightedWord": "thee; and that thou enquire"
+    },
+    {
+      "reference": "Deuteronomy 13:14",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 14,
+      "hebrewText": "וְדָרַשְׁתָּ֧   וְחָקַרְתָּ֧ וְשָׁאַלְתָּ֖",
+      "kjvText": "Then shalt thou enquire, and make search,",
+      "highlightedWord": "Then shalt thou enquire,"
+    },
+    {
+      "reference": "Deuteronomy 17:4",
+      "book": "Deuteronomy",
+      "chapter": 17,
+      "verse": 4,
+      "hebrewText": "לְךָ֖ וְשָׁמָ֑עְתָּ  וְדָרַשְׁתָּ֣   הֵיטֵ֔ב וְהִנֵּ֤ה",
+      "kjvText": "thee, and thou hast heard [of it], and enquired diligently,",
+      "highlightedWord": "[of it], and enquired"
+    },
+    {
+      "reference": "Deuteronomy 17:9",
+      "book": "Deuteronomy",
+      "chapter": 17,
+      "verse": 9,
+      "hebrewText": "בַּיָּמִ֣ים הָהֵ֑ם  וְדָרַשְׁתָּ֙   וְהִגִּ֣ידוּ לְךָ֔",
+      "kjvText": "that shall be in those days, and enquire; and they shall shew",
+      "highlightedWord": "and enquire;"
+    },
+    {
+      "reference": "Deuteronomy 18:11",
+      "book": "Deuteronomy",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "אוֹב֙ וְיִדְּעֹנִ֔י  וְדֹרֵ֖שׁ   אֶל־ הַמֵּתִֽים׃",
+      "kjvText": "or a wizard, or a necromancer.",
+      "highlightedWord": "or a necromancer."
+    },
+    {
+      "reference": "Deuteronomy 18:19",
+      "book": "Deuteronomy",
+      "chapter": 18,
+      "verse": 19,
+      "hebrewText": "בִּשְׁמִ֑י אָנֹכִ֖י  אֶדְרֹ֥שׁ   מֵעִמּֽוֹ׃",
+      "kjvText": "in my name, I will require [it] of him.",
+      "highlightedWord": "I will require"
+    },
+    {
+      "reference": "Deuteronomy 19:18",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 18,
+      "hebrewText": "וְדָרְשׁ֥וּ   הַשֹּׁפְטִ֖ים הֵיטֵ֑ב",
+      "kjvText": "shall make diligent inquisition: and, behold, [if] the witness",
+      "highlightedWord": "inquisition:"
+    },
+    {
+      "reference": "Deuteronomy 22:2",
+      "book": "Deuteronomy",
+      "chapter": 22,
+      "verse": 2,
+      "hebrewText": "עִמְּךָ֗ עַ֣ד  דְּרֹ֤שׁ   אָחִ֙יךָ֙ אֹת֔וֹ",
+      "kjvText": "and it shall be with thee until thy brother seek after it, and thou shalt restore it to him again.",
+      "highlightedWord": "seek"
+    },
+    {
+      "reference": "Deuteronomy 23:6",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 6,
+      "hebrewText": "לֹא־  תִדְרֹ֥שׁ   שְׁלֹמָ֖ם וְטֹבָתָ֑ם",
+      "kjvText": "Thou shalt not seek their peace",
+      "highlightedWord": "Thou shalt not seek"
+    },
+    {
+      "reference": "Deuteronomy 23:21",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 21,
+      "hebrewText": "לְשַׁלְּמ֑וֹ כִּֽי־  דָּרֹ֨שׁ   יִדְרְשֶׁ֜נּוּ יְהוָ֤ה",
+      "kjvText": "thy God will surely require",
+      "highlightedWord": "will surely"
+    },
+    {
+      "reference": "Deuteronomy 23:21",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 21,
+      "hebrewText": "כִּֽי־ דָּרֹ֨שׁ  יִדְרְשֶׁ֜נּוּ   יְהוָ֤ה אֱלֹהֶ֙יךָ֙",
+      "kjvText": "will surely require it of thee; and it would be sin",
+      "highlightedWord": "require"
+    },
+    {
+      "reference": "Judges 6:29",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 29,
+      "hebrewText": "הַדָּבָ֣ר הַזֶּ֑ה  וַֽיִּדְרְשׁוּ֙   וַיְבַקְשׁ֔וּ וַיֹּ֣אמְר֔וּ",
+      "kjvText": "this thing? And when they enquired and asked,",
+      "highlightedWord": "And when they enquired"
+    },
+    {
+      "reference": "1 Samuel 9:9",
+      "book": "1 Samuel",
+      "chapter": 9,
+      "verse": 9,
+      "hebrewText": "הָאִישׁ֙ בְּלֶכְתּוֹ֙  לִדְר֣וֹשׁ   אֱלֹהִ֔ים לְכ֥וּ",
+      "kjvText": "went to enquire of God,",
+      "highlightedWord": "to enquire"
+    },
+    {
+      "reference": "1 Samuel 28:7",
+      "book": "1 Samuel",
+      "chapter": 28,
+      "verse": 7,
+      "hebrewText": "וְאֵלְכָ֥ה אֵלֶ֖יהָ  וְאֶדְרְשָׁה־   בָּ֑הּ וַיֹּאמְר֤וּ",
+      "kjvText": "that I may go to her, and enquire of her. And his servants",
+      "highlightedWord": "to her, and enquire"
+    },
+    {
+      "reference": "2 Samuel 11:3",
+      "book": "2 Samuel",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "וַיִּשְׁלַ֣ח דָּוִ֔ד  וַיִּדְרֹ֖שׁ   לָֽאִשָּׁ֑ה וַיֹּ֗אמֶר",
+      "kjvText": "sent and enquired after the woman.",
+      "highlightedWord": "and enquired"
+    },
+    {
+      "reference": "1 Kings 14:5",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 5,
+      "hebrewText": "יָרָבְעָ֡ם בָּאָ֣ה  לִדְרֹשׁ֩   דָּבָ֨ר מֵעִמְּךָ֤",
+      "kjvText": "cometh to ask a thing",
+      "highlightedWord": "to ask"
+    },
+    {
+      "reference": "1 Kings 22:5",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "מֶ֣לֶךְ יִשְׂרָאֵ֑ל  דְּרָשׁ־   נָ֥א כַיּ֖וֹם",
+      "kjvText": "of Israel, Enquire, I pray thee, at the word",
+      "highlightedWord": "Enquire,"
+    },
+    {
+      "reference": "1 Kings 22:7",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 7,
+      "hebrewText": "לַיהוָ֖ה ע֑וֹד  וְנִדְרְשָׁ֖ה   מֵאוֹתֽוֹ׃",
+      "kjvText": "besides, that we might enquire of him?",
+      "highlightedWord": "that we might enquire"
+    },
+    {
+      "reference": "1 Kings 22:8",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 8,
+      "hebrewText": "אִישׁ־ אֶחָ֡ד  לִדְרֹשׁ֩   אֶת־ יְהוָ֨ה",
+      "kjvText": "of Imlah, by whom we may enquire of the LORD:",
+      "highlightedWord": "by whom we may enquire"
+    },
+    {
+      "reference": "2 Kings 1:2",
+      "book": "2 Kings",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "אֲלֵהֶם֙ לְכ֣וּ  דִרְשׁ֗וּ   בְּבַ֤עַל זְבוּב֙",
+      "kjvText": "unto them, Go, enquire of Baalzebub",
+      "highlightedWord": "enquire"
+    },
+    {
+      "reference": "2 Kings 1:3",
+      "book": "2 Kings",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "אַתֶּם֙ הֹֽלְכִ֔ים  לִדְרֹ֕שׁ   בְּבַ֥עַל זְב֖וּב",
+      "kjvText": "[that] ye go to enquire of Baalzebub",
+      "highlightedWord": "to enquire"
+    },
+    {
+      "reference": "2 Kings 1:6",
+      "book": "2 Kings",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "אַתָּ֣ה שֹׁלֵ֔חַ  לִדְרֹ֕שׁ   בְּבַ֥עַל זְב֖וּב",
+      "kjvText": "[that] thou sendest to enquire of Baalzebub",
+      "highlightedWord": "to enquire"
+    },
+    {
+      "reference": "2 Kings 1:16",
+      "book": "2 Kings",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "שָׁלַ֣חְתָּ מַלְאָכִים֮  לִדְרֹשׁ֮   בְּבַ֣עַל זְבוּב֮",
+      "kjvText": "messengers to enquire of Baalzebub",
+      "highlightedWord": "to enquire"
+    },
+    {
+      "reference": "2 Kings 1:16",
+      "book": "2 Kings",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "אֱלֹהִים֙ בְּיִשְׂרָאֵ֔ל  לִדְרֹ֖שׁ   בִּדְבָר֑וֹ לָ֠כֵן",
+      "kjvText": "in Israel to enquire of his word?",
+      "highlightedWord": "to enquire"
+    },
+    {
+      "reference": "2 Kings 3:11",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "נָבִיא֙ לַֽיהוָ֔ה  וְנִדְרְשָׁ֥ה   אֶת־ יְהוָ֖ה",
+      "kjvText": "of the LORD, that we may enquire of the LORD",
+      "highlightedWord": "that we may enquire"
+    },
+    {
+      "reference": "2 Kings 8:8",
+      "book": "2 Kings",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "אִ֣ישׁ הָאֱלֹהִ֑ים  וְדָרַשְׁתָּ֨   אֶת־ יְהוָ֤ה",
+      "kjvText": "of God, and enquire of the LORD",
+      "highlightedWord": "and enquire"
+    },
+    {
+      "reference": "2 Kings 22:13",
+      "book": "2 Kings",
+      "chapter": 22,
+      "verse": 13,
+      "hebrewText": "לְכוּ֩  דִרְשׁ֨וּ   אֶת־ יְהוָ֜ה",
+      "kjvText": "Go ye, enquire of the LORD",
+      "highlightedWord": "ye, enquire"
+    },
+    {
+      "reference": "2 Kings 22:18",
+      "book": "2 Kings",
+      "chapter": 22,
+      "verse": 18,
+      "hebrewText": "הַשֹּׁלֵ֤חַ אֶתְכֶם֙  לִדְרֹ֣שׁ   אֶת־ יְהוָ֔ה",
+      "kjvText": "which sent you to enquire of the LORD,",
+      "highlightedWord": "you to enquire"
+    },
+    {
+      "reference": "1 Chronicles 10:13",
+      "book": "1 Chronicles",
+      "chapter": 10,
+      "verse": 13,
+      "hebrewText": "לִשְׁא֥וֹל בָּא֖וֹב  לִדְרֽוֹשׁ׃",
+      "kjvText": "[counsel] of [one that had] a familiar spirit, to enquire [of it];",
+      "highlightedWord": "to enquire"
+    },
+    {
+      "reference": "1 Chronicles 10:14",
+      "book": "1 Chronicles",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "וְלֹֽא־  דָרַ֥שׁ   בַּֽיהוָ֖ה וַיְמִיתֵ֑הוּ",
+      "kjvText": "And enquired not of the LORD:",
+      "highlightedWord": "And enquired"
+    },
+    {
+      "reference": "1 Chronicles 13:3",
+      "book": "1 Chronicles",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "כִּי־ לֹ֥א  דְרַשְׁנֻ֖הוּ   בִּימֵ֥י שָׁאֽוּל׃",
+      "kjvText": "of our God to us: for we enquired not at it in the days",
+      "highlightedWord": "to us: for we enquired"
+    },
+    {
+      "reference": "1 Chronicles 15:13",
+      "book": "1 Chronicles",
+      "chapter": 15,
+      "verse": 13,
+      "hebrewText": "כִּי־ לֹ֥א  דְרַשְׁנֻ֖הוּ   כַּמִּשְׁפָּֽט׃",
+      "kjvText": "made a breach upon us, for that we sought him not after the due order.",
+      "highlightedWord": "upon us, for that we sought"
+    },
+    {
+      "reference": "1 Chronicles 16:11",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 11,
+      "hebrewText": "דִּרְשׁ֤וּ   יְהוָה֙ וְעֻזּ֔וֹ",
+      "kjvText": "Seek the LORD and his strength,",
+      "highlightedWord": "Seek"
+    },
+    {
+      "reference": "1 Chronicles 21:30",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 30,
+      "hebrewText": "לָלֶ֥כֶת לְפָנָ֖יו  לִדְרֹ֣שׁ   אֱלֹהִ֑ים כִּ֣י",
+      "kjvText": "before it to enquire of God:",
+      "highlightedWord": "it to enquire"
+    },
+    {
+      "reference": "1 Chronicles 22:19",
+      "book": "1 Chronicles",
+      "chapter": 22,
+      "verse": 19,
+      "hebrewText": "לְבַבְכֶם֙ וְנַפְשְׁכֶ֔ם  לִדְר֖וֹשׁ   לַיהוָ֣ה אֱלֹהֵיכֶ֑ם",
+      "kjvText": "and your soul to seek the LORD",
+      "highlightedWord": "to seek"
+    },
+    {
+      "reference": "1 Chronicles 26:31",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 31,
+      "hebrewText": "לְמַלְכ֤וּת דָּוִיד֙  נִדְרָ֔שׁוּ   וַיִּמָּצֵ֥א בָהֶ֛ם",
+      "kjvText": "of David they were sought for, and there were found",
+      "highlightedWord": "they were sought"
+    },
+    {
+      "reference": "1 Chronicles 28:8",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 8,
+      "hebrewText": "אֱלֹהֵ֔ינוּ שִׁמְר֣וּ  וְדִרְשׁ֔וּ   כָּל־ מִצְוֹ֖ת",
+      "kjvText": "keep and seek for all the commandments",
+      "highlightedWord": "and seek"
+    },
+    {
+      "reference": "1 Chronicles 28:9",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 9,
+      "hebrewText": "כָל־ לְבָבוֹת֙  דּוֹרֵ֣שׁ   יְהוָ֔ה וְכָל־",
+      "kjvText": "for the LORD searcheth all hearts,",
+      "highlightedWord": "searcheth"
+    },
+    {
+      "reference": "1 Chronicles 28:9",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 9,
+      "hebrewText": "מֵבִ֑ין אִֽם־  תִּדְרְשֶׁ֙נּוּ֙   יִמָּ֣צֵא לָ֔ךְ",
+      "kjvText": "of the thoughts: if thou seek him, he will be found",
+      "highlightedWord": "if thou seek"
+    },
+    {
+      "reference": "2 Chronicles 1:5",
+      "book": "2 Chronicles",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "מִשְׁכַּ֣ן יְהוָ֑ה  וַיִּדְרְשֵׁ֥הוּ   שְׁלֹמֹ֖ה וְהַקָּהָֽל׃",
+      "kjvText": "and the congregation sought unto it.",
+      "highlightedWord": "sought"
+    },
+    {
+      "reference": "2 Chronicles 12:14",
+      "book": "2 Chronicles",
+      "chapter": 12,
+      "verse": 14,
+      "hebrewText": "הֵכִין֙ לִבּ֔וֹ  לִדְר֖וֹשׁ   אֶת־ יְהוָֽה׃",
+      "kjvText": "not his heart to seek the LORD.",
+      "highlightedWord": "to seek"
+    },
+    {
+      "reference": "2 Chronicles 14:4",
+      "book": "2 Chronicles",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "וַיֹּ֙אמֶר֙ לִֽיהוּדָ֔ה  לִדְר֕וֹשׁ   אֶת־ יְהוָ֖ה",
+      "kjvText": "Judah to seek the LORD",
+      "highlightedWord": "to seek"
+    },
+    {
+      "reference": "2 Chronicles 14:7",
+      "book": "2 Chronicles",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "לְפָנֵ֗ינוּ כִּ֤י  דָרַ֙שְׁנוּ֙   אֶת־ יְהוָ֣ה",
+      "kjvText": "[is] yet before us; because we have sought the LORD",
+      "highlightedWord": "us; because we have sought"
+    },
+    {
+      "reference": "2 Chronicles 14:7",
+      "book": "2 Chronicles",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "יְהוָ֣ה אֱלֹהֵ֔ינוּ  דָּרַ֕שְׁנוּ   וַיָּ֥נַֽח לָ֖נוּ",
+      "kjvText": "our God, we have sought [him], and he hath given us rest",
+      "highlightedWord": "we have sought"
+    },
+    {
+      "reference": "2 Chronicles 15:2",
+      "book": "2 Chronicles",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "עִמּ֔וֹ וְאִֽם־  תִּדְרְשֻׁ֙הוּ֙   יִמָּצֵ֣א לָכֶ֔ם",
+      "kjvText": "The LORD [is] with you, while ye be with him; and if ye seek him, he will be found",
+      "highlightedWord": "[is] with you, while ye be with him; and if ye seek"
+    },
+    {
+      "reference": "2 Chronicles 15:12",
+      "book": "2 Chronicles",
+      "chapter": 15,
+      "verse": 12,
+      "hebrewText": "וַיָּבֹ֣אוּ בַבְּרִ֔ית  לִדְר֕וֹשׁ   אֶת־ יְהוָ֖ה",
+      "kjvText": "into a covenant to seek the LORD",
+      "highlightedWord": "to seek"
+    },
+    {
+      "reference": "2 Chronicles 15:13",
+      "book": "2 Chronicles",
+      "chapter": 15,
+      "verse": 13,
+      "hebrewText": "אֲשֶׁ֧ר לֹֽא־  יִדְרֹ֛שׁ   לַיהוָ֥ה אֱלֹהֵֽי־",
+      "kjvText": "That whosoever would not seek the LORD",
+      "highlightedWord": "That whosoever would not seek"
+    },
+    {
+      "reference": "2 Chronicles 16:12",
+      "book": "2 Chronicles",
+      "chapter": 16,
+      "verse": 12,
+      "hebrewText": "בְּחָלְיוֹ֙ לֹא־  דָרַ֣שׁ   אֶת־ יְהוָ֔ה",
+      "kjvText": "[great]: yet in his disease he sought not to the LORD,",
+      "highlightedWord": "he sought"
+    },
+    {
+      "reference": "2 Chronicles 17:3",
+      "book": "2 Chronicles",
+      "chapter": 17,
+      "verse": 3,
+      "hebrewText": "הָרִ֣אשֹׁנִ֔ים וְלֹ֥א  דָרַ֖שׁ   לַבְּעָלִֽים׃",
+      "kjvText": "David, and sought not unto Baalim;",
+      "highlightedWord": "and sought"
+    },
+    {
+      "reference": "2 Chronicles 17:4",
+      "book": "2 Chronicles",
+      "chapter": 17,
+      "verse": 4,
+      "hebrewText": "לֵֽאלֹהֵ֤י אָבִיו֙  דָּרָ֔שׁ   וּבְמִצְוֹתָ֖יו הָלָ֑ךְ",
+      "kjvText": "But sought to the [LORD] God",
+      "highlightedWord": "But sought"
+    },
+    {
+      "reference": "2 Chronicles 18:4",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 4,
+      "hebrewText": "מֶ֣לֶךְ יִשְׂרָאֵ֑ל  דְּרָשׁ־   נָ֥א כַיּ֖וֹם",
+      "kjvText": "of Israel, Enquire, I pray thee, at the word",
+      "highlightedWord": "Enquire,"
+    },
+    {
+      "reference": "2 Chronicles 18:6",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 6,
+      "hebrewText": "לַיהוָ֖ה ע֑וֹד  וְנִדְרְשָׁ֖ה   מֵאֹתֽוֹ׃",
+      "kjvText": "of the LORD besides, that we might enquire of him?",
+      "highlightedWord": "besides, that we might enquire"
+    },
+    {
+      "reference": "2 Chronicles 18:7",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "אִישׁ־ אֶחָ֡ד  לִדְרוֹשׁ֩   אֶת־ יְהוָ֨ה",
+      "kjvText": "man, by whom we may enquire of the LORD:",
+      "highlightedWord": "by whom we may enquire"
+    },
+    {
+      "reference": "2 Chronicles 19:3",
+      "book": "2 Chronicles",
+      "chapter": 19,
+      "verse": 3,
+      "hebrewText": "וַהֲכִינ֥וֹתָ לְבָבְךָ֖  לִדְרֹ֥שׁ   הָֽאֱלֹהִֽים׃",
+      "kjvText": "thine heart to seek God.",
+      "highlightedWord": "to seek"
+    },
+    {
+      "reference": "2 Chronicles 20:3",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 3,
+      "hebrewText": "אֶת־ פָּנָ֖יו  לִדְר֣וֹשׁ   לַיהוָ֑ה וַיִּקְרָא־",
+      "kjvText": "himself to seek the LORD,",
+      "highlightedWord": "to seek"
+    },
+    {
+      "reference": "2 Chronicles 22:9",
+      "book": "2 Chronicles",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "ה֔וּא אֲשֶׁר־  דָּרַ֥שׁ   אֶת־ יְהוָ֖ה",
+      "kjvText": "of Jehoshaphat, who sought the LORD",
+      "highlightedWord": "who sought"
+    },
+    {
+      "reference": "2 Chronicles 24:6",
+      "book": "2 Chronicles",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "מַדּ֙וּעַ֙ לֹֽא־  דָרַ֣שְׁתָּ   עַל־ הַלְוִיִּ֔ם",
+      "kjvText": "and said unto him, Why hast thou not required of the Levites",
+      "highlightedWord": "unto him, Why hast thou not required"
+    },
+    {
+      "reference": "2 Chronicles 24:22",
+      "book": "2 Chronicles",
+      "chapter": 24,
+      "verse": 22,
+      "hebrewText": "יֵ֥רֶא יְהוָ֖ה  וְיִדְרֹֽשׁ׃   פ",
+      "kjvText": "look upon [it], and require [it].",
+      "highlightedWord": "upon [it], and require"
+    },
+    {
+      "reference": "2 Chronicles 25:15",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 15,
+      "hebrewText": "ל֗וֹ לָ֤מָּה  דָרַ֙שְׁתָּ֙   אֶת־ אֱלֹהֵ֣י",
+      "kjvText": "which said unto him, Why hast thou sought after the gods",
+      "highlightedWord": "unto him, Why hast thou sought"
+    },
+    {
+      "reference": "2 Chronicles 25:20",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 20,
+      "hebrewText": "בְּיָ֑ד כִּ֣י  דָֽרְשׁ֔וּ   אֵ֖ת אֱלֹהֵ֥י",
+      "kjvText": "them into the hand [of their enemies], because they sought after the gods",
+      "highlightedWord": "[of their enemies], because they sought"
+    },
+    {
+      "reference": "2 Chronicles 26:5",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 5,
+      "hebrewText": "וַיְהִי֙  לִדְרֹ֣שׁ   אֱלֹהִ֔ים בִּימֵ֣י",
+      "kjvText": "And he sought God in the days",
+      "highlightedWord": "And he sought"
+    },
+    {
+      "reference": "2 Chronicles 26:5",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 5,
+      "hebrewText": "הָאֱלֹהִ֑ים וּבִימֵי֙  דָּרְשׁ֣וֹ   אֶת־ יְהוָ֔ה",
+      "kjvText": "and as long as he sought the LORD,",
+      "highlightedWord": "he sought"
+    },
+    {
+      "reference": "2 Chronicles 30:19",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 19,
+      "hebrewText": "לְבָב֣וֹ הֵכִ֔ין  לִדְר֛וֹשׁ   הָאֱלֹהִ֥ים ׀ יְהוָ֖ה",
+      "kjvText": "his heart to seek God,",
+      "highlightedWord": "to seek"
+    },
+    {
+      "reference": "2 Chronicles 31:9",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 9,
+      "hebrewText": "וַיִּדְרֹ֣שׁ   יְחִזְקִיָּ֗הוּ עַל־",
+      "kjvText": "Then Hezekiah questioned with the priests",
+      "highlightedWord": "questioned"
+    },
+    {
+      "reference": "2 Chronicles 31:21",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 21,
+      "hebrewText": "וּבַתּוֹרָה֙ וּבַמִּצְוָ֔ה  לִדְרֹ֖שׁ   לֵֽאלֹהָ֑יו בְּכָל־",
+      "kjvText": "and in the commandments, to seek his God,",
+      "highlightedWord": "to seek"
+    },
+    {
+      "reference": "2 Chronicles 32:31",
+      "book": "2 Chronicles",
+      "chapter": 32,
+      "verse": 31,
+      "hebrewText": "הַֽמְשַׁלְּחִ֤ים עָלָיו֙  לִדְרֹ֗שׁ   הַמּוֹפֵת֙ אֲשֶׁ֣ר",
+      "kjvText": "who sent unto him to enquire of the wonder",
+      "highlightedWord": "unto him to enquire"
+    },
+    {
+      "reference": "2 Chronicles 34:3",
+      "book": "2 Chronicles",
+      "chapter": 34,
+      "verse": 3,
+      "hebrewText": "נַ֔עַר הֵחֵ֕ל  לִדְר֕וֹשׁ   לֵאלֹהֵ֖י דָּוִ֣יד",
+      "kjvText": "he began to seek after the God",
+      "highlightedWord": "to seek"
+    },
+    {
+      "reference": "2 Chronicles 34:21",
+      "book": "2 Chronicles",
+      "chapter": 34,
+      "verse": 21,
+      "hebrewText": "לְכוּ֩  דִרְשׁ֨וּ   אֶת־ יְהוָ֜ה",
+      "kjvText": "Go, enquire of the LORD",
+      "highlightedWord": "enquire"
+    },
+    {
+      "reference": "2 Chronicles 34:26",
+      "book": "2 Chronicles",
+      "chapter": 34,
+      "verse": 26,
+      "hebrewText": "הַשֹּׁלֵ֤חַ אֶתְכֶם֙  לִדְר֣וֹשׁ   בַּֽיהוָ֔ה כֹּ֥ה",
+      "kjvText": "who sent you to enquire of the LORD,",
+      "highlightedWord": "you to enquire"
+    },
+    {
+      "reference": "Ezra 4:2",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "כִּ֣י כָכֶ֔ם  נִדְר֖וֹשׁ   לֵֽאלֹהֵיכֶ֑ם [וְלֹא",
+      "kjvText": "unto them, Let us build with you: for we seek your God,",
+      "highlightedWord": "with you: for we seek"
+    },
+    {
+      "reference": "Ezra 6:21",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 21,
+      "hebrewText": "הָאָ֖רֶץ אֲלֵהֶ֑ם  לִדְרֹ֕שׁ   לַֽיהוָ֖ה אֱלֹהֵ֥י",
+      "kjvText": "of the land, to seek the LORD",
+      "highlightedWord": "to seek"
+    },
+    {
+      "reference": "Ezra 7:10",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "הֵכִ֣ין לְבָב֔וֹ  לִדְר֛וֹשׁ   אֶת־ תּוֹרַ֥ת",
+      "kjvText": "his heart to seek the law",
+      "highlightedWord": "to seek"
+    },
+    {
+      "reference": "Ezra 9:12",
+      "book": "Ezra",
+      "chapter": 9,
+      "verse": 12,
+      "hebrewText": "לִבְנֵיכֶ֔ם וְלֹֽא־  תִדְרְשׁ֧וּ   שְׁלֹמָ֛ם וְטוֹבָתָ֖ם",
+      "kjvText": "unto your sons, nor seek their peace",
+      "highlightedWord": "nor seek"
+    },
+    {
+      "reference": "Ezra 10:16",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "לַחֹ֣דֶשׁ הָעֲשִׂירִ֔י  לְדַרְי֖וֹשׁ   הַדָּבָֽר׃",
+      "kjvText": "month to examine the matter.",
+      "highlightedWord": "to examine"
+    },
+    {
+      "reference": "Esther 10:3",
+      "book": "Esther",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "לְרֹ֣ב אֶחָ֑יו  דֹּרֵ֥שׁ   טוֹב֙ לְעַמּ֔וֹ",
+      "kjvText": "of his brethren, seeking the wealth",
+      "highlightedWord": "seeking"
+    },
+    {
+      "reference": "Job 3:4",
+      "book": "Job",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "חֹ֥שֶׁךְ אַֽל־  יִדְרְשֵׁ֣הוּ   אֱל֣וֹהַּ מִמָּ֑עַל",
+      "kjvText": "let not God regard it from above,",
+      "highlightedWord": "regard"
+    },
+    {
+      "reference": "Job 5:8",
+      "book": "Job",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "אוּלָ֗ם אֲ֭נִי  אֶדְרֹ֣שׁ   אֶל־ אֵ֑ל",
+      "kjvText": "after mine iniquity, and searchest after my sin?",
+      "highlightedWord": "and searchest"
+    },
+    {
+      "reference": "Job 10:6",
+      "book": "Job",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "לַעֲוֹנִ֑י וּ֭לְחַטָּאתִ֥י  תִדְרֽוֹשׁ׃",
+      "kjvText": "after mine iniquity, and searchest after my sin?",
+      "highlightedWord": "and searchest"
+    },
+    {
+      "reference": "Job 39:8",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 8,
+      "hebrewText": "כָּל־ יָר֣וֹק  יִדְרֽוֹשׁ׃",
+      "kjvText": "[is] his pasture, and he searcheth after",
+      "highlightedWord": "and he searcheth"
+    },
+    {
+      "reference": "Psalm 9:10",
+      "book": "Psalm",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "לֹֽא־ עָזַ֖בְתָּ  דֹרְשֶׁ֣יךָ   יְהוָֽה׃",
+      "kjvText": "hast not forsaken them that seek thee.",
+      "highlightedWord": "them that seek"
+    },
+    {
+      "reference": "Psalm 9:12",
+      "book": "Psalm",
+      "chapter": 9,
+      "verse": 12,
+      "hebrewText": "כִּֽי־  דֹרֵ֣שׁ   דָּ֭מִים אוֹתָ֣ם",
+      "kjvText": "When he maketh inquisition for blood,",
+      "highlightedWord": "When he maketh inquisition"
+    },
+    {
+      "reference": "Psalm 10:4",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 4,
+      "hebrewText": "אַ֭פּוֹ בַּל־  יִדְרֹ֑שׁ   אֵ֥ין אֱ֝לֹהִ֗ים",
+      "kjvText": "of his countenance, will not seek [after God]: God",
+      "highlightedWord": "will not seek"
+    },
+    {
+      "reference": "Psalm 10:13",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 13,
+      "hebrewText": "בְּ֝לִבּ֗וֹ לֹ֣א  תִּדְרֹֽשׁ׃",
+      "kjvText": "in his heart, Thou wilt not require [it].",
+      "highlightedWord": "Thou wilt not require"
+    },
+    {
+      "reference": "Psalm 10:15",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "רָשָׁ֑ע וָ֝רָ֗ע  תִּֽדְרוֹשׁ־   רִשְׁע֥וֹ בַל־",
+      "kjvText": "and the evil [man]: seek out his wickedness",
+      "highlightedWord": "[man]: seek out"
+    },
+    {
+      "reference": "Psalm 14:2",
+      "book": "Psalm",
+      "chapter": 14,
+      "verse": 2,
+      "hebrewText": "הֲיֵ֣שׁ מַשְׂכִּ֑יל  דֹּ֝רֵשׁ   אֶת־ אֱלֹהִֽים׃",
+      "kjvText": "were any that did understand, [and] seek God.",
+      "highlightedWord": "[and] seek"
+    },
+    {
+      "reference": "Psalm 22:26",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 26,
+      "hebrewText": "יְהַֽלְל֣וּ יְ֭הוָה  דֹּ֣רְשָׁ֑יו   יְחִ֖י לְבַבְכֶ֣ם",
+      "kjvText": "the LORD that seek him: your heart",
+      "highlightedWord": "that seek"
+    },
+    {
+      "reference": "Psalm 24:6",
+      "book": "Psalm",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "[דֹּרְשֹׁו כ]  (דֹּרְשָׁ֑יו   ק) מְבַקְשֵׁ֨י",
+      "kjvText": "This [is] the generation of them that seek him, that seek",
+      "highlightedWord": "of them that seek"
+    },
+    {
+      "reference": "Psalm 34:4",
+      "book": "Psalm",
+      "chapter": 34,
+      "verse": 4,
+      "hebrewText": "דָּרַ֣שְׁתִּי   אֶת־ יְהוָ֣ה",
+      "kjvText": "I sought the LORD, and he heard",
+      "highlightedWord": "I sought"
+    },
+    {
+      "reference": "Psalm 34:10",
+      "book": "Psalm",
+      "chapter": 34,
+      "verse": 10,
+      "hebrewText": "רָשׁ֣וּ וְרָעֵ֑בוּ  וְדֹרְשֵׁ֥י   יְ֝הוָ֗ה לֹא־",
+      "kjvText": "and suffer hunger: but they that seek the LORD",
+      "highlightedWord": "but they that seek"
+    },
+    {
+      "reference": "Psalm 38:12",
+      "book": "Psalm",
+      "chapter": 38,
+      "verse": 12,
+      "hebrewText": "מְבַקְשֵׁ֬י נַפְשִׁ֗י  וְדֹרְשֵׁ֣י   רָ֭עָתִי דִּבְּר֣וּ",
+      "kjvText": "lay snares [for me]: and they that seek my hurt",
+      "highlightedWord": "[for me]: and they that seek"
+    },
+    {
+      "reference": "Psalm 53:2",
+      "book": "Psalm",
+      "chapter": 53,
+      "verse": 2,
+      "hebrewText": "הֲיֵ֣שׁ מַשְׂכִּ֑יל  דֹּ֝רֵ֗שׁ   אֶת־ אֱלֹהִֽים׃",
+      "kjvText": "[any] that did understand, that did seek God.",
+      "highlightedWord": "that did seek"
+    },
+    {
+      "reference": "Psalm 69:32",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 32,
+      "hebrewText": "עֲנָוִ֣ים יִשְׂמָ֑חוּ  דֹּרְשֵׁ֥י   אֱ֝לֹהִ֗ים וִיחִ֥י",
+      "kjvText": "shall live that seek God.",
+      "highlightedWord": "that seek"
+    },
+    {
+      "reference": "Psalm 77:2",
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 2,
+      "hebrewText": "צָרָתִי֮ אֲדֹנָ֪י  דָּ֫רָ֥שְׁתִּי   יָדִ֤י ׀ לַ֣יְלָה",
+      "kjvText": "of my trouble I sought the Lord:",
+      "highlightedWord": "I sought"
+    },
+    {
+      "reference": "Psalm 78:34",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 34,
+      "hebrewText": "אִם־ הֲרָגָ֥ם  וּדְרָשׁ֑וּהוּ   וְ֝שָׁ֗בוּ וְשִֽׁחֲרוּ־",
+      "kjvText": "When he slew them, then they sought him: and they returned",
+      "highlightedWord": "them, then they sought"
+    },
+    {
+      "reference": "Psalm 105:4",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 4,
+      "hebrewText": "דִּרְשׁ֣וּ   יְהוָ֣ה וְעֻזּ֑וֹ",
+      "kjvText": "Seek the LORD, and his strength:",
+      "highlightedWord": "Seek"
+    },
+    {
+      "reference": "Psalm 109:10",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 10,
+      "hebrewText": "בָנָ֣יו וְשִׁאֵ֑לוּ  וְ֝דָרְשׁ֗וּ   מֵחָרְבוֹתֵיהֶֽם׃",
+      "kjvText": "and beg: let them seek [their bread] also out of their desolate places.",
+      "highlightedWord": "let them seek"
+    },
+    {
+      "reference": "Psalm 111:2",
+      "book": "Psalm",
+      "chapter": 111,
+      "verse": 2,
+      "hebrewText": "מַעֲשֵׂ֣י יְהוָ֑ה  דְּ֝רוּשִׁ֗ים   לְכָל־ חֶפְצֵיהֶֽם׃",
+      "kjvText": "[are] great, sought out of all them that have pleasure",
+      "highlightedWord": "sought out"
+    },
+    {
+      "reference": "Psalm 119:2",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 2,
+      "hebrewText": "בְּכָל־ לֵ֥ב  יִדְרְשֽׁוּהוּ׃",
+      "kjvText": "his testimonies, [and that] seek him with the whole heart.",
+      "highlightedWord": "[and that] seek"
+    },
+    {
+      "reference": "Psalm 119:10",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 10,
+      "hebrewText": "בְּכָל־ לִבִּ֥י  דְרַשְׁתִּ֑יךָ   אַל־ תַּ֝שְׁגֵּ֗נִי",
+      "kjvText": "With my whole heart have I sought thee: O let me not wander",
+      "highlightedWord": "have I sought"
+    },
+    {
+      "reference": "Psalm 119:45",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 45,
+      "hebrewText": "כִּ֖י פִקֻּדֶ֣יךָ  דָרָֽשְׁתִּי׃",
+      "kjvText": "at liberty: for I seek thy precepts.",
+      "highlightedWord": "for I seek"
+    },
+    {
+      "reference": "Psalm 119:94",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 94,
+      "hebrewText": "כִּ֖י פִקּוּדֶ֣יךָ  דָרָֽשְׁתִּי׃",
+      "kjvText": "I [am] thine, save me; for I have sought thy precepts.",
+      "highlightedWord": "me; for I have sought"
+    },
+    {
+      "reference": "Psalm 119:155",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 155,
+      "hebrewText": "חֻ֝קֶּיךָ לֹ֣א  דָרָֽשׁוּ׃",
+      "kjvText": "from the wicked: for they seek not thy statutes.",
+      "highlightedWord": "for they seek"
+    },
+    {
+      "reference": "Psalm 142:4",
+      "book": "Psalm",
+      "chapter": 142,
+      "verse": 4,
+      "hebrewText": "מִמֶּ֑נִּי אֵ֖ין  דּוֹרֵ֣שׁ   לְנַפְשִֽׁי׃",
+      "kjvText": "failed me; no man cared for my soul.",
+      "highlightedWord": "me; no man cared"
+    },
+    {
+      "reference": "Proverbs 11:27",
+      "book": "Proverbs",
+      "chapter": 11,
+      "verse": 27,
+      "hebrewText": "יְבַקֵּ֣שׁ רָצ֑וֹן  וְדֹרֵ֖שׁ   רָעָ֣ה תְבוֹאֶֽנּוּ׃",
+      "kjvText": "favour: but he that seeketh mischief,",
+      "highlightedWord": "but he that seeketh"
+    },
+    {
+      "reference": "Proverbs 31:13",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 13,
+      "hebrewText": "דָּ֭רְשָׁה   צֶ֣מֶר וּפִשְׁתִּ֑ים",
+      "kjvText": "She seeketh wool, and flax,",
+      "highlightedWord": "She seeketh"
+    },
+    {
+      "reference": "Ecclesiastes 1:13",
+      "book": "Ecclesiastes",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "אֶת־ לִבִּ֗י  לִדְר֤וֹשׁ   וְלָתוּר֙ בַּֽחָכְמָ֔ה",
+      "kjvText": "my heart to seek and search out",
+      "highlightedWord": "to seek"
+    },
+    {
+      "reference": "Isaiah 1:17",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "לִמְד֥וּ הֵיטֵ֛ב  דִּרְשׁ֥וּ   מִשְׁפָּ֖ט אַשְּׁר֣וּ",
+      "kjvText": "to do well; seek judgment,",
+      "highlightedWord": "seek"
+    },
+    {
+      "reference": "Isaiah 8:19",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 19,
+      "hebrewText": "יֹאמְר֣וּ אֲלֵיכֶ֗ם  דִּרְשׁ֤וּ   אֶל־ הָאֹבוֹת֙",
+      "kjvText": "And when they shall say unto you, Seek unto them that have familiar spirits,",
+      "highlightedWord": "unto you, Seek"
+    },
+    {
+      "reference": "Isaiah 8:19",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 19,
+      "hebrewText": "אֶל־ אֱלֹהָ֣יו  יִדְרֹ֔שׁ   בְּעַ֥ד הַחַיִּ֖ים",
+      "kjvText": "should not a people seek unto their God?",
+      "highlightedWord": "seek"
+    },
+    {
+      "reference": "Isaiah 9:13",
+      "book": "Isaiah",
+      "chapter": 9,
+      "verse": 13,
+      "hebrewText": "צְבָא֖וֹת לֹ֥א  דָרָֽשׁוּ׃   ס",
+      "kjvText": "not unto him that smiteth them, neither do they seek the LORD",
+      "highlightedWord": "them, neither do they seek"
+    },
+    {
+      "reference": "Isaiah 11:10",
+      "book": "Isaiah",
+      "chapter": 11,
+      "verse": 10,
+      "hebrewText": "אֵלָ֖יו גּוֹיִ֣ם  יִדְרֹ֑שׁוּ   וְהָיְתָ֥ה מְנֻחָת֖וֹ",
+      "kjvText": "to it shall the Gentiles seek: and his rest",
+      "highlightedWord": "seek:"
+    },
+    {
+      "reference": "Isaiah 16:5",
+      "book": "Isaiah",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "דָּוִ֑ד שֹׁפֵ֛ט  וְדֹרֵ֥שׁ   מִשְׁפָּ֖ט וּמְהִ֥ר",
+      "kjvText": "judging, and seeking judgment,",
+      "highlightedWord": "and seeking"
+    },
+    {
+      "reference": "Isaiah 19:3",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 3,
+      "hebrewText": "וַעֲצָת֖וֹ אֲבַלֵּ֑עַ  וְדָרְשׁ֤וּ   אֶל־ הָֽאֱלִילִים֙",
+      "kjvText": "the counsel thereof: and they shall seek to the idols,",
+      "highlightedWord": "thereof: and they shall seek"
+    },
+    {
+      "reference": "Isaiah 31:1",
+      "book": "Isaiah",
+      "chapter": 31,
+      "verse": 1,
+      "hebrewText": "יְהוָ֖ה לֹ֥א  דָרָֽשׁוּ׃",
+      "kjvText": "of Israel, neither seek the LORD!",
+      "highlightedWord": "neither seek"
+    },
+    {
+      "reference": "Isaiah 34:16",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 16,
+      "hebrewText": "דִּרְשׁ֨וּ   מֵֽעַל־ סֵ֤פֶר",
+      "kjvText": "Seek ye out of the book of the LORD,",
+      "highlightedWord": "Seek ye out"
+    },
+    {
+      "reference": "Isaiah 55:6",
+      "book": "Isaiah",
+      "chapter": 55,
+      "verse": 6,
+      "hebrewText": "דִּרְשׁ֥וּ   יְהוָ֖ה בְּהִמָּצְא֑וֹ",
+      "kjvText": "Seek ye the LORD",
+      "highlightedWord": "Seek"
+    },
+    {
+      "reference": "Isaiah 58:2",
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 2,
+      "hebrewText": "י֥וֹם יוֹם֙  יִדְרֹשׁ֔וּן   וְדַ֥עַת דְּרָכַ֖י",
+      "kjvText": "Yet they seek me daily, and delight",
+      "highlightedWord": "Yet they seek"
+    },
+    {
+      "reference": "Isaiah 62:12",
+      "book": "Isaiah",
+      "chapter": 62,
+      "verse": 12,
+      "hebrewText": "וְלָךְ֙ יִקָּרֵ֣א  דְרוּשָׁ֔ה   עִ֖יר לֹ֥א",
+      "kjvText": "and thou shalt be called, Sought out, A city",
+      "highlightedWord": "Sought out,"
+    },
+    {
+      "reference": "Isaiah 65:1",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 1,
+      "hebrewText": "נִדְרַ֙שְׁתִּי֙   לְל֣וֹא שָׁאָ֔לוּ",
+      "kjvText": "I am sought of [them that] asked not",
+      "highlightedWord": "I am sought"
+    },
+    {
+      "reference": "Isaiah 65:10",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 10,
+      "hebrewText": "לְעַמִּ֖י אֲשֶׁ֥ר  דְּרָשֽׁוּנִי׃",
+      "kjvText": "for my people that have sought me.",
+      "highlightedWord": "that have sought"
+    },
+    {
+      "reference": "Jeremiah 8:2",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "אַֽחֲרֵיהֶ֔ם וַאֲשֶׁ֣ר  דְּרָשׁ֔וּם   וַאֲשֶׁ֥ר הִֽשְׁתַּחֲו֖וּ",
+      "kjvText": "whom they have walked, and whom they have sought, and whom they have worshipped:",
+      "highlightedWord": "and whom they have sought,"
+    },
+    {
+      "reference": "Jeremiah 10:21",
+      "book": "Jeremiah",
+      "chapter": 10,
+      "verse": 21,
+      "hebrewText": "יְהוָ֖ה לֹ֣א  דָרָ֑שׁוּ   עַל־ כֵּן֙",
+      "kjvText": "are become brutish, and have not sought the LORD:",
+      "highlightedWord": "and have not sought"
+    },
+    {
+      "reference": "Jeremiah 21:2",
+      "book": "Jeremiah",
+      "chapter": 21,
+      "verse": 2,
+      "hebrewText": "דְּרָשׁ־   נָ֤א בַעֲדֵ֙נוּ֙",
+      "kjvText": "Enquire, I pray thee, of the LORD",
+      "highlightedWord": "Enquire,"
+    },
+    {
+      "reference": "Jeremiah 29:7",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 7,
+      "hebrewText": "וְדִרְשׁ֞וּ   אֶת־ שְׁל֣וֹם",
+      "kjvText": "And seek the peace of the city",
+      "highlightedWord": "And seek"
+    },
+    {
+      "reference": "Jeremiah 29:13",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 13,
+      "hebrewText": "וּמְצָאתֶ֑ם כִּ֥י  תִדְרְשֻׁ֖נִי   בְּכָל־ לְבַבְכֶֽם׃",
+      "kjvText": "me, and find [me], when ye shall search for me with all your heart.",
+      "highlightedWord": "[me], when ye shall search"
+    },
+    {
+      "reference": "Jeremiah 30:14",
+      "book": "Jeremiah",
+      "chapter": 30,
+      "verse": 14,
+      "hebrewText": "אוֹתָ֖ךְ לֹ֣א  יִדְרֹ֑שׁוּ   כִּי֩ מַכַּ֨ת",
+      "kjvText": "have forgotten thee; they seek thee not; for I have wounded",
+      "highlightedWord": "thee; they seek"
+    },
+    {
+      "reference": "Jeremiah 30:17",
+      "book": "Jeremiah",
+      "chapter": 30,
+      "verse": 17,
+      "hebrewText": "צִיּ֣וֹן הִ֔יא  דֹּרֵ֖שׁ   אֵ֥ין לָֽהּ׃",
+      "kjvText": "[saying], This [is] Zion, whom no man seeketh after.",
+      "highlightedWord": "whom no man seeketh after."
+    },
+    {
+      "reference": "Jeremiah 37:7",
+      "book": "Jeremiah",
+      "chapter": 37,
+      "verse": 7,
+      "hebrewText": "אֶתְכֶ֛ם אֵלַ֖י  לְדָרְשֵׁ֑נִי   הִנֵּ֣ה ׀ חֵ֣יל",
+      "kjvText": "that sent you unto me to enquire of me; Behold, Pharaoh's",
+      "highlightedWord": "you unto me to enquire"
+    },
+    {
+      "reference": "Jeremiah 38:4",
+      "book": "Jeremiah",
+      "chapter": 38,
+      "verse": 4,
+      "hebrewText": "הַזֶּ֗ה אֵינֶ֨נּוּ  דֹרֵ֧שׁ   לְשָׁל֛וֹם לָעָ֥ם",
+      "kjvText": "unto them: for this man seeketh not the welfare",
+      "highlightedWord": "seeketh"
+    },
+    {
+      "reference": "Lamentations 3:25",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 25,
+      "hebrewText": "לְקֹוָ֔ו לְנֶ֖פֶשׁ  תִּדְרְשֶֽׁנּוּ׃",
+      "kjvText": "for him, to the soul [that] seeketh him.",
+      "highlightedWord": "[that] seeketh"
+    },
+    {
+      "reference": "Ezekiel 14:3",
+      "book": "Ezekiel",
+      "chapter": 14,
+      "verse": 3,
+      "hebrewText": "נֹ֣כַח פְּנֵיהֶ֑ם  הַאִדָּרֹ֥שׁ   אִדָּרֵ֖שׁ לָהֶֽם׃",
+      "kjvText": "their face: should I be enquired of at all",
+      "highlightedWord": "should I be enquired"
+    },
+    {
+      "reference": "Ezekiel 14:3",
+      "book": "Ezekiel",
+      "chapter": 14,
+      "verse": 3,
+      "hebrewText": "פְּנֵיהֶ֑ם הַאִדָּרֹ֥שׁ  אִדָּרֵ֖שׁ   לָהֶֽם׃ ס",
+      "kjvText": "should I be enquired of at all by them?",
+      "highlightedWord": "of at all"
+    },
+    {
+      "reference": "Ezekiel 14:7",
+      "book": "Ezekiel",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "אֶל־ הַנָּבִיא֙  לִדְרָשׁ־   ל֣וֹ בִ֔י",
+      "kjvText": "to a prophet to enquire of him concerning me; I the LORD",
+      "highlightedWord": "to enquire"
+    },
+    {
+      "reference": "Ezekiel 14:10",
+      "book": "Ezekiel",
+      "chapter": 14,
+      "verse": 10,
+      "hebrewText": "עֲוֹנָ֑ם כַּֽעֲוֹן֙  הַדֹּרֵ֔שׁ   כַּעֲוֹ֥ן הַנָּבִ֖יא",
+      "kjvText": "shall be even as the punishment of him that seeketh [unto him];",
+      "highlightedWord": "of him that seeketh"
+    },
+    {
+      "reference": "Ezekiel 20:1",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 1,
+      "hebrewText": "מִזִּקְנֵ֥י יִשְׂרָאֵ֖ל  לִדְרֹ֣שׁ   אֶת־ יְהוָ֑ה",
+      "kjvText": "came to enquire of the LORD,",
+      "highlightedWord": "to enquire"
+    },
+    {
+      "reference": "Ezekiel 20:3",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 3,
+      "hebrewText": "אֲדֹנָ֣י יְהוִ֔ה  הֲלִדְרֹ֥שׁ   אֹתִ֖י אַתֶּ֣ם",
+      "kjvText": "Are ye come to enquire of me? [As] I live,",
+      "highlightedWord": "to enquire"
+    },
+    {
+      "reference": "Ezekiel 20:3",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 3,
+      "hebrewText": "אָ֙נִי֙ אִם־  אִדָּרֵ֣שׁ   לָכֶ֔ם נְאֻ֖ם",
+      "kjvText": "GOD, I will not be enquired of by you.",
+      "highlightedWord": "I will not be enquired"
+    },
+    {
+      "reference": "Ezekiel 20:31",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 31,
+      "hebrewText": "הַיּ֔וֹם וַאֲנִ֛י  אִדָּרֵ֥שׁ   לָכֶ֖ם בֵּ֣ית",
+      "kjvText": "even unto this day: and shall I be enquired of by you, O house",
+      "highlightedWord": "and shall I be enquired"
+    },
+    {
+      "reference": "Ezekiel 20:31",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 31,
+      "hebrewText": "יְהוִ֔ה אִם־  אִדָּרֵ֖שׁ   לָכֶֽם׃",
+      "kjvText": "GOD, I will not be enquired of by you.",
+      "highlightedWord": "I will not be enquired"
+    },
+    {
+      "reference": "Ezekiel 20:40",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 40,
+      "hebrewText": "אֶרְצֵ֔ם וְשָׁ֞ם  אֶדְר֣וֹשׁ   אֶת־ תְּרוּמֹֽתֵיכֶ֗ם",
+      "kjvText": "me: there will I accept them, and there will I require your offerings,",
+      "highlightedWord": "them, and there will I require"
+    },
+    {
+      "reference": "Ezekiel 33:6",
+      "book": "Ezekiel",
+      "chapter": 33,
+      "verse": 6,
+      "hebrewText": "מִיַּֽד־ הַצֹּפֶ֥ה  אֶדְרֹֽשׁ׃   ס",
+      "kjvText": "but his blood will I require at the watchman's",
+      "highlightedWord": "will I require"
+    },
+    {
+      "reference": "Ezekiel 34:6",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 6,
+      "hebrewText": "צֹאנִ֔י וְאֵ֥ין  דּוֹרֵ֖שׁ   וְאֵ֥ין מְבַקֵּֽשׁ׃",
+      "kjvText": "of the earth, and none did search or seek",
+      "highlightedWord": "and none did search"
+    },
+    {
+      "reference": "Ezekiel 34:8",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 8,
+      "hebrewText": "רֹעֶ֔ה וְלֹֽא־  דָרְשׁ֥וּ   רֹעַ֖י אֶת־",
+      "kjvText": "neither did my shepherds search for my flock,",
+      "highlightedWord": "search"
+    },
+    {
+      "reference": "Ezekiel 34:10",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 10,
+      "hebrewText": "אֶֽל־ הָרֹעִ֜ים  וְֽדָרַשְׁתִּ֧י   אֶת־ צֹאנִ֣י",
+      "kjvText": "Behold, I [am] against the shepherds; and I will require my flock",
+      "highlightedWord": "and I will require"
+    },
+    {
+      "reference": "Ezekiel 34:11",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 11,
+      "hebrewText": "הִנְנִי־ אָ֕נִי  וְדָרַשְׁתִּ֥י   אֶת־ צֹאנִ֖י",
+      "kjvText": "GOD; Behold, I, [even] I, will both search my sheep,",
+      "highlightedWord": "Behold, I, [even] I, will both search"
+    },
+    {
+      "reference": "Ezekiel 36:37",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 37,
+      "hebrewText": "ע֗וֹד זֹ֛את  אִדָּרֵ֥שׁ   לְבֵֽית־ יִשְׂרָאֵ֖ל",
+      "kjvText": "GOD; I will yet [for] this be enquired of by the house",
+      "highlightedWord": "I will yet [for] this be enquired"
+    },
+    {
+      "reference": "Hosea 10:12",
+      "book": "Hosea",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "נִ֑יר וְעֵת֙  לִדְר֣וֹשׁ   אֶת־ יְהוָ֔ה",
+      "kjvText": "for [it is] time to seek the LORD,",
+      "highlightedWord": "to seek"
+    },
+    {
+      "reference": "Amos 5:4",
+      "book": "Amos",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "לְבֵ֣ית יִשְׂרָאֵ֑ל  דִּרְשׁ֖וּנִי   וִֽחְיֽוּ׃",
+      "kjvText": "of Israel, Seek ye me, and ye shall live:",
+      "highlightedWord": "Seek"
+    },
+    {
+      "reference": "Amos 5:5",
+      "book": "Amos",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "וְאַֽל־  תִּדְרְשׁוּ֙   בֵּֽית־ אֵ֔ל",
+      "kjvText": "But seek not Bethel, nor enter",
+      "highlightedWord": "But seek"
+    },
+    {
+      "reference": "Amos 5:6",
+      "book": "Amos",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "דִּרְשׁ֥וּ   אֶת־ יְהוָ֖ה",
+      "kjvText": "Seek the LORD, and ye shall live;",
+      "highlightedWord": "Seek"
+    },
+    {
+      "reference": "Amos 5:14",
+      "book": "Amos",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "דִּרְשׁוּ־   ט֥וֹב וְאַל־",
+      "kjvText": "Seek good, and not evil,",
+      "highlightedWord": "Seek"
+    },
+    {
+      "reference": "Micah 6:8",
+      "book": "Micah",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "וּמָֽה־ יְהוָ֞ה  דּוֹרֵ֣שׁ   מִמְּךָ֗ כִּ֣י",
+      "kjvText": "and what doth the LORD require of thee, but to do",
+      "highlightedWord": "require"
+    },
+    {
+      "reference": "Zephaniah 1:6",
+      "book": "Zephaniah",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "יְהוָ֖ה וְלֹ֥א  דְרָשֻֽׁהוּ׃",
+      "kjvText": "the LORD, nor enquired for him.",
+      "highlightedWord": "nor enquired"
+    }
+  ]
+}

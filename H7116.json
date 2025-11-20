@@ -1,0 +1,53 @@
+{
+  "number": "H7116",
+  "lemma": "קְצַר",
+  "translit": "qatser",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "2 Kings 19:26",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 26,
+      "hebrewText": "וְיֹֽשְׁבֵיהֶן֙  קִצְרֵי־   יָ֔ד חַ֖תּוּ",
+      "kjvText": "Therefore their inhabitants were of small power,",
+      "highlightedWord": "were of small"
+    },
+    {
+      "reference": "Job 14:1",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 1,
+      "hebrewText": "יְל֣וּד אִשָּׁ֑ה  קְצַ֥ר   יָ֝מִ֗ים וּֽשְׂבַֽע־",
+      "kjvText": "of a woman [is] of few days,",
+      "highlightedWord": "[is] of few"
+    },
+    {
+      "reference": "Proverbs 14:17",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 17,
+      "hebrewText": "קְֽצַר־   אַ֭פַּיִם יַעֲשֶׂ֣ה",
+      "kjvText": "[He that is] soon angry dealeth",
+      "highlightedWord": "[He that is] soon"
+    },
+    {
+      "reference": "Proverbs 14:29",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 29,
+      "hebrewText": "רַב־ תְּבוּנָ֑ה  וּקְצַר־   ר֝֗וּחַ מֵרִ֥ים",
+      "kjvText": "understanding: but [he that is] hasty of spirit",
+      "highlightedWord": "but [he that is] hasty"
+    },
+    {
+      "reference": "Isaiah 37:27",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 27,
+      "hebrewText": "וְיֹֽשְׁבֵיהֶן֙  קִצְרֵי־   יָ֔ד חַ֖תּוּ",
+      "kjvText": "Therefore their inhabitants [were] of small power,",
+      "highlightedWord": "[were] of small"
+    }
+  ]
+}

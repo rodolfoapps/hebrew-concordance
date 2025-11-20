@@ -1,0 +1,26 @@
+{
+  "number": "H1468",
+  "lemma": "גּוּז",
+  "translit": "guz",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 11:31",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 31,
+      "hebrewText": "מֵאֵ֣ת יְהוָ֗ה  וַיָּ֣גָז   שַׂלְוִים֮ מִן־",
+      "kjvText": "from the LORD, and brought quails",
+      "highlightedWord": "and brought"
+    },
+    {
+      "reference": "Psalm 90:10",
+      "book": "Psalm",
+      "chapter": 90,
+      "verse": 10,
+      "hebrewText": "וָאָ֑וֶן כִּי־  גָ֥ז   חִ֝֗ישׁ וַנָּעֻֽפָה׃",
+      "kjvText": "for it is soon cut off, and we fly away.",
+      "highlightedWord": "cut off,"
+    }
+  ]
+}

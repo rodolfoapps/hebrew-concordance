@@ -1,0 +1,44 @@
+{
+  "number": "H0323",
+  "lemma": "אֲחַשְׁדַּרְפְּנִים",
+  "translit": "achashdarpan",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 8:36",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 36,
+      "hebrewText": "דָּתֵ֣י הַמֶּ֗לֶךְ  לַאֲחַשְׁדַּרְפְּנֵי֙   הַמֶּ֔לֶךְ וּפַחֲו֖וֹת",
+      "kjvText": "unto the king's lieutenants, and to the governors",
+      "highlightedWord": "lieutenants,"
+    },
+    {
+      "reference": "Esther 3:12",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "הָמָ֡ן אֶ֣ל  אֲחַשְׁדַּרְפְּנֵֽי־   הַ֠מֶּלֶךְ וְֽאֶל־",
+      "kjvText": "unto the king's lieutenants, and to the governors",
+      "highlightedWord": "lieutenants,"
+    },
+    {
+      "reference": "Esther 8:9",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "הַיְּהוּדִ֡ים וְאֶ֣ל  הָאֲחַשְׁדַּרְפְּנִֽים־   וְהַפַּחוֹת֩ וְשָׂרֵ֨י",
+      "kjvText": "unto the Jews, and to the lieutenants, and the deputies",
+      "highlightedWord": "and to the lieutenants,"
+    },
+    {
+      "reference": "Esther 9:3",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "שָׂרֵ֨י הַמְּדִינ֜וֹת  וְהָאֲחַשְׁדַּרְפְּנִ֣ים   וְהַפַּח֗וֹת וְעֹשֵׂ֤י",
+      "kjvText": "of the provinces, and the lieutenants, and the deputies,",
+      "highlightedWord": "and the lieutenants,"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H2948",
+  "lemma": "טֹ֫פַח",
+  "translit": "tophach",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 25:25",
+      "book": "Exodus",
+      "chapter": 25,
+      "verse": 25,
+      "hebrewText": "לּ֥וֹ מִסְגֶּ֛רֶת  טֹ֖פַח   סָבִ֑יב וְעָשִׂ֧יתָ",
+      "kjvText": "unto it a border of an hand breadth round about,",
+      "highlightedWord": "of an hand breadth"
+    },
+    {
+      "reference": "Exodus 37:12",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 12,
+      "hebrewText": "ל֥וֹ מִסְגֶּ֛רֶת  טֹ֖פַח   סָבִ֑יב וַיַּ֧עַשׂ",
+      "kjvText": "thereunto a border of an handbreadth round about;",
+      "highlightedWord": "of an handbreadth"
+    },
+    {
+      "reference": "Ezekiel 40:5",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 5,
+      "hebrewText": "אַמּ֤וֹת בָּֽאַמָּה֙  וָטֹ֔פַח   וַיָּ֜מָד אֶת־",
+      "kjvText": "[long] by the cubit and an hand breadth: so he measured",
+      "highlightedWord": "and an hand breadth:"
+    },
+    {
+      "reference": "Ezekiel 40:43",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 43,
+      "hebrewText": "וְהַֽשְׁפַתַּ֗יִם  טֹ֧פַח   אֶחָ֛ד מוּכָנִ֥ים",
+      "kjvText": "an hand broad, fastened",
+      "highlightedWord": "hand"
+    },
+    {
+      "reference": "Ezekiel 43:13",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 13,
+      "hebrewText": "אַמָּ֥ה אַמָּ֖ה  וָטֹ֑פַח   וְחֵ֨יק הָאַמָּ֜ה",
+      "kjvText": "[is] a cubit and an hand breadth; even the bottom",
+      "highlightedWord": "and an hand breadth;"
+    }
+  ]
+}

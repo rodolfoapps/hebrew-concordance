@@ -1,0 +1,26 @@
+{
+  "number": "H0110",
+  "lemma": "אַדְבְּאֵל",
+  "translit": "Adbeel",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 25:13",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 13,
+      "hebrewText": "נְבָיֹ֔ת וְקֵדָ֥ר  וְאַדְבְּאֵ֖ל   וּמִבְשָֽׂם׃",
+      "kjvText": "and Kedar, and Adbeel, and Mibsam,",
+      "highlightedWord": "and Adbeel,"
+    },
+    {
+      "reference": "1 Chronicles 1:29",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 29,
+      "hebrewText": "נְבָי֔וֹת וְקֵדָ֥ר  וְאַדְבְּאֵ֖ל   וּמִבְשָֽׂם׃",
+      "kjvText": "then Kedar, and Adbeel, and Mibsam,",
+      "highlightedWord": "and Adbeel,"
+    }
+  ]
+}

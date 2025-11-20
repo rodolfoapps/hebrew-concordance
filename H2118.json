@@ -1,0 +1,26 @@
+{
+  "number": "H2118",
+  "lemma": "זָחַח",
+  "translit": "zachach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 28:28",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 28,
+      "hebrewText": "הָאֵפ֑וֹד וְלֹֽא־  יִזַּ֣ח   הַחֹ֔שֶׁן מֵעַ֖ל",
+      "kjvText": "and that the breastplate be not loosed from the ephod.",
+      "highlightedWord": "be not loosed"
+    },
+    {
+      "reference": "Exodus 39:21",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 21,
+      "hebrewText": "הָאֵפֹ֔ד וְלֹֽא־  יִזַּ֣ח   הַחֹ֔שֶׁן מֵעַ֖ל",
+      "kjvText": "and that the breastplate might not be loosed from the ephod;",
+      "highlightedWord": "might not be loosed"
+    }
+  ]
+}

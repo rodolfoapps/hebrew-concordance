@@ -1,0 +1,71 @@
+{
+  "number": "H6057",
+  "lemma": "עָנָף",
+  "translit": "anaph",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Leviticus 23:40",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 40,
+      "hebrewText": "כַּפֹּ֣ת תְּמָרִ֔ים  וַעֲנַ֥ף   עֵץ־ עָבֹ֖ת",
+      "kjvText": "of palm trees, and the boughs of thick",
+      "highlightedWord": "trees, and the boughs"
+    },
+    {
+      "reference": "Psalm 80:10",
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 10,
+      "hebrewText": "הָרִ֣ים צִלָּ֑הּ  וַ֝עֲנָפֶ֗יהָ   אַֽרְזֵי־ אֵֽל׃",
+      "kjvText": "with the shadow of it, and the boughs thereof [were like] the goodly",
+      "highlightedWord": "of it, and the boughs"
+    },
+    {
+      "reference": "Ezekiel 17:8",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 8,
+      "hebrewText": "שְׁתוּלָ֑ה לַעֲשׂ֤וֹת  עָנָף֙   וְלָשֵׂ֣את פֶּ֔רִי",
+      "kjvText": "that it might bring forth branches, and that it might bear",
+      "highlightedWord": "branches,"
+    },
+    {
+      "reference": "Ezekiel 17:23",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 23,
+      "hebrewText": "אֶשְׁתֳּלֶ֔נּוּ וְנָשָׂ֤א  עָנָף֙   וְעָ֣שָׂה פֶ֔רִי",
+      "kjvText": "it: and it shall bring forth boughs, and bear",
+      "highlightedWord": "boughs,"
+    },
+    {
+      "reference": "Ezekiel 31:3",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 3,
+      "hebrewText": "בַּלְּבָנ֗וֹן יְפֵ֥ה  עָנָ֛ף   וְחֹ֥רֶשׁ מֵצַ֖ל",
+      "kjvText": "with fair branches, and with a shadowing",
+      "highlightedWord": "branches,"
+    },
+    {
+      "reference": "Ezekiel 36:8",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 8,
+      "hebrewText": "הָרֵ֤י יִשְׂרָאֵל֙  עַנְפְּכֶ֣ם   תִּתֵּ֔נוּ וּפֶרְיְכֶ֥ם",
+      "kjvText": "ye shall shoot forth your branches, and yield",
+      "highlightedWord": "your branches,"
+    },
+    {
+      "reference": "Malachi 4:1",
+      "book": "Malachi",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "לָהֶ֖ם שֹׁ֥רֶשׁ  וְעָנָֽף׃",
+      "kjvText": "them neither root nor branch.",
+      "highlightedWord": "nor branch."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H2744",
+  "lemma": "חַרְחוּר",
+  "translit": "Charchuwr",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:51",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 51,
+      "hebrewText": "חֲקוּפָ֖א בְּנֵ֥י  חַרְחֽוּר׃",
+      "kjvText": "of Hakupha, the children of Harhur,",
+      "highlightedWord": "of Harhur,"
+    },
+    {
+      "reference": "Nehemiah 7:53",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 53,
+      "hebrewText": "חֲקוּפָ֖א בְּנֵ֥י  חַרְחֽוּר׃",
+      "kjvText": "of Hakupha, the children of Harhur,",
+      "highlightedWord": "of Harhur,"
+    }
+  ]
+}

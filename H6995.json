@@ -1,0 +1,26 @@
+{
+  "number": "H6995",
+  "lemma": "קֳטָנִּי",
+  "translit": "qeton",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 12:10",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "תְּדַבֵּ֣ר אֲלֵיהֶ֔ם  קָֽטָנִּ֥י   עָבָ֖ה מִמָּתְנֵ֥י",
+      "kjvText": "unto us; thus shalt thou say unto them, My little [finger] shall be thicker",
+      "highlightedWord": "unto them, My little"
+    },
+    {
+      "reference": "2 Chronicles 10:10",
+      "book": "2 Chronicles",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "תֹּאמַ֣ר אֲלֵהֶ֔ם  קָֽטָנִּ֥י   עָבָ֖ה מִמָּתְנֵ֥י",
+      "kjvText": "for us; thus shalt thou say unto them, My little [finger] shall be thicker",
+      "highlightedWord": "unto them, My little"
+    }
+  ]
+}

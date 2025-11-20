@@ -1,0 +1,35 @@
+{
+  "number": "H4180",
+  "lemma": "מוֹרָשֵׁי",
+  "translit": "morash",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 17:11",
+      "book": "Job",
+      "chapter": 17,
+      "verse": 11,
+      "hebrewText": "זִמֹּתַ֣י נִתְּק֑וּ  מ֖וֹרָשֵׁ֣י   לְבָבִֽי׃",
+      "kjvText": "are broken off, [even] the thoughts of my heart.",
+      "highlightedWord": "[even] the thoughts"
+    },
+    {
+      "reference": "Isaiah 14:23",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 23,
+      "hebrewText": "וְשַׂמְתִּ֛יהָ  לְמוֹרַ֥שׁ   קִפֹּ֖ד וְאַגְמֵי־",
+      "kjvText": "I will also make it a possession for the bittern,",
+      "highlightedWord": "it a possession"
+    },
+    {
+      "reference": "Obadiah 1:17",
+      "book": "Obadiah",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "יַֽעֲקֹ֔ב אֵ֖ת  מוֹרָֽשֵׁיהֶם׃",
+      "kjvText": "shall possess their possessions.",
+      "highlightedWord": "their possessions."
+    }
+  ]
+}

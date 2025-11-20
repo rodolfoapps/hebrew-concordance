@@ -1,0 +1,53 @@
+{
+  "number": "H7176",
+  "lemma": "קָ֫רֶת",
+  "translit": "qereth",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Job 29:7",
+      "book": "Job",
+      "chapter": 29,
+      "verse": 7,
+      "hebrewText": "שַׁ֣עַר עֲלֵי־  קָ֑רֶת   בָּ֝רְח֗וֹב אָכִ֥ין",
+      "kjvText": "to the gate through the city, [when] I prepared",
+      "highlightedWord": "through the city,"
+    },
+    {
+      "reference": "Proverbs 8:3",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "שְׁעָרִ֥ים לְפִי־  קָ֑רֶת   מְב֖וֹא פְתָחִ֣ים",
+      "kjvText": "at the entry of the city, at the coming",
+      "highlightedWord": "of the city,"
+    },
+    {
+      "reference": "Proverbs 9:3",
+      "book": "Proverbs",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "גַּ֝פֵּ֗י מְרֹ֣מֵי  קָֽרֶת׃",
+      "kjvText": "upon the highest places of the city,",
+      "highlightedWord": "of the city,"
+    },
+    {
+      "reference": "Proverbs 9:14",
+      "book": "Proverbs",
+      "chapter": 9,
+      "verse": 14,
+      "hebrewText": "כִּ֝סֵּ֗א מְרֹ֣מֵי  קָֽרֶת׃",
+      "kjvText": "in the high places of the city,",
+      "highlightedWord": "of the city,"
+    },
+    {
+      "reference": "Proverbs 11:11",
+      "book": "Proverbs",
+      "chapter": 11,
+      "verse": 11,
+      "hebrewText": "יְ֭שָׁרִים תָּר֣וּם  קָ֑רֶת   וּבְפִ֥י רְ֝שָׁעִ֗ים",
+      "kjvText": "of the upright the city is exalted:",
+      "highlightedWord": "the city"
+    }
+  ]
+}

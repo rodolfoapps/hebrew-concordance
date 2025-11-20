@@ -1,0 +1,26 @@
+{
+  "number": "H0805",
+  "lemma": "אֲשׁוּרִי",
+  "translit": "Ashuwriy",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 25:3",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 3,
+      "hebrewText": "דְדָ֔ן הָי֛וּ  אַשּׁוּרִ֥ם   וּלְטוּשִׁ֖ים וּלְאֻמִּֽים׃",
+      "kjvText": "of Dedan were Asshurim, and Letushim,",
+      "highlightedWord": "were Asshurim,"
+    },
+    {
+      "reference": "2 Samuel 2:9",
+      "book": "2 Samuel",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "הַגִּלְעָ֔ד וְאֶל־  הָאֲשׁוּרִ֖י   וְאֶֽל־ יִזְרְעֶ֑אל",
+      "kjvText": "over Gilead, and over the Ashurites, and over Jezreel,",
+      "highlightedWord": "and over the Ashurites,"
+    }
+  ]
+}

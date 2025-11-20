@@ -1,0 +1,44 @@
+{
+  "number": "H1746",
+  "lemma": "דּוּמָה",
+  "translit": "Dumah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 25:14",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 14,
+      "hebrewText": "וּמִשְׁמָ֥ע  וְדוּמָ֖ה   וּמַשָּֽׂא׃",
+      "kjvText": "And Mishma, and Dumah, and Massa,",
+      "highlightedWord": "and Dumah,"
+    },
+    {
+      "reference": "Joshua 15:52",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 52,
+      "hebrewText": "אֲרַ֥ב  וְרוּמָ֖ה   וְאֶשְׁעָֽן׃",
+      "kjvText": "Arab, and Dumah, and Eshean,",
+      "highlightedWord": "and Dumah,"
+    },
+    {
+      "reference": "1 Chronicles 1:30",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 30,
+      "hebrewText": "מִשְׁמָ֣ע  וְדוּמָ֔ה   מַשָּׂ֖א חֲדַ֥ד",
+      "kjvText": "Mishma, and Dumah, Massa, Hadad,",
+      "highlightedWord": "and Dumah,"
+    },
+    {
+      "reference": "Isaiah 21:11",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 11,
+      "hebrewText": "מַשָּׂ֖א  דּוּמָ֑ה   אֵלַי֙ קֹרֵ֣א",
+      "kjvText": "The burden of Dumah. He calleth",
+      "highlightedWord": "of Dumah."
+    }
+  ]
+}

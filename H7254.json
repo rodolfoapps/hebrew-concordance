@@ -1,0 +1,26 @@
+{
+  "number": "H7254",
+  "lemma": "רֶ֫בַע",
+  "translit": "Reba",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 31:8",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 8,
+      "hebrewText": "חוּר֙ וְאֶת־  רֶ֔בַע   חֲמֵ֖שֶׁת מַלְכֵ֣י",
+      "kjvText": "and Zur, and Hur, and Reba, five kings",
+      "highlightedWord": "and Reba,"
+    },
+    {
+      "reference": "Joshua 13:21",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 21,
+      "hebrewText": "חוּר֙ וְאֶת־  רֶ֔בַע   נְסִיכֵ֣י סִיח֔וֹן",
+      "kjvText": "and Hur, and Reba, [which were] dukes",
+      "highlightedWord": "and Reba,"
+    }
+  ]
+}

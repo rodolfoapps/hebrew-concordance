@@ -1,0 +1,62 @@
+{
+  "number": "H5543",
+  "lemma": "סָלוּא",
+  "translit": "Calluw",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Numbers 25:14",
+      "book": "Numbers",
+      "chapter": 25,
+      "verse": 14,
+      "hebrewText": "זִמְרִ֖י בֶּן־  סָל֑וּא   נְשִׂ֥יא בֵֽית־",
+      "kjvText": "the son of Salu, a prince",
+      "highlightedWord": "of Salu,"
+    },
+    {
+      "reference": "1 Chronicles 9:7",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "בְּנֵ֖י בִּנְיָמִ֑ן  סַלּוּא֙   בֶּן־ מְשֻׁלָּ֔ם",
+      "kjvText": "of Benjamin; Sallu the son",
+      "highlightedWord": "Sallu"
+    },
+    {
+      "reference": "Nehemiah 11:7",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "בְּנֵ֣י בִנְיָמִ֑ן  סַלֻּ֡א   בֶּן־ מְשֻׁלָּ֡ם",
+      "kjvText": "of Benjamin; Sallu the son",
+      "highlightedWord": "Sallu"
+    },
+    {
+      "reference": "Nehemiah 11:8",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "וְאַחֲרָ֖יו גַּבַּ֣י  סַלָּ֑י   תְּשַׁ֥ע מֵא֖וֹת",
+      "kjvText": "him Gabbai, Sallai, nine",
+      "highlightedWord": "Sallai,"
+    },
+    {
+      "reference": "Nehemiah 12:7",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "סַלּ֣וּ   עָמ֔וֹק חִלְקִיָּ֖ה",
+      "kjvText": "Sallu, Amok, Hilkiah,",
+      "highlightedWord": "Sallu,"
+    },
+    {
+      "reference": "Nehemiah 12:20",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 20,
+      "hebrewText": "לְסַלַּ֥י   קַלָּ֖י לְעָמ֥וֹק",
+      "kjvText": "Of Sallai, Kallai; of Amok,",
+      "highlightedWord": "Of Sallai,"
+    }
+  ]
+}

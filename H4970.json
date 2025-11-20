@@ -1,0 +1,35 @@
+{
+  "number": "H4970",
+  "lemma": "מָתַי",
+  "translit": "mathay",
+  "totalOccurrences": 43,
+  "occurrences": [
+    {
+      "reference": "Genesis 30:30",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 30,
+      "hebrewText": "לְרַגְלִ֑י וְעַתָּ֗ה  מָתַ֛י   אֶֽעֱשֶׂ֥ה גַם־",
+      "kjvText": "thee since my coming: and now when shall I provide",
+      "highlightedWord": "and now when"
+    },
+    {
+      "reference": "Exodus 8:9",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "הִתְפָּאֵ֣ר עָלַי֒  לְמָתַ֣י ׀   אַעְתִּ֣יר לְךָ֗",
+      "kjvText": "Glory over me: when shall I intreat",
+      "highlightedWord": "over me: when"
+    },
+    {
+      "reference": "Exodus 10:3",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "הָֽעִבְרִ֔ים עַד־  מָתַ֣י   מֵאַ֔נְתָּ לֵעָנֹ֖ת",
+      "kjvText": "of the Hebrews, How long wilt thou refuse",
+      "highlightedWord": "How long"
+    }
+  ]
+}

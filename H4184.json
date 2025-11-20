@@ -1,0 +1,26 @@
+{
+  "number": "H4184",
+  "lemma": "מוּשׁ",
+  "translit": "mush",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 27:21",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 21,
+      "hebrewText": "גְּשָׁה־ נָּ֥א  וַאֲמֻֽשְׁךָ֖   בְּנִ֑י הַֽאַתָּ֥ה",
+      "kjvText": "Come near, I pray thee, that I may feel thee, my son,",
+      "highlightedWord": "I pray thee, that I may feel"
+    },
+    {
+      "reference": "Psalm 115:7",
+      "book": "Psalm",
+      "chapter": 115,
+      "verse": 7,
+      "hebrewText": "יְדֵיהֶ֤ם ׀ וְלֹ֬א  יְמִישׁ֗וּן   רַ֭גְלֵיהֶם וְלֹ֣א",
+      "kjvText": "They have hands, but they handle not: feet",
+      "highlightedWord": "but they handle"
+    }
+  ]
+}

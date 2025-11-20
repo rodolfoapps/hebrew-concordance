@@ -1,0 +1,26 @@
+{
+  "number": "H5129",
+  "lemma": "נוֹעַדְיָה",
+  "translit": "Noadyah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 8:33",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 33,
+      "hebrewText": "בֶּן־ יֵשׁ֛וּעַ  וְנֽוֹעַדְיָ֥ה   בֶן־ בִּנּ֖וּי",
+      "kjvText": "of Jeshua, and Noadiah the son",
+      "highlightedWord": "and Noadiah"
+    },
+    {
+      "reference": "Nehemiah 6:14",
+      "book": "Nehemiah",
+      "chapter": 6,
+      "verse": 14,
+      "hebrewText": "אֵ֑לֶּה וְגַ֨ם  לְנוֹעַדְיָ֤ה   הַנְּבִיאָה֙ וּלְיֶ֣תֶר",
+      "kjvText": "and on the prophetess Noadiah, and the rest",
+      "highlightedWord": "Noadiah,"
+    }
+  ]
+}

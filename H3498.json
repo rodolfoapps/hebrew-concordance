@@ -1,0 +1,971 @@
+{
+  "number": "H3498",
+  "lemma": "יָתַר",
+  "translit": "yathar",
+  "totalOccurrences": 107,
+  "occurrences": [
+    {
+      "reference": "Genesis 30:36",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 36,
+      "hebrewText": "צֹ֥אן לָבָ֖ן  הַנּוֹתָרֹֽת׃",
+      "kjvText": "fed the rest of Laban's",
+      "highlightedWord": "the rest"
+    },
+    {
+      "reference": "Genesis 32:24",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 24,
+      "hebrewText": "וַיִּוָּתֵ֥ר   יַעֲקֹ֖ב לְבַדּ֑וֹ",
+      "kjvText": "And Jacob was left alone; and there wrestled",
+      "highlightedWord": "was left"
+    },
+    {
+      "reference": "Genesis 44:20",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 20,
+      "hebrewText": "וְאָחִ֨יו מֵ֜ת  וַיִּוָּתֵ֨ר   ה֧וּא לְבַדּ֛וֹ",
+      "kjvText": "is dead, and he alone is left of his mother,",
+      "highlightedWord": "and he alone is left"
+    },
+    {
+      "reference": "Genesis 49:4",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 4,
+      "hebrewText": "כַּמַּ֙יִם֙ אַל־  תּוֹתַ֔ר   כִּ֥י עָלִ֖יתָ",
+      "kjvText": "as water, thou shalt not excel; because thou wentest up",
+      "highlightedWord": "thou shalt not excel;"
+    },
+    {
+      "reference": "Exodus 10:15",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "הָעֵ֔ץ אֲשֶׁ֥ר  הוֹתִ֖יר   הַבָּרָ֑ד וְלֹא־",
+      "kjvText": "which the hail had left: and there remained",
+      "highlightedWord": "had left:"
+    },
+    {
+      "reference": "Exodus 10:15",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "הַבָּרָ֑ד וְלֹא־  נוֹתַ֨ר   כָּל־ יֶ֧רֶק",
+      "kjvText": "had left: and there remained not any green thing",
+      "highlightedWord": "and there remained"
+    },
+    {
+      "reference": "Exodus 12:10",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "וְלֹא־  תוֹתִ֥ירוּ   מִמֶּ֖נּוּ עַד־",
+      "kjvText": "And ye shall let nothing of it remain until the morning;",
+      "highlightedWord": "And ye shall let nothing of it remain"
+    },
+    {
+      "reference": "Exodus 12:10",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "עַד־ בֹּ֑קֶר  וְהַנֹּתָ֥ר   מִמֶּ֛נּוּ עַד־",
+      "kjvText": "until the morning; and that which remaineth of it until the morning",
+      "highlightedWord": "and that which remaineth"
+    },
+    {
+      "reference": "Exodus 16:19",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 19,
+      "hebrewText": "אִ֕ישׁ אַל־  יוֹתֵ֥ר   מִמֶּ֖נּוּ עַד־",
+      "kjvText": "Let no man leave of it till the morning.",
+      "highlightedWord": "leave"
+    },
+    {
+      "reference": "Exodus 16:20",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 20,
+      "hebrewText": "אֶל־ מֹשֶׁ֗ה  וַיּוֹתִ֨רוּ   אֲנָשִׁ֤ים מִמֶּ֙נּוּ֙",
+      "kjvText": "but some of them left of it until the morning,",
+      "highlightedWord": "of them left"
+    },
+    {
+      "reference": "Exodus 28:10",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 10,
+      "hebrewText": "שְׁמ֞וֹת הַשִּׁשָּׁ֧ה  הַנּוֹתָרִ֛ים   עַל־ הָאֶ֥בֶן",
+      "kjvText": "names of the rest on the other",
+      "highlightedWord": "of the rest"
+    },
+    {
+      "reference": "Exodus 29:34",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 34,
+      "hebrewText": "וְֽאִם־  יִוָּתֵ֞ר   מִבְּשַׂ֧ר הַמִּלֻּאִ֛ים",
+      "kjvText": "or of the bread, remain unto the morning,",
+      "highlightedWord": "remain"
+    },
+    {
+      "reference": "Exodus 29:34",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 34,
+      "hebrewText": "וְשָׂרַפְתָּ֤ אֶת־  הַנּוֹתָר֙   בָּאֵ֔שׁ לֹ֥א",
+      "kjvText": "then thou shalt burn the remainder with fire:",
+      "highlightedWord": "the remainder"
+    },
+    {
+      "reference": "Exodus 36:7",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 7,
+      "hebrewText": "לַעֲשׂ֣וֹת אֹתָ֑הּ  וְהוֹתֵֽר׃   ס",
+      "kjvText": "to make it, and too much.",
+      "highlightedWord": "it, and too much."
+    },
+    {
+      "reference": "Leviticus 2:3",
+      "book": "Leviticus",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "וְהַנּוֹתֶ֙רֶת֙   מִן־ הַמִּנְחָ֔ה",
+      "kjvText": "And the remnant of the meat offering",
+      "highlightedWord": "And the remnant"
+    },
+    {
+      "reference": "Leviticus 2:10",
+      "book": "Leviticus",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "וְהַנּוֹתֶ֙רֶת֙   מִן־ הַמִּנְחָ֔ה",
+      "kjvText": "And that which is left of the meat offering",
+      "highlightedWord": "And that which is left"
+    },
+    {
+      "reference": "Leviticus 6:16",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 16,
+      "hebrewText": "וְהַנּוֹתֶ֣רֶת   מִמֶּ֔נָּה יֹאכְל֖וּ",
+      "kjvText": "And the remainder thereof shall Aaron",
+      "highlightedWord": "And the remainder"
+    },
+    {
+      "reference": "Leviticus 7:16",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "יֵאָכֵ֑ל וּמִֽמָּחֳרָ֔ת  וְהַנּוֹתָ֥ר   מִמֶּ֖נּוּ יֵאָכֵֽל׃",
+      "kjvText": "and on the morrow also the remainder of it shall be eaten:",
+      "highlightedWord": "also the remainder"
+    },
+    {
+      "reference": "Leviticus 7:17",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "וְהַנּוֹתָ֖ר   מִבְּשַׂ֣ר הַזָּ֑בַח",
+      "kjvText": "But the remainder of the flesh",
+      "highlightedWord": "But the remainder"
+    },
+    {
+      "reference": "Leviticus 8:32",
+      "book": "Leviticus",
+      "chapter": 8,
+      "verse": 32,
+      "hebrewText": "וְהַנּוֹתָ֥ר   בַּבָּשָׂ֖ר וּבַלָּ֑חֶם",
+      "kjvText": "And that which remaineth of the flesh",
+      "highlightedWord": "And that which remaineth"
+    },
+    {
+      "reference": "Leviticus 10:12",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "אִ֨יתָמָ֥ר ׀ בָּנָיו֮  הַנּֽוֹתָרִים֒   קְח֣וּ אֶת־",
+      "kjvText": "his sons that were left, Take",
+      "highlightedWord": "that were left,"
+    },
+    {
+      "reference": "Leviticus 10:12",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "אֶת־ הַמִּנְחָ֗ה  הַנּוֹתֶ֙רֶת֙   מֵאִשֵּׁ֣י יְהוָ֔ה",
+      "kjvText": "the meat offering that remaineth of the offerings",
+      "highlightedWord": "that remaineth"
+    },
+    {
+      "reference": "Leviticus 10:16",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "בְּנֵ֣י אַהֲרֹ֔ן  הַנּוֹתָרִ֖ם   לֵאמֹֽר׃",
+      "kjvText": "of Aaron [which were] left [alive], saying,",
+      "highlightedWord": "[which were] left"
+    },
+    {
+      "reference": "Leviticus 14:18",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 18,
+      "hebrewText": "וְהַנּוֹתָ֗ר   בַּשֶּׁ֙מֶן֙ אֲשֶׁר֙",
+      "kjvText": "And the remnant of the oil",
+      "highlightedWord": "And the remnant"
+    },
+    {
+      "reference": "Leviticus 14:29",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 29,
+      "hebrewText": "וְהַנּוֹתָ֗ר   מִן־ הַשֶּׁ֙מֶן֙",
+      "kjvText": "And the rest of the oil",
+      "highlightedWord": "And the rest"
+    },
+    {
+      "reference": "Leviticus 19:6",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "יֵאָכֵ֖ל וּמִֽמָּחֳרָ֑ת  וְהַנּוֹתָר֙   עַד־ י֣וֹם",
+      "kjvText": "it, and on the morrow: and if ought remain until the third",
+      "highlightedWord": "and if ought remain"
+    },
+    {
+      "reference": "Leviticus 22:30",
+      "book": "Leviticus",
+      "chapter": 22,
+      "verse": 30,
+      "hebrewText": "יֵאָכֵ֔ל לֹֽא־  תוֹתִ֥ירוּ   מִמֶּ֖נּוּ עַד־",
+      "kjvText": "it shall be eaten up; ye shall leave none of it until the morrow:",
+      "highlightedWord": "ye shall leave"
+    },
+    {
+      "reference": "Leviticus 27:18",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 18,
+      "hebrewText": "פִּ֤י הַשָּׁנִים֙  הַנּ֣וֹתָרֹ֔ת   עַ֖ד שְׁנַ֣ת",
+      "kjvText": "the years that remain, even unto the year",
+      "highlightedWord": "that remain,"
+    },
+    {
+      "reference": "Numbers 26:65",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 65,
+      "hebrewText": "בַּמִּדְבָּ֑ר וְלֹא־  נוֹתַ֤ר   מֵהֶם֙ אִ֔ישׁ",
+      "kjvText": "in the wilderness. And there was not left a man",
+      "highlightedWord": "And there was not left"
+    },
+    {
+      "reference": "Numbers 33:55",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 55,
+      "hebrewText": "וְהָיָה֙ אֲשֶׁ֣ר  תּוֹתִ֣ירוּ   מֵהֶ֔ם לְשִׂכִּים֙",
+      "kjvText": "from before you; then it shall come to pass, that those which ye let remain of them [shall be] pricks",
+      "highlightedWord": "you; then it shall come to pass, that those which ye let remain"
+    },
+    {
+      "reference": "Deuteronomy 28:11",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 11,
+      "hebrewText": "וְהוֹתִרְךָ֤   יְהוָה֙ לְטוֹבָ֔ה",
+      "kjvText": "And the LORD shall make thee plenteous in goods,",
+      "highlightedWord": "shall make thee plenteous"
+    },
+    {
+      "reference": "Deuteronomy 28:54",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 54,
+      "hebrewText": "בָּנָ֖יו אֲשֶׁ֥ר  יוֹתִֽיר׃",
+      "kjvText": "of his children which he shall leave:",
+      "highlightedWord": "which he shall leave:"
+    },
+    {
+      "reference": "Deuteronomy 30:9",
+      "book": "Deuteronomy",
+      "chapter": 30,
+      "verse": 9,
+      "hebrewText": "וְהוֹתִֽירְךָ֩   יְהוָ֨ה אֱלֹהֶ֜יךָ",
+      "kjvText": "thy God will make thee plenteous in every work",
+      "highlightedWord": "will make thee plenteous"
+    },
+    {
+      "reference": "Joshua 11:11",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 11,
+      "hebrewText": "הַֽחֲרֵ֔ם לֹ֥א  נוֹתַ֖ר   כָּל־ נְשָׁמָ֑ה",
+      "kjvText": "utterly destroying [them]: there was not any left to breathe:",
+      "highlightedWord": "[them]: there was not any left"
+    },
+    {
+      "reference": "Joshua 11:22",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 22,
+      "hebrewText": "לֹֽא־  נוֹתַ֣ר   עֲנָקִ֔ים בְּאֶ֖רֶץ",
+      "kjvText": "There was none of the Anakims left in the land",
+      "highlightedWord": "left"
+    },
+    {
+      "reference": "Joshua 17:2",
+      "book": "Joshua",
+      "chapter": 17,
+      "verse": 2,
+      "hebrewText": "לִבְנֵ֨י מְנַשֶּׁ֥ה  הַנּוֹתָרִים֮   לְמִשְׁפְּחֹתָם֒ לִבְנֵ֨י",
+      "kjvText": "There was also [a lot] for the rest of the children",
+      "highlightedWord": "There was also [a lot] for the rest"
+    },
+    {
+      "reference": "Joshua 17:6",
+      "book": "Joshua",
+      "chapter": 17,
+      "verse": 6,
+      "hebrewText": "לִבְנֵֽי־ מְנַשֶּׁ֖ה  הַנּֽוֹתָרִֽים׃",
+      "kjvText": "his sons: and the rest of Manasseh's",
+      "highlightedWord": "and the rest"
+    },
+    {
+      "reference": "Joshua 18:2",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "וַיִּוָּֽתְרוּ֙   בִּבְנֵ֣י יִשְׂרָאֵ֔ל",
+      "kjvText": "And there remained among the children",
+      "highlightedWord": "And there remained"
+    },
+    {
+      "reference": "Joshua 21:5",
+      "book": "Joshua",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "וְלִבְנֵ֨י קְהָ֜ת  הַנּוֹתָרִ֗ים   מִמִּשְׁפְּחֹ֣ת מַטֵּֽה־",
+      "kjvText": "And the rest of the children of Kohath",
+      "highlightedWord": "And the rest"
+    },
+    {
+      "reference": "Joshua 21:20",
+      "book": "Joshua",
+      "chapter": 21,
+      "verse": 20,
+      "hebrewText": "קְהָת֙ הַלְוִיִּ֔ם  הַנּוֹתָרִ֖ים   מִבְּנֵ֣י קְהָ֑ת",
+      "kjvText": "the Levites which remained of the children",
+      "highlightedWord": "which remained"
+    },
+    {
+      "reference": "Joshua 21:26",
+      "book": "Joshua",
+      "chapter": 21,
+      "verse": 26,
+      "hebrewText": "בְּנֵֽי־ קְהָ֖ת  הַנּוֹתָרִֽים׃   ס",
+      "kjvText": "of Kohath that remained.",
+      "highlightedWord": "that remained."
+    },
+    {
+      "reference": "Joshua 21:34",
+      "book": "Joshua",
+      "chapter": 21,
+      "verse": 34,
+      "hebrewText": "מְרָרִי֮ הַלְוִיִּ֣ם  הַנּוֹתָרִים֒   מֵאֵת֙ מַטֵּ֣ה",
+      "kjvText": "of Merari, the rest of the Levites,",
+      "highlightedWord": "the rest"
+    },
+    {
+      "reference": "Joshua 21:40",
+      "book": "Joshua",
+      "chapter": 21,
+      "verse": 40,
+      "hebrewText": "מְרָרִי֙ לְמִשְׁפְּחֹתָ֔ם  הַנּוֹתָרִ֖ים   מִמִּשְׁפְּח֣וֹת הַלְוִיִּ֑ם",
+      "kjvText": "by their families, which were remaining of the families",
+      "highlightedWord": "which were remaining"
+    },
+    {
+      "reference": "Judges 8:10",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "אֶ֔לֶף כֹּ֚ל  הַנּ֣וֹתָרִ֔ים   מִכֹּ֖ל מַחֲנֵ֣ה",
+      "kjvText": "thousand [men], all that were left of all the hosts",
+      "highlightedWord": "[men], all that were left"
+    },
+    {
+      "reference": "Judges 9:5",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "אֶ֣בֶן אֶחָ֑ת  וַיִּוָּתֵ֞ר   יוֹתָ֧ם בֶּן־",
+      "kjvText": "of Jerubbaal was left; for he hid",
+      "highlightedWord": "was left;"
+    },
+    {
+      "reference": "Judges 21:7",
+      "book": "Judges",
+      "chapter": 21,
+      "verse": 7,
+      "hebrewText": "נַּעֲשֶׂ֥ה לָהֶ֛ם  לַנּוֹתָרִ֖ים   לְנָשִׁ֑ים וַאֲנַ֙חְנוּ֙",
+      "kjvText": "for wives for them that remain, seeing we have sworn",
+      "highlightedWord": "for them that remain,"
+    },
+    {
+      "reference": "Judges 21:16",
+      "book": "Judges",
+      "chapter": 21,
+      "verse": 16,
+      "hebrewText": "מַה־ נַּעֲשֶׂ֥ה  לַנּוֹתָרִ֖ים   לְנָשִׁ֑ים כִּֽי־",
+      "kjvText": "for wives for them that remain, seeing the women",
+      "highlightedWord": "for them that remain,"
+    },
+    {
+      "reference": "Ruth 2:14",
+      "book": "Ruth",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "וַתֹּ֥אכַל וַתִּשְׂבַּ֖ע  וַתֹּתַֽר׃",
+      "kjvText": "and was sufficed, and left.",
+      "highlightedWord": "and left."
+    },
+    {
+      "reference": "Ruth 2:18",
+      "book": "Ruth",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "אֵ֥ת אֲשֶׁר־  הוֹתִ֖רָה   מִשָּׂבְעָֽהּ׃",
+      "kjvText": "and gave to her that she had reserved after she was sufficed.",
+      "highlightedWord": "to her that she had reserved"
+    },
+    {
+      "reference": "1 Samuel 2:36",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 36,
+      "hebrewText": "וְהָיָ֗ה כָּל־  הַנּוֹתָר֙   בְּבֵ֣יתְךָ֔ יָבוֹא֙",
+      "kjvText": "And it shall come to pass, [that] every one that is left in thine house",
+      "highlightedWord": "And it shall come to pass, [that] every one that is left"
+    },
+    {
+      "reference": "1 Samuel 15:15",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 15,
+      "hebrewText": "אֱלֹהֶ֑יךָ וְאֶת־  הַיּוֹתֵ֖ר   הֶחֱרַֽמְנוּ׃ ס",
+      "kjvText": "thy God; and the rest we have utterly destroyed.",
+      "highlightedWord": "and the rest"
+    },
+    {
+      "reference": "1 Samuel 25:34",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 34,
+      "hebrewText": "כִּ֣י אִם־  נוֹתַ֧ר   לְנָבָ֛ל עַד־",
+      "kjvText": "to meet me, surely there had not been left unto Nabal",
+      "highlightedWord": "me, surely there had not been left"
+    },
+    {
+      "reference": "1 Samuel 30:9",
+      "book": "1 Samuel",
+      "chapter": 30,
+      "verse": 9,
+      "hebrewText": "נַ֣חַל הַבְּשׂ֑וֹר  וְהַנּֽוֹתָרִ֖ים   עָמָֽדוּ׃",
+      "kjvText": "Besor, where those that were left behind stayed.",
+      "highlightedWord": "where those that were left behind"
+    },
+    {
+      "reference": "2 Samuel 8:4",
+      "book": "2 Samuel",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "כָּל־ הָרֶ֔כֶב  וַיּוֹתֵ֥ר   מִמֶּ֖נּוּ מֵ֥אָה",
+      "kjvText": "all the chariot [horses], but reserved of them [for] an hundred",
+      "highlightedWord": "[horses], but reserved"
+    },
+    {
+      "reference": "2 Samuel 9:1",
+      "book": "2 Samuel",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "ע֔וֹד אֲשֶׁ֥ר  נוֹתַ֖ר   לְבֵ֣ית שָׁא֑וּל",
+      "kjvText": "Is there yet any that is left of the house",
+      "highlightedWord": "any that is left"
+    },
+    {
+      "reference": "2 Samuel 13:30",
+      "book": "2 Samuel",
+      "chapter": 13,
+      "verse": 30,
+      "hebrewText": "הַמֶּ֔לֶךְ וְלֹֽא־  נוֹתַ֥ר   מֵהֶ֖ם אֶחָֽד׃",
+      "kjvText": "and there is not one of them left.",
+      "highlightedWord": "of them left."
+    },
+    {
+      "reference": "2 Samuel 17:12",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 12,
+      "hebrewText": "הָאֲדָמָ֑ה וְלֹֽא־  נ֥וֹתַר   בּ֛וֹ וּבְכָל־",
+      "kjvText": "and of him and of all the men that [are] with him there shall not be left so much as",
+      "highlightedWord": "that [are] with him there shall not be left"
+    },
+    {
+      "reference": "1 Kings 9:20",
+      "book": "1 Kings",
+      "chapter": 9,
+      "verse": 20,
+      "hebrewText": "כָּל־ הָ֠עָם  הַנּוֹתָ֨ר   מִן־ הָאֱמֹרִ֜י",
+      "kjvText": "[And] all the people [that were] left of the Amorites,",
+      "highlightedWord": "[that were] left"
+    },
+    {
+      "reference": "1 Kings 9:21",
+      "book": "1 Kings",
+      "chapter": 9,
+      "verse": 21,
+      "hebrewText": "בְּנֵיהֶ֗ם אֲשֶׁ֨ר  נֹתְר֤וּ   אַחֲרֵיהֶם֙ בָּאָ֔רֶץ",
+      "kjvText": "Their children that were left after",
+      "highlightedWord": "that were left"
+    },
+    {
+      "reference": "1 Kings 15:18",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 18,
+      "hebrewText": "הַכֶּ֨סֶף וְהַזָּהָ֜ב  הַֽנּוֹתָרִ֣ים ׀   בְּאוֹצְר֣וֹת בֵּית־",
+      "kjvText": "and the gold [that were] left in the treasures",
+      "highlightedWord": "[that were] left"
+    },
+    {
+      "reference": "1 Kings 17:17",
+      "book": "1 Kings",
+      "chapter": 17,
+      "verse": 17,
+      "hebrewText": "אֲשֶׁ֥ר לֹא־  נֽוֹתְרָה־   בּ֖וֹ נְשָׁמָֽה׃",
+      "kjvText": "that there was no breath left in him.",
+      "highlightedWord": "left"
+    },
+    {
+      "reference": "1 Kings 18:22",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 22,
+      "hebrewText": "הָעָ֔ם אֲנִ֞י  נוֹתַ֧רְתִּי   נָבִ֛יא לַיהוָ֖ה",
+      "kjvText": "unto the people, I, [even] I only, remain a prophet",
+      "highlightedWord": "I, [even] I only, remain"
+    },
+    {
+      "reference": "1 Kings 19:10",
+      "book": "1 Kings",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "הָרְג֣וּ בֶחָ֑רֶב  וָֽאִוָּתֵ֤ר   אֲנִי֙ לְבַדִּ֔י",
+      "kjvText": "with the sword; and I, [even] I only, am left; and they seek",
+      "highlightedWord": "and I, [even] I only, am left;"
+    },
+    {
+      "reference": "1 Kings 19:14",
+      "book": "1 Kings",
+      "chapter": 19,
+      "verse": 14,
+      "hebrewText": "הָרְג֣וּ בֶחָ֑רֶב  וָאִוָּתֵ֤ר   אֲנִי֙ לְבַדִּ֔י",
+      "kjvText": "with the sword; and I, [even] I only, am left; and they seek",
+      "highlightedWord": "and I, [even] I only, am left;"
+    },
+    {
+      "reference": "1 Kings 20:30",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 30,
+      "hebrewText": "וַיָּנֻ֨סוּ  הַנּוֹתָרִ֥ים ׀   אֲפֵקָה֮ אֶל־",
+      "kjvText": "But the rest fled to Aphek,",
+      "highlightedWord": "But the rest"
+    },
+    {
+      "reference": "1 Kings 20:30",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 30,
+      "hebrewText": "אֶ֛לֶף אִ֖ישׁ  הַנּוֹתָרִ֑ים   וּבֶן־ הֲדַ֣ד",
+      "kjvText": "of the men [that were] left. And Benhadad",
+      "highlightedWord": "[that were] left."
+    },
+    {
+      "reference": "2 Kings 4:7",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "ק) תִֽחְיִ֖י  בַּנּוֹתָֽר׃   פ",
+      "kjvText": "thou and thy children of the rest.",
+      "highlightedWord": "of the rest."
+    },
+    {
+      "reference": "2 Kings 4:43",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 43,
+      "hebrewText": "יְהוָ֖ה אָכֹ֥ל  וְהוֹתֵֽר׃",
+      "kjvText": "They shall eat, and shall leave [thereof].",
+      "highlightedWord": "and shall leave"
+    },
+    {
+      "reference": "2 Kings 4:44",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 44,
+      "hebrewText": "לִפְנֵיהֶ֛ם וַיֹּאכְל֥וּ  וַיּוֹתִ֖רוּ   כִּדְבַ֥ר יְהוָֽה׃",
+      "kjvText": "them, and they did eat, and left [thereof], according to the word",
+      "highlightedWord": "and left"
+    },
+    {
+      "reference": "2 Kings 20:17",
+      "book": "2 Kings",
+      "chapter": 20,
+      "verse": 17,
+      "hebrewText": "בָּבֶ֑לָה לֹֽא־  יִוָּתֵ֥ר   דָּבָ֖ר אָמַ֥ר",
+      "kjvText": "nothing shall be left, saith",
+      "highlightedWord": "shall be left,"
+    },
+    {
+      "reference": "1 Chronicles 6:61",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 61,
+      "hebrewText": "וְלִבְנֵ֨י קְהָ֜ת  הַנּוֹתָרִ֗ים   מִמִּשְׁפַּ֣חַת הַמַּטֶּ֡ה",
+      "kjvText": "of Kohath, [which were] left of the family",
+      "highlightedWord": "[which were] left"
+    },
+    {
+      "reference": "1 Chronicles 6:70",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 70,
+      "hebrewText": "לִבְנֵי־ קְהָ֖ת  הַנּוֹתָרִֽים׃   פ",
+      "kjvText": "for the family of the remnant of the sons",
+      "highlightedWord": "of the remnant"
+    },
+    {
+      "reference": "1 Chronicles 6:77",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 77,
+      "hebrewText": "לִבְנֵ֣י מְרָרִי֮  הַנּוֹתָרִים֒   מִמַּטֵּ֣ה זְבוּלֻ֔ן",
+      "kjvText": "Unto the rest of the children",
+      "highlightedWord": "Unto the rest"
+    },
+    {
+      "reference": "1 Chronicles 18:4",
+      "book": "1 Chronicles",
+      "chapter": 18,
+      "verse": 4,
+      "hebrewText": "כָּל־ הָרֶ֔כֶב  וַיּוֹתֵ֥ר   מִמֶּ֖נּוּ מֵ֥אָה",
+      "kjvText": "all the chariot [horses], but reserved of them an hundred",
+      "highlightedWord": "[horses], but reserved"
+    },
+    {
+      "reference": "1 Chronicles 24:20",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 20,
+      "hebrewText": "וְלִבְנֵ֥י לֵוִ֖י  הַנּוֹתָרִ֑ים   לִבְנֵ֤י עַמְרָם֙",
+      "kjvText": "And the rest of the sons of Levi",
+      "highlightedWord": "And the rest"
+    },
+    {
+      "reference": "2 Chronicles 8:7",
+      "book": "2 Chronicles",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "כָּל־ הָ֠עָם  הַנּוֹתָ֨ר   מִן־ הַחִתִּ֜י",
+      "kjvText": "[As for] all the people [that were] left of the Hittites,",
+      "highlightedWord": "[that were] left"
+    },
+    {
+      "reference": "2 Chronicles 8:8",
+      "book": "2 Chronicles",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "בְּנֵיהֶ֗ם אֲשֶׁ֨ר  נוֹתְר֤וּ   אַחֲרֵיהֶם֙ בָּאָ֔רֶץ",
+      "kjvText": "[But] of their children, who were left after",
+      "highlightedWord": "who were left"
+    },
+    {
+      "reference": "2 Chronicles 31:10",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 10,
+      "hebrewText": "אָכ֨וֹל וְשָׂב֤וֹעַ  וְהוֹתֵר֙   עַד־ לָר֔וֹב",
+      "kjvText": "to eat, and have left plenty:",
+      "highlightedWord": "and have left"
+    },
+    {
+      "reference": "2 Chronicles 31:10",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 10,
+      "hebrewText": "אֶת־ עַמּ֔וֹ  וְהַנּוֹתָ֖ר   אֶת־ הֶהָמ֥וֹן",
+      "kjvText": "his people; and that which is left [is] this great store.",
+      "highlightedWord": "and that which is left"
+    },
+    {
+      "reference": "Nehemiah 6:1",
+      "book": "Nehemiah",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "הַ֣חוֹמָ֔ה וְלֹא־  נ֥וֹתַר   בָּ֖הּ פָּ֑רֶץ",
+      "kjvText": "and [that] there was no breach left therein; (though",
+      "highlightedWord": "left"
+    },
+    {
+      "reference": "Psalm 79:11",
+      "book": "Psalm",
+      "chapter": 79,
+      "verse": 11,
+      "hebrewText": "כְּגֹ֥דֶל זְרוֹעֲךָ֑  ה֝וֹתֵ֗ר   בְּנֵ֣י תְמוּתָֽה׃",
+      "kjvText": "of thy power preserve thou those that are appointed",
+      "highlightedWord": "preserve"
+    },
+    {
+      "reference": "Psalm 106:11",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 11,
+      "hebrewText": "מֵ֝הֶ֗ם לֹ֣א  נוֹתָֽר׃",
+      "kjvText": "there was not one of them left.",
+      "highlightedWord": "of them left."
+    },
+    {
+      "reference": "Proverbs 2:21",
+      "book": "Proverbs",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "אָ֑רֶץ וּ֝תְמִימִ֗ים  יִוָּ֥תְרוּ   בָֽהּ׃",
+      "kjvText": "and the perfect shall remain in it.",
+      "highlightedWord": "shall remain"
+    },
+    {
+      "reference": "Isaiah 1:8",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "וְנוֹתְרָ֥ה   בַת־ צִיּ֖וֹן",
+      "kjvText": "of Zion is left as a cottage",
+      "highlightedWord": "is left"
+    },
+    {
+      "reference": "Isaiah 1:9",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "יְהוָ֣ה צְבָא֔וֹת  הוֹתִ֥יר   לָ֛נוּ שָׂרִ֖יד",
+      "kjvText": "of hosts had left unto us a very small",
+      "highlightedWord": "had left"
+    },
+    {
+      "reference": "Isaiah 4:3",
+      "book": "Isaiah",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "הַנִּשְׁאָ֣ר בְּצִיּ֗וֹן  וְהַנּוֹתָר֙   בִּיר֣וּשָׁלִַ֔ם קָד֖וֹשׁ",
+      "kjvText": "in Zion, and [he that] remaineth in Jerusalem,",
+      "highlightedWord": "and [he that] remaineth"
+    },
+    {
+      "reference": "Isaiah 7:22",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 22,
+      "hebrewText": "יֹאכֵ֔ל כָּל־  הַנּוֹתָ֖ר   בְּקֶ֥רֶב הָאָֽרֶץ׃",
+      "kjvText": "shall every one eat that is left in",
+      "highlightedWord": "that is left"
+    },
+    {
+      "reference": "Isaiah 30:17",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 17,
+      "hebrewText": "עַ֣ד אִם־  נוֹתַרְתֶּ֗ם   כַּתֹּ֙רֶן֙ עַל־",
+      "kjvText": "shall ye flee: till ye be left as a beacon",
+      "highlightedWord": "till ye be left"
+    },
+    {
+      "reference": "Isaiah 39:6",
+      "book": "Isaiah",
+      "chapter": 39,
+      "verse": 6,
+      "hebrewText": "בָּבֶ֑ל לֹֽא־  יִוָּתֵ֥ר   דָּבָ֖ר אָמַ֥ר",
+      "kjvText": "nothing shall be left, saith",
+      "highlightedWord": "shall be left,"
+    },
+    {
+      "reference": "Jeremiah 27:18",
+      "book": "Jeremiah",
+      "chapter": 27,
+      "verse": 18,
+      "hebrewText": "בֹ֜אוּ הַכֵּלִ֣ים ׀  הַנּוֹתָרִ֣ים   בְּבֵית־ יְהוָ֗ה",
+      "kjvText": "that the vessels which are left in the house",
+      "highlightedWord": "which are left"
+    },
+    {
+      "reference": "Jeremiah 27:19",
+      "book": "Jeremiah",
+      "chapter": 27,
+      "verse": 19,
+      "hebrewText": "יֶ֣תֶר הַכֵּלִ֔ים  הַנּוֹתָרִ֖ים   בָּעִ֥יר הַזֹּֽאת׃",
+      "kjvText": "of the vessels that remain in this city,",
+      "highlightedWord": "that remain"
+    },
+    {
+      "reference": "Jeremiah 27:21",
+      "book": "Jeremiah",
+      "chapter": 27,
+      "verse": 21,
+      "hebrewText": "עַל־ הַכֵּלִ֗ים  הַנּֽוֹתָרִים֙   בֵּ֣ית יְהוָ֔ה",
+      "kjvText": "concerning the vessels that remain [in] the house",
+      "highlightedWord": "that remain"
+    },
+    {
+      "reference": "Jeremiah 34:7",
+      "book": "Jeremiah",
+      "chapter": 34,
+      "verse": 7,
+      "hebrewText": "עָרֵ֥י יְהוּדָ֖ה  הַנּֽוֹתָר֑וֹת   אֶל־ לָכִישׁ֙",
+      "kjvText": "of Judah that were left, against Lachish,",
+      "highlightedWord": "that were left,"
+    },
+    {
+      "reference": "Jeremiah 44:7",
+      "book": "Jeremiah",
+      "chapter": 44,
+      "verse": 7,
+      "hebrewText": "יְהוּדָ֑ה לְבִלְתִּ֛י  הוֹתִ֥יר   לָכֶ֖ם שְׁאֵרִֽית׃",
+      "kjvText": "of Judah, to leave you none to remain;",
+      "highlightedWord": "to leave"
+    },
+    {
+      "reference": "Ezekiel 6:8",
+      "book": "Ezekiel",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "וְהוֹתַרְתִּ֗י   בִּהְי֥וֹת לָכֶ֛ם",
+      "kjvText": "Yet will I leave a remnant, that ye may have [some] that shall escape",
+      "highlightedWord": "Yet will I leave a remnant,"
+    },
+    {
+      "reference": "Ezekiel 12:16",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "verse": 16,
+      "hebrewText": "וְהוֹתַרְתִּ֤י   מֵהֶם֙ אַנְשֵׁ֣י",
+      "kjvText": "But I will leave a few men",
+      "highlightedWord": "But I will leave"
+    },
+    {
+      "reference": "Ezekiel 14:22",
+      "book": "Ezekiel",
+      "chapter": 14,
+      "verse": 22,
+      "hebrewText": "וְהִנֵּ֨ה  נֽוֹתְרָה־   בָּ֜הּ פְּלֵטָ֗ה",
+      "kjvText": "Yet, behold, therein shall be left a remnant",
+      "highlightedWord": "Yet, behold, therein shall be left"
+    },
+    {
+      "reference": "Ezekiel 34:18",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 18,
+      "hebrewText": "תִּשְׁתּ֔וּ וְאֵת֙  הַנּ֣וֹתָרִ֔ים   בְּרַגְלֵיכֶ֖ם תִּרְפֹּשֽׂוּן׃",
+      "kjvText": "but ye must foul the residue with your feet?",
+      "highlightedWord": "the residue"
+    },
+    {
+      "reference": "Ezekiel 39:14",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 14,
+      "hebrewText": "הָעֹבְרִ֗ים אֶת־  הַנּוֹתָרִ֛ים   עַל־ פְּנֵ֥י",
+      "kjvText": "with the passengers those that remain upon the face",
+      "highlightedWord": "those that remain"
+    },
+    {
+      "reference": "Ezekiel 39:28",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 28,
+      "hebrewText": "אַדְמָתָ֑ם וְלֹֽא־  אוֹתִ֥יר   ע֛וֹד מֵהֶ֖ם",
+      "kjvText": "them unto their own land, and have left none of them any more there.",
+      "highlightedWord": "and have left"
+    },
+    {
+      "reference": "Ezekiel 48:15",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 15,
+      "hebrewText": "וַחֲמֵ֨שֶׁת אֲלָפִ֜ים  הַנּוֹתָ֣ר   בָּרֹ֗חַב עַל־",
+      "kjvText": "thousand, that are left in the breadth",
+      "highlightedWord": "that are left"
+    },
+    {
+      "reference": "Ezekiel 48:18",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 18,
+      "hebrewText": "וְהַנּוֹתָ֨ר   בָּאֹ֜רֶךְ לְעֻמַּ֣ת ׀",
+      "kjvText": "And the residue in length over against",
+      "highlightedWord": "And the residue"
+    },
+    {
+      "reference": "Ezekiel 48:21",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 21,
+      "hebrewText": "וְהַנּוֹתָ֣ר   לַנָּשִׂ֣יא מִזֶּ֣ה ׀",
+      "kjvText": "And the residue [shall be] for the prince,",
+      "highlightedWord": "And the residue"
+    },
+    {
+      "reference": "Daniel 10:13",
+      "book": "Daniel",
+      "chapter": 10,
+      "verse": 13,
+      "hebrewText": "לְעָזְרֵ֑נִי וַאֲנִי֙  נוֹתַ֣רְתִּי   שָׁ֔ם אֵ֖צֶל",
+      "kjvText": "to help me; and I remained there with",
+      "highlightedWord": "me; and I remained"
+    },
+    {
+      "reference": "Amos 6:9",
+      "book": "Amos",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "וְהָיָ֗ה אִם־  יִוָּ֨תְר֜וּ   עֲשָׂרָ֧ה אֲנָשִׁ֛ים",
+      "kjvText": "And it shall come to pass, if there remain ten",
+      "highlightedWord": "And it shall come to pass, if there remain"
+    },
+    {
+      "reference": "Zechariah 13:8",
+      "book": "Zechariah",
+      "chapter": 13,
+      "verse": 8,
+      "hebrewText": "יִגְוָ֑עוּ וְהַשְּׁלִשִׁ֖ית  יִוָּ֥תֶר   בָּֽהּ׃",
+      "kjvText": "but the third shall be left therein.",
+      "highlightedWord": "shall be left"
+    },
+    {
+      "reference": "Zechariah 14:16",
+      "book": "Zechariah",
+      "chapter": 14,
+      "verse": 16,
+      "hebrewText": "וְהָיָ֗ה כָּל־  הַנּוֹתָר֙   מִכָּל־ הַגּוֹיִ֔ם",
+      "kjvText": "And it shall come to pass, [that] every one that is left of all the nations",
+      "highlightedWord": "And it shall come to pass, [that] every one that is left"
+    }
+  ]
+}

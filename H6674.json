@@ -1,0 +1,26 @@
+{
+  "number": "H6674",
+  "lemma": "צוֹאּים",
+  "translit": "tso or tsoi",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Zechariah 3:3",
+      "book": "Zechariah",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "לָבֻ֖שׁ בְּגָדִ֣ים  צוֹאִ֑ים   וְעֹמֵ֖ד לִפְנֵ֥י",
+      "kjvText": "was clothed with filthy garments,",
+      "highlightedWord": "with filthy"
+    },
+    {
+      "reference": "Zechariah 3:4",
+      "book": "Zechariah",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "הָסִ֛ירוּ הַבְּגָדִ֥ים  הַצֹּאִ֖ים   מֵעָלָ֑יו וַיֹּ֣אמֶר",
+      "kjvText": "Take away the filthy garments",
+      "highlightedWord": "the filthy"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H2301",
+  "lemma": "חֲדַד",
+  "translit": "Chadad",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 25:15",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 15,
+      "hebrewText": "חֲדַ֣ד   וְתֵימָ֔א יְט֥וּר",
+      "kjvText": "and Dumah, Massa, Hadad, and Tema,",
+      "highlightedWord": "Hadad,"
+    },
+    {
+      "reference": "1 Chronicles 1:30",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 30,
+      "hebrewText": "וְדוּמָ֔ה מַשָּׂ֖א  חֲדַ֥ד   וְתֵימָֽא׃",
+      "kjvText": "and Dumah, Massa, Hadad, and Tema,",
+      "highlightedWord": "Hadad,"
+    }
+  ]
+}

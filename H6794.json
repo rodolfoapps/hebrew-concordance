@@ -1,0 +1,26 @@
+{
+  "number": "H6794",
+  "lemma": "צִנּוֹר",
+  "translit": "tsinnuwr",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 5:8",
+      "book": "2 Samuel",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "יְבֻסִי֙ וְיִגַּ֣ע  בַּצִּנּ֔וֹר   וְאֶת־ הַפִּסְחִים֙",
+      "kjvText": "Whosoever getteth up to the gutter, and smiteth",
+      "highlightedWord": "to the gutter,"
+    },
+    {
+      "reference": "Psalm 42:7",
+      "book": "Psalm",
+      "chapter": 42,
+      "verse": 7,
+      "hebrewText": "ק֭וֹרֵא לְק֣וֹל  צִנּוֹרֶ֑יךָ   כָּֽל־ מִשְׁבָּרֶ֥יךָ",
+      "kjvText": "at the noise of thy waterspouts: all thy waves",
+      "highlightedWord": "of thy waterspouts:"
+    }
+  ]
+}

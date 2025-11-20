@@ -1,0 +1,26 @@
+{
+  "number": "H7830",
+  "lemma": "שָׁ֫חַץ",
+  "translit": "shachats",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 28:8",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 8,
+      "hebrewText": "הִדְרִיכֻ֥הוּ בְנֵי־  שָׁ֑חַץ   לֹֽא־ עָדָ֖ה",
+      "kjvText": "The lion's whelps have not trodden",
+      "highlightedWord": "The lion's"
+    },
+    {
+      "reference": "Job 41:34",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 34,
+      "hebrewText": "כָּל־ בְּנֵי־  שָֽׁחַץ׃   ס",
+      "kjvText": "over all the children of pride.",
+      "highlightedWord": "of pride."
+    }
+  ]
+}

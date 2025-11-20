@@ -1,0 +1,35 @@
+{
+  "number": "H5726",
+  "lemma": "עֲדֻלָּמִי",
+  "translit": "Adullami",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 38:1",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 1,
+      "hebrewText": "עַד־ אִ֥ישׁ  עֲדֻלָּמִ֖י   וּשְׁמ֥וֹ חִירָֽה׃",
+      "kjvText": "in to a certain Adullamite, whose name",
+      "highlightedWord": "Adullamite,"
+    },
+    {
+      "reference": "Genesis 38:12",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 12,
+      "hebrewText": "וְחִירָ֛ה רֵעֵ֥הוּ  הָעֲדֻלָּמִ֖י   תִּמְנָֽתָה׃",
+      "kjvText": "Hirah the Adullamite.",
+      "highlightedWord": "the Adullamite."
+    },
+    {
+      "reference": "Genesis 38:20",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 20,
+      "hebrewText": "בְּיַד֙ רֵעֵ֣הוּ  הָֽעֲדֻלָּמִ֔י   לָקַ֥חַת הָעֵרָב֖וֹן",
+      "kjvText": "of his friend the Adullamite, to receive",
+      "highlightedWord": "the Adullamite,"
+    }
+  ]
+}

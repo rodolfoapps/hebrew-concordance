@@ -1,0 +1,26 @@
+{
+  "number": "H3339",
+  "lemma": "יִצְרִי",
+  "translit": "Yitsri",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 26:49",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 49,
+      "hebrewText": "לְיֵ֕צֶר מִשְׁפַּ֖חַת  הַיִּצְרִ֑י   לְשִׁלֵּ֕ם מִשְׁפַּ֖חַת",
+      "kjvText": "The fourth to Izri, [he], his sons,",
+      "highlightedWord": "to Izri,"
+    },
+    {
+      "reference": "1 Chronicles 25:11",
+      "book": "1 Chronicles",
+      "chapter": 25,
+      "verse": 11,
+      "hebrewText": "הָרְבִיעִי֙  לַיִּצְרִ֔י   בָּנָ֥יו וְאֶחָ֖יו",
+      "kjvText": "The fourth to Izri, [he], his sons,",
+      "highlightedWord": "to Izri,"
+    }
+  ]
+}

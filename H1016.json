@@ -1,0 +1,26 @@
+{
+  "number": "H1016",
+  "lemma": "בֵּית־דָּגוֹן",
+  "translit": "Beth-dagon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:41",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 41,
+      "hebrewText": "וּגְדֵר֕וֹת בֵּית־  דָּג֥וֹן   וְנַעֲמָ֖ה וּמַקֵּדָ֑ה",
+      "kjvText": "And Gederoth, Bethdagon, and Naamah,",
+      "highlightedWord": "Bethdagon,"
+    },
+    {
+      "reference": "Joshua 19:27",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 27,
+      "hebrewText": "הַשֶּׁמֶשׁ֮ בֵּ֣ית  דָּגֹן֒   וּפָגַ֣ע בִּ֠זְבֻלוּן",
+      "kjvText": "toward the sunrising to Bethdagon, and reacheth",
+      "highlightedWord": "to Bethdagon,"
+    }
+  ]
+}

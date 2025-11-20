@@ -1,0 +1,44 @@
+{
+  "number": "H2799",
+  "lemma": "חֲרֹ֫שֶׁת",
+  "translit": "charosheth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 31:5",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 5,
+      "hebrewText": "וּבַחֲרֹ֥שֶׁת   אֶ֛בֶן לְמַלֹּ֖את",
+      "kjvText": "And in cutting of stones, to set",
+      "highlightedWord": "And in cutting"
+    },
+    {
+      "reference": "Exodus 31:5",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 5,
+      "hebrewText": "אֶ֛בֶן לְמַלֹּ֖את  וּבַחֲרֹ֣שֶׁת   עֵ֑ץ לַעֲשׂ֖וֹת",
+      "kjvText": "to set [them], and in carving of timber,",
+      "highlightedWord": "[them], and in carving"
+    },
+    {
+      "reference": "Exodus 35:33",
+      "book": "Exodus",
+      "chapter": 35,
+      "verse": 33,
+      "hebrewText": "וּבַחֲרֹ֥שֶׁת   אֶ֛בֶן לְמַלֹּ֖את",
+      "kjvText": "And in the cutting of stones, to set",
+      "highlightedWord": "And in the cutting"
+    },
+    {
+      "reference": "Exodus 35:33",
+      "book": "Exodus",
+      "chapter": 35,
+      "verse": 33,
+      "hebrewText": "אֶ֛בֶן לְמַלֹּ֖את  וּבַחֲרֹ֣שֶׁת   עֵ֑ץ לַעֲשׂ֖וֹת",
+      "kjvText": "to set [them], and in carving of wood,",
+      "highlightedWord": "[them], and in carving"
+    }
+  ]
+}

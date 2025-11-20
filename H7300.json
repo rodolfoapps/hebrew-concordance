@@ -1,0 +1,44 @@
+{
+  "number": "H7300",
+  "lemma": "רוּד",
+  "translit": "rud",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 27:40",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 40,
+      "hebrewText": "וְהָיָה֙ כַּאֲשֶׁ֣ר  תָּרִ֔יד   וּפָרַקְתָּ֥ עֻלּ֖וֹ",
+      "kjvText": "thy brother; and it shall come to pass when thou shalt have the dominion, that thou shalt break",
+      "highlightedWord": "and it shall come to pass when thou shalt have the dominion,"
+    },
+    {
+      "reference": "Psalm 55:2",
+      "book": "Psalm",
+      "chapter": 55,
+      "verse": 2,
+      "hebrewText": "לִּ֣י וַעֲנֵ֑נִי  אָרִ֖יד   בְּשִׂיחִ֣י וְאָהִֽימָה׃",
+      "kjvText": "unto me, and hear me: I mourn in my complaint,",
+      "highlightedWord": "me: I mourn"
+    },
+    {
+      "reference": "Jeremiah 2:31",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 31,
+      "hebrewText": "אָמְר֤וּ עַמִּי֙  רַ֔דְנוּ   לֽוֹא־ נָב֥וֹא",
+      "kjvText": "my people, We are lords; we will come",
+      "highlightedWord": "We are lords;"
+    },
+    {
+      "reference": "Hosea 11:12",
+      "book": "Hosea",
+      "chapter": 11,
+      "verse": 12,
+      "hebrewText": "וִֽיהוּדָ֗ה עֹ֥ד  רָד֙   עִם־ אֵ֔ל",
+      "kjvText": "but Judah yet ruleth with God,",
+      "highlightedWord": "yet ruleth"
+    }
+  ]
+}

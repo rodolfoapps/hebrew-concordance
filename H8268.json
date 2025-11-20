@@ -1,0 +1,26 @@
+{
+  "number": "H8268",
+  "lemma": "שֹׁ֫קֶת",
+  "translit": "shoqeth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 24:20",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 20,
+      "hebrewText": "כַּדָּהּ֙ אֶל־  הַשֹּׁ֔קֶת   וַתָּ֥רָץ ע֛וֹד",
+      "kjvText": "her pitcher into the trough, and ran",
+      "highlightedWord": "into the trough,"
+    },
+    {
+      "reference": "Genesis 30:38",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 38,
+      "hebrewText": "פִּצֵּ֔ל בָּרֳהָטִ֖ים  בְּשִֽׁקֲת֣וֹת   הַמָּ֑יִם אֲשֶׁר֩",
+      "kjvText": "in the watering troughs when the flocks",
+      "highlightedWord": "troughs"
+    }
+  ]
+}

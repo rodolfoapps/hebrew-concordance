@@ -1,0 +1,44 @@
+{
+  "number": "H8072",
+  "lemma": "שַׂמְלָה",
+  "translit": "Samlah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:36",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 36,
+      "hebrewText": "וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו  שַׂמְלָ֖ה   מִמַּשְׂרֵקָֽה׃",
+      "kjvText": "died, and Samlah of Masrekah",
+      "highlightedWord": "and Samlah"
+    },
+    {
+      "reference": "Genesis 36:37",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 37,
+      "hebrewText": "וַיָּ֖מָת  שַׂמְלָ֑ה   וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו",
+      "kjvText": "And Samlah died, and Saul",
+      "highlightedWord": "And Samlah"
+    },
+    {
+      "reference": "1 Chronicles 1:47",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 47,
+      "hebrewText": "וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו  שַׂמְלָ֖ה   מִמַּשְׂרֵקָֽה׃",
+      "kjvText": "was dead, Samlah of Masrekah",
+      "highlightedWord": "Samlah"
+    },
+    {
+      "reference": "1 Chronicles 1:48",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 48,
+      "hebrewText": "וַיָּ֖מָת  שַׂמְלָ֑ה   וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו",
+      "kjvText": "And when Samlah was dead, Shaul",
+      "highlightedWord": "And when Samlah"
+    }
+  ]
+}

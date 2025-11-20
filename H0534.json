@@ -1,0 +1,26 @@
+{
+  "number": "H0534",
+  "lemma": "אָמִיר",
+  "translit": "amir",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 17:6",
+      "book": "Isaiah",
+      "chapter": 17,
+      "verse": 6,
+      "hebrewText": "גַּרְגְּרִ֖ים בְּרֹ֣אשׁ  אָמִ֑יר   אַרְבָּעָ֣ה חֲמִשָּׁ֗ה",
+      "kjvText": "in the top of the uppermost bough, four",
+      "highlightedWord": "of the uppermost bough,"
+    },
+    {
+      "reference": "Isaiah 17:9",
+      "book": "Isaiah",
+      "chapter": 17,
+      "verse": 9,
+      "hebrewText": "כַּעֲזוּבַ֤ת הַחֹ֙רֶשׁ֙  וְהָ֣אָמִ֔יר   אֲשֶׁ֣ר עָזְב֔וּ",
+      "kjvText": "bough, and an uppermost branch, which they left",
+      "highlightedWord": "and an uppermost branch,"
+    }
+  ]
+}

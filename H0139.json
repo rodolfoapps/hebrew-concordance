@@ -1,0 +1,26 @@
+{
+  "number": "H0139",
+  "lemma": "אֲדֹנִי־צֶ֫דֶק",
+  "translit": "Adoni-tsedeq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 10:1",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "כִשְׁמֹ֨עַ אֲדֹֽנִי־  צֶ֜דֶק   מֶ֣לֶךְ יְרוּשָׁלִַ֗ם",
+      "kjvText": "Now it came to pass, when Adonizedek king",
+      "highlightedWord": "Now it came to pass, when Adonizedek"
+    },
+    {
+      "reference": "Joshua 10:3",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "וַיִּשְׁלַ֨ח אֲדֹנִי־  צֶ֜דֶק   מֶ֣לֶךְ יְרוּשָׁלִַ֗ם",
+      "kjvText": "Wherefore Adonizedek king of Jerusalem",
+      "highlightedWord": "Wherefore Adonizedek"
+    }
+  ]
+}

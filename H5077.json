@@ -1,0 +1,35 @@
+{
+  "number": "H5077",
+  "lemma": "נָדָה",
+  "translit": "nadah or nada",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Kings 17:21",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 21,
+      "hebrewText": "[וַיַּדֵּא כ]  (וַיַּדַּ֨ח   ק) יָרָבְעָ֤ם",
+      "kjvText": "that hated you, that cast you out for my name's",
+      "highlightedWord": "you, that cast you out"
+    },
+    {
+      "reference": "Isaiah 66:5",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 5,
+      "hebrewText": "אֲחֵיכֶ֨ם שֹׂנְאֵיכֶ֜ם  מְנַדֵּיכֶ֗ם   לְמַ֤עַן שְׁמִי֙",
+      "kjvText": "that hated you, that cast you out for my name's",
+      "highlightedWord": "you, that cast you out"
+    },
+    {
+      "reference": "Amos 6:3",
+      "book": "Amos",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "הַֽמְנַדִּ֖ים   לְי֣וֹם רָ֑ע",
+      "kjvText": "Ye that put far away the evil day,",
+      "highlightedWord": "Ye that put far away"
+    }
+  ]
+}

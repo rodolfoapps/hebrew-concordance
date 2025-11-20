@@ -1,0 +1,53 @@
+{
+  "number": "H2228",
+  "lemma": "זְרַחְיָה",
+  "translit": "Zerachyah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 6:6",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "הוֹלִ֣יד אֶת־  זְרַֽחְיָ֔ה   וּֽזְרַֽחְיָ֖ה הוֹלִ֥יד",
+      "kjvText": "begat Zerahiah, and Zerahiah",
+      "highlightedWord": "Zerahiah,"
+    },
+    {
+      "reference": "1 Chronicles 6:6",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "אֶת־ זְרַֽחְיָ֔ה  וּֽזְרַֽחְיָ֖ה   הוֹלִ֥יד אֶת־",
+      "kjvText": "Zerahiah, and Zerahiah begat",
+      "highlightedWord": "and Zerahiah"
+    },
+    {
+      "reference": "1 Chronicles 6:51",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 51,
+      "hebrewText": "עֻזִּ֥י בְנ֖וֹ  זְרַֽחְיָ֥ה   בְנֽוֹ׃",
+      "kjvText": "Uzzi his son, Zerahiah his son,",
+      "highlightedWord": "Zerahiah"
+    },
+    {
+      "reference": "Ezra 7:4",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "בֶּן־  זְרַֽחְיָ֥ה   בֶן־ עֻזִּ֖י",
+      "kjvText": "The son of Zerahiah, the son of Uzzi,",
+      "highlightedWord": "of Zerahiah,"
+    },
+    {
+      "reference": "Ezra 8:4",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "אֶלְיְהֽוֹעֵינַ֖י בֶּן־  זְרַֽחְיָ֑ה   וְעִמּ֖וֹ מָאתַ֥יִם",
+      "kjvText": "the son of Zerahiah, and with him two hundred",
+      "highlightedWord": "of Zerahiah,"
+    }
+  ]
+}

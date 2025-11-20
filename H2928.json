@@ -1,0 +1,26 @@
+{
+  "number": "H2928",
+  "lemma": "טֶ֫לֶם",
+  "translit": "Telem",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:24",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 24,
+      "hebrewText": "זִ֥יף  וָטֶ֖לֶם   וּבְעָלֽוֹת׃",
+      "kjvText": "Ziph, and Telem, and Bealoth,",
+      "highlightedWord": "and Telem,"
+    },
+    {
+      "reference": "Ezra 10:24",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 24,
+      "hebrewText": "הַשֹּׁ֣עֲרִ֔ים שַׁלֻּ֥ם  וָטֶ֖לֶם   וְאוּרִֽי׃ ס",
+      "kjvText": "Shallum, and Telem, and Uri.",
+      "highlightedWord": "and Telem,"
+    }
+  ]
+}

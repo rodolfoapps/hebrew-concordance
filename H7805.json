@@ -1,0 +1,35 @@
+{
+  "number": "H7805",
+  "lemma": "שָׁזַף",
+  "translit": "shazaph",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 20:9",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 9,
+      "hebrewText": "עַ֣יִן  שְׁ֭זָפַתּוּ   וְלֹ֣א תוֹסִ֑יף",
+      "kjvText": "The eye also [which] saw him shall [see him] no more;",
+      "highlightedWord": "also [which] saw"
+    },
+    {
+      "reference": "Job 28:7",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 7,
+      "hebrewText": "עָ֑יִט וְלֹ֥א  שְׁ֝זָפַ֗תּוּ   עֵ֣ין אַיָּֽה׃",
+      "kjvText": "eye hath not seen:",
+      "highlightedWord": "hath not seen:"
+    },
+    {
+      "reference": "Songs 1:6",
+      "book": "Songs",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "שֶׁאֲנִ֣י שְׁחַרְחֹ֔רֶת  שֶׁשֱּׁזָפַ֖תְנִי   הַשָּׁ֑מֶשׁ בְּנֵ֧י",
+      "kjvText": "because the sun hath looked upon me: my mother's",
+      "highlightedWord": "hath looked"
+    }
+  ]
+}

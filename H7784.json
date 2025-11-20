@@ -1,0 +1,44 @@
+{
+  "number": "H7784",
+  "lemma": "שְׁוָקִים",
+  "translit": "shuq",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Proverbs 7:8",
+      "book": "Proverbs",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "עֹבֵ֣ר  בַּ֭שּׁוּק   אֵ֣צֶל פִּנָּ֑הּ",
+      "kjvText": "Passing through the street near",
+      "highlightedWord": "the street"
+    },
+    {
+      "reference": "Ecclesiastes 12:4",
+      "book": "Ecclesiastes",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "וְסֻגְּר֤וּ דְלָתַ֙יִם֙  בַּשּׁ֔וּק   בִּשְׁפַ֖ל ק֣וֹל",
+      "kjvText": "shall be shut in the streets, when the sound",
+      "highlightedWord": "in the streets,"
+    },
+    {
+      "reference": "Ecclesiastes 12:5",
+      "book": "Ecclesiastes",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "עוֹלָמ֔וֹ וְסָבְב֥וּ  בַשּׁ֖וּק   הַסֹּפְדִֽים׃",
+      "kjvText": "and the mourners go about the streets:",
+      "highlightedWord": "the streets:"
+    },
+    {
+      "reference": "Songs 3:2",
+      "book": "Songs",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "וַאֲסוֹבְבָ֣ה בָעִ֗יר  בַּשְּׁוָקִים֙   וּבָ֣רְחֹב֔וֹת אֲבַקְשָׁ֕ה",
+      "kjvText": "the city in the streets, and in the broad ways",
+      "highlightedWord": "in the streets,"
+    }
+  ]
+}

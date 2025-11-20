@@ -1,0 +1,53 @@
+{
+  "number": "H7624",
+  "lemma": "שְׁבַח",
+  "translit": "shebach",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:23",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "אֲבָהָתִ֗י מְהוֹדֵ֤א  וּמְשַׁבַּח֙   אֲנָ֔ה דִּ֧י",
+      "kjvText": "thank thee, and praise thee, O thou God",
+      "highlightedWord": "thee, and praise"
+    },
+    {
+      "reference": "Daniel 4:34",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 34,
+      "hebrewText": "וּלְחַ֥י עָלְמָ֖א  שַׁבְּחֵ֣ת   וְהַדְּרֵ֑ת דִּ֤י",
+      "kjvText": "the most High, and I praised and honoured",
+      "highlightedWord": "and I praised"
+    },
+    {
+      "reference": "Daniel 4:37",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 37,
+      "hebrewText": "אֲנָ֣ה נְבוּכַדְנֶצַּ֗ר  מְשַׁבַּ֨ח   וּמְרוֹמֵ֤ם וּמְהַדַּר֙",
+      "kjvText": "Nebuchadnezzar praise and extol",
+      "highlightedWord": "praise"
+    },
+    {
+      "reference": "Daniel 5:4",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "אִשְׁתִּ֖יו חַמְרָ֑א  וְ֠שַׁבַּחוּ   לֵֽאלָהֵ֞י דַּהֲבָ֧א",
+      "kjvText": "wine, and praised the gods",
+      "highlightedWord": "and praised"
+    },
+    {
+      "reference": "Daniel 5:23",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 23,
+      "hebrewText": "וְלָ֥א יָדְעִ֖ין  שַׁבַּ֑חְתָּ   וְלֵֽאלָהָ֞א דִּֽי־",
+      "kjvText": "wine in them; and thou hast praised the gods",
+      "highlightedWord": "in them; and thou hast praised"
+    }
+  ]
+}

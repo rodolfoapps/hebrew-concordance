@@ -1,0 +1,35 @@
+{
+  "number": "H5659",
+  "lemma": "עַבְדֻת",
+  "translit": "abduth",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 9:8",
+      "book": "Ezra",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "מִֽחְיָ֥ה מְעַ֖ט  בְּעַבְדֻתֵֽנוּ׃",
+      "kjvText": "us a little reviving in our bondage.",
+      "highlightedWord": "in our bondage."
+    },
+    {
+      "reference": "Ezra 9:9",
+      "book": "Ezra",
+      "chapter": 9,
+      "verse": 9,
+      "hebrewText": "עֲבָדִ֣ים אֲנַ֔חְנוּ  וּבְעַבְדֻתֵ֔נוּ   לֹ֥א עֲזָבָ֖נוּ",
+      "kjvText": "hath not forsaken us in our bondage, but hath extended",
+      "highlightedWord": "us in our bondage,"
+    },
+    {
+      "reference": "Nehemiah 9:17",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "רֹ֛אשׁ לָשׁ֥וּב  לְעַבְדֻתָ֖ם   בְּמִרְיָ֑ם וְאַתָּה֩",
+      "kjvText": "to return to their bondage: but thou [art] a God",
+      "highlightedWord": "to their bondage:"
+    }
+  ]
+}

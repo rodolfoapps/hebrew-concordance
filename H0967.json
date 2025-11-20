@@ -1,0 +1,26 @@
+{
+  "number": "H0967",
+  "lemma": "בָּזַר",
+  "translit": "bazar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 68:30",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 30,
+      "hebrewText": "בְּרַצֵּי־ כָ֑סֶף  בִּזַּ֥ר   עַ֝מִּ֗ים קְרָב֥וֹת",
+      "kjvText": "of silver: scatter thou the people",
+      "highlightedWord": "scatter"
+    },
+    {
+      "reference": "Daniel 11:24",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 24,
+      "hebrewText": "וּרְכ֖וּשׁ לָהֶ֣ם  יִבְז֑וֹר   וְעַ֧ל מִבְצָרִ֛ים",
+      "kjvText": "fathers; he shall scatter among them the prey,",
+      "highlightedWord": "he shall scatter"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H6115",
+  "lemma": "עֹ֫צֶר",
+  "translit": "otser",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 107:39",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 39,
+      "hebrewText": "וַיִּמְעֲט֥וּ וַיָּשֹׁ֑חוּ  מֵעֹ֖צֶר   רָעָ֣ה וְיָגֽוֹן׃",
+      "kjvText": "and brought low through oppression, affliction,",
+      "highlightedWord": "through oppression,"
+    },
+    {
+      "reference": "Proverbs 30:16",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 16,
+      "hebrewText": "שְׁאוֹל֮  וְעֹ֪צֶ֫ר   רָ֥חַם אֶ֭רֶץ",
+      "kjvText": "The grave; and the barren womb;",
+      "highlightedWord": "and the barren"
+    },
+    {
+      "reference": "Isaiah 53:8",
+      "book": "Isaiah",
+      "chapter": 53,
+      "verse": 8,
+      "hebrewText": "מֵעֹ֤צֶר   וּמִמִּשְׁפָּט֙ לֻקָּ֔ח",
+      "kjvText": "He was taken from prison and from judgment:",
+      "highlightedWord": "from prison"
+    }
+  ]
+}

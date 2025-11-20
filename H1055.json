@@ -1,0 +1,35 @@
+{
+  "number": "H1055",
+  "lemma": "בִּיתָן",
+  "translit": "bithan",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Esther 1:5",
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "בַּחֲצַ֕ר גִּנַּ֥ת  בִּיתַ֖ן   הַמֶּֽלֶךְ׃",
+      "kjvText": "of the garden of the king's palace;",
+      "highlightedWord": "palace;"
+    },
+    {
+      "reference": "Esther 7:7",
+      "book": "Esther",
+      "chapter": 7,
+      "verse": 7,
+      "hebrewText": "אֶל־ גִּנַּ֖ת  הַבִּיתָ֑ן   וְהָמָ֣ן עָמַ֗ד",
+      "kjvText": "in his wrath [went] into the palace garden:",
+      "highlightedWord": "[went] into the palace"
+    },
+    {
+      "reference": "Esther 7:8",
+      "book": "Esther",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "שָׁב֩ מִגִּנַּ֨ת  הַבִּיתָ֜ן   אֶל־ בֵּ֣ית ׀",
+      "kjvText": "returned out of the palace garden",
+      "highlightedWord": "out of the palace"
+    }
+  ]
+}

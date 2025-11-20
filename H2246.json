@@ -1,0 +1,26 @@
+{
+  "number": "H2246",
+  "lemma": "חֹבָב",
+  "translit": "Chobab",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 10:29",
+      "book": "Numbers",
+      "chapter": 10,
+      "verse": 29,
+      "hebrewText": "וַיֹּ֣אמֶר מֹשֶׁ֗ה  לְ֠חֹבָב   בֶּן־ רְעוּאֵ֣ל",
+      "kjvText": "said unto Hobab, the son",
+      "highlightedWord": "unto Hobab,"
+    },
+    {
+      "reference": "Judges 4:11",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "מִקַּ֔יִן מִבְּנֵ֥י  חֹבָ֖ב   חֹתֵ֣ן מֹשֶׁ֑ה",
+      "kjvText": "[which was] of the children of Hobab the father in law",
+      "highlightedWord": "of Hobab"
+    }
+  ]
+}

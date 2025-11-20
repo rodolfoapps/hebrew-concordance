@@ -1,0 +1,26 @@
+{
+  "number": "H1888",
+  "lemma": "הָא־",
+  "translit": "ha",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:43",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 43,
+      "hebrewText": "עִם־ דְּנָ֑ה  הֵֽא־   כְדִ֣י פַרְזְלָ֔א",
+      "kjvText": "to another, even as iron is not",
+      "highlightedWord": "even"
+    },
+    {
+      "reference": "Daniel 3:25",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 25,
+      "hebrewText": "עָנֵ֣ה וְאָמַ֗ר  הָֽא־   אֲנָ֨ה חָזֵ֜ה",
+      "kjvText": "He answered and said, Lo, I see",
+      "highlightedWord": "Lo,"
+    }
+  ]
+}

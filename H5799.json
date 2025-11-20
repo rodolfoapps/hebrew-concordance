@@ -1,0 +1,44 @@
+{
+  "number": "H5799",
+  "lemma": "עֲזָאזֵל",
+  "translit": "azazel",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Leviticus 16:8",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 8,
+      "hebrewText": "וְגוֹרָ֥ל אֶחָ֖ד  לַעֲזָאזֵֽל׃",
+      "kjvText": "and the other lot for the scapegoat.",
+      "highlightedWord": "for the scapegoat."
+    },
+    {
+      "reference": "Leviticus 16:10",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 10,
+      "hebrewText": "עָלָ֤יו הַגּוֹרָל֙  לַעֲזָאזֵ֔ל   יָֽעֳמַד־ חַ֛י",
+      "kjvText": "fell to be the scapegoat, shall be presented",
+      "highlightedWord": "to be the scapegoat,"
+    },
+    {
+      "reference": "Leviticus 16:10",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 10,
+      "hebrewText": "לְשַׁלַּ֥ח אֹת֛וֹ  לַעֲזָאזֵ֖ל   הַמִּדְבָּֽרָה׃",
+      "kjvText": "with him, [and] to let him go for a scapegoat into the wilderness.",
+      "highlightedWord": "for a scapegoat"
+    },
+    {
+      "reference": "Leviticus 16:26",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 26,
+      "hebrewText": "אֶת־ הַשָּׂעִיר֙  לַֽעֲזָאזֵ֔ל   יְכַבֵּ֣ס בְּגָדָ֔יו",
+      "kjvText": "the goat for the scapegoat shall wash",
+      "highlightedWord": "for the scapegoat"
+    }
+  ]
+}

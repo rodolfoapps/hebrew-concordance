@@ -1,0 +1,53 @@
+{
+  "number": "H0570",
+  "lemma": "אָ֫מֶשׁ",
+  "translit": "emesh",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 19:34",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 34,
+      "hebrewText": "הֵן־ שָׁכַ֥בְתִּי  אֶ֖מֶשׁ   אֶת־ אָבִ֑י",
+      "kjvText": "Behold, I lay yesternight with my father:",
+      "highlightedWord": "yesternight"
+    },
+    {
+      "reference": "Genesis 31:29",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 29,
+      "hebrewText": "וֵֽאלֹהֵ֨י אֲבִיכֶ֜ם  אֶ֣מֶשׁ ׀   אָמַ֧ר אֵלַ֣י",
+      "kjvText": "spake unto me yesternight, saying,",
+      "highlightedWord": "unto me yesternight,"
+    },
+    {
+      "reference": "Genesis 31:42",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 42,
+      "hebrewText": "אֱלֹהִ֖ים וַיּ֥וֹכַח  אָֽמֶשׁ׃",
+      "kjvText": "and rebuked [thee] yesternight.",
+      "highlightedWord": "[thee] yesternight."
+    },
+    {
+      "reference": "2 Kings 9:26",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 26,
+      "hebrewText": "בָנָ֜יו רָאִ֤יתִי  אֶ֙מֶשׁ֙   נְאֻם־ יְהוָ֔ה",
+      "kjvText": "Surely I have seen yesterday the blood",
+      "highlightedWord": "yesterday"
+    },
+    {
+      "reference": "Job 30:3",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 3,
+      "hebrewText": "הַֽעֹרְקִ֥ים צִיָּ֑ה  אֶ֝֗מֶשׁ   שׁוֹאָ֥ה וּמְשֹׁאָֽה׃",
+      "kjvText": "into the wilderness in former time desolate",
+      "highlightedWord": "in former time"
+    }
+  ]
+}

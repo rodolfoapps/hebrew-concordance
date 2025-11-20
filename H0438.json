@@ -1,0 +1,26 @@
+{
+  "number": "H0438",
+  "lemma": "אַלּוֹן",
+  "translit": "Allon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 19:33",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 33,
+      "hebrewText": "גְבוּלָ֗ם מֵחֵ֨לֶף  מֵֽאֵל֜וֹן   בְּצַעֲנַנִּ֗ים וַאֲדָמִ֥י",
+      "kjvText": "was from Heleph, from Allon to Zaanannim,",
+      "highlightedWord": "from Allon"
+    },
+    {
+      "reference": "1 Chronicles 4:37",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 37,
+      "hebrewText": "שִׁפְעִ֧י בֶן־  אַלּ֛וֹן   בֶּן־ יְדָיָ֥ה",
+      "kjvText": "the son of Allon, the son",
+      "highlightedWord": "of Allon,"
+    }
+  ]
+}

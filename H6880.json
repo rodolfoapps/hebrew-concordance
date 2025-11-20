@@ -1,0 +1,35 @@
+{
+  "number": "H6880",
+  "lemma": "צִרְעָה",
+  "translit": "tsirah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 23:28",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 28,
+      "hebrewText": "וְשָׁלַחְתִּ֥י אֶת־  הַצִּרְעָ֖ה   לְפָנֶ֑יךָ וְגֵרְשָׁ֗ה",
+      "kjvText": "And I will send hornets before",
+      "highlightedWord": "hornets"
+    },
+    {
+      "reference": "Deuteronomy 7:20",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "וְגַם֙ אֶת־  הַצִּרְעָ֔ה   יְשַׁלַּ֛ח יְהוָ֥ה",
+      "kjvText": "will send the hornet among them, until they that are left,",
+      "highlightedWord": "the hornet"
+    },
+    {
+      "reference": "Joshua 24:12",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 12,
+      "hebrewText": "לִפְנֵיכֶם֙ אֶת־  הַצִּרְעָ֔ה   וַתְּגָ֤רֶשׁ אוֹתָם֙",
+      "kjvText": "And I sent the hornet before",
+      "highlightedWord": "the hornet"
+    }
+  ]
+}

@@ -1,0 +1,503 @@
+{
+  "number": "H5999",
+  "lemma": "עָמָל",
+  "translit": "amal",
+  "totalOccurrences": 55,
+  "occurrences": [
+    {
+      "reference": "Genesis 41:51",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 51,
+      "hebrewText": "אֶת־ כָּל־  עֲמָלִ֔י   וְאֵ֖ת כָּל־",
+      "kjvText": "[said he], hath made me forget all my toil, and all my father's",
+      "highlightedWord": "all my toil,"
+    },
+    {
+      "reference": "Numbers 23:21",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 21,
+      "hebrewText": "וְלֹא־ רָאָ֥ה  עָמָ֖ל   בְּיִשְׂרָאֵ֑ל יְהוָ֤ה",
+      "kjvText": "neither hath he seen perverseness in Israel:",
+      "highlightedWord": "perverseness"
+    },
+    {
+      "reference": "Deuteronomy 26:7",
+      "book": "Deuteronomy",
+      "chapter": 26,
+      "verse": 7,
+      "hebrewText": "עָנְיֵ֛נוּ וְאֶת־  עֲמָלֵ֖נוּ   וְאֶת־ לַחֲצֵֽנוּ׃",
+      "kjvText": "on our affliction, and our labour, and our oppression:",
+      "highlightedWord": "and our labour,"
+    },
+    {
+      "reference": "Judges 10:16",
+      "book": "Judges",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "וַתִּקְצַ֥ר נַפְשׁ֖וֹ  בַּעֲמַ֥ל   יִשְׂרָאֵֽל׃ פ",
+      "kjvText": "was grieved for the misery of Israel.",
+      "highlightedWord": "for the misery"
+    },
+    {
+      "reference": "Job 3:10",
+      "book": "Job",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "בִטְנִ֑י וַיַּסְתֵּ֥ר  עָ֝מָ֗ל   מֵעֵינָֽי׃",
+      "kjvText": "nor hid sorrow from mine eyes.",
+      "highlightedWord": "sorrow"
+    },
+    {
+      "reference": "Job 4:8",
+      "book": "Job",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "אָ֑וֶן וְזֹרְעֵ֖י  עָמָ֣ל   יִקְצְרֻֽהוּ׃",
+      "kjvText": "and sow wickedness, reap",
+      "highlightedWord": "wickedness,"
+    },
+    {
+      "reference": "Job 5:6",
+      "book": "Job",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "לֹא־ יִצְמַ֥ח  עָמָֽל׃",
+      "kjvText": "of the dust, neither doth trouble spring out",
+      "highlightedWord": "neither doth trouble"
+    },
+    {
+      "reference": "Job 5:7",
+      "book": "Job",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "כִּֽי־ אָ֭דָם  לְעָמָ֣ל   יוּלָּ֑ד וּבְנֵי־",
+      "kjvText": "is born unto trouble, as the sparks",
+      "highlightedWord": "unto trouble,"
+    },
+    {
+      "reference": "Job 7:3",
+      "book": "Job",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "שָׁ֑וְא וְלֵיל֥וֹת  עָ֝מָ֗ל   מִנּוּ־ לִֽי׃",
+      "kjvText": "of vanity, and wearisome nights",
+      "highlightedWord": "and wearisome"
+    },
+    {
+      "reference": "Job 11:16",
+      "book": "Job",
+      "chapter": 11,
+      "verse": 16,
+      "hebrewText": "כִּי־ אַ֭תָּה  עָמָ֣ל   תִּשְׁכָּ֑ח כְּמַ֖יִם",
+      "kjvText": "Because thou shalt forget [thy] misery, [and] remember",
+      "highlightedWord": "[thy] misery,"
+    },
+    {
+      "reference": "Job 15:35",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 35,
+      "hebrewText": "הָרֹ֣ה  עָ֭מָל   וְיָ֣לֹד אָ֑וֶן",
+      "kjvText": "They conceive mischief, and bring forth",
+      "highlightedWord": "mischief,"
+    },
+    {
+      "reference": "Job 16:2",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 2,
+      "hebrewText": "רַבּ֑וֹת מְנַחֲמֵ֖י  עָמָ֣ל   כֻּלְּכֶֽם׃",
+      "kjvText": "many such things: miserable comforters",
+      "highlightedWord": "miserable"
+    },
+    {
+      "reference": "Psalm 7:14",
+      "book": "Psalm",
+      "chapter": 7,
+      "verse": 14,
+      "hebrewText": "אָ֑וֶן וְהָרָ֥ה  עָ֝מָ֗ל   וְיָ֣לַד שָֽׁקֶר׃",
+      "kjvText": "and hath conceived mischief, and brought forth",
+      "highlightedWord": "mischief,"
+    },
+    {
+      "reference": "Psalm 7:16",
+      "book": "Psalm",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "יָשׁ֣וּב  עֲמָל֣וֹ   בְרֹאשׁ֑וֹ וְעַ֥ל",
+      "kjvText": "His mischief shall return",
+      "highlightedWord": "His mischief"
+    },
+    {
+      "reference": "Psalm 10:7",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "תַּ֥חַת לְ֝שׁוֹנ֗וֹ  עָמָ֥ל   וָאָֽוֶן׃",
+      "kjvText": "under his tongue [is] mischief and vanity.",
+      "highlightedWord": "[is] mischief"
+    },
+    {
+      "reference": "Psalm 10:14",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "כִּֽי־ אַתָּ֤ה ׀  עָ֘מָ֤ל   וָכַ֨עַס ׀ תַּבִּיט֮",
+      "kjvText": "[it]; for thou beholdest mischief and spite,",
+      "highlightedWord": "mischief"
+    },
+    {
+      "reference": "Psalm 25:18",
+      "book": "Psalm",
+      "chapter": 25,
+      "verse": 18,
+      "hebrewText": "רְאֵ֣ה עָ֭נְיִי  וַעֲמָלִ֑י   וְ֝שָׂ֗א לְכָל־",
+      "kjvText": "upon mine affliction and my pain; and forgive",
+      "highlightedWord": "and my pain;"
+    },
+    {
+      "reference": "Psalm 55:10",
+      "book": "Psalm",
+      "chapter": 55,
+      "verse": 10,
+      "hebrewText": "חוֹמֹתֶ֑יהָ וְאָ֖וֶן  וְעָמָ֣ל   בְּקִרְבָּֽהּ׃",
+      "kjvText": "thereof: mischief also and sorrow [are] in the midst",
+      "highlightedWord": "also and sorrow"
+    },
+    {
+      "reference": "Psalm 73:5",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 5,
+      "hebrewText": "בַּעֲמַ֣ל   אֱנ֣וֹשׁ אֵינֵ֑מוֹ",
+      "kjvText": "They [are] not in trouble [as other] men;",
+      "highlightedWord": "They [are] not in trouble"
+    },
+    {
+      "reference": "Psalm 73:16",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 16,
+      "hebrewText": "לָדַ֣עַת זֹ֑את  עָמָ֖ל   [הִיא כ]",
+      "kjvText": "to know this, it [was] too painful for me;",
+      "highlightedWord": "this, it [was] too painful"
+    },
+    {
+      "reference": "Psalm 90:10",
+      "book": "Psalm",
+      "chapter": 90,
+      "verse": 10,
+      "hebrewText": "שָׁנָ֗ה וְ֭רָהְבָּם  עָמָ֣ל   וָאָ֑וֶן כִּי־",
+      "kjvText": "yet [is] their strength labour and sorrow;",
+      "highlightedWord": "labour"
+    },
+    {
+      "reference": "Psalm 94:20",
+      "book": "Psalm",
+      "chapter": 94,
+      "verse": 20,
+      "hebrewText": "הַוּ֑וֹת יֹצֵ֖ר  עָמָ֣ל   עֲלֵי־ חֹֽק׃",
+      "kjvText": "with thee, which frameth mischief by a law?",
+      "highlightedWord": "mischief"
+    },
+    {
+      "reference": "Psalm 105:44",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 44,
+      "hebrewText": "אַרְצ֣וֹת גּוֹיִ֑ם  וַעֲמַ֖ל   לְאֻמִּ֣ים יִירָֽשׁוּ׃",
+      "kjvText": "and they inherited the labour of the people;",
+      "highlightedWord": "the labour"
+    },
+    {
+      "reference": "Psalm 107:12",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 12,
+      "hebrewText": "וַיַּכְנַ֣ע  בֶּעָמָ֣ל   לִבָּ֑ם כָּ֝שְׁל֗וּ",
+      "kjvText": "their heart with labour; they fell down,",
+      "highlightedWord": "with labour;"
+    },
+    {
+      "reference": "Psalm 140:9",
+      "book": "Psalm",
+      "chapter": 140,
+      "verse": 9,
+      "hebrewText": "רֹ֥אשׁ מְסִבָּ֑י  עֲמַ֖ל   שְׂפָתֵ֣ימוֹ [יְכַסּוּמֹו",
+      "kjvText": "of those that compass me about, let the mischief of their own lips",
+      "highlightedWord": "let the mischief"
+    },
+    {
+      "reference": "Proverbs 24:2",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 2,
+      "hebrewText": "יֶהְגֶּ֣ה לִבָּ֑ם  וְ֝עָמָ֗ל   שִׂפְתֵיהֶ֥ם תְּדַבֵּֽרְנָה׃",
+      "kjvText": "and their lips talk of mischief.",
+      "highlightedWord": "of mischief."
+    },
+    {
+      "reference": "Proverbs 31:7",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 7,
+      "hebrewText": "וְיִשְׁכַּ֣ח רִישׁ֑וֹ  וַ֝עֲמָל֗וֹ   לֹ֣א יִזְכָּר־",
+      "kjvText": "and remember his misery no more.",
+      "highlightedWord": "his misery"
+    },
+    {
+      "reference": "Ecclesiastes 1:3",
+      "book": "Ecclesiastes",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "לָֽאָדָ֑ם בְּכָל־  עֲמָל֔וֹ   שֶֽׁיַּעֲמֹ֖ל תַּ֥חַת",
+      "kjvText": "hath a man of all his labour which he taketh",
+      "highlightedWord": "of all his labour"
+    },
+    {
+      "reference": "Ecclesiastes 2:10",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "שָׂמֵ֙חַ֙ מִכָּל־  עֲמָלִ֔י   וְזֶֽה־ הָיָ֥ה",
+      "kjvText": "rejoiced in all my labour: and this was my portion",
+      "highlightedWord": "in all my labour:"
+    },
+    {
+      "reference": "Ecclesiastes 2:10",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "חֶלְקִ֖י מִכָּל־  עֲמָלִֽי׃",
+      "kjvText": "and this was my portion of all my labour.",
+      "highlightedWord": "of all my labour."
+    },
+    {
+      "reference": "Ecclesiastes 2:11",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "שֶֽׁעָשׂ֣וּ יָדַ֔י  וּבֶֽעָמָ֖ל   שֶׁעָמַ֣לְתִּי לַעֲשׂ֑וֹת",
+      "kjvText": "had wrought, and on the labour that I had laboured",
+      "highlightedWord": "and on the labour"
+    },
+    {
+      "reference": "Ecclesiastes 2:18",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "אֶת־ כָּל־  עֲמָלִ֔י   שֶׁאֲנִ֥י עָמֵ֖ל",
+      "kjvText": "Yea, I hated all my labour which I had taken",
+      "highlightedWord": "all my labour"
+    },
+    {
+      "reference": "Ecclesiastes 2:19",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "וְיִשְׁלַט֙ בְּכָל־  עֲמָלִ֔י   שֶֽׁעָמַ֥לְתִּי וְשֶׁחָכַ֖מְתִּי",
+      "kjvText": "yet shall he have rule over all my labour wherein I have laboured,",
+      "highlightedWord": "over all my labour"
+    },
+    {
+      "reference": "Ecclesiastes 2:20",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "עַ֚ל כָּל־  הֶ֣עָמָ֔ל   שֶׁעָמַ֖לְתִּי תַּ֥חַת",
+      "kjvText": "to despair of all the labour which I took",
+      "highlightedWord": "of all the labour"
+    },
+    {
+      "reference": "Ecclesiastes 2:21",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "יֵ֣שׁ אָדָ֗ם  שֶׁעֲמָל֛וֹ   בְּחָכְמָ֥ה וּבְדַ֖עַת",
+      "kjvText": "a man whose labour [is] in wisdom,",
+      "highlightedWord": "whose labour"
+    },
+    {
+      "reference": "Ecclesiastes 2:22",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 22,
+      "hebrewText": "לָֽאָדָם֙ בְּכָל־  עֲמָל֔וֹ   וּבְרַעְי֖וֹן לִבּ֑וֹ",
+      "kjvText": "man of all his labour, and of the vexation",
+      "highlightedWord": "of all his labour,"
+    },
+    {
+      "reference": "Ecclesiastes 2:24",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 24,
+      "hebrewText": "נַפְשׁ֛וֹ ט֖וֹב  בַּעֲמָל֑וֹ   גַּם־ זֹה֙",
+      "kjvText": "good in his labour. This",
+      "highlightedWord": "in his labour."
+    },
+    {
+      "reference": "Ecclesiastes 3:13",
+      "book": "Ecclesiastes",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "ט֖וֹב בְּכָל־  עֲמָל֑וֹ   מַתַּ֥ת אֱלֹהִ֖ים",
+      "kjvText": "the good of all his labour, it [is] the gift",
+      "highlightedWord": "of all his labour,"
+    },
+    {
+      "reference": "Ecclesiastes 4:4",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "אֶת־ כָּל־  עָמָ֗ל   וְאֵת֙ כָּל־",
+      "kjvText": "Again, I considered all travail, and every right",
+      "highlightedWord": "all travail,"
+    },
+    {
+      "reference": "Ecclesiastes 4:6",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "מִמְּלֹ֥א חָפְנַ֛יִם  עָמָ֖ל   וּרְע֥וּת רֽוּחַ׃",
+      "kjvText": "full [with] travail and vexation",
+      "highlightedWord": "[with] travail"
+    },
+    {
+      "reference": "Ecclesiastes 4:8",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "קֵץ֙ לְכָל־  עֲמָל֔וֹ   גַּם־ [עֵינָיו",
+      "kjvText": "yet [is there] no end of all his labour; neither is his eye",
+      "highlightedWord": "of all his labour;"
+    },
+    {
+      "reference": "Ecclesiastes 4:9",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "שָׂכָ֥ר ט֖וֹב  בַּעֲמָלָֽם׃",
+      "kjvText": "a good reward for their labour.",
+      "highlightedWord": "for their labour."
+    },
+    {
+      "reference": "Ecclesiastes 5:15",
+      "book": "Ecclesiastes",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "לֹא־ יִשָּׂ֣א  בַעֲמָל֔וֹ   שֶׁיֹּלֵ֖ךְ בְּיָדֽוֹ׃",
+      "kjvText": "nothing of his labour, which he may carry away",
+      "highlightedWord": "of his labour,"
+    },
+    {
+      "reference": "Ecclesiastes 5:18",
+      "book": "Ecclesiastes",
+      "chapter": 5,
+      "verse": 18,
+      "hebrewText": "טוֹבָ֜ה בְּכָל־  עֲמָל֣וֹ ׀   שֶׁיַּעֲמֹ֣ל תַּֽחַת־",
+      "kjvText": "the good of all his labour that he taketh",
+      "highlightedWord": "of all his labour"
+    },
+    {
+      "reference": "Ecclesiastes 5:19",
+      "book": "Ecclesiastes",
+      "chapter": 5,
+      "verse": 19,
+      "hebrewText": "חֶלְק֔וֹ וְלִשְׂמֹ֖חַ  בַּעֲמָל֑וֹ   זֹ֕ה מַתַּ֥ת",
+      "kjvText": "and to rejoice in his labour; this",
+      "highlightedWord": "in his labour;"
+    },
+    {
+      "reference": "Ecclesiastes 6:7",
+      "book": "Ecclesiastes",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "כָּל־  עֲמַ֥ל   הָאָדָ֖ם לְפִ֑יהוּ",
+      "kjvText": "All the labour of man",
+      "highlightedWord": "All the labour"
+    },
+    {
+      "reference": "Ecclesiastes 8:15",
+      "book": "Ecclesiastes",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "וְה֞וּא יִלְוֶ֣נּוּ  בַעֲמָל֗וֹ   יְמֵ֥י חַיָּ֛יו",
+      "kjvText": "for that shall abide with him of his labour the days",
+      "highlightedWord": "with him of his labour"
+    },
+    {
+      "reference": "Ecclesiastes 9:9",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 9,
+      "hebrewText": "חֶלְקְךָ֙ בַּֽחַיִּ֔ים  וּבַעֲמָ֣לְךָ֔   אֲשֶׁר־ אַתָּ֥ה",
+      "kjvText": "in [this] life, and in thy labour which thou takest",
+      "highlightedWord": "and in thy labour"
+    },
+    {
+      "reference": "Ecclesiastes 10:15",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "עֲמַ֥ל   הַכְּסִילִ֖ים תְּיַגְּעֶ֑נּוּ",
+      "kjvText": "The labour of the foolish wearieth",
+      "highlightedWord": "The labour"
+    },
+    {
+      "reference": "Isaiah 10:1",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "אָ֑וֶן וּֽמְכַתְּבִ֥ים  עָמָ֖ל   כִּתֵּֽבוּ׃",
+      "kjvText": "and that write grievousness [which] they have prescribed;",
+      "highlightedWord": "grievousness"
+    },
+    {
+      "reference": "Isaiah 53:11",
+      "book": "Isaiah",
+      "chapter": 53,
+      "verse": 11,
+      "hebrewText": "מֵעֲמַ֤ל   נַפְשׁוֹ֙ יִרְאֶ֣ה",
+      "kjvText": "He shall see of the travail of his soul,",
+      "highlightedWord": "of the travail"
+    },
+    {
+      "reference": "Isaiah 59:4",
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 4,
+      "hebrewText": "שָׁ֔וְא הָר֥וֹ  עָמָ֖ל   וְהוֹלֵ֥יד אָֽוֶן׃",
+      "kjvText": "they conceive mischief, and bring forth",
+      "highlightedWord": "mischief,"
+    },
+    {
+      "reference": "Jeremiah 20:18",
+      "book": "Jeremiah",
+      "chapter": 20,
+      "verse": 18,
+      "hebrewText": "יָצָ֔אתִי לִרְא֥וֹת  עָמָ֖ל   וְיָג֑וֹן וַיִּכְל֥וּ",
+      "kjvText": "to see labour and sorrow,",
+      "highlightedWord": "labour"
+    },
+    {
+      "reference": "Habakkuk 1:3",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "תַרְאֵ֤נִי אָ֙וֶן֙  וְעָמָ֣ל   תַּבִּ֔יט וְשֹׁ֥ד",
+      "kjvText": "and cause [me] to behold grievance? for spoiling",
+      "highlightedWord": "grievance?"
+    },
+    {
+      "reference": "Habakkuk 1:13",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "וְהַבִּ֥יט אֶל־  עָמָ֖ל   לֹ֣א תוּכָ֑ל",
+      "kjvText": "not look on iniquity: wherefore lookest",
+      "highlightedWord": "on iniquity:"
+    }
+  ]
+}

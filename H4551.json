@@ -1,0 +1,26 @@
+{
+  "number": "H4551",
+  "lemma": "מַסָּע",
+  "translit": "macca'",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 6:7",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "אֶֽבֶן־ שְׁלֵמָ֥ה  מַסָּ֖ע   נִבְנָ֑ה וּמַקָּב֤וֹת",
+      "kjvText": "made ready before it was brought thither: so that there was neither hammer",
+      "highlightedWord": "before it was brought"
+    },
+    {
+      "reference": "Job 41:26",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 26,
+      "hebrewText": "תָק֑וּם חֲנִ֖ית  מַסָּ֣ע   וְשִׁרְיָֽה׃",
+      "kjvText": "the spear, the dart, nor the habergeon.",
+      "highlightedWord": "the dart,"
+    }
+  ]
+}

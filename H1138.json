@@ -1,0 +1,35 @@
+{
+  "number": "H1138",
+  "lemma": "בֻּנִּי",
+  "translit": "Bunni",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 9:4",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "קַדְמִיאֵ֧ל שְׁבַנְיָ֛ה  בֻּנִּ֥י   שֵׁרֵבְיָ֖ה בָּנִ֣י",
+      "kjvText": "Shebaniah, Bunni, Sherebiah,",
+      "highlightedWord": "Bunni,"
+    },
+    {
+      "reference": "Nehemiah 10:15",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "בֻּנִּ֥י   עַזְגָּ֖ד בֵּבָֽי׃",
+      "kjvText": "Bunni, Azgad, Bebai,",
+      "highlightedWord": "Bunni,"
+    },
+    {
+      "reference": "Nehemiah 11:15",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 15,
+      "hebrewText": "חֲשַׁבְיָ֖ה בֶּן־  בּוּנִּֽי׃",
+      "kjvText": "of Hashabiah, the son of Bunni;",
+      "highlightedWord": "of Bunni;"
+    }
+  ]
+}

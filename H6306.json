@@ -1,0 +1,35 @@
+{
+  "number": "H6306",
+  "lemma": "פִּדְיוֹן",
+  "translit": "pidyowm",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 21:30",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 30,
+      "hebrewText": "עָלָ֑יו וְנָתַן֙  פִּדְיֹ֣ן   נַפְשׁ֔וֹ כְּכֹ֥ל",
+      "kjvText": "then he shall give for the ransom of his life",
+      "highlightedWord": "for the ransom"
+    },
+    {
+      "reference": "Numbers 3:49",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 49,
+      "hebrewText": "אֵ֖ת כֶּ֣סֶף  הַפִּדְי֑וֹם   מֵאֵת֙ הָעֹ֣דְפִ֔ים",
+      "kjvText": "took the redemption money",
+      "highlightedWord": "the redemption"
+    },
+    {
+      "reference": "Psalm 49:8",
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 8,
+      "hebrewText": "וְ֭יֵקַר  פִּדְי֥וֹן   נַפְשָׁ֗ם וְחָדַ֥ל",
+      "kjvText": "(For the redemption of their soul",
+      "highlightedWord": "(For the redemption"
+    }
+  ]
+}

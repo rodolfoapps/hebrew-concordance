@@ -1,0 +1,44 @@
+{
+  "number": "H5230",
+  "lemma": "נָכַל",
+  "translit": "nakal",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 37:18",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 18,
+      "hebrewText": "יִקְרַ֣ב אֲלֵיהֶ֔ם  וַיִּֽתְנַכְּל֥וּ   אֹת֖וֹ לַהֲמִיתֽוֹ׃",
+      "kjvText": "even before he came near unto them, they conspired against him to slay",
+      "highlightedWord": "unto them, they conspired"
+    },
+    {
+      "reference": "Numbers 25:18",
+      "book": "Numbers",
+      "chapter": 25,
+      "verse": 18,
+      "hebrewText": "בְּנִכְלֵיהֶ֛ם אֲשֶׁר־  נִכְּל֥וּ   לָכֶ֖ם עַל־",
+      "kjvText": "you with their wiles, wherewith they have beguiled you in the matter",
+      "highlightedWord": "wherewith they have beguiled"
+    },
+    {
+      "reference": "Psalm 105:25",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 25,
+      "hebrewText": "לִשְׂנֹ֣א עַמּ֑וֹ  לְ֝הִתְנַכֵּ֗ל   בַּעֲבָדָֽיו׃",
+      "kjvText": "his people, to deal subtilly with his servants.",
+      "highlightedWord": "to deal subtilly"
+    },
+    {
+      "reference": "Malachi 1:14",
+      "book": "Malachi",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "וְאָר֣וּר  נוֹכֵ֗ל   וְיֵ֤שׁ בְּעֶדְרוֹ֙",
+      "kjvText": "But cursed [be] the deceiver, which",
+      "highlightedWord": "[be] the deceiver,"
+    }
+  ]
+}

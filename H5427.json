@@ -1,0 +1,26 @@
+{
+  "number": "H5427",
+  "lemma": "נָ֫תֶר",
+  "translit": "nether",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 25:20",
+      "book": "Proverbs",
+      "chapter": 25,
+      "verse": 20,
+      "hebrewText": "חֹ֣מֶץ עַל־  נָ֑תֶר   וְשָׁ֥ר בַּ֝שִּׁרִ֗ים",
+      "kjvText": "[and as] vinegar upon nitre, so [is] he that singeth",
+      "highlightedWord": "upon nitre,"
+    },
+    {
+      "reference": "Jeremiah 2:22",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 22,
+      "hebrewText": "אִם־ תְּכַבְּסִי֙  בַּנֶּ֔תֶר   וְתַרְבִּי־ לָ֖ךְ",
+      "kjvText": "For though thou wash thee with nitre, and take thee much",
+      "highlightedWord": "thee with nitre,"
+    }
+  ]
+}

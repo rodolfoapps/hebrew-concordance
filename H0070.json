@@ -1,0 +1,26 @@
+{
+  "number": "H0070",
+  "lemma": "אָבְנָ֫יִם",
+  "translit": "oben",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 1:16",
+      "book": "Exodus",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "וּרְאִיתֶ֖ן עַל־  הָאָבְנָ֑יִם   אִם־ בֵּ֥ן",
+      "kjvText": "and see [them] upon the stools; if it [be] a son,",
+      "highlightedWord": "[them] upon the stools;"
+    },
+    {
+      "reference": "Jeremiah 18:3",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 3,
+      "hebrewText": "מְלָאכָ֖ה עַל־  הָאָבְנָֽיִם׃",
+      "kjvText": "he wrought a work on the wheels.",
+      "highlightedWord": "on the wheels."
+    }
+  ]
+}

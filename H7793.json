@@ -1,0 +1,62 @@
+{
+  "number": "H7793",
+  "lemma": "שׁוּר",
+  "translit": "Shur",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Genesis 16:7",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "הָעַ֖יִן בְּדֶ֥רֶךְ  שֽׁוּר׃",
+      "kjvText": "by the fountain in the way to Shur.",
+      "highlightedWord": "to Shur."
+    },
+    {
+      "reference": "Genesis 20:1",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 1,
+      "hebrewText": "קָדֵ֖שׁ וּבֵ֣ין  שׁ֑וּר   וַיָּ֖גָר בִּגְרָֽר׃",
+      "kjvText": "between Kadesh and Shur, and sojourned",
+      "highlightedWord": "and Shur,"
+    },
+    {
+      "reference": "Genesis 25:18",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 18,
+      "hebrewText": "מֵֽחֲוִילָ֜ה עַד־  שׁ֗וּר   אֲשֶׁר֙ עַל־",
+      "kjvText": "from Havilah unto Shur, that [is] before",
+      "highlightedWord": "unto Shur,"
+    },
+    {
+      "reference": "Exodus 15:22",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 22,
+      "hebrewText": "אֶל־ מִדְבַּר־  שׁ֑וּר   וַיֵּלְכ֧וּ שְׁלֹֽשֶׁת־",
+      "kjvText": "into the wilderness of Shur; and they went",
+      "highlightedWord": "of Shur;"
+    },
+    {
+      "reference": "1 Samuel 15:7",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 7,
+      "hebrewText": "מֵֽחֲוִילָה֙ בּוֹאֲךָ֣  שׁ֔וּר   אֲשֶׁ֖ר עַל־",
+      "kjvText": "[until] thou comest to Shur, that [is] over against",
+      "highlightedWord": "to Shur,"
+    },
+    {
+      "reference": "1 Samuel 27:8",
+      "book": "1 Samuel",
+      "chapter": 27,
+      "verse": 8,
+      "hebrewText": "מֵֽעוֹלָ֔ם בּוֹאֲךָ֥  שׁ֖וּרָה   וְעַד־ אֶ֥רֶץ",
+      "kjvText": "as thou goest to Shur, even unto the land",
+      "highlightedWord": "to Shur,"
+    }
+  ]
+}

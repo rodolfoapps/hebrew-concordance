@@ -1,0 +1,107 @@
+{
+  "number": "H7123",
+  "lemma": "קְרָא",
+  "translit": "qera",
+  "totalOccurrences": 11,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:18",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 18,
+      "hebrewText": "עֲלֶ֑ינָא מְפָרַ֥שׁ  קֱרִ֖י   קָדָמָֽי׃",
+      "kjvText": "hath been plainly read before",
+      "highlightedWord": "read"
+    },
+    {
+      "reference": "Ezra 4:23",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "ק) מַלְכָּ֔א  קֱרִ֧י   קֳדָם־ רְח֛וּם",
+      "kjvText": "letter [was] read before",
+      "highlightedWord": "[was] read"
+    },
+    {
+      "reference": "Daniel 3:4",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "וְכָרוֹזָ֖א  קָרֵ֣א   בְחָ֑יִל לְכ֤וֹן",
+      "kjvText": "Then an herald cried aloud,",
+      "highlightedWord": "cried"
+    },
+    {
+      "reference": "Daniel 4:14",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "קָרֵ֨א   בְחַ֜יִל וְכֵ֣ן",
+      "kjvText": "He cried aloud, and said",
+      "highlightedWord": "He cried"
+    },
+    {
+      "reference": "Daniel 5:7",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "קָרֵ֤א   מַלְכָּא֙ בְּחַ֔יִל",
+      "kjvText": "The king cried aloud to bring",
+      "highlightedWord": "cried"
+    },
+    {
+      "reference": "Daniel 5:7",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "אֱ֠נָשׁ דִּֽי־  יִקְרֵ֞ה   כְּתָבָ֣ה דְנָ֗ה",
+      "kjvText": "Whosoever shall read this",
+      "highlightedWord": "shall read"
+    },
+    {
+      "reference": "Daniel 5:8",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "כָהֲלִ֤ין כְּתָבָא֙  לְמִקְרֵ֔א   [וּפִשְׁרָא כ]",
+      "kjvText": "not read the writing,",
+      "highlightedWord": "read"
+    },
+    {
+      "reference": "Daniel 5:12",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "כְּעַ֛ן דָּנִיֵּ֥אל  יִתְקְרֵ֖י   וּפִשְׁרָ֥ה יְהַֽחֲוֵֽה׃",
+      "kjvText": "let Daniel be called, and he will shew",
+      "highlightedWord": "be called,"
+    },
+    {
+      "reference": "Daniel 5:15",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "כְתָבָ֤ה דְנָה֙  יִקְר֔וֹן   וּפִשְׁרֵ֖הּ לְהוֹדָעֻתַ֑נִי",
+      "kjvText": "in before me, that they should read this",
+      "highlightedWord": "me, that they should read"
+    },
+    {
+      "reference": "Daniel 5:16",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "ק) כְּתָבָ֜א  לְמִקְרֵ֗א   וּפִשְׁרֵהּ֙ לְהוֹדָ֣עֻתַ֔נִי",
+      "kjvText": "thou canst read the writing,",
+      "highlightedWord": "read"
+    },
+    {
+      "reference": "Daniel 5:17",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "בְּרַ֗ם כְּתָבָא֙  אֶקְרֵ֣א   לְמַלְכָּ֔א וּפִשְׁרָ֖א",
+      "kjvText": "yet I will read the writing",
+      "highlightedWord": "I will read"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H4203",
+  "lemma": "מָזוֹן",
+  "translit": "mazon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:12",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "וְאִנְבֵּ֣הּ שַׂגִּ֔יא  וּמָז֨וֹן   לְכֹ֖לָּא־ בֵ֑הּ",
+      "kjvText": "thereof much, and in it [was] meat for all:",
+      "highlightedWord": "and in it [was] meat"
+    },
+    {
+      "reference": "Daniel 4:21",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 21,
+      "hebrewText": "וְאִנְבֵּ֣הּ שַׂגִּ֔יא  וּמָז֨וֹן   לְכֹ֖לָּא־ בֵ֑הּ",
+      "kjvText": "thereof much, and in it [was] meat for all;",
+      "highlightedWord": "and in it [was] meat"
+    }
+  ]
+}

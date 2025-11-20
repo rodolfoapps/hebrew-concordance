@@ -1,0 +1,53 @@
+{
+  "number": "H2380",
+  "lemma": "חָזוּת",
+  "translit": "chazuth",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Isaiah 21:2",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 2,
+      "hebrewText": "חָז֥וּת   קָשָׁ֖ה הֻגַּד־",
+      "kjvText": "A grievous vision is declared",
+      "highlightedWord": "vision"
+    },
+    {
+      "reference": "Isaiah 28:18",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 18,
+      "hebrewText": "אֶת־ מָ֔וֶת  וְחָזוּתְכֶ֥ם   אֶת־ שְׁא֖וֹל",
+      "kjvText": "shall be disannulled, and your agreement with hell",
+      "highlightedWord": "and your agreement"
+    },
+    {
+      "reference": "Isaiah 29:11",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 11,
+      "hebrewText": "וַתְּהִ֨י לָכֶ֜ם  חָז֣וּת   הַכֹּ֗ל כְּדִבְרֵי֮",
+      "kjvText": "And the vision of all is become unto you as the words",
+      "highlightedWord": "And the vision"
+    },
+    {
+      "reference": "Daniel 8:5",
+      "book": "Daniel",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "וְהַ֨צָּפִ֔יר קֶ֥רֶן  חָז֖וּת   בֵּ֥ין עֵינָֽיו׃",
+      "kjvText": "and the goat [had] a notable horn",
+      "highlightedWord": "[had] a notable"
+    },
+    {
+      "reference": "Daniel 8:8",
+      "book": "Daniel",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "הַגְּדוֹלָ֔ה וַֽתַּעֲלֶ֜נָה  חָז֤וּת   אַרְבַּע֙ תַּחְתֶּ֔יהָ",
+      "kjvText": "four notable ones toward the four",
+      "highlightedWord": "notable ones"
+    }
+  ]
+}

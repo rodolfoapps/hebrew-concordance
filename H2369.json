@@ -1,0 +1,26 @@
+{
+  "number": "H2369",
+  "lemma": "חוֹתָם",
+  "translit": "Chotham",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 7:32",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 32,
+      "hebrewText": "שׁוֹמֵ֖ר וְאֶת־  חוֹתָ֑ם   וְאֵ֖ת שׁוּעָ֥א",
+      "kjvText": "and Shomer, and Hotham, and Shua",
+      "highlightedWord": "and Hotham,"
+    },
+    {
+      "reference": "1 Chronicles 11:44",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 44,
+      "hebrewText": "ס בְּנֵ֖י  חוֹתָ֥ם   הָעֲרֹעֵרִֽי׃ ס",
+      "kjvText": "the sons of Hothan the Aroerite,",
+      "highlightedWord": "of Hothan"
+    }
+  ]
+}

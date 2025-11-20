@@ -1,0 +1,44 @@
+{
+  "number": "H4137",
+  "lemma": "מוֹלָדָה",
+  "translit": "Moladah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:26",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 26,
+      "hebrewText": "אֲמָ֥ם וּשְׁמַ֖ע  וּמוֹלָדָֽה׃",
+      "kjvText": "Amam, and Shema, and Moladah,",
+      "highlightedWord": "and Moladah,"
+    },
+    {
+      "reference": "Joshua 19:2",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 2,
+      "hebrewText": "שֶׁ֥בַע וְשֶׁ֖בַע  וּמוֹלָדָֽה׃",
+      "kjvText": "Beersheba, or Sheba, and Moladah,",
+      "highlightedWord": "and Moladah,"
+    },
+    {
+      "reference": "1 Chronicles 4:28",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 28,
+      "hebrewText": "בִּבְאֵֽר־ שֶׁ֥בַע  וּמוֹלָדָ֖ה   וַחֲצַ֥ר שׁוּעָֽל׃",
+      "kjvText": "at Beersheba, and Moladah, and Hazarshual,",
+      "highlightedWord": "and Moladah,"
+    },
+    {
+      "reference": "Nehemiah 11:26",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 26,
+      "hebrewText": "וּבְיֵשׁ֥וּעַ  וּבְמוֹלָדָ֖ה   וּבְבֵ֥ית פָּֽלֶט׃",
+      "kjvText": "And at Jeshua, and at Moladah, and at Bethphelet,",
+      "highlightedWord": "and at Moladah,"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H7304",
+  "lemma": "רָוַח",
+  "translit": "ravach",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 16:23",
+      "book": "1 Samuel",
+      "chapter": 16,
+      "verse": 23,
+      "hebrewText": "וְנִגֵּ֣ן בְּיָד֑וֹ  וְרָוַ֤ח   לְשָׁאוּל֙ וְט֣וֹב",
+      "kjvText": "so Saul was refreshed, and was well,",
+      "highlightedWord": "was refreshed,"
+    },
+    {
+      "reference": "Job 32:20",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 20,
+      "hebrewText": "אֲדַבְּרָ֥ה  וְיִֽרְוַֽח־   לִ֑י אֶפְתַּ֖ח",
+      "kjvText": "I will speak, that I may be refreshed: I will open",
+      "highlightedWord": "that I may be refreshed:"
+    },
+    {
+      "reference": "Jeremiah 22:14",
+      "book": "Jeremiah",
+      "chapter": 22,
+      "verse": 14,
+      "hebrewText": "מִדּ֔וֹת וַעֲלִיּ֖וֹת  מְרֻוָּחִ֑ים   וְקָ֤רַֽע לוֹ֙",
+      "kjvText": "house and large chambers,",
+      "highlightedWord": "and large"
+    }
+  ]
+}

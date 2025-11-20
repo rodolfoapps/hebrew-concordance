@@ -1,0 +1,44 @@
+{
+  "number": "H7152",
+  "lemma": "קְרִיּוֹת",
+  "translit": "Qeriyyoth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:25",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 25,
+      "hebrewText": "וְחָצ֤וֹר ׀ חֲדַתָּה֙  וּקְרִיּ֔וֹת   חֶצְר֖וֹן הִ֥יא",
+      "kjvText": "Hadattah, and Kerioth, [and] Hezron,",
+      "highlightedWord": "and Kerioth,"
+    },
+    {
+      "reference": "Jeremiah 48:24",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 24,
+      "hebrewText": "וְעַל־  קְרִיּ֖וֹת   וְעַל־ בָּצְרָ֑ה",
+      "kjvText": "And upon Kerioth, and upon Bozrah,",
+      "highlightedWord": "And upon Kerioth,"
+    },
+    {
+      "reference": "Jeremiah 48:41",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 41,
+      "hebrewText": "נִלְכְּדָה֙  הַקְּרִיּ֔וֹת   וְהַמְּצָד֖וֹת נִתְפָּ֑שָׂה",
+      "kjvText": "Kerioth is taken, and the strong holds",
+      "highlightedWord": "Kerioth"
+    },
+    {
+      "reference": "Amos 2:2",
+      "book": "Amos",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "וְאָכְלָ֖ה אַרְמְנ֣וֹת  הַקְּרִיּ֑וֹת   וּמֵ֤ת בְּשָׁאוֹן֙",
+      "kjvText": "the palaces of Kerioth: and Moab",
+      "highlightedWord": "of Kerioth:"
+    }
+  ]
+}

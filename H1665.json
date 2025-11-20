@@ -1,0 +1,35 @@
+{
+  "number": "H1665",
+  "lemma": "גִּתִּית",
+  "translit": "Gittith",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 8:1",
+      "book": "Psalm",
+      "chapter": 8,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֥חַ עַֽל־  הַגִּתִּ֗ית   מִזְמ֥וֹר לְדָוִֽד׃",
+      "kjvText": "<upon Gittith, A Psalm",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 81:1",
+      "book": "Psalm",
+      "chapter": 81,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֬חַ ׀ עַֽל־  הַגִּתִּ֬ית   לְאָסָֽף׃ הַ֭רְנִינוּ",
+      "kjvText": "<upon Gittith, [A Psalm] of Asaph.>>",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 84:1",
+      "book": "Psalm",
+      "chapter": 84,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֥חַ עַֽל־  הַגִּתִּ֑ית   לִבְנֵי־ קֹ֥רַח",
+      "kjvText": "<upon Gittith, A Psalm",
+      "highlightedWord": ""
+    }
+  ]
+}

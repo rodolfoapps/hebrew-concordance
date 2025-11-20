@@ -1,0 +1,80 @@
+{
+  "number": "H2452",
+  "lemma": "חָכְמָה",
+  "translit": "chokmah",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Ezra 7:25",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 25,
+      "hebrewText": "וְאַ֣נְתְּ עֶזְרָ֗א  כְּחָכְמַ֨ת   אֱלָהָ֤ךְ דִּֽי־",
+      "kjvText": "Ezra, after the wisdom of thy God,",
+      "highlightedWord": "after the wisdom"
+    },
+    {
+      "reference": "Daniel 2:20",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "עָלְמָ֑א דִּ֧י  חָכְמְתָ֛א   וּגְבוּרְתָ֖א דִּ֥י",
+      "kjvText": "and ever: for wisdom and might",
+      "highlightedWord": "for wisdom"
+    },
+    {
+      "reference": "Daniel 2:21",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "מַלְכִ֑ין יָהֵ֤ב  חָכְמְתָא֙   לְחַכִּימִ֔ין וּמַנְדְּעָ֖א",
+      "kjvText": "he giveth wisdom unto the wise,",
+      "highlightedWord": "wisdom"
+    },
+    {
+      "reference": "Daniel 2:23",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "אֲנָ֔ה דִּ֧י  חָכְמְתָ֛א   וּגְבוּרְתָ֖א יְהַ֣בְתְּ",
+      "kjvText": "who hast given me wisdom and might,",
+      "highlightedWord": "me wisdom"
+    },
+    {
+      "reference": "Daniel 2:30",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 30,
+      "hebrewText": "וַאֲנָ֗ה לָ֤א  בְחָכְמָה֙   דִּֽי־ אִיתַ֥י",
+      "kjvText": "revealed to me for [any] wisdom that I have",
+      "highlightedWord": "to me for [any] wisdom"
+    },
+    {
+      "reference": "Daniel 5:11",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "נַהִיר֧וּ וְשָׂכְלְתָנ֛וּ  וְחָכְמָ֥ה   כְּחָכְמַת־ אֱלָהִ֖ין",
+      "kjvText": "and understanding and wisdom, like the wisdom",
+      "highlightedWord": "and wisdom,"
+    },
+    {
+      "reference": "Daniel 5:11",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "וְשָׂכְלְתָנ֛וּ וְחָכְמָ֥ה  כְּחָכְמַת־   אֱלָהִ֖ין הִשְׁתְּכַ֣חַת",
+      "kjvText": "and wisdom, like the wisdom of the gods,",
+      "highlightedWord": "like the wisdom"
+    },
+    {
+      "reference": "Daniel 5:14",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "וְנַהִיר֧וּ וְשָׂכְלְתָנ֛וּ  וְחָכְמָ֥ה   יַתִּירָ֖ה הִשְׁתְּכַ֥חַת",
+      "kjvText": "and excellent wisdom is found",
+      "highlightedWord": "wisdom"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H7302",
+  "lemma": "רָוֶה",
+  "translit": "raveh",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 29:19",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 19,
+      "hebrewText": "לְמַ֛עַן סְפ֥וֹת  הָרָוָ֖ה   אֶת־ הַצְּמֵאָֽה׃",
+      "kjvText": "to add drunkenness to thirst:",
+      "highlightedWord": "drunkenness"
+    },
+    {
+      "reference": "Isaiah 58:11",
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 11,
+      "hebrewText": "וְהָיִ֙יתָ֙ כְּגַ֣ן  רָוֶ֔ה   וּכְמוֹצָ֣א מַ֔יִם",
+      "kjvText": "thy bones: and thou shalt be like a watered garden,",
+      "highlightedWord": "and thou shalt be like a watered"
+    },
+    {
+      "reference": "Jeremiah 31:12",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 12,
+      "hebrewText": "נַפְשָׁם֙ כְּגַ֣ן  רָוֶ֔ה   וְלֹא־ יוֹסִ֥יפוּ",
+      "kjvText": "and their soul shall be as a watered garden;",
+      "highlightedWord": "shall be as a watered"
+    }
+  ]
+}

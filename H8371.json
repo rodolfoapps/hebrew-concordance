@@ -1,0 +1,26 @@
+{
+  "number": "H8371",
+  "lemma": "שָׁתַת",
+  "translit": "shathath",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 49:14",
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 14,
+      "hebrewText": "כַּצֹּ֤אן ׀ לִֽשְׁא֣וֹל  שַׁתּוּ֮   מָ֤וֶת יִ֫רְעֵ֥ם",
+      "kjvText": "Like sheep they are laid in the grave;",
+      "highlightedWord": "they are laid"
+    },
+    {
+      "reference": "Psalm 73:9",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 9,
+      "hebrewText": "שַׁתּ֣וּ   בַשָּׁמַ֣יִם פִּיהֶ֑ם",
+      "kjvText": "They set their mouth",
+      "highlightedWord": "They set"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H2685",
+  "lemma": "חֲצַף",
+  "translit": "chatsaph",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:15",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "מָ֥ה דָתָ֛א  מְהַחְצְפָ֖ה   מִן־ קֳדָ֣ם",
+      "kjvText": "[is] the decree [so] hasty from",
+      "highlightedWord": "[so] hasty"
+    },
+    {
+      "reference": "Daniel 3:22",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 22,
+      "hebrewText": "מִלַּ֤ת מַלְכָּא֙  מַחְצְפָ֔ה   וְאַתּוּנָ֖א אֵזֵ֣ה",
+      "kjvText": "commandment was urgent, and the furnace",
+      "highlightedWord": "was urgent,"
+    }
+  ]
+}

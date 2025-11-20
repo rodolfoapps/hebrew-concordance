@@ -1,0 +1,35 @@
+{
+  "number": "H4654",
+  "lemma": "מַפָּלָה",
+  "translit": "mappalah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 17:1",
+      "book": "Isaiah",
+      "chapter": 17,
+      "verse": 1,
+      "hebrewText": "וְהָיְתָ֖ה מְעִ֥י  מַפָּלָֽה׃",
+      "kjvText": "from [being] a city, and it shall be a ruinous heap.",
+      "highlightedWord": "and it shall be a ruinous"
+    },
+    {
+      "reference": "Isaiah 23:13",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "אַרְמְנוֹתֶ֔יהָ שָׂמָ֖הּ  לְמַפֵּלָֽה׃",
+      "kjvText": "thereof; [and] he brought it to ruin.",
+      "highlightedWord": "it to ruin."
+    },
+    {
+      "reference": "Isaiah 25:2",
+      "book": "Isaiah",
+      "chapter": 25,
+      "verse": 2,
+      "hebrewText": "קִרְיָ֥ה בְצוּרָ֖ה  לְמַפֵּלָ֑ה   אַרְמ֤וֹן זָרִים֙",
+      "kjvText": "city a ruin: a palace",
+      "highlightedWord": "a ruin:"
+    }
+  ]
+}

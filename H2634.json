@@ -1,0 +1,26 @@
+{
+  "number": "H2634",
+  "lemma": "חָסֹן",
+  "translit": "chason",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 1:31",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 31,
+      "hebrewText": "וְהָיָ֤ה  הֶחָסֹן֙   לִנְעֹ֔רֶת וּפֹעֲל֖וֹ",
+      "kjvText": "And the strong shall be as tow,",
+      "highlightedWord": "And the strong"
+    },
+    {
+      "reference": "Amos 2:9",
+      "book": "Amos",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "אֲרָזִים֙ גָּבְה֔וֹ  וְחָסֹ֥ן   ה֖וּא כָּֽאַלּוֹנִ֑ים",
+      "kjvText": "of the cedars, and he [was] strong as the oaks;",
+      "highlightedWord": "and he [was] strong"
+    }
+  ]
+}

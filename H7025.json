@@ -1,0 +1,53 @@
+{
+  "number": "H7025",
+  "lemma": "קִיר",
+  "translit": "Qir Cheres or Qir Chareseth",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "2 Kings 3:25",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 25,
+      "hebrewText": "אֲבָנֶ֛יהָ בַּקִּ֖יר  חֲרָ֑שֶׂת   וַיָּסֹ֥בּוּ הַקַּלָּעִ֖ים",
+      "kjvText": "trees: only in Kirharaseth left",
+      "highlightedWord": "only in Kirharaseth"
+    },
+    {
+      "reference": "Isaiah 16:7",
+      "book": "Isaiah",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "לַאֲשִׁישֵׁ֧י קִיר־  חֲרֶ֛שֶׂת   תֶּהְגּ֖וּ אַךְ־",
+      "kjvText": "for the foundations of Kirhareseth shall ye mourn;",
+      "highlightedWord": "of Kirhareseth"
+    },
+    {
+      "reference": "Isaiah 16:11",
+      "book": "Isaiah",
+      "chapter": 16,
+      "verse": 11,
+      "hebrewText": "וְקִרְבִּ֖י לְקִ֥יר  חָֽרֶשׂ׃",
+      "kjvText": "and mine inward parts for Kirharesh.",
+      "highlightedWord": "for Kirharesh."
+    },
+    {
+      "reference": "Jeremiah 48:31",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 31,
+      "hebrewText": "אַנְשֵׁ֥י קִֽיר־  חֶ֖רֶשׂ   יֶהְגֶּֽה׃",
+      "kjvText": "for the men of Kirheres.",
+      "highlightedWord": "of Kirheres."
+    },
+    {
+      "reference": "Jeremiah 48:36",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 36,
+      "hebrewText": "אַנְשֵׁ֣י קִֽיר־  חֶ֔רֶשׂ   כַּחֲלִילִ֖ים יֶהֱמֶ֑ה",
+      "kjvText": "for the men of Kirheres: because the riches",
+      "highlightedWord": "of Kirheres:"
+    }
+  ]
+}

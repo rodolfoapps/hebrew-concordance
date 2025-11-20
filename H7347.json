@@ -1,0 +1,53 @@
+{
+  "number": "H7347",
+  "lemma": "רֵחָ֫יִם",
+  "translit": "recheh",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 11:5",
+      "book": "Exodus",
+      "chapter": 11,
+      "verse": 5,
+      "hebrewText": "אֲשֶׁ֖ר אַחַ֣ר  הָרֵחָ֑יִם   וְכֹ֖ל בְּכ֥וֹר",
+      "kjvText": "that [is] behind the mill; and all the firstborn",
+      "highlightedWord": "the mill;"
+    },
+    {
+      "reference": "Numbers 11:8",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "וְלָֽקְט֜וּ וְטָחֲנ֣וּ  בָרֵחַ֗יִם   א֤וֹ דָכוּ֙",
+      "kjvText": "[it], and ground [it] in mills, or beat",
+      "highlightedWord": "[it] in mills,"
+    },
+    {
+      "reference": "Deuteronomy 24:6",
+      "book": "Deuteronomy",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "לֹא־ יַחֲבֹ֥ל  רֵחַ֖יִם   וָרָ֑כֶב כִּי־",
+      "kjvText": "No man shall take the nether or the upper millstone",
+      "highlightedWord": "the nether"
+    },
+    {
+      "reference": "Isaiah 47:2",
+      "book": "Isaiah",
+      "chapter": 47,
+      "verse": 2,
+      "hebrewText": "קְחִ֥י  רֵחַ֖יִם   וְטַ֣חֲנִי קָ֑מַח",
+      "kjvText": "Take the millstones, and grind meal:",
+      "highlightedWord": "the millstones,"
+    },
+    {
+      "reference": "Jeremiah 25:10",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 10,
+      "hebrewText": "כַּלָּ֑ה ק֥וֹל  רֵחַ֖יִם   וְא֥וֹר נֵֽר׃",
+      "kjvText": "the sound of the millstones, and the light",
+      "highlightedWord": "of the millstones,"
+    }
+  ]
+}

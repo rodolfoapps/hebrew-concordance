@@ -1,0 +1,44 @@
+{
+  "number": "H2939",
+  "lemma": "טְעַם",
+  "translit": "teem",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:25",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 25,
+      "hebrewText": "כְתוֹרִ֣ין ׀ לָ֣ךְ  יְטַֽעֲמ֗וּן   וּמִטַּ֤ל שְׁמַיָּא֙",
+      "kjvText": "of the field, and they shall make thee to eat grass",
+      "highlightedWord": "and they shall make thee to eat"
+    },
+    {
+      "reference": "Daniel 4:32",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 32,
+      "hebrewText": "כְתוֹרִין֙ לָ֣ךְ  יְטַעֲמ֔וּן   וְשִׁבְעָ֥ה עִדָּנִ֖ין",
+      "kjvText": "of the field: they shall make thee to eat grass",
+      "highlightedWord": "they shall make thee to eat"
+    },
+    {
+      "reference": "Daniel 5:2",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "בֵּלְשַׁאצַּ֞ר אֲמַ֣ר ׀  בִּטְעֵ֣ם   חַמְרָ֗א לְהַיְתָיָה֙",
+      "kjvText": "[was] with the wild asses: they fed him with grass",
+      "highlightedWord": "they fed"
+    },
+    {
+      "reference": "Daniel 5:21",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 21,
+      "hebrewText": "עִשְׂבָּ֤א כְתוֹרִין֙  יְטַ֣עֲמוּנֵּ֔הּ   וּמִטַּ֥ל שְׁמַיָּ֖א",
+      "kjvText": "[was] with the wild asses: they fed him with grass",
+      "highlightedWord": "they fed"
+    }
+  ]
+}

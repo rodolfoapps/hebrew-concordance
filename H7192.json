@@ -1,0 +1,35 @@
+{
+  "number": "H7192",
+  "lemma": "קְשִׂיטָה",
+  "translit": "qesitah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 33:19",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 19,
+      "hebrewText": "שְׁכֶ֑ם בְּמֵאָ֖ה  קְשִׂיטָֽה׃",
+      "kjvText": "for an hundred pieces of money.",
+      "highlightedWord": "pieces of money."
+    },
+    {
+      "reference": "Joshua 24:32",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 32,
+      "hebrewText": "שְׁכֶ֖ם בְּמֵאָ֣ה  קְשִׂיטָ֑ה   וַיִּֽהְי֥וּ לִבְנֵֽי־",
+      "kjvText": "for an hundred pieces of silver: and it became the inheritance",
+      "highlightedWord": "pieces of silver:"
+    },
+    {
+      "reference": "Job 42:11",
+      "book": "Job",
+      "chapter": 42,
+      "verse": 11,
+      "hebrewText": "ל֗וֹ אִ֚ישׁ  קְשִׂיטָ֣ה   אֶחָ֔ת וְאִ֕ישׁ",
+      "kjvText": "him a piece of money, and every one",
+      "highlightedWord": "piece of money,"
+    }
+  ]
+}

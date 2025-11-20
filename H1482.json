@@ -1,0 +1,71 @@
+{
+  "number": "H1482",
+  "lemma": "גּוּר",
+  "translit": "gur",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Genesis 49:9",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 9,
+      "hebrewText": "גּ֤וּר   אַרְיֵה֙ יְהוּדָ֔ה",
+      "kjvText": "[is] a lion's whelp: from the prey,",
+      "highlightedWord": "whelp:"
+    },
+    {
+      "reference": "Deuteronomy 33:22",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 22,
+      "hebrewText": "אָמַ֔ר דָּ֖ן  גּ֣וּר   אַרְיֵ֑ה יְזַנֵּ֖ק",
+      "kjvText": "[is] a lion's whelp: he shall leap",
+      "highlightedWord": "whelp:"
+    },
+    {
+      "reference": "Lamentations 4:3",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "שַׁ֔ד הֵינִ֖יקוּ  גּוּרֵיהֶ֑ן   בַּת־ עַמִּ֣י",
+      "kjvText": "they give suck to their young ones: the daughter",
+      "highlightedWord": "to their young ones:"
+    },
+    {
+      "reference": "Ezekiel 19:2",
+      "book": "Ezekiel",
+      "chapter": 19,
+      "verse": 2,
+      "hebrewText": "כְּפִרִ֖ים רִבְּתָ֥ה  גוּרֶֽיהָ׃",
+      "kjvText": "she nourished her whelps among",
+      "highlightedWord": "her whelps"
+    },
+    {
+      "reference": "Ezekiel 19:3",
+      "book": "Ezekiel",
+      "chapter": 19,
+      "verse": 3,
+      "hebrewText": "וַתַּ֛עַל אֶחָ֥ד  מִגֻּרֶ֖יהָ   כְּפִ֣יר הָיָ֑ה",
+      "kjvText": "one of her whelps: it became a young lion,",
+      "highlightedWord": "of her whelps:"
+    },
+    {
+      "reference": "Ezekiel 19:5",
+      "book": "Ezekiel",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "וַתִּקַּ֛ח אֶחָ֥ד  מִגֻּרֶ֖יהָ   כְּפִ֥יר שָׂמָֽתְהוּ׃",
+      "kjvText": "another of her whelps, [and] made",
+      "highlightedWord": "of her whelps,"
+    },
+    {
+      "reference": "Nahum 2:11",
+      "book": "Nahum",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "לָבִ֥יא שָׁ֛ם  גּ֥וּר   אַרְיֵ֖ה וְאֵ֥ין",
+      "kjvText": "[and] the lion's whelp, and none made [them] afraid?",
+      "highlightedWord": "whelp,"
+    }
+  ]
+}

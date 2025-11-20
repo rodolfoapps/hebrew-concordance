@@ -1,0 +1,26 @@
+{
+  "number": "H4766",
+  "lemma": "מַרְבֶּה",
+  "translit": "marbeh",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 9:7",
+      "book": "Isaiah",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "[לְמַרְבֵּה כ]  (לְמַרְבֵּ֨ה   ק) הַמִּשְׂרָ֜ה",
+      "kjvText": "Of the increase of [his] government",
+      "highlightedWord": "Of the increase"
+    },
+    {
+      "reference": "Isaiah 33:23",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 23,
+      "hebrewText": "עַֽד־ שָׁלָל֙  מַרְבֶּ֔ה   פִּסְחִ֖ים בָּ֥זְזוּ",
+      "kjvText": "then is the prey of a great spoil",
+      "highlightedWord": "of a great"
+    }
+  ]
+}

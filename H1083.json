@@ -1,0 +1,35 @@
+{
+  "number": "H1083",
+  "lemma": "בִּלְגָּה",
+  "translit": "Bilgah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 24:14",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 14,
+      "hebrewText": "לְבִלְגָּה֙   חֲמִשָּׁ֣ה עָשָׂ֔ר",
+      "kjvText": "The fifteenth to Bilgah, the sixteenth",
+      "highlightedWord": "to Bilgah,"
+    },
+    {
+      "reference": "Nehemiah 12:5",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "מִיָּמִ֥ין מַֽעַדְיָ֖ה  בִּלְגָּֽה׃",
+      "kjvText": "Miamin, Maadiah, Bilgah,",
+      "highlightedWord": "Bilgah,"
+    },
+    {
+      "reference": "Nehemiah 12:18",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 18,
+      "hebrewText": "לְבִלְגָּ֣ה   שַׁמּ֔וּעַ לִֽשְׁמַעְיָ֖ה",
+      "kjvText": "Of Bilgah, Shammua; of Shemaiah,",
+      "highlightedWord": "Of Bilgah,"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H1798",
+  "lemma": "דִּכְרִין",
+  "translit": "dekar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:9",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "וּבְנֵ֣י תוֹרִ֣ין  וְדִכְרִ֣ין   וְאִמְּרִ֣ין ׀ לַעֲלָוָ֣ן ׀",
+      "kjvText": "bullocks, and rams, and lambs,",
+      "highlightedWord": "and rams,"
+    },
+    {
+      "reference": "Ezra 6:17",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 17,
+      "hebrewText": "תּוֹרִ֣ין מְאָ֔ה  דִּכְרִ֣ין   מָאתַ֔יִן אִמְּרִ֖ין",
+      "kjvText": "two hundred rams, four",
+      "highlightedWord": "rams,"
+    },
+    {
+      "reference": "Ezra 7:17",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "דְנָ֗ה תּוֹרִ֤ין ׀  דִּכְרִין֙   אִמְּרִ֔ין וּמִנְחָתְה֖וֹן",
+      "kjvText": "bullocks, rams, lambs,",
+      "highlightedWord": "rams,"
+    }
+  ]
+}

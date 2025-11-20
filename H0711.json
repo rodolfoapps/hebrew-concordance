@@ -1,0 +1,35 @@
+{
+  "number": "H0711",
+  "lemma": "אַרְגְּוָנָא",
+  "translit": "argevan",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 5:7",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "וּפִשְׁרֵהּ֙ יְחַוִּנַּ֔נִי  אַרְגְּוָנָ֣א   יִלְבַּ֗שׁ [וְהַמֹּונְכָא",
+      "kjvText": "thereof, shall be clothed with scarlet, and [have] a chain",
+      "highlightedWord": "with scarlet,"
+    },
+    {
+      "reference": "Daniel 5:16",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "וּפִשְׁרֵהּ֙ לְהוֹדָ֣עֻתַ֔נִי  אַרְגְּוָנָ֣א   תִלְבַּ֗שׁ [וְהַמֹּונְכָא",
+      "kjvText": "thereof, thou shalt be clothed with scarlet, and [have] a chain",
+      "highlightedWord": "with scarlet,"
+    },
+    {
+      "reference": "Daniel 5:29",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 29,
+      "hebrewText": "וְהַלְבִּ֤ישׁוּ לְדָֽנִיֵּאל֙  אַרְגְּוָנָ֔א   [וְהַמֹּונְכָא כ]",
+      "kjvText": "Daniel with scarlet, and [put] a chain",
+      "highlightedWord": "with scarlet,"
+    }
+  ]
+}

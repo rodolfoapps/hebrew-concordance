@@ -1,0 +1,26 @@
+{
+  "number": "H5108",
+  "lemma": "נִיב",
+  "translit": "nob",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 57:19",
+      "book": "Isaiah",
+      "chapter": 57,
+      "verse": 19,
+      "hebrewText": "[נוּב כ]  (נִ֣יב   ק) שְׂפָתָ֑יִם",
+      "kjvText": "I create the fruit of the lips; Peace,",
+      "highlightedWord": "the fruit"
+    },
+    {
+      "reference": "Malachi 1:12",
+      "book": "Malachi",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "מְגֹאָ֣ל ה֔וּא  וְנִיב֖וֹ   נִבְזֶ֥ה אָכְלֽוֹ׃",
+      "kjvText": "[is] polluted; and the fruit thereof, [even] his meat,",
+      "highlightedWord": "and the fruit"
+    }
+  ]
+}

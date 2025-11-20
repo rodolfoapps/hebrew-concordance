@@ -1,0 +1,674 @@
+{
+  "number": "H4217",
+  "lemma": "מִזְרָח",
+  "translit": "mizrach",
+  "totalOccurrences": 74,
+  "occurrences": [
+    {
+      "reference": "Exodus 27:13",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 13,
+      "hebrewText": "לִפְאַ֛ת קֵ֥דְמָה  מִזְרָ֖חָה   חֲמִשִּׁ֥ים אַמָּֽה׃",
+      "kjvText": "side eastward [shall be] fifty",
+      "highlightedWord": "eastward"
+    },
+    {
+      "reference": "Exodus 38:13",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 13,
+      "hebrewText": "וְלִפְאַ֛ת קֵ֥דְמָה  מִזְרָ֖חָה   חֲמִשִּׁ֥ים אַמָּֽה׃",
+      "kjvText": "side eastward fifty",
+      "highlightedWord": "eastward"
+    },
+    {
+      "reference": "Numbers 2:3",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "וְהַחֹנִים֙ קֵ֣דְמָה  מִזְרָ֔חָה   דֶּ֛גֶל מַחֲנֵ֥ה",
+      "kjvText": "And on the east side toward the rising of the sun shall they of the standard",
+      "highlightedWord": "toward the rising"
+    },
+    {
+      "reference": "Numbers 3:38",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 38,
+      "hebrewText": "אֹֽהֶל־ מוֹעֵ֨ד ׀  מִזְרָ֜חָה   מֹשֶׁ֣ה ׀ וְאַהֲרֹ֣ן",
+      "kjvText": "of the congregation eastward, [shall be] Moses,",
+      "highlightedWord": "eastward,"
+    },
+    {
+      "reference": "Numbers 21:11",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 11,
+      "hebrewText": "פְּנֵ֣י מוֹאָ֔ב  מִמִּזְרַ֖ח   הַשָּֽׁמֶשׁ׃",
+      "kjvText": "to us on this side Jordan eastward.",
+      "highlightedWord": "eastward."
+    },
+    {
+      "reference": "Numbers 32:19",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 19,
+      "hebrewText": "מֵעֵ֥בֶר הַיַּרְדֵּ֖ן  מִזְרָֽחָה׃   פ",
+      "kjvText": "to us on this side Jordan eastward.",
+      "highlightedWord": "eastward."
+    },
+    {
+      "reference": "Numbers 34:15",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 15,
+      "hebrewText": "יְרֵח֖וֹ קֵ֥דְמָה  מִזְרָֽחָה׃   פ",
+      "kjvText": "eastward, toward the sunrising.",
+      "highlightedWord": "toward the sunrising."
+    },
+    {
+      "reference": "Deuteronomy 3:17",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "אַשְׁדֹּ֥ת הַפִּסְגָּ֖ה  מִזְרָֽחָה׃",
+      "kjvText": "sea, under Ashdothpisgah eastward.",
+      "highlightedWord": "eastward."
+    },
+    {
+      "reference": "Deuteronomy 3:27",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 27,
+      "hebrewText": "וְצָפֹ֛נָה וְתֵימָ֥נָה  וּמִזְרָ֖חָה   וּרְאֵ֣ה בְעֵינֶ֑יךָ",
+      "kjvText": "and southward, and eastward, and behold",
+      "highlightedWord": "and eastward,"
+    },
+    {
+      "reference": "Deuteronomy 4:41",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 41,
+      "hebrewText": "בְּעֵ֖בֶר הַיַּרְדֵּ֑ן  מִזְרְחָ֖ה   שָֽׁמֶשׁ׃",
+      "kjvText": "Jordan eastward, even unto the sea",
+      "highlightedWord": "eastward,"
+    },
+    {
+      "reference": "Deuteronomy 4:47",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 47,
+      "hebrewText": "בְּעֵ֣בֶר הַיַּרְדֵּ֑ן  מִזְרַ֖ח   שָֽׁמֶשׁ׃",
+      "kjvText": "Jordan eastward, even unto the sea",
+      "highlightedWord": "eastward,"
+    },
+    {
+      "reference": "Deuteronomy 4:49",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 49,
+      "hebrewText": "עֵ֤בֶר הַיַּרְדֵּן֙  מִזְרָ֔חָה   וְעַ֖ד יָ֣ם",
+      "kjvText": "Jordan eastward, even unto the sea",
+      "highlightedWord": "eastward,"
+    },
+    {
+      "reference": "Joshua 1:15",
+      "book": "Joshua",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "בְּעֵ֥בֶר הַיַּרְדֵּ֖ן  מִזְרַ֥ח   הַשָּֽׁמֶשׁ׃",
+      "kjvText": "in Gilgal, in the east border",
+      "highlightedWord": "in the east"
+    },
+    {
+      "reference": "Joshua 4:19",
+      "book": "Joshua",
+      "chapter": 4,
+      "verse": 19,
+      "hebrewText": "בַּגִּלְגָּ֔ל בִּקְצֵ֖ה  מִזְרַ֥ח   יְרִיחֽוֹ׃",
+      "kjvText": "in Gilgal, in the east border",
+      "highlightedWord": "in the east"
+    },
+    {
+      "reference": "Joshua 11:3",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "הַֽכְּנַעֲנִי֙  מִמִּזְרָ֣ח   וּמִיָּ֔ם וְהָאֱמֹרִ֧י",
+      "kjvText": "[And to] the Canaanite on the east and on the west,",
+      "highlightedWord": "on the east"
+    },
+    {
+      "reference": "Joshua 11:8",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "בִּקְעַ֥ת מִצְפֶּ֖ה  מִזְרָ֑חָה   וַיַּכֻּ֕ם עַד־",
+      "kjvText": "of Mizpeh eastward; and they smote",
+      "highlightedWord": "eastward;"
+    },
+    {
+      "reference": "Joshua 12:1",
+      "book": "Joshua",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "בְּעֵ֥בֶר הַיַּרְדֵּ֖ן  מִזְרְחָ֣ה   הַשָּׁ֑מֶשׁ מִנַּ֤חַל",
+      "kjvText": "Jordan toward the rising of the sun,",
+      "highlightedWord": "toward the rising"
+    },
+    {
+      "reference": "Joshua 12:1",
+      "book": "Joshua",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "וְכָל־ הָעֲרָבָ֖ה  מִזְרָֽחָה׃",
+      "kjvText": "Hermon, and all the plain on the east:",
+      "highlightedWord": "on the east:"
+    },
+    {
+      "reference": "Joshua 12:3",
+      "book": "Joshua",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "יָ֨ם כִּנְר֜וֹת  מִזְרָ֗חָה   וְ֠עַד יָ֣ם",
+      "kjvText": "of Chinneroth on the east, and unto the sea",
+      "highlightedWord": "on the east,"
+    },
+    {
+      "reference": "Joshua 12:3",
+      "book": "Joshua",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "יָם־ הַמֶּ֙לַח֙  מִזְרָ֔חָה   דֶּ֖רֶךְ בֵּ֣ית",
+      "kjvText": "sea on the east, the way",
+      "highlightedWord": "on the east,"
+    },
+    {
+      "reference": "Joshua 13:5",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "וְכָל־ הַלְּבָנוֹן֙  מִזְרַ֣ח   הַשֶּׁ֔מֶשׁ מִבַּ֣עַל",
+      "kjvText": "Jordan eastward, [even] as Moses",
+      "highlightedWord": "eastward,"
+    },
+    {
+      "reference": "Joshua 13:8",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 8,
+      "hebrewText": "בְּעֵ֤בֶר הַיַּרְדֵּן֙  מִזְרָ֔חָה   כַּאֲשֶׁר֙ נָתַ֣ן",
+      "kjvText": "Jordan eastward, [even] as Moses",
+      "highlightedWord": "eastward,"
+    },
+    {
+      "reference": "Joshua 13:27",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 27,
+      "hebrewText": "עֵ֥בֶר הַיַּרְדֵּ֖ן  מִזְרָֽחָה׃",
+      "kjvText": "on the other side Jordan eastward.",
+      "highlightedWord": "eastward."
+    },
+    {
+      "reference": "Joshua 13:32",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 32,
+      "hebrewText": "לְיַרְדֵּ֥ן יְרִיח֖וֹ  מִזְרָֽחָה׃   ס",
+      "kjvText": "Jordan, by Jericho, eastward.",
+      "highlightedWord": "eastward."
+    },
+    {
+      "reference": "Joshua 16:1",
+      "book": "Joshua",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "לְמֵ֥י יְרִיח֖וֹ  מִזְרָ֑חָה   הַמִּדְבָּ֗ר עֹלֶ֧ה",
+      "kjvText": "of Jericho on the east, to the wilderness",
+      "highlightedWord": "on the east,"
+    },
+    {
+      "reference": "Joshua 16:5",
+      "book": "Joshua",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "גְּב֤וּל נַחֲלָתָם֙  מִזְרָ֔חָה   עַטְר֣וֹת אַדָּ֔ר",
+      "kjvText": "of their inheritance on the east side was Atarothaddar,",
+      "highlightedWord": "on the east side"
+    },
+    {
+      "reference": "Joshua 16:6",
+      "book": "Joshua",
+      "chapter": 16,
+      "verse": 6,
+      "hebrewText": "וְנָסַ֧ב הַגְּב֛וּל  מִזְרָ֖חָה   תַּאֲנַ֣ת שִׁלֹ֑ה",
+      "kjvText": "went about eastward unto Taanathshiloh,",
+      "highlightedWord": "eastward"
+    },
+    {
+      "reference": "Joshua 16:6",
+      "book": "Joshua",
+      "chapter": 16,
+      "verse": 6,
+      "hebrewText": "וְעָבַ֣ר אוֹת֔וֹ  מִמִּזְרַ֖ח   יָנֽוֹחָה׃",
+      "kjvText": "and passed by it on the east to Janohah;",
+      "highlightedWord": "by it on the east"
+    },
+    {
+      "reference": "Joshua 17:10",
+      "book": "Joshua",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "מִצָּפ֔וֹן וּבְיִשָּׂשכָ֖ר  מִמִּזְרָֽח׃",
+      "kjvText": "and in Issachar on the east.",
+      "highlightedWord": "on the east."
+    },
+    {
+      "reference": "Joshua 18:7",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "מֵעֵ֤בֶר לַיַּרְדֵּן֙  מִזְרָ֔חָה   אֲשֶׁר֙ נָתַ֣ן",
+      "kjvText": "Jordan on the east, which Moses",
+      "highlightedWord": "on the east,"
+    },
+    {
+      "reference": "Joshua 19:12",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "מִשָּׂרִ֗יד קֵ֚דְמָה  מִזְרַ֣ח   הַשֶּׁ֔מֶשׁ עַל־",
+      "kjvText": "by Jericho eastward, they assigned",
+      "highlightedWord": "eastward,"
+    },
+    {
+      "reference": "Joshua 19:13",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 13,
+      "hebrewText": "עָבַר֙ קֵ֣דְמָה  מִזְרָ֔חָה   גִּתָּ֥ה חֵ֖פֶר",
+      "kjvText": "by Jericho eastward, they assigned",
+      "highlightedWord": "eastward,"
+    },
+    {
+      "reference": "Joshua 19:27",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 27,
+      "hebrewText": "וְשָׁ֨ב  מִזְרַ֣ח   הַשֶּׁמֶשׁ֮ בֵּ֣ית",
+      "kjvText": "by Jericho eastward, they assigned",
+      "highlightedWord": "eastward,"
+    },
+    {
+      "reference": "Joshua 19:34",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 34,
+      "hebrewText": "וּבִ֣יהוּדָ֔ה הַיַּרְדֵּ֖ן  מִזְרַ֥ח   הַשָּֽׁמֶשׁ׃",
+      "kjvText": "by Jericho eastward, they assigned",
+      "highlightedWord": "eastward,"
+    },
+    {
+      "reference": "Joshua 20:8",
+      "book": "Joshua",
+      "chapter": 20,
+      "verse": 8,
+      "hebrewText": "לְיַרְדֵּ֤ן יְרִיחוֹ֙  מִזְרָ֔חָה   נָתְנ֞וּ אֶת־",
+      "kjvText": "by Jericho eastward, they assigned",
+      "highlightedWord": "eastward,"
+    },
+    {
+      "reference": "Judges 11:18",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 18,
+      "hebrewText": "מוֹאָ֔ב וַיָּבֹ֤א  מִמִּזְרַח־   שֶׁ֙מֶשׁ֙ לְאֶ֣רֶץ",
+      "kjvText": "looking toward the east: and the sea",
+      "highlightedWord": "toward the east:"
+    },
+    {
+      "reference": "Judges 20:43",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 43,
+      "hebrewText": "נֹ֥כַח הַגִּבְעָ֖ה  מִמִּזְרַח־   שָֽׁמֶשׁ׃",
+      "kjvText": "looking toward the east: and the sea",
+      "highlightedWord": "toward the east:"
+    },
+    {
+      "reference": "Judges 21:19",
+      "book": "Judges",
+      "chapter": 21,
+      "verse": 19,
+      "hebrewText": "לְבֵֽית־ אֵל֙  מִזְרְחָ֣ה   הַשֶּׁ֔מֶשׁ לִמְסִלָּ֔ה",
+      "kjvText": "looking toward the east: and the sea",
+      "highlightedWord": "toward the east:"
+    },
+    {
+      "reference": "1 Kings 7:25",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 25,
+      "hebrewText": "וּשְׁלֹשָׁה֙ פֹּנִ֣ים  מִזְרָ֔חָה   וְהַיָּ֥ם עֲלֵיהֶ֖ם",
+      "kjvText": "looking toward the east: and the sea",
+      "highlightedWord": "toward the east:"
+    },
+    {
+      "reference": "2 Kings 10:33",
+      "book": "2 Kings",
+      "chapter": 10,
+      "verse": 33,
+      "hebrewText": "מִן־ הַיַּרְדֵּן֙  מִזְרַ֣ח   הַשֶּׁ֔מֶשׁ אֵ֚ת",
+      "kjvText": "of Gedor, [even] unto the east side of the valley,",
+      "highlightedWord": "[even] unto the east side"
+    },
+    {
+      "reference": "1 Chronicles 4:39",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 39,
+      "hebrewText": "גְדֹ֔ר עַ֖ד  לְמִזְרַ֣ח   הַגָּ֑יְא לְבַקֵּ֥שׁ",
+      "kjvText": "of Gedor, [even] unto the east side of the valley,",
+      "highlightedWord": "[even] unto the east side"
+    },
+    {
+      "reference": "1 Chronicles 5:9",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 9,
+      "hebrewText": "וְלַמִּזְרָ֗ח   יָשַׁב֙ עַד־",
+      "kjvText": "And eastward he inhabited",
+      "highlightedWord": "And eastward"
+    },
+    {
+      "reference": "1 Chronicles 5:10",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "כָּל־ פְּנֵ֖י  מִזְרָ֥ח   לַגִּלְעָֽד׃ פ",
+      "kjvText": "throughout all the east [land] of Gilead.",
+      "highlightedWord": "all the east"
+    },
+    {
+      "reference": "1 Chronicles 6:78",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 78,
+      "hebrewText": "לְיַרְדֵּ֣ן יְרֵחוֹ֮  לְמִזְרַ֣ח   הַיַּרְדֵּן֒ מִמַּטֵּ֣ה",
+      "kjvText": "by Jericho, on the east side of Jordan,",
+      "highlightedWord": "on the east side"
+    },
+    {
+      "reference": "1 Chronicles 7:28",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 28,
+      "hebrewText": "אֵ֖ל וּבְנֹתֶ֑יהָ  וְלַמִּזְרָ֣ח   נַעֲרָ֔ן וְלַֽמַּעֲרָ֗ב",
+      "kjvText": "and the towns thereof, and eastward Naaran,",
+      "highlightedWord": "thereof, and eastward"
+    },
+    {
+      "reference": "1 Chronicles 9:18",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 18,
+      "hebrewText": "בְּשַׁ֥עַר הַמֶּ֖לֶךְ  מִזְרָ֑חָה   הֵ֚מָּה הַשֹּׁ֣עֲרִ֔ים",
+      "kjvText": "gate eastward: they [were] porters",
+      "highlightedWord": "eastward:"
+    },
+    {
+      "reference": "1 Chronicles 9:24",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 24,
+      "hebrewText": "יִהְי֖וּ הַשֹּׁעֲרִ֑ים  מִזְרָ֥ח   יָ֖מָּה צָפ֥וֹנָה",
+      "kjvText": "were the porters, toward the east, west,",
+      "highlightedWord": "toward the east,"
+    },
+    {
+      "reference": "1 Chronicles 12:16",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 16,
+      "hebrewText": "כָּל־ הָ֣עֲמָקִ֔ים  לַמִּזְרָ֖ח   וְלַֽמַּעֲרָֽב׃ ס",
+      "kjvText": "And the lot eastward fell",
+      "highlightedWord": "eastward"
+    },
+    {
+      "reference": "1 Chronicles 26:14",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 14,
+      "hebrewText": "וַיִּפֹּ֧ל הַגּוֹרָ֛ל  מִזְרָ֖חָה   לְשֶֽׁלֶמְיָ֑הוּ וּזְכַרְיָ֨הוּ",
+      "kjvText": "And the lot eastward fell",
+      "highlightedWord": "eastward"
+    },
+    {
+      "reference": "1 Chronicles 26:17",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 17,
+      "hebrewText": "לַמִּזְרָח֮   הַלְוִיִּ֣ם שִׁשָּׁה֒",
+      "kjvText": "Eastward [were] six Levites,",
+      "highlightedWord": "Eastward"
+    },
+    {
+      "reference": "2 Chronicles 4:4",
+      "book": "2 Chronicles",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "וּשְׁלֹשָׁה֙ פֹּנִ֣ים  מִזְרָ֔חָה   וְהַיָּ֥ם עֲלֵיהֶ֖ם",
+      "kjvText": "looking toward the east: and the sea",
+      "highlightedWord": "toward the east:"
+    },
+    {
+      "reference": "2 Chronicles 5:12",
+      "book": "2 Chronicles",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "וְכִנֹּר֔וֹת עֹמְדִ֖ים  מִזְרָ֣ח   לַמִּזְבֵּ֑חַ וְעִמָּהֶ֤ם",
+      "kjvText": "stood at the east end of the altar,",
+      "highlightedWord": "at the east end"
+    },
+    {
+      "reference": "2 Chronicles 29:4",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 4,
+      "hebrewText": "וַיַּֽאַסְפֵ֖ם לִרְח֥וֹב  הַמִּזְרָֽח׃",
+      "kjvText": "and gathered them together into the east street,",
+      "highlightedWord": "into the east"
+    },
+    {
+      "reference": "2 Chronicles 31:14",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 14,
+      "hebrewText": "הַלֵּוִי֙ הַשּׁוֹעֵ֣ר  לַמִּזְרָ֔חָה   עַ֖ל נִדְב֣וֹת",
+      "kjvText": "the porter toward the east, [was] over the freewill offerings",
+      "highlightedWord": "toward the east,"
+    },
+    {
+      "reference": "Nehemiah 3:26",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 26,
+      "hebrewText": "שַׁ֤עַר הַמַּ֙יִם֙  לַמִּזְרָ֔ח   וְהַמִּגְדָּ֖ל הַיּוֹצֵֽא׃",
+      "kjvText": "gate toward the east, and the tower",
+      "highlightedWord": "toward the east,"
+    },
+    {
+      "reference": "Nehemiah 3:29",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 29,
+      "hebrewText": "שֹׁמֵ֖ר שַׁ֥עַר  הַמִּזְרָֽח׃   ס",
+      "kjvText": "the keeper of the east gate.",
+      "highlightedWord": "of the east"
+    },
+    {
+      "reference": "Nehemiah 12:37",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 37,
+      "hebrewText": "שַׁ֥עַר הַמַּ֖יִם  מִזְרָֽח׃",
+      "kjvText": "even unto the water gate eastward.",
+      "highlightedWord": "eastward."
+    },
+    {
+      "reference": "Psalm 50:1",
+      "book": "Psalm",
+      "chapter": 50,
+      "verse": 1,
+      "hebrewText": "וַיִּקְרָא־ אָ֑רֶץ  מִמִּזְרַח־   שֶׁ֝֗מֶשׁ עַד־",
+      "kjvText": "the earth from the rising of the sun",
+      "highlightedWord": "from the rising"
+    },
+    {
+      "reference": "Psalm 103:12",
+      "book": "Psalm",
+      "chapter": 103,
+      "verse": 12,
+      "hebrewText": "כִּרְחֹ֣ק  מִ֭זְרָח   מִֽמַּֽעֲרָ֑ב הִֽרְחִ֥יק",
+      "kjvText": "As far as the east is from the west,",
+      "highlightedWord": "the east"
+    },
+    {
+      "reference": "Psalm 107:3",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 3,
+      "hebrewText": "וּֽמֵאֲרָצ֗וֹת קִ֫בְּצָ֥ם  מִמִּזְרָ֥ח   וּמִֽמַּעֲרָ֑ב מִצָּפ֥וֹן",
+      "kjvText": "them out of the lands, from the east, and from the west,",
+      "highlightedWord": "from the east,"
+    },
+    {
+      "reference": "Psalm 113:3",
+      "book": "Psalm",
+      "chapter": 113,
+      "verse": 3,
+      "hebrewText": "מִמִּזְרַח־   שֶׁ֥מֶשׁ עַד־",
+      "kjvText": "From the rising of the sun",
+      "highlightedWord": "From the rising"
+    },
+    {
+      "reference": "Isaiah 41:2",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 2,
+      "hebrewText": "מִ֤י הֵעִיר֙  מִמִּזְרָ֔ח   צֶ֖דֶק יִקְרָאֵ֣הוּ",
+      "kjvText": "the righteous [man] from the east, called",
+      "highlightedWord": "[man] from the east,"
+    },
+    {
+      "reference": "Isaiah 41:25",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 25,
+      "hebrewText": "מִצָּפוֹן֙ וַיַּ֔את  מִמִּזְרַח־   שֶׁ֖מֶשׁ יִקְרָ֣א",
+      "kjvText": "and he shall come: from the rising of the sun",
+      "highlightedWord": "from the rising"
+    },
+    {
+      "reference": "Isaiah 43:5",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 5,
+      "hebrewText": "אִתְּךָ־ אָ֑נִי  מִמִּזְרָח֙   אָבִ֣יא זַרְעֶ֔ךָ",
+      "kjvText": "thy seed from the east, and gather",
+      "highlightedWord": "from the east,"
+    },
+    {
+      "reference": "Isaiah 45:6",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 6,
+      "hebrewText": "לְמַ֣עַן יֵדְע֗וּ  מִמִּזְרַח־   שֶׁ֙מֶשׁ֙ וּמִמַּ֣עֲרָבָ֔הּ",
+      "kjvText": "That they may know from the rising of the sun,",
+      "highlightedWord": "from the rising"
+    },
+    {
+      "reference": "Isaiah 46:11",
+      "book": "Isaiah",
+      "chapter": 46,
+      "verse": 11,
+      "hebrewText": "קֹרֵ֤א  מִמִּזְרָח֙   עַ֔יִט מֵאֶ֥רֶץ",
+      "kjvText": "a ravenous bird from the east, the man",
+      "highlightedWord": "from the east,"
+    },
+    {
+      "reference": "Isaiah 59:19",
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 19,
+      "hebrewText": "שֵׁ֣ם יְהוָ֔ה  וּמִמִּזְרַח־   שֶׁ֖מֶשׁ אֶת־",
+      "kjvText": "and his glory from the rising of the sun.",
+      "highlightedWord": "from the rising"
+    },
+    {
+      "reference": "Jeremiah 31:40",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 40,
+      "hebrewText": "שַׁ֤עַר הַסּוּסִים֙  מִזְרָ֔חָה   קֹ֖דֶשׁ לַֽיהוָ֑ה",
+      "kjvText": "gate toward the east, [shall be] holy",
+      "highlightedWord": "toward the east,"
+    },
+    {
+      "reference": "Daniel 8:9",
+      "book": "Daniel",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "הַנֶּ֥גֶב וְאֶל־  הַמִּזְרָ֖ח   וְאֶל־ הַצֶּֽבִי׃",
+      "kjvText": "toward the south, and toward the east, and toward the pleasant",
+      "highlightedWord": "and toward the east,"
+    },
+    {
+      "reference": "Daniel 11:44",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 44,
+      "hebrewText": "וּשְׁמֻע֣וֹת יְבַהֲלֻ֔הוּ  מִמִּזְרָ֖ח   וּמִצָּפ֑וֹן וְיָצָא֙",
+      "kjvText": "But tidings out of the east and out of the north",
+      "highlightedWord": "out of the east"
+    },
+    {
+      "reference": "Amos 8:12",
+      "book": "Amos",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "וּמִצָּפ֖וֹן וְעַד־  מִזְרָ֑ח   יְשֽׁוֹטְט֛וּ לְבַקֵּ֥שׁ",
+      "kjvText": "and from the north even to the east, they shall run to and fro",
+      "highlightedWord": "even to the east,"
+    },
+    {
+      "reference": "Zechariah 8:7",
+      "book": "Zechariah",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "עַמִּ֖י מֵאֶ֣רֶץ  מִזְרָ֑ח   וּמֵאֶ֖רֶץ מְב֥וֹא",
+      "kjvText": "my people from the east country,",
+      "highlightedWord": "from the east"
+    },
+    {
+      "reference": "Zechariah 14:4",
+      "book": "Zechariah",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "הַזֵּיתִ֤ים מֵֽחֶצְיוֹ֙  מִזְרָ֣חָה   וָיָ֔מָּה גֵּ֖יא",
+      "kjvText": "in the midst thereof toward the east and toward the west,",
+      "highlightedWord": "thereof toward the east"
+    },
+    {
+      "reference": "Malachi 1:11",
+      "book": "Malachi",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "כִּ֣י  מִמִּזְרַח־   שֶׁ֜מֶשׁ וְעַד־",
+      "kjvText": "For from the rising of the sun",
+      "highlightedWord": "For from the rising"
+    }
+  ]
+}

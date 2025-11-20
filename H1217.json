@@ -1,0 +1,53 @@
+{
+  "number": "H1217",
+  "lemma": "בָּצֵק",
+  "translit": "batseq",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 12:34",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 34,
+      "hebrewText": "הָעָ֛ם אֶת־  בְּצֵק֖וֹ   טֶ֣רֶם יֶחְמָ֑ץ",
+      "kjvText": "took their dough before it was leavened,",
+      "highlightedWord": "their dough"
+    },
+    {
+      "reference": "Exodus 12:39",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 39,
+      "hebrewText": "וַיֹּאפ֨וּ אֶת־  הַבָּצֵ֜ק   אֲשֶׁ֨ר הוֹצִ֧יאוּ",
+      "kjvText": "cakes of the dough which they brought forth",
+      "highlightedWord": "of the dough"
+    },
+    {
+      "reference": "2 Samuel 13:8",
+      "book": "2 Samuel",
+      "chapter": 13,
+      "verse": 8,
+      "hebrewText": "וַתִּקַּ֨ח אֶת־  הַבָּצֵ֤ק   [וַתָּלֹושׁ כ]",
+      "kjvText": "And she took flour, and kneaded",
+      "highlightedWord": "flour,"
+    },
+    {
+      "reference": "Jeremiah 7:18",
+      "book": "Jeremiah",
+      "chapter": 7,
+      "verse": 18,
+      "hebrewText": "וְהַנָּשִׁ֖ים לָשׁ֣וֹת  בָּצֵ֑ק   לַעֲשׂ֨וֹת כַּוָּנִ֜ים",
+      "kjvText": "knead [their] dough, to make",
+      "highlightedWord": "[their] dough,"
+    },
+    {
+      "reference": "Hosea 7:4",
+      "book": "Hosea",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "מֵעִ֔יר מִלּ֥וּשׁ  בָּצֵ֖ק   עַד־ חֻמְצָתֽוֹ׃",
+      "kjvText": "after he hath kneaded the dough, until it be leavened.",
+      "highlightedWord": "the dough,"
+    }
+  ]
+}

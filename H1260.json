@@ -1,0 +1,26 @@
+{
+  "number": "H1260",
+  "lemma": "בָּ֫רֶד",
+  "translit": "Bered",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 16:14",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 14,
+      "hebrewText": "קָדֵ֖שׁ וּבֵ֥ין  בָּֽרֶד׃",
+      "kjvText": "behold, [it is] between Kadesh and Bered.",
+      "highlightedWord": "and Bered."
+    },
+    {
+      "reference": "1 Chronicles 7:20",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "אֶפְרַ֖יִם שׁוּתָ֑לַח  וּבֶ֤רֶד   בְּנוֹ֙ וְתַ֣חַת",
+      "kjvText": "Shuthelah, and Bered his son,",
+      "highlightedWord": "and Bered"
+    }
+  ]
+}

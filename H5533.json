@@ -1,0 +1,26 @@
+{
+  "number": "H5533",
+  "lemma": "סָכַן",
+  "translit": "sakan",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ecclesiastes 10:9",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "בּוֹקֵ֥עַ עֵצִ֖ים  יִסָּ֥כֶן   בָּֽם׃",
+      "kjvText": "wood shall be endangered thereby.",
+      "highlightedWord": "shall be endangered"
+    },
+    {
+      "reference": "Isaiah 40:20",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 20,
+      "hebrewText": "הַֽמְסֻכָּ֣ן   תְּרוּמָ֔ה עֵ֥ץ",
+      "kjvText": "He that [is] so impoverished that he hath no oblation",
+      "highlightedWord": "He that [is] so impoverished"
+    }
+  ]
+}

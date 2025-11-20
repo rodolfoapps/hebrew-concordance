@@ -1,0 +1,44 @@
+{
+  "number": "H1092",
+  "lemma": "בִּלְהָן",
+  "translit": "Bilhan",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:27",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 27,
+      "hebrewText": "בְּנֵי־ אֵ֑צֶר  בִּלְהָ֥ן   וְזַעֲוָ֖ן וַעֲקָֽן׃",
+      "kjvText": "of Ezer [are] these; Bilhan, and Zaavan,",
+      "highlightedWord": "[are] these; Bilhan,"
+    },
+    {
+      "reference": "1 Chronicles 1:42",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 42,
+      "hebrewText": "בְּֽנֵי־ אֵ֔צֶר  בִּלְהָ֥ן   וְזַעֲוָ֖ן יַעֲקָ֑ן",
+      "kjvText": "of Ezer; Bilhan, and Zavan,",
+      "highlightedWord": "Bilhan,"
+    },
+    {
+      "reference": "1 Chronicles 7:10",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "וּבְנֵ֥י יְדִיעֲאֵ֖ל  בִּלְהָ֑ן   וּבְנֵ֣י בִלְהָ֗ן",
+      "kjvText": "also of Jediael; Bilhan: and the sons",
+      "highlightedWord": "Bilhan:"
+    },
+    {
+      "reference": "1 Chronicles 7:10",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "בִּלְהָ֑ן וּבְנֵ֣י  בִלְהָ֗ן   [יְעִישׁ כ]",
+      "kjvText": "and the sons of Bilhan; Jeush,",
+      "highlightedWord": "of Bilhan;"
+    }
+  ]
+}

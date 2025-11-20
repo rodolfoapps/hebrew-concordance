@@ -1,0 +1,26 @@
+{
+  "number": "H8506",
+  "lemma": "תֹּ֫כֶן",
+  "translit": "token",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 5:18",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 18,
+      "hebrewText": "יִנָּתֵ֣ן לָכֶ֑ם  וְתֹ֥כֶן   לְבֵנִ֖ים תִּתֵּֽנּוּ׃",
+      "kjvText": "you, yet shall ye deliver the tale of bricks.",
+      "highlightedWord": "the tale"
+    },
+    {
+      "reference": "Ezekiel 45:11",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 11,
+      "hebrewText": "הָאֵיפָ֣ה וְהַבַּ֗ת  תֹּ֤כֶן   אֶחָד֙ יִֽהְיֶ֔ה",
+      "kjvText": "shall be of one measure, that the bath",
+      "highlightedWord": "measure,"
+    }
+  ]
+}

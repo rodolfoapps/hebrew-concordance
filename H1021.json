@@ -1,0 +1,26 @@
+{
+  "number": "H1021",
+  "lemma": "בֵּית",
+  "translit": "Beth Hakkerem",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 3:14",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "פֶּ֣לֶךְ בֵּית־  הַכָּ֑רֶם   ה֣וּא יִבְנֶ֔נּוּ",
+      "kjvText": "of part of Bethhaccerem; he built",
+      "highlightedWord": "of Bethhaccerem;"
+    },
+    {
+      "reference": "Jeremiah 6:1",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "וְעַל־ בֵּ֥ית  הַכֶּ֖רֶם   שְׂא֣וּ מַשְׂאֵ֑ת",
+      "kjvText": "a sign of fire in Bethhaccerem: for evil",
+      "highlightedWord": "of fire in Bethhaccerem:"
+    }
+  ]
+}

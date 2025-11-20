@@ -1,0 +1,26 @@
+{
+  "number": "H1525",
+  "lemma": "גִּילָה",
+  "translit": "gilah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 35:2",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 2,
+      "hebrewText": "וְתָגֵ֗ל אַ֚ף  גִּילַ֣ת   וְרַנֵּ֔ן כְּב֤וֹד",
+      "kjvText": "and rejoice even with joy and singing:",
+      "highlightedWord": "even with joy"
+    },
+    {
+      "reference": "Isaiah 65:18",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 18,
+      "hebrewText": "אֶת־ יְרוּשָׁלִַ֛ם  גִּילָ֖ה   וְעַמָּ֥הּ מָשֽׂוֹשׂ׃",
+      "kjvText": "Jerusalem a rejoicing, and her people",
+      "highlightedWord": "a rejoicing,"
+    }
+  ]
+}

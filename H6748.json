@@ -1,0 +1,35 @@
+{
+  "number": "H6748",
+  "lemma": "צָלִי",
+  "translit": "tsali",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 12:8",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 8,
+      "hebrewText": "בַּלַּ֣יְלָה הַזֶּ֑ה  צְלִי־   אֵ֣שׁ וּמַצּ֔וֹת",
+      "kjvText": "in that night, roast with fire,",
+      "highlightedWord": "roast"
+    },
+    {
+      "reference": "Exodus 12:9",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "כִּ֣י אִם־  צְלִי־   אֵ֔שׁ רֹאשׁ֥וֹ",
+      "kjvText": "at all with water, but roast [with] fire;",
+      "highlightedWord": "but roast"
+    },
+    {
+      "reference": "Isaiah 44:16",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 16,
+      "hebrewText": "יֹאכֵ֔ל יִצְלֶ֥ה  צָלִ֖י   וְיִשְׂבָּ֑ע אַף־",
+      "kjvText": "he roasteth roast, and is satisfied:",
+      "highlightedWord": "roast,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H8397",
+  "lemma": "תֶּ֫בֶל",
+  "translit": "tebel",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 18:23",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 23,
+      "hebrewText": "בְהֵמָ֛ה לְרִבְעָ֖הּ  תֶּ֥בֶל   הֽוּא׃",
+      "kjvText": "to lie down thereto: it [is] confusion.",
+      "highlightedWord": "thereto: it [is] confusion."
+    },
+    {
+      "reference": "Leviticus 20:12",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 12,
+      "hebrewText": "יוּמְת֖וּ שְׁנֵיהֶ֑ם  תֶּ֥בֶל   עָשׂ֖וּ דְּמֵיהֶ֥ם",
+      "kjvText": "they have wrought confusion; their blood",
+      "highlightedWord": "confusion;"
+    }
+  ]
+}

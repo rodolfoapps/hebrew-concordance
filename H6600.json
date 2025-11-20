@@ -1,0 +1,62 @@
+{
+  "number": "H6600",
+  "lemma": "פִּתְגָם",
+  "translit": "pithgam",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:17",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "פִּתְגָמָ֞א   שְׁלַ֣ח מַלְכָּ֗א",
+      "kjvText": "the king an answer unto",
+      "highlightedWord": "an answer"
+    },
+    {
+      "reference": "Ezra 5:7",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "פִּתְגָמָ֖א   שְׁלַ֣חוּ עֲל֑וֹהִי",
+      "kjvText": "They sent a letter unto him, wherein",
+      "highlightedWord": "a letter"
+    },
+    {
+      "reference": "Ezra 5:11",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "וּכְנֵ֥מָא  פִתְגָמָ֖א   הֲתִיב֣וּנָא לְמֵמַ֑ר",
+      "kjvText": "they returned us answer, saying,",
+      "highlightedWord": "us answer,"
+    },
+    {
+      "reference": "Ezra 6:11",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "דִּ֤י יְהַשְׁנֵא֙  פִּתְגָמָ֣א   דְנָ֔ה יִתְנְסַ֥ח",
+      "kjvText": "this word, let timber",
+      "highlightedWord": "word,"
+    },
+    {
+      "reference": "Daniel 3:16",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "עַל־ דְּנָ֛ה  פִּתְגָ֖ם   לַהֲתָבוּתָֽךְ׃",
+      "kjvText": "thee in this matter.",
+      "highlightedWord": "matter."
+    },
+    {
+      "reference": "Daniel 4:17",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "בִּגְזֵרַ֤ת עִירִין֙  פִּתְגָמָ֔א   וּמֵאמַ֥ר קַדִּישִׁ֖ין",
+      "kjvText": "This matter [is] by the decree",
+      "highlightedWord": "This matter"
+    }
+  ]
+}

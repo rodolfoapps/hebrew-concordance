@@ -1,0 +1,620 @@
+{
+  "number": "H0270",
+  "lemma": "אָחַז",
+  "translit": "achaz",
+  "totalOccurrences": 68,
+  "occurrences": [
+    {
+      "reference": "Genesis 22:13",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 13,
+      "hebrewText": "אַ֔יִל אַחַ֕ר  נֶאֱחַ֥ז   בַּסְּבַ֖ךְ בְּקַרְנָ֑יו",
+      "kjvText": "[him] a ram caught in a thicket",
+      "highlightedWord": "caught"
+    },
+    {
+      "reference": "Genesis 25:26",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 26,
+      "hebrewText": "אָחִ֗יו וְיָד֤וֹ  אֹחֶ֙זֶת֙   בַּעֲקֵ֣ב עֵשָׂ֔ו",
+      "kjvText": "and his hand took hold on Esau's",
+      "highlightedWord": "took hold"
+    },
+    {
+      "reference": "Genesis 34:10",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 10,
+      "hebrewText": "שְׁבוּ֙ וּסְחָר֔וּהָ  וְהֵֽאָחֲז֖וּ   בָּֽהּ׃",
+      "kjvText": "and trade ye therein, and get you possessions therein.",
+      "highlightedWord": "ye therein, and get you possessions"
+    },
+    {
+      "reference": "Genesis 47:27",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 27,
+      "hebrewText": "בְּאֶ֣רֶץ גֹּ֑שֶׁן  וַיֵּאָחֲז֣וּ   בָ֔הּ וַיִּפְר֥וּ",
+      "kjvText": "of Goshen; and they had possessions therein, and grew,",
+      "highlightedWord": "and they had possessions"
+    },
+    {
+      "reference": "Exodus 4:4",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "שְׁלַח֙ יָֽדְךָ֔  וֶאֱחֹ֖ז   בִּזְנָב֑וֹ וַיִּשְׁלַ֤ח",
+      "kjvText": "thine hand, and take it by the tail.",
+      "highlightedWord": "and take"
+    },
+    {
+      "reference": "Exodus 15:14",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 14,
+      "hebrewText": "יִרְגָּז֑וּן חִ֣יל  אָחַ֔ז   יֹשְׁבֵ֖י פְּלָֽשֶׁת׃",
+      "kjvText": "sorrow shall take hold on the inhabitants",
+      "highlightedWord": "shall take hold"
+    },
+    {
+      "reference": "Exodus 15:15",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 15,
+      "hebrewText": "אֵילֵ֣י מוֹאָ֔ב  יֹֽאחֲזֵ֖מוֹ   רָ֑עַד נָמֹ֕גוּ",
+      "kjvText": "trembling shall take hold upon them; all the inhabitants",
+      "highlightedWord": "shall take hold"
+    },
+    {
+      "reference": "Numbers 31:30",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 30,
+      "hebrewText": "תִּקַּ֣ח ׀ אֶחָ֣ד ׀  אָחֻ֣ז   מִן־ הַחֲמִשִּׁ֗ים",
+      "kjvText": "one portion of fifty,",
+      "highlightedWord": "portion"
+    },
+    {
+      "reference": "Numbers 31:47",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 47,
+      "hebrewText": "יִשְׂרָאֵ֗ל אֶת־  הָֽאָחֻז֙   אֶחָ֣ד מִן־",
+      "kjvText": "one portion of fifty,",
+      "highlightedWord": "portion"
+    },
+    {
+      "reference": "Numbers 32:30",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 30,
+      "hebrewText": "חֲלוּצִ֖ים אִתְּכֶ֑ם  וְנֹֽאחֲז֥וּ   בְתֹכְכֶ֖ם בְּאֶ֥רֶץ",
+      "kjvText": "with you armed, they shall have possessions among",
+      "highlightedWord": "they shall have possessions"
+    },
+    {
+      "reference": "Deuteronomy 32:41",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 41,
+      "hebrewText": "בְּרַ֣ק חַרְבִּ֔י  וְתֹאחֵ֥ז   בְּמִשְׁפָּ֖ט יָדִ֑י",
+      "kjvText": "and mine hand take hold on judgment;",
+      "highlightedWord": "take hold"
+    },
+    {
+      "reference": "Joshua 22:9",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "אֲחֻזָּתָם֙ אֲשֶׁ֣ר  נֹֽאחֲזוּ־   בָ֔הּ עַל־",
+      "kjvText": "of their possession, whereof they were possessed, according to the word",
+      "highlightedWord": "whereof they were possessed,"
+    },
+    {
+      "reference": "Joshua 22:19",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 19,
+      "hebrewText": "מִשְׁכַּ֣ן יְהוָ֔ה  וְהֵאָחֲז֖וּ   בְּתוֹכֵ֑נוּ וּבַֽיהוָ֣ה",
+      "kjvText": "dwelleth, and take possession among",
+      "highlightedWord": "and take possession"
+    },
+    {
+      "reference": "Judges 1:6",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "וַֽיִּרְדְּפ֖וּ אַחֲרָ֑יו  וַיֹּאחֲז֣וּ   אֹת֔וֹ וַֽיְקַצְּצ֔וּ",
+      "kjvText": "after him, and caught him, and cut off",
+      "highlightedWord": "him, and caught"
+    },
+    {
+      "reference": "Judges 12:6",
+      "book": "Judges",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "לְדַבֵּ֣ר כֵּ֔ן  וַיֹּאחֲז֣וּ   אוֹת֔וֹ וַיִּשְׁחָט֖וּהוּ",
+      "kjvText": "[it] right. Then they took him, and slew",
+      "highlightedWord": "Then they took"
+    },
+    {
+      "reference": "Judges 16:3",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 3,
+      "hebrewText": "בַּחֲצִ֣י הַלַּ֗יְלָה  וַיֶּאֱחֹ֞ז   בְּדַלְת֤וֹת שַֽׁעַר־",
+      "kjvText": "at midnight, and took the doors",
+      "highlightedWord": "and took"
+    },
+    {
+      "reference": "Judges 16:21",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 21,
+      "hebrewText": "וַיֹּאחֲז֣וּהוּ   פְלִשְׁתִּ֔ים וַֽיְנַקְּר֖וּ",
+      "kjvText": "But the Philistines took him, and put out",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Judges 20:6",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 6,
+      "hebrewText": "וָֽאֹחֵ֤ז   בְּפִֽילַגְשִׁי֙ וָֽאֲנַתְּחֶ֔הָ",
+      "kjvText": "And I took my concubine,",
+      "highlightedWord": "And I took"
+    },
+    {
+      "reference": "Ruth 3:15",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "אֲשֶׁר־ עָלַ֛יִךְ  וְאֶֽחֳזִי־   בָ֖הּ וַתֹּ֣אחֶז",
+      "kjvText": "the vail that [thou hast] upon thee, and hold it. And when she held",
+      "highlightedWord": "that [thou hast] upon thee, and hold"
+    },
+    {
+      "reference": "Ruth 3:15",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "וְאֶֽחֳזִי־ בָ֖הּ  וַתֹּ֣אחֶז   בָּ֑הּ וַיָּ֤מָד",
+      "kjvText": "that [thou hast] upon thee, and hold it. And when she held it, he measured",
+      "highlightedWord": "it. And when she held"
+    },
+    {
+      "reference": "2 Samuel 1:9",
+      "book": "2 Samuel",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "וּמֹ֣תְתֵ֔נִי כִּ֥י  אֲחָזַ֖נִי   הַשָּׁבָ֑ץ כִּֽי־",
+      "kjvText": "me: for anguish is come upon me, because my life",
+      "highlightedWord": "is come"
+    },
+    {
+      "reference": "2 Samuel 2:21",
+      "book": "2 Samuel",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "עַל־ שְׂמֹאלֶ֔ךָ  וֶאֱחֹ֣ז   לְךָ֗ אֶחָד֙",
+      "kjvText": "or to thy left, and lay thee hold on one",
+      "highlightedWord": "and lay thee hold"
+    },
+    {
+      "reference": "2 Samuel 4:10",
+      "book": "2 Samuel",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "כִמְבַשֵּׂר֙ בְּעֵינָ֔יו  וָאֹחֲזָ֣ה   ב֔וֹ וָאֶהְרְגֵ֖הוּ",
+      "kjvText": "good tidings, I took hold of him, and slew",
+      "highlightedWord": "I took hold"
+    },
+    {
+      "reference": "2 Samuel 6:6",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "אֲר֤וֹן הָֽאֱלֹהִים֙  וַיֹּ֣אחֶז   בּ֔וֹ כִּ֥י",
+      "kjvText": "of God, and took hold of it; for the oxen",
+      "highlightedWord": "and took hold"
+    },
+    {
+      "reference": "2 Samuel 20:9",
+      "book": "2 Samuel",
+      "chapter": 20,
+      "verse": 9,
+      "hebrewText": "אַתָּ֖ה אָחִ֑י  וַתֹּ֜חֶז   יַד־ יְמִ֥ין",
+      "kjvText": "And Joab took Amasa",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "1 Kings 1:51",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 51,
+      "hebrewText": "שְׁלֹמֹ֑ה וְ֠הִנֵּה  אָחַ֞ז   בְּקַרְנ֤וֹת הַמִּזְבֵּ֙חַ֙",
+      "kjvText": "Solomon: for, lo, he hath caught hold on the horns",
+      "highlightedWord": "for, lo, he hath caught hold"
+    },
+    {
+      "reference": "1 Kings 6:6",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "ח֔וּצָה לְבִלְתִּ֖י  אֲחֹ֥ז   בְּקִֽירוֹת־ הַבָּֽיִת׃",
+      "kjvText": "round about, that [the beams] should not be fastened in the walls",
+      "highlightedWord": "that [the beams] should not be fastened"
+    },
+    {
+      "reference": "1 Kings 6:10",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "אַמּ֖וֹת קֽוֹמָת֑וֹ  וַיֶּאֱחֹ֥ז   אֶת־ הַבַּ֖יִת",
+      "kjvText": "high: and they rested on the house",
+      "highlightedWord": "and they rested"
+    },
+    {
+      "reference": "1 Chronicles 13:9",
+      "book": "1 Chronicles",
+      "chapter": 13,
+      "verse": 9,
+      "hebrewText": "אֶת־ יָד֗וֹ  לֶאֱחֹז֙   אֶת־ הָ֣אָר֔וֹן",
+      "kjvText": "his hand to hold the ark;",
+      "highlightedWord": "to hold"
+    },
+    {
+      "reference": "1 Chronicles 24:6",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "אָ֣ב אֶחָ֗ד  אָחֻז֙   לְאֶלְעָזָ֔ר וְאָחֻ֥ז ׀",
+      "kjvText": "household being taken for Eleazar,",
+      "highlightedWord": "being taken"
+    },
+    {
+      "reference": "1 Chronicles 24:6",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "אָחֻז֙ לְאֶלְעָזָ֔ר  וְאָחֻ֥ז ׀   אָחֻ֖ז לְאִיתָמָֽר׃",
+      "kjvText": "for Eleazar, and [one] taken for Ithamar.",
+      "highlightedWord": "and [one] taken"
+    },
+    {
+      "reference": "1 Chronicles 24:6",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "לְאֶלְעָזָ֔ר וְאָחֻ֥ז ׀  אָחֻ֖ז   לְאִיתָמָֽר׃ פ",
+      "kjvText": "of gold, [which were] fastened to the throne,",
+      "highlightedWord": "[which were] fastened"
+    },
+    {
+      "reference": "2 Chronicles 9:18",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 18,
+      "hebrewText": "בַּזָּהָ֤ב לַכִּסֵּא֙  מָאֳחָזִ֔ים   וְיָד֛וֹת מִזֶּ֥ה",
+      "kjvText": "of gold, [which were] fastened to the throne,",
+      "highlightedWord": "[which were] fastened"
+    },
+    {
+      "reference": "2 Chronicles 25:5",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 5,
+      "hebrewText": "יוֹצֵ֣א צָבָ֔א  אֹחֵ֖ז   רֹ֥מַח וְצִנָּֽה׃",
+      "kjvText": "to war, that could handle spear",
+      "highlightedWord": "that could handle"
+    },
+    {
+      "reference": "Nehemiah 7:3",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "יָגִ֥יפוּ הַדְּלָת֖וֹת  וֶאֱחֹ֑זוּ   וְהַעֲמֵ֗יד מִשְׁמְרוֹת֙",
+      "kjvText": "the doors, and bar [them]: and appoint",
+      "highlightedWord": "and bar"
+    },
+    {
+      "reference": "Esther 1:6",
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "כַּרְפַּ֣ס וּתְכֵ֗לֶת  אָחוּז֙   בְּחַבְלֵי־ ב֣וּץ",
+      "kjvText": "and blue, [hangings], fastened with cords",
+      "highlightedWord": "[hangings], fastened"
+    },
+    {
+      "reference": "Job 16:12",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 12,
+      "hebrewText": "הָיִ֨יתִי ׀ וַֽיְפַרְפְּרֵ֗נִי  וְאָחַ֣ז   בְּ֭עָרְפִּי וַֽיְפַצְפְּצֵ֑נִי",
+      "kjvText": "but he hath broken me asunder: he hath also taken [me] by my neck,",
+      "highlightedWord": "he hath also taken"
+    },
+    {
+      "reference": "Job 17:9",
+      "book": "Job",
+      "chapter": 17,
+      "verse": 9,
+      "hebrewText": "וְיֹאחֵ֣ז   צַדִּ֣יק דַּרְכּ֑וֹ",
+      "kjvText": "The righteous also shall hold on his way,",
+      "highlightedWord": "also shall hold"
+    },
+    {
+      "reference": "Job 18:9",
+      "book": "Job",
+      "chapter": 18,
+      "verse": 9,
+      "hebrewText": "יֹאחֵ֣ז   בְּעָקֵ֣ב פָּ֑ח",
+      "kjvText": "The gin shall take [him] by the heel,",
+      "highlightedWord": "shall take"
+    },
+    {
+      "reference": "Job 18:20",
+      "book": "Job",
+      "chapter": 18,
+      "verse": 20,
+      "hebrewText": "אַחֲרֹנִ֑ים וְ֝קַדְמֹנִ֗ים  אָ֣חֲזוּ   שָֽׂעַר׃",
+      "kjvText": "as they that went before were affrighted.",
+      "highlightedWord": "were affrighted."
+    },
+    {
+      "reference": "Job 21:6",
+      "book": "Job",
+      "chapter": 21,
+      "verse": 6,
+      "hebrewText": "זָכַ֥רְתִּי וְנִבְהָ֑לְתִּי  וְאָחַ֥ז   בְּ֝שָׂרִ֗י פַּלָּצֽוּת׃",
+      "kjvText": "and trembling taketh hold on my flesh.",
+      "highlightedWord": "taketh hold on"
+    },
+    {
+      "reference": "Job 23:11",
+      "book": "Job",
+      "chapter": 23,
+      "verse": 11,
+      "hebrewText": "בַּ֭אֲשֻׁרוֹ  אָחֲזָ֣ה   רַגְלִ֑י דַּרְכּ֖וֹ",
+      "kjvText": "My foot hath held his steps, his way",
+      "highlightedWord": "hath held"
+    },
+    {
+      "reference": "Job 26:9",
+      "book": "Job",
+      "chapter": 26,
+      "verse": 9,
+      "hebrewText": "מְאַחֵ֥ז   פְּנֵי־ כִסֵּ֑ה",
+      "kjvText": "He holdeth back the face",
+      "highlightedWord": "He holdeth back"
+    },
+    {
+      "reference": "Job 30:16",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 16,
+      "hebrewText": "תִּשְׁתַּפֵּ֣ךְ נַפְשִׁ֑י  יֹ֖אחֲז֣וּנִי   יְמֵי־ עֹֽנִי׃",
+      "kjvText": "of affliction have taken hold upon me.",
+      "highlightedWord": "have taken hold"
+    },
+    {
+      "reference": "Job 38:13",
+      "book": "Job",
+      "chapter": 38,
+      "verse": 13,
+      "hebrewText": "לֶ֭אֱחֹז   בְּכַנְפ֣וֹת הָאָ֑רֶץ",
+      "kjvText": "That it might take hold of the ends",
+      "highlightedWord": "That it might take hold"
+    },
+    {
+      "reference": "Psalm 48:6",
+      "book": "Psalm",
+      "chapter": 48,
+      "verse": 6,
+      "hebrewText": "רְ֭עָדָה  אֲחָזָ֣תַם   שָׁ֑ם חִ֝֗יל",
+      "kjvText": "Fear took hold upon them there, [and] pain,",
+      "highlightedWord": "took hold"
+    },
+    {
+      "reference": "Psalm 56:1",
+      "book": "Psalm",
+      "chapter": 56,
+      "verse": 1,
+      "hebrewText": "לְדָוִ֣ד מִכְתָּ֑ם  בֶּֽאֱחֹ֨ז   אֹת֖וֹ פְלִשְׁתִּ֣ים",
+      "kjvText": "when the Philistines took him in Gath.>>",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Psalm 73:23",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 23,
+      "hebrewText": "תָמִ֣יד עִמָּ֑ךְ  אָ֝חַ֗זְתָּ   בְּיַד־ יְמִינִֽי׃",
+      "kjvText": "Nevertheless I [am] continually with thee: thou hast holden [me] by my right",
+      "highlightedWord": "with thee: thou hast holden"
+    },
+    {
+      "reference": "Psalm 77:4",
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 4,
+      "hebrewText": "אָ֭חַזְתָּ   שְׁמֻר֣וֹת עֵינָ֑י",
+      "kjvText": "Thou holdest mine eyes waking:",
+      "highlightedWord": "Thou holdest"
+    },
+    {
+      "reference": "Psalm 119:53",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 53,
+      "hebrewText": "זַלְעָפָ֣ה  אֲ֭חָזַתְנִי   מֵרְשָׁעִ֑ים עֹ֝זְבֵ֗י",
+      "kjvText": "Horror hath taken hold upon me because of the wicked",
+      "highlightedWord": "hath taken hold"
+    },
+    {
+      "reference": "Psalm 137:9",
+      "book": "Psalm",
+      "chapter": 137,
+      "verse": 9,
+      "hebrewText": "אַשְׁרֵ֤י ׀  שֶׁיֹּאחֵ֓ז   וְנִפֵּ֬ץ אֶֽת־",
+      "kjvText": "Happy [shall he be], that taketh and dasheth",
+      "highlightedWord": "[shall he be], that taketh"
+    },
+    {
+      "reference": "Psalm 139:10",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 10,
+      "hebrewText": "יָדְךָ֣ תַנְחֵ֑נִי  וְֽתֹאחֲזֵ֥נִי   יְמִינֶֽךָ׃",
+      "kjvText": "me, and thy right hand shall hold me.",
+      "highlightedWord": "shall hold"
+    },
+    {
+      "reference": "Ecclesiastes 2:3",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "נֹהֵ֤ג בַּֽחָכְמָה֙  וְלֶאֱחֹ֣ז   בְּסִכְל֔וּת עַ֣ד",
+      "kjvText": "with wisdom; and to lay hold on folly,",
+      "highlightedWord": "and to lay hold"
+    },
+    {
+      "reference": "Ecclesiastes 7:18",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 18,
+      "hebrewText": "ט֚וֹב אֲשֶׁ֣ר  תֶּאֱחֹ֣ז   בָּזֶ֔ה וְגַם־",
+      "kjvText": "[It is] good that thou shouldest take hold of this; yea, also from this",
+      "highlightedWord": "that thou shouldest take hold"
+    },
+    {
+      "reference": "Ecclesiastes 9:12",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 12,
+      "hebrewText": "עִתּ֗וֹ כַּדָּגִים֙  שֶׁנֶּֽאֱחָזִים֙   בִּמְצוֹדָ֣ה רָעָ֔ה",
+      "kjvText": "as the fishes that are taken in an evil",
+      "highlightedWord": "that are taken"
+    },
+    {
+      "reference": "Ecclesiastes 9:12",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 12,
+      "hebrewText": "רָעָ֔ה וְכַ֨צִּפֳּרִ֔ים  הָאֲחֻז֖וֹת   בַּפָּ֑ח כָּהֵ֗ם",
+      "kjvText": "and as the birds that are caught in the snare;",
+      "highlightedWord": "that are caught"
+    },
+    {
+      "reference": "Songs 2:15",
+      "book": "Songs",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "אֶֽחֱזוּ־   לָ֙נוּ֙ שֽׁוּעָלִ֔ים",
+      "kjvText": "Take us the foxes, the little",
+      "highlightedWord": "Take"
+    },
+    {
+      "reference": "Songs 3:4",
+      "book": "Songs",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "שֶׁאָהֲבָ֖ה נַפְשִׁ֑י  אֲחַזְתִּיו֙   וְלֹ֣א אַרְפֶּ֔נּוּ",
+      "kjvText": "loveth: I held him, and would not let him go,",
+      "highlightedWord": "I held"
+    },
+    {
+      "reference": "Songs 3:8",
+      "book": "Songs",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "כֻּלָּם֙  אֲחֻ֣זֵי   חֶ֔רֶב מְלֻמְּדֵ֖י",
+      "kjvText": "They all hold swords, [being] expert",
+      "highlightedWord": "They all hold"
+    },
+    {
+      "reference": "Songs 7:8",
+      "book": "Songs",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "אֶעֱלֶ֣ה בְתָמָ֔ר  אֹֽחֲזָ֖ה   בְּסַנְסִנָּ֑יו וְיִֽהְיוּ־",
+      "kjvText": "to the palm tree, I will take hold of the boughs",
+      "highlightedWord": "I will take hold"
+    },
+    {
+      "reference": "Isaiah 5:29",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 29,
+      "hebrewText": "כַּכְּפִירִ֤ים וְיִנְהֹם֙  וְיֹאחֵ֣ז   טֶ֔רֶף וְיַפְלִ֖יט",
+      "kjvText": "yea, they shall roar, and lay hold of the prey,",
+      "highlightedWord": "and lay hold"
+    },
+    {
+      "reference": "Isaiah 13:8",
+      "book": "Isaiah",
+      "chapter": 13,
+      "verse": 8,
+      "hebrewText": "צִירִ֤ים וַֽחֲבָלִים֙  יֹֽאחֵז֔וּן   כַּיּוֹלֵדָ֖ה יְחִיל֑וּן",
+      "kjvText": "and sorrows shall take hold of them; they shall be in pain",
+      "highlightedWord": "shall take hold"
+    },
+    {
+      "reference": "Isaiah 21:3",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 3,
+      "hebrewText": "חַלְחָלָ֔ה צִירִ֣ים  אֲחָז֔וּנִי   כְּצִירֵ֖י יֽוֹלֵדָ֑ה",
+      "kjvText": "pangs have taken hold upon me, as the pangs",
+      "highlightedWord": "have taken hold"
+    },
+    {
+      "reference": "Isaiah 33:14",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 14,
+      "hebrewText": "בְצִיּוֹן֙ חַטָּאִ֔ים  אָחֲזָ֥ה   רְעָדָ֖ה חֲנֵפִ֑ים",
+      "kjvText": "fearfulness hath surprised the hypocrites.",
+      "highlightedWord": "hath surprised"
+    },
+    {
+      "reference": "Jeremiah 13:21",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 21,
+      "hebrewText": "הֲל֤וֹא חֲבָלִים֙  יֹאחֱז֔וּךְ   כְּמ֖וֹ אֵ֥שֶׁת",
+      "kjvText": "over thee: shall not sorrows take thee, as a woman",
+      "highlightedWord": "take"
+    },
+    {
+      "reference": "Jeremiah 49:24",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 24,
+      "hebrewText": "צָרָ֧ה וַחֲבָלִ֛ים  אֲחָזַ֖תָּה   כַּיּוֹלֵדָֽה׃",
+      "kjvText": "and sorrows have taken her, as a woman in travail.",
+      "highlightedWord": "have taken"
+    },
+    {
+      "reference": "Ezekiel 41:6",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 6,
+      "hebrewText": "סָבִ֖יב לִהְי֣וֹת  אֲחוּזִ֑ים   וְלֹֽא־ יִהְי֥וּ",
+      "kjvText": "round about, that they might have hold, but they had not hold",
+      "highlightedWord": "that they might have hold,"
+    },
+    {
+      "reference": "Ezekiel 41:6",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 6,
+      "hebrewText": "וְלֹֽא־ יִהְי֥וּ  אֲחוּזִ֖ים   בְּקִ֥יר הַבָּֽיִת׃",
+      "kjvText": "that they might have hold, but they had not hold in the wall",
+      "highlightedWord": "but they had not hold"
+    }
+  ]
+}

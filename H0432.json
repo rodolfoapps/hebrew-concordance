@@ -1,0 +1,26 @@
+{
+  "number": "H0432",
+  "lemma": "אּלּוּ",
+  "translit": "illu",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Esther 7:4",
+      "book": "Esther",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "לַהֲר֣וֹג וּלְאַבֵּ֑ד  וְ֠אִלּוּ   לַעֲבָדִ֨ים וְלִשְׁפָח֤וֹת",
+      "kjvText": "and to perish. But if we had been sold",
+      "highlightedWord": "But if"
+    },
+    {
+      "reference": "Ecclesiastes 6:6",
+      "book": "Ecclesiastes",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "וְאִלּ֣וּ   חָיָ֗ה אֶ֤לֶף",
+      "kjvText": "Yea, though he live a thousand",
+      "highlightedWord": "Yea, though"
+    }
+  ]
+}

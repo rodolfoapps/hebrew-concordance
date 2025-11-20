@@ -1,0 +1,26 @@
+{
+  "number": "H8301",
+  "lemma": "שָׂרִיד",
+  "translit": "Sariyd",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 19:10",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "נַחֲלָתָ֖ם עַד־  שָׂרִֽיד׃",
+      "kjvText": "of their inheritance was unto Sarid:",
+      "highlightedWord": "was unto Sarid:"
+    },
+    {
+      "reference": "Joshua 19:12",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "וְשָׁ֣ב  מִשָּׂרִ֗יד   קֵ֚דְמָה מִזְרַ֣ח",
+      "kjvText": "And turned from Sarid eastward",
+      "highlightedWord": "from Sarid"
+    }
+  ]
+}

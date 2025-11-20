@@ -1,0 +1,53 @@
+{
+  "number": "H1641",
+  "lemma": "גָּרַר",
+  "translit": "garar",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:7",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "גֵּרָ֣ה לֹֽא־  יִגָּ֑ר   טָמֵ֥א ה֖וּא",
+      "kjvText": "and be clovenfooted, yet he cheweth not the cud;",
+      "highlightedWord": "yet he cheweth"
+    },
+    {
+      "reference": "1 Kings 7:9",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "כְּמִדֹּ֣ת גָּזִ֔ית  מְגֹרָר֥וֹת   בַּמְּגֵרָ֖ה מִבַּ֣יִת",
+      "kjvText": "of hewed stones, sawed with saws,",
+      "highlightedWord": "sawed"
+    },
+    {
+      "reference": "Proverbs 21:7",
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 7,
+      "hebrewText": "שֹׁד־ רְשָׁעִ֥ים  יְגוֹרֵ֑ם   כִּ֥י מֵ֝אֲנ֗וּ",
+      "kjvText": "of the wicked shall destroy them; because they refuse",
+      "highlightedWord": "shall destroy"
+    },
+    {
+      "reference": "Jeremiah 30:23",
+      "book": "Jeremiah",
+      "chapter": 30,
+      "verse": 23,
+      "hebrewText": "יָֽצְאָ֔ה סַ֖עַר  מִתְגּוֹרֵ֑ר   עַ֛ל רֹ֥אשׁ",
+      "kjvText": "with fury, a continuing whirlwind:",
+      "highlightedWord": "a continuing"
+    },
+    {
+      "reference": "Habakkuk 1:15",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "בְּחַכָּ֣ה הֵֽעֲלָ֔ה  יְגֹרֵ֣הוּ   בְחֶרְמ֔וֹ וְיַאַסְפֵ֖הוּ",
+      "kjvText": "all of them with the angle, they catch them in their net,",
+      "highlightedWord": "they catch"
+    }
+  ]
+}

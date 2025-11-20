@@ -1,0 +1,44 @@
+{
+  "number": "H4834",
+  "lemma": "מָרַץ",
+  "translit": "marats",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Kings 2:8",
+      "book": "1 Kings",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "קִֽלְלַ֙נִי֙ קְלָלָ֣ה  נִמְרֶ֔צֶת   בְּי֖וֹם לֶכְתִּ֣י",
+      "kjvText": "which cursed me with a grievous curse",
+      "highlightedWord": "me with a grievous"
+    },
+    {
+      "reference": "Job 6:25",
+      "book": "Job",
+      "chapter": 6,
+      "verse": 25,
+      "hebrewText": "מַה־  נִּמְרְצ֥וּ   אִמְרֵי־ יֹ֑שֶׁר",
+      "kjvText": "How forcible are right words!",
+      "highlightedWord": "How forcible"
+    },
+    {
+      "reference": "Job 16:3",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 3,
+      "hebrewText": "א֥וֹ מַה־  יַּ֝מְרִֽיצְךָ֗   כִּ֣י תַעֲנֶֽה׃",
+      "kjvText": "have an end? or what emboldeneth thee that thou answerest?",
+      "highlightedWord": "or what emboldeneth"
+    },
+    {
+      "reference": "Micah 2:10",
+      "book": "Micah",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "תְּחַבֵּ֖ל וְחֶ֥בֶל  נִמְרָֽץ׃",
+      "kjvText": "it shall destroy [you], even with a sore destruction.",
+      "highlightedWord": "[you], even with a sore"
+    }
+  ]
+}

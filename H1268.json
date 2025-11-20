@@ -1,0 +1,26 @@
+{
+  "number": "H1268",
+  "lemma": "בֵּרֹתַי",
+  "translit": "Berothah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 8:8",
+      "book": "2 Samuel",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "וּמִבֶּ֥טַח  וּמִבֵּֽרֹתַ֖י   עָרֵ֣י הֲדַדְעָ֑זֶר",
+      "kjvText": "And from Betah, and from Berothai, cities",
+      "highlightedWord": "and from Berothai,"
+    },
+    {
+      "reference": "Ezekiel 47:16",
+      "book": "Ezekiel",
+      "chapter": 47,
+      "verse": 16,
+      "hebrewText": "חֲמָ֤ת ׀  בֵּר֙וֹתָה֙   סִבְרַ֔יִם אֲשֶׁר֙",
+      "kjvText": "Hamath, Berothah, Sibraim,",
+      "highlightedWord": "Berothah,"
+    }
+  ]
+}

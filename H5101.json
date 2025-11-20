@@ -1,0 +1,26 @@
+{
+  "number": "H5101",
+  "lemma": "נָהַק",
+  "translit": "nahaq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 6:5",
+      "book": "Job",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "הֲיִֽנְהַק־   פֶּ֥רֶא עֲלֵי־",
+      "kjvText": "Doth the wild ass bray when he hath grass?",
+      "highlightedWord": "bray"
+    },
+    {
+      "reference": "Job 30:7",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 7,
+      "hebrewText": "בֵּין־ שִׂיחִ֥ים  יִנְהָ֑קוּ   תַּ֖חַת חָר֣וּל",
+      "kjvText": "Among the bushes they brayed; under the nettles",
+      "highlightedWord": "they brayed;"
+    }
+  ]
+}

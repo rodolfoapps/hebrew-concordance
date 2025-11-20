@@ -1,0 +1,44 @@
+{
+  "number": "H3456",
+  "lemma": "יָשַׁם",
+  "translit": "yasham",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 47:19",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 19,
+      "hebrewText": "וְהָאֲדָמָ֖ה לֹ֥א  תֵשָֽׁם׃",
+      "kjvText": "that the land be not desolate.",
+      "highlightedWord": "be not desolate."
+    },
+    {
+      "reference": "Ezekiel 6:6",
+      "book": "Ezekiel",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "תֶּחֱרַ֔בְנָה וְהַבָּמ֖וֹת  תִּישָׁ֑מְנָה   לְמַעַן֩ יֶחֶרְב֨וּ",
+      "kjvText": "and the high places shall be desolate; that your altars",
+      "highlightedWord": "shall be desolate;"
+    },
+    {
+      "reference": "Ezekiel 12:19",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "verse": 19,
+      "hebrewText": "יִשְׁתּ֑וּ לְמַ֜עַן  תֵּשַׁ֤ם   אַרְצָהּ֙ מִמְּלֹאָ֔הּ",
+      "kjvText": "that her land may be desolate from all that is therein,",
+      "highlightedWord": "may be desolate"
+    },
+    {
+      "reference": "Ezekiel 19:7",
+      "book": "Ezekiel",
+      "chapter": 19,
+      "verse": 7,
+      "hebrewText": "וְעָרֵיהֶ֖ם הֶחֱרִ֑יב  וַתֵּ֤שַׁם   אֶ֙רֶץ֙ וּמְלֹאָ֔הּ",
+      "kjvText": "and the land was desolate, and the fulness",
+      "highlightedWord": "was desolate,"
+    }
+  ]
+}

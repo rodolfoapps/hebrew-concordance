@@ -1,0 +1,62 @@
+{
+  "number": "H6225",
+  "lemma": "עָשַׁן",
+  "translit": "ashan",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 19:18",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 18,
+      "hebrewText": "וְהַ֤ר סִינַי֙  עָשַׁ֣ן   כֻּלּ֔וֹ מִ֠פְּנֵי",
+      "kjvText": "Sinai was altogether on a smoke, because",
+      "highlightedWord": "was altogether on a smoke,"
+    },
+    {
+      "reference": "Deuteronomy 29:20",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 20,
+      "hebrewText": "כִּ֣י אָ֠ז  יֶעְשַׁ֨ן   אַף־ יְהוָ֤ה",
+      "kjvText": "and his jealousy shall smoke against that man,",
+      "highlightedWord": "shall smoke"
+    },
+    {
+      "reference": "Psalm 74:1",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 1,
+      "hebrewText": "זָנַ֣חְתָּ לָנֶ֑צַח  יֶעְשַׁ֥ן   אַ֝פְּךָ֗ בְּצֹ֣אן",
+      "kjvText": "[why] doth thine anger smoke against the sheep",
+      "highlightedWord": "smoke"
+    },
+    {
+      "reference": "Psalm 80:4",
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 4,
+      "hebrewText": "עַד־ מָתַ֥י  עָ֝שַׁ֗נְתָּ   בִּתְפִלַּ֥ת עַמֶּֽךָ׃",
+      "kjvText": "of hosts, how long wilt thou be angry against the prayer",
+      "highlightedWord": "how long wilt thou be angry"
+    },
+    {
+      "reference": "Psalm 104:32",
+      "book": "Psalm",
+      "chapter": 104,
+      "verse": 32,
+      "hebrewText": "יִגַּ֖ע בֶּהָרִ֣ים  וְֽיֶעֱשָֽׁנוּ׃",
+      "kjvText": "he toucheth the hills, and they smoke.",
+      "highlightedWord": "and they smoke."
+    },
+    {
+      "reference": "Psalm 144:5",
+      "book": "Psalm",
+      "chapter": 144,
+      "verse": 5,
+      "hebrewText": "גַּ֖ע בֶּהָרִ֣ים  וְֽיֶעֱשָֽׁנוּ׃",
+      "kjvText": "the mountains, and they shall smoke.",
+      "highlightedWord": "and they shall smoke."
+    }
+  ]
+}

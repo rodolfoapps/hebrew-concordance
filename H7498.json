@@ -1,0 +1,26 @@
+{
+  "number": "H7498",
+  "lemma": "רָפָא",
+  "translit": "Rapha'",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 8:2",
+      "book": "1 Chronicles",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "נוֹחָה֙ הָֽרְבִיעִ֔י  וְרָפָ֖א   הַחֲמִישִֽׁי׃ ס",
+      "kjvText": "Nohah the fourth, and Rapha the fifth.",
+      "highlightedWord": "and Rapha"
+    },
+    {
+      "reference": "1 Chronicles 8:37",
+      "book": "1 Chronicles",
+      "chapter": 8,
+      "verse": 37,
+      "hebrewText": "אֶת־ בִּנְעָ֑א  רָפָ֥ה   בְנ֛וֹ אֶלְעָשָׂ֥ה",
+      "kjvText": "Binea: Rapha [was] his son,",
+      "highlightedWord": "Rapha"
+    }
+  ]
+}

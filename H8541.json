@@ -1,0 +1,26 @@
+{
+  "number": "H8541",
+  "lemma": "תִּמָּהוֹן",
+  "translit": "timmahon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 28:28",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 28,
+      "hebrewText": "בְּשִׁגָּע֖וֹן וּבְעִוָּר֑וֹן  וּבְתִמְה֖וֹן   לֵבָֽב׃",
+      "kjvText": "and blindness, and astonishment of heart:",
+      "highlightedWord": "and astonishment"
+    },
+    {
+      "reference": "Zechariah 12:4",
+      "book": "Zechariah",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "כָל־ סוּס֙  בַּתִּמָּה֔וֹן   וְרֹכְב֖וֹ בַּשִּׁגָּע֑וֹן",
+      "kjvText": "every horse with astonishment, and his rider",
+      "highlightedWord": "with astonishment,"
+    }
+  ]
+}

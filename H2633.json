@@ -1,0 +1,53 @@
+{
+  "number": "H2633",
+  "lemma": "חֹ֫סֶן",
+  "translit": "chosen",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Proverbs 15:6",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "בֵּ֣ית צַ֭דִּיק  חֹ֣סֶן   רָ֑ב וּבִתְבוּאַ֖ת",
+      "kjvText": "[is] much treasure: but in the revenues",
+      "highlightedWord": "treasure:"
+    },
+    {
+      "reference": "Proverbs 27:24",
+      "book": "Proverbs",
+      "chapter": 27,
+      "verse": 24,
+      "hebrewText": "לֹ֣א לְעוֹלָ֣ם  חֹ֑סֶן   וְאִם־ נֵ֝֗זֶר",
+      "kjvText": "For riches [are] not for ever:",
+      "highlightedWord": "For riches"
+    },
+    {
+      "reference": "Isaiah 33:6",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 6,
+      "hebrewText": "אֱמוּנַ֣ת עִתֶּ֔יךָ  חֹ֥סֶן   יְשׁוּעֹ֖ת חָכְמַ֣ת",
+      "kjvText": "of thy times, [and] strength of salvation:",
+      "highlightedWord": "[and] strength"
+    },
+    {
+      "reference": "Jeremiah 20:5",
+      "book": "Jeremiah",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "אֶת־ כָּל־  חֹ֙סֶן֙   הָעִ֣יר הַזֹּ֔את",
+      "kjvText": "Moreover I will deliver all the strength of this city,",
+      "highlightedWord": "all the strength"
+    },
+    {
+      "reference": "Ezekiel 22:25",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 25,
+      "hebrewText": "נֶ֣פֶשׁ אָכָ֗לוּ  חֹ֤סֶן   וִיקָר֙ יִקָּ֔חוּ",
+      "kjvText": "they have taken the treasure and precious things;",
+      "highlightedWord": "the treasure"
+    }
+  ]
+}

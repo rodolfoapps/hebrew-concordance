@@ -1,0 +1,35 @@
+{
+  "number": "H6819",
+  "lemma": "צָעַר",
+  "translit": "tsaar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 14:21",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 21,
+      "hebrewText": "וְלֹ֣א יֵדָ֑ע  וְ֝יִצְעֲר֗וּ   וְֽלֹא־ יָבִ֥ין",
+      "kjvText": "and he knoweth [it] not; and they are brought low, but he perceiveth",
+      "highlightedWord": "[it] not; and they are brought low,"
+    },
+    {
+      "reference": "Jeremiah 30:19",
+      "book": "Jeremiah",
+      "chapter": 30,
+      "verse": 19,
+      "hebrewText": "וְהִכְבַּדְתִּ֖ים וְלֹ֥א  יִצְעָֽרוּ׃",
+      "kjvText": "I will also glorify them, and they shall not be small.",
+      "highlightedWord": "them, and they shall not be small."
+    },
+    {
+      "reference": "Zechariah 13:7",
+      "book": "Zechariah",
+      "chapter": 13,
+      "verse": 7,
+      "hebrewText": "יָדִ֖י עַל־  הַצֹּעֲרִֽים׃",
+      "kjvText": "mine hand upon the little ones.",
+      "highlightedWord": "upon the little ones."
+    }
+  ]
+}

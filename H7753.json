@@ -1,0 +1,26 @@
+{
+  "number": "H7753",
+  "lemma": "שׂוּך",
+  "translit": "suk",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 1:10",
+      "book": "Job",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "(אַ֠תָּה ק)  שַׂ֣כְתָּ   בַעֲד֧וֹ וּבְעַד־",
+      "kjvText": "Hast not thou made an hedge about him, and about",
+      "highlightedWord": "Hast not thou made an hedge"
+    },
+    {
+      "reference": "Hosea 2:6",
+      "book": "Hosea",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "לָכֵ֛ן הִנְנִי־  שָׂ֥ךְ   אֶת־ דַּרְכֵּ֖ךְ",
+      "kjvText": "Therefore, behold, I will hedge up thy way",
+      "highlightedWord": "Therefore, behold, I will hedge"
+    }
+  ]
+}

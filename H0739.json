@@ -1,0 +1,26 @@
+{
+  "number": "H0739",
+  "lemma": "אֲרִיאֵל",
+  "translit": "Ariel",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 23:20",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 20,
+      "hebrewText": "אֵ֣ת שְׁנֵ֤י  אֲרִאֵל֙   מוֹאָ֔ב וְ֠הוּא",
+      "kjvText": "two lionlike men of Moab:",
+      "highlightedWord": "lionlike men"
+    },
+    {
+      "reference": "1 Chronicles 11:22",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 22,
+      "hebrewText": "אֵ֣ת שְׁנֵ֤י  אֲרִיאֵל֙   מוֹאָ֔ב וְ֠הוּא",
+      "kjvText": "two lionlike men of Moab:",
+      "highlightedWord": "lionlike men"
+    }
+  ]
+}

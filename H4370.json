@@ -1,0 +1,53 @@
+{
+  "number": "H4370",
+  "lemma": "מִכְנְסֵי",
+  "translit": "miknas",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 28:42",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 42,
+      "hebrewText": "וַעֲשֵׂ֤ה לָהֶם֙  מִכְנְסֵי־   בָ֔ד לְכַסּ֖וֹת",
+      "kjvText": "them linen breeches to cover",
+      "highlightedWord": "breeches"
+    },
+    {
+      "reference": "Exodus 39:28",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 28,
+      "hebrewText": "שֵׁ֑שׁ וְאֶת־  מִכְנְסֵ֥י   הַבָּ֖ד שֵׁ֥שׁ",
+      "kjvText": "and linen breeches [of] fine twined",
+      "highlightedWord": "breeches"
+    },
+    {
+      "reference": "Leviticus 6:10",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "מִדּ֣וֹ בַ֗ד  וּמִֽכְנְסֵי־   בַד֮ יִלְבַּ֣שׁ",
+      "kjvText": "and his linen breeches shall he put",
+      "highlightedWord": "breeches"
+    },
+    {
+      "reference": "Leviticus 16:4",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "קֹ֜דֶשׁ יִלְבָּ֗שׁ  וּמִֽכְנְסֵי־   בַד֮ יִהְי֣וּ",
+      "kjvText": "and he shall have the linen breeches upon his flesh,",
+      "highlightedWord": "breeches"
+    },
+    {
+      "reference": "Ezekiel 44:18",
+      "book": "Ezekiel",
+      "chapter": 44,
+      "verse": 18,
+      "hebrewText": "עַל־ רֹאשָׁ֔ם  וּמִכְנְסֵ֣י   פִשְׁתִּ֔ים יִהְי֖וּ",
+      "kjvText": "and shall have linen breeches upon their loins;",
+      "highlightedWord": "breeches"
+    }
+  ]
+}

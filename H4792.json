@@ -1,0 +1,26 @@
+{
+  "number": "H4792",
+  "lemma": "מֵרוֹם",
+  "translit": "Merom",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 11:5",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 5,
+      "hebrewText": "אֶל־ מֵ֣י  מֵר֔וֹם   לְהִלָּחֵ֖ם עִם־",
+      "kjvText": "at the waters of Merom, to fight",
+      "highlightedWord": "of Merom,"
+    },
+    {
+      "reference": "Joshua 11:7",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "עַל־ מֵ֥י  מֵר֖וֹם   פִּתְאֹ֑ם וַֽיִּפְּל֖וּ",
+      "kjvText": "with him, against them by the waters of Merom suddenly;",
+      "highlightedWord": "of Merom"
+    }
+  ]
+}

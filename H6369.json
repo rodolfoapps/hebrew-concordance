@@ -1,0 +1,35 @@
+{
+  "number": "H6369",
+  "lemma": "פִּיכֹל",
+  "translit": "Pikol",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 21:22",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 22,
+      "hebrewText": "וַיֹּ֣אמֶר אֲבִימֶ֗לֶךְ  וּפִיכֹל֙   שַׂר־ צְבָא֔וֹ",
+      "kjvText": "that Abimelech and Phichol the chief captain",
+      "highlightedWord": "and Phichol"
+    },
+    {
+      "reference": "Genesis 21:32",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 32,
+      "hebrewText": "וַיָּ֣קָם אֲבִימֶ֗לֶךְ  וּפִיכֹל֙   שַׂר־ צְבָא֔וֹ",
+      "kjvText": "rose up, and Phichol the chief captain",
+      "highlightedWord": "and Phichol"
+    },
+    {
+      "reference": "Genesis 26:26",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 26,
+      "hebrewText": "וַאֲחֻזַּת֙ מֵֽרֵעֵ֔הוּ  וּפִיכֹ֖ל   שַׂר־ צְבָאֽוֹ׃",
+      "kjvText": "one of his friends, and Phichol the chief captain",
+      "highlightedWord": "and Phichol"
+    }
+  ]
+}

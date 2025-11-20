@@ -1,0 +1,35 @@
+{
+  "number": "H6632",
+  "lemma": "צָב",
+  "translit": "tsab",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:29",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 29,
+      "hebrewText": "הַחֹ֥לֶד וְהָעַכְבָּ֖ר  וְהַצָּ֥ב   לְמִינֵֽהוּ׃",
+      "kjvText": "and the mouse, and the tortoise after his kind,",
+      "highlightedWord": "and the tortoise"
+    },
+    {
+      "reference": "Numbers 7:3",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "שֵׁשׁ־ עֶגְלֹ֥ת  צָב֙   וּשְׁנֵ֣י עָשָׂ֣ר",
+      "kjvText": "six covered wagons,",
+      "highlightedWord": "covered"
+    },
+    {
+      "reference": "Isaiah 66:20",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 20,
+      "hebrewText": "בַּסּוּסִ֡ים וּ֠בָרֶכֶב  וּבַצַּבִּ֨ים   וּבַפְּרָדִ֜ים וּבַכִּרְכָּר֗וֹת",
+      "kjvText": "and in chariots, and in litters, and upon mules,",
+      "highlightedWord": "and in litters,"
+    }
+  ]
+}

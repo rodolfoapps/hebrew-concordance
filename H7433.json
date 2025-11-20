@@ -1,0 +1,35 @@
+{
+  "number": "H7433",
+  "lemma": "רָמֹת",
+  "translit": "Ramoth Gilad or Ramoth Gilad",
+  "totalOccurrences": 21,
+  "occurrences": [
+    {
+      "reference": "Joshua 21:38",
+      "book": "Joshua",
+      "chapter": 21,
+      "verse": 38,
+      "hebrewText": "הָרֹצֵ֔חַ אֶת־  רָמֹ֥ת   בַּגִּלְעָ֖ד וְאֶת־",
+      "kjvText": "of Gad, Ramoth in Gilead",
+      "highlightedWord": "Ramoth"
+    },
+    {
+      "reference": "1 Kings 4:13",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "בֶּן־ גֶּ֖בֶר  בְּרָמֹ֣ת   גִּלְעָ֑ד ל֡וֹ",
+      "kjvText": "Know ye that Ramoth in Gilead",
+      "highlightedWord": "ye that Ramoth"
+    },
+    {
+      "reference": "1 Kings 22:3",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 3,
+      "hebrewText": "כִּֽי־ לָ֖נוּ  רָמֹ֣ת   גִּלְעָ֑ד וַאֲנַ֣חְנוּ",
+      "kjvText": "Know ye that Ramoth in Gilead",
+      "highlightedWord": "ye that Ramoth"
+    }
+  ]
+}

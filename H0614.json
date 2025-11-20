@@ -1,0 +1,26 @@
+{
+  "number": "H0614",
+  "lemma": "אָסִיף",
+  "translit": "asiph",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 23:16",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 16,
+      "hebrewText": "בַּשָּׂדֶ֑ה וְחַ֤ג  הָֽאָסִף֙   בְּצֵ֣את הַשָּׁנָ֔ה",
+      "kjvText": "and the feast of ingathering, [which is] in the end",
+      "highlightedWord": "of ingathering,"
+    },
+    {
+      "reference": "Exodus 34:22",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 22,
+      "hebrewText": "חִטִּ֑ים וְחַג֙  הָֽאָסִ֔יף   תְּקוּפַ֖ת הַשָּׁנָֽה׃",
+      "kjvText": "and the feast of ingathering at the year's",
+      "highlightedWord": "of ingathering"
+    }
+  ]
+}

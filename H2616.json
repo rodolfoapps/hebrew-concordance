@@ -1,0 +1,35 @@
+{
+  "number": "H2616",
+  "lemma": "חָסַד",
+  "translit": "chacad",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 22:26",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 26,
+      "hebrewText": "עִם־ חָסִ֖יד  תִּתְחַסָּ֑ד   עִם־ גִּבּ֥וֹר",
+      "kjvText": "With the merciful thou wilt shew thyself merciful, [and] with the upright",
+      "highlightedWord": "thou wilt shew thyself merciful,"
+    },
+    {
+      "reference": "Psalm 18:25",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 25,
+      "hebrewText": "עִם־ חָסִ֥יד  תִּתְחַסָּ֑ד   עִם־ גְּבַ֥ר",
+      "kjvText": "With the merciful thou wilt shew thyself merciful; with an upright",
+      "highlightedWord": "thou wilt shew thyself merciful;"
+    },
+    {
+      "reference": "Proverbs 25:10",
+      "book": "Proverbs",
+      "chapter": 25,
+      "verse": 10,
+      "hebrewText": "פֶּֽן־  יְחַסֶּדְךָ֥   שֹׁמֵ֑עַ וְ֝דִבָּתְךָ֗",
+      "kjvText": "Lest he that heareth [it] put thee to shame, and thine infamy",
+      "highlightedWord": "[it] put thee to shame,"
+    }
+  ]
+}

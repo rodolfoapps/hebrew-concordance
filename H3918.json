@@ -1,0 +1,35 @@
+{
+  "number": "H3918",
+  "lemma": "לַ֫יִשׁ",
+  "translit": "layish",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 4:11",
+      "book": "Job",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "לַ֭יִשׁ   אֹבֵ֣ד מִבְּלִי־",
+      "kjvText": "The old lion perisheth for lack",
+      "highlightedWord": "The old lion"
+    },
+    {
+      "reference": "Proverbs 30:30",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 30,
+      "hebrewText": "לַ֭יִשׁ   גִּבּ֣וֹר בַּבְּהֵמָ֑ה",
+      "kjvText": "A lion [which is] strongest",
+      "highlightedWord": "A lion"
+    },
+    {
+      "reference": "Isaiah 30:6",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 6,
+      "hebrewText": "וְצוּקָ֜ה לָבִ֧יא  וָלַ֣יִשׁ   מֵהֶ֗ם אֶפְעֶה֙",
+      "kjvText": "from whence [come] the young and old lion, the viper",
+      "highlightedWord": "and old lion,"
+    }
+  ]
+}

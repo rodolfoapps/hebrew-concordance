@@ -1,0 +1,53 @@
+{
+  "number": "H5870",
+  "lemma": "עֵין",
+  "translit": "ayin",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:5",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "וְעֵ֣ין   אֱלָהֲהֹ֗ם הֲוָת֙",
+      "kjvText": "But the eye of their God was",
+      "highlightedWord": "But the eye"
+    },
+    {
+      "reference": "Daniel 4:34",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 34,
+      "hebrewText": "אֲנָ֨ה נְבוּכַדְנֶצַּ֜ר  עַיְנַ֣י ׀   לִשְׁמַיָּ֣א נִטְלֵ֗ת",
+      "kjvText": "lifted up mine eyes unto heaven,",
+      "highlightedWord": "mine eyes"
+    },
+    {
+      "reference": "Daniel 7:8",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "ק) וַאֲל֨וּ  עַיְנִ֜ין   כְּעַיְנֵ֤י אֲנָשָׁא֙",
+      "kjvText": "horn [were] eyes like the eyes",
+      "highlightedWord": "[were] eyes"
+    },
+    {
+      "reference": "Daniel 7:8",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "וַאֲל֨וּ עַיְנִ֜ין  כְּעַיְנֵ֤י   אֲנָשָׁא֙ בְּקַרְנָא־",
+      "kjvText": "[were] eyes like the eyes of man,",
+      "highlightedWord": "like the eyes"
+    },
+    {
+      "reference": "Daniel 7:20",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "וְקַרְנָ֨א דִכֵּ֜ן  וְעַיְנִ֣ין   לַ֗הּ וְפֻם֙",
+      "kjvText": "that had eyes, and a mouth",
+      "highlightedWord": "had eyes,"
+    }
+  ]
+}

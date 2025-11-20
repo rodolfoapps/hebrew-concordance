@@ -1,0 +1,2708 @@
+{
+  "number": "H3045",
+  "lemma": "יָדַע",
+  "translit": "yada",
+  "totalOccurrences": 942,
+  "occurrences": [
+    {
+      "reference": "Genesis 3:5",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "כִּ֚י  יֹדֵ֣עַ   אֱלֹהִ֔ים כִּ֗י",
+      "kjvText": "For God doth know that in the day",
+      "highlightedWord": "doth know"
+    },
+    {
+      "reference": "Genesis 3:5",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "וִהְיִיתֶם֙ כֵּֽאלֹהִ֔ים  יֹדְעֵ֖י   ט֥וֹב וָרָֽע׃",
+      "kjvText": "and ye shall be as gods, knowing good",
+      "highlightedWord": "knowing"
+    },
+    {
+      "reference": "Genesis 3:7",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "עֵינֵ֣י שְׁנֵיהֶ֔ם  וַיֵּ֣דְע֔וּ   כִּ֥י עֵֽירֻמִּ֖ם",
+      "kjvText": "and they knew that they [were] naked;",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "Genesis 3:22",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 22,
+      "hebrewText": "כְּאַחַ֣ד מִמֶּ֔נּוּ  לָדַ֖עַת   ט֣וֹב וָרָ֑ע",
+      "kjvText": "is become as one of us, to know good",
+      "highlightedWord": "of us, to know"
+    },
+    {
+      "reference": "Genesis 4:1",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "וְהָ֣אָדָ֔ם  יָדַ֖ע   אֶת־ חַוָּ֣ה",
+      "kjvText": "And Adam knew Eve his wife;",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "Genesis 4:9",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "וַיֹּ֙אמֶר֙ לֹ֣א  יָדַ֔עְתִּי   הֲשֹׁמֵ֥ר אָחִ֖י",
+      "kjvText": "And he said, I know not: [Am] I my brother's",
+      "highlightedWord": "I know"
+    },
+    {
+      "reference": "Genesis 4:17",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "וַיֵּ֤דַע   קַ֙יִן֙ אֶת־",
+      "kjvText": "And Cain knew his wife;",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "Genesis 4:25",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 25,
+      "hebrewText": "וַיֵּ֨דַע   אָדָ֥ם עוֹד֙",
+      "kjvText": "And Adam knew his wife again;",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "Genesis 8:11",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "טָרָ֣ף בְּפִ֑יהָ  וַיֵּ֣דַע   נֹ֔חַ כִּי־",
+      "kjvText": "so Noah knew that the waters",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "Genesis 9:24",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 24,
+      "hebrewText": "נֹ֖חַ מִיֵּינ֑וֹ  וַיֵּ֕דַע   אֵ֛ת אֲשֶׁר־",
+      "kjvText": "from his wine, and knew what his younger",
+      "highlightedWord": "and knew"
+    },
+    {
+      "reference": "Genesis 12:11",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 11,
+      "hebrewText": "הִנֵּה־ נָ֣א  יָדַ֔עְתִּי   כִּ֛י אִשָּׁ֥ה",
+      "kjvText": "now, I know that thou [art] a fair",
+      "highlightedWord": "I know"
+    },
+    {
+      "reference": "Genesis 15:8",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 8,
+      "hebrewText": "יֱהוִ֔ה בַּמָּ֥ה  אֵדַ֖ע   כִּ֥י אִֽירָשֶֽׁנָּה׃",
+      "kjvText": "whereby shall I know that I shall inherit it?",
+      "highlightedWord": "shall I know"
+    },
+    {
+      "reference": "Genesis 15:13",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 13,
+      "hebrewText": "וַיֹּ֣אמֶר לְאַבְרָ֗ם  יָדֹ֨עַ   תֵּדַ֜ע כִּי־",
+      "kjvText": "unto Abram, Know of a surety",
+      "highlightedWord": "Know"
+    },
+    {
+      "reference": "Genesis 15:13",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 13,
+      "hebrewText": "לְאַבְרָ֗ם יָדֹ֨עַ  תֵּדַ֜ע   כִּי־ גֵ֣ר ׀",
+      "kjvText": "Know of a surety that thy seed",
+      "highlightedWord": "of a surety"
+    },
+    {
+      "reference": "Genesis 18:19",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 19,
+      "hebrewText": "כִּ֣י  יְדַעְתִּ֗יו   לְמַעַן֩ אֲשֶׁ֨ר",
+      "kjvText": "For I know him, that he will command",
+      "highlightedWord": "For I know"
+    },
+    {
+      "reference": "Genesis 18:21",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 21,
+      "hebrewText": "וְאִם־ לֹ֖א  אֵדָֽעָה׃",
+      "kjvText": "of it, which is come unto me; and if not, I will know.",
+      "highlightedWord": "unto me; and if not, I will know."
+    },
+    {
+      "reference": "Genesis 19:5",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "הוֹצִיאֵ֣ם אֵלֵ֔ינוּ  וְנֵדְעָ֖ה   אֹתָֽם׃",
+      "kjvText": "bring them out unto us, that we may know them.",
+      "highlightedWord": "unto us, that we may know"
+    },
+    {
+      "reference": "Genesis 19:8",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 8,
+      "hebrewText": "אֲשֶׁ֤ר לֹֽא־  יָדְעוּ֙   אִ֔ישׁ אוֹצִֽיאָה־",
+      "kjvText": "daughters which have not known man;",
+      "highlightedWord": "which have not known"
+    },
+    {
+      "reference": "Genesis 19:33",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 33,
+      "hebrewText": "אָבִ֔יהָ וְלֹֽא־  יָדַ֥ע   בְּשִׁכְבָ֖הּ וּבְקוּׅמָֽהּ׃",
+      "kjvText": "with her father; and he perceived not when she lay down,",
+      "highlightedWord": "and he perceived"
+    },
+    {
+      "reference": "Genesis 19:35",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 35,
+      "hebrewText": "עִמּ֔וֹ וְלֹֽא־  יָדַ֥ע   בְּשִׁכְבָ֖הּ וּבְקֻמָֽהּ׃",
+      "kjvText": "and lay with him; and he perceived not when she lay down,",
+      "highlightedWord": "with him; and he perceived"
+    },
+    {
+      "reference": "Genesis 20:6",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 6,
+      "hebrewText": "גַּ֣ם אָנֹכִ֤י  יָדַ֙עְתִּי֙   כִּ֤י בְתָם־",
+      "kjvText": "Yea, I know that thou didst",
+      "highlightedWord": "I know"
+    },
+    {
+      "reference": "Genesis 20:7",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 7,
+      "hebrewText": "אֵֽינְךָ֣ מֵשִׁ֗יב  דַּ֚ע   כִּי־ מ֣וֹת",
+      "kjvText": "and if thou restore [her] not, know thou that thou shalt surely",
+      "highlightedWord": "[her] not, know"
+    },
+    {
+      "reference": "Genesis 21:26",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 26,
+      "hebrewText": "אֲבִימֶ֔לֶךְ לֹ֣א  יָדַ֔עְתִּי   מִ֥י עָשָׂ֖ה",
+      "kjvText": "said, I wot not who hath done",
+      "highlightedWord": "I wot"
+    },
+    {
+      "reference": "Genesis 22:12",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 12,
+      "hebrewText": "כִּ֣י ׀ עַתָּ֣ה  יָדַ֗עְתִּי   כִּֽי־ יְרֵ֤א",
+      "kjvText": "unto him: for now I know that thou fearest",
+      "highlightedWord": "I know"
+    },
+    {
+      "reference": "Genesis 24:14",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 14,
+      "hebrewText": "לְיִצְחָ֔ק וּבָ֣הּ  אֵדַ֔ע   כִּי־ עָשִׂ֥יתָ",
+      "kjvText": "Isaac; and thereby shall I know that thou hast shewed",
+      "highlightedWord": "and thereby shall I know"
+    },
+    {
+      "reference": "Genesis 24:16",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 16,
+      "hebrewText": "וְאִ֖ישׁ לֹ֣א  יְדָעָ֑הּ   וַתֵּ֣רֶד הָעַ֔יְנָה",
+      "kjvText": "neither had any man known her: and she went down",
+      "highlightedWord": "known"
+    },
+    {
+      "reference": "Genesis 24:21",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 21,
+      "hebrewText": "לָ֑הּ מַחֲרִ֕ישׁ  לָדַ֗עַת   הַֽהִצְלִ֧יחַ יְהוָ֛ה",
+      "kjvText": "at her held his peace, to wit whether the LORD",
+      "highlightedWord": "to wit"
+    },
+    {
+      "reference": "Genesis 25:27",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 27,
+      "hebrewText": "עֵשָׂ֗ו אִ֛ישׁ  יֹדֵ֥עַ   צַ֖יִד אִ֣ישׁ",
+      "kjvText": "and Esau was a cunning hunter,",
+      "highlightedWord": "was a cunning"
+    },
+    {
+      "reference": "Genesis 27:2",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 2,
+      "hebrewText": "זָקַ֑נְתִּי לֹ֥א  יָדַ֖עְתִּי   י֥וֹם מוֹתִֽי׃",
+      "kjvText": "Behold now, I am old, I know not the day",
+      "highlightedWord": "I know"
+    },
+    {
+      "reference": "Genesis 28:16",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "וְאָנֹכִ֖י לֹ֥א  יָדָֽעְתִּי׃",
+      "kjvText": "is in this place; and I knew [it] not.",
+      "highlightedWord": "and I knew"
+    },
+    {
+      "reference": "Genesis 29:5",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 5,
+      "hebrewText": "וַיֹּ֣אמֶר לָהֶ֔ם  הַיְדַעְתֶּ֖ם   אֶת־ לָבָ֣ן",
+      "kjvText": "And he said unto them, Know ye Laban",
+      "highlightedWord": "unto them, Know"
+    },
+    {
+      "reference": "Genesis 29:5",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 5,
+      "hebrewText": "נָח֑וֹר וַיֹּאמְר֖וּ  יָדָֽעְנוּ׃",
+      "kjvText": "And they said, We know [him].",
+      "highlightedWord": "We know"
+    },
+    {
+      "reference": "Genesis 30:26",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 26,
+      "hebrewText": "כִּ֚י אַתָּ֣ה  יָדַ֔עְתָּ   אֶת־ עֲבֹדָתִ֖י",
+      "kjvText": "thee, and let me go: for thou knowest my service",
+      "highlightedWord": "for thou knowest"
+    },
+    {
+      "reference": "Genesis 30:29",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 29,
+      "hebrewText": "אֵלָ֔יו אַתָּ֣ה  יָדַ֔עְתָּ   אֵ֖ת אֲשֶׁ֣ר",
+      "kjvText": "And he said unto him, Thou knowest how",
+      "highlightedWord": "unto him, Thou knowest"
+    },
+    {
+      "reference": "Genesis 31:6",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 6,
+      "hebrewText": "וְאַתֵּ֖נָה  יְדַעְתֶּ֑ן   כִּ֚י בְּכָל־",
+      "kjvText": "And ye know that with all my power",
+      "highlightedWord": "know"
+    },
+    {
+      "reference": "Genesis 31:32",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 32,
+      "hebrewText": "לָ֑ךְ וְלֹֽא־  יָדַ֣ע   יַעֲקֹ֔ב כִּ֥י",
+      "kjvText": "[it] to thee. For Jacob knew not that Rachel",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "Genesis 33:13",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 13,
+      "hebrewText": "אֵלָ֗יו אֲדֹנִ֤י  יֹדֵ֙עַ֙   כִּֽי־ הַיְלָדִ֣ים",
+      "kjvText": "unto him, My lord knoweth that the children",
+      "highlightedWord": "knoweth"
+    },
+    {
+      "reference": "Genesis 38:9",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 9,
+      "hebrewText": "וַיֵּ֣דַע   אוֹנָ֔ן כִּ֛י",
+      "kjvText": "And Onan knew that the seed",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "Genesis 38:16",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 16,
+      "hebrewText": "כִּ֚י לֹ֣א  יָדַ֔ע   כִּ֥י כַלָּת֖וֹ",
+      "kjvText": "I pray thee, let me come in unto thee; (for he knew not that she [was] his daughter in law.)",
+      "highlightedWord": "unto thee; (for he knew"
+    },
+    {
+      "reference": "Genesis 38:26",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 26,
+      "hebrewText": "יָסַ֥ף ע֖וֹד  לְדַעְתָּֽה׃",
+      "kjvText": "my son. And he knew her again",
+      "highlightedWord": "And he knew her"
+    },
+    {
+      "reference": "Genesis 39:6",
+      "book": "Genesis",
+      "chapter": 39,
+      "verse": 6,
+      "hebrewText": "יוֹסֵף֒ וְלֹא־  יָדַ֤ע   אִתּוֹ֙ מְא֔וּמָה",
+      "kjvText": "hand; and he knew not ought",
+      "highlightedWord": "and he knew"
+    },
+    {
+      "reference": "Genesis 39:8",
+      "book": "Genesis",
+      "chapter": 39,
+      "verse": 8,
+      "hebrewText": "אֲדֹנִ֔י לֹא־  יָדַ֥ע   אִתִּ֖י מַה־",
+      "kjvText": "Behold, my master wotteth not what [is] with me in the house,",
+      "highlightedWord": "wotteth"
+    },
+    {
+      "reference": "Genesis 41:21",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 21,
+      "hebrewText": "קִרְבֶּ֗נָה וְלֹ֤א  נוֹדַע֙   כִּי־ בָ֣אוּ",
+      "kjvText": "And when they had eaten them up, it could not be known that they had eaten them;",
+      "highlightedWord": "it could not be known"
+    },
+    {
+      "reference": "Genesis 41:31",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 31,
+      "hebrewText": "וְלֹֽא־  יִוָּדַ֤ע   הַשָּׂבָע֙ בָּאָ֔רֶץ",
+      "kjvText": "And the plenty shall not be known in the land",
+      "highlightedWord": "shall not be known"
+    },
+    {
+      "reference": "Genesis 41:39",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 39,
+      "hebrewText": "יוֹסֵ֔ף אַחֲרֵ֨י  הוֹדִ֧יעַ   אֱלֹהִ֛ים אוֹתְךָ֖",
+      "kjvText": "as God hath shewed thee all this, [there is] none so discreet",
+      "highlightedWord": "hath shewed"
+    },
+    {
+      "reference": "Genesis 42:23",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 23,
+      "hebrewText": "וְהֵם֙ לֹ֣א  יָֽדְע֔וּ   כִּ֥י שֹׁמֵ֖עַ",
+      "kjvText": "And they knew not that Joseph",
+      "highlightedWord": "And they knew"
+    },
+    {
+      "reference": "Genesis 42:33",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 33,
+      "hebrewText": "הָאָ֔רֶץ בְּזֹ֣את  אֵדַ֔ע   כִּ֥י כֵנִ֖ים",
+      "kjvText": "said unto us, Hereby shall I know that ye [are] true",
+      "highlightedWord": "unto us, Hereby shall I know"
+    },
+    {
+      "reference": "Genesis 42:34",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 34,
+      "hebrewText": "הַקָּטֹן֮ אֵלַי֒  וְאֵֽדְעָ֗ה   כִּ֣י לֹ֤א",
+      "kjvText": "brother unto me: then shall I know that ye [are] no spies,",
+      "highlightedWord": "unto me: then shall I know"
+    },
+    {
+      "reference": "Genesis 43:7",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 7,
+      "hebrewText": "הַדְּבָרִ֣ים הָאֵ֑לֶּה  הֲיָד֣וֹעַ   נֵדַ֔ע כִּ֣י",
+      "kjvText": "of these words: could we certainly know",
+      "highlightedWord": "could we certainly"
+    },
+    {
+      "reference": "Genesis 43:7",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 7,
+      "hebrewText": "הָאֵ֑לֶּה הֲיָד֣וֹעַ  נֵדַ֔ע   כִּ֣י יֹאמַ֔ר",
+      "kjvText": "could we certainly know that he would say,",
+      "highlightedWord": "know"
+    },
+    {
+      "reference": "Genesis 43:22",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 22,
+      "hebrewText": "אֹ֑כֶל לֹ֣א  יָדַ֔עְנוּ   מִי־ שָׂ֥ם",
+      "kjvText": "food: we cannot tell who put",
+      "highlightedWord": "we cannot tell"
+    },
+    {
+      "reference": "Genesis 44:15",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 15,
+      "hebrewText": "עֲשִׂיתֶ֑ם הֲל֣וֹא  יְדַעְתֶּ֔ם   כִּֽי־ נַחֵ֧שׁ",
+      "kjvText": "[is] this that ye have done? wot ye not that such a man",
+      "highlightedWord": "wot ye"
+    },
+    {
+      "reference": "Genesis 44:27",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 27,
+      "hebrewText": "אֵלֵ֑ינוּ אַתֶּ֣ם  יְדַעְתֶּ֔ם   כִּ֥י שְׁנַ֖יִם",
+      "kjvText": "said unto us, Ye know that my wife",
+      "highlightedWord": "unto us, Ye know"
+    },
+    {
+      "reference": "Genesis 45:1",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 1,
+      "hebrewText": "אִישׁ֙ אִתּ֔וֹ  בְּהִתְוַדַּ֥ע   יוֹסֵ֖ף אֶל־",
+      "kjvText": "with him, while Joseph made himself known unto his brethren.",
+      "highlightedWord": "made himself known"
+    },
+    {
+      "reference": "Genesis 47:6",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 6,
+      "hebrewText": "גֹּ֔שֶׁן וְאִם־  יָדַ֗עְתָּ   וְיֶשׁ־ בָּם֙",
+      "kjvText": "let them dwell: and if thou knowest [any] men",
+      "highlightedWord": "and if thou knowest"
+    },
+    {
+      "reference": "Genesis 48:19",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 19,
+      "hebrewText": "אָבִ֗יו וַיֹּ֙אמֶר֙  יָדַ֤עְתִּֽי   בְנִי֙ יָדַ֔עְתִּי",
+      "kjvText": "and said, I know [it], my son,",
+      "highlightedWord": "I know"
+    },
+    {
+      "reference": "Genesis 48:19",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 19,
+      "hebrewText": "יָדַ֤עְתִּֽי בְנִי֙  יָדַ֔עְתִּי   גַּם־ ה֥וּא",
+      "kjvText": "[it], my son, I know [it]: he also shall become a people,",
+      "highlightedWord": "I know"
+    },
+    {
+      "reference": "Exodus 1:8",
+      "book": "Exodus",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "אֲשֶׁ֥ר לֹֽא־  יָדַ֖ע   אֶת־ יוֹסֵֽף׃",
+      "kjvText": "over Egypt, which knew not Joseph.",
+      "highlightedWord": "which knew"
+    },
+    {
+      "reference": "Exodus 2:4",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "אֲחֹת֖וֹ מֵרָחֹ֑ק  לְדֵעָ֕ה   מַה־ יֵּעָשֶׂ֖ה",
+      "kjvText": "afar off, to wit what would be done",
+      "highlightedWord": "to wit"
+    },
+    {
+      "reference": "Exodus 2:14",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "וַיֹּאמַ֔ר אָכֵ֖ן  נוֹדַ֥ע   הַדָּבָֽר׃",
+      "kjvText": "Surely this thing is known.",
+      "highlightedWord": "is known."
+    },
+    {
+      "reference": "Exodus 2:25",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 25,
+      "hebrewText": "בְּנֵ֣י יִשְׂרָאֵ֑ל  וַיֵּ֖דַע   אֱלֹהִֽים׃ ס",
+      "kjvText": "and God had respect unto [them].",
+      "highlightedWord": "had respect"
+    },
+    {
+      "reference": "Exodus 3:7",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "נֹֽגְשָׂ֔יו כִּ֥י  יָדַ֖עְתִּי   אֶת־ מַכְאֹבָֽיו׃",
+      "kjvText": "of their taskmasters; for I know their sorrows;",
+      "highlightedWord": "for I know"
+    },
+    {
+      "reference": "Exodus 3:19",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "וַאֲנִ֣י  יָדַ֔עְתִּי   כִּ֠י לֹֽא־",
+      "kjvText": "And I am sure that the king of Egypt",
+      "highlightedWord": "And I am sure"
+    },
+    {
+      "reference": "Exodus 4:14",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "אָחִ֙יךָ֙ הַלֵּוִ֔י  יָדַ֕עְתִּי   כִּֽי־ דַבֵּ֥ר",
+      "kjvText": "thy brother? I know that he can speak",
+      "highlightedWord": "I know"
+    },
+    {
+      "reference": "Exodus 5:2",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "יִשְׂרָאֵ֑ל לֹ֤א  יָדַ֙עְתִּי֙   אֶת־ יְהוָ֔ה",
+      "kjvText": "go? I know not the LORD,",
+      "highlightedWord": "I know"
+    },
+    {
+      "reference": "Exodus 6:3",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "יְהוָ֔ה לֹ֥א  נוֹדַ֖עְתִּי   לָהֶֽם׃",
+      "kjvText": "JEHOVAH was I not known to them.",
+      "highlightedWord": "was I not known"
+    },
+    {
+      "reference": "Exodus 6:7",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "לָכֶ֖ם לֵֽאלֹהִ֑ים  וִֽידַעְתֶּ֗ם   כִּ֣י אֲנִ֤י",
+      "kjvText": "and I will be to you a God: and ye shall know that I [am] the LORD",
+      "highlightedWord": "and ye shall know"
+    },
+    {
+      "reference": "Exodus 7:5",
+      "book": "Exodus",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "וְיָדְע֤וּ   מִצְרַ֙יִם֙ כִּֽי־",
+      "kjvText": "And the Egyptians shall know that I [am] the LORD,",
+      "highlightedWord": "shall know"
+    },
+    {
+      "reference": "Exodus 7:17",
+      "book": "Exodus",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "יְהוָ֔ה בְּזֹ֣את  תֵּדַ֔ע   כִּ֖י אֲנִ֣י",
+      "kjvText": "the LORD, In this thou shalt know that I [am] the LORD:",
+      "highlightedWord": "In this thou shalt know"
+    },
+    {
+      "reference": "Exodus 8:10",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "כִּדְבָ֣רְךָ֔ לְמַ֣עַן  תֵּדַ֔ע   כִּי־ אֵ֖ין",
+      "kjvText": "[Be it] according to thy word: that thou mayest know that [there is] none like unto the LORD",
+      "highlightedWord": "that thou mayest know"
+    },
+    {
+      "reference": "Exodus 8:22",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 22,
+      "hebrewText": "עָרֹ֑ב לְמַ֣עַן  תֵּדַ֔ע   כִּ֛י אֲנִ֥י",
+      "kjvText": "there; to the end thou mayest know that I [am] the LORD",
+      "highlightedWord": "thou mayest know"
+    },
+    {
+      "reference": "Exodus 9:14",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 14,
+      "hebrewText": "וּבְעַמֶּ֑ךָ בַּעֲב֣וּר  תֵּדַ֔ע   כִּ֛י אֵ֥ין",
+      "kjvText": "and upon thy people; that thou mayest know that [there is] none like me in all the earth.",
+      "highlightedWord": "that thou mayest know"
+    },
+    {
+      "reference": "Exodus 9:29",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 29,
+      "hebrewText": "ע֔וֹד לְמַ֣עַן  תֵּדַ֔ע   כִּ֥י לַיהוָ֖ה",
+      "kjvText": "neither shall there be any more hail; that thou mayest know how that the earth",
+      "highlightedWord": "that thou mayest know"
+    },
+    {
+      "reference": "Exodus 9:30",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 30,
+      "hebrewText": "וְאַתָּ֖ה וַעֲבָדֶ֑יךָ  יָדַ֕עְתִּי   כִּ֚י טֶ֣רֶם",
+      "kjvText": "But as for thee and thy servants, I know that ye will not yet fear",
+      "highlightedWord": "I know"
+    },
+    {
+      "reference": "Exodus 10:2",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "שַׂ֣מְתִּי בָ֑ם  וִֽידַעְתֶּ֖ם   כִּי־ אֲנִ֥י",
+      "kjvText": "which I have done among them; that ye may know how that I [am] the LORD.",
+      "highlightedWord": "among them; that ye may know"
+    },
+    {
+      "reference": "Exodus 10:7",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "אֱלֹהֵיהֶ֑ם הֲטֶ֣רֶם  תֵּדַ֔ע   כִּ֥י אָבְדָ֖ה",
+      "kjvText": "their God: knowest thou not yet",
+      "highlightedWord": "knowest"
+    },
+    {
+      "reference": "Exodus 10:26",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 26,
+      "hebrewText": "וַאֲנַ֣חְנוּ לֹֽא־  נֵדַ֗ע   מַֽה־ נַּעֲבֹד֙",
+      "kjvText": "our God; and we know not with what we must serve",
+      "highlightedWord": "and we know"
+    },
+    {
+      "reference": "Exodus 11:7",
+      "book": "Exodus",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "בְּהֵמָ֑ה לְמַ֙עַן֙  תֵּֽדְע֔וּן   אֲשֶׁר֙ יַפְלֶ֣ה",
+      "kjvText": "or beast: that ye may know how that the LORD",
+      "highlightedWord": "that ye may know"
+    },
+    {
+      "reference": "Exodus 14:4",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "וּבְכָל־ חֵיל֔וֹ  וְיָדְע֥וּ   מִצְרַ֖יִם כִּֽי־",
+      "kjvText": "that the Egyptians may know that I [am] the LORD.",
+      "highlightedWord": "may know"
+    },
+    {
+      "reference": "Exodus 14:18",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 18,
+      "hebrewText": "וְיָדְע֥וּ   מִצְרַ֖יִם כִּי־",
+      "kjvText": "And the Egyptians shall know that I [am] the LORD,",
+      "highlightedWord": "shall know"
+    },
+    {
+      "reference": "Exodus 16:6",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 6,
+      "hebrewText": "יִשְׂרָאֵ֑ל עֶ֕רֶב  וִֽידַעְתֶּ֕ם   כִּ֧י יְהוָ֛ה",
+      "kjvText": "At even, then ye shall know that the LORD",
+      "highlightedWord": "then ye shall know"
+    },
+    {
+      "reference": "Exodus 16:12",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 12,
+      "hebrewText": "תִּשְׂבְּעוּ־ לָ֑חֶם  וִֽידַעְתֶּ֕ם   כִּ֛י אֲנִ֥י",
+      "kjvText": "with bread; and ye shall know that I [am] the LORD",
+      "highlightedWord": "and ye shall know"
+    },
+    {
+      "reference": "Exodus 16:15",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 15,
+      "hebrewText": "כִּ֛י לֹ֥א  יָדְע֖וּ   מַה־ ה֑וּא",
+      "kjvText": "It [is] manna: for they wist not what it [was]. And Moses",
+      "highlightedWord": "for they wist"
+    },
+    {
+      "reference": "Exodus 18:11",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "עַתָּ֣ה  יָדַ֔עְתִּי   כִּֽי־ גָד֥וֹל",
+      "kjvText": "Now I know that the LORD [is] greater",
+      "highlightedWord": "Now I know"
+    },
+    {
+      "reference": "Exodus 18:16",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "וּבֵ֣ין רֵעֵ֑הוּ  וְהוֹדַעְתִּ֛י   אֶת־ חֻקֵּ֥י",
+      "kjvText": "and another, and I do make [them] know the statutes",
+      "highlightedWord": "and I do make [them] know"
+    },
+    {
+      "reference": "Exodus 18:20",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 20,
+      "hebrewText": "וְאֶת־ הַתּוֹרֹ֑ת  וְהוֹדַעְתָּ֣   לָהֶ֗ם אֶת־",
+      "kjvText": "and laws, and shalt shew them the way",
+      "highlightedWord": "and shalt shew"
+    },
+    {
+      "reference": "Exodus 21:36",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 36,
+      "hebrewText": "א֣וֹ  נוֹדַ֗ע   כִּ֠י שׁ֣וֹר",
+      "kjvText": "Or if it be known that the ox",
+      "highlightedWord": "Or if it be known"
+    },
+    {
+      "reference": "Exodus 23:9",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 9,
+      "hebrewText": "תִלְחָ֑ץ וְאַתֶּ֗ם  יְדַעְתֶּם֙   אֶת־ נֶ֣פֶשׁ",
+      "kjvText": "a stranger: for ye know the heart",
+      "highlightedWord": "for ye know"
+    },
+    {
+      "reference": "Exodus 29:46",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 46,
+      "hebrewText": "וְיָדְע֗וּ   כִּ֣י אֲנִ֤י",
+      "kjvText": "And they shall know that I [am] the LORD",
+      "highlightedWord": "And they shall know"
+    },
+    {
+      "reference": "Exodus 31:13",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 13,
+      "hebrewText": "וּבֵֽינֵיכֶם֙ לְדֹרֹ֣תֵיכֶ֔ם  לָדַ֕עַת   כִּ֛י אֲנִ֥י",
+      "kjvText": "between me and you throughout your generations; that [ye] may know that I [am] the LORD",
+      "highlightedWord": "that [ye] may know"
+    },
+    {
+      "reference": "Exodus 32:1",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 1,
+      "hebrewText": "מִצְרַ֔יִם לֹ֥א  יָדַ֖עְנוּ   מֶה־ הָ֥יָה",
+      "kjvText": "of Egypt, we wot not what is become of him.",
+      "highlightedWord": "we wot"
+    },
+    {
+      "reference": "Exodus 32:22",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 22,
+      "hebrewText": "אֲדֹנִ֑י אַתָּה֙  יָדַ֣עְתָּ   אֶת־ הָעָ֔ם",
+      "kjvText": "wax hot: thou knowest the people,",
+      "highlightedWord": "thou knowest"
+    },
+    {
+      "reference": "Exodus 32:23",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 23,
+      "hebrewText": "מִצְרַ֔יִם לֹ֥א  יָדַ֖עְנוּ   מֶה־ הָ֥יָה",
+      "kjvText": "of Egypt, we wot not what is become of him.",
+      "highlightedWord": "we wot"
+    },
+    {
+      "reference": "Exodus 33:5",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 5,
+      "hebrewText": "עֶדְיְךָ֙ מֵֽעָלֶ֔יךָ  וְאֵדְעָ֖ה   מָ֥ה אֶֽעֱשֶׂה־",
+      "kjvText": "thy ornaments from thee, that I may know what to do",
+      "highlightedWord": "from thee, that I may know"
+    },
+    {
+      "reference": "Exodus 33:12",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 12,
+      "hebrewText": "וְאַתָּה֙ לֹ֣א  הֽוֹדַעְתַּ֔נִי   אֵ֥ת אֲשֶׁר־",
+      "kjvText": "this people: and thou hast not let me know whom thou wilt send",
+      "highlightedWord": "and thou hast not let me know"
+    },
+    {
+      "reference": "Exodus 33:12",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 12,
+      "hebrewText": "וְאַתָּ֤ה אָמַ֙רְתָּ֙  יְדַעְתִּ֣יךָֽ   בְשֵׁ֔ם וְגַם־",
+      "kjvText": "with me. Yet thou hast said, I know thee by name,",
+      "highlightedWord": "I know"
+    },
+    {
+      "reference": "Exodus 33:13",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 13,
+      "hebrewText": "חֵ֜ן בְּעֵינֶ֗יךָ  הוֹדִעֵ֤נִי   נָא֙ אֶת־",
+      "kjvText": "in thy sight, shew me now thy way,",
+      "highlightedWord": "shew"
+    },
+    {
+      "reference": "Exodus 33:13",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 13,
+      "hebrewText": "אֶת־ דְּרָכֶ֔ךָ  וְאֵדָ֣עֲךָ֔   לְמַ֥עַן אֶמְצָא־",
+      "kjvText": "me now thy way, that I may know thee, that I may find",
+      "highlightedWord": "that I may know"
+    },
+    {
+      "reference": "Exodus 33:16",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 16,
+      "hebrewText": "וּבַמֶּ֣ה ׀  יִוָּדַ֣ע   אֵפ֗וֹא כִּֽי־",
+      "kjvText": "For wherein shall it be known here",
+      "highlightedWord": "For wherein shall it be known"
+    },
+    {
+      "reference": "Exodus 33:17",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 17,
+      "hebrewText": "חֵן֙ בְּעֵינַ֔י  וָאֵדָעֲךָ֖   בְּשֵֽׁם׃",
+      "kjvText": "in my sight, and I know thee by name.",
+      "highlightedWord": "and I know"
+    },
+    {
+      "reference": "Exodus 34:29",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 29,
+      "hebrewText": "וּמֹשֶׁ֣ה לֹֽא־  יָדַ֗ע   כִּ֥י קָרַ֛ן",
+      "kjvText": "that Moses wist not that the skin",
+      "highlightedWord": "wist"
+    },
+    {
+      "reference": "Exodus 36:1",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 1,
+      "hebrewText": "וּתְבוּנָה֙ בָּהֵ֔מָּה  לָדַ֣עַת   לַעֲשֹׂ֔ת אֶֽת־",
+      "kjvText": "and understanding to know how to work",
+      "highlightedWord": "to know"
+    },
+    {
+      "reference": "Leviticus 4:14",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "וְנֽוֹדְעָה֙   הַֽחַטָּ֔את אֲשֶׁ֥ר",
+      "kjvText": "which they have sinned against it, is known, then the congregation",
+      "highlightedWord": "against it, is known,"
+    },
+    {
+      "reference": "Leviticus 4:23",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "אֽוֹ־  הוֹדַ֤ע   אֵלָיו֙ חַטָּאת֔וֹ",
+      "kjvText": "wherein he hath sinned, come to his knowledge; he shall bring",
+      "highlightedWord": "come to his knowledge;"
+    },
+    {
+      "reference": "Leviticus 4:28",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 28,
+      "hebrewText": "א֚וֹ  הוֹדַ֣ע   אֵלָ֔יו חַטָּאת֖וֹ",
+      "kjvText": "which he hath sinned, come to his knowledge: then he shall bring",
+      "highlightedWord": "come to his knowledge:"
+    },
+    {
+      "reference": "Leviticus 5:1",
+      "book": "Leviticus",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "רָאָ֖ה א֣וֹ  יָדָ֑ע   אִם־ ל֥וֹא",
+      "kjvText": "he hath seen or known [of it]; if he do not utter",
+      "highlightedWord": "or known"
+    },
+    {
+      "reference": "Leviticus 5:3",
+      "book": "Leviticus",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "מִמֶּ֔נּוּ וְה֥וּא  יָדַ֖ע   וְאָשֵֽׁם׃",
+      "kjvText": "withal, and it be hid from him; when he knoweth [of it], then he shall be guilty.",
+      "highlightedWord": "from him; when he knoweth"
+    },
+    {
+      "reference": "Leviticus 5:4",
+      "book": "Leviticus",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "מִמֶּ֑נּוּ וְהוּא־  יָדַ֥ע   וְאָשֵׁ֖ם לְאַחַ֥ת",
+      "kjvText": "and it be hid from him; when he knoweth [of it], then he shall be guilty",
+      "highlightedWord": "from him; when he knoweth"
+    },
+    {
+      "reference": "Leviticus 5:17",
+      "book": "Leviticus",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "תֵעָשֶׂ֑ינָה וְלֹֽא־  יָדַ֥ע   וְאָשֵׁ֖ם וְנָשָׂ֥א",
+      "kjvText": "of the LORD; though he wist [it] not, yet is he guilty,",
+      "highlightedWord": "though he wist"
+    },
+    {
+      "reference": "Leviticus 5:18",
+      "book": "Leviticus",
+      "chapter": 5,
+      "verse": 18,
+      "hebrewText": "וְה֥וּא לֹֽא־  יָדַ֖ע   וְנִסְלַ֥ח לֽוֹ׃",
+      "kjvText": "wherein he erred and wist [it] not, and it shall be forgiven",
+      "highlightedWord": "and wist"
+    },
+    {
+      "reference": "Leviticus 23:43",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 43,
+      "hebrewText": "לְמַעַן֮  יֵדְע֣וּ   דֹרֹֽתֵיכֶם֒ כִּ֣י",
+      "kjvText": "That your generations may know that I made the children",
+      "highlightedWord": "may know"
+    },
+    {
+      "reference": "Numbers 10:31",
+      "book": "Numbers",
+      "chapter": 10,
+      "verse": 31,
+      "hebrewText": "עַל־ כֵּ֣ן  יָדַ֗עְתָּ   חֲנֹתֵ֙נוּ֙ בַּמִּדְבָּ֔ר",
+      "kjvText": "of Israel, whom thou knowest to be the elders",
+      "highlightedWord": "whom thou knowest"
+    },
+    {
+      "reference": "Numbers 11:16",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 16,
+      "hebrewText": "יִשְׂרָאֵל֒ אֲשֶׁ֣ר  יָדַ֔עְתָּ   כִּי־ הֵ֛ם",
+      "kjvText": "of Israel, whom thou knowest to be the elders",
+      "highlightedWord": "whom thou knowest"
+    },
+    {
+      "reference": "Numbers 12:6",
+      "book": "Numbers",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "בַּמַּרְאָה֙ אֵלָ֣יו  אֶתְוַדָּ֔ע   בַּחֲל֖וֹם אֲדַבֶּר־",
+      "kjvText": "among you, [I] the LORD will make myself known unto him in a vision,",
+      "highlightedWord": "will make myself known"
+    },
+    {
+      "reference": "Numbers 14:31",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 31,
+      "hebrewText": "וְהֵבֵיאתִ֣י אֹתָ֔ם  וְיָֽדְעוּ֙   אֶת־ הָאָ֔רֶץ",
+      "kjvText": "them will I bring in, and they shall know the land",
+      "highlightedWord": "and they shall know"
+    },
+    {
+      "reference": "Numbers 14:34",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 34,
+      "hebrewText": "אַרְבָּעִ֖ים שָׁנָ֑ה  וִֽידַעְתֶּ֖ם   אֶת־ תְּנוּאָתִֽי׃",
+      "kjvText": "years, and ye shall know my breach of promise.",
+      "highlightedWord": "and ye shall know"
+    },
+    {
+      "reference": "Numbers 16:5",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "לֵאמֹר֒ בֹּ֠קֶר  וְיֹדַ֨ע   יְהוָ֧ה אֶת־",
+      "kjvText": "the LORD will shew who [are] his, and [who is] holy;",
+      "highlightedWord": "will shew"
+    },
+    {
+      "reference": "Numbers 16:28",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 28,
+      "hebrewText": "מֹשֶׁה֒ בְּזֹאת֙  תֵּֽדְע֔וּן   כִּֽי־ יְהוָ֣ה",
+      "kjvText": "said, Hereby ye shall know that the LORD",
+      "highlightedWord": "Hereby ye shall know"
+    },
+    {
+      "reference": "Numbers 16:30",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 30,
+      "hebrewText": "חַיִּ֖ים שְׁאֹ֑לָה  וִֽידַעְתֶּ֕ם   כִּ֧י נִֽאֲצ֛וּ",
+      "kjvText": "into the pit; then ye shall understand that these men",
+      "highlightedWord": "then ye shall understand"
+    },
+    {
+      "reference": "Numbers 20:14",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 14,
+      "hebrewText": "יִשְׂרָאֵ֔ל אַתָּ֣ה  יָדַ֔עְתָּ   אֵ֥ת כָּל־",
+      "kjvText": "Israel, Thou knowest all the travail",
+      "highlightedWord": "Thou knowest"
+    },
+    {
+      "reference": "Numbers 22:6",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "הָאָ֑רֶץ כִּ֣י  יָדַ֗עְתִּי   אֵ֤ת אֲשֶׁר־",
+      "kjvText": "of the land: for I wot that he whom thou blessest",
+      "highlightedWord": "for I wot"
+    },
+    {
+      "reference": "Numbers 22:19",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 19,
+      "hebrewText": "אַתֶּ֖ם הַלָּ֑יְלָה  וְאֵ֣דְעָ֔ה   מַה־ יֹּסֵ֥ף",
+      "kjvText": "ye also here this night, that I may know what the LORD",
+      "highlightedWord": "that I may know"
+    },
+    {
+      "reference": "Numbers 22:34",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 34,
+      "hebrewText": "כִּ֚י לֹ֣א  יָדַ֔עְתִּי   כִּ֥י אַתָּ֛ה",
+      "kjvText": "I have sinned; for I knew not that thou stoodest",
+      "highlightedWord": "for I knew"
+    },
+    {
+      "reference": "Numbers 24:16",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 16,
+      "hebrewText": "אִמְרֵי־ אֵ֔ל  וְיֹדֵ֖עַ   דַּ֣עַת עֶלְי֑וֹן",
+      "kjvText": "of God, and knew the knowledge",
+      "highlightedWord": "and knew"
+    },
+    {
+      "reference": "Numbers 31:17",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 17,
+      "hebrewText": "וְכָל־ אִשָּׁ֗ה  יֹדַ֥עַת   אִ֛ישׁ לְמִשְׁכַּ֥ב",
+      "kjvText": "every woman that hath known man",
+      "highlightedWord": "that hath known"
+    },
+    {
+      "reference": "Numbers 31:18",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 18,
+      "hebrewText": "אֲשֶׁ֥ר לֹא־  יָדְע֖וּ   מִשְׁכַּ֣ב זָכָ֑ר",
+      "kjvText": "children, that have not known a man",
+      "highlightedWord": "that have not known"
+    },
+    {
+      "reference": "Numbers 31:35",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 35,
+      "hebrewText": "אֲשֶׁ֥ר לֹֽא־  יָדְע֖וּ   מִשְׁכַּ֣ב זָכָ֑ר",
+      "kjvText": "of women that had not known man",
+      "highlightedWord": "that had not known"
+    },
+    {
+      "reference": "Numbers 32:23",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 23,
+      "hebrewText": "חֲטָאתֶ֖ם לַיהוָ֑ה  וּדְעוּ֙   חַטַּאתְכֶ֔ם אֲשֶׁ֥ר",
+      "kjvText": "against the LORD: and be sure your sin",
+      "highlightedWord": "and be sure"
+    },
+    {
+      "reference": "Deuteronomy 1:13",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "חֲכָמִ֧ים וּנְבֹנִ֛ים  וִידֻעִ֖ים   לְשִׁבְטֵיכֶ֑ם וַאֲשִׂימֵ֖ם",
+      "kjvText": "and understanding, and known among your tribes,",
+      "highlightedWord": "and known"
+    },
+    {
+      "reference": "Deuteronomy 1:15",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "אֲנָשִׁ֤ים חֲכָמִים֙  וִֽידֻעִ֔ים   וָאֶתֵּ֥ן אֹתָ֛ם",
+      "kjvText": "men, and known, and made",
+      "highlightedWord": "and known,"
+    },
+    {
+      "reference": "Deuteronomy 1:39",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 39,
+      "hebrewText": "אֲשֶׁ֨ר לֹא־  יָדְע֤וּ   הַיּוֹם֙ ט֣וֹב",
+      "kjvText": "which in that day had no knowledge between good",
+      "highlightedWord": "had no knowledge"
+    },
+    {
+      "reference": "Deuteronomy 2:7",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "מַעֲשֵׂ֣ה יָדֶ֔ךָ  יָדַ֣ע   לֶכְתְּךָ֔ אֶת־",
+      "kjvText": "of thy hand: he knoweth thy walking",
+      "highlightedWord": "he knoweth"
+    },
+    {
+      "reference": "Deuteronomy 3:19",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "וְטַפְּכֶם֮ וּמִקְנֵכֶם֒  יָדַ֕עְתִּי   כִּֽי־ מִקְנֶ֥ה",
+      "kjvText": "and your cattle, ([for] I know that ye have much",
+      "highlightedWord": "([for] I know"
+    },
+    {
+      "reference": "Deuteronomy 4:9",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "יְמֵ֣י חַיֶּ֑יךָ  וְהוֹדַעְתָּ֥ם   לְבָנֶ֖יךָ וְלִבְנֵ֥י",
+      "kjvText": "of thy life: but teach them thy sons,",
+      "highlightedWord": "but teach"
+    },
+    {
+      "reference": "Deuteronomy 4:35",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 35,
+      "hebrewText": "אַתָּה֙ הָרְאֵ֣תָ  לָדַ֔עַת   כִּ֥י יְהוָ֖ה",
+      "kjvText": "Unto thee it was shewed, that thou mightest know that the LORD",
+      "highlightedWord": "that thou mightest know"
+    },
+    {
+      "reference": "Deuteronomy 4:39",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 39,
+      "hebrewText": "וְיָדַעְתָּ֣   הַיּ֗וֹם וַהֲשֵׁבֹתָ֮",
+      "kjvText": "Know therefore this day, and consider",
+      "highlightedWord": "Know"
+    },
+    {
+      "reference": "Deuteronomy 7:9",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "וְיָ֣דַעְתָּ֔   כִּֽי־ יְהוָ֥ה",
+      "kjvText": "Know therefore that the LORD thy God,",
+      "highlightedWord": "Know"
+    },
+    {
+      "reference": "Deuteronomy 7:15",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "הָרָעִ֜ים אֲשֶׁ֣ר  יָדַ֗עְתָּ   לֹ֤א יְשִׂימָם֙",
+      "kjvText": "of Egypt, which thou knowest, upon thee; but will lay",
+      "highlightedWord": "which thou knowest,"
+    },
+    {
+      "reference": "Deuteronomy 8:2",
+      "book": "Deuteronomy",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "עַנֹּֽתְךָ֜ לְנַסֹּֽתְךָ֗  לָדַ֜עַת   אֶת־ אֲשֶׁ֧ר",
+      "kjvText": "thee, [and] to prove thee, to know what [was] in thine heart,",
+      "highlightedWord": "thee, to know"
+    },
+    {
+      "reference": "Deuteronomy 8:3",
+      "book": "Deuteronomy",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "אֲשֶׁ֣ר לֹא־  יָדַ֔עְתָּ   וְלֹ֥א יָדְע֖וּן",
+      "kjvText": "thee with manna, which thou knewest not, neither did thy fathers",
+      "highlightedWord": "which thou knewest"
+    },
+    {
+      "reference": "Deuteronomy 8:3",
+      "book": "Deuteronomy",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "יָדַ֔עְתָּ וְלֹ֥א  יָדְע֖וּן   אֲבֹתֶ֑יךָ לְמַ֣עַן",
+      "kjvText": "not, neither did thy fathers know; that he might make thee know",
+      "highlightedWord": "know;"
+    },
+    {
+      "reference": "Deuteronomy 8:3",
+      "book": "Deuteronomy",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "אֲבֹתֶ֑יךָ לְמַ֣עַן  הוֹדִֽעֲךָ֗   כִּ֠י לֹ֣א",
+      "kjvText": "know; that he might make thee know that man",
+      "highlightedWord": "that he might make thee know"
+    },
+    {
+      "reference": "Deuteronomy 8:5",
+      "book": "Deuteronomy",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "וְיָדַעְתָּ֖   עִם־ לְבָבֶ֑ךָ",
+      "kjvText": "Thou shalt also consider in",
+      "highlightedWord": "Thou shalt also consider"
+    },
+    {
+      "reference": "Deuteronomy 8:16",
+      "book": "Deuteronomy",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "אֲשֶׁ֥ר לֹא־  יָדְע֖וּן   אֲבֹתֶ֑יךָ לְמַ֣עַן",
+      "kjvText": "which thy fathers knew not, that he might humble",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "Deuteronomy 9:2",
+      "book": "Deuteronomy",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "אֲשֶׁ֨ר אַתָּ֤ה  יָדַ֙עְתָּ֙   וְאַתָּ֣ה שָׁמַ֔עְתָּ",
+      "kjvText": "of the Anakims, whom thou knowest, and [of whom] thou hast heard",
+      "highlightedWord": "whom thou knowest,"
+    },
+    {
+      "reference": "Deuteronomy 9:3",
+      "book": "Deuteronomy",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "וְיָדַעְתָּ֣   הַיּ֗וֹם כִּי֩",
+      "kjvText": "Understand therefore this day,",
+      "highlightedWord": "Understand"
+    },
+    {
+      "reference": "Deuteronomy 9:6",
+      "book": "Deuteronomy",
+      "chapter": 9,
+      "verse": 6,
+      "hebrewText": "וְיָדַעְתָּ֗   כִּ֠י לֹ֤א",
+      "kjvText": "Understand therefore, that the LORD",
+      "highlightedWord": "Understand"
+    },
+    {
+      "reference": "Deuteronomy 9:24",
+      "book": "Deuteronomy",
+      "chapter": 9,
+      "verse": 24,
+      "hebrewText": "יְהוָ֑ה מִיּ֖וֹם  דַּעְתִּ֥י   אֶתְכֶֽם׃",
+      "kjvText": "from the day that I knew you.",
+      "highlightedWord": "that I knew"
+    },
+    {
+      "reference": "Deuteronomy 11:2",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 2,
+      "hebrewText": "וִֽידַעְתֶּם֮   הַיּוֹם֒ כִּ֣י ׀",
+      "kjvText": "And know ye this day:",
+      "highlightedWord": "And know"
+    },
+    {
+      "reference": "Deuteronomy 11:2",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 2,
+      "hebrewText": "אֲשֶׁ֤ר לֹֽא־  יָדְעוּ֙   וַאֲשֶׁ֣ר לֹא־",
+      "kjvText": "for [I speak] not with your children which have not known, and which have not seen",
+      "highlightedWord": "which have not known,"
+    },
+    {
+      "reference": "Deuteronomy 11:28",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 28,
+      "hebrewText": "אֲשֶׁ֥ר לֹֽא־  יְדַעְתֶּֽם׃   ס",
+      "kjvText": "other gods, which ye have not known.",
+      "highlightedWord": "which ye have not known."
+    },
+    {
+      "reference": "Deuteronomy 13:2",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "אֲשֶׁ֥ר לֹֽא־  יְדַעְתָּ֖ם   וְנָֽעָבְדֵֽם׃",
+      "kjvText": "gods, which thou hast not known, and let us serve",
+      "highlightedWord": "which thou hast not known,"
+    },
+    {
+      "reference": "Deuteronomy 13:3",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "אֱלֹֽהֵיכֶם֙ אֶתְכֶ֔ם  לָדַ֗עַת   הֲיִשְׁכֶ֤ם אֹֽהֲבִים֙",
+      "kjvText": "proveth you, to know whether ye",
+      "highlightedWord": "you, to know"
+    },
+    {
+      "reference": "Deuteronomy 13:6",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "אֲשֶׁר֙ לֹ֣א  יָדַ֔עְתָּ   אַתָּ֖ה וַאֲבֹתֶֽיךָ׃",
+      "kjvText": "gods, which thou hast not known, thou, nor thy fathers;",
+      "highlightedWord": "which thou hast not known,"
+    },
+    {
+      "reference": "Deuteronomy 13:13",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 13,
+      "hebrewText": "אֲשֶׁ֥ר לֹא־  יְדַעְתֶּֽם׃",
+      "kjvText": "other gods, which ye have not known;",
+      "highlightedWord": "which ye have not known;"
+    },
+    {
+      "reference": "Deuteronomy 18:21",
+      "book": "Deuteronomy",
+      "chapter": 18,
+      "verse": 21,
+      "hebrewText": "בִּלְבָבֶ֑ךָ אֵיכָה֙  נֵדַ֣ע   אֶת־ הַדָּבָ֔ר",
+      "kjvText": "in thine heart, How shall we know the word",
+      "highlightedWord": "How shall we know"
+    },
+    {
+      "reference": "Deuteronomy 20:20",
+      "book": "Deuteronomy",
+      "chapter": 20,
+      "verse": 20,
+      "hebrewText": "עֵ֣ץ אֲשֶׁר־  תֵּדַ֗ע   כִּֽי־ לֹא־",
+      "kjvText": "Only the trees which thou knowest that they [be] not trees",
+      "highlightedWord": "which thou knowest"
+    },
+    {
+      "reference": "Deuteronomy 21:1",
+      "book": "Deuteronomy",
+      "chapter": 21,
+      "verse": 1,
+      "hebrewText": "בַּשָּׂדֶ֑ה לֹ֥א  נוֹדַ֖ע   מִ֥י הִכָּֽהוּ׃",
+      "kjvText": "in the field, [and] it be not known who hath slain",
+      "highlightedWord": "[and] it be not known"
+    },
+    {
+      "reference": "Deuteronomy 22:2",
+      "book": "Deuteronomy",
+      "chapter": 22,
+      "verse": 2,
+      "hebrewText": "אֵלֶ֖יךָ וְלֹ֣א  יְדַעְתּ֑וֹ   וַאֲסַפְתּוֹ֙ אֶל־",
+      "kjvText": "[be] not nigh unto thee, or if thou know him not, then thou shalt bring",
+      "highlightedWord": "unto thee, or if thou know"
+    },
+    {
+      "reference": "Deuteronomy 28:33",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 33,
+      "hebrewText": "אֲשֶׁ֣ר לֹא־  יָדָ֑עְתָּ   וְהָיִ֗יתָ רַ֛ק",
+      "kjvText": "shall a nation which thou knowest not eat up;",
+      "highlightedWord": "which thou knowest"
+    },
+    {
+      "reference": "Deuteronomy 28:36",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 36,
+      "hebrewText": "אֲשֶׁ֥ר לֹא־  יָדַ֖עְתָּ   אַתָּ֣ה וַאֲבֹתֶ֑יךָ",
+      "kjvText": "which neither thou nor thy fathers have known; and there shalt thou serve",
+      "highlightedWord": "have known;"
+    },
+    {
+      "reference": "Deuteronomy 28:64",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 64,
+      "hebrewText": "אֲשֶׁ֧ר לֹא־  יָדַ֛עְתָּ   אַתָּ֥ה וַאֲבֹתֶ֖יךָ",
+      "kjvText": "which neither thou nor thy fathers have known, [even] wood",
+      "highlightedWord": "have known,"
+    },
+    {
+      "reference": "Deuteronomy 29:4",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 4,
+      "hebrewText": "לָכֶ֥ם לֵב֙  לָדַ֔עַת   וְעֵינַ֥יִם לִרְא֖וֹת",
+      "kjvText": "you an heart to perceive, and eyes",
+      "highlightedWord": "to perceive,"
+    },
+    {
+      "reference": "Deuteronomy 29:6",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 6,
+      "hebrewText": "שְׁתִיתֶ֑ם לְמַ֙עַן֙  תֵּֽדְע֔וּ   כִּ֛י אֲנִ֥י",
+      "kjvText": "or strong drink: that ye might know that I [am] the LORD",
+      "highlightedWord": "that ye might know"
+    },
+    {
+      "reference": "Deuteronomy 29:16",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 16,
+      "hebrewText": "כִּֽי־ אַתֶּ֣ם  יְדַעְתֶּ֔ם   אֵ֥ת אֲשֶׁר־",
+      "kjvText": "(For ye know how we have dwelt",
+      "highlightedWord": "(For ye know"
+    },
+    {
+      "reference": "Deuteronomy 29:26",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 26,
+      "hebrewText": "אֲשֶׁ֣ר לֹֽא־  יְדָע֔וּם   וְלֹ֥א חָלַ֖ק",
+      "kjvText": "them, gods whom they knew not, and [whom] he had not given",
+      "highlightedWord": "whom they knew"
+    },
+    {
+      "reference": "Deuteronomy 31:13",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 13,
+      "hebrewText": "אֲשֶׁ֣ר לֹֽא־  יָדְע֗וּ   יִשְׁמְעוּ֙ וְלָ֣מְד֔וּ",
+      "kjvText": "And [that] their children, which have not known [any thing], may hear,",
+      "highlightedWord": "which have not known"
+    },
+    {
+      "reference": "Deuteronomy 31:21",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 21,
+      "hebrewText": "זַרְע֑וֹ כִּ֧י  יָדַ֣עְתִּי   אֶת־ יִצְר֗וֹ",
+      "kjvText": "of their seed: for I know their imagination",
+      "highlightedWord": "for I know"
+    },
+    {
+      "reference": "Deuteronomy 31:27",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 27,
+      "hebrewText": "כִּ֣י אָנֹכִ֤י  יָדַ֙עְתִּי֙   אֶֽת־ מֶרְיְךָ֔",
+      "kjvText": "For I know thy rebellion,",
+      "highlightedWord": "For I know"
+    },
+    {
+      "reference": "Deuteronomy 31:29",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 29,
+      "hebrewText": "כִּ֣י  יָדַ֗עְתִּי   אַחֲרֵ֤י מוֹתִי֙",
+      "kjvText": "For I know that after my death",
+      "highlightedWord": "For I know"
+    },
+    {
+      "reference": "Deuteronomy 32:17",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 17,
+      "hebrewText": "אֱלֹהִ֖ים לֹ֣א  יְדָע֑וּם   חֲדָשִׁים֙ מִקָּרֹ֣ב",
+      "kjvText": "to gods whom they knew not, to new",
+      "highlightedWord": "whom they knew"
+    },
+    {
+      "reference": "Deuteronomy 33:9",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 9,
+      "hebrewText": "ק) לֹ֣א  יָדָ֑ע   כִּ֤י שָֽׁמְרוּ֙",
+      "kjvText": "his brethren, nor knew his own children:",
+      "highlightedWord": "nor knew"
+    },
+    {
+      "reference": "Deuteronomy 34:6",
+      "book": "Deuteronomy",
+      "chapter": 34,
+      "verse": 6,
+      "hebrewText": "פְּע֑וֹר וְלֹֽא־  יָדַ֥ע   אִישׁ֙ אֶת־",
+      "kjvText": "but no man knoweth of his sepulchre",
+      "highlightedWord": "knoweth"
+    },
+    {
+      "reference": "Deuteronomy 34:10",
+      "book": "Deuteronomy",
+      "chapter": 34,
+      "verse": 10,
+      "hebrewText": "כְּמֹשֶׁ֑ה אֲשֶׁר֙  יְדָע֣וֹ   יְהוָ֔ה פָּנִ֖ים",
+      "kjvText": "whom the LORD knew face",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "Joshua 2:4",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "הָֽאֲנָשִׁ֔ים וְלֹ֥א  יָדַ֖עְתִּי   מֵאַ֥יִן הֵֽמָּה׃",
+      "kjvText": "men unto me, but I wist not whence",
+      "highlightedWord": "unto me, but I wist"
+    },
+    {
+      "reference": "Joshua 2:5",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "יָצָ֔אוּ לֹ֣א  יָדַ֔עְתִּי   אָ֥נָה הָלְכ֖וּ",
+      "kjvText": "went I wot not: pursue",
+      "highlightedWord": "I wot"
+    },
+    {
+      "reference": "Joshua 2:9",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "אֶל־ הָ֣אֲנָשִׁ֔ים  יָדַ֕עְתִּי   כִּֽי־ נָתַ֧ן",
+      "kjvText": "unto the men, I know that the LORD",
+      "highlightedWord": "I know"
+    },
+    {
+      "reference": "Joshua 3:4",
+      "book": "Joshua",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "לְמַ֤עַן אֲשֶׁר־  תֵּֽדְעוּ֙   אֶת־ הַדֶּ֙רֶךְ֙",
+      "kjvText": "come not near unto it, that ye may know the way",
+      "highlightedWord": "unto it, that ye may know"
+    },
+    {
+      "reference": "Joshua 3:7",
+      "book": "Joshua",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "יִשְׂרָאֵ֑ל אֲשֶׁר֙  יֵֽדְע֔וּן   כִּ֗י כַּאֲשֶׁ֥ר",
+      "kjvText": "of all Israel, that they may know that, as I was with Moses,",
+      "highlightedWord": "that they may know"
+    },
+    {
+      "reference": "Joshua 3:10",
+      "book": "Joshua",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "יְהוֹשֻׁ֔עַ בְּזֹאת֙  תֵּֽדְע֔וּן   כִּ֛י אֵ֥ל",
+      "kjvText": "said, Hereby ye shall know that the living",
+      "highlightedWord": "Hereby ye shall know"
+    },
+    {
+      "reference": "Joshua 4:22",
+      "book": "Joshua",
+      "chapter": 4,
+      "verse": 22,
+      "hebrewText": "וְהוֹדַעְתֶּ֖ם   אֶת־ בְּנֵיכֶ֣ם",
+      "kjvText": "Then ye shall let your children know, saying,",
+      "highlightedWord": "know,"
+    },
+    {
+      "reference": "Joshua 8:14",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "וְהוּא֙ לֹ֣א  יָדַ֔ע   כִּֽי־ אֹרֵ֥ב",
+      "kjvText": "the plain; but he wist not that [there were] liers in ambush",
+      "highlightedWord": "but he wist"
+    },
+    {
+      "reference": "Joshua 14:6",
+      "book": "Joshua",
+      "chapter": 14,
+      "verse": 6,
+      "hebrewText": "הַקְּנִזִּ֑י אַתָּ֣ה  יָדַ֡עְתָּ   אֶֽת־ הַדָּבָר֩",
+      "kjvText": "said unto him, Thou knowest the thing",
+      "highlightedWord": "unto him, Thou knowest"
+    },
+    {
+      "reference": "Joshua 22:22",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 22,
+      "hebrewText": "יְהוָה֙ ה֣וּא  יֹדֵ֔עַ   וְיִשְׂרָאֵ֖ל ה֣וּא",
+      "kjvText": "of gods, he knoweth, and Israel",
+      "highlightedWord": "he knoweth,"
+    },
+    {
+      "reference": "Joshua 22:22",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 22,
+      "hebrewText": "וְיִשְׂרָאֵ֖ל ה֣וּא  יֵדָ֑ע   אִם־ בְּמֶ֤רֶד",
+      "kjvText": "and Israel he shall know; if [it be] in rebellion,",
+      "highlightedWord": "he shall know;"
+    },
+    {
+      "reference": "Joshua 22:31",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 31,
+      "hebrewText": "מְנַשֶּׁ֗ה הַיּ֤וֹם ׀  יָדַ֙עְנוּ֙   כִּֽי־ בְתוֹכֵ֣נוּ",
+      "kjvText": "This day we perceive that the LORD",
+      "highlightedWord": "we perceive"
+    },
+    {
+      "reference": "Joshua 23:13",
+      "book": "Joshua",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "יָד֙וֹעַ֙   תֵּֽדְע֔וּ כִּי֩",
+      "kjvText": "Know for a certainty that the LORD",
+      "highlightedWord": "Know"
+    },
+    {
+      "reference": "Joshua 23:13",
+      "book": "Joshua",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "יָד֙וֹעַ֙  תֵּֽדְע֔וּ   כִּי֩ לֹ֨א",
+      "kjvText": "Know for a certainty that the LORD",
+      "highlightedWord": "for a certainty"
+    },
+    {
+      "reference": "Joshua 23:14",
+      "book": "Joshua",
+      "chapter": 23,
+      "verse": 14,
+      "hebrewText": "כָּל־ הָאָ֑רֶץ  וִידַעְתֶּ֞ם   בְּכָל־ לְבַבְכֶ֣ם",
+      "kjvText": "of all the earth: and ye know in all your hearts",
+      "highlightedWord": "and ye know"
+    },
+    {
+      "reference": "Joshua 24:31",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 31,
+      "hebrewText": "יְהוֹשֻׁ֔עַ וַאֲשֶׁ֣ר  יָדְע֗וּ   אֵ֚ת כָּל־",
+      "kjvText": "Joshua, and which had known all the works",
+      "highlightedWord": "and which had known"
+    },
+    {
+      "reference": "Judges 2:10",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "אֲשֶׁ֤ר לֹא־  יָֽדְעוּ֙   אֶת־ יְהוָ֔ה",
+      "kjvText": "after them, which knew not the LORD,",
+      "highlightedWord": "them, which knew"
+    },
+    {
+      "reference": "Judges 3:1",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "אֲשֶׁ֣ר לֹֽא־  יָדְע֔וּ   אֵ֖ת כָּל־",
+      "kjvText": "Israel by them, [even] as many [of Israel] as had not known all the wars",
+      "highlightedWord": "by them, [even] as many [of Israel] as had not known"
+    },
+    {
+      "reference": "Judges 3:2",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "לְפָנִ֖ים לֹ֥א  יְדָעֽוּם׃",
+      "kjvText": "of Israel might know, to teach",
+      "highlightedWord": "might know,"
+    },
+    {
+      "reference": "Judges 3:4",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "אֶת־ יִשְׂרָאֵ֑ל  לָדַ֗עַת   הֲיִשְׁמְעוּ֙ אֶת־",
+      "kjvText": "Israel by them, to know whether they would hearken",
+      "highlightedWord": "by them, to know"
+    },
+    {
+      "reference": "Judges 6:37",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 37,
+      "hebrewText": "הָאָ֙רֶץ֙ חֹ֔רֶב  וְיָדַעְתִּ֗י   כִּֽי־ תוֹשִׁ֧יעַ",
+      "kjvText": "upon all the earth [beside], then shall I know that thou wilt save",
+      "highlightedWord": "[beside], then shall I know"
+    },
+    {
+      "reference": "Judges 8:16",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "וְאֶת־ הַֽבַּרְקֳנִ֑ים  וַיֹּ֣דַע   בָּהֶ֔ם אֵ֖ת",
+      "kjvText": "and briers, and with them he taught the men",
+      "highlightedWord": "and with them he taught"
+    },
+    {
+      "reference": "Judges 11:39",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 39,
+      "hebrewText": "וְהִיא֙ לֹא־  יָדְעָ֣ה   אִ֔ישׁ וַתְּהִי־",
+      "kjvText": "which he had vowed: and she knew no man.",
+      "highlightedWord": "and she knew"
+    },
+    {
+      "reference": "Judges 13:16",
+      "book": "Judges",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "כִּ֚י לֹא־  יָדַ֣ע   מָנ֔וֹחַ כִּֽי־",
+      "kjvText": "For Manoah knew not that he [was] an angel",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "Judges 13:21",
+      "book": "Judges",
+      "chapter": 13,
+      "verse": 21,
+      "hebrewText": "אִשְׁתּ֑וֹ אָ֚ז  יָדַ֣ע   מָנ֔וֹחַ כִּֽי־",
+      "kjvText": "Then Manoah knew that he [was] an angel",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "Judges 14:4",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "וְאִמּ֜וֹ לֹ֣א  יָדְע֗וּ   כִּ֤י מֵיְהוָה֙",
+      "kjvText": "and his mother knew not that it [was] of the LORD,",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "Judges 15:11",
+      "book": "Judges",
+      "chapter": 15,
+      "verse": 11,
+      "hebrewText": "לְשִׁמְשׁ֗וֹן הֲלֹ֤א  יָדַ֙עְתָּ֙   כִּֽי־ מֹשְׁלִ֥ים",
+      "kjvText": "to Samson, Knowest thou not that the Philistines",
+      "highlightedWord": "Knowest"
+    },
+    {
+      "reference": "Judges 16:9",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 9,
+      "hebrewText": "אֵ֔שׁ וְלֹ֥א  נוֹדַ֖ע   כֹּחֽוֹ׃",
+      "kjvText": "So his strength was not known.",
+      "highlightedWord": "was not known."
+    },
+    {
+      "reference": "Judges 16:20",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 20,
+      "hebrewText": "וְהוּא֙ לֹ֣א  יָדַ֔ע   כִּ֥י יְהוָ֖ה",
+      "kjvText": "and shake myself. And he wist not that the LORD",
+      "highlightedWord": "myself. And he wist"
+    },
+    {
+      "reference": "Judges 17:13",
+      "book": "Judges",
+      "chapter": 17,
+      "verse": 13,
+      "hebrewText": "מִיכָ֔ה עַתָּ֣ה  יָדַ֔עְתִּי   כִּֽי־ יֵיטִ֥יב",
+      "kjvText": "Micah, Now know I that the LORD",
+      "highlightedWord": "Now know"
+    },
+    {
+      "reference": "Judges 18:5",
+      "book": "Judges",
+      "chapter": 18,
+      "verse": 5,
+      "hebrewText": "נָ֣א בֵאלֹהִ֑ים  וְנֵ֣דְעָ֔ה   הֲתַצְלִ֣יחַ דַּרְכֵּ֔נוּ",
+      "kjvText": "we pray thee, of God, that we may know whether our way",
+      "highlightedWord": "that we may know"
+    },
+    {
+      "reference": "Judges 18:14",
+      "book": "Judges",
+      "chapter": 18,
+      "verse": 14,
+      "hebrewText": "אֶל־ אֲחֵיהֶ֔ם  הַיְדַעְתֶּ֗ם   כִּ֠י יֵ֣שׁ",
+      "kjvText": "unto their brethren, Do ye know that there is",
+      "highlightedWord": "Do ye know"
+    },
+    {
+      "reference": "Judges 18:14",
+      "book": "Judges",
+      "chapter": 18,
+      "verse": 14,
+      "hebrewText": "וּמַסֵּכָ֑ה וְעַתָּ֖ה  דְּע֥וּ   מַֽה־ תַּעֲשֽׂוּ׃",
+      "kjvText": "and a molten image? now therefore consider what ye have to do.",
+      "highlightedWord": "now therefore consider"
+    },
+    {
+      "reference": "Judges 19:22",
+      "book": "Judges",
+      "chapter": 19,
+      "verse": 22,
+      "hebrewText": "אֶל־ בֵּיתְךָ֖  וְנֵדָעֶֽנּוּ׃",
+      "kjvText": "into thine house, that we may know him.",
+      "highlightedWord": "that we may know"
+    },
+    {
+      "reference": "Judges 19:25",
+      "book": "Judges",
+      "chapter": 19,
+      "verse": 25,
+      "hebrewText": "אֲלֵיהֶ֖ם הַח֑וּץ  וַיֵּדְע֣וּ   א֠וֹתָהּ וַיִּֽתְעַלְּלוּ־",
+      "kjvText": "her forth unto them; and they knew her, and abused",
+      "highlightedWord": "unto them; and they knew"
+    },
+    {
+      "reference": "Judges 20:34",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 34,
+      "hebrewText": "וְהֵם֙ לֹ֣א  יָדְע֔וּ   כִּֽי־ נֹגַ֥עַת",
+      "kjvText": "was sore: but they knew not that evil",
+      "highlightedWord": "but they knew"
+    },
+    {
+      "reference": "Judges 21:11",
+      "book": "Judges",
+      "chapter": 21,
+      "verse": 11,
+      "hebrewText": "וְכָל־ אִשָּׁ֛ה  יֹדַ֥עַת   מִשְׁכַּב־ זָכָ֖ר",
+      "kjvText": "and every woman that hath lain by man.",
+      "highlightedWord": "by man."
+    },
+    {
+      "reference": "Judges 21:12",
+      "book": "Judges",
+      "chapter": 21,
+      "verse": 12,
+      "hebrewText": "אֲשֶׁ֧ר לֹֽא־  יָדְעָ֛ה   אִ֖ישׁ לְמִשְׁכַּ֣ב",
+      "kjvText": "virgins, that had known no man",
+      "highlightedWord": "that had known"
+    },
+    {
+      "reference": "Ruth 2:1",
+      "book": "Ruth",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "[מְיֻדָּע כ]  (מֹודַ֣ע   ק) לְאִישָׁ֗הּ",
+      "kjvText": "unto a people which thou knewest not heretofore.",
+      "highlightedWord": "which thou knewest"
+    },
+    {
+      "reference": "Ruth 2:11",
+      "book": "Ruth",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "אֲשֶׁ֥ר לֹא־  יָדַ֖עַתְּ   תְּמ֥וֹל שִׁלְשֽׁוֹם׃",
+      "kjvText": "unto a people which thou knewest not heretofore.",
+      "highlightedWord": "which thou knewest"
+    },
+    {
+      "reference": "Ruth 3:3",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "הַגֹּ֑רֶן אַל־  תִּוָּדְעִ֣י   לָאִ֔ישׁ עַ֥ד",
+      "kjvText": "to the floor: [but] make not thyself known unto the man,",
+      "highlightedWord": "[but] make not thyself known"
+    },
+    {
+      "reference": "Ruth 3:4",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "וִיהִ֣י בְשָׁכְב֗וֹ  וְיָדַ֙עַתְּ֙   אֶת־ הַמָּקוֹם֙",
+      "kjvText": "And it shall be, when he lieth down, that thou shalt mark the place",
+      "highlightedWord": "that thou shalt mark"
+    },
+    {
+      "reference": "Ruth 3:11",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "לָּ֑ךְ כִּ֤י  יוֹדֵ֙עַ֙   כָּל־ שַׁ֣עַר",
+      "kjvText": "of my people doth know that thou [art] a virtuous",
+      "highlightedWord": "doth know"
+    },
+    {
+      "reference": "Ruth 3:14",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "וַיֹּ֙אמֶר֙ אַל־  יִוָּדַ֔ע   כִּי־ בָ֥אָה",
+      "kjvText": "And he said, Let it not be known that a woman",
+      "highlightedWord": "Let it not be known"
+    },
+    {
+      "reference": "Ruth 3:18",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "עַ֚ד אֲשֶׁ֣ר  תֵּֽדְעִ֔ין   אֵ֖יךְ יִפֹּ֣ל",
+      "kjvText": "my daughter, until thou know how the matter",
+      "highlightedWord": "until thou know"
+    },
+    {
+      "reference": "Ruth 4:4",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "[וְאֵדַע כ]  (וְאֵֽדְעָה֙   ק) כִּ֣י",
+      "kjvText": "[it, then] tell me, that I may know: for [there is] none to redeem",
+      "highlightedWord": "me, that I may know:"
+    },
+    {
+      "reference": "1 Samuel 1:19",
+      "book": "1 Samuel",
+      "chapter": 1,
+      "verse": 19,
+      "hebrewText": "בֵּיתָ֖ם הָרָמָ֑תָה  וַיֵּ֤דַע   אֶלְקָנָה֙ אֶת־",
+      "kjvText": "and Elkanah knew Hannah",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "1 Samuel 2:12",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "בְלִיָּ֑עַל לֹ֥א  יָדְע֖וּ   אֶת־ יְהוָֽה׃",
+      "kjvText": "of Belial; they knew not the LORD.",
+      "highlightedWord": "they knew"
+    },
+    {
+      "reference": "1 Samuel 3:7",
+      "book": "1 Samuel",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "וּשְׁמוּאֵ֕ל טֶ֖רֶם  יָדַ֣ע   אֶת־ יְהוָ֑ה",
+      "kjvText": "did not yet know the LORD,",
+      "highlightedWord": "know"
+    },
+    {
+      "reference": "1 Samuel 3:13",
+      "book": "1 Samuel",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "בַּעֲוֹ֣ן אֲשֶׁר־  יָדַ֗ע   כִּֽי־ מְקַֽלְלִ֤ים",
+      "kjvText": "for the iniquity which he knoweth; because his sons",
+      "highlightedWord": "which he knoweth;"
+    },
+    {
+      "reference": "1 Samuel 3:20",
+      "book": "1 Samuel",
+      "chapter": 3,
+      "verse": 20,
+      "hebrewText": "וַיֵּ֙דַע֙   כָּל־ יִשְׂרָאֵ֔ל",
+      "kjvText": "even to Beersheba knew that Samuel",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "1 Samuel 4:6",
+      "book": "1 Samuel",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "בְּמַחֲנֵ֣ה הָעִבְרִ֑ים  וַיֵּ֣דְע֔וּ   כִּ֚י אֲר֣וֹן",
+      "kjvText": "of the Hebrews? And they understood that the ark",
+      "highlightedWord": "And they understood"
+    },
+    {
+      "reference": "1 Samuel 6:2",
+      "book": "1 Samuel",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "לַאֲר֣וֹן יְהוָ֑ה  הוֹדִעֻ֕נוּ   בַּמֶּ֖ה נְשַׁלְּחֶ֥נּוּ",
+      "kjvText": "of the LORD? tell us wherewith we shall send",
+      "highlightedWord": "tell"
+    },
+    {
+      "reference": "1 Samuel 6:3",
+      "book": "1 Samuel",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "אָ֤ז תֵּרָֽפְאוּ֙  וְנוֹדַ֣ע   לָכֶ֔ם לָ֛מָּה",
+      "kjvText": "then ye shall be healed, and it shall be known to you why his hand",
+      "highlightedWord": "and it shall be known"
+    },
+    {
+      "reference": "1 Samuel 6:9",
+      "book": "1 Samuel",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "וְאִם־ לֹ֗א  וְיָדַ֙עְנוּ֙   כִּ֣י לֹ֤א",
+      "kjvText": "evil: but if not, then we shall know that [it is] not his hand",
+      "highlightedWord": "but if not, then we shall know"
+    },
+    {
+      "reference": "1 Samuel 10:8",
+      "book": "1 Samuel",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "בּוֹאִ֣י אֵלֶ֔יךָ  וְהוֹדַעְתִּ֣י   לְךָ֔ אֵ֖ת",
+      "kjvText": "till I come to thee, and shew thee what thou shalt do.",
+      "highlightedWord": "to thee, and shew"
+    },
+    {
+      "reference": "1 Samuel 10:11",
+      "book": "1 Samuel",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "וַיְהִ֗י כָּל־  יֽוֹדְעוֹ֙   מֵאִתְּמ֣וֹל שִׁלְשׁ֔וֹם",
+      "kjvText": "And it came to pass, when all that knew him beforetime",
+      "highlightedWord": "And it came to pass, when all that knew"
+    },
+    {
+      "reference": "1 Samuel 12:17",
+      "book": "1 Samuel",
+      "chapter": 12,
+      "verse": 17,
+      "hebrewText": "קֹל֖וֹת וּמָטָ֑ר  וּדְע֣וּ   וּרְא֗וּ כִּֽי־",
+      "kjvText": "and rain; that ye may perceive and see",
+      "highlightedWord": "that ye may perceive"
+    },
+    {
+      "reference": "1 Samuel 14:3",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 3,
+      "hebrewText": "וְהָעָם֙ לֹ֣א  יָדַ֔ע   כִּ֥י הָלַ֖ךְ",
+      "kjvText": "And the people knew not that Jonathan",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "1 Samuel 14:12",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 12,
+      "hebrewText": "עֲל֣וּ אֵלֵ֔ינוּ  וְנוֹדִ֥יעָה   אֶתְכֶ֖ם דָּבָ֑ר",
+      "kjvText": "Come up to us, and we will shew you a thing.",
+      "highlightedWord": "to us, and we will shew"
+    },
+    {
+      "reference": "1 Samuel 14:38",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 38,
+      "hebrewText": "פִּנּ֣וֹת הָעָ֑ם  וּדְע֣וּ   וּרְא֔וּ בַּמָּ֗ה",
+      "kjvText": "of the people: and know and see",
+      "highlightedWord": "and know"
+    },
+    {
+      "reference": "1 Samuel 16:3",
+      "book": "1 Samuel",
+      "chapter": 16,
+      "verse": 3,
+      "hebrewText": "בַּזָּ֑בַח וְאָֽנֹכִ֗י  אוֹדִֽיעֲךָ֙   אֵ֣ת אֲשֶֽׁר־",
+      "kjvText": "to the sacrifice, and I will shew thee what thou shalt do:",
+      "highlightedWord": "and I will shew"
+    },
+    {
+      "reference": "1 Samuel 16:16",
+      "book": "1 Samuel",
+      "chapter": 16,
+      "verse": 16,
+      "hebrewText": "יְבַקְשׁ֕וּ אִ֕ישׁ  יֹדֵ֖עַ   מְנַגֵּ֣ן בַּכִּנּ֑וֹר",
+      "kjvText": "a man, [who is] a cunning player",
+      "highlightedWord": "[who is] a cunning"
+    },
+    {
+      "reference": "1 Samuel 16:18",
+      "book": "1 Samuel",
+      "chapter": 16,
+      "verse": 18,
+      "hebrewText": "בֵּ֣ית הַלַּחְמִי֒  יֹדֵ֣עַ   נַ֠גֵּן וְגִבּ֨וֹר",
+      "kjvText": "the Bethlehemite, [that is] cunning in playing,",
+      "highlightedWord": "[that is] cunning"
+    },
+    {
+      "reference": "1 Samuel 17:28",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 28,
+      "hebrewText": "בַּמִּדְבָּ֔ר אֲנִ֧י  יָדַ֣עְתִּי   אֶת־ זְדֹנְךָ֗",
+      "kjvText": "in the wilderness? I know thy pride,",
+      "highlightedWord": "I know"
+    },
+    {
+      "reference": "1 Samuel 17:46",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 46,
+      "hebrewText": "וּלְחַיַּ֣ת הָאָ֑רֶץ  וְיֵֽדְעוּ֙   כָּל־ הָאָ֔רֶץ",
+      "kjvText": "that all the earth may know that there is",
+      "highlightedWord": "may know"
+    },
+    {
+      "reference": "1 Samuel 17:47",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 47,
+      "hebrewText": "וְיֵֽדְעוּ֙   כָּל־ הַקָּהָ֣ל",
+      "kjvText": "And all this assembly shall know that the LORD",
+      "highlightedWord": "shall know"
+    },
+    {
+      "reference": "1 Samuel 17:55",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 55,
+      "hebrewText": "הַמֶּ֖לֶךְ אִם־  יָדָֽעְתִּי׃",
+      "kjvText": "O king, I cannot tell.",
+      "highlightedWord": "tell."
+    },
+    {
+      "reference": "1 Samuel 18:28",
+      "book": "1 Samuel",
+      "chapter": 18,
+      "verse": 28,
+      "hebrewText": "וַיַּ֤רְא שָׁאוּל֙  וַיֵּ֔דַע   כִּ֥י יְהוָ֖ה",
+      "kjvText": "saw and knew that the LORD",
+      "highlightedWord": "and knew"
+    },
+    {
+      "reference": "1 Samuel 20:3",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 3,
+      "hebrewText": "דָּוִ֗ד וַיֹּ֙אמֶר֙  יָדֹ֨עַ   יָדַ֜ע אָבִ֗יךָ",
+      "kjvText": "Thy father certainly knoweth",
+      "highlightedWord": "certainly"
+    },
+    {
+      "reference": "1 Samuel 20:3",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 3,
+      "hebrewText": "וַיֹּ֙אמֶר֙ יָדֹ֨עַ  יָדַ֜ע   אָבִ֗יךָ כִּֽי־",
+      "kjvText": "certainly knoweth that I have found",
+      "highlightedWord": "knoweth"
+    },
+    {
+      "reference": "1 Samuel 20:3",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 3,
+      "hebrewText": "וַיֹּ֛אמֶר אַל־  יֵֽדַע־   זֹ֥את יְהוֹנָתָ֖ן",
+      "kjvText": "Let not Jonathan know this, lest he be grieved:",
+      "highlightedWord": "know"
+    },
+    {
+      "reference": "1 Samuel 20:7",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 7,
+      "hebrewText": "יֶֽחֱרֶה֙ ל֔וֹ  דַּ֕ע   כִּֽי־ כָלְתָ֥ה",
+      "kjvText": "wroth, [then] be sure that evil",
+      "highlightedWord": "[then] be sure"
+    },
+    {
+      "reference": "1 Samuel 20:9",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 9,
+      "hebrewText": "כִּ֣י ׀ אִם־  יָדֹ֣עַ   אֵדַ֗ע כִּֽי־",
+      "kjvText": "Far be it from thee: for if I knew certainly",
+      "highlightedWord": "for if I knew"
+    },
+    {
+      "reference": "1 Samuel 20:9",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 9,
+      "hebrewText": "אִם־ יָדֹ֣עַ  אֵדַ֗ע   כִּֽי־ כָלְתָ֨ה",
+      "kjvText": "for if I knew certainly that evil",
+      "highlightedWord": "certainly"
+    },
+    {
+      "reference": "1 Samuel 20:30",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 30,
+      "hebrewText": "הַמַּרְדּ֑וּת הֲל֣וֹא  יָדַ֗עְתִּי   כִּֽי־ בֹחֵ֤ר",
+      "kjvText": "rebellious [woman], do not I know that thou hast chosen",
+      "highlightedWord": "[woman], do not I know"
+    },
+    {
+      "reference": "1 Samuel 20:33",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 33,
+      "hebrewText": "עָלָ֖יו לְהַכֹּת֑וֹ  וַיֵּ֙דַע֙   יְה֣וֹנָתָ֔ן כִּֽי־",
+      "kjvText": "him: whereby Jonathan knew that it was determined",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "1 Samuel 20:39",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 39,
+      "hebrewText": "וְהַנַּ֖עַר לֹֽא־  יָדַ֣ע   מְא֑וּמָה אַ֤ךְ",
+      "kjvText": "But the lad knew not any thing:",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "1 Samuel 20:39",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 39,
+      "hebrewText": "יְהֽוֹנָתָן֙ וְדָוִ֔ד  יָדְע֖וּ   אֶת־ הַדָּבָֽר׃",
+      "kjvText": "and David knew the matter.",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "1 Samuel 21:3",
+      "book": "1 Samuel",
+      "chapter": 21,
+      "verse": 3,
+      "hebrewText": "אִ֣ישׁ אַל־  יֵ֧דַע   מְא֛וּמָה אֶת־",
+      "kjvText": "I pray thee, come forth, [and be] with you, till I know what God",
+      "highlightedWord": "[and be] with you, till I know"
+    },
+    {
+      "reference": "1 Samuel 21:3",
+      "book": "1 Samuel",
+      "chapter": 21,
+      "verse": 3,
+      "hebrewText": "וְאֶת־ הַנְּעָרִ֣ים  יוֹדַ֔עְתִּי   אֶל־ מְק֥וֹם",
+      "kjvText": "I pray thee, come forth, [and be] with you, till I know what God",
+      "highlightedWord": "[and be] with you, till I know"
+    },
+    {
+      "reference": "1 Samuel 22:3",
+      "book": "1 Samuel",
+      "chapter": 22,
+      "verse": 3,
+      "hebrewText": "עַ֚ד אֲשֶׁ֣ר  אֵדַ֔ע   מַה־ יַּֽעֲשֶׂה־",
+      "kjvText": "I pray thee, come forth, [and be] with you, till I know what God",
+      "highlightedWord": "[and be] with you, till I know"
+    },
+    {
+      "reference": "1 Samuel 22:6",
+      "book": "1 Samuel",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "שָׁא֔וּל כִּ֚י  נוֹדַ֣ע   דָּוִ֔ד וַאֲנָשִׁ֖ים",
+      "kjvText": "that David was discovered, and the men",
+      "highlightedWord": "was discovered,"
+    },
+    {
+      "reference": "1 Samuel 22:15",
+      "book": "1 Samuel",
+      "chapter": 22,
+      "verse": 15,
+      "hebrewText": "כִּ֠י לֹֽא־  יָדַ֤ע   עַבְדְּךָ֙ בְּכָל־",
+      "kjvText": "for thy servant knew nothing",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "1 Samuel 22:17",
+      "book": "1 Samuel",
+      "chapter": 22,
+      "verse": 17,
+      "hebrewText": "דָּוִ֔ד וְכִ֤י  יָֽדְעוּ֙   כִּֽי־ בֹרֵ֣חַ",
+      "kjvText": "also [is] with David, and because they knew when he fled,",
+      "highlightedWord": "and because they knew"
+    },
+    {
+      "reference": "1 Samuel 22:22",
+      "book": "1 Samuel",
+      "chapter": 22,
+      "verse": 22,
+      "hebrewText": "דָּוִ֜ד לְאֶבְיָתָ֗ר  יָדַ֜עְתִּי   בַּיּ֤וֹם הַהוּא֙",
+      "kjvText": "unto Abiathar, I knew [it] that day,",
+      "highlightedWord": "I knew"
+    },
+    {
+      "reference": "1 Samuel 23:9",
+      "book": "1 Samuel",
+      "chapter": 23,
+      "verse": 9,
+      "hebrewText": "וַיֵּ֣דַע   דָּוִ֔ד כִּ֣י",
+      "kjvText": "And David knew that Saul",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "1 Samuel 23:17",
+      "book": "1 Samuel",
+      "chapter": 23,
+      "verse": 17,
+      "hebrewText": "שָׁא֥וּל אָבִ֖י  יֹדֵ֥עַ   כֵּֽן׃",
+      "kjvText": "my father knoweth.",
+      "highlightedWord": "knoweth."
+    },
+    {
+      "reference": "1 Samuel 23:22",
+      "book": "1 Samuel",
+      "chapter": 23,
+      "verse": 22,
+      "hebrewText": "הָכִ֣ינוּ ע֗וֹד  וּדְע֤וּ   וּרְאוּ֙ אֶת־",
+      "kjvText": "I pray you, prepare yet, and know and see",
+      "highlightedWord": "yet, and know"
+    },
+    {
+      "reference": "1 Samuel 23:23",
+      "book": "1 Samuel",
+      "chapter": 23,
+      "verse": 23,
+      "hebrewText": "וּרְא֣וּ  וּדְע֗וּ   מִכֹּ֤ל הַמַּֽחֲבֹאִים֙",
+      "kjvText": "See therefore, and take knowledge of all the lurking places",
+      "highlightedWord": "therefore, and take knowledge"
+    },
+    {
+      "reference": "1 Samuel 24:11",
+      "book": "1 Samuel",
+      "chapter": 24,
+      "verse": 11,
+      "hebrewText": "וְלֹ֣א הֲרַגְתִּ֗יךָ  דַּ֤ע   וּרְאֵה֙ כִּי֩",
+      "kjvText": "and killed thee not, know thou and see",
+      "highlightedWord": "thee not, know"
+    },
+    {
+      "reference": "1 Samuel 24:20",
+      "book": "1 Samuel",
+      "chapter": 24,
+      "verse": 20,
+      "hebrewText": "וְעַתָּה֙ הִנֵּ֣ה  יָדַ֔עְתִּי   כִּ֥י מָלֹ֖ךְ",
+      "kjvText": "And now, behold, I know well that thou shalt surely",
+      "highlightedWord": "And now, behold, I know well"
+    },
+    {
+      "reference": "1 Samuel 25:11",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 11,
+      "hebrewText": "אֲשֶׁר֙ לֹ֣א  יָדַ֔עְתִּי   אֵ֥י מִזֶּ֖ה",
+      "kjvText": "[it] unto men, whom I know not whence they [be]?",
+      "highlightedWord": "whom I know"
+    },
+    {
+      "reference": "1 Samuel 25:17",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 17,
+      "hebrewText": "וְעַתָּ֗ה  דְּעִ֤י   וּרְאִי֙ מַֽה־",
+      "kjvText": "Now therefore know and consider",
+      "highlightedWord": "Now therefore know"
+    },
+    {
+      "reference": "1 Samuel 26:4",
+      "book": "1 Samuel",
+      "chapter": 26,
+      "verse": 4,
+      "hebrewText": "דָּוִ֖ד מְרַגְּלִ֑ים  וַיֵּ֕דַע   כִּֽי־ בָ֥א",
+      "kjvText": "spies, and understood that Saul",
+      "highlightedWord": "and understood"
+    },
+    {
+      "reference": "1 Samuel 26:12",
+      "book": "1 Samuel",
+      "chapter": 26,
+      "verse": 12,
+      "hebrewText": "רֹאֶה֩ וְאֵ֨ין  יוֹדֵ֜עַ   וְאֵ֣ין מֵקִ֗יץ",
+      "kjvText": "and no man saw [it], nor knew [it], neither awaked:",
+      "highlightedWord": "[it], nor knew"
+    },
+    {
+      "reference": "1 Samuel 28:1",
+      "book": "1 Samuel",
+      "chapter": 28,
+      "verse": 1,
+      "hebrewText": "אֶל־ דָּוִ֔ד  יָדֹ֣עַ   תֵּדַ֗ע כִּ֤י",
+      "kjvText": "unto David, Know thou assuredly,",
+      "highlightedWord": "Know"
+    },
+    {
+      "reference": "1 Samuel 28:1",
+      "book": "1 Samuel",
+      "chapter": 28,
+      "verse": 1,
+      "hebrewText": "דָּוִ֔ד יָדֹ֣עַ  תֵּדַ֗ע   כִּ֤י אִתִּי֙",
+      "kjvText": "Know thou assuredly, that thou shalt go out",
+      "highlightedWord": "thou assuredly,"
+    },
+    {
+      "reference": "1 Samuel 28:2",
+      "book": "1 Samuel",
+      "chapter": 28,
+      "verse": 2,
+      "hebrewText": "לָכֵן֙ אַתָּ֣ה  תֵדַ֔ע   אֵ֥ת אֲשֶׁר־",
+      "kjvText": "Surely thou shalt know what thy servant",
+      "highlightedWord": "thou shalt know"
+    },
+    {
+      "reference": "1 Samuel 28:9",
+      "book": "1 Samuel",
+      "chapter": 28,
+      "verse": 9,
+      "hebrewText": "הִנֵּ֨ה אַתָּ֤ה  יָדַ֙עְתָּ֙   אֵ֣ת אֲשֶׁר־",
+      "kjvText": "said unto him, Behold, thou knowest what Saul",
+      "highlightedWord": "unto him, Behold, thou knowest"
+    },
+    {
+      "reference": "1 Samuel 28:14",
+      "book": "1 Samuel",
+      "chapter": 28,
+      "verse": 14,
+      "hebrewText": "עֹטֶ֖ה מְעִ֑יל  וַיֵּ֤דַע   שָׁאוּל֙ כִּֽי־",
+      "kjvText": "And Saul perceived that it [was] Samuel,",
+      "highlightedWord": "perceived"
+    },
+    {
+      "reference": "1 Samuel 28:15",
+      "book": "1 Samuel",
+      "chapter": 28,
+      "verse": 15,
+      "hebrewText": "וָאֶקְרָאֶ֣ה לְךָ֔  לְהוֹדִיעֵ֖נִי   מָ֥ה אֶעֱשֶֽׂה׃",
+      "kjvText": "therefore I have called thee, that thou mayest make known unto me what I shall do.",
+      "highlightedWord": "thee, that thou mayest make known"
+    },
+    {
+      "reference": "1 Samuel 29:9",
+      "book": "1 Samuel",
+      "chapter": 29,
+      "verse": 9,
+      "hebrewText": "אֶל־ דָּוִד֒  יָדַ֕עְתִּי   כִּ֣י ט֥וֹב",
+      "kjvText": "to David, I know that thou [art] good",
+      "highlightedWord": "I know"
+    },
+    {
+      "reference": "2 Samuel 1:5",
+      "book": "2 Samuel",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "ל֑וֹ אֵ֣יךְ  יָדַ֔עְתָּ   כִּי־ מֵ֥ת",
+      "kjvText": "that told him, How knowest thou that Saul",
+      "highlightedWord": "him, How knowest"
+    },
+    {
+      "reference": "2 Samuel 1:10",
+      "book": "2 Samuel",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "וַאֲמֹ֣תְתֵ֔הוּ כִּ֣י  יָדַ֔עְתִּי   כִּ֛י לֹ֥א",
+      "kjvText": "upon him, and slew him, because I was sure that he could not live",
+      "highlightedWord": "him, because I was sure"
+    },
+    {
+      "reference": "2 Samuel 2:26",
+      "book": "2 Samuel",
+      "chapter": 2,
+      "verse": 26,
+      "hebrewText": "חֶ֔רֶב הֲל֣וֹא  יָדַ֔עְתָּה   כִּֽי־ מָרָ֥ה",
+      "kjvText": "for ever? knowest thou not that it will be bitterness",
+      "highlightedWord": "knowest"
+    },
+    {
+      "reference": "2 Samuel 3:25",
+      "book": "2 Samuel",
+      "chapter": 3,
+      "verse": 25,
+      "hebrewText": "יָדַ֙עְתָּ֙   אֶת־ אַבְנֵ֣ר",
+      "kjvText": "Thou knowest Abner the son",
+      "highlightedWord": "Thou knowest"
+    },
+    {
+      "reference": "2 Samuel 3:25",
+      "book": "2 Samuel",
+      "chapter": 3,
+      "verse": 25,
+      "hebrewText": "לְפַתֹּתְךָ֖ בָּ֑א  וְלָדַ֜עַת   אֶת־ מוֹצָֽאֲךָ֙",
+      "kjvText": "to deceive thee, and to know thy going out",
+      "highlightedWord": "thee, and to know"
+    },
+    {
+      "reference": "2 Samuel 3:25",
+      "book": "2 Samuel",
+      "chapter": 3,
+      "verse": 25,
+      "hebrewText": "(מֹ֣ובָאֶ֔ךָ ק)  וְלָדַ֕עַת   אֵ֛ת כָּל־",
+      "kjvText": "and thy coming in, and to know all that thou doest.",
+      "highlightedWord": "and to know"
+    },
+    {
+      "reference": "2 Samuel 3:26",
+      "book": "2 Samuel",
+      "chapter": 3,
+      "verse": 26,
+      "hebrewText": "וְדָוִ֖ד לֹ֥א  יָדָֽע׃",
+      "kjvText": "of Sirah: but David knew [it] not.",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "2 Samuel 3:37",
+      "book": "2 Samuel",
+      "chapter": 3,
+      "verse": 37,
+      "hebrewText": "וַיֵּדְע֧וּ   כָל־ הָעָ֛ם",
+      "kjvText": "and all Israel understood that day",
+      "highlightedWord": "understood"
+    },
+    {
+      "reference": "2 Samuel 3:38",
+      "book": "2 Samuel",
+      "chapter": 3,
+      "verse": 38,
+      "hebrewText": "עֲבָדָ֑יו הֲל֣וֹא  תֵדְע֔וּ   כִּי־ שַׂ֣ר",
+      "kjvText": "unto his servants, Know ye not that there is a prince",
+      "highlightedWord": "Know"
+    },
+    {
+      "reference": "2 Samuel 5:12",
+      "book": "2 Samuel",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "וַיֵּ֣דַע   דָּוִ֔ד כִּֽי־",
+      "kjvText": "And David perceived that the LORD",
+      "highlightedWord": "perceived"
+    },
+    {
+      "reference": "2 Samuel 7:20",
+      "book": "2 Samuel",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "אֵלֶ֑יךָ וְאַתָּ֛ה  יָדַ֥עְתָּ   אֶֽת־ עַבְדְּךָ֖",
+      "kjvText": "GOD, knowest thy servant.",
+      "highlightedWord": "knowest"
+    },
+    {
+      "reference": "2 Samuel 7:21",
+      "book": "2 Samuel",
+      "chapter": 7,
+      "verse": 21,
+      "hebrewText": "הַגְּדוּלָּ֖ה הַזֹּ֑את  לְהוֹדִ֖יעַ   אֶת־ עַבְדֶּֽךָ׃",
+      "kjvText": "to make thy servant know [them].",
+      "highlightedWord": "know"
+    },
+    {
+      "reference": "2 Samuel 11:16",
+      "book": "2 Samuel",
+      "chapter": 11,
+      "verse": 16,
+      "hebrewText": "הַמָּקוֹם֙ אֲשֶׁ֣ר  יָדַ֔ע   כִּ֥י אַנְשֵׁי־",
+      "kjvText": "unto a place where he knew that valiant",
+      "highlightedWord": "where he knew"
+    },
+    {
+      "reference": "2 Samuel 11:20",
+      "book": "2 Samuel",
+      "chapter": 11,
+      "verse": 20,
+      "hebrewText": "לְהִלָּחֵ֑ם הֲל֣וֹא  יְדַעְתֶּ֔ם   אֵ֥ת אֲשֶׁר־",
+      "kjvText": "when ye did fight? knew ye not that they would shoot",
+      "highlightedWord": "knew"
+    },
+    {
+      "reference": "2 Samuel 12:22",
+      "book": "2 Samuel",
+      "chapter": 12,
+      "verse": 22,
+      "hebrewText": "אָמַ֙רְתִּי֙ מִ֣י  יוֹדֵ֔עַ   [יְחָנַּנִי כ]",
+      "kjvText": "for I said, Who can tell [whether] GOD",
+      "highlightedWord": "Who can tell"
+    },
+    {
+      "reference": "2 Samuel 14:1",
+      "book": "2 Samuel",
+      "chapter": 14,
+      "verse": 1,
+      "hebrewText": "וַיֵּ֖דַע   יוֹאָ֣ב בֶּן־",
+      "kjvText": "of Zeruiah perceived that the king's",
+      "highlightedWord": "perceived"
+    },
+    {
+      "reference": "2 Samuel 14:20",
+      "book": "2 Samuel",
+      "chapter": 14,
+      "verse": 20,
+      "hebrewText": "מַלְאַ֣ךְ הָאֱלֹהִ֔ים  לָדַ֖עַת   אֶֽת־ כָּל־",
+      "kjvText": "of God, to know all [things] that [are] in the earth.",
+      "highlightedWord": "to know"
+    },
+    {
+      "reference": "2 Samuel 14:22",
+      "book": "2 Samuel",
+      "chapter": 14,
+      "verse": 22,
+      "hebrewText": "יוֹאָ֡ב הַיּוֹם֩  יָדַ֨ע   עַבְדְּךָ֜ כִּי־",
+      "kjvText": "thy servant knoweth that I have found",
+      "highlightedWord": "knoweth"
+    },
+    {
+      "reference": "2 Samuel 15:11",
+      "book": "2 Samuel",
+      "chapter": 15,
+      "verse": 11,
+      "hebrewText": "לְתֻמָּ֑ם וְלֹ֥א  יָדְע֖וּ   כָּל־ דָּבָֽר׃",
+      "kjvText": "in their simplicity, and they knew not any thing.",
+      "highlightedWord": "and they knew"
+    },
+    {
+      "reference": "2 Samuel 17:8",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 8,
+      "hebrewText": "חוּשַׁ֗י אַתָּ֣ה  יָ֠דַעְתָּ   אֶת־ אָבִ֨יךָ",
+      "kjvText": "Hushai, thou knowest thy father",
+      "highlightedWord": "thou knowest"
+    },
+    {
+      "reference": "2 Samuel 17:10",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "יִמָּ֑ס כִּֽי־  יֹדֵ֤עַ   כָּל־ יִשְׂרָאֵל֙",
+      "kjvText": "for all Israel knoweth that thy father",
+      "highlightedWord": "knoweth"
+    },
+    {
+      "reference": "2 Samuel 17:19",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 19,
+      "hebrewText": "הָֽרִפ֑וֹת וְלֹ֥א  נוֹדַ֖ע   דָּבָֽר׃",
+      "kjvText": "thereon; and the thing was not known.",
+      "highlightedWord": "was not known."
+    },
+    {
+      "reference": "2 Samuel 18:29",
+      "book": "2 Samuel",
+      "chapter": 18,
+      "verse": 29,
+      "hebrewText": "עַבְדֶּ֔ךָ וְלֹ֥א  יָדַ֖עְתִּי   מָֽה׃",
+      "kjvText": "tumult, but I knew not what [it was].",
+      "highlightedWord": "but I knew"
+    }
+  ]
+}

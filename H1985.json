@@ -1,0 +1,26 @@
+{
+  "number": "H1985",
+  "lemma": "הִלֵּל",
+  "translit": "Hillel",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 12:13",
+      "book": "Judges",
+      "chapter": 12,
+      "verse": 13,
+      "hebrewText": "עַבְדּ֥וֹן בֶּן־  הִלֵּ֖ל   הַפִּרְעָתוֹנִֽי׃",
+      "kjvText": "the son of Hillel, a Pirathonite,",
+      "highlightedWord": "of Hillel,"
+    },
+    {
+      "reference": "Judges 12:15",
+      "book": "Judges",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "עַבְדּ֥וֹן בֶּן־  הִלֵּ֖ל   הַפִּרְעָתוֹנִ֑י וַיִּקָּבֵ֤ר",
+      "kjvText": "the son of Hillel the Pirathonite",
+      "highlightedWord": "of Hillel"
+    }
+  ]
+}

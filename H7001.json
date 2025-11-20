@@ -1,0 +1,35 @@
+{
+  "number": "H7001",
+  "lemma": "קִטְרֵי",
+  "translit": "qetar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 5:6",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "וְרַעיֹנֹ֖הִי יְבַהֲלוּנֵּ֑הּ  וְקִטְרֵ֤י   חַרְצֵהּ֙ מִשְׁתָּרַ֔יִן",
+      "kjvText": "troubled him, so that the joints of his loins",
+      "highlightedWord": "him, so that the joints"
+    },
+    {
+      "reference": "Daniel 5:12",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "אֲחִידָ֜ן וּמְשָׁרֵ֣א  קִטְרִ֗ין   הִשְׁתְּכַ֤חַת בֵּהּ֙",
+      "kjvText": "and dissolving of doubts, were found",
+      "highlightedWord": "of doubts,"
+    },
+    {
+      "reference": "Daniel 5:16",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "פִּשְׁרִ֛ין לְמִפְשַׁ֖ר  וְקִטְרִ֣ין   לְמִשְׁרֵ֑א כְּעַ֡ן",
+      "kjvText": "and dissolve doubts: now",
+      "highlightedWord": "doubts:"
+    }
+  ]
+}

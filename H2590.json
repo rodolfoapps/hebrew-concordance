@@ -1,0 +1,53 @@
+{
+  "number": "H2590",
+  "lemma": "חָנַט",
+  "translit": "chanat",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 50:2",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 2,
+      "hebrewText": "אֶת־ הָרֹ֣פְאִ֔ים  לַחֲנֹ֖ט   אֶת־ אָבִ֑יו",
+      "kjvText": "the physicians to embalm his father:",
+      "highlightedWord": "to embalm"
+    },
+    {
+      "reference": "Genesis 50:2",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 2,
+      "hebrewText": "אֶת־ אָבִ֑יו  וַיַּחַנְט֥וּ   הָרֹפְאִ֖ים אֶת־",
+      "kjvText": "and the physicians embalmed Israel.",
+      "highlightedWord": "embalmed"
+    },
+    {
+      "reference": "Genesis 50:3",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 3,
+      "hebrewText": "יִמְלְא֖וּ יְמֵ֣י  הַחֲנֻטִ֑ים   וַיִּבְכּ֥וּ אֹת֛וֹ",
+      "kjvText": "the days of those which are embalmed: and the Egyptians",
+      "highlightedWord": "of those which are embalmed:"
+    },
+    {
+      "reference": "Genesis 50:26",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 26,
+      "hebrewText": "וָעֶ֖שֶׂר שָׁנִ֑ים  וַיַּחַנְט֣וּ   אֹת֔וֹ וַיִּ֥ישֶׂם",
+      "kjvText": "old: and they embalmed him, and he was put",
+      "highlightedWord": "and they embalmed"
+    },
+    {
+      "reference": "Songs 2:13",
+      "book": "Songs",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "הַתְּאֵנָה֙  חָֽנְטָ֣ה   פַגֶּ֔יהָ וְהַגְּפָנִ֥ים ׀",
+      "kjvText": "The fig tree putteth forth her green figs,",
+      "highlightedWord": "putteth forth"
+    }
+  ]
+}

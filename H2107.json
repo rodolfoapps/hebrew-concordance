@@ -1,0 +1,26 @@
+{
+  "number": "H2107",
+  "lemma": "זוּל",
+  "translit": "zul",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 46:6",
+      "book": "Isaiah",
+      "chapter": 46,
+      "verse": 6,
+      "hebrewText": "הַזָּלִ֤ים   זָהָב֙ מִכִּ֔יס",
+      "kjvText": "They lavish gold out of the bag,",
+      "highlightedWord": "They lavish"
+    },
+    {
+      "reference": "Lamentations 1:8",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "כָּֽל־ מְכַבְּדֶ֤יהָ  הִזִּיל֙וּהָ֙   כִּי־ רָא֣וּ",
+      "kjvText": "all that honoured her despise her, because they have seen",
+      "highlightedWord": "her despise"
+    }
+  ]
+}

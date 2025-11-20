@@ -1,0 +1,26 @@
+{
+  "number": "H2453",
+  "lemma": "חַכְמוֹנִי",
+  "translit": "Chakmoni",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 11:11",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 11,
+      "hebrewText": "יָשָׁבְעָ֣ם בֶּן־  חַכְמוֹנִ֗י   רֹ֚אשׁ [הַשְּׁלֹושִׁים",
+      "kjvText": "had; Jashobeam, an Hachmonite, the chief",
+      "highlightedWord": "an Hachmonite,"
+    },
+    {
+      "reference": "1 Chronicles 27:32",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 32,
+      "hebrewText": "וִֽיחִיאֵ֥ל בֶּן־  חַכְמוֹנִ֖י   עִם־ בְּנֵ֥י",
+      "kjvText": "the son of Hachmoni [was] with the king's",
+      "highlightedWord": "of Hachmoni"
+    }
+  ]
+}

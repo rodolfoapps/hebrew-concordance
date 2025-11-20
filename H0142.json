@@ -1,0 +1,35 @@
+{
+  "number": "H0142",
+  "lemma": "אָדַר",
+  "translit": "adar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 15:6",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "יְמִֽינְךָ֣ יְהוָ֔ה  נֶאְדָּרִ֖י   בַּכֹּ֑חַ יְמִֽינְךָ֥",
+      "kjvText": "O LORD, is become glorious in power:",
+      "highlightedWord": "is become glorious"
+    },
+    {
+      "reference": "Exodus 15:11",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 11,
+      "hebrewText": "מִ֥י כָּמֹ֖כָה  נֶאְדָּ֣ר   בַּקֹּ֑דֶשׁ נוֹרָ֥א",
+      "kjvText": "among the gods? who [is] like thee, glorious in holiness,",
+      "highlightedWord": "who [is] like thee, glorious"
+    },
+    {
+      "reference": "Isaiah 42:21",
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 21,
+      "hebrewText": "יַגְדִּ֥יל תּוֹרָ֖ה  וְיַאְדִּֽיר׃",
+      "kjvText": "the law, and make [it] honourable.",
+      "highlightedWord": "and make [it] honourable."
+    }
+  ]
+}

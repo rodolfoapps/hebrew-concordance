@@ -1,0 +1,26 @@
+{
+  "number": "H6024",
+  "lemma": "עֲנָב",
+  "translit": "Anab",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 11:21",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 21,
+      "hebrewText": "דְּבִ֣ר מִן־  עֲנָ֔ב   וּמִכֹּל֙ הַ֣ר",
+      "kjvText": "from Debir, from Anab, and from all the mountains",
+      "highlightedWord": "from Anab,"
+    },
+    {
+      "reference": "Joshua 15:50",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 50,
+      "hebrewText": "וַעֲנָ֥ב   וְאֶשְׁתְּמֹ֖ה וְעָנִֽים׃",
+      "kjvText": "And Anab, and Eshtemoh, and Anim,",
+      "highlightedWord": "And Anab,"
+    }
+  ]
+}

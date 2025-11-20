@@ -1,0 +1,26 @@
+{
+  "number": "H0618",
+  "lemma": "אָסָם",
+  "translit": "asam",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 28:8",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 8,
+      "hebrewText": "אֶת־ הַבְּרָכָ֔ה  בַּאֲסָמֶ֕יךָ   וּבְכֹ֖ל מִשְׁלַ֣ח",
+      "kjvText": "the blessing upon thee in thy storehouses, and in all that thou settest",
+      "highlightedWord": "upon thee in thy storehouses,"
+    },
+    {
+      "reference": "Proverbs 3:10",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "וְיִמָּלְא֣וּ  אֲסָמֶ֣יךָ   שָׂבָ֑ע וְ֝תִיר֗וֹשׁ",
+      "kjvText": "So shall thy barns be filled",
+      "highlightedWord": "So shall thy barns"
+    }
+  ]
+}

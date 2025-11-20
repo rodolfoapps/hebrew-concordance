@@ -1,0 +1,26 @@
+{
+  "number": "H1771",
+  "lemma": "דַּיָּגִים",
+  "translit": "davvag or diyyag",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 19:8",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 8,
+      "hebrewText": "וְאָנוּ֙  הַדַּיָּגִ֔ים   וְאָ֣בְל֔וּ כָּל־",
+      "kjvText": "The fishers also shall mourn,",
+      "highlightedWord": "The fishers"
+    },
+    {
+      "reference": "Jeremiah 16:16",
+      "book": "Jeremiah",
+      "chapter": 16,
+      "verse": 16,
+      "hebrewText": "[לְדַוָּגִים כ]  (לְדַיָּגִ֥ים   ק) רַבִּ֛ים",
+      "kjvText": "for many fishers, saith",
+      "highlightedWord": "fishers,"
+    }
+  ]
+}

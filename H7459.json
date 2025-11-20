@@ -1,0 +1,35 @@
+{
+  "number": "H7459",
+  "lemma": "רְעָבוֹן",
+  "translit": "reabon",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 42:19",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 19,
+      "hebrewText": "הָבִ֔יאוּ שֶׁ֖בֶר  רַעֲב֥וֹן   בָּתֵּיכֶֽם׃",
+      "kjvText": "corn for the famine of your houses:",
+      "highlightedWord": "for the famine"
+    },
+    {
+      "reference": "Genesis 42:33",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 33,
+      "hebrewText": "אִתִּ֔י וְאֶת־  רַעֲב֥וֹן   בָּתֵּיכֶ֖ם קְח֥וּ",
+      "kjvText": "[here] with me, and take [food for] the famine of your households,",
+      "highlightedWord": "[food for] the famine"
+    },
+    {
+      "reference": "Psalm 37:19",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 19,
+      "hebrewText": "רָעָ֑ה וּבִימֵ֖י  רְעָב֣וֹן   יִשְׂבָּֽעוּ׃",
+      "kjvText": "and in the days of famine they shall be satisfied.",
+      "highlightedWord": "of famine"
+    }
+  ]
+}

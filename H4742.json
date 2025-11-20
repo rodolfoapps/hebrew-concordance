@@ -1,0 +1,26 @@
+{
+  "number": "H4742",
+  "lemma": "מְקֻצְעֹת",
+  "translit": "mequtsah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 26:23",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 23,
+      "hebrewText": "קְרָשִׁים֙ תַּעֲשֶׂ֔ה  לִמְקֻצְעֹ֖ת   הַמִּשְׁכָּ֑ן בַּיַּרְכָתָֽיִם׃",
+      "kjvText": "shalt thou make for the corners of the tabernacle",
+      "highlightedWord": "for the corners"
+    },
+    {
+      "reference": "Exodus 36:28",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 28,
+      "hebrewText": "קְרָשִׁים֙ עָשָׂ֔ה  לִמְקֻצְעֹ֖ת   הַמִּשְׁכָּ֑ן בַּיַּרְכָתָֽיִם׃",
+      "kjvText": "made he for the corners of the tabernacle",
+      "highlightedWord": "he for the corners"
+    }
+  ]
+}

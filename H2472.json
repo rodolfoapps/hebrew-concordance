@@ -1,0 +1,584 @@
+{
+  "number": "H2472",
+  "lemma": "חֲלוֹם",
+  "translit": "chalom",
+  "totalOccurrences": 64,
+  "occurrences": [
+    {
+      "reference": "Genesis 20:3",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 3,
+      "hebrewText": "אֶל־ אֲבִימֶ֖לֶךְ  בַּחֲל֣וֹם   הַלָּ֑יְלָה וַיֹּ֣אמֶר",
+      "kjvText": "to Abimelech in a dream by night,",
+      "highlightedWord": "in a dream"
+    },
+    {
+      "reference": "Genesis 20:6",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 6,
+      "hebrewText": "אֵלָ֨יו הָֽאֱלֹהִ֜ים  בַּחֲלֹ֗ם   גַּ֣ם אָנֹכִ֤י",
+      "kjvText": "said unto him in a dream, Yea,",
+      "highlightedWord": "unto him in a dream,"
+    },
+    {
+      "reference": "Genesis 31:10",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 10,
+      "hebrewText": "עֵינַ֛י וָאֵ֖רֶא  בַּחֲל֑וֹם   וְהִנֵּ֤ה הָֽעַתֻּדִים֙",
+      "kjvText": "and saw in a dream, and, behold, the rams",
+      "highlightedWord": "in a dream,"
+    },
+    {
+      "reference": "Genesis 31:11",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 11,
+      "hebrewText": "מַלְאַ֧ךְ הָאֱלֹהִ֛ים  בַּחֲל֖וֹם   יַֽעֲקֹ֑ב וָאֹמַ֖ר",
+      "kjvText": "spake unto me in a dream, [saying], Jacob:",
+      "highlightedWord": "unto me in a dream,"
+    },
+    {
+      "reference": "Genesis 31:24",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 24,
+      "hebrewText": "לָבָ֥ן הָאֲרַמִּ֖י  בַּחֲלֹ֣ם   הַלָּ֑יְלָה וַיֹּ֣אמֶר",
+      "kjvText": "the Syrian in a dream by night,",
+      "highlightedWord": "in a dream"
+    },
+    {
+      "reference": "Genesis 37:5",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 5,
+      "hebrewText": "וַיַּחֲלֹ֤ם יוֹסֵף֙  חֲל֔וֹם   וַיַּגֵּ֖ד לְאֶחָ֑יו",
+      "kjvText": "dreamed a dream, and he told",
+      "highlightedWord": "a dream,"
+    },
+    {
+      "reference": "Genesis 37:8",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 8,
+      "hebrewText": "אֹת֔וֹ עַל־  חֲלֹמֹתָ֖יו   וְעַל־ דְּבָרָֽיו׃",
+      "kjvText": "him yet the more for his dreams, and for his words.",
+      "highlightedWord": "for his dreams,"
+    },
+    {
+      "reference": "Genesis 37:9",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 9,
+      "hebrewText": "וַיַּחֲלֹ֥ם עוֹד֙  חֲל֣וֹם   אַחֵ֔ר וַיְסַפֵּ֥ר",
+      "kjvText": "yet another dream, and told",
+      "highlightedWord": "dream,"
+    },
+    {
+      "reference": "Genesis 37:9",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 9,
+      "hebrewText": "הִנֵּ֨ה חָלַ֤מְתִּֽי  חֲלוֹם֙   ע֔וֹד וְהִנֵּ֧ה",
+      "kjvText": "Behold, I have dreamed a dream more; and, behold, the sun",
+      "highlightedWord": "a dream"
+    },
+    {
+      "reference": "Genesis 37:10",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 10,
+      "hebrewText": "ל֔וֹ מָ֛ה  הַחֲל֥וֹם   הַזֶּ֖ה אֲשֶׁ֣ר",
+      "kjvText": "him, and said unto him, What [is] this dream that thou hast dreamed?",
+      "highlightedWord": "unto him, What [is] this dream"
+    },
+    {
+      "reference": "Genesis 37:19",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 19,
+      "hebrewText": "הִנֵּ֗ה בַּ֛עַל  הַחֲלֹמ֥וֹת   הַלָּזֶ֖ה בָּֽא׃",
+      "kjvText": "him: and we shall see what will become of his dreams.",
+      "highlightedWord": "what will become of his dreams."
+    },
+    {
+      "reference": "Genesis 37:20",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 20,
+      "hebrewText": "מַה־ יִּהְי֖וּ  חֲלֹמֹתָֽיו׃",
+      "kjvText": "him: and we shall see what will become of his dreams.",
+      "highlightedWord": "what will become of his dreams."
+    },
+    {
+      "reference": "Genesis 40:5",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 5,
+      "hebrewText": "וַיַּֽחַלְמוּ֩  חֲל֨וֹם   שְׁנֵיהֶ֜ם אִ֤ישׁ",
+      "kjvText": "And they dreamed a dream both of them,",
+      "highlightedWord": "a dream"
+    },
+    {
+      "reference": "Genesis 40:5",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 5,
+      "hebrewText": "שְׁנֵיהֶ֜ם אִ֤ישׁ  חֲלֹמוֹ֙   בְּלַ֣יְלָה אֶחָ֔ד",
+      "kjvText": "each man his dream in one",
+      "highlightedWord": "his dream"
+    },
+    {
+      "reference": "Genesis 40:5",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 5,
+      "hebrewText": "אִ֖ישׁ כְּפִתְר֣וֹן  חֲלֹמ֑וֹ   הַמַּשְׁקֶ֣ה וְהָאֹפֶ֗ה",
+      "kjvText": "according to the interpretation of his dream, the butler",
+      "highlightedWord": "of his dream,"
+    },
+    {
+      "reference": "Genesis 40:8",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 8,
+      "hebrewText": "וַיֹּאמְר֣וּ אֵלָ֔יו  חֲל֣וֹם   חָלַ֔מְנוּ וּפֹתֵ֖ר",
+      "kjvText": "unto him, We have dreamed a dream, and [there is] no interpreter",
+      "highlightedWord": "a dream,"
+    },
+    {
+      "reference": "Genesis 40:9",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 9,
+      "hebrewText": "הַמַּשְׁקִ֛ים אֶת־  חֲלֹמ֖וֹ   לְיוֹסֵ֑ף וַיֹּ֣אמֶר",
+      "kjvText": "told his dream to Joseph,",
+      "highlightedWord": "his dream"
+    },
+    {
+      "reference": "Genesis 40:9",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 9,
+      "hebrewText": "וַיֹּ֣אמֶר ל֔וֹ  בַּחֲלוֹמִ֕י   וְהִנֵּה־ גֶ֖פֶן",
+      "kjvText": "and said to him, In my dream, behold, a vine",
+      "highlightedWord": "to him, In my dream,"
+    },
+    {
+      "reference": "Genesis 40:16",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 16,
+      "hebrewText": "אַף־ אֲנִי֙  בַּחֲלוֹמִ֔י   וְהִנֵּ֗ה שְׁלֹשָׁ֛ה",
+      "kjvText": "I also [was] in my dream, and, behold, [I had] three",
+      "highlightedWord": "[was] in my dream,"
+    },
+    {
+      "reference": "Genesis 41:7",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 7,
+      "hebrewText": "פַּרְעֹ֖ה וְהִנֵּ֥ה  חֲלֽוֹם׃",
+      "kjvText": "awoke, and, behold, [it was] a dream.",
+      "highlightedWord": "and, behold, [it was] a dream."
+    },
+    {
+      "reference": "Genesis 41:8",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 8,
+      "hebrewText": "לָהֶם֙ אֶת־  חֲלֹמ֔וֹ   וְאֵין־ פּוֹתֵ֥ר",
+      "kjvText": "told them his dream; but [there was] none that could interpret",
+      "highlightedWord": "them his dream;"
+    },
+    {
+      "reference": "Genesis 41:11",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 11,
+      "hebrewText": "וַנַּֽחַלְמָ֥ה  חֲל֛וֹם   בְּלַ֥יְלָה אֶחָ֖ד",
+      "kjvText": "And we dreamed a dream in one night,",
+      "highlightedWord": "a dream"
+    },
+    {
+      "reference": "Genesis 41:11",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 11,
+      "hebrewText": "אִ֛ישׁ כְּפִתְר֥וֹן  חֲלֹמ֖וֹ   חָלָֽמְנוּ׃",
+      "kjvText": "according to the interpretation of his dream.",
+      "highlightedWord": "of his dream."
+    },
+    {
+      "reference": "Genesis 41:12",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 12,
+      "hebrewText": "לָ֖נוּ אֶת־  חֲלֹמֹתֵ֑ינוּ   אִ֥ישׁ כַּחֲלֹמ֖וֹ",
+      "kjvText": "him, and he interpreted to us our dreams; to each man",
+      "highlightedWord": "to us our dreams;"
+    },
+    {
+      "reference": "Genesis 41:12",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 12,
+      "hebrewText": "חֲלֹמֹתֵ֑ינוּ אִ֥ישׁ  כַּחֲלֹמ֖וֹ   פָּתָֽר׃",
+      "kjvText": "to each man according to his dream he did interpret.",
+      "highlightedWord": "according to his dream"
+    },
+    {
+      "reference": "Genesis 41:15",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 15,
+      "hebrewText": "אֶל־ יוֹסֵ֔ף  חֲל֣וֹם   חָלַ֔מְתִּי וּפֹתֵ֖ר",
+      "kjvText": "I have dreamed a dream, and [there is] none that can interpret",
+      "highlightedWord": "a dream,"
+    },
+    {
+      "reference": "Genesis 41:15",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 15,
+      "hebrewText": "לֵאמֹ֔ר תִּשְׁמַ֥ע  חֲל֖וֹם   לִפְתֹּ֥ר אֹתֽוֹ׃",
+      "kjvText": "of thee, [that] thou canst understand a dream to interpret",
+      "highlightedWord": "a dream"
+    },
+    {
+      "reference": "Genesis 41:17",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 17,
+      "hebrewText": "אֶל־ יוֹסֵ֑ף  בַּחֲלֹמִ֕י   הִנְנִ֥י עֹמֵ֖ד",
+      "kjvText": "unto Joseph, In my dream, behold, I stood",
+      "highlightedWord": "In my dream,"
+    },
+    {
+      "reference": "Genesis 41:22",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 22,
+      "hebrewText": "וָאֵ֖רֶא  בַּחֲלֹמִ֑י   וְהִנֵּ֣ה ׀ שֶׁ֣בַע",
+      "kjvText": "And I saw in my dream, and, behold, seven",
+      "highlightedWord": "in my dream,"
+    },
+    {
+      "reference": "Genesis 41:25",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 25,
+      "hebrewText": "אֶל־ פַּרְעֹ֔ה  חֲל֥וֹם   פַּרְעֹ֖ה אֶחָ֣ד",
+      "kjvText": "unto Pharaoh, The dream of Pharaoh",
+      "highlightedWord": "The dream"
+    },
+    {
+      "reference": "Genesis 41:26",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 26,
+      "hebrewText": "שָׁנִ֖ים הֵ֑נָּה  חֲל֖וֹם   אֶחָ֥ד הֽוּא׃",
+      "kjvText": "[are] seven years: the dream [is] one.",
+      "highlightedWord": "the dream"
+    },
+    {
+      "reference": "Genesis 41:32",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 32,
+      "hebrewText": "וְעַ֨ל הִשָּׁנ֧וֹת  הַחֲל֛וֹם   אֶל־ פַּרְעֹ֖ה",
+      "kjvText": "And for that the dream was doubled",
+      "highlightedWord": "And for that the dream"
+    },
+    {
+      "reference": "Genesis 42:9",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 9,
+      "hebrewText": "יוֹסֵ֔ף אֵ֚ת  הַחֲלֹמ֔וֹת   אֲשֶׁ֥ר חָלַ֖ם",
+      "kjvText": "remembered the dreams which he dreamed",
+      "highlightedWord": "the dreams"
+    },
+    {
+      "reference": "Numbers 12:6",
+      "book": "Numbers",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "אֵלָ֣יו אֶתְוַדָּ֔ע  בַּחֲל֖וֹם   אֲדַבֶּר־ בּֽוֹ׃",
+      "kjvText": "[and] will speak unto him in a dream.",
+      "highlightedWord": "unto him in a dream."
+    },
+    {
+      "reference": "Deuteronomy 13:1",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 1,
+      "hebrewText": "א֖וֹ חֹלֵ֣ם  חֲל֑וֹם   וְנָתַ֥ן אֵלֶ֛יךָ",
+      "kjvText": "or a dreamer of dreams, and giveth",
+      "highlightedWord": "of dreams,"
+    },
+    {
+      "reference": "Deuteronomy 13:3",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "אֶל־ חוֹלֵ֥ם  הַחֲל֖וֹם   הַה֑וּא כִּ֣י",
+      "kjvText": "or that dreamer of dreams: for the LORD",
+      "highlightedWord": "of dreams:"
+    },
+    {
+      "reference": "Deuteronomy 13:5",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "א֣וֹ חֹלֵם֩  הַחֲל֨וֹם   הַה֜וּא יוּמָ֗ת",
+      "kjvText": "or that dreamer of dreams, shall be put to death;",
+      "highlightedWord": "of dreams,"
+    },
+    {
+      "reference": "Judges 7:13",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "מְסַפֵּ֥ר לְרֵעֵ֖הוּ  חֲל֑וֹם   וַיֹּ֜אמֶר הִנֵּ֧ה",
+      "kjvText": "that told a dream unto his fellow,",
+      "highlightedWord": "a dream"
+    },
+    {
+      "reference": "Judges 7:13",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "וַיֹּ֜אמֶר הִנֵּ֧ה  חֲל֣וֹם   חָלַ֗מְתִּי וְהִנֵּ֨ה",
+      "kjvText": "Behold, I dreamed a dream, and, lo, a cake",
+      "highlightedWord": "a dream,"
+    },
+    {
+      "reference": "Judges 7:15",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "אֶת־ מִסְפַּ֧ר  הַחֲל֛וֹם   וְאֶת־ שִׁבְר֖וֹ",
+      "kjvText": "the telling of the dream, and the interpretation",
+      "highlightedWord": "of the dream,"
+    },
+    {
+      "reference": "1 Samuel 28:6",
+      "book": "1 Samuel",
+      "chapter": 28,
+      "verse": 6,
+      "hebrewText": "יְהוָ֑ה גַּ֧ם  בַּחֲלֹמ֛וֹת   גַּ֥ם בָּאוּרִ֖ים",
+      "kjvText": "answered him not, neither by dreams, nor by Urim,",
+      "highlightedWord": "him not, neither by dreams,"
+    },
+    {
+      "reference": "1 Samuel 28:15",
+      "book": "1 Samuel",
+      "chapter": 28,
+      "verse": 15,
+      "hebrewText": "הַנְּבִיאִם֙ גַּם־  בַּ֣חֲלֹמ֔וֹת   וָאֶקְרָאֶ֣ה לְךָ֔",
+      "kjvText": "prophets, nor by dreams: therefore I have called",
+      "highlightedWord": "nor by dreams:"
+    },
+    {
+      "reference": "1 Kings 3:5",
+      "book": "1 Kings",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "אֶל־ שְׁלֹמֹ֖ה  בַּחֲל֣וֹם   הַלָּ֑יְלָה וַיֹּ֣אמֶר",
+      "kjvText": "to Solomon in a dream by night:",
+      "highlightedWord": "in a dream"
+    },
+    {
+      "reference": "1 Kings 3:15",
+      "book": "1 Kings",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "שְׁלֹמֹ֖ה וְהִנֵּ֣ה  חֲל֑וֹם   וַיָּב֨וֹא יְרוּשָׁלִַ֜ם",
+      "kjvText": "awoke; and, behold, [it was] a dream. And he came",
+      "highlightedWord": "and, behold, [it was] a dream."
+    },
+    {
+      "reference": "Job 7:14",
+      "book": "Job",
+      "chapter": 7,
+      "verse": 14,
+      "hebrewText": "וְחִתַּתַּ֥נִי  בַחֲלֹמ֑וֹת   וּֽמֵחֶזְיֹנ֥וֹת תְּבַעֲתַֽנִּי׃",
+      "kjvText": "Then thou scarest me with dreams, and terrifiest",
+      "highlightedWord": "me with dreams,"
+    },
+    {
+      "reference": "Job 20:8",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 8,
+      "hebrewText": "כַּחֲל֣וֹם   יָ֭עוּף וְלֹ֣א",
+      "kjvText": "He shall fly away as a dream, and shall not be found:",
+      "highlightedWord": "as a dream,"
+    },
+    {
+      "reference": "Job 33:15",
+      "book": "Job",
+      "chapter": 33,
+      "verse": 15,
+      "hebrewText": "בַּחֲל֤וֹם ׀   חֶזְי֬וֹן לַ֗יְלָה",
+      "kjvText": "In a dream, in a vision of the night,",
+      "highlightedWord": "In a dream,"
+    },
+    {
+      "reference": "Psalm 73:20",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 20,
+      "hebrewText": "כַּחֲל֥וֹם   מֵהָקִ֑יץ אֲ֝דֹנָי",
+      "kjvText": "As a dream when [one] awaketh;",
+      "highlightedWord": "As a dream"
+    },
+    {
+      "reference": "Ecclesiastes 5:3",
+      "book": "Ecclesiastes",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "כִּ֛י בָּ֥א  הַחֲל֖וֹם   בְּרֹ֣ב עִנְיָ֑ן",
+      "kjvText": "For a dream cometh",
+      "highlightedWord": "For a dream"
+    },
+    {
+      "reference": "Ecclesiastes 5:7",
+      "book": "Ecclesiastes",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "כִּ֣י בְרֹ֤ב  חֲלֹמוֹת֙   וַהֲבָלִ֔ים וּדְבָרִ֖ים",
+      "kjvText": "For in the multitude of dreams and many",
+      "highlightedWord": "of dreams"
+    },
+    {
+      "reference": "Isaiah 29:7",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 7,
+      "hebrewText": "וְהָיָ֗ה  כַּֽחֲלוֹם֙   חֲז֣וֹן לַ֔יְלָה",
+      "kjvText": "and that distress her, shall be as a dream of a night",
+      "highlightedWord": "her, shall be as a dream"
+    },
+    {
+      "reference": "Jeremiah 23:27",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 27,
+      "hebrewText": "עַמִּי֙ שְׁמִ֔י  בַּחֲל֣וֹמֹתָ֔ם   אֲשֶׁ֥ר יְסַפְּר֖וּ",
+      "kjvText": "my name by their dreams which they tell",
+      "highlightedWord": "by their dreams"
+    },
+    {
+      "reference": "Jeremiah 23:28",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 28,
+      "hebrewText": "אֲשֶׁר־ אִתּ֤וֹ  חֲלוֹם֙   יְסַפֵּ֣ר חֲל֔וֹם",
+      "kjvText": "The prophet that hath a dream, let him tell",
+      "highlightedWord": "that hath a dream,"
+    },
+    {
+      "reference": "Jeremiah 23:28",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 28,
+      "hebrewText": "חֲלוֹם֙ יְסַפֵּ֣ר  חֲל֔וֹם   וַאֲשֶׁ֤ר דְּבָרִי֙",
+      "kjvText": "let him tell a dream; and he that hath my word,",
+      "highlightedWord": "a dream;"
+    },
+    {
+      "reference": "Jeremiah 23:32",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 32,
+      "hebrewText": "עַֽל־ נִבְּאֵ֞י  חֲלֹמ֥וֹת   שֶׁ֙קֶר֙ נְאֻם־",
+      "kjvText": "false dreams, saith",
+      "highlightedWord": "dreams,"
+    },
+    {
+      "reference": "Jeremiah 27:9",
+      "book": "Jeremiah",
+      "chapter": 27,
+      "verse": 9,
+      "hebrewText": "קֹֽסְמֵיכֶ֗ם וְאֶל֙  חֲלֹמֹ֣תֵיכֶ֔ם   וְאֶל־ עֹֽנְנֵיכֶ֖ם",
+      "kjvText": "nor to your diviners, nor to your dreamers, nor to your enchanters,",
+      "highlightedWord": "nor to your dreamers,"
+    },
+    {
+      "reference": "Jeremiah 29:8",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 8,
+      "hebrewText": "תִּשְׁמְעוּ֙ אֶל־  חֲלֹמֹ֣תֵיכֶ֔ם   אֲשֶׁ֥ר אַתֶּ֖ם",
+      "kjvText": "you, neither hearken to your dreams which ye cause to be dreamed.",
+      "highlightedWord": "to your dreams"
+    },
+    {
+      "reference": "Daniel 1:17",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "בְּכָל־ חָז֖וֹן  וַחֲלֹמֽוֹת׃",
+      "kjvText": "in all visions and dreams.",
+      "highlightedWord": "and dreams."
+    },
+    {
+      "reference": "Daniel 2:1",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "חָלַ֥ם נְבֻֽכַדְנֶצַּ֖ר  חֲלֹמ֑וֹת   וַתִּתְפָּ֣עֶם רוּח֔וֹ",
+      "kjvText": "dreamed dreams, wherewith his spirit",
+      "highlightedWord": "dreams,"
+    },
+    {
+      "reference": "Daniel 2:2",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "לְהַגִּ֥יד לַמֶּ֖לֶךְ  חֲלֹמֹתָ֑יו   וַיָּבֹ֕אוּ וַיַּֽעַמְד֖וּ",
+      "kjvText": "the king his dreams. So they came",
+      "highlightedWord": "his dreams."
+    },
+    {
+      "reference": "Daniel 2:3",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "לָהֶ֛ם הַמֶּ֖לֶךְ  חֲל֣וֹם   חָלָ֑מְתִּי וַתִּפָּ֣עֶם",
+      "kjvText": "unto them, I have dreamed a dream, and my spirit",
+      "highlightedWord": "a dream,"
+    },
+    {
+      "reference": "Daniel 2:3",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "לָדַ֖עַת אֶֽת־  הַחֲלֽוֹם׃",
+      "kjvText": "was troubled to know the dream.",
+      "highlightedWord": "the dream."
+    },
+    {
+      "reference": "Joel 2:28",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 28,
+      "hebrewText": "זִקְנֵיכֶם֙ חֲלֹמ֣וֹת  יַחֲלֹמ֔וּן   בַּח֣וּרֵיכֶ֔ם חֶזְיֹנ֖וֹת",
+      "kjvText": "shall dream dreams, your young men",
+      "highlightedWord": "dreams,"
+    },
+    {
+      "reference": "Zechariah 10:2",
+      "book": "Zechariah",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "חָ֣זוּ שֶׁ֔קֶר  וַֽחֲלֹמוֹת֙   הַשָּׁ֣וא יְדַבֵּ֔רוּ",
+      "kjvText": "false dreams; they comfort",
+      "highlightedWord": "dreams;"
+    }
+  ]
+}

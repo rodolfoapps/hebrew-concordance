@@ -1,0 +1,35 @@
+{
+  "number": "H1304",
+  "lemma": "בָּרֶ֫קֶת",
+  "translit": "bareqeth",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 28:17",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 17,
+      "hebrewText": "אֹ֤דֶם פִּטְדָה֙  וּבָרֶ֔קֶת   הַטּ֖וּר הָאֶחָֽד׃",
+      "kjvText": "a topaz, and a carbuncle: [this shall be] the first",
+      "highlightedWord": "and a carbuncle:"
+    },
+    {
+      "reference": "Exodus 39:10",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 10,
+      "hebrewText": "אֹ֤דֶם פִּטְדָה֙  וּבָרֶ֔קֶת   הַטּ֖וּר הָאֶחָֽד׃",
+      "kjvText": "a topaz, and a carbuncle: this [was] the first",
+      "highlightedWord": "and a carbuncle:"
+    },
+    {
+      "reference": "Ezekiel 28:13",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 13,
+      "hebrewText": "סַפִּ֣יר נֹ֔פֶךְ  וּבָרְקַ֖ת   וְזָהָ֑ב מְלֶ֨אכֶת",
+      "kjvText": "the emerald, and the carbuncle, and gold:",
+      "highlightedWord": "and the carbuncle,"
+    }
+  ]
+}

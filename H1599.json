@@ -1,0 +1,35 @@
+{
+  "number": "H1599",
+  "lemma": "גִּנְּתוֹן",
+  "translit": "Ginnethon or Ginnethoy",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 10:6",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "דָּנִיֵּ֥אל  גִּנְּת֖וֹן   בָּרֽוּךְ׃",
+      "kjvText": "Daniel, Ginnethon, Baruch,",
+      "highlightedWord": "Ginnethon,"
+    },
+    {
+      "reference": "Nehemiah 12:4",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "עִדּ֥וֹא  גִנְּת֖וֹי   אֲבִיָּֽה׃",
+      "kjvText": "Iddo, Ginnetho, Abijah,",
+      "highlightedWord": "Ginnetho,"
+    },
+    {
+      "reference": "Nehemiah 12:16",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 16,
+      "hebrewText": "ק) זְכַרְיָ֖ה  לְגִנְּת֥וֹן   מְשֻׁלָּֽם׃",
+      "kjvText": "Zechariah; of Ginnethon, Meshullam;",
+      "highlightedWord": "of Ginnethon,"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H0603",
+  "lemma": "אֲנָקָה",
+  "translit": "anaqah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 12:5",
+      "book": "Psalm",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "מִשֹּׁ֥ד עֲנִיִּים֮  מֵאַנְקַ֪ת   אֶבְי֫וֹנִ֥ים עַתָּ֣ה",
+      "kjvText": "of the poor, for the sighing of the needy,",
+      "highlightedWord": "for the sighing"
+    },
+    {
+      "reference": "Psalm 79:11",
+      "book": "Psalm",
+      "chapter": 79,
+      "verse": 11,
+      "hebrewText": "תָּ֤ב֣וֹא לְפָנֶיךָ֮  אֶנְקַ֪ת   אָ֫סִ֥יר כְּגֹ֥דֶל",
+      "kjvText": "Let the sighing of the prisoner come",
+      "highlightedWord": "Let the sighing"
+    },
+    {
+      "reference": "Psalm 102:20",
+      "book": "Psalm",
+      "chapter": 102,
+      "verse": 20,
+      "hebrewText": "לִ֭שְׁמֹעַ  אֶנְקַ֣ת   אָסִ֑יר לְ֝פַתֵּ֗חַ",
+      "kjvText": "To hear the groaning of the prisoner;",
+      "highlightedWord": "the groaning"
+    },
+    {
+      "reference": "Malachi 2:13",
+      "book": "Malachi",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "יְהוָ֔ה בְּכִ֖י  וַֽאֲנָקָ֑ה   מֵאֵ֣ין ע֗וֹד",
+      "kjvText": "with weeping, and with crying out, insomuch that he regardeth",
+      "highlightedWord": "and with crying out,"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "H2418",
+  "lemma": "חֲיָא",
+  "translit": "chaya",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:4",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "מַלְכָּא֙ לְעָלְמִ֣ין  חֱיִ֔י   אֱמַ֥ר חֶלְמָ֛א",
+      "kjvText": "O king, live for ever:",
+      "highlightedWord": "live"
+    },
+    {
+      "reference": "Daniel 3:9",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "מַלְכָּ֖א לְעָלְמִ֥ין  חֱיִֽי׃",
+      "kjvText": "Nebuchadnezzar, O king, live for ever.",
+      "highlightedWord": "live"
+    },
+    {
+      "reference": "Daniel 5:10",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "מַלְכָּא֙ לְעָלְמִ֣ין  חֱיִ֔י   אַֽל־ יְבַהֲלוּךְ֙",
+      "kjvText": "O king, live for ever:",
+      "highlightedWord": "live"
+    },
+    {
+      "reference": "Daniel 5:19",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 19,
+      "hebrewText": "צָבֵא֙ הֲוָ֣ה  מַחֵ֔א   וְדִֽי־ הֲוָ֤ה",
+      "kjvText": "King Darius, live for ever.",
+      "highlightedWord": "live"
+    },
+    {
+      "reference": "Daniel 6:6",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "מַלְכָּ֖א לְעָלְמִ֥ין  חֱיִֽי׃",
+      "kjvText": "King Darius, live for ever.",
+      "highlightedWord": "live"
+    },
+    {
+      "reference": "Daniel 6:21",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 21,
+      "hebrewText": "מַלְכָּ֖א לְעָלְמִ֥ין  חֱיִֽי׃",
+      "kjvText": "the king, O king, live for ever.",
+      "highlightedWord": "live"
+    }
+  ]
+}

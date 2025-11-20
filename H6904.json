@@ -1,0 +1,26 @@
+{
+  "number": "H6904",
+  "lemma": "קֳבָלּוֹ",
+  "translit": "qebol",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Kings 15:10",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 10,
+      "hebrewText": "יָבֵ֔שׁ וַיַּכֵּ֥הוּ  קָֽבָלְ־   עָ֖ם וַיְמִיתֵ֑הוּ",
+      "kjvText": "engines of war against thy walls,",
+      "highlightedWord": "of war"
+    },
+    {
+      "reference": "Ezekiel 26:9",
+      "book": "Ezekiel",
+      "chapter": 26,
+      "verse": 9,
+      "hebrewText": "וּמְחִ֣י  קָֽבָלּ֔וֹ   יִתֵּ֖ן בְּחֹֽמוֹתָ֑יִךְ",
+      "kjvText": "engines of war against thy walls,",
+      "highlightedWord": "of war"
+    }
+  ]
+}

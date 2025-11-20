@@ -1,0 +1,53 @@
+{
+  "number": "H7135",
+  "lemma": "קָרָה",
+  "translit": "qarah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Job 24:7",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 7,
+      "hebrewText": "וְאֵ֥ין כְּ֝ס֗וּת  בַּקָּרָֽה׃",
+      "kjvText": "that [they have] no covering in the cold.",
+      "highlightedWord": "in the cold."
+    },
+    {
+      "reference": "Job 37:9",
+      "book": "Job",
+      "chapter": 37,
+      "verse": 9,
+      "hebrewText": "סוּפָ֑ה וּֽמִמְּזָרִ֥ים  קָרָֽה׃",
+      "kjvText": "the whirlwind: and cold out of the north.",
+      "highlightedWord": "and cold"
+    },
+    {
+      "reference": "Psalm 147:17",
+      "book": "Psalm",
+      "chapter": 147,
+      "verse": 17,
+      "hebrewText": "כְפִתִּ֑ים לִפְנֵ֥י  קָ֝רָת֗וֹ   מִ֣י יַעֲמֹֽד׃",
+      "kjvText": "who can stand before his cold?",
+      "highlightedWord": "his cold?"
+    },
+    {
+      "reference": "Proverbs 25:20",
+      "book": "Proverbs",
+      "chapter": 25,
+      "verse": 20,
+      "hebrewText": "בֶּ֨גֶד ׀ בְּי֣וֹם  קָ֭רָה   חֹ֣מֶץ עַל־",
+      "kjvText": "a garment in cold weather,",
+      "highlightedWord": "in cold"
+    },
+    {
+      "reference": "Nahum 3:17",
+      "book": "Nahum",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "בַּגְּדֵרוֹת֙ בְּי֣וֹם  קָרָ֔ה   שֶׁ֤מֶשׁ זָֽרְחָה֙",
+      "kjvText": "in the hedges in the cold day,",
+      "highlightedWord": "in the cold"
+    }
+  ]
+}

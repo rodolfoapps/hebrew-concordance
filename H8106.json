@@ -1,0 +1,53 @@
+{
+  "number": "H8106",
+  "lemma": "שָׁ֫מֶר",
+  "translit": "Shemer",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "1 Kings 16:24",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 24,
+      "hebrewText": "שֹׁמְר֛וֹן מֵ֥אֶת  שֶׁ֖מֶר   בְּכִכְּרַ֣יִם כָּ֑סֶף",
+      "kjvText": "Samaria of Shemer for two talents",
+      "highlightedWord": "of Shemer"
+    },
+    {
+      "reference": "1 Kings 16:24",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 24,
+      "hebrewText": "עַ֣ל שֶׁם־  שֶׁ֔מֶר   אֲדֹנֵ֖י הָהָ֥ר",
+      "kjvText": "after the name of Shemer, owner",
+      "highlightedWord": "of Shemer,"
+    },
+    {
+      "reference": "1 Chronicles 6:46",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 46,
+      "hebrewText": "בָּנִ֖י בֶּן־  שָֽׁמֶר׃",
+      "kjvText": "of Bani, the son of Shamer,",
+      "highlightedWord": "of Shamer,"
+    },
+    {
+      "reference": "1 Chronicles 7:34",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 34,
+      "hebrewText": "וּבְנֵ֖י  שָׁ֑מֶר   אֲחִ֥י [וְרֹוהֲגָה",
+      "kjvText": "And the sons of Shamer; Ahi,",
+      "highlightedWord": "of Shamer;"
+    },
+    {
+      "reference": "1 Chronicles 8:12",
+      "book": "1 Chronicles",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "עֵ֥בֶר וּמִשְׁעָ֖ם  וָשָׁ֑מֶד   ה֚וּא בָּנָ֣ה",
+      "kjvText": "and Misham, and Shamed, who built",
+      "highlightedWord": "and Shamed,"
+    }
+  ]
+}

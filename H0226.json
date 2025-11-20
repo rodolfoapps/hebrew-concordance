@@ -1,0 +1,719 @@
+{
+  "number": "H0226",
+  "lemma": "אוֹת",
+  "translit": "oth",
+  "totalOccurrences": 79,
+  "occurrences": [
+    {
+      "reference": "Genesis 1:14",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "הַלָּ֑יְלָה וְהָי֤וּ  לְאֹתֹת֙   וּלְמ֣וֹעֲדִ֔ים וּלְיָמִ֖ים",
+      "kjvText": "from the night; and let them be for signs, and for seasons,",
+      "highlightedWord": "and let them be for signs,"
+    },
+    {
+      "reference": "Genesis 4:15",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "יְהוָ֤ה לְקַ֙יִן֙  א֔וֹת   לְבִלְתִּ֥י הַכּוֹת־",
+      "kjvText": "set a mark upon Cain,",
+      "highlightedWord": "a mark"
+    },
+    {
+      "reference": "Genesis 9:12",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 12,
+      "hebrewText": "אֱלֹהִ֗ים זֹ֤את  אֽוֹת־   הַבְּרִית֙ אֲשֶׁר־",
+      "kjvText": "said, This [is] the token of the covenant",
+      "highlightedWord": "This [is] the token"
+    },
+    {
+      "reference": "Genesis 9:13",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 13,
+      "hebrewText": "בֶּֽעָנָ֑ן וְהָֽיְתָה֙  לְא֣וֹת   בְּרִ֔ית בֵּינִ֖י",
+      "kjvText": "in the cloud, and it shall be for a token of a covenant",
+      "highlightedWord": "and it shall be for a token"
+    },
+    {
+      "reference": "Genesis 9:17",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "נֹ֑חַ זֹ֤את  אֽוֹת־   הַבְּרִית֙ אֲשֶׁ֣ר",
+      "kjvText": "unto Noah, This [is] the token of the covenant,",
+      "highlightedWord": "This [is] the token"
+    },
+    {
+      "reference": "Genesis 17:11",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 11,
+      "hebrewText": "עָרְלַתְכֶ֑ם וְהָיָה֙  לְא֣וֹת   בְּרִ֔ית בֵּינִ֖י",
+      "kjvText": "of your foreskin; and it shall be a token of the covenant",
+      "highlightedWord": "and it shall be a token"
+    },
+    {
+      "reference": "Exodus 3:12",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "וְזֶה־ לְּךָ֣  הָא֔וֹת   כִּ֥י אָנֹכִ֖י",
+      "kjvText": "And he said, Certainly I will be with thee; and this [shall be] a token unto thee, that",
+      "highlightedWord": "Certainly I will be with thee; and this [shall be] a token"
+    },
+    {
+      "reference": "Exodus 4:8",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "יִשְׁמְע֔וּ לְקֹ֖ל  הָאֹ֣ת   הָרִאשׁ֑וֹן וְהֶֽאֱמִ֔ינוּ",
+      "kjvText": "of the first sign, that they will believe",
+      "highlightedWord": "sign,"
+    },
+    {
+      "reference": "Exodus 4:8",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "וְהֶֽאֱמִ֔ינוּ לְקֹ֖ל  הָאֹ֥ת   הָאַחֲרֽוֹן׃",
+      "kjvText": "the voice of the latter sign.",
+      "highlightedWord": "sign."
+    },
+    {
+      "reference": "Exodus 4:9",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "גַּם֩ לִשְׁנֵ֨י  הָאֹת֜וֹת   הָאֵ֗לֶּה וְלֹ֤א",
+      "kjvText": "also these two signs, neither hearken",
+      "highlightedWord": "signs,"
+    },
+    {
+      "reference": "Exodus 4:17",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "בּ֖וֹ אֶת־  הָאֹתֹֽת׃   פ",
+      "kjvText": "wherewith thou shalt do signs.",
+      "highlightedWord": "signs."
+    },
+    {
+      "reference": "Exodus 4:28",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 28,
+      "hebrewText": "וְאֵ֥ת כָּל־  הָאֹתֹ֖ת   אֲשֶׁ֥ר צִוָּֽהוּ׃",
+      "kjvText": "who had sent him, and all the signs which he had commanded",
+      "highlightedWord": "him, and all the signs"
+    },
+    {
+      "reference": "Exodus 4:30",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 30,
+      "hebrewText": "מֹשֶׁ֑ה וַיַּ֥עַשׂ  הָאֹתֹ֖ת   לְעֵינֵ֥י הָעָֽם׃",
+      "kjvText": "and did the signs in the sight",
+      "highlightedWord": "the signs"
+    },
+    {
+      "reference": "Exodus 7:3",
+      "book": "Exodus",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "וְהִרְבֵּיתִ֧י אֶת־  אֹתֹתַ֛י   וְאֶת־ מוֹפְתַ֖י",
+      "kjvText": "and multiply my signs and my wonders",
+      "highlightedWord": "my signs"
+    },
+    {
+      "reference": "Exodus 8:23",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 23,
+      "hebrewText": "לְמָחָ֥ר יִהְיֶ֖ה  הָאֹ֥ת   הַזֶּֽה׃",
+      "kjvText": "to morrow shall this sign be.",
+      "highlightedWord": "shall this sign"
+    },
+    {
+      "reference": "Exodus 10:1",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "לְמַ֗עַן שִׁתִ֛י  אֹתֹתַ֥י   אֵ֖לֶּה בְּקִרְבּֽוֹ׃",
+      "kjvText": "that I might shew these my signs before",
+      "highlightedWord": "these my signs"
+    },
+    {
+      "reference": "Exodus 10:2",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "בְּמִצְרַ֔יִם וְאֶת־  אֹתֹתַ֖י   אֲשֶׁר־ שַׂ֣מְתִּי",
+      "kjvText": "in Egypt, and my signs which I have done",
+      "highlightedWord": "and my signs"
+    },
+    {
+      "reference": "Exodus 12:13",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 13,
+      "hebrewText": "הַדָּ֨ם לָכֶ֜ם  לְאֹ֗ת   עַ֤ל הַבָּתִּים֙",
+      "kjvText": "And the blood shall be to you for a token upon the houses",
+      "highlightedWord": "shall be to you for a token"
+    },
+    {
+      "reference": "Exodus 13:9",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 9,
+      "hebrewText": "וְהָיָה֩ לְךָ֨  לְא֜וֹת   עַל־ יָדְךָ֗",
+      "kjvText": "And it shall be for a sign unto thee upon thine hand,",
+      "highlightedWord": "And it shall be for a sign"
+    },
+    {
+      "reference": "Exodus 13:16",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "וְהָיָ֤ה  לְאוֹת֙   עַל־ יָ֣דְכָ֔ה",
+      "kjvText": "And it shall be for a token upon thine hand,",
+      "highlightedWord": "And it shall be for a token"
+    },
+    {
+      "reference": "Exodus 31:13",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 13,
+      "hebrewText": "תִּשְׁמֹ֑רוּ כִּי֩  א֨וֹת   הִ֜וא בֵּינִ֤י",
+      "kjvText": "ye shall keep: for it [is] a sign between me and you throughout your generations;",
+      "highlightedWord": "for it [is] a sign"
+    },
+    {
+      "reference": "Exodus 31:17",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 17,
+      "hebrewText": "בְּנֵ֣י יִשְׂרָאֵ֔ל  א֥וֹת   הִ֖וא לְעֹלָ֑ם",
+      "kjvText": "It [is] a sign between me and the children",
+      "highlightedWord": "It [is] a sign"
+    },
+    {
+      "reference": "Numbers 2:2",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "עַל־ דִּגְל֤וֹ  בְאֹתֹת֙   לְבֵ֣ית אֲבֹתָ֔ם",
+      "kjvText": "by his own standard, with the ensign of their father's",
+      "highlightedWord": "with the ensign"
+    },
+    {
+      "reference": "Numbers 14:11",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "בִ֔י בְּכֹל֙  הָֽאֹת֔וֹת   אֲשֶׁ֥ר עָשִׂ֖יתִי",
+      "kjvText": "they believe me, for all the signs which I have shewed",
+      "highlightedWord": "me, for all the signs"
+    },
+    {
+      "reference": "Numbers 14:22",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 22,
+      "hebrewText": "כְּבֹדִי֙ וְאֶת־  אֹ֣תֹתַ֔י   אֲשֶׁר־ עָשִׂ֥יתִי",
+      "kjvText": "my glory, and my miracles, which I did",
+      "highlightedWord": "and my miracles,"
+    },
+    {
+      "reference": "Numbers 16:38",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 38,
+      "hebrewText": "וַיִּקְדָּ֑שׁוּ וְיִֽהְי֥וּ  לְא֖וֹת   לִבְנֵ֥י יִשְׂרָאֵֽל׃",
+      "kjvText": "therefore they are hallowed: and they shall be a sign unto the children",
+      "highlightedWord": "and they shall be a sign"
+    },
+    {
+      "reference": "Numbers 17:10",
+      "book": "Numbers",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "הָעֵד֔וּת לְמִשְׁמֶ֥רֶת  לְא֖וֹת   לִבְנֵי־ מֶ֑רִי",
+      "kjvText": "to be kept for a token against the rebels;",
+      "highlightedWord": "for a token"
+    },
+    {
+      "reference": "Deuteronomy 4:34",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 34,
+      "hebrewText": "גּוֹי֒ בְּמַסֹּת֩  בְּאֹתֹ֨ת   וּבְמוֹפְתִ֜ים וּבְמִלְחָמָ֗ה",
+      "kjvText": "by temptations, by signs, and by wonders,",
+      "highlightedWord": "by signs,"
+    },
+    {
+      "reference": "Deuteronomy 6:8",
+      "book": "Deuteronomy",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "וּקְשַׁרְתָּ֥ם  לְא֖וֹת   עַל־ יָדֶ֑ךָ",
+      "kjvText": "And thou shalt bind them for a sign upon thine hand,",
+      "highlightedWord": "them for a sign"
+    },
+    {
+      "reference": "Deuteronomy 6:22",
+      "book": "Deuteronomy",
+      "chapter": 6,
+      "verse": 22,
+      "hebrewText": "וַיִּתֵּ֣ן יְהוָ֡ה  אוֹתֹ֣ת   וּ֠מֹפְתִים גְּדֹלִ֨ים",
+      "kjvText": "shewed signs and wonders,",
+      "highlightedWord": "signs"
+    },
+    {
+      "reference": "Deuteronomy 7:19",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "רָא֣וּ עֵינֶ֗יךָ  וְהָאֹתֹ֤ת   וְהַמֹּֽפְתִים֙ וְהַיָּ֤ד",
+      "kjvText": "saw, and the signs, and the wonders,",
+      "highlightedWord": "and the signs,"
+    },
+    {
+      "reference": "Deuteronomy 11:3",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "וְאֶת־  אֹֽתֹתָיו֙   וְאֶֽת־ מַעֲשָׂ֔יו",
+      "kjvText": "And his miracles, and his acts,",
+      "highlightedWord": "And his miracles,"
+    },
+    {
+      "reference": "Deuteronomy 11:18",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 18,
+      "hebrewText": "וּקְשַׁרְתֶּ֨ם אֹתָ֤ם  לְאוֹת֙   עַל־ יֶדְכֶ֔ם",
+      "kjvText": "and bind them for a sign upon your hand,",
+      "highlightedWord": "them for a sign"
+    },
+    {
+      "reference": "Deuteronomy 13:1",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 1,
+      "hebrewText": "וְנָתַ֥ן אֵלֶ֛יךָ  א֖וֹת   א֥וֹ מוֹפֵֽת׃",
+      "kjvText": "and giveth thee a sign or a wonder,",
+      "highlightedWord": "thee a sign"
+    },
+    {
+      "reference": "Deuteronomy 13:2",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "וּבָ֤א  הָאוֹת֙   וְהַמּוֹפֵ֔ת אֲשֶׁר־",
+      "kjvText": "And the sign or the wonder",
+      "highlightedWord": "And the sign"
+    },
+    {
+      "reference": "Deuteronomy 26:8",
+      "book": "Deuteronomy",
+      "chapter": 26,
+      "verse": 8,
+      "hebrewText": "וּבְמֹרָ֖א גָּדֹ֑ל  וּבְאֹת֖וֹת   וּבְמֹפְתִֽים׃",
+      "kjvText": "terribleness, and with signs, and with wonders:",
+      "highlightedWord": "and with signs,"
+    },
+    {
+      "reference": "Deuteronomy 28:46",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 46,
+      "hebrewText": "וְהָי֣וּ בְךָ֔  לְא֖וֹת   וּלְמוֹפֵ֑ת וּֽבְזַרְעֲךָ֖",
+      "kjvText": "And they shall be upon thee for a sign and for a wonder,",
+      "highlightedWord": "And they shall be upon thee for a sign"
+    },
+    {
+      "reference": "Deuteronomy 29:3",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 3,
+      "hebrewText": "רָא֖וּ עֵינֶ֑יךָ  הָאֹתֹ֧ת   וְהַמֹּפְתִ֛ים הַגְּדֹלִ֖ים",
+      "kjvText": "have seen, the signs, and those great",
+      "highlightedWord": "the signs,"
+    },
+    {
+      "reference": "Deuteronomy 34:11",
+      "book": "Deuteronomy",
+      "chapter": 34,
+      "verse": 11,
+      "hebrewText": "לְכָל־  הָ֨אֹת֜וֹת   וְהַמּוֹפְתִ֗ים אֲשֶׁ֤ר",
+      "kjvText": "In all the signs and the wonders,",
+      "highlightedWord": "In all the signs"
+    },
+    {
+      "reference": "Joshua 2:12",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "וּנְתַתֶּ֥ם לִ֖י  א֥וֹת   אֱמֶֽת׃",
+      "kjvText": "and give me a true token:",
+      "highlightedWord": "token:"
+    },
+    {
+      "reference": "Joshua 4:6",
+      "book": "Joshua",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "תִּֽהְיֶ֛ה זֹ֥את  א֖וֹת   בְּקִרְבְּכֶ֑ם כִּֽי־",
+      "kjvText": "That this may be a sign among",
+      "highlightedWord": "That this may be a sign"
+    },
+    {
+      "reference": "Joshua 24:17",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 17,
+      "hebrewText": "לְעֵינֵ֗ינוּ אֶת־  הָאֹת֤וֹת   הַגְּדֹלוֹת֙ הָאֵ֔לֶּה",
+      "kjvText": "those great signs in our sight,",
+      "highlightedWord": "signs"
+    },
+    {
+      "reference": "Judges 6:17",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 17,
+      "hebrewText": "וְעָשִׂ֤יתָ לִּי֙  א֔וֹת   שָׁאַתָּ֖ה מְדַבֵּ֥ר",
+      "kjvText": "then shew me a sign that thou talkest",
+      "highlightedWord": "me a sign"
+    },
+    {
+      "reference": "1 Samuel 2:34",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 34,
+      "hebrewText": "וְזֶה־ לְּךָ֣  הָא֗וֹת   אֲשֶׁ֤ר יָבֹא֙",
+      "kjvText": "And this [shall be] a sign unto thee, that shall come",
+      "highlightedWord": "And this [shall be] a sign"
+    },
+    {
+      "reference": "1 Samuel 10:7",
+      "book": "1 Samuel",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "(תָבֹ֛אנָה ק)  הָאֹת֥וֹת   הָאֵ֖לֶּה לָ֑ךְ",
+      "kjvText": "And let it be, when these signs are come",
+      "highlightedWord": "And let it be, when these signs"
+    },
+    {
+      "reference": "1 Samuel 10:9",
+      "book": "1 Samuel",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "וַיָּבֹ֛אוּ כָּל־  הָאֹת֥וֹת   הָאֵ֖לֶּה בַּיּ֥וֹם",
+      "kjvText": "heart: and all those signs came",
+      "highlightedWord": "and all those signs"
+    },
+    {
+      "reference": "1 Samuel 14:10",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 10,
+      "hebrewText": "וְזֶה־ לָּ֖נוּ  הָאֽוֹת׃",
+      "kjvText": "them into our hand: and this [shall be] a sign unto us.",
+      "highlightedWord": "and this [shall be] a sign"
+    },
+    {
+      "reference": "2 Kings 19:29",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 29,
+      "hebrewText": "וְזֶה־ לְּךָ֣  הָא֔וֹת   אָכ֤וֹל הַשָּׁנָה֙",
+      "kjvText": "And this [shall be] a sign unto thee, Ye shall eat",
+      "highlightedWord": "And this [shall be] a sign"
+    },
+    {
+      "reference": "2 Kings 20:8",
+      "book": "2 Kings",
+      "chapter": 20,
+      "verse": 8,
+      "hebrewText": "יְשַׁעְיָ֔הוּ מָ֣ה  א֔וֹת   כִּֽי־ יִרְפָּ֥א",
+      "kjvText": "unto Isaiah, What [shall be] the sign that the LORD",
+      "highlightedWord": "What [shall be] the sign"
+    },
+    {
+      "reference": "2 Kings 20:9",
+      "book": "2 Kings",
+      "chapter": 20,
+      "verse": 9,
+      "hebrewText": "זֶה־ לְּךָ֤  הָאוֹת֙   מֵאֵ֣ת יְהוָ֔ה",
+      "kjvText": "said, This sign shalt thou have of the LORD,",
+      "highlightedWord": "This sign"
+    },
+    {
+      "reference": "Nehemiah 9:10",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "וַ֠תִּתֵּן  אֹתֹ֨ת   וּמֹֽפְתִ֜ים בְּפַרְעֹ֤ה",
+      "kjvText": "And shewedst signs and wonders",
+      "highlightedWord": "signs"
+    },
+    {
+      "reference": "Job 21:29",
+      "book": "Job",
+      "chapter": 21,
+      "verse": 29,
+      "hebrewText": "ע֣וֹבְרֵי דָ֑רֶךְ  וְ֝אֹתֹתָ֗ם   לֹ֣א תְנַכֵּֽרוּ׃",
+      "kjvText": "and do ye not know their tokens,",
+      "highlightedWord": "their tokens,"
+    },
+    {
+      "reference": "Psalm 65:8",
+      "book": "Psalm",
+      "chapter": 65,
+      "verse": 8,
+      "hebrewText": "יֹשְׁבֵ֣י קְ֭צָוֹת  מֵאוֹתֹתֶ֑יךָ   מ֤וֹצָֽאֵי־ בֹ֖קֶר",
+      "kjvText": "are afraid at thy tokens: thou makest the outgoings",
+      "highlightedWord": "at thy tokens:"
+    },
+    {
+      "reference": "Psalm 74:4",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 4,
+      "hebrewText": "מוֹעֲדֶ֑ךָ שָׂ֖מוּ  אוֹתֹתָ֣ם   אֹתֽוֹת׃",
+      "kjvText": "they set up their ensigns [for] signs.",
+      "highlightedWord": "their ensigns"
+    },
+    {
+      "reference": "Psalm 74:4",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 4,
+      "hebrewText": "שָׂ֖מוּ אוֹתֹתָ֣ם  אֹתֽוֹת׃",
+      "kjvText": "they set up their ensigns [for] signs.",
+      "highlightedWord": "[for] signs."
+    },
+    {
+      "reference": "Psalm 74:9",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 9,
+      "hebrewText": "אֽוֹתֹתֵ֗ינוּ   לֹ֥א רָ֫אִ֥ינוּ",
+      "kjvText": "We see not our signs: [there is] no more any prophet:",
+      "highlightedWord": "not our signs:"
+    },
+    {
+      "reference": "Psalm 78:43",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 43,
+      "hebrewText": "שָׂ֣ם בְּ֭מִצְרַיִם  אֹֽתוֹתָ֑יו   וּ֝מוֹפְתָ֗יו בִּשְׂדֵה־",
+      "kjvText": "How he had wrought his signs in Egypt,",
+      "highlightedWord": "his signs"
+    },
+    {
+      "reference": "Psalm 86:17",
+      "book": "Psalm",
+      "chapter": 86,
+      "verse": 17,
+      "hebrewText": "עֲשֵֽׂה־ עִמִּ֥י  א֗וֹת   לְט֫וֹבָ֥ה וְיִרְא֣וּ",
+      "kjvText": "Shew me a token for good;",
+      "highlightedWord": "me a token"
+    },
+    {
+      "reference": "Psalm 105:27",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 27,
+      "hebrewText": "בָ֭ם דִּבְרֵ֣י  אֹתוֹתָ֑יו   וּ֝מֹפְתִ֗ים בְּאֶ֣רֶץ",
+      "kjvText": "[Who] sent tokens and wonders",
+      "highlightedWord": "tokens"
+    },
+    {
+      "reference": "Psalm 135:9",
+      "book": "Psalm",
+      "chapter": 135,
+      "verse": 9,
+      "hebrewText": "שָׁלַ֤ח ׀  אֹת֣וֹת   וּ֭מֹפְתִים בְּתוֹכֵ֣כִי",
+      "kjvText": "[Who] sent tokens and wonders",
+      "highlightedWord": "tokens"
+    },
+    {
+      "reference": "Isaiah 7:11",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "שְׁאַל־ לְךָ֣  א֔וֹת   מֵעִ֖ם יְהוָ֣ה",
+      "kjvText": "Ask thee a sign of the LORD thy God;",
+      "highlightedWord": "thee a sign"
+    },
+    {
+      "reference": "Isaiah 7:14",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 14,
+      "hebrewText": "ה֛וּא לָכֶ֖ם  א֑וֹת   הִנֵּ֣ה הָעַלְמָ֗ה",
+      "kjvText": "himself shall give you a sign; Behold, a virgin",
+      "highlightedWord": "you a sign;"
+    },
+    {
+      "reference": "Isaiah 8:18",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 18,
+      "hebrewText": "לִ֣י יְהוָ֔ה  לְאֹת֥וֹת   וּלְמוֹפְתִ֖ים בְּיִשְׂרָאֵ֑ל",
+      "kjvText": "hath given me [are] for signs and for wonders",
+      "highlightedWord": "me [are] for signs"
+    },
+    {
+      "reference": "Isaiah 19:20",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 20,
+      "hebrewText": "וְהָיָ֨ה  לְא֥וֹת   וּלְעֵ֛ד לַֽיהוָ֥ה",
+      "kjvText": "And it shall be for a sign and for a witness",
+      "highlightedWord": "And it shall be for a sign"
+    },
+    {
+      "reference": "Isaiah 20:3",
+      "book": "Isaiah",
+      "chapter": 20,
+      "verse": 3,
+      "hebrewText": "שָׁלֹ֤שׁ שָׁנִים֙  א֣וֹת   וּמוֹפֵ֔ת עַל־",
+      "kjvText": "years [for] a sign and wonder",
+      "highlightedWord": "[for] a sign"
+    },
+    {
+      "reference": "Isaiah 37:30",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 30,
+      "hebrewText": "וְזֶה־ לְּךָ֣  הָא֔וֹת   אָכ֤וֹל הַשָּׁנָה֙",
+      "kjvText": "And this [shall be] a sign unto thee, Ye shall eat",
+      "highlightedWord": "And this [shall be] a sign"
+    },
+    {
+      "reference": "Isaiah 38:7",
+      "book": "Isaiah",
+      "chapter": 38,
+      "verse": 7,
+      "hebrewText": "וְזֶה־ לְּךָ֥  הָא֖וֹת   מֵאֵ֣ת יְהוָ֑ה",
+      "kjvText": "And this [shall be] a sign unto thee from the LORD,",
+      "highlightedWord": "And this [shall be] a sign"
+    },
+    {
+      "reference": "Isaiah 38:22",
+      "book": "Isaiah",
+      "chapter": 38,
+      "verse": 22,
+      "hebrewText": "חִזְקִיָּ֖הוּ מָ֣ה  א֑וֹת   כִּ֥י אֶעֱלֶ֖ה",
+      "kjvText": "also had said, What [is] the sign that I shall go up",
+      "highlightedWord": "What [is] the sign"
+    },
+    {
+      "reference": "Isaiah 44:25",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 25,
+      "hebrewText": "מֵפֵר֙  אֹת֣וֹת   בַּדִּ֔ים וְקֹסְמִ֖ים",
+      "kjvText": "That frustrateth the tokens of the liars,",
+      "highlightedWord": "the tokens"
+    },
+    {
+      "reference": "Isaiah 55:13",
+      "book": "Isaiah",
+      "chapter": 55,
+      "verse": 13,
+      "hebrewText": "לַֽיהוָה֙ לְשֵׁ֔ם  לְא֥וֹת   עוֹלָ֖ם לֹ֥א",
+      "kjvText": "for an everlasting sign [that] shall not be cut off.",
+      "highlightedWord": "sign"
+    },
+    {
+      "reference": "Isaiah 66:19",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 19,
+      "hebrewText": "וְשַׂמְתִּ֨י בָהֶ֜ם  א֗וֹת   וְשִׁלַּחְתִּ֣י מֵהֶ֣ם ׀",
+      "kjvText": "And I will set a sign among them, and I will send",
+      "highlightedWord": "a sign"
+    },
+    {
+      "reference": "Jeremiah 10:2",
+      "book": "Jeremiah",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "אַל־ תִּלְמָ֔דוּ  וּמֵאֹת֥וֹת   הַשָּׁמַ֖יִם אַל־",
+      "kjvText": "and be not dismayed at the signs of heaven;",
+      "highlightedWord": "at the signs"
+    },
+    {
+      "reference": "Jeremiah 32:20",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 20,
+      "hebrewText": "אֲשֶׁר־ שַׂ֠מְתָּ  אֹת֨וֹת   וּמֹפְתִ֤ים בְּאֶֽרֶץ־",
+      "kjvText": "Which hast set signs and wonders",
+      "highlightedWord": "signs"
+    },
+    {
+      "reference": "Jeremiah 32:21",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 21,
+      "hebrewText": "מֵאֶ֣רֶץ מִצְרָ֑יִם  בְּאֹת֣וֹת   וּבְמוֹפְתִ֗ים וּבְיָ֤ד",
+      "kjvText": "of Egypt with signs, and with wonders,",
+      "highlightedWord": "with signs,"
+    },
+    {
+      "reference": "Jeremiah 44:29",
+      "book": "Jeremiah",
+      "chapter": 44,
+      "verse": 29,
+      "hebrewText": "וְזֹאת־ לָכֶ֤ם  הָאוֹת֙   נְאֻם־ יְהוָ֔ה",
+      "kjvText": "And this [shall be] a sign unto you, saith",
+      "highlightedWord": "And this [shall be] a sign"
+    },
+    {
+      "reference": "Ezekiel 4:3",
+      "book": "Ezekiel",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "וְצַרְתָּ֣ עָלֶ֔יהָ  א֥וֹת   הִ֖יא לְבֵ֥ית",
+      "kjvText": "and thou shalt lay siege against it. This [shall be] a sign to the house",
+      "highlightedWord": "against it. This [shall be] a sign"
+    },
+    {
+      "reference": "Ezekiel 14:8",
+      "book": "Ezekiel",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "הַה֗וּא וַהֲשִֽׂמֹתִ֙יהוּ֙  לְא֣וֹת   וְלִמְשָׁלִ֔ים וְהִכְרַתִּ֖יו",
+      "kjvText": "and will make him a sign and a proverb,",
+      "highlightedWord": "him a sign"
+    },
+    {
+      "reference": "Ezekiel 20:12",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 12,
+      "hebrewText": "לָהֶ֔ם לִהְי֣וֹת  לְא֔וֹת   בֵּינִ֖י וּבֵֽינֵיהֶ֑ם",
+      "kjvText": "them my sabbaths, to be a sign between me and them, that they might know",
+      "highlightedWord": "to be a sign"
+    },
+    {
+      "reference": "Ezekiel 20:20",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 20,
+      "hebrewText": "קַדֵּ֑שׁוּ וְהָי֤וּ  לְאוֹת֙   בֵּינִ֣י וּבֵֽינֵיכֶ֔ם",
+      "kjvText": "my sabbaths; and they shall be a sign between me and you, that ye may know",
+      "highlightedWord": "and they shall be a sign"
+    }
+  ]
+}

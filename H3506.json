@@ -1,0 +1,35 @@
+{
+  "number": "H3506",
+  "lemma": "יִתְרָן",
+  "translit": "Yithran",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:26",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 26,
+      "hebrewText": "חֶמְדָּ֥ן וְאֶשְׁבָּ֖ן  וְיִתְרָ֥ן   וּכְרָֽן׃",
+      "kjvText": "and Eshban, and Ithran, and Cheran.",
+      "highlightedWord": "and Ithran,"
+    },
+    {
+      "reference": "1 Chronicles 1:41",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 41,
+      "hebrewText": "חַמְרָ֥ן וְאֶשְׁבָּ֖ן  וְיִתְרָ֥ן   וּכְרָֽן׃ ס",
+      "kjvText": "and Eshban, and Ithran, and Cheran.",
+      "highlightedWord": "and Ithran,"
+    },
+    {
+      "reference": "1 Chronicles 7:37",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 37,
+      "hebrewText": "וְשַׁמָּ֧א וְשִׁלְשָׁ֛ה  וְיִתְרָ֖ן   וּבְאֵרָֽא׃",
+      "kjvText": "and Shilshah, and Ithran, and Beera.",
+      "highlightedWord": "and Ithran,"
+    }
+  ]
+}

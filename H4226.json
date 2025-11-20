@@ -1,0 +1,26 @@
+{
+  "number": "H4226",
+  "lemma": "מְחַבְּרוֹת",
+  "translit": "mechabberah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 22:3",
+      "book": "1 Chronicles",
+      "chapter": 22,
+      "verse": 3,
+      "hebrewText": "לְדַלְת֧וֹת הַשְּׁעָרִ֛ים  וְלַֽמְחַבְּר֖וֹת   הֵכִ֣ין דָּוִ֑יד",
+      "kjvText": "of the gates, and for the joinings; and brass",
+      "highlightedWord": "and for the joinings;"
+    },
+    {
+      "reference": "2 Chronicles 34:11",
+      "book": "2 Chronicles",
+      "chapter": 34,
+      "verse": 11,
+      "hebrewText": "מַחְצֵ֔ב וְעֵצִ֖ים  לַֽמְחַבְּר֑וֹת   וּלְקָרוֹת֙ אֶת־",
+      "kjvText": "and timber for couplings, and to floor",
+      "highlightedWord": "for couplings,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H7975",
+  "lemma": "שִׁלֹ֫חַ",
+  "translit": "Shiloach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 3:15",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "חוֹמַ֞ת בְּרֵכַ֤ת  הַשֶּׁ֙לַח֙   לְגַן־ הַמֶּ֔לֶךְ",
+      "kjvText": "of the pool of Siloah by the king's",
+      "highlightedWord": "of Siloah"
+    },
+    {
+      "reference": "Isaiah 8:6",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "אֵ֚ת מֵ֣י  הַשִּׁלֹ֔חַ   הַהֹלְכִ֖ים לְאַ֑ט",
+      "kjvText": "the waters of Shiloah that go",
+      "highlightedWord": "of Shiloah"
+    }
+  ]
+}

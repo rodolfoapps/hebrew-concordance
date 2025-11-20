@@ -1,0 +1,44 @@
+{
+  "number": "H2218",
+  "lemma": "זָ֫רֶד",
+  "translit": "Zered",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Numbers 21:12",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 12,
+      "hebrewText": "וַֽיַּחֲנ֖וּ בְּנַ֥חַל  זָֽרֶד׃",
+      "kjvText": "and pitched in the valley of Zared.",
+      "highlightedWord": "of Zared."
+    },
+    {
+      "reference": "Deuteronomy 2:13",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "אֶת־ נַ֣חַל  זָ֑רֶד   וַֽנַּעֲבֹ֖ר אֶת־",
+      "kjvText": "the brook Zered. And we went over",
+      "highlightedWord": "Zered."
+    },
+    {
+      "reference": "Deuteronomy 2:13",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "אֶת־ נַ֥חַל  זָֽרֶד׃",
+      "kjvText": "And we went over the brook Zered.",
+      "highlightedWord": "Zered."
+    },
+    {
+      "reference": "Deuteronomy 2:14",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "אֶת־ נַ֣חַל  זֶ֔רֶד   שְׁלֹשִׁ֥ים וּשְׁמֹנֶ֖ה",
+      "kjvText": "the brook Zered, [was] thirty",
+      "highlightedWord": "Zered,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H8511",
+  "lemma": "תָּלָא",
+  "translit": "tala",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 28:66",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 66,
+      "hebrewText": "וְהָי֣וּ חַיֶּ֔יךָ  תְּלֻאִ֥ים   לְךָ֖ מִנֶּ֑גֶד",
+      "kjvText": "And thy life shall hang in doubt before",
+      "highlightedWord": "shall hang"
+    },
+    {
+      "reference": "Hosea 11:7",
+      "book": "Hosea",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "וְעַמִּ֥י  תְלוּאִ֖ים   לִמְשֽׁוּבָתִ֑י וְאֶל־",
+      "kjvText": "And my people are bent to backsliding",
+      "highlightedWord": "are bent"
+    }
+  ]
+}

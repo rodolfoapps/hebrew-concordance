@@ -1,0 +1,62 @@
+{
+  "number": "H1000",
+  "lemma": "בֵּיצִים",
+  "translit": "betsah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 22:6",
+      "book": "Deuteronomy",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "אֶפְרֹחִים֙ א֣וֹ  בֵיצִ֔ים   וְהָאֵ֤ם רֹבֶ֙צֶת֙",
+      "kjvText": "[whether they be] young ones, or eggs, and the dam",
+      "highlightedWord": "or eggs,"
+    },
+    {
+      "reference": "Deuteronomy 22:6",
+      "book": "Deuteronomy",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "א֖וֹ עַל־  הַבֵּיצִ֑ים   לֹא־ תִקַּ֥ח",
+      "kjvText": "upon the young, or upon the eggs, thou shalt not take",
+      "highlightedWord": "or upon the eggs,"
+    },
+    {
+      "reference": "Job 39:14",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 14,
+      "hebrewText": "תַעֲזֹ֣ב לָאָ֣רֶץ  בֵּצֶ֑יהָ   וְֽעַל־ עָפָ֥ר",
+      "kjvText": "Which leaveth her eggs in the earth,",
+      "highlightedWord": "her eggs"
+    },
+    {
+      "reference": "Isaiah 10:14",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "הָֽעַמִּ֔ים וְכֶאֱסֹף֙  בֵּיצִ֣ים   עֲזֻב֔וֹת כָּל־",
+      "kjvText": "and as one gathereth eggs [that are] left,",
+      "highlightedWord": "eggs"
+    },
+    {
+      "reference": "Isaiah 59:5",
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 5,
+      "hebrewText": "בֵּיצֵ֤י   צִפְעוֹנִי֙ בִּקֵּ֔עוּ",
+      "kjvText": "cockatrice' eggs, and weave",
+      "highlightedWord": "eggs,"
+    },
+    {
+      "reference": "Isaiah 59:5",
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 5,
+      "hebrewText": "יֶאֱרֹ֑גוּ הָאֹכֵ֤ל  מִבֵּֽיצֵיהֶם֙   יָמ֔וּת וְהַזּוּרֶ֖ה",
+      "kjvText": "he that eateth of their eggs dieth,",
+      "highlightedWord": "of their eggs"
+    }
+  ]
+}

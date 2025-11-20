@@ -1,0 +1,62 @@
+{
+  "number": "H0469",
+  "lemma": "אֱלִיצָפָן",
+  "translit": "Elitsaphan or Eltsaphan",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 6:22",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 22,
+      "hebrewText": "עֻזִּיאֵ֑ל מִֽישָׁאֵ֥ל  וְאֶלְצָפָ֖ן   וְסִתְרִֽי׃",
+      "kjvText": "Mishael, and Elzaphan, and Zithri.",
+      "highlightedWord": "and Elzaphan,"
+    },
+    {
+      "reference": "Leviticus 10:4",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 4,
+      "hebrewText": "מִֽישָׁאֵל֙ וְאֶ֣ל  אֶלְצָפָ֔ן   בְּנֵ֥י עֻזִּיאֵ֖ל",
+      "kjvText": "Mishael and Elzaphan, the sons",
+      "highlightedWord": "and Elzaphan,"
+    },
+    {
+      "reference": "Numbers 3:30",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 30,
+      "hebrewText": "לְמִשְׁפְּחֹ֣ת הַקְּהָתִ֑י  אֶלִיצָפָ֖ן   בֶּן־ עֻזִּיאֵֽל׃",
+      "kjvText": "of the Kohathites [shall be] Elizaphan the son",
+      "highlightedWord": "[shall be] Elizaphan"
+    },
+    {
+      "reference": "Numbers 34:25",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 25,
+      "hebrewText": "זְבוּלֻ֖ן נָשִׂ֑יא  אֱלִיצָפָ֖ן   בֶּן־ פַּרְנָֽךְ׃",
+      "kjvText": "of Zebulun, Elizaphan the son",
+      "highlightedWord": "Elizaphan"
+    },
+    {
+      "reference": "1 Chronicles 15:8",
+      "book": "1 Chronicles",
+      "chapter": 15,
+      "verse": 8,
+      "hebrewText": "לִבְנֵ֖י  אֱלִֽיצָפָ֑ן   שְׁמַֽעְיָ֥ה הַשָּׂ֖ר",
+      "kjvText": "Of the sons of Elizaphan; Shemaiah",
+      "highlightedWord": "of Elizaphan;"
+    },
+    {
+      "reference": "2 Chronicles 29:13",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 13,
+      "hebrewText": "וּמִן־ בְּנֵי֙  אֱלִ֣יצָפָ֔ן   שִׁמְרִ֖י [וִיעוּאֵל",
+      "kjvText": "And of the sons of Elizaphan; Shimri,",
+      "highlightedWord": "of Elizaphan;"
+    }
+  ]
+}

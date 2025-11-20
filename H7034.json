@@ -1,0 +1,62 @@
+{
+  "number": "H7034",
+  "lemma": "קָלָה",
+  "translit": "qalah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 25:3",
+      "book": "Deuteronomy",
+      "chapter": 25,
+      "verse": 3,
+      "hebrewText": "מַכָּ֣ה רַבָּ֔ה  וְנִקְלָ֥ה   אָחִ֖יךָ לְעֵינֶֽיךָ׃",
+      "kjvText": "then thy brother should seem vile unto thee.",
+      "highlightedWord": "should seem vile"
+    },
+    {
+      "reference": "Deuteronomy 27:16",
+      "book": "Deuteronomy",
+      "chapter": 27,
+      "verse": 16,
+      "hebrewText": "אָר֕וּר  מַקְלֶ֥ה   אָבִ֖יו וְאִמּ֑וֹ",
+      "kjvText": "Cursed [be] he that setteth light by his father",
+      "highlightedWord": "[be] he that setteth light"
+    },
+    {
+      "reference": "1 Samuel 18:23",
+      "book": "1 Samuel",
+      "chapter": 18,
+      "verse": 23,
+      "hebrewText": "אִֽישׁ־ רָ֥שׁ  וְנִקְלֶֽה׃",
+      "kjvText": "man, and lightly esteemed?",
+      "highlightedWord": "and lightly esteemed?"
+    },
+    {
+      "reference": "Proverbs 12:9",
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "ט֣וֹב  נִ֭קְלֶה   וְעֶ֣בֶד ל֑וֹ",
+      "kjvText": "[He that is] despised, and hath a servant,",
+      "highlightedWord": "[He that is] despised,"
+    },
+    {
+      "reference": "Isaiah 3:5",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "הַנַּ֙עַר֙ בַּזָּקֵ֔ן  וְהַנִּקְלֶ֖ה   בַּנִּכְבָּֽד׃",
+      "kjvText": "against the ancient, and the base against the honourable.",
+      "highlightedWord": "and the base"
+    },
+    {
+      "reference": "Isaiah 16:14",
+      "book": "Isaiah",
+      "chapter": 16,
+      "verse": 14,
+      "hebrewText": "כִּשְׁנֵ֣י שָׂכִ֔יר  וְנִקְלָה֙   כְּב֣וֹד מוֹאָ֔ב",
+      "kjvText": "of Moab shall be contemned, with all that great",
+      "highlightedWord": "shall be contemned,"
+    }
+  ]
+}

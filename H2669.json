@@ -1,0 +1,26 @@
+{
+  "number": "H2669",
+  "lemma": "חָפְשִׁית",
+  "translit": "chophshuth or chophshith",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Kings 15:5",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "וַיֵּ֖שֶׁב בְּבֵ֣ית  הַחָפְשִׁ֑ית   וְיוֹתָ֤ם בֶּן־",
+      "kjvText": "and dwelt in a several house.",
+      "highlightedWord": "in a several"
+    },
+    {
+      "reference": "2 Chronicles 26:21",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 21,
+      "hebrewText": "[הַחָפְשׁוּת כ]  (הַֽחָפְשִׁית֙   ק) מְצֹרָ֔ע",
+      "kjvText": "and dwelt in a several house,",
+      "highlightedWord": "a several"
+    }
+  ]
+}

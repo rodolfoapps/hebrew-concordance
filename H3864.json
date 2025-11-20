@@ -1,0 +1,44 @@
+{
+  "number": "H3864",
+  "lemma": "לוּבִים",
+  "translit": "Lubim",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 12:3",
+      "book": "2 Chronicles",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "עִמּוֹ֙ מִמִּצְרַ֔יִם  לוּבִ֥ים   סֻכִּיִּ֖ים וְכוּשִֽׁים׃",
+      "kjvText": "with him out of Egypt; the Lubims, the Sukkiims,",
+      "highlightedWord": "the Lubims,"
+    },
+    {
+      "reference": "2 Chronicles 16:8",
+      "book": "2 Chronicles",
+      "chapter": 16,
+      "verse": 8,
+      "hebrewText": "הֲלֹ֧א הַכּוּשִׁ֣ים  וְהַלּוּבִ֗ים   הָי֨וּ לְחַ֧יִל ׀",
+      "kjvText": "Were not the Ethiopians and the Lubims a huge",
+      "highlightedWord": "and the Lubims"
+    },
+    {
+      "reference": "Daniel 11:43",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 43,
+      "hebrewText": "חֲמֻד֣וֹת מִצְרָ֑יִם  וְלֻבִ֥ים   וְכֻשִׁ֖ים בְּמִצְעָדָֽיו׃",
+      "kjvText": "things of Egypt: and the Libyans and the Ethiopians",
+      "highlightedWord": "and the Libyans"
+    },
+    {
+      "reference": "Nahum 3:9",
+      "book": "Nahum",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "קֵ֑צֶה פּ֣וּט  וְלוּבִ֔ים   הָי֖וּ בְּעֶזְרָתֵֽךְ׃",
+      "kjvText": "Put and Lubim were thy helpers.",
+      "highlightedWord": "and Lubim"
+    }
+  ]
+}

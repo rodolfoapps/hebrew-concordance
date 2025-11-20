@@ -1,0 +1,26 @@
+{
+  "number": "H7148",
+  "lemma": "קְרִיאֵי",
+  "translit": "qari",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Numbers 1:16",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "[קְרִיאֵי כ]  (קְרוּאֵ֣י   ק) הָעֵדָ֔ה",
+      "kjvText": "These [were] the renowned",
+      "highlightedWord": "These [were]"
+    },
+    {
+      "reference": "Numbers 16:2",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 2,
+      "hebrewText": "נְשִׂיאֵ֥י עֵדָ֛ה  קְרִאֵ֥י   מוֹעֵ֖ד אַנְשֵׁי־",
+      "kjvText": "of the assembly, famous in the congregation,",
+      "highlightedWord": "famous"
+    }
+  ]
+}

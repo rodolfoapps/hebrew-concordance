@@ -1,0 +1,26 @@
+{
+  "number": "H4880",
+  "lemma": "מָשׁוֹט",
+  "translit": "mashowt",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 27:6",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 6,
+      "hebrewText": "מִבָּ֔שָׁן עָשׂ֖וּ  מִשּׁוֹטָ֑יִךְ   קַרְשֵׁ֤ךְ עָֽשׂוּ־",
+      "kjvText": "have they made thine oars; the company",
+      "highlightedWord": "thine oars;"
+    },
+    {
+      "reference": "Ezekiel 27:29",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 29,
+      "hebrewText": "כֹּ֚ל תֹּפְשֵׂ֣י  מָשׁ֔וֹט   מַלָּחִ֕ים כֹּ֖ל",
+      "kjvText": "And all that handle the oar, the mariners,",
+      "highlightedWord": "the oar,"
+    }
+  ]
+}

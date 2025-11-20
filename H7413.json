@@ -1,0 +1,53 @@
+{
+  "number": "H7413",
+  "lemma": "רָמָה",
+  "translit": "ramah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 22:6",
+      "book": "1 Samuel",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "תַּֽחַת־ הָאֶ֤שֶׁל  בָּֽרָמָה֙   וַחֲנִית֣וֹ בְיָד֔וֹ",
+      "kjvText": "and hast made thee an high place in every street.",
+      "highlightedWord": "thee an high place"
+    },
+    {
+      "reference": "Ezekiel 16:24",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 24,
+      "hebrewText": "וַתַּעֲשִׂי־ לָ֥ךְ  רָמָ֖ה   בְּכָל־ רְחֽוֹב׃",
+      "kjvText": "and hast made thee an high place in every street.",
+      "highlightedWord": "thee an high place"
+    },
+    {
+      "reference": "Ezekiel 16:25",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 25,
+      "hebrewText": "דֶּ֗רֶךְ בָּנִית֙  רָֽמָתֵ֔ךְ   וַתְּתַֽעֲבִי֙ אֶת־",
+      "kjvText": "Thou hast built thy high place at every head",
+      "highlightedWord": "thy high place"
+    },
+    {
+      "reference": "Ezekiel 16:31",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 31,
+      "hebrewText": "כָּל־ דֶּ֔רֶךְ  וְרָמָתֵ֥ךְ   [עָשִׂיתִי כ]",
+      "kjvText": "and makest thine high place in every street;",
+      "highlightedWord": "thine high place"
+    },
+    {
+      "reference": "Ezekiel 16:39",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 39,
+      "hebrewText": "גַבֵּךְ֙ וְנִתְּצ֣וּ  רָמֹתַ֔יִךְ   וְהִפְשִׁ֤יטוּ אוֹתָךְ֙",
+      "kjvText": "and shall break down thy high places: they shall strip",
+      "highlightedWord": "thy high places:"
+    }
+  ]
+}

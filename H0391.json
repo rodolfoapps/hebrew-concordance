@@ -1,0 +1,26 @@
+{
+  "number": "H0391",
+  "lemma": "אַכְזָב",
+  "translit": "akzab",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 15:18",
+      "book": "Jeremiah",
+      "chapter": 15,
+      "verse": 18,
+      "hebrewText": "לִי֙ כְּמ֣וֹ  אַכְזָ֔ב   מַ֖יִם לֹ֥א",
+      "kjvText": "to be healed? wilt thou be altogether unto me as a liar, [and as] waters",
+      "highlightedWord": "wilt thou be altogether unto me as a liar,"
+    },
+    {
+      "reference": "Micah 1:14",
+      "book": "Micah",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "בָּתֵּ֤י אַכְזִיב֙  לְאַכְזָ֔ב   לְמַלְכֵ֖י יִשְׂרָאֵֽל׃",
+      "kjvText": "of Achzib [shall be] a lie to the kings",
+      "highlightedWord": "[shall be] a lie"
+    }
+  ]
+}

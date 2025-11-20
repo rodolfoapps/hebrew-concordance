@@ -1,0 +1,26 @@
+{
+  "number": "H8209",
+  "lemma": "שַׁפִּיר",
+  "translit": "shappir",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:12",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "עָפְיֵ֤הּ  שַׁפִּיר֙   וְאִנְבֵּ֣הּ שַׂגִּ֔יא",
+      "kjvText": "The leaves thereof [were] fair, and the fruit",
+      "highlightedWord": "thereof [were] fair,"
+    },
+    {
+      "reference": "Daniel 4:21",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 21,
+      "hebrewText": "וְעָפְיֵ֤הּ  שַׁפִּיר֙   וְאִנְבֵּ֣הּ שַׂגִּ֔יא",
+      "kjvText": "Whose leaves [were] fair, and the fruit",
+      "highlightedWord": "[were] fair,"
+    }
+  ]
+}

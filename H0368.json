@@ -1,0 +1,35 @@
+{
+  "number": "H0368",
+  "lemma": "אֵימִים",
+  "translit": "Eymiym",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 14:5",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 5,
+      "hebrewText": "בְּהָ֑ם וְאֵת֙  הָֽאֵימִ֔ים   בְּשָׁוֵ֖ה קִרְיָתָֽיִם׃",
+      "kjvText": "in Ham, and the Emims in Shaveh Kiriathaim,",
+      "highlightedWord": "and the Emims"
+    },
+    {
+      "reference": "Deuteronomy 2:10",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "הָאֵמִ֥ים   לְפָנִ֖ים יָ֣שְׁבוּ",
+      "kjvText": "The Emims dwelt therein in times past,",
+      "highlightedWord": "The Emims"
+    },
+    {
+      "reference": "Deuteronomy 2:11",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "יִקְרְא֥וּ לָהֶ֖ם  אֵמִֽים׃",
+      "kjvText": "but the Moabites call them Emims.",
+      "highlightedWord": "them Emims."
+    }
+  ]
+}

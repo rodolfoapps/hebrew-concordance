@@ -1,0 +1,35 @@
+{
+  "number": "H7713",
+  "lemma": "שְׂדֵרוֹת",
+  "translit": "sederah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Kings 6:9",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "הַבַּ֙יִת֙ גֵּבִ֔ים  וּשְׂדֵרֹ֖ת   בָּאֲרָזִֽים׃",
+      "kjvText": "with beams and boards of cedar.",
+      "highlightedWord": "and boards"
+    },
+    {
+      "reference": "2 Kings 11:8",
+      "book": "2 Kings",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "וְהַבָּ֥א אֶל־  הַשְּׂדֵר֖וֹת   יוּמָ֑ת וִהְי֥וּ",
+      "kjvText": "and he that cometh within the ranges, let him be slain:",
+      "highlightedWord": "within the ranges,"
+    },
+    {
+      "reference": "2 Kings 11:15",
+      "book": "2 Kings",
+      "chapter": 11,
+      "verse": 15,
+      "hebrewText": "אֶל־ מִבֵּ֣ית  לַשְּׂדֵרֹ֔ת   וְהַבָּ֥א אַחֲרֶ֖יהָ",
+      "kjvText": "without the ranges: and him that followeth",
+      "highlightedWord": "the ranges:"
+    }
+  ]
+}

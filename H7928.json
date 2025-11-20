@@ -1,0 +1,35 @@
+{
+  "number": "H7928",
+  "lemma": "שֶׁ֫כֶם",
+  "translit": "Shekem",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Numbers 26:31",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 31,
+      "hebrewText": "מִשְׁפַּ֖חַת הָֽאַשְׂרִֽאֵלִ֑י  וְשֶׁ֕כֶם   מִשְׁפַּ֖חַת הַשִּׁכְמִֽי׃",
+      "kjvText": "of the Asrielites: and [of] Shechem, the family",
+      "highlightedWord": "and [of] Shechem,"
+    },
+    {
+      "reference": "Joshua 17:2",
+      "book": "Joshua",
+      "chapter": 17,
+      "verse": 2,
+      "hebrewText": "אַשְׂרִיאֵל֙ וְלִבְנֵי־  שֶׁ֔כֶם   וְלִבְנֵי־ חֵ֖פֶר",
+      "kjvText": "and for the children of Shechem, and for the children",
+      "highlightedWord": "of Shechem,"
+    },
+    {
+      "reference": "1 Chronicles 7:19",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "שְׁמִידָ֑ע אַחְיָ֣ן  וָשֶׁ֔כֶם   וְלִקְחִ֖י וַאֲנִיעָֽם׃",
+      "kjvText": "were, Ahian, and Shechem, and Likhi,",
+      "highlightedWord": "and Shechem,"
+    }
+  ]
+}

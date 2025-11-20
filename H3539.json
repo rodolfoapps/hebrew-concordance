@@ -1,0 +1,26 @@
+{
+  "number": "H3539",
+  "lemma": "כַּדְכֹּד",
+  "translit": "kadkod",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 54:12",
+      "book": "Isaiah",
+      "chapter": 54,
+      "verse": 12,
+      "hebrewText": "וְשַׂמְתִּ֤י  כַּֽדְכֹד֙   שִׁמְשֹׁתַ֔יִךְ וּשְׁעָרַ֖יִךְ",
+      "kjvText": "thy windows of agates, and thy gates",
+      "highlightedWord": "of agates,"
+    },
+    {
+      "reference": "Ezekiel 27:16",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 16,
+      "hebrewText": "וּבוּץ֙ וְרָאמֹ֣ת  וְכַדְכֹּ֔ד   נָתְנ֖וּ בְּעִזְבוֹנָֽיִךְ׃",
+      "kjvText": "and fine linen, and coral, and agate.",
+      "highlightedWord": "and agate."
+    }
+  ]
+}

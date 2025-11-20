@@ -1,0 +1,26 @@
+{
+  "number": "H6761",
+  "lemma": "צֶ֫לַע",
+  "translit": "tsela",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 35:15",
+      "book": "Psalm",
+      "chapter": 35,
+      "verse": 15,
+      "hebrewText": "וּבְצַלְעִי֮   שָׂמְח֪וּ וְֽנֶאֱ֫סָ֥פוּ",
+      "kjvText": "But in mine adversity they rejoiced,",
+      "highlightedWord": "But in mine adversity"
+    },
+    {
+      "reference": "Psalm 38:17",
+      "book": "Psalm",
+      "chapter": 38,
+      "verse": 17,
+      "hebrewText": "כִּֽי־ אֲ֭נִי  לְצֶ֣לַע   נָכ֑וֹן וּמַכְאוֹבִ֖י",
+      "kjvText": "For I [am] ready to halt, and my sorrow",
+      "highlightedWord": "to halt,"
+    }
+  ]
+}

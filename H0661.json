@@ -1,0 +1,53 @@
+{
+  "number": "H0661",
+  "lemma": "אָפַף",
+  "translit": "aphaph",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 22:5",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "כִּ֥י  אֲפָפֻ֖נִי   מִשְׁבְּרֵי־ מָ֑וֶת",
+      "kjvText": "of death compassed me, the floods",
+      "highlightedWord": "compassed"
+    },
+    {
+      "reference": "Psalm 18:4",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 4,
+      "hebrewText": "אֲפָפ֥וּנִי   חֶבְלֵי־ מָ֑וֶת",
+      "kjvText": "of death compassed me, and the floods",
+      "highlightedWord": "compassed"
+    },
+    {
+      "reference": "Psalm 40:12",
+      "book": "Psalm",
+      "chapter": 40,
+      "verse": 12,
+      "hebrewText": "כִּ֤י  אָפְפ֥וּ־   עָלַ֨י ׀ רָע֡וֹת",
+      "kjvText": "evils have compassed me about: mine iniquities",
+      "highlightedWord": "have compassed"
+    },
+    {
+      "reference": "Psalm 116:3",
+      "book": "Psalm",
+      "chapter": 116,
+      "verse": 3,
+      "hebrewText": "אֲפָפ֤וּנִי ׀   חֶבְלֵי־ מָ֗וֶת",
+      "kjvText": "of death compassed me, and the pains",
+      "highlightedWord": "compassed"
+    },
+    {
+      "reference": "Jonah 2:5",
+      "book": "Jonah",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "אֲפָפ֤וּנִי   מַ֙יִם֙ עַד־",
+      "kjvText": "The waters compassed me about, [even] to the soul:",
+      "highlightedWord": "compassed me about,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H1382",
+  "lemma": "גִּבְלִי",
+  "translit": "Gibli",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 13:5",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "וְהָאָ֣רֶץ  הַגִּבְלִ֗י   וְכָל־ הַלְּבָנוֹן֙",
+      "kjvText": "And the land of the Giblites, and all Lebanon,",
+      "highlightedWord": "of the Giblites,"
+    },
+    {
+      "reference": "1 Kings 5:18",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 18,
+      "hebrewText": "וּבֹנֵ֥י חִיר֖וֹם  וְהַגִּבְלִ֑ים   וַיָּכִ֛ינוּ הָעֵצִ֥ים",
+      "kjvText": "did hew [them], and the stonesquarers: so they prepared",
+      "highlightedWord": "[them], and the stonesquarers:"
+    }
+  ]
+}

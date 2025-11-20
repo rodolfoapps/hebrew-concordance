@@ -1,0 +1,44 @@
+{
+  "number": "H2753",
+  "lemma": "חֹרִי",
+  "translit": "Chori or Chori",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:22",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 22,
+      "hebrewText": "בְנֵי־ לוֹטָ֖ן  חֹרִ֣י   וְהֵימָ֑ם וַאֲח֥וֹת",
+      "kjvText": "of Lotan were Hori and Hemam;",
+      "highlightedWord": "were Hori"
+    },
+    {
+      "reference": "Genesis 36:30",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 30,
+      "hebrewText": "אֵ֣לֶּה אַלּוּפֵ֧י  הַחֹרִ֛י   לְאַלֻּפֵיהֶ֖ם בְּאֶ֥רֶץ",
+      "kjvText": "these [are] the dukes [that came] of Hori, among their dukes",
+      "highlightedWord": "[that came] of Hori,"
+    },
+    {
+      "reference": "Numbers 13:5",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "שָׁפָ֖ט בֶּן־  חוֹרִֽי׃",
+      "kjvText": "Shaphat the son of Hori.",
+      "highlightedWord": "of Hori."
+    },
+    {
+      "reference": "1 Chronicles 1:39",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 39,
+      "hebrewText": "וּבְנֵ֥י לוֹטָ֖ן  חֹרִ֣י   וְהוֹמָ֑ם וַאֲח֥וֹת",
+      "kjvText": "of Lotan; Hori, and Homam:",
+      "highlightedWord": "Hori,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H1701",
+  "lemma": "דִּבְרַת",
+  "translit": "dibrah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:30",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 30,
+      "hebrewText": "לָהֵ֗ן עַל־  דִּבְרַת֙   דִּ֤י פִשְׁרָא֙",
+      "kjvText": "but for [their] sakes that",
+      "highlightedWord": "for [their] sakes"
+    },
+    {
+      "reference": "Daniel 4:17",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "שְׁאֵֽלְתָ֑א עַד־  דִּבְרַ֡ת   דִּ֣י יִנְדְּע֣וּן",
+      "kjvText": "to the intent that the living",
+      "highlightedWord": "the intent"
+    }
+  ]
+}

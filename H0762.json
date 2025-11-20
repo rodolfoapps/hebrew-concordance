@@ -1,0 +1,53 @@
+{
+  "number": "H0762",
+  "lemma": "אֲרָמִית",
+  "translit": "Aramith",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "2 Kings 18:26",
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 26,
+      "hebrewText": "אֶל־ עֲבָדֶ֙יךָ֙  אֲרָמִ֔ית   כִּ֥י שֹׁמְעִ֖ים",
+      "kjvText": "I pray thee, to thy servants in the Syrian language; for we understand",
+      "highlightedWord": "in the Syrian language;"
+    },
+    {
+      "reference": "Ezra 4:7",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "הַֽנִּשְׁתְּוָ֔ן כָּת֥וּב  אֲרָמִ֖ית   וּמְתֻרְגָּ֥ם אֲרָמִֽית׃",
+      "kjvText": "[was] written in the Syrian tongue, and interpreted",
+      "highlightedWord": "in the Syrian tongue,"
+    },
+    {
+      "reference": "Ezra 4:7",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "אֲרָמִ֖ית וּמְתֻרְגָּ֥ם  אֲרָמִֽית׃   פ",
+      "kjvText": "and interpreted in the Syrian tongue.",
+      "highlightedWord": "in the Syrian tongue."
+    },
+    {
+      "reference": "Isaiah 36:11",
+      "book": "Isaiah",
+      "chapter": 36,
+      "verse": 11,
+      "hebrewText": "אֶל־ עֲבָדֶ֙יךָ֙  אֲרָמִ֔ית   כִּ֥י שֹׁמְעִ֖ים",
+      "kjvText": "I pray thee, unto thy servants in the Syrian language; for we understand",
+      "highlightedWord": "in the Syrian language;"
+    },
+    {
+      "reference": "Daniel 2:4",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "הַכַּשְׂדִּ֛ים לַמֶּ֖לֶךְ  אֲרָמִ֑ית   מַלְכָּא֙ לְעָלְמִ֣ין",
+      "kjvText": "to the king in Syriack, O king,",
+      "highlightedWord": "in Syriack,"
+    }
+  ]
+}

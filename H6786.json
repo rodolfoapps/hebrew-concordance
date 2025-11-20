@@ -1,0 +1,26 @@
+{
+  "number": "H6786",
+  "lemma": "צְמָרִי",
+  "translit": "Tsemari",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:18",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 18,
+      "hebrewText": "הָֽאַרְוָדִ֥י וְאֶת־  הַצְּמָרִ֖י   וְאֶת־ הַֽחֲמָתִ֑י",
+      "kjvText": "And the Arvadite, and the Zemarite, and the Hamathite:",
+      "highlightedWord": "and the Zemarite,"
+    },
+    {
+      "reference": "1 Chronicles 1:16",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "הָאַרְוָדִ֥י וְאֶת־  הַצְּמָרִ֖י   וְאֶת־ הַֽחֲמָתִֽי׃",
+      "kjvText": "And the Arvadite, and the Zemarite, and the Hamathite.",
+      "highlightedWord": "and the Zemarite,"
+    }
+  ]
+}

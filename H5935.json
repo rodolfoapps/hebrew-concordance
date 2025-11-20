@@ -1,0 +1,26 @@
+{
+  "number": "H5935",
+  "lemma": "עַלְוָן",
+  "translit": "Alvan or Alyan",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:23",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 23,
+      "hebrewText": "בְּנֵ֣י שׁוֹבָ֔ל  עַלְוָ֥ן   וּמָנַ֖חַת וְעֵיבָ֑ל",
+      "kjvText": "of Shobal [were] these; Alvan, and Manahath,",
+      "highlightedWord": "[were] these; Alvan,"
+    },
+    {
+      "reference": "1 Chronicles 1:40",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 40,
+      "hebrewText": "בְּנֵ֣י שׁוֹבָ֔ל  עַלְיָ֧ן   וּמָנַ֛חַת וְעֵיבָ֖ל",
+      "kjvText": "of Shobal; Alian, and Manahath,",
+      "highlightedWord": "Alian,"
+    }
+  ]
+}

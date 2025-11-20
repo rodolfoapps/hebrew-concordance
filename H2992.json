@@ -1,0 +1,35 @@
+{
+  "number": "H2992",
+  "lemma": "יָבַם",
+  "translit": "yabam",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 38:8",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 8,
+      "hebrewText": "אֵ֥שֶׁת אָחִ֖יךָ  וְיַבֵּ֣ם   אֹתָ֑הּ וְהָקֵ֥ם",
+      "kjvText": "wife, and marry her, and raise up",
+      "highlightedWord": "and marry"
+    },
+    {
+      "reference": "Deuteronomy 25:5",
+      "book": "Deuteronomy",
+      "chapter": 25,
+      "verse": 5,
+      "hebrewText": "ל֛וֹ לְאִשָּׁ֖ה  וְיִבְּמָֽהּ׃",
+      "kjvText": "her to him to wife, and perform the duty of an husband's brother unto her.",
+      "highlightedWord": "and perform the duty of an husband's brother"
+    },
+    {
+      "reference": "Deuteronomy 25:7",
+      "book": "Deuteronomy",
+      "chapter": 25,
+      "verse": 7,
+      "hebrewText": "לֹ֥א אָבָ֖ה  יַבְּמִֽי׃",
+      "kjvText": "he will not perform the duty of my husband's brother.",
+      "highlightedWord": "not perform the duty of my husband's brother."
+    }
+  ]
+}

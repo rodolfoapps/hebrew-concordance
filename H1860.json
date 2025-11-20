@@ -1,0 +1,26 @@
+{
+  "number": "H1860",
+  "lemma": "דֵּרָאוֹן",
+  "translit": "deraon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 66:24",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 24,
+      "hebrewText": "תִכְבֶּ֔ה וְהָי֥וּ  דֵרָא֖וֹן   לְכָל־ בָּשָֽׂר׃",
+      "kjvText": "be quenched; and they shall be an abhorring unto all flesh.",
+      "highlightedWord": "and they shall be an abhorring"
+    },
+    {
+      "reference": "Daniel 12:2",
+      "book": "Daniel",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "וְאֵ֥לֶּה לַחֲרָפ֖וֹת  לְדִרְא֥וֹן   עוֹלָֽם׃ ס",
+      "kjvText": "[and] everlasting contempt.",
+      "highlightedWord": "contempt."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H6791",
+  "lemma": "צִנִּים",
+  "translit": "tsen",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 5:5",
+      "book": "Job",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "יֹאכֵ֗ל וְאֶֽל־  מִצִּנִּ֥ים   יִקָּחֵ֑הוּ וְשָׁאַ֖ף",
+      "kjvText": "it even out of the thorns, and the robber",
+      "highlightedWord": "of the thorns,"
+    },
+    {
+      "reference": "Proverbs 22:5",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "צִנִּ֣ים   פַּ֭חִים בְּדֶ֣רֶךְ",
+      "kjvText": "Thorns [and] snares [are] in the way",
+      "highlightedWord": "Thorns"
+    }
+  ]
+}

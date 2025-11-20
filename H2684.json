@@ -1,0 +1,26 @@
+{
+  "number": "H2684",
+  "lemma": "חֹ֫צֶן",
+  "translit": "chotsen",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 5:13",
+      "book": "Nehemiah",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "גַּם־  חָצְנִ֣י   נָעַ֗רְתִּי וָֽאֹמְרָ֡ה",
+      "kjvText": "Also I shook my lap, and said, So God",
+      "highlightedWord": "my lap,"
+    },
+    {
+      "reference": "Isaiah 49:22",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 22,
+      "hebrewText": "וְהֵבִ֤יאוּ בָנַ֙יִךְ֙  בְּחֹ֔צֶן   וּבְנֹתַ֖יִךְ עַל־",
+      "kjvText": "thy sons in [their] arms, and thy daughters",
+      "highlightedWord": "in [their] arms,"
+    }
+  ]
+}

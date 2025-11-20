@@ -1,0 +1,35 @@
+{
+  "number": "H1804",
+  "lemma": "דָּלַח",
+  "translit": "dalach",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 32:2",
+      "book": "Ezekiel",
+      "chapter": 32,
+      "verse": 2,
+      "hebrewText": "וַתָּ֣גַח בְּנַהֲרוֹתֶ֗יךָ  וַתִּדְלַח־   מַ֙יִם֙ בְּרַגְלֶ֔יךָ",
+      "kjvText": "with thy rivers, and troubledst the waters",
+      "highlightedWord": "and troubledst"
+    },
+    {
+      "reference": "Ezekiel 32:13",
+      "book": "Ezekiel",
+      "chapter": 32,
+      "verse": 13,
+      "hebrewText": "רַבִּ֑ים וְלֹ֨א  תִדְלָחֵ֤ם   רֶֽגֶל־ אָדָם֙",
+      "kjvText": "of man trouble them any more, nor the hoofs",
+      "highlightedWord": "trouble"
+    },
+    {
+      "reference": "Ezekiel 32:13",
+      "book": "Ezekiel",
+      "chapter": 32,
+      "verse": 13,
+      "hebrewText": "בְּהֵמָ֖ה לֹ֥א  תִדְלָחֵֽם׃",
+      "kjvText": "of beasts trouble them.",
+      "highlightedWord": "trouble"
+    }
+  ]
+}

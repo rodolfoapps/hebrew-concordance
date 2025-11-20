@@ -1,0 +1,62 @@
+{
+  "number": "H3418",
+  "lemma": "יֶ֫רֶק",
+  "translit": "yereq",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Genesis 1:30",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 30,
+      "hebrewText": "אֶת־ כָּל־  יֶ֥רֶק   עֵ֖שֶׂב לְאָכְלָ֑ה",
+      "kjvText": "wherein [there is] life, [I have given] every green herb",
+      "highlightedWord": "[I have given] every green"
+    },
+    {
+      "reference": "Genesis 9:3",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "יִהְיֶ֖ה לְאָכְלָ֑ה  כְּיֶ֣רֶק   עֵ֔שֶׂב נָתַ֥תִּי",
+      "kjvText": "shall be meat for you; even as the green herb",
+      "highlightedWord": "for you; even as the green"
+    },
+    {
+      "reference": "Exodus 10:15",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "נוֹתַ֨ר כָּל־  יֶ֧רֶק   בָּעֵ֛ץ וּבְעֵ֥שֶׂב",
+      "kjvText": "and there remained not any green thing in the trees,",
+      "highlightedWord": "not any green thing"
+    },
+    {
+      "reference": "Numbers 22:4",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 4,
+      "hebrewText": "הַשּׁ֔וֹר אֵ֖ת  יֶ֣רֶק   הַשָּׂדֶ֑ה וּבָלָ֧ק",
+      "kjvText": "licketh up the grass of the field.",
+      "highlightedWord": "the grass"
+    },
+    {
+      "reference": "Psalm 37:2",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 2,
+      "hebrewText": "מְהֵרָ֣ה יִמָּ֑לוּ  וּכְיֶ֥רֶק   דֶּ֝֗שֶׁא יִבּוֹלֽוּן׃",
+      "kjvText": "and wither as the green herb.",
+      "highlightedWord": "as the green"
+    },
+    {
+      "reference": "Isaiah 15:6",
+      "book": "Isaiah",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "כָּ֣לָה דֶ֔שֶׁא  יֶ֖רֶק   לֹ֥א הָיָֽה׃",
+      "kjvText": "faileth, there is no green thing.",
+      "highlightedWord": "there is no green thing."
+    }
+  ]
+}

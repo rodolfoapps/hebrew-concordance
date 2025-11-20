@@ -1,0 +1,35 @@
+{
+  "number": "H5587",
+  "lemma": "סְעִפִּים",
+  "translit": "saiph or saiph",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 18:21",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 21,
+      "hebrewText": "עַל־ שְׁתֵּ֣י  הַסְּעִפִּים֒   אִם־ יְהוָ֤ה",
+      "kjvText": "ye between two opinions? if the LORD",
+      "highlightedWord": "opinions?"
+    },
+    {
+      "reference": "Job 4:13",
+      "book": "Job",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "בִּ֭שְׂעִפִּים   מֵחֶזְיֹנ֣וֹת לָ֑יְלָה",
+      "kjvText": "In thoughts from the visions",
+      "highlightedWord": "In thoughts"
+    },
+    {
+      "reference": "Job 20:2",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 2,
+      "hebrewText": "לָ֭כֵן  שְׂעִפַּ֣י   יְשִׁיב֑וּנִי וּ֝בַעֲב֗וּר",
+      "kjvText": "Therefore do my thoughts cause me to answer,",
+      "highlightedWord": "Therefore do my thoughts"
+    }
+  ]
+}

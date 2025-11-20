@@ -1,0 +1,26 @@
+{
+  "number": "H1424",
+  "lemma": "גָּדִי",
+  "translit": "Gadi",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Kings 15:14",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 14,
+      "hebrewText": "מְנַחֵ֨ם בֶּן־  גָּדִ֜י   מִתִּרְצָ֗ה וַיָּבֹא֙",
+      "kjvText": "the son of Gadi went up",
+      "highlightedWord": "of Gadi"
+    },
+    {
+      "reference": "2 Kings 15:17",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 17,
+      "hebrewText": "מְנַחֵ֨ם בֶּן־  גָּדִ֧י   עַל־ יִשְׂרָאֵ֛ל",
+      "kjvText": "the son of Gadi to reign",
+      "highlightedWord": "of Gadi"
+    }
+  ]
+}

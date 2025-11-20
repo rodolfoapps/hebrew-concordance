@@ -1,0 +1,962 @@
+{
+  "number": "H5983",
+  "lemma": "עַמּוֹן",
+  "translit": "Ammon",
+  "totalOccurrences": 106,
+  "occurrences": [
+    {
+      "reference": "Genesis 19:38",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 38,
+      "hebrewText": "אֲבִ֥י בְנֵֽי־  עַמּ֖וֹן   עַד־ הַיּֽוֹם׃",
+      "kjvText": "of the children of Ammon unto this day.",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "Numbers 21:24",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 24,
+      "hebrewText": "עַד־ בְּנֵ֣י  עַמּ֔וֹן   כִּ֣י עַ֔ז",
+      "kjvText": "even unto the children of Ammon: for the border",
+      "highlightedWord": "of Ammon:"
+    },
+    {
+      "reference": "Numbers 21:24",
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 24,
+      "hebrewText": "גְּב֖וּל בְּנֵ֥י  עַמּֽוֹן׃",
+      "kjvText": "of the children of Ammon [was] strong.",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "Deuteronomy 2:19",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "מ֚וּל בְּנֵ֣י  עַמּ֔וֹן   אַל־ תְּצֻרֵ֖ם",
+      "kjvText": "the children of Ammon, distress",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "Deuteronomy 2:19",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "מֵאֶ֨רֶץ בְּנֵי־  עַמּ֤וֹן   לְךָ֙ יְרֻשָּׁ֔ה",
+      "kjvText": "of the children of Ammon [any] possession;",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "Deuteronomy 2:37",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 37,
+      "hebrewText": "אֶ֥רֶץ בְּנֵי־  עַמּ֖וֹן   לֹ֣א קָרָ֑בְתָּ",
+      "kjvText": "of the children of Ammon thou camest",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "Deuteronomy 3:11",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "בְּרַבַּ֖ת בְּנֵ֣י  עַמּ֑וֹן   תֵּ֧שַׁע אַמּ֣וֹת",
+      "kjvText": "of the children of Ammon? nine",
+      "highlightedWord": "of Ammon?"
+    },
+    {
+      "reference": "Deuteronomy 3:16",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "גְּב֖וּל בְּנֵ֥י  עַמּֽוֹן׃",
+      "kjvText": "of the children of Ammon;",
+      "highlightedWord": "of Ammon;"
+    },
+    {
+      "reference": "Joshua 12:2",
+      "book": "Joshua",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "גְּב֖וּל בְּנֵ֥י  עַמּֽוֹן׃",
+      "kjvText": "of the children of Ammon;",
+      "highlightedWord": "of Ammon;"
+    },
+    {
+      "reference": "Joshua 13:10",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 10,
+      "hebrewText": "גְּב֖וּל בְּנֵ֥י  עַמּֽוֹן׃",
+      "kjvText": "of the children of Ammon;",
+      "highlightedWord": "of Ammon;"
+    },
+    {
+      "reference": "Joshua 13:25",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 25,
+      "hebrewText": "אֶ֖רֶץ בְּנֵ֣י  עַמּ֑וֹן   עַד־ עֲרוֹעֵ֕ר",
+      "kjvText": "of the children of Ammon, unto Aroer",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "Judges 3:13",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "אֶת־ בְּנֵ֥י  עַמּ֖וֹן   וַעֲמָלֵ֑ק וַיֵּ֗לֶךְ",
+      "kjvText": "unto him the children of Ammon and Amalek,",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "Judges 10:6",
+      "book": "Judges",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "אֱלֹהֵ֣י בְנֵי־  עַמּ֔וֹן   וְאֵ֖ת אֱלֹהֵ֣י",
+      "kjvText": "of the children of Ammon, and the gods",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "Judges 10:7",
+      "book": "Judges",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "וּבְיַ֖ד בְּנֵ֥י  עַמּֽוֹן׃",
+      "kjvText": "of the children of Ammon.",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "Judges 10:9",
+      "book": "Judges",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "וַיַּעַבְר֤וּ בְנֵֽי־  עַמּוֹן֙   אֶת־ הַיַּרְדֵּ֔ן",
+      "kjvText": "Moreover the children of Ammon passed over",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "Judges 10:11",
+      "book": "Judges",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "וּמִן־ בְּנֵ֥י  עַמּ֖וֹן   וּמִן־ פְּלִשְׁתִּֽים׃",
+      "kjvText": "from the children of Ammon, and from the Philistines?",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "Judges 10:17",
+      "book": "Judges",
+      "chapter": 10,
+      "verse": 17,
+      "hebrewText": "וַיִּצָּֽעֲקוּ֙ בְּנֵ֣י  עַמּ֔וֹן   וַֽיַּחֲנ֖וּ בַּגִּלְעָ֑ד",
+      "kjvText": "Then the children of Ammon were gathered together,",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "Judges 10:18",
+      "book": "Judges",
+      "chapter": 10,
+      "verse": 18,
+      "hebrewText": "לְהִלָּחֵ֖ם בִּבְנֵ֣י  עַמּ֑וֹן   יִֽהְיֶ֣ה לְרֹ֔אשׁ",
+      "kjvText": "against the children of Ammon? he shall be head",
+      "highlightedWord": "of Ammon?"
+    },
+    {
+      "reference": "Judges 11:4",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 4,
+      "hebrewText": "וַיִּלָּחֲמ֥וּ בְנֵֽי־  עַמּ֖וֹן   עִם־ יִשְׂרָאֵֽל׃",
+      "kjvText": "that the children of Ammon made war",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "Judges 11:5",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 5,
+      "hebrewText": "נִלְחֲמ֥וּ בְנֵֽי־  עַמּ֖וֹן   עִם־ יִשְׂרָאֵ֑ל",
+      "kjvText": "And it was so, that when the children of Ammon made war",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "Judges 11:6",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 6,
+      "hebrewText": "וְנִֽלָּחֲמָ֖ה בִּבְנֵ֥י  עַמּֽוֹן׃",
+      "kjvText": "with the children of Ammon.",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "Judges 11:8",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "וְנִלְחַמְתָּ֖ בִּבְנֵ֣י  עַמּ֑וֹן   וְהָיִ֤יתָ לָּ֙נוּ֙",
+      "kjvText": "against the children of Ammon, and be our head",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "Judges 11:9",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 9,
+      "hebrewText": "לְהִלָּחֵם֙ בִּבְנֵ֣י  עַמּ֔וֹן   וְנָתַ֧ן יְהוָ֛ה",
+      "kjvText": "against the children of Ammon, and the LORD",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "Judges 11:12",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 12,
+      "hebrewText": "מֶ֥לֶךְ בְּנֵֽי־  עַמּ֖וֹן   לֵאמֹ֑ר מַה־",
+      "kjvText": "of the children of Ammon, saying,",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "Judges 11:13",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 13,
+      "hebrewText": "מֶ֨לֶךְ בְּנֵי־  עַמּ֜וֹן   אֶל־ מַלְאֲכֵ֣י",
+      "kjvText": "of the children of Ammon answered",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "Judges 11:14",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 14,
+      "hebrewText": "מֶ֖לֶךְ בְּנֵ֥י  עַמּֽוֹן׃",
+      "kjvText": "of the children of Ammon:",
+      "highlightedWord": "of Ammon:"
+    },
+    {
+      "reference": "Judges 11:15",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 15,
+      "hebrewText": "אֶ֖רֶץ בְּנֵ֥י  עַמּֽוֹן׃",
+      "kjvText": "nor the land of the children of Ammon:",
+      "highlightedWord": "of Ammon:"
+    },
+    {
+      "reference": "Judges 11:27",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 27,
+      "hebrewText": "וּבֵ֖ין בְּנֵ֥י  עַמּֽוֹן׃",
+      "kjvText": "of Israel and the children of Ammon.",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "Judges 11:28",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 28,
+      "hebrewText": "מֶ֖לֶךְ בְּנֵ֣י  עַמּ֑וֹן   אֶל־ דִּבְרֵ֣י",
+      "kjvText": "of the children of Ammon hearkened",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "Judges 11:29",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 29,
+      "hebrewText": "עָבַ֖ר בְּנֵ֥י  עַמּֽוֹן׃",
+      "kjvText": "[unto] the children of Ammon.",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "Judges 11:30",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 30,
+      "hebrewText": "אֶת־ בְּנֵ֥י  עַמּ֖וֹן   בְּיָדִֽי׃",
+      "kjvText": "the children of Ammon into mine hands,",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "Judges 11:31",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 31,
+      "hebrewText": "בְשָׁל֖וֹם מִבְּנֵ֣י  עַמּ֑וֹן   וְהָיָה֙ לַֽיהוָ֔ה",
+      "kjvText": "from the children of Ammon, shall surely be the LORD'S,",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "Judges 11:32",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 32,
+      "hebrewText": "אֶל־ בְּנֵ֥י  עַמּ֖וֹן   לְהִלָּ֣חֶם בָּ֑ם",
+      "kjvText": "unto the children of Ammon to fight",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "Judges 11:33",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 33,
+      "hebrewText": "וַיִּכָּֽנְעוּ֙ בְּנֵ֣י  עַמּ֔וֹן   מִפְּנֵ֖י בְּנֵ֥י",
+      "kjvText": "Thus the children of Ammon were subdued",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "Judges 11:36",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 36,
+      "hebrewText": "מֵאֹיְבֶ֖יךָ מִבְּנֵ֥י  עַמּֽוֹן׃",
+      "kjvText": "[even] of the children of Ammon.",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "Judges 12:1",
+      "book": "Judges",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "לְהִלָּחֵ֣ם בִּבְנֵי־  עַמּ֗וֹן   וְלָ֙נוּ֙ לֹ֤א",
+      "kjvText": "against the children of Ammon, and didst not call",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "Judges 12:2",
+      "book": "Judges",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "וְעַמִּ֥י וּבְנֵֽי־  עַמּ֖וֹן   מְאֹ֑ד וָאֶזְעַ֣ק",
+      "kjvText": "with the children of Ammon; and when I called",
+      "highlightedWord": "of Ammon;"
+    },
+    {
+      "reference": "Judges 12:3",
+      "book": "Judges",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "אֶל־ בְּנֵ֣י  עַמּ֔וֹן   וַיִּתְּנֵ֥ם יְהוָ֖ה",
+      "kjvText": "against the children of Ammon, and the LORD",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "1 Samuel 11:11",
+      "book": "1 Samuel",
+      "chapter": 11,
+      "verse": 11,
+      "hebrewText": "וַיַּכּ֥וּ אֶת־  עַמּ֖וֹן   עַד־ חֹ֣ם",
+      "kjvText": "and slew the Ammonites until the heat",
+      "highlightedWord": "the Ammonites"
+    },
+    {
+      "reference": "1 Samuel 12:12",
+      "book": "1 Samuel",
+      "chapter": 12,
+      "verse": 12,
+      "hebrewText": "מֶ֣לֶךְ בְּנֵֽי־  עַמּוֹן֮   בָּ֣א עֲלֵיכֶם֒",
+      "kjvText": "of the children of Ammon came",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "1 Samuel 14:47",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 47,
+      "hebrewText": "בְּמוֹאָ֣ב ׀ וּבִבְנֵי־  עַמּ֨וֹן   וּבֶאֱד֜וֹם וּבְמַלְכֵ֤י",
+      "kjvText": "and against the children of Ammon, and against Edom,",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "2 Samuel 8:12",
+      "book": "2 Samuel",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "וּמִמּוֹאָב֙ וּמִבְּנֵ֣י  עַמּ֔וֹן   וּמִפְּלִשְׁתִּ֖ים וּמֵֽעֲמָלֵ֑ק",
+      "kjvText": "and of the children of Ammon, and of the Philistines,",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "2 Samuel 10:1",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "מֶ֖לֶךְ בְּנֵ֣י  עַמּ֑וֹן   וַיִּמְלֹ֛ךְ חָנ֥וּן",
+      "kjvText": "of the children of Ammon died,",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "2 Samuel 10:2",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "אֶ֖רֶץ בְּנֵ֥י  עַמּֽוֹן׃",
+      "kjvText": "of the children of Ammon.",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "2 Samuel 10:3",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "שָׂרֵ֨י בְנֵֽי־  עַמּ֜וֹן   אֶל־ חָנ֣וּן",
+      "kjvText": "of the children of Ammon said",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "2 Samuel 10:6",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "וַיִּרְאוּ֙ בְּנֵ֣י  עַמּ֔וֹן   כִּ֥י נִבְאֲשׁ֖וּ",
+      "kjvText": "And when the children of Ammon saw",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "2 Samuel 10:6",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "וַיִּשְׁלְח֣וּ בְנֵֽי־  עַמּ֡וֹן   וַיִּשְׂכְּרוּ֩ אֶת־",
+      "kjvText": "the children of Ammon sent",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "2 Samuel 10:8",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "וַיֵּֽצְאוּ֙ בְּנֵ֣י  עַמּ֔וֹן   וַיַּעַרְכ֥וּ מִלְחָמָ֖ה",
+      "kjvText": "And the children of Ammon came out,",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "2 Samuel 10:10",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "לִקְרַ֖את בְּנֵ֥י  עַמּֽוֹן׃",
+      "kjvText": "against the children of Ammon.",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "2 Samuel 10:11",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "וְאִם־ בְּנֵ֤י  עַמּוֹן֙   יֶחֱזְק֣וּ מִמְּךָ֔",
+      "kjvText": "me: but if the children of Ammon be too strong",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "2 Samuel 10:14",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "וּבְנֵ֨י  עַמּ֤וֹן   רָאוּ֙ כִּי־",
+      "kjvText": "And when the children of Ammon saw",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "2 Samuel 10:14",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "מֵעַל֙ בְּנֵ֣י  עַמּ֔וֹן   וַיָּבֹ֖א יְרוּשָׁלִָֽם׃",
+      "kjvText": "from the children of Ammon, and came",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "2 Samuel 10:19",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 19,
+      "hebrewText": "אֶת־ בְּנֵ֥י  עַמּֽוֹן׃   פ",
+      "kjvText": "the children of Ammon any more.",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "2 Samuel 11:1",
+      "book": "2 Samuel",
+      "chapter": 11,
+      "verse": 1,
+      "hebrewText": "אֶת־ בְּנֵ֣י  עַמּ֔וֹן   וַיָּצֻ֖רוּ עַל־",
+      "kjvText": "the children of Ammon, and besieged",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "2 Samuel 12:9",
+      "book": "2 Samuel",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "בְּחֶ֖רֶב בְּנֵ֥י  עַמּֽוֹן׃",
+      "kjvText": "of the children of Ammon.",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "2 Samuel 12:26",
+      "book": "2 Samuel",
+      "chapter": 12,
+      "verse": 26,
+      "hebrewText": "בְּרַבַּ֖ת בְּנֵ֣י  עַמּ֑וֹן   וַיִּלְכֹּ֖ד אֶת־",
+      "kjvText": "of the children of Ammon, and took",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "2 Samuel 12:31",
+      "book": "2 Samuel",
+      "chapter": 12,
+      "verse": 31,
+      "hebrewText": "עָרֵ֣י בְנֵֽי־  עַמּ֑וֹן   וַיָּ֧שָׁב דָּוִ֛ד",
+      "kjvText": "of the children of Ammon. So David",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "2 Samuel 17:27",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 27,
+      "hebrewText": "מֵרַבַּ֣ת בְּנֵֽי־  עַמּ֗וֹן   וּמָכִ֤יר בֶּן־",
+      "kjvText": "of the children of Ammon, and Machir",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "1 Kings 11:7",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "שִׁקֻּ֖ץ בְּנֵ֥י  עַמּֽוֹן׃",
+      "kjvText": "of the children of Ammon.",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "1 Kings 11:33",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 33,
+      "hebrewText": "אֱלֹהֵ֣י בְנֵֽי־  עַמּ֑וֹן   וְלֹֽא־ הָלְכ֣וּ",
+      "kjvText": "of the children of Ammon, and have not walked",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "2 Kings 23:13",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "תּוֹעֲבַ֣ת בְּנֵֽי־  עַמּ֑וֹן   טִמֵּ֖א הַמֶּֽלֶךְ׃",
+      "kjvText": "of the children of Ammon, did the king",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "2 Kings 24:2",
+      "book": "2 Kings",
+      "chapter": 24,
+      "verse": 2,
+      "hebrewText": "גְּדוּדֵ֣י בְנֵֽי־  עַמּ֔וֹן   וַיְשַׁלְּחֵ֥ם בִּֽיהוּדָ֖ה",
+      "kjvText": "of the children of Ammon, and sent",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "1 Chronicles 18:11",
+      "book": "1 Chronicles",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "וּמִמּוֹאָב֙ וּמִבְּנֵ֣י  עַמּ֔וֹן   וּמִפְּלִשְׁתִּ֖ים וּמֵֽעֲמָלֵֽק׃",
+      "kjvText": "and from the children of Ammon, and from the Philistines,",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "1 Chronicles 19:1",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 1,
+      "hebrewText": "מֶ֣לֶךְ בְּנֵי־  עַמּ֑וֹן   וַיִּמְלֹ֥ךְ בְּנ֖וֹ",
+      "kjvText": "of the children of Ammon died,",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "1 Chronicles 19:2",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 2,
+      "hebrewText": "אֶ֧רֶץ בְּנֵי־  עַמּ֛וֹן   אֶל־ חָנ֖וּן",
+      "kjvText": "of the children of Ammon to Hanun,",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "1 Chronicles 19:3",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 3,
+      "hebrewText": "שָׂרֵ֨י בְנֵי־  עַמּ֜וֹן   לְחָנ֗וּן הַֽמְכַבֵּ֨ד",
+      "kjvText": "of the children of Ammon said",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "1 Chronicles 19:6",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "וַיִּרְאוּ֙ בְּנֵ֣י  עַמּ֔וֹן   כִּ֥י הִֽתְבָּאֲשׁ֖וּ",
+      "kjvText": "And when the children of Ammon saw",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "1 Chronicles 19:6",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "חָ֠נוּן וּבְנֵ֨י  עַמּ֜וֹן   אֶ֣לֶף כִּכַּר־",
+      "kjvText": "and the children of Ammon sent",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "1 Chronicles 19:7",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 7,
+      "hebrewText": "מֵידְבָ֑א וּבְנֵ֣י  עַמּ֗וֹן   נֶאֶסְפוּ֙ מֵעָ֣רֵיהֶ֔ם",
+      "kjvText": "And the children of Ammon gathered themselves together",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "1 Chronicles 19:9",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 9,
+      "hebrewText": "וַיֵּצְאוּ֙ בְּנֵ֣י  עַמּ֔וֹן   וַיַּֽעַרְכ֥וּ מִלְחָמָ֖ה",
+      "kjvText": "And the children of Ammon came out,",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "1 Chronicles 19:11",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 11,
+      "hebrewText": "לִקְרַ֖את בְּנֵ֥י  עַמּֽוֹן׃",
+      "kjvText": "against the children of Ammon.",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "1 Chronicles 19:12",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "וְאִם־ בְּנֵ֥י  עַמּ֛וֹן   יֶֽחֶזְק֥וּ מִמְּךָ֖",
+      "kjvText": "me: but if the children of Ammon be too strong",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "1 Chronicles 19:15",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 15,
+      "hebrewText": "וּבְנֵ֨י  עַמּ֤וֹן   רָאוּ֙ כִּי־",
+      "kjvText": "And when the children of Ammon saw",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "1 Chronicles 19:19",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 19,
+      "hebrewText": "אֶת־ בְּנֵי־  עַמּ֖וֹן   עֽוֹד׃ פ",
+      "kjvText": "help the children of Ammon any more.",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "1 Chronicles 20:1",
+      "book": "1 Chronicles",
+      "chapter": 20,
+      "verse": 1,
+      "hebrewText": "אֶ֣רֶץ בְּנֵֽי־  עַמּ֗וֹן   וַיָּבֹא֙ וַיָּ֣צַר",
+      "kjvText": "of the children of Ammon, and came",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "1 Chronicles 20:3",
+      "book": "1 Chronicles",
+      "chapter": 20,
+      "verse": 3,
+      "hebrewText": "עָרֵ֣י בְנֵי־  עַמּ֑וֹן   וַיָּ֧שָׁב דָּוִ֛יד",
+      "kjvText": "of the children of Ammon. And David",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "2 Chronicles 20:1",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 1,
+      "hebrewText": "מוֹאָב֩ וּבְנֵ֨י  עַמּ֜וֹן   וְעִמָּהֶ֧ם ׀ מֵֽהָעַמּוֹנִ֛ים",
+      "kjvText": "and the children of Ammon, and with them [other] beside the Ammonites,",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "2 Chronicles 20:10",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 10,
+      "hebrewText": "הִנֵּה֩ בְנֵֽי־  עַמּ֨וֹן   וּמוֹאָ֜ב וְהַר־",
+      "kjvText": "And now, behold, the children of Ammon and Moab",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "2 Chronicles 20:22",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 22,
+      "hebrewText": "עַל־ בְּנֵ֨י  עַמּ֜וֹן   מוֹאָ֧ב וְהַר־",
+      "kjvText": "against the children of Ammon, Moab,",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "2 Chronicles 20:23",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 23,
+      "hebrewText": "וַ֠יַּֽעַמְדוּ בְּנֵ֨י  עַמּ֧וֹן   וּמוֹאָ֛ב עַל־",
+      "kjvText": "For the children of Ammon and Moab",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "2 Chronicles 27:5",
+      "book": "2 Chronicles",
+      "chapter": 27,
+      "verse": 5,
+      "hebrewText": "מֶ֣לֶךְ בְּנֵי־  עַמּוֹן֮   וַיֶּחֱזַ֣ק עֲלֵיהֶם֒",
+      "kjvText": "against them. And the children of Ammon gave",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "2 Chronicles 27:5",
+      "book": "2 Chronicles",
+      "chapter": 27,
+      "verse": 5,
+      "hebrewText": "ל֨וֹ בְנֵֽי־  עַמּ֜וֹן   בַּשָּׁנָ֣ה הַהִ֗יא",
+      "kjvText": "So much did the children of Ammon pay",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "2 Chronicles 27:5",
+      "book": "2 Chronicles",
+      "chapter": 27,
+      "verse": 5,
+      "hebrewText": "לוֹ֙ בְּנֵ֣י  עַמּ֔וֹן   ס וּבַשָּׁנָ֥ה",
+      "kjvText": "Gebal, and Ammon, and Amalek;",
+      "highlightedWord": "and Ammon,"
+    },
+    {
+      "reference": "Psalm 83:7",
+      "book": "Psalm",
+      "chapter": 83,
+      "verse": 7,
+      "hebrewText": "גְּבָ֣ל  וְ֭עַמּוֹן   וַעֲמָלֵ֑ק פְּ֝לֶ֗שֶׁת",
+      "kjvText": "Gebal, and Ammon, and Amalek;",
+      "highlightedWord": "and Ammon,"
+    },
+    {
+      "reference": "Isaiah 11:14",
+      "book": "Isaiah",
+      "chapter": 11,
+      "verse": 14,
+      "hebrewText": "יָדָ֔ם וּבְנֵ֥י  עַמּ֖וֹן   מִשְׁמַעְתָּֽם׃",
+      "kjvText": "and the children of Ammon shall obey",
+      "highlightedWord": "of Ammon"
+    },
+    {
+      "reference": "Jeremiah 9:26",
+      "book": "Jeremiah",
+      "chapter": 9,
+      "verse": 26,
+      "hebrewText": "וְעַל־ בְּנֵ֤י  עַמּוֹן֙   וְעַל־ מוֹאָ֔ב",
+      "kjvText": "and the children of Ammon, and Moab,",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "Jeremiah 25:21",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 21,
+      "hebrewText": "וְאֶת־ בְּנֵ֥י  עַמּֽוֹן׃",
+      "kjvText": "and Moab, and the children of Ammon,",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "Jeremiah 27:3",
+      "book": "Jeremiah",
+      "chapter": 27,
+      "verse": 3,
+      "hebrewText": "מֶ֙לֶךְ֙ בְּנֵ֣י  עַמּ֔וֹן   וְאֶל־ מֶ֥לֶךְ",
+      "kjvText": "that [were] in Moab, and among the Ammonites, and in Edom,",
+      "highlightedWord": "and among the Ammonites,"
+    },
+    {
+      "reference": "Jeremiah 40:11",
+      "book": "Jeremiah",
+      "chapter": 40,
+      "verse": 11,
+      "hebrewText": "בְּמוֹאָ֣ב ׀ וּבִבְנֵֽי־  עַמּ֨וֹן   וּבֶאֱד֜וֹם וַאֲשֶׁ֤ר",
+      "kjvText": "that [were] in Moab, and among the Ammonites, and in Edom,",
+      "highlightedWord": "and among the Ammonites,"
+    },
+    {
+      "reference": "Jeremiah 40:14",
+      "book": "Jeremiah",
+      "chapter": 40,
+      "verse": 14,
+      "hebrewText": "מֶ֣לֶךְ בְּנֵֽי־  עַמּ֗וֹן   שָׁלַח֙ אֶת־",
+      "kjvText": "of the children of Ammon, saith",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "Jeremiah 41:10",
+      "book": "Jeremiah",
+      "chapter": 41,
+      "verse": 10,
+      "hebrewText": "אֶל־ בְּנֵ֥י  עַמּֽוֹן׃   ס",
+      "kjvText": "of the children of Ammon, saith",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "Jeremiah 41:15",
+      "book": "Jeremiah",
+      "chapter": 41,
+      "verse": 15,
+      "hebrewText": "אֶל־ בְּנֵ֥י  עַמּֽוֹן׃   ס",
+      "kjvText": "of the children of Ammon, saith",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "Jeremiah 49:1",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 1,
+      "hebrewText": "לִבְנֵ֣י  עַמּ֗וֹן   כֹּ֚ה אָמַ֣ר",
+      "kjvText": "of the children of Ammon, saith",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "Jeremiah 49:2",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 2,
+      "hebrewText": "רַבַּ֨ת בְּנֵי־  עַמּ֜וֹן   תְּרוּעַ֣ת מִלְחָמָ֗ה",
+      "kjvText": "of the children of Ammon, saith",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "Jeremiah 49:6",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 6,
+      "hebrewText": "שְׁב֥וּת בְּנֵֽי־  עַמּ֖וֹן   נְאֻם־ יְהוָֽה׃",
+      "kjvText": "of the children of Ammon, saith",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "Ezekiel 21:20",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 20,
+      "hebrewText": "רַבַּ֣ת בְּנֵֽי־  עַמּ֑וֹן   וְאֶת־ יְהוּדָ֥ה",
+      "kjvText": "of the children of Ammon.",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "Ezekiel 21:28",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 28,
+      "hebrewText": "אֶל־ בְּנֵ֥י  עַמּ֖וֹן   וְאֶל־ חֶרְפָּתָ֑ם",
+      "kjvText": "of the children of Ammon.",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "Ezekiel 25:2",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 2,
+      "hebrewText": "אֶל־ בְּנֵ֣י  עַמּ֑וֹן   וְהִנָּבֵ֖א עֲלֵיהֶֽם׃",
+      "kjvText": "of the children of Ammon.",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "Ezekiel 25:3",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 3,
+      "hebrewText": "וְאָֽמַרְתָּ֙ לִבְנֵ֣י  עַמּ֔וֹן   שִׁמְע֖וּ דְּבַר־",
+      "kjvText": "of the children of Ammon.",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "Ezekiel 25:5",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 5,
+      "hebrewText": "וְאֶת־ בְּנֵ֥י  עַמּ֖וֹן   לְמִרְבַּץ־ צֹ֑אן",
+      "kjvText": "of the children of Ammon.",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "Ezekiel 25:10",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 10,
+      "hebrewText": "עַל־ בְּנֵ֣י  עַמּ֔וֹן   וּנְתַתִּ֖יהָ לְמֽוֹרָשָׁ֑ה",
+      "kjvText": "of the children of Ammon.",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "Ezekiel 25:10",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 10,
+      "hebrewText": "תִזָּכֵ֥ר בְּנֵֽי־  עַמּ֖וֹן   בַּגּוֹיִֽם׃",
+      "kjvText": "of the children of Ammon.",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "Daniel 11:41",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 41,
+      "hebrewText": "וְרֵאשִׁ֖ית בְּנֵ֥י  עַמּֽוֹן׃",
+      "kjvText": "of the children of Ammon.",
+      "highlightedWord": "of Ammon."
+    },
+    {
+      "reference": "Amos 1:13",
+      "book": "Amos",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "פִּשְׁעֵ֣י בְנֵֽי־  עַמּ֔וֹן   וְעַל־ אַרְבָּעָ֖ה",
+      "kjvText": "of the children of Ammon, and for four,",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "Zephaniah 2:8",
+      "book": "Zephaniah",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "וְגִדּוּפֵ֖י בְּנֵ֣י  עַמּ֑וֹן   אֲשֶׁ֤ר חֵֽרְפוּ֙",
+      "kjvText": "of the children of Ammon, whereby they have reproached",
+      "highlightedWord": "of Ammon,"
+    },
+    {
+      "reference": "Zephaniah 2:9",
+      "book": "Zephaniah",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "תִּֽהְיֶה֙ וּבְנֵ֤י  עַמּוֹן֙   כַּֽעֲמֹרָ֔ה מִמְשַׁ֥ק",
+      "kjvText": "and the children of Ammon as Gomorrah,",
+      "highlightedWord": "of Ammon"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H7232",
+  "lemma": "רָבַב",
+  "translit": "rabab",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 49:23",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 23,
+      "hebrewText": "וַֽיְמָרֲרֻ֖הוּ  וָרֹ֑בּוּ   וַֽיִּשְׂטְמֻ֖הוּ בַּעֲלֵ֥י",
+      "kjvText": "have sorely grieved him, and shot [at him], and hated him:",
+      "highlightedWord": "and shot"
+    },
+    {
+      "reference": "Psalm 18:14",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 14,
+      "hebrewText": "וַיְפִיצֵ֑ם וּבְרָקִ֥ים  רָ֝ב   וַיְהֻמֵּֽם׃",
+      "kjvText": "and scattered them; and he shot out lightnings,",
+      "highlightedWord": "them; and he shot out"
+    }
+  ]
+}

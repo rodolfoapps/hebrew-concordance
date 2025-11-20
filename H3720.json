@@ -1,0 +1,26 @@
+{
+  "number": "H3720",
+  "lemma": "כָּפָן",
+  "translit": "kaphan",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 5:22",
+      "book": "Job",
+      "chapter": 5,
+      "verse": 22,
+      "hebrewText": "לְשֹׁ֣ד  וּלְכָפָ֣ן   תִּשְׂחָ֑ק וּֽמֵחַיַּ֥ת",
+      "kjvText": "At destruction and famine thou shalt laugh:",
+      "highlightedWord": "and famine"
+    },
+    {
+      "reference": "Job 30:3",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 3,
+      "hebrewText": "בְּחֶ֥סֶר  וּבְכָפָ֗ן   גַּ֫לְמ֥וּד הַֽעֹרְקִ֥ים",
+      "kjvText": "For want and famine [they were] solitary;",
+      "highlightedWord": "and famine"
+    }
+  ]
+}

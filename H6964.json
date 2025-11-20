@@ -1,0 +1,26 @@
+{
+  "number": "H6964",
+  "lemma": "קוֹלָיָה",
+  "translit": "Qolayah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 11:7",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "פְּדָיָה֩ בֶן־  ק֨וֹלָיָ֧ה   בֶן־ מַעֲשֵׂיָ֛ה",
+      "kjvText": "the son of Kolaiah, the son",
+      "highlightedWord": "of Kolaiah,"
+    },
+    {
+      "reference": "Jeremiah 29:21",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 21,
+      "hebrewText": "אַחְאָ֤ב בֶּן־  קֽוֹלָיָה֙   וְאֶל־ צִדְקִיָּ֣הוּ",
+      "kjvText": "the son of Kolaiah, and of Zedekiah",
+      "highlightedWord": "of Kolaiah,"
+    }
+  ]
+}

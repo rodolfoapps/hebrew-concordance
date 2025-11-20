@@ -1,0 +1,26 @@
+{
+  "number": "H8412",
+  "lemma": "תַּדְמֹר",
+  "translit": "Tadmor or Tammor",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 9:18",
+      "book": "1 Kings",
+      "chapter": 9,
+      "verse": 18,
+      "hebrewText": "[תָּמָר כ]  (תַּדְמֹ֥ר   ק) בַּמִּדְבָּ֖ר",
+      "kjvText": "And Baalath, and Tadmor in the wilderness,",
+      "highlightedWord": "and Tadmor"
+    },
+    {
+      "reference": "2 Chronicles 8:4",
+      "book": "2 Chronicles",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "וַיִּ֥בֶן אֶת־  תַּדְמֹ֖ר   בַּמִּדְבָּ֑ר וְאֵת֙",
+      "kjvText": "And he built Tadmor in the wilderness,",
+      "highlightedWord": "Tadmor"
+    }
+  ]
+}

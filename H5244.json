@@ -1,0 +1,26 @@
+{
+  "number": "H5244",
+  "lemma": "נְמָלִים",
+  "translit": "nemalah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 6:6",
+      "book": "Proverbs",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "נְמָלָ֥ה   עָצֵ֑ל רְאֵ֖ה",
+      "kjvText": "Go to the ant, thou sluggard; consider",
+      "highlightedWord": "to the ant,"
+    },
+    {
+      "reference": "Proverbs 30:25",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 25,
+      "hebrewText": "הַ֭נְּמָלִים   עַ֣ם לֹא־",
+      "kjvText": "The ants [are] a people not strong,",
+      "highlightedWord": "The ants"
+    }
+  ]
+}

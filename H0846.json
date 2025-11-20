@@ -1,0 +1,26 @@
+{
+  "number": "H0846",
+  "lemma": "אֻשַּׁרְנָא",
+  "translit": "ushsharna",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:3",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "דְנָה֙ לִבְּנֵ֔א  וְאֻשַּׁרְנָ֥א   דְנָ֖ה לְשַׁכְלָלָֽה׃",
+      "kjvText": "and to make up this wall?",
+      "highlightedWord": "wall?"
+    },
+    {
+      "reference": "Ezra 5:9",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 9,
+      "hebrewText": "דְנָה֙ לְמִבְנְיָ֔ה  וְאֻשַּׁרְנָ֥א   דְנָ֖ה לְשַׁכְלָלָֽה׃",
+      "kjvText": "and to make up these walls?",
+      "highlightedWord": "walls?"
+    }
+  ]
+}

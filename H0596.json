@@ -1,0 +1,26 @@
+{
+  "number": "H0596",
+  "lemma": "אָנַן",
+  "translit": "anan",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 11:1",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 1,
+      "hebrewText": "וַיְהִ֤י הָעָם֙  כְּמִתְאֹ֣נְנִ֔ים   רַ֖ע בְּאָזְנֵ֣י",
+      "kjvText": "And [when] the people complained, it displeased",
+      "highlightedWord": "complained,"
+    },
+    {
+      "reference": "Lamentations 3:39",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 39,
+      "hebrewText": "מַה־  יִּתְאוֹנֵן֙   אָדָ֣ם חָ֔י",
+      "kjvText": "man complain, a man",
+      "highlightedWord": "complain,"
+    }
+  ]
+}

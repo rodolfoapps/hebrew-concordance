@@ -1,0 +1,26 @@
+{
+  "number": "H6103",
+  "lemma": "עַצְלָה",
+  "translit": "atslah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 19:15",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 15,
+      "hebrewText": "עַ֭צְלָה   תַּפִּ֣יל תַּרְדֵּמָ֑ה",
+      "kjvText": "Slothfulness casteth",
+      "highlightedWord": "Slothfulness"
+    },
+    {
+      "reference": "Ecclesiastes 10:18",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 18,
+      "hebrewText": "בַּעֲצַלְתַּ֖יִם   יִמַּ֣ךְ הַמְּקָרֶ֑ה",
+      "kjvText": "By much slothfulness the building",
+      "highlightedWord": "By much slothfulness"
+    }
+  ]
+}

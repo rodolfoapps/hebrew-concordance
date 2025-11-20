@@ -1,0 +1,71 @@
+{
+  "number": "H4924",
+  "lemma": "מִשְׁמַן",
+  "translit": "mashman",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Genesis 27:28",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 28,
+      "hebrewText": "מִטַּל֙ הַשָּׁמַ֔יִם  וּמִשְׁמַנֵּ֖י   הָאָ֑רֶץ וְרֹ֥ב",
+      "kjvText": "of heaven, and the fatness of the earth,",
+      "highlightedWord": "and the fatness"
+    },
+    {
+      "reference": "Genesis 27:39",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 39,
+      "hebrewText": "אֵלָ֑יו הִנֵּ֞ה  מִשְׁמַנֵּ֤י   הָאָ֙רֶץ֙ יִהְיֶ֣ה",
+      "kjvText": "unto him, Behold, thy dwelling shall be the fatness of the earth,",
+      "highlightedWord": "shall be the fatness"
+    },
+    {
+      "reference": "Nehemiah 8:10",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "לְכוּ֩ אִכְל֨וּ  מַשְׁמַנִּ֜ים   וּשְׁת֣וּ מַֽמְתַקִּ֗ים",
+      "kjvText": "eat the fat, and drink",
+      "highlightedWord": "the fat,"
+    },
+    {
+      "reference": "Psalm 78:31",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 31,
+      "hebrewText": "בָהֶ֗ם וַֽ֭יַּהֲרֹג  בְּמִשְׁמַנֵּיהֶ֑ם   וּבַחוּרֵ֖י יִשְׂרָאֵ֣ל",
+      "kjvText": "upon them, and slew the fattest of them, and smote down",
+      "highlightedWord": "the fattest"
+    },
+    {
+      "reference": "Isaiah 10:16",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "יְהוָ֧ה צְבָא֛וֹת  בְּמִשְׁמַנָּ֖יו   רָז֑וֹן וְתַ֧חַת",
+      "kjvText": "send among his fat ones leanness;",
+      "highlightedWord": "among his fat ones"
+    },
+    {
+      "reference": "Isaiah 17:4",
+      "book": "Isaiah",
+      "chapter": 17,
+      "verse": 4,
+      "hebrewText": "כְּב֣וֹד יַעֲקֹ֑ב  וּמִשְׁמַ֥ן   בְּשָׂר֖וֹ יֵרָזֶֽה׃",
+      "kjvText": "shall be made thin, and the fatness of his flesh",
+      "highlightedWord": "and the fatness"
+    },
+    {
+      "reference": "Daniel 11:24",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 24,
+      "hebrewText": "בְּשַׁלְוָ֞ה  וּבְמִשְׁמַנֵּ֣י   מְדִינָה֮ יָבוֹא֒",
+      "kjvText": "peaceably even upon the fattest places of the province;",
+      "highlightedWord": "even upon the fattest places"
+    }
+  ]
+}

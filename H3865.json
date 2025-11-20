@@ -1,0 +1,53 @@
+{
+  "number": "H3865",
+  "lemma": "לוּד",
+  "translit": "Lud",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:22",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 22,
+      "hebrewText": "וְאַשּׁ֑וּר וְאַרְפַּכְשַׁ֖ד  וְל֥וּד   וַֽאֲרָֽם׃",
+      "kjvText": "and Arphaxad, and Lud, and Aram.",
+      "highlightedWord": "and Lud,"
+    },
+    {
+      "reference": "1 Chronicles 1:17",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "וְאַשּׁ֔וּר וְאַרְפַּכְשַׁ֖ד  וְל֣וּד   וַאֲרָ֑ם וְע֥וּץ",
+      "kjvText": "and Arphaxad, and Lud, and Aram,",
+      "highlightedWord": "and Lud,"
+    },
+    {
+      "reference": "Isaiah 66:19",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 19,
+      "hebrewText": "תַּרְשִׁ֨ישׁ פּ֥וּל  וְל֛וּד   מֹ֥שְׁכֵי קֶ֖שֶׁת",
+      "kjvText": "Pul, and Lud, that draw",
+      "highlightedWord": "and Lud,"
+    },
+    {
+      "reference": "Ezekiel 27:10",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 10,
+      "hebrewText": "פָּרַ֨ס  וְל֤וּד   וּפוּט֙ הָי֣וּ",
+      "kjvText": "They of Persia and of Lud and of Phut",
+      "highlightedWord": "and of Lud"
+    },
+    {
+      "reference": "Ezekiel 30:5",
+      "book": "Ezekiel",
+      "chapter": 30,
+      "verse": 5,
+      "hebrewText": "כּ֣וּשׁ וּפ֤וּט  וְלוּד֙   וְכָל־ הָעֶ֣רֶב",
+      "kjvText": "and Libya, and Lydia, and all the mingled",
+      "highlightedWord": "and Lydia,"
+    }
+  ]
+}

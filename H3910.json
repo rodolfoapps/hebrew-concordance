@@ -1,0 +1,26 @@
+{
+  "number": "H3910",
+  "lemma": "לֹט",
+  "translit": "lot",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 37:25",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 25,
+      "hebrewText": "נְכֹאת֙ וּצְרִ֣י  וָלֹ֔ט   הוֹלְכִ֖ים לְהוֹרִ֥יד",
+      "kjvText": "and balm and myrrh, going",
+      "highlightedWord": "and myrrh,"
+    },
+    {
+      "reference": "Genesis 43:11",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 11,
+      "hebrewText": "דְּבַ֔שׁ נְכֹ֣את  וָלֹ֔ט   בָּטְנִ֖ים וּשְׁקֵדִֽים׃",
+      "kjvText": "spices, and myrrh, nuts,",
+      "highlightedWord": "and myrrh,"
+    }
+  ]
+}

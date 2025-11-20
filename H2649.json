@@ -1,0 +1,35 @@
+{
+  "number": "H2649",
+  "lemma": "חִפָּזוֹן",
+  "translit": "chippazon",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 12:11",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 11,
+      "hebrewText": "וַאֲכַלְתֶּ֤ם אֹתוֹ֙  בְּחִפָּז֔וֹן   פֶּ֥סַח ה֖וּא",
+      "kjvText": "and ye shall eat it in haste: it [is] the LORD'S",
+      "highlightedWord": "it in haste:"
+    },
+    {
+      "reference": "Deuteronomy 16:3",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 3,
+      "hebrewText": "עֹ֑נִי כִּ֣י  בְחִפָּז֗וֹן   יָצָ֙אתָ֙ מֵאֶ֣רֶץ",
+      "kjvText": "of Egypt in haste: that thou mayest remember",
+      "highlightedWord": "in haste:"
+    },
+    {
+      "reference": "Isaiah 52:12",
+      "book": "Isaiah",
+      "chapter": 52,
+      "verse": 12,
+      "hebrewText": "כִּ֣י לֹ֤א  בְחִפָּזוֹן֙   תֵּצֵ֔אוּ וּבִמְנוּסָ֖ה",
+      "kjvText": "For ye shall not go out with haste, nor go",
+      "highlightedWord": "with haste,"
+    }
+  ]
+}

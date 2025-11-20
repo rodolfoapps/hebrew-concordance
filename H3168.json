@@ -1,0 +1,35 @@
+{
+  "number": "H3168",
+  "lemma": "יְחֶזְקֵאל",
+  "translit": "Yechezqel",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 24:16",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 16,
+      "hebrewText": "תִּשְׁעָ֣ה עָשָׂ֔ר  לִֽיחֶזְקֵ֖אל   הָעֶשְׂרִֽים׃",
+      "kjvText": "the twentieth to Jehezekel,",
+      "highlightedWord": "to Jehezekel,"
+    },
+    {
+      "reference": "Ezekiel 1:3",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "יְ֠הוָה אֶל־  יְחֶזְקֵ֨אל   בֶּן־ בּוּזִ֧י",
+      "kjvText": "of the LORD came expressly unto Ezekiel the priest,",
+      "highlightedWord": "came expressly unto Ezekiel"
+    },
+    {
+      "reference": "Ezekiel 24:24",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 24,
+      "hebrewText": "וְהָיָ֨ה  יְחֶזְקֵ֤אל   לָכֶם֙ לְמוֹפֵ֔ת",
+      "kjvText": "Thus Ezekiel is unto you a sign:",
+      "highlightedWord": "Thus Ezekiel"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H6037",
+  "lemma": "עַנְוָה",
+  "translit": "anvah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 18:35",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 35,
+      "hebrewText": "וִֽימִינְךָ֥ תִסְעָדֵ֑נִי  וְֽעַנְוַתְךָ֥   תַרְבֵּֽנִי׃",
+      "kjvText": "hath holden me up, and thy gentleness hath made me great.",
+      "highlightedWord": "and thy gentleness"
+    },
+    {
+      "reference": "Psalm 45:4",
+      "book": "Psalm",
+      "chapter": 45,
+      "verse": 4,
+      "hebrewText": "דְּבַר־ אֱ֭מֶת  וְעַנְוָה־   צֶ֑דֶק וְתוֹרְךָ֖",
+      "kjvText": "of truth and meekness [and] righteousness;",
+      "highlightedWord": "and meekness"
+    }
+  ]
+}

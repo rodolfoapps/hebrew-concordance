@@ -1,0 +1,35 @@
+{
+  "number": "H5547",
+  "lemma": "סְלִיחָה",
+  "translit": "selichah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 9:17",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "וְאַתָּה֩ אֱל֨וֹהַּ  סְלִיח֜וֹת   חַנּ֧וּן וְרַח֛וּם",
+      "kjvText": "but thou [art] a God ready to pardon, gracious",
+      "highlightedWord": "ready to pardon,"
+    },
+    {
+      "reference": "Psalm 130:4",
+      "book": "Psalm",
+      "chapter": 130,
+      "verse": 4,
+      "hebrewText": "כִּֽי־ עִמְּךָ֥  הַסְּלִיחָ֑ה   לְ֝מַ֗עַן תִּוָּרֵֽא׃",
+      "kjvText": "But [there is] forgiveness with thee, that thou mayest be feared.",
+      "highlightedWord": "But [there is] forgiveness"
+    },
+    {
+      "reference": "Daniel 9:9",
+      "book": "Daniel",
+      "chapter": 9,
+      "verse": 9,
+      "hebrewText": "אֱלֹהֵ֔ינוּ הָרַחֲמִ֖ים  וְהַסְּלִח֑וֹת   כִּ֥י מָרַ֖דְנוּ",
+      "kjvText": "[belong] mercies and forgivenesses, though we have rebelled",
+      "highlightedWord": "and forgivenesses,"
+    }
+  ]
+}

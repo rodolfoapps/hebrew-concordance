@@ -1,0 +1,53 @@
+{
+  "number": "H5490",
+  "lemma": "סוֹף",
+  "translit": "soph",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 20:16",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 16,
+      "hebrewText": "וּמְצָאתֶ֤ם אֹתָם֙  בְּס֣וֹף   הַנַּ֔חַל פְּנֵ֖י",
+      "kjvText": "and ye shall find them at the end of the brook,",
+      "highlightedWord": "them at the end"
+    },
+    {
+      "reference": "Ecclesiastes 3:11",
+      "book": "Ecclesiastes",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "מֵרֹ֥אשׁ וְעַד־  סֽוֹף׃",
+      "kjvText": "maketh from the beginning to the end.",
+      "highlightedWord": "to the end."
+    },
+    {
+      "reference": "Ecclesiastes 7:2",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "בַּאֲשֶׁ֕ר ה֖וּא  ס֣וֹף   כָּל־ הָאָדָ֑ם",
+      "kjvText": "for that [is] the end of all men;",
+      "highlightedWord": "that [is] the end"
+    },
+    {
+      "reference": "Ecclesiastes 12:13",
+      "book": "Ecclesiastes",
+      "chapter": 12,
+      "verse": 13,
+      "hebrewText": "ס֥וֹף   דָּבָ֖ר הַכֹּ֣ל",
+      "kjvText": "Let us hear the conclusion of the whole matter:",
+      "highlightedWord": "the conclusion"
+    },
+    {
+      "reference": "Joel 2:20",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "הַיָּם֙ הַקַּדְמֹנִ֔י  וְסֹפ֖וֹ   אֶל־ הַיָּ֣ם",
+      "kjvText": "sea, and his hinder part toward the utmost",
+      "highlightedWord": "and his hinder part"
+    }
+  ]
+}

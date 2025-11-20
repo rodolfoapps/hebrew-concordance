@@ -1,0 +1,35 @@
+{
+  "number": "H1827",
+  "lemma": "דְּמָמָה",
+  "translit": "demamah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 19:12",
+      "book": "1 Kings",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "הָאֵ֔שׁ ק֖וֹל  דְּמָמָ֥ה   דַקָּֽה׃",
+      "kjvText": "the fire a still small",
+      "highlightedWord": "a still"
+    },
+    {
+      "reference": "Job 4:16",
+      "book": "Job",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "לְנֶ֣גֶד עֵינָ֑י  דְּמָמָ֖ה   וָק֣וֹל אֶשְׁמָֽע׃",
+      "kjvText": "[was] before mine eyes, [there was] silence, and I heard",
+      "highlightedWord": "[there was] silence,"
+    },
+    {
+      "reference": "Psalm 107:29",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 29,
+      "hebrewText": "יָקֵ֣ם סְ֭עָרָה  לִדְמָמָ֑ה   וַ֝יֶּחֱשׁ֗וּ גַּלֵּיהֶֽם׃",
+      "kjvText": "the storm a calm, so that the waves",
+      "highlightedWord": "a calm,"
+    }
+  ]
+}

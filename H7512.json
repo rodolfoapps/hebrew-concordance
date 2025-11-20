@@ -1,0 +1,26 @@
+{
+  "number": "H7512",
+  "lemma": "רְפַס",
+  "translit": "rephas",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 7:7",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 7,
+      "hebrewText": "(בְּרַגְלַ֣הּ ק)  רָפְסָ֑ה   וְהִ֣יא מְשַׁנְּיָ֗ה",
+      "kjvText": "and brake in pieces, and stamped the residue",
+      "highlightedWord": "and stamped"
+    },
+    {
+      "reference": "Daniel 7:19",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "וּשְׁאָרָ֖א בְּרַגְלַ֥יהּ  רָֽפְסָֽה׃",
+      "kjvText": "brake in pieces, and stamped the residue",
+      "highlightedWord": "and stamped"
+    }
+  ]
+}

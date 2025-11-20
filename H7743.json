@@ -1,0 +1,35 @@
+{
+  "number": "H7743",
+  "lemma": "שׁ֫וּחַ",
+  "translit": "shuach",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 44:25",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 25,
+      "hebrewText": "כִּ֤י  שָׁ֣חָה   לֶעָפָ֣ר נַפְשֵׁ֑נוּ",
+      "kjvText": "For our soul is bowed down to the dust:",
+      "highlightedWord": "is bowed down"
+    },
+    {
+      "reference": "Proverbs 2:18",
+      "book": "Proverbs",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "כִּ֤י  שָׁ֣חָה   אֶל־ מָ֣וֶת",
+      "kjvText": "For her house inclineth unto death,",
+      "highlightedWord": "inclineth"
+    },
+    {
+      "reference": "Lamentations 3:20",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 20,
+      "hebrewText": "[וְתָשִׁיחַ כ]  (וְתָשֹׁ֥וחַ   ק) עָלַ֖י",
+      "kjvText": "in remembrance, and is humbled in me.",
+      "highlightedWord": "and is humbled"
+    }
+  ]
+}

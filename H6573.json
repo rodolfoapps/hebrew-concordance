@@ -1,0 +1,35 @@
+{
+  "number": "H6573",
+  "lemma": "פַּרְשֶׁ֫גֶן",
+  "translit": "parshegen",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:11",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "דְּנָה֙  פַּרְשֶׁ֣גֶן   אִגַּרְתָּ֔א דִּ֚י",
+      "kjvText": "This [is] the copy of the letter that",
+      "highlightedWord": "[is] the copy"
+    },
+    {
+      "reference": "Ezra 4:23",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "מִן־ דִּ֞י  פַּרְשֶׁ֤גֶן   נִשְׁתְּוָנָא֙ דִּ֚י",
+      "kjvText": "Now when the copy of king Artaxerxes'",
+      "highlightedWord": "the copy"
+    },
+    {
+      "reference": "Ezra 5:6",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "פַּרְשֶׁ֣גֶן   אִ֠גַּרְתָּא דִּֽי־",
+      "kjvText": "The copy of the letter that Tatnai,",
+      "highlightedWord": "The copy"
+    }
+  ]
+}

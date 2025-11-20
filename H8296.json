@@ -1,0 +1,26 @@
+{
+  "number": "H8296",
+  "lemma": "שֶׂ֫רֶט",
+  "translit": "seret",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 19:28",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 28,
+      "hebrewText": "וְשֶׂ֣רֶט   לָנֶ֗פֶשׁ לֹ֤א",
+      "kjvText": "any cuttings in your flesh",
+      "highlightedWord": "cuttings"
+    },
+    {
+      "reference": "Leviticus 21:5",
+      "book": "Leviticus",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "לֹ֥א יִשְׂרְט֖וּ  שָׂרָֽטֶת׃",
+      "kjvText": "nor make any cuttings in their flesh.",
+      "highlightedWord": "any cuttings"
+    }
+  ]
+}

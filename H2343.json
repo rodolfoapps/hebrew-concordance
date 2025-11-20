@@ -1,0 +1,26 @@
+{
+  "number": "H2343",
+  "lemma": "חוּל",
+  "translit": "Chul",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:23",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 23,
+      "hebrewText": "אֲרָ֑ם ע֥וּץ  וְח֖וּל   וְגֶ֥תֶר וָמַֽשׁ׃",
+      "kjvText": "Uz, and Hul, and Gether,",
+      "highlightedWord": "and Hul,"
+    },
+    {
+      "reference": "1 Chronicles 1:17",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "וַאֲרָ֑ם וְע֥וּץ  וְח֖וּל   וְגֶ֥תֶר וָמֶֽשֶׁךְ׃",
+      "kjvText": "and Uz, and Hul, and Gether,",
+      "highlightedWord": "and Hul,"
+    }
+  ]
+}

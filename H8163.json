@@ -1,0 +1,539 @@
+{
+  "number": "H8163",
+  "lemma": "שָׂעִיר",
+  "translit": "sa'iyr",
+  "totalOccurrences": 59,
+  "occurrences": [
+    {
+      "reference": "Genesis 27:11",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 11,
+      "hebrewText": "אָחִי֙ אִ֣ישׁ  שָׂעִ֔ר   וְאָנֹכִ֖י אִ֥ישׁ",
+      "kjvText": "my brother [is] a hairy man,",
+      "highlightedWord": "[is] a hairy"
+    },
+    {
+      "reference": "Genesis 27:23",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 23,
+      "hebrewText": "עֵשָׂ֥ו אָחִ֖יו  שְׂעִרֹ֑ת   וַֽיְבָרְכֵֽהוּ׃",
+      "kjvText": "him not, because his hands were hairy, as his brother",
+      "highlightedWord": "were hairy,"
+    },
+    {
+      "reference": "Genesis 37:31",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 31,
+      "hebrewText": "יוֹסֵ֑ף וַֽיִּשְׁחֲטוּ֙  שְׂעִ֣יר   עִזִּ֔ים וַיִּטְבְּל֥וּ",
+      "kjvText": "and killed a kid of the goats,",
+      "highlightedWord": "a kid"
+    },
+    {
+      "reference": "Leviticus 4:23",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "אֶת־ קָרְבָּנ֛וֹ  שְׂעִ֥יר   עִזִּ֖ים זָכָ֥ר",
+      "kjvText": "his offering, a kid of the goats,",
+      "highlightedWord": "a kid"
+    },
+    {
+      "reference": "Leviticus 4:24",
+      "book": "Leviticus",
+      "chapter": 4,
+      "verse": 24,
+      "hebrewText": "עַל־ רֹ֣אשׁ  הַשָּׂעִ֔יר   וְשָׁחַ֣ט אֹת֔וֹ",
+      "kjvText": "upon the head of the goat, and kill",
+      "highlightedWord": "of the goat,"
+    },
+    {
+      "reference": "Leviticus 9:3",
+      "book": "Leviticus",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "לֵאמֹ֑ר קְח֤וּ  שְׂעִיר־   עִזִּים֙ לְחַטָּ֔את",
+      "kjvText": "Take ye a kid of the goats",
+      "highlightedWord": "ye a kid"
+    },
+    {
+      "reference": "Leviticus 9:15",
+      "book": "Leviticus",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "וַיִּקַּ֞ח אֶת־  שְׂעִ֤יר   הַֽחַטָּאת֙ אֲשֶׁ֣ר",
+      "kjvText": "and took the goat, which [was] the sin offering",
+      "highlightedWord": "the goat,"
+    },
+    {
+      "reference": "Leviticus 10:16",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "וְאֵ֣ת ׀  שְׂעִ֣יר   הַֽחַטָּ֗את דָּרֹ֥שׁ",
+      "kjvText": "sought the goat of the sin offering,",
+      "highlightedWord": "the goat"
+    },
+    {
+      "reference": "Leviticus 16:5",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "יִקַּ֛ח שְׁנֵֽי־  שְׂעִירֵ֥י   עִזִּ֖ים לְחַטָּ֑את",
+      "kjvText": "two kids of the goats",
+      "highlightedWord": "kids"
+    },
+    {
+      "reference": "Leviticus 16:7",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "אֶת־ שְׁנֵ֣י  הַשְּׂעִירִ֑ם   וְהֶעֱמִ֤יד אֹתָם֙",
+      "kjvText": "the two goats, and present",
+      "highlightedWord": "goats,"
+    },
+    {
+      "reference": "Leviticus 16:8",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 8,
+      "hebrewText": "עַל־ שְׁנֵ֥י  הַשְּׂעִירִ֖ם   גּוֹרָל֑וֹת גּוֹרָ֤ל",
+      "kjvText": "lots upon the two goats; one lot",
+      "highlightedWord": "goats;"
+    },
+    {
+      "reference": "Leviticus 16:9",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 9,
+      "hebrewText": "אַהֲרֹן֙ אֶת־  הַשָּׂעִ֔יר   אֲשֶׁ֨ר עָלָ֥ה",
+      "kjvText": "shall bring the goat upon which the LORD'S",
+      "highlightedWord": "the goat"
+    },
+    {
+      "reference": "Leviticus 16:10",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 10,
+      "hebrewText": "וְהַשָּׂעִ֗יר   אֲשֶׁר֩ עָלָ֨ה",
+      "kjvText": "But the goat, on which the lot fell",
+      "highlightedWord": "But the goat,"
+    },
+    {
+      "reference": "Leviticus 16:15",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 15,
+      "hebrewText": "וְשָׁחַ֞ט אֶת־  שְׂעִ֤יר   הַֽחַטָּאת֙ אֲשֶׁ֣ר",
+      "kjvText": "Then shall he kill the goat of the sin offering,",
+      "highlightedWord": "the goat"
+    },
+    {
+      "reference": "Leviticus 16:18",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 18,
+      "hebrewText": "הַפָּר֙ וּמִדַּ֣ם  הַשָּׂעִ֔יר   וְנָתַ֛ן עַל־",
+      "kjvText": "and of the blood of the goat, and put",
+      "highlightedWord": "of the goat,"
+    },
+    {
+      "reference": "Leviticus 16:20",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 20,
+      "hebrewText": "וְהִקְרִ֖יב אֶת־  הַשָּׂעִ֥יר   הֶחָֽי׃",
+      "kjvText": "he shall bring the live goat:",
+      "highlightedWord": "goat:"
+    },
+    {
+      "reference": "Leviticus 16:21",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 21,
+      "hebrewText": "עַ֨ל רֹ֣אשׁ  הַשָּׂעִיר֮   הַחַי֒ וְהִתְוַדָּ֣ה",
+      "kjvText": "of the live goat, and confess",
+      "highlightedWord": "goat,"
+    },
+    {
+      "reference": "Leviticus 16:21",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 21,
+      "hebrewText": "עַל־ רֹ֣אשׁ  הַשָּׂעִ֔יר   וְשִׁלַּ֛ח בְּיַד־",
+      "kjvText": "them upon the head of the goat, and shall send [him] away",
+      "highlightedWord": "of the goat,"
+    },
+    {
+      "reference": "Leviticus 16:22",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 22,
+      "hebrewText": "וְנָשָׂ֨א  הַשָּׂעִ֥יר   עָלָ֛יו אֶת־",
+      "kjvText": "And the goat shall bear",
+      "highlightedWord": "And the goat"
+    },
+    {
+      "reference": "Leviticus 16:22",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 22,
+      "hebrewText": "וְשִׁלַּ֥ח אֶת־  הַשָּׂעִ֖יר   בַּמִּדְבָּֽר׃",
+      "kjvText": "and he shall let go the goat in the wilderness.",
+      "highlightedWord": "the goat"
+    },
+    {
+      "reference": "Leviticus 16:26",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 26,
+      "hebrewText": "וְהַֽמְשַׁלֵּ֤חַ אֶת־  הַשָּׂעִיר֙   לַֽעֲזָאזֵ֔ל יְכַבֵּ֣ס",
+      "kjvText": "And he that let go the goat for the scapegoat",
+      "highlightedWord": "the goat"
+    },
+    {
+      "reference": "Leviticus 16:27",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 27,
+      "hebrewText": "הַֽחַטָּ֜את וְאֵ֣ת ׀  שְׂעִ֣יר   הַֽחַטָּ֗את אֲשֶׁ֨ר",
+      "kjvText": "[for] the sin offering, and the goat [for] the sin offering,",
+      "highlightedWord": "and the goat"
+    },
+    {
+      "reference": "Leviticus 17:7",
+      "book": "Leviticus",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "אֶת־ זִבְחֵיהֶ֔ם  לַשְּׂעִירִ֕ם   אֲשֶׁ֛ר הֵ֥ם",
+      "kjvText": "their sacrifices unto devils, after",
+      "highlightedWord": "unto devils,"
+    },
+    {
+      "reference": "Leviticus 23:19",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 19,
+      "hebrewText": "וַעֲשִׂיתֶ֛ם  שְׂעִיר־   עִזִּ֥ים אֶחָ֖ד",
+      "kjvText": "one kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 7:16",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "שְׂעִיר־   עִזִּ֥ים אֶחָ֖ד",
+      "kjvText": "One kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 7:22",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 22,
+      "hebrewText": "שְׂעִיר־   עִזִּ֥ים אֶחָ֖ד",
+      "kjvText": "One kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 7:28",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 28,
+      "hebrewText": "שְׂעִיר־   עִזִּ֥ים אֶחָ֖ד",
+      "kjvText": "One kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 7:34",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 34,
+      "hebrewText": "שְׂעִיר־   עִזִּ֥ים אֶחָ֖ד",
+      "kjvText": "One kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 7:40",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 40,
+      "hebrewText": "שְׂעִיר־   עִזִּ֥ים אֶחָ֖ד",
+      "kjvText": "One kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 7:46",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 46,
+      "hebrewText": "שְׂעִיר־   עִזִּ֥ים אֶחָ֖ד",
+      "kjvText": "One kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 7:52",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 52,
+      "hebrewText": "שְׂעִיר־   עִזִּ֥ים אֶחָ֖ד",
+      "kjvText": "One kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 7:58",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 58,
+      "hebrewText": "שְׂעִיר־   עִזִּ֥ים אֶחָ֖ד",
+      "kjvText": "One kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 7:64",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 64,
+      "hebrewText": "שְׂעִיר־   עִזִּ֥ים אֶחָ֖ד",
+      "kjvText": "One kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 7:70",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 70,
+      "hebrewText": "שְׂעִיר־   עִזִּ֥ים אֶחָ֖ד",
+      "kjvText": "One kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 7:76",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 76,
+      "hebrewText": "שְׂעִיר־   עִזִּ֥ים אֶחָ֖ד",
+      "kjvText": "One kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 7:82",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 82,
+      "hebrewText": "שְׂעִיר־   עִזִּ֥ים אֶחָ֖ד",
+      "kjvText": "One kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 7:87",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 87,
+      "hebrewText": "עָשָׂ֖ר וּמִנְחָתָ֑ם  וּשְׂעִירֵ֥י   עִזִּ֛ים שְׁנֵ֥ים",
+      "kjvText": "with their meat offering: and the kids of the goats",
+      "highlightedWord": "and the kids"
+    },
+    {
+      "reference": "Numbers 15:24",
+      "book": "Numbers",
+      "chapter": 15,
+      "verse": 24,
+      "hebrewText": "וְנִסְכּ֖וֹ כַּמִּשְׁפָּ֑ט  וּשְׂעִיר־   עִזִּ֥ים אֶחָ֖ד",
+      "kjvText": "and one kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 28:15",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 15,
+      "hebrewText": "וּשְׂעִ֨יר   עִזִּ֥ים אֶחָ֛ד",
+      "kjvText": "And one kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 28:22",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 22,
+      "hebrewText": "וּשְׂעִ֥יר   חַטָּ֖את אֶחָ֑ד",
+      "kjvText": "And one goat [for] a sin offering,",
+      "highlightedWord": "goat"
+    },
+    {
+      "reference": "Numbers 28:30",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 30,
+      "hebrewText": "שְׂעִ֥יר   עִזִּ֖ים אֶחָ֑ד",
+      "kjvText": "[And] one kid of the goats,",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 29:5",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 5,
+      "hebrewText": "וּשְׂעִיר־   עִזִּ֥ים אֶחָ֖ד",
+      "kjvText": "And one kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 29:11",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 11,
+      "hebrewText": "שְׂעִיר־   עִזִּ֥ים אֶחָ֖ד",
+      "kjvText": "One kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 29:16",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 16,
+      "hebrewText": "וּשְׂעִיר־   עִזִּ֥ים אֶחָ֖ד",
+      "kjvText": "And one kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 29:19",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 19,
+      "hebrewText": "וּשְׂעִיר־   עִזִּ֥ים אֶחָ֖ד",
+      "kjvText": "And one kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 29:22",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 22,
+      "hebrewText": "וּשְׂעִ֥יר   חַטָּ֖את אֶחָ֑ד",
+      "kjvText": "And one goat [for] a sin offering;",
+      "highlightedWord": "goat"
+    },
+    {
+      "reference": "Numbers 29:25",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 25,
+      "hebrewText": "וּשְׂעִיר־   עִזִּ֥ים אֶחָ֖ד",
+      "kjvText": "And one kid of the goats",
+      "highlightedWord": "kid"
+    },
+    {
+      "reference": "Numbers 29:28",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 28,
+      "hebrewText": "וּשְׂעִ֥יר   חַטָּ֖את אֶחָ֑ד",
+      "kjvText": "And one goat [for] a sin offering;",
+      "highlightedWord": "goat"
+    },
+    {
+      "reference": "Numbers 29:31",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 31,
+      "hebrewText": "וּשְׂעִ֥יר   חַטָּ֖את אֶחָ֑ד",
+      "kjvText": "And one goat [for] a sin offering;",
+      "highlightedWord": "goat"
+    },
+    {
+      "reference": "Numbers 29:34",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 34,
+      "hebrewText": "וּשְׂעִ֥יר   חַטָּ֖את אֶחָ֑ד",
+      "kjvText": "And one goat [for] a sin offering;",
+      "highlightedWord": "goat"
+    },
+    {
+      "reference": "Numbers 29:38",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 38,
+      "hebrewText": "וּשְׂעִ֥יר   חַטָּ֖את אֶחָ֑ד",
+      "kjvText": "And one goat [for] a sin offering;",
+      "highlightedWord": "goat"
+    },
+    {
+      "reference": "2 Chronicles 11:15",
+      "book": "2 Chronicles",
+      "chapter": 11,
+      "verse": 15,
+      "hebrewText": "כֹּֽהֲנִ֔ים לַבָּמ֖וֹת  וְלַשְּׂעִירִ֑ים   וְלָעֲגָלִ֖ים אֲשֶׁ֥ר",
+      "kjvText": "for the high places, and for the devils, and for the calves",
+      "highlightedWord": "and for the devils,"
+    },
+    {
+      "reference": "2 Chronicles 29:23",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 23,
+      "hebrewText": "וַיַּגִּ֙ישׁוּ֙ אֶת־  שְׂעִירֵ֣י   הַֽחַטָּ֔את לִפְנֵ֥י",
+      "kjvText": "And they brought forth the he goats [for] the sin offering",
+      "highlightedWord": "the he goats"
+    },
+    {
+      "reference": "Isaiah 13:21",
+      "book": "Isaiah",
+      "chapter": 13,
+      "verse": 21,
+      "hebrewText": "בְּנ֣וֹת יַֽעֲנָ֔ה  וּשְׂעִירִ֖ים   יְרַקְּדוּ־ שָֽׁם׃",
+      "kjvText": "shall dwell there, and satyrs shall dance",
+      "highlightedWord": "there, and satyrs"
+    },
+    {
+      "reference": "Isaiah 34:14",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 14,
+      "hebrewText": "אֶת־ אִיִּ֔ים  וְשָׂעִ֖יר   עַל־ רֵעֵ֣הוּ",
+      "kjvText": "with the wild beasts of the island, and the satyr shall cry",
+      "highlightedWord": "and the satyr"
+    },
+    {
+      "reference": "Ezekiel 43:22",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 22,
+      "hebrewText": "הַשֵּׁנִ֔י תַּקְרִ֛יב  שְׂעִיר־   עִזִּ֥ים תָּמִ֖ים",
+      "kjvText": "thou shalt offer a kid of the goats",
+      "highlightedWord": "a kid"
+    },
+    {
+      "reference": "Ezekiel 43:25",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 25,
+      "hebrewText": "יָמִ֔ים תַּעֲשֶׂ֥ה  שְׂעִיר־   חַטָּ֖את לַיּ֑וֹם",
+      "kjvText": "every day a goat [for] a sin offering:",
+      "highlightedWord": "a goat"
+    },
+    {
+      "reference": "Ezekiel 45:23",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 23,
+      "hebrewText": "הַיָּמִ֑ים וְחַטָּ֕את  שְׂעִ֥יר   עִזִּ֖ים לַיּֽוֹם׃",
+      "kjvText": "days; and a kid of the goats",
+      "highlightedWord": "and a kid"
+    },
+    {
+      "reference": "Daniel 8:21",
+      "book": "Daniel",
+      "chapter": 8,
+      "verse": 21,
+      "hebrewText": "וְהַצָּפִ֥יר  הַשָּׂעִ֖יר   מֶ֣לֶךְ יָוָ֑ן",
+      "kjvText": "And the rough goat [is] the king",
+      "highlightedWord": "And the rough"
+    }
+  ]
+}

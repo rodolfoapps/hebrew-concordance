@@ -1,0 +1,647 @@
+{
+  "number": "H6381",
+  "lemma": "פָּלָא",
+  "translit": "pala",
+  "totalOccurrences": 71,
+  "occurrences": [
+    {
+      "reference": "Genesis 18:14",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 14,
+      "hebrewText": "הֲיִפָּלֵ֥א   מֵיְהוָ֖ה דָּבָ֑ר",
+      "kjvText": "any thing too hard for the LORD?",
+      "highlightedWord": "too hard"
+    },
+    {
+      "reference": "Exodus 3:20",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 20,
+      "hebrewText": "מִצְרַ֔יִם בְּכֹל֙  נִפְלְאֹתַ֔י   אֲשֶׁ֥ר אֶֽעֱשֶׂ֖ה",
+      "kjvText": "Egypt with all my wonders which I will do",
+      "highlightedWord": "with all my wonders"
+    },
+    {
+      "reference": "Exodus 34:10",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 10,
+      "hebrewText": "עַמְּךָ֙ אֶעֱשֶׂ֣ה  נִפְלָאֹ֔ת   אֲשֶׁ֛ר לֹֽא־",
+      "kjvText": "I will do marvels, such as have not been done",
+      "highlightedWord": "marvels,"
+    },
+    {
+      "reference": "Leviticus 22:21",
+      "book": "Leviticus",
+      "chapter": 22,
+      "verse": 21,
+      "hebrewText": "שְׁלָמִים֙ לַיהוָ֔ה  לְפַלֵּא־   נֶ֙דֶר֙ א֣וֹ",
+      "kjvText": "unto the LORD to accomplish [his] vow,",
+      "highlightedWord": "to accomplish"
+    },
+    {
+      "reference": "Leviticus 27:2",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 2,
+      "hebrewText": "אִ֕ישׁ כִּ֥י  יַפְלִ֖א   נֶ֑דֶר בְּעֶרְכְּךָ֥",
+      "kjvText": "unto them, When a man shall make a singular vow,",
+      "highlightedWord": "shall make a singular"
+    },
+    {
+      "reference": "Numbers 6:2",
+      "book": "Numbers",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "אִשָּׁ֗ה כִּ֤י  יַפְלִא֙   לִנְדֹּר֙ נֶ֣דֶר",
+      "kjvText": "or woman shall separate [themselves] to vow",
+      "highlightedWord": "shall separate"
+    },
+    {
+      "reference": "Numbers 15:3",
+      "book": "Numbers",
+      "chapter": 15,
+      "verse": 3,
+      "hebrewText": "אוֹ־ זֶ֔בַח  לְפַלֵּא־   נֶ֙דֶר֙ א֣וֹ",
+      "kjvText": "or a sacrifice in performing a vow,",
+      "highlightedWord": "in performing"
+    },
+    {
+      "reference": "Numbers 15:8",
+      "book": "Numbers",
+      "chapter": 15,
+      "verse": 8,
+      "hebrewText": "אוֹ־ זָ֑בַח  לְפַלֵּא־   נֶ֥דֶר אֽוֹ־",
+      "kjvText": "or [for] a sacrifice in performing a vow,",
+      "highlightedWord": "in performing"
+    },
+    {
+      "reference": "Deuteronomy 17:8",
+      "book": "Deuteronomy",
+      "chapter": 17,
+      "verse": 8,
+      "hebrewText": "כִּ֣י  יִפָּלֵא֩   מִמְּךָ֨ דָבָ֜ר",
+      "kjvText": "If there arise a matter too hard for thee in judgment,",
+      "highlightedWord": "too hard"
+    },
+    {
+      "reference": "Deuteronomy 28:59",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 59,
+      "hebrewText": "וְהִפְלָ֤א   יְהוָה֙ אֶת־",
+      "kjvText": "thy plagues wonderful, and the plagues",
+      "highlightedWord": "wonderful,"
+    },
+    {
+      "reference": "Deuteronomy 30:11",
+      "book": "Deuteronomy",
+      "chapter": 30,
+      "verse": 11,
+      "hebrewText": "הַיּ֑וֹם לֹֽא־  נִפְלֵ֥את   הִוא֙ מִמְּךָ֔",
+      "kjvText": "thee this day, it [is] not hidden from thee, neither [is] it far off.",
+      "highlightedWord": "it [is] not hidden"
+    },
+    {
+      "reference": "Joshua 3:5",
+      "book": "Joshua",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "יְהוָ֛ה בְּקִרְבְּכֶ֖ם  נִפְלָאֽוֹת׃",
+      "kjvText": "the LORD will do wonders among you.",
+      "highlightedWord": "wonders"
+    },
+    {
+      "reference": "Judges 6:13",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "וְאַיֵּ֣ה כָֽל־  נִפְלְאֹתָ֡יו   אֲשֶׁר֩ סִפְּרוּ־",
+      "kjvText": "be with us, why then is all this befallen us? and where [be] all his miracles which our fathers",
+      "highlightedWord": "us? and where [be] all his miracles"
+    },
+    {
+      "reference": "Judges 13:19",
+      "book": "Judges",
+      "chapter": 13,
+      "verse": 19,
+      "hebrewText": "הַצּ֖וּר לַֽיהוָ֑ה  וּמַפְלִ֣א   לַעֲשׂ֔וֹת וּמָנ֥וֹחַ",
+      "kjvText": "and [the angel] did wondrously; and Manoah",
+      "highlightedWord": "wondrously;"
+    },
+    {
+      "reference": "2 Samuel 1:26",
+      "book": "2 Samuel",
+      "chapter": 1,
+      "verse": 26,
+      "hebrewText": "לִּ֖י מְאֹ֑ד  נִפְלְאַ֤תָה   אַהֲבָֽתְךָ֙ לִ֔י",
+      "kjvText": "hast thou been unto me: thy love to me was wonderful, passing the love",
+      "highlightedWord": "to me was wonderful,"
+    },
+    {
+      "reference": "2 Samuel 13:2",
+      "book": "2 Samuel",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "בְתוּלָ֖ה הִ֑יא  וַיִּפָּלֵא֙   בְּעֵינֵ֣י אַמְנ֔וֹן",
+      "kjvText": "thought it hard for him to do",
+      "highlightedWord": "it hard"
+    },
+    {
+      "reference": "1 Chronicles 16:9",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 9,
+      "hebrewText": "שִׂ֖יחוּ בְּכָל־  נִפְלְאֹתָֽיו׃",
+      "kjvText": "unto him, talk ye of all his wondrous works.",
+      "highlightedWord": "ye of all his wondrous"
+    },
+    {
+      "reference": "1 Chronicles 16:12",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 12,
+      "hebrewText": "זִכְר֗וּ  נִפְלְאֹתָיו֙   אֲשֶׁ֣ר עָשָׂ֔ה",
+      "kjvText": "Remember his marvellous works that he hath done,",
+      "highlightedWord": "his marvellous"
+    },
+    {
+      "reference": "1 Chronicles 16:24",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 24,
+      "hebrewText": "בְּכָל־ הָעַמִּ֖ים  נִפְלְאֹתָֽיו׃",
+      "kjvText": "among the heathen; his marvellous works among all nations.",
+      "highlightedWord": "his marvellous works"
+    },
+    {
+      "reference": "2 Chronicles 2:9",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "בוֹנֶ֖ה גָּד֥וֹל  וְהַפְלֵֽא׃",
+      "kjvText": "which I am about to build [shall be] wonderful great.",
+      "highlightedWord": "[shall be] wonderful"
+    },
+    {
+      "reference": "2 Chronicles 26:15",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 15,
+      "hebrewText": "לְמֵ֣רָח֔וֹק כִּֽי־  הִפְלִ֥יא   לְהֵעָזֵ֖ר עַ֥ד",
+      "kjvText": "far abroad; for he was marvellously helped,",
+      "highlightedWord": "for he was marvellously"
+    },
+    {
+      "reference": "Nehemiah 9:17",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "וְלֹא־ זָכְר֤וּ  נִפְלְאֹתֶ֙יךָ֙   אֲשֶׁ֣ר עָשִׂ֣יתָ",
+      "kjvText": "neither were mindful of thy wonders that thou didst",
+      "highlightedWord": "of thy wonders"
+    },
+    {
+      "reference": "Job 5:9",
+      "book": "Job",
+      "chapter": 5,
+      "verse": 9,
+      "hebrewText": "וְאֵ֣ין חֵ֑קֶר  נִ֝פְלָא֗וֹת   עַד־ אֵ֥ין",
+      "kjvText": "and unsearchable; marvellous things without number:",
+      "highlightedWord": "marvellous things"
+    },
+    {
+      "reference": "Job 9:10",
+      "book": "Job",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "אֵ֣ין חֵ֑קֶר  וְנִפְלָא֗וֹת   עַד־ אֵ֥ין",
+      "kjvText": "finding out; yea, and wonders without number.",
+      "highlightedWord": "yea, and wonders"
+    },
+    {
+      "reference": "Job 10:16",
+      "book": "Job",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "תְּצוּדֵ֑נִי וְ֝תָשֹׁ֗ב  תִּתְפַּלָּא־   בִֽי׃",
+      "kjvText": "and again thou shewest thyself marvellous upon me.",
+      "highlightedWord": "thou shewest thyself marvellous"
+    },
+    {
+      "reference": "Job 37:5",
+      "book": "Job",
+      "chapter": 37,
+      "verse": 5,
+      "hebrewText": "אֵ֣ל בְּ֭קוֹלוֹ  נִפְלָא֑וֹת   עֹשֶׂ֥ה גְ֝דֹל֗וֹת",
+      "kjvText": "thundereth marvellously with his voice;",
+      "highlightedWord": "marvellously"
+    },
+    {
+      "reference": "Job 37:14",
+      "book": "Job",
+      "chapter": 37,
+      "verse": 14,
+      "hebrewText": "עֲ֝מֹ֗ד וְהִתְבּוֹנֵ֤ן ׀  נִפְלְא֬וֹת   אֵֽל׃",
+      "kjvText": "and consider the wondrous works of God.",
+      "highlightedWord": "the wondrous"
+    },
+    {
+      "reference": "Job 42:3",
+      "book": "Job",
+      "chapter": 42,
+      "verse": 3,
+      "hebrewText": "וְלֹ֣א אָבִ֑ין  נִפְלָא֥וֹת   מִ֝מֶּ֗נִּי וְלֹ֣א",
+      "kjvText": "that I understood not; things too wonderful for me, which I knew",
+      "highlightedWord": "not; things too wonderful"
+    },
+    {
+      "reference": "Psalm 9:1",
+      "book": "Psalm",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "אֲ֝סַפְּרָ֗ה כָּל־  נִפְלְאוֹתֶֽיךָ׃",
+      "kjvText": "I will shew forth all thy marvellous works.",
+      "highlightedWord": "all thy marvellous works."
+    },
+    {
+      "reference": "Psalm 26:7",
+      "book": "Psalm",
+      "chapter": 26,
+      "verse": 7,
+      "hebrewText": "וּ֝לְסַפֵּ֗ר כָּל־  נִפְלְאוֹתֶֽיךָ׃",
+      "kjvText": "and tell of all thy wondrous works.",
+      "highlightedWord": "of all thy wondrous works."
+    },
+    {
+      "reference": "Psalm 31:21",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 21,
+      "hebrewText": "יְהוָ֑ה כִּ֥י  הִפְלִ֘יא   חַסְדּ֥וֹ לִ֝֗י",
+      "kjvText": "[be] the LORD: for he hath shewed me his marvellous kindness",
+      "highlightedWord": "for he hath shewed me his marvellous"
+    },
+    {
+      "reference": "Psalm 40:5",
+      "book": "Psalm",
+      "chapter": 40,
+      "verse": 5,
+      "hebrewText": "יְהוָ֣ה אֱלֹהַי֮  נִֽפְלְאֹתֶ֥יךָ   וּמַחְשְׁבֹתֶ֗יךָ אֵ֫לֵ֥ינוּ",
+      "kjvText": "my God, [are] thy wonderful works [which] thou hast done,",
+      "highlightedWord": "[are] thy wonderful"
+    },
+    {
+      "reference": "Psalm 71:17",
+      "book": "Psalm",
+      "chapter": 71,
+      "verse": 17,
+      "hebrewText": "הֵ֝֗נָּה אַגִּ֥יד  נִפְלְאוֹתֶֽיךָ׃",
+      "kjvText": "and hitherto have I declared thy wondrous works.",
+      "highlightedWord": "thy wondrous works."
+    },
+    {
+      "reference": "Psalm 72:18",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 18,
+      "hebrewText": "יִשְׂרָאֵ֑ל עֹשֵׂ֖ה  נִפְלָא֣וֹת   לְבַדּֽוֹ׃",
+      "kjvText": "who only doeth wondrous things.",
+      "highlightedWord": "wondrous things."
+    },
+    {
+      "reference": "Psalm 75:1",
+      "book": "Psalm",
+      "chapter": 75,
+      "verse": 1,
+      "hebrewText": "שְׁמֶ֑ךָ סִ֝פְּר֗וּ  נִפְלְאוֹתֶֽיךָ׃",
+      "kjvText": "is near thy wondrous works declare.",
+      "highlightedWord": "thy wondrous works"
+    },
+    {
+      "reference": "Psalm 78:4",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 4,
+      "hebrewText": "יְהוָ֑ה וֶעֱזוּז֥וֹ  וְ֝נִפְלְאוֹתָ֗יו   אֲשֶׁ֣ר עָשָֽׂה׃",
+      "kjvText": "and his strength, and his wonderful works that he hath done.",
+      "highlightedWord": "and his wonderful works"
+    },
+    {
+      "reference": "Psalm 78:11",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 11,
+      "hebrewText": "וַיִּשְׁכְּח֥וּ עֲלִילוֹתָ֑יו  וְ֝נִפְלְאוֹתָ֗יו   אֲשֶׁ֣ר הֶרְאָֽם׃",
+      "kjvText": "his works, and his wonders that he had shewed",
+      "highlightedWord": "and his wonders"
+    },
+    {
+      "reference": "Psalm 78:32",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 32,
+      "hebrewText": "וְלֹֽא־ הֶ֝אֱמִ֗ינוּ  בְּנִפְלְאוֹתָֽיו׃",
+      "kjvText": "still, and believed not for his wondrous works.",
+      "highlightedWord": "not for his wondrous works."
+    },
+    {
+      "reference": "Psalm 86:10",
+      "book": "Psalm",
+      "chapter": 86,
+      "verse": 10,
+      "hebrewText": "אַ֭תָּה וְעֹשֵׂ֣ה  נִפְלָא֑וֹת   אַתָּ֖ה אֱלֹהִ֣ים",
+      "kjvText": "and doest wondrous things: thou [art] God",
+      "highlightedWord": "wondrous things:"
+    },
+    {
+      "reference": "Psalm 96:3",
+      "book": "Psalm",
+      "chapter": 96,
+      "verse": 3,
+      "hebrewText": "בְּכָל־ הָֽ֝עַמִּ֗ים  נִפְלְאוֹתָֽיו׃",
+      "kjvText": "among the heathen, his wonders among all people.",
+      "highlightedWord": "his wonders"
+    },
+    {
+      "reference": "Psalm 98:1",
+      "book": "Psalm",
+      "chapter": 98,
+      "verse": 1,
+      "hebrewText": "חָ֭דָשׁ כִּֽי־  נִפְלָא֣וֹת   עָשָׂ֑ה הוֹשִֽׁיעָה־",
+      "kjvText": "for he hath done marvellous things: his right hand,",
+      "highlightedWord": "marvellous things:"
+    },
+    {
+      "reference": "Psalm 105:2",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 2,
+      "hebrewText": "שִׂ֝֗יחוּ בְּכָל־  נִפְלְאוֹתָֽיו׃",
+      "kjvText": "unto him: talk ye of all his wondrous works.",
+      "highlightedWord": "ye of all his wondrous works."
+    },
+    {
+      "reference": "Psalm 105:5",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 5,
+      "hebrewText": "זִכְר֗וּ  נִפְלְאוֹתָ֥יו   אֲשֶׁר־ עָשָׂ֑ה",
+      "kjvText": "Remember his marvellous works that he hath done;",
+      "highlightedWord": "his marvellous works"
+    },
+    {
+      "reference": "Psalm 106:7",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 7,
+      "hebrewText": "לֹא־ הִשְׂכִּ֬ילוּ  נִפְלְאוֹתֶ֗יךָ   לֹ֣א זָ֭כְרוּ",
+      "kjvText": "understood not thy wonders in Egypt;",
+      "highlightedWord": "not thy wonders"
+    },
+    {
+      "reference": "Psalm 106:22",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 22,
+      "hebrewText": "נִ֭פְלָאוֹת   בְּאֶ֣רֶץ חָ֑ם",
+      "kjvText": "Wondrous works in the land of Ham,",
+      "highlightedWord": "Wondrous works"
+    },
+    {
+      "reference": "Psalm 107:8",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 8,
+      "hebrewText": "לַיהוָ֣ה חַסְדּ֑וֹ  וְ֝נִפְלְאוֹתָ֗יו   לִבְנֵ֥י אָדָֽם׃",
+      "kjvText": "[for] his goodness, and [for] his wonderful works to the children",
+      "highlightedWord": "and [for] his wonderful works"
+    },
+    {
+      "reference": "Psalm 107:15",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 15,
+      "hebrewText": "לַיהוָ֣ה חַסְדּ֑וֹ  וְ֝נִפְלְאוֹתָ֗יו   לִבְנֵ֥י אָדָֽם׃",
+      "kjvText": "[for] his goodness, and [for] his wonderful works to the children",
+      "highlightedWord": "and [for] his wonderful works"
+    },
+    {
+      "reference": "Psalm 107:21",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 21,
+      "hebrewText": "לַיהוָ֣ה חַסְדּ֑וֹ  וְ֝נִפְלְאוֹתָ֗יו   לִבְנֵ֥י אָדָֽם׃",
+      "kjvText": "[for] his goodness, and [for] his wonderful works to the children",
+      "highlightedWord": "and [for] his wonderful works"
+    },
+    {
+      "reference": "Psalm 107:24",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 24,
+      "hebrewText": "מַעֲשֵׂ֣י יְהוָ֑ה  וְ֝נִפְלְאוֹתָ֗יו   בִּמְצוּלָֽה׃ ׆",
+      "kjvText": "of the LORD, and his wonders in the deep.",
+      "highlightedWord": "and his wonders"
+    },
+    {
+      "reference": "Psalm 107:31",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 31,
+      "hebrewText": "לַיהוָ֣ה חַסְדּ֑וֹ  וְ֝נִפְלְאוֹתָ֗יו   לִבְנֵ֥י אָדָֽם׃",
+      "kjvText": "[for] his goodness, and [for] his wonderful works to the children",
+      "highlightedWord": "and [for] his wonderful works"
+    },
+    {
+      "reference": "Psalm 111:4",
+      "book": "Psalm",
+      "chapter": 111,
+      "verse": 4,
+      "hebrewText": "זֵ֣כֶר עָ֭שָׂה  לְנִפְלְאֹתָ֑יו   חַנּ֖וּן וְרַח֣וּם",
+      "kjvText": "He hath made his wonderful works to be remembered:",
+      "highlightedWord": "his wonderful works"
+    },
+    {
+      "reference": "Psalm 118:23",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 23,
+      "hebrewText": "זֹּ֑את הִ֖יא  נִפְלָ֣את   בְּעֵינֵֽינוּ׃",
+      "kjvText": "This is the LORD'S doing; it [is] marvellous in our eyes.",
+      "highlightedWord": "doing; it [is] marvellous"
+    },
+    {
+      "reference": "Psalm 119:18",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 18,
+      "hebrewText": "עֵינַ֥י וְאַבִּ֑יטָה  נִ֝פְלָא֗וֹת   מִתּוֹרָתֶֽךָ׃",
+      "kjvText": "that I may behold wondrous things out of thy law.",
+      "highlightedWord": "wondrous things"
+    },
+    {
+      "reference": "Psalm 119:27",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 27,
+      "hebrewText": "הֲבִינֵ֑נִי וְ֝אָשִׂ֗יחָה  בְּנִפְלְאוֹתֶֽיךָ׃",
+      "kjvText": "so shall I talk of thy wondrous works.",
+      "highlightedWord": "of thy wondrous works."
+    },
+    {
+      "reference": "Psalm 131:1",
+      "book": "Psalm",
+      "chapter": 131,
+      "verse": 1,
+      "hebrewText": "הִלַּ֓כְתִּי ׀ בִּגְדֹל֖וֹת  וּבְנִפְלָא֣וֹת   מִמֶּֽנִּי׃",
+      "kjvText": "myself in great matters, or in things too high for me.",
+      "highlightedWord": "or in things too high"
+    },
+    {
+      "reference": "Psalm 136:4",
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 4,
+      "hebrewText": "לְעֹ֘שֵׂ֤ה  נִפְלָא֣וֹת   גְּדֹל֣וֹת לְבַדּ֑וֹ",
+      "kjvText": "great wonders: for his mercy",
+      "highlightedWord": "wonders:"
+    },
+    {
+      "reference": "Psalm 139:14",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 14,
+      "hebrewText": "נוֹרָא֗וֹת נִ֫פְלֵ֥יתִי  נִפְלָאִ֥ים   מַעֲשֶׂ֑יךָ וְ֝נַפְשִׁ֗י",
+      "kjvText": "[and] wonderfully made: marvellous [are] thy works;",
+      "highlightedWord": "marvellous"
+    },
+    {
+      "reference": "Psalm 145:5",
+      "book": "Psalm",
+      "chapter": 145,
+      "verse": 5,
+      "hebrewText": "הוֹדֶ֑ךָ וְדִבְרֵ֖י  נִפְלְאוֹתֶ֣יךָ   אָשִֽׂיחָה׃",
+      "kjvText": "of thy majesty, and of thy wondrous works.",
+      "highlightedWord": "and of thy wondrous"
+    },
+    {
+      "reference": "Proverbs 30:18",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 18,
+      "hebrewText": "שְׁלֹשָׁ֣ה הֵ֭מָּה  נִפְלְא֣וּ   מִמֶּ֑נִּי [וְאַרְבָּע",
+      "kjvText": "There be three [things which] are too wonderful for me, yea, four",
+      "highlightedWord": "[things which] are too wonderful"
+    },
+    {
+      "reference": "Isaiah 28:29",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 29,
+      "hebrewText": "צְבָא֖וֹת יָצָ֑אָה  הִפְלִ֣יא   עֵצָ֔ה הִגְדִּ֖יל",
+      "kjvText": "of hosts, [which] is wonderful in counsel,",
+      "highlightedWord": "[which] is wonderful"
+    },
+    {
+      "reference": "Isaiah 29:14",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 14,
+      "hebrewText": "הִנְנִ֥י יוֹסִ֛ף  לְהַפְלִ֥יא   אֶת־ הָֽעָם־",
+      "kjvText": "Therefore, behold, I will proceed to do a marvellous work among this people,",
+      "highlightedWord": "to do a marvellous work"
+    },
+    {
+      "reference": "Isaiah 29:14",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 14,
+      "hebrewText": "הָֽעָם־ הַזֶּ֖ה  הַפְלֵ֣א   וָפֶ֑לֶא וְאָֽבְדָה֙",
+      "kjvText": "among this people, [even] a marvellous work and a wonder:",
+      "highlightedWord": "[even] a marvellous work"
+    },
+    {
+      "reference": "Jeremiah 21:2",
+      "book": "Jeremiah",
+      "chapter": 21,
+      "verse": 2,
+      "hebrewText": "אוֹתָ֙נוּ֙ כְּכָל־  נִפְלְאֹתָ֔יו   וְיַעֲלֶ֖ה מֵעָלֵֽינוּ׃",
+      "kjvText": "will deal with us according to all his wondrous works, that he may go up",
+      "highlightedWord": "with us according to all his wondrous works,"
+    },
+    {
+      "reference": "Jeremiah 32:17",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 17,
+      "hebrewText": "הַנְּטוּיָ֑ה לֹֽא־  יִפָּלֵ֥א   מִמְּךָ֖ כָּל־",
+      "kjvText": "[and] there is nothing too hard for thee:",
+      "highlightedWord": "too hard"
+    },
+    {
+      "reference": "Jeremiah 32:27",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 27,
+      "hebrewText": "בָּשָׂ֑ר הֲ‍ֽמִמֶּ֔נִּי  יִפָּלֵ֖א   כָּל־ דָּבָֽר׃",
+      "kjvText": "is there any thing too hard for me?",
+      "highlightedWord": "too hard"
+    },
+    {
+      "reference": "Daniel 8:24",
+      "book": "Daniel",
+      "chapter": 8,
+      "verse": 24,
+      "hebrewText": "וְלֹ֣א בְכֹח֔וֹ  וְנִפְלָא֥וֹת   יַשְׁחִ֖ית וְהִצְלִ֣יחַ",
+      "kjvText": "and he shall destroy wonderfully, and shall prosper,",
+      "highlightedWord": "wonderfully,"
+    },
+    {
+      "reference": "Daniel 11:36",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 36,
+      "hebrewText": "אֵלִ֔ים יְדַבֵּ֖ר  נִפְלָא֑וֹת   וְהִצְלִ֙יחַ֙ עַד־",
+      "kjvText": "and shall speak marvellous things against the God",
+      "highlightedWord": "marvellous things"
+    },
+    {
+      "reference": "Joel 2:26",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 26,
+      "hebrewText": "עָשָׂ֥ה עִמָּכֶ֖ם  לְהַפְלִ֑יא   וְלֹא־ יֵבֹ֥שׁוּ",
+      "kjvText": "that hath dealt wondrously with you: and my people",
+      "highlightedWord": "wondrously"
+    },
+    {
+      "reference": "Micah 7:15",
+      "book": "Micah",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "מִצְרָ֑יִם אַרְאֶ֖נּוּ  נִפְלָאֽוֹת׃",
+      "kjvText": "will I shew unto him marvellous [things].",
+      "highlightedWord": "unto him marvellous"
+    },
+    {
+      "reference": "Zechariah 8:6",
+      "book": "Zechariah",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "צְבָא֔וֹת כִּ֣י  יִפָּלֵ֗א   בְּעֵינֵי֙ שְׁאֵרִית֙",
+      "kjvText": "of hosts; If it be marvellous in the eyes",
+      "highlightedWord": "If it be marvellous"
+    },
+    {
+      "reference": "Zechariah 8:6",
+      "book": "Zechariah",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "גַּם־ בְּעֵינַי֙  יִפָּלֵ֔א   נְאֻ֖ם יְהוָ֥ה",
+      "kjvText": "in these days, should it also be marvellous in mine eyes?",
+      "highlightedWord": "should it also be marvellous"
+    }
+  ]
+}

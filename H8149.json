@@ -1,0 +1,44 @@
+{
+  "number": "H8149",
+  "lemma": "שְׂנִיר",
+  "translit": "Shenir or Senir",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 3:9",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "יִקְרְאוּ־ ל֖וֹ  שְׂנִֽיר׃",
+      "kjvText": "and the Amorites call it Shenir;)",
+      "highlightedWord": "it Shenir;)"
+    },
+    {
+      "reference": "1 Chronicles 5:23",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 23,
+      "hebrewText": "בַּ֧עַל חֶרְמ֛וֹן  וּשְׂנִ֥יר   וְהַר־ חֶרְמ֖וֹן",
+      "kjvText": "unto Baalhermon and Senir, and unto mount",
+      "highlightedWord": "and Senir,"
+    },
+    {
+      "reference": "Songs 4:8",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "אֲמָנָ֗ה מֵרֹ֤אשׁ  שְׂנִיר֙   וְחֶרְמ֔וֹן מִמְּעֹנ֣וֹת",
+      "kjvText": "from the top of Shenir and Hermon,",
+      "highlightedWord": "of Shenir"
+    },
+    {
+      "reference": "Ezekiel 27:5",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 5,
+      "hebrewText": "בְּרוֹשִׁ֤ים  מִשְּׂנִיר֙   בָּ֣נוּ לָ֔ךְ",
+      "kjvText": "of fir trees of Senir: they have taken",
+      "highlightedWord": "of Senir:"
+    }
+  ]
+}

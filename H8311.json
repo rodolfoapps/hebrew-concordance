@@ -1,0 +1,35 @@
+{
+  "number": "H8311",
+  "lemma": "שָׂרַע",
+  "translit": "sara",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Leviticus 21:18",
+      "book": "Leviticus",
+      "chapter": 21,
+      "verse": 18,
+      "hebrewText": "חָרֻ֖ם א֥וֹ  שָׂרֽוּעַ׃",
+      "kjvText": "or he that hath a flat nose, or any thing superfluous,",
+      "highlightedWord": "or any thing superfluous,"
+    },
+    {
+      "reference": "Leviticus 22:23",
+      "book": "Leviticus",
+      "chapter": 22,
+      "verse": 23,
+      "hebrewText": "וְשׁ֥וֹר וָשֶׂ֖ה  שָׂר֣וּעַ   וְקָל֑וּט נְדָבָה֙",
+      "kjvText": "or a lamb that hath any thing superfluous or lacking in his parts,",
+      "highlightedWord": "that hath any thing superfluous"
+    },
+    {
+      "reference": "Isaiah 28:20",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 20,
+      "hebrewText": "קָצַ֥ר הַמַּצָּ֖ע  מֵֽהִשְׂתָּרֵ֑עַ   וְהַמַּסֵּכָ֥ה צָ֖רָה",
+      "kjvText": "is shorter than that [a man] can stretch himself [on it]: and the covering",
+      "highlightedWord": "than that [a man] can stretch"
+    }
+  ]
+}

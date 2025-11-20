@@ -1,0 +1,35 @@
+{
+  "number": "H8132",
+  "lemma": "שָׁנָא",
+  "translit": "shana or shanah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Kings 25:29",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 29,
+      "hebrewText": "וְשִׁנָּ֕א   אֵ֖ת בִּגְדֵ֣י",
+      "kjvText": "And changed his prison garments:",
+      "highlightedWord": "And changed"
+    },
+    {
+      "reference": "Ecclesiastes 8:1",
+      "book": "Ecclesiastes",
+      "chapter": 8,
+      "verse": 1,
+      "hebrewText": "וְעֹ֥ז פָּנָ֖יו  יְשֻׁנֶּֽא׃",
+      "kjvText": "of his face shall be changed.",
+      "highlightedWord": "shall be changed."
+    },
+    {
+      "reference": "Lamentations 4:1",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "יוּעַ֣ם זָהָ֔ב  יִשְׁנֶ֖א   הַכֶּ֣תֶם הַטּ֑וֹב",
+      "kjvText": "fine gold changed! the stones",
+      "highlightedWord": "changed!"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H0712",
+  "lemma": "אַרְגַּז",
+  "translit": "argaz",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 6:8",
+      "book": "1 Samuel",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "אָשָׁ֔ם תָּשִׂ֥ימוּ  בָאַרְגַּ֖ז   מִצִּדּ֑וֹ וְשִׁלַּחְתֶּ֥ם",
+      "kjvText": "him [for] a trespass offering, in a coffer by the side",
+      "highlightedWord": "in a coffer"
+    },
+    {
+      "reference": "1 Samuel 6:11",
+      "book": "1 Samuel",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "הָעֲגָלָ֑ה וְאֵ֣ת  הָאַרְגַּ֗ז   וְאֵת֙ עַכְבְּרֵ֣י",
+      "kjvText": "upon the cart, and the coffer with the mice",
+      "highlightedWord": "and the coffer"
+    },
+    {
+      "reference": "1 Samuel 6:15",
+      "book": "1 Samuel",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "יְהוָ֗ה וְאֶת־  הָאַרְגַּ֤ז   אֲשֶׁר־ אִתּוֹ֙",
+      "kjvText": "of the LORD, and the coffer that [was] with it, wherein the jewels",
+      "highlightedWord": "and the coffer"
+    }
+  ]
+}

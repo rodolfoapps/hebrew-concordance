@@ -1,0 +1,26 @@
+{
+  "number": "H3358",
+  "lemma": "יַקִּירָא",
+  "translit": "yaqqir",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:10",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "אָסְנַפַּר֙ רַבָּ֣א  וְיַקִּירָ֔א   וְהוֹתֵ֣ב הִמּ֔וֹ",
+      "kjvText": "the great and noble Asnappar",
+      "highlightedWord": "and noble"
+    },
+    {
+      "reference": "Daniel 2:11",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "מַלְכָּ֤ה שָׁאֵל֙  יַקִּירָ֔ה   וְאָחֳרָן֙ לָ֣א",
+      "kjvText": "And [it is] a rare thing that the king",
+      "highlightedWord": "And [it is] a rare"
+    }
+  ]
+}

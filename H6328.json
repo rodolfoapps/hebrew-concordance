@@ -1,0 +1,26 @@
+{
+  "number": "H6328",
+  "lemma": "פִּיק",
+  "translit": "puq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 28:7",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 7,
+      "hebrewText": "שָׁגוּ֙ בָּֽרֹאֶ֔ה  פָּק֖וּ   פְּלִילִיָּֽה׃",
+      "kjvText": "in vision, they stumble [in] judgment.",
+      "highlightedWord": "they stumble"
+    },
+    {
+      "reference": "Jeremiah 10:4",
+      "book": "Jeremiah",
+      "chapter": 10,
+      "verse": 4,
+      "hebrewText": "יְחַזְּק֖וּם וְל֥וֹא  יָפִֽיק׃",
+      "kjvText": "and with hammers, that it move not.",
+      "highlightedWord": "that it move"
+    }
+  ]
+}

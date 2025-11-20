@@ -1,0 +1,53 @@
+{
+  "number": "H6948",
+  "lemma": "קְדֵשָׁה",
+  "translit": "qedeshah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 38:21",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 21,
+      "hebrewText": "לֵאמֹ֔ר אַיֵּ֧ה  הַקְּדֵשָׁ֛ה   הִ֥וא בָעֵינַ֖יִם",
+      "kjvText": "saying, Where [is] the harlot, that [was] openly",
+      "highlightedWord": "Where [is] the harlot,"
+    },
+    {
+      "reference": "Genesis 38:21",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 21,
+      "hebrewText": "הָיְתָ֥ה בָזֶ֖ה  קְדֵשָֽׁה׃",
+      "kjvText": "And they said, There was no harlot in this",
+      "highlightedWord": "There was no harlot"
+    },
+    {
+      "reference": "Genesis 38:22",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 22,
+      "hebrewText": "הָיְתָ֥ה בָזֶ֖ה  קְדֵשָֽׁה׃",
+      "kjvText": "said, [that] there was no harlot in this [place].",
+      "highlightedWord": "[that] there was no harlot"
+    },
+    {
+      "reference": "Deuteronomy 23:17",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 17,
+      "hebrewText": "לֹא־ תִהְיֶ֥ה  קְדֵשָׁ֖ה   מִבְּנ֣וֹת יִשְׂרָאֵ֑ל",
+      "kjvText": "There shall be no whore of the daughters",
+      "highlightedWord": "There shall be no whore"
+    },
+    {
+      "reference": "Hosea 4:14",
+      "book": "Hosea",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "יְפָרֵ֔דוּ וְעִם־  הַקְּדֵשׁ֖וֹת   יְזַבֵּ֑חוּ וְעָ֥ם",
+      "kjvText": "and they sacrifice with harlots: therefore the people",
+      "highlightedWord": "with harlots:"
+    }
+  ]
+}

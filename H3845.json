@@ -1,0 +1,53 @@
+{
+  "number": "H3845",
+  "lemma": "לִבְנִי",
+  "translit": "Libni",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 6:17",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 17,
+      "hebrewText": "בְּנֵ֥י גֵרְשׁ֛וֹן  לִבְנִ֥י   וְשִׁמְעִ֖י לְמִשְׁפְּחֹתָֽם׃",
+      "kjvText": "of Gershon; Libni, and Shimi,",
+      "highlightedWord": "Libni,"
+    },
+    {
+      "reference": "Numbers 3:18",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "גֵרְשׁ֖וֹן לְמִשְׁפְּחֹתָ֑ם  לִבְנִ֖י   וְשִׁמְעִֽי׃",
+      "kjvText": "by their families; Libni, and Shimei.",
+      "highlightedWord": "Libni,"
+    },
+    {
+      "reference": "1 Chronicles 6:17",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 17,
+      "hebrewText": "בְּֽנֵי־ גֵרְשׁ֖וֹם  לִבְנִ֥י   וְשִׁמְעִֽי׃",
+      "kjvText": "of Gershom; Libni, and Shimei.",
+      "highlightedWord": "Libni,"
+    },
+    {
+      "reference": "1 Chronicles 6:20",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "לְֽגֵרְשׁ֑וֹם  לִבְנִ֥י   בְנ֛וֹ יַ֥חַת",
+      "kjvText": "Of Gershom; Libni his son, Jahath",
+      "highlightedWord": "Libni"
+    },
+    {
+      "reference": "1 Chronicles 6:29",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 29,
+      "hebrewText": "מְרָרִ֖י מַחְלִ֑י  לִבְנִ֥י   בְנ֛וֹ שִׁמְעִ֥י",
+      "kjvText": "Mahli, Libni his son,",
+      "highlightedWord": "Libni"
+    }
+  ]
+}

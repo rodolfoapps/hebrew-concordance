@@ -1,0 +1,80 @@
+{
+  "number": "H1247",
+  "lemma": "בַּר",
+  "translit": "bar",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:1",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "ק) וּזְכַרְיָ֤ה  בַר־   עִדּוֹא֙ [נְבִיאַיָּא",
+      "kjvText": "and Zechariah the son of Iddo,",
+      "highlightedWord": "the son"
+    },
+    {
+      "reference": "Ezra 5:2",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "קָ֠מוּ זְרֻבָּבֶ֤ל  בַּר־   שְׁאַלְתִּיאֵל֙ וְיֵשׁ֣וּעַ",
+      "kjvText": "Zerubbabel the son of Shealtiel,",
+      "highlightedWord": "the son"
+    },
+    {
+      "reference": "Ezra 5:2",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "שְׁאַלְתִּיאֵל֙ וְיֵשׁ֣וּעַ  בַּר־   יֽוֹצָדָ֔ק וְשָׁרִ֣יו",
+      "kjvText": "and Jeshua the son of Jozadak,",
+      "highlightedWord": "the son"
+    },
+    {
+      "reference": "Ezra 6:14",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 14,
+      "hebrewText": "ק) וּזְכַרְיָ֖ה  בַּר־   עִדּ֑וֹא וּבְנ֣וֹ",
+      "kjvText": "and Zechariah the son of Iddo.",
+      "highlightedWord": "the son"
+    },
+    {
+      "reference": "Daniel 3:25",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 25,
+      "hebrewText": "ק) דָּמֵ֖ה  לְבַר־   אֱלָהִֽין׃ ס",
+      "kjvText": "of the fourth is like the Son of God.",
+      "highlightedWord": "the Son"
+    },
+    {
+      "reference": "Daniel 5:22",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 22,
+      "hebrewText": "(וְאַ֤נְתְּ ק)  בְּרֵהּ֙   בֵּלְשַׁאצַּ֔ר לָ֥א",
+      "kjvText": "And thou his son, O Belshazzar,",
+      "highlightedWord": "his son,"
+    },
+    {
+      "reference": "Daniel 5:31",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 31,
+      "hebrewText": "קַבֵּ֖ל מַלְכוּתָ֑א  כְּבַ֥ר   שְׁנִ֖ין שִׁתִּ֥ין",
+      "kjvText": "and two years old.",
+      "highlightedWord": "old."
+    },
+    {
+      "reference": "Daniel 7:13",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "עֲנָנֵ֣י שְׁמַיָּ֔א  כְּבַ֥ר   אֱנָ֖שׁ אָתֵ֣ה",
+      "kjvText": "and, behold, [one] like the Son of man",
+      "highlightedWord": "[one] like the Son"
+    }
+  ]
+}

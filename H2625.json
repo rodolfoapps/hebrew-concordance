@@ -1,0 +1,62 @@
+{
+  "number": "H2625",
+  "lemma": "חָסִיל",
+  "translit": "chasil",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "1 Kings 8:37",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 37,
+      "hebrewText": "יֵרָק֜וֹן אַרְבֶּ֤ה  חָסִיל֙   כִּ֣י יִהְיֶ֔ה",
+      "kjvText": "locust, [or] if there be caterpiller; if their enemy",
+      "highlightedWord": "[or] if there be caterpiller;"
+    },
+    {
+      "reference": "2 Chronicles 6:28",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 28,
+      "hebrewText": "וְיֵרָק֜וֹן אַרְבֶּ֤ה  וְחָסִיל֙   כִּ֣י יִהְיֶ֔ה",
+      "kjvText": "locusts, or caterpillers; if their enemies",
+      "highlightedWord": "or caterpillers;"
+    },
+    {
+      "reference": "Psalm 78:46",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 46,
+      "hebrewText": "וַיִּתֵּ֣ן  לֶחָסִ֣יל   יְבוּלָ֑ם וִֽ֝יגִיעָ֗ם",
+      "kjvText": "also their increase unto the caterpiller, and their labour",
+      "highlightedWord": "unto the caterpiller,"
+    },
+    {
+      "reference": "Isaiah 33:4",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 4,
+      "hebrewText": "שְׁלַלְכֶ֔ם אֹ֖סֶף  הֶֽחָסִ֑יל   כְּמַשַּׁ֥ק גֵּבִ֖ים",
+      "kjvText": "[like] the gathering of the caterpiller: as the running to and fro",
+      "highlightedWord": "of the caterpiller:"
+    },
+    {
+      "reference": "Joel 1:4",
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "הַיֶּ֔לֶק אָכַ֖ל  הֶחָסִֽיל׃",
+      "kjvText": "hath left hath the caterpiller eaten.",
+      "highlightedWord": "hath the caterpiller"
+    },
+    {
+      "reference": "Joel 2:25",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 25,
+      "hebrewText": "הָֽאַרְבֶּ֔ה הַיֶּ֖לֶק  וְהֶחָסִ֣יל   וְהַגָּזָ֑ם חֵילִי֙",
+      "kjvText": "the cankerworm, and the caterpiller, and the palmerworm,",
+      "highlightedWord": "and the caterpiller,"
+    }
+  ]
+}

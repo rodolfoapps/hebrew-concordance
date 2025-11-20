@@ -1,0 +1,26 @@
+{
+  "number": "H1411",
+  "lemma": "גְּדָבְרַיָּא",
+  "translit": "gedaberayya",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:2",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "וּֽפַחֲוָתָ֡א אֲדַרְגָּזְרַיָּא֩  גְדָ֨בְרַיָּ֤א   דְּתָבְרַיָּא֙ תִּפְתָּיֵ֔א",
+      "kjvText": "the judges, the treasurers, the counsellors,",
+      "highlightedWord": "the treasurers,"
+    },
+    {
+      "reference": "Daniel 3:3",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "וּֽפַחֲוָתָ֡א אֲדַרְגָּזְרַיָּ֣א  גְדָבְרַיָּא֩   דְּתָ֨בְרַיָּ֜א תִּפְתָּיֵ֗א",
+      "kjvText": "the judges, the treasurers, the counsellors,",
+      "highlightedWord": "the treasurers,"
+    }
+  ]
+}

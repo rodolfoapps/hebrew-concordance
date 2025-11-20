@@ -1,0 +1,26 @@
+{
+  "number": "H3521",
+  "lemma": "כָּבוּל",
+  "translit": "Kabul",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 19:27",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 27,
+      "hebrewText": "וְיָצָ֥א אֶל־  כָּב֖וּל   מִשְּׂמֹֽאל׃",
+      "kjvText": "and goeth out to Cabul on the left hand,",
+      "highlightedWord": "to Cabul"
+    },
+    {
+      "reference": "1 Kings 9:13",
+      "book": "1 Kings",
+      "chapter": 9,
+      "verse": 13,
+      "hebrewText": "לָהֶם֙ אֶ֣רֶץ  כָּב֔וּל   עַ֖ד הַיּ֥וֹם",
+      "kjvText": "them the land of Cabul unto this day.",
+      "highlightedWord": "of Cabul"
+    }
+  ]
+}

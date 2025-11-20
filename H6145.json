@@ -1,0 +1,26 @@
+{
+  "number": "H6145",
+  "lemma": "עָר",
+  "translit": "ar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 28:16",
+      "book": "1 Samuel",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "מֵעָלֶ֖יךָ וַיְהִ֥י  עָרֶֽךָ׃",
+      "kjvText": "is departed from thee, and is become thine enemy?",
+      "highlightedWord": "from thee, and is become thine enemy?"
+    },
+    {
+      "reference": "Psalm 139:20",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 20,
+      "hebrewText": "נָשֻׂ֖א לַשָּׁ֣וְא  עָרֶֽיךָ׃",
+      "kjvText": "against thee wickedly, [and] thine enemies take",
+      "highlightedWord": "[and] thine enemies"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H1805",
+  "lemma": "דְּלִי",
+  "translit": "deli",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 24:7",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 7,
+      "hebrewText": "יִֽזַּל־ מַ֙יִם֙  מִדָּ֣לְיָ֔ו   וְזַרְע֖וֹ בְּמַ֣יִם",
+      "kjvText": "out of his buckets, and his seed",
+      "highlightedWord": "of his buckets,"
+    },
+    {
+      "reference": "Isaiah 40:15",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 15,
+      "hebrewText": "גּוֹיִם֙ כְּמַ֣ר  מִדְּלִ֔י   וּכְשַׁ֥חַק מֹאזְנַ֖יִם",
+      "kjvText": "[are] as a drop of a bucket, and are counted",
+      "highlightedWord": "of a bucket,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H8508",
+  "lemma": "תָּכְנִית",
+  "translit": "toknith",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 28:12",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 12,
+      "hebrewText": "אַתָּה֙ חוֹתֵ֣ם  תָּכְנִ֔ית   מָלֵ֥א חָכְמָ֖ה",
+      "kjvText": "Thou sealest up the sum, full",
+      "highlightedWord": "the sum,"
+    },
+    {
+      "reference": "Ezekiel 43:10",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 10,
+      "hebrewText": "וּמָדְד֖וּ אֶת־  תָּכְנִֽית׃",
+      "kjvText": "and let them measure the pattern.",
+      "highlightedWord": "the pattern."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H6056",
+  "lemma": "עַנְפֵי",
+  "translit": "anaph",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:12",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "חֵיוַ֣ת בָּרָ֗א  וּבְעַנְפ֙וֹהִי֙   [יְדֻרוּן כ]",
+      "kjvText": "dwelt in the boughs thereof, and all",
+      "highlightedWord": "in the boughs"
+    },
+    {
+      "reference": "Daniel 4:14",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "אִֽילָנָא֙ וְקַצִּ֣צוּ  עַנְפ֔וֹהִי   אַתַּ֥רוּ עָפְיֵ֖הּ",
+      "kjvText": "and cut off his branches, shake off",
+      "highlightedWord": "his branches,"
+    },
+    {
+      "reference": "Daniel 4:14",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "וְצִפְּרַיָּ֖א מִן־  עַנְפֽוֹהִי׃",
+      "kjvText": "and the fowls from his branches:",
+      "highlightedWord": "his branches:"
+    },
+    {
+      "reference": "Daniel 4:21",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 21,
+      "hebrewText": "חֵיוַ֣ת בָּרָ֔א  וּבְעַנְפ֕וֹהִי   יִשְׁכְּנָ֖ן צִפֲּרֵ֥י",
+      "kjvText": "dwelt, and upon whose branches the fowls",
+      "highlightedWord": "and upon whose branches"
+    }
+  ]
+}

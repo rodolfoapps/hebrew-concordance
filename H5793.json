@@ -1,0 +1,26 @@
+{
+  "number": "H5793",
+  "lemma": "עוּתַי",
+  "translit": "Uthay",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 9:4",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "עוּתַ֨י   בֶּן־ עַמִּיה֤וּד",
+      "kjvText": "Uthai the son of Ammihud,",
+      "highlightedWord": "Uthai"
+    },
+    {
+      "reference": "Ezra 8:14",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "וּמִבְּנֵ֥י בִגְוַ֖י  עוּתַ֣י   [וְזָבוּד כ]",
+      "kjvText": "also of Bigvai; Uthai, and Zabbud,",
+      "highlightedWord": "Uthai,"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "H0826",
+  "lemma": "אָשַׁף",
+  "translit": "ashaph",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:10",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "לְכָל־ חַרְטֹּ֖ם  וְאָשַׁ֥ף   וְכַשְׂדָּֽי׃",
+      "kjvText": "magician, or astrologer, or Chaldean.",
+      "highlightedWord": "or astrologer,"
+    },
+    {
+      "reference": "Daniel 2:27",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 27,
+      "hebrewText": "לָ֧א חַכִּימִ֣ין  אָֽשְׁפִ֗ין   חַרְטֻמִּין֙ גָּזְרִ֔ין",
+      "kjvText": "the wise [men], the astrologers, the magicians,",
+      "highlightedWord": "[men], the astrologers,"
+    },
+    {
+      "reference": "Daniel 4:7",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "ק) חַרְטֻמַיָּא֙  אָֽשְׁפַיָּ֔א   [כַּשְׂדָּיֵא כ]",
+      "kjvText": "in the magicians, the astrologers, the Chaldeans,",
+      "highlightedWord": "the astrologers,"
+    },
+    {
+      "reference": "Daniel 5:7",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "בְּחַ֔יִל לְהֶֽעָלָה֙  לְאָ֣שְׁפַיָּ֔א   [כַּשְׂדָּיֵא כ]",
+      "kjvText": "to bring in the astrologers, the Chaldeans,",
+      "highlightedWord": "in the astrologers,"
+    },
+    {
+      "reference": "Daniel 5:11",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "רַ֧ב חַרְטֻמִּ֣ין  אָֽשְׁפִ֗ין   כַּשְׂדָּאִין֙ גָּזְרִ֔ין",
+      "kjvText": "of the magicians, astrologers, Chaldeans,",
+      "highlightedWord": "astrologers,"
+    },
+    {
+      "reference": "Daniel 5:15",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "קָֽדָמַ֗י חַכִּֽימַיָּא֙  אָֽשְׁפַיָּ֔א   דִּֽי־ כְתָבָ֤ה",
+      "kjvText": "the wise [men], the astrologers, have been brought",
+      "highlightedWord": "[men], the astrologers,"
+    }
+  ]
+}

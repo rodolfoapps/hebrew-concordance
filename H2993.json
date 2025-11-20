@@ -1,0 +1,26 @@
+{
+  "number": "H2993",
+  "lemma": "יָבָם",
+  "translit": "yabam",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 25:5",
+      "book": "Deuteronomy",
+      "chapter": 25,
+      "verse": 5,
+      "hebrewText": "לְאִ֣ישׁ זָ֑ר  יְבָמָהּ֙   יָבֹ֣א עָלֶ֔יהָ",
+      "kjvText": "unto a stranger: her husband's brother shall go in",
+      "highlightedWord": "her husband's brother"
+    },
+    {
+      "reference": "Deuteronomy 25:7",
+      "book": "Deuteronomy",
+      "chapter": 25,
+      "verse": 7,
+      "hebrewText": "וְאָֽמְרָה֙ מֵאֵ֨ין  יְבָמִ֜י   לְהָקִ֨ים לְאָחִ֥יו",
+      "kjvText": "and say, My husband's brother refuseth",
+      "highlightedWord": "My husband's brother"
+    }
+  ]
+}

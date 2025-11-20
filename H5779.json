@@ -1,0 +1,26 @@
+{
+  "number": "H5779",
+  "lemma": "עוּץ",
+  "translit": "uts",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 19:30",
+      "book": "Judges",
+      "chapter": 19,
+      "verse": 30,
+      "hebrewText": "לָכֶ֥ם עָלֶ֖יהָ  עֻ֥צוּ   וְדַבֵּֽרוּ׃ פ",
+      "kjvText": "consider of it, take advice, and speak",
+      "highlightedWord": "of it, take advice,"
+    },
+    {
+      "reference": "Isaiah 8:10",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "עֻ֥צוּ   עֵצָ֖ה וְתֻפָ֑ר",
+      "kjvText": "counsel together, and it shall come to nought;",
+      "highlightedWord": "together,"
+    }
+  ]
+}

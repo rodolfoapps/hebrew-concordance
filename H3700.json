@@ -1,0 +1,62 @@
+{
+  "number": "H3700",
+  "lemma": "כָּסַף",
+  "translit": "kasaph",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Genesis 31:30",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 30,
+      "hebrewText": "הָלַ֔כְתָּ כִּֽי־  נִכְסֹ֥ף   נִכְסַ֖פְתָּה לְבֵ֣ית",
+      "kjvText": "be gone, because thou sore longedst",
+      "highlightedWord": "because thou sore"
+    },
+    {
+      "reference": "Genesis 31:30",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 30,
+      "hebrewText": "כִּֽי־ נִכְסֹ֥ף  נִכְסַ֖פְתָּה   לְבֵ֣ית אָבִ֑יךָ",
+      "kjvText": "because thou sore longedst after thy father's",
+      "highlightedWord": "longedst"
+    },
+    {
+      "reference": "Job 14:15",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 15,
+      "hebrewText": "לְֽמַעֲשֵׂ֖ה יָדֶ֣יךָ  תִכְסֹֽף׃",
+      "kjvText": "and I will answer thee: thou wilt have a desire to the work",
+      "highlightedWord": "thee: thou wilt have a desire"
+    },
+    {
+      "reference": "Psalm 17:12",
+      "book": "Psalm",
+      "chapter": 17,
+      "verse": 12,
+      "hebrewText": "דִּמְיֹנ֗וֹ כְּ֭אַרְיֵה  יִכְס֣וֹף   לִטְר֑וֹף וְ֝כִכְפִ֗יר",
+      "kjvText": "as a lion [that] is greedy of his prey,",
+      "highlightedWord": "[that] is greedy"
+    },
+    {
+      "reference": "Psalm 84:2",
+      "book": "Psalm",
+      "chapter": 84,
+      "verse": 2,
+      "hebrewText": "נִכְסְפָ֬ה   וְגַם־ כָּלְתָ֨ה ׀",
+      "kjvText": "My soul longeth, yea, even fainteth",
+      "highlightedWord": "longeth,"
+    },
+    {
+      "reference": "Zephaniah 2:1",
+      "book": "Zephaniah",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "הַגּ֖וֹי לֹ֥א  נִכְסָֽף׃",
+      "kjvText": "O nation not desired;",
+      "highlightedWord": "not desired;"
+    }
+  ]
+}

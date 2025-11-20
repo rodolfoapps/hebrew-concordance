@@ -1,0 +1,44 @@
+{
+  "number": "H0780",
+  "lemma": "אֲרָרָט",
+  "translit": "Ararat",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 8:4",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "עַ֖ל הָרֵ֥י  אֲרָרָֽט׃",
+      "kjvText": "upon the mountains of Ararat.",
+      "highlightedWord": "of Ararat."
+    },
+    {
+      "reference": "2 Kings 19:37",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 37,
+      "hebrewText": "נִמְלְט֖וּ אֶ֣רֶץ  אֲרָרָ֑ט   וַיִּמְלֹ֛ךְ אֵֽסַר־",
+      "kjvText": "into the land of Armenia. And Esarhaddon",
+      "highlightedWord": "of Armenia."
+    },
+    {
+      "reference": "Isaiah 37:38",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 38,
+      "hebrewText": "נִמְלְט֖וּ אֶ֣רֶץ  אֲרָרָ֑ט   וַיִּמְלֹ֛ךְ אֵֽסַר־",
+      "kjvText": "into the land of Armenia: and Esarhaddon",
+      "highlightedWord": "of Armenia:"
+    },
+    {
+      "reference": "Jeremiah 51:27",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 27,
+      "hebrewText": "עָלֶ֛יהָ מַמְלְכ֥וֹת  אֲרָרַ֖ט   מִנִּ֣י וְאַשְׁכְּנָ֑ז",
+      "kjvText": "against her the kingdoms of Ararat, Minni,",
+      "highlightedWord": "of Ararat,"
+    }
+  ]
+}

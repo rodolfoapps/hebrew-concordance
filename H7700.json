@@ -1,0 +1,26 @@
+{
+  "number": "H7700",
+  "lemma": "שֵׁדִים",
+  "translit": "shed",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 32:17",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 17,
+      "hebrewText": "יִזְבְּח֗וּ  לַשֵּׁדִים֙   לֹ֣א אֱלֹ֔הַ",
+      "kjvText": "They sacrificed unto devils, not to God;",
+      "highlightedWord": "unto devils,"
+    },
+    {
+      "reference": "Psalm 106:37",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 37,
+      "hebrewText": "וְאֶת־ בְּנֽוֹתֵיהֶ֗ם  לַשֵּֽׁדִים׃",
+      "kjvText": "and their daughters unto devils,",
+      "highlightedWord": "unto devils,"
+    }
+  ]
+}

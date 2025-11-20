@@ -1,0 +1,44 @@
+{
+  "number": "H1765",
+  "lemma": "דָּחַף",
+  "translit": "dachaph",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 26:20",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 20,
+      "hebrewText": "וְגַם־ הוּא֙  נִדְחַ֣ף   לָצֵ֔את כִּ֥י",
+      "kjvText": "and they thrust him out from thence; yea, himself hasted also to go out,",
+      "highlightedWord": "from thence; yea, himself hasted"
+    },
+    {
+      "reference": "Esther 3:15",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "הָֽרָצִ֞ים יָצְא֤וּ  דְחוּפִים֙   בִּדְבַ֣ר הַמֶּ֔לֶךְ",
+      "kjvText": "went out, being hastened by the king's",
+      "highlightedWord": "being hastened"
+    },
+    {
+      "reference": "Esther 6:12",
+      "book": "Esther",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "הַמֶּ֑לֶךְ וְהָמָן֙  נִדְחַ֣ף   אֶל־ בֵּית֔וֹ",
+      "kjvText": "But Haman hasted to his house",
+      "highlightedWord": "hasted"
+    },
+    {
+      "reference": "Esther 8:14",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "יָֽצְא֛וּ מְבֹהָלִ֥ים  וּדְחוּפִ֖ים   בִּדְבַ֣ר הַמֶּ֑לֶךְ",
+      "kjvText": "being hastened and pressed on by the king's",
+      "highlightedWord": "and pressed on"
+    }
+  ]
+}

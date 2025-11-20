@@ -1,0 +1,26 @@
+{
+  "number": "H2500",
+  "lemma": "חֵ֫לֶף",
+  "translit": "cheleph",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 18:21",
+      "book": "Numbers",
+      "chapter": 18,
+      "verse": 21,
+      "hebrewText": "בְּיִשְׂרָאֵ֖ל לְנַחֲלָ֑ה  חֵ֤לֶף   עֲבֹֽדָתָם֙ אֲשֶׁר־",
+      "kjvText": "for an inheritance, for their service",
+      "highlightedWord": "for"
+    },
+    {
+      "reference": "Numbers 18:31",
+      "book": "Numbers",
+      "chapter": 18,
+      "verse": 31,
+      "hebrewText": "הוּא֙ לָכֶ֔ם  חֵ֥לֶף   עֲבֹֽדַתְכֶ֖ם בְּאֹ֥הֶל",
+      "kjvText": "for it [is] your reward for your service",
+      "highlightedWord": "for"
+    }
+  ]
+}

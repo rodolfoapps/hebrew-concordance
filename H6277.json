@@ -1,0 +1,44 @@
+{
+  "number": "H6277",
+  "lemma": "עָתָק",
+  "translit": "athaq",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 2:3",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "גְבֹהָ֔ה יֵצֵ֥א  עָתָ֖ק   מִפִּיכֶ֑ם כִּ֣י",
+      "kjvText": "proudly; let [not] arrogancy come",
+      "highlightedWord": "let [not] arrogancy"
+    },
+    {
+      "reference": "Psalm 31:18",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 18,
+      "hebrewText": "עַל־ צַדִּ֥יק  עָתָ֗ק   בְּגַאֲוָ֥ה וָבֽוּז׃",
+      "kjvText": "which speak grievous things proudly",
+      "highlightedWord": "grievous"
+    },
+    {
+      "reference": "Psalm 75:5",
+      "book": "Psalm",
+      "chapter": 75,
+      "verse": 5,
+      "hebrewText": "תְּדַבְּר֖וּ בְצַוָּ֣אר  עָתָֽק׃",
+      "kjvText": "speak [not with] a stiff neck.",
+      "highlightedWord": "[not with] a stiff"
+    },
+    {
+      "reference": "Psalm 94:4",
+      "book": "Psalm",
+      "chapter": 94,
+      "verse": 4,
+      "hebrewText": "יַבִּ֣יעוּ יְדַבְּר֣וּ  עָתָ֑ק   יִֽ֝תְאַמְּר֗וּ כָּל־",
+      "kjvText": "[and] speak hard things? [and] all the workers",
+      "highlightedWord": "hard things?"
+    }
+  ]
+}

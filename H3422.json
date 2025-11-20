@@ -1,0 +1,35 @@
+{
+  "number": "H3422",
+  "lemma": "יְרַקְרַק",
+  "translit": "yeraqraq",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Leviticus 13:49",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 49,
+      "hebrewText": "וְהָיָ֨ה הַנֶּ֜גַע  יְרַקְרַ֣ק ׀   א֣וֹ אֲדַמְדָּ֗ם",
+      "kjvText": "And if the plague be greenish or reddish",
+      "highlightedWord": "be greenish"
+    },
+    {
+      "reference": "Leviticus 14:37",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 37,
+      "hebrewText": "הַבַּ֔יִת שְׁקַֽעֲרוּרֹת֙  יְרַקְרַקֹּ֔ת   א֖וֹ אֲדַמְדַּמֹּ֑ת",
+      "kjvText": "with hollow strakes, greenish or reddish,",
+      "highlightedWord": "greenish"
+    },
+    {
+      "reference": "Psalm 68:13",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 13,
+      "hebrewText": "נֶחְפָּ֣ה בַכֶּ֑סֶף  וְ֝אֶבְרוֹתֶ֗יהָ   בִּֽירַקְרַ֥ק חָרֽוּץ׃",
+      "kjvText": "and her feathers with yellow gold.",
+      "highlightedWord": "with yellow"
+    }
+  ]
+}

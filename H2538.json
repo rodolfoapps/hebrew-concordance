@@ -1,0 +1,35 @@
+{
+  "number": "H2538",
+  "lemma": "חָמוּל",
+  "translit": "Chamul",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:12",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 12,
+      "hebrewText": "פֶ֖רֶץ חֶצְר֥וֹן  וְחָמֽוּל׃",
+      "kjvText": "of Pharez were Hezron and Hamul.",
+      "highlightedWord": "and Hamul."
+    },
+    {
+      "reference": "Numbers 26:21",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 21,
+      "hebrewText": "מִשְׁפַּ֖חַת הַֽחֶצְרֹנִ֑י  לְחָמ֕וּל   מִשְׁפַּ֖חַת הֶחָמוּלִֽי׃",
+      "kjvText": "of the Hezronites: of Hamul, the family",
+      "highlightedWord": "of Hamul,"
+    },
+    {
+      "reference": "1 Chronicles 2:5",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "פֶ֖רֶץ חֶצְר֥וֹן  וְחָמֽוּל׃   ס",
+      "kjvText": "of Pharez; Hezron, and Hamul.",
+      "highlightedWord": "and Hamul."
+    }
+  ]
+}

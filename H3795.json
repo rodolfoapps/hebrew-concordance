@@ -1,0 +1,53 @@
+{
+  "number": "H3795",
+  "lemma": "כָּתִית",
+  "translit": "kathith",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 27:20",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 20,
+      "hebrewText": "זַ֥יִת זָ֛ךְ  כָּתִ֖ית   לַמָּא֑וֹר לְהַעֲלֹ֥ת",
+      "kjvText": "olive beaten for the light,",
+      "highlightedWord": "beaten"
+    },
+    {
+      "reference": "Exodus 29:40",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 40,
+      "hebrewText": "בָּל֨וּל בְּשֶׁ֤מֶן  כָּתִית֙   רֶ֣בַע הַהִ֔ין",
+      "kjvText": "of an hin of beaten oil;",
+      "highlightedWord": "of beaten"
+    },
+    {
+      "reference": "Leviticus 24:2",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 2,
+      "hebrewText": "זַ֥יִת זָ֛ךְ  כָּתִ֖ית   לַמָּא֑וֹר לְהַעֲלֹ֥ת",
+      "kjvText": "olive beaten for the light,",
+      "highlightedWord": "beaten"
+    },
+    {
+      "reference": "Numbers 28:5",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 5,
+      "hebrewText": "בְּלוּלָ֛ה בְּשֶׁ֥מֶן  כָּתִ֖ית   רְבִיעִ֥ת הַהִֽין׃",
+      "kjvText": "[part] of an hin of beaten oil.",
+      "highlightedWord": "of beaten"
+    },
+    {
+      "reference": "1 Kings 5:11",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "כֹּ֖ר שֶׁ֣מֶן  כָּתִ֑ית   כֹּֽה־ יִתֵּ֧ן",
+      "kjvText": "measures of pure oil:",
+      "highlightedWord": "of pure"
+    }
+  ]
+}

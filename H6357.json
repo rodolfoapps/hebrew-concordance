@@ -1,0 +1,44 @@
+{
+  "number": "H6357",
+  "lemma": "פִּטְדָה",
+  "translit": "pitdah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 28:17",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 17,
+      "hebrewText": "ט֗וּר אֹ֤דֶם  פִּטְדָה֙   וּבָרֶ֔קֶת הַטּ֖וּר",
+      "kjvText": "[shall be] a sardius, a topaz, and a carbuncle:",
+      "highlightedWord": "a topaz,"
+    },
+    {
+      "reference": "Exodus 39:10",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 10,
+      "hebrewText": "ט֗וּר אֹ֤דֶם  פִּטְדָה֙   וּבָרֶ֔קֶת הַטּ֖וּר",
+      "kjvText": "[was] a sardius, a topaz, and a carbuncle:",
+      "highlightedWord": "a topaz,"
+    },
+    {
+      "reference": "Job 28:19",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 19,
+      "hebrewText": "לֹֽא־ יַ֭עַרְכֶנָּה  פִּטְדַת־   כּ֑וּשׁ בְּכֶ֥תֶם",
+      "kjvText": "The topaz of Ethiopia shall not equal",
+      "highlightedWord": "The topaz"
+    },
+    {
+      "reference": "Ezekiel 28:13",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 13,
+      "hebrewText": "מְסֻכָתֶ֙ךָ֙ אֹ֣דֶם  פִּטְדָ֞ה   וְיָהֲלֹ֗ם תַּרְשִׁ֥ישׁ",
+      "kjvText": "the sardius, topaz, and the diamond,",
+      "highlightedWord": "topaz,"
+    }
+  ]
+}

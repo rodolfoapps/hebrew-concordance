@@ -1,0 +1,26 @@
+{
+  "number": "H1303",
+  "lemma": "בַּרְקֳנִים",
+  "translit": "barqanim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 8:7",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "הַמִּדְבָּ֖ר וְאֶת־  הַֽבַּרְקֳנִֽים׃",
+      "kjvText": "of the wilderness and with briers.",
+      "highlightedWord": "and with briers."
+    },
+    {
+      "reference": "Judges 8:16",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "הַמִּדְבָּ֖ר וְאֶת־  הַֽבַּרְקֳנִ֑ים   וַיֹּ֣דַע בָּהֶ֔ם",
+      "kjvText": "of the wilderness and briers, and with them he taught",
+      "highlightedWord": "and briers,"
+    }
+  ]
+}

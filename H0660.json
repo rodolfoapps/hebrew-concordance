@@ -1,0 +1,35 @@
+{
+  "number": "H0660",
+  "lemma": "אֶפְעֶה",
+  "translit": "epheh",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 20:16",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 16,
+      "hebrewText": "תַּֽ֝הַרְגֵ֗הוּ לְשׁ֣וֹן  אֶפְעֶֽה׃",
+      "kjvText": "of asps: the viper's tongue",
+      "highlightedWord": "the viper's"
+    },
+    {
+      "reference": "Isaiah 30:6",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 6,
+      "hebrewText": "וָלַ֣יִשׁ מֵהֶ֗ם  אֶפְעֶה֙   וְשָׂרָ֣ף מְעוֹפֵ֔ף",
+      "kjvText": "and old lion, the viper and fiery",
+      "highlightedWord": "the viper"
+    },
+    {
+      "reference": "Isaiah 59:5",
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 5,
+      "hebrewText": "וְהַזּוּרֶ֖ה תִּבָּקַ֥ע  אֶפְעֶֽה׃",
+      "kjvText": "breaketh out into a viper.",
+      "highlightedWord": "into a viper."
+    }
+  ]
+}

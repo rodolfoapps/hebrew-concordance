@@ -1,0 +1,71 @@
+{
+  "number": "H4285",
+  "lemma": "מַחְשָׁך",
+  "translit": "machshak",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Psalm 74:20",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 20,
+      "hebrewText": "כִּ֥י מָלְא֥וּ  מַחֲשַׁכֵּי־   אֶ֝֗רֶץ נְא֣וֹת",
+      "kjvText": "unto the covenant: for the dark places of the earth",
+      "highlightedWord": "for the dark"
+    },
+    {
+      "reference": "Psalm 88:6",
+      "book": "Psalm",
+      "chapter": 88,
+      "verse": 6,
+      "hebrewText": "בְּב֣וֹר תַּחְתִּיּ֑וֹת  בְּ֝מַחֲשַׁכִּ֗ים   בִּמְצֹלֽוֹת׃",
+      "kjvText": "pit, in darkness, in the deeps.",
+      "highlightedWord": "in darkness,"
+    },
+    {
+      "reference": "Psalm 88:18",
+      "book": "Psalm",
+      "chapter": 88,
+      "verse": 18,
+      "hebrewText": "וָרֵ֑עַ מְֽיֻדָּעַ֥י  מַחְשָֽׁךְ׃",
+      "kjvText": "from me, [and] mine acquaintance into darkness.",
+      "highlightedWord": "into darkness."
+    },
+    {
+      "reference": "Psalm 143:3",
+      "book": "Psalm",
+      "chapter": 143,
+      "verse": 3,
+      "hebrewText": "חַיָּתִ֑י הוֹשִׁיבַ֥נִי  בְ֝מַחֲשַׁכִּ֗ים   כְּמֵתֵ֥י עוֹלָֽם׃",
+      "kjvText": "he hath made me to dwell in darkness, as those that have been long",
+      "highlightedWord": "in darkness,"
+    },
+    {
+      "reference": "Isaiah 29:15",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 15,
+      "hebrewText": "עֵצָ֑ה וְהָיָ֤ה  בְמַחְשָׁךְ֙   מַֽעֲשֵׂיהֶ֔ם וַיֹּ֣אמְר֔וּ",
+      "kjvText": "and their works are in the dark, and they say,",
+      "highlightedWord": "are in the dark,"
+    },
+    {
+      "reference": "Isaiah 42:16",
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 16,
+      "hebrewText": "אַדְרִיכֵ֑ם אָשִׂים֩  מַחְשָׁ֨ךְ   לִפְנֵיהֶ֜ם לָא֗וֹר",
+      "kjvText": "I will make darkness light",
+      "highlightedWord": "darkness"
+    },
+    {
+      "reference": "Lamentations 3:6",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "בְּמַחֲשַׁכִּ֥ים   הוֹשִׁיבַ֖נִי כְּמֵתֵ֥י",
+      "kjvText": "He hath set me in dark places, as [they that be] dead",
+      "highlightedWord": "me in dark places,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H3115",
+  "lemma": "יוֹכֶ֫בֶד",
+  "translit": "Yokebed",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 6:20",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "עַמְרָ֜ם אֶת־  יוֹכֶ֤בֶד   דֹּֽדָתוֹ֙ ל֣וֹ",
+      "kjvText": "took him Jochebed his father's sister",
+      "highlightedWord": "him Jochebed"
+    },
+    {
+      "reference": "Numbers 26:59",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 59,
+      "hebrewText": "אֵ֣שֶׁת עַמְרָ֗ם  יוֹכֶ֙בֶד֙   בַּת־ לֵוִ֔י",
+      "kjvText": "wife [was] Jochebed, the daughter",
+      "highlightedWord": "[was] Jochebed,"
+    }
+  ]
+}

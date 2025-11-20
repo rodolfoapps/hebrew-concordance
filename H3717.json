@@ -1,0 +1,53 @@
+{
+  "number": "H3717",
+  "lemma": "כָּפַל",
+  "translit": "kaphal",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 26:9",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 9,
+      "hebrewText": "הַיְרִיעֹ֖ת לְבָ֑ד  וְכָפַלְתָּ֙   אֶת־ הַיְרִיעָ֣ה",
+      "kjvText": "curtains by themselves, and shalt double the sixth",
+      "highlightedWord": "by themselves, and shalt double"
+    },
+    {
+      "reference": "Exodus 28:16",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "רָב֥וּעַ יִֽהְיֶ֖ה  כָּפ֑וּל   זֶ֥רֶת אָרְכּ֖וֹ",
+      "kjvText": "Foursquare it shall be [being] doubled; a span",
+      "highlightedWord": "it shall be [being] doubled;"
+    },
+    {
+      "reference": "Exodus 39:9",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 9,
+      "hebrewText": "רָב֧וּעַ הָיָ֛ה  כָּפ֖וּל   עָשׂ֣וּ אֶת־",
+      "kjvText": "the breastplate double: a span",
+      "highlightedWord": "double:"
+    },
+    {
+      "reference": "Exodus 39:9",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 9,
+      "hebrewText": "וְזֶ֥רֶת רָחְבּ֖וֹ  כָּפֽוּל׃",
+      "kjvText": "the breadth thereof, [being] doubled.",
+      "highlightedWord": "thereof, [being] doubled."
+    },
+    {
+      "reference": "Ezekiel 21:14",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 14,
+      "hebrewText": "אֶל־ כָּ֑ף  וְתִכָּפֵ֞ל   חֶ֤רֶב שְׁלִישִׁ֙תָה֙",
+      "kjvText": "and let the sword be doubled the third",
+      "highlightedWord": "be doubled"
+    }
+  ]
+}

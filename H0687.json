@@ -1,0 +1,53 @@
+{
+  "number": "H0687",
+  "lemma": "אֵ֫צֶר",
+  "translit": "Etser",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:21",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 21,
+      "hebrewText": "וְדִשׁ֥וֹן  וְאֵ֖צֶר   וְדִישָׁ֑ן אֵ֣לֶּה",
+      "kjvText": "And Dishon, and Ezer, and Dishan:",
+      "highlightedWord": "and Ezer,"
+    },
+    {
+      "reference": "Genesis 36:27",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 27,
+      "hebrewText": "אֵ֖לֶּה בְּנֵי־  אֵ֑צֶר   בִּלְהָ֥ן וְזַעֲוָ֖ן",
+      "kjvText": "The children of Ezer [are] these; Bilhan,",
+      "highlightedWord": "of Ezer"
+    },
+    {
+      "reference": "Genesis 36:30",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 30,
+      "hebrewText": "דִּשֹׁ֛ן אַלּ֥וּף  אֵ֖צֶר   אַלּ֣וּף דִּישָׁ֑ן",
+      "kjvText": "Dishon, duke Ezer, duke Dishan:",
+      "highlightedWord": "Ezer,"
+    },
+    {
+      "reference": "1 Chronicles 1:38",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 38,
+      "hebrewText": "וַֽעֲנָ֑ה וְדִישֹׁ֥ן  וְאֵ֖צֶר   וְדִישָֽׁן׃",
+      "kjvText": "and Dishon, and Ezer, and Dishan.",
+      "highlightedWord": "and Ezer,"
+    },
+    {
+      "reference": "1 Chronicles 1:42",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 42,
+      "hebrewText": "בְּֽנֵי־  אֵ֔צֶר   בִּלְהָ֥ן וְזַעֲוָ֖ן",
+      "kjvText": "The sons of Ezer; Bilhan, and Zavan,",
+      "highlightedWord": "of Ezer;"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H3739",
+  "lemma": "כָּרָה",
+  "translit": "karah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 2:6",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "וְגַם־ מַ֜יִם  תִּכְר֧וּ   מֵאִתָּ֛ם בַּכֶּ֖סֶף",
+      "kjvText": "that ye may eat; and ye shall also buy water",
+      "highlightedWord": "and ye shall also buy"
+    },
+    {
+      "reference": "2 Kings 6:23",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 23,
+      "hebrewText": "וַיִּכְרֶ֨ה   לָהֶ֜ם כֵּרָ֣ה",
+      "kjvText": "And he prepared great provision",
+      "highlightedWord": "And he prepared"
+    },
+    {
+      "reference": "Hosea 3:2",
+      "book": "Hosea",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "וָאֶכְּרֶ֣הָ   לִּ֔י בַּחֲמִשָּׁ֥ה",
+      "kjvText": "So I bought her to me for fifteen",
+      "highlightedWord": "So I bought"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H7452",
+  "lemma": "רֵ֫עַ",
+  "translit": "rea",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 32:17",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 17,
+      "hebrewText": "ק֥וֹל הָעָ֖ם  בְּרֵעֹ֑ה   וַיֹּ֙אמֶר֙ אֶל־",
+      "kjvText": "of the people as they shouted, he said",
+      "highlightedWord": "as they shouted,"
+    },
+    {
+      "reference": "Job 36:33",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 33,
+      "hebrewText": "יַגִּ֣יד עָלָ֣יו  רֵע֑וֹ   מִ֝קְנֶ֗ה אַ֣ף",
+      "kjvText": "The noise thereof sheweth",
+      "highlightedWord": "The noise"
+    },
+    {
+      "reference": "Micah 4:9",
+      "book": "Micah",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "לָ֥מָּה תָרִ֖יעִי  רֵ֑עַ   הֲמֶ֣לֶךְ אֵֽין־",
+      "kjvText": "Now why dost thou cry out aloud? [is there] no king",
+      "highlightedWord": "out aloud?"
+    }
+  ]
+}

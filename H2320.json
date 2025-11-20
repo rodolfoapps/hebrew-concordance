@@ -1,0 +1,2555 @@
+{
+  "number": "H2320",
+  "lemma": "חֹ֫דֶשׁ",
+  "translit": "chodesh",
+  "totalOccurrences": 283,
+  "occurrences": [
+    {
+      "reference": "Genesis 7:11",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "לְחַיֵּי־ נֹ֔חַ  בַּחֹ֙דֶשׁ֙   הַשֵּׁנִ֔י בְּשִׁבְעָֽה־",
+      "kjvText": "in the second month, the seventeenth",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Genesis 7:11",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "עָשָׂ֥ר י֖וֹם  לַחֹ֑דֶשׁ   בַּיּ֣וֹם הַזֶּ֗ה",
+      "kjvText": "day of the month, the same",
+      "highlightedWord": "of the month,"
+    },
+    {
+      "reference": "Genesis 8:4",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "וַתָּ֤נַח הַתֵּבָה֙  בַּחֹ֣דֶשׁ   הַשְּׁבִיעִ֔י בְּשִׁבְעָה־",
+      "kjvText": "in the seventh month, on the seventeenth",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Genesis 8:4",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "עָשָׂ֥ר י֖וֹם  לַחֹ֑דֶשׁ   עַ֖ל הָרֵ֥י",
+      "kjvText": "day of the month, upon the mountains",
+      "highlightedWord": "of the month,"
+    },
+    {
+      "reference": "Genesis 8:5",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "וְחָס֔וֹר עַ֖ד  הַחֹ֣דֶשׁ   הָֽעֲשִׂירִ֑י בָּֽעֲשִׂירִי֙",
+      "kjvText": "the tenth month: in the tenth",
+      "highlightedWord": "month:"
+    },
+    {
+      "reference": "Genesis 8:5",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "בָּֽעֲשִׂירִי֙ בְּאֶחָ֣ד  לַחֹ֔דֶשׁ   נִרְא֖וּ רָאשֵׁ֥י",
+      "kjvText": "[month], on the first [day] of the month, were the tops",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Genesis 8:13",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "בָּֽרִאשׁוֹן֙ בְּאֶחָ֣ד  לַחֹ֔דֶשׁ   חָֽרְב֥וּ הַמַּ֖יִם",
+      "kjvText": "[month], the first [day] of the month, the waters",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Genesis 8:14",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "וּבַחֹ֙דֶשׁ֙   הַשֵּׁנִ֔י בְּשִׁבְעָ֧ה",
+      "kjvText": "And in the second month, on the seven",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Genesis 8:14",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "וְעֶשְׂרִ֛ים י֖וֹם  לַחֹ֑דֶשׁ   יָבְשָׁ֖ה הָאָֽרֶץ׃",
+      "kjvText": "day of the month, was the earth",
+      "highlightedWord": "of the month,"
+    },
+    {
+      "reference": "Genesis 29:14",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 14,
+      "hebrewText": "וַיֵּ֥שֶׁב עִמּ֖וֹ  חֹ֥דֶשׁ   יָמִֽים׃",
+      "kjvText": "with him the space of a month.",
+      "highlightedWord": "of a month."
+    },
+    {
+      "reference": "Genesis 38:24",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 24,
+      "hebrewText": "וַיְהִ֣י ׀ כְּמִשְׁלֹ֣שׁ  חֳדָשִׁ֗ים   וַיֻּגַּ֨ד לִֽיהוּדָ֤ה",
+      "kjvText": "And it came to pass about three months after, that it was told",
+      "highlightedWord": "months"
+    },
+    {
+      "reference": "Exodus 12:2",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "הַחֹ֧דֶשׁ   הַזֶּ֛ה לָכֶ֖ם",
+      "kjvText": "This month [shall be] unto you the beginning",
+      "highlightedWord": "This month"
+    },
+    {
+      "reference": "Exodus 12:2",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "לָכֶ֖ם רֹ֣אשׁ  חֳדָשִׁ֑ים   רִאשׁ֥וֹן הוּא֙",
+      "kjvText": "[shall be] unto you the beginning of months: it [shall be] the first",
+      "highlightedWord": "of months:"
+    },
+    {
+      "reference": "Exodus 12:2",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "הוּא֙ לָכֶ֔ם  לְחָדְשֵׁ֖י   הַשָּׁנָֽה׃",
+      "kjvText": "it [shall be] the first month of the year",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Exodus 12:3",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "לֵאמֹ֔ר בֶּעָשֹׂ֖ר  לַחֹ֣דֶשׁ   הַזֶּ֑ה וְיִקְח֣וּ",
+      "kjvText": "In the tenth [day] of this month they shall take",
+      "highlightedWord": "[day] of this month"
+    },
+    {
+      "reference": "Exodus 12:6",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "עָשָׂ֛ר י֖וֹם  לַחֹ֣דֶשׁ   הַזֶּ֑ה וְשָׁחֲט֣וּ",
+      "kjvText": "day of the same month: and the whole",
+      "highlightedWord": "of the same month:"
+    },
+    {
+      "reference": "Exodus 12:18",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 18,
+      "hebrewText": "עָשָׂ֨ר י֤וֹם  לַחֹ֙דֶשׁ֙   בָּעֶ֔רֶב תֹּאכְל֖וּ",
+      "kjvText": "day of the month at even,",
+      "highlightedWord": "of the month"
+    },
+    {
+      "reference": "Exodus 12:18",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 18,
+      "hebrewText": "הָאֶחָ֧ד וְעֶשְׂרִ֛ים  לַחֹ֖דֶשׁ   בָּעָֽרֶב׃",
+      "kjvText": "day of the month at even.",
+      "highlightedWord": "of the month"
+    },
+    {
+      "reference": "Exodus 13:4",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "אַתֶּ֣ם יֹצְאִ֑ים  בְּחֹ֖דֶשׁ   הָאָבִֽיב׃",
+      "kjvText": "came ye out in the month Abib.",
+      "highlightedWord": "in the month"
+    },
+    {
+      "reference": "Exodus 13:5",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "הָעֲבֹדָ֥ה הַזֹּ֖את  בַּחֹ֥דֶשׁ   הַזֶּֽה׃",
+      "kjvText": "this service in this month.",
+      "highlightedWord": "in this month."
+    },
+    {
+      "reference": "Exodus 16:1",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "עָשָׂ֥ר יוֹם֙  לַחֹ֣דֶשׁ   הַשֵּׁנִ֔י לְצֵאתָ֖ם",
+      "kjvText": "of the second month after their departing out",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Exodus 19:1",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 1,
+      "hebrewText": "בַּחֹ֙דֶשׁ֙   הַשְּׁלִישִׁ֔י לְצֵ֥את",
+      "kjvText": "In the third month, when the children",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Exodus 23:15",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "צִוִּיתִ֗ךָ לְמוֹעֵד֙  חֹ֣דֶשׁ   הָֽאָבִ֔יב כִּי־",
+      "kjvText": "thee, in the time appointed of the month Abib;",
+      "highlightedWord": "of the month"
+    },
+    {
+      "reference": "Exodus 34:18",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 18,
+      "hebrewText": "צִוִּיתִ֔ךָ לְמוֹעֵ֖ד  חֹ֣דֶשׁ   הָאָבִ֑יב כִּ֚י",
+      "kjvText": "thee, in the time of the month Abib:",
+      "highlightedWord": "of the month"
+    },
+    {
+      "reference": "Exodus 34:18",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 18,
+      "hebrewText": "הָאָבִ֑יב כִּ֚י  בְּחֹ֣דֶשׁ   הָֽאָבִ֔יב יָצָ֖אתָ",
+      "kjvText": "Abib: for in the month Abib",
+      "highlightedWord": "for in the month"
+    },
+    {
+      "reference": "Exodus 40:2",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 2,
+      "hebrewText": "בְּיוֹם־  הַחֹ֥דֶשׁ   הָרִאשׁ֖וֹן בְּאֶחָ֣ד",
+      "kjvText": "of the first month shalt thou set up",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Exodus 40:2",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 2,
+      "hebrewText": "הָרִאשׁ֖וֹן בְּאֶחָ֣ד  לַחֹ֑דֶשׁ   תָּקִ֕ים אֶת־",
+      "kjvText": "And it came to pass in the first month in the second",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Exodus 40:17",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 17,
+      "hebrewText": "וַיְהִ֞י  בַּחֹ֧דֶשׁ   הָרִאשׁ֛וֹן בַּשָּׁנָ֥ה",
+      "kjvText": "And it came to pass in the first month in the second",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Exodus 40:17",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 17,
+      "hebrewText": "הַשֵּׁנִ֖ית בְּאֶחָ֣ד  לַחֹ֑דֶשׁ   הוּקַ֖ם הַמִּשְׁכָּֽן׃",
+      "kjvText": "on the first [day] of the month, [that] the tabernacle",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Leviticus 16:29",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 29,
+      "hebrewText": "לְחֻקַּ֣ת עוֹלָ֑ם  בַּחֹ֣דֶשׁ   הַ֠שְּׁבִיעִי בֶּֽעָשׂ֨וֹר",
+      "kjvText": "unto you: [that] in the seventh month, on the tenth",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Leviticus 16:29",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 29,
+      "hebrewText": "הַ֠שְּׁבִיעִי בֶּֽעָשׂ֨וֹר  לַחֹ֜דֶשׁ   תְּעַנּ֣וּ אֶת־",
+      "kjvText": "on the tenth [day] of the month, ye shall afflict",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Leviticus 23:5",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 5,
+      "hebrewText": "בַּחֹ֣דֶשׁ   הָרִאשׁ֗וֹן בְּאַרְבָּעָ֥ה",
+      "kjvText": "[day] of the first month at even",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Leviticus 23:5",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 5,
+      "hebrewText": "בְּאַרְבָּעָ֥ה עָשָׂ֛ר  לַחֹ֖דֶשׁ   בֵּ֣ין הָעַרְבָּ֑יִם",
+      "kjvText": "day of the same month [is] the feast",
+      "highlightedWord": "of the same month"
+    },
+    {
+      "reference": "Leviticus 23:6",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 6,
+      "hebrewText": "עָשָׂ֥ר יוֹם֙  לַחֹ֣דֶשׁ   הַזֶּ֔ה חַ֥ג",
+      "kjvText": "day of the same month [is] the feast",
+      "highlightedWord": "of the same month"
+    },
+    {
+      "reference": "Leviticus 23:24",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 24,
+      "hebrewText": "יִשְׂרָאֵ֖ל לֵאמֹ֑ר  בַּחֹ֨דֶשׁ   הַשְּׁבִיעִ֜י בְּאֶחָ֣ד",
+      "kjvText": "In the seventh month, in the first",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Leviticus 23:24",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 24,
+      "hebrewText": "הַשְּׁבִיעִ֜י בְּאֶחָ֣ד  לַחֹ֗דֶשׁ   יִהְיֶ֤ה לָכֶם֙",
+      "kjvText": "in the first [day] of the month, shall ye have a sabbath,",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Leviticus 23:27",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 27,
+      "hebrewText": "אַ֡ךְ בֶּעָשׂ֣וֹר  לַחֹדֶשׁ֩   הַשְּׁבִיעִ֨י הַזֶּ֜ה",
+      "kjvText": "[day] of this seventh month [there shall be] a day",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Leviticus 23:32",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 32,
+      "hebrewText": "נַפְשֹׁתֵיכֶ֑ם בְּתִשְׁעָ֤ה  לַחֹ֙דֶשׁ֙   בָּעֶ֔רֶב מֵעֶ֣רֶב",
+      "kjvText": "in the ninth [day] of the month at even,",
+      "highlightedWord": "[day] of the month"
+    },
+    {
+      "reference": "Leviticus 23:34",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 34,
+      "hebrewText": "עָשָׂ֜ר י֗וֹם  לַחֹ֤דֶשׁ   הַשְּׁבִיעִי֙ הַזֶּ֔ה",
+      "kjvText": "of this seventh month [shall be] the feast",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Leviticus 23:39",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 39,
+      "hebrewText": "עָשָׂ֨ר י֜וֹם  לַחֹ֣דֶשׁ   הַשְּׁבִיעִ֗י בְּאָסְפְּכֶם֙",
+      "kjvText": "of the seventh month, when ye have gathered",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Leviticus 23:41",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 41,
+      "hebrewText": "עוֹלָם֙ לְדֹרֹ֣תֵיכֶ֔ם  בַּחֹ֥דֶשׁ   הַשְּׁבִיעִ֖י תָּחֹ֥גּוּ",
+      "kjvText": "it in the seventh month.",
+      "highlightedWord": "month."
+    },
+    {
+      "reference": "Leviticus 25:9",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 9,
+      "hebrewText": "שׁוֹפַ֤ר תְּרוּעָה֙  בַּחֹ֣דֶשׁ   הַשְּׁבִעִ֔י בֶּעָשׂ֖וֹר",
+      "kjvText": "[day] of the seventh month, in the day",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Leviticus 25:9",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 9,
+      "hebrewText": "הַשְּׁבִעִ֔י בֶּעָשׂ֖וֹר  לַחֹ֑דֶשׁ   בְּיוֹם֙ הַכִּפֻּרִ֔ים",
+      "kjvText": "And if [it be] from a month old",
+      "highlightedWord": "And if [it be] from a month"
+    },
+    {
+      "reference": "Leviticus 27:6",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 6,
+      "hebrewText": "וְאִ֣ם מִבֶּן־  חֹ֗דֶשׁ   וְעַד֙ בֶּן־",
+      "kjvText": "And if [it be] from a month old",
+      "highlightedWord": "And if [it be] from a month"
+    },
+    {
+      "reference": "Numbers 1:1",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "מוֹעֵ֑ד בְּאֶחָד֩  לַחֹ֨דֶשׁ   הַשֵּׁנִ֜י בַּשָּׁנָ֣ה",
+      "kjvText": "[day] of the second month, in the second",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Numbers 1:18",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 18,
+      "hebrewText": "הִקְהִ֗ילוּ בְּאֶחָד֙  לַחֹ֣דֶשׁ   הַשֵּׁנִ֔י וַיִּתְיַֽלְד֥וּ",
+      "kjvText": "[day] of the second month, and they declared their pedigrees",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Numbers 3:15",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "זָכָ֛ר מִבֶּן־  חֹ֥דֶשׁ   וָמַ֖עְלָה תִּפְקְדֵֽם׃",
+      "kjvText": "every male from a month old",
+      "highlightedWord": "from a month"
+    },
+    {
+      "reference": "Numbers 3:22",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 22,
+      "hebrewText": "זָכָ֔ר מִבֶּן־  חֹ֖דֶשׁ   וָמָ֑עְלָה פְּקֻ֣דֵיהֶ֔ם",
+      "kjvText": "of all the males, from a month old",
+      "highlightedWord": "from a month"
+    },
+    {
+      "reference": "Numbers 3:28",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 28,
+      "hebrewText": "זָכָ֔ר מִבֶּן־  חֹ֖דֶשׁ   וָמָ֑עְלָה שְׁמֹנַ֤ת",
+      "kjvText": "of all the males, from a month old",
+      "highlightedWord": "from a month"
+    },
+    {
+      "reference": "Numbers 3:34",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 34,
+      "hebrewText": "זָכָ֔ר מִבֶּן־  חֹ֖דֶשׁ   וָמָ֑עְלָה שֵׁ֥שֶׁת",
+      "kjvText": "of all the males, from a month old",
+      "highlightedWord": "from a month"
+    },
+    {
+      "reference": "Numbers 3:39",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 39,
+      "hebrewText": "זָכָר֙ מִבֶּן־  חֹ֣דֶשׁ   וָמַ֔עְלָה שְׁנַ֥יִם",
+      "kjvText": "all the males from a month old",
+      "highlightedWord": "from a month"
+    },
+    {
+      "reference": "Numbers 3:40",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 40,
+      "hebrewText": "יִשְׂרָאֵ֔ל מִבֶּן־  חֹ֖דֶשׁ   וָמָ֑עְלָה וְשָׂ֕א",
+      "kjvText": "of Israel from a month old",
+      "highlightedWord": "from a month"
+    },
+    {
+      "reference": "Numbers 3:43",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 43,
+      "hebrewText": "שֵׁמ֛וֹת מִבֶּן־  חֹ֥דֶשׁ   וָמַ֖עְלָה לִפְקֻדֵיהֶ֑ם",
+      "kjvText": "of names, from a month old",
+      "highlightedWord": "from a month"
+    },
+    {
+      "reference": "Numbers 9:1",
+      "book": "Numbers",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "מֵאֶ֧רֶץ מִצְרַ֛יִם  בַּחֹ֥דֶשׁ   הָרִאשׁ֖וֹן לֵאמֹֽר׃",
+      "kjvText": "in the first month of the second",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Numbers 9:3",
+      "book": "Numbers",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "עָשָֽׂר־ י֠וֹם  בַּחֹ֨דֶשׁ   הַזֶּ֜ה בֵּ֧ין",
+      "kjvText": "day of this month, at even,",
+      "highlightedWord": "of this month,"
+    },
+    {
+      "reference": "Numbers 9:5",
+      "book": "Numbers",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "עָשָׂ֨ר י֥וֹם  לַחֹ֛דֶשׁ   בֵּ֥ין הָעַרְבַּ֖יִם",
+      "kjvText": "of the first month at even",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Numbers 9:11",
+      "book": "Numbers",
+      "chapter": 9,
+      "verse": 11,
+      "hebrewText": "בַּחֹ֨דֶשׁ   הַשֵּׁנִ֜י בְּאַרְבָּעָ֨ה",
+      "kjvText": "of the second month at even",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Numbers 9:22",
+      "book": "Numbers",
+      "chapter": 9,
+      "verse": 22,
+      "hebrewText": "יֹמַ֜יִם אוֹ־  חֹ֣דֶשׁ   אוֹ־ יָמִ֗ים",
+      "kjvText": "Or [whether it were] two days, or a month, or a year,",
+      "highlightedWord": "or a month,"
+    },
+    {
+      "reference": "Numbers 10:10",
+      "book": "Numbers",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "וּֽבְמוֹעֲדֵיכֶם֮ וּבְרָאשֵׁ֣י  חָדְשֵׁיכֶם֒   וּתְקַעְתֶּ֣ם בַּחֲצֹֽצְרֹ֗ת",
+      "kjvText": "and in the beginnings of your months, ye shall blow",
+      "highlightedWord": "of your months,"
+    },
+    {
+      "reference": "Numbers 10:11",
+      "book": "Numbers",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "בַּשָּׁנָ֧ה הַשֵּׁנִ֛ית  בַּחֹ֥דֶשׁ   הַשֵּׁנִ֖י בְּעֶשְׂרִ֣ים",
+      "kjvText": "[day] of the second month, in the second",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Numbers 10:11",
+      "book": "Numbers",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "הַשֵּׁנִ֖י בְּעֶשְׂרִ֣ים  בַּחֹ֑דֶשׁ   נַעֲלָה֙ הֶֽעָנָ֔ן",
+      "kjvText": "that they may eat a whole month.",
+      "highlightedWord": "month."
+    },
+    {
+      "reference": "Numbers 11:20",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 20,
+      "hebrewText": "עַ֣ד ׀  חֹ֣דֶשׁ   יָמִ֗ים עַ֤ד",
+      "kjvText": "that they may eat a whole month.",
+      "highlightedWord": "month."
+    },
+    {
+      "reference": "Numbers 11:21",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 21,
+      "hebrewText": "לָהֶ֔ם וְאָכְל֖וּ  חֹ֥דֶשׁ   יָמִֽים׃",
+      "kjvText": "that they may eat a whole month.",
+      "highlightedWord": "month."
+    },
+    {
+      "reference": "Numbers 18:16",
+      "book": "Numbers",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "וּפְדוּיָו֙ מִבֶּן־  חֹ֣דֶשׁ   תִּפְדֶּ֔ה בְּעֶ֨רְכְּךָ֔",
+      "kjvText": "And those that are to be redeemed from a month old",
+      "highlightedWord": "from a month"
+    },
+    {
+      "reference": "Numbers 20:1",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 1,
+      "hebrewText": "מִדְבַּר־ צִן֙  בַּחֹ֣דֶשׁ   הָֽרִאשׁ֔וֹן וַיֵּ֥שֶׁב",
+      "kjvText": "in the first month: and the people",
+      "highlightedWord": "month:"
+    },
+    {
+      "reference": "Numbers 26:62",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 62,
+      "hebrewText": "זָכָ֖ר מִבֶּן־  חֹ֣דֶשׁ   וָמָ֑עְלָה כִּ֣י ׀",
+      "kjvText": "all males from a month old",
+      "highlightedWord": "from a month"
+    },
+    {
+      "reference": "Numbers 28:11",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 11,
+      "hebrewText": "וּבְרָאשֵׁי֙  חָדְשֵׁיכֶ֔ם   תַּקְרִ֥יבוּ עֹלָ֖ה",
+      "kjvText": "And in the beginnings of your months ye shall offer",
+      "highlightedWord": "of your months"
+    },
+    {
+      "reference": "Numbers 28:14",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 14,
+      "hebrewText": "זֹ֣את עֹלַ֥ת  חֹ֙דֶשׁ֙   בְּחָדְשׁ֔וֹ לְחָדְשֵׁ֖י",
+      "kjvText": "this [is] the burnt offering of every month throughout the months",
+      "highlightedWord": "of every month"
+    },
+    {
+      "reference": "Numbers 28:14",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 14,
+      "hebrewText": "עֹלַ֥ת חֹ֙דֶשׁ֙  בְּחָדְשׁ֔וֹ   לְחָדְשֵׁ֖י הַשָּׁנָֽה׃",
+      "kjvText": "of every month throughout the months of the year.",
+      "highlightedWord": "throughout the months"
+    },
+    {
+      "reference": "Numbers 28:14",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 14,
+      "hebrewText": "חֹ֙דֶשׁ֙ בְּחָדְשׁ֔וֹ  לְחָדְשֵׁ֖י   הַשָּׁנָֽה׃",
+      "kjvText": "of the first month [is] the passover",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Numbers 28:16",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "וּבַחֹ֣דֶשׁ   הָרִאשׁ֗וֹן בְּאַרְבָּעָ֥ה",
+      "kjvText": "of the first month [is] the passover",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Numbers 28:16",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "עָשָׂ֛ר י֖וֹם  לַחֹ֑דֶשׁ   פֶּ֖סַח לַיהוָֽה׃",
+      "kjvText": "day of this month [is] the feast:",
+      "highlightedWord": "of this month"
+    },
+    {
+      "reference": "Numbers 28:17",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 17,
+      "hebrewText": "עָשָׂ֥ר י֛וֹם  לַחֹ֥דֶשׁ   הַזֶּ֖ה חָ֑ג",
+      "kjvText": "day of this month [is] the feast:",
+      "highlightedWord": "of this month"
+    },
+    {
+      "reference": "Numbers 29:1",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 1,
+      "hebrewText": "וּבַחֹ֨דֶשׁ   הַשְּׁבִיעִ֜י בְּאֶחָ֣ד",
+      "kjvText": "And in the seventh month, on the first",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Numbers 29:1",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 1,
+      "hebrewText": "הַשְּׁבִיעִ֜י בְּאֶחָ֣ד  לַחֹ֗דֶשׁ   מִֽקְרָא־ קֹ֙דֶשׁ֙",
+      "kjvText": "on the first [day] of the month, ye shall have an holy",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Numbers 29:6",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 6,
+      "hebrewText": "מִלְּבַד֩ עֹלַ֨ת  הַחֹ֜דֶשׁ   וּמִנְחָתָ֗הּ וְעֹלַ֤ת",
+      "kjvText": "Beside the burnt offering of the month, and his meat offering,",
+      "highlightedWord": "of the month,"
+    },
+    {
+      "reference": "Numbers 29:7",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 7,
+      "hebrewText": "וּבֶעָשׂוֹר֩  לַחֹ֨דֶשׁ   הַשְּׁבִיעִ֜י הַזֶּ֗ה",
+      "kjvText": "[day] of this seventh month an holy",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Numbers 29:12",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 12,
+      "hebrewText": "עָשָׂ֨ר י֜וֹם  לַחֹ֣דֶשׁ   הַשְּׁבִיעִ֗י מִֽקְרָא־",
+      "kjvText": "of the seventh month ye shall have an holy",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Numbers 33:3",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 3,
+      "hebrewText": "וַיִּסְע֤וּ מֵֽרַעְמְסֵס֙  בַּחֹ֣דֶשׁ   הָרִאשׁ֔וֹן בַּחֲמִשָּׁ֥ה",
+      "kjvText": "in the first month, on the fifteenth",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Numbers 33:3",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 3,
+      "hebrewText": "עָשָׂ֛ר י֖וֹם  לַחֹ֣דֶשׁ   הָרִאשׁ֑וֹן מִֽמָּחֳרַ֣ת",
+      "kjvText": "of the first month; on the morrow",
+      "highlightedWord": "month;"
+    },
+    {
+      "reference": "Numbers 33:38",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 38,
+      "hebrewText": "מֵאֶ֣רֶץ מִצְרַ֔יִם  בַּחֹ֥דֶשׁ   הַחֲמִישִׁ֖י בְּאֶחָ֥ד",
+      "kjvText": "in the first [day] of the fifth month.",
+      "highlightedWord": "month."
+    },
+    {
+      "reference": "Numbers 33:38",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 38,
+      "hebrewText": "הַחֲמִישִׁ֖י בְּאֶחָ֥ד  לַחֹֽדֶשׁ׃",
+      "kjvText": "in the eleventh month, on the first",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Deuteronomy 1:3",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "בְּעַשְׁתֵּֽי־ עָשָׂ֥ר  חֹ֖דֶשׁ   בְּאֶחָ֣ד לַחֹ֑דֶשׁ",
+      "kjvText": "in the eleventh month, on the first",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Deuteronomy 1:3",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "חֹ֖דֶשׁ בְּאֶחָ֣ד  לַחֹ֑דֶשׁ   דִּבֶּ֤ר מֹשֶׁה֙",
+      "kjvText": "on the first [day] of the month, [that] Moses",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Deuteronomy 16:1",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "שָׁמוֹר֙ אֶת־  חֹ֣דֶשׁ   הָאָבִ֔יב וְעָשִׂ֣יתָ",
+      "kjvText": "Observe the month of Abib, and keep",
+      "highlightedWord": "the month"
+    },
+    {
+      "reference": "Deuteronomy 16:1",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "אֱלֹהֶ֑יךָ כִּ֞י  בְּחֹ֣דֶשׁ   הָֽאָבִ֗יב הוֹצִ֨יאֲךָ֜",
+      "kjvText": "thy God: for in the month of Abib",
+      "highlightedWord": "for in the month"
+    },
+    {
+      "reference": "Joshua 4:19",
+      "book": "Joshua",
+      "chapter": 4,
+      "verse": 19,
+      "hebrewText": "הַיַּרְדֵּ֔ן בֶּעָשׂ֖וֹר  לַחֹ֣דֶשׁ   הָרִאשׁ֑וֹן וַֽיַּחֲנוּ֙",
+      "kjvText": "[day] of the first month, and encamped",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Joshua 5:10",
+      "book": "Joshua",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "עָשָׂ֨ר י֥וֹם  לַחֹ֛דֶשׁ   בָּעֶ֖רֶב בְּעַֽרְב֥וֹת",
+      "kjvText": "day of the month at even",
+      "highlightedWord": "of the month"
+    },
+    {
+      "reference": "Judges 11:37",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 37,
+      "hebrewText": "מִמֶּ֜נִּי שְׁנַ֣יִם  חֳדָשִׁ֗ים   וְאֵֽלְכָה֙ וְיָרַדְתִּ֣י",
+      "kjvText": "two months, that I may go up",
+      "highlightedWord": "months,"
+    },
+    {
+      "reference": "Judges 11:38",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 38,
+      "hebrewText": "אוֹתָ֖הּ שְׁנֵ֣י  חֳדָשִׁ֑ים   וַתֵּ֤לֶךְ הִיא֙",
+      "kjvText": "[for] two months: and she went",
+      "highlightedWord": "months:"
+    },
+    {
+      "reference": "Judges 11:39",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 39,
+      "hebrewText": "מִקֵּ֣ץ ׀ שְׁנַ֣יִם  חֳדָשִׁ֗ים   וַתָּ֙שָׁב֙ אֶל־",
+      "kjvText": "of two months, that she returned",
+      "highlightedWord": "months,"
+    },
+    {
+      "reference": "Judges 19:2",
+      "book": "Judges",
+      "chapter": 19,
+      "verse": 2,
+      "hebrewText": "יָמִ֖ים אַרְבָּעָ֥ה  חֳדָשִֽׁים׃",
+      "kjvText": "Rimmon four months.",
+      "highlightedWord": "months."
+    },
+    {
+      "reference": "Judges 20:47",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 47,
+      "hebrewText": "רִמּ֔וֹן אַרְבָּעָ֖ה  חֳדָשִֽׁים׃",
+      "kjvText": "Rimmon four months.",
+      "highlightedWord": "months."
+    },
+    {
+      "reference": "1 Samuel 6:1",
+      "book": "1 Samuel",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "פְלִשְׁתִּ֖ים שִׁבְעָ֥ה  חֳדָשִֽׁים׃",
+      "kjvText": "of the Philistines seven months.",
+      "highlightedWord": "months."
+    },
+    {
+      "reference": "1 Samuel 20:5",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "יְהוֹנָתָ֗ן הִֽנֵּה־  חֹ֙דֶשׁ֙   מָחָ֔ר וְאָנֹכִ֛י",
+      "kjvText": "Behold, to morrow [is] the new moon, and I should not fail",
+      "highlightedWord": "[is] the new moon,"
+    },
+    {
+      "reference": "1 Samuel 20:18",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 18,
+      "hebrewText": "יְהוֹנָתָ֖ן מָחָ֣ר  חֹ֑דֶשׁ   וְנִפְקַ֕דְתָּ כִּ֥י",
+      "kjvText": "To morrow [is] the new moon: and thou shalt be missed,",
+      "highlightedWord": "[is] the new moon:"
+    },
+    {
+      "reference": "1 Samuel 20:24",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 24,
+      "hebrewText": "בַּשָּׂדֶ֑ה וַיְהִ֣י  הַחֹ֔דֶשׁ   וַיֵּ֧שֶׁב הַמֶּ֛לֶךְ",
+      "kjvText": "himself in the field: and when the new moon was come, the king",
+      "highlightedWord": "and when the new moon"
+    },
+    {
+      "reference": "1 Samuel 20:27",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 27,
+      "hebrewText": "וַיְהִ֗י מִֽמָּחֳרַ֤ת  הַחֹ֙דֶשׁ֙   הַשֵּׁנִ֔י וַיִּפָּקֵ֖ד",
+      "kjvText": "[which was] the second [day] of the month, that David's",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "1 Samuel 20:34",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 34,
+      "hebrewText": "אָכַ֞ל בְּיוֹם־  הַחֹ֤דֶשׁ   הַשֵּׁנִי֙ לֶ֔חֶם",
+      "kjvText": "day of the month: for he was grieved",
+      "highlightedWord": "of the month:"
+    },
+    {
+      "reference": "1 Samuel 27:7",
+      "book": "1 Samuel",
+      "chapter": 27,
+      "verse": 7,
+      "hebrewText": "יָמִ֖ים וְאַרְבָּעָ֥ה  חֳדָשִֽׁים׃",
+      "kjvText": "was a full year and four months.",
+      "highlightedWord": "months."
+    },
+    {
+      "reference": "2 Samuel 2:11",
+      "book": "2 Samuel",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "שָׁנִ֖ים וְשִׁשָּׁ֥ה  חֳדָשִֽׁים׃   ס",
+      "kjvText": "years and six months.",
+      "highlightedWord": "months."
+    },
+    {
+      "reference": "2 Samuel 5:5",
+      "book": "2 Samuel",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "שָׁנִ֖ים וְשִׁשָּׁ֣ה  חֳדָשִׁ֑ים   וּבִירוּשָׁלִַ֣ם מָלַ֗ךְ",
+      "kjvText": "and six months: and in Jerusalem",
+      "highlightedWord": "months:"
+    },
+    {
+      "reference": "2 Samuel 6:11",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "הַגִּתִּ֖י שְׁלֹשָׁ֣ה  חֳדָשִׁ֑ים   וַיְבָ֧רֶךְ יְהוָ֛ה",
+      "kjvText": "three months: and the LORD",
+      "highlightedWord": "months:"
+    },
+    {
+      "reference": "2 Samuel 24:8",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 8,
+      "hebrewText": "מִקְצֵ֨ה תִשְׁעָ֧ה  חֳדָשִׁ֛ים   וְעֶשְׂרִ֥ים י֖וֹם",
+      "kjvText": "of nine months and twenty",
+      "highlightedWord": "months"
+    },
+    {
+      "reference": "2 Samuel 24:13",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 13,
+      "hebrewText": "אִם־ שְׁלֹשָׁ֣ה  חֳ֠דָשִׁים   נֻסְךָ֨ לִפְנֵֽי־",
+      "kjvText": "three months before",
+      "highlightedWord": "months"
+    },
+    {
+      "reference": "1 Kings 4:7",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "וְאֶת־ בֵּית֑וֹ  חֹ֧דֶשׁ   בַּשָּׁנָ֛ה יִהְיֶ֥ה",
+      "kjvText": "each man his month in a year",
+      "highlightedWord": "his month"
+    },
+    {
+      "reference": "1 Kings 4:27",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 27,
+      "hebrewText": "שְׁלֹמֹ֖ה אִ֣ישׁ  חָדְשׁ֑וֹ   לֹ֥א יְעַדְּר֖וּ",
+      "kjvText": "every man in his month: they lacked",
+      "highlightedWord": "in his month:"
+    },
+    {
+      "reference": "1 Kings 5:14",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "עֲשֶׂ֨רֶת אֲלָפִ֤ים  בַּחֹ֙דֶשׁ֙   חֲלִיפ֔וֹת חֹ֚דֶשׁ",
+      "kjvText": "thousand a month by courses:",
+      "highlightedWord": "a month"
+    },
+    {
+      "reference": "1 Kings 5:14",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "בַּחֹ֙דֶשׁ֙ חֲלִיפ֔וֹת  חֹ֚דֶשׁ   יִהְי֣וּ בַלְּבָנ֔וֹן",
+      "kjvText": "by courses: a month they were in Lebanon,",
+      "highlightedWord": "a month"
+    },
+    {
+      "reference": "1 Kings 5:14",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "בַלְּבָנ֔וֹן שְׁנַ֥יִם  חֳדָשִׁ֖ים   בְּבֵית֑וֹ וַאֲדֹנִירָ֖ם",
+      "kjvText": "[and] two months at home:",
+      "highlightedWord": "months"
+    },
+    {
+      "reference": "1 Kings 6:1",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "בַּשָּׁנָ֨ה הָרְבִיעִ֜ית  בְּחֹ֣דֶשׁ   זִ֗ו ה֚וּא",
+      "kjvText": "over Israel, in the month Zif,",
+      "highlightedWord": "in the month"
+    },
+    {
+      "reference": "1 Kings 6:1",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "זִ֗ו ה֚וּא  הַחֹ֣דֶשׁ   הַשֵּׁנִ֔י לִמְלֹ֥ךְ",
+      "kjvText": "which [is] the second month, that he began to build",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "1 Kings 6:38",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 38,
+      "hebrewText": "בּ֗וּל ה֚וּא  הַחֹ֣דֶשׁ   הַשְּׁמִינִ֔י כָּלָ֣ה",
+      "kjvText": "which [is] the eighth month, was the house",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "1 Kings 8:2",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "בֶּחָ֑ג ה֖וּא  הַחֹ֥דֶשׁ   הַשְּׁבִיעִֽי׃",
+      "kjvText": "Ethanim, which [is] the seventh month.",
+      "highlightedWord": "month."
+    },
+    {
+      "reference": "1 Kings 11:16",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 16,
+      "hebrewText": "כִּ֣י שֵׁ֧שֶׁת  חֳדָשִׁ֛ים   יָֽשַׁב־ שָׁ֥ם",
+      "kjvText": "(For six months did Joab remain",
+      "highlightedWord": "months"
+    },
+    {
+      "reference": "1 Kings 12:32",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 32,
+      "hebrewText": "יָרָבְעָ֣ם ׀ חָ֡ג  בַּחֹ֣דֶשׁ   הַשְּׁמִינִ֣י בַּחֲמִשָּֽׁה־",
+      "kjvText": "in the eighth month, on the fifteenth",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "1 Kings 12:32",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 32,
+      "hebrewText": "עָשָׂר֩ י֨וֹם ׀  לַחֹ֜דֶשׁ   כֶּחָ֣ג ׀ אֲשֶׁ֣ר",
+      "kjvText": "day of the month, like unto the feast",
+      "highlightedWord": "of the month,"
+    },
+    {
+      "reference": "1 Kings 12:33",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 33,
+      "hebrewText": "עָשָׂ֥ר יוֹם֙  בַּחֹ֣דֶשׁ   הַשְּׁמִינִ֔י בַּחֹ֖דֶשׁ",
+      "kjvText": "of the eighth month, [even] in the month",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "1 Kings 12:33",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 33,
+      "hebrewText": "בַּחֹ֣דֶשׁ הַשְּׁמִינִ֔י  בַּחֹ֖דֶשׁ   אֲשֶׁר־ בָּדָ֣א",
+      "kjvText": "month, [even] in the month which he had devised",
+      "highlightedWord": "[even] in the month"
+    },
+    {
+      "reference": "2 Kings 4:23",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "הַיּ֔וֹם לֹֽא־  חֹ֖דֶשׁ   וְלֹ֣א שַׁבָּ֑ת",
+      "kjvText": "to him to day? [it is] neither new moon, nor sabbath.",
+      "highlightedWord": "[it is] neither new moon,"
+    },
+    {
+      "reference": "2 Kings 15:8",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 8,
+      "hebrewText": "בְּשֹׁמְר֖וֹן שִׁשָּׁ֥ה  חֳדָשִֽׁים׃",
+      "kjvText": "in Samaria six months.",
+      "highlightedWord": "months."
+    },
+    {
+      "reference": "2 Kings 23:31",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 31,
+      "hebrewText": "בְּמָלְכ֔וֹ וּשְׁלֹשָׁ֣ה  חֳדָשִׁ֔ים   מָלַ֖ךְ בִּירוּשָׁלִָ֑ם",
+      "kjvText": "three months in Jerusalem.",
+      "highlightedWord": "months"
+    },
+    {
+      "reference": "2 Kings 24:8",
+      "book": "2 Kings",
+      "chapter": 24,
+      "verse": 8,
+      "hebrewText": "בְּמָלְכ֔וֹ וּשְׁלֹשָׁ֣ה  חֳדָשִׁ֔ים   מָלַ֖ךְ בִּירוּשָׁלִָ֑ם",
+      "kjvText": "three months. And his mother's",
+      "highlightedWord": "months."
+    },
+    {
+      "reference": "2 Kings 25:1",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 1,
+      "hebrewText": "הַתְּשִׁיעִ֜ית לְמָלְכ֗וֹ  בַּחֹ֣דֶשׁ   הָעֲשִׂירִי֮ בֶּעָשׂ֣וֹר",
+      "kjvText": "in the tenth month, in the tenth",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "2 Kings 25:1",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 1,
+      "hebrewText": "הָעֲשִׂירִי֮ בֶּעָשׂ֣וֹר  לַחֹדֶשׁ֒   בָּ֠א נְבֻכַדְנֶאצַּ֨ר",
+      "kjvText": "in the tenth [day] of the month, [that] Nebuchadnezzar",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "2 Kings 25:3",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 3,
+      "hebrewText": "בְּתִשְׁעָ֣ה  לַחֹ֔דֶשׁ   וַיֶּחֱזַ֥ק הָרָעָ֖ב",
+      "kjvText": "And on the ninth [day] of the [fourth] month the famine",
+      "highlightedWord": "[day] of the [fourth] month"
+    },
+    {
+      "reference": "2 Kings 25:8",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 8,
+      "hebrewText": "וּבַחֹ֤דֶשׁ   הַֽחֲמִישִׁי֙ בְּשִׁבְעָ֣ה",
+      "kjvText": "And in the fifth month, on the seventh",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "2 Kings 25:8",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 8,
+      "hebrewText": "הַֽחֲמִישִׁי֙ בְּשִׁבְעָ֣ה  לַחֹ֔דֶשׁ   הִ֗יא שְׁנַת֙",
+      "kjvText": "on the seventh [day] of the month, which [is] the nineteenth",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "2 Kings 25:25",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 25,
+      "hebrewText": "וַיְהִ֣י ׀  בַּחֹ֣דֶשׁ   הַשְּׁבִיעִ֗י בָּ֣א",
+      "kjvText": "But it came to pass in the seventh month, that Ishmael",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "2 Kings 25:27",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 27,
+      "hebrewText": "בִּשְׁנֵ֤ים עָשָׂר֙  חֹ֔דֶשׁ   בְּעֶשְׂרִ֥ים וְשִׁבְעָ֖ה",
+      "kjvText": "in the twelfth month, on the seven",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "2 Kings 25:27",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 27,
+      "hebrewText": "בְּעֶשְׂרִ֥ים וְשִׁבְעָ֖ה  לַחֹ֑דֶשׁ   נָשָׂ֡א אֱוִ֣יל",
+      "kjvText": "and twentieth [day] of the month, [that] Evilmerodach",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "1 Chronicles 3:4",
+      "book": "1 Chronicles",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "שָׁנִ֖ים וְשִׁשָּׁ֣ה  חֳדָשִׁ֑ים   וּשְׁלֹשִׁ֤ים וְשָׁלוֹשׁ֙",
+      "kjvText": "and six months: and in Jerusalem",
+      "highlightedWord": "months:"
+    },
+    {
+      "reference": "1 Chronicles 12:16",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 16,
+      "hebrewText": "אֶת־ הַיַּרְדֵּן֙  בַּחֹ֣דֶשׁ   הָרִאשׁ֔וֹן וְה֥וּא",
+      "kjvText": "three months. And the LORD",
+      "highlightedWord": "months."
+    },
+    {
+      "reference": "1 Chronicles 13:14",
+      "book": "1 Chronicles",
+      "chapter": 13,
+      "verse": 14,
+      "hebrewText": "בְּבֵית֖וֹ שְׁלֹשָׁ֣ה  חֳדָשִׁ֑ים   וַיְבָ֧רֶךְ יְהוָ֛ה",
+      "kjvText": "three months. And the LORD",
+      "highlightedWord": "months."
+    },
+    {
+      "reference": "1 Chronicles 21:12",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 12,
+      "hebrewText": "וְאִם־ שְׁלֹשָׁ֨ה  חֳדָשִׁ֜ים   נִסְפֶּ֥ה מִפְּנֵי־",
+      "kjvText": "or three months to be destroyed",
+      "highlightedWord": "months"
+    },
+    {
+      "reference": "1 Chronicles 23:31",
+      "book": "1 Chronicles",
+      "chapter": 23,
+      "verse": 31,
+      "hebrewText": "לַיהוָ֔ה לַשַּׁבָּת֔וֹת  לֶחֳדָשִׁ֖ים   וְלַמֹּעֲדִ֑ים בְּמִסְפָּ֨ר",
+      "kjvText": "in the sabbaths, in the new moons, and on the set feasts,",
+      "highlightedWord": "in the new moons,"
+    },
+    {
+      "reference": "1 Chronicles 27:1",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 1,
+      "hebrewText": "הַבָּאָ֤ה וְהַיֹּצֵאת֙  חֹ֣דֶשׁ   בְּחֹ֔דֶשׁ לְכֹ֖ל",
+      "kjvText": "and went out month by month",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "1 Chronicles 27:1",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 1,
+      "hebrewText": "וְהַיֹּצֵאת֙ חֹ֣דֶשׁ  בְּחֹ֔דֶשׁ   לְכֹ֖ל חָדְשֵׁ֣י",
+      "kjvText": "month by month throughout all the months",
+      "highlightedWord": "by month"
+    },
+    {
+      "reference": "1 Chronicles 27:1",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 1,
+      "hebrewText": "בְּחֹ֔דֶשׁ לְכֹ֖ל  חָדְשֵׁ֣י   הַשָּׁנָ֑ה הַֽמַּחֲלֹ֙קֶת֙",
+      "kjvText": "by month throughout all the months of the year,",
+      "highlightedWord": "throughout all the months"
+    },
+    {
+      "reference": "1 Chronicles 27:2",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 2,
+      "hebrewText": "הַמַּחֲלֹ֤קֶת הָרִֽאשׁוֹנָה֙  לַחֹ֣דֶשׁ   הָרִאשׁ֔וֹן יָֽשָׁבְעָ֖ם",
+      "kjvText": "for the first month [was] Jashobeam",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "1 Chronicles 27:3",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 3,
+      "hebrewText": "שָׂרֵ֥י הַצְּבָא֖וֹת  לַחֹ֥דֶשׁ   הָרִאשֽׁוֹן׃",
+      "kjvText": "of the host for the first month.",
+      "highlightedWord": "month."
+    },
+    {
+      "reference": "1 Chronicles 27:4",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 4,
+      "hebrewText": "וְעַ֞ל מַחֲלֹ֣קֶת ׀  הַחֹ֣דֶשׁ   הַשֵּׁנִ֗י דּוֹדַ֤י",
+      "kjvText": "of the second month [was] Dodai",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "1 Chronicles 27:5",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 5,
+      "hebrewText": "הַצָּבָ֤א הַשְּׁלִישִׁי֙  לַחֹ֣דֶשׁ   הַשְּׁלִישִׁ֔י בְּנָיָ֧הוּ",
+      "kjvText": "for the third month [was] Benaiah",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "1 Chronicles 27:7",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 7,
+      "hebrewText": "הָֽרְבִיעִ֞י  לַחֹ֣דֶשׁ   הָרְבִיעִ֗י עֲשָׂה־",
+      "kjvText": "[captain] for the fourth month [was] Asahel",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "1 Chronicles 27:8",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 8,
+      "hebrewText": "הַחַמִישִׁי֙  לַחֹ֣דֶשׁ   הַחֲמִישִׁ֔י הַשַּׂ֖ר",
+      "kjvText": "for the fifth month [was] Shamhuth",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "1 Chronicles 27:9",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 9,
+      "hebrewText": "הַשִּׁשִּׁי֙  לַחֹ֣דֶשׁ   הַשִּׁשִּׁ֔י עִירָ֥א",
+      "kjvText": "[captain] for the sixth month [was] Ira",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "1 Chronicles 27:10",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 10,
+      "hebrewText": "הַשְּׁבִיעִי֙  לַחֹ֣דֶשׁ   הַשְּׁבִיעִ֔י חֶ֥לֶץ",
+      "kjvText": "[captain] for the seventh month [was] Helez",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "1 Chronicles 27:11",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 11,
+      "hebrewText": "הַשְּׁמִינִי֙  לַחֹ֣דֶשׁ   הַשְּׁמִינִ֔י סִבְּכַ֥י",
+      "kjvText": "[captain] for the eighth month [was] Sibbecai",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "1 Chronicles 27:12",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 12,
+      "hebrewText": "הַתְּשִׁיעִי֙  לַחֹ֣דֶשׁ   הַתְּשִׁיעִ֔י אֲבִיעֶ֥זֶר",
+      "kjvText": "[captain] for the ninth month [was] Abiezer",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "1 Chronicles 27:13",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 13,
+      "hebrewText": "הָעֲשִׂירִי֙  לַחֹ֣דֶשׁ   הָעֲשִׂירִ֔י מַהְרַ֥י",
+      "kjvText": "[captain] for the tenth month [was] Maharai",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "1 Chronicles 27:14",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 14,
+      "hebrewText": "לְעַשְׁתֵּ֣י־ עָשָׂ֣ר  הַחֹ֔דֶשׁ   בְּנָיָ֥ה הַפִּרְעָתוֹנִ֖י",
+      "kjvText": "[captain] for the eleventh month [was] Benaiah",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "1 Chronicles 27:15",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 15,
+      "hebrewText": "לִשְׁנֵ֣ים עָשָׂ֣ר  הַחֹ֔דֶשׁ   חֶלְדַּ֥י הַנְּטוֹפָתִ֖י",
+      "kjvText": "[captain] for the twelfth month [was] Heldai",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "2 Chronicles 2:4",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "וְלָעֶ֔רֶב לַשַּׁבָּתוֹת֙  וְלֶ֣חֳדָשִׁ֔ים   וּֽלְמוֹעֲדֵ֖י יְהוָ֣ה",
+      "kjvText": "on the sabbaths, and on the new moons, and on the solemn feasts",
+      "highlightedWord": "and on the new moons,"
+    },
+    {
+      "reference": "2 Chronicles 3:2",
+      "book": "2 Chronicles",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "וַ֠יָּחֶל לִבְנ֞וֹת  בַּחֹ֤דֶשׁ   הַשֵּׁנִי֙ בַּשֵּׁנִ֔י",
+      "kjvText": "[day] of the second month, in the fourth",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "2 Chronicles 5:3",
+      "book": "2 Chronicles",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "בֶּחָ֑ג ה֖וּא  הַחֹ֥דֶשׁ   הַשְּׁבִעִֽי׃",
+      "kjvText": "which [was] in the seventh month.",
+      "highlightedWord": "month."
+    },
+    {
+      "reference": "2 Chronicles 7:10",
+      "book": "2 Chronicles",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "עֶשְׂרִ֤ים וּשְׁלֹשָׁה֙  לַחֹ֣דֶשׁ   הַשְּׁבִיעִ֔י שִׁלַּ֥ח",
+      "kjvText": "of the seventh month he sent",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "2 Chronicles 8:13",
+      "book": "2 Chronicles",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "מֹשֶׁ֔ה לַשַּׁבָּתוֹת֙  וְלֶ֣חֳדָשִׁ֔ים   וְלַמּ֣וֹעֲד֔וֹת שָׁל֥וֹשׁ",
+      "kjvText": "on the sabbaths, and on the new moons, and on the solemn feasts,",
+      "highlightedWord": "and on the new moons,"
+    },
+    {
+      "reference": "2 Chronicles 15:10",
+      "book": "2 Chronicles",
+      "chapter": 15,
+      "verse": 10,
+      "hebrewText": "וַיִּקָּבְצ֥וּ יְרוּשָׁלִַ֖ם  בַּחֹ֣דֶשׁ   הַשְּׁלִישִׁ֑י לִשְׁנַ֥ת",
+      "kjvText": "in the third month, in the fifteenth",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "2 Chronicles 29:3",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 3,
+      "hebrewText": "הָרִאשׁוֹנָ֨ה לְמָלְכ֜וֹ  בַּחֹ֣דֶשׁ   הָרִאשׁ֗וֹן פָּתַ֛ח",
+      "kjvText": "in the first month, opened",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "2 Chronicles 29:17",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 17,
+      "hebrewText": "וַ֠יָּחֵלּוּ בְּאֶחָ֞ד  לַחֹ֣דֶשׁ   הָרִאשׁוֹן֮ לְקַדֵּשׁ֒",
+      "kjvText": "[day] of the first month to sanctify,",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "2 Chronicles 29:17",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 17,
+      "hebrewText": "וּבְי֧וֹם שְׁמוֹנָ֣ה  לַחֹ֗דֶשׁ   בָּ֚אוּ לְאוּלָ֣ם",
+      "kjvText": "day of the month came",
+      "highlightedWord": "of the month"
+    },
+    {
+      "reference": "2 Chronicles 29:17",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 17,
+      "hebrewText": "שִׁשָּׁ֥ה עָשָׂ֛ר  לַחֹ֥דֶשׁ   הָרִאשׁ֖וֹן כִּלּֽוּ׃",
+      "kjvText": "day of the first month they made an end.",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "2 Chronicles 30:2",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 2,
+      "hebrewText": "לַעֲשׂ֥וֹת הַפֶּ֖סַח  בַּחֹ֥דֶשׁ   הַשֵּׁנִֽי׃",
+      "kjvText": "the passover in the second month.",
+      "highlightedWord": "month."
+    },
+    {
+      "reference": "2 Chronicles 30:13",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 13,
+      "hebrewText": "חַ֥ג הַמַּצּ֖וֹת  בַּחֹ֣דֶשׁ   הַשֵּׁנִ֑י קָהָ֖ל",
+      "kjvText": "in the second month, a very",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "2 Chronicles 30:15",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 15,
+      "hebrewText": "בְּאַרְבָּעָ֥ה עָשָׂ֖ר  לַחֹ֣דֶשׁ   הַשֵּׁנִ֑י וְהַכֹּהֲנִ֨ים",
+      "kjvText": "[day] of the second month: and the priests",
+      "highlightedWord": "month:"
+    },
+    {
+      "reference": "2 Chronicles 31:3",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 3,
+      "hebrewText": "וְהָ֣עֹל֔וֹת לַשַּׁבָּת֖וֹת  וְלֶחֳדָשִׁ֣ים   וְלַמֹּעֲדִ֑ים כַּכָּת֖וּב",
+      "kjvText": "for the sabbaths, and for the new moons, and for the set feasts,",
+      "highlightedWord": "and for the new moons,"
+    },
+    {
+      "reference": "2 Chronicles 31:7",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 7,
+      "hebrewText": "בַּחֹ֙דֶשׁ֙   הַשְּׁלִשִׁ֔י הֵחֵ֥לּוּ",
+      "kjvText": "In the third month they began",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "2 Chronicles 31:7",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 7,
+      "hebrewText": "הָעֲרֵמ֖וֹת לְיִסּ֑וֹד  וּבַחֹ֥דֶשׁ   הַשְּׁבִיעִ֖י כִּלּֽוּ׃",
+      "kjvText": "[them] in the seventh month.",
+      "highlightedWord": "month."
+    },
+    {
+      "reference": "2 Chronicles 35:1",
+      "book": "2 Chronicles",
+      "chapter": 35,
+      "verse": 1,
+      "hebrewText": "בְּאַרְבָּעָ֥ה עָשָׂ֖ר  לַחֹ֥דֶשׁ   הָרִאשֽׁוֹן׃",
+      "kjvText": "[day] of the first month.",
+      "highlightedWord": "month."
+    },
+    {
+      "reference": "2 Chronicles 36:2",
+      "book": "2 Chronicles",
+      "chapter": 36,
+      "verse": 2,
+      "hebrewText": "בְּמָלְכ֑וֹ וּשְׁלֹשָׁ֣ה  חֳדָשִׁ֔ים   מָלַ֖ךְ בִּירוּשָׁלִָֽם׃",
+      "kjvText": "three months in Jerusalem.",
+      "highlightedWord": "months"
+    },
+    {
+      "reference": "2 Chronicles 36:9",
+      "book": "2 Chronicles",
+      "chapter": 36,
+      "verse": 9,
+      "hebrewText": "בְּמָלְכ֔וֹ וּשְׁלֹשָׁ֤ה  חֳדָשִׁים֙   וַעֲשֶׂ֣רֶת יָמִ֔ים",
+      "kjvText": "three months and ten",
+      "highlightedWord": "months"
+    },
+    {
+      "reference": "Ezra 3:1",
+      "book": "Ezra",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "וַיִּגַּע֙  הַחֹ֣דֶשׁ   הַשְּׁבִיעִ֔י וּבְנֵ֥י",
+      "kjvText": "And when the seventh month was come,",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Ezra 3:5",
+      "book": "Ezra",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "עֹלַ֤ת תָּמִיד֙  וְלֶ֣חֳדָשִׁ֔ים   וּלְכָל־ מוֹעֲדֵ֥י",
+      "kjvText": "burnt offering, both of the new moons, and of all the set feasts",
+      "highlightedWord": "both of the new moons,"
+    },
+    {
+      "reference": "Ezra 3:6",
+      "book": "Ezra",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "מִיּ֤וֹם אֶחָד֙  לַחֹ֣דֶשׁ   הַשְּׁבִיעִ֔י הֵחֵ֕לּוּ",
+      "kjvText": "of the seventh month began",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Ezra 3:8",
+      "book": "Ezra",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "הָֽאֱלֹהִים֙ לִיר֣וּשָׁלִַ֔ם  בַּחֹ֖דֶשׁ   הַשֵּׁנִ֑י הֵחֵ֡לּוּ",
+      "kjvText": "in the second month, began",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Ezra 6:19",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 19,
+      "hebrewText": "בְּאַרְבָּעָ֥ה עָשָׂ֖ר  לַחֹ֥דֶשׁ   הָרִאשֽׁוֹן׃",
+      "kjvText": "[day] of the first month.",
+      "highlightedWord": "month."
+    },
+    {
+      "reference": "Ezra 7:8",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "וַיָּבֹ֥א יְרוּשָׁלִַ֖ם  בַּחֹ֣דֶשׁ   הַחֲמִישִׁ֑י הִ֛יא",
+      "kjvText": "in the fifth month, which [was] in the seventh",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Ezra 7:9",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "כִּ֗י בְּאֶחָד֙  לַחֹ֣דֶשׁ   הָרִאשׁ֔וֹן ה֣וּא",
+      "kjvText": "[day] of the first month began",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Ezra 7:9",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "מִבָּבֶ֑ל וּבְאֶחָ֞ד  לַחֹ֣דֶשׁ   הַחֲמִישִׁ֗י בָּ֚א",
+      "kjvText": "[day] of the fifth month came",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Ezra 8:31",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 31,
+      "hebrewText": "בִּשְׁנֵ֤ים עָשָׂר֙  לַחֹ֣דֶשׁ   הָרִאשׁ֔וֹן לָלֶ֖כֶת",
+      "kjvText": "[day] of the first month, to go",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Ezra 10:9",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "הַיָּמִ֗ים ה֛וּא  חֹ֥דֶשׁ   הַתְּשִׁיעִ֖י בְּעֶשְׂרִ֣ים",
+      "kjvText": "It [was] the ninth month, on the twentieth",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Ezra 10:9",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "הַתְּשִׁיעִ֖י בְּעֶשְׂרִ֣ים  בַּחֹ֑דֶשׁ   וַיֵּשְׁב֣וּ כָל־",
+      "kjvText": "on the twentieth [day] of the month; and all the people",
+      "highlightedWord": "[day] of the month;"
+    },
+    {
+      "reference": "Ezra 10:16",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "בְּי֤וֹם אֶחָד֙  לַחֹ֣דֶשׁ   הָעֲשִׂירִ֔י לְדַרְי֖וֹשׁ",
+      "kjvText": "of the tenth month to examine",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Ezra 10:17",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 17,
+      "hebrewText": "י֥וֹם אֶחָ֖ד  לַחֹ֥דֶשׁ   הָרִאשֽׁוֹן׃ פ",
+      "kjvText": "day of the first month.",
+      "highlightedWord": "month."
+    },
+    {
+      "reference": "Nehemiah 1:1",
+      "book": "Nehemiah",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "חֲכַלְיָ֑ה וַיְהִ֤י  בְחֹֽדֶשׁ־   [כִּסְלֵו כ]",
+      "kjvText": "of Hachaliah. And it came to pass in the month Chisleu,",
+      "highlightedWord": "And it came to pass in the month"
+    },
+    {
+      "reference": "Nehemiah 2:1",
+      "book": "Nehemiah",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "וַיְהִ֣י ׀  בְּחֹ֣דֶשׁ   נִיסָ֗ן שְׁנַ֥ת",
+      "kjvText": "And it came to pass in the month Nisan,",
+      "highlightedWord": "And it came to pass in the month"
+    },
+    {
+      "reference": "Nehemiah 7:73",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 73,
+      "hebrewText": "בְּעָרֵיהֶ֑ם וַיִּגַּע֙  הַחֹ֣דֶשׁ   הַשְּׁבִיעִ֔י וּבְנֵ֥י",
+      "kjvText": "and when the seventh month came,",
+      "highlightedWord": "month"
+    },
+    {
+      "reference": "Nehemiah 8:2",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "בְּי֥וֹם אֶחָ֖ד  לַחֹ֥דֶשׁ   הַשְּׁבִיעִֽי׃",
+      "kjvText": "day of the seventh month.",
+      "highlightedWord": "month."
+    },
+    {
+      "reference": "Nehemiah 8:14",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "בַּסֻּכּ֛וֹת בֶּחָ֖ג  בַּחֹ֥דֶשׁ   הַשְּׁבִיעִֽי׃",
+      "kjvText": "in the feast of the seventh month:",
+      "highlightedWord": "month:"
+    },
+    {
+      "reference": "Nehemiah 9:1",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "עֶשְׂרִ֨ים וְאַרְבָּעָ֜ה  לַחֹ֣דֶשׁ   הַזֶּ֗ה נֶאֶסְפ֤וּ",
+      "kjvText": "day of this month the children",
+      "highlightedWord": "of this month"
+    },
+    {
+      "reference": "Nehemiah 10:33",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 33,
+      "hebrewText": "הַ֠תָּמִיד הַשַּׁבָּת֨וֹת  הֶחֳדָשִׁ֜ים   לַמּוֹעֲדִ֗ים וְלַקֳּדָשִׁים֙",
+      "kjvText": "of the sabbaths, of the new moons, for the set feasts,",
+      "highlightedWord": "of the new moons,"
+    },
+    {
+      "reference": "Esther 2:12",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "שְׁנֵ֣ים עָשָׂ֣ר  חֹ֔דֶשׁ   כִּ֛י כֵּ֥ן",
+      "kjvText": "that she had been twelve months, according to the manner",
+      "highlightedWord": "months,"
+    },
+    {
+      "reference": "Esther 2:12",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "מְרוּקֵיהֶ֑ן שִׁשָּׁ֤ה  חֳדָשִׁים֙   בְּשֶׁ֣מֶן הַמֹּ֔ר",
+      "kjvText": "[to wit], six months with oil",
+      "highlightedWord": "months"
+    },
+    {
+      "reference": "Esther 2:12",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "הַמֹּ֔ר וְשִׁשָּׁ֤ה  חֳדָשִׁים֙   בַּבְּשָׂמִ֔ים וּבְתַמְרוּקֵ֖י",
+      "kjvText": "and six months with sweet odours,",
+      "highlightedWord": "months"
+    },
+    {
+      "reference": "Esther 2:16",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "בֵּ֣ית מַלְכוּת֔וֹ  בַּחֹ֥דֶשׁ   הָעֲשִׂירִ֖י הוּא־",
+      "kjvText": "in the tenth month, which [is] the month",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Esther 2:16",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "הָעֲשִׂירִ֖י הוּא־  חֹ֣דֶשׁ   טֵבֵ֑ת בִּשְׁנַת־",
+      "kjvText": "month, which [is] the month Tebeth,",
+      "highlightedWord": "which [is] the month"
+    },
+    {
+      "reference": "Esther 3:7",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "בַּחֹ֤דֶשׁ   הָרִאשׁוֹן֙ הוּא־",
+      "kjvText": "In the first month, that [is], the month",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Esther 3:7",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "הָרִאשׁוֹן֙ הוּא־  חֹ֣דֶשׁ   נִיסָ֔ן בִּשְׁנַת֙",
+      "kjvText": "month, that [is], the month Nisan,",
+      "highlightedWord": "that [is], the month"
+    },
+    {
+      "reference": "Esther 3:7",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "מִיּ֧וֹם ׀ לְי֛וֹם  וּמֵחֹ֛דֶשׁ   לְחֹ֥דֶשׁ שְׁנֵים־",
+      "kjvText": "to day, and from month to month,",
+      "highlightedWord": "and from month"
+    },
+    {
+      "reference": "Esther 3:7",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "לְי֛וֹם וּמֵחֹ֛דֶשׁ  לְחֹ֥דֶשׁ   שְׁנֵים־ עָשָׂ֖ר",
+      "kjvText": "and from month to month, [to] the twelfth",
+      "highlightedWord": "to month,"
+    },
+    {
+      "reference": "Esther 3:7",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "עָשָׂ֖ר הוּא־  חֹ֥דֶשׁ   אֲדָֽר׃ ס",
+      "kjvText": "[to] the twelfth [month], that [is], the month Adar.",
+      "highlightedWord": "[month], that [is], the month"
+    },
+    {
+      "reference": "Esther 3:12",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "סֹפְרֵ֨י הַמֶּ֜לֶךְ  בַּחֹ֣דֶשׁ   הָרִאשׁ֗וֹן בִּשְׁלוֹשָׁ֨ה",
+      "kjvText": "of the first month, and there was written",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Esther 3:13",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "בִּשְׁלוֹשָׁ֥ה עָשָׂ֛ר  לְחֹ֥דֶשׁ   שְׁנֵים־ עָשָׂ֖ר",
+      "kjvText": "[day] of the twelfth month, which is the month",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Esther 3:13",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "עָשָׂ֖ר הוּא־  חֹ֣דֶשׁ   אֲדָ֑ר וּשְׁלָלָ֖ם",
+      "kjvText": "month, which is the month Adar,",
+      "highlightedWord": "which is the month"
+    },
+    {
+      "reference": "Esther 8:9",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "בָּֽעֵת־ הַ֠הִיא  בַּחֹ֨דֶשׁ   הַשְּׁלִישִׁ֜י הוּא־",
+      "kjvText": "in the third month, that [is], the month",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Esther 8:9",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "הַשְּׁלִישִׁ֜י הוּא־  חֹ֣דֶשׁ   סִיוָ֗ן בִּשְׁלוֹשָׁ֣ה",
+      "kjvText": "month, that [is], the month Sivan,",
+      "highlightedWord": "that [is], the month"
+    },
+    {
+      "reference": "Esther 8:12",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "בִּשְׁלוֹשָׁ֥ה עָשָׂ֛ר  לְחֹ֥דֶשׁ   שְׁנֵים־ עָשָׂ֖ר",
+      "kjvText": "[day] of the twelfth month, which [is] the month",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Esther 8:12",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "עָשָׂ֖ר הוּא־  חֹ֥דֶשׁ   אֲדָֽר׃",
+      "kjvText": "month, which [is] the month Adar.",
+      "highlightedWord": "which [is] the month"
+    },
+    {
+      "reference": "Esther 9:1",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "וּבִשְׁנֵים֩ עָשָׂ֨ר  חֹ֜דֶשׁ   הוּא־ חֹ֣דֶשׁ",
+      "kjvText": "Now in the twelfth month, that [is], the month",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Esther 9:1",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "חֹ֜דֶשׁ הוּא־  חֹ֣דֶשׁ   אֲדָ֗ר בִּשְׁלוֹשָׁ֨ה",
+      "kjvText": "month, that [is], the month Adar,",
+      "highlightedWord": "that [is], the month"
+    },
+    {
+      "reference": "Esther 9:15",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "אַרְבָּעָ֤ה עָשָׂר֙  לְחֹ֣דֶשׁ   אֲדָ֔ר וַיַּֽהַרְג֣וּ",
+      "kjvText": "day also of the month Adar,",
+      "highlightedWord": "also of the month"
+    },
+    {
+      "reference": "Esther 9:17",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "שְׁלֹשָׁ֥ה עָשָׂ֖ר  לְחֹ֣דֶשׁ   אֲדָ֑ר וְנ֗וֹחַ",
+      "kjvText": "day of the month Adar;",
+      "highlightedWord": "of the month"
+    },
+    {
+      "reference": "Esther 9:19",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 19,
+      "hebrewText": "אַרְבָּעָ֤ה עָשָׂר֙  לְחֹ֣דֶשׁ   אֲדָ֔ר שִׂמְחָ֥ה",
+      "kjvText": "day of the month Adar",
+      "highlightedWord": "of the month"
+    },
+    {
+      "reference": "Esther 9:21",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 21,
+      "hebrewText": "אַרְבָּעָ֤ה עָשָׂר֙  לְחֹ֣דֶשׁ   אֲדָ֔ר וְאֵ֛ת",
+      "kjvText": "day of the month Adar,",
+      "highlightedWord": "of the month"
+    },
+    {
+      "reference": "Esther 9:22",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 22,
+      "hebrewText": "הַיְּהוּדִים֙ מֵא֣וֹיְבֵיהֶ֔ם  וְהַחֹ֗דֶשׁ   אֲשֶׁר֩ נֶהְפַּ֨ךְ",
+      "kjvText": "from their enemies, and the month which was turned",
+      "highlightedWord": "and the month"
+    },
+    {
+      "reference": "Job 14:5",
+      "book": "Job",
+      "chapter": 14,
+      "verse": 5,
+      "hebrewText": "יָמָ֗יו מִֽסְפַּר־  חֳדָשָׁ֥יו   אִתָּ֑ךְ [חֻקֹּו",
+      "kjvText": "the number of his months [are] with thee, thou hast appointed",
+      "highlightedWord": "of his months"
+    },
+    {
+      "reference": "Job 21:21",
+      "book": "Job",
+      "chapter": 21,
+      "verse": 21,
+      "hebrewText": "אַחֲרָ֑יו וּמִסְפַּ֖ר  חֳדָשָׁ֣יו   חֻצָּֽצוּ׃",
+      "kjvText": "him, when the number of his months is cut off in the midst?",
+      "highlightedWord": "of his months"
+    },
+    {
+      "reference": "Psalm 81:3",
+      "book": "Psalm",
+      "chapter": 81,
+      "verse": 3,
+      "hebrewText": "תִּקְע֣וּ  בַחֹ֣דֶשׁ   שׁוֹפָ֑ר בַּ֝כֵּ֗סֶה",
+      "kjvText": "the trumpet in the new moon, in the time appointed,",
+      "highlightedWord": "in the new moon,"
+    },
+    {
+      "reference": "Isaiah 1:13",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "הִ֖יא לִ֑י  חֹ֤דֶשׁ   וְשַׁבָּת֙ קְרֹ֣א",
+      "kjvText": "is an abomination unto me; the new moons and sabbaths,",
+      "highlightedWord": "unto me; the new moons"
+    },
+    {
+      "reference": "Isaiah 1:14",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "חָדְשֵׁיכֶ֤ם   וּמוֹעֲדֵיכֶם֙ שָׂנְאָ֣ה",
+      "kjvText": "Your new moons and your appointed feasts",
+      "highlightedWord": "Your new moons"
+    },
+    {
+      "reference": "Isaiah 47:13",
+      "book": "Isaiah",
+      "chapter": 47,
+      "verse": 13,
+      "hebrewText": "בַּכּ֣וֹכָבִ֔ים מֽוֹדִיעִם֙  לֶחֳדָשִׁ֔ים   מֵאֲשֶׁ֥ר יָבֹ֖אוּ",
+      "kjvText": "the stargazers, the monthly prognosticators,",
+      "highlightedWord": "the monthly"
+    },
+    {
+      "reference": "Isaiah 66:23",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 23,
+      "hebrewText": "וְהָיָ֗ה מִֽדֵּי־  חֹ֙דֶשׁ֙   בְּחָדְשׁ֔וֹ וּמִדֵּ֥י",
+      "kjvText": "And it shall come to pass, [that] from one new moon to another,",
+      "highlightedWord": "one new moon"
+    },
+    {
+      "reference": "Isaiah 66:23",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 23,
+      "hebrewText": "מִֽדֵּי־ חֹ֙דֶשׁ֙  בְּחָדְשׁ֔וֹ   וּמִדֵּ֥י שַׁבָּ֖ת",
+      "kjvText": "one new moon to another, and from",
+      "highlightedWord": "to another,"
+    },
+    {
+      "reference": "Jeremiah 1:3",
+      "book": "Jeremiah",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "גְּל֥וֹת יְרוּשָׁלִַ֖ם  בַּחֹ֥דֶשׁ   הַחֲמִישִֽׁי׃ ס",
+      "kjvText": "captive in the fifth month.",
+      "highlightedWord": "month."
+    },
+    {
+      "reference": "Jeremiah 2:24",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 24,
+      "hebrewText": "לֹ֣א יִיעָ֔פוּ  בְּחָדְשָׁ֖הּ   יִמְצָאֽוּנְהָ׃",
+      "kjvText": "her will not weary themselves; in her month they shall find",
+      "highlightedWord": "themselves; in her month"
+    },
+    {
+      "reference": "Jeremiah 28:1",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 1,
+      "hebrewText": "ק) הָֽרְבִעִ֔ית  בַּחֹ֖דֶשׁ   הַחֲמִישִׁ֑י אָמַ֣ר",
+      "kjvText": "[and] in the fifth month, [that] Hananiah",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Jeremiah 28:17",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 17,
+      "hebrewText": "בַּשָּׁנָ֣ה הַהִ֑יא  בַּחֹ֖דֶשׁ   הַשְּׁבִיעִֽי׃ פ",
+      "kjvText": "the same year in the seventh month.",
+      "highlightedWord": "month."
+    },
+    {
+      "reference": "Jeremiah 36:9",
+      "book": "Jeremiah",
+      "chapter": 36,
+      "verse": 9,
+      "hebrewText": "מֶֽלֶךְ־ יְהוּדָה֙  בַּחֹ֣דֶשׁ   הַתְּשִׁעִ֔י קָרְא֨וּ",
+      "kjvText": "in the ninth month, [that] they proclaimed",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Jeremiah 36:22",
+      "book": "Jeremiah",
+      "chapter": 36,
+      "verse": 22,
+      "hebrewText": "בֵּ֣ית הַחֹ֔רֶף  בַּחֹ֖דֶשׁ   הַתְּשִׁיעִ֑י וְאֶת־",
+      "kjvText": "in the ninth month: and [there was a fire] on the hearth",
+      "highlightedWord": "month:"
+    },
+    {
+      "reference": "Jeremiah 39:1",
+      "book": "Jeremiah",
+      "chapter": 39,
+      "verse": 1,
+      "hebrewText": "מֶלֶךְ־ יְהוּדָ֜ה  בַּחֹ֣דֶשׁ   הָעֲשִׂרִ֗י בָּ֠א",
+      "kjvText": "in the tenth month, came",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Jeremiah 39:2",
+      "book": "Jeremiah",
+      "chapter": 39,
+      "verse": 2,
+      "hebrewText": "שָׁנָה֙ לְצִדְקִיָּ֔הוּ  בַּחֹ֥דֶשׁ   הָרְבִיעִ֖י בְּתִשְׁעָ֣ה",
+      "kjvText": "in the fourth month, the ninth",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Jeremiah 39:2",
+      "book": "Jeremiah",
+      "chapter": 39,
+      "verse": 2,
+      "hebrewText": "הָרְבִיעִ֖י בְּתִשְׁעָ֣ה  לַחֹ֑דֶשׁ   הָבְקְעָ֖ה הָעִֽיר׃",
+      "kjvText": "the ninth [day] of the month, the city",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Jeremiah 41:1",
+      "book": "Jeremiah",
+      "chapter": 41,
+      "verse": 1,
+      "hebrewText": "וַיְהִ֣י ׀  בַּחֹ֣דֶשׁ   הַשְּׁבִיעִ֗י בָּ֣א",
+      "kjvText": "Now it came to pass in the seventh month, [that] Ishmael",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Jeremiah 52:4",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 4,
+      "hebrewText": "הַתְּשִׁעִ֜ית לְמָלְכ֗וֹ  בַּחֹ֣דֶשׁ   הָעֲשִׂירִי֮ בֶּעָשׂ֣וֹר",
+      "kjvText": "in the tenth month, in the tenth",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Jeremiah 52:4",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 4,
+      "hebrewText": "הָעֲשִׂירִי֮ בֶּעָשׂ֣וֹר  לַחֹדֶשׁ֒   בָּ֠א נְבוּכַדְרֶאצַּ֨ר",
+      "kjvText": "in the tenth [day] of the month, [that] Nebuchadrezzar",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Jeremiah 52:6",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 6,
+      "hebrewText": "בַּחֹ֤דֶשׁ   הָֽרְבִיעִי֙ בְּתִשְׁעָ֣ה",
+      "kjvText": "And in the fourth month, in the ninth",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Jeremiah 52:6",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 6,
+      "hebrewText": "הָֽרְבִיעִי֙ בְּתִשְׁעָ֣ה  לַחֹ֔דֶשׁ   וַיֶּחֱזַ֥ק הָרָעָ֖ב",
+      "kjvText": "in the ninth [day] of the month, the famine",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Jeremiah 52:12",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 12,
+      "hebrewText": "וּבַחֹ֤דֶשׁ   הַֽחֲמִישִׁי֙ בֶּעָשׂ֣וֹר",
+      "kjvText": "Now in the fifth month, in the tenth",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Jeremiah 52:12",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 12,
+      "hebrewText": "הַֽחֲמִישִׁי֙ בֶּעָשׂ֣וֹר  לַחֹ֔דֶשׁ   הִ֗יא שְׁנַת֙",
+      "kjvText": "in the tenth [day] of the month, which [was] the nineteenth",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Jeremiah 52:31",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 31,
+      "hebrewText": "בִּשְׁנֵ֤ים עָשָׂר֙  חֹ֔דֶשׁ   בְּעֶשְׂרִ֥ים וַחֲמִשָּׁ֖ה",
+      "kjvText": "in the twelfth month, in the five",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Jeremiah 52:31",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 31,
+      "hebrewText": "בְּעֶשְׂרִ֥ים וַחֲמִשָּׁ֖ה  לַחֹ֑דֶשׁ   נָשָׂ֡א אֱוִ֣יל",
+      "kjvText": "and twentieth [day] of the month, [that] Evilmerodach",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Ezekiel 1:1",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "בָּֽרְבִיעִי֙ בַּחֲמִשָּׁ֣ה  לַחֹ֔דֶשׁ   וַאֲנִ֥י בְתֽוֹךְ־",
+      "kjvText": "[month], in the fifth [day] of the month, as I [was] among",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Ezekiel 1:2",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "בַּחֲמִשָּׁ֖ה  לַחֹ֑דֶשׁ   הִ֚יא הַשָּׁנָ֣ה",
+      "kjvText": "In the fifth [day] of the month, which [was] the fifth",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Ezekiel 8:1",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 1,
+      "hebrewText": "בַּשִּׁשִּׁי֙ בַּחֲמִשָּׁ֣ה  לַחֹ֔דֶשׁ   אֲנִי֙ יוֹשֵׁ֣ב",
+      "kjvText": "[month], in the fifth [day] of the month, [as] I sat",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Ezekiel 20:1",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 1,
+      "hebrewText": "בַּֽחֲמִשִׁי֙ בֶּעָשׂ֣וֹר  לַחֹ֔דֶשׁ   בָּ֧אוּ אֲנָשִׁ֛ים",
+      "kjvText": "[month], the tenth [day] of the month, [that] certain",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Ezekiel 24:1",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 1,
+      "hebrewText": "בַּשָּׁנָ֤ה הַתְּשִׁיעִית֙  בַּחֹ֣דֶשׁ   הָעֲשִׂירִ֔י בֶּעָשׂ֥וֹר",
+      "kjvText": "in the tenth month, in the tenth",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Ezekiel 24:1",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 1,
+      "hebrewText": "הָעֲשִׂירִ֔י בֶּעָשׂ֥וֹר  לַחֹ֖דֶשׁ   לֵאמֹֽר׃",
+      "kjvText": "in the tenth [day] of the month, the word",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Ezekiel 26:1",
+      "book": "Ezekiel",
+      "chapter": 26,
+      "verse": 1,
+      "hebrewText": "שָׁנָ֖ה בְּאֶחָ֣ד  לַחֹ֑דֶשׁ   הָיָ֥ה דְבַר־",
+      "kjvText": "in the first [day] of the month, [that] the word",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Ezekiel 29:1",
+      "book": "Ezekiel",
+      "chapter": 29,
+      "verse": 1,
+      "hebrewText": "בִּשְׁנֵ֥ים עָשָׂ֖ר  לַחֹ֑דֶשׁ   הָיָ֥ה דְבַר־",
+      "kjvText": "[month], in the twelfth [day] of the month, the word",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Ezekiel 29:17",
+      "book": "Ezekiel",
+      "chapter": 29,
+      "verse": 17,
+      "hebrewText": "בָּֽרִאשׁ֖וֹן בְּאֶחָ֣ד  לַחֹ֑דֶשׁ   הָיָ֥ה דְבַר־",
+      "kjvText": "[month], in the first [day] of the month, the word",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Ezekiel 30:20",
+      "book": "Ezekiel",
+      "chapter": 30,
+      "verse": 20,
+      "hebrewText": "בָּֽרִאשׁ֖וֹן בְּשִׁבְעָ֣ה  לַחֹ֑דֶשׁ   הָיָ֥ה דְבַר־",
+      "kjvText": "[month], in the seventh [day] of the month, [that] the word",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Ezekiel 31:1",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "verse": 1,
+      "hebrewText": "בַּשְּׁלִישִׁ֖י בְּאֶחָ֣ד  לַחֹ֑דֶשׁ   הָיָ֥ה דְבַר־",
+      "kjvText": "[month], in the first [day] of the month, [that] the word",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Ezekiel 32:1",
+      "book": "Ezekiel",
+      "chapter": 32,
+      "verse": 1,
+      "hebrewText": "בִּשְׁנֵי־ עָשָׂ֥ר  חֹ֖דֶשׁ   בְּאֶחָ֣ד לַחֹ֑דֶשׁ",
+      "kjvText": "year, in the twelfth month, in the first",
+      "highlightedWord": "in the twelfth month,"
+    },
+    {
+      "reference": "Ezekiel 32:1",
+      "book": "Ezekiel",
+      "chapter": 32,
+      "verse": 1,
+      "hebrewText": "חֹ֖דֶשׁ בְּאֶחָ֣ד  לַחֹ֑דֶשׁ   הָיָ֥ה דְבַר־",
+      "kjvText": "in the first [day] of the month, [that] the word",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Ezekiel 32:17",
+      "book": "Ezekiel",
+      "chapter": 32,
+      "verse": 17,
+      "hebrewText": "בַּחֲמִשָּׁ֥ה עָשָׂ֖ר  לַחֹ֑דֶשׁ   הָיָ֥ה דְבַר־",
+      "kjvText": "in the fifteenth [day] of the month, [that] the word",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Ezekiel 33:21",
+      "book": "Ezekiel",
+      "chapter": 33,
+      "verse": 21,
+      "hebrewText": "בָּעֲשִׂרִ֛י בַּחֲמִשָּׁ֥ה  לַחֹ֖דֶשׁ   לְגָלוּתֵ֑נוּ בָּא־",
+      "kjvText": "[month], in the fifth [day] of the month, [that] one that had escaped",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Ezekiel 39:12",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 12,
+      "hebrewText": "הָאָ֑רֶץ שִׁבְעָ֖ה  חֳדָשִֽׁים׃",
+      "kjvText": "And seven months shall the house",
+      "highlightedWord": "months"
+    },
+    {
+      "reference": "Ezekiel 39:14",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 14,
+      "hebrewText": "מִקְצֵ֥ה שִׁבְעָֽה־  חֳדָשִׁ֖ים   יַחְקֹֽרוּ׃",
+      "kjvText": "of seven months shall they search.",
+      "highlightedWord": "months"
+    },
+    {
+      "reference": "Ezekiel 40:1",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "verse": 1,
+      "hebrewText": "הַשָּׁנָ֜ה בֶּעָשׂ֣וֹר  לַחֹ֗דֶשׁ   בְּאַרְבַּ֤ע עֶשְׂרֵה֙",
+      "kjvText": "in the tenth [day] of the month, in the fourteenth",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Ezekiel 45:17",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 17,
+      "hebrewText": "וְהַנֵּסֶךְ֒ בַּחַגִּ֤ים  וּבֶחֳדָשִׁים֙   וּבַשַּׁבָּת֔וֹת בְּכָֽל־",
+      "kjvText": "in the feasts, and in the new moons, and in the sabbaths,",
+      "highlightedWord": "and in the new moons,"
+    },
+    {
+      "reference": "Ezekiel 45:18",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 18,
+      "hebrewText": "בָּֽרִאשׁוֹן֙ בְּאֶחָ֣ד  לַחֹ֔דֶשׁ   תִּקַּ֥ח פַּר־",
+      "kjvText": "[month], in the first [day] of the month, thou shalt take",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Ezekiel 45:20",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 20,
+      "hebrewText": "תַּֽעֲשֶׂה֙ בְּשִׁבְעָ֣ה  בַחֹ֔דֶשׁ   מֵאִ֥ישׁ שֹׁגֶ֖ה",
+      "kjvText": "the seventh [day] of the month for every one",
+      "highlightedWord": "[day] of the month"
+    },
+    {
+      "reference": "Ezekiel 45:21",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 21,
+      "hebrewText": "עָשָׂ֥ר יוֹם֙  לַחֹ֔דֶשׁ   יִהְיֶ֥ה לָכֶ֖ם",
+      "kjvText": "day of the month, ye shall have the passover,",
+      "highlightedWord": "of the month,"
+    },
+    {
+      "reference": "Ezekiel 45:25",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 25,
+      "hebrewText": "עָשָׂ֨ר י֤וֹם  לַחֹ֙דֶשׁ֙   בֶּחָ֔ג יַעֲשֶׂ֥ה",
+      "kjvText": "day of the month, shall he do",
+      "highlightedWord": "of the month,"
+    },
+    {
+      "reference": "Ezekiel 46:1",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "verse": 1,
+      "hebrewText": "יִפָּתֵ֔חַ וּבְי֥וֹם  הַחֹ֖דֶשׁ   יִפָּתֵֽחַ׃",
+      "kjvText": "and in the day of the new moon it shall be opened.",
+      "highlightedWord": "of the new moon"
+    },
+    {
+      "reference": "Ezekiel 46:3",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "verse": 3,
+      "hebrewText": "הַה֔וּא בַּשַּׁבָּת֖וֹת  וּבֶחֳדָשִׁ֑ים   לִפְנֵ֖י יְהוָֽה׃",
+      "kjvText": "in the sabbaths and in the new moons.",
+      "highlightedWord": "and in the new moons."
+    },
+    {
+      "reference": "Ezekiel 46:6",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "verse": 6,
+      "hebrewText": "וּבְי֣וֹם  הַחֹ֔דֶשׁ   פַּ֥ר בֶּן־",
+      "kjvText": "And in the day of the new moon [it shall be] a young",
+      "highlightedWord": "of the new moon"
+    },
+    {
+      "reference": "Ezekiel 47:12",
+      "book": "Ezekiel",
+      "chapter": 47,
+      "verse": 12,
+      "hebrewText": "יִתֹּ֣ם פִּרְי֗וֹ  לָֽחֳדָשָׁיו֙   יְבַכֵּ֔ר כִּ֣י",
+      "kjvText": "it shall bring forth new fruit according to his months, because their waters",
+      "highlightedWord": "according to his months,"
+    },
+    {
+      "reference": "Daniel 10:4",
+      "book": "Daniel",
+      "chapter": 10,
+      "verse": 4,
+      "hebrewText": "עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה  לַחֹ֣דֶשׁ   הָרִאשׁ֑וֹן וַאֲנִ֗י",
+      "kjvText": "of the first month, as I was by the side",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Hosea 2:11",
+      "book": "Hosea",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "מְשׂוֹשָׂ֔הּ חַגָּ֖הּ  חָדְשָׁ֣הּ   וְשַׁבַּתָּ֑הּ וְכֹ֖ל",
+      "kjvText": "her feast days, her new moons, and her sabbaths,",
+      "highlightedWord": "her new moons,"
+    },
+    {
+      "reference": "Hosea 5:7",
+      "book": "Hosea",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "עַתָּ֛ה יֹאכְלֵ֥ם  חֹ֖דֶשׁ   אֶת־ חֶלְקֵיהֶֽם׃",
+      "kjvText": "children: now shall a month devour",
+      "highlightedWord": "now shall a month"
+    },
+    {
+      "reference": "Amos 4:7",
+      "book": "Amos",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "בְּע֨וֹד שְׁלֹשָׁ֤ה  חֳדָשִׁים֙   לַקָּצִ֔יר וְהִמְטַרְתִּי֙",
+      "kjvText": "from you, when [there were] yet three months to the harvest:",
+      "highlightedWord": "months"
+    },
+    {
+      "reference": "Amos 8:5",
+      "book": "Amos",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "מָתַ֞י יַעֲבֹ֤ר  הַחֹ֙דֶשׁ֙   וְנַשְׁבִּ֣ירָה שֶּׁ֔בֶר",
+      "kjvText": "Saying, When will the new moon be gone,",
+      "highlightedWord": "When will the new moon"
+    },
+    {
+      "reference": "Haggai 1:1",
+      "book": "Haggai",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "לְדָרְיָ֣וֶשׁ הַמֶּ֔לֶךְ  בַּחֹ֙דֶשׁ֙   הַשִּׁשִּׁ֔י בְּי֥וֹם",
+      "kjvText": "in the sixth month, in the first",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Haggai 1:1",
+      "book": "Haggai",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "בְּי֥וֹם אֶחָ֖ד  לַחֹ֑דֶשׁ   הָיָ֨ה דְבַר־",
+      "kjvText": "day of the month, came the word",
+      "highlightedWord": "of the month,"
+    },
+    {
+      "reference": "Haggai 1:15",
+      "book": "Haggai",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "עֶשְׂרִ֧ים וְאַרְבָּעָ֛ה  לַחֹ֖דֶשׁ   בַּשִּׁשִּׁ֑י בִּשְׁנַ֥ת",
+      "kjvText": "of the sixth month, in the second",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Haggai 2:1",
+      "book": "Haggai",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "בְּעֶשְׂרִ֥ים וְאֶחָ֖ד  לַחֹ֑דֶשׁ   הָיָה֙ דְּבַר־",
+      "kjvText": "and twentieth [day] of the month, came the word",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Haggai 2:20",
+      "book": "Haggai",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "בְּעֶשְׂרִ֧ים וְאַרְבָּעָ֛ה  לַחֹ֖דֶשׁ   לֵאמֹֽר׃",
+      "kjvText": "and twentieth [day] of the month, saying,",
+      "highlightedWord": "[day] of the month,"
+    },
+    {
+      "reference": "Zechariah 1:1",
+      "book": "Zechariah",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "בַּחֹ֙דֶשׁ֙   הַשְּׁמִינִ֔י בִּשְׁנַ֥ת",
+      "kjvText": "In the eighth month, in the second",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Zechariah 1:7",
+      "book": "Zechariah",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "לְעַשְׁתֵּֽי־ עָשָׂ֥ר  חֹ֙דֶשׁ֙   הוּא־ חֹ֣דֶשׁ",
+      "kjvText": "of the eleventh month, which [is] the month",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Zechariah 1:7",
+      "book": "Zechariah",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "חֹ֙דֶשׁ֙ הוּא־  חֹ֣דֶשׁ   שְׁבָ֔ט בִּשְׁנַ֥ת",
+      "kjvText": "month, which [is] the month Sebat,",
+      "highlightedWord": "which [is] the month"
+    },
+    {
+      "reference": "Zechariah 7:1",
+      "book": "Zechariah",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "זְכַרְיָ֗ה בְּאַרְבָּעָ֛ה  לַחֹ֥דֶשׁ   הַתְּשִׁעִ֖י בְּכִסְלֵֽו׃",
+      "kjvText": "[day] of the ninth month, [even] in Chisleu;",
+      "highlightedWord": "month,"
+    },
+    {
+      "reference": "Zechariah 7:3",
+      "book": "Zechariah",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "לֵאמֹ֑ר הַֽאֶבְכֶּה֙  בַּחֹ֣דֶשׁ   הַחֲמִשִׁ֔י הִנָּזֵ֕ר",
+      "kjvText": "in the fifth month, separating",
+      "highlightedWord": "month,"
+    }
+  ]
+}

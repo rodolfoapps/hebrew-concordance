@@ -1,0 +1,44 @@
+{
+  "number": "H7409",
+  "lemma": "רָ֫כֶשׁ",
+  "translit": "rekesh",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Kings 4:28",
+      "book": "1 Kings",
+      "chapter": 4,
+      "verse": 28,
+      "hebrewText": "וְהַתֶּ֔בֶן לַסּוּסִ֖ים  וְלָרָ֑כֶשׁ   יָבִ֗אוּ אֶל־",
+      "kjvText": "for the horses and dromedaries brought",
+      "highlightedWord": "and dromedaries"
+    },
+    {
+      "reference": "Esther 8:10",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "בַּסּוּסִ֜ים רֹכְבֵ֤י  הָרֶ֙כֶשׁ֙   הָֽאֲחַשְׁתְּרָנִ֔ים בְּנֵ֖י",
+      "kjvText": "[and] riders on mules, camels,",
+      "highlightedWord": "on mules,"
+    },
+    {
+      "reference": "Esther 8:14",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "הָרָצִ֞ים רֹכְבֵ֤י  הָרֶ֙כֶשׁ֙   הָֽאֲחַשְׁתְּרָנִ֔ים יָֽצְא֛וּ",
+      "kjvText": "that rode upon mules [and] camels",
+      "highlightedWord": "upon mules"
+    },
+    {
+      "reference": "Micah 1:13",
+      "book": "Micah",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "רְתֹ֧ם הַמֶּרְכָּבָ֛ה  לָרֶ֖כֶשׁ   יוֹשֶׁ֣בֶת לָכִ֑ישׁ",
+      "kjvText": "the chariot to the swift beast: she [is] the beginning",
+      "highlightedWord": "to the swift beast:"
+    }
+  ]
+}

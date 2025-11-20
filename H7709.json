@@ -1,0 +1,53 @@
+{
+  "number": "H7709",
+  "lemma": "שַׁדְמוֹת",
+  "translit": "shedemah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 32:32",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 32,
+      "hebrewText": "סְדֹם֙ גַּפְנָ֔ם  וּמִשַּׁדְמֹ֖ת   עֲמֹרָ֑ה עֲנָבֵ֙מוֹ֙",
+      "kjvText": "of Sodom, and of the fields of Gomorrah:",
+      "highlightedWord": "and of the fields"
+    },
+    {
+      "reference": "2 Kings 23:4",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 4,
+      "hebrewText": "מִח֤וּץ לִירוּשָׁלִַ֙ם֙  בְּשַׁדְמ֣וֹת   קִדְר֔וֹן וְנָשָׂ֥א",
+      "kjvText": "Jerusalem in the fields of Kidron,",
+      "highlightedWord": "in the fields"
+    },
+    {
+      "reference": "Isaiah 16:8",
+      "book": "Isaiah",
+      "chapter": 16,
+      "verse": 8,
+      "hebrewText": "כִּ֣י  שַׁדְמוֹת֩   חֶשְׁבּ֨וֹן אֻמְלָ֜ל",
+      "kjvText": "For the fields of Heshbon languish,",
+      "highlightedWord": "For the fields"
+    },
+    {
+      "reference": "Isaiah 37:27",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 27,
+      "hebrewText": "חֲצִ֣יר גַּגּ֔וֹת  וּשְׁדֵמָ֖ה   לִפְנֵ֥י קָמָֽה׃",
+      "kjvText": "on the housetops, and [as corn] blasted before",
+      "highlightedWord": "and [as corn] blasted"
+    },
+    {
+      "reference": "Habakkuk 3:17",
+      "book": "Habakkuk",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "מַעֲשֵׂה־ זַ֔יִת  וּשְׁדֵמ֖וֹת   לֹא־ עָ֣שָׂה",
+      "kjvText": "shall fail, and the fields shall yield",
+      "highlightedWord": "and the fields"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H3294",
+  "lemma": "יַעְרָה",
+  "translit": "Yarah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 9:42",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 42,
+      "hebrewText": "הוֹלִ֣יד אֶת־  יַעְרָ֔ה   וְיַעְרָ֗ה הוֹלִ֛יד",
+      "kjvText": "And Ahaz begat Jarah; and Jarah begat",
+      "highlightedWord": "Jarah;"
+    },
+    {
+      "reference": "1 Chronicles 9:42",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 42,
+      "hebrewText": "אֶת־ יַעְרָ֔ה  וְיַעְרָ֗ה   הוֹלִ֛יד אֶת־",
+      "kjvText": "begat Jarah; and Jarah begat Alemeth,",
+      "highlightedWord": "and Jarah"
+    }
+  ]
+}

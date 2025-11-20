@@ -1,0 +1,26 @@
+{
+  "number": "H7740",
+  "lemma": "שָׁוֵה",
+  "translit": "Shaveh",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 14:5",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 5,
+      "hebrewText": "וְאֵת֙ הָֽאֵימִ֔ים  בְּשָׁוֵ֖ה   קִרְיָתָֽיִם׃",
+      "kjvText": "that [were] with him, at the valley of Shaveh, which",
+      "highlightedWord": "of Shaveh,"
+    },
+    {
+      "reference": "Genesis 14:17",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 17,
+      "hebrewText": "אֶל־ עֵ֣מֶק  שָׁוֵ֔ה   ה֖וּא עֵ֥מֶק",
+      "kjvText": "that [were] with him, at the valley of Shaveh, which",
+      "highlightedWord": "of Shaveh,"
+    }
+  ]
+}

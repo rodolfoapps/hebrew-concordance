@@ -1,0 +1,35 @@
+{
+  "number": "H6109",
+  "lemma": "עָצְמָה",
+  "translit": "otsmah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 40:29",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 29,
+      "hebrewText": "וּלְאֵ֥ין אוֹנִ֖ים  עָצְמָ֥ה   יַרְבֶּֽה׃",
+      "kjvText": "he increaseth strength.",
+      "highlightedWord": "strength."
+    },
+    {
+      "reference": "Isaiah 47:9",
+      "book": "Isaiah",
+      "chapter": 47,
+      "verse": 9,
+      "hebrewText": "בְּרֹ֣ב כְּשָׁפַ֔יִךְ  בְּעָצְמַ֥ת   חֲבָרַ֖יִךְ מְאֹֽד׃",
+      "kjvText": "[and] for the great abundance of thine enchantments.",
+      "highlightedWord": "abundance"
+    },
+    {
+      "reference": "Nahum 3:9",
+      "book": "Nahum",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "כּ֥וּשׁ  עָצְמָ֛ה   וּמִצְרַ֖יִם וְאֵ֣ין",
+      "kjvText": "and Egypt [were] her strength, and [it was] infinite;",
+      "highlightedWord": "[were] her strength,"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H3453",
+  "lemma": "יָשִׁישׁ",
+  "translit": "yashish",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Job 12:12",
+      "book": "Job",
+      "chapter": 12,
+      "verse": 12,
+      "hebrewText": "בִּֽישִׁישִׁ֥ים   חָכְמָ֑ה וְאֹ֖רֶךְ",
+      "kjvText": "With the ancient [is] wisdom;",
+      "highlightedWord": "With the ancient"
+    },
+    {
+      "reference": "Job 15:10",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 10,
+      "hebrewText": "שָׂ֣ב גַּם־  יָשִׁ֣ישׁ   בָּ֑נוּ כַּבִּ֖יר",
+      "kjvText": "With us [are] both the grayheaded and very aged men, much",
+      "highlightedWord": "and very aged"
+    },
+    {
+      "reference": "Job 29:8",
+      "book": "Job",
+      "chapter": 29,
+      "verse": 8,
+      "hebrewText": "נְעָרִ֣ים וְנֶחְבָּ֑אוּ  וִֽ֝ישִׁישִׁים   קָ֣מוּ עָמָֽדוּ׃",
+      "kjvText": "me, and hid themselves: and the aged arose,",
+      "highlightedWord": "themselves: and the aged"
+    },
+    {
+      "reference": "Job 32:6",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 6,
+      "hebrewText": "לְ֭יָמִים וְאַתֶּ֣ם  יְשִׁישִׁ֑ים   עַל־ כֵּ֖ן",
+      "kjvText": "I [am] young, and ye [are] very old; wherefore I was afraid,",
+      "highlightedWord": "and ye [are] very old;"
+    }
+  ]
+}

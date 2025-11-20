@@ -1,0 +1,35 @@
+{
+  "number": "H7475",
+  "lemma": "רַעְיוֹן",
+  "translit": "rayon",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ecclesiastes 1:17",
+      "book": "Ecclesiastes",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "זֶ֥ה ה֖וּא  רַעְי֥וֹן   רֽוּחַ׃",
+      "kjvText": "that this also is vexation of spirit.",
+      "highlightedWord": "also is vexation"
+    },
+    {
+      "reference": "Ecclesiastes 2:22",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 22,
+      "hebrewText": "בְּכָל־ עֲמָל֔וֹ  וּבְרַעְי֖וֹן   לִבּ֑וֹ שֶׁה֥וּא",
+      "kjvText": "of all his labour, and of the vexation of his heart,",
+      "highlightedWord": "and of the vexation"
+    },
+    {
+      "reference": "Ecclesiastes 4:16",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "זֶ֥ה הֶ֖בֶל  וְרַעְי֥וֹן   רֽוּחַ׃",
+      "kjvText": "in him. Surely this also [is] vanity and vexation of spirit.",
+      "highlightedWord": "and vexation"
+    }
+  ]
+}

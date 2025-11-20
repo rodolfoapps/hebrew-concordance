@@ -1,0 +1,71 @@
+{
+  "number": "H3326",
+  "lemma": "יְצ֫וּעַ",
+  "translit": "yatsua",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Genesis 49:4",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 4,
+      "hebrewText": "אָ֥ז חִלַּ֖לְתָּ  יְצוּעִ֥י   עָלָֽה׃ פ",
+      "kjvText": "[it]: he went up to my couch.",
+      "highlightedWord": "to my couch."
+    },
+    {
+      "reference": "1 Kings 6:5",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "[יָצֹועַ כ]  (יָצִ֙יעַ֙   ק) סָבִ֔יב",
+      "kjvText": "he built chambers round about,",
+      "highlightedWord": "chambers"
+    },
+    {
+      "reference": "1 Kings 6:6",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "[הַיָּצֹועַ כ]  (הַיָּצִ֨יעַ   ק) הַתַּחְתֹּנָ֜ה",
+      "kjvText": "The nethermost chamber [was] five",
+      "highlightedWord": "chamber"
+    },
+    {
+      "reference": "1 Kings 6:10",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "[הַיָּצֹועַ כ]  (הַיָּצִ֙יעַ֙   ק) עַל־",
+      "kjvText": "And [then] he built chambers against all the house,",
+      "highlightedWord": "chambers"
+    },
+    {
+      "reference": "1 Chronicles 5:1",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "הַבְּכוֹר֒ וּֽבְחַלְּלוֹ֙  יְצוּעֵ֣י   אָבִ֔יו נִתְּנָה֙",
+      "kjvText": "his father's bed, his birthright",
+      "highlightedWord": "bed,"
+    },
+    {
+      "reference": "Job 17:13",
+      "book": "Job",
+      "chapter": 17,
+      "verse": 13,
+      "hebrewText": "בַּ֝חֹ֗שֶׁךְ רִפַּ֥דְתִּי  יְצוּעָֽי׃",
+      "kjvText": "I have made my bed in the darkness.",
+      "highlightedWord": "my bed"
+    },
+    {
+      "reference": "Psalm 63:6",
+      "book": "Psalm",
+      "chapter": 63,
+      "verse": 6,
+      "hebrewText": "זְכַרְתִּ֥יךָ עַל־  יְצוּעָ֑י   בְּ֝אַשְׁמֻר֗וֹת אֶהְגֶּה־",
+      "kjvText": "When I remember thee upon my bed, [and] meditate",
+      "highlightedWord": "thee upon my bed,"
+    }
+  ]
+}

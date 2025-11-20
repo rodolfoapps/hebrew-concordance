@@ -1,0 +1,35 @@
+{
+  "number": "H6503",
+  "lemma": "פַּרְבָּר",
+  "translit": "parbar or parvar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Kings 23:11",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 11,
+      "hebrewText": "הַסָּרִ֔יס אֲשֶׁ֖ר  בַּפַּרְוָרִ֑ים   וְאֶת־ מַרְכְּב֥וֹת",
+      "kjvText": "the chamberlain, which [was] in the suburbs, and burned",
+      "highlightedWord": "which [was] in the suburbs,"
+    },
+    {
+      "reference": "1 Chronicles 26:18",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 18,
+      "hebrewText": "לַפַּרְבָּ֖ר   לַֽמַּעֲרָ֑ב אַרְבָּעָה֙",
+      "kjvText": "At Parbar westward, four",
+      "highlightedWord": "At Parbar"
+    },
+    {
+      "reference": "1 Chronicles 26:18",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 18,
+      "hebrewText": "לַֽמְסִלָּ֔ה שְׁנַ֖יִם  לַפַּרְבָּֽר׃",
+      "kjvText": "at the causeway, [and] two at Parbar.",
+      "highlightedWord": "at Parbar."
+    }
+  ]
+}

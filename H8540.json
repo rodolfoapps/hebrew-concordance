@@ -1,0 +1,35 @@
+{
+  "number": "H8540",
+  "lemma": "תִּמְהִין",
+  "translit": "temah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:2",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "אָֽתַיָּא֙  וְתִמְהַיָּ֔א   דִּ֚י עֲבַ֣ד",
+      "kjvText": "the signs and wonders that the high",
+      "highlightedWord": "and wonders"
+    },
+    {
+      "reference": "Daniel 4:3",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "כְּמָ֣ה רַבְרְבִ֔ין  וְתִמְה֖וֹהִי   כְּמָ֣ה תַקִּיפִ֑ין",
+      "kjvText": "mighty [are] his wonders! his kingdom",
+      "highlightedWord": "[are] his wonders!"
+    },
+    {
+      "reference": "Daniel 6:27",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 27,
+      "hebrewText": "וְעָבֵד֙ אָתִ֣ין  וְתִמְהִ֔ין   בִּשְׁמַיָּ֖א וּבְאַרְעָ֑א",
+      "kjvText": "signs and wonders in heaven",
+      "highlightedWord": "and wonders"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H4142",
+  "lemma": "מוּסַבּוֹת",
+  "translit": "musabbah or musabbah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 28:11",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 11,
+      "hebrewText": "בְּנֵ֣י יִשְׂרָאֵ֑ל  מֻסַבֹּ֛ת   מִשְׁבְּצ֥וֹת זָהָ֖ב",
+      "kjvText": "thou shalt make them to be set in ouches",
+      "highlightedWord": "them to be set"
+    },
+    {
+      "reference": "Exodus 39:6",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 6,
+      "hebrewText": "אַבְנֵ֣י הַשֹּׁ֔הַם  מֻֽסַבֹּ֖ת   מִשְׁבְּצֹ֣ת זָהָ֑ב",
+      "kjvText": "stones inclosed in ouches",
+      "highlightedWord": "inclosed"
+    },
+    {
+      "reference": "Exodus 39:13",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 13,
+      "hebrewText": "שֹׁ֖הַם וְיָשְׁפֵ֑ה  מֽוּסַבֹּ֛ת   מִשְׁבְּצ֥וֹת זָהָ֖ב",
+      "kjvText": "and a jasper: [they were] inclosed in ouches",
+      "highlightedWord": "[they were] inclosed"
+    },
+    {
+      "reference": "Ezekiel 41:24",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 24,
+      "hebrewText": "לַדְּלָת֑וֹת שְׁ֚תַּיִם  מוּסַבּ֣וֹת   דְּלָת֔וֹת שְׁ֚תַּיִם",
+      "kjvText": "[apiece], two turning leaves;",
+      "highlightedWord": "turning"
+    }
+  ]
+}

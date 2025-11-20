@@ -1,0 +1,26 @@
+{
+  "number": "H5199",
+  "lemma": "נְטֹפָה",
+  "translit": "Netophah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:22",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 22,
+      "hebrewText": "אַנְשֵׁ֥י  נְטֹפָ֖ה   חֲמִשִּׁ֥ים וְשִׁשָּֽׁה׃",
+      "kjvText": "The men of Netophah, fifty and six.",
+      "highlightedWord": "of Netophah,"
+    },
+    {
+      "reference": "Nehemiah 7:26",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 26,
+      "hebrewText": "בֵֽית־ לֶ֙חֶם֙  וּנְטֹפָ֔ה   מֵאָ֖ה שְׁמֹנִ֥ים",
+      "kjvText": "of Bethlehem and Netophah, an hundred",
+      "highlightedWord": "and Netophah,"
+    }
+  ]
+}

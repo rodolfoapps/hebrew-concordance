@@ -1,0 +1,44 @@
+{
+  "number": "H4529",
+  "lemma": "מָסָה",
+  "translit": "masah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Joshua 14:8",
+      "book": "Joshua",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "עָל֣וּ עִמִּ֔י  הִמְסִ֖יו   אֶת־ לֵ֣ב",
+      "kjvText": "of the people melt: but I wholly",
+      "highlightedWord": "melt:"
+    },
+    {
+      "reference": "Psalm 6:6",
+      "book": "Psalm",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "בְּ֝דִמְעָתִ֗י עַרְשִׂ֥י  אַמְסֶֽה׃",
+      "kjvText": "to swim; I water my couch",
+      "highlightedWord": "I water"
+    },
+    {
+      "reference": "Psalm 39:11",
+      "book": "Psalm",
+      "chapter": 39,
+      "verse": 11,
+      "hebrewText": "יִסַּ֬רְתָּ אִ֗ישׁ  וַתֶּ֣מֶס   כָּעָ֣שׁ חֲמוּד֑וֹ",
+      "kjvText": "thou makest his beauty to consume away like a moth:",
+      "highlightedWord": "to consume away"
+    },
+    {
+      "reference": "Psalm 147:18",
+      "book": "Psalm",
+      "chapter": 147,
+      "verse": 18,
+      "hebrewText": "יִשְׁלַ֣ח דְּבָר֣וֹ  וְיַמְסֵ֑ם   יַשֵּׁ֥ב ר֝וּח֗וֹ",
+      "kjvText": "his word, and melteth them: he causeth his wind",
+      "highlightedWord": "and melteth"
+    }
+  ]
+}

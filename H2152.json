@@ -1,0 +1,35 @@
+{
+  "number": "H2152",
+  "lemma": "זִלְעָפוֹת",
+  "translit": "zalaphah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 11:6",
+      "book": "Psalm",
+      "chapter": 11,
+      "verse": 6,
+      "hebrewText": "וְ֭גָפְרִית וְר֥וּחַ  זִלְעָפ֗וֹת   מְנָ֣ת כּוֹסָֽם׃",
+      "kjvText": "and brimstone, and an horrible tempest:",
+      "highlightedWord": "and an horrible"
+    },
+    {
+      "reference": "Psalm 119:53",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 53,
+      "hebrewText": "זַלְעָפָ֣ה   אֲ֭חָזַתְנִי מֵרְשָׁעִ֑ים",
+      "kjvText": "Horror hath taken hold",
+      "highlightedWord": "Horror"
+    },
+    {
+      "reference": "Lamentations 5:10",
+      "book": "Lamentations",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "נִכְמָ֔רוּ מִפְּנֵ֖י  זַלְעֲפ֥וֹת   רָעָֽב׃",
+      "kjvText": "because of the terrible famine.",
+      "highlightedWord": "of the terrible"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H1694",
+  "lemma": "דֶּ֫בֶק",
+  "translit": "debeq",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 22:34",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 34,
+      "hebrewText": "יִשְׂרָאֵ֔ל בֵּ֥ין  הַדְּבָקִ֖ים   וּבֵ֣ין הַשִּׁרְיָ֑ן",
+      "kjvText": "of Israel between the joints of the harness:",
+      "highlightedWord": "between the joints"
+    },
+    {
+      "reference": "2 Chronicles 18:33",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 33,
+      "hebrewText": "יִשְׂרָאֵ֔ל בֵּ֥ין  הַדְּבָקִ֖ים   וּבֵ֣ין הַשִּׁרְיָ֑ן",
+      "kjvText": "of Israel between the joints of the harness:",
+      "highlightedWord": "between the joints"
+    },
+    {
+      "reference": "Isaiah 41:7",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 7,
+      "hebrewText": "פָּ֑עַם אֹמֵ֤ר  לַדֶּ֙בֶק֙   ט֣וֹב ה֔וּא",
+      "kjvText": "It [is] ready for the sodering: and he fastened",
+      "highlightedWord": "for the sodering:"
+    }
+  ]
+}

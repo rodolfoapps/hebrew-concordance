@@ -1,0 +1,26 @@
+{
+  "number": "H7188",
+  "lemma": "קָשַׁח",
+  "translit": "qashach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 39:16",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 16,
+      "hebrewText": "הִקְשִׁ֣יחַ   בָּנֶ֣יהָ לְּלֹא־",
+      "kjvText": "She is hardened against her young ones,",
+      "highlightedWord": "She is hardened"
+    },
+    {
+      "reference": "Isaiah 63:17",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 17,
+      "hebrewText": "יְהוָה֙ מִדְּרָכֶ֔יךָ  תַּקְשִׁ֥יחַ   לִבֵּ֖נוּ מִיִּרְאָתֶ֑ךָ",
+      "kjvText": "from thy ways, [and] hardened our heart",
+      "highlightedWord": "[and] hardened"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H7404",
+  "lemma": "רְכֻלַּת",
+  "translit": "rekullah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 26:12",
+      "book": "Ezekiel",
+      "chapter": 26,
+      "verse": 12,
+      "hebrewText": "חֵילֵ֗ךְ וּבָֽזְזוּ֙  רְכֻלָּתֵ֔ךְ   וְהָֽרְסוּ֙ חוֹמוֹתַ֔יִךְ",
+      "kjvText": "and make a prey of thy merchandise: and they shall break down",
+      "highlightedWord": "of thy merchandise:"
+    },
+    {
+      "reference": "Ezekiel 28:5",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 5,
+      "hebrewText": "בְּרֹ֧ב חָכְמָתְךָ֛  בִּרְכֻלָּתְךָ֖   הִרְבִּ֣יתָ חֵילֶ֑ךָ",
+      "kjvText": "wisdom [and] by thy traffick hast thou increased",
+      "highlightedWord": "[and] by thy traffick"
+    },
+    {
+      "reference": "Ezekiel 28:16",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "בְּרֹ֣ב  רְכֻלָּתְךָ֗   מָל֧וּ תוֹכְךָ֛",
+      "kjvText": "By the multitude of thy merchandise they have filled",
+      "highlightedWord": "of thy merchandise"
+    },
+    {
+      "reference": "Ezekiel 28:18",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 18,
+      "hebrewText": "עֲוֹנֶ֗יךָ בְּעֶ֙וֶל֙  רְכֻלָּ֣תְךָ֔   חִלַּ֖לְתָּ מִקְדָּשֶׁ֑יךָ",
+      "kjvText": "by the iniquity of thy traffick; therefore will I bring forth",
+      "highlightedWord": "of thy traffick;"
+    }
+  ]
+}

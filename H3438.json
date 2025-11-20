@@ -1,0 +1,26 @@
+{
+  "number": "H3438",
+  "lemma": "יִשְׁוָה",
+  "translit": "Yishvah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:17",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 17,
+      "hebrewText": "אָשֵׁ֗ר יִמְנָ֧ה  וְיִשְׁוָ֛ה   וְיִשְׁוִ֥י וּבְרִיעָ֖ה",
+      "kjvText": "Jimnah, and Ishuah, and Isui,",
+      "highlightedWord": "and Ishuah,"
+    },
+    {
+      "reference": "1 Chronicles 7:30",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 30,
+      "hebrewText": "אָשֵׁ֗ר יִמְנָ֧ה  וְיִשְׁוָ֛ה   וְיִשְׁוִ֥י וּבְרִיעָ֖ה",
+      "kjvText": "and Isuah, and Ishuai, and Beriah,",
+      "highlightedWord": "and Ishuai,"
+    }
+  ]
+}

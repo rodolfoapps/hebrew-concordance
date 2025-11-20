@@ -1,0 +1,26 @@
+{
+  "number": "H0442",
+  "lemma": "אָלוּשׁ",
+  "translit": "Alush",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 33:13",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 13,
+      "hebrewText": "מִדָּפְקָ֑ה וַֽיַּחֲנ֖וּ  בְּאָלֽוּשׁ׃",
+      "kjvText": "from Dophkah, and encamped in Alush.",
+      "highlightedWord": "in Alush."
+    },
+    {
+      "reference": "Numbers 33:14",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 14,
+      "hebrewText": "וַיִּסְע֖וּ  מֵאָל֑וּשׁ   וַֽיַּחֲנוּ֙ בִּרְפִידִ֔ם",
+      "kjvText": "And they removed from Alush, and encamped",
+      "highlightedWord": "from Alush,"
+    }
+  ]
+}

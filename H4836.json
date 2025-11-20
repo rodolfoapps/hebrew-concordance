@@ -1,0 +1,26 @@
+{
+  "number": "H4836",
+  "lemma": "מַרְצֵ֫עַ",
+  "translit": "martsea",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 21:6",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 6,
+      "hebrewText": "אֶת־ אָזְנוֹ֙  בַּמַּרְצֵ֔עַ   וַעֲבָד֖וֹ לְעֹלָֽם׃",
+      "kjvText": "his ear through with an aul; and he shall serve",
+      "highlightedWord": "through with an aul;"
+    },
+    {
+      "reference": "Deuteronomy 15:17",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 17,
+      "hebrewText": "וְלָקַחְתָּ֣ אֶת־  הַמַּרְצֵ֗עַ   וְנָתַתָּ֤ה בְאָזְנוֹ֙",
+      "kjvText": "Then thou shalt take an aul, and thrust",
+      "highlightedWord": "an aul,"
+    }
+  ]
+}

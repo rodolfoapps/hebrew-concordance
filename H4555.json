@@ -1,0 +1,26 @@
+{
+  "number": "H4555",
+  "lemma": "מִסְפָּחוֹת",
+  "translit": "mispachah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 13:18",
+      "book": "Ezekiel",
+      "chapter": 13,
+      "verse": 18,
+      "hebrewText": "יָדַ֗י וְעֹשׂ֧וֹת  הַמִּסְפָּח֛וֹת   עַל־ רֹ֥אשׁ",
+      "kjvText": "and make kerchiefs upon the head",
+      "highlightedWord": "kerchiefs"
+    },
+    {
+      "reference": "Ezekiel 13:21",
+      "book": "Ezekiel",
+      "chapter": 13,
+      "verse": 21,
+      "hebrewText": "וְקָרַעְתִּ֞י אֶת־  מִסְפְּחֹֽתֵיכֶ֗ם   וְהִצַּלְתִּ֤י אֶת־",
+      "kjvText": "Your kerchiefs also will I tear,",
+      "highlightedWord": "Your kerchiefs"
+    }
+  ]
+}

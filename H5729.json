@@ -1,0 +1,35 @@
+{
+  "number": "H5729",
+  "lemma": "עֶ֫דֶן",
+  "translit": "Eden",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Kings 19:12",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "וְרֶ֥צֶף וּבְנֵי־  עֶ֖דֶן   אֲשֶׁ֥ר בִּתְלַאשָּֽׂר׃",
+      "kjvText": "and the children of Eden which [were] in Thelasar?",
+      "highlightedWord": "of Eden"
+    },
+    {
+      "reference": "Isaiah 37:12",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 12,
+      "hebrewText": "וְרֶ֥צֶף וּבְנֵי־  עֶ֖דֶן   אֲשֶׁ֥ר בִּתְלַשָּֽׂר׃",
+      "kjvText": "and the children of Eden which [were] in Telassar?",
+      "highlightedWord": "of Eden"
+    },
+    {
+      "reference": "Ezekiel 27:23",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 23,
+      "hebrewText": "חָרָ֤ן וְכַנֵּה֙  וָעֶ֔דֶן   רֹכְלֵ֖י שְׁבָ֑א",
+      "kjvText": "and Canneh, and Eden, the merchants",
+      "highlightedWord": "and Eden,"
+    }
+  ]
+}

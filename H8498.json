@@ -1,0 +1,26 @@
+{
+  "number": "H8498",
+  "lemma": "תְּכוּנָה",
+  "translit": "tekunah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 43:11",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 11,
+      "hebrewText": "צוּרַ֣ת הַבַּ֡יִת  וּתְכוּנָת֡וֹ   וּמוֹצָאָ֡יו וּמוֹבָאָ֣יו",
+      "kjvText": "of the house, and the fashion thereof, and the goings out",
+      "highlightedWord": "and the fashion"
+    },
+    {
+      "reference": "Nahum 2:9",
+      "book": "Nahum",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "וְאֵ֥ין קֵ֙צֶה֙  לַתְּכוּנָ֔ה   כָּבֹ֕ד מִכֹּ֖ל",
+      "kjvText": "for [there is] none end of the store [and] glory",
+      "highlightedWord": "of the store"
+    }
+  ]
+}

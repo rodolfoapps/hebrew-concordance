@@ -1,0 +1,26 @@
+{
+  "number": "H7285",
+  "lemma": "רָ֫גֶשׁ",
+  "translit": "regesh",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 55:14",
+      "book": "Psalm",
+      "chapter": 55,
+      "verse": 14,
+      "hebrewText": "אֱ֝לֹהִ֗ים נְהַלֵּ֥ךְ  בְּרָֽגֶשׁ׃",
+      "kjvText": "unto the house of God in company.",
+      "highlightedWord": "in company."
+    },
+    {
+      "reference": "Psalm 64:2",
+      "book": "Psalm",
+      "chapter": 64,
+      "verse": 2,
+      "hebrewText": "מִסּ֣וֹד מְרֵעִ֑ים  מֵ֝רִגְשַׁ֗ת   פֹּ֣עֲלֵי אָֽוֶן׃",
+      "kjvText": "of the wicked; from the insurrection of the workers",
+      "highlightedWord": "from the insurrection"
+    }
+  ]
+}

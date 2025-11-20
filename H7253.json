@@ -1,0 +1,80 @@
+{
+  "number": "H7253",
+  "lemma": "רֶ֫בַע",
+  "translit": "reba",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Exodus 29:40",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 40,
+      "hebrewText": "בְּשֶׁ֤מֶן כָּתִית֙  רֶ֣בַע   הַהִ֔ין וְנֵ֕סֶךְ",
+      "kjvText": "mingled with the fourth part of an hin",
+      "highlightedWord": "with the fourth part"
+    },
+    {
+      "reference": "Exodus 29:40",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 40,
+      "hebrewText": "הַהִ֔ין וְנֵ֕סֶךְ  רְבִעִ֥ית   הַהִ֖ין יָ֑יִן",
+      "kjvText": "here at hand the fourth part of a shekel",
+      "highlightedWord": "the fourth part"
+    },
+    {
+      "reference": "1 Samuel 9:8",
+      "book": "1 Samuel",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "נִמְצָ֣א בְיָדִ֔י  רֶ֖בַע   שֶׁ֣קֶל כָּ֑סֶף",
+      "kjvText": "here at hand the fourth part of a shekel",
+      "highlightedWord": "the fourth part"
+    },
+    {
+      "reference": "Ezekiel 1:8",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "עַ֖ל אַרְבַּ֣עַת  רִבְעֵיהֶ֑ם   וּפְנֵיהֶ֥ם וְכַנְפֵיהֶ֖ם",
+      "kjvText": "on their four sides; and they four",
+      "highlightedWord": "sides;"
+    },
+    {
+      "reference": "Ezekiel 1:17",
+      "book": "Ezekiel",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "עַל־ אַרְבַּ֥עַת  רִבְעֵיהֶ֖ן   בְּלֶכְתָּ֣ם יֵלֵ֑כוּ",
+      "kjvText": "upon their four sides: [and] they turned",
+      "highlightedWord": "sides:"
+    },
+    {
+      "reference": "Ezekiel 10:11",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "אֶל־ אַרְבַּ֤עַת  רִבְעֵיהֶם֙   יֵלֵ֔כוּ לֹ֥א",
+      "kjvText": "upon their four sides; they turned",
+      "highlightedWord": "sides;"
+    },
+    {
+      "reference": "Ezekiel 43:16",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 16,
+      "hebrewText": "אֶ֖ל אַרְבַּ֥עַת  רְבָעָֽיו׃",
+      "kjvText": "square in the four squares thereof.",
+      "highlightedWord": "squares"
+    },
+    {
+      "reference": "Ezekiel 43:17",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "verse": 17,
+      "hebrewText": "אֶ֖ל אַרְבַּ֣עַת  רְבָעֶ֑יהָ   וְהַגְּבוּל סָבִ֨יב",
+      "kjvText": "in the four squares thereof; and the border",
+      "highlightedWord": "squares"
+    }
+  ]
+}

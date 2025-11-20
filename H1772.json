@@ -1,0 +1,26 @@
+{
+  "number": "H1772",
+  "lemma": "דַּיָּה",
+  "translit": "dayyah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 14:13",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "וְאֶת־ הָ֣אַיָּ֔ה  וְהַדַּיָּ֖ה   לְמִינָֽהּ׃",
+      "kjvText": "and the kite, and the vulture after his kind,",
+      "highlightedWord": "and the vulture"
+    },
+    {
+      "reference": "Isaiah 34:15",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 15,
+      "hebrewText": "שָׁ֛ם נִקְבְּצ֥וּ  דַיּ֖וֹת   אִשָּׁ֥ה רְעוּתָֽהּ׃",
+      "kjvText": "under her shadow: there shall the vultures also be gathered,",
+      "highlightedWord": "there shall the vultures"
+    }
+  ]
+}

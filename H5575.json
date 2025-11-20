@@ -1,0 +1,35 @@
+{
+  "number": "H5575",
+  "lemma": "סַנְוֵר",
+  "translit": "sanverim",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 19:11",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 11,
+      "hebrewText": "הַבַּ֗יִת הִכּוּ֙  בַּסַּנְוֵרִ֔ים   מִקָּטֹ֖ן וְעַד־",
+      "kjvText": "of the house with blindness, both small",
+      "highlightedWord": "with blindness,"
+    },
+    {
+      "reference": "2 Kings 6:18",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 18,
+      "hebrewText": "הַגּוֹי־ הַזֶּ֖ה  בַּסַּנְוֵרִ֑ים   וַיַּכֵּ֥ם בַּסַּנְוֵרִ֖ים",
+      "kjvText": "this people, I pray thee, with blindness. And he smote",
+      "highlightedWord": "I pray thee, with blindness."
+    },
+    {
+      "reference": "2 Kings 6:18",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 18,
+      "hebrewText": "בַּסַּנְוֵרִ֑ים וַיַּכֵּ֥ם  בַּסַּנְוֵרִ֖ים   כִּדְבַ֥ר אֱלִישָֽׁע׃",
+      "kjvText": "And he smote them with blindness according to the word",
+      "highlightedWord": "them with blindness"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H7945",
+  "lemma": "שֶׁל",
+  "translit": "shel or she",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "2 Kings 6:11",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "לִ֔י מִ֥י  מִשֶּׁלָּ֖נוּ   אֶל־ מֶ֥לֶךְ",
+      "kjvText": "because though a man",
+      "highlightedWord": "though"
+    },
+    {
+      "reference": "Ecclesiastes 8:17",
+      "book": "Ecclesiastes",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "תַֽחַת־ הַשֶּׁ֔מֶשׁ  בְּ֠שֶׁל   אֲשֶׁ֨ר יַעֲמֹ֧ל",
+      "kjvText": "because though a man",
+      "highlightedWord": "though"
+    },
+    {
+      "reference": "Jonah 1:7",
+      "book": "Jonah",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "גֽוֹרָל֔וֹת וְנֵ֣דְעָ֔ה  בְּשֶׁלְּמִ֛י   הָרָעָ֥ה הַזֹּ֖את",
+      "kjvText": "that we may know for whose cause this evil",
+      "highlightedWord": "for whose cause"
+    },
+    {
+      "reference": "Jonah 1:12",
+      "book": "Jonah",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "אָ֔נִי כִּ֣י  בְשֶׁלִּ֔י   הַסַּ֧עַר הַגָּד֛וֹל",
+      "kjvText": "unto you: for I know that for my sake this great",
+      "highlightedWord": "that for my sake"
+    }
+  ]
+}

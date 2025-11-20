@@ -1,0 +1,26 @@
+{
+  "number": "H3983",
+  "lemma": "מֵאמַר",
+  "translit": "memar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:9",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "חֲמַ֣ר וּמְשַׁ֗ח  כְּמֵאמַ֨ר   כָּהֲנַיָּ֤א דִי־",
+      "kjvText": "and oil, according to the appointment of the priests",
+      "highlightedWord": "according to the appointment"
+    },
+    {
+      "reference": "Daniel 4:17",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "עִירִין֙ פִּתְגָמָ֔א  וּמֵאמַ֥ר   קַדִּישִׁ֖ין שְׁאֵֽלְתָ֑א",
+      "kjvText": "and the demand by the word of the holy ones:",
+      "highlightedWord": "by the word"
+    }
+  ]
+}

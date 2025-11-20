@@ -1,0 +1,2708 @@
+{
+  "number": "H0776",
+  "lemma": "אָ֫רֶץ",
+  "translit": "erets",
+  "totalOccurrences": 2503,
+  "occurrences": [
+    {
+      "reference": "Genesis 1:1",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "הַשָּׁמַ֖יִם וְאֵ֥ת  הָאָֽרֶץ׃",
+      "kjvText": "the heaven and the earth.",
+      "highlightedWord": "the earth."
+    },
+    {
+      "reference": "Genesis 1:2",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "וְהָאָ֗רֶץ   הָיְתָ֥ה תֹ֙הוּ֙",
+      "kjvText": "And the earth was without form,",
+      "highlightedWord": "And the earth"
+    },
+    {
+      "reference": "Genesis 1:10",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "אֱלֹהִ֤ים ׀ לַיַּבָּשָׁה֙  אֶ֔רֶץ   וּלְמִקְוֵ֥ה הַמַּ֖יִם",
+      "kjvText": "the dry [land] Earth; and the gathering together",
+      "highlightedWord": "[land] Earth;"
+    },
+    {
+      "reference": "Genesis 1:11",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "אֱלֹהִ֗ים תַּֽדְשֵׁ֤א  הָאָ֙רֶץ֙   דֶּ֔שֶׁא עֵ֚שֶׂב",
+      "kjvText": "said, Let the earth bring forth",
+      "highlightedWord": "Let the earth"
+    },
+    {
+      "reference": "Genesis 1:11",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "ב֖וֹ עַל־  הָאָ֑רֶץ   וַֽיְהִי־ כֵֽן׃",
+      "kjvText": "seed [is] in itself, upon the earth: and it was so.",
+      "highlightedWord": "[is] in itself, upon the earth:"
+    },
+    {
+      "reference": "Genesis 1:12",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "וַתּוֹצֵ֨א  הָאָ֜רֶץ   דֶּ֠שֶׁא עֵ֣שֶׂב",
+      "kjvText": "And the earth brought forth grass,",
+      "highlightedWord": "And the earth"
+    },
+    {
+      "reference": "Genesis 1:15",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "לְהָאִ֖יר עַל־  הָאָ֑רֶץ   וַֽיְהִי־ כֵֽן׃",
+      "kjvText": "to give light upon the earth: and it was so.",
+      "highlightedWord": "upon the earth:"
+    },
+    {
+      "reference": "Genesis 1:17",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "לְהָאִ֖יר עַל־  הָאָֽרֶץ׃",
+      "kjvText": "to give light upon the earth,",
+      "highlightedWord": "upon the earth,"
+    },
+    {
+      "reference": "Genesis 1:20",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 20,
+      "hebrewText": "יְעוֹפֵ֣ף עַל־  הָאָ֔רֶץ   עַל־ פְּנֵ֖י",
+      "kjvText": "above the earth in the open",
+      "highlightedWord": "the earth"
+    },
+    {
+      "reference": "Genesis 1:22",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 22,
+      "hebrewText": "וְהָע֖וֹף יִ֥רֶב  בָּאָֽרֶץ׃",
+      "kjvText": "and let fowl multiply in the earth.",
+      "highlightedWord": "in the earth."
+    },
+    {
+      "reference": "Genesis 1:24",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 24,
+      "hebrewText": "אֱלֹהִ֗ים תּוֹצֵ֨א  הָאָ֜רֶץ   נֶ֤פֶשׁ חַיָּה֙",
+      "kjvText": "said, Let the earth bring forth",
+      "highlightedWord": "Let the earth"
+    },
+    {
+      "reference": "Genesis 1:24",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 24,
+      "hebrewText": "וָרֶ֛מֶשׂ וְחַֽיְתוֹ־  אֶ֖רֶץ   לְמִינָ֑הּ וַֽיְהִי־",
+      "kjvText": "and beast of the earth after his kind:",
+      "highlightedWord": "of the earth"
+    },
+    {
+      "reference": "Genesis 1:25",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 25,
+      "hebrewText": "אֶת־ חַיַּ֨ת  הָאָ֜רֶץ   לְמִינָ֗הּ וְאֶת־",
+      "kjvText": "the beast of the earth after his kind,",
+      "highlightedWord": "of the earth"
+    },
+    {
+      "reference": "Genesis 1:26",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 26,
+      "hebrewText": "וּבַבְּהֵמָה֙ וּבְכָל־  הָאָ֔רֶץ   וּבְכָל־ הָרֶ֖מֶשׂ",
+      "kjvText": "and over the cattle, and over all the earth, and over every creeping thing",
+      "highlightedWord": "and over all the earth,"
+    },
+    {
+      "reference": "Genesis 1:26",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 26,
+      "hebrewText": "הָֽרֹמֵ֥שׂ עַל־  הָאָֽרֶץ׃",
+      "kjvText": "that creepeth upon the earth.",
+      "highlightedWord": "upon the earth."
+    },
+    {
+      "reference": "Genesis 1:28",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 28,
+      "hebrewText": "וּמִלְא֥וּ אֶת־  הָאָ֖רֶץ   וְכִבְשֻׁ֑הָ וּרְד֞וּ",
+      "kjvText": "and replenish the earth, and subdue it:",
+      "highlightedWord": "the earth,"
+    },
+    {
+      "reference": "Genesis 1:28",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 28,
+      "hebrewText": "הָֽרֹמֶ֥שֶׂת עַל־  הָאָֽרֶץ׃",
+      "kjvText": "that moveth upon the earth.",
+      "highlightedWord": "upon the earth."
+    },
+    {
+      "reference": "Genesis 1:29",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 29,
+      "hebrewText": "פְּנֵ֣י כָל־  הָאָ֔רֶץ   וְאֶת־ כָּל־",
+      "kjvText": "which [is] upon the face of all the earth, and every tree,",
+      "highlightedWord": "of all the earth,"
+    },
+    {
+      "reference": "Genesis 1:30",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 30,
+      "hebrewText": "וּֽלְכָל־ חַיַּ֣ת  הָ֠אָרֶץ   וּלְכָל־ ע֨וֹף",
+      "kjvText": "And to every beast of the earth, and to every fowl",
+      "highlightedWord": "of the earth,"
+    },
+    {
+      "reference": "Genesis 1:30",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 30,
+      "hebrewText": "רוֹמֵ֣שׂ עַל־  הָאָ֗רֶץ   אֲשֶׁר־ בּוֹ֙",
+      "kjvText": "and to every thing that creepeth upon the earth, wherein [there is] life,",
+      "highlightedWord": "upon the earth,"
+    },
+    {
+      "reference": "Genesis 2:1",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "וַיְכֻלּ֛וּ הַשָּׁמַ֥יִם  וְהָאָ֖רֶץ   וְכָל־ צְבָאָֽם׃",
+      "kjvText": "Thus the heavens and the earth were finished,",
+      "highlightedWord": "and the earth"
+    },
+    {
+      "reference": "Genesis 2:4",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "תוֹלְד֧וֹת הַשָּׁמַ֛יִם  וְהָאָ֖רֶץ   בְּהִבָּֽרְאָ֑ם בְּי֗וֹם",
+      "kjvText": "of the heavens and of the earth when they were created,",
+      "highlightedWord": "and of the earth"
+    },
+    {
+      "reference": "Genesis 2:4",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "יְהוָ֥ה אֱלֹהִ֖ים  אֶ֥רֶץ   וְשָׁמָֽיִם׃",
+      "kjvText": "God made the earth and the heavens,",
+      "highlightedWord": "the earth"
+    },
+    {
+      "reference": "Genesis 2:5",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "טֶ֚רֶם יִֽהְיֶ֣ה  בָאָ֔רֶץ   וְכָל־ עֵ֥שֶׂב",
+      "kjvText": "before it was in the earth, and every herb",
+      "highlightedWord": "it was in the earth,"
+    },
+    {
+      "reference": "Genesis 2:5",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "אֱלֹהִים֙ עַל־  הָאָ֔רֶץ   וְאָדָ֣ם אַ֔יִן",
+      "kjvText": "caused it to rain upon the earth, and [there was] not",
+      "highlightedWord": "upon the earth,"
+    },
+    {
+      "reference": "Genesis 2:6",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "יַֽעֲלֶ֣ה מִן־  הָאָ֑רֶץ   וְהִשְׁקָ֖ה אֶֽת־",
+      "kjvText": "from the earth, and watered",
+      "highlightedWord": "the earth,"
+    },
+    {
+      "reference": "Genesis 2:11",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "אֵ֚ת כָּל־  אֶ֣רֶץ   הַֽחֲוִילָ֔ה אֲשֶׁר־",
+      "kjvText": "[is] it which compasseth the whole land of Havilah,",
+      "highlightedWord": "the whole land"
+    },
+    {
+      "reference": "Genesis 2:12",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "וּֽזֲהַ֛ב  הָאָ֥רֶץ   הַהִ֖וא ט֑וֹב",
+      "kjvText": "of that land [is] good:",
+      "highlightedWord": "land"
+    },
+    {
+      "reference": "Genesis 2:13",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "אֵ֖ת כָּל־  אֶ֥רֶץ   כּֽוּשׁ׃",
+      "kjvText": "the same [is] it that compasseth the whole land of Ethiopia.",
+      "highlightedWord": "the whole land"
+    },
+    {
+      "reference": "Genesis 4:12",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "וָנָ֖ד תִּֽהְיֶ֥ה  בָאָֽרֶץ׃",
+      "kjvText": "and a vagabond shalt thou be in the earth.",
+      "highlightedWord": "shalt thou be in the earth."
+    },
+    {
+      "reference": "Genesis 4:14",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "נָ֤ע וָנָד֙  בָּאָ֔רֶץ   וְהָיָ֥ה כָל־",
+      "kjvText": "and a vagabond in the earth; and it shall come to pass,",
+      "highlightedWord": "in the earth;"
+    },
+    {
+      "reference": "Genesis 4:16",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "יְהוָ֑ה וַיֵּ֥שֶׁב  בְּאֶֽרֶץ־   נ֖וֹד קִדְמַת־",
+      "kjvText": "and dwelt in the land of Nod,",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 6:4",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "הַנְּפִלִ֞ים הָי֣וּ  בָאָרֶץ֮   בַּיָּמִ֣ים הָהֵם֒",
+      "kjvText": "There were giants in the earth in those days;",
+      "highlightedWord": "in the earth"
+    },
+    {
+      "reference": "Genesis 6:5",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "רָעַ֥ת הָאָדָ֖ם  בָּאָ֑רֶץ   וְכָל־ יֵ֙צֶר֙",
+      "kjvText": "[was] great in the earth, and [that] every imagination",
+      "highlightedWord": "in the earth,"
+    },
+    {
+      "reference": "Genesis 6:6",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "אֶת־ הָֽאָדָ֖ם  בָּאָ֑רֶץ   וַיִּתְעַצֵּ֖ב אֶל־",
+      "kjvText": "man on the earth, and it grieved",
+      "highlightedWord": "on the earth,"
+    },
+    {
+      "reference": "Genesis 6:11",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "וַתִּשָּׁחֵ֥ת  הָאָ֖רֶץ   לִפְנֵ֣י הָֽאֱלֹהִ֑ים",
+      "kjvText": "The earth also was corrupt before",
+      "highlightedWord": "The earth"
+    },
+    {
+      "reference": "Genesis 6:11",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "הָֽאֱלֹהִ֑ים וַתִּמָּלֵ֥א  הָאָ֖רֶץ   חָמָֽס׃",
+      "kjvText": "God, and the earth was filled",
+      "highlightedWord": "and the earth"
+    },
+    {
+      "reference": "Genesis 6:12",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "אֱלֹהִ֛ים אֶת־  הָאָ֖רֶץ   וְהִנֵּ֣ה נִשְׁחָ֑תָה",
+      "kjvText": "looked upon the earth, and, behold, it was corrupt;",
+      "highlightedWord": "upon the earth,"
+    },
+    {
+      "reference": "Genesis 6:12",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "דַּרְכּ֖וֹ עַל־  הָאָֽרֶץ׃   ס",
+      "kjvText": "had corrupted his way upon the earth.",
+      "highlightedWord": "upon the earth."
+    },
+    {
+      "reference": "Genesis 6:13",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "כִּֽי־ מָלְאָ֥ה  הָאָ֛רֶץ   חָמָ֖ס מִפְּנֵיהֶ֑ם",
+      "kjvText": "before me; for the earth is filled with",
+      "highlightedWord": "for the earth"
+    },
+    {
+      "reference": "Genesis 6:13",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "מַשְׁחִיתָ֖ם אֶת־  הָאָֽרֶץ׃",
+      "kjvText": "them with the earth.",
+      "highlightedWord": "the earth."
+    },
+    {
+      "reference": "Genesis 6:17",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 17,
+      "hebrewText": "מַ֙יִם֙ עַל־  הָאָ֔רֶץ   לְשַׁחֵ֣ת כָּל־",
+      "kjvText": "of waters upon the earth, to destroy",
+      "highlightedWord": "upon the earth,"
+    },
+    {
+      "reference": "Genesis 6:17",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 17,
+      "hebrewText": "כֹּ֥ל אֲשֶׁר־  בָּאָ֖רֶץ   יִגְוָֽע׃",
+      "kjvText": "[and] every thing that [is] in the earth shall die.",
+      "highlightedWord": "that [is] in the earth"
+    },
+    {
+      "reference": "Genesis 7:3",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "פְּנֵ֥י כָל־  הָאָֽרֶץ׃",
+      "kjvText": "alive upon the face of all the earth.",
+      "highlightedWord": "of all the earth."
+    },
+    {
+      "reference": "Genesis 7:4",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "מַמְטִ֣יר עַל־  הָאָ֔רֶץ   אַרְבָּעִ֣ים י֔וֹם",
+      "kjvText": "and I will cause it to rain upon the earth forty",
+      "highlightedWord": "upon the earth"
+    },
+    {
+      "reference": "Genesis 7:6",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "מַ֖יִם עַל־  הָאָֽרֶץ׃",
+      "kjvText": "of waters was upon the earth.",
+      "highlightedWord": "was upon the earth."
+    },
+    {
+      "reference": "Genesis 7:10",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "הָי֖וּ עַל־  הָאָֽרֶץ׃",
+      "kjvText": "of the flood were upon the earth.",
+      "highlightedWord": "were upon the earth."
+    },
+    {
+      "reference": "Genesis 7:12",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "הַגֶּ֖שֶׁם עַל־  הָאָ֑רֶץ   אַרְבָּעִ֣ים י֔וֹם",
+      "kjvText": "And the rain was upon the earth forty",
+      "highlightedWord": "was upon the earth"
+    },
+    {
+      "reference": "Genesis 7:14",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 14,
+      "hebrewText": "הָרֹמֵ֥שׂ עַל־  הָאָ֖רֶץ   לְמִינֵ֑הוּ וְכָל־",
+      "kjvText": "that creepeth upon the earth after his kind,",
+      "highlightedWord": "upon the earth"
+    },
+    {
+      "reference": "Genesis 7:17",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "י֖וֹם עַל־  הָאָ֑רֶץ   וַיִּרְבּ֣וּ הַמַּ֗יִם",
+      "kjvText": "days upon the earth; and the waters",
+      "highlightedWord": "upon the earth;"
+    },
+    {
+      "reference": "Genesis 7:17",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "וַתָּ֖רָם מֵעַ֥ל  הָאָֽרֶץ׃",
+      "kjvText": "and it was lift up above the earth.",
+      "highlightedWord": "above the earth."
+    },
+    {
+      "reference": "Genesis 7:18",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 18,
+      "hebrewText": "מְאֹ֖ד עַל־  הָאָ֑רֶץ   וַתֵּ֥לֶךְ הַתֵּבָ֖ה",
+      "kjvText": "greatly upon the earth; and the ark",
+      "highlightedWord": "upon the earth;"
+    },
+    {
+      "reference": "Genesis 7:19",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "מְאֹ֖ד עַל־  הָאָ֑רֶץ   וַיְכֻסּ֗וּ כָּל־",
+      "kjvText": "exceedingly upon the earth; and all the high",
+      "highlightedWord": "upon the earth;"
+    },
+    {
+      "reference": "Genesis 7:21",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 21,
+      "hebrewText": "הָרֹמֵ֣שׂ עַל־  הָאָ֗רֶץ   בָּע֤וֹף וּבַבְּהֵמָה֙",
+      "kjvText": "that moved upon the earth, both of fowl,",
+      "highlightedWord": "upon the earth,"
+    },
+    {
+      "reference": "Genesis 7:21",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 21,
+      "hebrewText": "הַשֹּׁרֵ֣ץ עַל־  הָאָ֑רֶץ   וְכֹ֖ל הָאָדָֽם׃",
+      "kjvText": "that creepeth upon the earth, and every man:",
+      "highlightedWord": "upon the earth,"
+    },
+    {
+      "reference": "Genesis 7:23",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 23,
+      "hebrewText": "וַיִּמָּח֖וּ מִן־  הָאָ֑רֶץ   וַיִשָּׁ֧אֶר אַךְ־",
+      "kjvText": "and they were destroyed from the earth: and Noah",
+      "highlightedWord": "from the earth:"
+    },
+    {
+      "reference": "Genesis 7:24",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 24,
+      "hebrewText": "הַמַּ֖יִם עַל־  הָאָ֑רֶץ   חֲמִשִּׁ֥ים וּמְאַ֖ת",
+      "kjvText": "prevailed upon the earth an hundred",
+      "highlightedWord": "upon the earth"
+    },
+    {
+      "reference": "Genesis 8:1",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 1,
+      "hebrewText": "ר֙וּחַ֙ עַל־  הָאָ֔רֶץ   וַיָּשֹׁ֖כּוּ הַמָּֽיִם׃",
+      "kjvText": "over the earth, and the waters",
+      "highlightedWord": "the earth,"
+    },
+    {
+      "reference": "Genesis 8:3",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "הַמַּ֛יִם מֵעַ֥ל  הָאָ֖רֶץ   הָל֣וֹךְ וָשׁ֑וֹב",
+      "kjvText": "returned from off the earth continually:",
+      "highlightedWord": "from off the earth"
+    },
+    {
+      "reference": "Genesis 8:7",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "הַמַּ֖יִם מֵעַ֥ל  הָאָֽרֶץ׃",
+      "kjvText": "were dried up from off the earth.",
+      "highlightedWord": "from off the earth."
+    },
+    {
+      "reference": "Genesis 8:9",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "פְּנֵ֣י כָל־  הָאָ֑רֶץ   וַיִּשְׁלַ֤ח יָדוֹ֙",
+      "kjvText": "[were] on the face of the whole earth: then he put forth",
+      "highlightedWord": "of the whole earth:"
+    },
+    {
+      "reference": "Genesis 8:11",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "הַמַּ֖יִם מֵעַ֥ל  הָאָֽרֶץ׃",
+      "kjvText": "were abated from off the earth.",
+      "highlightedWord": "from off the earth."
+    },
+    {
+      "reference": "Genesis 8:13",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "הַמַּ֖יִם מֵעַ֣ל  הָאָ֑רֶץ   וַיָּ֤סַר נֹ֙חַ֙",
+      "kjvText": "were dried up from off the earth: and Noah",
+      "highlightedWord": "from off the earth:"
+    },
+    {
+      "reference": "Genesis 8:14",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "לַחֹ֑דֶשׁ יָבְשָׁ֖ה  הָאָֽרֶץ׃   ס",
+      "kjvText": "day of the month, was the earth dried.",
+      "highlightedWord": "was the earth"
+    },
+    {
+      "reference": "Genesis 8:17",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "הָרֹמֵ֥שׂ עַל־  הָאָ֖רֶץ   [הֹוצֵא כ]",
+      "kjvText": "that creepeth upon the earth; that they may breed abundantly",
+      "highlightedWord": "upon the earth;"
+    },
+    {
+      "reference": "Genesis 8:17",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "אִתָּ֑ךְ וְשָֽׁרְצ֣וּ  בָאָ֔רֶץ   וּפָר֥וּ וְרָב֖וּ",
+      "kjvText": "that they may breed abundantly in the earth, and be fruitful,",
+      "highlightedWord": "in the earth,"
+    },
+    {
+      "reference": "Genesis 8:17",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "וְרָב֖וּ עַל־  הָאָֽרֶץ׃",
+      "kjvText": "and multiply upon the earth.",
+      "highlightedWord": "upon the earth."
+    },
+    {
+      "reference": "Genesis 8:19",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 19,
+      "hebrewText": "רוֹמֵ֣שׂ עַל־  הָאָ֑רֶץ   לְמִשְׁפְּחֹ֣תֵיהֶ֔ם יָצְא֖וּ",
+      "kjvText": "creepeth upon the earth, after their kinds,",
+      "highlightedWord": "upon the earth,"
+    },
+    {
+      "reference": "Genesis 8:22",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 22,
+      "hebrewText": "כָּל־ יְמֵ֣י  הָאָ֑רֶץ   זֶ֡רַע וְ֠קָצִיר",
+      "kjvText": "While the earth remaineth, seedtime",
+      "highlightedWord": "While the earth"
+    },
+    {
+      "reference": "Genesis 9:1",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "וּמִלְא֥וּ אֶת־  הָאָֽרֶץ׃",
+      "kjvText": "and multiply, and replenish the earth.",
+      "highlightedWord": "the earth."
+    },
+    {
+      "reference": "Genesis 9:2",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "כָּל־ חַיַּ֣ת  הָאָ֔רֶץ   וְעַ֖ל כָּל־",
+      "kjvText": "shall be upon every beast of the earth, and upon every fowl",
+      "highlightedWord": "of the earth,"
+    },
+    {
+      "reference": "Genesis 9:7",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "וּרְב֑וּ שִׁרְצ֥וּ  בָאָ֖רֶץ   וּרְבוּ־ בָֽהּ׃",
+      "kjvText": "bring forth abundantly in the earth, and multiply",
+      "highlightedWord": "in the earth,"
+    },
+    {
+      "reference": "Genesis 9:10",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "וּֽבְכָל־ חַיַּ֥ת  הָאָ֖רֶץ   אִתְּכֶ֑ם מִכֹּל֙",
+      "kjvText": "and of every beast of the earth with you; from all that go out",
+      "highlightedWord": "of the earth"
+    },
+    {
+      "reference": "Genesis 9:10",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "לְכֹ֖ל חַיַּ֥ת  הָאָֽרֶץ׃",
+      "kjvText": "to every beast of the earth.",
+      "highlightedWord": "of the earth."
+    },
+    {
+      "reference": "Genesis 9:11",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 11,
+      "hebrewText": "מַבּ֖וּל לְשַׁחֵ֥ת  הָאָֽרֶץ׃",
+      "kjvText": "to destroy the earth.",
+      "highlightedWord": "the earth."
+    },
+    {
+      "reference": "Genesis 9:13",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 13,
+      "hebrewText": "בֵּינִ֖י וּבֵ֥ין  הָאָֽרֶץ׃",
+      "kjvText": "of a covenant between me and the earth.",
+      "highlightedWord": "between me and the earth."
+    },
+    {
+      "reference": "Genesis 9:14",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 14,
+      "hebrewText": "עָנָ֖ן עַל־  הָאָ֑רֶץ   וְנִרְאֲתָ֥ה הַקֶּ֖שֶׁת",
+      "kjvText": "a cloud over the earth, that the bow",
+      "highlightedWord": "over the earth,"
+    },
+    {
+      "reference": "Genesis 9:16",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "אֲשֶׁ֥ר עַל־  הָאָֽרֶץ׃",
+      "kjvText": "of all flesh that [is] upon the earth.",
+      "highlightedWord": "that [is] upon the earth."
+    },
+    {
+      "reference": "Genesis 9:17",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "אֲשֶׁ֥ר עַל־  הָאָֽרֶץ׃   פ",
+      "kjvText": "between me and all flesh that [is] upon the earth.",
+      "highlightedWord": "that [is] upon the earth."
+    },
+    {
+      "reference": "Genesis 9:19",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 19,
+      "hebrewText": "נָֽפְצָ֥ה כָל־  הָאָֽרֶץ׃",
+      "kjvText": "of Noah: and of them was the whole earth overspread.",
+      "highlightedWord": "and of them was the whole earth"
+    },
+    {
+      "reference": "Genesis 10:5",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "אִיֵּ֤י הַגּוֹיִם֙  בְּאַרְצֹתָ֔ם   אִ֖ישׁ לִלְשֹׁנ֑וֹ",
+      "kjvText": "divided in their lands; every one",
+      "highlightedWord": "their lands;"
+    },
+    {
+      "reference": "Genesis 10:8",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "לִֽהְי֥וֹת גִּבֹּ֖ר  בָּאָֽרֶץ׃",
+      "kjvText": "to be a mighty one in the earth.",
+      "highlightedWord": "in the earth."
+    },
+    {
+      "reference": "Genesis 10:10",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "וְאַכַּ֣ד וְכַלְנֵ֑ה  בְּאֶ֖רֶץ   שִׁנְעָֽר׃",
+      "kjvText": "and Calneh, in the land of Shinar.",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 10:11",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "מִן־  הָאָ֥רֶץ   הַהִ֖וא יָצָ֣א",
+      "kjvText": "Out of that land went forth Asshur,",
+      "highlightedWord": "Out of that land"
+    },
+    {
+      "reference": "Genesis 10:20",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 20,
+      "hebrewText": "לְמִשְׁפְּחֹתָ֖ם לִלְשֹֽׁנֹתָ֑ם  בְּאַרְצֹתָ֖ם   בְּגוֹיֵהֶֽם׃ ס",
+      "kjvText": "after their tongues, in their countries, [and] in their nations.",
+      "highlightedWord": "in their countries,"
+    },
+    {
+      "reference": "Genesis 10:25",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 25,
+      "hebrewText": "בְיָמָיו֙ נִפְלְגָ֣ה  הָאָ֔רֶץ   וְשֵׁ֥ם אָחִ֖יו",
+      "kjvText": "for in his days was the earth divided;",
+      "highlightedWord": "was the earth"
+    },
+    {
+      "reference": "Genesis 10:31",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 31,
+      "hebrewText": "לְמִשְׁפְּחֹתָ֖ם לִלְשֹׁנֹתָ֑ם  בְּאַרְצֹתָ֖ם   לְגוֹיֵהֶֽם׃",
+      "kjvText": "after their tongues, in their lands, after their nations.",
+      "highlightedWord": "in their lands,"
+    },
+    {
+      "reference": "Genesis 10:32",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 32,
+      "hebrewText": "נִפְרְד֧וּ הַגּוֹיִ֛ם  בָּאָ֖רֶץ   אַחַ֥ר הַמַּבּֽוּל׃",
+      "kjvText": "divided in the earth after",
+      "highlightedWord": "in the earth"
+    },
+    {
+      "reference": "Genesis 11:1",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 1,
+      "hebrewText": "וַֽיְהִ֥י כָל־  הָאָ֖רֶץ   שָׂפָ֣ה אֶחָ֑ת",
+      "kjvText": "And the whole earth was of one",
+      "highlightedWord": "And the whole earth"
+    },
+    {
+      "reference": "Genesis 11:2",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 2,
+      "hebrewText": "וַֽיִּמְצְא֥וּ בִקְעָ֛ה  בְּאֶ֥רֶץ   שִׁנְעָ֖ר וַיֵּ֥שְׁבוּ",
+      "kjvText": "a plain in the land of Shinar;",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 11:4",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 4,
+      "hebrewText": "פְּנֵ֥י כָל־  הָאָֽרֶץ׃",
+      "kjvText": "upon the face of the whole earth.",
+      "highlightedWord": "of the whole earth."
+    },
+    {
+      "reference": "Genesis 11:8",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "פְּנֵ֣י כָל־  הָאָ֑רֶץ   וַֽיַּחְדְּל֖וּ לִבְנֹ֥ת",
+      "kjvText": "upon the face of all the earth: and they left off",
+      "highlightedWord": "of all the earth:"
+    },
+    {
+      "reference": "Genesis 11:9",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 9,
+      "hebrewText": "שְׂפַ֣ת כָּל־  הָאָ֑רֶץ   וּמִשָּׁם֙ הֱפִיצָ֣ם",
+      "kjvText": "the language of all the earth: and from thence did",
+      "highlightedWord": "of all the earth:"
+    },
+    {
+      "reference": "Genesis 11:9",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 9,
+      "hebrewText": "פְּנֵ֖י כָּל־  הָאָֽרֶץ׃   פ",
+      "kjvText": "upon the face of all the earth.",
+      "highlightedWord": "of all the earth."
+    },
+    {
+      "reference": "Genesis 11:28",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 28,
+      "hebrewText": "תֶּ֣רַח אָבִ֑יו  בְּאֶ֥רֶץ   מוֹלַדְתּ֖וֹ בְּא֥וּר",
+      "kjvText": "Terah in the land of his nativity,",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 11:31",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 31,
+      "hebrewText": "כַּשְׂדִּ֗ים לָלֶ֙כֶת֙  אַ֣רְצָה   כְּנַ֔עַן וַיָּבֹ֥אוּ",
+      "kjvText": "to go into the land of Canaan;",
+      "highlightedWord": "into the land"
+    },
+    {
+      "reference": "Genesis 12:1",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "לֶךְ־ לְךָ֛  מֵאַרְצְךָ֥   וּמִמּֽוֹלַדְתְּךָ֖ וּמִבֵּ֣ית",
+      "kjvText": "Get thee out of thy country, and from thy kindred,",
+      "highlightedWord": "of thy country,"
+    },
+    {
+      "reference": "Genesis 12:1",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "אָבִ֑יךָ אֶל־  הָאָ֖רֶץ   אֲשֶׁ֥ר אַרְאֶֽךָּ׃",
+      "kjvText": "house, unto a land that I will shew",
+      "highlightedWord": "unto a land"
+    },
+    {
+      "reference": "Genesis 12:5",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "וַיֵּצְא֗וּ לָלֶ֙כֶת֙  אַ֣רְצָה   כְּנַ֔עַן וַיָּבֹ֖אוּ",
+      "kjvText": "to go into the land of Canaan;",
+      "highlightedWord": "into the land"
+    },
+    {
+      "reference": "Genesis 12:5",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "כְּנַ֔עַן וַיָּבֹ֖אוּ  אַ֥רְצָה   כְּנָֽעַן׃",
+      "kjvText": "of Canaan; and into the land of Canaan",
+      "highlightedWord": "and into the land"
+    },
+    {
+      "reference": "Genesis 12:6",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "וַיַּעֲבֹ֤ר אַבְרָם֙  בָּאָ֔רֶץ   עַ֚ד מְק֣וֹם",
+      "kjvText": "passed through the land unto the place",
+      "highlightedWord": "the land"
+    },
+    {
+      "reference": "Genesis 12:6",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "וְהַֽכְּנַעֲנִ֖י אָ֥ז  בָּאָֽרֶץ׃",
+      "kjvText": "[was] then in the land.",
+      "highlightedWord": "in the land."
+    },
+    {
+      "reference": "Genesis 12:7",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "אֶתֵּ֖ן אֶת־  הָאָ֣רֶץ   הַזֹּ֑את וַיִּ֤בֶן",
+      "kjvText": "this land: and there builded",
+      "highlightedWord": "land:"
+    },
+    {
+      "reference": "Genesis 12:10",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "וַיְהִ֥י רָעָ֖ב  בָּאָ֑רֶץ   וַיֵּ֨רֶד אַבְרָ֤ם",
+      "kjvText": "And there was a famine in the land: and Abram",
+      "highlightedWord": "in the land:"
+    },
+    {
+      "reference": "Genesis 12:10",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "כָבֵ֥ד הָרָעָ֖ב  בָּאָֽרֶץ׃",
+      "kjvText": "[was] grievous in the land.",
+      "highlightedWord": "in the land."
+    },
+    {
+      "reference": "Genesis 13:6",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "נָשָׂ֥א אֹתָ֛ם  הָאָ֖רֶץ   לָשֶׁ֣בֶת יַחְדָּ֑ו",
+      "kjvText": "And the land was not able to bear",
+      "highlightedWord": "And the land"
+    },
+    {
+      "reference": "Genesis 13:7",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 7,
+      "hebrewText": "אָ֖ז יֹשֵׁ֥ב  בָּאָֽרֶץ׃",
+      "kjvText": "dwelled then in the land.",
+      "highlightedWord": "then in the land."
+    },
+    {
+      "reference": "Genesis 13:9",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 9,
+      "hebrewText": "הֲלֹ֤א כָל־  הָאָ֙רֶץ֙   לְפָנֶ֔יךָ הִפָּ֥רֶד",
+      "kjvText": "[Is] not the whole land before thee?",
+      "highlightedWord": "[Is] not the whole land"
+    },
+    {
+      "reference": "Genesis 13:10",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 10,
+      "hebrewText": "כְּגַן־ יְהוָה֙  כְּאֶ֣רֶץ   מִצְרַ֔יִם בֹּאֲכָ֖ה",
+      "kjvText": "of the LORD, like the land of Egypt,",
+      "highlightedWord": "like the land"
+    },
+    {
+      "reference": "Genesis 13:12",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 12,
+      "hebrewText": "אַבְרָ֖ם יָשַׁ֣ב  בְּאֶֽרֶץ־   כְּנָ֑עַן וְל֗וֹט",
+      "kjvText": "dwelled in the land of Canaan,",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 13:15",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 15,
+      "hebrewText": "אֶת־ כָּל־  הָאָ֛רֶץ   אֲשֶׁר־ אַתָּ֥ה",
+      "kjvText": "For all the land which thou seest,",
+      "highlightedWord": "For all the land"
+    },
+    {
+      "reference": "Genesis 13:16",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "זַרְעֲךָ֖ כַּעֲפַ֣ר  הָאָ֑רֶץ   אֲשֶׁ֣ר ׀ אִם־",
+      "kjvText": "as the dust of the earth: so that",
+      "highlightedWord": "of the earth:"
+    },
+    {
+      "reference": "Genesis 13:16",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "אֶת־ עֲפַ֣ר  הָאָ֔רֶץ   גַּֽם־ זַרְעֲךָ֖",
+      "kjvText": "the dust of the earth, [then] shall thy seed",
+      "highlightedWord": "of the earth,"
+    },
+    {
+      "reference": "Genesis 13:17",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "ק֚וּם הִתְהַלֵּ֣ךְ  בָּאָ֔רֶץ   לְאָרְכָּ֖הּ וּלְרָחְבָּ֑הּ",
+      "kjvText": "walk through the land in the length",
+      "highlightedWord": "through the land"
+    },
+    {
+      "reference": "Genesis 14:19",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "קֹנֵ֖ה שָׁמַ֥יִם  וָאָֽרֶץ׃",
+      "kjvText": "possessor of heaven and earth:",
+      "highlightedWord": "and earth:"
+    },
+    {
+      "reference": "Genesis 14:22",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 22,
+      "hebrewText": "קֹנֵ֖ה שָׁמַ֥יִם  וָאָֽרֶץ׃",
+      "kjvText": "the possessor of heaven and earth,",
+      "highlightedWord": "and earth,"
+    },
+    {
+      "reference": "Genesis 15:7",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 7,
+      "hebrewText": "לְךָ֛ אֶת־  הָאָ֥רֶץ   הַזֹּ֖את לְרִשְׁתָּֽהּ׃",
+      "kjvText": "to give thee this land to inherit",
+      "highlightedWord": "thee this land"
+    },
+    {
+      "reference": "Genesis 15:13",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 13,
+      "hebrewText": "יִהְיֶ֣ה זַרְעֲךָ֗  בְּאֶ֙רֶץ֙   לֹ֣א לָהֶ֔ם",
+      "kjvText": "shall be a stranger in a land [that is] not theirs, and shall serve",
+      "highlightedWord": "in a land"
+    },
+    {
+      "reference": "Genesis 15:18",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 18,
+      "hebrewText": "נָתַ֙תִּי֙ אֶת־  הָאָ֣רֶץ   הַזֹּ֔את מִנְּהַ֣ר",
+      "kjvText": "have I given this land, from the river",
+      "highlightedWord": "this land,"
+    },
+    {
+      "reference": "Genesis 16:3",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 3,
+      "hebrewText": "לְשֶׁ֥בֶת אַבְרָ֖ם  בְּאֶ֣רֶץ   כְּנָ֑עַן וַתִּתֵּ֥ן",
+      "kjvText": "years in the land of Canaan,",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 17:8",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 8,
+      "hebrewText": "אַחֲרֶ֜יךָ אֵ֣ת ׀  אֶ֣רֶץ   מְגֻרֶ֗יךָ אֵ֚ת",
+      "kjvText": "after thee, the land wherein thou art a stranger,",
+      "highlightedWord": "the land"
+    },
+    {
+      "reference": "Genesis 17:8",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 8,
+      "hebrewText": "אֵ֚ת כָּל־  אֶ֣רֶץ   כְּנַ֔עַן לַאֲחֻזַּ֖ת",
+      "kjvText": "wherein thou art a stranger, all the land of Canaan,",
+      "highlightedWord": "all the land"
+    },
+    {
+      "reference": "Genesis 18:2",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "הָאֹ֔הֶל וַיִּשְׁתַּ֖חוּ  אָֽרְצָה׃",
+      "kjvText": "and bowed himself toward the ground,",
+      "highlightedWord": "himself toward the ground,"
+    },
+    {
+      "reference": "Genesis 18:18",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 18,
+      "hebrewText": "כֹּ֖ל גּוֹיֵ֥י  הָאָֽרֶץ׃",
+      "kjvText": "and all the nations of the earth shall be blessed",
+      "highlightedWord": "of the earth"
+    },
+    {
+      "reference": "Genesis 18:25",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 25,
+      "hebrewText": "הֲשֹׁפֵט֙ כָּל־  הָאָ֔רֶץ   לֹ֥א יַעֲשֶׂ֖ה",
+      "kjvText": "from thee: Shall not the Judge of all the earth do",
+      "highlightedWord": "of all the earth"
+    },
+    {
+      "reference": "Genesis 19:1",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 1,
+      "hebrewText": "וַיִּשְׁתַּ֥חוּ אַפַּ֖יִם  אָֽרְצָה׃",
+      "kjvText": "himself with his face toward the ground;",
+      "highlightedWord": "toward the ground;"
+    },
+    {
+      "reference": "Genesis 19:23",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 23,
+      "hebrewText": "יָצָ֣א עַל־  הָאָ֑רֶץ   וְל֖וֹט בָּ֥א",
+      "kjvText": "was risen upon the earth when Lot",
+      "highlightedWord": "upon the earth"
+    },
+    {
+      "reference": "Genesis 19:28",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 28,
+      "hebrewText": "כָּל־ פְּנֵ֖י  אֶ֣רֶץ   הַכִּכָּ֑ר וַיַּ֗רְא",
+      "kjvText": "and toward all the land of the plain,",
+      "highlightedWord": "all the land"
+    },
+    {
+      "reference": "Genesis 19:28",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 28,
+      "hebrewText": "עָלָה֙ קִיטֹ֣ר  הָאָ֔רֶץ   כְּקִיטֹ֖ר הַכִּבְשָֽׁן׃",
+      "kjvText": "and, lo, the smoke of the country went up",
+      "highlightedWord": "of the country"
+    },
+    {
+      "reference": "Genesis 19:31",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 31,
+      "hebrewText": "וְאִ֨ישׁ אֵ֤ין  בָּאָ֙רֶץ֙   לָב֣וֹא עָלֵ֔ינוּ",
+      "kjvText": "and [there is] not a man in the earth to come in",
+      "highlightedWord": "in the earth"
+    },
+    {
+      "reference": "Genesis 19:31",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 31,
+      "hebrewText": "כְּדֶ֖רֶךְ כָּל־  הָאָֽרֶץ׃",
+      "kjvText": "unto us after the manner of all the earth:",
+      "highlightedWord": "of all the earth:"
+    },
+    {
+      "reference": "Genesis 20:1",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 1,
+      "hebrewText": "מִשָּׁ֤ם אַבְרָהָם֙  אַ֣רְצָה   הַנֶּ֔גֶב וַיֵּ֥שֶׁב",
+      "kjvText": "from thence toward the south country, and dwelled",
+      "highlightedWord": "country,"
+    },
+    {
+      "reference": "Genesis 20:15",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 15,
+      "hebrewText": "אֲבִימֶ֔לֶךְ הִנֵּ֥ה  אַרְצִ֖י   לְפָנֶ֑יךָ בַּטּ֥וֹב",
+      "kjvText": "said, Behold, my land [is] before thee:",
+      "highlightedWord": "Behold, my land"
+    },
+    {
+      "reference": "Genesis 21:21",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 21,
+      "hebrewText": "אִמּ֛וֹ אִשָּׁ֖ה  מֵאֶ֥רֶץ   מִצְרָֽיִם׃ פ",
+      "kjvText": "him a wife out of the land of Egypt.",
+      "highlightedWord": "out of the land"
+    },
+    {
+      "reference": "Genesis 21:23",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 23,
+      "hebrewText": "עִמָּדִ֔י וְעִם־  הָאָ֖רֶץ   אֲשֶׁר־ גַּ֥רְתָּה",
+      "kjvText": "unto thee, thou shalt do unto me, and to the land wherein thou hast sojourned.",
+      "highlightedWord": "unto me, and to the land"
+    },
+    {
+      "reference": "Genesis 21:32",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 32,
+      "hebrewText": "וַיָּשֻׁ֖בוּ אֶל־  אֶ֥רֶץ   פְּלִשְׁתִּֽים׃",
+      "kjvText": "and they returned into the land of the Philistines.",
+      "highlightedWord": "into the land"
+    },
+    {
+      "reference": "Genesis 21:34",
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 34,
+      "hebrewText": "וַיָּ֧גָר אַבְרָהָ֛ם  בְּאֶ֥רֶץ   פְּלִשְׁתִּ֖ים יָמִ֥ים",
+      "kjvText": "in the Philistines' land many",
+      "highlightedWord": "land"
+    },
+    {
+      "reference": "Genesis 22:2",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 2,
+      "hebrewText": "לְךָ֔ אֶל־  אֶ֖רֶץ   הַמֹּרִיָּ֑ה וְהַעֲלֵ֤הוּ",
+      "kjvText": "and get thee into the land of Moriah;",
+      "highlightedWord": "into the land"
+    },
+    {
+      "reference": "Genesis 22:18",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 18,
+      "hebrewText": "כֹּ֖ל גּוֹיֵ֣י  הָאָ֑רֶץ   עֵ֕קֶב אֲשֶׁ֥ר",
+      "kjvText": "shall all the nations of the earth be blessed;",
+      "highlightedWord": "of the earth"
+    },
+    {
+      "reference": "Genesis 23:2",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 2,
+      "hebrewText": "הִ֥וא חֶבְר֖וֹן  בְּאֶ֣רֶץ   כְּנָ֑עַן וַיָּבֹא֙",
+      "kjvText": "the same [is] Hebron in the land of Canaan:",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 23:7",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 7,
+      "hebrewText": "וַיִּשְׁתַּ֥חוּ לְעַם־  הָאָ֖רֶץ   לִבְנֵי־ חֵֽת׃",
+      "kjvText": "himself to the people of the land, [even] to the children",
+      "highlightedWord": "of the land,"
+    },
+    {
+      "reference": "Genesis 23:12",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 12,
+      "hebrewText": "לִפְנֵ֖י עַ֥ם  הָאָֽרֶץ׃",
+      "kjvText": "himself before the people of the land.",
+      "highlightedWord": "of the land."
+    },
+    {
+      "reference": "Genesis 23:13",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "בְּאָזְנֵ֤י עַם־  הָאָ֙רֶץ֙   לֵאמֹ֔ר אַ֛ךְ",
+      "kjvText": "of the people of the land, saying,",
+      "highlightedWord": "of the land,"
+    },
+    {
+      "reference": "Genesis 23:15",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "אֲדֹנִ֣י שְׁמָעֵ֔נִי  אֶרֶץ֩   אַרְבַּ֨ע מֵאֹ֧ת",
+      "kjvText": "hearken unto me: the land [is worth] four",
+      "highlightedWord": "unto me: the land"
+    },
+    {
+      "reference": "Genesis 23:19",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 19,
+      "hebrewText": "הִ֣וא חֶבְר֑וֹן  בְּאֶ֖רֶץ   כְּנָֽעַן׃",
+      "kjvText": "the same [is] Hebron in the land of Canaan.",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 24:3",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 3,
+      "hebrewText": "הַשָּׁמַ֔יִם וֵֽאלֹהֵ֖י  הָאָ֑רֶץ   אֲשֶׁ֨ר לֹֽא־",
+      "kjvText": "and the God of the earth, that thou shalt not take",
+      "highlightedWord": "of the earth,"
+    },
+    {
+      "reference": "Genesis 24:4",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 4,
+      "hebrewText": "כִּ֧י אֶל־  אַרְצִ֛י   וְאֶל־ מוֹלַדְתִּ֖י",
+      "kjvText": "But thou shalt go unto my country, and to my kindred,",
+      "highlightedWord": "unto my country,"
+    },
+    {
+      "reference": "Genesis 24:5",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 5,
+      "hebrewText": "אַחֲרַ֖י אֶל־  הָאָ֣רֶץ   הַזֹּ֑את הֶֽהָשֵׁ֤ב",
+      "kjvText": "me unto this land: must I needs bring",
+      "highlightedWord": "unto this land:"
+    },
+    {
+      "reference": "Genesis 24:5",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 5,
+      "hebrewText": "בִּנְךָ֔ אֶל־  הָאָ֖רֶץ   אֲשֶׁר־ יָצָ֥אתָ",
+      "kjvText": "again unto the land from whence thou camest?",
+      "highlightedWord": "unto the land"
+    },
+    {
+      "reference": "Genesis 24:7",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 7,
+      "hebrewText": "מִבֵּ֣ית אָבִי֮  וּמֵאֶ֣רֶץ   מֽוֹלַדְתִּי֒ וַאֲשֶׁ֨ר",
+      "kjvText": "house, and from the land of my kindred,",
+      "highlightedWord": "and from the land"
+    },
+    {
+      "reference": "Genesis 24:7",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 7,
+      "hebrewText": "אֶתֵּ֖ן אֶת־  הָאָ֣רֶץ   הַזֹּ֑את ה֗וּא",
+      "kjvText": "will I give this land; he shall send",
+      "highlightedWord": "this land;"
+    },
+    {
+      "reference": "Genesis 24:37",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 37,
+      "hebrewText": "אָנֹכִ֖י יֹשֵׁ֥ב  בְּאַרְצֽוֹ׃",
+      "kjvText": "of the Canaanites, in whose land I dwell:",
+      "highlightedWord": "in whose land"
+    },
+    {
+      "reference": "Genesis 24:52",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 52,
+      "hebrewText": "דִּבְרֵיהֶ֑ם וַיִּשְׁתַּ֥חוּ  אַ֖רְצָה   לַֽיהוָֽה׃",
+      "kjvText": "the LORD, [bowing himself] to the earth.",
+      "highlightedWord": "[bowing himself] to the earth."
+    },
+    {
+      "reference": "Genesis 24:62",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 62,
+      "hebrewText": "וְה֥וּא יוֹשֵׁ֖ב  בְּאֶ֥רֶץ   הַנֶּֽגֶב׃",
+      "kjvText": "for he dwelt in the south country.",
+      "highlightedWord": "country."
+    },
+    {
+      "reference": "Genesis 25:6",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 6,
+      "hebrewText": "קֵ֖דְמָה אֶל־  אֶ֥רֶץ   קֶֽדֶם׃",
+      "kjvText": "eastward, unto the east country.",
+      "highlightedWord": "country."
+    },
+    {
+      "reference": "Genesis 26:1",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 1,
+      "hebrewText": "וַיְהִ֤י רָעָב֙  בָּאָ֔רֶץ   מִלְּבַד֙ הָרָעָ֣ב",
+      "kjvText": "And there was a famine in the land, beside",
+      "highlightedWord": "in the land,"
+    },
+    {
+      "reference": "Genesis 26:2",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 2,
+      "hebrewText": "מִצְרָ֑יְמָה שְׁכֹ֣ן  בָּאָ֔רֶץ   אֲשֶׁ֖ר אֹמַ֥ר",
+      "kjvText": "dwell in the land which I shall tell",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 26:3",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 3,
+      "hebrewText": "גּ֚וּר  בָּאָ֣רֶץ   הַזֹּ֔את וְאֶֽהְיֶ֥ה",
+      "kjvText": "Sojourn in this land, and I will be with thee, and will bless",
+      "highlightedWord": "in this land,"
+    },
+    {
+      "reference": "Genesis 26:3",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 3,
+      "hebrewText": "אֶת־ כָּל־  הָֽאֲרָצֹ֣ת   הָאֵ֔ל וַהֲקִֽמֹתִי֙",
+      "kjvText": "all these countries, and I will perform",
+      "highlightedWord": "countries,"
+    },
+    {
+      "reference": "Genesis 26:4",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 4,
+      "hebrewText": "אֵ֥ת כָּל־  הָאֲרָצֹ֖ת   הָאֵ֑ל וְהִתְבָּרֲכ֣וּ",
+      "kjvText": "all these countries; and in thy seed",
+      "highlightedWord": "countries;"
+    },
+    {
+      "reference": "Genesis 26:4",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 4,
+      "hebrewText": "כֹּ֖ל גּוֹיֵ֥י  הָאָֽרֶץ׃",
+      "kjvText": "shall all the nations of the earth be blessed;",
+      "highlightedWord": "of the earth"
+    },
+    {
+      "reference": "Genesis 26:12",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 12,
+      "hebrewText": "וַיִּזְרַ֤ע יִצְחָק֙  בָּאָ֣רֶץ   הַהִ֔וא וַיִּמְצָ֛א",
+      "kjvText": "sowed in that land, and received",
+      "highlightedWord": "in that land,"
+    },
+    {
+      "reference": "Genesis 26:22",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 22,
+      "hebrewText": "לָ֖נוּ וּפָרִ֥ינוּ  בָאָֽרֶץ׃",
+      "kjvText": "for us, and we shall be fruitful in the land.",
+      "highlightedWord": "in the land."
+    },
+    {
+      "reference": "Genesis 27:28",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 28,
+      "hebrewText": "הַשָּׁמַ֔יִם וּמִשְׁמַנֵּ֖י  הָאָ֑רֶץ   וְרֹ֥ב דָּגָ֖ן",
+      "kjvText": "and the fatness of the earth, and plenty",
+      "highlightedWord": "of the earth,"
+    },
+    {
+      "reference": "Genesis 27:39",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 39,
+      "hebrewText": "הִנֵּ֞ה מִשְׁמַנֵּ֤י  הָאָ֙רֶץ֙   יִהְיֶ֣ה מֽוֹשָׁבֶ֔ךָ",
+      "kjvText": "shall be the fatness of the earth, and of the dew",
+      "highlightedWord": "of the earth,"
+    },
+    {
+      "reference": "Genesis 27:46",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 46,
+      "hebrewText": "כָּאֵ֙לֶּה֙ מִבְּנ֣וֹת  הָאָ֔רֶץ   לָ֥מָּה לִּ֖י",
+      "kjvText": "such as these [which are] of the daughters of the land, what good",
+      "highlightedWord": "of the land,"
+    },
+    {
+      "reference": "Genesis 28:4",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 4,
+      "hebrewText": "לְרִשְׁתְּךָ֙ אֶת־  אֶ֣רֶץ   מְגֻרֶ֔יךָ אֲשֶׁר־",
+      "kjvText": "with thee; that thou mayest inherit the land wherein thou art a stranger,",
+      "highlightedWord": "the land"
+    },
+    {
+      "reference": "Genesis 28:12",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 12,
+      "hebrewText": "סֻלָּם֙ מֻצָּ֣ב  אַ֔רְצָה   וְרֹאשׁ֖וֹ מַגִּ֣יעַ",
+      "kjvText": "set up on the earth, and the top of it",
+      "highlightedWord": "on the earth,"
+    },
+    {
+      "reference": "Genesis 28:13",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 13,
+      "hebrewText": "וֵאלֹהֵ֖י יִצְחָ֑ק  הָאָ֗רֶץ   אֲשֶׁ֤ר אַתָּה֙",
+      "kjvText": "of Isaac: the land whereon thou liest,",
+      "highlightedWord": "the land"
+    },
+    {
+      "reference": "Genesis 28:14",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 14,
+      "hebrewText": "זַרְעֲךָ֙ כַּעֲפַ֣ר  הָאָ֔רֶץ   וּפָרַצְתָּ֛ יָ֥מָּה",
+      "kjvText": "shall be as the dust of the earth, and thou shalt spread abroad",
+      "highlightedWord": "of the earth,"
+    },
+    {
+      "reference": "Genesis 29:1",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 1,
+      "hebrewText": "רַגְלָ֑יו וַיֵּ֖לֶךְ  אַ֥רְצָה   בְנֵי־ קֶֽדֶם׃",
+      "kjvText": "and came into the land of the people",
+      "highlightedWord": "into the land"
+    },
+    {
+      "reference": "Genesis 30:25",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 25,
+      "hebrewText": "אֶל־ מְקוֹמִ֖י  וּלְאַרְצִֽי׃",
+      "kjvText": "unto mine own place, and to my country.",
+      "highlightedWord": "and to my country."
+    },
+    {
+      "reference": "Genesis 31:3",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 3,
+      "hebrewText": "שׁ֛וּב אֶל־  אֶ֥רֶץ   אֲבוֹתֶ֖יךָ וּלְמוֹלַדְתֶּ֑ךָ",
+      "kjvText": "Return unto the land of thy fathers,",
+      "highlightedWord": "unto the land"
+    },
+    {
+      "reference": "Genesis 31:13",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 13,
+      "hebrewText": "צֵא֙ מִן־  הָאָ֣רֶץ   הַזֹּ֔את וְשׁ֖וּב",
+      "kjvText": "get thee out from this land, and return",
+      "highlightedWord": "from this land,"
+    },
+    {
+      "reference": "Genesis 31:13",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 13,
+      "hebrewText": "וְשׁ֖וּב אֶל־  אֶ֥רֶץ   מוֹלַדְתֶּֽךָ׃",
+      "kjvText": "and return unto the land of thy kindred.",
+      "highlightedWord": "unto the land"
+    },
+    {
+      "reference": "Genesis 31:18",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 18,
+      "hebrewText": "יִצְחָ֥ק אָבִ֖יו  אַ֥רְצָה   כְּנָֽעַן׃",
+      "kjvText": "his father in the land of Canaan.",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 32:3",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 3,
+      "hebrewText": "עֵשָׂ֖ו אָחִ֑יו  אַ֥רְצָה   שֵׂעִ֖יר שְׂדֵ֥ה",
+      "kjvText": "his brother unto the land of Seir,",
+      "highlightedWord": "unto the land"
+    },
+    {
+      "reference": "Genesis 32:9",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 9,
+      "hebrewText": "אֵלַ֗י שׁ֧וּב  לְאַרְצְךָ֛   וּלְמוֹלַדְתְּךָ֖ וְאֵיטִ֥יבָה",
+      "kjvText": "unto me, Return unto thy country, and to thy kindred,",
+      "highlightedWord": "unto thy country,"
+    },
+    {
+      "reference": "Genesis 33:3",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 3,
+      "hebrewText": "לִפְנֵיהֶ֑ם וַיִּשְׁתַּ֤חוּ  אַ֙רְצָה֙   שֶׁ֣בַע פְּעָמִ֔ים",
+      "kjvText": "and bowed himself to the ground seven",
+      "highlightedWord": "to the ground"
+    },
+    {
+      "reference": "Genesis 33:18",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 18,
+      "hebrewText": "שְׁכֶ֗ם אֲשֶׁר֙  בְּאֶ֣רֶץ   כְּנַ֔עַן בְּבֹא֖וֹ",
+      "kjvText": "of Shechem, which [is] in the land of Canaan,",
+      "highlightedWord": "which [is] in the land"
+    },
+    {
+      "reference": "Genesis 34:1",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 1,
+      "hebrewText": "לִרְא֖וֹת בִּבְנ֥וֹת  הָאָֽרֶץ׃",
+      "kjvText": "to see the daughters of the land.",
+      "highlightedWord": "of the land."
+    },
+    {
+      "reference": "Genesis 34:2",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 2,
+      "hebrewText": "הַֽחִוִּ֖י נְשִׂ֣יא  הָאָ֑רֶץ   וַיִּקַּ֥ח אֹתָ֛הּ",
+      "kjvText": "prince of the country, saw",
+      "highlightedWord": "of the country,"
+    },
+    {
+      "reference": "Genesis 34:10",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 10,
+      "hebrewText": "וְאִתָּ֖נוּ תֵּשֵׁ֑בוּ  וְהָאָ֙רֶץ֙   תִּהְיֶ֣ה לִפְנֵיכֶ֔ם",
+      "kjvText": "And ye shall dwell with us: and the land shall be",
+      "highlightedWord": "with us: and the land"
+    },
+    {
+      "reference": "Genesis 34:21",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 21,
+      "hebrewText": "אִתָּ֗נוּ וְיֵשְׁב֤וּ  בָאָ֙רֶץ֙   וְיִסְחֲר֣וּ אֹתָ֔הּ",
+      "kjvText": "us; therefore let them dwell in the land, and trade",
+      "highlightedWord": "in the land,"
+    },
+    {
+      "reference": "Genesis 34:21",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 21,
+      "hebrewText": "וְיִסְחֲר֣וּ אֹתָ֔הּ  וְהָאָ֛רֶץ   הִנֵּ֥ה רַֽחֲבַת־",
+      "kjvText": "and trade therein; for the land, behold, [it is] large",
+      "highlightedWord": "therein; for the land,"
+    },
+    {
+      "reference": "Genesis 34:30",
+      "book": "Genesis",
+      "chapter": 34,
+      "verse": 30,
+      "hebrewText": "לְהַבְאִישֵׁ֙נִי֙ בְּיֹשֵׁ֣ב  הָאָ֔רֶץ   בַּֽכְּנַעֲנִ֖י וּבַפְּרִזִּ֑י",
+      "kjvText": "among the inhabitants of the land, among the Canaanites",
+      "highlightedWord": "of the land,"
+    },
+    {
+      "reference": "Genesis 35:6",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 6,
+      "hebrewText": "ל֗וּזָה אֲשֶׁר֙  בְּאֶ֣רֶץ   כְּנַ֔עַן הִ֖וא",
+      "kjvText": "to Luz, which [is] in the land of Canaan,",
+      "highlightedWord": "which [is] in the land"
+    },
+    {
+      "reference": "Genesis 35:12",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 12,
+      "hebrewText": "וְאֶת־  הָאָ֗רֶץ   אֲשֶׁ֥ר נָתַ֛תִּי",
+      "kjvText": "And the land which I gave Abraham",
+      "highlightedWord": "And the land"
+    },
+    {
+      "reference": "Genesis 35:12",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 12,
+      "hebrewText": "אֶתֵּ֥ן אֶת־  הָאָֽרֶץ׃",
+      "kjvText": "after thee will I give the land.",
+      "highlightedWord": "the land."
+    },
+    {
+      "reference": "Genesis 35:16",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 16,
+      "hebrewText": "ע֥וֹד כִּבְרַת־  הָאָ֖רֶץ   לָב֣וֹא אֶפְרָ֑תָה",
+      "kjvText": "a little way to come",
+      "highlightedWord": "way"
+    },
+    {
+      "reference": "Genesis 35:22",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 22,
+      "hebrewText": "בִּשְׁכֹּ֤ן יִשְׂרָאֵל֙  בָּאָ֣רֶץ   הַהִ֔וא וַיֵּ֣לֶךְ",
+      "kjvText": "dwelt in that land, that Reuben",
+      "highlightedWord": "in that land,"
+    },
+    {
+      "reference": "Genesis 36:5",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 5,
+      "hebrewText": "יֻלְּדוּ־ ל֖וֹ  בְּאֶ֥רֶץ   כְּנָֽעַן׃",
+      "kjvText": "which were born unto him in the land of Canaan.",
+      "highlightedWord": "unto him in the land"
+    },
+    {
+      "reference": "Genesis 36:6",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 6,
+      "hebrewText": "אֲשֶׁ֥ר רָכַ֖שׁ  בְּאֶ֣רֶץ   כְּנָ֑עַן וַיֵּ֣לֶךְ",
+      "kjvText": "which he had got in the land of Canaan;",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 36:6",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 6,
+      "hebrewText": "וַיֵּ֣לֶךְ אֶל־  אֶ֔רֶץ   מִפְּנֵ֖י יַעֲקֹ֥ב",
+      "kjvText": "and went into the country from the face",
+      "highlightedWord": "into the country"
+    },
+    {
+      "reference": "Genesis 36:7",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 7,
+      "hebrewText": "וְלֹ֨א יָֽכְלָ֜ה  אֶ֤רֶץ   מְגֽוּרֵיהֶם֙ לָשֵׂ֣את",
+      "kjvText": "together; and the land wherein they were strangers",
+      "highlightedWord": "and the land"
+    },
+    {
+      "reference": "Genesis 36:16",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 16,
+      "hebrewText": "אַלּוּפֵ֤י אֱלִיפַז֙  בְּאֶ֣רֶץ   אֱד֔וֹם אֵ֖לֶּה",
+      "kjvText": "[that came] of Eliphaz in the land of Edom;",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 36:17",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 17,
+      "hebrewText": "אַלּוּפֵ֤י רְעוּאֵל֙  בְּאֶ֣רֶץ   אֱד֔וֹם אֵ֕לֶּה",
+      "kjvText": "[that came] of Reuel in the land of Edom;",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 36:20",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 20,
+      "hebrewText": "הַחֹרִ֔י יֹשְׁבֵ֖י  הָאָ֑רֶץ   לוֹטָ֥ן וְשׁוֹבָ֖ל",
+      "kjvText": "who inhabited the land; Lotan,",
+      "highlightedWord": "the land;"
+    },
+    {
+      "reference": "Genesis 36:21",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 21,
+      "hebrewText": "בְּנֵ֥י שֵׂעִ֖יר  בְּאֶ֥רֶץ   אֱדֽוֹם׃",
+      "kjvText": "of Seir in the land of Edom.",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 36:30",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 30,
+      "hebrewText": "הַחֹרִ֛י לְאַלֻּפֵיהֶ֖ם  בְּאֶ֥רֶץ   שֵׂעִֽיר׃ פ",
+      "kjvText": "among their dukes in the land of Seir.",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 36:31",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 31,
+      "hebrewText": "אֲשֶׁ֥ר מָלְכ֖וּ  בְּאֶ֣רֶץ   אֱד֑וֹם לִפְנֵ֥י",
+      "kjvText": "that reigned in the land of Edom,",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 36:34",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 34,
+      "hebrewText": "תַּחְתָּ֔יו חֻשָׁ֖ם  מֵאֶ֥רֶץ   הַתֵּימָנִֽי׃",
+      "kjvText": "and Husham of the land of Temani",
+      "highlightedWord": "of the land"
+    },
+    {
+      "reference": "Genesis 36:43",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 43,
+      "hebrewText": "אֱד֗וֹם לְמֹֽשְׁבֹתָם֙  בְּאֶ֣רֶץ   אֲחֻזָּתָ֔ם ה֥וּא",
+      "kjvText": "according to their habitations in the land of their possession:",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 37:1",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 1,
+      "hebrewText": "וַיֵּ֣שֶׁב יַעֲקֹ֔ב  בְּאֶ֖רֶץ   מְגוּרֵ֣י אָבִ֑יו",
+      "kjvText": "dwelt in the land wherein his father",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 37:1",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 1,
+      "hebrewText": "מְגוּרֵ֣י אָבִ֑יו  בְּאֶ֖רֶץ   כְּנָֽעַן׃",
+      "kjvText": "was a stranger, in the land of Canaan.",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 37:10",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 10,
+      "hebrewText": "לְהִשְׁתַּחֲוֹ֥ת לְךָ֖  אָֽרְצָה׃",
+      "kjvText": "to bow down ourselves to thee to the earth?",
+      "highlightedWord": "ourselves to thee to the earth?"
+    },
+    {
+      "reference": "Genesis 38:9",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 9,
+      "hebrewText": "אָחִיו֙ וְשִׁחֵ֣ת  אַ֔רְצָה   לְבִלְתִּ֥י נְתָן־",
+      "kjvText": "that he spilled [it] on the ground, lest",
+      "highlightedWord": "[it] on the ground,"
+    },
+    {
+      "reference": "Genesis 40:15",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 15,
+      "hebrewText": "גֻנֹּ֣ב גֻּנַּ֔בְתִּי  מֵאֶ֖רֶץ   הָעִבְרִ֑ים וְגַם־",
+      "kjvText": "For indeed I was stolen away out of the land of the Hebrews:",
+      "highlightedWord": "out of the land"
+    },
+    {
+      "reference": "Genesis 41:19",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 19,
+      "hebrewText": "כָהֵ֛נָּה בְּכָל־  אֶ֥רֶץ   מִצְרַ֖יִם לָרֹֽעַ׃",
+      "kjvText": "saw in all the land of Egypt",
+      "highlightedWord": "in all the land"
+    },
+    {
+      "reference": "Genesis 41:29",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 29,
+      "hebrewText": "גָּד֖וֹל בְּכָל־  אֶ֥רֶץ   מִצְרָֽיִם׃",
+      "kjvText": "plenty throughout all the land of Egypt:",
+      "highlightedWord": "throughout all the land"
+    },
+    {
+      "reference": "Genesis 41:30",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 30,
+      "hebrewText": "כָּל־ הַשָּׂבָ֖ע  בְּאֶ֣רֶץ   מִצְרָ֑יִם וְכִלָּ֥ה",
+      "kjvText": "shall be forgotten in the land of Egypt;",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 41:30",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 30,
+      "hebrewText": "הָרָעָ֖ב אֶת־  הָאָֽרֶץ׃",
+      "kjvText": "and the famine shall consume the land;",
+      "highlightedWord": "the land;"
+    },
+    {
+      "reference": "Genesis 41:31",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 31,
+      "hebrewText": "יִוָּדַ֤ע הַשָּׂבָע֙  בָּאָ֔רֶץ   מִפְּנֵ֛י הָרָעָ֥ב",
+      "kjvText": "shall not be known in the land by reason",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 41:33",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 33,
+      "hebrewText": "וִישִׁיתֵ֖הוּ עַל־  אֶ֥רֶץ   מִצְרָֽיִם׃",
+      "kjvText": "and set him over the land of Egypt.",
+      "highlightedWord": "him over the land"
+    },
+    {
+      "reference": "Genesis 41:34",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 34,
+      "hebrewText": "פְּקִדִ֖ים עַל־  הָאָ֑רֶץ   וְחִמֵּשׁ֙ אֶת־",
+      "kjvText": "officers over the land, and take up the fifth part",
+      "highlightedWord": "over the land,"
+    },
+    {
+      "reference": "Genesis 41:34",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 34,
+      "hebrewText": "וְחִמֵּשׁ֙ אֶת־  אֶ֣רֶץ   מִצְרַ֔יִם בְּשֶׁ֖בַע",
+      "kjvText": "and take up the fifth part of the land of Egypt",
+      "highlightedWord": "of the land"
+    },
+    {
+      "reference": "Genesis 41:36",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 36,
+      "hebrewText": "הָאֹ֤כֶל לְפִקָּדוֹן֙  לָאָ֔רֶץ   לְשֶׁ֙בַע֙ שְׁנֵ֣י",
+      "kjvText": "shall be for store to the land against the seven",
+      "highlightedWord": "to the land"
+    },
+    {
+      "reference": "Genesis 41:36",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 36,
+      "hebrewText": "אֲשֶׁ֥ר תִּהְיֶ֖יןָ  בְּאֶ֣רֶץ   מִצְרָ֑יִם וְלֹֽא־",
+      "kjvText": "of famine, which shall be in the land of Egypt;",
+      "highlightedWord": "which shall be in the land"
+    },
+    {
+      "reference": "Genesis 41:36",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 36,
+      "hebrewText": "וְלֹֽא־ תִכָּרֵ֥ת  הָאָ֖רֶץ   בָּרָעָֽב׃",
+      "kjvText": "of Egypt; that the land perish",
+      "highlightedWord": "that the land"
+    },
+    {
+      "reference": "Genesis 41:41",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 41,
+      "hebrewText": "עַ֖ל כָּל־  אֶ֥רֶץ   מִצְרָֽיִם׃",
+      "kjvText": "I have set thee over all the land of Egypt.",
+      "highlightedWord": "thee over all the land"
+    },
+    {
+      "reference": "Genesis 41:43",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 43,
+      "hebrewText": "עַ֖ל כָּל־  אֶ֥רֶץ   מִצְרָֽיִם׃",
+      "kjvText": "and he made him [ruler] over all the land of Egypt.",
+      "highlightedWord": "him [ruler] over all the land"
+    },
+    {
+      "reference": "Genesis 41:44",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 44,
+      "hebrewText": "רַגְל֖וֹ בְּכָל־  אֶ֥רֶץ   מִצְרָֽיִם׃",
+      "kjvText": "or foot in all the land of Egypt.",
+      "highlightedWord": "in all the land"
+    },
+    {
+      "reference": "Genesis 41:45",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 45,
+      "hebrewText": "יוֹסֵ֖ף עַל־  אֶ֥רֶץ   מִצְרָֽיִם׃",
+      "kjvText": "went out over [all] the land of Egypt.",
+      "highlightedWord": "over [all] the land"
+    },
+    {
+      "reference": "Genesis 41:46",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 46,
+      "hebrewText": "וַֽיַּעְבֹ֖ר בְּכָל־  אֶ֥רֶץ   מִצְרָֽיִם׃",
+      "kjvText": "and went throughout all the land of Egypt.",
+      "highlightedWord": "all the land"
+    },
+    {
+      "reference": "Genesis 41:47",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 47,
+      "hebrewText": "וַתַּ֣עַשׂ  הָאָ֔רֶץ   בְּשֶׁ֖בַע שְׁנֵ֣י",
+      "kjvText": "years the earth brought forth",
+      "highlightedWord": "the earth"
+    },
+    {
+      "reference": "Genesis 41:48",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 48,
+      "hebrewText": "אֲשֶׁ֤ר הָיוּ֙  בְּאֶ֣רֶץ   מִצְרַ֔יִם וַיִּתֶּן־",
+      "kjvText": "years, which were in the land of Egypt,",
+      "highlightedWord": "which were in the land"
+    },
+    {
+      "reference": "Genesis 41:52",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 52,
+      "hebrewText": "הִפְרַ֥נִי אֱלֹהִ֖ים  בְּאֶ֥רֶץ   עָנְיִֽי׃",
+      "kjvText": "hath caused me to be fruitful in the land of my affliction.",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 41:53",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 53,
+      "hebrewText": "אֲשֶׁ֥ר הָיָ֖ה  בְּאֶ֥רֶץ   מִצְרָֽיִם׃",
+      "kjvText": "of plenteousness, that was in the land of Egypt,",
+      "highlightedWord": "that was in the land"
+    },
+    {
+      "reference": "Genesis 41:54",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 54,
+      "hebrewText": "רָעָב֙ בְּכָל־  הָ֣אֲרָצ֔וֹת   וּבְכָל־ אֶ֥רֶץ",
+      "kjvText": "and the dearth was in all lands; but in all the land",
+      "highlightedWord": "was in all lands;"
+    },
+    {
+      "reference": "Genesis 41:54",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 54,
+      "hebrewText": "הָ֣אֲרָצ֔וֹת וּבְכָל־  אֶ֥רֶץ   מִצְרַ֖יִם הָ֥יָה",
+      "kjvText": "was in all lands; but in all the land of Egypt",
+      "highlightedWord": "but in all the land"
+    },
+    {
+      "reference": "Genesis 41:55",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 55,
+      "hebrewText": "וַתִּרְעַב֙ כָּל־  אֶ֣רֶץ   מִצְרַ֔יִם וַיִּצְעַ֥ק",
+      "kjvText": "And when all the land of Egypt",
+      "highlightedWord": "And when all the land"
+    },
+    {
+      "reference": "Genesis 41:56",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 56,
+      "hebrewText": "כָּל־ פְּנֵ֣י  הָאָ֑רֶץ   וַיִּפְתַּ֨ח יוֹסֵ֜ף",
+      "kjvText": "was over all the face of the earth: And Joseph",
+      "highlightedWord": "of the earth:"
+    },
+    {
+      "reference": "Genesis 41:56",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 56,
+      "hebrewText": "וַיֶּחֱזַ֥ק הָֽרָעָ֖ב  בְּאֶ֥רֶץ   מִצְרָֽיִם׃",
+      "kjvText": "waxed sore in the land of Egypt.",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 41:57",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 57,
+      "hebrewText": "וְכָל־  הָאָ֙רֶץ֙   בָּ֣אוּ מִצְרַ֔יְמָה",
+      "kjvText": "And all countries came into Egypt",
+      "highlightedWord": "And all countries"
+    },
+    {
+      "reference": "Genesis 41:57",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 57,
+      "hebrewText": "הָרָעָ֖ב בְּכָל־  הָאָֽרֶץ׃",
+      "kjvText": "was [so] sore in all lands.",
+      "highlightedWord": "in all lands."
+    },
+    {
+      "reference": "Genesis 42:5",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 5,
+      "hebrewText": "הָיָ֥ה הָרָעָ֖ב  בְּאֶ֥רֶץ   כְּנָֽעַן׃",
+      "kjvText": "for the famine was in the land of Canaan.",
+      "highlightedWord": "was in the land"
+    },
+    {
+      "reference": "Genesis 42:6",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 6,
+      "hebrewText": "הַשַּׁלִּ֣יט עַל־  הָאָ֔רֶץ   ה֥וּא הַמַּשְׁבִּ֖יר",
+      "kjvText": "[was] the governor over the land, [and] he [it was] that sold",
+      "highlightedWord": "over the land,"
+    },
+    {
+      "reference": "Genesis 42:6",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 6,
+      "hebrewText": "לְכָל־ עַ֣ם  הָאָ֑רֶץ   וַיָּבֹ֙אוּ֙ אֲחֵ֣י",
+      "kjvText": "to all the people of the land: and Joseph's",
+      "highlightedWord": "of the land:"
+    },
+    {
+      "reference": "Genesis 42:6",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 6,
+      "hebrewText": "ל֥וֹ אַפַּ֖יִם  אָֽרְצָה׃",
+      "kjvText": "themselves before him [with] their faces to the earth.",
+      "highlightedWord": "to the earth."
+    },
+    {
+      "reference": "Genesis 42:7",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 7,
+      "hebrewText": "בָּאתֶ֔ם וַיֹּ֣אמְר֔וּ  מֵאֶ֥רֶץ   כְּנַ֖עַן לִשְׁבָּר־",
+      "kjvText": "ye? And they said, From the land of Canaan",
+      "highlightedWord": "From the land"
+    },
+    {
+      "reference": "Genesis 42:9",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 9,
+      "hebrewText": "אֶת־ עֶרְוַ֥ת  הָאָ֖רֶץ   בָּאתֶֽם׃",
+      "kjvText": "the nakedness of the land ye are come.",
+      "highlightedWord": "of the land"
+    },
+    {
+      "reference": "Genesis 42:12",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 12,
+      "hebrewText": "כִּֽי־ עֶרְוַ֥ת  הָאָ֖רֶץ   בָּאתֶ֥ם לִרְאֽוֹת׃",
+      "kjvText": "the nakedness of the land ye are come.",
+      "highlightedWord": "of the land"
+    },
+    {
+      "reference": "Genesis 42:13",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 13,
+      "hebrewText": "אִישׁ־ אֶחָ֖ד  בְּאֶ֣רֶץ   כְּנָ֑עַן וְהִנֵּ֨ה",
+      "kjvText": "man in the land of Canaan;",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 42:29",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 29,
+      "hebrewText": "יַעֲקֹ֥ב אֲבִיהֶ֖ם  אַ֣רְצָה   כְּנָ֑עַן וַיַּגִּ֣ידוּ",
+      "kjvText": "their father unto the land of Canaan,",
+      "highlightedWord": "unto the land"
+    },
+    {
+      "reference": "Genesis 42:30",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 30,
+      "hebrewText": "הָאִ֨ישׁ אֲדֹנֵ֥י  הָאָ֛רֶץ   אִתָּ֖נוּ קָשׁ֑וֹת",
+      "kjvText": "[who is] the lord of the land, spake",
+      "highlightedWord": "of the land,"
+    },
+    {
+      "reference": "Genesis 42:30",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 30,
+      "hebrewText": "כִּֽמְרַגְּלִ֖ים אֶת־  הָאָֽרֶץ׃",
+      "kjvText": "us for spies of the country.",
+      "highlightedWord": "of the country."
+    },
+    {
+      "reference": "Genesis 42:32",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 32,
+      "hebrewText": "אֶת־ אָבִ֖ינוּ  בְּאֶ֥רֶץ   כְּנָֽעַן׃",
+      "kjvText": "with our father in the land of Canaan.",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 42:33",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 33,
+      "hebrewText": "הָאִישׁ֙ אֲדֹנֵ֣י  הָאָ֔רֶץ   בְּזֹ֣את אֵדַ֔ע",
+      "kjvText": "the lord of the country, said",
+      "highlightedWord": "of the country,"
+    },
+    {
+      "reference": "Genesis 42:34",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 34,
+      "hebrewText": "לָכֶ֔ם וְאֶת־  הָאָ֖רֶץ   תִּסְחָֽרוּ׃",
+      "kjvText": "and ye shall traffick in the land.",
+      "highlightedWord": "in the land."
+    },
+    {
+      "reference": "Genesis 43:1",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 1,
+      "hebrewText": "וְהָרָעָ֖ב כָּבֵ֥ד  בָּאָֽרֶץ׃",
+      "kjvText": "And the famine [was] sore in the land.",
+      "highlightedWord": "in the land."
+    },
+    {
+      "reference": "Genesis 43:11",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 11,
+      "hebrewText": "קְח֞וּ מִזִּמְרַ֤ת  הָאָ֙רֶץ֙   בִּכְלֵיכֶ֔ם וְהוֹרִ֥ידוּ",
+      "kjvText": "of the best fruits in the land in your vessels,",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 43:26",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 26,
+      "hebrewText": "וַיִּשְׁתַּחֲווּ־ ל֖וֹ  אָֽרְצָה׃",
+      "kjvText": "and bowed themselves to him to the earth.",
+      "highlightedWord": "themselves to him to the earth."
+    },
+    {
+      "reference": "Genesis 44:8",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 8,
+      "hebrewText": "הֱשִׁיבֹ֥נוּ אֵלֶ֖יךָ  מֵאֶ֣רֶץ   כְּנָ֑עַן וְאֵ֗יךְ",
+      "kjvText": "we brought again unto thee out of the land of Canaan:",
+      "highlightedWord": "unto thee out of the land"
+    },
+    {
+      "reference": "Genesis 44:11",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 11,
+      "hebrewText": "אֶת־ אַמְתַּחְתּ֖וֹ  אָ֑רְצָה   וַֽיִּפְתְּח֖וּ אִ֥ישׁ",
+      "kjvText": "his sack to the ground, and opened",
+      "highlightedWord": "to the ground,"
+    },
+    {
+      "reference": "Genesis 44:14",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 14,
+      "hebrewText": "וַיִּפְּל֥וּ לְפָנָ֖יו  אָֽרְצָה׃",
+      "kjvText": "before him on the ground.",
+      "highlightedWord": "on the ground."
+    },
+    {
+      "reference": "Genesis 45:6",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 6,
+      "hebrewText": "הָרָעָ֖ב בְּקֶ֣רֶב  הָאָ֑רֶץ   וְעוֹד֙ חָמֵ֣שׁ",
+      "kjvText": "[been] in the land: and yet [there are] five",
+      "highlightedWord": "the land:"
+    },
+    {
+      "reference": "Genesis 45:7",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 7,
+      "hebrewText": "לָכֶ֛ם שְׁאֵרִ֖ית  בָּאָ֑רֶץ   וּלְהַחֲי֣וֹת לָכֶ֔ם",
+      "kjvText": "you a posterity in the earth, and to save your lives",
+      "highlightedWord": "in the earth,"
+    },
+    {
+      "reference": "Genesis 45:8",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 8,
+      "hebrewText": "וּמֹשֵׁ֖ל בְּכָל־  אֶ֥רֶץ   מִצְרָֽיִם׃",
+      "kjvText": "and a ruler throughout all the land of Egypt.",
+      "highlightedWord": "throughout all the land"
+    },
+    {
+      "reference": "Genesis 45:10",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 10,
+      "hebrewText": "וְיָשַׁבְתָּ֣  בְאֶֽרֶץ־   גֹּ֗שֶׁן וְהָיִ֤יתָ",
+      "kjvText": "And thou shalt dwell in the land of Goshen,",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 45:17",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 17,
+      "hebrewText": "וּלְכוּ־ בֹ֖אוּ  אַ֥רְצָה   כְּנָֽעַן׃",
+      "kjvText": "get you unto the land of Canaan;",
+      "highlightedWord": "you unto the land"
+    },
+    {
+      "reference": "Genesis 45:18",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 18,
+      "hebrewText": "אֶת־ טוּב֙  אֶ֣רֶץ   מִצְרַ֔יִם וְאִכְל֖וּ",
+      "kjvText": "you the good of the land of Egypt,",
+      "highlightedWord": "of the land"
+    },
+    {
+      "reference": "Genesis 45:18",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 18,
+      "hebrewText": "אֶת־ חֵ֥לֶב  הָאָֽרֶץ׃",
+      "kjvText": "and ye shall eat the fat of the land.",
+      "highlightedWord": "of the land."
+    },
+    {
+      "reference": "Genesis 45:19",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 19,
+      "hebrewText": "קְחוּ־ לָכֶם֩  מֵאֶ֨רֶץ   מִצְרַ֜יִם עֲגָל֗וֹת",
+      "kjvText": "you wagons out of the land of Egypt",
+      "highlightedWord": "out of the land"
+    },
+    {
+      "reference": "Genesis 45:20",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 20,
+      "hebrewText": "ט֛וּב כָּל־  אֶ֥רֶץ   מִצְרַ֖יִם לָכֶ֥ם",
+      "kjvText": "for the good of all the land of Egypt",
+      "highlightedWord": "of all the land"
+    },
+    {
+      "reference": "Genesis 45:25",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 25,
+      "hebrewText": "מִמִּצְרָ֑יִם וַיָּבֹ֙אוּ֙  אֶ֣רֶץ   כְּנַ֔עַן אֶֽל־",
+      "kjvText": "and came into the land of Canaan",
+      "highlightedWord": "into the land"
+    },
+    {
+      "reference": "Genesis 45:26",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 26,
+      "hebrewText": "מֹשֵׁ֖ל בְּכָל־  אֶ֣רֶץ   מִצְרָ֑יִם וַיָּ֣פָג",
+      "kjvText": "and he [is] governor over all the land of Egypt.",
+      "highlightedWord": "over all the land"
+    },
+    {
+      "reference": "Genesis 46:6",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 6,
+      "hebrewText": "אֲשֶׁ֤ר רָֽכְשׁוּ֙  בְּאֶ֣רֶץ   כְּנַ֔עַן וַיָּבֹ֖אוּ",
+      "kjvText": "which they had gotten in the land of Canaan,",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 46:12",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 12,
+      "hebrewText": "עֵ֤ר וְאוֹנָן֙  בְּאֶ֣רֶץ   כְּנַ֔עַן וַיִּהְי֥וּ",
+      "kjvText": "died in the land of Canaan.",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 46:20",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 20,
+      "hebrewText": "וַיִּוָּלֵ֣ד לְיוֹסֵף֮  בְּאֶ֣רֶץ   מִצְרַיִם֒ אֲשֶׁ֤ר",
+      "kjvText": "And unto Joseph in the land of Egypt",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 46:28",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 28,
+      "hebrewText": "גֹּ֑שְׁנָה וַיָּבֹ֖אוּ  אַ֥רְצָה   גֹּֽשֶׁן׃",
+      "kjvText": "and they came into the land of Goshen.",
+      "highlightedWord": "into the land"
+    },
+    {
+      "reference": "Genesis 46:31",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 31,
+      "hebrewText": "אָבִ֛י אֲשֶׁ֥ר  בְּאֶֽרֶץ־   כְּנַ֖עַן בָּ֥אוּ",
+      "kjvText": "house, which [were] in the land of Canaan,",
+      "highlightedWord": "which [were] in the land"
+    },
+    {
+      "reference": "Genesis 46:34",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 34,
+      "hebrewText": "בַּעֲב֗וּר תֵּשְׁבוּ֙  בְּאֶ֣רֶץ   גֹּ֔שֶׁן כִּֽי־",
+      "kjvText": "that ye may dwell in the land of Goshen;",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 47:1",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 1,
+      "hebrewText": "לָהֶ֔ם בָּ֖אוּ  מֵאֶ֣רֶץ   כְּנָ֑עַן וְהִנָּ֖ם",
+      "kjvText": "and all that they have, are come out of the land of Canaan;",
+      "highlightedWord": "of the land"
+    },
+    {
+      "reference": "Genesis 47:1",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 1,
+      "hebrewText": "כְּנָ֑עַן וְהִנָּ֖ם  בְּאֶ֥רֶץ   גֹּֽשֶׁן׃",
+      "kjvText": "of Canaan; and, behold, they [are] in the land of Goshen.",
+      "highlightedWord": "and, behold, they [are] in the land"
+    },
+    {
+      "reference": "Genesis 47:4",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 4,
+      "hebrewText": "פַּרְעֹ֗ה לָג֣וּר  בָּאָרֶץ֮   בָּאנוּ֒ כִּי־",
+      "kjvText": "For to sojourn in the land are we come;",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 47:4",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 4,
+      "hebrewText": "כָבֵ֥ד הָרָעָ֖ב  בְּאֶ֣רֶץ   כְּנָ֑עַן וְעַתָּ֛ה",
+      "kjvText": "[is] sore in the land of Canaan:",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 47:4",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 4,
+      "hebrewText": "נָ֥א עֲבָדֶ֖יךָ  בְּאֶ֥רֶץ   גֹּֽשֶׁן׃",
+      "kjvText": "dwell in the land of Goshen.",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 47:6",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 6,
+      "hebrewText": "אֶ֤רֶץ   מִצְרַ֙יִם֙ לְפָנֶ֣יךָ",
+      "kjvText": "The land of Egypt [is] before thee;",
+      "highlightedWord": "The land"
+    },
+    {
+      "reference": "Genesis 47:6",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 6,
+      "hebrewText": "הִ֔וא בְּמֵיטַ֣ב  הָאָ֔רֶץ   הוֹשֵׁ֥ב אֶת־",
+      "kjvText": "in the best of the land make",
+      "highlightedWord": "of the land"
+    },
+    {
+      "reference": "Genesis 47:6",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 6,
+      "hebrewText": "אַחֶ֑יךָ יֵשְׁבוּ֙  בְּאֶ֣רֶץ   גֹּ֔שֶׁן וְאִם־",
+      "kjvText": "to dwell; in the land of Goshen",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 47:11",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 11,
+      "hebrewText": "לָהֶ֤ם אֲחֻזָּה֙  בְּאֶ֣רֶץ   מִצְרַ֔יִם בְּמֵיטַ֥ב",
+      "kjvText": "them a possession in the land of Egypt,",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 47:11",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 11,
+      "hebrewText": "מִצְרַ֔יִם בְּמֵיטַ֥ב  הָאָ֖רֶץ   בְּאֶ֣רֶץ רַעְמְסֵ֑ס",
+      "kjvText": "in the best of the land, in the land",
+      "highlightedWord": "of the land,"
+    },
+    {
+      "reference": "Genesis 47:11",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 11,
+      "hebrewText": "בְּמֵיטַ֥ב הָאָ֖רֶץ  בְּאֶ֣רֶץ   רַעְמְסֵ֑ס כַּאֲשֶׁ֖ר",
+      "kjvText": "of the land, in the land of Rameses,",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 47:13",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 13,
+      "hebrewText": "אֵין֙ בְּכָל־  הָאָ֔רֶץ   כִּֽי־ כָבֵ֥ד",
+      "kjvText": "And [there was] no bread in all the land; for the famine",
+      "highlightedWord": "in all the land;"
+    },
+    {
+      "reference": "Genesis 47:13",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 13,
+      "hebrewText": "מְאֹ֑ד וַתֵּ֜לַהּ  אֶ֤רֶץ   מִצְרַ֙יִם֙ וְאֶ֣רֶץ",
+      "kjvText": "sore, so that the land of Egypt",
+      "highlightedWord": "so that the land"
+    },
+    {
+      "reference": "Genesis 47:13",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 13,
+      "hebrewText": "אֶ֤רֶץ מִצְרַ֙יִם֙  וְאֶ֣רֶץ   כְּנַ֔עַן מִפְּנֵ֖י",
+      "kjvText": "of Egypt and [all] the land of Canaan",
+      "highlightedWord": "and [all] the land"
+    },
+    {
+      "reference": "Genesis 47:14",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 14,
+      "hebrewText": "הַכֶּ֙סֶף֙ הַנִּמְצָ֤א  בְאֶֽרֶץ־   מִצְרַ֙יִם֙ וּבְאֶ֣רֶץ",
+      "kjvText": "that was found in the land of Egypt,",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 47:14",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 14,
+      "hebrewText": "בְאֶֽרֶץ־ מִצְרַ֙יִם֙  וּבְאֶ֣רֶץ   כְּנַ֔עַן בַּשֶּׁ֖בֶר",
+      "kjvText": "of Egypt, and in the land of Canaan,",
+      "highlightedWord": "and in the land"
+    },
+    {
+      "reference": "Genesis 47:15",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 15,
+      "hebrewText": "וַיִּתֹּ֣ם הַכֶּ֗סֶף  מֵאֶ֣רֶץ   מִצְרַיִם֮ וּמֵאֶ֣רֶץ",
+      "kjvText": "failed in the land of Egypt,",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 47:15",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 15,
+      "hebrewText": "מֵאֶ֣רֶץ מִצְרַיִם֮  וּמֵאֶ֣רֶץ   כְּנַעַן֒ וַיָּבֹאוּ֩",
+      "kjvText": "of Egypt, and in the land of Canaan,",
+      "highlightedWord": "and in the land"
+    },
+    {
+      "reference": "Genesis 47:20",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 20,
+      "hebrewText": "הָרָעָ֑ב וַתְּהִ֥י  הָאָ֖רֶץ   לְפַרְעֹֽה׃",
+      "kjvText": "prevailed over them: so the land became Pharaoh's.",
+      "highlightedWord": "over them: so the land"
+    },
+    {
+      "reference": "Genesis 47:27",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 27,
+      "hebrewText": "וַיֵּ֧שֶׁב יִשְׂרָאֵ֛ל  בְּאֶ֥רֶץ   מִצְרַ֖יִם בְּאֶ֣רֶץ",
+      "kjvText": "dwelt in the land of Egypt,",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 47:27",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 27,
+      "hebrewText": "בְּאֶ֥רֶץ מִצְרַ֖יִם  בְּאֶ֣רֶץ   גֹּ֑שֶׁן וַיֵּאָחֲז֣וּ",
+      "kjvText": "of Egypt, in the country of Goshen;",
+      "highlightedWord": "in the country"
+    },
+    {
+      "reference": "Genesis 47:28",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 28,
+      "hebrewText": "וַיְחִ֤י יַעֲקֹב֙  בְּאֶ֣רֶץ   מִצְרַ֔יִם שְׁבַ֥ע",
+      "kjvText": "lived in the land of Egypt",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 48:3",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 3,
+      "hebrewText": "אֵלַ֥י בְּל֖וּז  בְּאֶ֣רֶץ   כְּנָ֑עַן וַיְבָ֖רֶךְ",
+      "kjvText": "unto me at Luz in the land of Canaan,",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Genesis 48:4",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 4,
+      "hebrewText": "וְנָ֨תַתִּ֜י אֶת־  הָאָ֧רֶץ   הַזֹּ֛את לְזַרְעֲךָ֥",
+      "kjvText": "and will give this land to thy seed",
+      "highlightedWord": "this land"
+    },
+    {
+      "reference": "Genesis 48:5",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 5,
+      "hebrewText": "הַנּוֹלָדִ֨ים לְךָ֜  בְּאֶ֣רֶץ   מִצְרַ֗יִם עַד־",
+      "kjvText": "which were born unto thee in the land of Egypt",
+      "highlightedWord": "unto thee in the land"
+    },
+    {
+      "reference": "Genesis 48:7",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 7,
+      "hebrewText": "עָלַ֨י רָחֵ֜ל  בְּאֶ֤רֶץ   כְּנַ֙עַן֙ בַּדֶּ֔רֶךְ",
+      "kjvText": "died by me in the land of Canaan",
+      "highlightedWord": "by me in the land"
+    },
+    {
+      "reference": "Genesis 48:7",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 7,
+      "hebrewText": "בְּע֥וֹד כִּבְרַת־  אֶ֖רֶץ   לָבֹ֣א אֶפְרָ֑תָה",
+      "kjvText": "yet [there was] but a little way to come",
+      "highlightedWord": "way"
+    },
+    {
+      "reference": "Genesis 48:12",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 12,
+      "hebrewText": "וַיִּשְׁתַּ֥חוּ לְאַפָּ֖יו  אָֽרְצָה׃",
+      "kjvText": "himself with his face to the earth.",
+      "highlightedWord": "to the earth."
+    }
+  ]
+}

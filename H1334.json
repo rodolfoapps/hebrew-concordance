@@ -1,0 +1,26 @@
+{
+  "number": "H1334",
+  "lemma": "בָּתַר",
+  "translit": "bathar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 15:10",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 10,
+      "hebrewText": "כָּל־ אֵ֗לֶּה  וַיְבַתֵּ֤ר   אֹתָם֙ בַּתָּ֔וֶךְ",
+      "kjvText": "And he took unto him all these, and divided them in the midst,",
+      "highlightedWord": "unto him all these, and divided"
+    },
+    {
+      "reference": "Genesis 15:10",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 10,
+      "hebrewText": "הַצִפֹּ֖ר לֹ֥א  בָתָֽר׃",
+      "kjvText": "another: but the birds divided he not.",
+      "highlightedWord": "divided"
+    }
+  ]
+}

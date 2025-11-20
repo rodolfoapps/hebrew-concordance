@@ -1,0 +1,35 @@
+{
+  "number": "H0444",
+  "lemma": "אָלַח",
+  "translit": "alach",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 15:16",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 16,
+      "hebrewText": "כִּֽי־ נִתְעָ֥ב  וְֽנֶאֱלָ֑ח   אִישׁ־ שֹׁתֶ֖ה",
+      "kjvText": "How much more abominable and filthy [is] man,",
+      "highlightedWord": "and filthy"
+    },
+    {
+      "reference": "Psalm 14:3",
+      "book": "Psalm",
+      "chapter": 14,
+      "verse": 3,
+      "hebrewText": "סָר֮ יַחְדָּ֪ו  נֶ֫אֱלָ֥חוּ   אֵ֤ין עֹֽשֵׂה־",
+      "kjvText": "they are [all] together become filthy: [there is] none that doeth",
+      "highlightedWord": "become filthy:"
+    },
+    {
+      "reference": "Psalm 53:3",
+      "book": "Psalm",
+      "chapter": 53,
+      "verse": 3,
+      "hebrewText": "סָג֮ יַחְדָּ֪ו  נֶ֫אֱלָ֥חוּ   אֵ֤ין עֹֽשֵׂה־",
+      "kjvText": "they are altogether become filthy; [there is] none that doeth",
+      "highlightedWord": "become filthy;"
+    }
+  ]
+}

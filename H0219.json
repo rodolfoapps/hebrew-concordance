@@ -1,0 +1,53 @@
+{
+  "number": "H0219",
+  "lemma": "אוֹרָה",
+  "translit": "owrah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "2 Kings 4:39",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 39,
+      "hebrewText": "הַשָּׂדֶה֮ לְלַקֵּ֣ט  אֹרֹת֒   וַיִּמְצָא֙ גֶּ֣פֶן",
+      "kjvText": "to gather herbs, and found",
+      "highlightedWord": "herbs,"
+    },
+    {
+      "reference": "Esther 8:16",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "לַיְּהוּדִ֕ים הָֽיְתָ֥ה  אוֹרָ֖ה   וְשִׂמְחָ֑ה וְשָׂשֹׂ֖ן",
+      "kjvText": "The Jews had light, and gladness,",
+      "highlightedWord": "had light,"
+    },
+    {
+      "reference": "Psalm 139:12",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 12,
+      "hebrewText": "יָאִ֑יר כַּ֝חֲשֵׁיכָ֗ה  כָּאוֹרָֽה׃",
+      "kjvText": "the darkness and the light [are] both alike [to thee].",
+      "highlightedWord": "and the light"
+    },
+    {
+      "reference": "Isaiah 18:4",
+      "book": "Isaiah",
+      "chapter": 18,
+      "verse": 4,
+      "hebrewText": "צַח֙ עֲלֵי־  א֔וֹר   כְּעָ֥ב טַ֖ל",
+      "kjvText": "[is as] the dew of herbs, and the earth",
+      "highlightedWord": "of herbs,"
+    },
+    {
+      "reference": "Isaiah 26:19",
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 19,
+      "hebrewText": "כִּ֣י טַ֤ל  אוֹרֹת֙   טַלֶּ֔ךָ וָאָ֖רֶץ",
+      "kjvText": "[is as] the dew of herbs, and the earth",
+      "highlightedWord": "of herbs,"
+    }
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "number": "H5157",
+  "lemma": "נָחַל",
+  "translit": "nachal",
+  "totalOccurrences": 58,
+  "occurrences": [
+    {
+      "reference": "Exodus 23:30",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 30,
+      "hebrewText": "אֲשֶׁ֣ר תִּפְרֶ֔ה  וְנָחַלְתָּ֖   אֶת־ הָאָֽרֶץ׃",
+      "kjvText": "thee, until thou be increased, and inherit the land.",
+      "highlightedWord": "and inherit"
+    },
+    {
+      "reference": "Exodus 32:13",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 13,
+      "hebrewText": "אֶתֵּן֙ לְזַרְעֲכֶ֔ם  וְנָחֲל֖וּ   לְעֹלָֽם׃",
+      "kjvText": "unto your seed, and they shall inherit [it] for ever.",
+      "highlightedWord": "and they shall inherit"
+    },
+    {
+      "reference": "Exodus 34:9",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 9,
+      "hebrewText": "לַעֲוֹנֵ֥נוּ וּלְחַטָּאתֵ֖נוּ  וּנְחַלְתָּֽנוּ׃",
+      "kjvText": "and our sin, and take us for thine inheritance.",
+      "highlightedWord": "and take us for thine inheritance."
+    },
+    {
+      "reference": "Leviticus 25:46",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 46,
+      "hebrewText": "וְהִתְנַחֲלְתֶּ֨ם   אֹתָ֜ם לִבְנֵיכֶ֤ם",
+      "kjvText": "And ye shall take them as an inheritance for your children",
+      "highlightedWord": "And ye shall take them as an inheritance"
+    },
+    {
+      "reference": "Numbers 18:20",
+      "book": "Numbers",
+      "chapter": 18,
+      "verse": 20,
+      "hebrewText": "בְּאַרְצָם֙ לֹ֣א  תִנְחָ֔ל   וְחֵ֕לֶק לֹא־",
+      "kjvText": "unto Aaron, Thou shalt have no inheritance in their land,",
+      "highlightedWord": "Thou shalt have no inheritance"
+    },
+    {
+      "reference": "Numbers 18:23",
+      "book": "Numbers",
+      "chapter": 18,
+      "verse": 23,
+      "hebrewText": "יִשְׂרָאֵ֔ל לֹ֥א  יִנְחֲל֖וּ   נַחֲלָֽה׃",
+      "kjvText": "of Israel they have no inheritance.",
+      "highlightedWord": "they have"
+    },
+    {
+      "reference": "Numbers 18:24",
+      "book": "Numbers",
+      "chapter": 18,
+      "verse": 24,
+      "hebrewText": "יִשְׂרָאֵ֔ל לֹ֥א  יִנְחֲל֖וּ   נַחֲלָֽה׃ פ",
+      "kjvText": "of Israel they shall have no inheritance.",
+      "highlightedWord": "they shall have"
+    },
+    {
+      "reference": "Numbers 26:55",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 55,
+      "hebrewText": "מַטּוֹת־ אֲבֹתָ֖ם  יִנְחָֽלוּ׃",
+      "kjvText": "of their fathers they shall inherit.",
+      "highlightedWord": "they shall inherit."
+    },
+    {
+      "reference": "Numbers 32:18",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 18,
+      "hebrewText": "בָּתֵּ֑ינוּ עַ֗ד  הִתְנַחֵל֙   בְּנֵ֣י יִשְׂרָאֵ֔ל",
+      "kjvText": "of Israel have inherited every man",
+      "highlightedWord": "have inherited"
+    },
+    {
+      "reference": "Numbers 32:19",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 19,
+      "hebrewText": "כִּ֣י לֹ֤א  נִנְחַל֙   אִתָּ֔ם מֵעֵ֥בֶר",
+      "kjvText": "For we will not inherit with them on yonder side",
+      "highlightedWord": "For we will not inherit"
+    },
+    {
+      "reference": "Numbers 33:54",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 54,
+      "hebrewText": "וְהִתְנַחַלְתֶּם֩   אֶת־ הָאָ֨רֶץ",
+      "kjvText": "by lot for an inheritance among your families:",
+      "highlightedWord": "for an inheritance"
+    },
+    {
+      "reference": "Numbers 33:54",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 54,
+      "hebrewText": "לְמַטּ֥וֹת אֲבֹתֵיכֶ֖ם  תִּתְנֶחָֽלוּ׃",
+      "kjvText": "of your fathers ye shall inherit.",
+      "highlightedWord": "ye shall inherit."
+    },
+    {
+      "reference": "Numbers 34:13",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 13,
+      "hebrewText": "הָאָ֗רֶץ אֲשֶׁ֨ר  תִּתְנַחֲל֤וּ   אֹתָהּ֙ בְּגוֹרָ֔ל",
+      "kjvText": "This [is] the land which ye shall inherit by lot,",
+      "highlightedWord": "which ye shall inherit"
+    },
+    {
+      "reference": "Numbers 34:17",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 17,
+      "hebrewText": "הָֽאֲנָשִׁ֔ים אֲשֶׁר־  יִנְחֲל֥וּ   לָכֶ֖ם אֶת־",
+      "kjvText": "of the men which shall divide the land",
+      "highlightedWord": "which shall divide"
+    },
+    {
+      "reference": "Numbers 34:18",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 18,
+      "hebrewText": "מִמַּטֶּ֑ה תִּקְח֖וּ  לִנְחֹ֥ל   אֶת־ הָאָֽרֶץ׃",
+      "kjvText": "to divide the land by inheritance.",
+      "highlightedWord": "by inheritance."
+    },
+    {
+      "reference": "Numbers 34:29",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 29,
+      "hebrewText": "צִוָּ֣ה יְהוָ֑ה  לְנַחֵ֥ל   אֶת־ בְּנֵֽי־",
+      "kjvText": "commanded to divide the inheritance unto the children",
+      "highlightedWord": "to divide the inheritance"
+    },
+    {
+      "reference": "Numbers 35:8",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 8,
+      "hebrewText": "נַחֲלָתוֹ֙ אֲשֶׁ֣ר  יִנְחָ֔לוּ   יִתֵּ֥ן מֵעָרָ֖יו",
+      "kjvText": "to his inheritance which he inheriteth.",
+      "highlightedWord": "which he inheriteth."
+    },
+    {
+      "reference": "Deuteronomy 1:38",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 38,
+      "hebrewText": "כִּי־ ה֖וּא  יַנְחִלֶ֥נָּה   אֶת־ יִשְׂרָאֵֽל׃",
+      "kjvText": "him: for he shall cause Israel to inherit it.",
+      "highlightedWord": "to inherit"
+    },
+    {
+      "reference": "Deuteronomy 3:28",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 28,
+      "hebrewText": "הַזֶּ֔ה וְהוּא֙  יַנְחִ֣יל   אוֹתָ֔ם אֶת־",
+      "kjvText": "this people, and he shall cause them to inherit the land",
+      "highlightedWord": "and he shall cause them to inherit"
+    },
+    {
+      "reference": "Deuteronomy 12:10",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "יְהוָ֥ה אֱלֹהֵיכֶ֖ם  מַנְחִ֣יל   אֶתְכֶ֑ם וְהֵנִ֨יחַ",
+      "kjvText": "your God giveth you to inherit, and [when] he giveth you rest",
+      "highlightedWord": "giveth you to inherit,"
+    },
+    {
+      "reference": "Deuteronomy 19:3",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 3,
+      "hebrewText": "אַרְצְךָ֔ אֲשֶׁ֥ר  יַנְחִֽילְךָ֖   יְהוָ֣ה אֱלֹהֶ֑יךָ",
+      "kjvText": "thy God giveth thee to inherit, into three parts,",
+      "highlightedWord": "giveth thee to inherit,"
+    },
+    {
+      "reference": "Deuteronomy 19:14",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 14,
+      "hebrewText": "בְּנַחֲלָֽתְךָ֙ אֲשֶׁ֣ר  תִּנְחַ֔ל   בָּאָ֕רֶץ אֲשֶׁר֙",
+      "kjvText": "in thine inheritance, which thou shalt inherit in the land",
+      "highlightedWord": "which thou shalt inherit"
+    },
+    {
+      "reference": "Deuteronomy 21:16",
+      "book": "Deuteronomy",
+      "chapter": 21,
+      "verse": 16,
+      "hebrewText": "וְהָיָ֗ה בְּיוֹם֙  הַנְחִיל֣וֹ   אֶת־ בָּנָ֔יו",
+      "kjvText": "he maketh his sons to inherit [that] which he hath, [that] he may",
+      "highlightedWord": "to inherit"
+    },
+    {
+      "reference": "Deuteronomy 31:7",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 7,
+      "hebrewText": "לָהֶ֑ם וְאַתָּ֖ה  תַּנְחִילֶ֥נָּה   אוֹתָֽם׃",
+      "kjvText": "to give them; and thou shalt cause them to inherit it.",
+      "highlightedWord": "them; and thou shalt cause them to inherit"
+    },
+    {
+      "reference": "Deuteronomy 32:8",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 8,
+      "hebrewText": "בְּהַנְחֵ֤ל   עֶלְיוֹן֙ גּוֹיִ֔ם",
+      "kjvText": "to the nations their inheritance, when he separated",
+      "highlightedWord": "their inheritance,"
+    },
+    {
+      "reference": "Joshua 1:6",
+      "book": "Joshua",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "כִּ֣י אַתָּ֗ה  תַּנְחִיל֙   אֶת־ הָעָ֣ם",
+      "kjvText": "for unto this people shalt thou divide for an inheritance the land,",
+      "highlightedWord": "shalt thou divide for an inheritance"
+    },
+    {
+      "reference": "Joshua 13:32",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 32,
+      "hebrewText": "אֵ֕לֶּה אֲשֶׁר־  נִחַ֥ל   מֹשֶׁ֖ה בְּעַֽרְב֣וֹת",
+      "kjvText": "These [are the countries] which Moses did distribute for inheritance in the plains",
+      "highlightedWord": "did distribute for inheritance"
+    },
+    {
+      "reference": "Joshua 14:1",
+      "book": "Joshua",
+      "chapter": 14,
+      "verse": 1,
+      "hebrewText": "וְאֵ֛לֶּה אֲשֶׁר־  נָחֲל֥וּ   בְנֵֽי־ יִשְׂרָאֵ֖ל",
+      "kjvText": "of Israel inherited in the land",
+      "highlightedWord": "inherited"
+    },
+    {
+      "reference": "Joshua 14:1",
+      "book": "Joshua",
+      "chapter": 14,
+      "verse": 1,
+      "hebrewText": "כְּנָ֑עַן אֲשֶׁ֨ר  נִֽחֲל֜וּ   אוֹתָ֗ם אֶלְעָזָ֤ר",
+      "kjvText": "of Israel, distributed for inheritance to them.",
+      "highlightedWord": "distributed for inheritance"
+    },
+    {
+      "reference": "Joshua 16:4",
+      "book": "Joshua",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "וַיִּנְחֲל֥וּ   בְנֵי־ יוֹסֵ֖ף",
+      "kjvText": "and Ephraim, took their inheritance.",
+      "highlightedWord": "took their inheritance."
+    },
+    {
+      "reference": "Joshua 17:6",
+      "book": "Joshua",
+      "chapter": 17,
+      "verse": 6,
+      "hebrewText": "בְּנ֣וֹת מְנַשֶּׁ֔ה  נָחֲל֥וּ   נַחֲלָ֖ה בְּת֣וֹךְ",
+      "kjvText": "of Manasseh had an inheritance",
+      "highlightedWord": "had"
+    },
+    {
+      "reference": "Joshua 19:49",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 49,
+      "hebrewText": "וַיְכַלּ֥וּ  לִנְחֹל־   אֶת־ הָאָ֖רֶץ",
+      "kjvText": "of dividing the land for inheritance by their coasts,",
+      "highlightedWord": "for inheritance"
+    },
+    {
+      "reference": "Joshua 19:51",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 51,
+      "hebrewText": "הַנְּחָלֹ֡ת אֲשֶׁ֣ר  נִחֲל֣וּ   אֶלְעָזָ֣ר הַכֹּהֵ֣ן ׀",
+      "kjvText": "of Israel, divided for an inheritance by lot",
+      "highlightedWord": "divided for an inheritance"
+    },
+    {
+      "reference": "Judges 11:2",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 2,
+      "hebrewText": "לוֹ֙ לֹֽא־  תִנְחַ֣ל   בְּבֵית־ אָבִ֔ינוּ",
+      "kjvText": "and said unto him, Thou shalt not inherit in our father's",
+      "highlightedWord": "unto him, Thou shalt not inherit"
+    },
+    {
+      "reference": "1 Samuel 2:8",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "וְכִסֵּ֥א כָב֖וֹד  יַנְחִלֵ֑ם   כִּ֤י לַֽיהוָה֙",
+      "kjvText": "[them] among princes, and to make them inherit the throne",
+      "highlightedWord": "and to make them inherit"
+    },
+    {
+      "reference": "1 Chronicles 28:8",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 8,
+      "hebrewText": "הָאָ֣רֶץ הַטּוֹבָ֔ה  וְהִנְחַלְתֶּ֛ם   לִבְנֵיכֶ֥ם אַחֲרֵיכֶ֖ם",
+      "kjvText": "land, and leave [it] for an inheritance for your children",
+      "highlightedWord": "and leave [it] for an inheritance"
+    },
+    {
+      "reference": "Job 7:3",
+      "book": "Job",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "כֵּ֤ן  הָנְחַ֣לְתִּי   לִ֭י יַרְחֵי־",
+      "kjvText": "So am I made to possess months",
+      "highlightedWord": "So am I made to possess"
+    },
+    {
+      "reference": "Psalm 69:36",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 36,
+      "hebrewText": "וְזֶ֣רַע עֲ֭בָדָיו  יִנְחָל֑וּהָ   וְאֹהֲבֵ֥י שְׁ֝מ֗וֹ",
+      "kjvText": "also of his servants shall inherit it: and they that love",
+      "highlightedWord": "shall inherit"
+    },
+    {
+      "reference": "Psalm 82:8",
+      "book": "Psalm",
+      "chapter": 82,
+      "verse": 8,
+      "hebrewText": "כִּֽי־ אַתָּ֥ה  תִ֝נְחַ֗ל   בְּכָל־ הַגּוֹיִֽם׃",
+      "kjvText": "the earth: for thou shalt inherit all nations.",
+      "highlightedWord": "for thou shalt inherit"
+    },
+    {
+      "reference": "Psalm 119:111",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 111,
+      "hebrewText": "נָחַ֣לְתִּי   עֵדְוֹתֶ֣יךָ לְעוֹלָ֑ם",
+      "kjvText": "Thy testimonies have I taken as an heritage for ever:",
+      "highlightedWord": "have I taken as an heritage"
+    },
+    {
+      "reference": "Proverbs 3:35",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 35,
+      "hebrewText": "כָּ֭בוֹד חֲכָמִ֣ים  יִנְחָ֑לוּ   וּ֝כְסִילִ֗ים מֵרִ֥ים",
+      "kjvText": "The wise shall inherit glory:",
+      "highlightedWord": "shall inherit"
+    },
+    {
+      "reference": "Proverbs 8:21",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 21,
+      "hebrewText": "לְהַנְחִ֖יל   אֹהֲבַ֥י ׀ יֵ֑שׁ",
+      "kjvText": "That I may cause those that love me to inherit substance;",
+      "highlightedWord": "me to inherit"
+    },
+    {
+      "reference": "Proverbs 11:29",
+      "book": "Proverbs",
+      "chapter": 11,
+      "verse": 29,
+      "hebrewText": "עוֹכֵ֣ר בֵּ֭יתוֹ  יִנְחַל־   ר֑וּחַ וְעֶ֥בֶד",
+      "kjvText": "his own house shall inherit the wind:",
+      "highlightedWord": "shall inherit"
+    },
+    {
+      "reference": "Proverbs 13:22",
+      "book": "Proverbs",
+      "chapter": 13,
+      "verse": 22,
+      "hebrewText": "ט֗וֹב  יַנְחִ֥יל   בְּנֵֽי־ בָנִ֑ים",
+      "kjvText": "A good [man] leaveth an inheritance to his children's",
+      "highlightedWord": "[man] leaveth an inheritance"
+    },
+    {
+      "reference": "Proverbs 14:18",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 18,
+      "hebrewText": "נָחֲל֣וּ   פְתָאיִ֣ם אִוֶּ֑לֶת",
+      "kjvText": "The simple inherit folly:",
+      "highlightedWord": "inherit"
+    },
+    {
+      "reference": "Proverbs 28:10",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 10,
+      "hebrewText": "יִפּ֑וֹל וּ֝תְמִימִ֗ים  יִנְחֲלוּ־   טֽוֹב׃",
+      "kjvText": "shall have good [things] in possession.",
+      "highlightedWord": "[things] in possession."
+    },
+    {
+      "reference": "Isaiah 14:2",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 2,
+      "hebrewText": "אֶל־ מְקוֹמָם֒  וְהִֽתְנַחֲל֣וּם   בֵּֽית־ יִשְׂרָאֵ֗ל",
+      "kjvText": "of Israel shall possess them in the land",
+      "highlightedWord": "shall possess"
+    },
+    {
+      "reference": "Isaiah 49:8",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 8,
+      "hebrewText": "לְהָקִ֣ים אֶ֔רֶץ  לְהַנְחִ֖יל   נְחָל֥וֹת שֹׁמֵמֽוֹת׃",
+      "kjvText": "the earth, to cause to inherit the desolate",
+      "highlightedWord": "to cause to inherit"
+    },
+    {
+      "reference": "Isaiah 57:13",
+      "book": "Isaiah",
+      "chapter": 57,
+      "verse": 13,
+      "hebrewText": "וְהַחוֹסֶ֥ה בִי֙  יִנְחַל־   אֶ֔רֶץ וְיִירַ֖שׁ",
+      "kjvText": "[them]: but he that putteth his trust in me shall possess the land,",
+      "highlightedWord": "in me shall possess"
+    },
+    {
+      "reference": "Jeremiah 3:18",
+      "book": "Jeremiah",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "הָאָ֕רֶץ אֲשֶׁ֥ר  הִנְחַ֖לְתִּי   אֶת־ אֲבוֹתֵיכֶֽם׃",
+      "kjvText": "to the land that I have given for an inheritance unto your fathers.",
+      "highlightedWord": "that I have given for an inheritance"
+    },
+    {
+      "reference": "Jeremiah 12:14",
+      "book": "Jeremiah",
+      "chapter": 12,
+      "verse": 14,
+      "hebrewText": "בַּֽנַּחֲלָ֔ה אֲשֶׁר־  הִנְחַ֥לְתִּי   אֶת־ עַמִּ֖י",
+      "kjvText": "Israel to inherit; Behold, I will pluck them out",
+      "highlightedWord": "to inherit;"
+    },
+    {
+      "reference": "Jeremiah 16:19",
+      "book": "Jeremiah",
+      "chapter": 16,
+      "verse": 19,
+      "hebrewText": "אַךְ־ שֶׁ֙קֶר֙  נָחֲל֣וּ   אֲבוֹתֵ֔ינוּ הֶ֖בֶל",
+      "kjvText": "Surely our fathers have inherited lies,",
+      "highlightedWord": "have inherited"
+    },
+    {
+      "reference": "Ezekiel 46:18",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "verse": 18,
+      "hebrewText": "מֵאֲחֻזָּתָ֔ם מֵאֲחֻזָּת֖וֹ  יַנְחִ֣ל   אֶת־ בָּנָ֑יו",
+      "kjvText": "[but] he shall give his sons inheritance out of his own possession:",
+      "highlightedWord": "inheritance"
+    },
+    {
+      "reference": "Ezekiel 47:13",
+      "book": "Ezekiel",
+      "chapter": 47,
+      "verse": 13,
+      "hebrewText": "גְבוּל֙ אֲשֶׁ֣ר  תִּתְנַחֲל֣וּ   אֶת־ הָאָ֔רֶץ",
+      "kjvText": "[shall be] the border, whereby ye shall inherit the land",
+      "highlightedWord": "whereby ye shall inherit"
+    },
+    {
+      "reference": "Ezekiel 47:14",
+      "book": "Ezekiel",
+      "chapter": 47,
+      "verse": 14,
+      "hebrewText": "וּנְחַלְתֶּ֤ם   אוֹתָהּ֙ אִ֣ישׁ",
+      "kjvText": "And ye shall inherit it, one",
+      "highlightedWord": "And ye shall inherit"
+    },
+    {
+      "reference": "Zephaniah 2:9",
+      "book": "Zephaniah",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "(גֹּויִ֖י ק)  יִנְחָלֽוּם׃",
+      "kjvText": "of my people shall possess them.",
+      "highlightedWord": "shall possess"
+    },
+    {
+      "reference": "Zechariah 2:12",
+      "book": "Zechariah",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "וְנָחַ֨ל   יְהוָ֤ה אֶת־",
+      "kjvText": "And the LORD shall inherit Judah",
+      "highlightedWord": "shall inherit"
+    },
+    {
+      "reference": "Zechariah 8:12",
+      "book": "Zechariah",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "יִתְּנ֣וּ טַלָּ֑ם  וְהִנְחַלְתִּ֗י   אֶת־ שְׁאֵרִ֛ית",
+      "kjvText": "of this people to possess all these [things].",
+      "highlightedWord": "to possess"
+    }
+  ]
+}

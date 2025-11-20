@@ -1,0 +1,62 @@
+{
+  "number": "H4387",
+  "lemma": "מִכְתָּם",
+  "translit": "Miktam",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Psalm 16:1",
+      "book": "Psalm",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "מִכְתָּ֥ם   לְדָוִ֑ד שָֽׁמְרֵ֥נִי",
+      "kjvText": "< of David.>>",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 56:1",
+      "book": "Psalm",
+      "chapter": 56,
+      "verse": 1,
+      "hebrewText": "רְ֭חֹקִים לְדָוִ֣ד  מִכְתָּ֑ם   בֶּֽאֱחֹ֨ז אֹת֖וֹ",
+      "kjvText": "upon Jonathelemrechokim, Michtam of David,",
+      "highlightedWord": "Michtam"
+    },
+    {
+      "reference": "Psalm 57:1",
+      "book": "Psalm",
+      "chapter": 57,
+      "verse": 1,
+      "hebrewText": "תַּ֭שְׁחֵת לְדָוִ֣ד  מִכְתָּ֑ם   בְּבָרְח֥וֹ מִפְּנֵי־",
+      "kjvText": "Altaschith, Michtam of David,",
+      "highlightedWord": "Michtam"
+    },
+    {
+      "reference": "Psalm 58:1",
+      "book": "Psalm",
+      "chapter": 58,
+      "verse": 1,
+      "hebrewText": "תַּשְׁחֵ֗ת לְדָוִ֥ד  מִכְתָּֽם׃   הַֽאֻמְנָ֗ם אֵ֣לֶם",
+      "kjvText": "Altaschith, Michtam of David.>>",
+      "highlightedWord": "Michtam"
+    },
+    {
+      "reference": "Psalm 59:1",
+      "book": "Psalm",
+      "chapter": 59,
+      "verse": 1,
+      "hebrewText": "תַּשְׁחֵת֮ לְדָוִ֪ד  מִ֫כְתָּ֥ם   בִּשְׁלֹ֥חַ שָׁא֑וּל",
+      "kjvText": "Altaschith, Michtam of David;",
+      "highlightedWord": "Michtam"
+    },
+    {
+      "reference": "Psalm 60:1",
+      "book": "Psalm",
+      "chapter": 60,
+      "verse": 1,
+      "hebrewText": "שׁוּשַׁ֣ן עֵד֑וּת  מִכְתָּ֖ם   לְדָוִ֣ד לְלַמֵּֽד׃",
+      "kjvText": "upon Shushaneduth, Michtam of David,",
+      "highlightedWord": "Michtam"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "H5450",
+  "lemma": "סִבְלֹת",
+  "translit": "siblah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 1:11",
+      "book": "Exodus",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "לְמַ֥עַן עַנֹּת֖וֹ  בְּסִבְלֹתָ֑ם   וַיִּ֜בֶן עָרֵ֤י",
+      "kjvText": "to afflict them with their burdens. And they built",
+      "highlightedWord": "them with their burdens."
+    },
+    {
+      "reference": "Exodus 2:11",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "אֶחָ֔יו וַיַּ֖רְא  בְּסִבְלֹתָ֑ם   וַיַּרְא֙ אִ֣ישׁ",
+      "kjvText": "and looked on their burdens: and he spied",
+      "highlightedWord": "on their burdens:"
+    },
+    {
+      "reference": "Exodus 5:4",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "מִמַּֽעֲשָׂ֑יו לְכ֖וּ  לְסִבְלֹתֵיכֶֽם׃",
+      "kjvText": "get you unto your burdens.",
+      "highlightedWord": "you unto your burdens."
+    },
+    {
+      "reference": "Exodus 5:5",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "וְהִשְׁבַּתֶּ֥ם אֹתָ֖ם  מִסִּבְלֹתָֽם׃",
+      "kjvText": "and ye make them rest from their burdens.",
+      "highlightedWord": "from their burdens."
+    },
+    {
+      "reference": "Exodus 6:6",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "אֶתְכֶ֗ם מִתַּ֙חַת֙  סִבְלֹ֣ת   מִצְרַ֔יִם וְהִצַּלְתִּ֥י",
+      "kjvText": "and I will bring you out from under the burdens of the Egyptians,",
+      "highlightedWord": "you out from under the burdens"
+    },
+    {
+      "reference": "Exodus 6:7",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "אֶתְכֶ֔ם מִתַּ֖חַת  סִבְל֥וֹת   מִצְרָֽיִם׃",
+      "kjvText": "which bringeth you out from under the burdens of the Egyptians.",
+      "highlightedWord": "you out from under the burdens"
+    }
+  ]
+}

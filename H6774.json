@@ -1,0 +1,35 @@
+{
+  "number": "H6774",
+  "lemma": "צִמָּאוֹן",
+  "translit": "tsimmaon",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 8:15",
+      "book": "Deuteronomy",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "שָׂרָף֙ וְעַקְרָ֔ב  וְצִמָּא֖וֹן   אֲשֶׁ֣ר אֵֽין־",
+      "kjvText": "and scorpions, and drought, where [there was] no water;",
+      "highlightedWord": "and drought,"
+    },
+    {
+      "reference": "Psalm 107:33",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 33,
+      "hebrewText": "וּמֹצָ֥אֵי מַ֝֗יִם  לְצִמָּאֽוֹן׃",
+      "kjvText": "and the watersprings into dry ground;",
+      "highlightedWord": "into dry ground;"
+    },
+    {
+      "reference": "Isaiah 35:7",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 7,
+      "hebrewText": "הַשָּׁרָב֙ לַאֲגַ֔ם  וְצִמָּא֖וֹן   לְמַבּ֣וּעֵי מָ֑יִם",
+      "kjvText": "shall become a pool, and the thirsty land springs",
+      "highlightedWord": "and the thirsty land"
+    }
+  ]
+}

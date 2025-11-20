@@ -1,0 +1,26 @@
+{
+  "number": "H0592",
+  "lemma": "אֲנִיָּה",
+  "translit": "aniyyah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 29:2",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 2,
+      "hebrewText": "וְהָיְתָ֤ה תַֽאֲנִיָּה֙  וַֽאֲנִיָּ֔ה   וְהָ֥יְתָה לִּ֖י",
+      "kjvText": "and there shall be heaviness and sorrow: and it shall be unto me as Ariel.",
+      "highlightedWord": "and sorrow:"
+    },
+    {
+      "reference": "Lamentations 2:5",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "יְהוּדָ֔ה תַּאֲנִיָּ֖ה  וַאֲנִיָּֽה׃   ס",
+      "kjvText": "of Judah mourning and lamentation.",
+      "highlightedWord": "and lamentation."
+    }
+  ]
+}

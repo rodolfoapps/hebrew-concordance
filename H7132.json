@@ -1,0 +1,26 @@
+{
+  "number": "H7132",
+  "lemma": "קִרְבַת",
+  "translit": "qirbah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 73:28",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 28,
+      "hebrewText": "וַאֲנִ֤י ׀  קִֽרֲבַ֥ת   אֱלֹהִ֗ים לִ֫י־",
+      "kjvText": "[it is] good for me to draw near to God:",
+      "highlightedWord": "for me to draw near"
+    },
+    {
+      "reference": "Isaiah 58:2",
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 2,
+      "hebrewText": "מִשְׁפְּטֵי־ צֶ֔דֶק  קִרְבַ֥ת   אֱלֹהִ֖ים יֶחְפָּצֽוּן׃",
+      "kjvText": "they take delight in approaching to God.",
+      "highlightedWord": "in approaching"
+    }
+  ]
+}

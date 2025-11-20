@@ -1,0 +1,44 @@
+{
+  "number": "H5995",
+  "lemma": "עָמִיר",
+  "translit": "amir",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 9:22",
+      "book": "Jeremiah",
+      "chapter": 9,
+      "verse": 22,
+      "hebrewText": "פְּנֵ֣י הַשָּׂדֶ֑ה  וּכְעָמִ֛יר   מֵאַחֲרֵ֥י הַקֹּצֵ֖ר",
+      "kjvText": "field, and as the handful after",
+      "highlightedWord": "and as the handful"
+    },
+    {
+      "reference": "Amos 2:13",
+      "book": "Amos",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "הַֽמְלֵאָ֥ה לָ֖הּ  עָמִֽיר׃",
+      "kjvText": "is pressed [that is] full of sheaves.",
+      "highlightedWord": "of sheaves."
+    },
+    {
+      "reference": "Micah 4:12",
+      "book": "Micah",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "כִּ֥י קִבְּצָ֖ם  כֶּעָמִ֥יר   גֹּֽרְנָה׃",
+      "kjvText": "for he shall gather them as the sheaves into the floor.",
+      "highlightedWord": "them as the sheaves"
+    },
+    {
+      "reference": "Zechariah 12:6",
+      "book": "Zechariah",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "וּכְלַפִּ֥יד אֵשׁ֙  בְּעָמִ֔יר   וְאָ֨כְל֜וּ עַל־",
+      "kjvText": "of fire in a sheaf; and they shall devour",
+      "highlightedWord": "in a sheaf;"
+    }
+  ]
+}

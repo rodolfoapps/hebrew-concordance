@@ -1,0 +1,89 @@
+{
+  "number": "H6237",
+  "lemma": "עָשַׂר",
+  "translit": "asar",
+  "totalOccurrences": 9,
+  "occurrences": [
+    {
+      "reference": "Genesis 28:22",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 22,
+      "hebrewText": "תִּתֶּן־ לִ֔י  עַשֵּׂ֖ר   אֲעַשְּׂרֶ֥נּוּ לָֽךְ׃",
+      "kjvText": "and of all that thou shalt give me I will surely give the tenth",
+      "highlightedWord": "me I will surely"
+    },
+    {
+      "reference": "Genesis 28:22",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 22,
+      "hebrewText": "לִ֔י עַשֵּׂ֖ר  אֲעַשְּׂרֶ֥נּוּ   לָֽךְ׃",
+      "kjvText": "me I will surely give the tenth unto thee.",
+      "highlightedWord": "give the tenth"
+    },
+    {
+      "reference": "Deuteronomy 14:22",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 22,
+      "hebrewText": "עַשֵּׂ֣ר   תְּעַשֵּׂ֔ר אֵ֖ת",
+      "kjvText": "Thou shalt truly tithe",
+      "highlightedWord": "Thou shalt truly"
+    },
+    {
+      "reference": "Deuteronomy 14:22",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 22,
+      "hebrewText": "עַשֵּׂ֣ר  תְּעַשֵּׂ֔ר   אֵ֖ת כָּל־",
+      "kjvText": "Thou shalt truly tithe all the increase",
+      "highlightedWord": "tithe"
+    },
+    {
+      "reference": "Deuteronomy 26:12",
+      "book": "Deuteronomy",
+      "chapter": 26,
+      "verse": 12,
+      "hebrewText": "כִּ֣י תְכַלֶּ֞ה  לַ֠עְשֵׂר   אֶת־ כָּל־",
+      "kjvText": "When thou hast made an end of tithing all the tithes",
+      "highlightedWord": "of tithing"
+    },
+    {
+      "reference": "1 Samuel 8:15",
+      "book": "1 Samuel",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "וְזַרְעֵיכֶ֥ם וְכַרְמֵיכֶ֖ם  יַעְשֹׂ֑ר   וְנָתַ֥ן לְסָרִיסָ֖יו",
+      "kjvText": "And he will take the tenth of your seed,",
+      "highlightedWord": "And he will take the tenth"
+    },
+    {
+      "reference": "1 Samuel 8:17",
+      "book": "1 Samuel",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "צֹאנְכֶ֖ם  יַעְשֹׂ֑ר   וְאַתֶּ֖ם תִּֽהְיוּ־",
+      "kjvText": "He will take the tenth of your sheep:",
+      "highlightedWord": "He will take the tenth"
+    },
+    {
+      "reference": "Nehemiah 10:37",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 37,
+      "hebrewText": "וְהֵם֙ הַלְוִיִּ֔ם  הַֽמְעַשְּׂרִ֔ים   בְּכֹ֖ל עָרֵ֥י",
+      "kjvText": "that the same Levites might have the tithes in all the cities",
+      "highlightedWord": "might have the tithes"
+    },
+    {
+      "reference": "Nehemiah 10:38",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 38,
+      "hebrewText": "עִם־ הַלְוִיִּ֖ם  בַּעְשֵׂ֣ר   הַלְוִיִּ֑ם וְהַלְוִיִּ֞ם",
+      "kjvText": "when the Levites take tithes: and the Levites",
+      "highlightedWord": "take tithes:"
+    }
+  ]
+}

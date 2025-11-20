@@ -1,0 +1,44 @@
+{
+  "number": "H6292",
+  "lemma": "פִּגּוּל",
+  "translit": "piggul",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Leviticus 7:18",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 18,
+      "hebrewText": "יֵחָשֵׁ֛ב ל֖וֹ  פִּגּ֣וּל   יִהְיֶ֑ה וְהַנֶּ֛פֶשׁ",
+      "kjvText": "unto him that offereth it: it shall be an abomination, and the soul",
+      "highlightedWord": "it: it shall be an abomination,"
+    },
+    {
+      "reference": "Leviticus 19:7",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 7,
+      "hebrewText": "בַּיּ֣וֹם הַשְּׁלִישִׁ֑י  פִּגּ֥וּל   ה֖וּא לֹ֥א",
+      "kjvText": "day, it [is] abominable; it shall not be accepted.",
+      "highlightedWord": "it [is] abominable;"
+    },
+    {
+      "reference": "Isaiah 65:4",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 4,
+      "hebrewText": "(וּמְרַ֥ק ק)  פִּגֻּלִ֖ים   כְּלֵיהֶֽם׃",
+      "kjvText": "and broth of abominable [things is in] their vessels;",
+      "highlightedWord": "of abominable"
+    },
+    {
+      "reference": "Ezekiel 4:14",
+      "book": "Ezekiel",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "בְּפִ֖י בְּשַׂ֥ר  פִּגּֽוּל׃   ס",
+      "kjvText": "neither came there abominable flesh",
+      "highlightedWord": "there abominable"
+    }
+  ]
+}

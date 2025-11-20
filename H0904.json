@@ -1,0 +1,26 @@
+{
+  "number": "H0904",
+  "lemma": "בִּגְתָן",
+  "translit": "Bigthan or Bigthana",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Esther 2:21",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "הַמֶּ֑לֶךְ קָצַף֩  בִּגְתָ֨ן   וָתֶ֜רֶשׁ שְׁנֵֽי־",
+      "kjvText": "chamberlains, Bigthan and Teresh,",
+      "highlightedWord": "Bigthan"
+    },
+    {
+      "reference": "Esther 6:2",
+      "book": "Esther",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "מָרְדֳּכַ֜י עַל־  בִּגְתָ֣נָא   וָתֶ֗רֶשׁ שְׁנֵי֙",
+      "kjvText": "had told of Bigthana and Teresh,",
+      "highlightedWord": "of Bigthana"
+    }
+  ]
+}

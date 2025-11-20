@@ -1,0 +1,35 @@
+{
+  "number": "H3337",
+  "lemma": "יֵ֫צֶר",
+  "translit": "Yetser",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:24",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 24,
+      "hebrewText": "יַחְצְאֵ֥ל וְגוּנִ֖י  וְיֵ֥צֶר   וְשִׁלֵּֽם׃",
+      "kjvText": "and Guni, and Jezer, and Shillem.",
+      "highlightedWord": "and Jezer,"
+    },
+    {
+      "reference": "Numbers 26:49",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 49,
+      "hebrewText": "לְיֵ֕צֶר   מִשְׁפַּ֖חַת הַיִּצְרִ֑י",
+      "kjvText": "Of Jezer, the family of the Jezerites:",
+      "highlightedWord": "Of Jezer,"
+    },
+    {
+      "reference": "1 Chronicles 7:13",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "יַחֲצִיאֵ֧ל וְגוּנִ֛י  וְיֵ֥צֶר   וְשַׁלּ֖וּם בְּנֵ֥י",
+      "kjvText": "and Guni, and Jezer, and Shallum,",
+      "highlightedWord": "and Jezer,"
+    }
+  ]
+}

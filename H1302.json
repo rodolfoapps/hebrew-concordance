@@ -1,0 +1,26 @@
+{
+  "number": "H1302",
+  "lemma": "בַּרְקוֹס",
+  "translit": "Barqos",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:53",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 53,
+      "hebrewText": "בְּנֵי־  בַרְק֥וֹס   בְּֽנֵי־ סִֽיסְרָ֖א",
+      "kjvText": "The children of Barkos, the children",
+      "highlightedWord": "of Barkos,"
+    },
+    {
+      "reference": "Nehemiah 7:55",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 55,
+      "hebrewText": "בְּנֵי־  בַרְק֥וֹס   בְּֽנֵי־ סִֽיסְרָ֖א",
+      "kjvText": "The children of Barkos, the children",
+      "highlightedWord": "of Barkos,"
+    }
+  ]
+}

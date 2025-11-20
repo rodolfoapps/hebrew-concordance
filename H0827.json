@@ -1,0 +1,62 @@
+{
+  "number": "H0827",
+  "lemma": "אַשְׁפָּה",
+  "translit": "ashpah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Job 39:23",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 23,
+      "hebrewText": "עָ֭לָיו תִּרְנֶ֣ה  אַשְׁפָּ֑ה   לַ֖הַב חֲנִ֣ית",
+      "kjvText": "The quiver rattleth",
+      "highlightedWord": "The quiver"
+    },
+    {
+      "reference": "Psalm 127:5",
+      "book": "Psalm",
+      "chapter": 127,
+      "verse": 5,
+      "hebrewText": "מִלֵּ֥א אֶת־  אַשְׁפָּת֗וֹ   מֵ֫הֶ֥ם לֹֽא־",
+      "kjvText": "[is] the man that hath his quiver full",
+      "highlightedWord": "that hath his quiver"
+    },
+    {
+      "reference": "Isaiah 22:6",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "וְעֵילָם֙ נָשָׂ֣א  אַשְׁפָּ֔ה   בְּרֶ֥כֶב אָדָ֖ם",
+      "kjvText": "bare the quiver with chariots",
+      "highlightedWord": "the quiver"
+    },
+    {
+      "reference": "Isaiah 49:2",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 2,
+      "hebrewText": "לְחֵ֣ץ בָּר֔וּר  בְּאַשְׁפָּת֖וֹ   הִסְתִּירָֽנִי׃",
+      "kjvText": "shaft; in his quiver hath he hid",
+      "highlightedWord": "in his quiver"
+    },
+    {
+      "reference": "Jeremiah 5:16",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "אַשְׁפָּת֖וֹ   כְּקֶ֣בֶר פָּת֑וּחַ",
+      "kjvText": "Their quiver [is] as an open",
+      "highlightedWord": "Their quiver"
+    },
+    {
+      "reference": "Lamentations 3:13",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "בְּכִלְיוֹתָ֔י בְּנֵ֖י  אַשְׁפָּתֽוֹ׃",
+      "kjvText": "He hath caused the arrows of his quiver to enter",
+      "highlightedWord": "of his quiver"
+    }
+  ]
+}

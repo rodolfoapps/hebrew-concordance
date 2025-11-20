@@ -1,0 +1,62 @@
+{
+  "number": "H1785",
+  "lemma": "דָּיֵק",
+  "translit": "dayeq",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "2 Kings 25:1",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 1,
+      "hebrewText": "וַיִּבְנ֥וּ עָלֶ֖יהָ  דָּיֵ֥ק   סָבִֽיב׃",
+      "kjvText": "against it; and they built forts against it round about.",
+      "highlightedWord": "forts"
+    },
+    {
+      "reference": "Jeremiah 52:4",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 4,
+      "hebrewText": "וַיִּבְנ֥וּ עָלֶ֛יהָ  דָּיֵ֖ק   סָבִֽיב׃",
+      "kjvText": "against it, and built forts against it round about.",
+      "highlightedWord": "forts"
+    },
+    {
+      "reference": "Ezekiel 4:2",
+      "book": "Ezekiel",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "וּבָנִ֤יתָ עָלֶ֙יהָ֙  דָּיֵ֔ק   וְשָׁפַכְתָּ֥ עָלֶ֖יהָ",
+      "kjvText": "against it, and build a fort against it, and cast",
+      "highlightedWord": "a fort"
+    },
+    {
+      "reference": "Ezekiel 17:17",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 17,
+      "hebrewText": "סֹלְלָ֖ה וּבִבְנ֣וֹת  דָּיֵ֑ק   לְהַכְרִ֖ית נְפָשׁ֥וֹת",
+      "kjvText": "and building forts, to cut off",
+      "highlightedWord": "forts,"
+    },
+    {
+      "reference": "Ezekiel 21:22",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 22,
+      "hebrewText": "סֹלְלָ֖ה לִבְנ֥וֹת  דָּיֵֽק׃",
+      "kjvText": "a mount, [and] to build a fort.",
+      "highlightedWord": "a fort."
+    },
+    {
+      "reference": "Ezekiel 26:8",
+      "book": "Ezekiel",
+      "chapter": 26,
+      "verse": 8,
+      "hebrewText": "וְנָתַ֨ן עָלַ֜יִךְ  דָּיֵ֗ק   וְשָׁפַ֤ךְ עָלַ֙יִךְ֙",
+      "kjvText": "and he shall make a fort against thee, and cast",
+      "highlightedWord": "a fort"
+    }
+  ]
+}

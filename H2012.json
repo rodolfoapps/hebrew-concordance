@@ -1,0 +1,35 @@
+{
+  "number": "H2012",
+  "lemma": "הֵנַע",
+  "translit": "Hena",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Kings 18:34",
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 34,
+      "hebrewText": "אֱלֹהֵ֥י סְפַרְוַ֖יִם  הֵנַ֣ע   וְעִוָּ֑ה כִּֽי־",
+      "kjvText": "of Sepharvaim, Hena, and Ivah?",
+      "highlightedWord": "Hena,"
+    },
+    {
+      "reference": "2 Kings 19:13",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 13,
+      "hebrewText": "לָעִ֣יר סְפַרְוָ֑יִם  הֵנַ֖ע   וְעִוָּֽה׃",
+      "kjvText": "of Sepharvaim, of Hena, and Ivah?",
+      "highlightedWord": "of Hena,"
+    },
+    {
+      "reference": "Isaiah 37:13",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 13,
+      "hebrewText": "לָעִ֣יר סְפַרְוָ֑יִם  הֵנַ֖ע   וְעִוָּֽה׃",
+      "kjvText": "of Sepharvaim, Hena, and Ivah?",
+      "highlightedWord": "Hena,"
+    }
+  ]
+}

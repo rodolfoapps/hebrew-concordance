@@ -1,0 +1,26 @@
+{
+  "number": "H8560",
+  "lemma": "תֹּ֫מֶר",
+  "translit": "tomer",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 4:5",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "יוֹשֶׁ֨בֶת תַּֽחַת־  תֹּ֜מֶר   דְּבוֹרָ֗ה בֵּ֧ין",
+      "kjvText": "And she dwelt under the palm tree of Deborah",
+      "highlightedWord": "under the palm tree"
+    },
+    {
+      "reference": "Jeremiah 10:5",
+      "book": "Jeremiah",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "כְּתֹ֨מֶר   מִקְשָׁ֥ה הֵ֙מָּה֙",
+      "kjvText": "They [are] upright as the palm tree, but speak",
+      "highlightedWord": "as the palm tree,"
+    }
+  ]
+}

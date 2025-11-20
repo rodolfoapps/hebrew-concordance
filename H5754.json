@@ -1,0 +1,35 @@
+{
+  "number": "H5754",
+  "lemma": "עַוָּה",
+  "translit": "avvah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 21:27",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 27,
+      "hebrewText": "עַוָּ֥ה   עַוָּ֖ה עַוָּ֣ה",
+      "kjvText": "I will overturn, overturn, overturn,",
+      "highlightedWord": "I will overturn,"
+    },
+    {
+      "reference": "Ezekiel 21:27",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 27,
+      "hebrewText": "עַוָּ֥ה  עַוָּ֖ה   עַוָּ֣ה אֲשִׂימֶ֑נָּה",
+      "kjvText": "I will overturn, overturn, overturn,",
+      "highlightedWord": "overturn,"
+    },
+    {
+      "reference": "Ezekiel 21:27",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 27,
+      "hebrewText": "עַוָּ֥ה עַוָּ֖ה  עַוָּ֣ה   אֲשִׂימֶ֑נָּה גַּם־",
+      "kjvText": "overturn, overturn, it: and it shall be",
+      "highlightedWord": "overturn,"
+    }
+  ]
+}

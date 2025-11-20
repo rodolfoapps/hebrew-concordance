@@ -1,0 +1,71 @@
+{
+  "number": "H8262",
+  "lemma": "שָׁקַץ",
+  "translit": "shaqats",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:11",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 11,
+      "hebrewText": "וְאֶת־ נִבְלָתָ֖ם  תְּשַׁקֵּֽצוּ׃",
+      "kjvText": "but ye shall have their carcases in abomination.",
+      "highlightedWord": "in abomination."
+    },
+    {
+      "reference": "Leviticus 11:13",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 13,
+      "hebrewText": "וְאֶת־ אֵ֙לֶּה֙  תְּשַׁקְּצ֣וּ   מִן־ הָע֔וֹף",
+      "kjvText": "And these [are they which] ye shall have in abomination among",
+      "highlightedWord": "And these [are they which] ye shall have in abomination"
+    },
+    {
+      "reference": "Leviticus 11:43",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 43,
+      "hebrewText": "אַל־  תְּשַׁקְּצוּ֙   אֶת־ נַפְשֹׁ֣תֵיכֶ֔ם",
+      "kjvText": "yourselves abominable with any creeping thing",
+      "highlightedWord": "abominable"
+    },
+    {
+      "reference": "Leviticus 20:25",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 25,
+      "hebrewText": "לַטָּהֹ֑ר וְלֹֽא־  תְשַׁקְּצ֨וּ   אֶת־ נַפְשֹֽׁתֵיכֶ֜ם",
+      "kjvText": "and ye shall not make your souls abominable by beast,",
+      "highlightedWord": "abominable"
+    },
+    {
+      "reference": "Deuteronomy 7:26",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 26,
+      "hebrewText": "חֵ֖רֶם כָּמֹ֑הוּ  שַׁקֵּ֧ץ ׀   תְּשַׁקְּצֶ֛נּוּ וְתַעֵ֥ב ׀",
+      "kjvText": "lest thou be a cursed thing like it: [but] thou shalt utterly detest",
+      "highlightedWord": "like it: [but] thou shalt utterly"
+    },
+    {
+      "reference": "Deuteronomy 7:26",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 26,
+      "hebrewText": "כָּמֹ֑הוּ שַׁקֵּ֧ץ ׀  תְּשַׁקְּצֶ֛נּוּ   וְתַעֵ֥ב ׀ תְּֽתַעֲבֶ֖נּוּ",
+      "kjvText": "like it: [but] thou shalt utterly detest it, and thou shalt utterly",
+      "highlightedWord": "detest"
+    },
+    {
+      "reference": "Psalm 22:24",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 24,
+      "hebrewText": "בָזָ֨ה וְלֹ֪א  שִׁקַּ֡ץ   עֱנ֬וּת עָנִ֗י",
+      "kjvText": "For he hath not despised nor abhorred the affliction",
+      "highlightedWord": "nor abhorred"
+    }
+  ]
+}

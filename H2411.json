@@ -1,0 +1,26 @@
+{
+  "number": "H2411",
+  "lemma": "חַטִּיל",
+  "translit": "Chattil",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:57",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 57,
+      "hebrewText": "שְׁפַטְיָ֣ה בְנֵֽי־  חַטִּ֗יל   בְּנֵ֛י פֹּכֶ֥רֶת",
+      "kjvText": "the children of Hattil, the children",
+      "highlightedWord": "of Hattil,"
+    },
+    {
+      "reference": "Nehemiah 7:59",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 59,
+      "hebrewText": "שְׁפַטְיָ֣ה בְנֵֽי־  חַטִּ֗יל   בְּנֵ֛י פֹּכֶ֥רֶת",
+      "kjvText": "the children of Hattil, the children",
+      "highlightedWord": "of Hattil,"
+    }
+  ]
+}

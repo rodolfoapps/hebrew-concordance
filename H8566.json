@@ -1,0 +1,26 @@
+{
+  "number": "H8566",
+  "lemma": "תָּנָה",
+  "translit": "tanah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Hosea 8:9",
+      "book": "Hosea",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "ל֑וֹ אֶפְרַ֖יִם  הִתְנ֥וּ   אֲהָבִֽים׃",
+      "kjvText": "by himself: Ephraim hath hired lovers.",
+      "highlightedWord": "hath hired"
+    },
+    {
+      "reference": "Hosea 8:10",
+      "book": "Hosea",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "גַּ֛ם כִּֽי־  יִתְנ֥וּ   בַגּוֹיִ֖ם עַתָּ֣ה",
+      "kjvText": "Yea, though they have hired among the nations,",
+      "highlightedWord": "Yea, though they have hired"
+    }
+  ]
+}

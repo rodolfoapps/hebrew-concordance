@@ -1,0 +1,26 @@
+{
+  "number": "H1866",
+  "lemma": "דְּרוֹר",
+  "translit": "deror",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 84:3",
+      "book": "Psalm",
+      "chapter": 84,
+      "verse": 3,
+      "hebrewText": "מָ֪צְאָה בַ֡יִת  וּדְר֤וֹר ׀   קֵ֥ן לָהּ֮",
+      "kjvText": "an house, and the swallow a nest",
+      "highlightedWord": "and the swallow"
+    },
+    {
+      "reference": "Proverbs 26:2",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 2,
+      "hebrewText": "כַּצִּפּ֣וֹר לָ֭נוּד  כַּדְּר֣וֹר   לָע֑וּף כֵּ֥ן",
+      "kjvText": "by wandering, as the swallow by flying,",
+      "highlightedWord": "as the swallow"
+    }
+  ]
+}

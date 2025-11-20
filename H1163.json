@@ -1,0 +1,26 @@
+{
+  "number": "H1163",
+  "lemma": "בָּעַט",
+  "translit": "baat",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 32:15",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 15,
+      "hebrewText": "וַיִּשְׁמַ֤ן יְשֻׁרוּן֙  וַיִּבְעָ֔ט   שָׁמַ֖נְתָּ עָבִ֣יתָ",
+      "kjvText": "waxed fat, and kicked: thou art waxen fat,",
+      "highlightedWord": "and kicked:"
+    },
+    {
+      "reference": "1 Samuel 2:29",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 29,
+      "hebrewText": "לָ֣מָּה  תִבְעֲט֗וּ   בְּזִבְחִי֙ וּבְמִנְחָתִ֔י",
+      "kjvText": "Wherefore kick ye at my sacrifice",
+      "highlightedWord": "Wherefore kick"
+    }
+  ]
+}

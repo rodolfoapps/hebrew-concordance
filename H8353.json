@@ -1,0 +1,26 @@
+{
+  "number": "H8353",
+  "lemma": "שִׁת",
+  "translit": "sheth or shith",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:15",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "הִ֣יא שְׁנַת־  שֵׁ֔ת   לְמַלְכ֖וּת דָּרְיָ֥וֶשׁ",
+      "kjvText": "which was in the sixth year",
+      "highlightedWord": "in the sixth"
+    },
+    {
+      "reference": "Daniel 3:1",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "פְּתָיֵ֖הּ אַמִּ֣ין  שִׁ֑ת   אֲקִימֵהּ֙ בְּבִקְעַ֣ת",
+      "kjvText": "[and] the breadth thereof six cubits:",
+      "highlightedWord": "thereof six"
+    }
+  ]
+}

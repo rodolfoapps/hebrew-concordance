@@ -1,0 +1,566 @@
+{
+  "number": "H2282",
+  "lemma": "חָג",
+  "translit": "chag",
+  "totalOccurrences": 62,
+  "occurrences": [
+    {
+      "reference": "Exodus 10:9",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "נֵלֵ֔ךְ כִּ֥י  חַג־   יְהוָ֖ה לָֽנוּ׃",
+      "kjvText": "will we go; for we [must hold] a feast unto the LORD.",
+      "highlightedWord": "for we [must hold] a feast"
+    },
+    {
+      "reference": "Exodus 12:14",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 14,
+      "hebrewText": "וְחַגֹּתֶ֥ם אֹת֖וֹ  חַ֣ג   לַֽיהוָ֑ה לְדֹרֹ֣תֵיכֶ֔ם",
+      "kjvText": "and ye shall keep it a feast to the LORD",
+      "highlightedWord": "it a feast"
+    },
+    {
+      "reference": "Exodus 13:6",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "וּבַיּוֹם֙ הַשְּׁבִיעִ֔י  חַ֖ג   לַיהוָֽה׃",
+      "kjvText": "day [shall be] a feast to the LORD.",
+      "highlightedWord": "[shall be] a feast"
+    },
+    {
+      "reference": "Exodus 23:15",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "אֶת־  חַ֣ג   הַמַּצּוֹת֮ תִּשְׁמֹר֒",
+      "kjvText": "Thou shalt keep the feast of unleavened bread:",
+      "highlightedWord": "the feast"
+    },
+    {
+      "reference": "Exodus 23:16",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 16,
+      "hebrewText": "וְחַ֤ג   הַקָּצִיר֙ בִּכּוּרֵ֣י",
+      "kjvText": "And the feast of harvest,",
+      "highlightedWord": "And the feast"
+    },
+    {
+      "reference": "Exodus 23:16",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 16,
+      "hebrewText": "תִּזְרַ֖ע בַּשָּׂדֶ֑ה  וְחַ֤ג   הָֽאָסִף֙ בְּצֵ֣את",
+      "kjvText": "in the field: and the feast of ingathering,",
+      "highlightedWord": "and the feast"
+    },
+    {
+      "reference": "Exodus 23:18",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 18,
+      "hebrewText": "יָלִ֥ין חֵֽלֶב־  חַגִּ֖י   עַד־ בֹּֽקֶר׃",
+      "kjvText": "neither shall the fat of my sacrifice remain",
+      "highlightedWord": "of my sacrifice"
+    },
+    {
+      "reference": "Exodus 32:5",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 5,
+      "hebrewText": "אַֽהֲרֹן֙ וַיֹּאמַ֔ר  חַ֥ג   לַיהוָ֖ה מָחָֽר׃",
+      "kjvText": "To morrow [is] a feast to the LORD.",
+      "highlightedWord": "[is] a feast"
+    },
+    {
+      "reference": "Exodus 34:18",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 18,
+      "hebrewText": "אֶת־  חַ֣ג   הַמַּצּוֹת֮ תִּשְׁמֹר֒",
+      "kjvText": "The feast of unleavened bread",
+      "highlightedWord": "The feast"
+    },
+    {
+      "reference": "Exodus 34:22",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 22,
+      "hebrewText": "וְחַ֤ג   שָׁבֻעֹת֙ תַּעֲשֶׂ֣ה",
+      "kjvText": "And thou shalt observe the feast of weeks,",
+      "highlightedWord": "the feast"
+    },
+    {
+      "reference": "Exodus 34:22",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 22,
+      "hebrewText": "קְצִ֣יר חִטִּ֑ים  וְחַג֙   הָֽאָסִ֔יף תְּקוּפַ֖ת",
+      "kjvText": "harvest, and the feast of ingathering",
+      "highlightedWord": "and the feast"
+    },
+    {
+      "reference": "Exodus 34:25",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 25,
+      "hebrewText": "לַבֹּ֔קֶר זֶ֖בַח  חַ֥ג   הַפָּֽסַח׃",
+      "kjvText": "neither shall the sacrifice of the feast of the passover",
+      "highlightedWord": "of the feast"
+    },
+    {
+      "reference": "Leviticus 23:6",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 6,
+      "hebrewText": "לַחֹ֣דֶשׁ הַזֶּ֔ה  חַ֥ג   הַמַּצּ֖וֹת לַיהוָ֑ה",
+      "kjvText": "of the same month [is] the feast of unleavened bread",
+      "highlightedWord": "[is] the feast"
+    },
+    {
+      "reference": "Leviticus 23:34",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 34,
+      "hebrewText": "הַשְּׁבִיעִי֙ הַזֶּ֔ה  חַ֧ג   הַסֻּכּ֛וֹת שִׁבְעַ֥ת",
+      "kjvText": "month [shall be] the feast of tabernacles",
+      "highlightedWord": "[shall be] the feast"
+    },
+    {
+      "reference": "Leviticus 23:39",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 39,
+      "hebrewText": "תָּחֹ֥גּוּ אֶת־  חַג־   יְהוָ֖ה שִׁבְעַ֣ת",
+      "kjvText": "ye shall keep a feast unto the LORD",
+      "highlightedWord": "a feast"
+    },
+    {
+      "reference": "Leviticus 23:41",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 41,
+      "hebrewText": "וְחַגֹּתֶ֤ם אֹתוֹ֙  חַ֣ג   לַֽיהוָ֔ה שִׁבְעַ֥ת",
+      "kjvText": "And ye shall keep it a feast unto the LORD",
+      "highlightedWord": "it a feast"
+    },
+    {
+      "reference": "Numbers 28:17",
+      "book": "Numbers",
+      "chapter": 28,
+      "verse": 17,
+      "hebrewText": "לַחֹ֥דֶשׁ הַזֶּ֖ה  חָ֑ג   שִׁבְעַ֣ת יָמִ֔ים",
+      "kjvText": "of this month [is] the feast: seven",
+      "highlightedWord": "[is] the feast:"
+    },
+    {
+      "reference": "Numbers 29:12",
+      "book": "Numbers",
+      "chapter": 29,
+      "verse": 12,
+      "hebrewText": "תַעֲשׂ֑וּ וְחַגֹּתֶ֥ם  חַ֛ג   לַיהוָ֖ה שִׁבְעַ֥ת",
+      "kjvText": "and ye shall keep a feast unto the LORD",
+      "highlightedWord": "a feast"
+    },
+    {
+      "reference": "Deuteronomy 16:10",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 10,
+      "hebrewText": "וְעָשִׂ֜יתָ  חַ֤ג   שָׁבֻעוֹת֙ לַיהוָ֣ה",
+      "kjvText": "And thou shalt keep the feast of weeks",
+      "highlightedWord": "the feast"
+    },
+    {
+      "reference": "Deuteronomy 16:13",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 13,
+      "hebrewText": "חַ֧ג   הַסֻּכֹּ֛ת תַּעֲשֶׂ֥ה",
+      "kjvText": "Thou shalt observe the feast of tabernacles",
+      "highlightedWord": "the feast"
+    },
+    {
+      "reference": "Deuteronomy 16:14",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 14,
+      "hebrewText": "וְשָׂמַחְתָּ֖  בְּחַגֶּ֑ךָ   אַתָּ֨ה וּבִנְךָ֤",
+      "kjvText": "And thou shalt rejoice in thy feast, thou, and thy son,",
+      "highlightedWord": "in thy feast,"
+    },
+    {
+      "reference": "Deuteronomy 16:16",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 16,
+      "hebrewText": "אֲשֶׁ֣ר יִבְחָ֔ר  בְּחַ֧ג   הַמַּצּ֛וֹת וּבְחַ֥ג",
+      "kjvText": "which he shall choose; in the feast of unleavened bread,",
+      "highlightedWord": "in the feast"
+    },
+    {
+      "reference": "Deuteronomy 16:16",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 16,
+      "hebrewText": "בְּחַ֧ג הַמַּצּ֛וֹת  וּבְחַ֥ג   הַשָּׁבֻע֖וֹת וּבְחַ֣ג",
+      "kjvText": "of unleavened bread, and in the feast of weeks,",
+      "highlightedWord": "and in the feast"
+    },
+    {
+      "reference": "Deuteronomy 16:16",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 16,
+      "hebrewText": "וּבְחַ֥ג הַשָּׁבֻע֖וֹת  וּבְחַ֣ג   הַסֻּכּ֑וֹת וְלֹ֧א",
+      "kjvText": "of weeks, and in the feast of tabernacles:",
+      "highlightedWord": "and in the feast"
+    },
+    {
+      "reference": "Deuteronomy 31:10",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 10,
+      "hebrewText": "שְׁנַ֥ת הַשְּׁמִטָּ֖ה  בְּחַ֥ג   הַסֻּכּֽוֹת׃",
+      "kjvText": "of release, in the feast of tabernacles,",
+      "highlightedWord": "in the feast"
+    },
+    {
+      "reference": "Judges 21:19",
+      "book": "Judges",
+      "chapter": 21,
+      "verse": 19,
+      "hebrewText": "וַיֹּאמְר֡וּ הִנֵּה֩  חַג־   יְהוָ֨ה בְּשִׁל֜וֹ",
+      "kjvText": "Then they said, Behold, [there is] a feast of the LORD",
+      "highlightedWord": "Behold, [there is] a feast"
+    },
+    {
+      "reference": "1 Kings 8:2",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "בְּיֶ֥רַח הָאֵֽתָנִ֖ים  בֶּחָ֑ג   ה֖וּא הַחֹ֥דֶשׁ",
+      "kjvText": "Solomon at the feast in the month",
+      "highlightedWord": "at the feast"
+    },
+    {
+      "reference": "1 Kings 8:65",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 65,
+      "hebrewText": "הַהִ֣יא ׀ אֶת־  הֶחָ֡ג   וְכָל־ יִשְׂרָאֵ֣ל",
+      "kjvText": "held a feast, and all Israel",
+      "highlightedWord": "a feast,"
+    },
+    {
+      "reference": "1 Kings 12:32",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 32,
+      "hebrewText": "וַיַּ֣עַשׂ יָרָבְעָ֣ם ׀  חָ֡ג   בַּחֹ֣דֶשׁ הַשְּׁמִינִ֣י",
+      "kjvText": "ordained a feast in the eighth",
+      "highlightedWord": "a feast"
+    },
+    {
+      "reference": "1 Kings 12:32",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 32,
+      "hebrewText": "י֨וֹם ׀ לַחֹ֜דֶשׁ  כֶּחָ֣ג ׀   אֲשֶׁ֣ר בִּיהוּדָ֗ה",
+      "kjvText": "of the month, like unto the feast that [is] in Judah,",
+      "highlightedWord": "like unto the feast"
+    },
+    {
+      "reference": "1 Kings 12:33",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 33,
+      "hebrewText": "ק) וַיַּ֤עַשׂ  חָג֙   לִבְנֵ֣י יִשְׂרָאֵ֔ל",
+      "kjvText": "and ordained a feast unto the children",
+      "highlightedWord": "a feast"
+    },
+    {
+      "reference": "2 Chronicles 5:3",
+      "book": "2 Chronicles",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "אִ֥ישׁ יִשְׂרָאֵ֖ל  בֶּחָ֑ג   ה֖וּא הַחֹ֥דֶשׁ",
+      "kjvText": "themselves unto the king in the feast which [was] in the seventh",
+      "highlightedWord": "in the feast"
+    },
+    {
+      "reference": "2 Chronicles 7:8",
+      "book": "2 Chronicles",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "שְׁלֹמֹ֣ה אֶת־  הֶ֠חָג   בָּעֵ֨ת הַהִ֜יא",
+      "kjvText": "Solomon kept the feast seven days,",
+      "highlightedWord": "the feast"
+    },
+    {
+      "reference": "2 Chronicles 7:9",
+      "book": "2 Chronicles",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "שִׁבְעַ֣ת יָמִ֔ים  וְהֶחָ֖ג   שִׁבְעַ֥ת יָמִֽים׃",
+      "kjvText": "seven days, and the feast seven days.",
+      "highlightedWord": "and the feast"
+    },
+    {
+      "reference": "2 Chronicles 8:13",
+      "book": "2 Chronicles",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "פְּעָמִ֖ים בַּשָּׁנָ֑ה  בְּחַ֧ג   הַמַּצּ֛וֹת וּבְחַ֥ג",
+      "kjvText": "in the year, [even] in the feast of unleavened bread,",
+      "highlightedWord": "[even] in the feast"
+    },
+    {
+      "reference": "2 Chronicles 8:13",
+      "book": "2 Chronicles",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "בְּחַ֧ג הַמַּצּ֛וֹת  וּבְחַ֥ג   הַשָּׁבֻע֖וֹת וּבְחַ֥ג",
+      "kjvText": "of unleavened bread, and in the feast of weeks,",
+      "highlightedWord": "and in the feast"
+    },
+    {
+      "reference": "2 Chronicles 8:13",
+      "book": "2 Chronicles",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "וּבְחַ֥ג הַשָּׁבֻע֖וֹת  וּבְחַ֥ג   הַסֻּכּֽוֹת׃",
+      "kjvText": "of weeks, and in the feast of tabernacles.",
+      "highlightedWord": "and in the feast"
+    },
+    {
+      "reference": "2 Chronicles 30:13",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 13,
+      "hebrewText": "לַעֲשׂ֛וֹת אֶת־  חַ֥ג   הַמַּצּ֖וֹת בַּחֹ֣דֶשׁ",
+      "kjvText": "to keep the feast of unleavened bread",
+      "highlightedWord": "the feast"
+    },
+    {
+      "reference": "2 Chronicles 30:21",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 21,
+      "hebrewText": "בִּירוּשָׁלִַ֜ם אֶת־  חַ֧ג   הַמַּצּ֛וֹת שִׁבְעַ֥ת",
+      "kjvText": "kept the feast of unleavened bread",
+      "highlightedWord": "the feast"
+    },
+    {
+      "reference": "2 Chronicles 35:17",
+      "book": "2 Chronicles",
+      "chapter": 35,
+      "verse": 17,
+      "hebrewText": "הַהִ֑יא וְאֶת־  חַ֥ג   הַמַּצּ֖וֹת שִׁבְעַ֥ת",
+      "kjvText": "at that time, and the feast of unleavened bread",
+      "highlightedWord": "and the feast"
+    },
+    {
+      "reference": "Ezra 3:4",
+      "book": "Ezra",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "וַֽיַּעֲשׂ֛וּ אֶת־  חַ֥ג   הַסֻּכּ֖וֹת כַּכָּת֑וּב",
+      "kjvText": "They kept also the feast of tabernacles,",
+      "highlightedWord": "also the feast"
+    },
+    {
+      "reference": "Ezra 6:22",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 22,
+      "hebrewText": "וַיַּֽעֲשׂ֧וּ  חַג־   מַצּ֛וֹת שִׁבְעַ֥ת",
+      "kjvText": "And kept the feast of unleavened bread",
+      "highlightedWord": "the feast"
+    },
+    {
+      "reference": "Nehemiah 8:14",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "יִשְׂרָאֵ֧ל בַּסֻּכּ֛וֹת  בֶּחָ֖ג   בַּחֹ֥דֶשׁ הַשְּׁבִיעִֽי׃",
+      "kjvText": "in booths in the feast of the seventh",
+      "highlightedWord": "in the feast"
+    },
+    {
+      "reference": "Nehemiah 8:18",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 18,
+      "hebrewText": "הָאַחֲר֑וֹן וַיַּֽעֲשׂוּ־  חָג֙   שִׁבְעַ֣ת יָמִ֔ים",
+      "kjvText": "And they kept the feast seven",
+      "highlightedWord": "the feast"
+    },
+    {
+      "reference": "Psalm 81:3",
+      "book": "Psalm",
+      "chapter": 81,
+      "verse": 3,
+      "hebrewText": "בַּ֝כֵּ֗סֶה לְי֣וֹם  חַגֵּֽנוּ׃",
+      "kjvText": "in the time appointed, on our solemn feast day.",
+      "highlightedWord": "on our solemn feast"
+    },
+    {
+      "reference": "Psalm 118:27",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 27,
+      "hebrewText": "לָ֥נוּ אִסְרוּ־  חַ֥ג   בַּעֲבֹתִ֑ים עַד־",
+      "kjvText": "bind the sacrifice with cords,",
+      "highlightedWord": "the sacrifice"
+    },
+    {
+      "reference": "Isaiah 29:1",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 1,
+      "hebrewText": "עַל־ שָׁנָ֖ה  חַגִּ֥ים   יִנְקֹֽפוּ׃",
+      "kjvText": "to year; let them kill sacrifices.",
+      "highlightedWord": "sacrifices."
+    },
+    {
+      "reference": "Isaiah 30:29",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 29,
+      "hebrewText": "כְּלֵ֖יל הִתְקַדֶּשׁ־  חָ֑ג   וְשִׂמְחַ֣ת לֵבָ֗ב",
+      "kjvText": "[when] a holy solemnity is kept;",
+      "highlightedWord": "solemnity"
+    },
+    {
+      "reference": "Ezekiel 45:17",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 17,
+      "hebrewText": "וְהַמִּנְחָה֮ וְהַנֵּסֶךְ֒  בַּחַגִּ֤ים   וּבֶחֳדָשִׁים֙ וּבַשַּׁבָּת֔וֹת",
+      "kjvText": "and drink offerings, in the feasts, and in the new moons,",
+      "highlightedWord": "in the feasts,"
+    },
+    {
+      "reference": "Ezekiel 45:21",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 21,
+      "hebrewText": "לָכֶ֖ם הַפָּ֑סַח  חָ֕ג   שְׁבֻע֣וֹת יָמִ֔ים",
+      "kjvText": "ye shall have the passover, a feast of seven",
+      "highlightedWord": "a feast"
+    },
+    {
+      "reference": "Ezekiel 45:23",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 23,
+      "hebrewText": "וְשִׁבְעַ֨ת יְמֵֽי־  הֶחָ֜ג   יַעֲשֶׂ֧ה עוֹלָ֣ה",
+      "kjvText": "days of the feast he shall prepare",
+      "highlightedWord": "of the feast"
+    },
+    {
+      "reference": "Ezekiel 45:25",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "verse": 25,
+      "hebrewText": "י֤וֹם לַחֹ֙דֶשׁ֙  בֶּחָ֔ג   יַעֲשֶׂ֥ה כָאֵ֖לֶּה",
+      "kjvText": "shall he do the like in the feast of the seven",
+      "highlightedWord": "the like in the feast"
+    },
+    {
+      "reference": "Ezekiel 46:11",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "verse": 11,
+      "hebrewText": "וּבַחַגִּ֣ים   וּבַמּוֹעֲדִ֗ים תִּהְיֶ֤ה",
+      "kjvText": "And in the feasts and in the solemnities",
+      "highlightedWord": "And in the feasts"
+    },
+    {
+      "reference": "Hosea 2:11",
+      "book": "Hosea",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "כָּל־ מְשׂוֹשָׂ֔הּ  חַגָּ֖הּ   חָדְשָׁ֣הּ וְשַׁבַּתָּ֑הּ",
+      "kjvText": "to cease, her feast days, her new moons,",
+      "highlightedWord": "her feast days,"
+    },
+    {
+      "reference": "Hosea 9:5",
+      "book": "Hosea",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "מוֹעֵ֑ד וּלְי֖וֹם  חַג־   יְהוָֽה׃",
+      "kjvText": "and in the day of the feast of the LORD?",
+      "highlightedWord": "of the feast"
+    },
+    {
+      "reference": "Amos 5:21",
+      "book": "Amos",
+      "chapter": 5,
+      "verse": 21,
+      "hebrewText": "שָׂנֵ֥אתִי מָאַ֖סְתִּי  חַגֵּיכֶ֑ם   וְלֹ֥א אָרִ֖יחַ",
+      "kjvText": "I despise your feast days, and I will not smell",
+      "highlightedWord": "your feast days,"
+    },
+    {
+      "reference": "Amos 8:10",
+      "book": "Amos",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "וְהָפַכְתִּ֨י  חַגֵּיכֶ֜ם   לְאֵ֗בֶל וְכָל־",
+      "kjvText": "And I will turn your feasts into mourning,",
+      "highlightedWord": "your feasts"
+    },
+    {
+      "reference": "Nahum 1:15",
+      "book": "Nahum",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "חָגִּ֧י יְהוּדָ֛ה  חַגַּ֖יִךְ   שַׁלְּמִ֣י נְדָרָ֑יִךְ",
+      "kjvText": "keep thy solemn feasts, perform",
+      "highlightedWord": "thy solemn feasts,"
+    },
+    {
+      "reference": "Zechariah 14:16",
+      "book": "Zechariah",
+      "chapter": 14,
+      "verse": 16,
+      "hebrewText": "וְלָחֹ֖ג אֶת־  חַ֥ג   הַסֻּכּֽוֹת׃",
+      "kjvText": "and to keep the feast of tabernacles.",
+      "highlightedWord": "the feast"
+    },
+    {
+      "reference": "Zechariah 14:18",
+      "book": "Zechariah",
+      "chapter": 14,
+      "verse": 18,
+      "hebrewText": "לָחֹ֖ג אֶת־  חַ֥ג   הַסֻּכּֽוֹת׃",
+      "kjvText": "to keep the feast of tabernacles.",
+      "highlightedWord": "the feast"
+    },
+    {
+      "reference": "Zechariah 14:19",
+      "book": "Zechariah",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "לָחֹ֖ג אֶת־  חַ֥ג   הַסֻּכּֽוֹת׃",
+      "kjvText": "to keep the feast of tabernacles.",
+      "highlightedWord": "the feast"
+    },
+    {
+      "reference": "Malachi 2:3",
+      "book": "Malachi",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "פְּנֵיכֶ֔ם פֶּ֖רֶשׁ  חַגֵּיכֶ֑ם   וְנָשָׂ֥א אֶתְכֶ֖ם",
+      "kjvText": "[even] the dung of your solemn feasts; and [one] shall take you away",
+      "highlightedWord": "of your solemn feasts;"
+    }
+  ]
+}

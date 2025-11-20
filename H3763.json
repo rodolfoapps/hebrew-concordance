@@ -1,0 +1,26 @@
+{
+  "number": "H3763",
+  "lemma": "כְּרָן",
+  "translit": "Keran",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:26",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 26,
+      "hebrewText": "וְאֶשְׁבָּ֖ן וְיִתְרָ֥ן  וּכְרָֽן׃",
+      "kjvText": "and Eshban, and Ithran, and Cheran.",
+      "highlightedWord": "and Cheran."
+    },
+    {
+      "reference": "1 Chronicles 1:41",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 41,
+      "hebrewText": "וְאֶשְׁבָּ֖ן וְיִתְרָ֥ן  וּכְרָֽן׃   ס",
+      "kjvText": "and Eshban, and Ithran, and Cheran.",
+      "highlightedWord": "and Cheran."
+    }
+  ]
+}

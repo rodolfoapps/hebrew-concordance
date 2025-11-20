@@ -1,0 +1,35 @@
+{
+  "number": "H3788",
+  "lemma": "כִּשְׁרוֹן",
+  "translit": "kishron",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ecclesiastes 2:21",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "בְּחָכְמָ֥ה וּבְדַ֖עַת  וּבְכִשְׁר֑וֹן   וּלְאָדָ֞ם שֶׁלֹּ֤א",
+      "kjvText": "and in knowledge, and in equity; yet to a man",
+      "highlightedWord": "and in equity;"
+    },
+    {
+      "reference": "Ecclesiastes 4:4",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "וְאֵת֙ כָּל־  כִּשְׁר֣וֹן   הַֽמַּעֲשֶׂ֔ה כִּ֛י",
+      "kjvText": "all travail, and every right work,",
+      "highlightedWord": "and every right"
+    },
+    {
+      "reference": "Ecclesiastes 5:11",
+      "book": "Ecclesiastes",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "אוֹכְלֶ֑יהָ וּמַה־  כִּשְׁרוֹן֙   לִבְעָלֶ֔יהָ כִּ֖י",
+      "kjvText": "that eat them: and what good [is there] to the owners",
+      "highlightedWord": "them: and what good"
+    }
+  ]
+}

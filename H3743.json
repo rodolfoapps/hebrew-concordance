@@ -1,0 +1,26 @@
+{
+  "number": "H3743",
+  "lemma": "כְּרוּב",
+  "translit": "Kerub",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:59",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 59,
+      "hebrewText": "תֵּ֣ל חַרְשָׁ֔א  כְּר֥וּב   אַדָּ֖ן אִמֵּ֑ר",
+      "kjvText": "Telharsa, Cherub, Addan,",
+      "highlightedWord": "Cherub,"
+    },
+    {
+      "reference": "Nehemiah 7:61",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 61,
+      "hebrewText": "תֵּ֣ל חַרְשָׁ֔א  כְּר֥וּב   אַדּ֖וֹן וְאִמֵּ֑ר",
+      "kjvText": "Telharesha, Cherub, Addon,",
+      "highlightedWord": "Cherub,"
+    }
+  ]
+}

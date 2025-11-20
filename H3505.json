@@ -1,0 +1,53 @@
+{
+  "number": "H3505",
+  "lemma": "יִתְרִי",
+  "translit": "Yithri",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 23:38",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 38,
+      "hebrewText": "עִירָא֙  הַיִּתְרִ֔י   גָּרֵ֖ב הַיִּתְרִֽי׃",
+      "kjvText": "Ira an Ithrite, Gareb an Ithrite,",
+      "highlightedWord": "an Ithrite,"
+    },
+    {
+      "reference": "2 Samuel 23:38",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 38,
+      "hebrewText": "הַיִּתְרִ֔י גָּרֵ֖ב  הַיִּתְרִֽי׃   ס",
+      "kjvText": "an Ithrite, Gareb an Ithrite,",
+      "highlightedWord": "an Ithrite,"
+    },
+    {
+      "reference": "1 Chronicles 2:53",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 53,
+      "hebrewText": "קִרְיַ֣ת יְעָרִ֔ים  הַיִּתְרִי֙   וְהַפּוּתִ֔י וְהַשֻּׁמָתִ֖י",
+      "kjvText": "of Kirjathjearim; the Ithrites, and the Puhites,",
+      "highlightedWord": "the Ithrites,"
+    },
+    {
+      "reference": "1 Chronicles 11:40",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 40,
+      "hebrewText": "עִירָא֙  הַיִּתְרִ֔י   גָּרֵ֖ב הַיִּתְרִֽי׃",
+      "kjvText": "Ira the Ithrite, Gareb the Ithrite,",
+      "highlightedWord": "the Ithrite,"
+    },
+    {
+      "reference": "1 Chronicles 11:40",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 40,
+      "hebrewText": "הַיִּתְרִ֔י גָּרֵ֖ב  הַיִּתְרִֽי׃   ס",
+      "kjvText": "the Ithrite, Gareb the Ithrite,",
+      "highlightedWord": "the Ithrite,"
+    }
+  ]
+}

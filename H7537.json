@@ -1,0 +1,26 @@
+{
+  "number": "H7537",
+  "lemma": "רָקַב",
+  "translit": "raqeb",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 10:7",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "וְשֵׁ֖ם רְשָׁעִ֣ים  יִרְקָֽב׃",
+      "kjvText": "but the name of the wicked shall rot.",
+      "highlightedWord": "shall rot."
+    },
+    {
+      "reference": "Isaiah 40:20",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 20,
+      "hebrewText": "עֵ֥ץ לֹֽא־  יִרְקַ֖ב   יִבְחָ֑ר חָרָ֤שׁ",
+      "kjvText": "a tree [that] will not rot; he seeketh",
+      "highlightedWord": "[that] will not rot;"
+    }
+  ]
+}

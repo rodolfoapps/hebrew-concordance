@@ -1,0 +1,44 @@
+{
+  "number": "H2240",
+  "lemma": "זַתּוּא",
+  "translit": "Zattu",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:8",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "בְּנֵ֣י  זַתּ֔וּא   תְּשַׁ֥ע מֵא֖וֹת",
+      "kjvText": "The children of Zattu, nine hundred",
+      "highlightedWord": "of Zattu,"
+    },
+    {
+      "reference": "Ezra 10:27",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 27,
+      "hebrewText": "וּמִבְּנֵ֖י  זַתּ֑וּא   אֶלְיוֹעֵנַ֤י אֶלְיָשִׁיב֙",
+      "kjvText": "And of the sons of Zattu; Elioenai,",
+      "highlightedWord": "of Zattu;"
+    },
+    {
+      "reference": "Nehemiah 7:13",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "בְּנֵ֣י  זַתּ֔וּא   שְׁמֹנֶ֥ה מֵא֖וֹת",
+      "kjvText": "The children of Zattu, eight hundred",
+      "highlightedWord": "of Zattu,"
+    },
+    {
+      "reference": "Nehemiah 10:14",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "מוֹאָ֔ב עֵילָ֥ם  זַתּ֖וּא   בָּנִֽי׃",
+      "kjvText": "Pahathmoab, Elam, Zatthu, Bani,",
+      "highlightedWord": "Zatthu,"
+    }
+  ]
+}

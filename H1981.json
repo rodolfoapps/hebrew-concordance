@@ -1,0 +1,35 @@
+{
+  "number": "H1981",
+  "lemma": "הֲלַך",
+  "translit": "halak",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:25",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 25,
+      "hebrewText": "אַרְבְּעָ֗ה שְׁרַ֙יִן֙  מַהְלְכִ֣ין   בְּגֽוֹא־ נוּרָ֔א",
+      "kjvText": "loose, walking in the midst",
+      "highlightedWord": "walking"
+    },
+    {
+      "reference": "Daniel 4:29",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 29,
+      "hebrewText": "דִּ֥י בָבֶ֖ל  מְהַלֵּ֥ךְ   הֲוָֽה׃",
+      "kjvText": "judgment: and those that walk in pride",
+      "highlightedWord": "and those that walk"
+    },
+    {
+      "reference": "Daniel 4:37",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 37,
+      "hebrewText": "דִּ֑ין וְדִי֙  מַהְלְכִ֣ין   בְּגֵוָ֔ה יָכִ֖ל",
+      "kjvText": "judgment: and those that walk in pride",
+      "highlightedWord": "and those that walk"
+    }
+  ]
+}

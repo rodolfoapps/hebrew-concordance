@@ -1,0 +1,26 @@
+{
+  "number": "H0230",
+  "lemma": "אֲזָד",
+  "translit": "azda",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:5",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "מִלְּתָ֖א מִנִּ֣י  אַזְדָּ֑א   הֵ֣ן לָ֤א",
+      "kjvText": "The thing is gone from me:",
+      "highlightedWord": "is gone"
+    },
+    {
+      "reference": "Daniel 2:8",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "חֲזֵית֔וֹן דִּ֥י  אַזְדָּ֖א   מִנִּ֥י מִלְּתָֽא׃",
+      "kjvText": "ye see the thing is gone from me.",
+      "highlightedWord": "is gone"
+    }
+  ]
+}

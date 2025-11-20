@@ -1,0 +1,44 @@
+{
+  "number": "H4974",
+  "lemma": "מְתֹם",
+  "translit": "methom",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Judges 20:48",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 48,
+      "hebrewText": "חֶ֔רֶב מֵעִ֤יר  מְתֹם֙   עַד־ בְּהֵמָ֔ה",
+      "kjvText": "of the sword, as well the men of [every] city,",
+      "highlightedWord": "as well the men"
+    },
+    {
+      "reference": "Psalm 38:3",
+      "book": "Psalm",
+      "chapter": 38,
+      "verse": 3,
+      "hebrewText": "אֵין־  מְתֹ֣ם   בִּ֭בְשָׂרִי מִפְּנֵ֣י",
+      "kjvText": "[There is] no soundness in my flesh",
+      "highlightedWord": "[There is] no soundness"
+    },
+    {
+      "reference": "Psalm 38:7",
+      "book": "Psalm",
+      "chapter": 38,
+      "verse": 7,
+      "hebrewText": "נִקְלֶ֑ה וְאֵ֥ין  מְ֝תֹ֗ם   בִּבְשָׂרִֽי׃",
+      "kjvText": "with a loathsome [disease]: and [there is] no soundness in my flesh.",
+      "highlightedWord": "[disease]: and [there is] no soundness"
+    },
+    {
+      "reference": "Isaiah 1:6",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "אֵֽין־ בּ֣וֹ  מְתֹ֔ם   פֶּ֥צַע וְחַבּוּרָ֖ה",
+      "kjvText": "even unto the head [there is] no soundness in it; [but] wounds,",
+      "highlightedWord": "[there is] no soundness"
+    }
+  ]
+}

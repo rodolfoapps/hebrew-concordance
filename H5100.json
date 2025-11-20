@@ -1,0 +1,26 @@
+{
+  "number": "H5100",
+  "lemma": "נַהֲמַת",
+  "translit": "nehamah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 38:8",
+      "book": "Psalm",
+      "chapter": 38,
+      "verse": 8,
+      "hebrewText": "מְאֹ֑ד שָׁ֝אַ֗גְתִּי  מִֽנַּהֲמַ֥ת   לִבִּֽי׃",
+      "kjvText": "I have roared by reason of the disquietness of my heart.",
+      "highlightedWord": "by reason of the disquietness"
+    },
+    {
+      "reference": "Isaiah 5:30",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 30,
+      "hebrewText": "בַּיּ֥וֹם הַה֖וּא  כְּנַהֲמַת־   יָ֑ם וְנִבַּ֤ט",
+      "kjvText": "they shall roar against them like the roaring of the sea:",
+      "highlightedWord": "against them like the roaring"
+    }
+  ]
+}

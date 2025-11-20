@@ -1,0 +1,26 @@
+{
+  "number": "H0891",
+  "lemma": "בְּאֻשִׁים",
+  "translit": "beushim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 5:2",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "עֲנָבִ֖ים וַיַּ֥עַשׂ  בְּאֻשִֽׁים׃",
+      "kjvText": "and it brought forth wild grapes.",
+      "highlightedWord": "wild grapes."
+    },
+    {
+      "reference": "Isaiah 5:4",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "עֲנָבִ֖ים וַיַּ֥עַשׂ  בְּאֻשִֽׁים׃",
+      "kjvText": "grapes, brought it forth wild grapes?",
+      "highlightedWord": "wild grapes?"
+    }
+  ]
+}

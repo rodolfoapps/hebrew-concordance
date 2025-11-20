@@ -1,0 +1,62 @@
+{
+  "number": "H1674",
+  "lemma": "דְּאָגָה",
+  "translit": "deagah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Joshua 22:24",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 24,
+      "hebrewText": "וְאִם־ לֹ֤א  מִדְּאָגָה֙   מִדָּבָ֔ר עָשִׂ֥ינוּ",
+      "kjvText": "And if we have not [rather] done it for fear of [this] thing,",
+      "highlightedWord": "it for fear"
+    },
+    {
+      "reference": "Proverbs 12:25",
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 25,
+      "hebrewText": "דְּאָגָ֣ה   בְלֶב־ אִ֣ישׁ",
+      "kjvText": "Heaviness in the heart of man",
+      "highlightedWord": "Heaviness"
+    },
+    {
+      "reference": "Jeremiah 49:23",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 23,
+      "hebrewText": "נָמֹ֑גוּ בַּיָּ֣ם  דְּאָגָ֔ה   הַשְׁקֵ֖ט לֹ֥א",
+      "kjvText": "they are fainthearted; [there is] sorrow on the sea;",
+      "highlightedWord": "[there is] sorrow"
+    },
+    {
+      "reference": "Ezekiel 4:16",
+      "book": "Ezekiel",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "לֶ֥חֶם בְּמִשְׁקָ֖ל  וּבִדְאָגָ֑ה   וּמַ֕יִם בִּמְשׂוּרָ֥ה",
+      "kjvText": "by weight, and with care; and they shall drink",
+      "highlightedWord": "and with care;"
+    },
+    {
+      "reference": "Ezekiel 12:18",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "verse": 18,
+      "hebrewText": "וּמֵימֶ֕יךָ בְּרָגְזָ֥ה  וּבִדְאָגָ֖ה   תִּשְׁתֶּֽה׃",
+      "kjvText": "with trembling and with carefulness;",
+      "highlightedWord": "and with carefulness;"
+    },
+    {
+      "reference": "Ezekiel 12:19",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "verse": 19,
+      "hebrewText": "יִשְׂרָאֵ֔ל לַחְמָם֙  בִּדְאָגָ֣ה   יֹאכֵ֔לוּ וּמֵֽימֵיהֶ֖ם",
+      "kjvText": "their bread with carefulness, and drink",
+      "highlightedWord": "with carefulness,"
+    }
+  ]
+}

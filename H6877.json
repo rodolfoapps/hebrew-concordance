@@ -1,0 +1,44 @@
+{
+  "number": "H6877",
+  "lemma": "צְרִ֫יחַ",
+  "translit": "tseriach",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Judges 9:46",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 46,
+      "hebrewText": "וַיָּבֹ֣אוּ אֶל־  צְרִ֔יחַ   בֵּ֖ית אֵ֥ל",
+      "kjvText": "[that], they entered into an hold of the house",
+      "highlightedWord": "into an hold"
+    },
+    {
+      "reference": "Judges 9:49",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 49,
+      "hebrewText": "וַיָּשִׂ֣ימוּ עַֽל־  הַצְּרִ֔יחַ   וַיַּצִּ֧יתוּ עֲלֵיהֶ֛ם",
+      "kjvText": "and put [them] to the hold, and set",
+      "highlightedWord": "[them] to the hold,"
+    },
+    {
+      "reference": "Judges 9:49",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 49,
+      "hebrewText": "עֲלֵיהֶ֛ם אֶֽת־  הַצְּרִ֖יחַ   בָּאֵ֑שׁ וַיָּמֻ֜תוּ",
+      "kjvText": "and set the hold on fire",
+      "highlightedWord": "the hold"
+    },
+    {
+      "reference": "1 Samuel 13:6",
+      "book": "1 Samuel",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "וּבַֽחֲוָחִים֙ וּבַסְּלָעִ֔ים  וּבַצְּרִחִ֖ים   וּבַבֹּרֽוֹת׃",
+      "kjvText": "and in rocks, and in high places, and in pits.",
+      "highlightedWord": "and in high places,"
+    }
+  ]
+}

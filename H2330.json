@@ -1,0 +1,44 @@
+{
+  "number": "H2330",
+  "lemma": "חוּד",
+  "translit": "chud",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Judges 14:12",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 12,
+      "hebrewText": "לָהֶם֙ שִׁמְשׁ֔וֹן  אָחֽוּדָה־   נָּ֥א לָכֶ֖ם",
+      "kjvText": "said unto them, I will now put forth a riddle",
+      "highlightedWord": "unto them, I will now put forth"
+    },
+    {
+      "reference": "Judges 14:13",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "וַיֹּ֣אמְרוּ ל֔וֹ  ח֥וּדָה   חִידָתְךָ֖ וְנִשְׁמָעֶֽנָּה׃",
+      "kjvText": "And they said unto him, Put forth thy riddle,",
+      "highlightedWord": "unto him, Put forth"
+    },
+    {
+      "reference": "Judges 14:16",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 16,
+      "hebrewText": "אֲהַבְתָּ֔נִי הַֽחִידָ֥ה  חַ֙דְתָּ֙   לִבְנֵ֣י עַמִּ֔י",
+      "kjvText": "me, and lovest me not: thou hast put forth a riddle",
+      "highlightedWord": "me not: thou hast put forth"
+    },
+    {
+      "reference": "Ezekiel 17:2",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 2,
+      "hebrewText": "בֶּן־ אָדָ֕ם  ח֥וּד   חִידָ֖ה וּמְשֹׁ֣ל",
+      "kjvText": "of man, put forth a riddle,",
+      "highlightedWord": "put forth"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H5505",
+  "lemma": "סְחַר",
+  "translit": "sachar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Proverbs 3:14",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "ט֣וֹב סַ֭חְרָהּ  מִסְּחַר־   כָּ֑סֶף וּ֝מֵחָר֗וּץ",
+      "kjvText": "of it [is] better than the merchandise of silver,",
+      "highlightedWord": "than the merchandise"
+    },
+    {
+      "reference": "Isaiah 23:3",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 3,
+      "hebrewText": "תְּבֽוּאָתָ֑הּ וַתְּהִ֖י  סְחַ֥ר   גּוֹיִֽם׃",
+      "kjvText": "[is] her revenue; and she is a mart of nations.",
+      "highlightedWord": "and she is a mart"
+    },
+    {
+      "reference": "Isaiah 45:14",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 14,
+      "hebrewText": "יְגִ֨יעַ מִצְרַ֥יִם  וּֽסְחַר־   כּוּשׁ֮ וּסְבָאִים֮",
+      "kjvText": "of Egypt, and merchandise of Ethiopia",
+      "highlightedWord": "and merchandise"
+    }
+  ]
+}

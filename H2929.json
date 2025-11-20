@@ -1,0 +1,53 @@
+{
+  "number": "H2929",
+  "lemma": "טַלְמוֹן",
+  "translit": "Talmon",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 9:17",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "שַׁלּ֣וּם וְעַקּ֔וּב  וְטַלְמֹ֖ן   וַאֲחִימָ֑ן וַאֲחִיהֶ֥ם",
+      "kjvText": "and Akkub, and Talmon, and Ahiman,",
+      "highlightedWord": "and Talmon,"
+    },
+    {
+      "reference": "Ezra 2:42",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 42,
+      "hebrewText": "אָטֵר֙ בְּנֵי־  טַלְמ֣וֹן   בְּנֵי־ עַקּ֔וּב",
+      "kjvText": "the children of Talmon, the children",
+      "highlightedWord": "of Talmon,"
+    },
+    {
+      "reference": "Nehemiah 7:45",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 45,
+      "hebrewText": "אָטֵר֙ בְּנֵֽי־  טַלְמֹ֣ן   בְּנֵֽי־ עַקּ֔וּב",
+      "kjvText": "the children of Talmon, the children",
+      "highlightedWord": "of Talmon,"
+    },
+    {
+      "reference": "Nehemiah 11:19",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 19,
+      "hebrewText": "וְהַשּֽׁוֹעֲרִים֙ עַקּ֣וּב  טַלְמ֔וֹן   וַאֲחֵיהֶ֖ם הַשֹּׁמְרִ֣ים",
+      "kjvText": "Akkub, Talmon, and their brethren",
+      "highlightedWord": "Talmon,"
+    },
+    {
+      "reference": "Nehemiah 12:25",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 25,
+      "hebrewText": "עֹבַדְיָ֥ה מְשֻׁלָּ֖ם  טַלְמ֣וֹן   עַקּ֑וּב שֹׁמְרִ֤ים",
+      "kjvText": "Meshullam, Talmon, Akkub,",
+      "highlightedWord": "Talmon,"
+    }
+  ]
+}

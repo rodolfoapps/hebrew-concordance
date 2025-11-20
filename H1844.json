@@ -1,0 +1,62 @@
+{
+  "number": "H1844",
+  "lemma": "דֵּעָה",
+  "translit": "deah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 2:3",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "כִּ֣י אֵ֤ל  דֵּעוֹת֙   יְהוָ֔ה [וְלֹא",
+      "kjvText": "[is] a God of knowledge, and by him actions",
+      "highlightedWord": "of knowledge,"
+    },
+    {
+      "reference": "Job 36:4",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 4,
+      "hebrewText": "מִלָּ֑י תְּמִ֖ים  דֵּע֣וֹת   עִמָּֽךְ׃",
+      "kjvText": "he that is perfect in knowledge [is] with thee.",
+      "highlightedWord": "in knowledge"
+    },
+    {
+      "reference": "Psalm 73:11",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 11,
+      "hebrewText": "אֵ֑ל וְיֵ֖שׁ  דֵּעָ֣ה   בְעֶלְיֽוֹן׃",
+      "kjvText": "and is there knowledge in the most High?",
+      "highlightedWord": "knowledge"
+    },
+    {
+      "reference": "Isaiah 11:9",
+      "book": "Isaiah",
+      "chapter": 11,
+      "verse": 9,
+      "hebrewText": "מָלְאָ֣ה הָאָ֗רֶץ  דֵּעָה֙   אֶת־ יְהוָ֔ה",
+      "kjvText": "shall be full of the knowledge of the LORD,",
+      "highlightedWord": "of the knowledge"
+    },
+    {
+      "reference": "Isaiah 28:9",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 9,
+      "hebrewText": "מִי֙ יוֹרֶ֣ה  דֵעָ֔ה   וְאֶת־ מִ֖י",
+      "kjvText": "Whom shall he teach knowledge? and whom shall he make to understand",
+      "highlightedWord": "knowledge?"
+    },
+    {
+      "reference": "Jeremiah 3:15",
+      "book": "Jeremiah",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "וְרָע֥וּ אֶתְכֶ֖ם  דֵּעָ֥ה   וְהַשְׂכֵּֽיל׃",
+      "kjvText": "which shall feed you with knowledge and understanding.",
+      "highlightedWord": "you with knowledge"
+    }
+  ]
+}

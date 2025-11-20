@@ -1,0 +1,44 @@
+{
+  "number": "H1155",
+  "lemma": "בֹּ֫סֶר",
+  "translit": "boser",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Isaiah 18:5",
+      "book": "Isaiah",
+      "chapter": 18,
+      "verse": 5,
+      "hebrewText": "כְּתָם־ פֶּ֔רַח  וּבֹ֥סֶר   גֹּמֵ֖ל יִֽהְיֶ֣ה",
+      "kjvText": "is perfect, and the sour grape is ripening",
+      "highlightedWord": "and the sour grape"
+    },
+    {
+      "reference": "Jeremiah 31:29",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 29,
+      "hebrewText": "אָב֖וֹת אָ֣כְלוּ  בֹ֑סֶר   וְשִׁנֵּ֥י בָנִ֖ים",
+      "kjvText": "have eaten a sour grape, and the children's",
+      "highlightedWord": "a sour grape,"
+    },
+    {
+      "reference": "Jeremiah 31:30",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 30,
+      "hebrewText": "הָֽאָדָ֛ם הָאֹכֵ֥ל  הַבֹּ֖סֶר   תִּקְהֶ֥ינָה שִׁנָּֽיו׃",
+      "kjvText": "that eateth the sour grape, his teeth",
+      "highlightedWord": "the sour grape,"
+    },
+    {
+      "reference": "Ezekiel 18:2",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "אָבוֹת֙ יֹ֣אכְלוּ  בֹ֔סֶר   וְשִׁנֵּ֥י הַבָּנִ֖ים",
+      "kjvText": "have eaten sour grapes, and the children's",
+      "highlightedWord": "sour grapes,"
+    }
+  ]
+}

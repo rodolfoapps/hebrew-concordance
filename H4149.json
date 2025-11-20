@@ -1,0 +1,35 @@
+{
+  "number": "H4149",
+  "lemma": "מוֹסֵרָה",
+  "translit": "Moserah or Moseroth",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Numbers 33:30",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 30,
+      "hebrewText": "מֵֽחַשְׁמֹנָ֑ה וַֽיַּחֲנ֖וּ  בְּמֹסֵרֽוֹת׃",
+      "kjvText": "and encamped at Moseroth.",
+      "highlightedWord": "at Moseroth."
+    },
+    {
+      "reference": "Numbers 33:31",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 31,
+      "hebrewText": "וַיִּסְע֖וּ  מִמֹּסֵר֑וֹת   וַֽיַּחֲנ֖וּ בִּבְנֵ֥י",
+      "kjvText": "And they departed from Moseroth, and pitched",
+      "highlightedWord": "from Moseroth,"
+    },
+    {
+      "reference": "Deuteronomy 10:6",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "בְּנֵי־ יַעֲקָ֖ן  מוֹסֵרָ֑ה   שָׁ֣ם מֵ֤ת",
+      "kjvText": "from Beeroth of the children of Jaakan to Mosera: there Aaron",
+      "highlightedWord": "to Mosera:"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H5380",
+  "lemma": "נָשַׁב",
+  "translit": "nashab",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 15:11",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 11,
+      "hebrewText": "עַל־ הַפְּגָרִ֑ים  וַיַּשֵּׁ֥ב   אֹתָ֖ם אַבְרָֽם׃",
+      "kjvText": "Abram drove them away.",
+      "highlightedWord": "drove them away."
+    },
+    {
+      "reference": "Psalm 147:18",
+      "book": "Psalm",
+      "chapter": 147,
+      "verse": 18,
+      "hebrewText": "דְּבָר֣וֹ וְיַמְסֵ֑ם  יַשֵּׁ֥ב   ר֝וּח֗וֹ יִזְּלוּ־",
+      "kjvText": "them: he causeth his wind to blow, [and] the waters",
+      "highlightedWord": "to blow,"
+    },
+    {
+      "reference": "Isaiah 40:7",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 7,
+      "hebrewText": "ר֥וּחַ יְהוָ֖ה  נָ֣שְׁבָה   בּ֑וֹ אָכֵ֥ן",
+      "kjvText": "of the LORD bloweth upon it: surely",
+      "highlightedWord": "bloweth"
+    }
+  ]
+}

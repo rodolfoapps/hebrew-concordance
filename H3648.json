@@ -1,0 +1,44 @@
+{
+  "number": "H3648",
+  "lemma": "כָּמַר",
+  "translit": "kamar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 43:30",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 30,
+      "hebrewText": "יוֹסֵ֗ף כִּֽי־  נִכְמְר֤וּ   רַחֲמָיו֙ אֶל־",
+      "kjvText": "for his bowels did yearn upon his brother:",
+      "highlightedWord": "did yearn"
+    },
+    {
+      "reference": "1 Kings 3:26",
+      "book": "1 Kings",
+      "chapter": 3,
+      "verse": 26,
+      "hebrewText": "הַמֶּ֗לֶךְ כִּֽי־  נִכְמְר֣וּ   רַחֲמֶיהָ֮ עַל־",
+      "kjvText": "for her bowels yearned upon her son,",
+      "highlightedWord": "yearned"
+    },
+    {
+      "reference": "Lamentations 5:10",
+      "book": "Lamentations",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "עוֹרֵ֙נוּ֙ כְּתַנּ֣וּר  נִכְמָ֔רוּ   מִפְּנֵ֖י זַלְעֲפ֥וֹת",
+      "kjvText": "Our skin was black like an oven",
+      "highlightedWord": "was black"
+    },
+    {
+      "reference": "Hosea 11:8",
+      "book": "Hosea",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "לִבִּ֔י יַ֖חַד  נִכְמְר֥וּ   נִחוּמָֽי׃",
+      "kjvText": "within me, my repentings are kindled together.",
+      "highlightedWord": "are kindled"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H4545",
+  "lemma": "מַסָּ֫כֶת",
+  "translit": "masseketh",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 16:13",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 13,
+      "hebrewText": "רֹאשִׁ֖י עִם־  הַמַּסָּֽכֶת׃",
+      "kjvText": "locks of my head with the web.",
+      "highlightedWord": "with the web."
+    },
+    {
+      "reference": "Judges 16:14",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 14,
+      "hebrewText": "הָאֶ֖רֶג וְאֶת־  הַמַּסָּֽכֶת׃",
+      "kjvText": "of the beam, and with the web.",
+      "highlightedWord": "and with the web."
+    }
+  ]
+}

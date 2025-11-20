@@ -1,0 +1,35 @@
+{
+  "number": "H0018",
+  "lemma": "אֲבוּס",
+  "translit": "ebus",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 39:9",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 9,
+      "hebrewText": "יָ֝לִ֗ין עַל־  אֲבוּסֶֽךָ׃",
+      "kjvText": "to serve thee, or abide by thy crib?",
+      "highlightedWord": "by thy crib?"
+    },
+    {
+      "reference": "Proverbs 14:4",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "בְּאֵ֣ין אֲ֭לָפִים  אֵב֣וּס   בָּ֑ר וְרָב־",
+      "kjvText": "Where no oxen [are], the crib [is] clean:",
+      "highlightedWord": "[are], the crib"
+    },
+    {
+      "reference": "Isaiah 1:3",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "קֹנֵ֔הוּ וַחֲמ֖וֹר  אֵב֣וּס   בְּעָלָ֑יו יִשְׂרָאֵל֙",
+      "kjvText": "his master's crib: [but] Israel",
+      "highlightedWord": "crib:"
+    }
+  ]
+}

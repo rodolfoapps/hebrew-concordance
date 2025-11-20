@@ -1,0 +1,44 @@
+{
+  "number": "H5342",
+  "lemma": "נֵ֫צֶר",
+  "translit": "netser",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Isaiah 11:1",
+      "book": "Isaiah",
+      "chapter": 11,
+      "verse": 1,
+      "hebrewText": "מִגֵּ֣זַע יִשָׁ֑י  וְנֵ֖צֶר   מִשָּׁרָשָׁ֥יו יִפְרֶֽה׃",
+      "kjvText": "of Jesse, and a Branch shall grow",
+      "highlightedWord": "and a Branch"
+    },
+    {
+      "reference": "Isaiah 14:19",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "הָשְׁלַ֤כְתָּ מִֽקִּבְרְךָ֙  כְּנֵ֣צֶר   נִתְעָ֔ב לְב֥וּשׁ",
+      "kjvText": "like an abominable branch, [and as] the raiment",
+      "highlightedWord": "branch,"
+    },
+    {
+      "reference": "Isaiah 60:21",
+      "book": "Isaiah",
+      "chapter": 60,
+      "verse": 21,
+      "hebrewText": "יִ֣ירְשׁוּ אָ֑רֶץ  נֵ֧צֶר   [מַטָּעֹו כ]",
+      "kjvText": "for ever, the branch of my planting,",
+      "highlightedWord": "the branch"
+    },
+    {
+      "reference": "Daniel 11:7",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "וְעָמַ֛ד  מִנֵּ֥צֶר   שָׁרָשֶׁ֖יהָ כַּנּ֑וֹ",
+      "kjvText": "But out of a branch of her roots",
+      "highlightedWord": "But out of a branch"
+    }
+  ]
+}

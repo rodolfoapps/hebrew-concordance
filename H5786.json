@@ -1,0 +1,53 @@
+{
+  "number": "H5786",
+  "lemma": "עָוַר",
+  "translit": "avar",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 23:8",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 8,
+      "hebrewText": "כִּ֤י הַשֹּׁ֙חַד֙  יְעַוֵּ֣ר   פִּקְחִ֔ים וִֽיסַלֵּ֖ף",
+      "kjvText": "for the gift blindeth the wise,",
+      "highlightedWord": "blindeth"
+    },
+    {
+      "reference": "Deuteronomy 16:19",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 19,
+      "hebrewText": "כִּ֣י הַשֹּׁ֗חַד  יְעַוֵּר֙   עֵינֵ֣י חֲכָמִ֔ים",
+      "kjvText": "for a gift doth blind the eyes",
+      "highlightedWord": "doth blind"
+    },
+    {
+      "reference": "2 Kings 25:7",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 7,
+      "hebrewText": "עֵינֵ֤י צִדְקִיָּ֙הוּ֙  עִוֵּ֔ר   וַיַּאַסְרֵ֙הוּ֙ בַֽנְחֻשְׁתַּ֔יִם",
+      "kjvText": "before his eyes, and put out the eyes",
+      "highlightedWord": "and put out"
+    },
+    {
+      "reference": "Jeremiah 39:7",
+      "book": "Jeremiah",
+      "chapter": 39,
+      "verse": 7,
+      "hebrewText": "עֵינֵ֥י צִדְקִיָּ֖הוּ  עִוֵּ֑ר   וַיַּאַסְרֵ֙הוּ֙ בַּֽנְחֻשְׁתַּ֔יִם",
+      "kjvText": "Moreover he put out Zedekiah's eyes,",
+      "highlightedWord": "Moreover he put out"
+    },
+    {
+      "reference": "Jeremiah 52:11",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 11,
+      "hebrewText": "עֵינֵ֥י צִדְקִיָּ֖הוּ  עִוֵּ֑ר   וַיַּאַסְרֵ֣הוּ בַֽנְחֻשְׁתַּ֗יִם",
+      "kjvText": "Then he put out the eyes of Zedekiah;",
+      "highlightedWord": "Then he put out"
+    }
+  ]
+}

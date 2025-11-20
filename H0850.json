@@ -1,0 +1,26 @@
+{
+  "number": "H0850",
+  "lemma": "אֶשְׁתּוֹן",
+  "translit": "Eshton",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 4:11",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "ה֖וּא אֲבִ֥י  אֶשְׁתּֽוֹן׃",
+      "kjvText": "which [was] the father of Eshton.",
+      "highlightedWord": "of Eshton."
+    },
+    {
+      "reference": "1 Chronicles 4:12",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "וְאֶשְׁתּ֗וֹן   הוֹלִ֞יד אֶת־",
+      "kjvText": "And Eshton begat Bethrapha,",
+      "highlightedWord": "And Eshton"
+    }
+  ]
+}

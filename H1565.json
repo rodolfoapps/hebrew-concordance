@@ -1,0 +1,44 @@
+{
+  "number": "H1565",
+  "lemma": "גַּלְמוּד",
+  "translit": "galmud",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Job 3:7",
+      "book": "Job",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "הַ֭הוּא יְהִ֣י  גַלְמ֑וּד   אַל־ תָּבֹ֖א",
+      "kjvText": "Lo, let that night be solitary, let no joyful voice",
+      "highlightedWord": "be solitary,"
+    },
+    {
+      "reference": "Job 15:34",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 34,
+      "hebrewText": "עֲדַ֣ת חָנֵ֣ף  גַּלְמ֑וּד   וְ֝אֵ֗שׁ אָכְלָ֥ה",
+      "kjvText": "of hypocrites [shall be] desolate, and fire",
+      "highlightedWord": "[shall be] desolate,"
+    },
+    {
+      "reference": "Job 30:3",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 3,
+      "hebrewText": "בְּחֶ֥סֶר וּבְכָפָ֗ן  גַּ֫לְמ֥וּד   הַֽעֹרְקִ֥ים צִיָּ֑ה",
+      "kjvText": "and famine [they were] solitary; fleeing",
+      "highlightedWord": "[they were] solitary;"
+    },
+    {
+      "reference": "Isaiah 49:21",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 21,
+      "hebrewText": "וַאֲנִ֥י שְׁכוּלָ֖ה  וְגַלְמוּדָ֑ה   גֹּלָ֣ה ׀ וְסוּרָ֗ה",
+      "kjvText": "me these, seeing I have lost my children, and am desolate, a captive,",
+      "highlightedWord": "and am desolate,"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H1713",
+  "lemma": "דָּגַל",
+  "translit": "dagal",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 20:5",
+      "book": "Psalm",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "וּבְשֵֽׁם־ אֱלֹהֵ֥ינוּ  נִדְגֹּ֑ל   יְמַלֵּ֥א יְ֝הוָ֗ה",
+      "kjvText": "of our God we will set up [our] banners: the LORD",
+      "highlightedWord": "we will set up [our] banners:"
+    },
+    {
+      "reference": "Songs 5:10",
+      "book": "Songs",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "צַח֙ וְאָד֔וֹם  דָּג֖וּל   מֵרְבָבָֽה׃",
+      "kjvText": "and ruddy, the chiefest among ten thousand.",
+      "highlightedWord": "the chiefest"
+    },
+    {
+      "reference": "Songs 6:4",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "כִּירוּשָׁלִָ֑ם אֲיֻמָּ֖ה  כַּנִּדְגָּלֽוֹת׃",
+      "kjvText": "terrible as [an army] with banners.",
+      "highlightedWord": "as [an army] with banners."
+    },
+    {
+      "reference": "Songs 6:10",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "כַּֽחַמָּ֔ה אֲיֻמָּ֖ה  כַּנִּדְגָּלֽוֹת׃   ס",
+      "kjvText": "[and] terrible as [an army] with banners?",
+      "highlightedWord": "as [an army] with banners?"
+    }
+  ]
+}

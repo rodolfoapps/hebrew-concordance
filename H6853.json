@@ -1,0 +1,44 @@
+{
+  "number": "H6853",
+  "lemma": "צִפְּרִין",
+  "translit": "tsippar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:12",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "(יְדוּרָן֙ ק)  צִפֲּרֵ֣י   שְׁמַיָּ֔א וּמִנֵּ֖הּ",
+      "kjvText": "under it, and the fowls of the heaven",
+      "highlightedWord": "it, and the fowls"
+    },
+    {
+      "reference": "Daniel 4:14",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "מִן־ תַּחְתּ֔וֹהִי  וְצִפְּרַיָּ֖א   מִן־ עַנְפֽוֹהִי׃",
+      "kjvText": "under it, and the fowls from",
+      "highlightedWord": "and the fowls"
+    },
+    {
+      "reference": "Daniel 4:21",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 21,
+      "hebrewText": "וּבְעַנְפ֕וֹהִי יִשְׁכְּנָ֖ן  צִפֲּרֵ֥י   שְׁמַיָּֽא׃",
+      "kjvText": "and upon whose branches the fowls of the heaven",
+      "highlightedWord": "the fowls"
+    },
+    {
+      "reference": "Daniel 4:33",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 33,
+      "hebrewText": "רְבָ֖ה וְטִפְר֥וֹהִי  כְצִפְּרִֽין׃",
+      "kjvText": "[feathers], and his nails like birds' [claws].",
+      "highlightedWord": "like birds'"
+    }
+  ]
+}

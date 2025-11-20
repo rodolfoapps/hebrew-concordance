@@ -1,0 +1,1556 @@
+{
+  "number": "H7812",
+  "lemma": "שָׁחָה",
+  "translit": "shachah",
+  "totalOccurrences": 172,
+  "occurrences": [
+    {
+      "reference": "Genesis 18:2",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "מִפֶּ֣תַח הָאֹ֔הֶל  וַיִּשְׁתַּ֖חוּ   אָֽרְצָה׃",
+      "kjvText": "door, and bowed himself toward the ground,",
+      "highlightedWord": "and bowed"
+    },
+    {
+      "reference": "Genesis 19:1",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 1,
+      "hebrewText": "וַיָּ֣קָם לִקְרָאתָ֔ם  וַיִּשְׁתַּ֥חוּ   אַפַּ֖יִם אָֽרְצָה׃",
+      "kjvText": "to meet them; and he bowed himself with his face",
+      "highlightedWord": "them; and he bowed"
+    },
+    {
+      "reference": "Genesis 22:5",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "עַד־ כֹּ֑ה  וְנִֽשְׁתַּחֲוֶ֖ה   וְנָשׁ֥וּבָה אֲלֵיכֶֽם׃",
+      "kjvText": "yonder and worship, and come again",
+      "highlightedWord": "and worship,"
+    },
+    {
+      "reference": "Genesis 23:7",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 7,
+      "hebrewText": "וַיָּ֧קָם אַבְרָהָ֛ם  וַיִּשְׁתַּ֥חוּ   לְעַם־ הָאָ֖רֶץ",
+      "kjvText": "stood up, and bowed himself to the people",
+      "highlightedWord": "and bowed"
+    },
+    {
+      "reference": "Genesis 23:12",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 12,
+      "hebrewText": "וַיִּשְׁתַּ֙חוּ֙   אַבְרָהָ֔ם לִפְנֵ֖י",
+      "kjvText": "And Abraham bowed down himself before",
+      "highlightedWord": "bowed down"
+    },
+    {
+      "reference": "Genesis 24:26",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 26,
+      "hebrewText": "וַיִּקֹּ֣ד הָאִ֔ישׁ  וַיִּשְׁתַּ֖חוּ   לַֽיהוָֽה׃",
+      "kjvText": "bowed down his head, and worshipped the LORD.",
+      "highlightedWord": "and worshipped"
+    },
+    {
+      "reference": "Genesis 24:48",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 48,
+      "hebrewText": "וָאֶקֹּ֥ד  וָֽאֶשְׁתַּחֲוֶ֖ה   לַיהוָ֑ה וָאֲבָרֵ֗ךְ",
+      "kjvText": "And I bowed down my head, and worshipped the LORD,",
+      "highlightedWord": "and worshipped"
+    },
+    {
+      "reference": "Genesis 24:52",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 52,
+      "hebrewText": "אֶת־ דִּבְרֵיהֶ֑ם  וַיִּשְׁתַּ֥חוּ   אַ֖רְצָה לַֽיהוָֽה׃",
+      "kjvText": "their words, he worshipped the LORD,",
+      "highlightedWord": "he worshipped"
+    },
+    {
+      "reference": "Genesis 27:29",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 29,
+      "hebrewText": "[וְיִשְׁתַּחוּ כ]  (וְיִֽשְׁתַּחֲו֤וּ   ק) לְךָ֙",
+      "kjvText": "sons bow down to thee: cursed",
+      "highlightedWord": "bow down"
+    },
+    {
+      "reference": "Genesis 27:29",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 29,
+      "hebrewText": "גְבִיר֙ לְאַחֶ֔יךָ  וְיִשְׁתַּחֲוּ֥וּ   לְךָ֖ בְּנֵ֣י",
+      "kjvText": "thee, and nations bow down to thee: be",
+      "highlightedWord": "bow down"
+    },
+    {
+      "reference": "Genesis 33:3",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 3,
+      "hebrewText": "עָבַ֣ר לִפְנֵיהֶ֑ם  וַיִּשְׁתַּ֤חוּ   אַ֙רְצָה֙ שֶׁ֣בַע",
+      "kjvText": "before them, and bowed himself to the ground",
+      "highlightedWord": "and bowed himself"
+    },
+    {
+      "reference": "Genesis 33:6",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 6,
+      "hebrewText": "הֵ֥נָּה וְיַלְדֵיהֶ֖ן  וַתִּֽשְׁתַּחֲוֶֽיןָ׃",
+      "kjvText": "they and their children, and they bowed themselves.",
+      "highlightedWord": "and they bowed themselves."
+    },
+    {
+      "reference": "Genesis 33:7",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 7,
+      "hebrewText": "לֵאָ֛ה וִילָדֶ֖יהָ  וַיִּֽשְׁתַּחֲו֑וּ   וְאַחַ֗ר נִגַּ֥שׁ",
+      "kjvText": "came near, and bowed themselves: and after",
+      "highlightedWord": "and bowed themselves:"
+    },
+    {
+      "reference": "Genesis 33:7",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 7,
+      "hebrewText": "יוֹסֵ֛ף וְרָחֵ֖ל  וַיִּֽשְׁתַּחֲוֽוּ׃",
+      "kjvText": "and Rachel, and they bowed themselves.",
+      "highlightedWord": "and they bowed"
+    },
+    {
+      "reference": "Genesis 37:7",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 7,
+      "hebrewText": "תְסֻבֶּ֙ינָה֙ אֲלֻמֹּ֣תֵיכֶ֔ם  וַתִּֽשְׁתַּחֲוֶ֖יןָ   לַאֲלֻמָּתִֽי׃",
+      "kjvText": "stood round about, and made obeisance to my sheaf.",
+      "highlightedWord": "and made obeisance"
+    },
+    {
+      "reference": "Genesis 37:9",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 9,
+      "hebrewText": "עָשָׂר֙ כּֽוֹכָבִ֔ים  מִֽשְׁתַּחֲוִ֖ים   לִֽי׃",
+      "kjvText": "stars made obeisance to me.",
+      "highlightedWord": "made obeisance"
+    },
+    {
+      "reference": "Genesis 37:10",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 10,
+      "hebrewText": "וְאִמְּךָ֣ וְאַחֶ֔יךָ  לְהִשְׁתַּחֲוֹ֥ת   לְךָ֖ אָֽרְצָה׃",
+      "kjvText": "come to bow down ourselves to thee to the earth?",
+      "highlightedWord": "to bow down"
+    },
+    {
+      "reference": "Genesis 42:6",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 6,
+      "hebrewText": "אֲחֵ֣י יוֹסֵ֔ף  וַיִּשְׁתַּֽחֲווּ־   ל֥וֹ אַפַּ֖יִם",
+      "kjvText": "came, and bowed down themselves before him [with] their faces",
+      "highlightedWord": "and bowed down"
+    },
+    {
+      "reference": "Genesis 43:26",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 26,
+      "hebrewText": "בְּיָדָ֖ם הַבָּ֑יְתָה  וַיִּשְׁתַּחֲווּ־   ל֖וֹ אָֽרְצָה׃",
+      "kjvText": "into the house, and bowed themselves to him to the earth.",
+      "highlightedWord": "and bowed"
+    },
+    {
+      "reference": "Genesis 43:28",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 28,
+      "hebrewText": "[וַיִּשְׁתַּחוּ כ]  (וַיִּֽשְׁתַּחֲוּֽוּ   ק)",
+      "kjvText": "And they bowed down their heads, and made obeisance.",
+      "highlightedWord": "and made obeisance."
+    },
+    {
+      "reference": "Genesis 47:31",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 31,
+      "hebrewText": "וַיִּשָּׁבַ֖ע ל֑וֹ  וַיִּשְׁתַּ֥חוּ   יִשְׂרָאֵ֖ל עַל־",
+      "kjvText": "unto him. And Israel bowed himself upon the bed's",
+      "highlightedWord": "bowed"
+    },
+    {
+      "reference": "Genesis 48:12",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 12,
+      "hebrewText": "מֵעִ֣ם בִּרְכָּ֑יו  וַיִּשְׁתַּ֥חוּ   לְאַפָּ֖יו אָֽרְצָה׃",
+      "kjvText": "his knees, and he bowed himself with his face",
+      "highlightedWord": "and he bowed"
+    },
+    {
+      "reference": "Genesis 49:8",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 8,
+      "hebrewText": "בְּעֹ֣רֶף אֹיְבֶ֑יךָ  יִשְׁתַּחֲוּ֥וּ   לְךָ֖ בְּנֵ֥י",
+      "kjvText": "children shall bow down before thee.",
+      "highlightedWord": "shall bow down"
+    },
+    {
+      "reference": "Exodus 4:31",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 31,
+      "hebrewText": "עָנְיָ֔ם וַֽיִּקְּד֖וּ  וַיִּֽשְׁתַּחֲוּֽוּ׃",
+      "kjvText": "then they bowed their heads and worshipped.",
+      "highlightedWord": "and worshipped."
+    },
+    {
+      "reference": "Exodus 11:8",
+      "book": "Exodus",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "אֵ֨לֶּה אֵלַ֜י  וְהִשְׁתַּֽחֲוּוּ־   לִ֣י לֵאמֹ֗ר",
+      "kjvText": "shall come down unto me, and bow down themselves unto me, saying,",
+      "highlightedWord": "unto me, and bow down"
+    },
+    {
+      "reference": "Exodus 12:27",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 27,
+      "hebrewText": "וַיִּקֹּ֥ד הָעָ֖ם  וַיִּֽשְׁתַּחֲוּֽוּ׃",
+      "kjvText": "bowed the head and worshipped.",
+      "highlightedWord": "and worshipped."
+    },
+    {
+      "reference": "Exodus 18:7",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "לִקְרַ֣את חֹֽתְנ֗וֹ  וַיִּשְׁתַּ֙חוּ֙   וַיִּשַּׁק־ ל֔וֹ",
+      "kjvText": "his father in law, and did obeisance, and kissed",
+      "highlightedWord": "and did obeisance,"
+    },
+    {
+      "reference": "Exodus 20:5",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "לֹֽא־  תִשְׁתַּחְוֶ֥֣ה   לָהֶ֖ם֮ וְלֹ֣א",
+      "kjvText": "Thou shalt not bow down thyself to them, nor serve",
+      "highlightedWord": "Thou shalt not bow down"
+    },
+    {
+      "reference": "Exodus 23:24",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 24,
+      "hebrewText": "לֹֽא־  תִשְׁתַּחֲוֶ֤ה   לֵאלֹֽהֵיהֶם֙ וְלֹ֣א",
+      "kjvText": "Thou shalt not bow down to their gods,",
+      "highlightedWord": "Thou shalt not bow down"
+    },
+    {
+      "reference": "Exodus 24:1",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 1,
+      "hebrewText": "מִזִּקְנֵ֣י יִשְׂרָאֵ֑ל  וְהִשְׁתַּחֲוִיתֶ֖ם   מֵרָחֹֽק׃",
+      "kjvText": "of Israel; and worship ye afar off.",
+      "highlightedWord": "and worship"
+    },
+    {
+      "reference": "Exodus 32:8",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 8,
+      "hebrewText": "עֵ֖גֶל מַסֵּכָ֑ה  וַיִּשְׁתַּֽחֲווּ־   לוֹ֙ וַיִּזְבְּחוּ־",
+      "kjvText": "calf, and have worshipped it, and have sacrificed",
+      "highlightedWord": "and have worshipped"
+    },
+    {
+      "reference": "Exodus 33:10",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 10,
+      "hebrewText": "כָּל־ הָעָם֙  וְהִֽשְׁתַּחֲוּ֔וּ   אִ֖ישׁ פֶּ֥תַח",
+      "kjvText": "rose up and worshipped, every man",
+      "highlightedWord": "and worshipped,"
+    },
+    {
+      "reference": "Exodus 34:8",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 8,
+      "hebrewText": "וַיִּקֹּ֥ד אַ֖רְצָה  וַיִּשְׁתָּֽחוּ׃",
+      "kjvText": "toward the earth, and worshipped.",
+      "highlightedWord": "and worshipped."
+    },
+    {
+      "reference": "Exodus 34:14",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 14,
+      "hebrewText": "כִּ֛י לֹ֥א  תִֽשְׁתַּחֲוֶ֖ה   לְאֵ֣ל אַחֵ֑ר",
+      "kjvText": "For thou shalt worship no other god:",
+      "highlightedWord": "For thou shalt worship"
+    },
+    {
+      "reference": "Leviticus 26:1",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 1,
+      "hebrewText": "תִתְּנוּ֙ בְּאַרְצְכֶ֔ם  לְהִֽשְׁתַּחֲוֹ֖ת   עָלֶ֑יהָ כִּ֛י",
+      "kjvText": "in your land, to bow down unto it: for I [am] the LORD",
+      "highlightedWord": "to bow down"
+    },
+    {
+      "reference": "Numbers 22:31",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 31,
+      "hebrewText": "בְּיָד֑וֹ וַיִּקֹּ֥ד  וַיִּשְׁתַּ֖חוּ   לְאַפָּֽיו׃",
+      "kjvText": "and he bowed down his head, and fell flat on his face.",
+      "highlightedWord": "his head, and fell flat"
+    },
+    {
+      "reference": "Numbers 25:2",
+      "book": "Numbers",
+      "chapter": 25,
+      "verse": 2,
+      "hebrewText": "וַיֹּ֣אכַל הָעָ֔ם  וַיִּֽשְׁתַּחֲוּ֖וּ   לֵֽאלֹהֵיהֶֽן׃",
+      "kjvText": "did eat, and bowed down to their gods.",
+      "highlightedWord": "and bowed down"
+    },
+    {
+      "reference": "Deuteronomy 4:19",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 19,
+      "hebrewText": "הַשָּׁמַ֔יִם וְנִדַּחְתָּ֛  וְהִשְׁתַּחֲוִ֥יתָ   לָהֶ֖ם וַעֲבַדְתָּ֑ם",
+      "kjvText": "shouldest be driven to worship them, and serve",
+      "highlightedWord": "to worship"
+    },
+    {
+      "reference": "Deuteronomy 5:9",
+      "book": "Deuteronomy",
+      "chapter": 5,
+      "verse": 9,
+      "hebrewText": "לֹא־  תִשְׁתַּחֲוֶ֥֣ה   לָהֶ֖ם֮ וְלֹ֣א",
+      "kjvText": "Thou shalt not bow down thyself unto them, nor serve",
+      "highlightedWord": "Thou shalt not bow down"
+    },
+    {
+      "reference": "Deuteronomy 8:19",
+      "book": "Deuteronomy",
+      "chapter": 8,
+      "verse": 19,
+      "hebrewText": "אֲחֵרִ֔ים וַעֲבַדְתָּ֖ם  וְהִשְׁתַּחֲוִ֣יתָ   לָהֶ֑ם הַעִדֹ֤תִי",
+      "kjvText": "and serve them, and worship them, I testify",
+      "highlightedWord": "them, and worship"
+    },
+    {
+      "reference": "Deuteronomy 11:16",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 16,
+      "hebrewText": "אֱלֹהִ֣ים אֲחֵרִ֔ים  וְהִשְׁתַּחֲוִיתֶ֖ם   לָהֶֽם׃",
+      "kjvText": "other gods, and worship them;",
+      "highlightedWord": "and worship"
+    },
+    {
+      "reference": "Deuteronomy 17:3",
+      "book": "Deuteronomy",
+      "chapter": 17,
+      "verse": 3,
+      "hebrewText": "אֱלֹהִ֣ים אֲחֵרִ֔ים  וַיִּשְׁתַּ֖חוּ   לָהֶ֑ם וְלַשֶּׁ֣מֶשׁ ׀",
+      "kjvText": "gods, and worshipped them, either the sun,",
+      "highlightedWord": "and worshipped"
+    },
+    {
+      "reference": "Deuteronomy 26:10",
+      "book": "Deuteronomy",
+      "chapter": 26,
+      "verse": 10,
+      "hebrewText": "יְהוָ֣ה אֱלֹהֶ֔יךָ  וְהִֽשְׁתַּחֲוִ֔יתָ   לִפְנֵ֖י יְהוָ֥ה",
+      "kjvText": "thy God, and worship before",
+      "highlightedWord": "and worship"
+    },
+    {
+      "reference": "Deuteronomy 29:26",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 26,
+      "hebrewText": "אֱלֹהִ֣ים אֲחֵרִ֔ים  וַיִּֽשְׁתַּחֲוּ֖וּ   לָהֶ֑ם אֱלֹהִים֙",
+      "kjvText": "gods, and worshipped them, gods",
+      "highlightedWord": "and worshipped"
+    },
+    {
+      "reference": "Deuteronomy 30:17",
+      "book": "Deuteronomy",
+      "chapter": 30,
+      "verse": 17,
+      "hebrewText": "תִשְׁמָ֑ע וְנִדַּחְתָּ֗  וְהִֽשְׁתַּחֲוִ֛יתָ   לֵאלֹהִ֥ים אֲחֵרִ֖ים",
+      "kjvText": "but shalt be drawn away, and worship other",
+      "highlightedWord": "and worship"
+    },
+    {
+      "reference": "Joshua 5:14",
+      "book": "Joshua",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "פָּנָ֥יו אַ֙רְצָה֙  וַיִּשְׁתָּ֔חוּ   וַיֹּ֣אמֶר ל֔וֹ",
+      "kjvText": "to the earth, and did worship, and said",
+      "highlightedWord": "and did worship,"
+    },
+    {
+      "reference": "Joshua 23:7",
+      "book": "Joshua",
+      "chapter": 23,
+      "verse": 7,
+      "hebrewText": "תַעַבְד֔וּם וְלֹ֥א  תִֽשְׁתַּחֲו֖וּ   לָהֶֽם׃",
+      "kjvText": "[by them], neither serve them, nor bow yourselves unto them:",
+      "highlightedWord": "them, nor bow"
+    },
+    {
+      "reference": "Joshua 23:16",
+      "book": "Joshua",
+      "chapter": 23,
+      "verse": 16,
+      "hebrewText": "אֱלֹהִ֣ים אֲחֵרִ֔ים  וְהִשְׁתַּחֲוִיתֶ֖ם   לָהֶ֑ם וְחָרָ֤ה",
+      "kjvText": "gods, and bowed yourselves to them; then shall the anger",
+      "highlightedWord": "and bowed"
+    },
+    {
+      "reference": "Judges 2:12",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "אֲשֶׁר֙ סְבִיב֣וֹתֵיהֶ֔ם  וַיִּֽשְׁתַּחֲו֖וּ   לָהֶ֑ם וַיַּכְעִ֖סוּ",
+      "kjvText": "that [were] round about them, and bowed themselves unto them, and provoked the LORD",
+      "highlightedWord": "them, and bowed"
+    },
+    {
+      "reference": "Judges 2:17",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "אֱלֹהִ֣ים אֲחֵרִ֔ים  וַיִּֽשְׁתַּחֲו֖וּ   לָהֶ֑ם סָ֣רוּ",
+      "kjvText": "gods, and bowed themselves unto them: they turned",
+      "highlightedWord": "and bowed"
+    },
+    {
+      "reference": "Judges 2:19",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "אֲחֵרִ֔ים לְעָבְדָ֖ם  וּלְהִשְׁתַּחֲוֹ֣ת   לָהֶ֑ם לֹ֤א",
+      "kjvText": "to serve them, and to bow down unto them; they ceased",
+      "highlightedWord": "them, and to bow down"
+    },
+    {
+      "reference": "Judges 7:15",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "וְאֶת־ שִׁבְר֖וֹ  וַיִּשְׁתָּ֑חוּ   וַיָּ֙שָׁב֙ אֶל־",
+      "kjvText": "and the interpretation thereof, that he worshipped, and returned",
+      "highlightedWord": "thereof, that he worshipped,"
+    },
+    {
+      "reference": "Ruth 2:10",
+      "book": "Ruth",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "עַל־ פָּנֶ֔יהָ  וַתִּשְׁתַּ֖חוּ   אָ֑רְצָה וַתֹּ֣אמֶר",
+      "kjvText": "on her face, and bowed herself to the ground,",
+      "highlightedWord": "and bowed"
+    },
+    {
+      "reference": "1 Samuel 1:3",
+      "book": "1 Samuel",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "מִיָּמִ֣ים ׀ יָמִ֔ימָה  לְהִֽשְׁתַּחֲוֹ֧ת   וְלִזְבֹּ֛חַ לַיהוָ֥ה",
+      "kjvText": "yearly to worship and to sacrifice",
+      "highlightedWord": "to worship"
+    },
+    {
+      "reference": "1 Samuel 1:19",
+      "book": "1 Samuel",
+      "chapter": 1,
+      "verse": 19,
+      "hebrewText": "וַיַּשְׁכִּ֣מוּ בַבֹּ֗קֶר  וַיִּֽשְׁתַּחֲווּ֙   לִפְנֵ֣י יְהוָ֔ה",
+      "kjvText": "early, and worshipped before",
+      "highlightedWord": "and worshipped"
+    },
+    {
+      "reference": "1 Samuel 1:28",
+      "book": "1 Samuel",
+      "chapter": 1,
+      "verse": 28,
+      "hebrewText": "שָׁא֖וּל לַֽיהוָ֑ה  וַיִּשְׁתַּ֥חוּ   שָׁ֖ם לַיהוָֽה׃",
+      "kjvText": "to the LORD. And he worshipped the LORD",
+      "highlightedWord": "And he worshipped"
+    },
+    {
+      "reference": "1 Samuel 2:36",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 36,
+      "hebrewText": "בְּבֵ֣יתְךָ֔ יָבוֹא֙  לְהִשְׁתַּחֲוֹ֣ת   ל֔וֹ לַאֲג֥וֹרַת",
+      "kjvText": "shall come [and] crouch to him for a piece",
+      "highlightedWord": "[and] crouch"
+    },
+    {
+      "reference": "1 Samuel 15:25",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 25,
+      "hebrewText": "וְשׁ֣וּב עִמִּ֔י  וְאֶֽשְׁתַּחֲוֶ֖ה   לַֽיהוָֽה׃",
+      "kjvText": "and turn again with me, that I may worship the LORD.",
+      "highlightedWord": "with me, that I may worship"
+    },
+    {
+      "reference": "1 Samuel 15:30",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 30,
+      "hebrewText": "וְשׁ֣וּב עִמִּ֔י  וְהִֽשְׁתַּחֲוֵ֖יתִי   לַֽיהוָ֥ה אֱלֹהֶֽיךָ׃",
+      "kjvText": "and turn again with me, that I may worship the LORD",
+      "highlightedWord": "with me, that I may worship"
+    },
+    {
+      "reference": "1 Samuel 15:31",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 31,
+      "hebrewText": "אַחֲרֵ֣י שָׁא֑וּל  וַיִּשְׁתַּ֥חוּ   שָׁא֖וּל לַֽיהוָֽה׃",
+      "kjvText": "Saul; and Saul worshipped the LORD.",
+      "highlightedWord": "worshipped"
+    },
+    {
+      "reference": "1 Samuel 20:41",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 41,
+      "hebrewText": "לְאַפָּ֥יו אַ֛רְצָה  וַיִּשְׁתַּ֖חוּ   שָׁלֹ֣שׁ פְּעָמִ֑ים",
+      "kjvText": "to the ground, and bowed himself three",
+      "highlightedWord": "and bowed"
+    },
+    {
+      "reference": "1 Samuel 24:8",
+      "book": "1 Samuel",
+      "chapter": 24,
+      "verse": 8,
+      "hebrewText": "אַפַּ֛יִם אַ֖רְצָה  וַיִּשְׁתָּֽחוּ׃   ס",
+      "kjvText": "to the earth, and bowed himself.",
+      "highlightedWord": "and bowed"
+    },
+    {
+      "reference": "1 Samuel 25:23",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 23,
+      "hebrewText": "עַל־ פָּנֶ֔יהָ  וַתִּשְׁתַּ֖חוּ   אָֽרֶץ׃",
+      "kjvText": "on her face, and bowed herself to the ground,",
+      "highlightedWord": "and bowed"
+    },
+    {
+      "reference": "1 Samuel 25:41",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 41,
+      "hebrewText": "וַתָּ֕קָם  וַתִּשְׁתַּ֥חוּ   אַפַּ֖יִם אָ֑רְצָה",
+      "kjvText": "And she arose, and bowed herself on [her] face",
+      "highlightedWord": "and bowed"
+    },
+    {
+      "reference": "1 Samuel 28:14",
+      "book": "1 Samuel",
+      "chapter": 28,
+      "verse": 14,
+      "hebrewText": "אַפַּ֛יִם אַ֖רְצָה  וַיִּשְׁתָּֽחוּ׃   ס",
+      "kjvText": "to the ground, and bowed himself.",
+      "highlightedWord": "and bowed"
+    },
+    {
+      "reference": "2 Samuel 1:2",
+      "book": "2 Samuel",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "וַיִּפֹּ֥ל אַ֖רְצָה  וַיִּשְׁתָּֽחוּ׃",
+      "kjvText": "to the earth, and did obeisance.",
+      "highlightedWord": "and did obeisance."
+    },
+    {
+      "reference": "2 Samuel 9:6",
+      "book": "2 Samuel",
+      "chapter": 9,
+      "verse": 6,
+      "hebrewText": "עַל־ פָּנָ֖יו  וַיִּשְׁתָּ֑חוּ   וַיֹּ֤אמֶר דָּוִד֙",
+      "kjvText": "on his face, and did reverence. And David",
+      "highlightedWord": "and did reverence."
+    },
+    {
+      "reference": "2 Samuel 9:8",
+      "book": "2 Samuel",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "וַיִּשְׁתַּ֕חוּ   וַיֹּ֖אמֶר מֶ֣ה",
+      "kjvText": "And he bowed himself, and said,",
+      "highlightedWord": "And he bowed"
+    },
+    {
+      "reference": "2 Samuel 12:20",
+      "book": "2 Samuel",
+      "chapter": 12,
+      "verse": 20,
+      "hebrewText": "בֵית־ יְהוָ֖ה  וַיִּשְׁתָּ֑חוּ   וַיָּבֹא֙ אֶל־",
+      "kjvText": "of the LORD, and worshipped: then he came",
+      "highlightedWord": "and worshipped:"
+    },
+    {
+      "reference": "2 Samuel 14:4",
+      "book": "2 Samuel",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "אַפֶּ֛יהָ אַ֖רְצָה  וַתִּשְׁתָּ֑חוּ   וַתֹּ֖אמֶר הוֹשִׁ֥עָה",
+      "kjvText": "to the ground, and did obeisance, and said,",
+      "highlightedWord": "and did obeisance,"
+    },
+    {
+      "reference": "2 Samuel 14:22",
+      "book": "2 Samuel",
+      "chapter": 14,
+      "verse": 22,
+      "hebrewText": "פָּנָ֥יו אַ֛רְצָה  וַיִּשְׁתַּ֖חוּ   וַיְבָ֣רֶךְ אֶת־",
+      "kjvText": "on his face, and bowed himself, and thanked",
+      "highlightedWord": "and bowed"
+    },
+    {
+      "reference": "2 Samuel 14:33",
+      "book": "2 Samuel",
+      "chapter": 14,
+      "verse": 33,
+      "hebrewText": "אֶל־ הַמֶּ֔לֶךְ  וַיִּשְׁתַּ֨חוּ   ל֧וֹ עַל־",
+      "kjvText": "to the king, and bowed himself on his face",
+      "highlightedWord": "and bowed"
+    },
+    {
+      "reference": "2 Samuel 15:5",
+      "book": "2 Samuel",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "בִּקְרָב־ אִ֔ישׁ  לְהִשְׁתַּחֲוֹ֖ת   ל֑וֹ וְשָׁלַ֧ח",
+      "kjvText": "came nigh [to him] to do him obeisance, he put forth",
+      "highlightedWord": "[to him] to do him obeisance,"
+    },
+    {
+      "reference": "2 Samuel 15:32",
+      "book": "2 Samuel",
+      "chapter": 15,
+      "verse": 32,
+      "hebrewText": "הָרֹ֔אשׁ אֲשֶֽׁר־  יִשְׁתַּחֲוֶ֥ה   שָׁ֖ם לֵאלֹהִ֑ים",
+      "kjvText": "to the top [of the mount], where he worshipped God,",
+      "highlightedWord": "[of the mount], where he worshipped"
+    },
+    {
+      "reference": "2 Samuel 16:4",
+      "book": "2 Samuel",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "וַיֹּ֤אמֶר צִיבָא֙  הִֽשְׁתַּחֲוֵ֔יתִי   אֶמְצָא־ חֵ֥ן",
+      "kjvText": "said, I humbly beseech thee [that] I may find",
+      "highlightedWord": "I humbly"
+    },
+    {
+      "reference": "2 Samuel 18:21",
+      "book": "2 Samuel",
+      "chapter": 18,
+      "verse": 21,
+      "hebrewText": "אֲשֶׁ֣ר רָאִ֑יתָה  וַיִּשְׁתַּ֧חוּ   כוּשִׁ֛י לְיוֹאָ֖ב",
+      "kjvText": "And Cushi bowed himself unto Joab,",
+      "highlightedWord": "bowed"
+    },
+    {
+      "reference": "2 Samuel 18:28",
+      "book": "2 Samuel",
+      "chapter": 18,
+      "verse": 28,
+      "hebrewText": "הַמֶּ֙לֶךְ֙ שָׁל֔וֹם  וַיִּשְׁתַּ֧חוּ   לַמֶּ֛לֶךְ לְאַפָּ֖יו",
+      "kjvText": "All is well. And he fell down to the earth",
+      "highlightedWord": "And he fell down"
+    },
+    {
+      "reference": "2 Samuel 24:20",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 20,
+      "hebrewText": "וַיֵּצֵ֣א אֲרַ֔וְנָה  וַיִּשְׁתַּ֧חוּ   לַמֶּ֛לֶךְ אַפָּ֖יו",
+      "kjvText": "went out, and bowed himself before the king",
+      "highlightedWord": "and bowed"
+    },
+    {
+      "reference": "1 Kings 1:16",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "בַּת־ שֶׁ֔בַע  וַתִּשְׁתַּ֖חוּ   לַמֶּ֑לֶךְ וַיֹּ֥אמֶר",
+      "kjvText": "bowed, and did obeisance unto the king.",
+      "highlightedWord": "and did obeisance"
+    },
+    {
+      "reference": "1 Kings 1:23",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 23,
+      "hebrewText": "לִפְנֵ֣י הַמֶּ֔לֶךְ  וַיִּשְׁתַּ֧חוּ   לַמֶּ֛לֶךְ עַל־",
+      "kjvText": "the king, he bowed himself before the king",
+      "highlightedWord": "he bowed"
+    },
+    {
+      "reference": "1 Kings 1:31",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 31,
+      "hebrewText": "אַפַּ֙יִם֙ אֶ֔רֶץ  וַתִּשְׁתַּ֖חוּ   לַמֶּ֑לֶךְ וַתֹּ֕אמֶר",
+      "kjvText": "to the earth, and did reverence to the king,",
+      "highlightedWord": "and did reverence"
+    },
+    {
+      "reference": "1 Kings 1:47",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 47,
+      "hebrewText": "כִּסְא֖וֹ מִכִּסְאֶ֑ךָ  וַיִּשְׁתַּ֥חוּ   הַמֶּ֖לֶךְ עַל־",
+      "kjvText": "And the king bowed himself upon the bed.",
+      "highlightedWord": "bowed"
+    },
+    {
+      "reference": "1 Kings 1:53",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 53,
+      "hebrewText": "הַמִּזְבֵּ֔חַ וַיָּבֹ֕א  וַיִּשְׁתַּ֖חוּ   לַמֶּ֣לֶךְ שְׁלֹמֹ֑ה",
+      "kjvText": "And he came and bowed himself to king",
+      "highlightedWord": "and bowed"
+    },
+    {
+      "reference": "1 Kings 2:19",
+      "book": "1 Kings",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "הַמֶּ֨לֶךְ לִקְרָאתָ֜הּ  וַיִּשְׁתַּ֣חוּ   לָ֗הּ וַיֵּ֙שֶׁב֙",
+      "kjvText": "to meet her, and bowed himself unto her, and sat down",
+      "highlightedWord": "her, and bowed"
+    },
+    {
+      "reference": "1 Kings 9:6",
+      "book": "1 Kings",
+      "chapter": 9,
+      "verse": 6,
+      "hebrewText": "אֱלֹהִ֣ים אֲחֵרִ֔ים  וְהִשְׁתַּחֲוִיתֶ֖ם   לָהֶֽם׃",
+      "kjvText": "other gods, and worship them:",
+      "highlightedWord": "and worship"
+    },
+    {
+      "reference": "1 Kings 9:9",
+      "book": "1 Kings",
+      "chapter": 9,
+      "verse": 9,
+      "hebrewText": "[וַיִּשְׁתַּחוּ כ]  (וַיִּשְׁתַּחֲו֥וּ   ק) לָהֶ֖ם",
+      "kjvText": "gods, and have worshipped them, and served",
+      "highlightedWord": "and have worshipped"
+    },
+    {
+      "reference": "1 Kings 11:33",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 33,
+      "hebrewText": "אֲשֶׁ֣ר עֲזָב֗וּנִי  וַיִּֽשְׁתַּחֲווּ֮   לְעַשְׁתֹּרֶת֮ אֱלֹהֵ֣י",
+      "kjvText": "Because that they have forsaken me, and have worshipped Ashtoreth",
+      "highlightedWord": "me, and have worshipped"
+    },
+    {
+      "reference": "1 Kings 16:31",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 31,
+      "hebrewText": "אֶת־ הַבַּ֔עַל  וַיִּשְׁתַּ֖חוּ   לֽוֹ׃",
+      "kjvText": "and served Baal, and worshipped him.",
+      "highlightedWord": "and worshipped"
+    },
+    {
+      "reference": "1 Kings 22:53",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 53,
+      "hebrewText": "אֶת־ הַבַּ֔עַל  וַיִּֽשְׁתַּחֲוֶ֖ה   ל֑וֹ וַיַּכְעֵ֗ס",
+      "kjvText": "Baal, and worshipped him, and provoked to anger",
+      "highlightedWord": "and worshipped"
+    },
+    {
+      "reference": "2 Kings 2:15",
+      "book": "2 Kings",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "וַיָּבֹ֙אוּ֙ לִקְרָאת֔וֹ  וַיִּשְׁתַּחֲווּ־   ל֖וֹ אָֽרְצָה׃",
+      "kjvText": "to meet him, and bowed themselves to the ground",
+      "highlightedWord": "him, and bowed"
+    },
+    {
+      "reference": "2 Kings 4:37",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 37,
+      "hebrewText": "עַל־ רַגְלָ֔יו  וַתִּשְׁתַּ֖חוּ   אָ֑רְצָה וַתִּשָּׂ֥א",
+      "kjvText": "at his feet, and bowed herself to the ground,",
+      "highlightedWord": "and bowed"
+    },
+    {
+      "reference": "2 Kings 5:18",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 18,
+      "hebrewText": "בֵית־ רִמּוֹן֩  לְהִשְׁתַּחֲוֹ֨ת   שָׁ֜מָּה וְה֣וּא ׀",
+      "kjvText": "of Rimmon to worship there, and he leaneth",
+      "highlightedWord": "to worship"
+    },
+    {
+      "reference": "2 Kings 5:18",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 18,
+      "hebrewText": "עַל־ יָדִ֗י  וְהִֽשְׁתַּחֲוֵ֙יתִי֙   בֵּ֣ית רִמֹּ֔ן",
+      "kjvText": "on my hand, and I bow myself in the house",
+      "highlightedWord": "and I bow"
+    },
+    {
+      "reference": "2 Kings 5:18",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 18,
+      "hebrewText": "בֵּ֣ית רִמֹּ֔ן  בְּהִשְׁתַּחֲוָיָ֙תִי֙   בֵּ֣ית רִמֹּ֔ן",
+      "kjvText": "of Rimmon: when I bow down myself in the house",
+      "highlightedWord": "when I bow down"
+    },
+    {
+      "reference": "2 Kings 17:16",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 16,
+      "hebrewText": "וַיַּעֲשׂ֣וּ אֲשֵׁירָ֗ה  וַיִּֽשְׁתַּחֲווּ֙   לְכָל־ צְבָ֣א",
+      "kjvText": "a grove, and worshipped all the host",
+      "highlightedWord": "and worshipped"
+    },
+    {
+      "reference": "2 Kings 17:35",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 35,
+      "hebrewText": "אֲחֵרִ֑ים וְלֹא־  תִשְׁתַּחֲו֣וּ   לָהֶ֔ם וְלֹ֣א",
+      "kjvText": "gods, nor bow yourselves to them, nor serve",
+      "highlightedWord": "nor bow"
+    },
+    {
+      "reference": "2 Kings 17:36",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 36,
+      "hebrewText": "תִירָ֑אוּ וְל֥וֹ  תִֽשְׁתַּחֲו֖וּ   וְל֥וֹ תִזְבָּֽחוּ׃",
+      "kjvText": "him shall ye fear, and him shall ye worship, and to him shall ye do sacrifice.",
+      "highlightedWord": "and him shall ye worship,"
+    },
+    {
+      "reference": "2 Kings 18:22",
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 22,
+      "hebrewText": "הַמִּזְבֵּ֣חַ הַזֶּ֔ה  תִּֽשְׁתַּחֲו֖וּ   בִּירוּשָׁלִָֽם׃",
+      "kjvText": "and Jerusalem, Ye shall worship before",
+      "highlightedWord": "Ye shall worship"
+    },
+    {
+      "reference": "2 Kings 19:37",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 37,
+      "hebrewText": "וַיְהִי֩ ה֨וּא  מִֽשְׁתַּחֲוֶ֜ה   בֵּ֣ית ׀ נִסְרֹ֣ךְ",
+      "kjvText": "And it came to pass, as he was worshipping in the house",
+      "highlightedWord": "And it came to pass, as he was worshipping"
+    },
+    {
+      "reference": "2 Kings 21:3",
+      "book": "2 Kings",
+      "chapter": 21,
+      "verse": 3,
+      "hebrewText": "מֶ֣לֶךְ יִשְׂרָאֵ֔ל  וַיִּשְׁתַּ֙חוּ֙   לְכָל־ צְבָ֣א",
+      "kjvText": "of Israel; and worshipped all the host",
+      "highlightedWord": "and worshipped"
+    },
+    {
+      "reference": "2 Kings 21:21",
+      "book": "2 Kings",
+      "chapter": 21,
+      "verse": 21,
+      "hebrewText": "עָבַ֣ד אָבִ֔יו  וַיִּשְׁתַּ֖חוּ   לָהֶֽם׃",
+      "kjvText": "served, and worshipped them:",
+      "highlightedWord": "and worshipped"
+    },
+    {
+      "reference": "1 Chronicles 16:29",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 29,
+      "hebrewText": "וּבֹ֣אוּ לְפָנָ֔יו  הִשְׁתַּחֲו֥וּ   לַיהוָ֖ה בְּהַדְרַת־",
+      "kjvText": "before him: worship the LORD",
+      "highlightedWord": "him: worship"
+    },
+    {
+      "reference": "1 Chronicles 21:21",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 21,
+      "hebrewText": "מִן־ הַגֹּ֔רֶן  וַיִּשְׁתַּ֧חוּ   לְדָוִ֛יד אַפַּ֖יִם",
+      "kjvText": "of the threshingfloor, and bowed himself to David",
+      "highlightedWord": "and bowed"
+    },
+    {
+      "reference": "1 Chronicles 29:20",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 20,
+      "hebrewText": "אֲבֹֽתֵיהֶ֔ם וַיִּקְּד֧וּ  וַיִּֽשְׁתַּחֲו֛וּ   לַיהוָ֖ה וְלַמֶּֽלֶךְ׃",
+      "kjvText": "and bowed down their heads, and worshipped the LORD,",
+      "highlightedWord": "and worshipped"
+    },
+    {
+      "reference": "2 Chronicles 7:3",
+      "book": "2 Chronicles",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "עַל־ הָרִֽצְפָה֙  וַיִּֽשְׁתַּֽחֲו֔וּ   וְהוֹד֤וֹת לַיהוָה֙",
+      "kjvText": "upon the pavement, and worshipped, and praised",
+      "highlightedWord": "and worshipped,"
+    },
+    {
+      "reference": "2 Chronicles 7:19",
+      "book": "2 Chronicles",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "אֱלֹהִ֣ים אֲחֵרִ֔ים  וְהִשְׁתַּחֲוִיתֶ֖ם   לָהֶֽם׃",
+      "kjvText": "other gods, and worship them;",
+      "highlightedWord": "and worship"
+    },
+    {
+      "reference": "2 Chronicles 7:22",
+      "book": "2 Chronicles",
+      "chapter": 7,
+      "verse": 22,
+      "hebrewText": "בֵּאלֹהִ֣ים אֲחֵרִ֔ים  וַיִּשְׁתַּחֲו֥וּ   לָהֶ֖ם וַיַּֽעַבְד֑וּם",
+      "kjvText": "gods, and worshipped them, and served",
+      "highlightedWord": "and worshipped"
+    },
+    {
+      "reference": "2 Chronicles 20:18",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 18,
+      "hebrewText": "לִפְנֵ֣י יְהוָ֔ה  לְהִֽשְׁתַּחֲוֹ֖ת   לַיהוָֽה׃",
+      "kjvText": "before the LORD, worshipping the LORD.",
+      "highlightedWord": "worshipping"
+    },
+    {
+      "reference": "2 Chronicles 24:17",
+      "book": "2 Chronicles",
+      "chapter": 24,
+      "verse": 17,
+      "hebrewText": "שָׂרֵ֣י יְהוּדָ֔ה  וַיִּֽשְׁתַּחֲו֖וּ   לַמֶּ֑לֶךְ אָ֛ז",
+      "kjvText": "of Judah, and made obeisance to the king.",
+      "highlightedWord": "and made obeisance"
+    },
+    {
+      "reference": "2 Chronicles 25:14",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 14,
+      "hebrewText": "לֵאלֹהִ֑ים וְלִפְנֵיהֶ֥ם  יִֽשְׁתַּחֲוֶ֖ה   וְלָהֶ֥ם יְקַטֵּֽר׃",
+      "kjvText": "[to be] his gods, and bowed down himself before",
+      "highlightedWord": "and bowed down"
+    },
+    {
+      "reference": "2 Chronicles 29:28",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 28,
+      "hebrewText": "וְכָל־ הַקָּהָל֙  מִֽשְׁתַּחֲוִ֔ים   וְהַשִּׁ֣יר מְשׁוֹרֵ֔ר",
+      "kjvText": "And all the congregation worshipped, and the singers",
+      "highlightedWord": "worshipped,"
+    },
+    {
+      "reference": "2 Chronicles 29:29",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 29,
+      "hebrewText": "הַנִּמְצְאִ֥ים אִתּ֖וֹ  וַיִּֽשְׁתַּחֲוֽוּ׃",
+      "kjvText": "with him bowed themselves, and worshipped.",
+      "highlightedWord": "themselves, and worshipped."
+    },
+    {
+      "reference": "2 Chronicles 29:30",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 30,
+      "hebrewText": "לְשִׂמְחָ֔ה וַֽיִּקְּד֖וּ  וַיִּֽשְׁתַּחֲוֽוּ׃   פ",
+      "kjvText": "and they bowed their heads and worshipped.",
+      "highlightedWord": "and worshipped."
+    },
+    {
+      "reference": "2 Chronicles 32:12",
+      "book": "2 Chronicles",
+      "chapter": 32,
+      "verse": 12,
+      "hebrewText": "מִזְבֵּ֧חַ אֶחָ֛ד  תִּֽשְׁתַּחֲו֖וּ   וְעָלָ֥יו תַּקְטִֽירוּ׃",
+      "kjvText": "saying, Ye shall worship before",
+      "highlightedWord": "Ye shall worship"
+    },
+    {
+      "reference": "2 Chronicles 33:3",
+      "book": "2 Chronicles",
+      "chapter": 33,
+      "verse": 3,
+      "hebrewText": "וַיַּ֣עַשׂ אֲשֵׁר֔וֹת  וַיִּשְׁתַּ֙חוּ֙   לְכָל־ צְבָ֣א",
+      "kjvText": "groves, and worshipped all the host",
+      "highlightedWord": "and worshipped"
+    },
+    {
+      "reference": "Nehemiah 8:6",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "יְדֵיהֶ֔ם וַיִּקְּד֧וּ  וַיִּשְׁתַּחֲוֻּ֛   לַיהוָ֖ה אַפַּ֥יִם",
+      "kjvText": "and they bowed their heads, and worshipped the LORD",
+      "highlightedWord": "their heads, and worshipped"
+    },
+    {
+      "reference": "Nehemiah 9:3",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "וּרְבִעִית֙ מִתְוַדִּ֣ים  וּמִֽשְׁתַּחֲוִ֔ים   לַיהוָ֖ה אֱלֹהֵיהֶֽם׃",
+      "kjvText": "they confessed, and worshipped the LORD",
+      "highlightedWord": "and worshipped"
+    },
+    {
+      "reference": "Nehemiah 9:6",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 6,
+      "hebrewText": "הַשָּׁמַ֖יִם לְךָ֥  מִשְׁתַּחֲוִֽים׃",
+      "kjvText": "of heaven worshippeth thee.",
+      "highlightedWord": "worshippeth"
+    },
+    {
+      "reference": "Esther 3:2",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "הַמֶּ֗לֶךְ כֹּרְעִ֤ים  וּמִֽשְׁתַּחֲוִים֙   לְהָמָ֔ן כִּי־",
+      "kjvText": "bowed, and reverenced Haman:",
+      "highlightedWord": "and reverenced"
+    },
+    {
+      "reference": "Esther 3:2",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "יִכְרַ֖ע וְלֹ֥א  יִֽשְׁתַּחֲוֶֽה׃",
+      "kjvText": "bowed not, nor did [him] reverence.",
+      "highlightedWord": "not, nor did [him] reverence."
+    },
+    {
+      "reference": "Esther 3:5",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "מָרְדֳּכַ֔י כֹּרֵ֥עַ  וּמִֽשְׁתַּחֲוֶ֖ה   ל֑וֹ וַיִּמָּלֵ֥א",
+      "kjvText": "bowed not, nor did him reverence, then was Haman",
+      "highlightedWord": "not, nor did him reverence,"
+    },
+    {
+      "reference": "Job 1:20",
+      "book": "Job",
+      "chapter": 1,
+      "verse": 20,
+      "hebrewText": "וַיִּפֹּ֥ל אַ֖רְצָה  וַיִּשְׁתָּֽחוּ׃",
+      "kjvText": "upon the ground, and worshipped,",
+      "highlightedWord": "and worshipped,"
+    },
+    {
+      "reference": "Psalm 5:7",
+      "book": "Psalm",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "אָב֣וֹא בֵיתֶ֑ךָ  אֶשְׁתַּחֲוֶ֥ה   אֶל־ הֵֽיכַל־",
+      "kjvText": "[and] in thy fear will I worship toward thy holy",
+      "highlightedWord": "will I worship"
+    },
+    {
+      "reference": "Psalm 22:27",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 27,
+      "hebrewText": "אַפְסֵי־ אָ֑רֶץ  וְיִֽשְׁתַּחֲו֥וּ   לְ֝פָנֶ֗יךָ כָּֽל־",
+      "kjvText": "of the nations shall worship before",
+      "highlightedWord": "shall worship"
+    },
+    {
+      "reference": "Psalm 22:29",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 29,
+      "hebrewText": "אָכְל֬וּ  וַיִּֽשְׁתַּחֲוּ֨וּ ׀   כָּֽל־ דִּשְׁנֵי־",
+      "kjvText": "shall eat and worship: all they that go down",
+      "highlightedWord": "and worship:"
+    },
+    {
+      "reference": "Psalm 29:2",
+      "book": "Psalm",
+      "chapter": 29,
+      "verse": 2,
+      "hebrewText": "כְּב֣וֹד שְׁמ֑וֹ  הִשְׁתַּחֲו֥וּ   לַ֝יהוָ֗ה בְּהַדְרַת־",
+      "kjvText": "due unto his name; worship the LORD",
+      "highlightedWord": "worship"
+    },
+    {
+      "reference": "Psalm 45:11",
+      "book": "Psalm",
+      "chapter": 45,
+      "verse": 11,
+      "hebrewText": "ה֥וּא אֲ֝דֹנַ֗יִךְ  וְהִשְׁתַּֽחֲוִי־   לֽוֹ׃",
+      "kjvText": "for he [is] thy Lord; and worship thou him.",
+      "highlightedWord": "and worship"
+    },
+    {
+      "reference": "Psalm 66:4",
+      "book": "Psalm",
+      "chapter": 66,
+      "verse": 4,
+      "hebrewText": "כָּל־ הָאָ֤רֶץ ׀  יִשְׁתַּחֲו֣וּ   לְ֭ךָ וִֽיזַמְּרוּ־",
+      "kjvText": "All the earth shall worship thee, and shall sing",
+      "highlightedWord": "shall worship"
+    },
+    {
+      "reference": "Psalm 72:11",
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 11,
+      "hebrewText": "וְיִשְׁתַּחֲווּ־   ל֥וֹ כָל־",
+      "kjvText": "Yea, all kings shall fall down before him: all nations",
+      "highlightedWord": "shall fall down"
+    },
+    {
+      "reference": "Psalm 81:9",
+      "book": "Psalm",
+      "chapter": 81,
+      "verse": 9,
+      "hebrewText": "זָ֑ר וְלֹ֥א  תִ֝שְׁתַּחֲוֶ֗ה   לְאֵ֣ל נֵכָֽר׃",
+      "kjvText": "god be in thee; neither shalt thou worship any strange",
+      "highlightedWord": "be in thee; neither shalt thou worship"
+    },
+    {
+      "reference": "Psalm 86:9",
+      "book": "Psalm",
+      "chapter": 86,
+      "verse": 9,
+      "hebrewText": "עָשִׂ֗יתָ יָב֤וֹאוּ ׀  וְיִשְׁתַּחֲו֣וּ   לְפָנֶ֣יךָ אֲדֹנָ֑י",
+      "kjvText": "shall come and worship before",
+      "highlightedWord": "and worship"
+    },
+    {
+      "reference": "Psalm 95:6",
+      "book": "Psalm",
+      "chapter": 95,
+      "verse": 6,
+      "hebrewText": "בֹּ֭אוּ  נִשְׁתַּחֲוֶ֣ה   וְנִכְרָ֑עָה נִ֝בְרְכָ֗ה",
+      "kjvText": "O come, let us worship and bow down:",
+      "highlightedWord": "let us worship"
+    },
+    {
+      "reference": "Psalm 96:9",
+      "book": "Psalm",
+      "chapter": 96,
+      "verse": 9,
+      "hebrewText": "הִשְׁתַּחֲו֣וּ   לַ֭יהוָה בְּהַדְרַת־",
+      "kjvText": "O worship the LORD in the beauty",
+      "highlightedWord": "O worship"
+    },
+    {
+      "reference": "Psalm 97:7",
+      "book": "Psalm",
+      "chapter": 97,
+      "verse": 7,
+      "hebrewText": "הַמִּֽתְהַלְלִ֥ים בָּאֱלִילִ֑ים  הִשְׁתַּחֲווּ־   ל֝וֹ כָּל־",
+      "kjvText": "themselves of idols: worship him, all [ye] gods.",
+      "highlightedWord": "worship"
+    },
+    {
+      "reference": "Psalm 99:5",
+      "book": "Psalm",
+      "chapter": 99,
+      "verse": 5,
+      "hebrewText": "יְה֘וָ֤ה אֱלֹהֵ֗ינוּ  וְֽ֭הִשְׁתַּחֲווּ   לַהֲדֹ֥ם רַגְלָ֗יו",
+      "kjvText": "our God, and worship at his footstool;",
+      "highlightedWord": "and worship"
+    },
+    {
+      "reference": "Psalm 99:9",
+      "book": "Psalm",
+      "chapter": 99,
+      "verse": 9,
+      "hebrewText": "יְה֘וָ֤ה אֱלֹהֵ֗ינוּ  וְ֭הִֽשְׁתַּחֲווּ   לְהַ֣ר קָדְשׁ֑וֹ",
+      "kjvText": "our God, and worship at his holy",
+      "highlightedWord": "and worship"
+    },
+    {
+      "reference": "Psalm 106:19",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 19,
+      "hebrewText": "עֵ֥גֶל בְּחֹרֵ֑ב  וַ֝יִּשְׁתַּחֲו֗וּ   לְמַסֵּכָֽה׃",
+      "kjvText": "in Horeb, and worshipped the molten image.",
+      "highlightedWord": "and worshipped"
+    },
+    {
+      "reference": "Psalm 132:7",
+      "book": "Psalm",
+      "chapter": 132,
+      "verse": 7,
+      "hebrewText": "נָב֥וֹאָה לְמִשְׁכְּנוֹתָ֑יו  נִ֝שְׁתַּחֲוֶ֗ה   לַהֲדֹ֥ם רַגְלָֽיו׃",
+      "kjvText": "into his tabernacles: we will worship at his footstool.",
+      "highlightedWord": "we will worship"
+    },
+    {
+      "reference": "Psalm 138:2",
+      "book": "Psalm",
+      "chapter": 138,
+      "verse": 2,
+      "hebrewText": "אֶשְׁתַּחֲוֶ֨ה   אֶל־ הֵיכַ֪ל",
+      "kjvText": "I will worship toward thy holy temple,",
+      "highlightedWord": "I will worship"
+    },
+    {
+      "reference": "Proverbs 12:25",
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 25,
+      "hebrewText": "בְלֶב־ אִ֣ישׁ  יַשְׁחֶ֑נָּה   וְדָבָ֖ר ט֣וֹב",
+      "kjvText": "of man maketh it stoop: but a good",
+      "highlightedWord": "maketh it stoop:"
+    },
+    {
+      "reference": "Isaiah 2:8",
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "לְמַעֲשֵׂ֤ה יָדָיו֙  יִֽשְׁתַּחֲו֔וּ   לַאֲשֶׁ֥ר עָשׂ֖וּ",
+      "kjvText": "of idols; they worship the work",
+      "highlightedWord": "they worship"
+    },
+    {
+      "reference": "Isaiah 2:20",
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "עָֽשׂוּ־ לוֹ֙  לְהִֽשְׁתַּחֲוֹ֔ת   לַחְפֹּ֥ר פֵּר֖וֹת",
+      "kjvText": "which they made [each one] for himself to worship, to the moles",
+      "highlightedWord": "to worship,"
+    },
+    {
+      "reference": "Isaiah 27:13",
+      "book": "Isaiah",
+      "chapter": 27,
+      "verse": 13,
+      "hebrewText": "בְּאֶ֣רֶץ מִצְרָ֑יִם  וְהִשְׁתַּחֲו֧וּ   לַיהוָ֛ה בְּהַ֥ר",
+      "kjvText": "of Egypt, and shall worship the LORD",
+      "highlightedWord": "and shall worship"
+    },
+    {
+      "reference": "Isaiah 36:7",
+      "book": "Isaiah",
+      "chapter": 36,
+      "verse": 7,
+      "hebrewText": "הַמִּזְבֵּ֥חַ הַזֶּ֖ה  תִּֽשְׁתַּחֲוֽוּ׃",
+      "kjvText": "and to Jerusalem, Ye shall worship before",
+      "highlightedWord": "Ye shall worship"
+    },
+    {
+      "reference": "Isaiah 37:38",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 38,
+      "hebrewText": "וַיְהִי֩ ה֨וּא  מִֽשְׁתַּחֲוֶ֜ה   בֵּ֣ית ׀ נִסְרֹ֣ךְ",
+      "kjvText": "And it came to pass, as he was worshipping in the house",
+      "highlightedWord": "And it came to pass, as he was worshipping"
+    },
+    {
+      "reference": "Isaiah 44:15",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 15,
+      "hebrewText": "יִפְעַל־ אֵל֙  וַיִּשְׁתָּ֔חוּ   עָשָׂ֥הוּ פֶ֖סֶל",
+      "kjvText": "a god, and worshippeth [it]; he maketh",
+      "highlightedWord": "and worshippeth"
+    },
+    {
+      "reference": "Isaiah 44:17",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 17,
+      "hebrewText": "ל֤וֹ ק)  וְיִשְׁתַּ֙חוּ֙   וְיִתְפַּלֵּ֣ל אֵלָ֔יו",
+      "kjvText": "he falleth down unto it, and worshippeth [it], and prayeth",
+      "highlightedWord": "unto it, and worshippeth"
+    },
+    {
+      "reference": "Isaiah 45:14",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 14,
+      "hebrewText": "יַעֲבֹ֑רוּ וְאֵלַ֤יִךְ  יִֽשְׁתַּחֲוּוּ֙   אֵלַ֣יִךְ יִתְפַּלָּ֔לוּ",
+      "kjvText": "they shall come over, and they shall fall down unto thee, they shall make supplication",
+      "highlightedWord": "and they shall fall down"
+    },
+    {
+      "reference": "Isaiah 46:6",
+      "book": "Isaiah",
+      "chapter": 46,
+      "verse": 6,
+      "hebrewText": "יִסְגְּד֖וּ אַף־  יִֽשְׁתַּחֲוּֽוּ׃",
+      "kjvText": "they fall down, yea, they worship.",
+      "highlightedWord": "yea, they worship."
+    },
+    {
+      "reference": "Isaiah 49:7",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 7,
+      "hebrewText": "וָקָ֔מוּ שָׂרִ֖ים  וְיִֽשְׁתַּחֲוּ֑וּ   לְמַ֤עַן יְהוָה֙",
+      "kjvText": "princes also shall worship, because of the LORD",
+      "highlightedWord": "also shall worship,"
+    },
+    {
+      "reference": "Isaiah 49:23",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 23,
+      "hebrewText": "אַפַּ֗יִם אֶ֚רֶץ  יִשְׁתַּ֣חֲווּ   לָ֔ךְ וַעֲפַ֥ר",
+      "kjvText": "thy nursing mothers: they shall bow down to thee with [their] face",
+      "highlightedWord": "they shall bow down"
+    },
+    {
+      "reference": "Isaiah 51:23",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 23,
+      "hebrewText": "אָמְר֥וּ לְנַפְשֵׁ֖ךְ  שְׁחִ֣י   וְנַעֲבֹ֑רָה וַתָּשִׂ֤ימִי",
+      "kjvText": "to thy soul, Bow down, that we may go over:",
+      "highlightedWord": "Bow down,"
+    },
+    {
+      "reference": "Isaiah 60:14",
+      "book": "Isaiah",
+      "chapter": 60,
+      "verse": 14,
+      "hebrewText": "בְּנֵ֣י מְעַנַּ֔יִךְ  וְהִֽשְׁתַּחֲו֛וּ   עַל־ כַּפּ֥וֹת",
+      "kjvText": "unto thee; and all they that despised thee shall bow themselves down at the soles",
+      "highlightedWord": "thee shall bow themselves down"
+    },
+    {
+      "reference": "Isaiah 66:23",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 23,
+      "hebrewText": "כָל־ בָּשָׂ֛ר  לְהִשְׁתַּחֲוֹ֥ת   לְפָנַ֖י אָמַ֥ר",
+      "kjvText": "come to worship before",
+      "highlightedWord": "to worship"
+    },
+    {
+      "reference": "Jeremiah 1:16",
+      "book": "Jeremiah",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "לֵאלֹהִ֣ים אֲחֵרִ֔ים  וַיִּֽשְׁתַּחֲו֖וּ   לְמַעֲשֵׂ֥י יְדֵיהֶֽם׃",
+      "kjvText": "gods, and worshipped the works",
+      "highlightedWord": "and worshipped"
+    },
+    {
+      "reference": "Jeremiah 7:2",
+      "book": "Jeremiah",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "בַּשְּׁעָרִ֣ים הָאֵ֔לֶּה  לְהִֽשְׁתַּחֲוֹ֖ת   לַיהוָֽה׃ ס",
+      "kjvText": "at these gates to worship the LORD.",
+      "highlightedWord": "to worship"
+    },
+    {
+      "reference": "Jeremiah 8:2",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "דְּרָשׁ֔וּם וַאֲשֶׁ֥ר  הִֽשְׁתַּחֲו֖וּ   לָהֶ֑ם לֹ֤א",
+      "kjvText": "and whom they have sought, and whom they have worshipped: they shall not be gathered,",
+      "highlightedWord": "and whom they have worshipped:"
+    },
+    {
+      "reference": "Jeremiah 13:10",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 10,
+      "hebrewText": "אֲחֵרִ֔ים לְעָבְדָ֖ם  וּלְהִשְׁתַּחֲוֹ֣ת   לָהֶ֑ם וִיהִי֙",
+      "kjvText": "to serve them, and to worship them, shall even be as this girdle,",
+      "highlightedWord": "them, and to worship"
+    },
+    {
+      "reference": "Jeremiah 16:11",
+      "book": "Jeremiah",
+      "chapter": 16,
+      "verse": 11,
+      "hebrewText": "אֲחֵרִ֔ים וַיַּעַבְד֖וּם  וַיִּשְׁתַּחֲו֣וּ   לָהֶ֑ם וְאֹתִ֣י",
+      "kjvText": "and have served them, and have worshipped them, and have forsaken",
+      "highlightedWord": "them, and have worshipped"
+    },
+    {
+      "reference": "Jeremiah 22:9",
+      "book": "Jeremiah",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "יְהוָ֖ה אֱלֹֽהֵיהֶ֑ם  וַיִּֽשְׁתַּחֲו֛וּ   לֵאלֹהִ֥ים אֲחֵרִ֖ים",
+      "kjvText": "their God, and worshipped other",
+      "highlightedWord": "and worshipped"
+    },
+    {
+      "reference": "Jeremiah 25:6",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 6,
+      "hebrewText": "אֲחֵרִ֔ים לְעָבְדָ֖ם  וּלְהִשְׁתַּחֲוֹ֣ת   לָהֶ֑ם וְלֹֽא־",
+      "kjvText": "to serve them, and to worship them, and provoke me not to anger",
+      "highlightedWord": "them, and to worship"
+    },
+    {
+      "reference": "Jeremiah 26:2",
+      "book": "Jeremiah",
+      "chapter": 26,
+      "verse": 2,
+      "hebrewText": "יְהוּדָ֗ה הַבָּאִים֙  לְהִשְׁתַּחֲוֹ֣ת   בֵּית־ יְהוָ֔ה",
+      "kjvText": "which come to worship in the LORD'S",
+      "highlightedWord": "to worship"
+    },
+    {
+      "reference": "Ezekiel 8:16",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "קֵ֔דְמָה וְהֵ֛מָּה  מִשְׁתַּחֲוִיתֶ֥ם   קֵ֖דְמָה לַשָּֽׁמֶשׁ׃",
+      "kjvText": "toward the east; and they worshipped the sun",
+      "highlightedWord": "and they worshipped"
+    },
+    {
+      "reference": "Ezekiel 46:2",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "verse": 2,
+      "hebrewText": "וְאֶת־ שְׁלָמָ֔יו  וְהִֽשְׁתַּחֲוָ֛ה   עַל־ מִפְתַּ֥ן",
+      "kjvText": "and his peace offerings, and he shall worship at the threshold",
+      "highlightedWord": "and he shall worship"
+    },
+    {
+      "reference": "Ezekiel 46:3",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "verse": 3,
+      "hebrewText": "וְהִשְׁתַּחֲו֣וּ   עַם־ הָאָ֗רֶץ",
+      "kjvText": "of the land shall worship at the door",
+      "highlightedWord": "shall worship"
+    },
+    {
+      "reference": "Ezekiel 46:9",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "verse": 9,
+      "hebrewText": "שַׁ֨עַר צָפ֜וֹן  לְהִֽשְׁתַּחֲוֹ֗ת   יֵצֵא֙ דֶּרֶךְ־",
+      "kjvText": "gate to worship shall go out",
+      "highlightedWord": "to worship"
+    },
+    {
+      "reference": "Micah 5:13",
+      "book": "Micah",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "מִקִּרְבֶּ֑ךָ וְלֹֽא־  תִשְׁתַּחֲוֶ֥ה   ע֖וֹד לְמַעֲשֵׂ֥ה",
+      "kjvText": "out of the midst of thee; and thou shalt no more worship the work",
+      "highlightedWord": "of thee; and thou shalt no more worship"
+    },
+    {
+      "reference": "Zephaniah 1:5",
+      "book": "Zephaniah",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "וְאֶת־  הַמִּשְׁתַּחֲוִ֥ים   עַל־ הַגַּגּ֖וֹת",
+      "kjvText": "And them that worship the host",
+      "highlightedWord": "And them that worship"
+    },
+    {
+      "reference": "Zephaniah 1:5",
+      "book": "Zephaniah",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "הַשָּׁמָ֑יִם וְאֶת־  הַמִּֽשְׁתַּחֲוִים֙   הַנִּשְׁבָּעִ֣ים לַֽיהוָ֔ה",
+      "kjvText": "upon the housetops; and them that worship [and] that swear",
+      "highlightedWord": "and them that worship"
+    },
+    {
+      "reference": "Zephaniah 2:11",
+      "book": "Zephaniah",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "אֱלֹהֵ֣י הָאָ֑רֶץ  וְיִשְׁתַּֽחֲווּ־   לוֹ֙ אִ֣ישׁ",
+      "kjvText": "of the earth; and [men] shall worship him, every one",
+      "highlightedWord": "and [men] shall worship"
+    },
+    {
+      "reference": "Zechariah 14:16",
+      "book": "Zechariah",
+      "chapter": 14,
+      "verse": 16,
+      "hebrewText": "שָׁנָ֣ה בְשָׁנָ֗ה  לְהִֽשְׁתַּחֲוֹת֙   לְמֶ֙לֶךְ֙ יְהוָ֣ה",
+      "kjvText": "to year to worship the King,",
+      "highlightedWord": "to worship"
+    },
+    {
+      "reference": "Zechariah 14:17",
+      "book": "Zechariah",
+      "chapter": 14,
+      "verse": 17,
+      "hebrewText": "אֶל־ יְר֣וּשָׁלִַ֔ם  לְהִֽשְׁתַּחֲוֹ֔ת   לְמֶ֖לֶךְ יְהוָ֣ה",
+      "kjvText": "unto Jerusalem to worship the King,",
+      "highlightedWord": "to worship"
+    }
+  ]
+}

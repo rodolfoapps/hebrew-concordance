@@ -1,0 +1,53 @@
+{
+  "number": "H4483",
+  "lemma": "מְנָא",
+  "translit": "mena or menah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Ezra 7:25",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 25,
+      "hebrewText": "דִּֽי־ בִידָךְ֙  מֶ֣נִּי   שָׁפְטִ֞ין וְדַיָּנִ֗ין",
+      "kjvText": "that [is] in thine hand, set magistrates",
+      "highlightedWord": "set"
+    },
+    {
+      "reference": "Daniel 2:24",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 24,
+      "hebrewText": "אַרְי֔וֹךְ דִּ֚י  מַנִּ֣י   מַלְכָּ֔א לְהוֹבָדָ֖ה",
+      "kjvText": "whom the king had ordained to destroy",
+      "highlightedWord": "had ordained"
+    },
+    {
+      "reference": "Daniel 2:49",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 49,
+      "hebrewText": "מִן־ מַלְכָּ֔א  וּמַנִּ֗י   עַ֤ל עֲבִֽידְתָּא֙",
+      "kjvText": "the king, and he set Shadrach,",
+      "highlightedWord": "and he set"
+    },
+    {
+      "reference": "Daniel 3:12",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "יְהוּדָאיִ֗ן דִּֽי־  מַנִּ֤יתָ   יָתְהוֹן֙ עַל־",
+      "kjvText": "whom thou hast set over",
+      "highlightedWord": "thou hast set"
+    },
+    {
+      "reference": "Daniel 5:26",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 26,
+      "hebrewText": "מִלְּתָ֑א מְנֵ֕א  מְנָֽה־   אֱלָהָ֥א מַלְכוּתָ֖ךְ",
+      "kjvText": "God hath numbered thy kingdom,",
+      "highlightedWord": "hath numbered"
+    }
+  ]
+}

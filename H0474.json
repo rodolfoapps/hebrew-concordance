@@ -1,0 +1,26 @@
+{
+  "number": "H0474",
+  "lemma": "אֱלִישׁ֫וּעַ",
+  "translit": "Elishua",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 5:15",
+      "book": "2 Samuel",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "וְיִבְחָ֥ר  וֶאֱלִישׁ֖וּעַ   וְנֶ֥פֶג וְיָפִֽיעַ׃",
+      "kjvText": "Ibhar also, and Elishua, and Nepheg,",
+      "highlightedWord": "also, and Elishua,"
+    },
+    {
+      "reference": "1 Chronicles 14:5",
+      "book": "1 Chronicles",
+      "chapter": 14,
+      "verse": 5,
+      "hebrewText": "וְיִבְחָ֥ר  וֶאֱלִישׁ֖וּעַ   וְאֶלְפָּֽלֶט׃",
+      "kjvText": "And Ibhar, and Elishua, and Elpalet,",
+      "highlightedWord": "and Elishua,"
+    }
+  ]
+}

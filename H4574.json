@@ -1,0 +1,44 @@
+{
+  "number": "H4574",
+  "lemma": "מַעֲדַנִּים",
+  "translit": "maadan or maadannah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 49:20",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 20,
+      "hebrewText": "וְה֥וּא יִתֵּ֖ן  מַֽעֲדַנֵּי־   מֶֽלֶךְ׃ ס",
+      "kjvText": "and he shall yield royal dainties.",
+      "highlightedWord": "dainties."
+    },
+    {
+      "reference": "1 Samuel 15:32",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 32,
+      "hebrewText": "אֵלָ֔יו אֲגַ֖ג  מַעֲדַנֹּ֑ת   וַיֹּ֣אמֶר אֲגָ֔ג",
+      "kjvText": "came unto him delicately. And Agag",
+      "highlightedWord": "unto him delicately."
+    },
+    {
+      "reference": "Proverbs 29:17",
+      "book": "Proverbs",
+      "chapter": 29,
+      "verse": 17,
+      "hebrewText": "וִֽינִיחֶ֑ךָ וְיִתֵּ֖ן  מַעֲדַנִּ֣ים   לְנַפְשֶֽׁךָ׃ פ",
+      "kjvText": "yea, he shall give delight unto thy soul.",
+      "highlightedWord": "delight"
+    },
+    {
+      "reference": "Lamentations 4:5",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "הָאֹֽכְלִים֙  לְמַ֣עֲדַנִּ֔ים   נָשַׁ֖מּוּ בַּחוּצ֑וֹת",
+      "kjvText": "They that did feed delicately are desolate",
+      "highlightedWord": "delicately"
+    }
+  ]
+}

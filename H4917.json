@@ -1,0 +1,26 @@
+{
+  "number": "H4917",
+  "lemma": "מִשְׁלַ֫חַת",
+  "translit": "mishlachath",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 78:49",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 49,
+      "hebrewText": "וָזַ֣עַם וְצָרָ֑ה  מִ֝שְׁלַ֗חַת   מַלְאֲכֵ֥י רָעִֽים׃",
+      "kjvText": "and trouble, by sending evil",
+      "highlightedWord": "by sending"
+    },
+    {
+      "reference": "Ecclesiastes 8:8",
+      "book": "Ecclesiastes",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "הַמָּ֔וֶת וְאֵ֥ין  מִשְׁלַ֖חַת   בַּמִּלְחָמָ֑ה וְלֹֽא־",
+      "kjvText": "of death: and [there is] no discharge in [that] war;",
+      "highlightedWord": "and [there is] no discharge"
+    }
+  ]
+}

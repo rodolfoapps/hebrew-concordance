@@ -1,0 +1,53 @@
+{
+  "number": "H7698",
+  "lemma": "שֶׁ֫גֶר",
+  "translit": "sheger",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 13:12",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 12,
+      "hebrewText": "וְכָל־ פֶּ֣טֶר ׀  שֶׁ֣גֶר   בְּהֵמָ֗ה אֲשֶׁ֨ר",
+      "kjvText": "and every firstling that cometh of a beast",
+      "highlightedWord": "that cometh"
+    },
+    {
+      "reference": "Deuteronomy 7:13",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "וְתִֽירֹשְׁךָ֣ וְיִצְהָרֶ֗ךָ  שְׁגַר־   אֲלָפֶ֙יךָ֙ וְעַשְׁתְּרֹ֣ת",
+      "kjvText": "and thine oil, the increase of thy kine,",
+      "highlightedWord": "the increase"
+    },
+    {
+      "reference": "Deuteronomy 28:4",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 4,
+      "hebrewText": "וּפְרִ֣י בְהֶמְתֶּ֑ךָ  שְׁגַ֥ר   אֲלָפֶ֖יךָ וְעַשְׁתְּר֥וֹת",
+      "kjvText": "of thy cattle, the increase of thy kine,",
+      "highlightedWord": "the increase"
+    },
+    {
+      "reference": "Deuteronomy 28:18",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 18,
+      "hebrewText": "וּפְרִ֣י אַדְמָתֶ֑ךָ  שְׁגַ֥ר   אֲלָפֶ֖יךָ וְעַשְׁתְּר֥וֹת",
+      "kjvText": "of thy land, the increase of thy kine,",
+      "highlightedWord": "the increase"
+    },
+    {
+      "reference": "Deuteronomy 28:51",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 51,
+      "hebrewText": "תִּיר֣וֹשׁ וְיִצְהָ֔ר  שְׁגַ֥ר   אֲלָפֶ֖יךָ וְעַשְׁתְּרֹ֣ת",
+      "kjvText": "or oil, [or] the increase of thy kine,",
+      "highlightedWord": "[or] the increase"
+    }
+  ]
+}

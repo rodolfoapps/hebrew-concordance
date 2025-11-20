@@ -1,0 +1,53 @@
+{
+  "number": "H4985",
+  "lemma": "מָתַק",
+  "translit": "mathoq",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 15:25",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 25,
+      "hebrewText": "אֶל־ הַמַּ֔יִם  וַֽיִּמְתְּק֖וּ   הַמָּ֑יִם שָׁ֣ם",
+      "kjvText": "the waters were made sweet: there he made",
+      "highlightedWord": "were made sweet:"
+    },
+    {
+      "reference": "Job 20:12",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 12,
+      "hebrewText": "אִם־  תַּמְתִּ֣יק   בְּפִ֣יו רָעָ֑ה",
+      "kjvText": "Though wickedness be sweet in his mouth,",
+      "highlightedWord": "be sweet"
+    },
+    {
+      "reference": "Job 21:33",
+      "book": "Job",
+      "chapter": 21,
+      "verse": 33,
+      "hebrewText": "מָֽתְקוּ־   ל֗וֹ רִגְבֵ֫י",
+      "kjvText": "of the valley shall be sweet unto him, and every man",
+      "highlightedWord": "shall be sweet"
+    },
+    {
+      "reference": "Psalm 55:14",
+      "book": "Psalm",
+      "chapter": 55,
+      "verse": 14,
+      "hebrewText": "אֲשֶׁ֣ר יַ֭חְדָּו  נַמְתִּ֣יק   ס֑וֹד בְּבֵ֥ית",
+      "kjvText": "We took sweet counsel together,",
+      "highlightedWord": "We took sweet"
+    },
+    {
+      "reference": "Proverbs 9:17",
+      "book": "Proverbs",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "מַֽיִם־ גְּנוּבִ֥ים  יִמְתָּ֑קוּ   וְלֶ֖חֶם סְתָרִ֣ים",
+      "kjvText": "waters are sweet, and bread",
+      "highlightedWord": "are sweet,"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "H5512",
+  "lemma": "סִין",
+  "translit": "Ciyn",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 16:1",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "אֶל־ מִדְבַּר־  סִ֔ין   אֲשֶׁ֥ר בֵּין־",
+      "kjvText": "unto the wilderness of Sin, which [is] between Elim",
+      "highlightedWord": "of Sin,"
+    },
+    {
+      "reference": "Exodus 17:1",
+      "book": "Exodus",
+      "chapter": 17,
+      "verse": 1,
+      "hebrewText": "יִשְׂרָאֵ֧ל מִמִּדְבַּר־  סִ֛ין   לְמַסְעֵיהֶ֖ם עַל־",
+      "kjvText": "from the wilderness of Sin, after their journeys,",
+      "highlightedWord": "of Sin,"
+    },
+    {
+      "reference": "Numbers 33:11",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 11,
+      "hebrewText": "וַֽיַּחֲנ֖וּ בְּמִדְבַּר־  סִֽין׃",
+      "kjvText": "and encamped in the wilderness of Sin.",
+      "highlightedWord": "of Sin."
+    },
+    {
+      "reference": "Numbers 33:12",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 12,
+      "hebrewText": "וַיִּסְע֖וּ מִמִּדְבַּר־  סִ֑ין   וַֽיַּחֲנ֖וּ בְּדָפְקָֽה׃",
+      "kjvText": "out of the wilderness of Sin, and encamped",
+      "highlightedWord": "of Sin,"
+    },
+    {
+      "reference": "Ezekiel 30:15",
+      "book": "Ezekiel",
+      "chapter": 30,
+      "verse": 15,
+      "hebrewText": "חֲמָתִ֔י עַל־  סִ֖ין   מָע֣וֹז מִצְרָ֑יִם",
+      "kjvText": "my fury upon Sin, the strength",
+      "highlightedWord": "upon Sin,"
+    },
+    {
+      "reference": "Ezekiel 30:16",
+      "book": "Ezekiel",
+      "chapter": 30,
+      "verse": 16,
+      "hebrewText": "(תָּחוּל֙ ק)  סִ֔ין   וְנֹ֖א תִּהְיֶ֣ה",
+      "kjvText": "in Egypt: Sin shall have great",
+      "highlightedWord": "Sin"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H1839",
+  "lemma": "דָּנִי",
+  "translit": "Dani",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Judges 13:2",
+      "book": "Judges",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "מִצָּרְעָ֛ה מִמִּשְׁפַּ֥חַת  הַדָּנִ֖י   וּשְׁמ֣וֹ מָנ֑וֹחַ",
+      "kjvText": "of the family of the Danites, whose name",
+      "highlightedWord": "of the Danites,"
+    },
+    {
+      "reference": "Judges 18:1",
+      "book": "Judges",
+      "chapter": 18,
+      "verse": 1,
+      "hebrewText": "הָהֵ֗ם שֵׁ֣בֶט  הַדָּנִ֞י   מְבַקֶּשׁ־ ל֤וֹ",
+      "kjvText": "the tribe of the Danites sought",
+      "highlightedWord": "of the Danites"
+    },
+    {
+      "reference": "Judges 18:11",
+      "book": "Judges",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "מִשָּׁם֙ מִמִּשְׁפַּ֣חַת  הַדָּנִ֔י   מִצָּרְעָ֖ה וּמֵאֶשְׁתָּאֹ֑ל",
+      "kjvText": "from thence of the family of the Danites, out of Zorah",
+      "highlightedWord": "of the Danites,"
+    },
+    {
+      "reference": "Judges 18:30",
+      "book": "Judges",
+      "chapter": 18,
+      "verse": 30,
+      "hebrewText": "כֹהֲנִים֙ לְשֵׁ֣בֶט  הַדָּנִ֔י   עַד־ י֖וֹם",
+      "kjvText": "to the tribe of Dan until the day",
+      "highlightedWord": "of Dan"
+    }
+  ]
+}

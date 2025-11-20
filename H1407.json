@@ -1,0 +1,26 @@
+{
+  "number": "H1407",
+  "lemma": "גַּד",
+  "translit": "gad",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 16:31",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 31,
+      "hebrewText": "וְה֗וּא כְּזֶ֤רַע  גַּד֙   לָבָ֔ן וְטַעְמ֖וֹ",
+      "kjvText": "thereof Manna: and it [was] like coriander seed,",
+      "highlightedWord": "and it [was] like coriander"
+    },
+    {
+      "reference": "Numbers 11:7",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "וְהַמָּ֕ן כִּזְרַע־  גַּ֖ד   ה֑וּא וְעֵינ֖וֹ",
+      "kjvText": "And the manna [was] as coriander seed,",
+      "highlightedWord": "[was] as coriander"
+    }
+  ]
+}

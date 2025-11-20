@@ -1,0 +1,26 @@
+{
+  "number": "H4839",
+  "lemma": "מָרָק",
+  "translit": "maraq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 6:19",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 19,
+      "hebrewText": "שָׂ֣ם בַּסַּ֔ל  וְהַמָּרַ֖ק   שָׂ֣ם בַּפָּר֑וּר",
+      "kjvText": "and he put the broth in a pot,",
+      "highlightedWord": "the broth"
+    },
+    {
+      "reference": "Judges 6:20",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "הַלָּ֔ז וְאֶת־  הַמָּרַ֖ק   שְׁפ֑וֹךְ וַיַּ֖עַשׂ",
+      "kjvText": "and pour out the broth. And he did",
+      "highlightedWord": "the broth."
+    }
+  ]
+}

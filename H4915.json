@@ -1,0 +1,35 @@
+{
+  "number": "H4915",
+  "lemma": "מֹ֫שֶׁל",
+  "translit": "moshel",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 41:33",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 33,
+      "hebrewText": "עָפָ֥ר  מָשְׁל֑וֹ   הֶ֝עָשׂ֗וּ לִבְלִי־",
+      "kjvText": "Upon earth there is not his like, who is made",
+      "highlightedWord": "there is not his like,"
+    },
+    {
+      "reference": "Daniel 11:4",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 4,
+      "hebrewText": "לְאַחֲרִית֗וֹ וְלֹ֤א  כְמָשְׁלוֹ֙   אֲשֶׁ֣ר מָשָׁ֔ל",
+      "kjvText": "and not to his posterity, nor according to his dominion which he ruled:",
+      "highlightedWord": "nor according to his dominion"
+    },
+    {
+      "reference": "Zechariah 9:10",
+      "book": "Zechariah",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "שָׁל֖וֹם לַגּוֹיִ֑ם  וּמָשְׁלוֹ֙   מִיָּ֣ם עַד־",
+      "kjvText": "unto the heathen: and his dominion [shall be] from sea",
+      "highlightedWord": "and his dominion"
+    }
+  ]
+}

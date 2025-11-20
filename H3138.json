@@ -1,0 +1,26 @@
+{
+  "number": "H3138",
+  "lemma": "יוֹרֶה",
+  "translit": "yoreh",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 11:14",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 14,
+      "hebrewText": "אַרְצְכֶ֛ם בְּעִתּ֖וֹ  יוֹרֶ֣ה   וּמַלְק֑וֹשׁ וְאָסַפְתָּ֣",
+      "kjvText": "in his due season, the first rain and the latter rain,",
+      "highlightedWord": "the first rain"
+    },
+    {
+      "reference": "Jeremiah 5:24",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "verse": 24,
+      "hebrewText": "[וְיֹרֶה כ]  (יֹורֶ֥ה   ק) וּמַלְק֖וֹשׁ",
+      "kjvText": "rain, both the former and the latter,",
+      "highlightedWord": "both the former"
+    }
+  ]
+}

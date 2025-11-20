@@ -1,0 +1,2033 @@
+{
+  "number": "H0127",
+  "lemma": "אֲדָמָה",
+  "translit": "adamah",
+  "totalOccurrences": 225,
+  "occurrences": [
+    {
+      "reference": "Genesis 1:25",
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 25,
+      "hebrewText": "כָּל־ רֶ֥מֶשׂ  הָֽאֲדָמָ֖ה   לְמִינֵ֑הוּ וַיַּ֥רְא",
+      "kjvText": "and every thing that creepeth upon the earth after his kind:",
+      "highlightedWord": "upon the earth"
+    },
+    {
+      "reference": "Genesis 2:5",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "לַֽעֲבֹ֖ד אֶת־  הָֽאֲדָמָֽה׃",
+      "kjvText": "a man to till the ground.",
+      "highlightedWord": "the ground."
+    },
+    {
+      "reference": "Genesis 2:6",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "כָּל־ פְּנֵֽי־  הָֽאֲדָמָֽה׃",
+      "kjvText": "the whole face of the ground.",
+      "highlightedWord": "of the ground."
+    },
+    {
+      "reference": "Genesis 2:7",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "עָפָר֙ מִן־  הָ֣אֲדָמָ֔ה   וַיִּפַּ֥ח בְּאַפָּ֖יו",
+      "kjvText": "of the ground, and breathed",
+      "highlightedWord": "the ground,"
+    },
+    {
+      "reference": "Genesis 2:9",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "אֱלֹהִים֙ מִן־  הָ֣אֲדָמָ֔ה   כָּל־ עֵ֛ץ",
+      "kjvText": "And out of the ground made the LORD",
+      "highlightedWord": "of the ground"
+    },
+    {
+      "reference": "Genesis 2:19",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "אֱלֹהִ֜ים מִן־  הָֽאֲדָמָ֗ה   כָּל־ חַיַּ֤ת",
+      "kjvText": "And out of the ground the LORD God",
+      "highlightedWord": "And out of the ground"
+    },
+    {
+      "reference": "Genesis 3:17",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "מִמֶּ֑נּוּ אֲרוּרָ֤ה  הָֽאֲדָמָה֙   בַּֽעֲבוּרֶ֔ךָ בְּעִצָּבוֹן֙",
+      "kjvText": "of it: cursed [is] the ground for thy sake; in sorrow",
+      "highlightedWord": "[is] the ground"
+    },
+    {
+      "reference": "Genesis 3:19",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 19,
+      "hebrewText": "שֽׁוּבְךָ֙ אֶל־  הָ֣אֲדָמָ֔ה   כִּ֥י מִמֶּ֖נָּה",
+      "kjvText": "thou return unto the ground; for out of it wast thou taken:",
+      "highlightedWord": "unto the ground;"
+    },
+    {
+      "reference": "Genesis 3:23",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 23,
+      "hebrewText": "לַֽעֲבֹד֙ אֶת־  הָ֣אֲדָמָ֔ה   אֲשֶׁ֥ר לֻקַּ֖ח",
+      "kjvText": "to till the ground from whence he was taken.",
+      "highlightedWord": "the ground"
+    },
+    {
+      "reference": "Genesis 4:2",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "הָיָ֖ה עֹבֵ֥ד  אֲדָמָֽה׃",
+      "kjvText": "but Cain was a tiller of the ground.",
+      "highlightedWord": "of the ground."
+    },
+    {
+      "reference": "Genesis 4:3",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "קַ֜יִן מִפְּרִ֧י  הָֽאֲדָמָ֛ה   מִנְחָ֖ה לַֽיהוָֽה׃",
+      "kjvText": "of the fruit of the ground an offering",
+      "highlightedWord": "of the ground"
+    },
+    {
+      "reference": "Genesis 4:10",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "אֵלַ֖י מִן־  הָֽאֲדָמָֽה׃",
+      "kjvText": "blood crieth unto me from the ground.",
+      "highlightedWord": "unto me from the ground."
+    },
+    {
+      "reference": "Genesis 4:11",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "אָ֑תָּה מִן־  הָֽאֲדָמָה֙   אֲשֶׁ֣ר פָּצְתָ֣ה",
+      "kjvText": "And now [art] thou cursed from the earth, which hath opened",
+      "highlightedWord": "from the earth,"
+    },
+    {
+      "reference": "Genesis 4:12",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "תַֽעֲבֹד֙ אֶת־  הָ֣אֲדָמָ֔ה   לֹֽא־ תֹסֵ֥ף",
+      "kjvText": "thou tillest the ground, it shall not henceforth",
+      "highlightedWord": "the ground,"
+    },
+    {
+      "reference": "Genesis 4:14",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "מֵעַל֙ פְּנֵ֣י  הָֽאֲדָמָ֔ה   וּמִפָּנֶ֖יךָ אֶסָּתֵ֑ר",
+      "kjvText": "from the face of the earth; and from",
+      "highlightedWord": "of the earth;"
+    },
+    {
+      "reference": "Genesis 5:29",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 29,
+      "hebrewText": "יָדֵ֔ינוּ מִן־  הָ֣אֲדָמָ֔ה   אֲשֶׁ֥ר אֵֽרְרָ֖הּ",
+      "kjvText": "because of the ground which the LORD",
+      "highlightedWord": "of the ground"
+    },
+    {
+      "reference": "Genesis 6:1",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "עַל־ פְּנֵ֣י  הָֽאֲדָמָ֑ה   וּבָנ֖וֹת יֻלְּד֥וּ",
+      "kjvText": "the face of the earth, and daughters",
+      "highlightedWord": "of the earth,"
+    },
+    {
+      "reference": "Genesis 6:7",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "מֵעַל֙ פְּנֵ֣י  הָֽאֲדָמָ֔ה   מֵֽאָדָם֙ עַד־",
+      "kjvText": "from the face of the earth; both man,",
+      "highlightedWord": "of the earth;"
+    },
+    {
+      "reference": "Genesis 6:20",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "מִכֹּ֛ל רֶ֥מֶשׂ  הָֽאֲדָמָ֖ה   לְמִינֵ֑הוּ שְׁנַ֧יִם",
+      "kjvText": "of every creeping thing of the earth after his kind,",
+      "highlightedWord": "of the earth"
+    },
+    {
+      "reference": "Genesis 7:4",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "מֵעַ֖ל פְּנֵ֥י  הָֽאֲדָמָֽה׃",
+      "kjvText": "from off the face of the earth.",
+      "highlightedWord": "of the earth."
+    },
+    {
+      "reference": "Genesis 7:8",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "רֹמֵ֖שׂ עַל־  הָֽאֲדָמָֽה׃",
+      "kjvText": "and of every thing that creepeth upon the earth,",
+      "highlightedWord": "upon the earth,"
+    },
+    {
+      "reference": "Genesis 7:23",
+      "book": "Genesis",
+      "chapter": 7,
+      "verse": 23,
+      "hebrewText": "עַל־ פְּנֵ֣י  הָֽאֲדָמָ֗ה   מֵאָדָ֤ם עַד־",
+      "kjvText": "which was upon the face of the ground, both man,",
+      "highlightedWord": "of the ground,"
+    },
+    {
+      "reference": "Genesis 8:8",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "מֵעַ֖ל פְּנֵ֥י  הָֽאֲדָמָֽה׃",
+      "kjvText": "from off the face of the ground;",
+      "highlightedWord": "of the ground;"
+    },
+    {
+      "reference": "Genesis 8:13",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "חָֽרְב֖וּ פְּנֵ֥י  הָֽאֲדָמָֽה׃",
+      "kjvText": "and, behold, the face of the ground was dry.",
+      "highlightedWord": "of the ground"
+    },
+    {
+      "reference": "Genesis 8:21",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 21,
+      "hebrewText": "ע֤וֹד אֶת־  הָֽאֲדָמָה֙   בַּעֲב֣וּר הָֽאָדָ֔ם",
+      "kjvText": "curse the ground any more for man's",
+      "highlightedWord": "the ground"
+    },
+    {
+      "reference": "Genesis 9:2",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "אֲשֶׁ֨ר תִּרְמֹ֧שׂ  הָֽאֲדָמָ֛ה   וּֽבְכָל־ דְּגֵ֥י",
+      "kjvText": "upon all that moveth [upon] the earth, and upon all the fishes",
+      "highlightedWord": "[upon] the earth,"
+    },
+    {
+      "reference": "Genesis 9:20",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 20,
+      "hebrewText": "נֹ֖חַ אִ֣ישׁ  הָֽאֲדָמָ֑ה   וַיִּטַּ֖ע כָּֽרֶם׃",
+      "kjvText": "thee: and in thee shall all families of the earth be blessed.",
+      "highlightedWord": "of the earth"
+    },
+    {
+      "reference": "Genesis 12:3",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "כֹּ֖ל מִשְׁפְּחֹ֥ת  הָאֲדָמָֽה׃",
+      "kjvText": "thee: and in thee shall all families of the earth be blessed.",
+      "highlightedWord": "of the earth"
+    },
+    {
+      "reference": "Genesis 19:25",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 25,
+      "hebrewText": "הֶעָרִ֔ים וְצֶ֖מַח  הָאֲדָמָֽה׃",
+      "kjvText": "and that which grew upon the ground.",
+      "highlightedWord": "upon the ground."
+    },
+    {
+      "reference": "Genesis 28:14",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 14,
+      "hebrewText": "כָּל־ מִשְׁפְּחֹ֥ת  הָאֲדָמָ֖ה   וּבְזַרְעֶֽךָ׃",
+      "kjvText": "shall all the families of the earth be blessed.",
+      "highlightedWord": "of the earth"
+    },
+    {
+      "reference": "Genesis 28:15",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 15,
+      "hebrewText": "וַהֲשִׁ֣בֹתִ֔יךָ אֶל־  הָאֲדָמָ֖ה   הַזֹּ֑את כִּ֚י",
+      "kjvText": "and will bring thee again into this land; for I will not leave",
+      "highlightedWord": "into this land;"
+    },
+    {
+      "reference": "Genesis 47:18",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 18,
+      "hebrewText": "אִם־ גְּוִיָּתֵ֖נוּ  וְאַדְמָתֵֽנוּ׃",
+      "kjvText": "but our bodies, and our lands:",
+      "highlightedWord": "and our lands:"
+    },
+    {
+      "reference": "Genesis 47:19",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 19,
+      "hebrewText": "אֲנַ֙חְנוּ֙ גַּ֣ם  אַדְמָתֵ֔נוּ   קְנֵֽה־ אֹתָ֥נוּ",
+      "kjvText": "before thine eyes, both we and our land? buy",
+      "highlightedWord": "both we and our land?"
+    },
+    {
+      "reference": "Genesis 47:19",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 19,
+      "hebrewText": "אֹתָ֥נוּ וְאֶת־  אַדְמָתֵ֖נוּ   בַּלָּ֑חֶם וְנִֽהְיֶ֞ה",
+      "kjvText": "buy us and our land for bread,",
+      "highlightedWord": "us and our land"
+    },
+    {
+      "reference": "Genesis 47:19",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 19,
+      "hebrewText": "וְנִֽהְיֶ֞ה אֲנַ֤חְנוּ  וְאַדְמָתֵ֙נוּ֙   עֲבָדִ֣ים לְפַרְעֹ֔ה",
+      "kjvText": "for bread, and we and our land will be servants",
+      "highlightedWord": "and we and our land"
+    },
+    {
+      "reference": "Genesis 47:19",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 19,
+      "hebrewText": "וְלֹ֣א נָמ֔וּת  וְהָאֲדָמָ֖ה   לֹ֥א תֵשָֽׁם׃",
+      "kjvText": "and not die, that the land be not desolate.",
+      "highlightedWord": "that the land"
+    },
+    {
+      "reference": "Genesis 47:20",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 20,
+      "hebrewText": "אֶת־ כָּל־  אַדְמַ֤ת   מִצְרַ֙יִם֙ לְפַרְעֹ֔ה",
+      "kjvText": "bought all the land of Egypt",
+      "highlightedWord": "all the land"
+    },
+    {
+      "reference": "Genesis 47:22",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 22,
+      "hebrewText": "רַ֛ק  אַדְמַ֥ת   הַכֹּהֲנִ֖ים לֹ֣א",
+      "kjvText": "Only the land of the priests bought he",
+      "highlightedWord": "Only the land"
+    },
+    {
+      "reference": "Genesis 47:22",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 22,
+      "hebrewText": "מָכְר֖וּ אֶת־  אַדְמָתָֽם׃",
+      "kjvText": "them: wherefore they sold not their lands.",
+      "highlightedWord": "not their lands."
+    },
+    {
+      "reference": "Genesis 47:23",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 23,
+      "hebrewText": "הַיּ֛וֹם וְאֶת־  אַדְמַתְכֶ֖ם   לְפַרְעֹ֑ה הֵֽא־",
+      "kjvText": "you this day and your land for Pharaoh:",
+      "highlightedWord": "and your land"
+    },
+    {
+      "reference": "Genesis 47:23",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 23,
+      "hebrewText": "וּזְרַעְתֶּ֖ם אֶת־  הָאֲדָמָֽה׃",
+      "kjvText": "for you, and ye shall sow the land.",
+      "highlightedWord": "the land."
+    },
+    {
+      "reference": "Genesis 47:26",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 26,
+      "hebrewText": "הַזֶּ֜ה עַל־  אַדְמַ֥ת   מִצְרַ֛יִם לְפַרְעֹ֖ה",
+      "kjvText": "it a law over the land of Egypt",
+      "highlightedWord": "over the land"
+    },
+    {
+      "reference": "Genesis 47:26",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 26,
+      "hebrewText": "לַחֹ֑מֶשׁ רַ֞ק  אַדְמַ֤ת   הַכֹּֽהֲנִים֙ לְבַדָּ֔ם",
+      "kjvText": "[part]; except the land of the priests",
+      "highlightedWord": "the land"
+    },
+    {
+      "reference": "Exodus 3:5",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "עוֹמֵ֣ד עָלָ֔יו  אַדְמַת־   קֹ֖דֶשׁ הֽוּא׃",
+      "kjvText": "thou standest [is] holy ground.",
+      "highlightedWord": "ground."
+    },
+    {
+      "reference": "Exodus 8:21",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 21,
+      "hebrewText": "הֶ֣עָרֹ֔ב וְגַ֥ם  הָאֲדָמָ֖ה   אֲשֶׁר־ הֵ֥ם",
+      "kjvText": "of swarms [of flies], and also the ground whereon they [are].",
+      "highlightedWord": "[of flies], and also the ground"
+    },
+    {
+      "reference": "Exodus 10:6",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "הֱיוֹתָם֙ עַל־  הָ֣אֲדָמָ֔ה   עַ֖ד הַיּ֣וֹם",
+      "kjvText": "since the day that they were upon the earth unto this day.",
+      "highlightedWord": "that they were upon the earth"
+    },
+    {
+      "reference": "Exodus 20:12",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 12,
+      "hebrewText": "יָמֶ֔יךָ עַ֚ל  הָאֲדָמָ֔ה   אֲשֶׁר־ יְהוָ֥ה",
+      "kjvText": "may be long upon the land which the LORD",
+      "highlightedWord": "upon the land"
+    },
+    {
+      "reference": "Exodus 20:24",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 24,
+      "hebrewText": "מִזְבַּ֣ח  אֲדָמָה֮   תַּעֲשֶׂה־ לִּי֒",
+      "kjvText": "An altar of earth thou shalt make",
+      "highlightedWord": "of earth"
+    },
+    {
+      "reference": "Exodus 23:19",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 19,
+      "hebrewText": "רֵאשִׁ֗ית בִּכּוּרֵי֙  אַדְמָ֣תְךָ֔   תָּבִ֕יא בֵּ֖ית",
+      "kjvText": "of the firstfruits of thy land thou shalt bring",
+      "highlightedWord": "of thy land"
+    },
+    {
+      "reference": "Exodus 32:12",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 12,
+      "hebrewText": "מֵעַ֖ל פְּנֵ֣י  הָֽאֲדָמָ֑ה   שׁ֚וּב מֵחֲר֣וֹן",
+      "kjvText": "them from the face of the earth? Turn",
+      "highlightedWord": "of the earth?"
+    },
+    {
+      "reference": "Exodus 33:16",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 16,
+      "hebrewText": "עַל־ פְּנֵ֥י  הָאֲדָמָֽה׃   פ",
+      "kjvText": "that [are] upon the face of the earth.",
+      "highlightedWord": "of the earth."
+    },
+    {
+      "reference": "Exodus 34:26",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 26,
+      "hebrewText": "רֵאשִׁ֗ית בִּכּוּרֵי֙  אַדְמָ֣תְךָ֔   תָּבִ֕יא בֵּ֖ית",
+      "kjvText": "of the firstfruits of thy land thou shalt bring",
+      "highlightedWord": "of thy land"
+    },
+    {
+      "reference": "Leviticus 20:24",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 24,
+      "hebrewText": "תִּֽירְשׁ֣וּ אֶת־  אַדְמָתָם֒   וַאֲנִ֞י אֶתְּנֶ֤נָּה",
+      "kjvText": "unto you, Ye shall inherit their land, and I will give",
+      "highlightedWord": "their land,"
+    },
+    {
+      "reference": "Leviticus 20:25",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 25,
+      "hebrewText": "אֲשֶׁ֣ר תִּרְמֹ֣שׂ  הָֽאֲדָמָ֔ה   אֲשֶׁר־ הִבְדַּ֥לְתִּי",
+      "kjvText": "or by any manner of living thing that creepeth on the ground, which I have separated",
+      "highlightedWord": "on the ground,"
+    },
+    {
+      "reference": "Numbers 11:12",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 12,
+      "hebrewText": "הַיֹּנֵ֔ק עַ֚ל  הָֽאֲדָמָ֔ה   אֲשֶׁ֥ר נִשְׁבַּ֖עְתָּ",
+      "kjvText": "the sucking child, unto the land which thou swarest",
+      "highlightedWord": "unto the land"
+    },
+    {
+      "reference": "Numbers 12:3",
+      "book": "Numbers",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "עַל־ פְּנֵ֥י  הָאֲדָמָֽה׃   ס",
+      "kjvText": "which [were] upon the face of the earth.)",
+      "highlightedWord": "of the earth.)"
+    },
+    {
+      "reference": "Numbers 16:30",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 30,
+      "hebrewText": "יְהוָ֗ה וּפָצְתָ֨ה  הָאֲדָמָ֤ה   אֶת־ פִּ֙יהָ֙",
+      "kjvText": "a new thing, and the earth open",
+      "highlightedWord": "and the earth"
+    },
+    {
+      "reference": "Numbers 16:31",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 31,
+      "hebrewText": "הָאֵ֑לֶּה וַתִּבָּקַ֥ע  הָאֲדָמָ֖ה   אֲשֶׁ֥ר תַּחְתֵּיהֶֽם׃",
+      "kjvText": "all these words, that the ground clave asunder",
+      "highlightedWord": "that the ground"
+    },
+    {
+      "reference": "Numbers 32:11",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 11,
+      "hebrewText": "וָמַ֔עְלָה אֵ֚ת  הָאֲדָמָ֔ה   אֲשֶׁ֥ר נִשְׁבַּ֛עְתִּי",
+      "kjvText": "shall see the land which I sware",
+      "highlightedWord": "the land"
+    },
+    {
+      "reference": "Deuteronomy 4:10",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "חַיִּים֙ עַל־  הָ֣אֲדָמָ֔ה   וְאֶת־ בְּנֵיהֶ֖ם",
+      "kjvText": "that they shall live upon the earth, and [that] they may teach",
+      "highlightedWord": "upon the earth,"
+    },
+    {
+      "reference": "Deuteronomy 4:18",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 18,
+      "hebrewText": "כָּל־ רֹמֵ֖שׂ  בָּאֲדָמָ֑ה   תַּבְנִ֛ית כָּל־",
+      "kjvText": "of any thing that creepeth on the ground, the likeness",
+      "highlightedWord": "on the ground,"
+    },
+    {
+      "reference": "Deuteronomy 4:40",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 40,
+      "hebrewText": "יָמִים֙ עַל־  הָ֣אֲדָמָ֔ה   אֲשֶׁ֨ר יְהוָ֧ה",
+      "kjvText": "[thy] days upon the earth, which the LORD",
+      "highlightedWord": "upon the earth,"
+    },
+    {
+      "reference": "Deuteronomy 5:16",
+      "book": "Deuteronomy",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "לָ֔ךְ עַ֚ל  הָֽאֲדָמָ֔ה   אֲשֶׁר־ יְהוָ֥ה",
+      "kjvText": "and that it may go well with thee, in the land which the LORD",
+      "highlightedWord": "with thee, in the land"
+    },
+    {
+      "reference": "Deuteronomy 6:15",
+      "book": "Deuteronomy",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "מֵעַ֖ל פְּנֵ֥י  הָאֲדָמָֽה׃   ס",
+      "kjvText": "thee from off the face of the earth.",
+      "highlightedWord": "of the earth."
+    },
+    {
+      "reference": "Deuteronomy 7:6",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "עַל־ פְּנֵ֥י  הָאֲדָמָֽה׃   ס",
+      "kjvText": "that [are] upon the face of the earth.",
+      "highlightedWord": "of the earth."
+    },
+    {
+      "reference": "Deuteronomy 7:13",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "בִטְנְךָ֣ וּפְרִֽי־  אַ֠דְמָתֶךָ   דְּגָ֨נְךָ֜ וְתִֽירֹשְׁךָ֣",
+      "kjvText": "and the fruit of thy land, thy corn,",
+      "highlightedWord": "of thy land,"
+    },
+    {
+      "reference": "Deuteronomy 7:13",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "צֹאנֶ֔ךָ עַ֚ל  הָֽאֲדָמָ֔ה   אֲשֶׁר־ נִשְׁבַּ֥ע",
+      "kjvText": "of thy sheep, in the land which he sware",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Deuteronomy 11:9",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 9,
+      "hebrewText": "יָמִים֙ עַל־  הָ֣אֲדָמָ֔ה   אֲשֶׁר֩ נִשְׁבַּ֨ע",
+      "kjvText": "[your] days in the land, which the LORD",
+      "highlightedWord": "in the land,"
+    },
+    {
+      "reference": "Deuteronomy 11:17",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "יִהְיֶ֣ה מָטָ֔ר  וְהָ֣אֲדָמָ֔ה   לֹ֥א תִתֵּ֖ן",
+      "kjvText": "that there be no rain, and that the land yield",
+      "highlightedWord": "and that the land"
+    },
+    {
+      "reference": "Deuteronomy 11:21",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 21,
+      "hebrewText": "בְנֵיכֶ֔ם עַ֚ל  הָֽאֲדָמָ֔ה   אֲשֶׁ֨ר נִשְׁבַּ֧ע",
+      "kjvText": "of your children, in the land which the LORD",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Deuteronomy 12:1",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "חַיִּ֖ים עַל־  הָאֲדָמָֽה׃",
+      "kjvText": "that ye live upon the earth.",
+      "highlightedWord": "upon the earth."
+    },
+    {
+      "reference": "Deuteronomy 12:19",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 19,
+      "hebrewText": "יָמֶ֖יךָ עַל־  אַדְמָתֶֽךָ׃   ס",
+      "kjvText": "as long as thou livest upon the earth.",
+      "highlightedWord": "upon the earth."
+    },
+    {
+      "reference": "Deuteronomy 14:2",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 2,
+      "hebrewText": "עַל־ פְּנֵ֥י  הָאֲדָמָֽה׃   ס",
+      "kjvText": "that [are] upon the earth.",
+      "highlightedWord": "the earth."
+    },
+    {
+      "reference": "Deuteronomy 21:1",
+      "book": "Deuteronomy",
+      "chapter": 21,
+      "verse": 1,
+      "hebrewText": "יִמָּצֵ֣א חָלָ֗ל  בָּאֲדָמָה֙   אֲשֶׁר֩ יְהוָ֨ה",
+      "kjvText": "slain in the land which the LORD",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Deuteronomy 21:23",
+      "book": "Deuteronomy",
+      "chapter": 21,
+      "verse": 23,
+      "hebrewText": "תְטַמֵּא֙ אֶת־  אַדְמָ֣תְךָ֔   אֲשֶׁר֙ יְהוָ֣ה",
+      "kjvText": "of God;) that thy land be not defiled,",
+      "highlightedWord": "that thy land"
+    },
+    {
+      "reference": "Deuteronomy 25:15",
+      "book": "Deuteronomy",
+      "chapter": 25,
+      "verse": 15,
+      "hebrewText": "יָמֶ֔יךָ עַ֚ל  הָֽאֲדָמָ֔ה   אֲשֶׁר־ יְהוָ֥ה",
+      "kjvText": "may be lengthened in the land which the LORD",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Deuteronomy 26:2",
+      "book": "Deuteronomy",
+      "chapter": 26,
+      "verse": 2,
+      "hebrewText": "כָּל־ פְּרִ֣י  הָאֲדָמָ֗ה   אֲשֶׁ֨ר תָּבִ֧יא",
+      "kjvText": "of all the fruit of the earth, which thou shalt bring",
+      "highlightedWord": "of the earth,"
+    },
+    {
+      "reference": "Deuteronomy 26:10",
+      "book": "Deuteronomy",
+      "chapter": 26,
+      "verse": 10,
+      "hebrewText": "רֵאשִׁית֙ פְּרִ֣י  הָאֲדָמָ֔ה   אֲשֶׁר־ נָתַ֥תָּה",
+      "kjvText": "the firstfruits of the land, which thou, O LORD,",
+      "highlightedWord": "of the land,"
+    },
+    {
+      "reference": "Deuteronomy 26:15",
+      "book": "Deuteronomy",
+      "chapter": 26,
+      "verse": 15,
+      "hebrewText": "יִשְׂרָאֵ֔ל וְאֵת֙  הָאֲדָמָ֔ה   אֲשֶׁ֥ר נָתַ֖תָּה",
+      "kjvText": "Israel, and the land which thou hast given",
+      "highlightedWord": "and the land"
+    },
+    {
+      "reference": "Deuteronomy 28:4",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 4,
+      "hebrewText": "בִטְנְךָ֛ וּפְרִ֥י  אַדְמָתְךָ֖   וּפְרִ֣י בְהֶמְתֶּ֑ךָ",
+      "kjvText": "and the fruit of thy ground, and the fruit",
+      "highlightedWord": "of thy ground,"
+    },
+    {
+      "reference": "Deuteronomy 28:11",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 11,
+      "hebrewText": "בְהַמְתְּךָ֖ וּבִפְרִ֣י  אַדְמָתֶ֑ךָ   עַ֚ל הָאֲדָמָ֔ה",
+      "kjvText": "and in the fruit of thy ground, in the land",
+      "highlightedWord": "of thy ground,"
+    },
+    {
+      "reference": "Deuteronomy 28:11",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 11,
+      "hebrewText": "אַדְמָתֶ֑ךָ עַ֚ל  הָאֲדָמָ֔ה   אֲשֶׁ֨ר נִשְׁבַּ֧ע",
+      "kjvText": "of thy ground, in the land which the LORD",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Deuteronomy 28:18",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 18,
+      "hebrewText": "בִטְנְךָ֖ וּפְרִ֣י  אַדְמָתֶ֑ךָ   שְׁגַ֥ר אֲלָפֶ֖יךָ",
+      "kjvText": "and the fruit of thy land, the increase",
+      "highlightedWord": "of thy land,"
+    },
+    {
+      "reference": "Deuteronomy 28:21",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 21,
+      "hebrewText": "אֹֽתְךָ֔ מֵעַל֙  הָֽאֲדָמָ֔ה   אֲשֶׁר־ אַתָּ֥ה",
+      "kjvText": "unto thee, until he have consumed thee from off the land, whither thou goest",
+      "highlightedWord": "thee from off the land,"
+    },
+    {
+      "reference": "Deuteronomy 28:33",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 33,
+      "hebrewText": "פְּרִ֤י  אַדְמָֽתְךָ֙   וְכָל־ יְגִ֣יעֲךָ֔",
+      "kjvText": "The fruit of thy land, and all thy labours,",
+      "highlightedWord": "of thy land,"
+    },
+    {
+      "reference": "Deuteronomy 28:42",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 42,
+      "hebrewText": "עֵצְךָ֖ וּפְרִ֣י  אַדְמָתֶ֑ךָ   יְיָרֵ֖שׁ הַצְּלָצַֽל׃",
+      "kjvText": "and fruit of thy land shall the locust",
+      "highlightedWord": "of thy land"
+    },
+    {
+      "reference": "Deuteronomy 28:51",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 51,
+      "hebrewText": "בְהֶמְתְּךָ֥ וּפְרִֽי־  אַדְמָתְךָ֮   עַ֣ד הִשָּֽׁמְדָךְ֒",
+      "kjvText": "and the fruit of thy land, until thou be destroyed:",
+      "highlightedWord": "of thy land,"
+    },
+    {
+      "reference": "Deuteronomy 28:63",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 63,
+      "hebrewText": "וְנִסַּחְתֶּם֙ מֵעַ֣ל  הָֽאֲדָמָ֔ה   אֲשֶׁר־ אַתָּ֥ה",
+      "kjvText": "and ye shall be plucked from off the land whither thou goest",
+      "highlightedWord": "from off the land"
+    },
+    {
+      "reference": "Deuteronomy 29:28",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 28,
+      "hebrewText": "יְהוָה֙ מֵעַ֣ל  אַדְמָתָ֔ם   בְּאַ֥ף וּבְחֵמָ֖ה",
+      "kjvText": "rooted them out of their land in anger,",
+      "highlightedWord": "them out of their land"
+    },
+    {
+      "reference": "Deuteronomy 30:9",
+      "book": "Deuteronomy",
+      "chapter": 30,
+      "verse": 9,
+      "hebrewText": "בְהֶמְתְּךָ֛ וּבִפְרִ֥י  אַדְמָתְךָ֖   לְטוֹבָ֑ה כִּ֣י ׀",
+      "kjvText": "and in the fruit of thy land, for good:",
+      "highlightedWord": "of thy land,"
+    },
+    {
+      "reference": "Deuteronomy 30:18",
+      "book": "Deuteronomy",
+      "chapter": 30,
+      "verse": 18,
+      "hebrewText": "יָמִים֙ עַל־  הָ֣אֲדָמָ֔ה   אֲשֶׁ֨ר אַתָּ֤ה",
+      "kjvText": "[your] days upon the land, whither thou passest over",
+      "highlightedWord": "upon the land,"
+    },
+    {
+      "reference": "Deuteronomy 30:20",
+      "book": "Deuteronomy",
+      "chapter": 30,
+      "verse": 20,
+      "hebrewText": "לָשֶׁ֣בֶת עַל־  הָאֲדָמָ֗ה   אֲשֶׁר֩ נִשְׁבַּ֨ע",
+      "kjvText": "that thou mayest dwell in the land which the LORD",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Deuteronomy 31:13",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 13,
+      "hebrewText": "חַיִּים֙ עַל־  הָ֣אֲדָמָ֔ה   אֲשֶׁ֨ר אַתֶּ֜ם",
+      "kjvText": "ye live in the land whither ye go over",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Deuteronomy 31:20",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 20,
+      "hebrewText": "אֲבִיאֶ֜נּוּ אֶֽל־  הָאֲדָמָ֣ה ׀   אֲשֶׁר־ נִשְׁבַּ֣עְתִּי",
+      "kjvText": "For when I shall have brought them into the land which I sware",
+      "highlightedWord": "them into the land"
+    },
+    {
+      "reference": "Deuteronomy 32:43",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 43,
+      "hebrewText": "לְצָרָ֔יו וְכִפֶּ֥ר  אַדְמָת֖וֹ   עַמּֽוֹ׃ פ",
+      "kjvText": "and will be merciful unto his land, [and] to his people.",
+      "highlightedWord": "unto his land,"
+    },
+    {
+      "reference": "Deuteronomy 32:47",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 47,
+      "hebrewText": "יָמִים֙ עַל־  הָ֣אֲדָמָ֔ה   אֲשֶׁ֨ר אַתֶּ֜ם",
+      "kjvText": "[your] days in the land, whither ye go over",
+      "highlightedWord": "in the land,"
+    },
+    {
+      "reference": "Joshua 23:13",
+      "book": "Joshua",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "אֲבָדְכֶ֗ם מֵ֠עַל  הָאֲדָמָ֤ה   הַטּוֹבָה֙ הַזֹּ֔את",
+      "kjvText": "from off this good land which the LORD",
+      "highlightedWord": "land"
+    },
+    {
+      "reference": "Joshua 23:15",
+      "book": "Joshua",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "אוֹתְכֶ֗ם מֵ֠עַל  הָאֲדָמָ֤ה   הַטּוֹבָה֙ הַזֹּ֔את",
+      "kjvText": "you from off this good land which the LORD",
+      "highlightedWord": "land"
+    },
+    {
+      "reference": "1 Samuel 4:12",
+      "book": "1 Samuel",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "וּמַדָּ֣יו קְרֻעִ֔ים  וַאֲדָמָ֖ה   עַל־ רֹאשֽׁוֹ׃",
+      "kjvText": "rent, and with earth upon his head.",
+      "highlightedWord": "and with earth"
+    },
+    {
+      "reference": "1 Samuel 20:15",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 15,
+      "hebrewText": "מֵעַ֖ל פְּנֵ֥י  הָאֲדָמָֽה׃",
+      "kjvText": "every one from the face of the earth.",
+      "highlightedWord": "of the earth."
+    },
+    {
+      "reference": "1 Samuel 20:31",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 31,
+      "hebrewText": "חַ֣י עַל־  הָאֲדָמָ֔ה   לֹ֥א תִכּ֖וֹן",
+      "kjvText": "liveth upon the ground, thou shalt not be established,",
+      "highlightedWord": "upon the ground,"
+    },
+    {
+      "reference": "2 Samuel 1:2",
+      "book": "2 Samuel",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "וּבְגָדָ֣יו קְרֻעִ֔ים  וַאֲדָמָ֖ה   עַל־ רֹאשׁ֑וֹ",
+      "kjvText": "rent, and earth upon his head:",
+      "highlightedWord": "and earth"
+    },
+    {
+      "reference": "2 Samuel 9:10",
+      "book": "2 Samuel",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "לּ֣וֹ אֶֽת־  הָאֲדָמָ֡ה   אַתָּה֩ וּבָנֶ֨יךָ",
+      "kjvText": "shall till the land for him, and thou shalt bring",
+      "highlightedWord": "the land"
+    },
+    {
+      "reference": "2 Samuel 14:7",
+      "book": "2 Samuel",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "עַל־ פְּנֵ֥י  הָאֲדָמָֽה׃   פ",
+      "kjvText": "nor remainder upon the earth.",
+      "highlightedWord": "the earth."
+    },
+    {
+      "reference": "2 Samuel 15:32",
+      "book": "2 Samuel",
+      "chapter": 15,
+      "verse": 32,
+      "hebrewText": "קָר֙וּעַ֙ כֻּתָּנְתּ֔וֹ  וַאֲדָמָ֖ה   עַל־ רֹאשֽׁוֹ׃",
+      "kjvText": "rent, and earth upon his head:",
+      "highlightedWord": "and earth"
+    },
+    {
+      "reference": "2 Samuel 17:12",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 12,
+      "hebrewText": "הַטַּ֖ל עַל־  הָאֲדָמָ֑ה   וְלֹֽא־ נ֥וֹתַר",
+      "kjvText": "falleth on the ground: and of him and of all the men",
+      "highlightedWord": "on the ground:"
+    },
+    {
+      "reference": "1 Kings 7:46",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 46,
+      "hebrewText": "הַמֶּ֔לֶךְ בְּמַעֲבֵ֖ה  הָאֲדָמָ֑ה   בֵּ֥ין סֻכּ֖וֹת",
+      "kjvText": "them, in the clay ground between Succoth",
+      "highlightedWord": "ground"
+    },
+    {
+      "reference": "1 Kings 8:34",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 34,
+      "hebrewText": "וַהֲשֵֽׁבֹתָם֙ אֶל־  הָ֣אֲדָמָ֔ה   אֲשֶׁ֥ר נָתַ֖תָּ",
+      "kjvText": "and bring them again unto the land which thou gavest",
+      "highlightedWord": "unto the land"
+    },
+    {
+      "reference": "1 Kings 8:40",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 40,
+      "hebrewText": "עַל־ פְּנֵ֣י  הָאֲדָמָ֑ה   אֲשֶׁ֥ר נָתַ֖תָּה",
+      "kjvText": "in the land which thou gavest",
+      "highlightedWord": "the land"
+    },
+    {
+      "reference": "1 Kings 9:7",
+      "book": "1 Kings",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "מֵעַ֨ל פְּנֵ֤י  הָאֲדָמָה֙   אֲשֶׁ֣ר נָתַ֣תִּי",
+      "kjvText": "out of the land which I have given",
+      "highlightedWord": "of the land"
+    },
+    {
+      "reference": "1 Kings 13:34",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 34,
+      "hebrewText": "מֵעַ֖ל פְּנֵ֥י  הָאֲדָמָֽה׃   פ",
+      "kjvText": "[it] from off the face of the earth.",
+      "highlightedWord": "of the earth."
+    },
+    {
+      "reference": "1 Kings 14:15",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 15,
+      "hebrewText": "יִשְׂרָאֵ֗ל מֵ֠עַל  הָאֲדָמָ֨ה   הַטּוֹבָ֤ה הַזֹּאת֙",
+      "kjvText": "out of this good land, which he gave",
+      "highlightedWord": "land,"
+    },
+    {
+      "reference": "1 Kings 17:14",
+      "book": "1 Kings",
+      "chapter": 17,
+      "verse": 14,
+      "hebrewText": "עַל־ פְּנֵ֥י  הָאֲדָמָֽה׃",
+      "kjvText": "rain upon the earth.",
+      "highlightedWord": "the earth."
+    },
+    {
+      "reference": "1 Kings 18:1",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 1,
+      "hebrewText": "עַל־ פְּנֵ֥י  הָאֲדָמָֽה׃",
+      "kjvText": "rain upon the earth.",
+      "highlightedWord": "the earth."
+    },
+    {
+      "reference": "2 Kings 5:17",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "צֶֽמֶד־ פְּרָדִ֖ים  אֲדָמָ֑ה   כִּ֡י לֽוֹא־",
+      "kjvText": "burden of earth? for thy servant",
+      "highlightedWord": "of earth?"
+    },
+    {
+      "reference": "2 Kings 17:23",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 23,
+      "hebrewText": "יִשְׂרָאֵ֜ל מֵעַ֤ל  אַדְמָתוֹ֙   אַשּׁ֔וּרָה עַ֖ד",
+      "kjvText": "carried away out of their own land to Assyria",
+      "highlightedWord": "out of their own land"
+    },
+    {
+      "reference": "2 Kings 21:8",
+      "book": "2 Kings",
+      "chapter": 21,
+      "verse": 8,
+      "hebrewText": "יִשְׂרָאֵ֔ל מִן־  הָ֣אֲדָמָ֔ה   אֲשֶׁ֥ר נָתַ֖תִּי",
+      "kjvText": "any more out of the land which I gave",
+      "highlightedWord": "out of the land"
+    },
+    {
+      "reference": "2 Kings 25:21",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 21,
+      "hebrewText": "יְהוּדָ֖ה מֵעַ֥ל  אַדְמָתֽוֹ׃",
+      "kjvText": "was carried away out of their land.",
+      "highlightedWord": "out of their land."
+    },
+    {
+      "reference": "1 Chronicles 27:26",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 26,
+      "hebrewText": "הַשָּׂדֶ֔ה לַעֲבֹדַ֖ת  הָאֲדָמָ֑ה   עֶזְרִ֖י בֶּן־",
+      "kjvText": "for tillage of the ground [was] Ezri",
+      "highlightedWord": "of the ground"
+    },
+    {
+      "reference": "2 Chronicles 4:17",
+      "book": "2 Chronicles",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "הַמֶּ֔לֶךְ בַּעֲבִ֖י  הָאֲדָמָ֑ה   בֵּ֥ין סֻכּ֖וֹת",
+      "kjvText": "them, in the clay ground between Succoth",
+      "highlightedWord": "ground"
+    },
+    {
+      "reference": "2 Chronicles 6:25",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 25,
+      "hebrewText": "וַהֲשֵׁיבוֹתָם֙ אֶל־  הָ֣אֲדָמָ֔ה   אֲשֶׁר־ נָתַ֥תָּה",
+      "kjvText": "and bring them again unto the land which thou gavest",
+      "highlightedWord": "unto the land"
+    },
+    {
+      "reference": "2 Chronicles 6:31",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 31,
+      "hebrewText": "עַל־ פְּנֵ֣י  הָאֲדָמָ֑ה   אֲשֶׁ֥ר נָתַ֖תָּה",
+      "kjvText": "they live in the land which thou gavest",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "2 Chronicles 7:20",
+      "book": "2 Chronicles",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "וּנְתַשְׁתִּ֗ים מֵעַ֤ל  אַדְמָתִי֙   אֲשֶׁ֣ר נָתַ֣תִּי",
+      "kjvText": "Then will I pluck them up by the roots out of my land which I have given",
+      "highlightedWord": "out of my land"
+    },
+    {
+      "reference": "2 Chronicles 26:10",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 10,
+      "hebrewText": "כִּֽי־ אֹהֵ֥ב  אֲדָמָ֖ה   הָיָֽה׃ ס",
+      "kjvText": "and in Carmel: for he loved husbandry.",
+      "highlightedWord": "husbandry."
+    },
+    {
+      "reference": "2 Chronicles 33:8",
+      "book": "2 Chronicles",
+      "chapter": 33,
+      "verse": 8,
+      "hebrewText": "יִשְׂרָאֵ֔ל מֵעַל֙  הָֽאֲדָמָ֔ה   אֲשֶׁ֥ר הֶֽעֱמַ֖דְתִּי",
+      "kjvText": "from out of the land which I have appointed",
+      "highlightedWord": "of the land"
+    },
+    {
+      "reference": "Nehemiah 9:1",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "בְּצ֣וֹם וּבְשַׂקִּ֔ים  וַאֲדָמָ֖ה   עֲלֵיהֶֽם׃",
+      "kjvText": "and with sackclothes, and earth upon them.",
+      "highlightedWord": "and earth"
+    },
+    {
+      "reference": "Nehemiah 9:25",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 25,
+      "hebrewText": "עָרִ֣ים בְּצֻרוֹת֮  וַאֲדָמָ֣ה   שְׁמֵנָה֒ וַיִּֽירְשׁ֡וּ",
+      "kjvText": "and a fat land, and possessed",
+      "highlightedWord": "land,"
+    },
+    {
+      "reference": "Nehemiah 10:35",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 35,
+      "hebrewText": "אֶת־ בִּכּוּרֵ֣י  אַדְמָתֵ֗נוּ   וּבִכּוּרֵ֛י כָּל־",
+      "kjvText": "the firstfruits of our ground, and the firstfruits",
+      "highlightedWord": "of our ground,"
+    },
+    {
+      "reference": "Nehemiah 10:37",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 37,
+      "hebrewText": "אֱלֹהֵ֔ינוּ וּמַעְשַׂ֥ר  אַדְמָתֵ֖נוּ   לַלְוִיִּ֑ם וְהֵם֙",
+      "kjvText": "and the tithes of our ground unto the Levites,",
+      "highlightedWord": "of our ground"
+    },
+    {
+      "reference": "Job 5:6",
+      "book": "Job",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "מֵעָפָ֣ר אָ֑וֶן  וּ֝מֵאֲדָמָ֗ה   לֹא־ יִצְמַ֥ח",
+      "kjvText": "spring out of the ground;",
+      "highlightedWord": "of the ground;"
+    },
+    {
+      "reference": "Job 31:38",
+      "book": "Job",
+      "chapter": 31,
+      "verse": 38,
+      "hebrewText": "אִם־ עָ֭לַי  אַדְמָתִ֣י   תִזְעָ֑ק וְ֝יַ֗חַד",
+      "kjvText": "If my land cry",
+      "highlightedWord": "If my land"
+    },
+    {
+      "reference": "Psalm 49:11",
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 11,
+      "hebrewText": "בִ֝שְׁמוֹתָ֗ם עֲלֵ֣י  אֲדָמֽוֹת׃",
+      "kjvText": "they call [their] lands after their own names.",
+      "highlightedWord": "[their] lands"
+    },
+    {
+      "reference": "Psalm 83:10",
+      "book": "Psalm",
+      "chapter": 83,
+      "verse": 10,
+      "hebrewText": "הָ֥יוּ דֹּ֝֗מֶן  לָאֲדָמָֽה׃",
+      "kjvText": "they became [as] dung for the earth.",
+      "highlightedWord": "for the earth."
+    },
+    {
+      "reference": "Psalm 104:30",
+      "book": "Psalm",
+      "chapter": 104,
+      "verse": 30,
+      "hebrewText": "וּ֝תְחַדֵּ֗שׁ פְּנֵ֣י  אֲדָמָֽה׃",
+      "kjvText": "the face of the earth.",
+      "highlightedWord": "of the earth."
+    },
+    {
+      "reference": "Psalm 105:35",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 35,
+      "hebrewText": "וַ֝יֹּ֗אכַל פְּרִ֣י  אַדְמָתָֽם׃",
+      "kjvText": "the fruit of their ground.",
+      "highlightedWord": "of their ground."
+    },
+    {
+      "reference": "Psalm 137:4",
+      "book": "Psalm",
+      "chapter": 137,
+      "verse": 4,
+      "hebrewText": "יְהוָ֑ה עַ֝֗ל  אַדְמַ֥ת   נֵכָֽר׃",
+      "kjvText": "song in a strange land?",
+      "highlightedWord": "land?"
+    },
+    {
+      "reference": "Psalm 146:4",
+      "book": "Psalm",
+      "chapter": 146,
+      "verse": 4,
+      "hebrewText": "ר֭וּחוֹ יָשֻׁ֣ב  לְאַדְמָת֑וֹ   בַּיּ֥וֹם הַ֝ה֗וּא",
+      "kjvText": "he returneth to his earth; in that very day",
+      "highlightedWord": "to his earth;"
+    },
+    {
+      "reference": "Proverbs 12:11",
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 11,
+      "hebrewText": "עֹבֵ֣ד  אַ֭דְמָתוֹ   יִֽשְׂבַּֽע־ לָ֑חֶם",
+      "kjvText": "He that tilleth his land shall be satisfied",
+      "highlightedWord": "his land"
+    },
+    {
+      "reference": "Proverbs 28:19",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 19,
+      "hebrewText": "עֹבֵ֣ד  אַ֭דְמָתוֹ   יִֽשְׂבַּֽע־ לָ֑חֶם",
+      "kjvText": "He that tilleth his land shall have plenty",
+      "highlightedWord": "his land"
+    },
+    {
+      "reference": "Isaiah 1:7",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "שְׂרֻפ֣וֹת אֵ֑שׁ  אַדְמַתְכֶ֗ם   לְנֶגְדְּכֶם֙ זָרִים֙",
+      "kjvText": "with fire: your land, strangers",
+      "highlightedWord": "your land,"
+    },
+    {
+      "reference": "Isaiah 6:11",
+      "book": "Isaiah",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "מֵאֵ֣ין אָדָ֔ם  וְהָאֲדָמָ֖ה   תִּשָּׁאֶ֥ה שְׁמָמָֽה׃",
+      "kjvText": "without man, and the land be utterly",
+      "highlightedWord": "and the land"
+    },
+    {
+      "reference": "Isaiah 7:16",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "בַּטּ֑וֹב תֵּעָזֵ֤ב  הָאֲדָמָה֙   אֲשֶׁ֣ר אַתָּ֣ה",
+      "kjvText": "the good, the land that thou abhorrest",
+      "highlightedWord": "the land"
+    },
+    {
+      "reference": "Isaiah 14:1",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 1,
+      "hebrewText": "וְהִנִּיחָ֖ם עַל־  אַדְמָתָ֑ם   וְנִלְוָ֤ה הַגֵּר֙",
+      "kjvText": "and set them in their own land: and the strangers",
+      "highlightedWord": "them in their own land:"
+    },
+    {
+      "reference": "Isaiah 14:2",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 2,
+      "hebrewText": "יִשְׂרָאֵ֗ל עַ֚ל  אַדְמַ֣ת   יְהוָ֔ה לַעֲבָדִ֖ים",
+      "kjvText": "shall possess them in the land of the LORD",
+      "highlightedWord": "them in the land"
+    },
+    {
+      "reference": "Isaiah 15:9",
+      "book": "Isaiah",
+      "chapter": 15,
+      "verse": 9,
+      "hebrewText": "אַרְיֵ֔ה וְלִשְׁאֵרִ֖ית  אֲדָמָֽה׃",
+      "kjvText": "and upon the remnant of the land.",
+      "highlightedWord": "of the land."
+    },
+    {
+      "reference": "Isaiah 19:17",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 17,
+      "hebrewText": "וְ֠הָיְתָה  אַדְמַ֨ת   יְהוּדָ֤ה לְמִצְרַ֙יִם֙",
+      "kjvText": "And the land of Judah",
+      "highlightedWord": "And the land"
+    },
+    {
+      "reference": "Isaiah 23:17",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 17,
+      "hebrewText": "עַל־ פְּנֵ֥י  הָאֲדָמָֽה׃",
+      "kjvText": "upon the face of the earth.",
+      "highlightedWord": "of the earth."
+    },
+    {
+      "reference": "Isaiah 24:21",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 21,
+      "hebrewText": "וְעַל־ מַלְכֵ֥י  הָאֲדָמָ֖ה   עַל־ הָאֲדָמָֽה׃",
+      "kjvText": "and the kings of the earth upon the earth.",
+      "highlightedWord": "of the earth"
+    },
+    {
+      "reference": "Isaiah 24:21",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 21,
+      "hebrewText": "הָאֲדָמָ֖ה עַל־  הָאֲדָמָֽה׃",
+      "kjvText": "of the earth upon the earth.",
+      "highlightedWord": "upon the earth."
+    },
+    {
+      "reference": "Isaiah 28:24",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 24,
+      "hebrewText": "יְפַתַּ֥ח וִֽישַׂדֵּ֖ד  אַדְמָתֽוֹ׃",
+      "kjvText": "and break the clods of his ground?",
+      "highlightedWord": "of his ground?"
+    },
+    {
+      "reference": "Isaiah 30:23",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 23,
+      "hebrewText": "תִּזְרַ֣ע אֶת־  הָאֲדָמָ֗ה   וְלֶ֙חֶם֙ תְּבוּאַ֣ת",
+      "kjvText": "that thou shalt sow the ground withal; and bread",
+      "highlightedWord": "the ground"
+    },
+    {
+      "reference": "Isaiah 30:23",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 23,
+      "hebrewText": "וְלֶ֙חֶם֙ תְּבוּאַ֣ת  הָֽאֲדָמָ֔ה   וְהָיָ֥ה דָשֵׁ֖ן",
+      "kjvText": "of the increase of the earth, and it shall be fat",
+      "highlightedWord": "of the earth,"
+    },
+    {
+      "reference": "Isaiah 30:24",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 24,
+      "hebrewText": "וְהָעֲיָרִ֗ים עֹֽבְדֵי֙  הָֽאֲדָמָ֔ה   בְּלִ֥יל חָמִ֖יץ",
+      "kjvText": "that ear the ground shall eat",
+      "highlightedWord": "the ground"
+    },
+    {
+      "reference": "Isaiah 32:13",
+      "book": "Isaiah",
+      "chapter": 32,
+      "verse": 13,
+      "hebrewText": "עַ֚ל  אַדְמַ֣ת   עַמִּ֔י ק֥וֹץ",
+      "kjvText": "Upon the land of my people",
+      "highlightedWord": "Upon the land"
+    },
+    {
+      "reference": "Isaiah 45:9",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 9,
+      "hebrewText": "אֶת־ חַרְשֵׂ֣י  אֲדָמָ֑ה   הֲיֹאמַ֨ר חֹ֤מֶר",
+      "kjvText": "[strive] with the potsherds of the earth. Shall the clay",
+      "highlightedWord": "of the earth."
+    },
+    {
+      "reference": "Jeremiah 7:20",
+      "book": "Jeremiah",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "וְעַל־ פְּרִ֣י  הָֽאֲדָמָ֑ה   וּבָעֲרָ֖ה וְלֹ֥א",
+      "kjvText": "and upon the fruit of the ground; and it shall burn,",
+      "highlightedWord": "of the ground;"
+    },
+    {
+      "reference": "Jeremiah 8:2",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "עַל־ פְּנֵ֥י  הָאֲדָמָ֖ה   יִֽהְיֽוּ׃",
+      "kjvText": "upon the face of the earth.",
+      "highlightedWord": "of the earth."
+    },
+    {
+      "reference": "Jeremiah 12:14",
+      "book": "Jeremiah",
+      "chapter": 12,
+      "verse": 14,
+      "hebrewText": "נֹֽתְשָׁם֙ מֵעַ֣ל  אַדְמָתָ֔ם   וְאֶת־ בֵּ֥ית",
+      "kjvText": "Behold, I will pluck them out of their land, and pluck out",
+      "highlightedWord": "of their land,"
+    },
+    {
+      "reference": "Jeremiah 14:4",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "בַּעֲב֤וּר  הָאֲדָמָה֙   חַ֔תָּה כִּ֛י",
+      "kjvText": "Because the ground is chapt,",
+      "highlightedWord": "Because the ground"
+    },
+    {
+      "reference": "Jeremiah 16:4",
+      "book": "Jeremiah",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "עַל־ פְּנֵ֥י  הָאֲדָמָ֖ה   יִֽהְי֑וּ וּבַחֶ֤רֶב",
+      "kjvText": "upon the face of the earth: and they shall be consumed",
+      "highlightedWord": "of the earth:"
+    },
+    {
+      "reference": "Jeremiah 16:15",
+      "book": "Jeremiah",
+      "chapter": 16,
+      "verse": 15,
+      "hebrewText": "וַהֲשִֽׁבֹתִים֙ עַל־  אַדְמָתָ֔ם   אֲשֶׁ֥ר נָתַ֖תִּי",
+      "kjvText": "them: and I will bring them again into their land that I gave",
+      "highlightedWord": "into their land"
+    },
+    {
+      "reference": "Jeremiah 23:8",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 8,
+      "hebrewText": "וְיָשְׁב֖וּ עַל־  אַדְמָתָֽם׃   ס",
+      "kjvText": "them; and they shall dwell in their own land.",
+      "highlightedWord": "in their own land."
+    },
+    {
+      "reference": "Jeremiah 24:10",
+      "book": "Jeremiah",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "תֻּמָּם֙ מֵעַ֣ל  הָאֲדָמָ֔ה   אֲשֶׁר־ נָתַ֥תִּי",
+      "kjvText": "among them, till they be consumed from off the land that I gave",
+      "highlightedWord": "from off the land"
+    },
+    {
+      "reference": "Jeremiah 25:5",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 5,
+      "hebrewText": "וּשְׁבוּ֙ עַל־  הָ֣אֲדָמָ֔ה   אֲשֶׁ֨ר נָתַ֧ן",
+      "kjvText": "and dwell in the land that the LORD",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Jeremiah 25:26",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 26,
+      "hebrewText": "עַל־ פְּנֵ֣י  הָאֲדָמָ֑ה   וּמֶ֥לֶךְ שֵׁשַׁ֖ךְ",
+      "kjvText": "which [are] upon the face of the earth: and the king",
+      "highlightedWord": "of the earth:"
+    },
+    {
+      "reference": "Jeremiah 25:33",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 33,
+      "hebrewText": "עַל־ פְּנֵ֥י  הָאֲדָמָ֖ה   יִֽהְיֽוּ׃",
+      "kjvText": "they shall be dung upon the ground.",
+      "highlightedWord": "the ground."
+    },
+    {
+      "reference": "Jeremiah 27:10",
+      "book": "Jeremiah",
+      "chapter": 27,
+      "verse": 10,
+      "hebrewText": "אֶתְכֶם֙ מֵעַ֣ל  אַדְמַתְכֶ֔ם   וְהִדַּחְתִּ֥י אֶתְכֶ֖ם",
+      "kjvText": "unto you, to remove you far from your land; and that I should drive you out,",
+      "highlightedWord": "from your land;"
+    },
+    {
+      "reference": "Jeremiah 27:11",
+      "book": "Jeremiah",
+      "chapter": 27,
+      "verse": 11,
+      "hebrewText": "וְהִנַּחְתִּ֤יו עַל־  אַדְמָתוֹ֙   נְאֻם־ יְהוָ֔ה",
+      "kjvText": "him, those will I let remain still in their own land, saith",
+      "highlightedWord": "in their own land,"
+    },
+    {
+      "reference": "Jeremiah 28:16",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 16,
+      "hebrewText": "מֵעַ֖ל פְּנֵ֣י  הָאֲדָמָ֑ה   הַשָּׁנָה֙ אַתָּ֣ה",
+      "kjvText": "thee from off the face of the earth: this year",
+      "highlightedWord": "of the earth:"
+    },
+    {
+      "reference": "Jeremiah 35:7",
+      "book": "Jeremiah",
+      "chapter": 35,
+      "verse": 7,
+      "hebrewText": "עַל־ פְּנֵ֣י  הָאֲדָמָ֔ה   אֲשֶׁ֥ר אַתֶּ֖ם",
+      "kjvText": "in the land where ye [be] strangers.",
+      "highlightedWord": "the land"
+    },
+    {
+      "reference": "Jeremiah 35:15",
+      "book": "Jeremiah",
+      "chapter": 35,
+      "verse": 15,
+      "hebrewText": "וּשְׁבוּ֙ אֶל־  הָ֣אֲדָמָ֔ה   אֲשֶׁר־ נָתַ֥תִּי",
+      "kjvText": "them, and ye shall dwell in the land which I have given",
+      "highlightedWord": "the land"
+    },
+    {
+      "reference": "Jeremiah 42:12",
+      "book": "Jeremiah",
+      "chapter": 42,
+      "verse": 12,
+      "hebrewText": "אֶתְכֶ֖ם אֶל־  אַדְמַתְכֶֽם׃",
+      "kjvText": "upon you, and cause you to return to your own land.",
+      "highlightedWord": "to your own land."
+    },
+    {
+      "reference": "Jeremiah 52:27",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 27,
+      "hebrewText": "יְהוּדָ֖ה מֵעַ֥ל  אַדְמָתֽוֹ׃",
+      "kjvText": "in Riblah in the land of Hamath.",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Ezekiel 7:2",
+      "book": "Ezekiel",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "אֲדֹנָ֧י יְהוִ֛ה  לְאַדְמַ֥ת   יִשְׂרָאֵ֖ל קֵ֑ץ",
+      "kjvText": "GOD unto the land of Israel;",
+      "highlightedWord": "unto the land"
+    },
+    {
+      "reference": "Ezekiel 11:17",
+      "book": "Ezekiel",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "לָכֶ֖ם אֶת־  אַדְמַ֥ת   יִשְׂרָאֵֽל׃",
+      "kjvText": "and I will give you the land of Israel.",
+      "highlightedWord": "you the land"
+    },
+    {
+      "reference": "Ezekiel 12:19",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "verse": 19,
+      "hebrewText": "אֶל־ עַ֣ם  הָאָ֡רֶץ   כֹּֽה־ אָמַר֩",
+      "kjvText": "unto the people of the land, Thus saith",
+      "highlightedWord": "of the land,"
+    },
+    {
+      "reference": "Ezekiel 12:22",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "verse": 22,
+      "hebrewText": "לָכֶ֔ם עַל־  אַדְמַ֥ת   יִשְׂרָאֵ֖ל לֵאמֹ֑ר",
+      "kjvText": "what [is] that proverb [that] ye have in the land of Israel,",
+      "highlightedWord": "[that] ye have in the land"
+    },
+    {
+      "reference": "Ezekiel 13:9",
+      "book": "Ezekiel",
+      "chapter": 13,
+      "verse": 9,
+      "hebrewText": "יִכָּתֵ֔בוּ וְאֶל־  אַדְמַ֥ת   יִשְׂרָאֵ֖ל לֹ֣א",
+      "kjvText": "neither shall they enter into the land of Israel;",
+      "highlightedWord": "into the land"
+    },
+    {
+      "reference": "Ezekiel 18:2",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "הַזֶּ֔ה עַל־  אַדְמַ֥ת   יִשְׂרָאֵ֖ל לֵאמֹ֑ר",
+      "kjvText": "this proverb concerning the land of Israel,",
+      "highlightedWord": "concerning the land"
+    },
+    {
+      "reference": "Ezekiel 20:38",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 38,
+      "hebrewText": "אוֹתָ֔ם וְאֶל־  אַדְמַ֥ת   יִשְׂרָאֵ֖ל לֹ֣א",
+      "kjvText": "and they shall not enter into the land of Israel:",
+      "highlightedWord": "into the land"
+    },
+    {
+      "reference": "Ezekiel 20:42",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 42,
+      "hebrewText": "אֶתְכֶ֖ם אֶל־  אַדְמַ֣ת   יִשְׂרָאֵ֑ל אֶל־",
+      "kjvText": "when I shall bring you into the land of Israel,",
+      "highlightedWord": "you into the land"
+    },
+    {
+      "reference": "Ezekiel 21:2",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 2,
+      "hebrewText": "וְהִנָּבֵ֖א אֶל־  אַדְמַ֥ת   יִשְׂרָאֵֽל׃",
+      "kjvText": "and prophesy against the land of Israel,",
+      "highlightedWord": "against the land"
+    },
+    {
+      "reference": "Ezekiel 21:3",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 3,
+      "hebrewText": "וְאָמַרְתָּ֞  לְאַדְמַ֣ת   יִשְׂרָאֵ֗ל כֹּ֚ה",
+      "kjvText": "And say to the land of Israel,",
+      "highlightedWord": "to the land"
+    },
+    {
+      "reference": "Ezekiel 25:3",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 3,
+      "hebrewText": "נִחָ֗ל וְאֶל־  אַדְמַ֤ת   יִשְׂרָאֵל֙ כִּ֣י",
+      "kjvText": "when it was profaned; and against the land of Israel,",
+      "highlightedWord": "and against the land"
+    },
+    {
+      "reference": "Ezekiel 25:6",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 6,
+      "hebrewText": "בְּנֶ֔פֶשׁ אֶל־  אַדְמַ֖ת   יִשְׂרָאֵֽל׃",
+      "kjvText": "with all thy despite against the land of Israel;",
+      "highlightedWord": "against the land"
+    },
+    {
+      "reference": "Ezekiel 28:25",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 25,
+      "hebrewText": "וְיָֽשְׁבוּ֙ עַל־  אַדְמָתָ֔ם   אֲשֶׁ֥ר נָתַ֖תִּי",
+      "kjvText": "then shall they dwell in their land that I have given",
+      "highlightedWord": "in their land"
+    },
+    {
+      "reference": "Ezekiel 33:24",
+      "book": "Ezekiel",
+      "chapter": 33,
+      "verse": 24,
+      "hebrewText": "הָאֵ֜לֶּה עַל־  אַדְמַ֤ת   יִשְׂרָאֵל֙ אֹמְרִ֣ים",
+      "kjvText": "those wastes of the land of Israel",
+      "highlightedWord": "of the land"
+    },
+    {
+      "reference": "Ezekiel 34:13",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 13,
+      "hebrewText": "וַהֲבִיאֹתִ֖ים אֶל־  אַדְמָתָ֑ם   וּרְעִיתִים֙ אֶל־",
+      "kjvText": "and will bring them to their own land, and feed",
+      "highlightedWord": "them to their own land,"
+    },
+    {
+      "reference": "Ezekiel 34:27",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 27,
+      "hebrewText": "וְהָי֥וּ עַל־  אַדְמָתָ֖ם   לָבֶ֑טַח וְֽיָדְע֞וּ",
+      "kjvText": "and they shall be safe in their land, and shall know",
+      "highlightedWord": "in their land,"
+    },
+    {
+      "reference": "Ezekiel 36:6",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 6,
+      "hebrewText": "הִנָּבֵ֖א עַל־  אַדְמַ֣ת   יִשְׂרָאֵ֑ל וְאָמַרְתָּ֡",
+      "kjvText": "Prophesy therefore concerning the land of Israel,",
+      "highlightedWord": "therefore concerning the land"
+    },
+    {
+      "reference": "Ezekiel 36:17",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 17,
+      "hebrewText": "יֹשְׁבִ֣ים עַל־  אַדְמָתָ֔ם   וַיְטַמְּא֣וּ אוֹתָ֔הּ",
+      "kjvText": "dwelt in their own land, they defiled",
+      "highlightedWord": "in their own land,"
+    },
+    {
+      "reference": "Ezekiel 36:24",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 24,
+      "hebrewText": "אֶתְכֶ֖ם אֶל־  אַדְמַתְכֶֽם׃",
+      "kjvText": "and will bring you into your own land.",
+      "highlightedWord": "you into your own land."
+    },
+    {
+      "reference": "Ezekiel 37:12",
+      "book": "Ezekiel",
+      "chapter": 37,
+      "verse": 12,
+      "hebrewText": "אֶתְכֶ֖ם אֶל־  אַדְמַ֥ת   יִשְׂרָאֵֽל׃ ס",
+      "kjvText": "and bring you into the land of Israel.",
+      "highlightedWord": "you into the land"
+    },
+    {
+      "reference": "Ezekiel 37:14",
+      "book": "Ezekiel",
+      "chapter": 37,
+      "verse": 14,
+      "hebrewText": "אֶתְכֶ֖ם עַל־  אַדְמַתְכֶ֑ם   וִידַעְתֶּ֞ם כִּי־",
+      "kjvText": "and I shall place you in your own land: then shall ye know",
+      "highlightedWord": "you in your own land:"
+    },
+    {
+      "reference": "Ezekiel 37:21",
+      "book": "Ezekiel",
+      "chapter": 37,
+      "verse": 21,
+      "hebrewText": "אוֹתָ֖ם אֶל־  אַדְמָתָֽם׃",
+      "kjvText": "and bring them into their own land:",
+      "highlightedWord": "them into their own land:"
+    },
+    {
+      "reference": "Ezekiel 38:18",
+      "book": "Ezekiel",
+      "chapter": 38,
+      "verse": 18,
+      "hebrewText": "גוֹג֙ עַל־  אַדְמַ֣ת   יִשְׂרָאֵ֔ל נְאֻ֖ם",
+      "kjvText": "shall come against the land of Israel,",
+      "highlightedWord": "against the land"
+    },
+    {
+      "reference": "Ezekiel 38:19",
+      "book": "Ezekiel",
+      "chapter": 38,
+      "verse": 19,
+      "hebrewText": "גָּד֔וֹל עַ֖ל  אַדְמַ֥ת   יִשְׂרָאֵֽל׃",
+      "kjvText": "shaking in the land of Israel;",
+      "highlightedWord": "in the land"
+    },
+    {
+      "reference": "Ezekiel 38:20",
+      "book": "Ezekiel",
+      "chapter": 38,
+      "verse": 20,
+      "hebrewText": "הָרֹמֵ֣שׂ עַל־  הָֽאֲדָמָ֔ה   וְכֹל֙ הָֽאָדָ֔ם",
+      "kjvText": "that creep upon the earth, and all the men",
+      "highlightedWord": "upon the earth,"
+    },
+    {
+      "reference": "Ezekiel 38:20",
+      "book": "Ezekiel",
+      "chapter": 38,
+      "verse": 20,
+      "hebrewText": "עַל־ פְּנֵ֣י  הָאֲדָמָ֑ה   וְנֶהֶרְס֣וּ הֶהָרִ֗ים",
+      "kjvText": "that [are] upon the face of the earth, shall shake",
+      "highlightedWord": "of the earth,"
+    },
+    {
+      "reference": "Ezekiel 39:26",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 26,
+      "hebrewText": "בְּשִׁבְתָּ֧ם עַל־  אַדְמָתָ֛ם   לָבֶ֖טַח וְאֵ֥ין",
+      "kjvText": "safely in their land, and none made [them] afraid.",
+      "highlightedWord": "in their land,"
+    },
+    {
+      "reference": "Ezekiel 39:28",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 28,
+      "hebrewText": "וְכִנַּסְתִּ֖ים עַל־  אַדְמָתָ֑ם   וְלֹֽא־ אוֹתִ֥יר",
+      "kjvText": "but I have gathered them unto their own land, and have left",
+      "highlightedWord": "them unto their own land,"
+    },
+    {
+      "reference": "Daniel 11:9",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 9,
+      "hebrewText": "וְשָׁ֖ב אֶל־  אַדְמָתֽוֹ׃",
+      "kjvText": "and shall return into his own land.",
+      "highlightedWord": "into his own land."
+    },
+    {
+      "reference": "Daniel 11:39",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 39,
+      "hebrewText": "וְהִמְשִׁילָם֙ בָּֽרַבִּ֔ים  וַאֲדָמָ֖ה   יְחַלֵּ֥ק בִּמְחִֽיר׃",
+      "kjvText": "and shall divide the land for gain.",
+      "highlightedWord": "the land"
+    },
+    {
+      "reference": "Daniel 12:2",
+      "book": "Daniel",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "וְרַבִּ֕ים מִיְּשֵׁנֵ֥י  אַדְמַת־   עָפָ֖ר יָקִ֑יצוּ",
+      "kjvText": "in the dust of the earth shall awake,",
+      "highlightedWord": "of the earth"
+    },
+    {
+      "reference": "Hosea 2:18",
+      "book": "Hosea",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "הַשָּׁמַ֔יִם וְרֶ֖מֶשׂ  הָֽאֲדָמָ֑ה   וְקֶ֨שֶׁת וְחֶ֤רֶב",
+      "kjvText": "and [with] the creeping things of the ground: and I will break",
+      "highlightedWord": "of the ground:"
+    },
+    {
+      "reference": "Joel 1:10",
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "שָׂדֶ֔ה אָבְלָ֖ה  אֲדָמָ֑ה   כִּ֚י שֻׁדַּ֣ד",
+      "kjvText": "is wasted, the land mourneth;",
+      "highlightedWord": "the land"
+    },
+    {
+      "reference": "Joel 2:21",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "אַל־ תִּֽירְאִ֖י  אֲדָמָ֑ה   גִּ֣ילִי וּשְׂמָ֔חִי",
+      "kjvText": "Fear not, O land; be glad and rejoice:",
+      "highlightedWord": "not, O land;"
+    },
+    {
+      "reference": "Amos 3:2",
+      "book": "Amos",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "מִכֹּ֖ל מִשְׁפְּח֣וֹת  הָאֲדָמָ֑ה   עַל־ כֵּן֙",
+      "kjvText": "of all the families of the earth: therefore I will punish",
+      "highlightedWord": "of the earth:"
+    },
+    {
+      "reference": "Amos 3:5",
+      "book": "Amos",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "פַּח֙ מִן־  הָ֣אֲדָמָ֔ה   וְלָכ֖וֹד לֹ֥א",
+      "kjvText": "a snare from the earth, and have taken",
+      "highlightedWord": "from the earth,"
+    },
+    {
+      "reference": "Amos 5:2",
+      "book": "Amos",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "נִטְּשָׁ֥ה עַל־  אַדְמָתָ֖הּ   אֵ֥ין מְקִימָֽהּ׃",
+      "kjvText": "she is forsaken upon her land; [there is] none to raise her up.",
+      "highlightedWord": "upon her land;"
+    },
+    {
+      "reference": "Amos 7:11",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "יִגְלֶ֖ה מֵעַ֥ל  אַדְמָתֽוֹ׃   ס",
+      "kjvText": "be led away captive out of their own land.",
+      "highlightedWord": "out of their own land."
+    },
+    {
+      "reference": "Amos 7:17",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "בַּחֶ֣רֶב יִפֹּ֔לוּ  וְאַדְמָתְךָ֖   בַּחֶ֣בֶל תְּחֻלָּ֑ק",
+      "kjvText": "by the sword, and thy land shall be divided",
+      "highlightedWord": "and thy land"
+    },
+    {
+      "reference": "Amos 7:17",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "וְאַתָּ֗ה עַל־  אֲדָמָ֤ה   טְמֵאָה֙ תָּמ֔וּת",
+      "kjvText": "a polluted land: and Israel",
+      "highlightedWord": "land:"
+    },
+    {
+      "reference": "Amos 7:17",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "יִגְלֶ֖ה מֵעַ֥ל  אַדְמָתֽוֹ׃   ס",
+      "kjvText": "go into captivity forth of his land.",
+      "highlightedWord": "forth of his land."
+    },
+    {
+      "reference": "Amos 9:8",
+      "book": "Amos",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "מֵעַ֖ל פְּנֵ֣י  הָאֲדָמָ֑ה   אֶ֗פֶס כִּ֠י",
+      "kjvText": "it from off the face of the earth; saving",
+      "highlightedWord": "of the earth;"
+    },
+    {
+      "reference": "Amos 9:15",
+      "book": "Amos",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "וּנְטַעְתִּ֖ים עַל־  אַדְמָתָ֑ם   וְלֹ֨א יִנָּתְשׁ֜וּ",
+      "kjvText": "And I will plant them upon their land, and they shall no more be pulled up",
+      "highlightedWord": "them upon their land,"
+    },
+    {
+      "reference": "Amos 9:15",
+      "book": "Amos",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "ע֗וֹד מֵעַ֤ל  אַדְמָתָם֙   אֲשֶׁ֣ר נָתַ֣תִּי",
+      "kjvText": "and they shall no more be pulled up out of their land which I have given",
+      "highlightedWord": "out of their land"
+    },
+    {
+      "reference": "Jonah 4:2",
+      "book": "Jonah",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "הֱיוֹתִי֙ עַל־  אַדְמָתִ֔י   עַל־ כֵּ֥ן",
+      "kjvText": "[was] not this my saying, when I was yet in my country? Therefore I fled",
+      "highlightedWord": "when I was yet in my country?"
+    },
+    {
+      "reference": "Zephaniah 1:2",
+      "book": "Zephaniah",
+      "chapter": 1,
+      "verse": 2,
+      "hebrewText": "מֵעַ֛ל פְּנֵ֥י  הָאֲדָמָ֖ה   נְאֻם־ יְהוָֽה׃",
+      "kjvText": "man from off the land, saith the LORD.",
+      "highlightedWord": "the land,"
+    },
+    {
+      "reference": "Zephaniah 1:3",
+      "book": "Zephaniah",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "מֵעַ֛ל פְּנֵ֥י  הָאֲדָמָ֖ה   נְאֻם־ יְהוָֽה׃",
+      "kjvText": "man from off the land, saith the LORD.",
+      "highlightedWord": "the land,"
+    },
+    {
+      "reference": "Haggai 1:11",
+      "book": "Haggai",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "אֲשֶׁ֥ר תּוֹצִ֖יא  הָאֲדָמָ֑ה   וְעַל־ הָֽאָדָם֙",
+      "kjvText": "and upon the oil, and upon [that] which the ground bringeth forth,",
+      "highlightedWord": "and upon [that] which the ground"
+    },
+    {
+      "reference": "Zechariah 2:12",
+      "book": "Zechariah",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "חֶלְק֔וֹ עַ֖ל  אַדְמַ֣ת   הַקֹּ֑דֶשׁ וּבָחַ֥ר",
+      "kjvText": "in the holy land, and shall choose",
+      "highlightedWord": "land,"
+    },
+    {
+      "reference": "Zechariah 9:16",
+      "book": "Zechariah",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "מִֽתְנוֹסְס֖וֹת עַל־  אַדְמָתֽוֹ׃",
+      "kjvText": "lifted up as an ensign upon his land.",
+      "highlightedWord": "upon his land."
+    },
+    {
+      "reference": "Zechariah 13:5",
+      "book": "Zechariah",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "אִישׁ־ עֹבֵ֤ד  אֲדָמָה֙   אָנֹ֔כִי כִּ֥י",
+      "kjvText": "the fruits of your ground; neither shall your vine",
+      "highlightedWord": "of your ground;"
+    },
+    {
+      "reference": "Malachi 3:11",
+      "book": "Malachi",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "אֶת־ פְּרִ֣י  הָאֲדָמָ֑ה   וְלֹא־ תְשַׁכֵּ֨ל",
+      "kjvText": "the fruits of your ground; neither shall your vine",
+      "highlightedWord": "of your ground;"
+    }
+  ]
+}

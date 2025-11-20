@@ -1,0 +1,35 @@
+{
+  "number": "H6909",
+  "lemma": "קַבְצְאֵל",
+  "translit": "Qabtseel",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:21",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 21,
+      "hebrewText": "אֱד֖וֹם בַּנֶּ֑גְבָּה  קַבְצְאֵ֥ל   וְעֵ֖דֶר וְיָגֽוּר׃",
+      "kjvText": "southward were Kabzeel, and Eder,",
+      "highlightedWord": "were Kabzeel,"
+    },
+    {
+      "reference": "2 Samuel 23:20",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 20,
+      "hebrewText": "רַב־ פְּעָלִ֖ים  מִֽקַּבְצְאֵ֑ל   ה֣וּא הִכָּ֗ה",
+      "kjvText": "man, of Kabzeel, who had done many",
+      "highlightedWord": "of Kabzeel,"
+    },
+    {
+      "reference": "1 Chronicles 11:22",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 22,
+      "hebrewText": "פְּעָלִ֖ים מִֽן־  קַבְצְאֵ֑ל   ה֣וּא הִכָּ֗ה",
+      "kjvText": "man of Kabzeel, who had done many",
+      "highlightedWord": "of Kabzeel,"
+    }
+  ]
+}

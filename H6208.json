@@ -1,0 +1,26 @@
+{
+  "number": "H6208",
+  "lemma": "עַרְקִי",
+  "translit": "Arqi",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:17",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 17,
+      "hebrewText": "הַֽחִוִּ֥י וְאֶת־  הַֽעַרְקִ֖י   וְאֶת־ הַסִּינִֽי׃",
+      "kjvText": "And the Hivite, and the Arkite, and the Sinite,",
+      "highlightedWord": "and the Arkite,"
+    },
+    {
+      "reference": "1 Chronicles 1:15",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "הַחִוִּ֥י וְאֶת־  הַֽעַרְקִ֖י   וְאֶת־ הַסִּינִֽי׃",
+      "kjvText": "And the Hivite, and the Arkite, and the Sinite,",
+      "highlightedWord": "and the Arkite,"
+    }
+  ]
+}

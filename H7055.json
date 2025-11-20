@@ -1,0 +1,35 @@
+{
+  "number": "H7055",
+  "lemma": "קְמוּאֵל",
+  "translit": "Qemuel",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 22:21",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 21,
+      "hebrewText": "אָחִ֑יו וְאֶת־  קְמוּאֵ֖ל   אֲבִ֥י אֲרָֽם׃",
+      "kjvText": "his brother, and Kemuel the father",
+      "highlightedWord": "and Kemuel"
+    },
+    {
+      "reference": "Numbers 34:24",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 24,
+      "hebrewText": "אֶפְרַ֖יִם נָשִׂ֑יא  קְמוּאֵ֖ל   בֶּן־ שִׁפְטָֽן׃",
+      "kjvText": "of Ephraim, Kemuel the son",
+      "highlightedWord": "Kemuel"
+    },
+    {
+      "reference": "1 Chronicles 27:17",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 17,
+      "hebrewText": "חֲשַׁבְיָ֥ה בֶן־  קְמוּאֵ֖ל   לְאַהֲרֹ֥ן צָדֽוֹק׃",
+      "kjvText": "the son of Kemuel: of the Aaronites,",
+      "highlightedWord": "of Kemuel:"
+    }
+  ]
+}

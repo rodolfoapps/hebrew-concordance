@@ -1,0 +1,53 @@
+{
+  "number": "H3908",
+  "lemma": "לָ֫חַשׁ",
+  "translit": "lachash",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Ecclesiastes 10:11",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "הַנָּחָ֖שׁ בְּלוֹא־  לָ֑חַשׁ   וְאֵ֣ין יִתְר֔וֹן",
+      "kjvText": "will bite without enchantment; and a babbler",
+      "highlightedWord": "without enchantment;"
+    },
+    {
+      "reference": "Isaiah 3:3",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "חֲרָשִׁ֖ים וּנְב֥וֹן  לָֽחַשׁ׃",
+      "kjvText": "artificer, and the eloquent orator.",
+      "highlightedWord": "orator."
+    },
+    {
+      "reference": "Isaiah 3:20",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 20,
+      "hebrewText": "וּבָתֵּ֥י הַנֶּ֖פֶשׁ  וְהַלְּחָשִֽׁים׃",
+      "kjvText": "and the tablets, and the earrings,",
+      "highlightedWord": "and the earrings,"
+    },
+    {
+      "reference": "Isaiah 26:16",
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 16,
+      "hebrewText": "פְּקָד֑וּךָ צָק֣וּן  לַ֔חַשׁ   מוּסָרְךָ֖ לָֽמוֹ׃",
+      "kjvText": "thee, they poured out a prayer [when] thy chastening",
+      "highlightedWord": "a prayer"
+    },
+    {
+      "reference": "Jeremiah 8:17",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "אֵין־ לָהֶ֖ם  לָ֑חַשׁ   וְנִשְּׁכ֥וּ אֶתְכֶ֖ם",
+      "kjvText": "cockatrices, among you, which [will] not [be] charmed, and they shall bite",
+      "highlightedWord": "among you, which [will] not [be] charmed,"
+    }
+  ]
+}

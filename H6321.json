@@ -1,0 +1,26 @@
+{
+  "number": "H6321",
+  "lemma": "פּוֹל",
+  "translit": "pol",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 17:28",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 28,
+      "hebrewText": "וְקֶ֣מַח וְקָלִ֑י  וּפ֥וֹל   וַעֲדָשִׁ֖ים וְקָלִֽי׃",
+      "kjvText": "and parched [corn], and beans, and lentiles,",
+      "highlightedWord": "[corn], and beans,"
+    },
+    {
+      "reference": "Ezekiel 4:9",
+      "book": "Ezekiel",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "חִטִּ֡ין וּ֠שְׂעֹרִים  וּפ֨וֹל   וַעֲדָשִׁ֜ים וְדֹ֣חַן",
+      "kjvText": "and barley, and beans, and lentiles,",
+      "highlightedWord": "and beans,"
+    }
+  ]
+}

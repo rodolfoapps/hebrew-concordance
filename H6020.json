@@ -1,0 +1,26 @@
+{
+  "number": "H6020",
+  "lemma": "עַמְרָמִי",
+  "translit": "Amrami",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 3:27",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 27,
+      "hebrewText": "וְלִקְהָ֗ת מִשְׁפַּ֤חַת  הַֽעַמְרָמִי֙   וּמִשְׁפַּ֣חַת הַיִּצְהָרִ֔י",
+      "kjvText": "[was] the family of the Amramites, and the family",
+      "highlightedWord": "of the Amramites,"
+    },
+    {
+      "reference": "1 Chronicles 26:23",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 23,
+      "hebrewText": "לַֽעַמְרָמִי֙   לַיִּצְהָרִ֔י לַֽחֶבְרוֹנִ֖י",
+      "kjvText": "Of the Amramites, [and] the Izharites,",
+      "highlightedWord": "Of the Amramites,"
+    }
+  ]
+}

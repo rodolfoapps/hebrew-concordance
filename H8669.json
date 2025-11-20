@@ -1,0 +1,35 @@
+{
+  "number": "H8669",
+  "lemma": "תְּשׁוּקַת",
+  "translit": "teshuqah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 3:16",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "וְאֶל־ אִישֵׁךְ֙  תְּשׁ֣וּקָתֵ֔ךְ   וְה֖וּא יִמְשָׁל־",
+      "kjvText": "children; and thy desire [shall be] to thy husband,",
+      "highlightedWord": "and thy desire"
+    },
+    {
+      "reference": "Genesis 4:7",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "רֹבֵ֑ץ וְאֵלֶ֙יךָ֙  תְּשׁ֣וּקָת֔וֹ   וְאַתָּ֖ה תִּמְשָׁל־",
+      "kjvText": "at the door. And unto thee [shall be] his desire, and thou shalt rule",
+      "highlightedWord": "And unto thee [shall be] his desire,"
+    },
+    {
+      "reference": "Songs 7:10",
+      "book": "Songs",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "לְדוֹדִ֔י וְעָלַ֖י  תְּשׁוּקָתֽוֹ׃   ס",
+      "kjvText": "I [am] my beloved's, and his desire [is] toward me.",
+      "highlightedWord": "and his desire"
+    }
+  ]
+}

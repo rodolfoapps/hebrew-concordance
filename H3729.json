@@ -1,0 +1,44 @@
+{
+  "number": "H3729",
+  "lemma": "כְּפַת",
+  "translit": "kephath",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:20",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 20,
+      "hebrewText": "בְחַיְלֵ֔הּ אֲמַר֙  לְכַפָּתָ֔ה   לְשַׁדְרַ֥ךְ מֵישַׁ֖ךְ",
+      "kjvText": "that [were] in his army to bind Shadrach,",
+      "highlightedWord": "to bind"
+    },
+    {
+      "reference": "Daniel 3:21",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 21,
+      "hebrewText": "גֻּבְרַיָּ֣א אִלֵּ֗ךְ  כְּפִ֙תוּ֙   בְּסַרְבָּלֵיהוֹן֙ [פַּטִּישֵׁיהֹון",
+      "kjvText": "men were bound in their coats,",
+      "highlightedWord": "were bound"
+    },
+    {
+      "reference": "Daniel 3:23",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 23,
+      "hebrewText": "נוּרָ֥א יָֽקִדְתָּ֖א  מְכַפְּתִֽין׃   פ",
+      "kjvText": "fell down bound into the midst",
+      "highlightedWord": "bound"
+    },
+    {
+      "reference": "Daniel 3:24",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 24,
+      "hebrewText": "לְגוֹא־ נוּרָא֙  מְכַפְּתִ֔ין   עָנַ֤יִן וְאָמְרִין֙",
+      "kjvText": "men bound into the midst",
+      "highlightedWord": "bound"
+    }
+  ]
+}

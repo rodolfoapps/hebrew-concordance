@@ -1,0 +1,35 @@
+{
+  "number": "H0004",
+  "lemma": "אּנְבָּא",
+  "translit": "eb",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:12",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "עָפְיֵ֤הּ שַׁפִּיר֙  וְאִנְבֵּ֣הּ   שַׂגִּ֔יא וּמָז֨וֹן",
+      "kjvText": "thereof [were] fair, and the fruit thereof much,",
+      "highlightedWord": "and the fruit"
+    },
+    {
+      "reference": "Daniel 4:14",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "עָפְיֵ֖הּ וּבַדַּ֣רוּ  אִנְבֵּ֑הּ   תְּנֻ֤ד חֵֽיוְתָא֙",
+      "kjvText": "and scatter his fruit: let the beasts",
+      "highlightedWord": "his fruit:"
+    },
+    {
+      "reference": "Daniel 4:21",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 21,
+      "hebrewText": "וְעָפְיֵ֤הּ שַׁפִּיר֙  וְאִנְבֵּ֣הּ   שַׂגִּ֔יא וּמָז֨וֹן",
+      "kjvText": "[were] fair, and the fruit thereof much,",
+      "highlightedWord": "and the fruit"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H8587",
+  "lemma": "תַּעֲלוּמ",
+  "translit": "taalumah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 11:6",
+      "book": "Job",
+      "chapter": 11,
+      "verse": 6,
+      "hebrewText": "וְיַגֶּד־ לְךָ֨ ׀  תַּֽעֲלֻמ֣וֹת   חָכְמָה֮ כִּֽי־",
+      "kjvText": "And that he would shew thee the secrets of wisdom,",
+      "highlightedWord": "thee the secrets"
+    },
+    {
+      "reference": "Job 28:11",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 11,
+      "hebrewText": "נְהָר֣וֹת חִבֵּ֑שׁ  וְ֝תַעֲלֻמָ֗הּ   יֹ֣צִא אֽוֹר׃",
+      "kjvText": "from overflowing; and [the thing that is] hid bringeth he forth",
+      "highlightedWord": "and [the thing that is] hid"
+    },
+    {
+      "reference": "Psalm 44:21",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 21,
+      "hebrewText": "ה֥וּא יֹ֝דֵ֗עַ  תַּעֲלֻמ֥וֹת   לֵֽב׃",
+      "kjvText": "for he knoweth the secrets of the heart.",
+      "highlightedWord": "the secrets"
+    }
+  ]
+}

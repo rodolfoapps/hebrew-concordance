@@ -1,0 +1,26 @@
+{
+  "number": "H5728",
+  "lemma": "עֲדֶן",
+  "translit": "aden or adenah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ecclesiastes 4:2",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "הֵ֥מָּה חַיִּ֖ים  עֲדֶֽנָה׃",
+      "kjvText": "more than the living which are yet alive.",
+      "highlightedWord": "which are yet"
+    },
+    {
+      "reference": "Ecclesiastes 4:3",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "אֵ֥ת אֲשֶׁר־  עֲדֶ֖ן   לֹ֣א הָיָ֑ה",
+      "kjvText": "[is he] than both they, which hath not yet been, who hath not seen",
+      "highlightedWord": "they, which hath not yet"
+    }
+  ]
+}

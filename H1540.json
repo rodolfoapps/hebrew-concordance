@@ -1,0 +1,1673 @@
+{
+  "number": "H1540",
+  "lemma": "גָּלָה",
+  "translit": "galah",
+  "totalOccurrences": 185,
+  "occurrences": [
+    {
+      "reference": "Genesis 9:21",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 21,
+      "hebrewText": "הַיַּ֖יִן וַיִּשְׁכָּ֑ר  וַיִּתְגַּ֖ל   בְּת֥וֹךְ אָהֳלֹֽה׃",
+      "kjvText": "and was drunken; and he was uncovered within",
+      "highlightedWord": "and he was uncovered"
+    },
+    {
+      "reference": "Genesis 35:7",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 7,
+      "hebrewText": "כִּ֣י שָׁ֗ם  נִגְל֤וּ   אֵלָיו֙ הָֽאֱלֹהִ֔ים",
+      "kjvText": "because there God appeared unto him, when he fled",
+      "highlightedWord": "appeared"
+    },
+    {
+      "reference": "Exodus 20:26",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 26,
+      "hebrewText": "אֲשֶׁ֛ר לֹֽא־  תִגָּלֶ֥ה   עֶרְוָתְךָ֖ עָלָֽיו׃",
+      "kjvText": "that thy nakedness be not discovered thereon.",
+      "highlightedWord": "be not discovered"
+    },
+    {
+      "reference": "Leviticus 18:6",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 6,
+      "hebrewText": "לֹ֥א תִקְרְב֖וּ  לְגַלּ֣וֹת   עֶרְוָ֑ה אֲנִ֖י",
+      "kjvText": "of kin to him, to uncover [their] nakedness:",
+      "highlightedWord": "to him, to uncover"
+    },
+    {
+      "reference": "Leviticus 18:7",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "אִמְּךָ֖ לֹ֣א  תְגַלֵּ֑ה   אִמְּךָ֣ הִ֔וא",
+      "kjvText": "of thy mother, shalt thou not uncover: she [is] thy mother;",
+      "highlightedWord": "shalt thou not uncover:"
+    },
+    {
+      "reference": "Leviticus 18:7",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "הִ֔וא לֹ֥א  תְגַלֶּ֖ה   עֶרְוָתָֽהּ׃ ס",
+      "kjvText": "she [is] thy mother; thou shalt not uncover her nakedness.",
+      "highlightedWord": "thou shalt not uncover"
+    },
+    {
+      "reference": "Leviticus 18:8",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 8,
+      "hebrewText": "אָבִ֖יךָ לֹ֣א  תְגַלֵּ֑ה   עֶרְוַ֥ת אָבִ֖יךָ",
+      "kjvText": "wife shalt thou not uncover: it [is] thy father's",
+      "highlightedWord": "shalt thou not uncover:"
+    },
+    {
+      "reference": "Leviticus 18:9",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 9,
+      "hebrewText": "ח֑וּץ לֹ֥א  תְגַלֶּ֖ה   עֶרְוָתָֽן׃ ס",
+      "kjvText": "[even] their nakedness thou shalt not uncover.",
+      "highlightedWord": "thou shalt not uncover."
+    },
+    {
+      "reference": "Leviticus 18:10",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 10,
+      "hebrewText": "בִּתְּךָ֔ לֹ֥א  תְגַלֶּ֖ה   עֶרְוָתָ֑ן כִּ֥י",
+      "kjvText": "[even] their nakedness thou shalt not uncover: for theirs",
+      "highlightedWord": "thou shalt not uncover:"
+    },
+    {
+      "reference": "Leviticus 18:11",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "הִ֑וא לֹ֥א  תְגַלֶּ֖ה   עֶרְוָתָֽהּ׃ ס",
+      "kjvText": "she [is] thy sister, thou shalt not uncover her nakedness.",
+      "highlightedWord": "thou shalt not uncover"
+    },
+    {
+      "reference": "Leviticus 18:12",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 12,
+      "hebrewText": "אָבִ֖יךָ לֹ֣א  תְגַלֵּ֑ה   שְׁאֵ֥ר אָבִ֖יךָ",
+      "kjvText": "Thou shalt not uncover the nakedness",
+      "highlightedWord": "Thou shalt not uncover"
+    },
+    {
+      "reference": "Leviticus 18:13",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 13,
+      "hebrewText": "אִמְּךָ֖ לֹ֣א  תְגַלֵּ֑ה   כִּֽי־ שְׁאֵ֥ר",
+      "kjvText": "Thou shalt not uncover the nakedness",
+      "highlightedWord": "Thou shalt not uncover"
+    },
+    {
+      "reference": "Leviticus 18:14",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 14,
+      "hebrewText": "אָבִ֖יךָ לֹ֣א  תְגַלֵּ֑ה   אֶל־ אִשְׁתּוֹ֙",
+      "kjvText": "Thou shalt not uncover the nakedness",
+      "highlightedWord": "Thou shalt not uncover"
+    },
+    {
+      "reference": "Leviticus 18:15",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 15,
+      "hebrewText": "כַּלָּֽתְךָ֖ לֹ֣א  תְגַלֵּ֑ה   אֵ֤שֶׁת בִּנְךָ֙",
+      "kjvText": "Thou shalt not uncover the nakedness",
+      "highlightedWord": "Thou shalt not uncover"
+    },
+    {
+      "reference": "Leviticus 18:15",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 15,
+      "hebrewText": "הִ֔וא לֹ֥א  תְגַלֶּ֖ה   עֶרְוָתָֽהּ׃ ס",
+      "kjvText": "wife; thou shalt not uncover her nakedness.",
+      "highlightedWord": "thou shalt not uncover"
+    },
+    {
+      "reference": "Leviticus 18:16",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "אָחִ֖יךָ לֹ֣א  תְגַלֵּ֑ה   עֶרְוַ֥ת אָחִ֖יךָ",
+      "kjvText": "Thou shalt not uncover the nakedness",
+      "highlightedWord": "Thou shalt not uncover"
+    },
+    {
+      "reference": "Leviticus 18:17",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 17,
+      "hebrewText": "וּבִתָּ֖הּ לֹ֣א  תְגַלֵּ֑ה   אֶֽת־ בַּת־",
+      "kjvText": "Thou shalt not uncover the nakedness",
+      "highlightedWord": "Thou shalt not uncover"
+    },
+    {
+      "reference": "Leviticus 18:17",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 17,
+      "hebrewText": "לֹ֤א תִקַּח֙  לְגַלּ֣וֹת   עֶרְוָתָ֔הּ שַׁאֲרָ֥ה",
+      "kjvText": "daughter, to uncover her nakedness;",
+      "highlightedWord": "to uncover"
+    },
+    {
+      "reference": "Leviticus 18:18",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 18,
+      "hebrewText": "תִקָּ֑ח לִצְרֹ֗ר  לְגַלּ֧וֹת   עֶרְוָתָ֛הּ עָלֶ֖יהָ",
+      "kjvText": "to vex [her], to uncover her nakedness,",
+      "highlightedWord": "[her], to uncover"
+    },
+    {
+      "reference": "Leviticus 18:19",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 19,
+      "hebrewText": "לֹ֣א תִקְרַ֔ב  לְגַלּ֖וֹת   עֶרְוָתָֽהּ׃",
+      "kjvText": "unto a woman to uncover her nakedness,",
+      "highlightedWord": "to uncover"
+    },
+    {
+      "reference": "Leviticus 20:11",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 11,
+      "hebrewText": "עֶרְוַ֥ת אָבִ֖יו  גִּלָּ֑ה   מֽוֹת־ יוּמְת֥וּ",
+      "kjvText": "wife hath uncovered his father's",
+      "highlightedWord": "hath uncovered"
+    },
+    {
+      "reference": "Leviticus 20:17",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 17,
+      "hebrewText": "עֶרְוַ֧ת אֲחֹת֛וֹ  גִּלָּ֖ה   עֲוֹנ֥וֹ יִשָּֽׂא׃",
+      "kjvText": "of their people: he hath uncovered his sister's",
+      "highlightedWord": "he hath uncovered"
+    },
+    {
+      "reference": "Leviticus 20:18",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 18,
+      "hebrewText": "אִשָּׁ֜ה דָּוָ֗ה  וְגִלָּ֤ה   אֶת־ עֶרְוָתָהּ֙",
+      "kjvText": "having her sickness, and shall uncover her nakedness;",
+      "highlightedWord": "and shall uncover"
+    },
+    {
+      "reference": "Leviticus 20:18",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 18,
+      "hebrewText": "הֶֽעֱרָ֔ה וְהִ֕יא  גִּלְּתָ֖ה   אֶת־ מְק֣וֹר",
+      "kjvText": "her fountain, and she hath uncovered the fountain",
+      "highlightedWord": "and she hath uncovered"
+    },
+    {
+      "reference": "Leviticus 20:19",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 19,
+      "hebrewText": "אָבִ֖יךָ לֹ֣א  תְגַלֵּ֑ה   כִּ֧י אֶת־",
+      "kjvText": "And thou shalt not uncover the nakedness",
+      "highlightedWord": "And thou shalt not uncover"
+    },
+    {
+      "reference": "Leviticus 20:20",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 20,
+      "hebrewText": "עֶרְוַ֥ת דֹּד֖וֹ  גִּלָּ֑ה   חֶטְאָ֥ם יִשָּׂ֖אוּ",
+      "kjvText": "with his uncle's wife, he hath uncovered his uncle's",
+      "highlightedWord": "he hath uncovered"
+    },
+    {
+      "reference": "Leviticus 20:21",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 21,
+      "hebrewText": "עֶרְוַ֥ת אָחִ֛יו  גִּלָּ֖ה   עֲרִירִ֥ים יִהְיֽוּ׃",
+      "kjvText": "it [is] an unclean thing: he hath uncovered his brother's",
+      "highlightedWord": "he hath uncovered"
+    },
+    {
+      "reference": "Numbers 22:31",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 31,
+      "hebrewText": "וַיְגַ֣ל   יְהוָה֮ אֶת־",
+      "kjvText": "Then the LORD opened the eyes",
+      "highlightedWord": "opened"
+    },
+    {
+      "reference": "Numbers 24:4",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 4,
+      "hebrewText": "יֶֽחֱזֶ֔ה נֹפֵ֖ל  וּגְל֥וּי   עֵינָֽיִם׃",
+      "kjvText": "[into a trance], but having his eyes open:",
+      "highlightedWord": "open:"
+    },
+    {
+      "reference": "Numbers 24:16",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 16,
+      "hebrewText": "יֶֽחֱזֶ֔ה נֹפֵ֖ל  וּגְל֥וּי   עֵינָֽיִם׃",
+      "kjvText": "[into a trance], but having his eyes open:",
+      "highlightedWord": "open:"
+    },
+    {
+      "reference": "Deuteronomy 22:30",
+      "book": "Deuteronomy",
+      "chapter": 22,
+      "verse": 30,
+      "hebrewText": "אָבִ֑יו וְלֹ֥א  יְגַלֶּ֖ה   כְּנַ֥ף אָבִֽיו׃",
+      "kjvText": "wife, nor discover his father's",
+      "highlightedWord": "nor discover"
+    },
+    {
+      "reference": "Deuteronomy 27:20",
+      "book": "Deuteronomy",
+      "chapter": 27,
+      "verse": 20,
+      "hebrewText": "אָבִ֔יו כִּ֥י  גִלָּ֖ה   כְּנַ֣ף אָבִ֑יו",
+      "kjvText": "wife; because he uncovereth his father's",
+      "highlightedWord": "because he uncovereth"
+    },
+    {
+      "reference": "Deuteronomy 29:29",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 29,
+      "hebrewText": "לַיהוָ֖ה אֱלֹהֵ֑ינוּ  וְהַנִּגְלֹ֞ת   לָ֤ׅנׅוּׅ וּׅלְׅבָׅנֵׅ֙יׅנׅוּׅ֙",
+      "kjvText": "our God: but those [things which are] revealed [belong] unto us and to our children",
+      "highlightedWord": "but those [things which are] revealed"
+    },
+    {
+      "reference": "Judges 18:30",
+      "book": "Judges",
+      "chapter": 18,
+      "verse": 30,
+      "hebrewText": "עַד־ י֖וֹם  גְּל֥וֹת   הָאָֽרֶץ׃",
+      "kjvText": "until the day of the captivity of the land.",
+      "highlightedWord": "of the captivity"
+    },
+    {
+      "reference": "Ruth 3:4",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "שָׁ֔ם וּבָ֛את  וְגִלִּ֥ית   מַרְגְּלֹתָ֖יו [וְשָׁכָבְתִּי",
+      "kjvText": "and thou shalt go in, and uncover his feet,",
+      "highlightedWord": "and uncover"
+    },
+    {
+      "reference": "Ruth 3:7",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "וַתָּבֹ֣א בַלָּ֔ט  וַתְּגַ֥ל   מַרְגְּלֹתָ֖יו וַתִּשְׁכָּֽב׃",
+      "kjvText": "softly, and uncovered his feet,",
+      "highlightedWord": "and uncovered"
+    },
+    {
+      "reference": "Ruth 4:4",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "וַאֲנִ֨י אָמַ֜רְתִּי  אֶגְלֶ֧ה   אָזְנְךָ֣ לֵאמֹ֗ר",
+      "kjvText": "And I thought to advertise thee, saying,",
+      "highlightedWord": "to advertise"
+    },
+    {
+      "reference": "1 Samuel 2:27",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 27,
+      "hebrewText": "אָמַ֣ר יְהוָ֔ה  הֲנִגְלֹ֤ה   נִגְלֵ֙יתִי֙ אֶל־",
+      "kjvText": "the LORD, Did I plainly appear",
+      "highlightedWord": "Did I plainly"
+    },
+    {
+      "reference": "1 Samuel 2:27",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 27,
+      "hebrewText": "יְהוָ֔ה הֲנִגְלֹ֤ה  נִגְלֵ֙יתִי֙   אֶל־ בֵּ֣ית",
+      "kjvText": "Did I plainly appear unto the house",
+      "highlightedWord": "appear"
+    },
+    {
+      "reference": "1 Samuel 3:7",
+      "book": "1 Samuel",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "יְהוָ֑ה וְטֶ֛רֶם  יִגָּלֶ֥ה   אֵלָ֖יו דְּבַר־",
+      "kjvText": "of the LORD yet revealed unto him.",
+      "highlightedWord": "yet revealed"
+    },
+    {
+      "reference": "1 Samuel 3:21",
+      "book": "1 Samuel",
+      "chapter": 3,
+      "verse": 21,
+      "hebrewText": "בְשִׁלֹ֑ה כִּֽי־  נִגְלָ֨ה   יְהוָ֧ה אֶל־",
+      "kjvText": "for the LORD revealed himself to Samuel",
+      "highlightedWord": "revealed"
+    },
+    {
+      "reference": "1 Samuel 4:21",
+      "book": "1 Samuel",
+      "chapter": 4,
+      "verse": 21,
+      "hebrewText": "כָבוֹד֙ לֵאמֹ֔ר  גָּלָ֥ה   כָב֖וֹד מִיִּשְׂרָאֵ֑ל",
+      "kjvText": "The glory is departed from Israel:",
+      "highlightedWord": "is departed"
+    },
+    {
+      "reference": "1 Samuel 4:22",
+      "book": "1 Samuel",
+      "chapter": 4,
+      "verse": 22,
+      "hebrewText": "וַתֹּ֕אמֶר  גָּלָ֥ה   כָב֖וֹד מִיִּשְׂרָאֵ֑ל",
+      "kjvText": "The glory is departed from Israel:",
+      "highlightedWord": "is departed"
+    },
+    {
+      "reference": "1 Samuel 9:15",
+      "book": "1 Samuel",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "וַֽיהוָ֔ה  גָּלָ֖ה   אֶת־ אֹ֣זֶן",
+      "kjvText": "Now the LORD had told Samuel",
+      "highlightedWord": "had told"
+    },
+    {
+      "reference": "1 Samuel 14:8",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "אֶל־ הָאֲנָשִׁ֑ים  וְנִגְלִ֖ינוּ   אֲלֵיהֶֽם׃",
+      "kjvText": "unto [these] men, and we will discover ourselves unto them.",
+      "highlightedWord": "and we will discover"
+    },
+    {
+      "reference": "1 Samuel 14:11",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "וַיִּגָּל֣וּ   שְׁנֵיהֶ֔ם אֶל־",
+      "kjvText": "And both of them discovered themselves unto the garrison",
+      "highlightedWord": "of them discovered"
+    },
+    {
+      "reference": "1 Samuel 20:2",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 2,
+      "hebrewText": "קָטֹ֔ן וְלֹ֥א  יִגְלֶ֖ה   אֶת־ אָזְנִ֑י",
+      "kjvText": "or small, but that he will shew it me: and why should my father",
+      "highlightedWord": "but that he will shew"
+    },
+    {
+      "reference": "1 Samuel 20:12",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 12,
+      "hebrewText": "אֶשְׁלַ֣ח אֵלֶ֔יךָ  וְגָלִ֖יתִי   אֶת־ אָזְנֶֽךָ׃",
+      "kjvText": "and I then send not unto thee, and shew it thee;",
+      "highlightedWord": "not unto thee, and shew"
+    },
+    {
+      "reference": "1 Samuel 20:13",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 13,
+      "hebrewText": "הָֽרָעָה֙ עָלֶ֔יךָ  וְגָלִ֙יתִי֙   אֶת־ אָזְנֶ֔ךָ",
+      "kjvText": "[to do] thee evil, then I will shew it thee, and send thee away,",
+      "highlightedWord": "then I will shew"
+    },
+    {
+      "reference": "1 Samuel 22:8",
+      "book": "1 Samuel",
+      "chapter": 22,
+      "verse": 8,
+      "hebrewText": "עָלַ֗י וְאֵין־  גֹּלֶ֤ה   אֶת־ אָזְנִי֙",
+      "kjvText": "That all of you have conspired against me, and [there is] none that sheweth me that my son",
+      "highlightedWord": "against me, and [there is] none that sheweth"
+    },
+    {
+      "reference": "1 Samuel 22:8",
+      "book": "1 Samuel",
+      "chapter": 22,
+      "verse": 8,
+      "hebrewText": "מִכֶּ֛ם עָלַ֖י  וְגֹלֶ֣ה   אֶת־ אָזְנִ֑י",
+      "kjvText": "and [there is] none of you that is sorry for me, or sheweth unto me that my son",
+      "highlightedWord": "for me, or sheweth"
+    },
+    {
+      "reference": "1 Samuel 22:17",
+      "book": "1 Samuel",
+      "chapter": 22,
+      "verse": 17,
+      "hebrewText": "ה֔וּא וְלֹ֥א  גָל֖וּ   אֶת־ [אָזְנֹו",
+      "kjvText": "when he fled, and did not shew it to me. But the servants",
+      "highlightedWord": "and did not shew"
+    },
+    {
+      "reference": "2 Samuel 6:20",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "יִשְׂרָאֵ֗ל אֲשֶׁ֨ר  נִגְלָ֤ה   הַיּוֹם֙ לְעֵינֵ֨י",
+      "kjvText": "to day, who uncovered himself to day",
+      "highlightedWord": "who uncovered"
+    },
+    {
+      "reference": "2 Samuel 6:20",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "אַמְה֣וֹת עֲבָדָ֔יו  כְּהִגָּל֥וֹת   נִגְל֖וֹת אַחַ֥ד",
+      "kjvText": "of the vain fellows shamelessly uncovereth",
+      "highlightedWord": "shamelessly"
+    },
+    {
+      "reference": "2 Samuel 6:20",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "עֲבָדָ֔יו כְּהִגָּל֥וֹת  נִגְל֖וֹת   אַחַ֥ד הָרֵקִֽים׃",
+      "kjvText": "shamelessly uncovereth himself!",
+      "highlightedWord": "uncovereth"
+    },
+    {
+      "reference": "2 Samuel 7:27",
+      "book": "2 Samuel",
+      "chapter": 7,
+      "verse": 27,
+      "hebrewText": "אֱלֹהֵ֣י יִשְׂרָאֵ֗ל  גָּלִ֜יתָה   אֶת־ אֹ֤זֶן",
+      "kjvText": "of Israel, hast revealed to thy servant,",
+      "highlightedWord": "hast revealed"
+    },
+    {
+      "reference": "2 Samuel 15:19",
+      "book": "2 Samuel",
+      "chapter": 15,
+      "verse": 19,
+      "hebrewText": "אַ֔תָּה וְגַם־  גֹּלֶ֥ה   אַתָּ֖ה לִמְקוֹמֶֽךָ׃",
+      "kjvText": "for thou [art] a stranger, and also an exile.",
+      "highlightedWord": "and also an exile."
+    },
+    {
+      "reference": "2 Samuel 22:16",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 16,
+      "hebrewText": "אֲפִ֣קֵי יָ֔ם  יִגָּל֖וּ   מֹסְד֣וֹת תֵּבֵ֑ל",
+      "kjvText": "of the world were discovered, at the rebuking",
+      "highlightedWord": "were discovered,"
+    },
+    {
+      "reference": "2 Kings 15:29",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 29,
+      "hebrewText": "אֶ֣רֶץ נַפְתָּלִ֑י  וַיַּגְלֵ֖ם   אַשּֽׁוּרָה׃",
+      "kjvText": "of Naphtali, and carried them captive to Assyria.",
+      "highlightedWord": "and carried them captive"
+    },
+    {
+      "reference": "2 Kings 16:9",
+      "book": "2 Kings",
+      "chapter": 16,
+      "verse": 9,
+      "hebrewText": "דַּמֶּ֙שֶׂק֙ וַֽיִּתְפְּשֶׂ֔הָ  וַיַּגְלֶ֖הָ   קִ֑ירָה וְאֶת־",
+      "kjvText": "and took it, and carried [the people of] it captive to Kir,",
+      "highlightedWord": "it, and carried [the people of] it captive"
+    },
+    {
+      "reference": "2 Kings 17:6",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 6,
+      "hebrewText": "אֶת־ שֹׁ֣מְר֔וֹן  וַיֶּ֥גֶל   אֶת־ יִשְׂרָאֵ֖ל",
+      "kjvText": "Israel away into Assyria,",
+      "highlightedWord": "away"
+    },
+    {
+      "reference": "2 Kings 17:11",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 11,
+      "hebrewText": "כַּגּוֹיִ֕ם אֲשֶׁר־  הֶגְלָ֥ה   יְהוָ֖ה מִפְּנֵיהֶ֑ם",
+      "kjvText": "whom the LORD carried away before",
+      "highlightedWord": "carried away"
+    },
+    {
+      "reference": "2 Kings 17:23",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 23,
+      "hebrewText": "עֲבָדָ֣יו הַנְּבִיאִ֑ים  וַיִּ֨גֶל   יִשְׂרָאֵ֜ל מֵעַ֤ל",
+      "kjvText": "So was Israel carried away out of their own land",
+      "highlightedWord": "carried away"
+    },
+    {
+      "reference": "2 Kings 17:26",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 26,
+      "hebrewText": "הַגּוֹיִ֗ם אֲשֶׁ֤ר  הִגְלִ֙יתָ֙   וַתּ֙וֹשֶׁב֙ בְּעָרֵ֣י",
+      "kjvText": "The nations which thou hast removed, and placed",
+      "highlightedWord": "which thou hast removed,"
+    },
+    {
+      "reference": "2 Kings 17:27",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 27,
+      "hebrewText": "מֵהַכֹּֽהֲנִים֙ אֲשֶׁ֣ר  הִגְלִיתֶ֣ם   מִשָּׁ֔ם וְיֵלְכ֖וּ",
+      "kjvText": "of the priests whom ye brought from thence; and let them go",
+      "highlightedWord": "whom ye brought"
+    },
+    {
+      "reference": "2 Kings 17:28",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 28,
+      "hebrewText": "מֵהַכֹּהֲנִ֗ים אֲשֶׁ֤ר  הִגְלוּ֙   מִשֹּׁ֣מְר֔וֹן וַיֵּ֖שֶׁב",
+      "kjvText": "of the priests whom they had carried away from Samaria",
+      "highlightedWord": "whom they had carried away"
+    },
+    {
+      "reference": "2 Kings 17:33",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 33,
+      "hebrewText": "הַגּוֹיִ֔ם אֲשֶׁר־  הִגְל֥וּ   אֹתָ֖ם מִשָּֽׁם׃",
+      "kjvText": "of the nations whom they carried away from thence.",
+      "highlightedWord": "whom they carried away"
+    },
+    {
+      "reference": "2 Kings 18:11",
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "וַיֶּ֧גֶל   מֶֽלֶךְ־ אַשּׁ֛וּר",
+      "kjvText": "of Assyria did carry away Israel",
+      "highlightedWord": "did carry away"
+    },
+    {
+      "reference": "2 Kings 24:14",
+      "book": "2 Kings",
+      "chapter": 24,
+      "verse": 14,
+      "hebrewText": "וְהִגְלָ֣ה   אֶת־ כָּל־",
+      "kjvText": "And he carried away all Jerusalem,",
+      "highlightedWord": "And he carried away"
+    },
+    {
+      "reference": "2 Kings 24:15",
+      "book": "2 Kings",
+      "chapter": 24,
+      "verse": 15,
+      "hebrewText": "וַיֶּ֥גֶל   אֶת־ יְהוֹיָכִ֖ין",
+      "kjvText": "And he carried away Jehoiachin",
+      "highlightedWord": "And he carried away"
+    },
+    {
+      "reference": "2 Kings 25:11",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 11,
+      "hebrewText": "יֶ֣תֶר הֶהָמ֑וֹן  הֶגְלָ֕ה   נְבוּזַרְאֲדָ֖ן רַב־",
+      "kjvText": "the captain of the guard carry away.",
+      "highlightedWord": "carry away."
+    },
+    {
+      "reference": "2 Kings 25:21",
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 21,
+      "hebrewText": "בְּאֶ֣רֶץ חֲמָ֑ת  וַיִּ֥גֶל   יְהוּדָ֖ה מֵעַ֥ל",
+      "kjvText": "So Judah was carried away out of their land.",
+      "highlightedWord": "was carried away"
+    },
+    {
+      "reference": "1 Chronicles 5:6",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "בְנ֔וֹ אֲשֶׁ֣ר  הֶגְלָ֔ה   תִּלְּגַ֥ת פִּלְנְאֶ֖סֶר",
+      "kjvText": "of Assyria carried away [captive]: he [was] prince",
+      "highlightedWord": "carried away"
+    },
+    {
+      "reference": "1 Chronicles 5:26",
+      "book": "1 Chronicles",
+      "chapter": 5,
+      "verse": 26,
+      "hebrewText": "מֶ֣לֶךְ אַשּׁ֔וּר  וַיַּגְלֵם֙   לָראוּבֵנִ֣י וְלַגָּדִ֔י",
+      "kjvText": "of Assyria, and he carried them away, even the Reubenites,",
+      "highlightedWord": "and he carried them away,"
+    },
+    {
+      "reference": "1 Chronicles 6:15",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "וִיהוֹצָדָ֣ק הָלַ֔ךְ  בְּהַגְל֣וֹת   יְהוָ֔ה אֶת־",
+      "kjvText": "[into captivity], when the LORD carried away Judah",
+      "highlightedWord": "carried away"
+    },
+    {
+      "reference": "1 Chronicles 8:6",
+      "book": "1 Chronicles",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "לְי֣וֹשְׁבֵי גֶ֔בַע  וַיַּגְל֖וּם   אֶל־ מָנָֽחַת׃",
+      "kjvText": "of Geba, and they removed them to Manahath:",
+      "highlightedWord": "and they removed"
+    },
+    {
+      "reference": "1 Chronicles 8:7",
+      "book": "1 Chronicles",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "וְגֵרָ֖א ה֣וּא  הֶגְלָ֑ם   וְהוֹלִ֥יד אֶת־",
+      "kjvText": "and Gera, he removed them, and begat",
+      "highlightedWord": "he removed"
+    },
+    {
+      "reference": "1 Chronicles 9:1",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "יִשְׂרָאֵ֑ל וִיהוּדָ֛ה  הָגְל֥וּ   לְבָבֶ֖ל בְּמַעֲלָֽם׃",
+      "kjvText": "and Judah, [who] were carried away to Babylon",
+      "highlightedWord": "[who] were carried away"
+    },
+    {
+      "reference": "1 Chronicles 17:25",
+      "book": "1 Chronicles",
+      "chapter": 17,
+      "verse": 25,
+      "hebrewText": "אַתָּ֣ה אֱלֹהַ֗י  גָּלִ֙יתָ֙   אֶת־ אֹ֣זֶן",
+      "kjvText": "For thou, O my God, hast told thy servant",
+      "highlightedWord": "hast told"
+    },
+    {
+      "reference": "2 Chronicles 36:20",
+      "book": "2 Chronicles",
+      "chapter": 36,
+      "verse": 20,
+      "hebrewText": "וַיֶּ֛גֶל   הַשְּׁאֵרִ֥ית מִן־",
+      "kjvText": "from the sword carried he away to Babylon;",
+      "highlightedWord": "carried he away"
+    },
+    {
+      "reference": "Ezra 2:1",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "הַגּוֹלָ֔ה אֲשֶׁ֥ר  הֶגְלָ֛ה   [נְבוּכַדְנֶצֹּור כ]",
+      "kjvText": "of Babylon had carried away unto Babylon,",
+      "highlightedWord": "had carried away"
+    },
+    {
+      "reference": "Nehemiah 7:6",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "הַגּוֹלָ֔ה אֲשֶׁ֣ר  הֶגְלָ֔ה   נְבוּכַדְנֶצַּ֖ר מֶ֣לֶךְ",
+      "kjvText": "of Babylon had carried away, and came again",
+      "highlightedWord": "had carried away,"
+    },
+    {
+      "reference": "Esther 2:6",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "אֲשֶׁ֤ר  הָגְלָה֙   מִיר֣וּשָׁלַ֔יִם עִם־",
+      "kjvText": "Who had been carried away from Jerusalem",
+      "highlightedWord": "Who had been carried away"
+    },
+    {
+      "reference": "Esther 2:6",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "הַגֹּלָה֙ אֲשֶׁ֣ר  הָגְלְתָ֔ה   עִ֖ם יְכָנְיָ֣ה",
+      "kjvText": "with the captivity which had been carried away with Jeconiah",
+      "highlightedWord": "which had been carried away"
+    },
+    {
+      "reference": "Esther 2:6",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "יְהוּדָ֑ה אֲשֶׁ֣ר  הֶגְלָ֔ה   נְבוּכַדְנֶאצַּ֖ר מֶ֥לֶךְ",
+      "kjvText": "the king of Babylon had carried away.",
+      "highlightedWord": "had carried away."
+    },
+    {
+      "reference": "Esther 3:14",
+      "book": "Esther",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "מְדִינָ֣ה וּמְדִינָ֔ה  גָּל֖וּי   לְכָל־ הָֽעַמִּ֑ים",
+      "kjvText": "in every province was published unto all people,",
+      "highlightedWord": "was published"
+    },
+    {
+      "reference": "Esther 8:13",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "מְדִינָ֣ה וּמְדִינָ֔ה  גָּל֖וּי   לְכָל־ הָעַמִּ֑ים",
+      "kjvText": "in every province [was] published unto all people,",
+      "highlightedWord": "[was] published"
+    },
+    {
+      "reference": "Job 12:22",
+      "book": "Job",
+      "chapter": 12,
+      "verse": 22,
+      "hebrewText": "מְגַלֶּ֣ה   עֲ֭מֻקוֹת מִנִּי־",
+      "kjvText": "He discovereth deep things",
+      "highlightedWord": "He discovereth"
+    },
+    {
+      "reference": "Job 20:27",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 27,
+      "hebrewText": "יְגַלּ֣וּ   שָׁמַ֣יִם עֲוֹנ֑וֹ",
+      "kjvText": "The heaven shall reveal his iniquity;",
+      "highlightedWord": "shall reveal"
+    },
+    {
+      "reference": "Job 20:28",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 28,
+      "hebrewText": "יִ֭גֶל   יְב֣וּל בֵּית֑וֹ",
+      "kjvText": "of his house shall depart, [and his goods] shall flow away",
+      "highlightedWord": "shall depart,"
+    },
+    {
+      "reference": "Job 33:16",
+      "book": "Job",
+      "chapter": 33,
+      "verse": 16,
+      "hebrewText": "אָ֣ז  יִ֭גְלֶה   אֹ֣זֶן אֲנָשִׁ֑ים",
+      "kjvText": "Then he openeth the ears of men,",
+      "highlightedWord": "Then he openeth"
+    },
+    {
+      "reference": "Job 36:10",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 10,
+      "hebrewText": "וַיִּ֣גֶל   אָ֭זְנָם לַמּוּסָ֑ר",
+      "kjvText": "He openeth also their ear",
+      "highlightedWord": "He openeth"
+    },
+    {
+      "reference": "Job 36:15",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 15,
+      "hebrewText": "עָנִ֣י בְעָנְי֑וֹ  וְיִ֖גֶל   בַּלַּ֣חַץ אָזְנָֽם׃",
+      "kjvText": "in his affliction, and openeth their ears",
+      "highlightedWord": "and openeth"
+    },
+    {
+      "reference": "Job 38:17",
+      "book": "Job",
+      "chapter": 38,
+      "verse": 17,
+      "hebrewText": "הֲנִגְל֣וּ   לְ֭ךָ שַׁעֲרֵי־",
+      "kjvText": "of death been opened unto thee? or hast thou seen",
+      "highlightedWord": "been opened"
+    },
+    {
+      "reference": "Job 41:13",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 13,
+      "hebrewText": "מִֽי־  גִ֭לָּה   פְּנֵ֣י לְבוּשׁ֑וֹ",
+      "kjvText": "Who can discover the face",
+      "highlightedWord": "Who can discover"
+    },
+    {
+      "reference": "Psalm 18:15",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 15,
+      "hebrewText": "אֲפִ֥יקֵי מַ֗יִם  וַֽיִּגָּלוּ֮   מוֹסְד֪וֹת תֵּ֫בֵ֥ל",
+      "kjvText": "of the world were discovered at thy rebuke,",
+      "highlightedWord": "were discovered"
+    },
+    {
+      "reference": "Psalm 98:2",
+      "book": "Psalm",
+      "chapter": 98,
+      "verse": 2,
+      "hebrewText": "לְעֵינֵ֥י הַ֝גּוֹיִ֗ם  גִּלָּ֥ה   צִדְקָתֽוֹ׃",
+      "kjvText": "his righteousness hath he openly shewed in the sight",
+      "highlightedWord": "hath he openly shewed"
+    },
+    {
+      "reference": "Psalm 119:18",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 18,
+      "hebrewText": "גַּל־   עֵינַ֥י וְאַבִּ֑יטָה",
+      "kjvText": "Open thou mine eyes, that I may behold",
+      "highlightedWord": "Open"
+    },
+    {
+      "reference": "Proverbs 11:13",
+      "book": "Proverbs",
+      "chapter": 11,
+      "verse": 13,
+      "hebrewText": "הוֹלֵ֣ךְ רָ֭כִיל  מְגַלֶּה־   סּ֑וֹד וְנֶאֱמַן־",
+      "kjvText": "A talebearer revealeth secrets:",
+      "highlightedWord": "revealeth"
+    },
+    {
+      "reference": "Proverbs 18:2",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "כִּ֝֗י אִֽם־  בְּהִתְגַּלּ֥וֹת   לִבּֽוֹ׃",
+      "kjvText": "but that his heart may discover itself.",
+      "highlightedWord": "may discover"
+    },
+    {
+      "reference": "Proverbs 20:19",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 19,
+      "hebrewText": "גּֽוֹלֶה־   סּ֭וֹד הוֹלֵ֣ךְ",
+      "kjvText": "[as] a talebearer revealeth secrets:",
+      "highlightedWord": "revealeth"
+    },
+    {
+      "reference": "Proverbs 25:9",
+      "book": "Proverbs",
+      "chapter": 25,
+      "verse": 9,
+      "hebrewText": "אַחֵ֣ר אַל־  תְּגָֽל׃",
+      "kjvText": "with thy neighbour [himself]; and discover not a secret",
+      "highlightedWord": "[himself]; and discover"
+    },
+    {
+      "reference": "Proverbs 26:26",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 26,
+      "hebrewText": "שִׂ֭נְאָה בְּמַשָּׁא֑וֹן  תִּגָּלֶ֖ה   רָעָת֣וֹ בְקָהָֽל׃",
+      "kjvText": "his wickedness shall be shewed before the [whole] congregation.",
+      "highlightedWord": "shall be shewed"
+    },
+    {
+      "reference": "Proverbs 27:5",
+      "book": "Proverbs",
+      "chapter": 27,
+      "verse": 5,
+      "hebrewText": "ט֭וֹבָה תּוֹכַ֣חַת  מְגֻלָּ֑ה   מֵֽאַהֲבָ֥ה מְסֻתָּֽרֶת׃",
+      "kjvText": "Open rebuke [is] better",
+      "highlightedWord": "Open"
+    },
+    {
+      "reference": "Proverbs 27:25",
+      "book": "Proverbs",
+      "chapter": 27,
+      "verse": 25,
+      "hebrewText": "גָּלָ֣ה   חָ֭צִיר וְנִרְאָה־",
+      "kjvText": "The hay appeareth, and the tender grass",
+      "highlightedWord": "appeareth,"
+    },
+    {
+      "reference": "Isaiah 5:13",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "לָכֵ֛ן  גָּלָ֥ה   עַמִּ֖י מִבְּלִי־",
+      "kjvText": "Therefore my people are gone into captivity, because [they have] no knowledge:",
+      "highlightedWord": "are gone into captivity,"
+    },
+    {
+      "reference": "Isaiah 16:3",
+      "book": "Isaiah",
+      "chapter": 16,
+      "verse": 3,
+      "hebrewText": "נֹדֵ֖ד אַל־  תְּגַלִּֽי׃",
+      "kjvText": "the outcasts; bewray not him that wandereth.",
+      "highlightedWord": "bewray"
+    },
+    {
+      "reference": "Isaiah 22:8",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 8,
+      "hebrewText": "וַיְגַ֕ל   אֵ֖ת מָסַ֣ךְ",
+      "kjvText": "And he discovered the covering",
+      "highlightedWord": "And he discovered"
+    },
+    {
+      "reference": "Isaiah 22:14",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 14,
+      "hebrewText": "וְנִגְלָ֥ה   בְאָזְנָ֖י יְהוָ֣ה",
+      "kjvText": "And it was revealed in mine ears",
+      "highlightedWord": "And it was revealed"
+    },
+    {
+      "reference": "Isaiah 23:1",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 1,
+      "hebrewText": "מֵאֶ֥רֶץ כִּתִּ֖ים  נִגְלָה־   לָֽמוֹ׃",
+      "kjvText": "of Chittim it is revealed to them.",
+      "highlightedWord": "it is revealed"
+    },
+    {
+      "reference": "Isaiah 24:11",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 11,
+      "hebrewText": "כָּל־ שִׂמְחָ֔ה  גָּלָ֖ה   מְשׂ֥וֹשׂ הָאָֽרֶץ׃",
+      "kjvText": "the mirth of the land is gone.",
+      "highlightedWord": "is gone."
+    },
+    {
+      "reference": "Isaiah 26:21",
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 21,
+      "hebrewText": "הָאָ֖רֶץ עָלָ֑יו  וְגִלְּתָ֤ה   הָאָ֙רֶץ֙ אֶת־",
+      "kjvText": "the earth also shall disclose her blood,",
+      "highlightedWord": "also shall disclose"
+    },
+    {
+      "reference": "Isaiah 38:12",
+      "book": "Isaiah",
+      "chapter": 38,
+      "verse": 12,
+      "hebrewText": "דּוֹרִ֗י נִסַּ֧ע  וְנִגְלָ֛ה   מִנִּ֖י כְּאֹ֣הֶל",
+      "kjvText": "is departed, and is removed from me as a shepherd's",
+      "highlightedWord": "and is removed"
+    },
+    {
+      "reference": "Isaiah 40:5",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 5,
+      "hebrewText": "וְנִגְלָ֖ה   כְּב֣וֹד יְהוָ֑ה",
+      "kjvText": "of the LORD shall be revealed, and all flesh",
+      "highlightedWord": "shall be revealed,"
+    },
+    {
+      "reference": "Isaiah 47:2",
+      "book": "Isaiah",
+      "chapter": 47,
+      "verse": 2,
+      "hebrewText": "וְטַ֣חֲנִי קָ֑מַח  גַּלִּ֨י   צַמָּתֵ֧ךְ חֶשְׂפִּי־",
+      "kjvText": "meal: uncover thy locks,",
+      "highlightedWord": "uncover"
+    },
+    {
+      "reference": "Isaiah 47:2",
+      "book": "Isaiah",
+      "chapter": 47,
+      "verse": 2,
+      "hebrewText": "חֶשְׂפִּי־ שֹׁ֛בֶל  גַּלִּי־   שׁ֖וֹק עִבְרִ֥י",
+      "kjvText": "the leg, uncover the thigh,",
+      "highlightedWord": "uncover"
+    },
+    {
+      "reference": "Isaiah 47:3",
+      "book": "Isaiah",
+      "chapter": 47,
+      "verse": 3,
+      "hebrewText": "תִּגָּל֙   עֶרְוָתֵ֔ךְ גַּ֥ם",
+      "kjvText": "Thy nakedness shall be uncovered, yea, thy shame",
+      "highlightedWord": "shall be uncovered,"
+    },
+    {
+      "reference": "Isaiah 49:9",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 9,
+      "hebrewText": "לַאֲשֶׁ֥ר בַּחֹ֖שֶׁךְ  הִגָּל֑וּ   עַל־ דְּרָכִ֣ים",
+      "kjvText": "to them that [are] in darkness, Shew yourselves. They shall feed",
+      "highlightedWord": "Shew"
+    },
+    {
+      "reference": "Isaiah 53:1",
+      "book": "Isaiah",
+      "chapter": 53,
+      "verse": 1,
+      "hebrewText": "עַל־ מִ֥י  נִגְלָֽתָה׃",
+      "kjvText": "of the LORD revealed?",
+      "highlightedWord": "revealed?"
+    },
+    {
+      "reference": "Isaiah 56:1",
+      "book": "Isaiah",
+      "chapter": 56,
+      "verse": 1,
+      "hebrewText": "לָב֔וֹא וְצִדְקָתִ֖י  לְהִגָּלֽוֹת׃",
+      "kjvText": "and my righteousness to be revealed.",
+      "highlightedWord": "to be revealed."
+    },
+    {
+      "reference": "Isaiah 57:8",
+      "book": "Isaiah",
+      "chapter": 57,
+      "verse": 8,
+      "hebrewText": "כִּ֣י מֵאִתִּ֞י  גִּלִּ֣ית   וַֽתַּעֲלִ֗י הִרְחַ֤בְתְּ",
+      "kjvText": "thy remembrance: for thou hast discovered [thyself to another] than me, and art gone up;",
+      "highlightedWord": "for thou hast discovered"
+    },
+    {
+      "reference": "Jeremiah 1:3",
+      "book": "Jeremiah",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "יְהוּדָ֑ה עַד־  גְּל֥וֹת   יְרוּשָׁלִַ֖ם בַּחֹ֥דֶשׁ",
+      "kjvText": "of Jerusalem captive in the fifth",
+      "highlightedWord": "captive"
+    },
+    {
+      "reference": "Jeremiah 11:20",
+      "book": "Jeremiah",
+      "chapter": 11,
+      "verse": 20,
+      "hebrewText": "כִּ֥י אֵלֶ֖יךָ  גִּלִּ֥יתִי   אֶת־ רִיבִֽי׃",
+      "kjvText": "thy vengeance on them: for unto thee have I revealed my cause.",
+      "highlightedWord": "on them: for unto thee have I revealed"
+    },
+    {
+      "reference": "Jeremiah 13:19",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 19,
+      "hebrewText": "וְאֵ֣ין פֹּתֵ֑חַ  הָגְלָ֧ת   יְהוּדָ֛ה כֻּלָּ֖הּ",
+      "kjvText": "[them]: Judah shall be carried away captive all of it, it shall be wholly",
+      "highlightedWord": "shall be carried away captive"
+    },
+    {
+      "reference": "Jeremiah 13:19",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 19,
+      "hebrewText": "יְהוּדָ֛ה כֻּלָּ֖הּ  הָגְלָ֥ת   שְׁלוֹמִֽים׃ ס",
+      "kjvText": "all of it, it shall be wholly carried away captive.",
+      "highlightedWord": "carried away captive."
+    },
+    {
+      "reference": "Jeremiah 13:22",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 22,
+      "hebrewText": "בְּרֹ֧ב עֲוֹנֵ֛ךְ  נִגְל֥וּ   שׁוּלַ֖יִךְ נֶחְמְס֥וּ",
+      "kjvText": "are thy skirts discovered, [and] thy heels",
+      "highlightedWord": "discovered,"
+    },
+    {
+      "reference": "Jeremiah 20:4",
+      "book": "Jeremiah",
+      "chapter": 20,
+      "verse": 4,
+      "hebrewText": "מֶֽלֶךְ־ בָּבֶ֔ל  וְהִגְלָ֥ם   בָּבֶ֖לָה וְהִכָּ֥ם",
+      "kjvText": "of Babylon, and he shall carry them captive into Babylon,",
+      "highlightedWord": "and he shall carry them captive"
+    },
+    {
+      "reference": "Jeremiah 20:12",
+      "book": "Jeremiah",
+      "chapter": 20,
+      "verse": 12,
+      "hebrewText": "כִּ֥י אֵלֶ֖יךָ  גִּלִּ֥יתִי   אֶת־ רִיבִֽי׃",
+      "kjvText": "thy vengeance on them: for unto thee have I opened my cause.",
+      "highlightedWord": "on them: for unto thee have I opened"
+    },
+    {
+      "reference": "Jeremiah 22:12",
+      "book": "Jeremiah",
+      "chapter": 22,
+      "verse": 12,
+      "hebrewText": "בִּמְק֛וֹם אֲשֶׁר־  הִגְל֥וּ   אֹת֖וֹ שָׁ֣ם",
+      "kjvText": "in the place whither they have led him captive, and shall see",
+      "highlightedWord": "whither they have led him captive,"
+    },
+    {
+      "reference": "Jeremiah 24:1",
+      "book": "Jeremiah",
+      "chapter": 24,
+      "verse": 1,
+      "hebrewText": "יְהוָ֑ה אַחֲרֵ֣י  הַגְל֣וֹת   נְבוּכַדְרֶאצַּ֣ר מֶֽלֶךְ־",
+      "kjvText": "of Babylon had carried away captive Jeconiah",
+      "highlightedWord": "had carried away captive"
+    },
+    {
+      "reference": "Jeremiah 27:20",
+      "book": "Jeremiah",
+      "chapter": 27,
+      "verse": 20,
+      "hebrewText": "מֶ֣לֶךְ בָּבֶ֔ל  בַּ֠גְלוֹתוֹ   אֶת־ [יְכֹונְיָה",
+      "kjvText": "took not, when he carried away captive Jeconiah",
+      "highlightedWord": "not, when he carried away captive"
+    },
+    {
+      "reference": "Jeremiah 29:1",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 1,
+      "hebrewText": "הָעָ֔ם אֲשֶׁ֨ר  הֶגְלָ֧ה   נְבֽוּכַדְנֶאצַּ֛ר מִירוּשָׁלִַ֖ם",
+      "kjvText": "whom Nebuchadnezzar had carried away captive from Jerusalem",
+      "highlightedWord": "had carried away captive"
+    },
+    {
+      "reference": "Jeremiah 29:4",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 4,
+      "hebrewText": "הַ֨גּוֹלָ֔ה אֲשֶׁר־  הִגְלֵ֥יתִי   מִירוּשָׁלִַ֖ם בָּבֶֽלָה׃",
+      "kjvText": "unto all that are carried away captives, whom I have caused to be carried away from Jerusalem",
+      "highlightedWord": "whom I have caused to be carried away"
+    },
+    {
+      "reference": "Jeremiah 29:7",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 7,
+      "hebrewText": "הָעִ֗יר אֲשֶׁ֨ר  הִגְלֵ֤יתִי   אֶתְכֶם֙ שָׁ֔מָּה",
+      "kjvText": "of the city whither I have caused you to be carried away captives, and pray",
+      "highlightedWord": "whither I have caused you to be carried away captives,"
+    },
+    {
+      "reference": "Jeremiah 29:14",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 14,
+      "hebrewText": "הַ֨מָּק֔וֹם אֲשֶׁר־  הִגְלֵ֥יתִי   אֶתְכֶ֖ם מִשָּֽׁם׃",
+      "kjvText": "into the place whence I caused you to be carried away captive.",
+      "highlightedWord": "whence I caused you to be carried away captive."
+    },
+    {
+      "reference": "Jeremiah 32:11",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 11,
+      "hebrewText": "וְהַחֻקִּ֖ים וְאֶת־  הַגָּלֽוּי׃",
+      "kjvText": "and custom, and that which was open:",
+      "highlightedWord": "and that which was open:"
+    },
+    {
+      "reference": "Jeremiah 32:14",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 14,
+      "hebrewText": "וְאֵ֨ת סֵ֤פֶר  הַגָּלוּי֙   הַזֶּ֔ה וּנְתַתָּ֖ם",
+      "kjvText": "and this evidence which is open; and put",
+      "highlightedWord": "which is open;"
+    },
+    {
+      "reference": "Jeremiah 33:6",
+      "book": "Jeremiah",
+      "chapter": 33,
+      "verse": 6,
+      "hebrewText": "וּמַרְפֵּ֖א וּרְפָאתִ֑ים  וְגִלֵּיתִ֣י   לָהֶ֔ם עֲתֶ֥רֶת",
+      "kjvText": "and I will cure them, and will reveal unto them the abundance",
+      "highlightedWord": "them, and will reveal"
+    },
+    {
+      "reference": "Jeremiah 39:9",
+      "book": "Jeremiah",
+      "chapter": 39,
+      "verse": 9,
+      "hebrewText": "הָעָ֖ם הַנִּשְׁאָרִ֑ים  הֶגְלָ֛ה   נְבֽוּזַר־ אֲדָ֥ן",
+      "kjvText": "of the guard carried away captive into Babylon",
+      "highlightedWord": "carried away captive"
+    },
+    {
+      "reference": "Jeremiah 40:1",
+      "book": "Jeremiah",
+      "chapter": 40,
+      "verse": 1,
+      "hebrewText": "יְרוּשָׁלִַ֙ם֙ וִֽיהוּדָ֔ה  הַמֻּגְלִ֖ים   בָּבֶֽלָה׃",
+      "kjvText": "and Judah, which were carried away captive unto Babylon.",
+      "highlightedWord": "which were carried away captive"
+    },
+    {
+      "reference": "Jeremiah 40:7",
+      "book": "Jeremiah",
+      "chapter": 40,
+      "verse": 7,
+      "hebrewText": "מֵאֲשֶׁ֥ר לֹֽא־  הָגְל֖וּ   בָּבֶֽלָה׃",
+      "kjvText": "of the land, of them that were not carried away captive to Babylon;",
+      "highlightedWord": "of them that were not carried away captive"
+    },
+    {
+      "reference": "Jeremiah 43:3",
+      "book": "Jeremiah",
+      "chapter": 43,
+      "verse": 3,
+      "hebrewText": "לְהָמִ֣ית אֹתָ֔נוּ  וּלְהַגְל֥וֹת   אֹתָ֖נוּ בָּבֶֽל׃",
+      "kjvText": "that they might put us to death, and carry us away captives into Babylon.",
+      "highlightedWord": "and carry us away captives"
+    },
+    {
+      "reference": "Jeremiah 49:10",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 10,
+      "hebrewText": "אֶת־ עֵשָׂ֗ו  גִּלֵּ֙יתִי֙   אֶת־ מִסְתָּרָ֔יו",
+      "kjvText": "bare, I have uncovered his secret places,",
+      "highlightedWord": "I have uncovered"
+    },
+    {
+      "reference": "Jeremiah 52:15",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 15,
+      "hebrewText": "יֶ֣תֶר הָֽאָמ֑וֹן  הֶגְלָ֕ה   נְבוּזַרְאֲדָ֖ן רַב־",
+      "kjvText": "of the guard carried away captive [certain] of the poor",
+      "highlightedWord": "carried away captive"
+    },
+    {
+      "reference": "Jeremiah 52:27",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 27,
+      "hebrewText": "בְּאֶ֣רֶץ חֲמָ֑ת  וַיִּ֥גֶל   יְהוּדָ֖ה מֵעַ֥ל",
+      "kjvText": "Thus Judah was carried away captive out of his own land.",
+      "highlightedWord": "was carried away captive"
+    },
+    {
+      "reference": "Jeremiah 52:28",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 28,
+      "hebrewText": "הָעָ֔ם אֲשֶׁ֥ר  הֶגְלָ֖ה   נְבֽוּכַדְרֶאצַּ֑ר בִּשְׁנַת־",
+      "kjvText": "whom Nebuchadrezzar carried away captive: in the seventh",
+      "highlightedWord": "carried away captive:"
+    },
+    {
+      "reference": "Jeremiah 52:30",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "verse": 30,
+      "hebrewText": "וְעֶשְׂרִים֮ לִנְבֽוּכַדְרֶאצַּר֒  הֶגְלָ֗ה   נְבֽוּזַרְאֲדָן֙ רַב־",
+      "kjvText": "of the guard carried away captive of the Jews",
+      "highlightedWord": "carried away captive"
+    },
+    {
+      "reference": "Lamentations 1:3",
+      "book": "Lamentations",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "גָּֽלְתָ֨ה   יְהוּדָ֤ה מֵעֹ֙נִי֙",
+      "kjvText": "Judah is gone into captivity because of affliction,",
+      "highlightedWord": "is gone into captivity"
+    },
+    {
+      "reference": "Lamentations 2:14",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "וְתָפֵ֔ל וְלֹֽא־  גִלּ֥וּ   עַל־ עֲוֹנֵ֖ךְ",
+      "kjvText": "and foolish things for thee: and they have not discovered thine iniquity,",
+      "highlightedWord": "for thee: and they have not discovered"
+    },
+    {
+      "reference": "Lamentations 4:22",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 22,
+      "hebrewText": "לֹ֥א יוֹסִ֖יף  לְהַגְלוֹתֵ֑ךְ   פָּקַ֤ד עֲוֹנֵךְ֙",
+      "kjvText": "he will no more carry thee away into captivity: he will visit",
+      "highlightedWord": "carry thee away into captivity:"
+    },
+    {
+      "reference": "Lamentations 4:22",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 22,
+      "hebrewText": "בַּת־ אֱד֔וֹם  גִּלָּ֖ה   עַל־ חַטֹּאתָֽיִךְ׃",
+      "kjvText": "of Edom; he will discover thy sins.",
+      "highlightedWord": "he will discover"
+    },
+    {
+      "reference": "Ezekiel 12:3",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "כְּלֵ֣י גוֹלָ֔ה  וּגְלֵ֥ה   יוֹמָ֖ם לְעֵֽינֵיהֶ֑ם",
+      "kjvText": "for removing, and remove by day",
+      "highlightedWord": "and remove"
+    },
+    {
+      "reference": "Ezekiel 12:3",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "יוֹמָ֖ם לְעֵֽינֵיהֶ֑ם  וְגָלִ֨יתָ   מִמְּקוֹמְךָ֜ אֶל־",
+      "kjvText": "in their sight; and thou shalt remove from thy place",
+      "highlightedWord": "and thou shalt remove"
+    },
+    {
+      "reference": "Ezekiel 13:14",
+      "book": "Ezekiel",
+      "chapter": 13,
+      "verse": 14,
+      "hebrewText": "אֶל־ הָאָ֖רֶץ  וְנִגְלָ֣ה   יְסֹד֑וֹ וְנָֽפְלָה֙",
+      "kjvText": "so that the foundation thereof shall be discovered, and it shall fall,",
+      "highlightedWord": "thereof shall be discovered,"
+    },
+    {
+      "reference": "Ezekiel 16:36",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 36,
+      "hebrewText": "הִשָּׁפֵ֤ךְ נְחֻשְׁתֵּךְ֙  וַתִּגָּלֶ֣ה   עֶרְוָתֵ֔ךְ בְּתַזְנוּתַ֖יִךְ",
+      "kjvText": "and thy nakedness discovered through thy whoredoms",
+      "highlightedWord": "discovered"
+    },
+    {
+      "reference": "Ezekiel 16:37",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 37,
+      "hebrewText": "עָלַ֜יִךְ מִסָּבִ֗יב  וְגִלֵּיתִ֤י   עֶרְוָתֵךְ֙ אֲלֵהֶ֔ם",
+      "kjvText": "them round about against thee, and will discover thy nakedness",
+      "highlightedWord": "against thee, and will discover"
+    },
+    {
+      "reference": "Ezekiel 16:57",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 57,
+      "hebrewText": "בְּטֶרֶם֮  תִּגָּלֶ֣ה   רָעָתֵךְ֒ כְּמ֗וֹ",
+      "kjvText": "Before thy wickedness was discovered, as at the time",
+      "highlightedWord": "was discovered,"
+    },
+    {
+      "reference": "Ezekiel 21:24",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 24,
+      "hebrewText": "הַזְכַּרְכֶם֙ עֲוֹ֣נְכֶ֔ם  בְּהִגָּל֣וֹת   פִּשְׁעֵיכֶ֗ם לְהֵֽרָאוֹת֙",
+      "kjvText": "in that your transgressions are discovered, so that in all your doings",
+      "highlightedWord": "are discovered,"
+    },
+    {
+      "reference": "Ezekiel 22:10",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 10,
+      "hebrewText": "עֶרְוַת־ אָ֖ב  גִּלָּה־   בָ֑ךְ טְמֵאַ֥ת",
+      "kjvText": "In thee have they discovered their fathers'",
+      "highlightedWord": "In thee have they discovered"
+    },
+    {
+      "reference": "Ezekiel 23:10",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 10,
+      "hebrewText": "הֵמָּה֮  גִּלּ֣וּ   עֶרְוָתָהּ֒ בָּנֶ֤יהָ",
+      "kjvText": "These discovered her nakedness:",
+      "highlightedWord": "These discovered"
+    },
+    {
+      "reference": "Ezekiel 23:18",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 18,
+      "hebrewText": "וַתְּגַל֙   תַּזְנוּתֶ֔יהָ וַתְּגַ֖ל",
+      "kjvText": "So she discovered her whoredoms,",
+      "highlightedWord": "So she discovered"
+    },
+    {
+      "reference": "Ezekiel 23:18",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 18,
+      "hebrewText": "וַתְּגַל֙ תַּזְנוּתֶ֔יהָ  וַתְּגַ֖ל   אֶת־ עֶרְוָתָ֑הּ",
+      "kjvText": "her whoredoms, and discovered her nakedness:",
+      "highlightedWord": "and discovered"
+    },
+    {
+      "reference": "Ezekiel 23:29",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 29,
+      "hebrewText": "עֵירֹ֣ם וְעֶרְיָ֑ה  וְנִגְלָה֙   עֶרְוַ֣ת זְנוּנַ֔יִךְ",
+      "kjvText": "of thy whoredoms shall be discovered, both thy lewdness",
+      "highlightedWord": "shall be discovered,"
+    },
+    {
+      "reference": "Ezekiel 39:23",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 23,
+      "hebrewText": "כִּ֣י בַעֲוֹנָ֞ם  גָּל֣וּ   בֵֽית־ יִשְׂרָאֵ֗ל",
+      "kjvText": "of Israel went into captivity for their iniquity:",
+      "highlightedWord": "went into captivity"
+    },
+    {
+      "reference": "Ezekiel 39:28",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 28,
+      "hebrewText": "יְהוָה֙ אֱלֹ֣הֵיהֶ֔ם  בְּהַגְלוֹתִ֤י   אֹתָם֙ אֶל־",
+      "kjvText": "their God, which caused them to be led into captivity among the heathen:",
+      "highlightedWord": "which caused them to be led into captivity"
+    },
+    {
+      "reference": "Daniel 10:1",
+      "book": "Daniel",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "פָּרַ֔ס דָּבָר֙  נִגְלָ֣ה   לְדָֽנִיֵּ֔אל אֲשֶׁר־",
+      "kjvText": "a thing was revealed unto Daniel,",
+      "highlightedWord": "was revealed"
+    },
+    {
+      "reference": "Hosea 2:10",
+      "book": "Hosea",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "וְעַתָּ֛ה  אֲגַלֶּ֥ה   אֶת־ נַבְלֻתָ֖הּ",
+      "kjvText": "And now will I discover her lewdness",
+      "highlightedWord": "And now will I discover"
+    },
+    {
+      "reference": "Hosea 7:1",
+      "book": "Hosea",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "כְּרָפְאִ֣י לְיִשְׂרָאֵ֗ל  וְנִגְלָ֞ה   עֲוֹ֤ן אֶפְרַ֙יִם֙",
+      "kjvText": "of Ephraim was discovered, and the wickedness",
+      "highlightedWord": "was discovered,"
+    },
+    {
+      "reference": "Hosea 10:5",
+      "book": "Hosea",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "כְּבוֹד֖וֹ כִּֽי־  גָלָ֥ה   מִמֶּֽנּוּ׃",
+      "kjvText": "on it, for the glory thereof, because it is departed from it.",
+      "highlightedWord": "thereof, because it is departed"
+    },
+    {
+      "reference": "Amos 1:5",
+      "book": "Amos",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "מִבֵּ֣ית עֶ֑דֶן  וְגָל֧וּ   עַם־ אֲרָ֛ם",
+      "kjvText": "of Syria shall go into captivity unto Kir,",
+      "highlightedWord": "shall go into captivity"
+    },
+    {
+      "reference": "Amos 1:6",
+      "book": "Amos",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "אֲשִׁיבֶ֑נּוּ עַל־  הַגְלוֹתָ֛ם   גָּל֥וּת שְׁלֵמָ֖ה",
+      "kjvText": "I will not turn away [the punishment] thereof; because they carried away captive the whole",
+      "highlightedWord": "[the punishment] thereof; because they carried away captive"
+    },
+    {
+      "reference": "Amos 3:7",
+      "book": "Amos",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "כִּ֚י אִם־  גָּלָ֣ה   סוֹד֔וֹ אֶל־",
+      "kjvText": "nothing, but he revealeth his secret",
+      "highlightedWord": "but he revealeth"
+    },
+    {
+      "reference": "Amos 5:5",
+      "book": "Amos",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "כִּ֤י הַגִּלְגָּל֙  גָּלֹ֣ה   יִגְלֶ֔ה וּבֵֽית־",
+      "kjvText": "for Gilgal shall surely go into captivity,",
+      "highlightedWord": "shall surely"
+    },
+    {
+      "reference": "Amos 5:5",
+      "book": "Amos",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "הַגִּלְגָּל֙ גָּלֹ֣ה  יִגְלֶ֔ה   וּבֵֽית־ אֵ֖ל",
+      "kjvText": "shall surely go into captivity, and Bethel",
+      "highlightedWord": "go into captivity,"
+    },
+    {
+      "reference": "Amos 5:27",
+      "book": "Amos",
+      "chapter": 5,
+      "verse": 27,
+      "hebrewText": "וְהִגְלֵיתִ֥י   אֶתְכֶ֖ם מֵהָ֣לְאָה",
+      "kjvText": "Therefore will I cause you to go into captivity beyond",
+      "highlightedWord": "Therefore will I cause you to go into captivity"
+    },
+    {
+      "reference": "Amos 6:7",
+      "book": "Amos",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "לָכֵ֛ן עַתָּ֥ה  יִגְל֖וּ   בְּרֹ֣אשׁ גֹּלִ֑ים",
+      "kjvText": "Therefore now shall they go captive with the first",
+      "highlightedWord": "Therefore now shall they go captive"
+    },
+    {
+      "reference": "Amos 6:7",
+      "book": "Amos",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "יִגְל֖וּ בְּרֹ֣אשׁ  גֹּלִ֑ים   וְסָ֖ר מִרְזַ֥ח",
+      "kjvText": "with the first that go captive, and the banquet",
+      "highlightedWord": "that go captive,"
+    },
+    {
+      "reference": "Amos 7:11",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "יָרָבְעָ֑ם וְיִ֨שְׂרָאֵ֔ל  גָּלֹ֥ה   יִגְלֶ֖ה מֵעַ֥ל",
+      "kjvText": "and Israel shall surely be led away captive",
+      "highlightedWord": "shall surely"
+    },
+    {
+      "reference": "Amos 7:11",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "וְיִ֨שְׂרָאֵ֔ל גָּלֹ֥ה  יִגְלֶ֖ה   מֵעַ֥ל אַדְמָתֽוֹ׃",
+      "kjvText": "shall surely be led away captive out of their own land.",
+      "highlightedWord": "be led away captive"
+    },
+    {
+      "reference": "Amos 7:17",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "תָּמ֔וּת וְיִ֨שְׂרָאֵ֔ל  גָּלֹ֥ה   יִגְלֶ֖ה מֵעַ֥ל",
+      "kjvText": "and Israel shall surely go into captivity",
+      "highlightedWord": "shall surely"
+    },
+    {
+      "reference": "Amos 7:17",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "וְיִ֨שְׂרָאֵ֔ל גָּלֹ֥ה  יִגְלֶ֖ה   מֵעַ֥ל אַדְמָתֽוֹ׃",
+      "kjvText": "shall surely go into captivity forth of his land.",
+      "highlightedWord": "go into captivity"
+    },
+    {
+      "reference": "Micah 1:6",
+      "book": "Micah",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "אֲבָנֶ֔יהָ וִיסֹדֶ֖יהָ  אֲגַלֶּֽה׃",
+      "kjvText": "thereof into the valley, and I will discover the foundations",
+      "highlightedWord": "and I will discover"
+    },
+    {
+      "reference": "Micah 1:16",
+      "book": "Micah",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "כַּנֶּ֔שֶׁר כִּ֥י  גָל֖וּ   מִמֵּֽךְ׃ ס",
+      "kjvText": "as the eagle; for they are gone into captivity from thee.",
+      "highlightedWord": "for they are gone into captivity"
+    },
+    {
+      "reference": "Nahum 2:7",
+      "book": "Nahum",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "וְהֻצַּ֖ב  גֻּלְּתָ֣ה   הֹֽעֲלָ֑תָה וְאַמְהֹתֶ֗יהָ",
+      "kjvText": "And Huzzab shall be led away captive, she shall be brought up,",
+      "highlightedWord": "shall be led away captive,"
+    },
+    {
+      "reference": "Nahum 3:5",
+      "book": "Nahum",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "יְהוָ֣ה צְבָא֔וֹת  וְגִלֵּיתִ֥י   שׁוּלַ֖יִךְ עַל־",
+      "kjvText": "of hosts; and I will discover thy skirts",
+      "highlightedWord": "and I will discover"
+    }
+  ]
+}

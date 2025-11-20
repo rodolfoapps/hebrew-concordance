@@ -1,0 +1,71 @@
+{
+  "number": "H5557",
+  "lemma": "סָלַף",
+  "translit": "salaph",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Exodus 23:8",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 8,
+      "hebrewText": "יְעַוֵּ֣ר פִּקְחִ֔ים  וִֽיסַלֵּ֖ף   דִּבְרֵ֥י צַדִּיקִֽים׃",
+      "kjvText": "the wise, and perverteth the words",
+      "highlightedWord": "and perverteth"
+    },
+    {
+      "reference": "Deuteronomy 16:19",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 19,
+      "hebrewText": "עֵינֵ֣י חֲכָמִ֔ים  וִֽיסַלֵּ֖ף   דִּבְרֵ֥י צַדִּיקִֽם׃",
+      "kjvText": "of the wise, and pervert the words",
+      "highlightedWord": "and pervert"
+    },
+    {
+      "reference": "Job 12:19",
+      "book": "Job",
+      "chapter": 12,
+      "verse": 19,
+      "hebrewText": "שׁוֹלָ֑ל וְאֵֽתָנִ֣ים  יְסַלֵּֽף׃",
+      "kjvText": "away spoiled, and overthroweth the mighty.",
+      "highlightedWord": "and overthroweth"
+    },
+    {
+      "reference": "Proverbs 13:6",
+      "book": "Proverbs",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "דָּ֑רֶךְ וְ֝רִשְׁעָ֗ה  תְּסַלֵּ֥ף   חַטָּֽאת׃",
+      "kjvText": "but wickedness overthroweth the sinner.",
+      "highlightedWord": "overthroweth"
+    },
+    {
+      "reference": "Proverbs 19:3",
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 3,
+      "hebrewText": "אִוֶּ֣לֶת אָ֭דָם  תְּסַלֵּ֣ף   דַּרְכּ֑וֹ וְעַל־",
+      "kjvText": "of man perverteth his way:",
+      "highlightedWord": "perverteth"
+    },
+    {
+      "reference": "Proverbs 21:12",
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 12,
+      "hebrewText": "לְבֵ֣ית רָשָׁ֑ע  מְסַלֵּ֖ף   רְשָׁעִ֣ים לָרָֽע׃",
+      "kjvText": "of the wicked: [but God] overthroweth the wicked",
+      "highlightedWord": "[but God] overthroweth"
+    },
+    {
+      "reference": "Proverbs 22:12",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 12,
+      "hebrewText": "נָ֣צְרוּ דָ֑עַת  וַ֝יְסַלֵּ֗ף   דִּבְרֵ֥י בֹגֵֽד׃",
+      "kjvText": "knowledge, and he overthroweth the words",
+      "highlightedWord": "and he overthroweth"
+    }
+  ]
+}

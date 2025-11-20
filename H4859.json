@@ -1,0 +1,26 @@
+{
+  "number": "H4859",
+  "lemma": "מַשַּׁאת",
+  "translit": "mashshaah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 24:10",
+      "book": "Deuteronomy",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "תַשֶּׁ֥ה בְרֵֽעֲךָ  מַשַּׁ֣את   מְא֑וּמָה לֹא־",
+      "kjvText": "any thing, thou shalt not go",
+      "highlightedWord": "thing,"
+    },
+    {
+      "reference": "Proverbs 22:26",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 26,
+      "hebrewText": "כָ֑ף בַּ֝עֹרְבִ֗ים  מַשָּׁאֽוֹת׃   אִם־ אֵֽין־",
+      "kjvText": "[or] of them that are sureties for debts.",
+      "highlightedWord": "for debts."
+    }
+  ]
+}

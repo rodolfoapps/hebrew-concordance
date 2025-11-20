@@ -1,0 +1,26 @@
+{
+  "number": "H0131",
+  "lemma": "אֲדֻמִּים",
+  "translit": "Adummim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:7",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 7,
+      "hebrewText": "נֹ֙כַח֙ לְמַעֲלֵ֣ה  אֲדֻמִּ֔ים   אֲשֶׁ֥ר מִנֶּ֖גֶב",
+      "kjvText": "the going up to Adummim, which [is] on the south side",
+      "highlightedWord": "to Adummim,"
+    },
+    {
+      "reference": "Joshua 18:17",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 17,
+      "hebrewText": "נֹ֖כַח מַעֲלֵ֣ה  אֲדֻמִּ֑ים   וְיָרַ֕ד אֶ֥בֶן",
+      "kjvText": "the going up of Adummim, and descended",
+      "highlightedWord": "of Adummim,"
+    }
+  ]
+}

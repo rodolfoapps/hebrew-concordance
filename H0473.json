@@ -1,0 +1,35 @@
+{
+  "number": "H0473",
+  "lemma": "אֱלִישָׁה",
+  "translit": "Elishah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:4",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 4,
+      "hebrewText": "וּבְנֵ֥י יָוָ֖ן  אֱלִישָׁ֣ה   וְתַרְשִׁ֑ישׁ כִּתִּ֖ים",
+      "kjvText": "of Javan; Elishah, and Tarshish,",
+      "highlightedWord": "Elishah,"
+    },
+    {
+      "reference": "1 Chronicles 1:7",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "וּבְנֵ֥י יָוָ֖ן  אֱלִישָׁ֣ה   וְתַרְשִׁ֑ישָׁה כִּתִּ֖ים",
+      "kjvText": "of Javan; Elishah, and Tarshish,",
+      "highlightedWord": "Elishah,"
+    },
+    {
+      "reference": "Ezekiel 27:7",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 7,
+      "hebrewText": "וְאַרְגָּמָ֛ן מֵאִיֵּ֥י  אֱלִישָׁ֖ה   הָיָ֥ה מְכַסֵּֽךְ׃",
+      "kjvText": "from the isles of Elishah was that which covered",
+      "highlightedWord": "of Elishah"
+    }
+  ]
+}

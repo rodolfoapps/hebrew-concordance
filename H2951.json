@@ -1,0 +1,26 @@
+{
+  "number": "H2951",
+  "lemma": "טִפְסָר",
+  "translit": "tiphsar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 51:27",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 27,
+      "hebrewText": "פִּקְד֤וּ עָלֶ֙יהָ֙  טִפְסָ֔ר   הַֽעֲלוּ־ ס֖וּס",
+      "kjvText": "appoint a captain against her; cause the horses",
+      "highlightedWord": "a captain"
+    },
+    {
+      "reference": "Nahum 3:17",
+      "book": "Nahum",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "מִנְּזָרַ֙יִךְ֙ כָּֽאַרְבֶּ֔ה  וְטַפְסְרַ֖יִךְ   כְּג֣וֹב גֹּבָ֑י",
+      "kjvText": "[are] as the locusts, and thy captains as the great grasshoppers,",
+      "highlightedWord": "and thy captains"
+    }
+  ]
+}

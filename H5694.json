@@ -1,0 +1,26 @@
+{
+  "number": "H5694",
+  "lemma": "עָגִיל",
+  "translit": "agil",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 31:50",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 50,
+      "hebrewText": "וְצָמִ֔יד טַבַּ֖עַת  עָגִ֣יל   וְכוּמָ֑ז לְכַפֵּ֥ר",
+      "kjvText": "rings, earrings, and tablets,",
+      "highlightedWord": "earrings,"
+    },
+    {
+      "reference": "Ezekiel 16:12",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 12,
+      "hebrewText": "עַל־ אַפֵּ֔ךְ  וַעֲגִילִ֖ים   עַל־ אָזְנָ֑יִךְ",
+      "kjvText": "on thy forehead, and earrings in thine ears,",
+      "highlightedWord": "and earrings"
+    }
+  ]
+}

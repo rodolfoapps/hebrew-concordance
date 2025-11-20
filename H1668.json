@@ -1,0 +1,62 @@
+{
+  "number": "H1668",
+  "lemma": "דָּא",
+  "translit": "da",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:30",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 30,
+      "hebrewText": "וְאָמַ֔ר הֲלָ֥א  דָא־   הִ֖יא בָּבֶ֣ל",
+      "kjvText": "smote one against another.",
+      "highlightedWord": "one"
+    },
+    {
+      "reference": "Daniel 5:6",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "מִשְׁתָּרַ֔יִן וְאַ֨רְכֻבָּתֵ֔הּ  דָּ֥א   לְדָ֖א נָֽקְשָֽׁן׃",
+      "kjvText": "smote one against another.",
+      "highlightedWord": "one"
+    },
+    {
+      "reference": "Daniel 5:6",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "וְאַ֨רְכֻבָּתֵ֔הּ דָּ֥א  לְדָ֖א   נָֽקְשָֽׁן׃",
+      "kjvText": "smote one against another.",
+      "highlightedWord": "against another."
+    },
+    {
+      "reference": "Daniel 7:3",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "יַמָּ֑א שָׁנְיָ֖ן  דָּ֥א   מִן־ דָּֽא׃",
+      "kjvText": "the sea, diverse one from another.",
+      "highlightedWord": "one"
+    },
+    {
+      "reference": "Daniel 7:3",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "דָּ֥א מִן־  דָּֽא׃",
+      "kjvText": "one from another.",
+      "highlightedWord": "another."
+    },
+    {
+      "reference": "Daniel 7:8",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "אֲנָשָׁא֙ בְּקַרְנָא־  דָ֔א   וּפֻ֖ם מְמַלִּ֥ל",
+      "kjvText": "and, behold, in this horn",
+      "highlightedWord": "in this"
+    }
+  ]
+}

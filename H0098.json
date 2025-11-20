@@ -1,0 +1,89 @@
+{
+  "number": "H0098",
+  "lemma": "אֲגַם",
+  "translit": "agam",
+  "totalOccurrences": 9,
+  "occurrences": [
+    {
+      "reference": "Exodus 7:19",
+      "book": "Exodus",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "יְאֹרֵיהֶ֣ם וְעַל־  אַגְמֵיהֶ֗ם   וְעַ֛ל כָּל־",
+      "kjvText": "upon their rivers, and upon their ponds, and upon all their pools",
+      "highlightedWord": "and upon their ponds,"
+    },
+    {
+      "reference": "Exodus 8:5",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "הַיְאֹרִ֖ים וְעַל־  הָאֲגַמִּ֑ים   וְהַ֥עַל אֶת־",
+      "kjvText": "over the rivers, and over the ponds, and cause frogs",
+      "highlightedWord": "and over the ponds,"
+    },
+    {
+      "reference": "Psalm 107:35",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 35,
+      "hebrewText": "יָשֵׂ֣ם מִ֭דְבָּר  לַֽאֲגַם־   מַ֑יִם וְאֶ֥רֶץ",
+      "kjvText": "the wilderness into a standing water,",
+      "highlightedWord": "into a standing"
+    },
+    {
+      "reference": "Psalm 114:8",
+      "book": "Psalm",
+      "chapter": 114,
+      "verse": 8,
+      "hebrewText": "הַהֹפְכִ֣י הַצּ֣וּר  אֲגַם־   מָ֑יִם חַ֝לָּמִ֗ישׁ",
+      "kjvText": "the rock [into] a standing water,",
+      "highlightedWord": "[into] a standing"
+    },
+    {
+      "reference": "Isaiah 14:23",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 23,
+      "hebrewText": "לְמוֹרַ֥שׁ קִפֹּ֖ד  וְאַגְמֵי־   מָ֑יִם וְטֵֽאטֵאתִ֙יהָ֙",
+      "kjvText": "for the bittern, and pools of water:",
+      "highlightedWord": "and pools"
+    },
+    {
+      "reference": "Isaiah 35:7",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 7,
+      "hebrewText": "וְהָיָ֤ה הַשָּׁרָב֙  לַאֲגַ֔ם   וְצִמָּא֖וֹן לְמַבּ֣וּעֵי",
+      "kjvText": "And the parched ground shall become a pool, and the thirsty land",
+      "highlightedWord": "shall become a pool,"
+    },
+    {
+      "reference": "Isaiah 41:18",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 18,
+      "hebrewText": "אָשִׂ֤ים מִדְבָּר֙  לַאֲגַם־   מַ֔יִם וְאֶ֥רֶץ",
+      "kjvText": "the wilderness a pool of water,",
+      "highlightedWord": "a pool"
+    },
+    {
+      "reference": "Isaiah 42:15",
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 15,
+      "hebrewText": "נְהָרוֹת֙ לָֽאִיִּ֔ים  וַאֲגַמִּ֖ים   אוֹבִֽישׁ׃",
+      "kjvText": "islands, and I will dry up the pools.",
+      "highlightedWord": "the pools."
+    },
+    {
+      "reference": "Jeremiah 51:32",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 32,
+      "hebrewText": "נִתְפָּ֔שׂוּ וְאֶת־  הָאֲגַמִּ֖ים   שָׂרְפ֣וּ בָאֵ֑שׁ",
+      "kjvText": "are stopped, and the reeds they have burned",
+      "highlightedWord": "and the reeds"
+    }
+  ]
+}

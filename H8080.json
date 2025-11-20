@@ -1,0 +1,53 @@
+{
+  "number": "H8080",
+  "lemma": "שָׁמַן",
+  "translit": "shamen",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 32:15",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 15,
+      "hebrewText": "וַיִּשְׁמַ֤ן   יְשֻׁרוּן֙ וַיִּבְעָ֔ט",
+      "kjvText": "But Jeshurun waxed fat, and kicked:",
+      "highlightedWord": "waxed fat,"
+    },
+    {
+      "reference": "Deuteronomy 32:15",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 15,
+      "hebrewText": "יְשֻׁרוּן֙ וַיִּבְעָ֔ט  שָׁמַ֖נְתָּ   עָבִ֣יתָ כָּשִׂ֑יתָ",
+      "kjvText": "and kicked: thou art waxen fat, thou art grown thick,",
+      "highlightedWord": "thou art waxen fat,"
+    },
+    {
+      "reference": "Nehemiah 9:25",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 25,
+      "hebrewText": "וַיֹּאכְל֤וּ וַֽיִּשְׂבְּעוּ֙  וַיַּשְׁמִ֔ינוּ   וַיִּֽתְעַדְּנ֖וּ בְּטוּבְךָ֥",
+      "kjvText": "and were filled, and became fat, and delighted",
+      "highlightedWord": "and became fat,"
+    },
+    {
+      "reference": "Isaiah 6:10",
+      "book": "Isaiah",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "הַשְׁמֵן֙   לֵב־ הָעָ֣ם",
+      "kjvText": "of this people fat, and make their ears",
+      "highlightedWord": "fat,"
+    },
+    {
+      "reference": "Jeremiah 5:28",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "verse": 28,
+      "hebrewText": "שָׁמְנ֣וּ   עָשְׁת֗וּ גַּ֚ם",
+      "kjvText": "They are waxen fat, they shine:",
+      "highlightedWord": "They are waxen fat,"
+    }
+  ]
+}

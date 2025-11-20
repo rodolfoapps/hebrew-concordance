@@ -1,0 +1,26 @@
+{
+  "number": "H2901",
+  "lemma": "טָוָה",
+  "translit": "tavah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 35:25",
+      "book": "Exodus",
+      "chapter": 35,
+      "verse": 25,
+      "hebrewText": "לֵ֖ב בְּיָדֶ֣יהָ  טָו֑וּ   וַיָּבִ֣יאוּ מַטְוֶ֗ה",
+      "kjvText": "hearted did spin with their hands,",
+      "highlightedWord": "did spin"
+    },
+    {
+      "reference": "Exodus 35:26",
+      "book": "Exodus",
+      "chapter": 35,
+      "verse": 26,
+      "hebrewText": "אֹתָ֖נָה בְּחָכְמָ֑ה  טָו֖וּ   אֶת־ הָעִזִּֽים׃",
+      "kjvText": "them up in wisdom spun goats'",
+      "highlightedWord": "spun"
+    }
+  ]
+}

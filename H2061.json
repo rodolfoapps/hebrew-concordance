@@ -1,0 +1,71 @@
+{
+  "number": "H2061",
+  "lemma": "זְאֵב",
+  "translit": "zeeb",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Genesis 49:27",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 27,
+      "hebrewText": "בִּנְיָמִין֙  זְאֵ֣ב   יִטְרָ֔ף בַּבֹּ֖קֶר",
+      "kjvText": "shall ravin [as] a wolf: in the morning",
+      "highlightedWord": "[as] a wolf:"
+    },
+    {
+      "reference": "Isaiah 11:6",
+      "book": "Isaiah",
+      "chapter": 11,
+      "verse": 6,
+      "hebrewText": "וְגָ֤ר  זְאֵב֙   עִם־ כֶּ֔בֶשׂ",
+      "kjvText": "The wolf also shall dwell",
+      "highlightedWord": "The wolf"
+    },
+    {
+      "reference": "Isaiah 65:25",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 25,
+      "hebrewText": "זְאֵ֨ב   וְטָלֶ֜ה יִרְע֣וּ",
+      "kjvText": "The wolf and the lamb shall feed",
+      "highlightedWord": "The wolf"
+    },
+    {
+      "reference": "Jeremiah 5:6",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "אַרְיֵ֜ה מִיַּ֗עַר  זְאֵ֤ב   עֲרָבוֹת֙ יְשָׁדְדֵ֔ם",
+      "kjvText": "shall slay them, [and] a wolf of the evenings",
+      "highlightedWord": "them, [and] a wolf"
+    },
+    {
+      "reference": "Ezekiel 22:27",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 27,
+      "hebrewText": "שָׂרֶ֣יהָ בְקִרְבָּ֔הּ  כִּזְאֵבִ֖ים   טֹ֣רְפֵי טָ֑רֶף",
+      "kjvText": "in the midst thereof [are] like wolves ravening",
+      "highlightedWord": "thereof [are] like wolves"
+    },
+    {
+      "reference": "Habakkuk 1:8",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "סוּסָ֗יו וְחַדּוּ֙  מִזְּאֵ֣בֵי   עֶ֔רֶב וּפָ֖שׁוּ",
+      "kjvText": "than the evening wolves: and their horsemen",
+      "highlightedWord": "wolves:"
+    },
+    {
+      "reference": "Zephaniah 3:3",
+      "book": "Zephaniah",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "שֹֽׁאֲגִ֑ים שֹׁפְטֶ֙יהָ֙  זְאֵ֣בֵי   עֶ֔רֶב לֹ֥א",
+      "kjvText": "[are] evening wolves; they gnaw not the bones",
+      "highlightedWord": "wolves;"
+    }
+  ]
+}

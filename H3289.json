@@ -1,0 +1,710 @@
+{
+  "number": "H3289",
+  "lemma": "יָעַץ",
+  "translit": "yaats",
+  "totalOccurrences": 78,
+  "occurrences": [
+    {
+      "reference": "Exodus 18:19",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 19,
+      "hebrewText": "שְׁמַ֤ע בְּקֹלִי֙  אִיעָ֣צְךָ֔   וִיהִ֥י אֱלֹהִ֖ים",
+      "kjvText": "now unto my voice, I will give thee counsel, and God",
+      "highlightedWord": "I will give thee counsel,"
+    },
+    {
+      "reference": "Numbers 24:14",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 14,
+      "hebrewText": "לְעַמִּ֑י לְכָה֙  אִיעָ֣צְךָ֔   אֲשֶׁ֨ר יַעֲשֶׂ֜ה",
+      "kjvText": "come [therefore, and] I will advertise thee what this people",
+      "highlightedWord": "[therefore, and] I will advertise"
+    },
+    {
+      "reference": "2 Samuel 15:12",
+      "book": "2 Samuel",
+      "chapter": 15,
+      "verse": 12,
+      "hebrewText": "אֲחִיתֹ֨פֶל הַגִּֽילֹנִ֜י  יוֹעֵ֣ץ   דָּוִ֗ד מֵֽעִירוֹ֙",
+      "kjvText": "David's counsellor, from his city,",
+      "highlightedWord": "counsellor,"
+    },
+    {
+      "reference": "2 Samuel 16:23",
+      "book": "2 Samuel",
+      "chapter": 16,
+      "verse": 23,
+      "hebrewText": "אֲחִיתֹ֗פֶל אֲשֶׁ֤ר  יָעַץ֙   בַּיָּמִ֣ים הָהֵ֔ם",
+      "kjvText": "of Ahithophel, which he counselled in those days,",
+      "highlightedWord": "which he counselled"
+    },
+    {
+      "reference": "2 Samuel 17:7",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "הָעֵצָ֛ה אֲשֶׁר־  יָעַ֥ץ   אֲחִיתֹ֖פֶל בַּפַּ֥עַם",
+      "kjvText": "that Ahithophel hath given [is] not good",
+      "highlightedWord": "hath given"
+    },
+    {
+      "reference": "2 Samuel 17:11",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 11,
+      "hebrewText": "כִּ֣י  יָעַ֗צְתִּי   הֵ֠אָסֹף יֵאָסֵ֨ף",
+      "kjvText": "Therefore I counsel that all Israel",
+      "highlightedWord": "Therefore I counsel"
+    },
+    {
+      "reference": "2 Samuel 17:15",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 15,
+      "hebrewText": "כָּזֹ֣את וְכָזֹ֗את  יָעַ֤ץ   אֲחִיתֹ֙פֶל֙ אֶת־",
+      "kjvText": "Thus and thus did Ahithophel counsel Absalom",
+      "highlightedWord": "counsel"
+    },
+    {
+      "reference": "2 Samuel 17:15",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 15,
+      "hebrewText": "וְכָזֹ֥את וְכָזֹ֖את  יָעַ֥צְתִּי   אָֽנִי׃",
+      "kjvText": "of Israel; and thus and thus have I counselled.",
+      "highlightedWord": "and thus and thus have I counselled."
+    },
+    {
+      "reference": "2 Samuel 17:21",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 21,
+      "hebrewText": "כִּי־ כָ֛כָה  יָעַ֥ץ   עֲלֵיכֶ֖ם אֲחִיתֹֽפֶל׃",
+      "kjvText": "for thus hath Ahithophel counselled against you.",
+      "highlightedWord": "counselled"
+    },
+    {
+      "reference": "1 Kings 1:12",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "וְעַתָּ֕ה לְכִ֛י  אִיעָצֵ֥ךְ   נָ֖א עֵצָ֑ה",
+      "kjvText": "Now therefore come, let me, I pray thee, give thee counsel, that thou mayest save",
+      "highlightedWord": "let me, I pray thee, give thee counsel,"
+    },
+    {
+      "reference": "1 Kings 12:6",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "וַיִּוָּעַ֞ץ   הַמֶּ֣לֶךְ רְחַבְעָ֗ם",
+      "kjvText": "Rehoboam consulted with the old men,",
+      "highlightedWord": "consulted"
+    },
+    {
+      "reference": "1 Kings 12:6",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "אֵ֚יךְ אַתֶּ֣ם  נֽוֹעָצִ֔ים   לְהָשִׁ֥יב אֶת־",
+      "kjvText": "and said, How do ye advise that I may",
+      "highlightedWord": "How do ye advise"
+    },
+    {
+      "reference": "1 Kings 12:8",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 8,
+      "hebrewText": "הַזְּקֵנִ֖ים אֲשֶׁ֣ר  יְעָצֻ֑הוּ   וַיִּוָּעַ֗ץ אֶת־",
+      "kjvText": "of the old men, which they had given him, and consulted",
+      "highlightedWord": "which they had given"
+    },
+    {
+      "reference": "1 Kings 12:8",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 8,
+      "hebrewText": "אֲשֶׁ֣ר יְעָצֻ֑הוּ  וַיִּוָּעַ֗ץ   אֶת־ הַיְלָדִים֙",
+      "kjvText": "which they had given him, and consulted with the young men",
+      "highlightedWord": "him, and consulted"
+    },
+    {
+      "reference": "1 Kings 12:9",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "מָ֚ה אַתֶּ֣ם  נֽוֹעָצִ֔ים   וְנָשִׁ֥יב דָּבָ֖ר",
+      "kjvText": "And he said unto them, What counsel give ye that we may",
+      "highlightedWord": "unto them, What counsel give"
+    },
+    {
+      "reference": "1 Kings 12:13",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 13,
+      "hebrewText": "הַזְּקֵנִ֖ים אֲשֶׁ֥ר  יְעָצֻֽהוּ׃",
+      "kjvText": "counsel that they gave him;",
+      "highlightedWord": "that they gave"
+    },
+    {
+      "reference": "1 Kings 12:28",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 28,
+      "hebrewText": "וַיִּוָּעַ֣ץ   הַמֶּ֔לֶךְ וַיַּ֕עַשׂ",
+      "kjvText": "Whereupon the king took counsel, and made",
+      "highlightedWord": "took counsel,"
+    },
+    {
+      "reference": "2 Kings 6:8",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "נִלְחָ֖ם בְּיִשְׂרָאֵ֑ל  וַיִּוָּעַץ֙   אֶל־ עֲבָדָ֣יו",
+      "kjvText": "against Israel, and took counsel with his servants,",
+      "highlightedWord": "and took counsel"
+    },
+    {
+      "reference": "1 Chronicles 13:1",
+      "book": "1 Chronicles",
+      "chapter": 13,
+      "verse": 1,
+      "hebrewText": "וַיִּוָּעַ֣ץ   דָּוִ֗יד עִם־",
+      "kjvText": "And David consulted with the captains",
+      "highlightedWord": "consulted"
+    },
+    {
+      "reference": "1 Chronicles 26:14",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 14,
+      "hebrewText": "וּזְכַרְיָ֨הוּ בְנ֜וֹ  יוֹעֵ֣ץ ׀   בְּשֶׂ֗כֶל הִפִּ֙ילוּ֙",
+      "kjvText": "a wise counsellor, they cast",
+      "highlightedWord": "counsellor,"
+    },
+    {
+      "reference": "1 Chronicles 27:32",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 32,
+      "hebrewText": "דּוֹד־ דָּוִיד֙  יוֹעֵ֔ץ   אִישׁ־ מֵבִ֥ין",
+      "kjvText": "uncle was a counsellor, a wise",
+      "highlightedWord": "was a counsellor,"
+    },
+    {
+      "reference": "1 Chronicles 27:33",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 33,
+      "hebrewText": "וַאֲחִיתֹ֖פֶל  יוֹעֵ֣ץ   לַמֶּ֑לֶךְ ס",
+      "kjvText": "[was] the king's counsellor: and Hushai",
+      "highlightedWord": "counsellor:"
+    },
+    {
+      "reference": "2 Chronicles 10:6",
+      "book": "2 Chronicles",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "וַיִּוָּעַ֞ץ   הַמֶּ֣לֶךְ רְחַבְעָ֗ם",
+      "kjvText": "Rehoboam took counsel with the old",
+      "highlightedWord": "took counsel"
+    },
+    {
+      "reference": "2 Chronicles 10:6",
+      "book": "2 Chronicles",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "אֵ֚יךְ אַתֶּ֣ם  נֽוֹעָצִ֔ים   לְהָשִׁ֥יב לָֽעָם־",
+      "kjvText": "What counsel give ye [me] to return",
+      "highlightedWord": "counsel give"
+    },
+    {
+      "reference": "2 Chronicles 10:8",
+      "book": "2 Chronicles",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "הַזְּקֵנִ֖ים אֲשֶׁ֣ר  יְעָצֻ֑הוּ   וַיִּוָּעַ֗ץ אֶת־",
+      "kjvText": "which the old men gave him, and took counsel",
+      "highlightedWord": "gave"
+    },
+    {
+      "reference": "2 Chronicles 10:8",
+      "book": "2 Chronicles",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "אֲשֶׁ֣ר יְעָצֻ֑הוּ  וַיִּוָּעַ֗ץ   אֶת־ הַיְלָדִים֙",
+      "kjvText": "gave him, and took counsel with the young men",
+      "highlightedWord": "him, and took counsel"
+    },
+    {
+      "reference": "2 Chronicles 10:9",
+      "book": "2 Chronicles",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "מָ֚ה אַתֶּ֣ם  נֽוֹעָצִ֔ים   וְנָשִׁ֥יב דָּבָ֖ר",
+      "kjvText": "And he said unto them, What advice give ye that we may return",
+      "highlightedWord": "unto them, What advice"
+    },
+    {
+      "reference": "2 Chronicles 20:21",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 21,
+      "hebrewText": "וַיִּוָּעַץ֙   אֶל־ הָעָ֔ם",
+      "kjvText": "And when he had consulted with the people,",
+      "highlightedWord": "And when he had consulted"
+    },
+    {
+      "reference": "2 Chronicles 22:3",
+      "book": "2 Chronicles",
+      "chapter": 22,
+      "verse": 3,
+      "hebrewText": "אִמּ֛וֹ הָיְתָ֥ה  יֽוֹעַצְתּ֖וֹ   לְהַרְשִֽׁיעַ׃",
+      "kjvText": "for his mother was his counsellor to do wickedly.",
+      "highlightedWord": "was his counsellor"
+    },
+    {
+      "reference": "2 Chronicles 22:4",
+      "book": "2 Chronicles",
+      "chapter": 22,
+      "verse": 4,
+      "hebrewText": "הָֽיוּ־ ל֣וֹ  יֽוֹעֲצִ֗ים   אַחֲרֵ֛י מ֥וֹת",
+      "kjvText": "of Ahab: for they were his counsellors after",
+      "highlightedWord": "for they were his counsellors"
+    },
+    {
+      "reference": "2 Chronicles 25:16",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 16,
+      "hebrewText": "וַיֹּ֤אמֶר לוֹ֙  הַלְיוֹעֵ֤ץ   לַמֶּ֙לֶךְ֙ נְתַנּ֔וּךָ",
+      "kjvText": "of the king's counsel? forbear;",
+      "highlightedWord": "counsel?"
+    },
+    {
+      "reference": "2 Chronicles 25:16",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 16,
+      "hebrewText": "יָדַ֗עְתִּי כִּֽי־  יָעַ֤ץ   אֱלֹהִים֙ לְהַשְׁחִיתֶ֔ךָ",
+      "kjvText": "that God hath determined to destroy",
+      "highlightedWord": "hath determined"
+    },
+    {
+      "reference": "2 Chronicles 25:17",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 17,
+      "hebrewText": "וַיִּוָּעַ֗ץ   אֲמַצְיָ֙הוּ֙ מֶ֣לֶךְ",
+      "kjvText": "of Judah took advice, and sent",
+      "highlightedWord": "took advice,"
+    },
+    {
+      "reference": "2 Chronicles 30:2",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 2,
+      "hebrewText": "וַיִּוָּעַ֨ץ   הַמֶּ֧לֶךְ וְשָׂרָ֛יו",
+      "kjvText": "For the king had taken counsel, and his princes,",
+      "highlightedWord": "had taken counsel,"
+    },
+    {
+      "reference": "2 Chronicles 30:23",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 23,
+      "hebrewText": "וַיִּוָּֽעֲצוּ֙   כָּל־ הַקָּהָ֔ל",
+      "kjvText": "And the whole assembly took counsel to keep",
+      "highlightedWord": "took counsel"
+    },
+    {
+      "reference": "2 Chronicles 32:3",
+      "book": "2 Chronicles",
+      "chapter": 32,
+      "verse": 3,
+      "hebrewText": "וַיִּוָּעַ֗ץ   עִם־ שָׂרָיו֙",
+      "kjvText": "He took counsel with his princes",
+      "highlightedWord": "He took counsel"
+    },
+    {
+      "reference": "Ezra 4:5",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "וְסֹכְרִ֧ים עֲלֵיהֶ֛ם  יוֹעֲצִ֖ים   לְהָפֵ֣ר עֲצָתָ֑ם",
+      "kjvText": "And hired counsellors against them, to frustrate",
+      "highlightedWord": "counsellors"
+    },
+    {
+      "reference": "Ezra 7:28",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 28,
+      "hebrewText": "לִפְנֵ֤י הַמֶּ֙לֶךְ֙  וְיֽוֹעֲצָ֔יו   וּלְכָל־ שָׂרֵ֥י",
+      "kjvText": "the king, and his counsellors, and before all the king's",
+      "highlightedWord": "and his counsellors,"
+    },
+    {
+      "reference": "Ezra 8:25",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 25,
+      "hebrewText": "הַהֵרִ֙ימוּ֙ הַמֶּ֙לֶךְ֙  וְיֹעֲצָ֣יו   וְשָׂרָ֔יו וְכָל־",
+      "kjvText": "which the king, and his counsellors, and his lords,",
+      "highlightedWord": "and his counsellors,"
+    },
+    {
+      "reference": "Nehemiah 6:7",
+      "book": "Nehemiah",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "וְעַתָּ֣ה לְכָ֔ה  וְנִֽוָּעֲצָ֖ה   יַחְדָּֽו׃ ס",
+      "kjvText": "Come now therefore, and let us take counsel together.",
+      "highlightedWord": "now therefore, and let us take counsel"
+    },
+    {
+      "reference": "Job 3:14",
+      "book": "Job",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "עִם־ מְ֭לָכִים  וְיֹ֣עֲצֵי   אָ֑רֶץ הַבֹּנִ֖ים",
+      "kjvText": "With kings and counsellors of the earth,",
+      "highlightedWord": "and counsellors"
+    },
+    {
+      "reference": "Job 12:17",
+      "book": "Job",
+      "chapter": 12,
+      "verse": 17,
+      "hebrewText": "מוֹלִ֣יךְ  יוֹעֲצִ֣ים   שׁוֹלָ֑ל וְֽשֹׁפְטִ֥ים",
+      "kjvText": "He leadeth counsellors away spoiled,",
+      "highlightedWord": "counsellors"
+    },
+    {
+      "reference": "Job 26:3",
+      "book": "Job",
+      "chapter": 26,
+      "verse": 3,
+      "hebrewText": "מַה־  יָּ֭עַצְתָּ   לְלֹ֣א חָכְמָ֑ה",
+      "kjvText": "How hast thou counselled [him that hath] no",
+      "highlightedWord": "How hast thou counselled"
+    },
+    {
+      "reference": "Psalm 16:7",
+      "book": "Psalm",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "יְ֭הוָה אֲשֶׁ֣ר  יְעָצָ֑נִי   אַף־ לֵ֝יל֗וֹת",
+      "kjvText": "the LORD, who hath given me counsel: my reins",
+      "highlightedWord": "who hath given me counsel:"
+    },
+    {
+      "reference": "Psalm 32:8",
+      "book": "Psalm",
+      "chapter": 32,
+      "verse": 8,
+      "hebrewText": "ז֥וּ תֵלֵ֑ךְ  אִֽיעֲצָ֖ה   עָלֶ֣יךָ עֵינִֽי׃",
+      "kjvText": "thou shalt go: I will guide thee with mine eye.",
+      "highlightedWord": "I will guide"
+    },
+    {
+      "reference": "Psalm 62:4",
+      "book": "Psalm",
+      "chapter": 62,
+      "verse": 4,
+      "hebrewText": "אַ֤ךְ מִשְּׂאֵת֨וֹ ׀  יָעֲצ֣וּ   לְהַדִּיחַ֮ יִרְצ֪וּ",
+      "kjvText": "They only consult to cast [him] down",
+      "highlightedWord": "They only consult"
+    },
+    {
+      "reference": "Psalm 71:10",
+      "book": "Psalm",
+      "chapter": 71,
+      "verse": 10,
+      "hebrewText": "וְשֹׁמְרֵ֥י נַ֝פְשִׁ֗י  נוֹעֲצ֥וּ   יַחְדָּֽו׃",
+      "kjvText": "for my soul take counsel together,",
+      "highlightedWord": "take counsel"
+    },
+    {
+      "reference": "Psalm 83:3",
+      "book": "Psalm",
+      "chapter": 83,
+      "verse": 3,
+      "hebrewText": "יַעֲרִ֣ימוּ ס֑וֹד  וְ֝יִתְיָעֲצ֗וּ   עַל־ צְפוּנֶֽיךָ׃",
+      "kjvText": "against thy people, and consulted against thy hidden ones.",
+      "highlightedWord": "and consulted"
+    },
+    {
+      "reference": "Psalm 83:5",
+      "book": "Psalm",
+      "chapter": 83,
+      "verse": 5,
+      "hebrewText": "כִּ֤י  נוֹעֲצ֣וּ   לֵ֣ב יַחְדָּ֑ו",
+      "kjvText": "For they have consulted together",
+      "highlightedWord": "For they have consulted"
+    },
+    {
+      "reference": "Proverbs 11:14",
+      "book": "Proverbs",
+      "chapter": 11,
+      "verse": 14,
+      "hebrewText": "וּ֝תְשׁוּעָ֗ה בְּרֹ֣ב  יוֹעֵֽץ׃",
+      "kjvText": "but in the multitude of counsellors [there is] safety.",
+      "highlightedWord": "of counsellors"
+    },
+    {
+      "reference": "Proverbs 12:20",
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 20,
+      "hebrewText": "חֹ֣רְשֵׁי רָ֑ע  וּֽלְיֹעֲצֵ֖י   שָׁל֣וֹם שִׂמְחָֽה׃",
+      "kjvText": "evil: but to the counsellors of peace",
+      "highlightedWord": "but to the counsellors"
+    },
+    {
+      "reference": "Proverbs 13:10",
+      "book": "Proverbs",
+      "chapter": 13,
+      "verse": 10,
+      "hebrewText": "מַצָּ֑ה וְאֶת־  נ֖וֹעָצִ֣ים   חָכְמָֽה׃",
+      "kjvText": "contention: but with the well advised [is] wisdom.",
+      "highlightedWord": "but with the well advised"
+    },
+    {
+      "reference": "Proverbs 15:22",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 22,
+      "hebrewText": "ס֑וֹד וּבְרֹ֖ב  יוֹעֲצִ֣ים   תָּקֽוּם׃",
+      "kjvText": "but in the multitude of counsellors they are established.",
+      "highlightedWord": "of counsellors"
+    },
+    {
+      "reference": "Proverbs 24:6",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "וּ֝תְשׁוּעָ֗ה בְּרֹ֣ב  יוֹעֵֽץ׃",
+      "kjvText": "and in multitude of counsellors [there is] safety.",
+      "highlightedWord": "of counsellors"
+    },
+    {
+      "reference": "Isaiah 1:26",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 26,
+      "hebrewText": "שֹׁפְטַ֙יִךְ֙ כְּבָרִ֣אשֹׁנָ֔ה  וְיֹעֲצַ֖יִךְ   כְּבַתְּחִלָּ֑ה אַחֲרֵי־",
+      "kjvText": "as at the first, and thy counsellors as at the beginning:",
+      "highlightedWord": "and thy counsellors"
+    },
+    {
+      "reference": "Isaiah 3:3",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "וּנְשׂ֣וּא פָנִ֑ים  וְיוֹעֵ֛ץ   וַחֲכַ֥ם חֲרָשִׁ֖ים",
+      "kjvText": "man, and the counsellor, and the cunning",
+      "highlightedWord": "and the counsellor,"
+    },
+    {
+      "reference": "Isaiah 7:5",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "יַ֗עַן כִּֽי־  יָעַ֥ץ   עָלֶ֛יךָ אֲרָ֖ם",
+      "kjvText": "have taken evil counsel against thee, saying,",
+      "highlightedWord": "counsel"
+    },
+    {
+      "reference": "Isaiah 9:6",
+      "book": "Isaiah",
+      "chapter": 9,
+      "verse": 6,
+      "hebrewText": "שְׁמ֜וֹ פֶּ֠לֶא  יוֹעֵץ֙   אֵ֣ל גִּבּ֔וֹר",
+      "kjvText": "Wonderful, Counsellor, The mighty",
+      "highlightedWord": "Counsellor,"
+    },
+    {
+      "reference": "Isaiah 14:24",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 24,
+      "hebrewText": "הָיָ֔תָה וְכַאֲשֶׁ֥ר  יָעַ֖צְתִּי   הִ֥יא תָקֽוּם׃",
+      "kjvText": "Surely as I have thought, so shall it come to pass; and as I have purposed, [so] shall it stand:",
+      "highlightedWord": "so shall it come to pass; and as I have purposed,"
+    },
+    {
+      "reference": "Isaiah 14:27",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 27,
+      "hebrewText": "יְהוָ֧ה צְבָא֛וֹת  יָעָ֖ץ   וּמִ֣י יָפֵ֑ר",
+      "kjvText": "of hosts hath purposed, and who shall disannul",
+      "highlightedWord": "hath purposed,"
+    },
+    {
+      "reference": "Isaiah 19:12",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "וְיֵ֣דְע֔וּ מַה־  יָּעַ֛ץ   יְהוָ֥ה צְבָא֖וֹת",
+      "kjvText": "of hosts hath purposed upon Egypt.",
+      "highlightedWord": "hath purposed"
+    },
+    {
+      "reference": "Isaiah 19:17",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 17,
+      "hebrewText": "אֲשֶׁר־ ה֖וּא  יוֹעֵ֥ץ   עָלָֽיו׃ ס",
+      "kjvText": "of hosts, which he hath determined against it.",
+      "highlightedWord": "which he hath determined"
+    },
+    {
+      "reference": "Isaiah 23:8",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 8,
+      "hebrewText": "מִ֚י  יָעַ֣ץ   זֹ֔את עַל־",
+      "kjvText": "Who hath taken this counsel against Tyre,",
+      "highlightedWord": "Who hath taken this counsel"
+    },
+    {
+      "reference": "Isaiah 23:9",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 9,
+      "hebrewText": "יְהוָ֥ה צְבָא֖וֹת  יְעָצָ֑הּ   לְחַלֵּל֙ גְּא֣וֹן",
+      "kjvText": "of hosts hath purposed it, to stain",
+      "highlightedWord": "hath purposed"
+    },
+    {
+      "reference": "Isaiah 32:7",
+      "book": "Isaiah",
+      "chapter": 32,
+      "verse": 7,
+      "hebrewText": "ה֚וּא זִמּ֣וֹת  יָעָ֔ץ   לְחַבֵּ֤ל [עֲנָוִים",
+      "kjvText": "[are] evil: he deviseth wicked devices",
+      "highlightedWord": "he deviseth"
+    },
+    {
+      "reference": "Isaiah 32:8",
+      "book": "Isaiah",
+      "chapter": 32,
+      "verse": 8,
+      "hebrewText": "וְנָדִ֖יב נְדִיב֣וֹת  יָעָ֑ץ   וְה֖וּא עַל־",
+      "kjvText": "But the liberal deviseth liberal things;",
+      "highlightedWord": "deviseth"
+    },
+    {
+      "reference": "Isaiah 40:14",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 14,
+      "hebrewText": "אֶת־ מִ֤י  נוֹעָץ֙   וַיְבִינֵ֔הוּ וַֽיְלַמְּדֵ֖הוּ",
+      "kjvText": "With whom took he counsel, and [who] instructed",
+      "highlightedWord": "With whom took he counsel,"
+    },
+    {
+      "reference": "Isaiah 41:28",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 28,
+      "hebrewText": "וּמֵאֵ֖לֶּה וְאֵ֣ין  יוֹעֵ֑ץ   וְאֶשְׁאָלֵ֖ם וְיָשִׁ֥יבוּ",
+      "kjvText": "and [there was] no man; even among them, and [there was] no counsellor, that, when I asked",
+      "highlightedWord": "even among them, and [there was] no counsellor,"
+    },
+    {
+      "reference": "Isaiah 45:21",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 21,
+      "hebrewText": "וְהַגִּ֔ישׁוּ אַ֥ף  יִֽוָּעֲצ֖וּ   יַחְדָּ֑ו מִ֣י",
+      "kjvText": "ye, and bring [them] near; yea, let them take counsel together:",
+      "highlightedWord": "yea, let them take counsel"
+    },
+    {
+      "reference": "Jeremiah 38:15",
+      "book": "Jeremiah",
+      "chapter": 38,
+      "verse": 15,
+      "hebrewText": "תְּמִיתֵ֑נִי וְכִי֙  אִיעָ֣צְךָ֔   לֹ֥א תִשְׁמַ֖ע",
+      "kjvText": "put me to death? and if I give thee counsel, wilt thou not hearken",
+      "highlightedWord": "and if I give thee counsel,"
+    },
+    {
+      "reference": "Jeremiah 49:20",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 20,
+      "hebrewText": "יְהוָ֗ה אֲשֶׁ֤ר  יָעַץ֙   אֶל־ אֱד֔וֹם",
+      "kjvText": "of the LORD, that he hath taken against Edom;",
+      "highlightedWord": "that he hath taken"
+    },
+    {
+      "reference": "Jeremiah 49:30",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 30,
+      "hebrewText": "יְהוָ֑ה כִּֽי־  יָעַ֨ץ   עֲלֵיכֶ֜ם נְבוּכַדְרֶאצַּ֤ר",
+      "kjvText": "of the LORD, that he hath taken against Babylon;",
+      "highlightedWord": "that he hath taken"
+    },
+    {
+      "reference": "Jeremiah 50:45",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 45,
+      "hebrewText": "יְהוָ֗ה אֲשֶׁ֤ר  יָעַץ֙   אֶל־ בָּבֶ֔ל",
+      "kjvText": "of the LORD, that he hath taken against Babylon;",
+      "highlightedWord": "that he hath taken"
+    },
+    {
+      "reference": "Ezekiel 11:2",
+      "book": "Ezekiel",
+      "chapter": 11,
+      "verse": 2,
+      "hebrewText": "הַחֹשְׁבִ֥ים אָ֛וֶן  וְהַיֹּעֲצִ֥ים   עֲצַת־ רָ֖ע",
+      "kjvText": "mischief, and give wicked",
+      "highlightedWord": "and give"
+    },
+    {
+      "reference": "Micah 4:9",
+      "book": "Micah",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "בָּ֗ךְ אִֽם־  יוֹעֲצֵךְ֙   אָבָ֔ד כִּֽי־",
+      "kjvText": "[is there] no king in thee? is thy counsellor perished?",
+      "highlightedWord": "in thee? is thy counsellor"
+    },
+    {
+      "reference": "Micah 6:5",
+      "book": "Micah",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "נָא֙ מַה־  יָּעַ֗ץ   בָּלָק֙ מֶ֣לֶךְ",
+      "kjvText": "of Moab consulted, and what Balaam",
+      "highlightedWord": "consulted,"
+    },
+    {
+      "reference": "Nahum 1:11",
+      "book": "Nahum",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "יְהוָ֖ה רָעָ֑ה  יֹעֵ֖ץ   בְּלִיָּֽעַל׃ ס",
+      "kjvText": "against the LORD, a wicked counsellor.",
+      "highlightedWord": "counsellor."
+    },
+    {
+      "reference": "Habakkuk 2:10",
+      "book": "Habakkuk",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "יָעַ֥צְתָּ   בֹּ֖שֶׁת לְבֵיתֶ֑ךָ",
+      "kjvText": "Thou hast consulted shame to thy house",
+      "highlightedWord": "Thou hast consulted"
+    }
+  ]
+}

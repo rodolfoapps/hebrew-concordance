@@ -1,0 +1,35 @@
+{
+  "number": "H6902",
+  "lemma": "קְבַל",
+  "translit": "qabbel",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:6",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "וִיקָ֣ר שַׂגִּ֔יא  תְּקַבְּל֖וּן   מִן־ קֳדָמָ֑י",
+      "kjvText": "and the interpretation thereof, ye shall receive of",
+      "highlightedWord": "thereof, ye shall receive"
+    },
+    {
+      "reference": "Daniel 5:31",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 31,
+      "hebrewText": "(מָֽדָאָ֔ה ק)  קַבֵּ֖ל   מַלְכוּתָ֑א כְּבַ֥ר",
+      "kjvText": "the Median took the kingdom,",
+      "highlightedWord": "took"
+    },
+    {
+      "reference": "Daniel 7:18",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 18,
+      "hebrewText": "וִֽיקַבְּלוּן֙   מַלְכוּתָ֔א קַדִּישֵׁ֖י",
+      "kjvText": "of the most High shall take the kingdom,",
+      "highlightedWord": "shall take"
+    }
+  ]
+}

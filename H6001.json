@@ -1,0 +1,89 @@
+{
+  "number": "H6001",
+  "lemma": "עָמֵל",
+  "translit": "amel",
+  "totalOccurrences": 9,
+  "occurrences": [
+    {
+      "reference": "Judges 5:26",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 26,
+      "hebrewText": "וִֽימִינָ֖הּ לְהַלְמ֣וּת  עֲמֵלִ֑ים   וְהָלְמָ֤ה סִֽיסְרָא֙",
+      "kjvText": "and her right hand to the workmen's hammer;",
+      "highlightedWord": "to the workmen's"
+    },
+    {
+      "reference": "Job 3:20",
+      "book": "Job",
+      "chapter": 3,
+      "verse": 20,
+      "hebrewText": "לָ֤מָּה יִתֵּ֣ן  לְעָמֵ֣ל   א֑וֹר וְ֝חַיִּ֗ים",
+      "kjvText": "given to him that is in misery, and life",
+      "highlightedWord": "to him that is in misery,"
+    },
+    {
+      "reference": "Job 20:22",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 22,
+      "hebrewText": "כָּל־ יַ֖ד  עָמֵ֣ל   תְּבוֹאֶֽנּוּ׃",
+      "kjvText": "every hand of the wicked shall come",
+      "highlightedWord": "of the wicked"
+    },
+    {
+      "reference": "Proverbs 16:26",
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 26,
+      "hebrewText": "נֶ֣פֶשׁ  עָ֭מֵל   עָ֣מְלָה לּ֑וֹ",
+      "kjvText": "He that laboureth laboureth",
+      "highlightedWord": "that laboureth"
+    },
+    {
+      "reference": "Ecclesiastes 2:18",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "עֲמָלִ֔י שֶׁאֲנִ֥י  עָמֵ֖ל   תַּ֣חַת הַשָּׁ֑מֶשׁ",
+      "kjvText": "all my labour which I had taken under the sun:",
+      "highlightedWord": "which I had taken"
+    },
+    {
+      "reference": "Ecclesiastes 2:22",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 22,
+      "hebrewText": "לִבּ֑וֹ שֶׁה֥וּא  עָמֵ֖ל   תַּ֥חַת הַשָּֽׁמֶשׁ׃",
+      "kjvText": "wherein he hath laboured under the sun?",
+      "highlightedWord": "he hath laboured"
+    },
+    {
+      "reference": "Ecclesiastes 3:9",
+      "book": "Ecclesiastes",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "בַּאֲשֶׁ֖ר ה֥וּא  עָמֵֽל׃",
+      "kjvText": "in that wherein he laboureth?",
+      "highlightedWord": "he laboureth?"
+    },
+    {
+      "reference": "Ecclesiastes 4:8",
+      "book": "Ecclesiastes",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "וּלְמִ֣י ׀ אֲנִ֣י  עָמֵ֗ל   וּמְחַסֵּ֤ר אֶת־",
+      "kjvText": "with riches; neither [saith he], For whom do I labour, and bereave",
+      "highlightedWord": "neither [saith he], For whom do I labour,"
+    },
+    {
+      "reference": "Ecclesiastes 9:9",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 9,
+      "hebrewText": "אֲשֶׁר־ אַתָּ֥ה  עָמֵ֖ל   תַּ֥חַת הַשָּֽׁמֶשׁ׃",
+      "kjvText": "and in thy labour which thou takest under the sun.",
+      "highlightedWord": "which thou takest"
+    }
+  ]
+}

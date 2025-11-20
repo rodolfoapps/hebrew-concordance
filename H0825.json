@@ -1,0 +1,26 @@
+{
+  "number": "H0825",
+  "lemma": "אַשָּׁפִים",
+  "translit": "ashshaph",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 1:20",
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 20,
+      "hebrewText": "כָּל־ הַֽחַרְטֻמִּים֙  הָֽאַשָּׁפִ֔ים   אֲשֶׁ֖ר בְּכָל־",
+      "kjvText": "than all the magicians [and] astrologers that [were] in all his realm.",
+      "highlightedWord": "[and] astrologers"
+    },
+    {
+      "reference": "Daniel 2:2",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "לִקְרֹ֨א לַֽחַרְטֻמִּ֜ים  וְלָֽאַשָּׁפִ֗ים   וְלַֽמְכַשְּׁפִים֙ וְלַכַּשְׂדִּ֔ים",
+      "kjvText": "the magicians, and the astrologers, and the sorcerers,",
+      "highlightedWord": "and the astrologers,"
+    }
+  ]
+}

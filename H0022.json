@@ -1,0 +1,35 @@
+{
+  "number": "H0022",
+  "lemma": "אֲבִיאֵל",
+  "translit": "Abiel",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 9:1",
+      "book": "1 Samuel",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "קִ֣ישׁ בֶּן־  אֲבִיאֵ֞ל   בֶּן־ צְר֧וֹר",
+      "kjvText": "the son of Abiel, the son",
+      "highlightedWord": "of Abiel,"
+    },
+    {
+      "reference": "1 Samuel 14:51",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 51,
+      "hebrewText": "אַבְנֵ֖ר בֶּן־  אֲבִיאֵֽל׃   ס",
+      "kjvText": "of Abner [was] the son of Abiel.",
+      "highlightedWord": "of Abiel."
+    },
+    {
+      "reference": "1 Chronicles 11:32",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 32,
+      "hebrewText": "גָ֔עַשׁ ס  אֲבִיאֵ֖ל   הָעַרְבָתִֽי׃ ס",
+      "kjvText": "of Gaash, Abiel the Arbathite,",
+      "highlightedWord": "Abiel"
+    }
+  ]
+}

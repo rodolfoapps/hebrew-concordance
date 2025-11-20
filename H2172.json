@@ -1,0 +1,44 @@
+{
+  "number": "H2172",
+  "lemma": "זִמְרָה",
+  "translit": "zimrah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 81:2",
+      "book": "Psalm",
+      "chapter": 81,
+      "verse": 2,
+      "hebrewText": "שְֽׂאוּ־  זִ֭מְרָה   וּתְנוּ־ תֹ֑ף",
+      "kjvText": "Take a psalm, and bring",
+      "highlightedWord": "a psalm,"
+    },
+    {
+      "reference": "Psalm 98:5",
+      "book": "Psalm",
+      "chapter": 98,
+      "verse": 5,
+      "hebrewText": "בְּ֝כִנּ֗וֹר וְק֣וֹל  זִמְרָֽה׃",
+      "kjvText": "and the voice of a psalm.",
+      "highlightedWord": "of a psalm."
+    },
+    {
+      "reference": "Isaiah 51:3",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 3,
+      "hebrewText": "תּוֹדָ֖ה וְק֥וֹל  זִמְרָֽה׃   ס",
+      "kjvText": "and the voice of melody.",
+      "highlightedWord": "of melody."
+    },
+    {
+      "reference": "Amos 5:23",
+      "book": "Amos",
+      "chapter": 5,
+      "verse": 23,
+      "hebrewText": "הֲמ֣וֹן שִׁרֶ֑יךָ  וְזִמְרַ֥ת   נְבָלֶ֖יךָ לֹ֥א",
+      "kjvText": "for I will not hear the melody of thy viols.",
+      "highlightedWord": "the melody"
+    }
+  ]
+}

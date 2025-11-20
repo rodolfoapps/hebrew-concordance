@@ -1,0 +1,845 @@
+{
+  "number": "H3667",
+  "lemma": "כְּנַ֫עַן",
+  "translit": "Kna'an",
+  "totalOccurrences": 93,
+  "occurrences": [
+    {
+      "reference": "Genesis 9:18",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 18,
+      "hebrewText": "ה֖וּא אֲבִ֥י  כְנָֽעַן׃",
+      "kjvText": "and Ham [is] the father of Canaan.",
+      "highlightedWord": "of Canaan."
+    },
+    {
+      "reference": "Genesis 9:22",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 22,
+      "hebrewText": "חָ֚ם אֲבִ֣י  כְנַ֔עַן   אֵ֖ת עֶרְוַ֣ת",
+      "kjvText": "the father of Canaan, saw",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Genesis 9:25",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 25,
+      "hebrewText": "וַיֹּ֖אמֶר אָר֣וּר  כְּנָ֑עַן   עֶ֥בֶד עֲבָדִ֖ים",
+      "kjvText": "Cursed [be] Canaan; a servant",
+      "highlightedWord": "[be] Canaan;"
+    },
+    {
+      "reference": "Genesis 9:26",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 26,
+      "hebrewText": "שֵׁ֑ם וִיהִ֥י  כְנַ֖עַן   עֶ֥בֶד לָֽמוֹ׃",
+      "kjvText": "of Shem; and Canaan shall be",
+      "highlightedWord": "and Canaan"
+    },
+    {
+      "reference": "Genesis 9:27",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 27,
+      "hebrewText": "שֵׁ֑ם וִיהִ֥י  כְנַ֖עַן   עֶ֥בֶד לָֽמוֹ׃",
+      "kjvText": "of Shem; and Canaan shall be his servant.",
+      "highlightedWord": "and Canaan"
+    },
+    {
+      "reference": "Genesis 10:6",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "וּמִצְרַ֖יִם וּפ֥וּט  וּכְנָֽעַן׃",
+      "kjvText": "and Mizraim, and Phut, and Canaan.",
+      "highlightedWord": "and Canaan."
+    },
+    {
+      "reference": "Genesis 10:15",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "וּכְנַ֗עַן   יָלַ֛ד אֶת־",
+      "kjvText": "And Canaan begat Sidon",
+      "highlightedWord": "And Canaan"
+    },
+    {
+      "reference": "Genesis 11:31",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 31,
+      "hebrewText": "לָלֶ֙כֶת֙ אַ֣רְצָה  כְּנַ֔עַן   וַיָּבֹ֥אוּ עַד־",
+      "kjvText": "into the land of Canaan; and they came",
+      "highlightedWord": "of Canaan;"
+    },
+    {
+      "reference": "Genesis 12:5",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "לָלֶ֙כֶת֙ אַ֣רְצָה  כְּנַ֔עַן   וַיָּבֹ֖אוּ אַ֥רְצָה",
+      "kjvText": "into the land of Canaan; and into the land",
+      "highlightedWord": "of Canaan;"
+    },
+    {
+      "reference": "Genesis 12:5",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "וַיָּבֹ֖אוּ אַ֥רְצָה  כְּנָֽעַן׃",
+      "kjvText": "and into the land of Canaan they came.",
+      "highlightedWord": "of Canaan"
+    },
+    {
+      "reference": "Genesis 13:12",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 12,
+      "hebrewText": "יָשַׁ֣ב בְּאֶֽרֶץ־  כְּנָ֑עַן   וְל֗וֹט יָשַׁב֙",
+      "kjvText": "in the land of Canaan, and Lot",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Genesis 16:3",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 3,
+      "hebrewText": "אַבְרָ֖ם בְּאֶ֣רֶץ  כְּנָ֑עַן   וַתִּתֵּ֥ן אֹתָ֛הּ",
+      "kjvText": "in the land of Canaan, and gave",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Genesis 17:8",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 8,
+      "hebrewText": "כָּל־ אֶ֣רֶץ  כְּנַ֔עַן   לַאֲחֻזַּ֖ת עוֹלָ֑ם",
+      "kjvText": "all the land of Canaan, for an everlasting",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Genesis 23:2",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 2,
+      "hebrewText": "חֶבְר֖וֹן בְּאֶ֣רֶץ  כְּנָ֑עַן   וַיָּבֹא֙ אַבְרָהָ֔ם",
+      "kjvText": "in the land of Canaan: and Abraham",
+      "highlightedWord": "of Canaan:"
+    },
+    {
+      "reference": "Genesis 23:19",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 19,
+      "hebrewText": "חֶבְר֑וֹן בְּאֶ֖רֶץ  כְּנָֽעַן׃",
+      "kjvText": "in the land of Canaan.",
+      "highlightedWord": "of Canaan."
+    },
+    {
+      "reference": "Genesis 28:1",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 1,
+      "hebrewText": "אִשָּׁ֖ה מִבְּנ֥וֹת  כְּנָֽעַן׃",
+      "kjvText": "a wife of the daughters of Canaan.",
+      "highlightedWord": "of Canaan."
+    },
+    {
+      "reference": "Genesis 28:6",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 6,
+      "hebrewText": "אִשָּׁ֖ה מִבְּנ֥וֹת  כְּנָֽעַן׃",
+      "kjvText": "a wife of the daughters of Canaan;",
+      "highlightedWord": "of Canaan;"
+    },
+    {
+      "reference": "Genesis 28:8",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 8,
+      "hebrewText": "רָע֖וֹת בְּנ֣וֹת  כְּנָ֑עַן   בְּעֵינֵ֖י יִצְחָ֥ק",
+      "kjvText": "that the daughters of Canaan pleased",
+      "highlightedWord": "of Canaan"
+    },
+    {
+      "reference": "Genesis 31:18",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 18,
+      "hebrewText": "אָבִ֖יו אַ֥רְצָה  כְּנָֽעַן׃",
+      "kjvText": "his father in the land of Canaan.",
+      "highlightedWord": "of Canaan."
+    },
+    {
+      "reference": "Genesis 33:18",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 18,
+      "hebrewText": "אֲשֶׁר֙ בְּאֶ֣רֶץ  כְּנַ֔עַן   בְּבֹא֖וֹ מִפַּדַּ֣ן",
+      "kjvText": "which [is] in the land of Canaan, when he came",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Genesis 35:6",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 6,
+      "hebrewText": "אֲשֶׁר֙ בְּאֶ֣רֶץ  כְּנַ֔עַן   הִ֖וא בֵּֽית־",
+      "kjvText": "which [is] in the land of Canaan, that [is], Bethel,",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Genesis 36:2",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 2,
+      "hebrewText": "נָשָׁ֖יו מִבְּנ֣וֹת  כְּנָ֑עַן   אֶת־ עָדָ֗ה",
+      "kjvText": "of the daughters of Canaan; Adah",
+      "highlightedWord": "of Canaan;"
+    },
+    {
+      "reference": "Genesis 36:5",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 5,
+      "hebrewText": "ל֖וֹ בְּאֶ֥רֶץ  כְּנָֽעַן׃",
+      "kjvText": "unto him in the land of Canaan.",
+      "highlightedWord": "of Canaan."
+    },
+    {
+      "reference": "Genesis 36:6",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 6,
+      "hebrewText": "רָכַ֖שׁ בְּאֶ֣רֶץ  כְּנָ֑עַן   וַיֵּ֣לֶךְ אֶל־",
+      "kjvText": "in the land of Canaan; and went",
+      "highlightedWord": "of Canaan;"
+    },
+    {
+      "reference": "Genesis 37:1",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 1,
+      "hebrewText": "אָבִ֑יו בְּאֶ֖רֶץ  כְּנָֽעַן׃",
+      "kjvText": "was a stranger, in the land of Canaan.",
+      "highlightedWord": "of Canaan."
+    },
+    {
+      "reference": "Genesis 42:5",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 5,
+      "hebrewText": "הָרָעָ֖ב בְּאֶ֥רֶץ  כְּנָֽעַן׃",
+      "kjvText": "was in the land of Canaan.",
+      "highlightedWord": "of Canaan."
+    },
+    {
+      "reference": "Genesis 42:7",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 7,
+      "hebrewText": "וַיֹּ֣אמְר֔וּ מֵאֶ֥רֶץ  כְּנַ֖עַן   לִשְׁבָּר־ אֹֽכֶל׃",
+      "kjvText": "From the land of Canaan to buy",
+      "highlightedWord": "of Canaan"
+    },
+    {
+      "reference": "Genesis 42:13",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 13,
+      "hebrewText": "אֶחָ֖ד בְּאֶ֣רֶץ  כְּנָ֑עַן   וְהִנֵּ֨ה הַקָּטֹ֤ן",
+      "kjvText": "in the land of Canaan; and, behold, the youngest",
+      "highlightedWord": "of Canaan;"
+    },
+    {
+      "reference": "Genesis 42:29",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 29,
+      "hebrewText": "אֲבִיהֶ֖ם אַ֣רְצָה  כְּנָ֑עַן   וַיַּגִּ֣ידוּ ל֔וֹ",
+      "kjvText": "unto the land of Canaan, and told",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Genesis 42:32",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 32,
+      "hebrewText": "אָבִ֖ינוּ בְּאֶ֥רֶץ  כְּנָֽעַן׃",
+      "kjvText": "with our father in the land of Canaan.",
+      "highlightedWord": "of Canaan."
+    },
+    {
+      "reference": "Genesis 44:8",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 8,
+      "hebrewText": "אֵלֶ֖יךָ מֵאֶ֣רֶץ  כְּנָ֑עַן   וְאֵ֗יךְ נִגְנֹב֙",
+      "kjvText": "unto thee out of the land of Canaan: how then should we steal",
+      "highlightedWord": "of Canaan:"
+    },
+    {
+      "reference": "Genesis 45:17",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 17,
+      "hebrewText": "בֹ֖אוּ אַ֥רְצָה  כְּנָֽעַן׃",
+      "kjvText": "get you unto the land of Canaan;",
+      "highlightedWord": "of Canaan;"
+    },
+    {
+      "reference": "Genesis 45:25",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 25,
+      "hebrewText": "וַיָּבֹ֙אוּ֙ אֶ֣רֶץ  כְּנַ֔עַן   אֶֽל־ יַעֲקֹ֖ב",
+      "kjvText": "into the land of Canaan unto Jacob",
+      "highlightedWord": "of Canaan"
+    },
+    {
+      "reference": "Genesis 46:6",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 6,
+      "hebrewText": "רָֽכְשׁוּ֙ בְּאֶ֣רֶץ  כְּנַ֔עַן   וַיָּבֹ֖אוּ מִצְרָ֑יְמָה",
+      "kjvText": "in the land of Canaan, and came",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Genesis 46:12",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 12,
+      "hebrewText": "וְאוֹנָן֙ בְּאֶ֣רֶץ  כְּנַ֔עַן   וַיִּהְי֥וּ בְנֵי־",
+      "kjvText": "in the land of Canaan. And the sons",
+      "highlightedWord": "of Canaan."
+    },
+    {
+      "reference": "Genesis 46:31",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 31,
+      "hebrewText": "אֲשֶׁ֥ר בְּאֶֽרֶץ־  כְּנַ֖עַן   בָּ֥אוּ אֵלָֽי׃",
+      "kjvText": "which [were] in the land of Canaan, are come",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Genesis 47:1",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 1,
+      "hebrewText": "בָּ֖אוּ מֵאֶ֣רֶץ  כְּנָ֑עַן   וְהִנָּ֖ם בְּאֶ֥רֶץ",
+      "kjvText": "of the land of Canaan; and, behold, they [are] in the land",
+      "highlightedWord": "of Canaan;"
+    },
+    {
+      "reference": "Genesis 47:4",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 4,
+      "hebrewText": "הָרָעָ֖ב בְּאֶ֣רֶץ  כְּנָ֑עַן   וְעַתָּ֛ה יֵֽשְׁבוּ־",
+      "kjvText": "in the land of Canaan: now therefore, we pray thee, let thy servants",
+      "highlightedWord": "of Canaan:"
+    },
+    {
+      "reference": "Genesis 47:13",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 13,
+      "hebrewText": "מִצְרַ֙יִם֙ וְאֶ֣רֶץ  כְּנַ֔עַן   מִפְּנֵ֖י הָרָעָֽב׃",
+      "kjvText": "and [all] the land of Canaan fainted",
+      "highlightedWord": "of Canaan"
+    },
+    {
+      "reference": "Genesis 47:14",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 14,
+      "hebrewText": "מִצְרַ֙יִם֙ וּבְאֶ֣רֶץ  כְּנַ֔עַן   בַּשֶּׁ֖בֶר אֲשֶׁר־",
+      "kjvText": "and in the land of Canaan, for the corn",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Genesis 47:15",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 15,
+      "hebrewText": "מִצְרַיִם֮ וּמֵאֶ֣רֶץ  כְּנַעַן֒   וַיָּבֹאוּ֩ כָל־",
+      "kjvText": "and in the land of Canaan, all the Egyptians",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Genesis 48:3",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 3,
+      "hebrewText": "בְּל֖וּז בְּאֶ֣רֶץ  כְּנָ֑עַן   וַיְבָ֖רֶךְ אֹתִֽי׃",
+      "kjvText": "in the land of Canaan, and blessed",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Genesis 48:7",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 7,
+      "hebrewText": "רָחֵ֜ל בְּאֶ֤רֶץ  כְּנַ֙עַן֙   בַּדֶּ֔רֶךְ בְּע֥וֹד",
+      "kjvText": "by me in the land of Canaan in the way,",
+      "highlightedWord": "of Canaan"
+    },
+    {
+      "reference": "Genesis 49:30",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 30,
+      "hebrewText": "מַמְרֵ֖א בְּאֶ֣רֶץ  כְּנָ֑עַן   אֲשֶׁר֩ קָנָ֨ה",
+      "kjvText": "in the land of Canaan, which Abraham",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Genesis 50:5",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 5,
+      "hebrewText": "לִי֙ בְּאֶ֣רֶץ  כְּנַ֔עַן   שָׁ֖מָּה תִּקְבְּרֵ֑נִי",
+      "kjvText": "for me in the land of Canaan, there shalt thou bury me.",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Genesis 50:13",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 13,
+      "hebrewText": "בָנָיו֙ אַ֣רְצָה  כְּנַ֔עַן   וַיִּקְבְּר֣וּ אֹת֔וֹ",
+      "kjvText": "him into the land of Canaan, and buried",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Exodus 6:4",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "אֶת־ אֶ֣רֶץ  כְּנָ֑עַן   אֵ֛ת אֶ֥רֶץ",
+      "kjvText": "them the land of Canaan, the land",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Exodus 15:15",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 15,
+      "hebrewText": "כֹּ֖ל יֹשְׁבֵ֥י  כְנָֽעַן׃",
+      "kjvText": "upon them; all the inhabitants of Canaan shall melt away.",
+      "highlightedWord": "of Canaan"
+    },
+    {
+      "reference": "Exodus 16:35",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 35,
+      "hebrewText": "קְצֵ֖ה אֶ֥רֶץ  כְּנָֽעַן׃",
+      "kjvText": "of the land of Canaan.",
+      "highlightedWord": "of Canaan."
+    },
+    {
+      "reference": "Leviticus 14:34",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 34,
+      "hebrewText": "אֶל־ אֶ֣רֶץ  כְּנַ֔עַן   אֲשֶׁ֥ר אֲנִ֛י",
+      "kjvText": "into the land of Canaan, which I give",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Leviticus 18:3",
+      "book": "Leviticus",
+      "chapter": 18,
+      "verse": 3,
+      "hebrewText": "וּכְמַעֲשֵׂ֣ה אֶֽרֶץ־  כְּנַ֡עַן   אֲשֶׁ֣ר אֲנִי֩",
+      "kjvText": "of the land of Canaan, whither I bring",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Leviticus 25:38",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 38,
+      "hebrewText": "אֶת־ אֶ֣רֶץ  כְּנַ֔עַן   לִהְי֥וֹת לָכֶ֖ם",
+      "kjvText": "you the land of Canaan, [and] to be your God.",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Numbers 13:2",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "אֶת־ אֶ֣רֶץ  כְּנַ֔עַן   אֲשֶׁר־ אֲנִ֥י",
+      "kjvText": "the land of Canaan, which I give",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Numbers 13:17",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "אֶת־ אֶ֣רֶץ  כְּנָ֑עַן   וַיֹּ֣אמֶר אֲלֵהֶ֗ם",
+      "kjvText": "the land of Canaan, and said",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Numbers 26:19",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 19,
+      "hebrewText": "וְאוֹנָ֖ן בְּאֶ֥רֶץ  כְּנָֽעַן׃",
+      "kjvText": "died in the land of Canaan.",
+      "highlightedWord": "of Canaan."
+    },
+    {
+      "reference": "Numbers 32:30",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 30,
+      "hebrewText": "בְתֹכְכֶ֖ם בְּאֶ֥רֶץ  כְּנָֽעַן׃",
+      "kjvText": "among you in the land of Canaan.",
+      "highlightedWord": "of Canaan."
+    },
+    {
+      "reference": "Numbers 32:32",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 32,
+      "hebrewText": "יְהוָ֖ה אֶ֣רֶץ  כְּנָ֑עַן   וְאִתָּ֙נוּ֙ אֲחֻזַּ֣ת",
+      "kjvText": "into the land of Canaan, that the possession",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Numbers 33:40",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 40,
+      "hebrewText": "בַּנֶּ֖גֶב בְּאֶ֣רֶץ  כְּנָ֑עַן   בְּבֹ֖א בְּנֵ֥י",
+      "kjvText": "in the land of Canaan, heard",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Numbers 33:51",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 51,
+      "hebrewText": "אֶל־ אֶ֥רֶץ  כְּנָֽעַן׃",
+      "kjvText": "Jordan into the land of Canaan;",
+      "highlightedWord": "of Canaan;"
+    },
+    {
+      "reference": "Numbers 34:2",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 2,
+      "hebrewText": "אֶל־ הָאָ֣רֶץ  כְּנָ֑עַן   זֹ֣את הָאָ֗רֶץ",
+      "kjvText": "into the land of Canaan; (this [is] the land",
+      "highlightedWord": "of Canaan;"
+    },
+    {
+      "reference": "Numbers 34:2",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 2,
+      "hebrewText": "בְּֽנַחֲלָ֔ה אֶ֥רֶץ  כְּנַ֖עַן   לִגְבֻלֹתֶֽיהָ׃",
+      "kjvText": "[even] the land of Canaan with the coasts",
+      "highlightedWord": "of Canaan"
+    },
+    {
+      "reference": "Numbers 34:29",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 29,
+      "hebrewText": "יִשְׂרָאֵ֖ל בְּאֶ֥רֶץ  כְּנָֽעַן׃   פ",
+      "kjvText": "of Israel in the land of Canaan.",
+      "highlightedWord": "of Canaan."
+    },
+    {
+      "reference": "Numbers 35:10",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 10,
+      "hebrewText": "הַיַּרְדֵּ֖ן אַ֥רְצָה  כְּנָֽעַן׃",
+      "kjvText": "Jordan into the land of Canaan;",
+      "highlightedWord": "of Canaan;"
+    },
+    {
+      "reference": "Numbers 35:14",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 14,
+      "hebrewText": "תִּתְּנ֖וּ בְּאֶ֣רֶץ  כְּנָ֑עַן   עָרֵ֥י מִקְלָ֖ט",
+      "kjvText": "in the land of Canaan, [which] shall be cities",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Deuteronomy 32:49",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 49,
+      "hebrewText": "אֶת־ אֶ֣רֶץ  כְּנַ֔עַן   אֲשֶׁ֨ר אֲנִ֥י",
+      "kjvText": "the land of Canaan, which I give",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Joshua 5:12",
+      "book": "Joshua",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "מִתְּבוּאַת֙ אֶ֣רֶץ  כְּנַ֔עַן   בַּשָּׁנָ֖ה הַהִֽיא׃",
+      "kjvText": "of the land of Canaan that year.",
+      "highlightedWord": "of Canaan"
+    },
+    {
+      "reference": "Joshua 14:1",
+      "book": "Joshua",
+      "chapter": 14,
+      "verse": 1,
+      "hebrewText": "יִשְׂרָאֵ֖ל בְּאֶ֣רֶץ  כְּנָ֑עַן   אֲשֶׁ֨ר נִֽחֲל֜וּ",
+      "kjvText": "in the land of Canaan, which Eleazar",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Joshua 21:2",
+      "book": "Joshua",
+      "chapter": 21,
+      "verse": 2,
+      "hebrewText": "בְּשִׁלֹ֗ה בְּאֶ֤רֶץ  כְּנַ֙עַן֙   לֵאמֹ֔ר יְהוָה֙",
+      "kjvText": "in the land of Canaan, saying,",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Joshua 22:9",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "אֲשֶׁ֣ר בְּאֶֽרֶץ־  כְּנָ֑עַן   לָלֶ֜כֶת אֶל־",
+      "kjvText": "which [is] in the land of Canaan, to go",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Joshua 22:10",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 10,
+      "hebrewText": "אֲשֶׁ֖ר בְּאֶ֣רֶץ  כְּנָ֑עַן   וַיִּבְנ֣וּ בְנֵי־",
+      "kjvText": "that [are] in the land of Canaan, the children",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Joshua 22:11",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 11,
+      "hebrewText": "מוּל֙ אֶ֣רֶץ  כְּנַ֔עַן   אֶל־ גְּלִילוֹת֙",
+      "kjvText": "the land of Canaan, in the borders",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Joshua 22:32",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 32,
+      "hebrewText": "אֶל־ אֶ֥רֶץ  כְּנַ֖עַן   אֶל־ בְּנֵ֣י",
+      "kjvText": "unto the land of Canaan, to the children",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Joshua 24:3",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 3,
+      "hebrewText": "בְּכָל־ אֶ֣רֶץ  כְּנָ֑עַן   [וָאֶרֶב כ]",
+      "kjvText": "him throughout all the land of Canaan, and multiplied",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Judges 3:1",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "כָּל־ מִלְחֲמ֥וֹת  כְּנָֽעַן׃",
+      "kjvText": "all the wars of Canaan;",
+      "highlightedWord": "of Canaan;"
+    },
+    {
+      "reference": "Judges 4:2",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "יָבִ֣ין מֶֽלֶךְ־  כְּנַ֔עַן   אֲשֶׁ֥ר מָלַ֖ךְ",
+      "kjvText": "king of Canaan, that reigned",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Judges 4:23",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "יָבִ֣ין מֶֽלֶךְ־  כְּנָ֑עַן   לִפְנֵ֖י בְּנֵ֥י",
+      "kjvText": "the king of Canaan before",
+      "highlightedWord": "of Canaan"
+    },
+    {
+      "reference": "Judges 4:24",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 24,
+      "hebrewText": "יָבִ֣ין מֶֽלֶךְ־  כְּנָ֑עַן   עַ֚ד אֲשֶׁ֣ר",
+      "kjvText": "the king of Canaan, until they had destroyed",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Judges 4:24",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 24,
+      "hebrewText": "יָבִ֥ין מֶֽלֶךְ־  כְּנָֽעַן׃   פ",
+      "kjvText": "Jabin king of Canaan.",
+      "highlightedWord": "of Canaan."
+    },
+    {
+      "reference": "Judges 5:19",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 19,
+      "hebrewText": "נִלְחֲמוּ֙ מַלְכֵ֣י  כְנַ֔עַן   בְּתַעְנַ֖ךְ עַל־",
+      "kjvText": "the kings of Canaan in Taanach",
+      "highlightedWord": "of Canaan"
+    },
+    {
+      "reference": "Judges 21:12",
+      "book": "Judges",
+      "chapter": 21,
+      "verse": 12,
+      "hebrewText": "אֲשֶׁ֖ר בְּאֶ֥רֶץ  כְּנָֽעַן׃   ס",
+      "kjvText": "which [is] in the land of Canaan.",
+      "highlightedWord": "of Canaan."
+    },
+    {
+      "reference": "1 Chronicles 1:8",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "וּמִצְרַ֖יִם פּ֥וּט  וּכְנָֽעַן׃",
+      "kjvText": "and Mizraim, Put, and Canaan.",
+      "highlightedWord": "and Canaan."
+    },
+    {
+      "reference": "1 Chronicles 1:13",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "וּכְנַ֗עַן   יָלַ֛ד אֶת־",
+      "kjvText": "And Canaan begat Zidon",
+      "highlightedWord": "And Canaan"
+    },
+    {
+      "reference": "1 Chronicles 16:18",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 18,
+      "hebrewText": "אֶתֵּ֣ן אֶֽרֶץ־  כְּנָ֔עַן   חֶ֖בֶל נַחֲלַתְכֶֽם׃",
+      "kjvText": "the land of Canaan, the lot",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Psalm 105:11",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 11,
+      "hebrewText": "אֶת־ אֶֽרֶץ־  כְּנָ֑עַן   חֶ֝֗בֶל נַחֲלַתְכֶֽם׃",
+      "kjvText": "the land of Canaan, the lot",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Psalm 106:38",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 38,
+      "hebrewText": "זִ֭בְּחוּ לַעֲצַבֵּ֣י  כְנָ֑עַן   וַתֶּחֱנַ֥ף הָ֝אָ֗רֶץ",
+      "kjvText": "unto the idols of Canaan: and the land",
+      "highlightedWord": "of Canaan:"
+    },
+    {
+      "reference": "Psalm 135:11",
+      "book": "Psalm",
+      "chapter": 135,
+      "verse": 11,
+      "hebrewText": "וּ֝לְכֹ֗ל מַמְלְכ֥וֹת  כְּנָֽעַן׃",
+      "kjvText": "and all the kingdoms of Canaan:",
+      "highlightedWord": "of Canaan:"
+    },
+    {
+      "reference": "Isaiah 19:18",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 18,
+      "hebrewText": "מְדַבְּרוֹת֙ שְׂפַ֣ת  כְּנַ֔עַן   וְנִשְׁבָּע֖וֹת לַיהוָ֣ה",
+      "kjvText": "the language of Canaan, and swear",
+      "highlightedWord": "of Canaan,"
+    },
+    {
+      "reference": "Isaiah 23:11",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 11,
+      "hebrewText": "צִוָּ֣ה אֶל־  כְּנַ֔עַן   לַשְׁמִ֖ד מָעֻזְנֶֽיהָ׃",
+      "kjvText": "hath given a commandment against the merchant [city], to destroy",
+      "highlightedWord": "against the merchant"
+    },
+    {
+      "reference": "Ezekiel 16:29",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 29,
+      "hebrewText": "אֶל־ אֶ֥רֶץ  כְּנַ֖עַן   כַּשְׂדִּ֑ימָה וְגַם־",
+      "kjvText": "in the land of Canaan unto Chaldea;",
+      "highlightedWord": "of Canaan"
+    },
+    {
+      "reference": "Ezekiel 17:4",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 4,
+      "hebrewText": "אֶל־ אֶ֣רֶץ  כְּנַ֔עַן   בְּעִ֥יר רֹכְלִ֖ים",
+      "kjvText": "it into a land of traffick; he set",
+      "highlightedWord": "of traffick;"
+    },
+    {
+      "reference": "Hosea 12:7",
+      "book": "Hosea",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "כְּנַ֗עַן   בְּיָד֛וֹ מֹאזְנֵ֥י",
+      "kjvText": "[He is] a merchant, the balances",
+      "highlightedWord": "[He is] a merchant,"
+    },
+    {
+      "reference": "Zephaniah 1:11",
+      "book": "Zephaniah",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "כָּל־ עַ֣ם  כְּנַ֔עַן   נִכְרְת֖וּ כָּל־",
+      "kjvText": "of Maktesh, for all the merchant people",
+      "highlightedWord": "for all the merchant"
+    },
+    {
+      "reference": "Zephaniah 2:5",
+      "book": "Zephaniah",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "יְהוָ֣ה עֲלֵיכֶ֗ם  כְּנַ֙עַן֙   אֶ֣רֶץ פְּלִשְׁתִּ֔ים",
+      "kjvText": "of the LORD [is] against you; O Canaan, the land",
+      "highlightedWord": "[is] against you; O Canaan,"
+    }
+  ]
+}

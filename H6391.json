@@ -1,0 +1,35 @@
+{
+  "number": "H6391",
+  "lemma": "פְּלֻגּוֹת",
+  "translit": "peluggah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Judges 5:15",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "שֻׁלַּ֣ח בְּרַגְלָ֑יו  בִּפְלַגּ֣וֹת   רְאוּבֵ֔ן גְּדֹלִ֖ים",
+      "kjvText": "the holy [place] according to the divisions of the families",
+      "highlightedWord": "[place] according to the divisions"
+    },
+    {
+      "reference": "Judges 5:16",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "שְׁרִק֣וֹת עֲדָרִ֑ים  לִפְלַגּ֣וֹת   רְאוּבֵ֔ן גְּדוֹלִ֖ים",
+      "kjvText": "the holy [place] according to the divisions of the families",
+      "highlightedWord": "[place] according to the divisions"
+    },
+    {
+      "reference": "2 Chronicles 35:5",
+      "book": "2 Chronicles",
+      "chapter": 35,
+      "verse": 5,
+      "hebrewText": "וְעִמְד֣וּ בַקֹּ֗דֶשׁ  לִפְלֻגּוֹת֙   בֵּ֣ית הָֽאָב֔וֹת",
+      "kjvText": "the holy [place] according to the divisions of the families",
+      "highlightedWord": "[place] according to the divisions"
+    }
+  ]
+}

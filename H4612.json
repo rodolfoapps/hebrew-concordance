@@ -1,0 +1,53 @@
+{
+  "number": "H4612",
+  "lemma": "מַעֲמָד",
+  "translit": "maamad",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "1 Kings 10:5",
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "וּמוֹשַׁ֣ב עֲבָדָיו֩  וּמַעֲמַ֨ד   [מְשָׁרְתֹו כ]",
+      "kjvText": "of his servants, and the attendance of his ministers,",
+      "highlightedWord": "and the attendance"
+    },
+    {
+      "reference": "1 Chronicles 23:28",
+      "book": "1 Chronicles",
+      "chapter": 23,
+      "verse": 28,
+      "hebrewText": "כִּ֣י  מַעֲמָדָ֞ם   לְיַד־ בְּנֵ֣י",
+      "kjvText": "Because their office [was] to wait",
+      "highlightedWord": "Because their office"
+    },
+    {
+      "reference": "2 Chronicles 9:4",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "וּמוֹשַׁ֣ב עֲבָדָיו֩  וּמַעֲמַ֨ד   מְשָׁרְתָ֜יו וּמַלְבּֽוּשֵׁיהֶ֗ם",
+      "kjvText": "of his servants, and the attendance of his ministers,",
+      "highlightedWord": "and the attendance"
+    },
+    {
+      "reference": "2 Chronicles 35:15",
+      "book": "2 Chronicles",
+      "chapter": 35,
+      "verse": 15,
+      "hebrewText": "אָסָ֜ף עַל־  מַעֲמָדָ֗ם   כְּמִצְוַ֤ת דָּוִיד֙",
+      "kjvText": "of Asaph [were] in their place, according to the commandment",
+      "highlightedWord": "[were] in their place,"
+    },
+    {
+      "reference": "Isaiah 22:19",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 19,
+      "hebrewText": "וַהֲדַפְתִּ֖יךָ מִמַּצָּבֶ֑ךָ  וּמִמַּעֲמָֽדְךָ֖   יֶהֶרְסֶֽךָ׃",
+      "kjvText": "thee from thy station, and from thy state shall he pull thee down.",
+      "highlightedWord": "and from thy state"
+    }
+  ]
+}

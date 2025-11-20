@@ -1,0 +1,35 @@
+{
+  "number": "H5666",
+  "lemma": "עָבָה",
+  "translit": "abah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 32:15",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 15,
+      "hebrewText": "וַיִּבְעָ֔ט שָׁמַ֖נְתָּ  עָבִ֣יתָ   כָּשִׂ֑יתָ וַיִּטֹּשׁ֙",
+      "kjvText": "thou art waxen fat, thou art grown thick, thou art covered",
+      "highlightedWord": "thou art grown thick,"
+    },
+    {
+      "reference": "1 Kings 12:10",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "אֲלֵיהֶ֔ם קָֽטָנִּ֥י  עָבָ֖ה   מִמָּתְנֵ֥י אָבִֽי׃",
+      "kjvText": "unto them, My little [finger] shall be thicker than my father's",
+      "highlightedWord": "[finger] shall be thicker"
+    },
+    {
+      "reference": "2 Chronicles 10:10",
+      "book": "2 Chronicles",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "אֲלֵהֶ֔ם קָֽטָנִּ֥י  עָבָ֖ה   מִמָּתְנֵ֥י אָבִֽי׃",
+      "kjvText": "unto them, My little [finger] shall be thicker than my father's",
+      "highlightedWord": "[finger] shall be thicker"
+    }
+  ]
+}

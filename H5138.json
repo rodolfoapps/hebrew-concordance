@@ -1,0 +1,62 @@
+{
+  "number": "H5138",
+  "lemma": "נָזִיד",
+  "translit": "nazid",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Genesis 25:29",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 29,
+      "hebrewText": "וַיָּ֥זֶד יַעֲקֹ֖ב  נָזִ֑יד   וַיָּבֹ֥א עֵשָׂ֛ו",
+      "kjvText": "And Jacob sod pottage: and Esau came",
+      "highlightedWord": "pottage:"
+    },
+    {
+      "reference": "Genesis 25:34",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 34,
+      "hebrewText": "לְעֵשָׂ֗ו לֶ֚חֶם  וּנְזִ֣יד   עֲדָשִׁ֔ים וַיֹּ֣אכַל",
+      "kjvText": "bread and pottage of lentiles;",
+      "highlightedWord": "and pottage"
+    },
+    {
+      "reference": "2 Kings 4:38",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 38,
+      "hebrewText": "הַגְּדוֹלָ֔ה וּבַשֵּׁ֥ל  נָזִ֖יד   לִבְנֵ֥י הַנְּבִיאִֽים׃",
+      "kjvText": "and seethe pottage for the sons",
+      "highlightedWord": "pottage"
+    },
+    {
+      "reference": "2 Kings 4:39",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 39,
+      "hebrewText": "אֶל־ סִ֥יר  הַנָּזִ֖יד   כִּֽי־ לֹ֥א",
+      "kjvText": "[them] into the pot of pottage: for they knew",
+      "highlightedWord": "of pottage:"
+    },
+    {
+      "reference": "2 Kings 4:40",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 40,
+      "hebrewText": "וַ֠יְהִי כְּאָכְלָ֨ם  מֵהַנָּזִ֜יד   וְהֵ֣מָּה צָעָ֗קוּ",
+      "kjvText": "And it came to pass, as they were eating of the pottage, that they cried out,",
+      "highlightedWord": "of the pottage,"
+    },
+    {
+      "reference": "Haggai 2:12",
+      "book": "Haggai",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "הַלֶּ֨חֶם וְאֶל־  הַנָּזִ֜יד   וְאֶל־ הַיַּ֧יִן",
+      "kjvText": "bread, or pottage, or wine,",
+      "highlightedWord": "or pottage,"
+    }
+  ]
+}

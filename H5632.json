@@ -1,0 +1,53 @@
+{
+  "number": "H5632",
+  "lemma": "סָרְכִין",
+  "translit": "sarak",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Daniel 6:2",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "וְעֵ֤לָּא מִנְּהוֹן֙  סָרְכִ֣ין   תְּלָתָ֔א דִּ֥י",
+      "kjvText": "these three presidents; of whom Daniel",
+      "highlightedWord": "presidents;"
+    },
+    {
+      "reference": "Daniel 6:3",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "מִתְנַצַּ֔ח עַל־  סָרְכַיָּ֖א   וַאֲחַשְׁדַּרְפְּנַיָּ֑א כָּל־",
+      "kjvText": "above the presidents and princes,",
+      "highlightedWord": "the presidents"
+    },
+    {
+      "reference": "Daniel 6:4",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "אֱדַ֨יִן  סָֽרְכַיָּ֜א   וַאֲחַשְׁדַּרְפְּנַיָּ֗א הֲו֨וֹ",
+      "kjvText": "Then the presidents and princes sought",
+      "highlightedWord": "the presidents"
+    },
+    {
+      "reference": "Daniel 6:6",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "אֱ֠דַיִן  סָרְכַיָּ֤א   וַאֲחַשְׁדַּרְפְּנַיָּא֙ אִלֵּ֔ן",
+      "kjvText": "these presidents and princes",
+      "highlightedWord": "presidents"
+    },
+    {
+      "reference": "Daniel 6:7",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "אִתְיָעַ֜טוּ כֹּ֣ל ׀  סָרְכֵ֣י   מַלְכוּתָ֗א סִגְנַיָּ֤א",
+      "kjvText": "All the presidents of the kingdom,",
+      "highlightedWord": "the presidents"
+    }
+  ]
+}

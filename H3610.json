@@ -1,0 +1,44 @@
+{
+  "number": "H3610",
+  "lemma": "כִּלְאָ֫יִם",
+  "translit": "kilayim",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Leviticus 19:19",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 19,
+      "hebrewText": "לֹא־ תַרְבִּ֣יעַ  כִּלְאַ֔יִם   שָׂדְךָ֖ לֹא־",
+      "kjvText": "gender with a diverse kind: thou shalt not sow",
+      "highlightedWord": "with a diverse kind:"
+    },
+    {
+      "reference": "Leviticus 19:19",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 19,
+      "hebrewText": "לֹא־ תִזְרַ֣ע  כִּלְאָ֑יִם   וּבֶ֤גֶד כִּלְאַ֙יִם֙",
+      "kjvText": "thy field with mingled seed: neither shall a garment",
+      "highlightedWord": "with mingled seed:"
+    },
+    {
+      "reference": "Leviticus 19:19",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 19,
+      "hebrewText": "כִּלְאָ֑יִם וּבֶ֤גֶד  כִּלְאַ֙יִם֙   שַֽׁעַטְנֵ֔ז לֹ֥א",
+      "kjvText": "neither shall a garment mingled of linen and woollen",
+      "highlightedWord": "mingled"
+    },
+    {
+      "reference": "Deuteronomy 22:9",
+      "book": "Deuteronomy",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "תִזְרַ֥ע כַּרְמְךָ֖  כִּלְאָ֑יִם   פֶּן־ תִּקְדַּ֗שׁ",
+      "kjvText": "thy vineyard with divers seeds: lest the fruit",
+      "highlightedWord": "with divers seeds:"
+    }
+  ]
+}

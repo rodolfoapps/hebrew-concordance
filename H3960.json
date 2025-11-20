@@ -1,0 +1,26 @@
+{
+  "number": "H3960",
+  "lemma": "לָשַׁן",
+  "translit": "lashan",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 101:5",
+      "book": "Psalm",
+      "chapter": 101,
+      "verse": 5,
+      "hebrewText": "[מְלֹושְׁנִי כ]  (מְלָשְׁנִ֬י   ק) בַסֵּ֨תֶר ׀",
+      "kjvText": "Whoso privily slandereth his neighbour,",
+      "highlightedWord": "slandereth"
+    },
+    {
+      "reference": "Proverbs 30:10",
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 10,
+      "hebrewText": "אַל־  תַּלְשֵׁ֣ן   עֶ֭בֶד אֶל־",
+      "kjvText": "Accuse not a servant unto his master,",
+      "highlightedWord": "Accuse"
+    }
+  ]
+}

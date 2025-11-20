@@ -1,0 +1,53 @@
+{
+  "number": "H7461",
+  "lemma": "רְעָדָה",
+  "translit": "ra'ad",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Exodus 15:15",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 15,
+      "hebrewText": "מוֹאָ֔ב יֹֽאחֲזֵ֖מוֹ  רָ֑עַד   נָמֹ֕גוּ כֹּ֖ל",
+      "kjvText": "of Moab, trembling shall take hold",
+      "highlightedWord": "trembling"
+    },
+    {
+      "reference": "Psalm 2:11",
+      "book": "Psalm",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "בְּיִרְאָ֑ה וְ֝גִ֗ילוּ  בִּרְעָדָֽה׃",
+      "kjvText": "with fear, and rejoice with trembling.",
+      "highlightedWord": "with trembling."
+    },
+    {
+      "reference": "Psalm 48:6",
+      "book": "Psalm",
+      "chapter": 48,
+      "verse": 6,
+      "hebrewText": "רְ֭עָדָה   אֲחָזָ֣תַם שָׁ֑ם",
+      "kjvText": "Fear took hold",
+      "highlightedWord": "Fear"
+    },
+    {
+      "reference": "Psalm 55:5",
+      "book": "Psalm",
+      "chapter": 55,
+      "verse": 5,
+      "hebrewText": "יִרְאָ֣ה  וָ֭רַעַד   יָ֣בֹא בִ֑י",
+      "kjvText": "Fearfulness and trembling are come",
+      "highlightedWord": "and trembling"
+    },
+    {
+      "reference": "Isaiah 33:14",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 14,
+      "hebrewText": "חַטָּאִ֔ים אָחֲזָ֥ה  רְעָדָ֖ה   חֲנֵפִ֑ים מִ֣י ׀",
+      "kjvText": "are afraid; fearfulness hath surprised",
+      "highlightedWord": "fearfulness"
+    }
+  ]
+}

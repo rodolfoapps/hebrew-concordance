@@ -1,0 +1,26 @@
+{
+  "number": "H2124",
+  "lemma": "זִיזָא",
+  "translit": "Ziza",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 4:37",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 37,
+      "hebrewText": "וְזִיזָ֨א   בֶן־ שִׁפְעִ֧י",
+      "kjvText": "And Ziza the son of Shiphi,",
+      "highlightedWord": "And Ziza"
+    },
+    {
+      "reference": "2 Chronicles 11:20",
+      "book": "2 Chronicles",
+      "chapter": 11,
+      "verse": 20,
+      "hebrewText": "עַתַּ֔י וְאֶת־  זִיזָ֖א   וְאֶת־ שְׁלֹמִֽית׃",
+      "kjvText": "and Attai, and Ziza, and Shelomith.",
+      "highlightedWord": "and Ziza,"
+    }
+  ]
+}

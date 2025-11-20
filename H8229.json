@@ -1,0 +1,62 @@
+{
+  "number": "H8229",
+  "lemma": "שִׁפְעַת",
+  "translit": "shiphah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "2 Kings 9:17",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "וַיַּ֞רְא אֶת־  שִׁפְעַ֤ת   יֵהוּא֙ בְּבֹא֔וֹ",
+      "kjvText": "and he spied the company of Jehu",
+      "highlightedWord": "the company"
+    },
+    {
+      "reference": "2 Kings 9:17",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "בְּבֹא֔וֹ וַיֹּ֕אמֶר  שִׁפְעַ֖ת   אֲנִ֣י רֹאֶ֑ה",
+      "kjvText": "I see a company. And Joram",
+      "highlightedWord": "a company."
+    },
+    {
+      "reference": "Job 22:11",
+      "book": "Job",
+      "chapter": 22,
+      "verse": 11,
+      "hebrewText": "לֹֽא־ תִרְאֶ֑ה  וְֽשִׁפְעַת־   מַ֥יִם תְּכַסֶּֽךָּ׃",
+      "kjvText": "[that] thou canst not see; and abundance of waters",
+      "highlightedWord": "and abundance"
+    },
+    {
+      "reference": "Job 38:34",
+      "book": "Job",
+      "chapter": 38,
+      "verse": 34,
+      "hebrewText": "לָעָ֣ב קוֹלֶ֑ךָ  וְֽשִׁפְעַת־   מַ֥יִם תְּכַסֶּֽךָּ׃",
+      "kjvText": "to the clouds, that abundance of waters",
+      "highlightedWord": "that abundance"
+    },
+    {
+      "reference": "Isaiah 60:6",
+      "book": "Isaiah",
+      "chapter": 60,
+      "verse": 6,
+      "hebrewText": "שִֽׁפְעַ֨ת   גְּמַלִּ֜ים תְּכַסֵּ֗ךְ",
+      "kjvText": "The multitude of camels shall cover",
+      "highlightedWord": "The multitude"
+    },
+    {
+      "reference": "Ezekiel 26:10",
+      "book": "Ezekiel",
+      "chapter": 26,
+      "verse": 10,
+      "hebrewText": "מִשִּׁפְעַ֥ת   סוּסָ֖יו יְכַסֵּ֣ךְ",
+      "kjvText": "By reason of the abundance of his horses",
+      "highlightedWord": "By reason of the abundance"
+    }
+  ]
+}

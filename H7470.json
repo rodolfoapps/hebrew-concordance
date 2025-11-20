@@ -1,0 +1,26 @@
+{
+  "number": "H7470",
+  "lemma": "רְעוּת",
+  "translit": "reuth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:17",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "דֵ֖ךְ בִּירוּשְׁלֶ֑ם  וּרְע֥וּת   מַלְכָּ֛א עַל־",
+      "kjvText": "send his pleasure to us concerning",
+      "highlightedWord": "his pleasure"
+    },
+    {
+      "reference": "Ezra 7:18",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 18,
+      "hebrewText": "וְדַהֲבָ֖ה לְמֶעְבַּ֑ד  כִּרְע֥וּת   אֱלָהֲכֹ֖ם תַּעַבְדֽוּן׃",
+      "kjvText": "that do after the will of your God.",
+      "highlightedWord": "after the will"
+    }
+  ]
+}

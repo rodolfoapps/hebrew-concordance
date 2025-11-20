@@ -1,0 +1,62 @@
+{
+  "number": "H1918",
+  "lemma": "הֲדַס",
+  "translit": "hadas",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 8:15",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "שֶׁ֔מֶן וַעֲלֵ֤י  הֲדַס֙   וַעֲלֵ֣י תְמָרִ֔ים",
+      "kjvText": "branches, and myrtle branches,",
+      "highlightedWord": "and myrtle"
+    },
+    {
+      "reference": "Isaiah 41:19",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 19,
+      "hebrewText": "אֶ֣רֶז שִׁטָּ֔ה  וַהֲדַ֖ס   וְעֵ֣ץ שָׁ֑מֶן",
+      "kjvText": "the shittah tree, and the myrtle, and the oil",
+      "highlightedWord": "and the myrtle,"
+    },
+    {
+      "reference": "Isaiah 55:13",
+      "book": "Isaiah",
+      "chapter": 55,
+      "verse": 13,
+      "hebrewText": "הַסִּרְפַּ֖ד יַעֲלֶ֣ה  הֲדַ֑ס   וְהָיָ֤ה לַֽיהוָה֙",
+      "kjvText": "shall come up the myrtle tree: and it shall be to the LORD",
+      "highlightedWord": "the myrtle tree:"
+    },
+    {
+      "reference": "Zechariah 1:8",
+      "book": "Zechariah",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "עֹמֵ֔ד בֵּ֥ין  הַהֲדַסִּ֖ים   אֲשֶׁ֣ר בַּמְּצֻלָ֑ה",
+      "kjvText": "and he stood among the myrtle trees that [were] in the bottom;",
+      "highlightedWord": "among the myrtle trees"
+    },
+    {
+      "reference": "Zechariah 1:10",
+      "book": "Zechariah",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "הָעֹמֵ֥ד בֵּין־  הַהֲדַסִּ֖ים   וַיֹּאמַ֑ר אֵ֚לֶּה",
+      "kjvText": "that stood among the myrtle trees answered",
+      "highlightedWord": "among the myrtle trees"
+    },
+    {
+      "reference": "Zechariah 1:11",
+      "book": "Zechariah",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "הָֽעֹמֵד֙ בֵּ֣ין  הַהֲדַסִּ֔ים   וַיֹּאמְר֖וּ הִתְהַלַּ֣כְנוּ",
+      "kjvText": "that stood among the myrtle trees, and said,",
+      "highlightedWord": "among the myrtle trees,"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H3598",
+  "lemma": "כִּימָה",
+  "translit": "Kimah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 9:9",
+      "book": "Job",
+      "chapter": 9,
+      "verse": 9,
+      "hebrewText": "עָ֭שׁ כְּסִ֥יל  וְכִימָ֗ה   וְחַדְרֵ֥י תֵמָֽן׃",
+      "kjvText": "Orion, and Pleiades, and the chambers",
+      "highlightedWord": "and Pleiades,"
+    },
+    {
+      "reference": "Job 38:31",
+      "book": "Job",
+      "chapter": 38,
+      "verse": 31,
+      "hebrewText": "הַֽ֭תְקַשֵּׁר מַעֲדַנּ֣וֹת  כִּימָ֑ה   אֽוֹ־ מֹשְׁכ֖וֹת",
+      "kjvText": "the sweet influences of Pleiades, or loose",
+      "highlightedWord": "of Pleiades,"
+    },
+    {
+      "reference": "Amos 5:8",
+      "book": "Amos",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "עֹשֵׂ֨ה  כִימָ֜ה   וּכְסִ֗יל וְהֹפֵ֤ךְ",
+      "kjvText": "[Seek him] that maketh the seven stars and Orion,",
+      "highlightedWord": "the seven stars"
+    }
+  ]
+}

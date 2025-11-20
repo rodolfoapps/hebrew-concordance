@@ -1,0 +1,71 @@
+{
+  "number": "H1249",
+  "lemma": "בָּר",
+  "translit": "bar",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Job 11:4",
+      "book": "Job",
+      "chapter": 11,
+      "verse": 4,
+      "hebrewText": "זַ֣ךְ לִקְחִ֑י  וּ֝בַ֗ר   הָיִ֥יתִי בְעֵינֶֽיךָ׃",
+      "kjvText": "[is] pure, and I am clean in thine eyes.",
+      "highlightedWord": "and I am clean"
+    },
+    {
+      "reference": "Psalm 19:8",
+      "book": "Psalm",
+      "chapter": 19,
+      "verse": 8,
+      "hebrewText": "מִצְוַ֥ת יְהוָ֥ה  בָּ֝רָ֗ה   מְאִירַ֥ת עֵינָֽיִם׃",
+      "kjvText": "of the LORD [is] pure, enlightening",
+      "highlightedWord": "[is] pure,"
+    },
+    {
+      "reference": "Psalm 24:4",
+      "book": "Psalm",
+      "chapter": 24,
+      "verse": 4,
+      "hebrewText": "נְקִ֥י כַפַּ֗יִם  וּֽבַר־   לֵ֫בָ֥ב אֲשֶׁ֤ר ׀",
+      "kjvText": "hands, and a pure heart;",
+      "highlightedWord": "and a pure"
+    },
+    {
+      "reference": "Psalm 73:1",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 1,
+      "hebrewText": "לְיִשְׂרָאֵ֥ל אֱלֹהִ֗ים  לְבָרֵ֥י   לֵבָֽב׃",
+      "kjvText": "to Israel, [even] to such as are of a clean heart.",
+      "highlightedWord": "[even] to such as are of a clean"
+    },
+    {
+      "reference": "Proverbs 14:4",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "אֲ֭לָפִים אֵב֣וּס  בָּ֑ר   וְרָב־ תְּ֝בוּא֗וֹת",
+      "kjvText": "[are], the crib [is] clean: but much",
+      "highlightedWord": "[is] clean:"
+    },
+    {
+      "reference": "Songs 6:9",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "הִיא֙ לְאִמָּ֔הּ  בָּרָ֥ה   הִ֖יא לְיֽוֹלַדְתָּ֑הּ",
+      "kjvText": "of her mother, she [is] the choice [one] of her that bare",
+      "highlightedWord": "she [is] the choice"
+    },
+    {
+      "reference": "Songs 6:10",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "יָפָ֣ה כַלְּבָנָ֗ה  בָּרָה֙   כַּֽחַמָּ֔ה אֲיֻמָּ֖ה",
+      "kjvText": "as the moon, clear as the sun,",
+      "highlightedWord": "clear"
+    }
+  ]
+}

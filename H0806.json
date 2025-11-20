@@ -1,0 +1,26 @@
+{
+  "number": "H0806",
+  "lemma": "אַשְׁחוּר",
+  "translit": "Ashchuwr",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 2:24",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 24,
+      "hebrewText": "ל֔וֹ אֶת־  אַשְׁח֖וּר   אֲבִ֥י תְקֽוֹעַ׃",
+      "kjvText": "bare him Ashur the father",
+      "highlightedWord": "him Ashur"
+    },
+    {
+      "reference": "1 Chronicles 4:5",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "וּלְאַשְׁחוּר֙   אֲבִ֣י תְק֔וֹעַ",
+      "kjvText": "And Ashur the father of Tekoa",
+      "highlightedWord": "And Ashur"
+    }
+  ]
+}

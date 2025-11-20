@@ -1,0 +1,26 @@
+{
+  "number": "H8335",
+  "lemma": "שָׁרֵת",
+  "translit": "shareth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 4:12",
+      "book": "Numbers",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "כָּל־ כְּלֵ֨י  הַשָּׁרֵ֜ת   אֲשֶׁ֧ר יְשָֽׁרְתוּ־",
+      "kjvText": "all the instruments of ministry, wherewith they minister",
+      "highlightedWord": "of ministry,"
+    },
+    {
+      "reference": "2 Chronicles 24:14",
+      "book": "2 Chronicles",
+      "chapter": 24,
+      "verse": 14,
+      "hebrewText": "יְהוָה֙ כְּלֵ֣י  שָׁרֵ֔ת   וְהַעֲל֣וֹת וְכַפּ֔וֹת",
+      "kjvText": "[even] vessels to minister, and to offer",
+      "highlightedWord": "to minister,"
+    }
+  ]
+}

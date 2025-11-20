@@ -1,0 +1,35 @@
+{
+  "number": "H5570",
+  "lemma": "סְנָאָה",
+  "translit": "Senaah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:35",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 35,
+      "hebrewText": "בְּנֵ֣י  סְנָאָ֔ה   שְׁלֹ֣שֶׁת אֲלָפִ֔ים",
+      "kjvText": "The children of Senaah, three thousand",
+      "highlightedWord": "of Senaah,"
+    },
+    {
+      "reference": "Nehemiah 3:3",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "בָּנ֖וּ בְּנֵ֣י  הַסְּנָאָ֑ה   הֵ֣מָּה קֵר֔וּהוּ",
+      "kjvText": "did the sons of Hassenaah build,",
+      "highlightedWord": "of Hassenaah"
+    },
+    {
+      "reference": "Nehemiah 7:38",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 38,
+      "hebrewText": "בְּנֵ֣י  סְנָאָ֔ה   שְׁלֹ֣שֶׁת אֲלָפִ֔ים",
+      "kjvText": "The children of Senaah, three thousand",
+      "highlightedWord": "of Senaah,"
+    }
+  ]
+}

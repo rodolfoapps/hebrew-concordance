@@ -1,0 +1,62 @@
+{
+  "number": "H4906",
+  "lemma": "מַשְׂכִּית",
+  "translit": "maskith",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Leviticus 26:1",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 1,
+      "hebrewText": "לָכֶ֔ם וְאֶ֣בֶן  מַשְׂכִּ֗ית   לֹ֤א תִתְּנוּ֙",
+      "kjvText": "neither shall ye set up [any] image of stone",
+      "highlightedWord": "[any] image"
+    },
+    {
+      "reference": "Numbers 33:52",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 52,
+      "hebrewText": "אֵ֖ת כָּל־  מַשְׂכִּיֹּתָ֑ם   וְאֵ֨ת כָּל־",
+      "kjvText": "you, and destroy all their pictures, and destroy",
+      "highlightedWord": "all their pictures,"
+    },
+    {
+      "reference": "Psalm 73:7",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 7,
+      "hebrewText": "עֵינֵ֑מוֹ עָ֝בְר֗וּ  מַשְׂכִּיּ֥וֹת   לֵבָֽב׃",
+      "kjvText": "they have more than heart could wish.",
+      "highlightedWord": "could wish."
+    },
+    {
+      "reference": "Proverbs 18:11",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "וּכְחוֹמָ֥ה נִ֝שְׂגָּבָ֗ה  בְּמַשְׂכִּיתֽוֹ׃",
+      "kjvText": "wall in his own conceit.",
+      "highlightedWord": "in his own conceit."
+    },
+    {
+      "reference": "Proverbs 25:11",
+      "book": "Proverbs",
+      "chapter": 25,
+      "verse": 11,
+      "hebrewText": "תַּפּוּחֵ֣י זָ֭הָב  בְּמַשְׂכִּיּ֥וֹת   כָּ֑סֶף דָּ֝בָ֗ר",
+      "kjvText": "of gold in pictures of silver.",
+      "highlightedWord": "in pictures"
+    },
+    {
+      "reference": "Ezekiel 8:12",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "אִ֖ישׁ בְּחַדְרֵ֣י  מַשְׂכִּית֑וֹ   כִּ֣י אֹמְרִ֗ים",
+      "kjvText": "in the chambers of his imagery? for they say,",
+      "highlightedWord": "of his imagery?"
+    }
+  ]
+}

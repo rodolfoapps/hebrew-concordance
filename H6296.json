@@ -1,0 +1,26 @@
+{
+  "number": "H6296",
+  "lemma": "פָּגַר",
+  "translit": "pagar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 30:10",
+      "book": "1 Samuel",
+      "chapter": 30,
+      "verse": 10,
+      "hebrewText": "אִ֔ישׁ אֲשֶׁ֣ר  פִּגְּר֔וּ   מֵעֲבֹ֖ר אֶת־",
+      "kjvText": "abode behind, which were so faint that they could not go over",
+      "highlightedWord": "which were so faint"
+    },
+    {
+      "reference": "1 Samuel 30:21",
+      "book": "1 Samuel",
+      "chapter": 30,
+      "verse": 21,
+      "hebrewText": "הָאֲנָשִׁ֜ים אֲשֶֽׁר־  פִּגְּר֣וּ ׀   מִלֶּ֣כֶת ׀ אַחֲרֵ֣י",
+      "kjvText": "men, which were so faint that they could not follow",
+      "highlightedWord": "which were so faint"
+    }
+  ]
+}

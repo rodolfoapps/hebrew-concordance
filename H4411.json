@@ -1,0 +1,80 @@
+{
+  "number": "H4411",
+  "lemma": "מָלוֹן",
+  "translit": "malon",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Genesis 42:27",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 27,
+      "hebrewText": "מִסְפּ֛וֹא לַחֲמֹר֖וֹ  בַּמָּל֑וֹן   וַיַּרְא֙ אֶת־",
+      "kjvText": "provender in the inn, he espied",
+      "highlightedWord": "in the inn,"
+    },
+    {
+      "reference": "Genesis 43:21",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 21,
+      "hebrewText": "בָ֣אנוּ אֶל־  הַמָּל֗וֹן   וַֽנִּפְתְּחָה֙ אֶת־",
+      "kjvText": "And it came to pass, when we came to the inn, that we opened",
+      "highlightedWord": "to the inn,"
+    },
+    {
+      "reference": "Exodus 4:24",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 24,
+      "hebrewText": "וַיְהִ֥י בַדֶּ֖רֶךְ  בַּמָּל֑וֹן   וַיִּפְגְּשֵׁ֣הוּ יְהוָ֔ה",
+      "kjvText": "And it came to pass by the way in the inn, that the LORD",
+      "highlightedWord": "in the inn,"
+    },
+    {
+      "reference": "Joshua 4:3",
+      "book": "Joshua",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "וְהִנַּחְתֶּ֣ם אוֹתָ֔ם  בַּמָּל֕וֹן   אֲשֶׁר־ תָּלִ֥ינוּ",
+      "kjvText": "with you, and leave them in the lodging place, where ye shall lodge",
+      "highlightedWord": "them in the lodging place,"
+    },
+    {
+      "reference": "Joshua 4:8",
+      "book": "Joshua",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "עִמָּם֙ אֶל־  הַמָּל֔וֹן   וַיַּנִּח֖וּם שָֽׁם׃",
+      "kjvText": "and carried them over with them unto the place where they lodged, and laid them down",
+      "highlightedWord": "with them unto the place where they lodged,"
+    },
+    {
+      "reference": "2 Kings 19:23",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 23,
+      "hebrewText": "בְּרֹשָׁ֔יו וְאָב֙וֹאָה֙  מְל֣וֹן   קִצֹּ֔ה יַ֖עַר",
+      "kjvText": "thereof: and I will enter into the lodgings of his borders,",
+      "highlightedWord": "into the lodgings"
+    },
+    {
+      "reference": "Isaiah 10:29",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 29,
+      "hebrewText": "מַעְבָּרָ֔ה גֶּ֖בַע  מָל֣וֹן   לָ֑נוּ חָֽרְדָה֙",
+      "kjvText": "the passage: they have taken up their lodging at Geba;",
+      "highlightedWord": "they have taken up their lodging"
+    },
+    {
+      "reference": "Jeremiah 9:2",
+      "book": "Jeremiah",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "יִתְּנֵ֣נִי בַמִּדְבָּ֗ר  מְלוֹן֙   אֹֽרְחִ֔ים וְאֶֽעֶזְבָה֙",
+      "kjvText": "I had in the wilderness a lodging place of wayfaring men;",
+      "highlightedWord": "a lodging place"
+    }
+  ]
+}

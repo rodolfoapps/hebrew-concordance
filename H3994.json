@@ -1,0 +1,53 @@
+{
+  "number": "H3994",
+  "lemma": "מְאֵרָה",
+  "translit": "meerah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 28:20",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 20,
+      "hebrewText": "בְּ֠ךָ אֶת־  הַמְּאֵרָ֤ה   אֶת־ הַמְּהוּמָה֙",
+      "kjvText": "shall send upon thee cursing, vexation,",
+      "highlightedWord": "upon thee cursing,"
+    },
+    {
+      "reference": "Proverbs 3:33",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 33,
+      "hebrewText": "מְאֵרַ֣ת   יְ֭הוָה בְּבֵ֣ית",
+      "kjvText": "The curse of the LORD",
+      "highlightedWord": "The curse"
+    },
+    {
+      "reference": "Proverbs 28:27",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 27,
+      "hebrewText": "עֵ֝ינָ֗יו רַב־  מְאֵרֽוֹת׃",
+      "kjvText": "his eyes shall have many a curse.",
+      "highlightedWord": "a curse."
+    },
+    {
+      "reference": "Malachi 2:2",
+      "book": "Malachi",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "בָכֶם֙ אֶת־  הַמְּאֵרָ֔ה   וְאָרוֹתִ֖י אֶת־",
+      "kjvText": "I will even send a curse upon you, and I will curse",
+      "highlightedWord": "a curse"
+    },
+    {
+      "reference": "Malachi 3:9",
+      "book": "Malachi",
+      "chapter": 3,
+      "verse": 9,
+      "hebrewText": "בַּמְּאֵרָה֙   אַתֶּ֣ם נֵֽאָרִ֔ים",
+      "kjvText": "Ye [are] cursed with a curse: for ye have robbed",
+      "highlightedWord": "with a curse:"
+    }
+  ]
+}

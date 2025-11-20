@@ -1,0 +1,44 @@
+{
+  "number": "H4838",
+  "lemma": "מָרַק",
+  "translit": "maraq",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Leviticus 6:28",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 28,
+      "hebrewText": "נְחֹ֙שֶׁת֙ בֻּשָּׁ֔לָה  וּמֹרַ֥ק   וְשֻׁטַּ֖ף בַּמָּֽיִם׃",
+      "kjvText": "pot, it shall be both scoured, and rinsed",
+      "highlightedWord": "it shall be both scoured,"
+    },
+    {
+      "reference": "2 Chronicles 4:16",
+      "book": "2 Chronicles",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "יְהוָ֑ה נְחֹ֖שֶׁת  מָרֽוּק׃",
+      "kjvText": "of the LORD of bright brass.",
+      "highlightedWord": "of bright"
+    },
+    {
+      "reference": "Proverbs 20:30",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 30,
+      "hebrewText": "[תַּמְרִיק כ]  (תַּמְר֣וּק   ק) בְּרָ֑ע",
+      "kjvText": "with [your] helmets; furbish the spears,",
+      "highlightedWord": "furbish"
+    },
+    {
+      "reference": "Jeremiah 46:4",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 4,
+      "hebrewText": "וְהִֽתְיַצְּב֖וּ בְּכ֥וֹבָעִ֑ים  מִרְקוּ֙   הָֽרְמָחִ֔ים לִבְשׁ֖וּ",
+      "kjvText": "with [your] helmets; furbish the spears,",
+      "highlightedWord": "furbish"
+    }
+  ]
+}

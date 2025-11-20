@@ -1,0 +1,26 @@
+{
+  "number": "H6318",
+  "lemma": "פּוֹטִיפַר",
+  "translit": "Potiphar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 37:36",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 36,
+      "hebrewText": "אֶל־ מִצְרָ֑יִם  לְפֽוֹטִיפַר֙   סְרִ֣יס פַּרְעֹ֔ה",
+      "kjvText": "him into Egypt unto Potiphar, an officer",
+      "highlightedWord": "unto Potiphar,"
+    },
+    {
+      "reference": "Genesis 39:1",
+      "book": "Genesis",
+      "chapter": 39,
+      "verse": 1,
+      "hebrewText": "מִצְרָ֑יְמָה וַיִּקְנֵ֡הוּ  פּוֹטִיפַר֩   סְרִ֨יס פַּרְעֹ֜ה",
+      "kjvText": "to Egypt; and Potiphar, an officer",
+      "highlightedWord": "and Potiphar,"
+    }
+  ]
+}

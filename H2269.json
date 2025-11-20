@@ -1,0 +1,35 @@
+{
+  "number": "H2269",
+  "lemma": "חַבְרִין",
+  "translit": "chabar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:13",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "וּבְע֛וֹ דָּנִיֵּ֥אל  וְחַבְר֖וֹהִי   לְהִתְקְטָלָֽה׃ פ",
+      "kjvText": "Daniel and his fellows to be slain.",
+      "highlightedWord": "and his fellows"
+    },
+    {
+      "reference": "Daniel 2:17",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "מִֽישָׁאֵ֧ל וַעֲזַרְיָ֛ה  חַבְר֖וֹהִי   מִלְּתָ֥א הוֹדַֽע׃",
+      "kjvText": "Mishael, and Azariah, his companions:",
+      "highlightedWord": "his companions:"
+    },
+    {
+      "reference": "Daniel 2:18",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "יְהֹֽבְדוּן֙ דָּנִיֵּ֣אל  וְחַבְר֔וֹהִי   עִם־ שְׁאָ֖ר",
+      "kjvText": "that Daniel and his fellows should not",
+      "highlightedWord": "and his fellows"
+    }
+  ]
+}

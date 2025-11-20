@@ -1,0 +1,53 @@
+{
+  "number": "H7918",
+  "lemma": "שָׁכַך",
+  "translit": "shakak",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 8:1",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 1,
+      "hebrewText": "עַל־ הָאָ֔רֶץ  וַיָּשֹׁ֖כּוּ   הַמָּֽיִם׃",
+      "kjvText": "the earth, and the waters asswaged;",
+      "highlightedWord": "asswaged;"
+    },
+    {
+      "reference": "Numbers 17:5",
+      "book": "Numbers",
+      "chapter": 17,
+      "verse": 5,
+      "hebrewText": "מַטֵּ֣הוּ יִפְרָ֑ח  וַהֲשִׁכֹּתִ֣י   מֵֽעָלַ֗י אֶת־",
+      "kjvText": "shall blossom: and I will make to cease from me the murmurings",
+      "highlightedWord": "and I will make to cease"
+    },
+    {
+      "reference": "Esther 2:1",
+      "book": "Esther",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "הַדְּבָרִ֣ים הָאֵ֔לֶּה  כְּשֹׁ֕ךְ   חֲמַ֖ת הַמֶּ֣לֶךְ",
+      "kjvText": "Ahasuerus was appeased, he remembered",
+      "highlightedWord": "was appeased,"
+    },
+    {
+      "reference": "Esther 7:10",
+      "book": "Esther",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "וַחֲמַ֥ת הַמֶּ֖לֶךְ  שָׁכָֽכָה׃   פ",
+      "kjvText": "Then was the king's wrath pacified.",
+      "highlightedWord": "pacified."
+    },
+    {
+      "reference": "Jeremiah 5:26",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "verse": 26,
+      "hebrewText": "רְשָׁעִ֑ים יָשׁוּר֙  כְּשַׁ֣ךְ   יְקוּשִׁ֔ים הִצִּ֥יבוּ",
+      "kjvText": "[men]: they lay wait, as he that setteth snares;",
+      "highlightedWord": "as he that setteth"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H4770",
+  "lemma": "מַרְבֵּק",
+  "translit": "marbeq",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 28:24",
+      "book": "1 Samuel",
+      "chapter": 28,
+      "verse": 24,
+      "hebrewText": "וְלָאִשָּׁ֤ה עֵֽגֶל־  מַרְבֵּק֙   בַּבַּ֔יִת וַתְּמַהֵ֖ר",
+      "kjvText": "And the woman had a fat calf",
+      "highlightedWord": "had a fat"
+    },
+    {
+      "reference": "Jeremiah 46:21",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 21,
+      "hebrewText": "בְקִרְבָּהּ֙ כְּעֶגְלֵ֣י  מַרְבֵּ֔ק   כִּֽי־ גַם־",
+      "kjvText": "[are] in the midst of her like fatted bullocks;",
+      "highlightedWord": "of her like fatted"
+    },
+    {
+      "reference": "Amos 6:4",
+      "book": "Amos",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "וַעֲגָלִ֖ים מִתּ֥וֹךְ  מַרְבֵּֽק׃",
+      "kjvText": "out of the midst of the stall;",
+      "highlightedWord": "of the stall;"
+    },
+    {
+      "reference": "Malachi 4:2",
+      "book": "Malachi",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "וּפִשְׁתֶּ֖ם כְּעֶגְלֵ֥י  מַרְבֵּֽק׃",
+      "kjvText": "and grow up as calves of the stall.",
+      "highlightedWord": "of the stall."
+    }
+  ]
+}

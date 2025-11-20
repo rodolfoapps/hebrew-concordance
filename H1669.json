@@ -1,0 +1,35 @@
+{
+  "number": "H1669",
+  "lemma": "דָּאַב",
+  "translit": "daeb",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 88:9",
+      "book": "Psalm",
+      "chapter": 88,
+      "verse": 9,
+      "hebrewText": "עֵינִ֥י  דָאֲבָ֗ה   מִנִּ֫י עֹ֥נִי",
+      "kjvText": "Mine eye mourneth by reason of affliction:",
+      "highlightedWord": "mourneth"
+    },
+    {
+      "reference": "Jeremiah 31:12",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 12,
+      "hebrewText": "וְלֹא־ יוֹסִ֥יפוּ  לְדַאֲבָ֖ה   עֽוֹד׃",
+      "kjvText": "garden; and they shall not sorrow any more",
+      "highlightedWord": "and they shall not sorrow"
+    },
+    {
+      "reference": "Jeremiah 31:25",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 25,
+      "hebrewText": "וְכָל־ נֶ֥פֶשׁ  דָּאֲבָ֖ה   מִלֵּֽאתִי׃",
+      "kjvText": "and I have replenished every sorrowful soul.",
+      "highlightedWord": "every sorrowful"
+    }
+  ]
+}

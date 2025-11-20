@@ -1,0 +1,656 @@
+{
+  "number": "H0499",
+  "lemma": "אֶלְעָזָר",
+  "translit": "Elazar",
+  "totalOccurrences": 72,
+  "occurrences": [
+    {
+      "reference": "Exodus 6:23",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 23,
+      "hebrewText": "אֲבִיה֔וּא אֶת־  אֶלְעָזָ֖ר   וְאֶת־ אִֽיתָמָֽר׃",
+      "kjvText": "and Abihu, Eleazar, and Ithamar.",
+      "highlightedWord": "Eleazar,"
+    },
+    {
+      "reference": "Exodus 6:25",
+      "book": "Exodus",
+      "chapter": 6,
+      "verse": 25,
+      "hebrewText": "וְאֶלְעָזָ֨ר   בֶּֽן־ אַהֲרֹ֜ן",
+      "kjvText": "And Eleazar Aaron's son",
+      "highlightedWord": "And Eleazar"
+    },
+    {
+      "reference": "Exodus 28:1",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 1,
+      "hebrewText": "נָדָ֧ב וַאֲבִיה֛וּא  אֶלְעָזָ֥ר   וְאִיתָמָ֖ר בְּנֵ֥י",
+      "kjvText": "and Abihu, Eleazar and Ithamar,",
+      "highlightedWord": "Eleazar"
+    },
+    {
+      "reference": "Leviticus 10:6",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "אֶֽל־ אַהֲרֹ֡ן  וּלְאֶלְעָזָר֩   וּלְאִֽיתָמָ֨ר ׀ בָּנָ֜יו",
+      "kjvText": "unto Aaron, and unto Eleazar and unto Ithamar,",
+      "highlightedWord": "and unto Eleazar"
+    },
+    {
+      "reference": "Leviticus 10:12",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "אַהֲרֹ֗ן וְאֶ֣ל  אֶ֠לְעָזָר   וְאֶל־ אִ֨יתָמָ֥ר ׀",
+      "kjvText": "unto Aaron, and unto Eleazar and unto Ithamar,",
+      "highlightedWord": "and unto Eleazar"
+    },
+    {
+      "reference": "Leviticus 10:16",
+      "book": "Leviticus",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "וַ֠יִּקְצֹף עַל־  אֶלְעָזָ֤ר   וְעַל־ אִֽיתָמָר֙",
+      "kjvText": "and he was angry with Eleazar and Ithamar,",
+      "highlightedWord": "with Eleazar"
+    },
+    {
+      "reference": "Numbers 3:2",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "נָדָ֑ב וַאֲבִיה֕וּא  אֶלְעָזָ֖ר   וְאִיתָמָֽר׃",
+      "kjvText": "and Abihu, Eleazar, and Ithamar.",
+      "highlightedWord": "Eleazar,"
+    },
+    {
+      "reference": "Numbers 3:4",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "לָהֶ֑ם וַיְכַהֵ֤ן  אֶלְעָזָר֙   וְאִ֣יתָמָ֔ר עַל־",
+      "kjvText": "and they had no children: and Eleazar and Ithamar",
+      "highlightedWord": "and Eleazar"
+    },
+    {
+      "reference": "Numbers 3:32",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 32,
+      "hebrewText": "נְשִׂיאֵ֣י הַלֵּוִ֔י  אֶלְעָזָ֖ר   בֶּן־ אַהֲרֹ֣ן",
+      "kjvText": "And Eleazar the son of Aaron",
+      "highlightedWord": "And Eleazar"
+    },
+    {
+      "reference": "Numbers 4:16",
+      "book": "Numbers",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "וּפְקֻדַּ֞ת  אֶלְעָזָ֣ר ׀   בֶּן־ אַהֲרֹ֣ן",
+      "kjvText": "And to the office of Eleazar the son",
+      "highlightedWord": "of Eleazar"
+    },
+    {
+      "reference": "Numbers 16:37",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 37,
+      "hebrewText": "אֱמֹ֨ר אֶל־  אֶלְעָזָ֜ר   בֶּן־ אַהֲרֹ֣ן",
+      "kjvText": "Speak unto Eleazar the son of Aaron",
+      "highlightedWord": "unto Eleazar"
+    },
+    {
+      "reference": "Numbers 16:39",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 39,
+      "hebrewText": "וַיִּקַּ֞ח  אֶלְעָזָ֣ר   הַכֹּהֵ֗ן אֵ֚ת",
+      "kjvText": "And Eleazar the priest took",
+      "highlightedWord": "And Eleazar"
+    },
+    {
+      "reference": "Numbers 19:3",
+      "book": "Numbers",
+      "chapter": 19,
+      "verse": 3,
+      "hebrewText": "אֹתָ֔הּ אֶל־  אֶלְעָזָ֖ר   הַכֹּהֵ֑ן וְהוֹצִ֤יא",
+      "kjvText": "And ye shall give her unto Eleazar the priest,",
+      "highlightedWord": "her unto Eleazar"
+    },
+    {
+      "reference": "Numbers 19:4",
+      "book": "Numbers",
+      "chapter": 19,
+      "verse": 4,
+      "hebrewText": "וְלָקַ֞ח  אֶלְעָזָ֧ר   הַכֹּהֵ֛ן מִדָּמָ֖הּ",
+      "kjvText": "And Eleazar the priest shall take",
+      "highlightedWord": "And Eleazar"
+    },
+    {
+      "reference": "Numbers 20:25",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 25,
+      "hebrewText": "אַהֲרֹ֔ן וְאֶת־  אֶלְעָזָ֖ר   בְּנ֑וֹ וְהַ֥עַל",
+      "kjvText": "Aaron and Eleazar his son,",
+      "highlightedWord": "and Eleazar"
+    },
+    {
+      "reference": "Numbers 20:26",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 26,
+      "hebrewText": "וְהִלְבַּשְׁתָּ֖ם אֶת־  אֶלְעָזָ֣ר   בְּנ֑וֹ וְאַהֲרֹ֥ן",
+      "kjvText": "and put them upon Eleazar his son:",
+      "highlightedWord": "them upon Eleazar"
+    },
+    {
+      "reference": "Numbers 20:28",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 28,
+      "hebrewText": "אֹתָם֙ אֶת־  אֶלְעָזָ֣ר   בְּנ֔וֹ וַיָּ֧מָת",
+      "kjvText": "and put them upon Eleazar his son;",
+      "highlightedWord": "them upon Eleazar"
+    },
+    {
+      "reference": "Numbers 20:28",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 28,
+      "hebrewText": "וַיֵּ֧רֶד מֹשֶׁ֛ה  וְאֶלְעָזָ֖ר   מִן־ הָהָֽר׃",
+      "kjvText": "and Moses and Eleazar came down",
+      "highlightedWord": "and Eleazar"
+    },
+    {
+      "reference": "Numbers 25:7",
+      "book": "Numbers",
+      "chapter": 25,
+      "verse": 7,
+      "hebrewText": "פִּֽינְחָס֙ בֶּן־  אֶלְעָזָ֔ר   בֶּֽן־ אַהֲרֹ֖ן",
+      "kjvText": "the son of Eleazar, the son",
+      "highlightedWord": "of Eleazar,"
+    },
+    {
+      "reference": "Numbers 25:11",
+      "book": "Numbers",
+      "chapter": 25,
+      "verse": 11,
+      "hebrewText": "פִּֽינְחָ֨ס בֶּן־  אֶלְעָזָ֜ר   בֶּן־ אַהֲרֹ֣ן",
+      "kjvText": "the son of Eleazar, the son",
+      "highlightedWord": "of Eleazar,"
+    },
+    {
+      "reference": "Numbers 26:1",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 1,
+      "hebrewText": "מֹשֶׁ֔ה וְאֶ֧ל  אֶלְעָזָ֛ר   בֶּן־ אַהֲרֹ֥ן",
+      "kjvText": "unto Moses and unto Eleazar the son",
+      "highlightedWord": "and unto Eleazar"
+    },
+    {
+      "reference": "Numbers 26:3",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 3,
+      "hebrewText": "וַיְדַבֵּ֨ר מֹשֶׁ֜ה  וְאֶלְעָזָ֧ר   הַכֹּהֵ֛ן אֹתָ֖ם",
+      "kjvText": "And Moses and Eleazar the priest spake",
+      "highlightedWord": "and Eleazar"
+    },
+    {
+      "reference": "Numbers 26:60",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 60,
+      "hebrewText": "אֲבִיה֑וּא אֶת־  אֶלְעָזָ֖ר   וְאֶת־ אִיתָמָֽר׃",
+      "kjvText": "and Abihu, Eleazar, and Ithamar.",
+      "highlightedWord": "Eleazar,"
+    },
+    {
+      "reference": "Numbers 26:63",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 63,
+      "hebrewText": "פְּקוּדֵ֣י מֹשֶׁ֔ה  וְאֶלְעָזָ֖ר   הַכֹּהֵ֑ן אֲשֶׁ֨ר",
+      "kjvText": "by Moses and Eleazar the priest,",
+      "highlightedWord": "and Eleazar"
+    },
+    {
+      "reference": "Numbers 27:2",
+      "book": "Numbers",
+      "chapter": 27,
+      "verse": 2,
+      "hebrewText": "מֹשֶׁ֗ה וְלִפְנֵי֙  אֶלְעָזָ֣ר   הַכֹּהֵ֔ן וְלִפְנֵ֥י",
+      "kjvText": "and before Eleazar the priest,",
+      "highlightedWord": "Eleazar"
+    },
+    {
+      "reference": "Numbers 27:19",
+      "book": "Numbers",
+      "chapter": 27,
+      "verse": 19,
+      "hebrewText": "אֹת֗וֹ לִפְנֵי֙  אֶלְעָזָ֣ר   הַכֹּהֵ֔ן וְלִפְנֵ֖י",
+      "kjvText": "him before Eleazar the priest,",
+      "highlightedWord": "Eleazar"
+    },
+    {
+      "reference": "Numbers 27:21",
+      "book": "Numbers",
+      "chapter": 27,
+      "verse": 21,
+      "hebrewText": "וְלִפְנֵ֨י  אֶלְעָזָ֤ר   הַכֹּהֵן֙ יַעֲמֹ֔ד",
+      "kjvText": "before Eleazar the priest,",
+      "highlightedWord": "Eleazar"
+    },
+    {
+      "reference": "Numbers 27:22",
+      "book": "Numbers",
+      "chapter": 27,
+      "verse": 22,
+      "hebrewText": "וַיַּֽעֲמִדֵ֙הוּ֙ לִפְנֵי֙  אֶלְעָזָ֣ר   הַכֹּהֵ֔ן וְלִפְנֵ֖י",
+      "kjvText": "him before Eleazar the priest,",
+      "highlightedWord": "Eleazar"
+    },
+    {
+      "reference": "Numbers 31:6",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 6,
+      "hebrewText": "פִּ֨ינְחָ֜ס בֶּן־  אֶלְעָזָ֤ר   הַכֹּהֵן֙ לַצָּבָ֔א",
+      "kjvText": "the son of Eleazar the priest,",
+      "highlightedWord": "of Eleazar"
+    },
+    {
+      "reference": "Numbers 31:12",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 12,
+      "hebrewText": "מֹשֶׁה֩ וְאֶל־  אֶלְעָזָ֨ר   הַכֹּהֵ֜ן וְאֶל־",
+      "kjvText": "unto Moses, and Eleazar the priest,",
+      "highlightedWord": "and Eleazar"
+    },
+    {
+      "reference": "Numbers 31:13",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 13,
+      "hebrewText": "וַיֵּ֨צְא֜וּ מֹשֶׁ֨ה  וְאֶלְעָזָ֧ר   הַכֹּהֵ֛ן וְכָל־",
+      "kjvText": "And Moses, and Eleazar the priest,",
+      "highlightedWord": "and Eleazar"
+    },
+    {
+      "reference": "Numbers 31:21",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 21,
+      "hebrewText": "וַיֹּ֨אמֶר  אֶלְעָזָ֤ר   הַכֹּהֵן֙ אֶל־",
+      "kjvText": "And Eleazar the priest said",
+      "highlightedWord": "And Eleazar"
+    },
+    {
+      "reference": "Numbers 31:26",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 26,
+      "hebrewText": "וּבַבְּהֵמָ֑ה אַתָּה֙  וְאֶלְעָזָ֣ר   הַכֹּהֵ֔ן וְרָאשֵׁ֖י",
+      "kjvText": "and of beast, thou, and Eleazar the priest,",
+      "highlightedWord": "thou, and Eleazar"
+    },
+    {
+      "reference": "Numbers 31:29",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 29,
+      "hebrewText": "תִּקָּ֑חוּ וְנָתַתָּ֛ה  לְאֶלְעָזָ֥ר   הַכֹּהֵ֖ן תְּרוּמַ֥ת",
+      "kjvText": "and give it unto Eleazar the priest,",
+      "highlightedWord": "it unto Eleazar"
+    },
+    {
+      "reference": "Numbers 31:31",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 31,
+      "hebrewText": "וַיַּ֣עַשׂ מֹשֶׁ֔ה  וְאֶלְעָזָ֖ר   הַכֹּהֵ֑ן כַּאֲשֶׁ֛ר",
+      "kjvText": "And Moses and Eleazar the priest did",
+      "highlightedWord": "and Eleazar"
+    },
+    {
+      "reference": "Numbers 31:41",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 41,
+      "hebrewText": "תְּרוּמַ֣ת יְהוָ֔ה  לְאֶלְעָזָ֖ר   הַכֹּהֵ֑ן כַּאֲשֶׁ֛ר",
+      "kjvText": "heave offering, unto Eleazar the priest,",
+      "highlightedWord": "unto Eleazar"
+    },
+    {
+      "reference": "Numbers 31:51",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 51,
+      "hebrewText": "וַיִּקַּ֨ח מֹשֶׁ֜ה  וְאֶלְעָזָ֧ר   הַכֹּהֵ֛ן אֶת־",
+      "kjvText": "And Moses and Eleazar the priest took",
+      "highlightedWord": "and Eleazar"
+    },
+    {
+      "reference": "Numbers 31:54",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 54,
+      "hebrewText": "וַיִּקַּ֨ח מֹשֶׁ֜ה  וְאֶלְעָזָ֤ר   הַכֹּהֵן֙ אֶת־",
+      "kjvText": "And Moses and Eleazar the priest",
+      "highlightedWord": "and Eleazar"
+    },
+    {
+      "reference": "Numbers 32:2",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 2,
+      "hebrewText": "מֹשֶׁה֙ וְאֶל־  אֶלְעָזָ֣ר   הַכֹּהֵ֔ן וְאֶל־",
+      "kjvText": "unto Moses, and to Eleazar the priest,",
+      "highlightedWord": "and to Eleazar"
+    },
+    {
+      "reference": "Numbers 32:28",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 28,
+      "hebrewText": "מֹשֶׁ֔ה אֵ֚ת  אֶלְעָזָ֣ר   הַכֹּהֵ֔ן וְאֵ֖ת",
+      "kjvText": "commanded Eleazar the priest,",
+      "highlightedWord": "Eleazar"
+    },
+    {
+      "reference": "Numbers 34:17",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 17,
+      "hebrewText": "אֶת־ הָאָ֑רֶץ  אֶלְעָזָר֙   הַכֹּהֵ֔ן וִיהוֹשֻׁ֖עַ",
+      "kjvText": "the land unto you: Eleazar the priest,",
+      "highlightedWord": "unto you: Eleazar"
+    },
+    {
+      "reference": "Deuteronomy 10:6",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "שָׁ֔ם וַיְכַהֵ֛ן  אֶלְעָזָ֥ר   בְּנ֖וֹ תַּחְתָּֽיו׃",
+      "kjvText": "and there he was buried; and Eleazar his son",
+      "highlightedWord": "and Eleazar"
+    },
+    {
+      "reference": "Joshua 14:1",
+      "book": "Joshua",
+      "chapter": 14,
+      "verse": 1,
+      "hebrewText": "נִֽחֲל֜וּ אוֹתָ֗ם  אֶלְעָזָ֤ר   הַכֹּהֵן֙ וִיהוֹשֻׁ֣עַ",
+      "kjvText": "of Canaan, which Eleazar the priest,",
+      "highlightedWord": "which Eleazar"
+    },
+    {
+      "reference": "Joshua 17:4",
+      "book": "Joshua",
+      "chapter": 17,
+      "verse": 4,
+      "hebrewText": "וַתִּקְרַ֡בְנָה לִפְנֵי֩  אֶלְעָזָ֨ר   הַכֹּהֵ֜ן וְלִפְנֵ֣י ׀",
+      "kjvText": "before Eleazar the priest,",
+      "highlightedWord": "Eleazar"
+    },
+    {
+      "reference": "Joshua 19:51",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 51,
+      "hebrewText": "אֲשֶׁ֣ר נִחֲל֣וּ  אֶלְעָזָ֣ר   הַכֹּהֵ֣ן ׀ וִיהוֹשֻׁ֪עַ",
+      "kjvText": "These [are] the inheritances, which Eleazar the priest,",
+      "highlightedWord": "which Eleazar"
+    },
+    {
+      "reference": "Joshua 21:1",
+      "book": "Joshua",
+      "chapter": 21,
+      "verse": 1,
+      "hebrewText": "הַלְוִיִּ֔ם אֶל־  אֶלְעָזָר֙   הַכֹּהֵ֔ן וְאֶל־",
+      "kjvText": "of the Levites unto Eleazar the priest,",
+      "highlightedWord": "unto Eleazar"
+    },
+    {
+      "reference": "Joshua 22:13",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 13,
+      "hebrewText": "פִּינְחָ֖ס בֶּן־  אֶלְעָזָ֥ר   הַכֹּהֵֽן׃",
+      "kjvText": "the son of Eleazar the priest,",
+      "highlightedWord": "of Eleazar"
+    },
+    {
+      "reference": "Joshua 22:31",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 31,
+      "hebrewText": "פִּֽינְחָ֣ס בֶּן־  אֶלְעָזָ֣ר   הַכֹּהֵ֡ן אֶל־",
+      "kjvText": "the son of Eleazar the priest",
+      "highlightedWord": "of Eleazar"
+    },
+    {
+      "reference": "Joshua 22:32",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 32,
+      "hebrewText": "פִּֽינְחָ֣ס בֶּן־  אֶלְעָזָ֣ר   הַכֹּהֵ֣ן ׀ וְהַנְּשִׂיאִ֡ים",
+      "kjvText": "the son of Eleazar the priest,",
+      "highlightedWord": "of Eleazar"
+    },
+    {
+      "reference": "Joshua 24:33",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 33,
+      "hebrewText": "וְאֶלְעָזָ֥ר   בֶּֽן־ אַהֲרֹ֖ן",
+      "kjvText": "And Eleazar the son of Aaron",
+      "highlightedWord": "And Eleazar"
+    },
+    {
+      "reference": "Judges 20:28",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 28,
+      "hebrewText": "וּ֠פִינְחָס בֶּן־  אֶלְעָזָ֨ר   בֶּֽן־ אַהֲרֹ֜ן",
+      "kjvText": "the son of Eleazar, the son",
+      "highlightedWord": "of Eleazar,"
+    },
+    {
+      "reference": "1 Samuel 7:1",
+      "book": "1 Samuel",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "בַּגִּבְעָ֑ה וְאֶת־  אֶלְעָזָ֤ר   בְּנוֹ֙ קִדְּשׁ֔וּ",
+      "kjvText": "and sanctified Eleazar his son",
+      "highlightedWord": "Eleazar"
+    },
+    {
+      "reference": "2 Samuel 23:9",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 9,
+      "hebrewText": "(וְאַחֲרָ֛יו ק)  אֶלְעָזָ֥ר   בֶּן־ [דֹּדִי",
+      "kjvText": "And after him [was] Eleazar the son",
+      "highlightedWord": "him [was] Eleazar"
+    },
+    {
+      "reference": "1 Chronicles 6:3",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "נָדָב֙ וַאֲבִיה֔וּא  אֶלְעָזָ֖ר   וְאִיתָמָֽר׃ ס",
+      "kjvText": "and Abihu, Eleazar, and Ithamar.",
+      "highlightedWord": "Eleazar,"
+    },
+    {
+      "reference": "1 Chronicles 6:4",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "אֶלְעָזָר֙   הוֹלִ֣יד אֶת־",
+      "kjvText": "Eleazar begat Phinehas,",
+      "highlightedWord": "Eleazar"
+    },
+    {
+      "reference": "1 Chronicles 6:50",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 50,
+      "hebrewText": "בְּנֵ֣י אַהֲרֹ֑ן  אֶלְעָזָ֥ר   בְּנ֛וֹ פִּֽינְחָ֥ס",
+      "kjvText": "of Aaron; Eleazar his son,",
+      "highlightedWord": "Eleazar"
+    },
+    {
+      "reference": "1 Chronicles 9:20",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 20,
+      "hebrewText": "וּפִֽינְחָ֣ס בֶּן־  אֶלְעָזָ֗ר   נָגִ֨יד הָיָ֧ה",
+      "kjvText": "the son of Eleazar was the ruler",
+      "highlightedWord": "of Eleazar"
+    },
+    {
+      "reference": "1 Chronicles 11:12",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 12,
+      "hebrewText": "וְאַחֲרָ֛יו  אֶלְעָזָ֥ר   בֶּן־ דּוֹד֖וֹ",
+      "kjvText": "And after him [was] Eleazar the son",
+      "highlightedWord": "him [was] Eleazar"
+    },
+    {
+      "reference": "1 Chronicles 23:21",
+      "book": "1 Chronicles",
+      "chapter": 23,
+      "verse": 21,
+      "hebrewText": "בְּנֵ֥י מַחְלִ֖י  אֶלְעָזָ֥ר   וְקִֽישׁ׃",
+      "kjvText": "The sons of Mahli; Eleazar, and Kish.",
+      "highlightedWord": "Eleazar,"
+    },
+    {
+      "reference": "1 Chronicles 23:22",
+      "book": "1 Chronicles",
+      "chapter": 23,
+      "verse": 22,
+      "hebrewText": "וַיָּ֙מָת֙  אֶלְעָזָ֔ר   וְלֹא־ הָ֥יוּ",
+      "kjvText": "And Eleazar died, and had no sons,",
+      "highlightedWord": "And Eleazar"
+    },
+    {
+      "reference": "1 Chronicles 24:1",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 1,
+      "hebrewText": "נָדָב֙ וַאֲבִיה֔וּא  אֶלְעָזָ֖ר   וְאִיתָמָֽר׃",
+      "kjvText": "and Abihu, Eleazar, and Ithamar.",
+      "highlightedWord": "Eleazar,"
+    },
+    {
+      "reference": "1 Chronicles 24:2",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 2,
+      "hebrewText": "לָהֶ֑ם וַֽיְכַהֲנ֔וּ  אֶלְעָזָ֖ר   וְאִיתָמָֽר׃",
+      "kjvText": "and had no children: therefore Eleazar and Ithamar",
+      "highlightedWord": "therefore Eleazar"
+    },
+    {
+      "reference": "1 Chronicles 24:3",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 3,
+      "hebrewText": "מִן־ בְּנֵ֣י  אֶלְעָזָ֔ר   וַאֲחִימֶ֖לֶךְ מִן־",
+      "kjvText": "of the sons of Eleazar, and Ahimelech",
+      "highlightedWord": "of Eleazar,"
+    },
+    {
+      "reference": "1 Chronicles 24:4",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 4,
+      "hebrewText": "וַיִּמָּצְא֣וּ בְֽנֵי־  אֶלְעָזָ֡ר   רַבִּ֞ים לְרָאשֵׁ֧י",
+      "kjvText": "of the sons of Eleazar than of the sons",
+      "highlightedWord": "of Eleazar"
+    },
+    {
+      "reference": "1 Chronicles 24:4",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 4,
+      "hebrewText": "וַֽיַּחְלְק֑וּם לִבְנֵ֨י  אֶלְעָזָ֜ר   רָאשִׁ֤ים לְבֵית־",
+      "kjvText": "Among the sons of Eleazar [there were] sixteen",
+      "highlightedWord": "of Eleazar"
+    },
+    {
+      "reference": "1 Chronicles 24:5",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 5,
+      "hebrewText": "הָאֱלֹהִ֔ים מִבְּנֵ֥י  אֶלְעָזָ֖ר   וּבִבְנֵ֥י אִיתָמָֽר׃",
+      "kjvText": "were of the sons of Eleazar, and of the sons",
+      "highlightedWord": "of Eleazar,"
+    },
+    {
+      "reference": "1 Chronicles 24:6",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "אֶחָ֗ד אָחֻז֙  לְאֶלְעָזָ֔ר   וְאָחֻ֥ז ׀ אָחֻ֖ז",
+      "kjvText": "being taken for Eleazar, and [one] taken",
+      "highlightedWord": "for Eleazar,"
+    },
+    {
+      "reference": "1 Chronicles 24:28",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 28,
+      "hebrewText": "לְמַחְלִי֙  אֶלְעָזָ֔ר   וְלֹא־ הָ֥יָה",
+      "kjvText": "Of Mahli [came] Eleazar, who had no sons.",
+      "highlightedWord": "[came] Eleazar,"
+    },
+    {
+      "reference": "Ezra 7:5",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "פִּֽינְחָס֙ בֶּן־  אֶלְעָזָ֔ר   בֶּן־ אַהֲרֹ֥ן",
+      "kjvText": "the son of Eleazar, the son",
+      "highlightedWord": "of Eleazar,"
+    },
+    {
+      "reference": "Ezra 8:33",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 33,
+      "hebrewText": "הַכֹּהֵ֔ן וְעִמּ֖וֹ  אֶלְעָזָ֣ר   בֶּן־ פִּֽינְחָ֑ס",
+      "kjvText": "the priest; and with him [was] Eleazar the son",
+      "highlightedWord": "and with him [was] Eleazar"
+    },
+    {
+      "reference": "Ezra 10:25",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 25,
+      "hebrewText": "וּמַלְכִּיָּה֙ וּמִיָּמִ֣ן  וְאֶלְעָזָ֔ר   וּמַלְכִּיָּ֖ה וּבְנָיָֽה׃",
+      "kjvText": "and Miamin, and Eleazar, and Malchijah,",
+      "highlightedWord": "and Eleazar,"
+    },
+    {
+      "reference": "Nehemiah 12:42",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 42,
+      "hebrewText": "וּמַעֲשֵׂיָ֨ה וּֽשְׁמַֽעְיָ֜ה  וְאֶלְעָזָ֧ר   וְעֻזִּ֛י וִֽיהוֹחָנָ֥ן",
+      "kjvText": "and Shemaiah, and Eleazar, and Uzzi,",
+      "highlightedWord": "and Eleazar,"
+    }
+  ]
+}

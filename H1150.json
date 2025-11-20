@@ -1,0 +1,26 @@
+{
+  "number": "H1150",
+  "lemma": "בִּנְעָא",
+  "translit": "Bina",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 8:37",
+      "book": "1 Chronicles",
+      "chapter": 8,
+      "verse": 37,
+      "hebrewText": "הוֹלִ֣יד אֶת־  בִּנְעָ֑א   רָפָ֥ה בְנ֛וֹ",
+      "kjvText": "begat Binea: Rapha",
+      "highlightedWord": "Binea:"
+    },
+    {
+      "reference": "1 Chronicles 9:43",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 43,
+      "hebrewText": "הוֹלִ֣יד אֶת־  בִּנְעָ֑א   וּרְפָיָ֥ה בְנ֛וֹ",
+      "kjvText": "begat Binea; and Rephaiah",
+      "highlightedWord": "Binea;"
+    }
+  ]
+}

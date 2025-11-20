@@ -1,0 +1,26 @@
+{
+  "number": "H4238",
+  "lemma": "מַחֲזִיאוֹת",
+  "translit": "Machazioth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 25:4",
+      "book": "1 Chronicles",
+      "chapter": 25,
+      "verse": 4,
+      "hebrewText": "מַלּ֔וֹתִי הוֹתִ֖יר  מַחֲזִיאֽוֹת׃",
+      "kjvText": "Mallothi, Hothir, [and] Mahazioth:",
+      "highlightedWord": "[and] Mahazioth:"
+    },
+    {
+      "reference": "1 Chronicles 25:30",
+      "book": "1 Chronicles",
+      "chapter": 25,
+      "verse": 30,
+      "hebrewText": "לִשְׁלֹשָׁ֤ה וְעֶשְׂרִים֙  לְמַ֣חֲזִיא֔וֹת   בָּנָ֥יו וְאֶחָ֖יו",
+      "kjvText": "and twentieth to Mahazioth, [he], his sons,",
+      "highlightedWord": "to Mahazioth,"
+    }
+  ]
+}

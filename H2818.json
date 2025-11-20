@@ -1,0 +1,35 @@
+{
+  "number": "H2818",
+  "lemma": "חֲשַׁח",
+  "translit": "chashach",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:9",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "וּמָ֣ה  חַשְׁחָ֡ן   וּבְנֵ֣י תוֹרִ֣ין",
+      "kjvText": "And that which they have need of, both young",
+      "highlightedWord": "they have need of,"
+    },
+    {
+      "reference": "Ezra 7:20",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "וּשְׁאָ֗ר  חַשְׁחוּת֙   בֵּ֣ית אֱלָהָ֔ךְ",
+      "kjvText": "we [are] not careful to answer thee in",
+      "highlightedWord": "careful"
+    },
+    {
+      "reference": "Daniel 3:16",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "נְבֽוּכַדְנֶצַּ֔ר לָֽא־  חַשְׁחִ֨ין   אֲנַ֧חְנָה עַל־",
+      "kjvText": "we [are] not careful to answer thee in",
+      "highlightedWord": "careful"
+    }
+  ]
+}

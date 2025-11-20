@@ -1,0 +1,26 @@
+{
+  "number": "H2726",
+  "lemma": "חַרְבוֹנָא",
+  "translit": "Charbona or Charbonah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Esther 1:10",
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "לִ֠מְהוּמָן בִּזְּתָ֨א  חַרְבוֹנָ֜א   בִּגְתָ֤א וַאֲבַגְתָא֙",
+      "kjvText": "Biztha, Harbona, Bigtha,",
+      "highlightedWord": "Harbona,"
+    },
+    {
+      "reference": "Esther 7:9",
+      "book": "Esther",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "וַיֹּ֣אמֶר  חַ֠רְבוֹנָה   אֶחָ֨ד מִן־",
+      "kjvText": "And Harbonah, one of the chamberlains,",
+      "highlightedWord": "And Harbonah,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H0735",
+  "lemma": "אֹ֫רַח",
+  "translit": "orach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:37",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 37,
+      "hebrewText": "מַעֲבָד֙וֹהִי֙ קְשֹׁ֔ט  וְאֹרְחָתֵ֖הּ   דִּ֑ין וְדִי֙",
+      "kjvText": "[are] truth, and his ways judgment:",
+      "highlightedWord": "and his ways"
+    },
+    {
+      "reference": "Daniel 5:23",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 23,
+      "hebrewText": "בִּידֵ֛הּ וְכָל־  אֹרְחָתָ֥ךְ   לֵ֖הּ לָ֥א",
+      "kjvText": "[is], and whose [are] all thy ways, hast thou not",
+      "highlightedWord": "thy ways,"
+    }
+  ]
+}

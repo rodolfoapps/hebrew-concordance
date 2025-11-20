@@ -1,0 +1,71 @@
+{
+  "number": "H5530",
+  "lemma": "סָכָל",
+  "translit": "sakal",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Ecclesiastes 2:19",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "יִהְיֶה֙ א֣וֹ  סָכָ֔ל   וְיִשְׁלַט֙ בְּכָל־",
+      "kjvText": "whether he shall be a wise [man] or a fool? yet shall he have rule",
+      "highlightedWord": "[man] or a fool?"
+    },
+    {
+      "reference": "Ecclesiastes 7:17",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "וְאַל־ תְּהִ֣י  סָכָ֑ל   לָ֥מָּה תָמ֖וּת",
+      "kjvText": "wicked, neither be thou foolish: why shouldest thou die",
+      "highlightedWord": "neither be thou foolish:"
+    },
+    {
+      "reference": "Ecclesiastes 10:3",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "[כְּשֶׁהַסָּכָל כ]  (כְּשֶׁסָּכָ֥ל   ק) הֹלֵ֖ךְ",
+      "kjvText": "[him], and he saith to every one [that] he [is] a fool.",
+      "highlightedWord": "to every one [that] he [is] a fool."
+    },
+    {
+      "reference": "Ecclesiastes 10:3",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "וְאָמַ֥ר לַכֹּ֖ל  סָכָ֥ל   הֽוּא׃",
+      "kjvText": "Yea also, when he that is a fool walketh",
+      "highlightedWord": "Yea also, when he that is a fool"
+    },
+    {
+      "reference": "Ecclesiastes 10:14",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "וְהַסָּכָ֖ל   יַרְבֶּ֣ה דְבָרִ֑ים",
+      "kjvText": "A fool also is full of words:",
+      "highlightedWord": "A fool"
+    },
+    {
+      "reference": "Jeremiah 4:22",
+      "book": "Jeremiah",
+      "chapter": 4,
+      "verse": 22,
+      "hebrewText": "יָדָ֔עוּ בָּנִ֤ים  סְכָלִים֙   הֵ֔מָּה וְלֹ֥א",
+      "kjvText": "they have not known me; they [are] sottish children,",
+      "highlightedWord": "me; they [are] sottish"
+    },
+    {
+      "reference": "Jeremiah 5:21",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "verse": 21,
+      "hebrewText": "זֹ֔את עַ֥ם  סָכָ֖ל   וְאֵ֣ין לֵ֑ב",
+      "kjvText": "Hear now this, O foolish people,",
+      "highlightedWord": "now this, O foolish"
+    }
+  ]
+}

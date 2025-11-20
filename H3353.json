@@ -1,0 +1,35 @@
+{
+  "number": "H3353",
+  "lemma": "יָקוּשׁ",
+  "translit": "yaqush",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 91:3",
+      "book": "Psalm",
+      "chapter": 91,
+      "verse": 3,
+      "hebrewText": "יַ֭צִּֽילְךָ מִפַּ֥ח  יָק֗וּשׁ   מִדֶּ֥בֶר הַוּֽוֹת׃",
+      "kjvText": "thee from the snare of the fowler, [and] from the noisome",
+      "highlightedWord": "of the fowler,"
+    },
+    {
+      "reference": "Proverbs 6:5",
+      "book": "Proverbs",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "וּ֝כְצִפּ֗וֹר מִיַּ֥ד  יָקֽוּשׁ׃   פ לֵֽךְ־",
+      "kjvText": "from the hand of the fowler.",
+      "highlightedWord": "of the fowler."
+    },
+    {
+      "reference": "Jeremiah 5:26",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "verse": 26,
+      "hebrewText": "יָשׁוּר֙ כְּשַׁ֣ךְ  יְקוּשִׁ֔ים   הִצִּ֥יבוּ מַשְׁחִ֖ית",
+      "kjvText": "as he that setteth snares; they set",
+      "highlightedWord": "snares;"
+    }
+  ]
+}

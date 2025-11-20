@@ -1,0 +1,26 @@
+{
+  "number": "H3047",
+  "lemma": "יָדָע",
+  "translit": "Yada",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 2:28",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 28,
+      "hebrewText": "אוֹנָ֖ם שַׁמַּ֣י  וְיָדָ֑ע   וּבְנֵ֣י שַׁמַּ֔י",
+      "kjvText": "were, Shammai, and Jada. And the sons",
+      "highlightedWord": "and Jada."
+    },
+    {
+      "reference": "1 Chronicles 2:32",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 32,
+      "hebrewText": "וּבְנֵ֤י  יָדָע֙   אֲחִ֣י שַׁמַּ֔י",
+      "kjvText": "And the sons of Jada the brother",
+      "highlightedWord": "of Jada"
+    }
+  ]
+}

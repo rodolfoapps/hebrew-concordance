@@ -1,0 +1,26 @@
+{
+  "number": "H3819",
+  "lemma": "לֹא",
+  "translit": "Lo Ruchamah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Hosea 1:6",
+      "book": "Hosea",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "שְׁמָ֖הּ לֹ֣א  רֻחָ֑מָה   כִּי֩ לֹ֨א",
+      "kjvText": "her name Loruhamah: for I will no more",
+      "highlightedWord": "Loruhamah:"
+    },
+    {
+      "reference": "Hosea 1:8",
+      "book": "Hosea",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "אֶת־ לֹ֣א  רֻחָ֑מָה   וַתַּ֖הַר וַתֵּ֥לֶד",
+      "kjvText": "Now when she had weaned Loruhamah, she conceived,",
+      "highlightedWord": "Loruhamah,"
+    }
+  ]
+}

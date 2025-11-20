@@ -1,0 +1,26 @@
+{
+  "number": "H6029",
+  "lemma": "עָנַד",
+  "translit": "anad",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 31:36",
+      "book": "Job",
+      "chapter": 31,
+      "verse": 36,
+      "hebrewText": "שִׁ֭כְמִי אֶשָּׂאֶ֑נּוּ  אֶֽעֶנְדֶ֖נּוּ   עֲטָר֣וֹת לִֽי׃",
+      "kjvText": "it upon my shoulder, [and] bind it [as] a crown",
+      "highlightedWord": "[and] bind"
+    },
+    {
+      "reference": "Proverbs 6:21",
+      "book": "Proverbs",
+      "chapter": 6,
+      "verse": 21,
+      "hebrewText": "לִבְּךָ֣ תָמִ֑יד  עָ֝נְדֵ֗ם   עַל־ גַּרְגְּרֹתֶֽךָ׃",
+      "kjvText": "upon thine heart, [and] tie them about thy neck.",
+      "highlightedWord": "[and] tie"
+    }
+  ]
+}

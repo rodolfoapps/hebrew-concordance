@@ -1,0 +1,26 @@
+{
+  "number": "H6952",
+  "lemma": "קְהִלָּה",
+  "translit": "qehillah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 33:4",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 4,
+      "hebrewText": "מֹשֶׁ֑ה מוֹרָשָׁ֖ה  קְהִלַּ֥ת   יַעֲקֹֽב׃",
+      "kjvText": "[even] the inheritance of the congregation of Jacob.",
+      "highlightedWord": "of the congregation"
+    },
+    {
+      "reference": "Nehemiah 5:7",
+      "book": "Nehemiah",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "וָאֶתֵּ֥ן עֲלֵיהֶ֖ם  קְהִלָּ֥ה   גְדוֹלָֽה׃",
+      "kjvText": "a great assembly against them.",
+      "highlightedWord": "assembly"
+    }
+  ]
+}

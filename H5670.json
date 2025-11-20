@@ -1,0 +1,62 @@
+{
+  "number": "H5670",
+  "lemma": "עָבַט",
+  "translit": "abat",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 15:6",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "דִּבֶּר־ לָ֑ךְ  וְהַֽעֲבַטְתָּ֞   גּוֹיִ֣ם רַבִּ֗ים",
+      "kjvText": "thee, as he promised thee: and thou shalt lend unto many",
+      "highlightedWord": "thee: and thou shalt lend"
+    },
+    {
+      "reference": "Deuteronomy 15:6",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "וְאַתָּה֙ לֹ֣א  תַעֲבֹ֔ט   וּמָֽשַׁלְתָּ֙ בְּגוֹיִ֣ם",
+      "kjvText": "nations, but thou shalt not borrow; and thou shalt reign",
+      "highlightedWord": "but thou shalt not borrow;"
+    },
+    {
+      "reference": "Deuteronomy 15:8",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 8,
+      "hebrewText": "יָדְךָ֖ ל֑וֹ  וְהַעֲבֵט֙   תַּעֲבִיטֶ֔נּוּ דֵּ֚י",
+      "kjvText": "wide unto him, and shalt surely lend",
+      "highlightedWord": "unto him, and shalt surely"
+    },
+    {
+      "reference": "Deuteronomy 15:8",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 8,
+      "hebrewText": "ל֑וֹ וְהַעֲבֵט֙  תַּעֲבִיטֶ֔נּוּ   דֵּ֚י מַחְסֹר֔וֹ",
+      "kjvText": "unto him, and shalt surely lend him sufficient",
+      "highlightedWord": "lend"
+    },
+    {
+      "reference": "Deuteronomy 24:10",
+      "book": "Deuteronomy",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "אֶל־ בֵּית֖וֹ  לַעֲבֹ֥ט   עֲבֹטֽוֹ׃",
+      "kjvText": "into his house to fetch his pledge.",
+      "highlightedWord": "to fetch"
+    },
+    {
+      "reference": "Joel 2:7",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "יֵֽלֵכ֔וּן וְלֹ֥א  יְעַבְּט֖וּן   אֹרְחוֹתָֽם׃",
+      "kjvText": "on his ways, and they shall not break their ranks:",
+      "highlightedWord": "and they shall not break"
+    }
+  ]
+}

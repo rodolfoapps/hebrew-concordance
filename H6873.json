@@ -1,0 +1,26 @@
+{
+  "number": "H6873",
+  "lemma": "צָרַח",
+  "translit": "tsarach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 42:13",
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 13,
+      "hebrewText": "יָרִ֙יעַ֙ אַף־  יַצְרִ֔יחַ   עַל־ אֹיְבָ֖יו",
+      "kjvText": "he shall cry, yea, roar; he shall prevail",
+      "highlightedWord": "yea, roar;"
+    },
+    {
+      "reference": "Zephaniah 1:14",
+      "book": "Zephaniah",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "יְהוָ֔ה מַ֥ר  צֹרֵ֖חַ   שָׁ֥ם גִּבּֽוֹר׃",
+      "kjvText": "the mighty man shall cry there bitterly.",
+      "highlightedWord": "shall cry"
+    }
+  ]
+}

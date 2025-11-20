@@ -1,0 +1,35 @@
+{
+  "number": "H1294",
+  "lemma": "בְּרָכָה",
+  "translit": "Berakah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 12:3",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "בְּנֵ֣י עַזְמָ֑וֶת  וּבְרָכָ֕ה   וְיֵה֖וּא הָעֲנְּתֹתִֽי׃",
+      "kjvText": "of Azmaveth; and Berachah, and Jehu",
+      "highlightedWord": "and Berachah,"
+    },
+    {
+      "reference": "2 Chronicles 20:26",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 26,
+      "hebrewText": "נִקְהֲלוּ֙ לְעֵ֣מֶק  בְּרָכָ֔ה   כִּי־ שָׁ֖ם",
+      "kjvText": "themselves in the valley of Berachah; for there they blessed",
+      "highlightedWord": "of Berachah;"
+    },
+    {
+      "reference": "2 Chronicles 20:26",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 26,
+      "hebrewText": "הַה֛וּא עֵ֥מֶק  בְּרָכָ֖ה   עַד־ הַיּֽוֹם׃",
+      "kjvText": "The valley of Berachah, unto this day.",
+      "highlightedWord": "of Berachah,"
+    }
+  ]
+}

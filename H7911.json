@@ -1,0 +1,935 @@
+{
+  "number": "H7911",
+  "lemma": "שָׁכַח",
+  "translit": "shakach",
+  "totalOccurrences": 103,
+  "occurrences": [
+    {
+      "reference": "Genesis 27:45",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 45,
+      "hebrewText": "אָחִ֜יךָ מִמְּךָ֗  וְשָׁכַח֙   אֵ֣ת אֲשֶׁר־",
+      "kjvText": "turn away from thee, and he forget [that] which thou hast done",
+      "highlightedWord": "from thee, and he forget"
+    },
+    {
+      "reference": "Genesis 40:23",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 23,
+      "hebrewText": "אֶת־ יוֹסֵ֖ף  וַיִּשְׁכָּחֵֽהוּ׃   פ",
+      "kjvText": "remember Joseph, but forgat him.",
+      "highlightedWord": "but forgat"
+    },
+    {
+      "reference": "Genesis 41:30",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 30,
+      "hebrewText": "רָעָב֙ אַחֲרֵיהֶ֔ן  וְנִשְׁכַּ֥ח   כָּל־ הַשָּׂבָ֖ע",
+      "kjvText": "and all the plenty shall be forgotten in the land",
+      "highlightedWord": "shall be forgotten"
+    },
+    {
+      "reference": "Deuteronomy 4:9",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "מְאֹ֗ד פֶּן־  תִּשְׁכַּ֨ח   אֶת־ הַדְּבָרִ֜ים",
+      "kjvText": "diligently, lest thou forget the things",
+      "highlightedWord": "lest thou forget"
+    },
+    {
+      "reference": "Deuteronomy 4:23",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "לָכֶ֗ם פֶּֽן־  תִּשְׁכְּחוּ֙   אֶת־ בְּרִ֤ית",
+      "kjvText": "Take heed unto yourselves, lest ye forget the covenant",
+      "highlightedWord": "unto yourselves, lest ye forget"
+    },
+    {
+      "reference": "Deuteronomy 4:31",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 31,
+      "hebrewText": "יַשְׁחִיתֶ֑ךָ וְלֹ֤א  יִשְׁכַּח֙   אֶת־ בְּרִ֣ית",
+      "kjvText": "thee, neither destroy thee, nor forget the covenant",
+      "highlightedWord": "thee, nor forget"
+    },
+    {
+      "reference": "Deuteronomy 6:12",
+      "book": "Deuteronomy",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "לְךָ֔ פֶּן־  תִּשְׁכַּ֖ח   אֶת־ יְהוָ֑ה",
+      "kjvText": "[Then] beware lest thou forget the LORD,",
+      "highlightedWord": "lest thou forget"
+    },
+    {
+      "reference": "Deuteronomy 8:11",
+      "book": "Deuteronomy",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "לְךָ֔ פֶּן־  תִּשְׁכַּ֖ח   אֶת־ יְהוָ֣ה",
+      "kjvText": "Beware that thou forget not the LORD",
+      "highlightedWord": "that thou forget"
+    },
+    {
+      "reference": "Deuteronomy 8:14",
+      "book": "Deuteronomy",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "וְרָ֖ם לְבָבֶ֑ךָ  וְשָֽׁכַחְתָּ֙   אֶת־ יְהוָ֣ה",
+      "kjvText": "be lifted up, and thou forget the LORD",
+      "highlightedWord": "and thou forget"
+    },
+    {
+      "reference": "Deuteronomy 8:19",
+      "book": "Deuteronomy",
+      "chapter": 8,
+      "verse": 19,
+      "hebrewText": "וְהָיָ֗ה אִם־  שָׁכֹ֤חַ   תִּשְׁכַּח֙ אֶת־",
+      "kjvText": "And it shall be, if thou do at all forget",
+      "highlightedWord": "And it shall be, if thou do at all"
+    },
+    {
+      "reference": "Deuteronomy 8:19",
+      "book": "Deuteronomy",
+      "chapter": 8,
+      "verse": 19,
+      "hebrewText": "אִם־ שָׁכֹ֤חַ  תִּשְׁכַּח֙   אֶת־ יְהוָ֣ה",
+      "kjvText": "And it shall be, if thou do at all forget the LORD",
+      "highlightedWord": "forget"
+    },
+    {
+      "reference": "Deuteronomy 9:7",
+      "book": "Deuteronomy",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "זְכֹר֙ אַל־  תִּשְׁכַּ֔ח   אֵ֧ת אֲשֶׁר־",
+      "kjvText": "Remember, [and] forget not, how thou provokedst the LORD",
+      "highlightedWord": "[and] forget"
+    },
+    {
+      "reference": "Deuteronomy 24:19",
+      "book": "Deuteronomy",
+      "chapter": 24,
+      "verse": 19,
+      "hebrewText": "קְצִֽירְךָ֨ בְשָׂדֶ֜ךָ  וְשָֽׁכַחְתָּ֧   עֹ֣מֶר בַּשָּׂדֶ֗ה",
+      "kjvText": "in thy field, and hast forgot a sheaf",
+      "highlightedWord": "and hast forgot"
+    },
+    {
+      "reference": "Deuteronomy 25:19",
+      "book": "Deuteronomy",
+      "chapter": 25,
+      "verse": 19,
+      "hebrewText": "הַשָּׁמָ֑יִם לֹ֖א  תִּשְׁכָּֽח׃   פ",
+      "kjvText": "from under heaven; thou shalt not forget [it].",
+      "highlightedWord": "thou shalt not forget"
+    },
+    {
+      "reference": "Deuteronomy 26:13",
+      "book": "Deuteronomy",
+      "chapter": 26,
+      "verse": 13,
+      "hebrewText": "מִמִּצְוֹתֶ֖יךָ וְלֹ֥א  שָׁכָֽחְתִּי׃",
+      "kjvText": "thy commandments, neither have I forgotten [them]:",
+      "highlightedWord": "neither have I forgotten"
+    },
+    {
+      "reference": "Deuteronomy 31:21",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 21,
+      "hebrewText": "כִּ֛י לֹ֥א  תִשָּׁכַ֖ח   מִפִּ֣י זַרְע֑וֹ",
+      "kjvText": "them as a witness; for it shall not be forgotten out of the mouths",
+      "highlightedWord": "for it shall not be forgotten"
+    },
+    {
+      "reference": "Deuteronomy 32:18",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 18,
+      "hebrewText": "יְלָדְךָ֖ תֶּ֑שִׁי  וַתִּשְׁכַּ֖ח   אֵ֥ל מְחֹלְלֶֽךָ׃",
+      "kjvText": "thee thou art unmindful, and hast forgotten God",
+      "highlightedWord": "and hast forgotten"
+    },
+    {
+      "reference": "Judges 3:7",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "בְּעֵינֵ֣י יְהוָ֔ה  וַֽיִּשְׁכְּח֖וּ   אֶת־ יְהוָ֣ה",
+      "kjvText": "of the LORD, and forgat the LORD",
+      "highlightedWord": "and forgat"
+    },
+    {
+      "reference": "1 Samuel 1:11",
+      "book": "1 Samuel",
+      "chapter": 1,
+      "verse": 11,
+      "hebrewText": "וּזְכַרְתַּ֙נִי֙ וְלֹֽא־  תִשְׁכַּ֣ח   אֶת־ אֲמָתֶ֔ךָ",
+      "kjvText": "and remember me, and not forget thine handmaid,",
+      "highlightedWord": "me, and not forget"
+    },
+    {
+      "reference": "1 Samuel 12:9",
+      "book": "1 Samuel",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "וַֽיִּשְׁכְּח֖וּ   אֶת־ יְהוָ֣ה",
+      "kjvText": "And when they forgat the LORD",
+      "highlightedWord": "And when they forgat"
+    },
+    {
+      "reference": "2 Kings 17:38",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 38,
+      "hebrewText": "אִתְּכֶ֖ם לֹ֣א  תִשְׁכָּ֑חוּ   וְלֹ֥א תִֽירְא֖וּ",
+      "kjvText": "that I have made with you ye shall not forget; neither shall ye fear",
+      "highlightedWord": "with you ye shall not forget;"
+    },
+    {
+      "reference": "Job 8:13",
+      "book": "Job",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "אָ֭רְחוֹת כָּל־  שֹׁ֣כְחֵי   אֵ֑ל וְתִקְוַ֖ת",
+      "kjvText": "So [are] the paths of all that forget God;",
+      "highlightedWord": "of all that forget"
+    },
+    {
+      "reference": "Job 9:27",
+      "book": "Job",
+      "chapter": 9,
+      "verse": 27,
+      "hebrewText": "אִם־ אָ֭מְרִי  אֶשְׁכְּחָ֣ה   שִׂיחִ֑י אֶעֶזְבָ֖ה",
+      "kjvText": "If I say, I will forget my complaint,",
+      "highlightedWord": "I will forget"
+    },
+    {
+      "reference": "Job 11:16",
+      "book": "Job",
+      "chapter": 11,
+      "verse": 16,
+      "hebrewText": "אַ֭תָּה עָמָ֣ל  תִּשְׁכָּ֑ח   כְּמַ֖יִם עָבְר֣וּ",
+      "kjvText": "Because thou shalt forget [thy] misery,",
+      "highlightedWord": "Because thou shalt forget"
+    },
+    {
+      "reference": "Job 19:14",
+      "book": "Job",
+      "chapter": 19,
+      "verse": 14,
+      "hebrewText": "קְרוֹבָ֑י וּֽמְיֻדָּעַ֥י  שְׁכֵחֽוּנִי׃",
+      "kjvText": "and my familiar friends have forgotten me.",
+      "highlightedWord": "have forgotten"
+    },
+    {
+      "reference": "Job 24:20",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 20,
+      "hebrewText": "יִשְׁכָּ֘חֵ֤הוּ   רֶ֨חֶם ׀ מְתָ֘ק֤וֹ",
+      "kjvText": "The womb shall forget him; the worm",
+      "highlightedWord": "shall forget"
+    },
+    {
+      "reference": "Job 28:4",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 4,
+      "hebrewText": "מֵֽעִם־ גָּ֗ר  הַֽנִּשְׁכָּחִ֥ים   מִנִּי־ רָ֑גֶל",
+      "kjvText": "from the inhabitant; [even the waters] forgotten of the foot:",
+      "highlightedWord": "[even the waters] forgotten"
+    },
+    {
+      "reference": "Job 39:15",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 15,
+      "hebrewText": "וַ֭תִּשְׁכַּח   כִּי־ רֶ֣גֶל",
+      "kjvText": "And forgetteth that the foot may crush",
+      "highlightedWord": "And forgetteth"
+    },
+    {
+      "reference": "Psalm 9:12",
+      "book": "Psalm",
+      "chapter": 9,
+      "verse": 12,
+      "hebrewText": "זָכָ֑ר לֹֽא־  שָׁ֝כַ֗ח   צַעֲקַ֥ת [עֲנִיִּים",
+      "kjvText": "he remembereth them: he forgetteth not the cry",
+      "highlightedWord": "them: he forgetteth"
+    },
+    {
+      "reference": "Psalm 9:18",
+      "book": "Psalm",
+      "chapter": 9,
+      "verse": 18,
+      "hebrewText": "לֹ֣א לָ֭נֶצַח  יִשָּׁכַ֣ח   אֶבְי֑וֹן תִּקְוַ֥ת",
+      "kjvText": "shall not alway be forgotten: the expectation",
+      "highlightedWord": "be forgotten:"
+    },
+    {
+      "reference": "Psalm 10:11",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "אָמַ֣ר בְּ֭לִבּוֹ  שָׁ֣כַֽח   אֵ֑ל הִסְתִּ֥יר",
+      "kjvText": "God hath forgotten: he hideth",
+      "highlightedWord": "hath forgotten:"
+    },
+    {
+      "reference": "Psalm 10:12",
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "יָדֶ֑ךָ אַל־  תִּשְׁכַּ֥ח   [עֲנִיִּים כ]",
+      "kjvText": "thine hand: forget not the humble.",
+      "highlightedWord": "forget"
+    },
+    {
+      "reference": "Psalm 13:1",
+      "book": "Psalm",
+      "chapter": 13,
+      "verse": 1,
+      "hebrewText": "אָ֣נָה יְ֭הוָה  תִּשְׁכָּחֵ֣נִי   נֶ֑צַח עַד־",
+      "kjvText": "How long wilt thou forget me, O LORD?",
+      "highlightedWord": "How long wilt thou forget"
+    },
+    {
+      "reference": "Psalm 31:12",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 12,
+      "hebrewText": "נִ֭שְׁכַּחְתִּי   כְּמֵ֣ת מִלֵּ֑ב",
+      "kjvText": "I am forgotten as a dead man",
+      "highlightedWord": "I am forgotten"
+    },
+    {
+      "reference": "Psalm 42:9",
+      "book": "Psalm",
+      "chapter": 42,
+      "verse": 9,
+      "hebrewText": "סַלְעִי֮ לָמָ֪ה  שְׁכַ֫חְתָּ֥נִי   לָֽמָּה־ קֹדֵ֥ר",
+      "kjvText": "my rock, Why hast thou forgotten me? why go",
+      "highlightedWord": "Why hast thou forgotten"
+    },
+    {
+      "reference": "Psalm 44:17",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 17,
+      "hebrewText": "בָּ֭אַתְנוּ וְלֹ֣א  שְׁכַחֲנ֑וּךָ   וְלֹֽא־ שִׁ֝קַּ֗רְנוּ",
+      "kjvText": "All this is come upon us; yet have we not forgotten thee, neither have we dealt falsely",
+      "highlightedWord": "upon us; yet have we not forgotten"
+    },
+    {
+      "reference": "Psalm 44:20",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 20,
+      "hebrewText": "אִם־  שָׁ֭כַחְנוּ   שֵׁ֣ם אֱלֹהֵ֑ינוּ",
+      "kjvText": "If we have forgotten the name",
+      "highlightedWord": "If we have forgotten"
+    },
+    {
+      "reference": "Psalm 44:24",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 24,
+      "hebrewText": "פָנֶ֥יךָ תַסְתִּ֑יר  תִּשְׁכַּ֖ח   עָנְיֵ֣נוּ וְֽלַחֲצֵֽנוּ׃",
+      "kjvText": "thou thy face, [and] forgettest our affliction",
+      "highlightedWord": "[and] forgettest"
+    },
+    {
+      "reference": "Psalm 45:10",
+      "book": "Psalm",
+      "chapter": 45,
+      "verse": 10,
+      "hebrewText": "וְהַטִּ֣י אָזְנֵ֑ךְ  וְשִׁכְחִ֥י   עַ֝מֵּ֗ךְ וּבֵ֥ית",
+      "kjvText": "thine ear; forget also thine own people,",
+      "highlightedWord": "forget"
+    },
+    {
+      "reference": "Psalm 50:22",
+      "book": "Psalm",
+      "chapter": 50,
+      "verse": 22,
+      "hebrewText": "נָ֣א זֹ֭את  שֹׁכְחֵ֣י   אֱל֑וֹהַּ פֶּן־",
+      "kjvText": "Now consider this, ye that forget God,",
+      "highlightedWord": "this, ye that forget"
+    },
+    {
+      "reference": "Psalm 59:11",
+      "book": "Psalm",
+      "chapter": 59,
+      "verse": 11,
+      "hebrewText": "תַּהַרְגֵ֤ם ׀ פֶּֽן־  יִשְׁכְּח֬וּ   עַמִּ֗י הֲנִיעֵ֣מוֹ",
+      "kjvText": "them not, lest my people forget: scatter",
+      "highlightedWord": "forget:"
+    },
+    {
+      "reference": "Psalm 74:19",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 19,
+      "hebrewText": "עֲ֝נִיֶּ֗יךָ אַל־  תִּשְׁכַּ֥ח   לָנֶֽצַח׃",
+      "kjvText": "unto the multitude [of the wicked]: forget not the congregation",
+      "highlightedWord": "[of the wicked]: forget"
+    },
+    {
+      "reference": "Psalm 74:23",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 23,
+      "hebrewText": "אַל־  תִּ֭שְׁכַּח   ק֣וֹל צֹרְרֶ֑יךָ",
+      "kjvText": "Forget not the voice of thine enemies:",
+      "highlightedWord": "Forget"
+    },
+    {
+      "reference": "Psalm 77:9",
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 9,
+      "hebrewText": "הֲשָׁכַ֣ח   חַנּ֣וֹת אֵ֑ל",
+      "kjvText": "Hath God forgotten to be gracious?",
+      "highlightedWord": "forgotten"
+    },
+    {
+      "reference": "Psalm 78:7",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 7,
+      "hebrewText": "כִּ֫סְלָ֥ם וְלֹ֣א  יִ֭שְׁכְּחוּ   מַֽעַלְלֵי־ אֵ֑ל",
+      "kjvText": "in God, and not forget the works",
+      "highlightedWord": "and not forget"
+    },
+    {
+      "reference": "Psalm 78:11",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 11,
+      "hebrewText": "וַיִּשְׁכְּח֥וּ   עֲלִילוֹתָ֑יו וְ֝נִפְלְאוֹתָ֗יו",
+      "kjvText": "And forgat his works, and his wonders",
+      "highlightedWord": "And forgat"
+    },
+    {
+      "reference": "Psalm 102:4",
+      "book": "Psalm",
+      "chapter": 102,
+      "verse": 4,
+      "hebrewText": "לִבִּ֑י כִּֽי־  שָׁ֝כַ֗חְתִּי   מֵאֲכֹ֥ל לַחְמִֽי׃",
+      "kjvText": "like grass; so that I forget to eat",
+      "highlightedWord": "so that I forget"
+    },
+    {
+      "reference": "Psalm 103:2",
+      "book": "Psalm",
+      "chapter": 103,
+      "verse": 2,
+      "hebrewText": "יְהוָ֑ה וְאַל־  תִּ֝שְׁכְּחִ֗י   כָּל־ גְּמוּלָֽיו׃",
+      "kjvText": "O my soul, and forget not all his benefits:",
+      "highlightedWord": "and forget"
+    },
+    {
+      "reference": "Psalm 106:13",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 13,
+      "hebrewText": "מִֽ֭הֲרוּ  שָׁכְח֣וּ   מַעֲשָׂ֑יו לֹֽא־",
+      "kjvText": "They soon forgat his works;",
+      "highlightedWord": "forgat"
+    },
+    {
+      "reference": "Psalm 106:21",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 21,
+      "hebrewText": "שָׁ֭כְחוּ   אֵ֣ל מוֹשִׁיעָ֑ם",
+      "kjvText": "They forgat God their saviour,",
+      "highlightedWord": "They forgat"
+    },
+    {
+      "reference": "Psalm 119:16",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 16,
+      "hebrewText": "אֶֽשְׁתַּעֲשָׁ֑ע לֹ֭א  אֶשְׁכַּ֣ח   דְּבָרֶֽךָ׃",
+      "kjvText": "myself in thy statutes: I will not forget thy word.",
+      "highlightedWord": "I will not forget"
+    },
+    {
+      "reference": "Psalm 119:61",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 61,
+      "hebrewText": "תּֽ֝וֹרָתְךָ֗ לֹ֣א  שָׁכָֽחְתִּי׃",
+      "kjvText": "have robbed me: [but] I have not forgotten thy law.",
+      "highlightedWord": "me: [but] I have not forgotten"
+    },
+    {
+      "reference": "Psalm 119:83",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 83,
+      "hebrewText": "חֻ֝קֶּ֗יךָ לֹ֣א  שָׁכָֽחְתִּי׃",
+      "kjvText": "in the smoke; [yet] do I not forget thy statutes.",
+      "highlightedWord": "[yet] do I not forget"
+    },
+    {
+      "reference": "Psalm 119:93",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 93,
+      "hebrewText": "לְ֭עוֹלָם לֹא־  אֶשְׁכַּ֣ח   פִּקּוּדֶ֑יךָ כִּ֥י",
+      "kjvText": "I will never forget thy precepts:",
+      "highlightedWord": "forget"
+    },
+    {
+      "reference": "Psalm 119:109",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 109,
+      "hebrewText": "וְ֝תֽוֹרָתְךָ֗ לֹ֣א  שָׁכָֽחְתִּי׃",
+      "kjvText": "in my hand: yet do I not forget thy law.",
+      "highlightedWord": "yet do I not forget"
+    },
+    {
+      "reference": "Psalm 119:139",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 139,
+      "hebrewText": "קִנְאָתִ֑י כִּֽי־  שָׁכְח֖וּ   דְבָרֶ֣יךָ צָרָֽי׃",
+      "kjvText": "me, because mine enemies have forgotten thy words.",
+      "highlightedWord": "have forgotten"
+    },
+    {
+      "reference": "Psalm 119:141",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 141,
+      "hebrewText": "פִּ֝קֻּדֶ֗יךָ לֹ֣א  שָׁכָֽחְתִּי׃",
+      "kjvText": "and despised: [yet] do not I forget thy precepts.",
+      "highlightedWord": "[yet] do not I forget"
+    },
+    {
+      "reference": "Psalm 119:153",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 153,
+      "hebrewText": "תֽ֝וֹרָתְךָ֗ לֹ֣א  שָׁכָֽחְתִּי׃",
+      "kjvText": "and deliver me: for I do not forget thy law.",
+      "highlightedWord": "me: for I do not forget"
+    },
+    {
+      "reference": "Psalm 119:176",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 176,
+      "hebrewText": "מִ֝צְוֹתֶ֗יךָ לֹ֣א  שָׁכָֽחְתִּי׃",
+      "kjvText": "thy servant; for I do not forget thy commandments.",
+      "highlightedWord": "for I do not forget"
+    },
+    {
+      "reference": "Psalm 137:5",
+      "book": "Psalm",
+      "chapter": 137,
+      "verse": 5,
+      "hebrewText": "אִֽם־  אֶשְׁכָּחֵ֥ךְ   יְֽרוּשָׁלִָ֗ם תִּשְׁכַּ֥ח",
+      "kjvText": "If I forget thee, O Jerusalem,",
+      "highlightedWord": "If I forget"
+    },
+    {
+      "reference": "Psalm 137:5",
+      "book": "Psalm",
+      "chapter": 137,
+      "verse": 5,
+      "hebrewText": "אֶשְׁכָּחֵ֥ךְ יְֽרוּשָׁלִָ֗ם  תִּשְׁכַּ֥ח   יְמִינִֽי׃",
+      "kjvText": "let my right hand forget [her cunning].",
+      "highlightedWord": "forget"
+    },
+    {
+      "reference": "Proverbs 2:17",
+      "book": "Proverbs",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "בְּרִ֖ית אֱלֹהֶ֣יהָ  שָׁכֵֽחָה׃",
+      "kjvText": "of her youth, and forgetteth the covenant",
+      "highlightedWord": "and forgetteth"
+    },
+    {
+      "reference": "Proverbs 3:1",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "תּוֹרָתִ֣י אַל־  תִּשְׁכָּ֑ח   וּ֝מִצְוֹתַ֗י יִצֹּ֥ר",
+      "kjvText": "My son, forget not my law;",
+      "highlightedWord": "forget"
+    },
+    {
+      "reference": "Proverbs 4:5",
+      "book": "Proverbs",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "בִינָ֑ה אַל־  תִּשְׁכַּ֥ח   וְאַל־ תֵּ֝֗ט",
+      "kjvText": "understanding: forget [it] not; neither decline",
+      "highlightedWord": "forget"
+    },
+    {
+      "reference": "Proverbs 31:5",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 5,
+      "hebrewText": "פֶּן־ יִ֭שְׁתֶּה  וְיִשְׁכַּ֣ח   מְחֻקָּ֑ק וִֽ֝ישַׁנֶּה",
+      "kjvText": "Lest they drink, and forget the law,",
+      "highlightedWord": "and forget"
+    },
+    {
+      "reference": "Proverbs 31:7",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 7,
+      "hebrewText": "יִ֭שְׁתֶּה  וְיִשְׁכַּ֣ח   רִישׁ֑וֹ וַ֝עֲמָל֗וֹ",
+      "kjvText": "Let him drink, and forget his poverty,",
+      "highlightedWord": "and forget"
+    },
+    {
+      "reference": "Ecclesiastes 2:16",
+      "book": "Ecclesiastes",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "הַבָּאִים֙ הַכֹּ֣ל  נִשְׁכָּ֔ח   וְאֵ֛יךְ יָמ֥וּת",
+      "kjvText": "to come shall all be forgotten. And how dieth",
+      "highlightedWord": "shall all be forgotten."
+    },
+    {
+      "reference": "Ecclesiastes 8:10",
+      "book": "Ecclesiastes",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "קָדוֹשׁ֙ יְהַלֵּ֔כוּ  וְיִֽשְׁתַּכְּח֥וּ   בָעִ֖יר אֲשֶׁ֣ר",
+      "kjvText": "of the holy, and they were forgotten in the city",
+      "highlightedWord": "and they were forgotten"
+    },
+    {
+      "reference": "Ecclesiastes 9:5",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "שָׂכָ֔ר כִּ֥י  נִשְׁכַּ֖ח   זִכְרָֽם׃",
+      "kjvText": "for the memory of them is forgotten.",
+      "highlightedWord": "of them is forgotten."
+    },
+    {
+      "reference": "Isaiah 17:10",
+      "book": "Isaiah",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "כִּ֤י  שָׁכַ֙חַתְּ֙   אֱלֹהֵ֣י יִשְׁעֵ֔ךְ",
+      "kjvText": "Because thou hast forgotten the God",
+      "highlightedWord": "Because thou hast forgotten"
+    },
+    {
+      "reference": "Isaiah 23:15",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "בַּיּ֣וֹם הַה֔וּא  וְנִשְׁכַּ֤חַת   צֹר֙ שִׁבְעִ֣ים",
+      "kjvText": "that Tyre shall be forgotten seventy",
+      "highlightedWord": "shall be forgotten"
+    },
+    {
+      "reference": "Isaiah 23:16",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 16,
+      "hebrewText": "עִ֖יר זוֹנָ֣ה  נִשְׁכָּחָ֑ה   הֵיטִ֤יבִי נַגֵּן֙",
+      "kjvText": "thou harlot that hast been forgotten; make sweet",
+      "highlightedWord": "that hast been forgotten;"
+    },
+    {
+      "reference": "Isaiah 49:14",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 14,
+      "hebrewText": "יְהוָ֑ה וַאדֹנָ֖י  שְׁכֵחָֽנִי׃",
+      "kjvText": "me, and my Lord hath forgotten me.",
+      "highlightedWord": "hath forgotten"
+    },
+    {
+      "reference": "Isaiah 49:15",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 15,
+      "hebrewText": "הֲתִשְׁכַּ֤ח   אִשָּׁה֙ עוּלָ֔הּ",
+      "kjvText": "Can a woman forget her sucking child,",
+      "highlightedWord": "forget"
+    },
+    {
+      "reference": "Isaiah 49:15",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 15,
+      "hebrewText": "גַּם־ אֵ֣לֶּה  תִשְׁכַּ֔חְנָה   וְאָנֹכִ֖י לֹ֥א",
+      "kjvText": "of her womb? yea, they may forget, yet will I not forget",
+      "highlightedWord": "yea, they may forget,"
+    },
+    {
+      "reference": "Isaiah 49:15",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 15,
+      "hebrewText": "וְאָנֹכִ֖י לֹ֥א  אֶשְׁכָּחֵֽךְ׃",
+      "kjvText": "yea, they may forget, yet will I not forget thee.",
+      "highlightedWord": "yet will I not forget"
+    },
+    {
+      "reference": "Isaiah 51:13",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 13,
+      "hebrewText": "וַתִּשְׁכַּ֞ח   יְהוָ֣ה עֹשֶׂ֗ךָ",
+      "kjvText": "And forgettest the LORD thy maker,",
+      "highlightedWord": "And forgettest"
+    },
+    {
+      "reference": "Isaiah 54:4",
+      "book": "Isaiah",
+      "chapter": 54,
+      "verse": 4,
+      "hebrewText": "בֹ֤שֶׁת עֲלוּמַ֙יִךְ֙  תִּשְׁכָּ֔חִי   וְחֶרְפַּ֥ת אַלְמְנוּתַ֖יִךְ",
+      "kjvText": "for thou shalt not be put to shame: for thou shalt forget the shame",
+      "highlightedWord": "for thou shalt forget"
+    },
+    {
+      "reference": "Isaiah 65:11",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 11,
+      "hebrewText": "עֹזְבֵ֣י יְהוָ֔ה  הַשְּׁכֵחִ֖ים   אֶת־ הַ֣ר",
+      "kjvText": "troubles are forgotten, and because they are hid",
+      "highlightedWord": "are forgotten,"
+    },
+    {
+      "reference": "Isaiah 65:16",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 16,
+      "hebrewText": "אָמֵ֑ן כִּ֣י  נִשְׁכְּח֗וּ   הַצָּרוֹת֙ הָרִ֣אשֹׁנ֔וֹת",
+      "kjvText": "troubles are forgotten, and because they are hid",
+      "highlightedWord": "are forgotten,"
+    },
+    {
+      "reference": "Jeremiah 2:32",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 32,
+      "hebrewText": "הֲתִשְׁכַּ֤ח   בְּתוּלָה֙ עֶדְיָ֔הּ",
+      "kjvText": "Can a maid forget her ornaments,",
+      "highlightedWord": "forget"
+    },
+    {
+      "reference": "Jeremiah 2:32",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 32,
+      "hebrewText": "קִשֻּׁרֶ֑יהָ וְעַמִּ֣י  שְׁכֵח֔וּנִי   יָמִ֖ים אֵ֥ין",
+      "kjvText": "yet my people have forgotten me days",
+      "highlightedWord": "have forgotten"
+    },
+    {
+      "reference": "Jeremiah 3:21",
+      "book": "Jeremiah",
+      "chapter": 3,
+      "verse": 21,
+      "hebrewText": "אֶת־ דַּרְכָּ֔ם  שָׁכְח֖וּ   אֶת־ יְהֹוָ֥ה",
+      "kjvText": "their way, [and] they have forgotten the LORD",
+      "highlightedWord": "[and] they have forgotten"
+    },
+    {
+      "reference": "Jeremiah 13:25",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 25,
+      "hebrewText": "יְהוָ֑ה אֲשֶׁר֙  שָׁכַ֣חַתְּ   אוֹתִ֔י וַֽתִּבְטְחִ֖י",
+      "kjvText": "the LORD; because thou hast forgotten me, and trusted",
+      "highlightedWord": "because thou hast forgotten"
+    },
+    {
+      "reference": "Jeremiah 18:15",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 15,
+      "hebrewText": "כִּֽי־  שְׁכֵחֻ֥נִי   עַמִּ֖י לַשָּׁ֣וְא",
+      "kjvText": "Because my people hath forgotten me, they have burned incense",
+      "highlightedWord": "hath forgotten"
+    },
+    {
+      "reference": "Jeremiah 20:11",
+      "book": "Jeremiah",
+      "chapter": 20,
+      "verse": 11,
+      "hebrewText": "עוֹלָ֖ם לֹ֥א  תִשָּׁכֵֽחַ׃",
+      "kjvText": "confusion shall never be forgotten.",
+      "highlightedWord": "shall never be forgotten."
+    },
+    {
+      "reference": "Jeremiah 23:27",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 27,
+      "hebrewText": "הַחֹשְׁבִ֗ים  לְהַשְׁכִּ֤יחַ   אֶת־ עַמִּי֙",
+      "kjvText": "to cause my people to forget my name",
+      "highlightedWord": "to forget"
+    },
+    {
+      "reference": "Jeremiah 23:27",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 27,
+      "hebrewText": "לְרֵעֵ֑הוּ כַּאֲשֶׁ֨ר  שָׁכְח֧וּ   אֲבוֹתָ֛ם אֶת־",
+      "kjvText": "as their fathers have forgotten my name",
+      "highlightedWord": "have forgotten"
+    },
+    {
+      "reference": "Jeremiah 23:40",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 40,
+      "hebrewText": "אֲשֶׁ֖ר לֹ֥א  תִשָּׁכֵֽחַ׃   ס",
+      "kjvText": "shame, which shall not be forgotten.",
+      "highlightedWord": "which shall not be forgotten."
+    },
+    {
+      "reference": "Jeremiah 30:14",
+      "book": "Jeremiah",
+      "chapter": 30,
+      "verse": 14,
+      "hebrewText": "כָּל־ מְאַהֲבַ֣יִךְ  שְׁכֵח֔וּךְ   אוֹתָ֖ךְ לֹ֣א",
+      "kjvText": "All thy lovers have forgotten thee; they seek",
+      "highlightedWord": "have forgotten"
+    },
+    {
+      "reference": "Jeremiah 44:9",
+      "book": "Jeremiah",
+      "chapter": 44,
+      "verse": 9,
+      "hebrewText": "הַֽשְׁכַחְתֶּם֩   אֶת־ רָע֨וֹת",
+      "kjvText": "Have ye forgotten the wickedness",
+      "highlightedWord": "Have ye forgotten"
+    },
+    {
+      "reference": "Jeremiah 50:5",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 5,
+      "hebrewText": "עוֹלָ֖ם לֹ֥א  תִשָּׁכֵֽחַ׃   ס",
+      "kjvText": "covenant [that] shall not be forgotten.",
+      "highlightedWord": "[that] shall not be forgotten."
+    },
+    {
+      "reference": "Jeremiah 50:6",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 6,
+      "hebrewText": "גִּבְעָה֙ הָלָ֔כוּ  שָׁכְח֖וּ   רִבְצָֽם׃",
+      "kjvText": "to hill, they have forgotten their restingplace.",
+      "highlightedWord": "they have forgotten"
+    },
+    {
+      "reference": "Lamentations 2:6",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "שִׁחֵ֖ת מוֹעֲד֑וֹ  שִׁכַּ֨ח   יְהוָ֤ה ׀ בְּצִיּוֹן֙",
+      "kjvText": "and sabbaths to be forgotten in Zion,",
+      "highlightedWord": "to be forgotten"
+    },
+    {
+      "reference": "Lamentations 5:20",
+      "book": "Lamentations",
+      "chapter": 5,
+      "verse": 20,
+      "hebrewText": "לָ֤מָּה לָנֶ֙צַח֙  תִּשְׁכָּחֵ֔נוּ   תַּֽעַזְבֵ֖נוּ לְאֹ֥רֶךְ",
+      "kjvText": "Wherefore dost thou forget us for ever,",
+      "highlightedWord": "Wherefore dost thou forget"
+    },
+    {
+      "reference": "Ezekiel 22:12",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 12,
+      "hebrewText": "בַּעֹ֔שֶׁק וְאֹתִ֣י  שָׁכַ֔חַתְּ   נְאֻ֖ם אֲדֹנָ֥י",
+      "kjvText": "by extortion, and hast forgotten me, saith",
+      "highlightedWord": "and hast forgotten"
+    },
+    {
+      "reference": "Ezekiel 23:35",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 35,
+      "hebrewText": "יְהוִ֔ה יַ֚עַן  שָׁכַ֣חַתְּ   אוֹתִ֔י וַתַּשְׁלִ֥יכִי",
+      "kjvText": "GOD; Because thou hast forgotten me, and cast",
+      "highlightedWord": "Because thou hast forgotten"
+    },
+    {
+      "reference": "Hosea 2:13",
+      "book": "Hosea",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "מְאַהֲבֶ֑יהָ וְאֹתִ֥י  שָׁכְחָ֖ה   נְאֻם־ יְהוָֽה׃",
+      "kjvText": "her lovers, and forgat me, saith",
+      "highlightedWord": "and forgat"
+    },
+    {
+      "reference": "Hosea 4:6",
+      "book": "Hosea",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "מִכַּהֵ֣ן לִ֔י  וַתִּשְׁכַּח֙   תּוֹרַ֣ת אֱלֹהֶ֔יךָ",
+      "kjvText": "thee, that thou shalt be no priest to me: seeing thou hast forgotten the law",
+      "highlightedWord": "to me: seeing thou hast forgotten"
+    },
+    {
+      "reference": "Hosea 4:6",
+      "book": "Hosea",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "תּוֹרַ֣ת אֱלֹהֶ֔יךָ  אֶשְׁכַּ֥ח   בָּנֶ֖יךָ גַּם־",
+      "kjvText": "of thy God, I will also forget thy children.",
+      "highlightedWord": "I will also forget"
+    },
+    {
+      "reference": "Hosea 8:14",
+      "book": "Hosea",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "וַיִּשְׁכַּ֨ח   יִשְׂרָאֵ֜ל אֶת־",
+      "kjvText": "For Israel hath forgotten his Maker,",
+      "highlightedWord": "hath forgotten"
+    },
+    {
+      "reference": "Hosea 13:6",
+      "book": "Hosea",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "עַל־ כֵּ֖ן  שְׁכֵחֽוּנִי׃",
+      "kjvText": "was exalted; therefore have they forgotten me.",
+      "highlightedWord": "therefore have they forgotten"
+    },
+    {
+      "reference": "Amos 8:7",
+      "book": "Amos",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "יַעֲקֹ֑ב אִם־  אֶשְׁכַּ֥ח   לָנֶ֖צַח כָּל־",
+      "kjvText": "Surely I will never forget any of their works.",
+      "highlightedWord": "forget"
+    }
+  ]
+}

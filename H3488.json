@@ -1,0 +1,53 @@
+{
+  "number": "H3488",
+  "lemma": "יְתִב",
+  "translit": "yethib",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:10",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "רַבָּ֣א וְיַקִּירָ֔א  וְהוֹתֵ֣ב   הִמּ֔וֹ בְּקִרְיָ֖ה",
+      "kjvText": "brought over, and set in the cities",
+      "highlightedWord": "and set"
+    },
+    {
+      "reference": "Ezra 4:17",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "כְּנָוָ֣תְה֔וֹן דִּ֥י  יָתְבִ֖ין   בְּשָֽׁמְרָ֑יִן וּשְׁאָ֧ר",
+      "kjvText": "of their companions that dwell in Samaria,",
+      "highlightedWord": "that dwell"
+    },
+    {
+      "reference": "Daniel 7:9",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "וְעַתִּ֥יק יוֹמִ֖ין  יְתִ֑ב   לְבוּשֵׁ֣הּ ׀ כִּתְלַ֣ג",
+      "kjvText": "of days did sit, whose garment",
+      "highlightedWord": "did sit,"
+    },
+    {
+      "reference": "Daniel 7:10",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "יְקוּמ֑וּן דִּינָ֥א  יְתִ֖ב   וְסִפְרִ֥ין פְּתִֽיחוּ׃",
+      "kjvText": "him: the judgment was set, and the books",
+      "highlightedWord": "was set,"
+    },
+    {
+      "reference": "Daniel 7:26",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 26,
+      "hebrewText": "וְדִינָ֖א  יִתִּ֑ב   וְשָׁלְטָנֵ֣הּ יְהַעְדּ֔וֹן",
+      "kjvText": "But the judgment shall sit, and they shall take away",
+      "highlightedWord": "shall sit,"
+    }
+  ]
+}

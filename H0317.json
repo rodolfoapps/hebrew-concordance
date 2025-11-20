@@ -1,0 +1,62 @@
+{
+  "number": "H0317",
+  "lemma": "אָחֳרִי",
+  "translit": "ochori",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:39",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 39,
+      "hebrewText": "תְּק֛וּם מַלְכ֥וּ  אָחֳרִ֖י   אֲרַ֣עא מִנָּ֑ךְ",
+      "kjvText": "thee shall arise another kingdom",
+      "highlightedWord": "another"
+    },
+    {
+      "reference": "Daniel 2:39",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 39,
+      "hebrewText": "(תְלִיתָאָ֤ה ק)  אָחֳרִי֙   דִּ֣י נְחָשָׁ֔א",
+      "kjvText": "to thee, and another third",
+      "highlightedWord": "and another"
+    },
+    {
+      "reference": "Daniel 7:5",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "וַאֲר֣וּ חֵיוָה֩  אָחֳרִ֨י   תִנְיָנָ֜ה דָּמְיָ֣ה",
+      "kjvText": "And behold another beast,",
+      "highlightedWord": "another"
+    },
+    {
+      "reference": "Daniel 7:6",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "הֲוֵ֗ית וַאֲר֤וּ  אָֽחֳרִי֙   כִּנְמַ֔ר וְלַ֨הּ",
+      "kjvText": "and lo another, like a leopard,",
+      "highlightedWord": "another,"
+    },
+    {
+      "reference": "Daniel 7:8",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "וַ֠אֲלוּ קֶ֣רֶן  אָחֳרִ֤י   זְעֵירָה֙ סִלְקָ֣ת",
+      "kjvText": "among them another little",
+      "highlightedWord": "them another"
+    },
+    {
+      "reference": "Daniel 7:20",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "דִּ֣י בְרֵאשַׁ֔הּ  וְאָחֳרִי֙   דִּ֣י סִלְקַ֔ת",
+      "kjvText": "that [were] in his head, and [of] the other which came up,",
+      "highlightedWord": "and [of] the other"
+    }
+  ]
+}

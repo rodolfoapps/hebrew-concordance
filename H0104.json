@@ -1,0 +1,35 @@
+{
+  "number": "H0104",
+  "lemma": "אּגְּרָה",
+  "translit": "iggerah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:8",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "סָֽפְרָ֔א כְּתַ֛בוּ  אִגְּרָ֥ה   חֲדָ֖ה עַל־",
+      "kjvText": "wrote a letter against Jerusalem",
+      "highlightedWord": "letter"
+    },
+    {
+      "reference": "Ezra 4:11",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "דְּנָה֙ פַּרְשֶׁ֣גֶן  אִגַּרְתָּ֔א   דִּ֚י שְׁלַ֣חוּ",
+      "kjvText": "[is] the copy of the letter that",
+      "highlightedWord": "of the letter"
+    },
+    {
+      "reference": "Ezra 5:6",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "פַּרְשֶׁ֣גֶן  אִ֠גַּרְתָּא   דִּֽי־ שְׁלַ֞ח",
+      "kjvText": "The copy of the letter that Tatnai,",
+      "highlightedWord": "of the letter"
+    }
+  ]
+}

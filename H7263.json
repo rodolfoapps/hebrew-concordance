@@ -1,0 +1,26 @@
+{
+  "number": "H7263",
+  "lemma": "רְגָבִים",
+  "translit": "regeb",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 21:33",
+      "book": "Job",
+      "chapter": 21,
+      "verse": 33,
+      "hebrewText": "מָֽתְקוּ־ ל֗וֹ  רִגְבֵ֫י   נָ֥חַל וְ֭אַחֲרָיו",
+      "kjvText": "The clods of the valley shall be sweet",
+      "highlightedWord": "The clods"
+    },
+    {
+      "reference": "Job 38:38",
+      "book": "Job",
+      "chapter": 38,
+      "verse": 38,
+      "hebrewText": "עָ֭פָר לַמּוּצָ֑ק  וּרְגָבִ֥ים   יְדֻבָּֽקוּ׃",
+      "kjvText": "into hardness, and the clods cleave fast together?",
+      "highlightedWord": "and the clods"
+    }
+  ]
+}

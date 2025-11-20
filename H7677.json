@@ -1,0 +1,107 @@
+{
+  "number": "H7677",
+  "lemma": "שַׁבָּתוֹן",
+  "translit": "shabbathon",
+  "totalOccurrences": 11,
+  "occurrences": [
+    {
+      "reference": "Exodus 16:23",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 23,
+      "hebrewText": "דִּבֶּ֣ר יְהוָ֔ה  שַׁבָּת֧וֹן   שַׁבַּת־ קֹ֛דֶשׁ",
+      "kjvText": "To morrow [is] the rest of the holy",
+      "highlightedWord": "[is] the rest"
+    },
+    {
+      "reference": "Exodus 31:15",
+      "book": "Exodus",
+      "chapter": 31,
+      "verse": 15,
+      "hebrewText": "הַשְּׁבִיעִ֗י שַׁבַּ֧ת  שַׁבָּת֛וֹן   קֹ֖דֶשׁ לַיהוָ֑ה",
+      "kjvText": "[is] the sabbath of rest, holy",
+      "highlightedWord": "of rest,"
+    },
+    {
+      "reference": "Exodus 35:2",
+      "book": "Exodus",
+      "chapter": 35,
+      "verse": 2,
+      "hebrewText": "קֹ֛דֶשׁ שַׁבַּ֥ת  שַׁבָּת֖וֹן   לַיהוָ֑ה כָּל־",
+      "kjvText": "a sabbath of rest to the LORD:",
+      "highlightedWord": "of rest"
+    },
+    {
+      "reference": "Leviticus 16:31",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 31,
+      "hebrewText": "שַׁבַּ֨ת  שַׁבָּת֥וֹן   הִיא֙ לָכֶ֔ם",
+      "kjvText": "It [shall be] a sabbath of rest unto you, and ye shall afflict",
+      "highlightedWord": "of rest"
+    },
+    {
+      "reference": "Leviticus 23:3",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 3,
+      "hebrewText": "הַשְּׁבִיעִ֗י שַׁבַּ֤ת  שַׁבָּתוֹן֙   מִקְרָא־ קֹ֔דֶשׁ",
+      "kjvText": "[is] the sabbath of rest, an holy",
+      "highlightedWord": "of rest,"
+    },
+    {
+      "reference": "Leviticus 23:24",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 24,
+      "hebrewText": "יִהְיֶ֤ה לָכֶם֙  שַׁבָּת֔וֹן   זִכְר֥וֹן תְּרוּעָ֖ה",
+      "kjvText": "[day] of the month, shall ye have a sabbath, a memorial",
+      "highlightedWord": "shall ye have a sabbath,"
+    },
+    {
+      "reference": "Leviticus 23:32",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 32,
+      "hebrewText": "שַׁבַּ֨ת  שַׁבָּת֥וֹן   הוּא֙ לָכֶ֔ם",
+      "kjvText": "It [shall be] unto you a sabbath of rest, and ye shall afflict",
+      "highlightedWord": "of rest,"
+    },
+    {
+      "reference": "Leviticus 23:39",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 39,
+      "hebrewText": "בַּיּ֤וֹם הָֽרִאשׁוֹן֙  שַׁבָּת֔וֹן   וּבַיּ֥וֹם הַשְּׁמִינִ֖י",
+      "kjvText": "day [shall be] a sabbath, and on the eighth",
+      "highlightedWord": "[shall be] a sabbath,"
+    },
+    {
+      "reference": "Leviticus 23:39",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 39,
+      "hebrewText": "וּבַיּ֥וֹם הַשְּׁמִינִ֖י  שַׁבָּתֽוֹן׃",
+      "kjvText": "day [shall be] a sabbath.",
+      "highlightedWord": "[shall be] a sabbath."
+    },
+    {
+      "reference": "Leviticus 25:4",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 4,
+      "hebrewText": "הַשְּׁבִיעִ֗ת שַׁבַּ֤ת  שַׁבָּתוֹן֙   יִהְיֶ֣ה לָאָ֔רֶץ",
+      "kjvText": "shall be a sabbath of rest unto the land,",
+      "highlightedWord": "of rest"
+    },
+    {
+      "reference": "Leviticus 25:5",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 5,
+      "hebrewText": "תִבְצֹ֑ר שְׁנַ֥ת  שַׁבָּת֖וֹן   יִהְיֶ֥ה לָאָֽרֶץ׃",
+      "kjvText": "[for] it is a year of rest unto the land.",
+      "highlightedWord": "of rest"
+    }
+  ]
+}

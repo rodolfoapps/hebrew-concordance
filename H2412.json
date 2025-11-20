@@ -1,0 +1,26 @@
+{
+  "number": "H2412",
+  "lemma": "חֲטִיפָא",
+  "translit": "Chatipha",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:54",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 54,
+      "hebrewText": "נְצִ֖יחַ בְּנֵ֥י  חֲטִיפָֽא׃",
+      "kjvText": "of Neziah, the children of Hatipha.",
+      "highlightedWord": "of Hatipha."
+    },
+    {
+      "reference": "Nehemiah 7:56",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 56,
+      "hebrewText": "נְצִ֖יחַ בְּנֵ֥י  חֲטִיפָֽא׃",
+      "kjvText": "of Neziah, the children of Hatipha.",
+      "highlightedWord": "of Hatipha."
+    }
+  ]
+}

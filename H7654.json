@@ -1,0 +1,53 @@
+{
+  "number": "H7654",
+  "lemma": "שָׂבְעָה",
+  "translit": "sobah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Isaiah 23:18",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 18,
+      "hebrewText": "סַחְרָ֔הּ לֶאֱכֹ֥ל  לְשָׂבְעָ֖ה   וְלִמְכַסֶּ֥ה עָתִֽיק׃",
+      "kjvText": "to eat sufficiently, and for durable",
+      "highlightedWord": "sufficiently,"
+    },
+    {
+      "reference": "Isaiah 55:2",
+      "book": "Isaiah",
+      "chapter": 55,
+      "verse": 2,
+      "hebrewText": "וִיגִיעֲכֶ֖ם בְּל֣וֹא  לְשָׂבְעָ֑ה   שִׁמְע֨וּ שָׁמ֤וֹעַ",
+      "kjvText": "and your labour for [that which] satisfieth not?",
+      "highlightedWord": "for [that which] satisfieth"
+    },
+    {
+      "reference": "Ezekiel 16:28",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 28,
+      "hebrewText": "וְגַ֖ם לֹ֥א  שָׂבָֽעַתְּ׃",
+      "kjvText": "yea, thou hast played the harlot with them, and yet couldest not be satisfied.",
+      "highlightedWord": "with them, and yet couldest not be satisfied."
+    },
+    {
+      "reference": "Ezekiel 39:19",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 19,
+      "hebrewText": "וַאֲכַלְתֶּם־ חֵ֣לֶב  לְשָׂבְעָ֔ה   וּשְׁתִ֥יתֶם דָּ֖ם",
+      "kjvText": "fat till ye be full, and drink",
+      "highlightedWord": "till ye be full,"
+    },
+    {
+      "reference": "Haggai 1:6",
+      "book": "Haggai",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "אָכ֤וֹל וְאֵין־  לְשָׂבְעָה֙   שָׁת֣וֹ וְאֵין־",
+      "kjvText": "ye eat, but ye have not enough; ye drink,",
+      "highlightedWord": "but ye have not enough;"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H1216",
+  "lemma": "בָּצֵק",
+  "translit": "batseq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 8:4",
+      "book": "Deuteronomy",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "וְרַגְלְךָ֖ לֹ֣א  בָצֵ֑קָה   זֶ֖ה אַרְבָּעִ֥ים",
+      "kjvText": "upon thee, neither did thy foot swell, these forty",
+      "highlightedWord": "swell,"
+    },
+    {
+      "reference": "Nehemiah 9:21",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 21,
+      "hebrewText": "וְרַגְלֵיהֶ֖ם לֹ֥א  בָצֵֽקוּ׃",
+      "kjvText": "and their feet swelled not.",
+      "highlightedWord": "swelled"
+    }
+  ]
+}

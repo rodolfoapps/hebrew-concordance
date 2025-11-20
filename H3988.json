@@ -1,0 +1,683 @@
+{
+  "number": "H3988",
+  "lemma": "מָאַס",
+  "translit": "ma'ac",
+  "totalOccurrences": 75,
+  "occurrences": [
+    {
+      "reference": "Leviticus 26:15",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 15,
+      "hebrewText": "וְאִם־ בְּחֻקֹּתַ֣י  תִּמְאָ֔סוּ   וְאִ֥ם אֶת־",
+      "kjvText": "And if ye shall despise my statutes,",
+      "highlightedWord": "And if ye shall despise"
+    },
+    {
+      "reference": "Leviticus 26:43",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 43,
+      "hebrewText": "וּבְיַ֔עַן בְּמִשְׁפָּטַ֣י  מָאָ֔סוּ   וְאֶת־ חֻקֹּתַ֖י",
+      "kjvText": "even because they despised my judgments,",
+      "highlightedWord": "they despised"
+    },
+    {
+      "reference": "Leviticus 26:44",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 44,
+      "hebrewText": "אֹֽיְבֵיהֶ֗ם לֹֽא־  מְאַסְתִּ֤ים   וְלֹֽא־ גְעַלְתִּים֙",
+      "kjvText": "of their enemies, I will not cast them away, neither will I abhor",
+      "highlightedWord": "I will not cast them away,"
+    },
+    {
+      "reference": "Numbers 11:20",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 20,
+      "hebrewText": "יַ֗עַן כִּֽי־  מְאַסְתֶּ֤ם   אֶת־ יְהוָה֙",
+      "kjvText": "unto you: because that ye have despised the LORD",
+      "highlightedWord": "that ye have despised"
+    },
+    {
+      "reference": "Numbers 14:31",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 31,
+      "hebrewText": "הָאָ֔רֶץ אֲשֶׁ֥ר  מְאַסְתֶּ֖ם   בָּֽהּ׃",
+      "kjvText": "the land which ye have despised.",
+      "highlightedWord": "which ye have despised."
+    },
+    {
+      "reference": "Judges 9:38",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 38,
+      "hebrewText": "הָעָם֙ אֲשֶׁ֣ר  מָאַ֣סְתָּה   בּ֔וֹ צֵא־",
+      "kjvText": "him? [is] not this the people that thou hast despised? go out,",
+      "highlightedWord": "that thou hast despised?"
+    },
+    {
+      "reference": "1 Samuel 8:7",
+      "book": "1 Samuel",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "לֹ֤א אֹֽתְךָ֙  מָאָ֔סוּ   כִּֽי־ אֹתִ֥י",
+      "kjvText": "in all that they say unto thee: for they have not rejected thee, but they have rejected",
+      "highlightedWord": "unto thee: for they have not rejected"
+    },
+    {
+      "reference": "1 Samuel 8:7",
+      "book": "1 Samuel",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "כִּֽי־ אֹתִ֥י  מָאֲס֖וּ   מִמְּלֹ֥ךְ עֲלֵיהֶֽם׃",
+      "kjvText": "unto thee: for they have not rejected thee, but they have rejected me, that I should not reign",
+      "highlightedWord": "thee, but they have rejected"
+    },
+    {
+      "reference": "1 Samuel 10:19",
+      "book": "1 Samuel",
+      "chapter": 10,
+      "verse": 19,
+      "hebrewText": "וְאַתֶּ֨ם הַיּ֜וֹם  מְאַסְתֶּ֣ם   אֶת־ אֱלֹהֵיכֶ֗ם",
+      "kjvText": "And ye have this day rejected your God,",
+      "highlightedWord": "rejected"
+    },
+    {
+      "reference": "1 Samuel 15:23",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 23,
+      "hebrewText": "הַפְצַ֑ר יַ֗עַן  מָאַ֙סְתָּ֙   אֶת־ דְּבַ֣ר",
+      "kjvText": "and idolatry. Because thou hast rejected the word",
+      "highlightedWord": "Because thou hast rejected"
+    },
+    {
+      "reference": "1 Samuel 15:23",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 23,
+      "hebrewText": "דְּבַ֣ר יְהוָ֔ה  וַיִּמְאָסְךָ֖   מִמֶּֽלֶךְ׃ ס",
+      "kjvText": "of the LORD, he hath also rejected thee from [being] king.",
+      "highlightedWord": "he hath also rejected"
+    },
+    {
+      "reference": "1 Samuel 15:26",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 26,
+      "hebrewText": "עִמָּ֑ךְ כִּ֤י  מָאַ֙סְתָּה֙   אֶת־ דְּבַ֣ר",
+      "kjvText": "I will not return with thee: for thou hast rejected the word",
+      "highlightedWord": "with thee: for thou hast rejected"
+    },
+    {
+      "reference": "1 Samuel 15:26",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 26,
+      "hebrewText": "דְּבַ֣ר יְהוָ֔ה  וַיִּמְאָסְךָ֣   יְהוָ֔ה מִהְי֥וֹת",
+      "kjvText": "and the LORD hath rejected thee from being king",
+      "highlightedWord": "hath rejected"
+    },
+    {
+      "reference": "1 Samuel 16:1",
+      "book": "1 Samuel",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "שָׁא֔וּל וַאֲנִ֣י  מְאַסְתִּ֔יו   מִמְּלֹ֖ךְ עַל־",
+      "kjvText": "for Saul, seeing I have rejected him from reigning",
+      "highlightedWord": "seeing I have rejected"
+    },
+    {
+      "reference": "1 Samuel 16:7",
+      "book": "1 Samuel",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "קוֹמָת֖וֹ כִּ֣י  מְאַסְתִּ֑יהוּ   כִּ֣י ׀ לֹ֗א",
+      "kjvText": "of his stature; because I have refused him: for [the LORD seeth] not as man",
+      "highlightedWord": "because I have refused"
+    },
+    {
+      "reference": "2 Kings 17:15",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 15,
+      "hebrewText": "וַיִּמְאֲס֣וּ   אֶת־ חֻקָּ֗יו",
+      "kjvText": "And they rejected his statutes,",
+      "highlightedWord": "And they rejected"
+    },
+    {
+      "reference": "2 Kings 17:20",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 20,
+      "hebrewText": "וַיִּמְאַ֨ס   יְהוָ֜ה בְּכָל־",
+      "kjvText": "And the LORD rejected all the seed",
+      "highlightedWord": "rejected"
+    },
+    {
+      "reference": "2 Kings 23:27",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 27,
+      "hebrewText": "אֶת־ יִשְׂרָאֵ֑ל  וּ֠מָאַסְתִּי   אֶת־ הָעִ֨יר",
+      "kjvText": "Israel, and will cast off this city",
+      "highlightedWord": "and will cast off"
+    },
+    {
+      "reference": "Job 5:17",
+      "book": "Job",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "שַׁ֝דַּ֗י אַל־  תִּמְאָֽס׃",
+      "kjvText": "correcteth: therefore despise not thou the chastening",
+      "highlightedWord": "therefore despise"
+    },
+    {
+      "reference": "Job 7:5",
+      "book": "Job",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "עוֹרִ֥י רָ֝גַ֗ע  וַיִּמָּאֵֽס׃",
+      "kjvText": "is broken, and become loathsome.",
+      "highlightedWord": "and become loathsome."
+    },
+    {
+      "reference": "Job 7:16",
+      "book": "Job",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "מָ֭אַסְתִּי   לֹא־ לְעֹלָ֣ם",
+      "kjvText": "I loathe [it]; I would not live alway:",
+      "highlightedWord": "I loathe"
+    },
+    {
+      "reference": "Job 8:20",
+      "book": "Job",
+      "chapter": 8,
+      "verse": 20,
+      "hebrewText": "אֵ֭ל לֹ֣א  יִמְאַס־   תָּ֑ם וְלֹֽא־",
+      "kjvText": "Behold, God will not cast away a perfect",
+      "highlightedWord": "will not cast away"
+    },
+    {
+      "reference": "Job 9:21",
+      "book": "Job",
+      "chapter": 9,
+      "verse": 21,
+      "hebrewText": "אֵדַ֥ע נַפְשִׁ֗י  אֶמְאַ֥ס   חַיָּֽי׃",
+      "kjvText": "my soul: I would despise my life.",
+      "highlightedWord": "I would despise"
+    },
+    {
+      "reference": "Job 10:3",
+      "book": "Job",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "תַעֲשֹׁ֗ק כִּֽי־  תִ֭מְאַס   יְגִ֣יעַ כַּפֶּ֑יךָ",
+      "kjvText": "unto thee that thou shouldest oppress, that thou shouldest despise the work",
+      "highlightedWord": "that thou shouldest despise"
+    },
+    {
+      "reference": "Job 19:18",
+      "book": "Job",
+      "chapter": 19,
+      "verse": 18,
+      "hebrewText": "גַּם־ עֲ֭וִילִים  מָ֣אֲסוּ   בִ֑י אָ֝ק֗וּמָה",
+      "kjvText": "Yea, young children despised me; I arose,",
+      "highlightedWord": "despised"
+    },
+    {
+      "reference": "Job 30:1",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 1,
+      "hebrewText": "לְיָ֫מִ֥ים אֲשֶׁר־  מָאַ֥סְתִּי   אֲבוֹתָ֑ם לָ֝שִׁ֗ית",
+      "kjvText": "whose fathers I would have disdained to have set",
+      "highlightedWord": "I would have disdained"
+    },
+    {
+      "reference": "Job 31:13",
+      "book": "Job",
+      "chapter": 31,
+      "verse": 13,
+      "hebrewText": "אִם־  אֶמְאַ֗ס   מִשְׁפַּ֣ט עַ֭בְדִּי",
+      "kjvText": "If I did despise the cause",
+      "highlightedWord": "If I did despise"
+    },
+    {
+      "reference": "Job 34:33",
+      "book": "Job",
+      "chapter": 34,
+      "verse": 33,
+      "hebrewText": "יְשַׁלְמֶ֨נָּה כִּֽי־  מָאַ֗סְתָּ   כִּי־ אַתָּ֣ה",
+      "kjvText": "[is] mighty, and despiseth not [any: he is] mighty",
+      "highlightedWord": "and despiseth"
+    },
+    {
+      "reference": "Job 36:5",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 5,
+      "hebrewText": "כַּ֭בִּיר וְלֹ֣א  יִמְאָ֑ס   כַּ֝בִּ֗יר כֹּ֣חַֽ",
+      "kjvText": "[is] mighty, and despiseth not [any: he is] mighty",
+      "highlightedWord": "and despiseth"
+    },
+    {
+      "reference": "Job 42:6",
+      "book": "Job",
+      "chapter": 42,
+      "verse": 6,
+      "hebrewText": "עַל־ כֵּ֭ן  אֶמְאַ֣ס   וְנִחַ֑מְתִּי עַל־",
+      "kjvText": "Wherefore I abhor [myself], and repent",
+      "highlightedWord": "Wherefore I abhor"
+    },
+    {
+      "reference": "Psalm 15:4",
+      "book": "Psalm",
+      "chapter": 15,
+      "verse": 4,
+      "hebrewText": "נִבְזֶ֤ה ׀ בְּֽעֵ֘ינָ֤יו  נִמְאָ֗ס   וְאֶת־ יִרְאֵ֣י",
+      "kjvText": "In whose eyes a vile person is contemned;",
+      "highlightedWord": "a vile person"
+    },
+    {
+      "reference": "Psalm 36:4",
+      "book": "Psalm",
+      "chapter": 36,
+      "verse": 4,
+      "hebrewText": "רָ֝֗ע לֹ֣א  יִמְאָֽס׃",
+      "kjvText": "[that is] not good; he abhorreth not evil.",
+      "highlightedWord": "he abhorreth"
+    },
+    {
+      "reference": "Psalm 53:5",
+      "book": "Psalm",
+      "chapter": 53,
+      "verse": 5,
+      "hebrewText": "כִּֽי־ אֱלֹהִ֥ים  מְאָסָֽם׃",
+      "kjvText": "because God hath despised them.",
+      "highlightedWord": "hath despised"
+    },
+    {
+      "reference": "Psalm 58:7",
+      "book": "Psalm",
+      "chapter": 58,
+      "verse": 7,
+      "hebrewText": "יִמָּאֲס֣וּ   כְמוֹ־ מַ֭יִם",
+      "kjvText": "Let them melt away as waters",
+      "highlightedWord": "Let them melt away"
+    },
+    {
+      "reference": "Psalm 78:59",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 59,
+      "hebrewText": "אֱ֭לֹהִים וַֽיִּתְעַבָּ֑ר  וַיִּמְאַ֥ס   מְ֝אֹ֗ד בְּיִשְׂרָאֵֽל׃",
+      "kjvText": "and greatly abhorred Israel:",
+      "highlightedWord": "abhorred"
+    },
+    {
+      "reference": "Psalm 78:67",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 67,
+      "hebrewText": "וַ֭יִּמְאַס   בְּאֹ֣הֶל יוֹסֵ֑ף",
+      "kjvText": "Moreover he refused the tabernacle",
+      "highlightedWord": "Moreover he refused"
+    },
+    {
+      "reference": "Psalm 89:38",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 38,
+      "hebrewText": "וְאַתָּ֣ה זָ֭נַחְתָּ  וַתִּמְאָ֑ס   הִ֝תְעַבַּ֗רְתָּ עִם־",
+      "kjvText": "But thou hast cast off and abhorred, thou hast been wroth",
+      "highlightedWord": "and abhorred,"
+    },
+    {
+      "reference": "Psalm 106:24",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 24,
+      "hebrewText": "וַֽ֭יִּמְאֲסוּ   בְּאֶ֣רֶץ חֶמְדָּ֑ה",
+      "kjvText": "Yea, they despised the pleasant land,",
+      "highlightedWord": "Yea, they despised"
+    },
+    {
+      "reference": "Psalm 118:22",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 22,
+      "hebrewText": "אֶ֭בֶן  מָאֲס֣וּ   הַבּוֹנִ֑ים הָ֝יְתָ֗ה",
+      "kjvText": "[which] the builders refused is become the head",
+      "highlightedWord": "refused"
+    },
+    {
+      "reference": "Proverbs 3:11",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "בְּנִ֣י אַל־  תִּמְאָ֑ס   וְאַל־ תָּ֝קֹ֗ץ",
+      "kjvText": "My son, despise not the chastening",
+      "highlightedWord": "despise"
+    },
+    {
+      "reference": "Proverbs 15:32",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 32,
+      "hebrewText": "פּוֹרֵ֣עַ מ֭וּסָר  מוֹאֵ֣ס   נַפְשׁ֑וֹ וְשׁוֹמֵ֥עַ",
+      "kjvText": "instruction despiseth his own soul:",
+      "highlightedWord": "despiseth"
+    },
+    {
+      "reference": "Isaiah 5:24",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 24,
+      "hebrewText": "יַעֲלֶ֑ה כִּ֣י  מָאֲס֗וּ   אֵ֚ת תּוֹרַת֙",
+      "kjvText": "as dust: because they have cast away the law",
+      "highlightedWord": "because they have cast away"
+    },
+    {
+      "reference": "Isaiah 7:15",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "יֹאכֵ֑ל לְדַעְתּ֛וֹ  מָא֥וֹס   בָּרָ֖ע וּבָח֥וֹר",
+      "kjvText": "that he may know to refuse the evil,",
+      "highlightedWord": "to refuse"
+    },
+    {
+      "reference": "Isaiah 7:16",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "יֵדַ֥ע הַנַּ֛עַר  מָאֹ֥ס   בָּרָ֖ע וּבָחֹ֣ר",
+      "kjvText": "shall know to refuse the evil,",
+      "highlightedWord": "to refuse"
+    },
+    {
+      "reference": "Isaiah 8:6",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "יַ֗עַן כִּ֤י  מָאַס֙   הָעָ֣ם הַזֶּ֔ה",
+      "kjvText": "as this people refuseth the waters",
+      "highlightedWord": "refuseth"
+    },
+    {
+      "reference": "Isaiah 30:12",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 12,
+      "hebrewText": "יִשְׂרָאֵ֔ל יַ֥עַן  מָֽאָסְכֶ֖ם   בַּדָּבָ֣ר הַזֶּ֑ה",
+      "kjvText": "of Israel, Because ye despise this word,",
+      "highlightedWord": "Because ye despise"
+    },
+    {
+      "reference": "Isaiah 31:7",
+      "book": "Isaiah",
+      "chapter": 31,
+      "verse": 7,
+      "hebrewText": "בַּיּ֣וֹם הַה֔וּא  יִמְאָס֗וּן   אִ֚ישׁ אֱלִילֵ֣י",
+      "kjvText": "every man shall cast away his idols",
+      "highlightedWord": "shall cast away"
+    },
+    {
+      "reference": "Isaiah 33:8",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 8,
+      "hebrewText": "הֵפֵ֤ר בְּרִית֙  מָאַ֣ס   עָרִ֔ים לֹ֥א",
+      "kjvText": "the covenant, he hath despised the cities,",
+      "highlightedWord": "he hath despised"
+    },
+    {
+      "reference": "Isaiah 33:15",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 15,
+      "hebrewText": "וְדֹבֵ֖ר מֵֽישָׁרִ֑ים  מֹאֵ֞ס   בְּבֶ֣צַע מַעֲשַׁקּ֗וֹת",
+      "kjvText": "uprightly; he that despiseth the gain",
+      "highlightedWord": "he that despiseth"
+    },
+    {
+      "reference": "Isaiah 41:9",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 9,
+      "hebrewText": "בְּחַרְתִּ֖יךָ וְלֹ֥א  מְאַסְתִּֽיךָ׃",
+      "kjvText": "I have chosen thee, and not cast thee away.",
+      "highlightedWord": "thee, and not cast thee away."
+    },
+    {
+      "reference": "Isaiah 54:6",
+      "book": "Isaiah",
+      "chapter": 54,
+      "verse": 6,
+      "hebrewText": "נְעוּרִ֛ים כִּ֥י  תִמָּאֵ֖ס   אָמַ֥ר אֱלֹהָֽיִךְ׃",
+      "kjvText": "of youth, when thou wast refused, saith",
+      "highlightedWord": "when thou wast refused,"
+    },
+    {
+      "reference": "Jeremiah 2:37",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 37,
+      "hebrewText": "רֹאשֵׁ֑ךְ כִּֽי־  מָאַ֤ס   יְהֹוָה֙ בְּמִבְטַחַ֔יִךְ",
+      "kjvText": "for the LORD hath rejected thy confidences,",
+      "highlightedWord": "hath rejected"
+    },
+    {
+      "reference": "Jeremiah 4:30",
+      "book": "Jeremiah",
+      "chapter": 4,
+      "verse": 30,
+      "hebrewText": "לַשָּׁ֖וְא תִּתְיַפִּ֑י  מָאֲסוּ־   בָ֥ךְ עֹגְבִ֖ים",
+      "kjvText": "[thy] lovers will despise thee, they will seek",
+      "highlightedWord": "will despise"
+    },
+    {
+      "reference": "Jeremiah 6:19",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 19,
+      "hebrewText": "הִקְשִׁ֔יבוּ וְתוֹרָתִ֖י  וַיִּמְאֲסוּ־   בָֽהּ׃",
+      "kjvText": "nor to my law, but rejected it.",
+      "highlightedWord": "but rejected"
+    },
+    {
+      "reference": "Jeremiah 6:30",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 30,
+      "hebrewText": "כֶּ֣סֶף  נִמְאָ֔ס   קָרְא֖וּ לָהֶ֑ם",
+      "kjvText": "Reprobate silver shall [men] call",
+      "highlightedWord": "Reprobate"
+    },
+    {
+      "reference": "Jeremiah 6:30",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 30,
+      "hebrewText": "לָהֶ֑ם כִּֽי־  מָאַ֥ס   יְהוָ֖ה בָּהֶֽם׃",
+      "kjvText": "them, because the LORD hath rejected them.",
+      "highlightedWord": "hath rejected"
+    },
+    {
+      "reference": "Jeremiah 7:29",
+      "book": "Jeremiah",
+      "chapter": 7,
+      "verse": 29,
+      "hebrewText": "קִינָ֑ה כִּ֚י  מָאַ֣ס   יְהוָ֔ה וַיִּטֹּ֖שׁ",
+      "kjvText": "for the LORD hath rejected and forsaken",
+      "highlightedWord": "hath rejected"
+    },
+    {
+      "reference": "Jeremiah 8:9",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 9,
+      "hebrewText": "בִדְבַר־ יְהוָה֙  מָאָ֔סוּ   וְחָכְמַֽת־ מֶ֖ה",
+      "kjvText": "and taken: lo, they have rejected the word",
+      "highlightedWord": "lo, they have rejected"
+    },
+    {
+      "reference": "Jeremiah 14:19",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "הֲמָאֹ֨ס   מָאַ֜סְתָּ אֶת־",
+      "kjvText": "Hast thou utterly rejected Judah?",
+      "highlightedWord": "Hast thou utterly"
+    },
+    {
+      "reference": "Jeremiah 14:19",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "הֲמָאֹ֨ס  מָאַ֜סְתָּ   אֶת־ יְהוּדָ֗ה",
+      "kjvText": "Hast thou utterly rejected Judah?",
+      "highlightedWord": "rejected"
+    },
+    {
+      "reference": "Jeremiah 31:37",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 37,
+      "hebrewText": "גַּם־ אֲנִ֞י  אֶמְאַ֨ס   בְּכָל־ זֶ֧רַע",
+      "kjvText": "beneath, I will also cast off all the seed",
+      "highlightedWord": "I will also cast off"
+    },
+    {
+      "reference": "Jeremiah 33:24",
+      "book": "Jeremiah",
+      "chapter": 33,
+      "verse": 24,
+      "hebrewText": "יְהוָ֛ה בָּהֶ֖ם  וַיִּמְאָסֵ֑ם   וְאֶת־ עַמִּי֙",
+      "kjvText": "hath chosen, he hath even cast them off? thus they have despised",
+      "highlightedWord": "he hath even cast them off?"
+    },
+    {
+      "reference": "Jeremiah 33:26",
+      "book": "Jeremiah",
+      "chapter": 33,
+      "verse": 26,
+      "hebrewText": "וְדָוִ֨ד עַבְדִּ֜י  אֶמְאַ֗ס   מִקַּ֤חַת מִזַּרְעוֹ֙",
+      "kjvText": "Then will I cast away the seed",
+      "highlightedWord": "will I cast away"
+    },
+    {
+      "reference": "Lamentations 5:22",
+      "book": "Lamentations",
+      "chapter": 5,
+      "verse": 22,
+      "hebrewText": "כִּ֚י אִם־  מָאֹ֣ס   מְאַסְתָּ֔נוּ קָצַ֥פְתָּ",
+      "kjvText": "But thou hast utterly rejected",
+      "highlightedWord": "But thou hast utterly"
+    },
+    {
+      "reference": "Ezekiel 5:6",
+      "book": "Ezekiel",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "כִּ֤י בְמִשְׁפָּטַי֙  מָאָ֔סוּ   וְחֻקּוֹתַ֖י לֹא־",
+      "kjvText": "that [are] round about her: for they have refused my judgments",
+      "highlightedWord": "her: for they have refused"
+    },
+    {
+      "reference": "Ezekiel 20:13",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 13,
+      "hebrewText": "וְאֶת־ מִשְׁפָּטַ֣י  מָאָ֗סוּ   אֲשֶׁר֩ יַעֲשֶׂ֨ה",
+      "kjvText": "not in my statutes, and they despised my judgments,",
+      "highlightedWord": "and they despised"
+    },
+    {
+      "reference": "Ezekiel 20:16",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 16,
+      "hebrewText": "יַ֜עַן בְּמִשְׁפָּטַ֣י  מָאָ֗סוּ   וְאֶת־ חֻקּוֹתַי֙",
+      "kjvText": "Because they despised my judgments,",
+      "highlightedWord": "Because they despised"
+    },
+    {
+      "reference": "Ezekiel 20:24",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 24,
+      "hebrewText": "עָשׂוּ֙ וְחֻקּוֹתַ֣י  מָאָ֔סוּ   וְאֶת־ שַׁבְּתוֹתַ֖י",
+      "kjvText": "my judgments, but had despised my statutes,",
+      "highlightedWord": "but had despised"
+    },
+    {
+      "reference": "Ezekiel 21:10",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 10,
+      "hebrewText": "שֵׁ֥בֶט בְּנִ֖י  מֹאֶ֥סֶת   כָּל־ עֵֽץ׃",
+      "kjvText": "we then make mirth? it contemneth the rod",
+      "highlightedWord": "it contemneth"
+    },
+    {
+      "reference": "Ezekiel 21:13",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 13,
+      "hebrewText": "גַּם־ שֵׁ֥בֶט  מֹאֶ֖סֶת   לֹ֣א יִֽהְיֶ֑ה",
+      "kjvText": "Because [it is] a trial, and what if [the sword] contemn even the rod?",
+      "highlightedWord": "and what if [the sword] contemn"
+    },
+    {
+      "reference": "Hosea 4:6",
+      "book": "Hosea",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "אַתָּ֞ה הַדַּ֣עַת  מָאַ֗סְתָּ   וְאֶמְאָֽסְאךָ֙ מִכַּהֵ֣ן",
+      "kjvText": "for lack of knowledge: because thou hast rejected knowledge,",
+      "highlightedWord": "because thou hast rejected"
+    },
+    {
+      "reference": "Hosea 4:6",
+      "book": "Hosea",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "הַדַּ֣עַת מָאַ֗סְתָּ  וְאֶמְאָֽסְאךָ֙   מִכַּהֵ֣ן לִ֔י",
+      "kjvText": "knowledge, I will also reject thee, that thou shalt be no priest",
+      "highlightedWord": "I will also reject"
+    },
+    {
+      "reference": "Hosea 9:17",
+      "book": "Hosea",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "יִמְאָסֵ֣ם   אֱלֹהַ֔י כִּ֛י",
+      "kjvText": "My God will cast them away, because they did not hearken",
+      "highlightedWord": "will cast them away,"
+    },
+    {
+      "reference": "Amos 2:4",
+      "book": "Amos",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "אֲשִׁיבֶ֑נּוּ עַֽל־  מָאֳסָ֞ם   אֶת־ תּוֹרַ֣ת",
+      "kjvText": "I will not turn away [the punishment] thereof; because they have despised the law",
+      "highlightedWord": "[the punishment] thereof; because they have despised"
+    },
+    {
+      "reference": "Amos 5:21",
+      "book": "Amos",
+      "chapter": 5,
+      "verse": 21,
+      "hebrewText": "שָׂנֵ֥אתִי  מָאַ֖סְתִּי   חַגֵּיכֶ֑ם וְלֹ֥א",
+      "kjvText": "I hate, I despise your feast days,",
+      "highlightedWord": "I despise"
+    }
+  ]
+}

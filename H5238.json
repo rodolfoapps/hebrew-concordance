@@ -1,0 +1,26 @@
+{
+  "number": "H5238",
+  "lemma": "נְכֹתֹה",
+  "translit": "nekoth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Kings 20:13",
+      "book": "2 Kings",
+      "chapter": 20,
+      "verse": 13,
+      "hebrewText": "כָּל־ בֵּ֣ית  נְכֹתֹ֡ה   אֶת־ הַכֶּסֶף֩",
+      "kjvText": "them all the house of his precious things, the silver,",
+      "highlightedWord": "of his precious things,"
+    },
+    {
+      "reference": "Isaiah 39:2",
+      "book": "Isaiah",
+      "chapter": 39,
+      "verse": 2,
+      "hebrewText": "[נְכֹתָה כ]  (נְכֹתֹ֡ו   ק) אֶת־",
+      "kjvText": "them the house of his precious things, the silver,",
+      "highlightedWord": "of his precious things,"
+    }
+  ]
+}

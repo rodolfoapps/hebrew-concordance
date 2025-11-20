@@ -1,0 +1,26 @@
+{
+  "number": "H3035",
+  "lemma": "יִדּוֹ",
+  "translit": "Yiddo",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 27:21",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 21,
+      "hebrewText": "הַֽמְנַשֶּׁה֙ גִּלְעָ֔דָה  יִדּ֖וֹ   בֶּן־ זְכַרְיָ֑הוּ",
+      "kjvText": "in Gilead, Iddo the son",
+      "highlightedWord": "Iddo"
+    },
+    {
+      "reference": "Ezra 10:43",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 43,
+      "hebrewText": "[יַדֹּו כ]  (יַדַּ֥י   ק) וְיוֹאֵ֖ל",
+      "kjvText": "Zebina, Jadau, and Joel,",
+      "highlightedWord": "Jadau,"
+    }
+  ]
+}

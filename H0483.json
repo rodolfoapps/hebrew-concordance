@@ -1,0 +1,62 @@
+{
+  "number": "H0483",
+  "lemma": "אּלֵּם",
+  "translit": "illem",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 4:11",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "מִֽי־ יָשׂ֣וּם  אִלֵּ֔ם   א֣וֹ חֵרֵ֔שׁ",
+      "kjvText": "or who maketh the dumb, or deaf,",
+      "highlightedWord": "the dumb,"
+    },
+    {
+      "reference": "Psalm 38:13",
+      "book": "Psalm",
+      "chapter": 38,
+      "verse": 13,
+      "hebrewText": "לֹ֣א אֶשְׁמָ֑ע  וּ֝כְאִלֵּ֗ם   לֹ֣א יִפְתַּח־",
+      "kjvText": "[man], heard not; and [I was] as a dumb man [that] openeth",
+      "highlightedWord": "not; and [I was] as a dumb man"
+    },
+    {
+      "reference": "Proverbs 31:8",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 8,
+      "hebrewText": "פְּתַח־ פִּ֥יךָ  לְאִלֵּ֑ם   אֶל־ דִּ֝֗ין",
+      "kjvText": "thy mouth for the dumb in the cause",
+      "highlightedWord": "for the dumb"
+    },
+    {
+      "reference": "Isaiah 35:6",
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 6,
+      "hebrewText": "וְתָרֹ֖ן לְשׁ֣וֹן  אִלֵּ֑ם   כִּֽי־ נִבְקְע֤וּ",
+      "kjvText": "and the tongue of the dumb sing:",
+      "highlightedWord": "of the dumb"
+    },
+    {
+      "reference": "Isaiah 56:10",
+      "book": "Isaiah",
+      "chapter": 56,
+      "verse": 10,
+      "hebrewText": "כֻּלָּם֙ כְּלָבִ֣ים  אִלְּמִ֔ים   לֹ֥א יוּכְל֖וּ",
+      "kjvText": "they are all ignorant, they [are] all dumb dogs,",
+      "highlightedWord": "they [are] all dumb"
+    },
+    {
+      "reference": "Habakkuk 2:18",
+      "book": "Habakkuk",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "לַעֲשׂ֖וֹת אֱלִילִ֥ים  אִלְּמִֽים׃   ס",
+      "kjvText": "trusteth therein, to make dumb idols?",
+      "highlightedWord": "dumb"
+    }
+  ]
+}

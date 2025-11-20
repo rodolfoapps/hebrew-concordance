@@ -1,0 +1,557 @@
+{
+  "number": "H0087",
+  "lemma": "אַבְרָם",
+  "translit": "Abram",
+  "totalOccurrences": 61,
+  "occurrences": [
+    {
+      "reference": "Genesis 11:26",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 26,
+      "hebrewText": "וַיּ֙וֹלֶד֙ אֶת־  אַבְרָ֔ם   אֶת־ נָח֖וֹר",
+      "kjvText": "and begat Abram, Nahor,",
+      "highlightedWord": "Abram,"
+    },
+    {
+      "reference": "Genesis 11:27",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 27,
+      "hebrewText": "הוֹלִ֣יד אֶת־  אַבְרָ֔ם   אֶת־ נָח֖וֹר",
+      "kjvText": "Terah begat Abram, Nahor, and Haran;",
+      "highlightedWord": "Abram,"
+    },
+    {
+      "reference": "Genesis 11:29",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 29,
+      "hebrewText": "וַיִּקַּ֨ח  אַבְרָ֧ם   וְנָח֛וֹר לָהֶ֖ם",
+      "kjvText": "And Abram and Nahor took",
+      "highlightedWord": "And Abram"
+    },
+    {
+      "reference": "Genesis 11:29",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 29,
+      "hebrewText": "שֵׁ֤ם אֵֽשֶׁת־  אַבְרָם֙   שָׂרָ֔י וְשֵׁ֤ם",
+      "kjvText": "the name of Abram's wife",
+      "highlightedWord": "of Abram's"
+    },
+    {
+      "reference": "Genesis 11:31",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 31,
+      "hebrewText": "תֶּ֜רַח אֶת־  אַבְרָ֣ם   בְּנ֗וֹ וְאֶת־",
+      "kjvText": "And Terah took Abram his son, and Lot",
+      "highlightedWord": "Abram"
+    },
+    {
+      "reference": "Genesis 11:31",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 31,
+      "hebrewText": "כַּלָּת֔וֹ אֵ֖שֶׁת  אַבְרָ֣ם   בְּנ֑וֹ וַיֵּצְא֨וּ",
+      "kjvText": "his son Abram's wife;",
+      "highlightedWord": "Abram's"
+    },
+    {
+      "reference": "Genesis 12:1",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "יְהוָה֙ אֶל־  אַבְרָ֔ם   לֶךְ־ לְךָ֛",
+      "kjvText": "had said unto Abram, Get thee out",
+      "highlightedWord": "unto Abram,"
+    },
+    {
+      "reference": "Genesis 12:4",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "וַיֵּ֣לֶךְ  אַבְרָ֗ם   כַּאֲשֶׁ֨ר דִּבֶּ֤ר",
+      "kjvText": "So Abram departed, as the LORD",
+      "highlightedWord": "So Abram"
+    },
+    {
+      "reference": "Genesis 12:4",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "אִתּ֖וֹ ל֑וֹט  וְאַבְרָ֗ם   בֶּן־ חָמֵ֤שׁ",
+      "kjvText": "went with him: and Abram [was] seventy",
+      "highlightedWord": "with him: and Abram"
+    },
+    {
+      "reference": "Genesis 12:5",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "וַיִּקַּ֣ח  אַבְרָם֩   אֶת־ שָׂרַ֨י",
+      "kjvText": "And Abram took Sarai",
+      "highlightedWord": "And Abram"
+    },
+    {
+      "reference": "Genesis 12:6",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "וַיַּעֲבֹ֤ר  אַבְרָם֙   בָּאָ֔רֶץ עַ֚ד",
+      "kjvText": "And Abram passed through the land",
+      "highlightedWord": "And Abram"
+    },
+    {
+      "reference": "Genesis 12:7",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "יְהוָה֙ אֶל־  אַבְרָ֔ם   וַיֹּ֕אמֶר לְזַ֨רְעֲךָ֔",
+      "kjvText": "appeared unto Abram, and said,",
+      "highlightedWord": "unto Abram,"
+    },
+    {
+      "reference": "Genesis 12:9",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "וַיִּסַּ֣ע  אַבְרָ֔ם   הָל֥וֹךְ וְנָס֖וֹעַ",
+      "kjvText": "And Abram journeyed, going on",
+      "highlightedWord": "And Abram"
+    },
+    {
+      "reference": "Genesis 12:10",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "בָּאָ֑רֶץ וַיֵּ֨רֶד  אַבְרָ֤ם   מִצְרַ֙יְמָה֙ לָג֣וּר",
+      "kjvText": "in the land: and Abram went down",
+      "highlightedWord": "and Abram"
+    },
+    {
+      "reference": "Genesis 12:14",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 14,
+      "hebrewText": "וַיְהִ֕י כְּב֥וֹא  אַבְרָ֖ם   מִצְרָ֑יְמָה וַיִּרְא֤וּ",
+      "kjvText": "And it came to pass, that, when Abram was come",
+      "highlightedWord": "And it came to pass, that, when Abram"
+    },
+    {
+      "reference": "Genesis 12:16",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 16,
+      "hebrewText": "וּלְאַבְרָ֥ם   הֵיטִ֖יב בַּעֲבוּרָ֑הּ",
+      "kjvText": "And he entreated Abram well",
+      "highlightedWord": "Abram"
+    },
+    {
+      "reference": "Genesis 12:17",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 17,
+      "hebrewText": "שָׂרַ֖י אֵ֥שֶׁת  אַבְרָֽם׃",
+      "kjvText": "because of Sarai Abram's wife.",
+      "highlightedWord": "Abram's"
+    },
+    {
+      "reference": "Genesis 12:18",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 18,
+      "hebrewText": "וַיִּקְרָ֤א פַרְעֹה֙  לְאַבְרָ֔ם   וַיֹּ֕אמֶר מַה־",
+      "kjvText": "called Abram, and said,",
+      "highlightedWord": "Abram,"
+    },
+    {
+      "reference": "Genesis 13:1",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 1,
+      "hebrewText": "וַיַּעַל֩  אַבְרָ֨ם   מִמִּצְרַ֜יִם ה֠וּא",
+      "kjvText": "And Abram went up out of Egypt,",
+      "highlightedWord": "And Abram"
+    },
+    {
+      "reference": "Genesis 13:2",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "וְאַבְרָ֖ם   כָּבֵ֣ד מְאֹ֑ד",
+      "kjvText": "And Abram [was] very rich",
+      "highlightedWord": "And Abram"
+    },
+    {
+      "reference": "Genesis 13:4",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "וַיִּקְרָ֥א שָׁ֛ם  אַבְרָ֖ם   בְּשֵׁ֥ם יְהוָֽה׃",
+      "kjvText": "there at the first: and there Abram called",
+      "highlightedWord": "and there Abram"
+    },
+    {
+      "reference": "Genesis 13:5",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "הַהֹלֵ֖ךְ אֶת־  אַבְרָ֑ם   הָיָ֥ה צֹאן־",
+      "kjvText": "with Abram, had flocks,",
+      "highlightedWord": "Abram,"
+    },
+    {
+      "reference": "Genesis 13:7",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 7,
+      "hebrewText": "רֹעֵ֣י מִקְנֵֽה־  אַבְרָ֔ם   וּבֵ֖ין רֹעֵ֣י",
+      "kjvText": "between the herdmen of Abram's cattle",
+      "highlightedWord": "of Abram's"
+    },
+    {
+      "reference": "Genesis 13:8",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 8,
+      "hebrewText": "וַיֹּ֨אמֶר  אַבְרָ֜ם   אֶל־ ל֗וֹט",
+      "kjvText": "And Abram said unto Lot,",
+      "highlightedWord": "And Abram"
+    },
+    {
+      "reference": "Genesis 13:12",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 12,
+      "hebrewText": "אַבְרָ֖ם   יָשַׁ֣ב בְּאֶֽרֶץ־",
+      "kjvText": "Abram dwelled in the land",
+      "highlightedWord": "Abram"
+    },
+    {
+      "reference": "Genesis 13:14",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 14,
+      "hebrewText": "אָמַ֣ר אֶל־  אַבְרָ֗ם   אַחֲרֵי֙ הִפָּֽרֶד־",
+      "kjvText": "said unto Abram, after",
+      "highlightedWord": "unto Abram,"
+    },
+    {
+      "reference": "Genesis 13:18",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 18,
+      "hebrewText": "וַיֶּאֱהַ֣ל  אַבְרָ֗ם   וַיָּבֹ֛א וַיֵּ֛שֶׁב",
+      "kjvText": "Then Abram removed [his] tent,",
+      "highlightedWord": "Then Abram"
+    },
+    {
+      "reference": "Genesis 14:12",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 12,
+      "hebrewText": "בֶּן־ אֲחִ֥י  אַבְרָ֖ם   וַיֵּלֵ֑כוּ וְה֥וּא",
+      "kjvText": "Lot, Abram's brother's",
+      "highlightedWord": "Abram's"
+    },
+    {
+      "reference": "Genesis 14:13",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "הַפָּלִ֔יט וַיַּגֵּ֖ד  לְאַבְרָ֣ם   הָעִבְרִ֑י וְהוּא֩",
+      "kjvText": "and told Abram the Hebrew;",
+      "highlightedWord": "Abram"
+    },
+    {
+      "reference": "Genesis 14:13",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "בַּעֲלֵ֥י בְרִית־  אַבְרָֽם׃",
+      "kjvText": "and these [were] confederate with Abram.",
+      "highlightedWord": "with Abram."
+    },
+    {
+      "reference": "Genesis 14:14",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 14,
+      "hebrewText": "וַיִּשְׁמַ֣ע  אַבְרָ֔ם   כִּ֥י נִשְׁבָּ֖ה",
+      "kjvText": "And when Abram heard that his brother",
+      "highlightedWord": "And when Abram"
+    },
+    {
+      "reference": "Genesis 14:19",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "וַיֹּאמַ֑ר בָּר֤וּךְ  אַבְרָם֙   לְאֵ֣ל עֶלְי֔וֹן",
+      "kjvText": "Blessed [be] Abram of the most high",
+      "highlightedWord": "[be] Abram"
+    },
+    {
+      "reference": "Genesis 14:21",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 21,
+      "hebrewText": "סְדֹ֖ם אֶל־  אַבְרָ֑ם   תֶּן־ לִ֣י",
+      "kjvText": "said unto Abram, Give",
+      "highlightedWord": "unto Abram,"
+    },
+    {
+      "reference": "Genesis 14:22",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 22,
+      "hebrewText": "וַיֹּ֥אמֶר  אַבְרָ֖ם   אֶל־ מֶ֣לֶךְ",
+      "kjvText": "And Abram said to the king",
+      "highlightedWord": "And Abram"
+    },
+    {
+      "reference": "Genesis 14:23",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 23,
+      "hebrewText": "הֶעֱשַׁ֥רְתִּי אֶת־  אַבְרָֽם׃",
+      "kjvText": "I have made Abram rich:",
+      "highlightedWord": "Abram"
+    },
+    {
+      "reference": "Genesis 15:1",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 1,
+      "hebrewText": "יְהוָה֙ אֶל־  אַבְרָ֔ם   בַּֽמַּחֲזֶ֖ה לֵאמֹ֑ר",
+      "kjvText": "came unto Abram in a vision,",
+      "highlightedWord": "unto Abram"
+    },
+    {
+      "reference": "Genesis 15:1",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 1,
+      "hebrewText": "אַל־ תִּירָ֣א  אַבְרָ֗ם   אָנֹכִי֙ מָגֵ֣ן",
+      "kjvText": "Fear not, Abram: I [am] thy shield,",
+      "highlightedWord": "not, Abram:"
+    },
+    {
+      "reference": "Genesis 15:2",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "וַיֹּ֣אמֶר  אַבְרָ֗ם   אֲדֹנָ֤י יֱהוִה֙",
+      "kjvText": "And Abram said, Lord",
+      "highlightedWord": "And Abram"
+    },
+    {
+      "reference": "Genesis 15:3",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 3,
+      "hebrewText": "וַיֹּ֣אמֶר  אַבְרָ֔ם   הֵ֣ן לִ֔י",
+      "kjvText": "And Abram said,",
+      "highlightedWord": "And Abram"
+    },
+    {
+      "reference": "Genesis 15:11",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 11,
+      "hebrewText": "וַיַּשֵּׁ֥ב אֹתָ֖ם  אַבְרָֽם׃",
+      "kjvText": "upon the carcases, Abram drove them away.",
+      "highlightedWord": "Abram"
+    },
+    {
+      "reference": "Genesis 15:12",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 12,
+      "hebrewText": "נָפְלָ֣ה עַל־  אַבְרָ֑ם   וְהִנֵּ֥ה אֵימָ֛ה",
+      "kjvText": "fell upon Abram; and, lo, an horror",
+      "highlightedWord": "upon Abram;"
+    },
+    {
+      "reference": "Genesis 15:13",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 13,
+      "hebrewText": "וַיֹּ֣אמֶר  לְאַבְרָ֗ם   יָדֹ֨עַ תֵּדַ֜ע",
+      "kjvText": "And he said unto Abram, Know",
+      "highlightedWord": "unto Abram,"
+    },
+    {
+      "reference": "Genesis 15:18",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 18,
+      "hebrewText": "יְהוָ֛ה אֶת־  אַבְרָ֖ם   בְּרִ֣ית לֵאמֹ֑ר",
+      "kjvText": "a covenant with Abram, saying,",
+      "highlightedWord": "with Abram,"
+    },
+    {
+      "reference": "Genesis 16:1",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "וְשָׂרַי֙ אֵ֣שֶׁת  אַבְרָ֔ם   לֹ֥א יָלְדָ֖ה",
+      "kjvText": "Now Sarai Abram's wife bare",
+      "highlightedWord": "Abram's"
+    },
+    {
+      "reference": "Genesis 16:2",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 2,
+      "hebrewText": "שָׂרַ֜י אֶל־  אַבְרָ֗ם   הִנֵּה־ נָ֞א",
+      "kjvText": "said unto Abram, Behold now, the LORD",
+      "highlightedWord": "unto Abram,"
+    },
+    {
+      "reference": "Genesis 16:2",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 2,
+      "hebrewText": "מִמֶּ֑נָּה וַיִּשְׁמַ֥ע  אַבְרָ֖ם   לְק֥וֹל שָׂרָֽי׃",
+      "kjvText": "be that I may obtain children by her. And Abram hearkened",
+      "highlightedWord": "by her. And Abram"
+    },
+    {
+      "reference": "Genesis 16:3",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 3,
+      "hebrewText": "שָׂרַ֣י אֵֽשֶׁת־  אַבְרָ֗ם   אֶת־ הָגָ֤ר",
+      "kjvText": "And Sarai Abram's wife took",
+      "highlightedWord": "Abram's"
+    },
+    {
+      "reference": "Genesis 16:3",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 3,
+      "hebrewText": "שָׁנִ֔ים לְשֶׁ֥בֶת  אַבְרָ֖ם   בְּאֶ֣רֶץ כְּנָ֑עַן",
+      "kjvText": "after Abram had dwelt",
+      "highlightedWord": "Abram"
+    },
+    {
+      "reference": "Genesis 16:3",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 3,
+      "hebrewText": "וַתִּתֵּ֥ן אֹתָ֛הּ  לְאַבְרָ֥ם   אִישָׁ֖הּ ל֥וֹ",
+      "kjvText": "her to her husband Abram to be his wife.",
+      "highlightedWord": "Abram"
+    },
+    {
+      "reference": "Genesis 16:5",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "שָׂרַ֣י אֶל־  אַבְרָם֮   חֲמָסִ֣י עָלֶיךָ֒",
+      "kjvText": "said unto Abram, My wrong",
+      "highlightedWord": "unto Abram,"
+    },
+    {
+      "reference": "Genesis 16:6",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 6,
+      "hebrewText": "וַיֹּ֨אמֶר  אַבְרָ֜ם   אֶל־ שָׂרַ֗י",
+      "kjvText": "But Abram said unto Sarai,",
+      "highlightedWord": "But Abram"
+    },
+    {
+      "reference": "Genesis 16:15",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 15,
+      "hebrewText": "וַתֵּ֧לֶד הָגָ֛ר  לְאַבְרָ֖ם   בֵּ֑ן וַיִּקְרָ֨א",
+      "kjvText": "And Hagar bare Abram a son: and Abram",
+      "highlightedWord": "Abram"
+    },
+    {
+      "reference": "Genesis 16:15",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 15,
+      "hebrewText": "בֵּ֑ן וַיִּקְרָ֨א  אַבְרָ֧ם   שֶׁם־ בְּנ֛וֹ",
+      "kjvText": "a son: and Abram called",
+      "highlightedWord": "and Abram"
+    },
+    {
+      "reference": "Genesis 16:16",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 16,
+      "hebrewText": "וְאַבְרָ֕ם   בֶּן־ שְׁמֹנִ֥ים",
+      "kjvText": "And Abram [was] fourscore and six",
+      "highlightedWord": "And Abram"
+    },
+    {
+      "reference": "Genesis 16:16",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 16,
+      "hebrewText": "אֶת־ יִשְׁמָעֵ֖אל  לְאַבְרָֽם׃   ס",
+      "kjvText": "bare Ishmael to Abram.",
+      "highlightedWord": "to Abram."
+    },
+    {
+      "reference": "Genesis 17:1",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 1,
+      "hebrewText": "וַיְהִ֣י  אַבְרָ֔ם   בֶּן־ תִּשְׁעִ֥ים",
+      "kjvText": "And when Abram was ninety years",
+      "highlightedWord": "And when Abram"
+    },
+    {
+      "reference": "Genesis 17:1",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 1,
+      "hebrewText": "יְהוָ֜ה אֶל־  אַבְרָ֗ם   וַיֹּ֤אמֶר אֵלָיו֙",
+      "kjvText": "appeared to Abram, and said",
+      "highlightedWord": "to Abram,"
+    },
+    {
+      "reference": "Genesis 17:3",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 3,
+      "hebrewText": "וַיִּפֹּ֥ל  אַבְרָ֖ם   עַל־ פָּנָ֑יו",
+      "kjvText": "And Abram fell on his face:",
+      "highlightedWord": "And Abram"
+    },
+    {
+      "reference": "Genesis 17:5",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 5,
+      "hebrewText": "אֶת־ שִׁמְךָ֖  אַבְרָ֑ם   וְהָיָ֤ה שִׁמְךָ֙",
+      "kjvText": "any more be called Abram, but thy name",
+      "highlightedWord": "Abram,"
+    },
+    {
+      "reference": "1 Chronicles 1:27",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 27,
+      "hebrewText": "אַבְרָ֖ם   ה֥וּא אַבְרָהָֽם׃",
+      "kjvText": "Abram; the same [is] Abraham.",
+      "highlightedWord": "Abram;"
+    },
+    {
+      "reference": "Nehemiah 9:7",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "אֲשֶׁ֤ר בָּחַ֙רְתָּ֙  בְּאַבְרָ֔ם   וְהוֹצֵאת֖וֹ מֵא֣וּר",
+      "kjvText": "who didst choose Abram, and broughtest him forth",
+      "highlightedWord": "Abram,"
+    }
+  ]
+}

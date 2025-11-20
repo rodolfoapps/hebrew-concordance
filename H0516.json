@@ -1,0 +1,44 @@
+{
+  "number": "H0516",
+  "lemma": "אַל",
+  "translit": "al-tashcheth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 57:1",
+      "book": "Psalm",
+      "chapter": 57,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֣חַ אַל־  תַּ֭שְׁחֵת   לְדָוִ֣ד מִכְתָּ֑ם",
+      "kjvText": "<Altaschith, Michtam",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 58:1",
+      "book": "Psalm",
+      "chapter": 58,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֥חַ אַל־  תַּשְׁחֵ֗ת   לְדָוִ֥ד מִכְתָּֽם׃",
+      "kjvText": "<Altaschith, Michtam",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 59:1",
+      "book": "Psalm",
+      "chapter": 59,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֣חַ אַל־  תַּשְׁחֵת֮   לְדָוִ֪ד מִ֫כְתָּ֥ם",
+      "kjvText": "<Altaschith, Michtam",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 75:1",
+      "book": "Psalm",
+      "chapter": 75,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֥חַ אַל־  תַּשְׁחֵ֑ת   מִזְמ֖וֹר לְאָסָ֣ף",
+      "kjvText": "<Altaschith, A Psalm",
+      "highlightedWord": ""
+    }
+  ]
+}

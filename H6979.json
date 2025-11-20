@@ -1,0 +1,62 @@
+{
+  "number": "H6979",
+  "lemma": "קוּר",
+  "translit": "qur",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Numbers 24:17",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 17,
+      "hebrewText": "פַּאֲתֵ֣י מוֹאָ֔ב  וְקַרְקַ֖ר   כָּל־ בְּנֵי־",
+      "kjvText": "of Moab, and destroy all the children",
+      "highlightedWord": "and destroy"
+    },
+    {
+      "reference": "2 Kings 19:24",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 24,
+      "hebrewText": "אֲנִ֣י  קַ֔רְתִּי   וְשָׁתִ֖יתִי מַ֣יִם",
+      "kjvText": "I have digged and drunk strange",
+      "highlightedWord": "I have digged"
+    },
+    {
+      "reference": "Isaiah 22:5",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "בְּגֵ֣יא חִזָּי֑וֹן  מְקַרְקַ֥ר   קִ֖ר וְשׁ֥וֹעַ",
+      "kjvText": "of vision, breaking down the walls,",
+      "highlightedWord": "breaking"
+    },
+    {
+      "reference": "Isaiah 37:25",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 25,
+      "hebrewText": "אֲנִ֥י  קַ֖רְתִּי   וְשָׁתִ֣יתִי מָ֑יִם",
+      "kjvText": "I have digged, and drunk water;",
+      "highlightedWord": "I have digged,"
+    },
+    {
+      "reference": "Jeremiah 6:7",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "כְּהָקִ֥יר   [בְּוֵר כ]",
+      "kjvText": "As a fountain casteth out her waters,",
+      "highlightedWord": "casteth out"
+    },
+    {
+      "reference": "Jeremiah 6:7",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "מֵימֶ֔יהָ כֵּ֖ן  הֵקֵ֣רָה   רָעָתָ֑הּ חָמָ֣ס",
+      "kjvText": "her waters, so she casteth out her wickedness:",
+      "highlightedWord": "so she casteth out"
+    }
+  ]
+}

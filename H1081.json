@@ -1,0 +1,26 @@
+{
+  "number": "H1081",
+  "lemma": "בַּלְאֲדָן",
+  "translit": "Baladan",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Kings 20:12",
+      "book": "2 Kings",
+      "chapter": 20,
+      "verse": 12,
+      "hebrewText": "בַּ֠לְאֲדָן בֶּֽן־  בַּלְאֲדָ֧ן   מֶֽלֶךְ־ בָּבֶ֛ל",
+      "kjvText": "the son of Baladan, king",
+      "highlightedWord": "of Baladan,"
+    },
+    {
+      "reference": "Isaiah 39:1",
+      "book": "Isaiah",
+      "chapter": 39,
+      "verse": 1,
+      "hebrewText": "בַּ֠לְאֲדָן בֶּֽן־  בַּלְאֲדָ֧ן   מֶֽלֶךְ־ בָּבֶ֛ל",
+      "kjvText": "the son of Baladan, king",
+      "highlightedWord": "of Baladan,"
+    }
+  ]
+}

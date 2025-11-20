@@ -1,0 +1,62 @@
+{
+  "number": "H2300",
+  "lemma": "חָדַד",
+  "translit": "chadad",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Proverbs 27:17",
+      "book": "Proverbs",
+      "chapter": 27,
+      "verse": 17,
+      "hebrewText": "בַּרְזֶ֣ל בְּבַרְזֶ֣ל  יָ֑חַד   וְ֝אִ֗ישׁ יַ֣חַד",
+      "kjvText": "Iron sharpeneth iron;",
+      "highlightedWord": "sharpeneth"
+    },
+    {
+      "reference": "Proverbs 27:17",
+      "book": "Proverbs",
+      "chapter": 27,
+      "verse": 17,
+      "hebrewText": "יָ֑חַד וְ֝אִ֗ישׁ  יַ֣חַד   פְּנֵֽי־ רֵעֵֽהוּ׃",
+      "kjvText": "so a man sharpeneth the countenance",
+      "highlightedWord": "sharpeneth"
+    },
+    {
+      "reference": "Ezekiel 21:9",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 9,
+      "hebrewText": "חֶ֥רֶב חֶ֛רֶב  הוּחַ֖דָּה   וְגַם־ מְרוּטָֽה׃",
+      "kjvText": "a sword is sharpened, and also furbished:",
+      "highlightedWord": "is sharpened,"
+    },
+    {
+      "reference": "Ezekiel 21:10",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 10,
+      "hebrewText": "טְבֹ֤חַ טֶ֙בַח֙  הוּחַ֔דָּה   לְמַעַן־ הֱיֵה־",
+      "kjvText": "It is sharpened to make a sore",
+      "highlightedWord": "It is sharpened"
+    },
+    {
+      "reference": "Ezekiel 21:11",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 11,
+      "hebrewText": "בַּכָּ֑ף הִֽיא־  הוּחַ֤דָּה   חֶ֙רֶב֙ וְהִ֣יא",
+      "kjvText": "this sword is sharpened, and it is furbished,",
+      "highlightedWord": "is sharpened,"
+    },
+    {
+      "reference": "Habakkuk 1:8",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "מִנְּמֵרִ֜ים סוּסָ֗יו  וְחַדּוּ֙   מִזְּאֵ֣בֵי עֶ֔רֶב",
+      "kjvText": "than the leopards, and are more fierce than the evening",
+      "highlightedWord": "and are more fierce"
+    }
+  ]
+}

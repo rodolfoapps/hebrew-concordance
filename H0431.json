@@ -1,0 +1,53 @@
+{
+  "number": "H0431",
+  "lemma": "אֲלוּ",
+  "translit": "alu",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:31",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 31,
+      "hebrewText": "חָזֵ֤ה הֲוַ֙יְתָ֙  וַאֲל֨וּ   צְלֵ֥ם חַד֙",
+      "kjvText": "sawest, and behold a great",
+      "highlightedWord": "and behold"
+    },
+    {
+      "reference": "Daniel 4:10",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "חָזֵ֣ה הֲוֵ֔ית  וַאֲל֥וּ   אִילָ֛ן בְּג֥וֹא",
+      "kjvText": "I saw, and behold a tree",
+      "highlightedWord": "and behold"
+    },
+    {
+      "reference": "Daniel 4:13",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "עַֽל־ מִשְׁכְּבִ֑י  וַאֲלוּ֙   עִ֣יר וְקַדִּ֔ישׁ",
+      "kjvText": "my bed, and, behold, a watcher",
+      "highlightedWord": "and, behold,"
+    },
+    {
+      "reference": "Daniel 7:8",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "הֲוֵ֜ית בְּקַרְנַיָּ֗א  וַ֠אֲלוּ   קֶ֣רֶן אָחֳרִ֤י",
+      "kjvText": "the horns, and, behold, there came up",
+      "highlightedWord": "and, behold,"
+    },
+    {
+      "reference": "Daniel 7:8",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "(קֳדָמַ֑הּ ק)  וַאֲל֨וּ   עַיְנִ֜ין כְּעַיְנֵ֤י",
+      "kjvText": "plucked up by the roots: and, behold, in this",
+      "highlightedWord": "and, behold,"
+    }
+  ]
+}

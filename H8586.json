@@ -1,0 +1,26 @@
+{
+  "number": "H8586",
+  "lemma": "תַּעֲלוּלִים",
+  "translit": "taalulim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 3:4",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "נְעָרִ֖ים שָׂרֵיהֶ֑ם  וְתַעֲלוּלִ֖ים   יִמְשְׁלוּ־ בָֽם׃",
+      "kjvText": "[to be] their princes, and babes shall rule",
+      "highlightedWord": "and babes"
+    },
+    {
+      "reference": "Isaiah 66:4",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 4,
+      "hebrewText": "אֲנִ֞י אֶבְחַ֣ר  בְּתַעֲלֻלֵיהֶ֗ם   וּמְגֽוּרֹתָם֙ אָבִ֣יא",
+      "kjvText": "I also will choose their delusions, and will bring",
+      "highlightedWord": "their delusions,"
+    }
+  ]
+}

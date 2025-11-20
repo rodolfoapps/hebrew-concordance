@@ -1,0 +1,44 @@
+{
+  "number": "H6170",
+  "lemma": "עֲרוּגַת",
+  "translit": "arugah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Songs 5:13",
+      "book": "Songs",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "לְחָיָו֙  כַּעֲרוּגַ֣ת   הַבֹּ֔שֶׂם מִגְדְּל֖וֹת",
+      "kjvText": "His cheeks [are] as a bed of spices,",
+      "highlightedWord": "[are] as a bed"
+    },
+    {
+      "reference": "Songs 6:2",
+      "book": "Songs",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "יָרַ֣ד לְגַנּ֔וֹ  לַעֲרוּג֖וֹת   הַבֹּ֑שֶׂם לִרְעוֹת֙",
+      "kjvText": "into his garden, to the beds of spices,",
+      "highlightedWord": "to the beds"
+    },
+    {
+      "reference": "Ezekiel 17:7",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "לְהַשְׁק֣וֹת אוֹתָ֔הּ  מֵעֲרֻג֖וֹת   מַטָּעָֽהּ׃",
+      "kjvText": "toward him, that he might water it by the furrows of her plantation.",
+      "highlightedWord": "it by the furrows"
+    },
+    {
+      "reference": "Ezekiel 17:10",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "יָבֹ֔שׁ עַל־  עֲרֻגֹ֥ת   צִמְחָ֖הּ תִּיבָֽשׁ׃",
+      "kjvText": "it? it shall wither in the furrows where it grew.",
+      "highlightedWord": "in the furrows"
+    }
+  ]
+}

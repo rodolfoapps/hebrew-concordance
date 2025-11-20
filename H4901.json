@@ -1,0 +1,26 @@
+{
+  "number": "H4901",
+  "lemma": "מֶ֫שֶׁך",
+  "translit": "meshek",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 28:18",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 18,
+      "hebrewText": "לֹ֣א יִזָּכֵ֑ר  וּמֶ֥שֶׁךְ   חָ֝כְמָ֗ה מִפְּנִינִֽים׃",
+      "kjvText": "or of pearls: for the price of wisdom",
+      "highlightedWord": "for the price"
+    },
+    {
+      "reference": "Psalm 126:6",
+      "book": "Psalm",
+      "chapter": 126,
+      "verse": 6,
+      "hebrewText": "וּבָכֹה֮ נֹשֵׂ֪א  מֶֽשֶׁךְ־   הַ֫זָּ֥רַע בֹּֽא־",
+      "kjvText": "bearing precious seed,",
+      "highlightedWord": "precious"
+    }
+  ]
+}

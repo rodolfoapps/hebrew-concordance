@@ -1,0 +1,44 @@
+{
+  "number": "H8536",
+  "lemma": "תַּמָּה",
+  "translit": "tam or tammah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:17",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "דִּי־ מַלְכָּ֣א  תַמָּה֮   דִּ֣י בְּבָבֶל֒",
+      "kjvText": "house, which [is] there at Babylon,",
+      "highlightedWord": "which [is] there"
+    },
+    {
+      "reference": "Ezra 6:1",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "גִנְזַיָּ֛א מְהַחֲתִ֥ין  תַּמָּ֖ה   בְּבָבֶֽל׃",
+      "kjvText": "of the rolls, where the treasures",
+      "highlightedWord": "where"
+    },
+    {
+      "reference": "Ezra 6:6",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "הֲו֖וֹ מִן־  תַּמָּֽה׃",
+      "kjvText": "far from thence:",
+      "highlightedWord": "thence:"
+    },
+    {
+      "reference": "Ezra 6:12",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "שַׁכִּ֧ן שְׁמֵ֣הּ  תַּמָּ֗ה   יְמַגַּ֞ר כָּל־",
+      "kjvText": "to dwell there destroy",
+      "highlightedWord": "there"
+    }
+  ]
+}

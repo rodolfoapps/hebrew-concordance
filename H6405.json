@@ -1,0 +1,26 @@
+{
+  "number": "H6405",
+  "lemma": "פַּלֵּט",
+  "translit": "pallet",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 32:7",
+      "book": "Psalm",
+      "chapter": 32,
+      "verse": 7,
+      "hebrewText": "תִּ֫צְּרֵ֥נִי רָנֵּ֥י  פַלֵּ֑ט   תְּס֖וֹבְבֵ֣נִי סֶֽלָה׃",
+      "kjvText": "me about with songs of deliverance. Selah.",
+      "highlightedWord": "of deliverance."
+    },
+    {
+      "reference": "Psalm 56:7",
+      "book": "Psalm",
+      "chapter": 56,
+      "verse": 7,
+      "hebrewText": "עַל־ אָ֥וֶן  פַּלֶּט־   לָ֑מוֹ בְּ֝אַ֗ף",
+      "kjvText": "Shall they escape by iniquity?",
+      "highlightedWord": "Shall they escape"
+    }
+  ]
+}

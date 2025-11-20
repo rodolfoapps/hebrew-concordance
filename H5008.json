@@ -1,0 +1,26 @@
+{
+  "number": "H5008",
+  "lemma": "נָאַק",
+  "translit": "naaq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 24:12",
+      "book": "Job",
+      "chapter": 24,
+      "verse": 12,
+      "hebrewText": "מֵ֘עִ֤יר מְתִ֨ים ׀  יִנְאָ֗קוּ   וְנֶֽפֶשׁ־ חֲלָלִ֥ים",
+      "kjvText": "Men groan from out of the city,",
+      "highlightedWord": "groan"
+    },
+    {
+      "reference": "Ezekiel 30:24",
+      "book": "Ezekiel",
+      "chapter": 30,
+      "verse": 24,
+      "hebrewText": "זְרֹע֣וֹת פַּרְעֹ֔ה  וְנָאַ֛ק   נַאֲק֥וֹת חָלָ֖ל",
+      "kjvText": "arms, and he shall groan before",
+      "highlightedWord": "and he shall groan"
+    }
+  ]
+}

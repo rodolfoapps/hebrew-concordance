@@ -1,0 +1,44 @@
+{
+  "number": "H5977",
+  "lemma": "עֹ֫מֶד",
+  "translit": "omed",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 30:16",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 16,
+      "hebrewText": "וַיַּֽעַמְד֤וּ עַל־  עָמְדָם֙   כְּמִשְׁפָּטָ֔ם כְּתוֹרַ֖ת",
+      "kjvText": "And they stood in their place after their manner,",
+      "highlightedWord": "in their place"
+    },
+    {
+      "reference": "2 Chronicles 34:31",
+      "book": "2 Chronicles",
+      "chapter": 34,
+      "verse": 31,
+      "hebrewText": "הַמֶּ֜לֶךְ עַל־  עָמְד֗וֹ   וַיִּכְרֹ֣ת אֶֽת־",
+      "kjvText": "stood in his place, and made",
+      "highlightedWord": "in his place,"
+    },
+    {
+      "reference": "Nehemiah 9:3",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "וַיָּק֙וּמוּ֙ עַל־  עָמְדָ֔ם   וַֽיִּקְרְא֗וּ בְּסֵ֨פֶר",
+      "kjvText": "And they stood up in their place, and read",
+      "highlightedWord": "in their place,"
+    },
+    {
+      "reference": "Nehemiah 13:11",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 11,
+      "hebrewText": "וָֽאַעֲמִדֵ֖ם עַל־  עָמְדָֽם׃",
+      "kjvText": "and set them in their place.",
+      "highlightedWord": "them in their place."
+    }
+  ]
+}

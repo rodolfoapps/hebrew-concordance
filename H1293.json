@@ -1,0 +1,629 @@
+{
+  "number": "H1293",
+  "lemma": "בְּרָכָה",
+  "translit": "berakah",
+  "totalOccurrences": 69,
+  "occurrences": [
+    {
+      "reference": "Genesis 12:2",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 2,
+      "hebrewText": "שְׁמֶ֑ךָ וֶהְיֵ֖ה  בְּרָכָֽה׃",
+      "kjvText": "great; and thou shalt be a blessing:",
+      "highlightedWord": "and thou shalt be a blessing:"
+    },
+    {
+      "reference": "Genesis 27:12",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 12,
+      "hebrewText": "קְלָלָ֖ה וְלֹ֥א  בְרָכָֽה׃",
+      "kjvText": "a curse upon me, and not a blessing.",
+      "highlightedWord": "upon me, and not a blessing."
+    },
+    {
+      "reference": "Genesis 27:35",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 35,
+      "hebrewText": "בְּמִרְמָ֑ה וַיִּקַּ֖ח  בִּרְכָתֶֽךָ׃",
+      "kjvText": "and hath taken away thy blessing.",
+      "highlightedWord": "thy blessing."
+    },
+    {
+      "reference": "Genesis 27:36",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 36,
+      "hebrewText": "עַתָּ֖ה לָקַ֣ח  בִּרְכָתִ֑י   וַיֹּאמַ֕ר הֲלֹא־",
+      "kjvText": "and, behold, now he hath taken away my blessing. And he said,",
+      "highlightedWord": "my blessing."
+    },
+    {
+      "reference": "Genesis 27:36",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 36,
+      "hebrewText": "אָצַ֥לְתָּ לִּ֖י  בְּרָכָֽה׃",
+      "kjvText": "Hast thou not reserved a blessing for me?",
+      "highlightedWord": "a blessing"
+    },
+    {
+      "reference": "Genesis 27:38",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 38,
+      "hebrewText": "אֶל־ אָבִ֗יו  הַֽבְרָכָ֨ה   אַחַ֤ת הִֽוא־",
+      "kjvText": "Hast thou but one blessing, my father?",
+      "highlightedWord": "blessing,"
+    },
+    {
+      "reference": "Genesis 27:41",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 41,
+      "hebrewText": "יַעֲקֹ֔ב עַל־  הַ֨בְּרָכָ֔ה   אֲשֶׁ֥ר בֵּרֲכ֖וֹ",
+      "kjvText": "because of the blessing wherewith",
+      "highlightedWord": "of the blessing"
+    },
+    {
+      "reference": "Genesis 28:4",
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 4,
+      "hebrewText": "לְךָ֙ אֶת־  בִּרְכַּ֣ת   אַבְרָהָ֔ם לְךָ֖",
+      "kjvText": "And give thee the blessing of Abraham,",
+      "highlightedWord": "thee the blessing"
+    },
+    {
+      "reference": "Genesis 33:11",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 11,
+      "hebrewText": "נָ֤א אֶת־  בִּרְכָתִי֙   אֲשֶׁ֣ר הֻבָ֣את",
+      "kjvText": "Take, I pray thee, my blessing that is brought",
+      "highlightedWord": "I pray thee, my blessing"
+    },
+    {
+      "reference": "Genesis 39:5",
+      "book": "Genesis",
+      "chapter": 39,
+      "verse": 5,
+      "hebrewText": "יוֹסֵ֑ף וַיְהִ֞י  בִּרְכַּ֤ת   יְהוָה֙ בְּכָל־",
+      "kjvText": "sake; and the blessing of the LORD",
+      "highlightedWord": "and the blessing"
+    },
+    {
+      "reference": "Genesis 49:25",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 25,
+      "hebrewText": "שַׁדַּי֙ וִיבָ֣רְכֶ֔ךָּ  בִּרְכֹ֤ת   שָׁמַ֙יִם֙ מֵעָ֔ל",
+      "kjvText": "who shall bless thee with blessings of heaven",
+      "highlightedWord": "thee with blessings"
+    },
+    {
+      "reference": "Genesis 49:25",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 25,
+      "hebrewText": "שָׁמַ֙יִם֙ מֵעָ֔ל  בִּרְכֹ֥ת   תְּה֖וֹם רֹבֶ֣צֶת",
+      "kjvText": "above, blessings of the deep",
+      "highlightedWord": "blessings"
+    },
+    {
+      "reference": "Genesis 49:25",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 25,
+      "hebrewText": "רֹבֶ֣צֶת תָּ֑חַת  בִּרְכֹ֥ת   שָׁדַ֖יִם וָרָֽחַם׃",
+      "kjvText": "that lieth under, blessings of the breasts,",
+      "highlightedWord": "under, blessings"
+    },
+    {
+      "reference": "Genesis 49:26",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 26,
+      "hebrewText": "בִּרְכֹ֣ת   אָבִ֗יךָ גָּֽבְרוּ֙",
+      "kjvText": "The blessings of thy father",
+      "highlightedWord": "The blessings"
+    },
+    {
+      "reference": "Genesis 49:26",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 26,
+      "hebrewText": "גָּֽבְרוּ֙ עַל־  בִּרְכֹ֣ת   הוֹרַ֔י עַֽד־",
+      "kjvText": "have prevailed above the blessings of my progenitors",
+      "highlightedWord": "above the blessings"
+    },
+    {
+      "reference": "Genesis 49:28",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 28,
+      "hebrewText": "אִ֛ישׁ אֲשֶׁ֥ר  כְּבִרְכָת֖וֹ   בֵּרַ֥ךְ אֹתָֽם׃",
+      "kjvText": "one according to his blessing he blessed",
+      "highlightedWord": "according to his blessing"
+    },
+    {
+      "reference": "Exodus 32:29",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 29,
+      "hebrewText": "עֲלֵיכֶ֛ם הַיּ֖וֹם  בְּרָכָֽה׃",
+      "kjvText": "that he may bestow upon you a blessing this day.",
+      "highlightedWord": "upon you a blessing"
+    },
+    {
+      "reference": "Leviticus 25:21",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 21,
+      "hebrewText": "וְצִוִּ֤יתִי אֶת־  בִּרְכָתִי֙   לָכֶ֔ם בַּשָּׁנָ֖ה",
+      "kjvText": "Then I will command my blessing upon you in the sixth",
+      "highlightedWord": "my blessing"
+    },
+    {
+      "reference": "Deuteronomy 11:26",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 26,
+      "hebrewText": "לִפְנֵיכֶ֖ם הַיּ֑וֹם  בְּרָכָ֖ה   וּקְלָלָֽה׃",
+      "kjvText": "you this day a blessing and a curse;",
+      "highlightedWord": "a blessing"
+    },
+    {
+      "reference": "Deuteronomy 11:27",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 27,
+      "hebrewText": "אֶֽת־  הַבְּרָכָ֑ה   אֲשֶׁ֣ר תִּשְׁמְע֗וּ",
+      "kjvText": "A blessing, if ye obey",
+      "highlightedWord": "A blessing,"
+    },
+    {
+      "reference": "Deuteronomy 11:29",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 29,
+      "hebrewText": "וְנָתַתָּ֤ה אֶת־  הַבְּרָכָה֙   עַל־ הַ֣ר",
+      "kjvText": "it, that thou shalt put the blessing upon mount",
+      "highlightedWord": "the blessing"
+    },
+    {
+      "reference": "Deuteronomy 12:15",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "וְאָכַלְתָּ֣ בָשָׂ֗ר  כְּבִרְכַּ֨ת   יְהוָ֧ה אֱלֹהֶ֛יךָ",
+      "kjvText": "lusteth after, according to the blessing of the LORD",
+      "highlightedWord": "according to the blessing"
+    },
+    {
+      "reference": "Deuteronomy 16:17",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 17,
+      "hebrewText": "כְּמַתְּנַ֣ת יָד֑וֹ  כְּבִרְכַּ֛ת   יְהוָ֥ה אֱלֹהֶ֖יךָ",
+      "kjvText": "[shall give] as he is able, according to the blessing of the LORD",
+      "highlightedWord": "according to the blessing"
+    },
+    {
+      "reference": "Deuteronomy 23:5",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 5,
+      "hebrewText": "אֶת־ הַקְּלָלָ֖ה  לִבְרָכָ֑ה   כִּ֥י אֲהֵֽבְךָ֖",
+      "kjvText": "the curse into a blessing unto thee, because the LORD",
+      "highlightedWord": "into a blessing"
+    },
+    {
+      "reference": "Deuteronomy 28:2",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 2,
+      "hebrewText": "עָלֶ֛יךָ כָּל־  הַבְּרָכ֥וֹת   הָאֵ֖לֶּה וְהִשִּׂיגֻ֑ךָ",
+      "kjvText": "And all these blessings shall come",
+      "highlightedWord": "And all these blessings"
+    },
+    {
+      "reference": "Deuteronomy 28:8",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 8,
+      "hebrewText": "אִתְּךָ֙ אֶת־  הַבְּרָכָ֔ה   בַּאֲסָמֶ֕יךָ וּבְכֹ֖ל",
+      "kjvText": "shall command the blessing upon thee in thy storehouses,",
+      "highlightedWord": "the blessing"
+    },
+    {
+      "reference": "Deuteronomy 30:1",
+      "book": "Deuteronomy",
+      "chapter": 30,
+      "verse": 1,
+      "hebrewText": "הַדְּבָרִ֣ים הָאֵ֗לֶּה  הַבְּרָכָה֙   וְהַקְּלָלָ֔ה אֲשֶׁ֥ר",
+      "kjvText": "are come upon thee, the blessing and the curse,",
+      "highlightedWord": "upon thee, the blessing"
+    },
+    {
+      "reference": "Deuteronomy 30:19",
+      "book": "Deuteronomy",
+      "chapter": 30,
+      "verse": 19,
+      "hebrewText": "נָתַ֣תִּי לְפָנֶ֔יךָ  הַבְּרָכָ֖ה   וְהַקְּלָלָ֑ה וּבָֽחַרְתָּ֙",
+      "kjvText": "and death, blessing and cursing:",
+      "highlightedWord": "blessing"
+    },
+    {
+      "reference": "Deuteronomy 33:1",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 1,
+      "hebrewText": "וְזֹ֣את  הַבְּרָכָ֗ה   אֲשֶׁ֨ר בֵּרַ֥ךְ",
+      "kjvText": "And this [is] the blessing, wherewith Moses",
+      "highlightedWord": "And this [is] the blessing,"
+    },
+    {
+      "reference": "Deuteronomy 33:23",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 23,
+      "hebrewText": "רָצ֔וֹן וּמָלֵ֖א  בִּרְכַּ֣ת   יְהוָ֑ה יָ֥ם",
+      "kjvText": "and full with the blessing of the LORD:",
+      "highlightedWord": "with the blessing"
+    },
+    {
+      "reference": "Joshua 8:34",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 34,
+      "hebrewText": "דִּבְרֵ֣י הַתּוֹרָ֔ה  הַבְּרָכָ֖ה   וְהַקְּלָלָ֑ה כְּכָל־",
+      "kjvText": "of the law, the blessings and cursings,",
+      "highlightedWord": "the blessings"
+    },
+    {
+      "reference": "Joshua 15:19",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 19,
+      "hebrewText": "תְּנָה־ לִּ֣י  בְרָכָ֗ה   כִּ֣י אֶ֤רֶץ",
+      "kjvText": "Give me a blessing; for thou hast given",
+      "highlightedWord": "me a blessing;"
+    },
+    {
+      "reference": "Judges 1:15",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "הָֽבָה־ לִּ֣י  בְרָכָ֗ה   כִּ֣י אֶ֤רֶץ",
+      "kjvText": "unto him, Give me a blessing: for thou hast given",
+      "highlightedWord": "me a blessing:"
+    },
+    {
+      "reference": "1 Samuel 25:27",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 27,
+      "hebrewText": "וְעַתָּה֙  הַבְּרָכָ֣ה   הַזֹּ֔את אֲשֶׁר־",
+      "kjvText": "And now this blessing which thine handmaid",
+      "highlightedWord": "And now this blessing"
+    },
+    {
+      "reference": "1 Samuel 30:26",
+      "book": "1 Samuel",
+      "chapter": 30,
+      "verse": 26,
+      "hebrewText": "הִנֵּ֤ה לָכֶם֙  בְּרָכָ֔ה   מִשְּׁלַ֖ל אֹיְבֵ֥י",
+      "kjvText": "saying, Behold a present for you of the spoil",
+      "highlightedWord": "Behold a present"
+    },
+    {
+      "reference": "2 Samuel 7:29",
+      "book": "2 Samuel",
+      "chapter": 7,
+      "verse": 29,
+      "hebrewText": "יְהוִה֙ דִּבַּ֔רְתָּ  וּמִבִּרְכָ֣תְךָ֔   יְבֹרַ֥ךְ בֵּֽית־",
+      "kjvText": "hast spoken [it]: and with thy blessing let the house",
+      "highlightedWord": "[it]: and with thy blessing"
+    },
+    {
+      "reference": "2 Kings 5:15",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "קַח־ נָ֥א  בְרָכָ֖ה   מֵאֵ֥ת עַבְדֶּֽךָ׃",
+      "kjvText": "now therefore, I pray thee, take a blessing of thy servant.",
+      "highlightedWord": "a blessing"
+    },
+    {
+      "reference": "2 Kings 18:31",
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 31,
+      "hebrewText": "עֲשֽׂוּ־ אִתִּ֤י  בְרָכָה֙   וּצְא֣וּ אֵלַ֔י",
+      "kjvText": "Make [an agreement] with me by a present, and come out",
+      "highlightedWord": "[an agreement] with me by a present,"
+    },
+    {
+      "reference": "Nehemiah 9:5",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "עַל־ כָּל־  בְּרָכָ֖ה   וּתְהִלָּֽה׃",
+      "kjvText": "which is exalted above all blessing and praise.",
+      "highlightedWord": "above all blessing"
+    },
+    {
+      "reference": "Nehemiah 13:2",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "אֱלֹהֵ֛ינוּ הַקְּלָלָ֖ה  לִבְרָכָֽה׃",
+      "kjvText": "turned the curse into a blessing.",
+      "highlightedWord": "into a blessing."
+    },
+    {
+      "reference": "Job 29:13",
+      "book": "Job",
+      "chapter": 29,
+      "verse": 13,
+      "hebrewText": "בִּרְכַּ֣ת   אֹ֭בֵד עָלַ֣י",
+      "kjvText": "The blessing of him that was ready to perish",
+      "highlightedWord": "The blessing"
+    },
+    {
+      "reference": "Psalm 3:8",
+      "book": "Psalm",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "עַֽל־ עַמְּךָ֖  בִרְכָתֶ֣ךָ   סֶּֽלָה׃",
+      "kjvText": "[belongeth] unto the LORD: thy blessing [is] upon thy people.",
+      "highlightedWord": "thy blessing"
+    },
+    {
+      "reference": "Psalm 21:3",
+      "book": "Psalm",
+      "chapter": 21,
+      "verse": 3,
+      "hebrewText": "כִּֽי־ תְ֭קַדְּמֶנּוּ  בִּרְכ֣וֹת   ט֑וֹב תָּשִׁ֥ית",
+      "kjvText": "For thou preventest him with the blessings of goodness:",
+      "highlightedWord": "him with the blessings"
+    },
+    {
+      "reference": "Psalm 21:6",
+      "book": "Psalm",
+      "chapter": 21,
+      "verse": 6,
+      "hebrewText": "כִּֽי־ תְשִׁיתֵ֣הוּ  בְרָכ֣וֹת   לָעַ֑ד תְּחַדֵּ֥הוּ",
+      "kjvText": "For thou hast made him most blessed for ever:",
+      "highlightedWord": "him most blessed"
+    },
+    {
+      "reference": "Psalm 24:5",
+      "book": "Psalm",
+      "chapter": 24,
+      "verse": 5,
+      "hebrewText": "יִשָּׂ֣א  בְ֭רָכָה   מֵאֵ֣ת יְהוָ֑ה",
+      "kjvText": "He shall receive the blessing from the LORD,",
+      "highlightedWord": "the blessing"
+    },
+    {
+      "reference": "Psalm 37:26",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 26,
+      "hebrewText": "וּמַלְוֶ֑ה וְ֝זַרְע֗וֹ  לִבְרָכָֽה׃",
+      "kjvText": "and his seed [is] blessed.",
+      "highlightedWord": "[is] blessed."
+    },
+    {
+      "reference": "Psalm 84:6",
+      "book": "Psalm",
+      "chapter": 84,
+      "verse": 6,
+      "hebrewText": "יְשִׁית֑וּהוּ גַּם־  בְּ֝רָכ֗וֹת   יַעְטֶ֥ה מוֹרֶֽה׃",
+      "kjvText": "the rain also filleth the pools.",
+      "highlightedWord": "the pools."
+    },
+    {
+      "reference": "Psalm 109:17",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 17,
+      "hebrewText": "וְֽלֹא־ חָפֵ֥ץ  בִּ֝בְרָכָ֗ה   וַתִּרְחַ֥ק מִמֶּֽנּוּ׃",
+      "kjvText": "unto him: as he delighted not in blessing, so let it be far",
+      "highlightedWord": "not in blessing,"
+    },
+    {
+      "reference": "Psalm 129:8",
+      "book": "Psalm",
+      "chapter": 129,
+      "verse": 8,
+      "hebrewText": "אָֽמְר֨וּ ׀ הָעֹבְרִ֗ים  בִּרְכַּֽת־   יְהוָ֥ה אֲלֵיכֶ֑ם",
+      "kjvText": "say, The blessing of the LORD",
+      "highlightedWord": "The blessing"
+    },
+    {
+      "reference": "Psalm 133:3",
+      "book": "Psalm",
+      "chapter": 133,
+      "verse": 3,
+      "hebrewText": "יְ֭הוָה אֶת־  הַבְּרָכָ֑ה   חַ֝יִּ֗ים עַד־",
+      "kjvText": "commanded the blessing, [even] life",
+      "highlightedWord": "the blessing,"
+    },
+    {
+      "reference": "Proverbs 10:6",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "בְּ֭רָכוֹת   לְרֹ֣אשׁ צַדִּ֑יק",
+      "kjvText": "Blessings [are] upon the head",
+      "highlightedWord": "Blessings"
+    },
+    {
+      "reference": "Proverbs 10:7",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "זֵ֣כֶר צַ֭דִּיק  לִבְרָכָ֑ה   וְשֵׁ֖ם רְשָׁעִ֣ים",
+      "kjvText": "of the just [is] blessed: but the name",
+      "highlightedWord": "[is] blessed:"
+    },
+    {
+      "reference": "Proverbs 10:22",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 22,
+      "hebrewText": "בִּרְכַּ֣ת   יְ֭הוָה הִ֣יא",
+      "kjvText": "The blessing of the LORD,",
+      "highlightedWord": "The blessing"
+    },
+    {
+      "reference": "Proverbs 11:11",
+      "book": "Proverbs",
+      "chapter": 11,
+      "verse": 11,
+      "hebrewText": "בְּבִרְכַּ֣ת   יְ֭שָׁרִים תָּר֣וּם",
+      "kjvText": "By the blessing of the upright",
+      "highlightedWord": "By the blessing"
+    },
+    {
+      "reference": "Proverbs 11:25",
+      "book": "Proverbs",
+      "chapter": 11,
+      "verse": 25,
+      "hebrewText": "נֶֽפֶשׁ־  בְּרָכָ֥ה   תְדֻשָּׁ֑ן וּ֝מַרְוֶ֗ה",
+      "kjvText": "The liberal soul shall be made fat:",
+      "highlightedWord": "The liberal"
+    },
+    {
+      "reference": "Proverbs 11:26",
+      "book": "Proverbs",
+      "chapter": 11,
+      "verse": 26,
+      "hebrewText": "יִקְּבֻ֣הוּ לְא֑וֹם  וּ֝בְרָכָ֗ה   לְרֹ֣אשׁ מַשְׁבִּֽיר׃",
+      "kjvText": "shall curse him: but blessing [shall be] upon the head",
+      "highlightedWord": "him: but blessing"
+    },
+    {
+      "reference": "Proverbs 24:25",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 25,
+      "hebrewText": "וַֽ֝עֲלֵיהֶ֗ם תָּב֥וֹא  בִרְכַּת־   טֽוֹב׃",
+      "kjvText": "and a good blessing shall come",
+      "highlightedWord": "blessing"
+    },
+    {
+      "reference": "Proverbs 28:20",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 20,
+      "hebrewText": "אֱ֭מוּנוֹת רַב־  בְּרָכ֑וֹת   וְאָ֥ץ לְ֝הַעֲשִׁ֗יר",
+      "kjvText": "shall abound with blessings: but he that maketh haste",
+      "highlightedWord": "with blessings:"
+    },
+    {
+      "reference": "Isaiah 19:24",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 24,
+      "hebrewText": "לְמִצְרַ֖יִם וּלְאַשּׁ֑וּר  בְּרָכָ֖ה   בְּקֶ֥רֶב הָאָֽרֶץ׃",
+      "kjvText": "and with Assyria, [even] a blessing in the midst",
+      "highlightedWord": "[even] a blessing"
+    },
+    {
+      "reference": "Isaiah 36:16",
+      "book": "Isaiah",
+      "chapter": 36,
+      "verse": 16,
+      "hebrewText": "עֲשֽׂוּ־ אִתִּ֤י  בְרָכָה֙   וּצְא֣וּ אֵלַ֔י",
+      "kjvText": "Make [an agreement] with me [by] a present, and come out",
+      "highlightedWord": "[an agreement] with me [by] a present,"
+    },
+    {
+      "reference": "Isaiah 44:3",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 3,
+      "hebrewText": "עַל־ זַרְעֶ֔ךָ  וּבִרְכָתִ֖י   עַל־ צֶאֱצָאֶֽיךָ׃",
+      "kjvText": "upon thy seed, and my blessing upon thine offspring:",
+      "highlightedWord": "and my blessing"
+    },
+    {
+      "reference": "Isaiah 65:8",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 8,
+      "hebrewText": "תַּשְׁחִיתֵ֔הוּ כִּ֥י  בְרָכָ֖ה   בּ֑וֹ כֵּ֤ן",
+      "kjvText": "Destroy it not; for a blessing [is] in it: so will I do",
+      "highlightedWord": "it not; for a blessing"
+    },
+    {
+      "reference": "Ezekiel 34:26",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 26,
+      "hebrewText": "וּסְבִיב֥וֹת גִּבְעָתִ֖י  בְּרָכָ֑ה   וְהוֹרַדְתִּ֤י הַגֶּ֙שֶׁם֙",
+      "kjvText": "my hill a blessing; and I will cause the shower",
+      "highlightedWord": "a blessing;"
+    },
+    {
+      "reference": "Ezekiel 34:26",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 26,
+      "hebrewText": "בְּעִתּ֔וֹ גִּשְׁמֵ֥י  בְרָכָ֖ה   יִֽהְיֽוּ׃",
+      "kjvText": "there shall be showers of blessing.",
+      "highlightedWord": "of blessing."
+    },
+    {
+      "reference": "Ezekiel 44:30",
+      "book": "Ezekiel",
+      "chapter": 44,
+      "verse": 30,
+      "hebrewText": "לַכֹּהֵ֔ן לְהָנִ֥יחַ  בְּרָכָ֖ה   אֶל־ בֵּיתֶֽךָ׃",
+      "kjvText": "of your dough, that he may cause the blessing to rest",
+      "highlightedWord": "that he may cause the blessing"
+    },
+    {
+      "reference": "Joel 2:14",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "וְהִשְׁאִ֤יר אַֽחֲרָיו֙  בְּרָכָ֔ה   מִנְחָ֣ה וָנֶ֔סֶךְ",
+      "kjvText": "and leave a blessing behind",
+      "highlightedWord": "a blessing"
+    },
+    {
+      "reference": "Zechariah 8:13",
+      "book": "Zechariah",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "אֶתְכֶ֔ם וִהְיִיתֶ֖ם  בְּרָכָ֑ה   אַל־ תִּירָ֖אוּ",
+      "kjvText": "so will I save you, and ye shall be a blessing: fear",
+      "highlightedWord": "you, and ye shall be a blessing:"
+    },
+    {
+      "reference": "Malachi 2:2",
+      "book": "Malachi",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "וְאָרוֹתִ֖י אֶת־  בִּרְכֽוֹתֵיכֶ֑ם   וְגַם֙ אָרוֹתִ֔יהָ",
+      "kjvText": "upon you, and I will curse your blessings: yea, I have cursed",
+      "highlightedWord": "your blessings:"
+    },
+    {
+      "reference": "Malachi 3:10",
+      "book": "Malachi",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "וַהֲרִיקֹתִ֥י לָכֶ֛ם  בְּרָכָ֖ה   עַד־ בְּלִי־",
+      "kjvText": "and pour you out a blessing, that [there shall] not [be room] enough",
+      "highlightedWord": "a blessing,"
+    }
+  ]
+}

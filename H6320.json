@@ -1,0 +1,44 @@
+{
+  "number": "H6320",
+  "lemma": "פּוּך",
+  "translit": "puk",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "2 Kings 9:30",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 30,
+      "hebrewText": "שָׁמְעָ֗ה וַתָּ֨שֶׂם  בַּפּ֤וּךְ   עֵינֶ֙יהָ֙ וַתֵּ֣יטֶב",
+      "kjvText": "and [stones] to be set, glistering stones,",
+      "highlightedWord": "glistering"
+    },
+    {
+      "reference": "1 Chronicles 29:2",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 2,
+      "hebrewText": "וּמִלּוּאִ֜ים אַבְנֵי־  פ֣וּךְ   וְרִקְמָ֗ה וְכֹ֨ל",
+      "kjvText": "and [stones] to be set, glistering stones,",
+      "highlightedWord": "glistering"
+    },
+    {
+      "reference": "Isaiah 54:11",
+      "book": "Isaiah",
+      "chapter": 54,
+      "verse": 11,
+      "hebrewText": "אָנֹכִ֜י מַרְבִּ֤יץ  בַּפּוּךְ֙   אֲבָנַ֔יִךְ וִיסַדְתִּ֖יךְ",
+      "kjvText": "thy stones with fair colours, and lay thy foundations",
+      "highlightedWord": "with fair colours,"
+    },
+    {
+      "reference": "Jeremiah 4:30",
+      "book": "Jeremiah",
+      "chapter": 4,
+      "verse": 30,
+      "hebrewText": "כִּֽי־ תִקְרְעִ֤י  בַפּוּךְ֙   עֵינַ֔יִךְ לַשָּׁ֖וְא",
+      "kjvText": "thy face with painting, in vain",
+      "highlightedWord": "with painting,"
+    }
+  ]
+}

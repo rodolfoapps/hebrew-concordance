@@ -1,0 +1,53 @@
+{
+  "number": "H6567",
+  "lemma": "פָּרַשׁ",
+  "translit": "parash",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Leviticus 24:12",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 12,
+      "hebrewText": "וַיַּנִּיחֻ֖הוּ בַּמִּשְׁמָ֑ר  לִפְרֹ֥שׁ   לָהֶ֖ם עַל־",
+      "kjvText": "of the LORD might be shewed them.",
+      "highlightedWord": "might be shewed"
+    },
+    {
+      "reference": "Numbers 15:34",
+      "book": "Numbers",
+      "chapter": 15,
+      "verse": 34,
+      "hebrewText": "כִּ֚י לֹ֣א  פֹרַ֔שׁ   מַה־ יֵּעָשֶׂ֖ה",
+      "kjvText": "him in ward, because it was not declared what should be done",
+      "highlightedWord": "because it was not declared"
+    },
+    {
+      "reference": "Nehemiah 8:8",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "בְּתוֹרַ֥ת הָאֱלֹהִ֖ים  מְפֹרָ֑שׁ   וְשׂ֣וֹם שֶׂ֔כֶל",
+      "kjvText": "of God distinctly, and gave",
+      "highlightedWord": "distinctly,"
+    },
+    {
+      "reference": "Proverbs 23:32",
+      "book": "Proverbs",
+      "chapter": 23,
+      "verse": 32,
+      "hebrewText": "יִשָּׁ֑ךְ וּֽכְצִפְעֹנִ֥י  יַפְרִֽשׁ׃",
+      "kjvText": "like a serpent, and stingeth like an adder.",
+      "highlightedWord": "and stingeth"
+    },
+    {
+      "reference": "Ezekiel 34:12",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 12,
+      "hebrewText": "בְתוֹךְ־ צֹאנוֹ֙  נִפְרָשׁ֔וֹת   כֵּ֖ן אֲבַקֵּ֣ר",
+      "kjvText": "his sheep [that are] scattered; so will I seek out",
+      "highlightedWord": "[that are] scattered;"
+    }
+  ]
+}

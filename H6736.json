@@ -1,0 +1,26 @@
+{
+  "number": "H6736",
+  "lemma": "צִיר",
+  "translit": "tsir",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 49:14",
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 14,
+      "hebrewText": "[וְצִירָם כ]  (וְ֭צוּרָם   ק) לְבַלּ֥וֹת",
+      "kjvText": "together [that are] makers of idols.",
+      "highlightedWord": "of idols."
+    },
+    {
+      "reference": "Isaiah 45:16",
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 16,
+      "hebrewText": "בַכְּלִמָּ֔ה חָרָשֵׁ֖י  צִירִֽים׃",
+      "kjvText": "together [that are] makers of idols.",
+      "highlightedWord": "of idols."
+    }
+  ]
+}

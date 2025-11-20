@@ -1,0 +1,26 @@
+{
+  "number": "H3377",
+  "lemma": "יָרֵב",
+  "translit": "Yareb",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Hosea 5:13",
+      "book": "Hosea",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "אֶל־ מֶ֣לֶךְ  יָרֵ֑ב   וְה֗וּא לֹ֤א",
+      "kjvText": "to king Jareb: yet could",
+      "highlightedWord": "Jareb:"
+    },
+    {
+      "reference": "Hosea 10:6",
+      "book": "Hosea",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "מִנְחָ֖ה לְמֶ֣לֶךְ  יָרֵ֑ב   בָּשְׁנָה֙ אֶפְרַ֣יִם",
+      "kjvText": "to king Jareb: Ephraim",
+      "highlightedWord": "Jareb:"
+    }
+  ]
+}

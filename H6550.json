@@ -1,0 +1,26 @@
+{
+  "number": "H6550",
+  "lemma": "פַּרְעֹשׁ",
+  "translit": "parosh",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 24:14",
+      "book": "1 Samuel",
+      "chapter": 24,
+      "verse": 14,
+      "hebrewText": "מֵ֔ת אַחֲרֵ֖י  פַּרְעֹ֥שׁ   אֶחָֽד׃",
+      "kjvText": "after a flea.",
+      "highlightedWord": "flea."
+    },
+    {
+      "reference": "1 Samuel 26:20",
+      "book": "1 Samuel",
+      "chapter": 26,
+      "verse": 20,
+      "hebrewText": "לְבַקֵּשׁ֙ אֶת־  פַּרְעֹ֣שׁ   אֶחָ֔ד כַּאֲשֶׁ֛ר",
+      "kjvText": "a flea, as when one doth hunt",
+      "highlightedWord": "flea,"
+    }
+  ]
+}

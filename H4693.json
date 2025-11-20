@@ -1,0 +1,44 @@
+{
+  "number": "H4693",
+  "lemma": "מָצוֹר",
+  "translit": "Matsor",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "2 Kings 19:24",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 24,
+      "hebrewText": "כֹּ֖ל יְאֹרֵ֥י  מָצֽוֹר׃",
+      "kjvText": "up all the rivers of besieged places.",
+      "highlightedWord": "of besieged places."
+    },
+    {
+      "reference": "Isaiah 19:6",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "וְחָרְב֖וּ יְאֹרֵ֣י  מָצ֑וֹר   קָנֶ֥ה וָס֖וּף",
+      "kjvText": "[and] the brooks of defence shall be emptied",
+      "highlightedWord": "of defence"
+    },
+    {
+      "reference": "Isaiah 37:25",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 25,
+      "hebrewText": "כֹּ֖ל יְאֹרֵ֥י  מָצֽוֹר׃",
+      "kjvText": "all the rivers of the besieged places.",
+      "highlightedWord": "of the besieged places."
+    },
+    {
+      "reference": "Micah 7:12",
+      "book": "Micah",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "מָצ֑וֹר וּלְמִנִּ֤י  מָצוֹר֙   וְעַד־ נָהָ֔ר",
+      "kjvText": "even to thee from Assyria, and [from] the fortified cities,",
+      "highlightedWord": "and [from] the fortified"
+    }
+  ]
+}

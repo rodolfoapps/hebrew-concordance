@@ -1,0 +1,62 @@
+{
+  "number": "H2562",
+  "lemma": "חֲמַר",
+  "translit": "chamar",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:9",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "חִנְטִ֞ין מְלַ֣ח ׀  חֲמַ֣ר   וּמְשַׁ֗ח כְּמֵאמַ֨ר",
+      "kjvText": "salt, wine, and oil,",
+      "highlightedWord": "wine,"
+    },
+    {
+      "reference": "Ezra 7:22",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 22,
+      "hebrewText": "מְאָ֔ה וְעַד־  חֲמַר֙   בַּתִּ֣ין מְאָ֔ה",
+      "kjvText": "baths of wine, and to an hundred",
+      "highlightedWord": "of wine,"
+    },
+    {
+      "reference": "Daniel 5:1",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "וְלָקֳבֵ֥ל אַלְפָּ֖א  חַמְרָ֥א   שָׁתֵֽה׃",
+      "kjvText": "and drank wine before",
+      "highlightedWord": "wine"
+    },
+    {
+      "reference": "Daniel 5:2",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "אֲמַ֣ר ׀ בִּטְעֵ֣ם  חַמְרָ֗א   לְהַיְתָיָה֙ לְמָאנֵי֙",
+      "kjvText": "whiles he tasted the wine, commanded",
+      "highlightedWord": "the wine,"
+    },
+    {
+      "reference": "Daniel 5:4",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "אִשְׁתִּ֖יו  חַמְרָ֑א   וְ֠שַׁבַּחוּ לֵֽאלָהֵ֞י",
+      "kjvText": "They drank wine, and praised",
+      "highlightedWord": "wine,"
+    },
+    {
+      "reference": "Daniel 5:23",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 23,
+      "hebrewText": "שֵֽׁגְלָתָ֣ךְ וּלְחֵנָתָךְ֮  חַמְרָא֮   שָׁתַ֣יִן בְּהוֹן֒",
+      "kjvText": "have drunk wine in them; and thou hast praised",
+      "highlightedWord": "wine"
+    }
+  ]
+}

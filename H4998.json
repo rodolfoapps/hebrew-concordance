@@ -1,0 +1,35 @@
+{
+  "number": "H4998",
+  "lemma": "נָאָה",
+  "translit": "naah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 93:5",
+      "book": "Psalm",
+      "chapter": 93,
+      "verse": 5,
+      "hebrewText": "מְאֹ֗ד לְבֵיתְךָ֥  נַאֲוָה־   קֹ֑דֶשׁ יְ֝הוָ֗ה",
+      "kjvText": "holiness becometh thine house,",
+      "highlightedWord": "becometh"
+    },
+    {
+      "reference": "Songs 1:10",
+      "book": "Songs",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "נָאו֤וּ   לְחָיַ֙יִךְ֙ בַּתֹּרִ֔ים",
+      "kjvText": "Thy cheeks are comely with rows",
+      "highlightedWord": "are comely"
+    },
+    {
+      "reference": "Isaiah 52:7",
+      "book": "Isaiah",
+      "chapter": 52,
+      "verse": 7,
+      "hebrewText": "מַה־  נָּאו֨וּ   עַל־ הֶהָרִ֜ים",
+      "kjvText": "How beautiful upon the mountains",
+      "highlightedWord": "How beautiful"
+    }
+  ]
+}

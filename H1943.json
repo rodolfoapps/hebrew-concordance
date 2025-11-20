@@ -1,0 +1,35 @@
+{
+  "number": "H1943",
+  "lemma": "הֹוָה",
+  "translit": "hovah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 47:11",
+      "book": "Isaiah",
+      "chapter": 47,
+      "verse": 11,
+      "hebrewText": "וְתִפֹּ֤ל עָלַ֙יִךְ֙  הֹוָ֔ה   לֹ֥א תוּכְלִ֖י",
+      "kjvText": "from whence it riseth: and mischief shall fall",
+      "highlightedWord": "and mischief"
+    },
+    {
+      "reference": "Ezekiel 7:26",
+      "book": "Ezekiel",
+      "chapter": 7,
+      "verse": 26,
+      "hebrewText": "הֹוָ֤ה   עַל־ הֹוָה֙",
+      "kjvText": "Mischief shall come upon mischief,",
+      "highlightedWord": "Mischief"
+    },
+    {
+      "reference": "Ezekiel 7:26",
+      "book": "Ezekiel",
+      "chapter": 7,
+      "verse": 26,
+      "hebrewText": "הֹוָ֤ה עַל־  הֹוָה֙   תָּב֔וֹא וּשְׁמֻעָ֥ה",
+      "kjvText": "shall come upon mischief, and rumour",
+      "highlightedWord": "upon mischief,"
+    }
+  ]
+}

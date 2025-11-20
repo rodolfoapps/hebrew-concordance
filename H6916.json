@@ -1,0 +1,26 @@
+{
+  "number": "H6916",
+  "lemma": "קִדָּה",
+  "translit": "qiddah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 30:24",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 24,
+      "hebrewText": "וְקִדָּ֕ה   חֲמֵ֥שׁ מֵא֖וֹת",
+      "kjvText": "And of cassia five hundred",
+      "highlightedWord": "And of cassia"
+    },
+    {
+      "reference": "Ezekiel 27:19",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 19,
+      "hebrewText": "בַּרְזֶ֤ל עָשׁוֹת֙  קִדָּ֣ה   וְקָנֶ֔ה בְּמַעֲרָבֵ֖ךְ",
+      "kjvText": "iron, cassia, and calamus,",
+      "highlightedWord": "cassia,"
+    }
+  ]
+}

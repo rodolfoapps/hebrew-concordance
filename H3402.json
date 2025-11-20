@@ -1,0 +1,35 @@
+{
+  "number": "H3402",
+  "lemma": "יָרִיב",
+  "translit": "Yarib",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 4:24",
+      "book": "1 Chronicles",
+      "chapter": 4,
+      "verse": 24,
+      "hebrewText": "נְמוּאֵ֣ל וְיָמִ֔ין  יָרִ֖יב   זֶ֥רַח שָׁאֽוּל׃",
+      "kjvText": "and Jamin, Jarib, Zerah,",
+      "highlightedWord": "Jarib,"
+    },
+    {
+      "reference": "Ezra 8:16",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "לִֽ֠שְׁמַעְיָה וּלְאֶלְנָתָ֨ן  וּלְיָרִ֜יב   וּלְאֶלְנָתָ֧ן וּלְנָתָ֛ן",
+      "kjvText": "and for Elnathan, and for Jarib, and for Elnathan,",
+      "highlightedWord": "and for Jarib,"
+    },
+    {
+      "reference": "Ezra 10:18",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 18,
+      "hebrewText": "מַֽעֲשֵׂיָה֙ וֶֽאֱלִיעֶ֔זֶר  וְיָרִ֖יב   וּגְדַלְיָֽה׃",
+      "kjvText": "and Eliezer, and Jarib, and Gedaliah.",
+      "highlightedWord": "and Jarib,"
+    }
+  ]
+}

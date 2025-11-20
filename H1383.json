@@ -1,0 +1,26 @@
+{
+  "number": "H1383",
+  "lemma": "גַּבְלֻת",
+  "translit": "gabluth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 28:22",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 22,
+      "hebrewText": "הַחֹ֛שֶׁן שַֽׁרְשֹׁ֥ת  גַּבְלֻ֖ת   מַעֲשֵׂ֣ה עֲבֹ֑ת",
+      "kjvText": "chains at the ends [of] wreathen",
+      "highlightedWord": "at the ends"
+    },
+    {
+      "reference": "Exodus 39:15",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 15,
+      "hebrewText": "הַחֹ֛שֶׁן שַׁרְשְׁרֹ֥ת  גַּבְלֻ֖ת   מַעֲשֵׂ֣ה עֲבֹ֑ת",
+      "kjvText": "chains at the ends, [of] wreathen",
+      "highlightedWord": "at the ends,"
+    }
+  ]
+}

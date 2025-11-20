@@ -1,0 +1,62 @@
+{
+  "number": "H1979",
+  "lemma": "הֲלִיכַת",
+  "translit": "halikah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Job 6:19",
+      "book": "Job",
+      "chapter": 6,
+      "verse": 19,
+      "hebrewText": "אָרְח֣וֹת תֵּמָ֑א  הֲלִיכֹ֥ת   שְׁ֝בָ֗א קִוּוּ־",
+      "kjvText": "looked, the companies of Sheba",
+      "highlightedWord": "the companies"
+    },
+    {
+      "reference": "Psalm 68:24",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 24,
+      "hebrewText": "רָא֣וּ  הֲלִיכוֹתֶ֣יךָ   אֱלֹהִ֑ים הֲלִ֘יכ֤וֹת",
+      "kjvText": "They have seen thy goings, O God;",
+      "highlightedWord": "thy goings,"
+    },
+    {
+      "reference": "Psalm 68:24",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 24,
+      "hebrewText": "הֲלִיכוֹתֶ֣יךָ אֱלֹהִ֑ים  הֲלִ֘יכ֤וֹת   אֵלִ֖י מַלְכִּ֣י",
+      "kjvText": "O God; [even] the goings of my God,",
+      "highlightedWord": "[even] the goings"
+    },
+    {
+      "reference": "Proverbs 31:27",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 27,
+      "hebrewText": "צ֭וֹפִיָּה  הֲלִיכ֣וֹת   בֵּיתָ֑הּ וְלֶ֥חֶם",
+      "kjvText": "She looketh well to the ways of her household,",
+      "highlightedWord": "to the ways"
+    },
+    {
+      "reference": "Nahum 2:5",
+      "book": "Nahum",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "[בַהֲלִכֹותָם כ]  (בַּהֲלִֽיכָתָ֑ם   ק) יְמַֽהֲרוּ֙",
+      "kjvText": "they shall stumble in their walk; they shall make haste",
+      "highlightedWord": "in their walk;"
+    },
+    {
+      "reference": "Habakkuk 3:6",
+      "book": "Habakkuk",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "גִּבְע֣וֹת עוֹלָ֑ם  הֲלִיכ֥וֹת   עוֹלָ֖ם לֽוֹ׃",
+      "kjvText": "did bow: his ways [are] everlasting.",
+      "highlightedWord": "his ways"
+    }
+  ]
+}

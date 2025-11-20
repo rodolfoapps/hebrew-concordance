@@ -1,0 +1,26 @@
+{
+  "number": "H1003",
+  "lemma": "בִּירָנִיּוֹת",
+  "translit": "biyraniyth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 17:12",
+      "book": "2 Chronicles",
+      "chapter": 17,
+      "verse": 12,
+      "hebrewText": "וַיִּ֧בֶן בִּֽיהוּדָ֛ה  בִּירָנִיּ֖וֹת   וְעָרֵ֥י מִסְכְּנֽוֹת׃",
+      "kjvText": "in Judah castles, and cities",
+      "highlightedWord": "castles,"
+    },
+    {
+      "reference": "2 Chronicles 27:4",
+      "book": "2 Chronicles",
+      "chapter": 27,
+      "verse": 4,
+      "hebrewText": "וּבֶחֳרָשִׁ֣ים בָּנָ֔ה  בִּֽירָנִיּ֖וֹת   וּמִגְדָּלִֽים׃",
+      "kjvText": "he built castles and towers.",
+      "highlightedWord": "castles"
+    }
+  ]
+}

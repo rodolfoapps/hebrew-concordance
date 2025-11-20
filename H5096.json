@@ -1,0 +1,35 @@
+{
+  "number": "H5096",
+  "lemma": "נַהֲלֹל",
+  "translit": "Nahalal or Nahalol",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Joshua 19:15",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 15,
+      "hebrewText": "וְקַטָּ֤ת  וְנַֽהֲלָל֙   וְשִׁמְר֔וֹן וְיִדְאֲלָ֖ה",
+      "kjvText": "And Kattath, and Nahallal, and Shimron,",
+      "highlightedWord": "and Nahallal,"
+    },
+    {
+      "reference": "Joshua 21:35",
+      "book": "Joshua",
+      "chapter": 21,
+      "verse": 35,
+      "hebrewText": "מִגְרָשֶׁ֔הָ אֶֽת־  נַהֲלָ֖ל   וְאֶת־ מִגְרָשֶׁ֑הָ",
+      "kjvText": "with her suburbs, Nahalal with her suburbs;",
+      "highlightedWord": "Nahalal"
+    },
+    {
+      "reference": "Judges 1:30",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 30,
+      "hebrewText": "וְאֶת־ יוֹשְׁבֵ֖י  נַהֲלֹ֑ל   וַיֵּ֤שֶׁב הַֽכְּנַעֲנִי֙",
+      "kjvText": "nor the inhabitants of Nahalol; but the Canaanites",
+      "highlightedWord": "of Nahalol;"
+    }
+  ]
+}

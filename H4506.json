@@ -1,0 +1,35 @@
+{
+  "number": "H4506",
+  "lemma": "מָנָ֫חַת",
+  "translit": "Manachath",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:23",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 23,
+      "hebrewText": "שׁוֹבָ֔ל עַלְוָ֥ן  וּמָנַ֖חַת   וְעֵיבָ֑ל שְׁפ֖וֹ",
+      "kjvText": "[were] these; Alvan, and Manahath, and Ebal,",
+      "highlightedWord": "and Manahath,"
+    },
+    {
+      "reference": "1 Chronicles 1:40",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 40,
+      "hebrewText": "שׁוֹבָ֔ל עַלְיָ֧ן  וּמָנַ֛חַת   וְעֵיבָ֖ל שְׁפִ֣י",
+      "kjvText": "Alian, and Manahath, and Ebal,",
+      "highlightedWord": "and Manahath,"
+    },
+    {
+      "reference": "1 Chronicles 8:6",
+      "book": "1 Chronicles",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "וַיַּגְל֖וּם אֶל־  מָנָֽחַת׃",
+      "kjvText": "and they removed them to Manahath:",
+      "highlightedWord": "them to Manahath:"
+    }
+  ]
+}

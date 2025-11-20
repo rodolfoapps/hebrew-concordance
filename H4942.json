@@ -1,0 +1,26 @@
+{
+  "number": "H4942",
+  "lemma": "מִשְׁפְּתָ֫יִם",
+  "translit": "mishpethayim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 49:14",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 14,
+      "hebrewText": "רֹבֵ֖ץ בֵּ֥ין  הַֽמִּשְׁפְּתָֽיִם׃",
+      "kjvText": "ass couching down between two burdens:",
+      "highlightedWord": "between two burdens:"
+    },
+    {
+      "reference": "Judges 5:16",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "יָשַׁ֗בְתָּ בֵּ֚ין  הַֽמִּשְׁפְּתַ֔יִם   לִשְׁמֹ֖עַ שְׁרִק֣וֹת",
+      "kjvText": "thou among the sheepfolds, to hear",
+      "highlightedWord": "the sheepfolds,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H7630",
+  "lemma": "שֹׁבָי",
+  "translit": "Shobay",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:42",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 42,
+      "hebrewText": "חֲטִיטָ֖א בְּנֵ֣י  שֹׁבָ֑י   הַכֹּ֕ל מֵאָ֖ה",
+      "kjvText": "the children of Shobai, [in] all an hundred",
+      "highlightedWord": "of Shobai,"
+    },
+    {
+      "reference": "Nehemiah 7:45",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 45,
+      "hebrewText": "חֲטִיטָ֖א בְּנֵ֣י  שֹׁבָ֑י   מֵאָ֖ה שְׁלֹשִׁ֥ים",
+      "kjvText": "the children of Shobai, an hundred",
+      "highlightedWord": "of Shobai,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H3109",
+  "lemma": "יוֹחָא",
+  "translit": "Yocha",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 8:16",
+      "book": "1 Chronicles",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "וּמִיכָאֵ֧ל וְיִשְׁפָּ֛ה  וְיוֹחָ֖א   בְּנֵ֥י בְרִיעָֽה׃",
+      "kjvText": "and Ispah, and Joha, the sons",
+      "highlightedWord": "and Joha,"
+    },
+    {
+      "reference": "1 Chronicles 11:45",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 45,
+      "hebrewText": "בֶּן־ שִׁמְרִ֔י  וְיֹחָ֥א   אָחִ֖יו הַתִּיצִֽי׃",
+      "kjvText": "of Shimri, and Joha his brother,",
+      "highlightedWord": "and Joha"
+    }
+  ]
+}

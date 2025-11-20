@@ -1,0 +1,26 @@
+{
+  "number": "H7983",
+  "lemma": "שִׁלְטוֹן",
+  "translit": "shilton",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ecclesiastes 8:4",
+      "book": "Ecclesiastes",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "דְּבַר־ מֶ֖לֶךְ  שִׁלְט֑וֹן   וּמִ֥י יֹֽאמַר־",
+      "kjvText": "of a king [is, there is] power: and who may say",
+      "highlightedWord": "[is, there is] power:"
+    },
+    {
+      "reference": "Ecclesiastes 8:8",
+      "book": "Ecclesiastes",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "הָר֔וּחַ וְאֵ֤ין  שִׁלְטוֹן֙   בְּי֣וֹם הַמָּ֔וֶת",
+      "kjvText": "the spirit; neither [hath he] power in the day",
+      "highlightedWord": "neither [hath he] power"
+    }
+  ]
+}

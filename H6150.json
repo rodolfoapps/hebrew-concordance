@@ -1,0 +1,35 @@
+{
+  "number": "H6150",
+  "lemma": "עָרַב",
+  "translit": "arab",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Judges 19:9",
+      "book": "Judges",
+      "chapter": 19,
+      "verse": 9,
+      "hebrewText": "רָפָ֨ה הַיּ֜וֹם  לַעֲרֹ֗ב   לִֽינוּ־ נָ֞א",
+      "kjvText": "draweth toward evening, I pray you tarry all night:",
+      "highlightedWord": "toward evening,"
+    },
+    {
+      "reference": "1 Samuel 17:16",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 16,
+      "hebrewText": "הַפְּלִשְׁתִּ֖י הַשְׁכֵּ֣ם  וְהַעֲרֵ֑ב   וַיִּתְיַצֵּ֖ב אַרְבָּעִ֥ים",
+      "kjvText": "morning and evening, and presented",
+      "highlightedWord": "and evening,"
+    },
+    {
+      "reference": "Isaiah 24:11",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 11,
+      "hebrewText": "הַיַּ֖יִן בַּֽחוּצ֑וֹת  עָֽרְבָה֙   כָּל־ שִׂמְחָ֔ה",
+      "kjvText": "all joy is darkened, the mirth",
+      "highlightedWord": "is darkened,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H5300",
+  "lemma": "נְפוּשְׁסִים",
+  "translit": "Nephushesim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:50",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 50,
+      "hebrewText": "[נְפִיסִים כ]  (נְפוּסִֽים׃   ק)",
+      "kjvText": "of Mehunim, the children of Nephusim,",
+      "highlightedWord": "of Nephusim,"
+    },
+    {
+      "reference": "Nehemiah 7:52",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 52,
+      "hebrewText": "[נְפוּשְׁסִים כ]  (נְפִֽישְׁסִֽים׃   ק)",
+      "kjvText": "the children of Nephishesim,",
+      "highlightedWord": "of Nephishesim,"
+    }
+  ]
+}

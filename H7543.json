@@ -1,0 +1,71 @@
+{
+  "number": "H7543",
+  "lemma": "רָקַח",
+  "translit": "raqach",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Exodus 30:25",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 25,
+      "hebrewText": "מִרְקַ֖חַת מַעֲשֵׂ֣ה  רֹקֵ֑חַ   שֶׁ֥מֶן מִשְׁחַת־",
+      "kjvText": "after the art of the apothecary: it shall be an holy",
+      "highlightedWord": "of the apothecary:"
+    },
+    {
+      "reference": "Exodus 30:33",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 33,
+      "hebrewText": "אִ֚ישׁ אֲשֶׁ֣ר  יִרְקַ֣ח   כָּמֹ֔הוּ וַאֲשֶׁ֥ר",
+      "kjvText": "Whosoever compoundeth [any] like it, or whosoever putteth",
+      "highlightedWord": "compoundeth"
+    },
+    {
+      "reference": "Exodus 30:35",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 35,
+      "hebrewText": "רֹ֖קַח מַעֲשֵׂ֣ה  רוֹקֵ֑חַ   מְמֻלָּ֖ח טָה֥וֹר",
+      "kjvText": "after the art of the apothecary, tempered",
+      "highlightedWord": "of the apothecary,"
+    },
+    {
+      "reference": "Exodus 37:29",
+      "book": "Exodus",
+      "chapter": 37,
+      "verse": 29,
+      "hebrewText": "טָה֑וֹר מַעֲשֵׂ֖ה  רֹקֵֽחַ׃   פ",
+      "kjvText": "according to the work of the apothecary.",
+      "highlightedWord": "of the apothecary."
+    },
+    {
+      "reference": "1 Chronicles 9:30",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 30,
+      "hebrewText": "בְּנֵי֙ הַכֹּ֣הֲנִ֔ים  רֹקְחֵ֥י   הַמִּרְקַ֖חַת לַבְּשָׂמִֽים׃",
+      "kjvText": "of the priests made the ointment",
+      "highlightedWord": "made"
+    },
+    {
+      "reference": "Ecclesiastes 10:1",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "יַבִּ֖יעַ שֶׁ֣מֶן  רוֹקֵ֑חַ   יָקָ֛ר מֵחָכְמָ֥ה",
+      "kjvText": "cause the ointment of the apothecary to send forth",
+      "highlightedWord": "of the apothecary"
+    },
+    {
+      "reference": "Ezekiel 24:10",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "הָתֵ֖ם הַבָּשָׂ֑ר  וְהַרְקַח֙   הַמֶּרְקָחָ֔ה וְהָעֲצָמ֖וֹת",
+      "kjvText": "the flesh, and spice it well,",
+      "highlightedWord": "and spice"
+    }
+  ]
+}

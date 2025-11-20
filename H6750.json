@@ -1,0 +1,44 @@
+{
+  "number": "H6750",
+  "lemma": "צָלַל",
+  "translit": "tsalal",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 3:11",
+      "book": "1 Samuel",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "כָּל־ שֹׁ֣מְע֔וֹ  תְּצִלֶּ֖ינָה   שְׁתֵּ֥י אָזְנָֽיו׃",
+      "kjvText": "of every one that heareth it shall tingle.",
+      "highlightedWord": "it shall tingle."
+    },
+    {
+      "reference": "2 Kings 21:12",
+      "book": "2 Kings",
+      "chapter": 21,
+      "verse": 12,
+      "hebrewText": "(שֹׁ֣מְעָ֔הּ ק)  תִּצַּ֖לְנָה   שְׁתֵּ֥י אָזְנָֽיו׃",
+      "kjvText": "of it, both his ears shall tingle.",
+      "highlightedWord": "shall tingle."
+    },
+    {
+      "reference": "Jeremiah 19:3",
+      "book": "Jeremiah",
+      "chapter": 19,
+      "verse": 3,
+      "hebrewText": "כָּל־ שֹׁמְעָ֖הּ  תִּצַּ֥לְנָה   אָזְנָֽיו׃",
+      "kjvText": "his ears shall tingle.",
+      "highlightedWord": "shall tingle."
+    },
+    {
+      "reference": "Habakkuk 3:16",
+      "book": "Habakkuk",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "בִּטְנִ֗י לְקוֹל֙  צָלֲל֣וּ   שְׂפָתַ֔י יָב֥וֹא",
+      "kjvText": "my lips quivered at the voice:",
+      "highlightedWord": "quivered"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H2892",
+  "lemma": "טֹ֫הַר",
+  "translit": "tohar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 24:10",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "וּכְעֶ֥צֶם הַשָּׁמַ֖יִם  לָטֹֽהַר׃",
+      "kjvText": "of heaven in [his] clearness.",
+      "highlightedWord": "in [his] clearness."
+    },
+    {
+      "reference": "Psalm 89:44",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 44,
+      "hebrewText": "הִשְׁבַּ֥תָּ  מִטְּהָר֑וֹ   וְ֝כִסְא֗וֹ לָאָ֥רֶץ",
+      "kjvText": "Thou hast made his glory to cease,",
+      "highlightedWord": "Thou hast made his glory"
+    }
+  ]
+}

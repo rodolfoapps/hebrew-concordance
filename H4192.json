@@ -1,0 +1,26 @@
+{
+  "number": "H4192",
+  "lemma": "מוּת",
+  "translit": "Muth or Muth Labben",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 9:1",
+      "book": "Psalm",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "לַ֭מְנַצֵּחַ עַלְמ֥וּת  לַבֵּ֗ן   מִזְמ֥וֹר לְדָוִֽד׃",
+      "kjvText": "he will be our guide [even] unto death.",
+      "highlightedWord": "[even] unto death."
+    },
+    {
+      "reference": "Psalm 48:14",
+      "book": "Psalm",
+      "chapter": 48,
+      "verse": 14,
+      "hebrewText": "יְנַהֲגֵ֣נוּ עַל־  מֽוּת׃",
+      "kjvText": "he will be our guide [even] unto death.",
+      "highlightedWord": "[even] unto death."
+    }
+  ]
+}

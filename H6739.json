@@ -1,0 +1,26 @@
+{
+  "number": "H6739",
+  "lemma": "צְלָא",
+  "translit": "tsela",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:10",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "לֶאֱלָ֣הּ שְׁמַיָּ֑א  וּמְצַלַּ֕יִן   לְחַיֵּ֥י מַלְכָּ֖א",
+      "kjvText": "of heaven, and pray for the life",
+      "highlightedWord": "and pray"
+    },
+    {
+      "reference": "Daniel 6:10",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "עַל־ בִּרְכ֗וֹהִי  וּמְצַלֵּ֤א   וּמוֹדֵא֙ קֳדָ֣ם",
+      "kjvText": "a day, and prayed, and gave thanks",
+      "highlightedWord": "and prayed,"
+    }
+  ]
+}

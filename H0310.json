@@ -1,0 +1,2708 @@
+{
+  "number": "H0310",
+  "lemma": "אַחַר",
+  "translit": "achar",
+  "totalOccurrences": 715,
+  "occurrences": [
+    {
+      "reference": "Genesis 5:4",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "יְמֵי־ אָדָ֗ם  אַֽחֲרֵי֙   הוֹלִיד֣וֹ אֶת־",
+      "kjvText": "of Adam after he had begotten",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 5:7",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "וַֽיְחִי־ שֵׁ֗ת  אַֽחֲרֵי֙   הוֹלִיד֣וֹ אֶת־",
+      "kjvText": "And Seth lived after he begat Enos",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 5:10",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "וַֽיְחִ֣י אֱנ֗וֹשׁ  אַֽחֲרֵי֙   הוֹלִיד֣וֹ אֶת־",
+      "kjvText": "And Enos lived after he begat Cainan",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 5:13",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "וַיְחִ֣י קֵינָ֗ן  אַחֲרֵי֙   הוֹלִיד֣וֹ אֶת־",
+      "kjvText": "lived after he begat",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 5:16",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "וַֽיְחִ֣י מַֽהֲלַלְאֵ֗ל  אַֽחֲרֵי֙   הוֹלִיד֣וֹ אֶת־",
+      "kjvText": "lived after he begat",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 5:19",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 19,
+      "hebrewText": "וַֽיְחִי־ יֶ֗רֶד  אַֽחֲרֵי֙   הוֹלִיד֣וֹ אֶת־",
+      "kjvText": "And Jared lived after he begat Enoch",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 5:22",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 22,
+      "hebrewText": "אֶת־ הָֽאֱלֹהִ֗ים  אַֽחֲרֵי֙   הוֹלִיד֣וֹ אֶת־",
+      "kjvText": "with God after he begat Methuselah",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 5:26",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 26,
+      "hebrewText": "וַֽיְחִ֣י מְתוּשֶׁ֗לַח  אַֽחֲרֵי֙   הוֹלִיד֣וֹ אֶת־",
+      "kjvText": "lived after he begat",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 5:30",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 30,
+      "hebrewText": "וַֽיְחִי־ לֶ֗מֶךְ  אַֽחֲרֵי֙   הוֹלִיד֣וֹ אֶת־",
+      "kjvText": "And Lamech lived after he begat Noah",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 6:4",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "הָהֵם֒ וְגַ֣ם  אַֽחֲרֵי־   כֵ֗ן אֲשֶׁ֨ר",
+      "kjvText": "in those days; and also after that,",
+      "highlightedWord": "and also after"
+    },
+    {
+      "reference": "Genesis 9:9",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 9,
+      "hebrewText": "וְאֶֽת־ זַרְעֲכֶ֖ם  אַֽחֲרֵיכֶֽם׃",
+      "kjvText": "with you, and with your seed after you;",
+      "highlightedWord": "after you;"
+    },
+    {
+      "reference": "Genesis 9:28",
+      "book": "Genesis",
+      "chapter": 9,
+      "verse": 28,
+      "hebrewText": "וַֽיְחִי־ נֹ֖חַ  אַחַ֣ר   הַמַּבּ֑וּל שְׁלֹ֤שׁ",
+      "kjvText": "And Noah lived after the flood three",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 10:1",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "לָהֶ֛ם בָּנִ֖ים  אַחַ֥ר   הַמַּבּֽוּל׃",
+      "kjvText": "born after the flood.",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 10:18",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 18,
+      "hebrewText": "וְאֶת־ הַֽחֲמָתִ֑י  וְאַחַ֣ר   נָפֹ֔צוּ מִשְׁפְּח֖וֹת",
+      "kjvText": "and the Hamathite: and afterward were the families",
+      "highlightedWord": "and afterward"
+    },
+    {
+      "reference": "Genesis 10:32",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 32,
+      "hebrewText": "הַגּוֹיִ֛ם בָּאָ֖רֶץ  אַחַ֥ר   הַמַּבּֽוּל׃ פ",
+      "kjvText": "divided in the earth after the flood.",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 11:10",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 10,
+      "hebrewText": "אַרְפַּכְשָׁ֑ד שְׁנָתַ֖יִם  אַחַ֥ר   הַמַּבּֽוּל׃",
+      "kjvText": "Arphaxad two years after the flood:",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 11:11",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 11,
+      "hebrewText": "וַֽיְחִי־ שֵׁ֗ם  אַֽחֲרֵי֙   הוֹלִיד֣וֹ אֶת־",
+      "kjvText": "And Shem lived after he begat Arphaxad",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 11:13",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 13,
+      "hebrewText": "וַֽיְחִ֣י אַרְפַּכְשַׁ֗ד  אַֽחֲרֵי֙   הוֹלִיד֣וֹ אֶת־",
+      "kjvText": "lived after he begat",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 11:15",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 15,
+      "hebrewText": "וַֽיְחִי־ שֶׁ֗לַח  אַחֲרֵי֙   הוֹלִיד֣וֹ אֶת־",
+      "kjvText": "And Salah lived after he begat Eber",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 11:17",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "וַֽיְחִי־ עֵ֗בֶר  אַחֲרֵי֙   הוֹלִיד֣וֹ אֶת־",
+      "kjvText": "And Eber lived after he begat Peleg",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 11:19",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 19,
+      "hebrewText": "וַֽיְחִי־ פֶ֗לֶג  אַחֲרֵי֙   הוֹלִיד֣וֹ אֶת־",
+      "kjvText": "And Peleg lived after he begat Reu",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 11:21",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 21,
+      "hebrewText": "וַיְחִ֣י רְע֗וּ  אַחֲרֵי֙   הוֹלִיד֣וֹ אֶת־",
+      "kjvText": "And Reu lived after he begat Serug",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 11:23",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 23,
+      "hebrewText": "וַיְחִ֣י שְׂר֗וּג  אַחֲרֵ֛י   הוֹלִיד֥וֹ אֶת־",
+      "kjvText": "And Serug lived after he begat Nahor",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 11:25",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 25,
+      "hebrewText": "וַיְחִ֣י נָח֗וֹר  אַחֲרֵי֙   הוֹלִיד֣וֹ אֶת־",
+      "kjvText": "And Nahor lived after he begat Terah",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 13:14",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 14,
+      "hebrewText": "אֶל־ אַבְרָ֗ם  אַחֲרֵי֙   הִפָּֽרֶד־ ל֣וֹט",
+      "kjvText": "unto Abram, after that Lot",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 14:17",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 17,
+      "hebrewText": "סְדֹם֮ לִקְרָאתוֹ֒  אַחֲרֵ֣י   שׁוּב֗וֹ מֵֽהַכּוֹת֙",
+      "kjvText": "to meet him after his return",
+      "highlightedWord": "him after"
+    },
+    {
+      "reference": "Genesis 15:1",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 1,
+      "hebrewText": "אַחַ֣ר ׀   הַדְּבָרִ֣ים הָאֵ֗לֶּה",
+      "kjvText": "After these things the word",
+      "highlightedWord": "After"
+    },
+    {
+      "reference": "Genesis 15:14",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 14,
+      "hebrewText": "דָּ֣ן אָנֹ֑כִי  וְאַחֲרֵי־   כֵ֥ן יֵצְא֖וּ",
+      "kjvText": "looked after him that seeth me?",
+      "highlightedWord": "after him"
+    },
+    {
+      "reference": "Genesis 16:13",
+      "book": "Genesis",
+      "chapter": 16,
+      "verse": 13,
+      "hebrewText": "הֲלֹ֛ם רָאִ֖יתִי  אַחֲרֵ֥י   רֹאִֽי׃",
+      "kjvText": "looked after him that seeth me?",
+      "highlightedWord": "after him"
+    },
+    {
+      "reference": "Genesis 17:7",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "וּבֵ֨ין זַרְעֲךָ֧  אַחֲרֶ֛יךָ   לְדֹרֹתָ֖ם לִבְרִ֣ית",
+      "kjvText": "between me and thee and thy seed after thee in their generations",
+      "highlightedWord": "after thee"
+    },
+    {
+      "reference": "Genesis 17:7",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "לֵֽאלֹהִ֔ים וּֽלְזַרְעֲךָ֖  אַחֲרֶֽיךָ׃",
+      "kjvText": "unto thee, and to thy seed after thee.",
+      "highlightedWord": "after thee."
+    },
+    {
+      "reference": "Genesis 17:8",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 8,
+      "hebrewText": "לְ֠ךָ וּלְזַרְעֲךָ֨  אַחֲרֶ֜יךָ   אֵ֣ת ׀ אֶ֣רֶץ",
+      "kjvText": "unto thee, and to thy seed after thee, the land",
+      "highlightedWord": "after thee,"
+    },
+    {
+      "reference": "Genesis 17:9",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 9,
+      "hebrewText": "אַתָּ֛ה וְזַרְעֲךָ֥  אַֽחֲרֶ֖יךָ   לְדֹרֹתָֽם׃",
+      "kjvText": "therefore, thou, and thy seed after thee in their generations.",
+      "highlightedWord": "after thee"
+    },
+    {
+      "reference": "Genesis 17:10",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "וּבֵ֥ין זַרְעֲךָ֖  אַחֲרֶ֑יךָ   הִמּ֥וֹל לָכֶ֖ם",
+      "kjvText": "between me and you and thy seed after thee; Every man child",
+      "highlightedWord": "after thee;"
+    },
+    {
+      "reference": "Genesis 17:19",
+      "book": "Genesis",
+      "chapter": 17,
+      "verse": 19,
+      "hebrewText": "עוֹלָ֖ם לְזַרְע֥וֹ  אַחֲרָֽיו׃",
+      "kjvText": "[and] with his seed after him.",
+      "highlightedWord": "after him."
+    },
+    {
+      "reference": "Genesis 18:5",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 5,
+      "hebrewText": "וְסַעֲד֤וּ לִבְּכֶם֙  אַחַ֣ר   תַּעֲבֹ֔רוּ כִּֽי־",
+      "kjvText": "your hearts; after that ye shall pass on:",
+      "highlightedWord": "after that"
+    },
+    {
+      "reference": "Genesis 18:10",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 10,
+      "hebrewText": "הָאֹ֖הֶל וְה֥וּא  אַחֲרָֽיו׃",
+      "kjvText": "door, which [was] behind him.",
+      "highlightedWord": "which [was] behind him."
+    },
+    {
+      "reference": "Genesis 18:12",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 12,
+      "hebrewText": "בְּקִרְבָּ֣הּ לֵאמֹ֑ר  אַחֲרֵ֤י   בְלֹתִי֙ הָֽיְתָה־",
+      "kjvText": "saying, After I am waxed old",
+      "highlightedWord": "After"
+    },
+    {
+      "reference": "Genesis 18:19",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 19,
+      "hebrewText": "וְאֶת־ בֵּיתוֹ֙  אַחֲרָ֔יו   וְשָֽׁמְרוּ֙ דֶּ֣רֶךְ",
+      "kjvText": "and his household after him, and they shall keep",
+      "highlightedWord": "after him,"
+    },
+    {
+      "reference": "Genesis 19:6",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "וְהַדֶּ֖לֶת סָגַ֥ר  אַחֲרָֽיו׃",
+      "kjvText": "the door after him,",
+      "highlightedWord": "after him,"
+    },
+    {
+      "reference": "Genesis 19:17",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 17,
+      "hebrewText": "אַל־ תַּבִּ֣יט  אַחֲרֶ֔יךָ   וְאַֽל־ תַּעֲמֹ֖ד",
+      "kjvText": "look not behind thee, neither stay",
+      "highlightedWord": "not behind thee,"
+    },
+    {
+      "reference": "Genesis 19:26",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 26,
+      "hebrewText": "וַתַּבֵּ֥ט אִשְׁתּ֖וֹ  מֵאַחֲרָ֑יו   וַתְּהִ֖י נְצִ֥יב",
+      "kjvText": "looked back from behind him, and she became a pillar",
+      "highlightedWord": "from behind him,"
+    },
+    {
+      "reference": "Genesis 22:1",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 1,
+      "hebrewText": "וַיְהִ֗י  אַחַר֙   הַדְּבָרִ֣ים הָאֵ֔לֶּה",
+      "kjvText": "And it came to pass after these things,",
+      "highlightedWord": "And it came to pass after"
+    },
+    {
+      "reference": "Genesis 22:13",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 13,
+      "hebrewText": "וְהִנֵּה־ אַ֔יִל  אַחַ֕ר   נֶאֱחַ֥ז בַּסְּבַ֖ךְ",
+      "kjvText": "and looked, and behold behind [him] a ram",
+      "highlightedWord": "and behold behind"
+    },
+    {
+      "reference": "Genesis 22:20",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 20,
+      "hebrewText": "וַיְהִ֗י  אַחֲרֵי֙   הַדְּבָרִ֣ים הָאֵ֔לֶּה",
+      "kjvText": "And it came to pass after these things,",
+      "highlightedWord": "And it came to pass after"
+    },
+    {
+      "reference": "Genesis 23:19",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 19,
+      "hebrewText": "וְאַחֲרֵי־   כֵן֩ קָבַ֨ר",
+      "kjvText": "And after this, Abraham",
+      "highlightedWord": "And after"
+    },
+    {
+      "reference": "Genesis 24:5",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 5,
+      "hebrewText": "הָֽאִשָּׁ֔ה לָלֶ֥כֶת  אַחֲרַ֖י   אֶל־ הָאָ֣רֶץ",
+      "kjvText": "to follow me unto this land:",
+      "highlightedWord": "me"
+    },
+    {
+      "reference": "Genesis 24:8",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 8,
+      "hebrewText": "הָֽאִשָּׁה֙ לָלֶ֣כֶת  אַחֲרֶ֔יךָ   וְנִקִּ֕יתָ מִשְּׁבֻעָתִ֖י",
+      "kjvText": "to follow thee, then thou shalt be clear",
+      "highlightedWord": "thee,"
+    },
+    {
+      "reference": "Genesis 24:36",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 36,
+      "hebrewText": "בֵן֙ לַֽאדֹנִ֔י  אַחֲרֵ֖י   זִקְנָתָ֑הּ וַיִּתֶּן־",
+      "kjvText": "to my master when she was old:",
+      "highlightedWord": "when"
+    },
+    {
+      "reference": "Genesis 24:39",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 39,
+      "hebrewText": "תֵלֵ֥ךְ הָאִשָּׁ֖ה  אַחֲרָֽי׃",
+      "kjvText": "ten; after that she shall go.",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 24:55",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 55,
+      "hebrewText": "א֣וֹ עָשׂ֑וֹר  אַחַ֖ר   תֵּלֵֽךְ׃",
+      "kjvText": "ten; after that she shall go.",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 24:61",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 61,
+      "hebrewText": "הַגְּמַלִּ֔ים וַתֵּלַ֖כְנָה  אַחֲרֵ֣י   הָאִ֑ישׁ וַיִּקַּ֥ח",
+      "kjvText": "was comforted after his mother's",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 24:67",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 67,
+      "hebrewText": "וַיִּנָּחֵ֥ם יִצְחָ֖ק  אַחֲרֵ֥י   אִמּֽוֹ׃ פ",
+      "kjvText": "was comforted after his mother's",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 25:11",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 11,
+      "hebrewText": "וַיְהִ֗י  אַחֲרֵי֙   מ֣וֹת אַבְרָהָ֔ם",
+      "kjvText": "And it came to pass after the death",
+      "highlightedWord": "And it came to pass after"
+    },
+    {
+      "reference": "Genesis 25:26",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 26,
+      "hebrewText": "וְאַֽחֲרֵי־   כֵ֞ן יָצָ֣א",
+      "kjvText": "And after that came his brother",
+      "highlightedWord": "And after"
+    },
+    {
+      "reference": "Genesis 26:18",
+      "book": "Genesis",
+      "chapter": 26,
+      "verse": 18,
+      "hebrewText": "וַיְסַתְּמ֣וּם פְּלִשְׁתִּ֔ים  אַחֲרֵ֖י   מ֣וֹת אַבְרָהָ֑ם",
+      "kjvText": "had stopped them after the death",
+      "highlightedWord": "them after"
+    },
+    {
+      "reference": "Genesis 30:21",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 21,
+      "hebrewText": "וְאַחַ֖ר   יָ֣לְדָה בַּ֑ת",
+      "kjvText": "And afterwards she bare a daughter,",
+      "highlightedWord": "And afterwards"
+    },
+    {
+      "reference": "Genesis 31:23",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 23,
+      "hebrewText": "עִמּ֔וֹ וַיִּרְדֹּ֣ף  אַחֲרָ֔יו   דֶּ֖רֶךְ שִׁבְעַ֣ת",
+      "kjvText": "with him, and pursued after him seven",
+      "highlightedWord": "after him"
+    },
+    {
+      "reference": "Genesis 31:36",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 36,
+      "hebrewText": "כִּ֥י דָלַ֖קְתָּ  אַחֲרָֽי׃",
+      "kjvText": "that thou hast so hotly pursued after me?",
+      "highlightedWord": "after me?"
+    },
+    {
+      "reference": "Genesis 32:18",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 18,
+      "hebrewText": "גַם־ ה֖וּא  אַחֲרֵֽינוּ׃",
+      "kjvText": "Esau: and, behold, also he [is] behind us.",
+      "highlightedWord": "and, behold, also he [is] behind us."
+    },
+    {
+      "reference": "Genesis 32:19",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 19,
+      "hebrewText": "כָּל־ הַהֹ֣לְכִ֔ים  אַחֲרֵ֥י   הָעֲדָרִ֖ים לֵאמֹ֑ר",
+      "kjvText": "Jacob [is] behind us. For he said,",
+      "highlightedWord": "[is] behind us."
+    },
+    {
+      "reference": "Genesis 32:20",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 20,
+      "hebrewText": "עַבְדְּךָ֥ יַעֲקֹ֖ב  אַחֲרֵ֑ינוּ   כִּֽי־ אָמַ֞ר",
+      "kjvText": "Jacob [is] behind us. For he said,",
+      "highlightedWord": "[is] behind us."
+    },
+    {
+      "reference": "Genesis 32:20",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 20,
+      "hebrewText": "הַהֹלֶ֣כֶת לְפָנָ֔י  וְאַחֲרֵי־   כֵן֙ אֶרְאֶ֣ה",
+      "kjvText": "before me, and afterward I will see",
+      "highlightedWord": "and afterward"
+    },
+    {
+      "reference": "Genesis 33:7",
+      "book": "Genesis",
+      "chapter": 33,
+      "verse": 7,
+      "hebrewText": "וִילָדֶ֖יהָ וַיִּֽשְׁתַּחֲו֑וּ  וְאַחַ֗ר   נִגַּ֥שׁ יוֹסֵ֛ף",
+      "kjvText": "and bowed themselves: and after came",
+      "highlightedWord": "and after"
+    },
+    {
+      "reference": "Genesis 35:5",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 5,
+      "hebrewText": "וְלֹ֣א רָֽדְפ֔וּ  אַחֲרֵ֖י   בְּנֵ֥י יַעֲקֹֽב׃",
+      "kjvText": "them, and they did not pursue after the sons",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 35:12",
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 12,
+      "hebrewText": "אֶתְּנֶ֑נָּה וּֽלְזַרְעֲךָ֥  אַחֲרֶ֖יךָ   אֶתֵּ֥ן אֶת־",
+      "kjvText": "and to thy seed after thee will I give",
+      "highlightedWord": "after thee"
+    },
+    {
+      "reference": "Genesis 37:17",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 17,
+      "hebrewText": "וַיֵּ֤לֶךְ יוֹסֵף֙  אַחַ֣ר   אֶחָ֔יו וַיִּמְצָאֵ֖ם",
+      "kjvText": "went after his brethren,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 38:30",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 30,
+      "hebrewText": "וְאַחַר֙   יָצָ֣א אָחִ֔יו",
+      "kjvText": "And afterward came out his brother,",
+      "highlightedWord": "And afterward"
+    },
+    {
+      "reference": "Genesis 39:7",
+      "book": "Genesis",
+      "chapter": 39,
+      "verse": 7,
+      "hebrewText": "וַיְהִ֗י  אַחַר֙   הַדְּבָרִ֣ים הָאֵ֔לֶּה",
+      "kjvText": "And it came to pass after these things,",
+      "highlightedWord": "And it came to pass after"
+    },
+    {
+      "reference": "Genesis 40:1",
+      "book": "Genesis",
+      "chapter": 40,
+      "verse": 1,
+      "hebrewText": "וַיְהִ֗י  אַחַר֙   הַדְּבָרִ֣ים הָאֵ֔לֶּה",
+      "kjvText": "And it came to pass after these things,",
+      "highlightedWord": "And it came to pass after"
+    },
+    {
+      "reference": "Genesis 41:3",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 3,
+      "hebrewText": "אֲחֵר֗וֹת עֹל֤וֹת  אַחֲרֵיהֶן֙   מִן־ הַיְאֹ֔ר",
+      "kjvText": "came up after them out of the river,",
+      "highlightedWord": "after them"
+    },
+    {
+      "reference": "Genesis 41:6",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 6,
+      "hebrewText": "קָדִ֑ים צֹמְח֖וֹת  אַחֲרֵיהֶֽן׃",
+      "kjvText": "sprung up after them.",
+      "highlightedWord": "after them."
+    },
+    {
+      "reference": "Genesis 41:19",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 19,
+      "hebrewText": "אֲחֵרוֹת֙ עֹל֣וֹת  אַחֲרֵיהֶ֔ן   דַּלּ֨וֹת וְרָע֥וֹת",
+      "kjvText": "kine came up after them, poor and very",
+      "highlightedWord": "after them,"
+    },
+    {
+      "reference": "Genesis 41:23",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 23,
+      "hebrewText": "קָדִ֑ים צֹמְח֖וֹת  אַחֲרֵיהֶֽם׃",
+      "kjvText": "sprung up after them:",
+      "highlightedWord": "after them:"
+    },
+    {
+      "reference": "Genesis 41:27",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 27,
+      "hebrewText": "וְהָרָעֹ֜ת הָעֹלֹ֣ת  אַחֲרֵיהֶ֗ן   שֶׁ֤בַע שָׁנִים֙",
+      "kjvText": "that came up after them [are] seven",
+      "highlightedWord": "after them"
+    },
+    {
+      "reference": "Genesis 41:30",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 30,
+      "hebrewText": "שְׁנֵ֤י רָעָב֙  אַחֲרֵיהֶ֔ן   וְנִשְׁכַּ֥ח כָּל־",
+      "kjvText": "And there shall arise after them seven",
+      "highlightedWord": "after them"
+    },
+    {
+      "reference": "Genesis 41:31",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 31,
+      "hebrewText": "הָרָעָ֥ב הַה֖וּא  אַחֲרֵי־   כֵ֑ן כִּֽי־",
+      "kjvText": "unto Joseph, Forasmuch as God",
+      "highlightedWord": "Forasmuch"
+    },
+    {
+      "reference": "Genesis 41:39",
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 39,
+      "hebrewText": "אֶל־ יוֹסֵ֔ף  אַחֲרֵ֨י   הוֹדִ֧יעַ אֱלֹהִ֛ים",
+      "kjvText": "unto Joseph, Forasmuch as God",
+      "highlightedWord": "Forasmuch"
+    },
+    {
+      "reference": "Genesis 44:4",
+      "book": "Genesis",
+      "chapter": 44,
+      "verse": 4,
+      "hebrewText": "ק֥וּם רְדֹ֖ף  אַחֲרֵ֣י   הָֽאֲנָשִׁ֑ים וְהִשַּׂגְתָּם֙",
+      "kjvText": "follow after the men;",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 45:15",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 15,
+      "hebrewText": "וַיֵּ֣בְךְּ עֲלֵיהֶ֑ם  וְאַ֣חֲרֵי   כֵ֔ן דִּבְּר֥וּ",
+      "kjvText": "and wept upon them: and after that his brethren",
+      "highlightedWord": "upon them: and after"
+    },
+    {
+      "reference": "Genesis 46:30",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 30,
+      "hebrewText": "אָמ֣וּתָה הַפָּ֑עַם  אַחֲרֵי֙   רְאוֹתִ֣י אֶת־",
+      "kjvText": "let me die, since I have seen",
+      "highlightedWord": "since"
+    },
+    {
+      "reference": "Genesis 48:1",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 1,
+      "hebrewText": "וַיְהִ֗י  אַחֲרֵי֙   הַדְּבָרִ֣ים הָאֵ֔לֶּה",
+      "kjvText": "And it came to pass after these things,",
+      "highlightedWord": "And it came to pass after"
+    },
+    {
+      "reference": "Genesis 48:4",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 4,
+      "hebrewText": "הַזֹּ֛את לְזַרְעֲךָ֥  אַחֲרֶ֖יךָ   אֲחֻזַּ֥ת עוֹלָֽם׃",
+      "kjvText": "to thy seed after thee [for] an everlasting",
+      "highlightedWord": "after thee"
+    },
+    {
+      "reference": "Genesis 48:6",
+      "book": "Genesis",
+      "chapter": 48,
+      "verse": 6,
+      "hebrewText": "אֲשֶׁר־ הוֹלַ֥דְתָּ  אַחֲרֵיהֶ֖ם   לְךָ֣ יִהְי֑וּ",
+      "kjvText": "which thou begettest after them, shall be thine, [and] shall be called",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Genesis 50:14",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 14,
+      "hebrewText": "אֶת־ אָבִ֑יו  אַחֲרֵ֖י   קָבְר֥וֹ אֶת־",
+      "kjvText": "his father, after he had buried",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Exodus 3:1",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "אֶת־ הַצֹּאן֙  אַחַ֣ר   הַמִּדְבָּ֔ר וַיָּבֹ֛א",
+      "kjvText": "the flock to the backside of the desert,",
+      "highlightedWord": "to the backside"
+    },
+    {
+      "reference": "Exodus 3:20",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 20,
+      "hebrewText": "אֶֽעֱשֶׂ֖ה בְּקִרְבּ֑וֹ  וְאַחֲרֵי־   כֵ֖ן יְשַׁלַּ֥ח",
+      "kjvText": "in the midst thereof: and after that he will let you go.",
+      "highlightedWord": "thereof: and after"
+    },
+    {
+      "reference": "Exodus 5:1",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "וְאַחַ֗ר   בָּ֚אוּ מֹשֶׁ֣ה",
+      "kjvText": "And afterward Moses and Aaron",
+      "highlightedWord": "And afterward"
+    },
+    {
+      "reference": "Exodus 7:25",
+      "book": "Exodus",
+      "chapter": 7,
+      "verse": 25,
+      "hebrewText": "שִׁבְעַ֣ת יָמִ֑ים  אַחֲרֵ֥י   הַכּוֹת־ יְהוָ֖ה",
+      "kjvText": "were fulfilled, after that the LORD",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Exodus 10:14",
+      "book": "Exodus",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "אַרְבֶּה֙ כָּמֹ֔הוּ  וְאַחֲרָ֖יו   לֹ֥א יִֽהְיֶה־",
+      "kjvText": "locusts as they, neither after them shall be such.",
+      "highlightedWord": "as they, neither after"
+    },
+    {
+      "reference": "Exodus 11:1",
+      "book": "Exodus",
+      "chapter": 11,
+      "verse": 1,
+      "hebrewText": "וְעַל־ מִצְרַ֔יִם  אַֽחֲרֵי־   כֵ֕ן יְשַׁלַּ֥ח",
+      "kjvText": "and upon Egypt; afterwards he will let you go",
+      "highlightedWord": "afterwards"
+    },
+    {
+      "reference": "Exodus 11:5",
+      "book": "Exodus",
+      "chapter": 11,
+      "verse": 5,
+      "hebrewText": "הַשִּׁפְחָ֔ה אֲשֶׁ֖ר  אַחַ֣ר   הָרֵחָ֑יִם וְכֹ֖ל",
+      "kjvText": "of the maidservant that [is] behind the mill;",
+      "highlightedWord": "that [is] behind"
+    },
+    {
+      "reference": "Exodus 11:8",
+      "book": "Exodus",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "אֲשֶׁר־ בְּרַגְלֶ֔יךָ  וְאַחֲרֵי־   כֵ֖ן אֵצֵ֑א",
+      "kjvText": "that follow thee: and after that I will go out.",
+      "highlightedWord": "thee: and after"
+    },
+    {
+      "reference": "Exodus 14:4",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "פַּרְעֹה֮ וְרָדַ֣ף  אַחֲרֵיהֶם֒   וְאִכָּבְדָ֤ה בְּפַרְעֹה֙",
+      "kjvText": "that he shall follow after them; and I will be honoured",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Exodus 14:8",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "מִצְרַ֔יִם וַיִּרְדֹּ֕ף  אַחֲרֵ֖י   בְּנֵ֣י יִשְׂרָאֵ֑ל",
+      "kjvText": "and he pursued after the children",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Exodus 14:9",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 9,
+      "hebrewText": "וַיִּרְדְּפ֨וּ מִצְרַ֜יִם  אַחֲרֵיהֶ֗ם   וַיַּשִּׂ֤יגוּ אוֹתָם֙",
+      "kjvText": "pursued after them, all the horses",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Exodus 14:10",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 10,
+      "hebrewText": "מִצְרַ֣יִם ׀ נֹסֵ֣עַ  אַחֲרֵיהֶ֗ם   וַיִּֽירְאוּ֙ מְאֹ֔ד",
+      "kjvText": "marched after them; and they were sore",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Exodus 14:17",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 17,
+      "hebrewText": "מִצְרַ֔יִם וְיָבֹ֖אוּ  אַחֲרֵיהֶ֑ם   וְאִכָּבְדָ֤ה בְּפַרְעֹה֙",
+      "kjvText": "and they shall follow them: and I will get me honour",
+      "highlightedWord": "them:"
+    },
+    {
+      "reference": "Exodus 14:19",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "יִשְׂרָאֵ֔ל וַיֵּ֖לֶךְ  מֵאַחֲרֵיהֶ֑ם   וַיִּסַּ֞ע עַמּ֤וּד",
+      "kjvText": "and went behind them; and the pillar",
+      "highlightedWord": "behind"
+    },
+    {
+      "reference": "Exodus 14:19",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "מִפְּנֵיהֶ֔ם וַיַּֽעֲמֹ֖ד  מֵאַחֲרֵיהֶֽם׃",
+      "kjvText": "and stood behind them:",
+      "highlightedWord": "behind"
+    },
+    {
+      "reference": "Exodus 14:23",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 23,
+      "hebrewText": "מִצְרַ֙יִם֙ וַיָּבֹ֣אוּ  אַחֲרֵיהֶ֔ם   כֹּ֚ל ס֣וּס",
+      "kjvText": "and went in after them to the midst",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Exodus 14:28",
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 28,
+      "hebrewText": "פַּרְעֹ֔ה הַבָּאִ֥ים  אַחֲרֵיהֶ֖ם   בַּיָּ֑ם לֹֽא־",
+      "kjvText": "into the sea after them; there remained",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Exodus 15:20",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 20,
+      "hebrewText": "כָֽל־ הַנָּשִׁים֙  אַחֲרֶ֔יהָ   בְּתֻפִּ֖ים וּבִמְחֹלֹֽת׃",
+      "kjvText": "went out after her with timbrels",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Exodus 18:2",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "אֵ֣שֶׁת מֹשֶׁ֑ה  אַחַ֖ר   שִׁלּוּחֶֽיהָ׃",
+      "kjvText": "wife, after he had sent her back,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Exodus 23:2",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 2,
+      "hebrewText": "לֹֽא־ תִהְיֶ֥ה  אַחֲרֵֽי־   רַבִּ֖ים לְרָעֹ֑ת",
+      "kjvText": "Thou shalt not follow a multitude",
+      "highlightedWord": "Thou shalt not follow"
+    },
+    {
+      "reference": "Exodus 23:2",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 2,
+      "hebrewText": "רִ֗ב לִנְטֹ֛ת  אַחֲרֵ֥י   רַבִּ֖ים לְהַטֹּֽת׃",
+      "kjvText": "to decline after many",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Exodus 28:43",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 43,
+      "hebrewText": "ל֖וֹ וּלְזַרְע֥וֹ  אַחֲרָֽיו׃   ס",
+      "kjvText": "unto him and his seed after him.",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Exodus 29:29",
+      "book": "Exodus",
+      "chapter": 29,
+      "verse": 29,
+      "hebrewText": "יִהְי֥וּ לְבָנָ֖יו  אַחֲרָ֑יו   לְמָשְׁחָ֣ה בָהֶ֔ם",
+      "kjvText": "shall be his sons' after him, to be anointed",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Exodus 33:8",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 8,
+      "hebrewText": "אָהֳל֑וֹ וְהִבִּ֙יטוּ֙  אַחֲרֵ֣י   מֹשֶׁ֔ה עַד־",
+      "kjvText": "and looked after Moses,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Exodus 34:15",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 15,
+      "hebrewText": "הָאָ֑רֶץ וְזָנ֣וּ ׀  אַחֲרֵ֣י   אֱלֹֽהֵיהֶ֗ם וְזָבְחוּ֙",
+      "kjvText": "and they go a whoring after their gods,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Exodus 34:16",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 16,
+      "hebrewText": "וְזָנ֣וּ בְנֹתָ֗יו  אַחֲרֵי֙   אֱלֹ֣הֵיהֶ֔ן וְהִזְנוּ֙",
+      "kjvText": "go a whoring after their gods,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Exodus 34:16",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 16,
+      "hebrewText": "אֶת־ בָּנֶ֔יךָ  אַחֲרֵ֖י   אֱלֹהֵיהֶֽן׃",
+      "kjvText": "go a whoring after their gods.",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Exodus 34:32",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 32,
+      "hebrewText": "וְאַחֲרֵי־   כֵ֥ן נִגְּשׁ֖וּ",
+      "kjvText": "And afterward all the children",
+      "highlightedWord": "And afterward"
+    },
+    {
+      "reference": "Leviticus 13:7",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 7,
+      "hebrewText": "הַמִּסְפַּ֙חַת֙ בָּע֔וֹר  אַחֲרֵ֧י   הֵרָאֹת֛וֹ אֶל־",
+      "kjvText": "in the skin, after that he hath been seen",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Leviticus 13:35",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 35,
+      "hebrewText": "הַנֶּ֖תֶק בָּע֑וֹר  אַחֲרֵ֖י   טָהֳרָתֽוֹ׃",
+      "kjvText": "much in the skin after his cleansing;",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Leviticus 13:55",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 55,
+      "hebrewText": "וְרָאָ֨ה הַכֹּהֵ֜ן  אַחֲרֵ֣י ׀   הֻכַּבֵּ֣ס אֶת־",
+      "kjvText": "on the plague, after that it is washed:",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Leviticus 13:56",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 56,
+      "hebrewText": "כֵּהָ֣ה הַנֶּ֔גַע  אַחֲרֵ֖י   הֻכַּבֵּ֣ס אֹת֑וֹ",
+      "kjvText": "[be] somewhat dark after the washing",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Leviticus 14:8",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "בַּמַּ֙יִם֙ וְטָהֵ֔ר  וְאַחַ֖ר   יָב֣וֹא אֶל־",
+      "kjvText": "that he may be clean: and after that he shall come",
+      "highlightedWord": "and after"
+    },
+    {
+      "reference": "Leviticus 14:19",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 19,
+      "hebrewText": "הַמִּטַּהֵ֖ר מִטֻּמְאָת֑וֹ  וְאַחַ֖ר   יִשְׁחַ֥ט אֶת־",
+      "kjvText": "from his uncleanness; and afterward he shall kill",
+      "highlightedWord": "and afterward"
+    },
+    {
+      "reference": "Leviticus 14:36",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 36,
+      "hebrewText": "אֲשֶׁ֣ר בַּבָּ֑יִת  וְאַ֥חַר   כֵּ֛ן יָבֹ֥א",
+      "kjvText": "be not made unclean: and afterward the priest",
+      "highlightedWord": "and afterward"
+    },
+    {
+      "reference": "Leviticus 14:43",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 43,
+      "hebrewText": "וּפָרַ֣ח בַּבַּ֔יִת  אַחַ֖ר   חִלֵּ֣ץ אֶת־",
+      "kjvText": "out in the house, after that he hath taken",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Leviticus 14:43",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 43,
+      "hebrewText": "אֶת־ הָאֲבָנִ֑ים  וְאַחֲרֵ֛י   הִקְצ֥וֹת אֶת־",
+      "kjvText": "away the stones, and after he hath scraped",
+      "highlightedWord": "and after"
+    },
+    {
+      "reference": "Leviticus 14:43",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 43,
+      "hebrewText": "אֶת־ הַבַּ֖יִת  וְאַחֲרֵ֥י   הִטּֽוֹחַ׃",
+      "kjvText": "the house, and after it is plaistered;",
+      "highlightedWord": "and after"
+    },
+    {
+      "reference": "Leviticus 14:48",
+      "book": "Leviticus",
+      "chapter": 14,
+      "verse": 48,
+      "hebrewText": "הַנֶּ֙גַע֙ בַּבַּ֔יִת  אַחֲרֵ֖י   הִטֹּ֣חַ אֶת־",
+      "kjvText": "in the house, after the house",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Leviticus 15:28",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 28,
+      "hebrewText": "שִׁבְעַ֥ת יָמִ֖ים  וְאַחַ֥ר   תִּטְהָֽר׃",
+      "kjvText": "days, and after that she shall be clean.",
+      "highlightedWord": "and after"
+    },
+    {
+      "reference": "Leviticus 16:1",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 1,
+      "hebrewText": "אֶל־ מֹשֶׁ֔ה  אַחֲרֵ֣י   מ֔וֹת שְׁנֵ֖י",
+      "kjvText": "unto Moses after the death",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Leviticus 16:26",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 26,
+      "hebrewText": "בְּשָׂר֖וֹ בַּמָּ֑יִם  וְאַחֲרֵי־   כֵ֖ן יָב֥וֹא",
+      "kjvText": "in water, and afterward come",
+      "highlightedWord": "and afterward"
+    },
+    {
+      "reference": "Leviticus 16:28",
+      "book": "Leviticus",
+      "chapter": 16,
+      "verse": 28,
+      "hebrewText": "בְּשָׂר֖וֹ בַּמָּ֑יִם  וְאַחֲרֵי־   כֵ֖ן יָב֥וֹא",
+      "kjvText": "in water, and afterward he shall come",
+      "highlightedWord": "and afterward"
+    },
+    {
+      "reference": "Leviticus 17:7",
+      "book": "Leviticus",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "הֵ֥ם זֹנִ֖ים  אַחֲרֵיהֶ֑ם   חֻקַּ֥ת עוֹלָ֛ם",
+      "kjvText": "unto devils, after whom they have gone a whoring.",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Leviticus 20:5",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "כָּל־ הַזֹּנִ֣ים  אַחֲרָ֗יו   לִזְנ֛וֹת אַחֲרֵ֥י",
+      "kjvText": "and all that go a whoring after him, to commit whoredom",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Leviticus 20:5",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "אַחֲרָ֗יו לִזְנ֛וֹת  אַחֲרֵ֥י   הַמֹּ֖לֶךְ מִקֶּ֥רֶב",
+      "kjvText": "such as have familiar spirits, and after wizards,",
+      "highlightedWord": "and after"
+    },
+    {
+      "reference": "Leviticus 20:6",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 6,
+      "hebrewText": "הַיִּדְּעֹנִ֔ים לִזְנ֖וֹת  אַחֲרֵיהֶ֑ם   וְנָתַתִּ֤י אֶת־",
+      "kjvText": "such as have familiar spirits, and after wizards,",
+      "highlightedWord": "and after"
+    },
+    {
+      "reference": "Leviticus 22:7",
+      "book": "Leviticus",
+      "chapter": 22,
+      "verse": 7,
+      "hebrewText": "הַשֶּׁ֖מֶשׁ וְטָהֵ֑ר  וְאַחַר֙   יֹאכַ֣ל מִן־",
+      "kjvText": "he shall be clean, and shall afterward eat",
+      "highlightedWord": "and shall afterward"
+    },
+    {
+      "reference": "Leviticus 25:15",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 15,
+      "hebrewText": "בְּמִסְפַּ֤ר שָׁנִים֙  אַחַ֣ר   הַיּוֹבֵ֔ל תִּקְנֶ֖ה",
+      "kjvText": "of years after the jubile",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Leviticus 25:46",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 46,
+      "hebrewText": "אֹתָ֜ם לִבְנֵיכֶ֤ם  אַחֲרֵיכֶם֙   לָרֶ֣שֶׁת אֲחֻזָּ֔ה",
+      "kjvText": "for your children after you, to inherit",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Leviticus 25:48",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 48,
+      "hebrewText": "אַחֲרֵ֣י   נִמְכַּ֔ר גְּאֻלָּ֖ה",
+      "kjvText": "After that he is sold",
+      "highlightedWord": "After"
+    },
+    {
+      "reference": "Leviticus 26:33",
+      "book": "Leviticus",
+      "chapter": 26,
+      "verse": 33,
+      "hebrewText": "בַגּוֹיִ֔ם וַהֲרִיקֹתִ֥י  אַחֲרֵיכֶ֖ם   חָ֑רֶב וְהָיְתָ֤ה",
+      "kjvText": "a sword after you: and your land",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Leviticus 27:18",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 18,
+      "hebrewText": "וְאִם־  אַחַ֣ר   הַיֹּבֵל֮ יַקְדִּ֣ישׁ",
+      "kjvText": "his field after the jubile,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Numbers 3:23",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 23,
+      "hebrewText": "מִשְׁפְּחֹ֖ת הַגֵּרְשֻׁנִּ֑י  אַחֲרֵ֧י   הַמִּשְׁכָּ֛ן יַחֲנ֖וּ",
+      "kjvText": "shall pitch behind the tabernacle",
+      "highlightedWord": "behind"
+    },
+    {
+      "reference": "Numbers 4:15",
+      "book": "Numbers",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "בִּנְסֹ֣עַ הַֽמַּחֲנֶה֒  וְאַחֲרֵי־   כֵ֗ן יָבֹ֤אוּ",
+      "kjvText": "is to set forward; after that, the sons",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Numbers 5:26",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 26,
+      "hebrewText": "וְהִקְטִ֖יר הַמִּזְבֵּ֑חָה  וְאַחַ֛ר   יַשְׁקֶ֥ה אֶת־",
+      "kjvText": "[it] upon the altar, and afterward shall cause the woman",
+      "highlightedWord": "and afterward"
+    },
+    {
+      "reference": "Numbers 6:19",
+      "book": "Numbers",
+      "chapter": 6,
+      "verse": 19,
+      "hebrewText": "כַּפֵּ֣י הַנָּזִ֔יר  אַחַ֖ר   הִֽתְגַּלְּח֥וֹ אֶת־",
+      "kjvText": "of the Nazarite, after [the hair of] his separation",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Numbers 6:20",
+      "book": "Numbers",
+      "chapter": 6,
+      "verse": 20,
+      "hebrewText": "שׁ֣וֹק הַתְּרוּמָ֑ה  וְאַחַ֛ר   יִשְׁתֶּ֥ה הַנָּזִ֖יר",
+      "kjvText": "shoulder: and after that the Nazarite",
+      "highlightedWord": "and after"
+    },
+    {
+      "reference": "Numbers 7:88",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 88,
+      "hebrewText": "חֲנֻכַּ֣ת הַמִּזְבֵּ֔חַ  אַחֲרֵ֖י   הִמָּשַׁ֥ח אֹתֽוֹ׃",
+      "kjvText": "of the altar, after that it was anointed.",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Numbers 8:15",
+      "book": "Numbers",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "וְאַֽחֲרֵי־   כֵן֙ יָבֹ֣אוּ",
+      "kjvText": "And after that shall the Levites go in",
+      "highlightedWord": "And after"
+    },
+    {
+      "reference": "Numbers 8:22",
+      "book": "Numbers",
+      "chapter": 8,
+      "verse": 22,
+      "hebrewText": "וְאַחֲרֵי־   כֵ֞ן בָּ֣אוּ",
+      "kjvText": "And after that went the Levites",
+      "highlightedWord": "And after"
+    },
+    {
+      "reference": "Numbers 9:17",
+      "book": "Numbers",
+      "chapter": 9,
+      "verse": 17,
+      "hebrewText": "מֵעַ֣ל הָאֹ֔הֶל  וְאַ֣חֲרֵי־   כֵ֔ן יִסְע֖וּ",
+      "kjvText": "from the tabernacle, then after that the children",
+      "highlightedWord": "then after"
+    },
+    {
+      "reference": "Numbers 12:14",
+      "book": "Numbers",
+      "chapter": 12,
+      "verse": 14,
+      "hebrewText": "מִח֣וּץ לַֽמַּחֲנֶ֔ה  וְאַחַ֖ר   תֵּאָסֵֽף׃",
+      "kjvText": "days, and after that let her be received",
+      "highlightedWord": "and after"
+    },
+    {
+      "reference": "Numbers 12:16",
+      "book": "Numbers",
+      "chapter": 12,
+      "verse": 16,
+      "hebrewText": "וְאַחַ֛ר   נָסְע֥וּ הָעָ֖ם",
+      "kjvText": "And afterward the people removed",
+      "highlightedWord": "And afterward"
+    },
+    {
+      "reference": "Numbers 14:24",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 24,
+      "hebrewText": "עִמּ֔וֹ וַיְמַלֵּ֖א  אַחֲרָ֑י   וַהֲבִֽיאֹתִ֗יו אֶל־",
+      "kjvText": "spirit with him, and hath followed me fully,",
+      "highlightedWord": "with him, and hath followed"
+    },
+    {
+      "reference": "Numbers 14:43",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 43,
+      "hebrewText": "כֵּ֤ן שַׁבְתֶּם֙  מֵאַחֲרֵ֣י   יְהוָ֔ה וְלֹא־",
+      "kjvText": "because ye are turned away from the LORD,",
+      "highlightedWord": "away"
+    },
+    {
+      "reference": "Numbers 15:39",
+      "book": "Numbers",
+      "chapter": 15,
+      "verse": 39,
+      "hebrewText": "וְלֹֽא־ תָתֻ֜רוּ  אַחֲרֵ֤י   לְבַבְכֶם֙ וְאַחֲרֵ֣י",
+      "kjvText": "them; and that ye seek not after your own heart",
+      "highlightedWord": "not after"
+    },
+    {
+      "reference": "Numbers 15:39",
+      "book": "Numbers",
+      "chapter": 15,
+      "verse": 39,
+      "hebrewText": "אַחֲרֵ֤י לְבַבְכֶם֙  וְאַחֲרֵ֣י   עֵֽינֵיכֶ֔ם אֲשֶׁר־",
+      "kjvText": "and your own eyes, after which ye use to go a whoring:",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Numbers 15:39",
+      "book": "Numbers",
+      "chapter": 15,
+      "verse": 39,
+      "hebrewText": "אַתֶּ֥ם זֹנִ֖ים  אַחֲרֵיהֶֽם׃",
+      "kjvText": "of Israel followed him.",
+      "highlightedWord": "him."
+    },
+    {
+      "reference": "Numbers 16:25",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 25,
+      "hebrewText": "וַאֲבִירָ֑ם וַיֵּלְכ֥וּ  אַחֲרָ֖יו   זִקְנֵ֥י יִשְׂרָאֵֽל׃",
+      "kjvText": "of Israel followed him.",
+      "highlightedWord": "him."
+    },
+    {
+      "reference": "Numbers 19:7",
+      "book": "Numbers",
+      "chapter": 19,
+      "verse": 7,
+      "hebrewText": "בְּשָׂרוֹ֙ בַּמַּ֔יִם  וְאַחַ֖ר   יָב֣וֹא אֶל־",
+      "kjvText": "in water, and afterward he shall come",
+      "highlightedWord": "and afterward"
+    },
+    {
+      "reference": "Numbers 25:8",
+      "book": "Numbers",
+      "chapter": 25,
+      "verse": 8,
+      "hebrewText": "וַ֠יָּבֹא  אַחַ֨ר   אִֽישׁ־ יִשְׂרָאֵ֜ל",
+      "kjvText": "And he went after the man of Israel",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Numbers 25:13",
+      "book": "Numbers",
+      "chapter": 25,
+      "verse": 13,
+      "hebrewText": "לּוֹ֙ וּלְזַרְע֣וֹ  אַחֲרָ֔יו   בְּרִ֖ית כְּהֻנַּ֣ת",
+      "kjvText": "And he shall have it, and his seed after him, [even] the covenant",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Numbers 25:18",
+      "book": "Numbers",
+      "chapter": 25,
+      "verse": 18,
+      "hebrewText": "-19 וַיְהִ֖י  אַחֲרֵ֣י   הַמַּגֵּפָ֑ה פ",
+      "kjvText": "make them void after that he hath heard",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Numbers 30:15",
+      "book": "Numbers",
+      "chapter": 30,
+      "verse": 15,
+      "hebrewText": "יָפֵ֛ר אֹתָ֖ם  אַחֲרֵ֣י   שָׁמְע֑וֹ וְנָשָׂ֖א",
+      "kjvText": "make them void after that he hath heard",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Numbers 31:2",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 2,
+      "hebrewText": "מֵאֵ֖ת הַמִּדְיָנִ֑ים  אַחַ֖ר   תֵּאָסֵ֥ף אֶל־",
+      "kjvText": "of the Midianites: afterward shalt thou be gathered",
+      "highlightedWord": "afterward"
+    },
+    {
+      "reference": "Numbers 31:24",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 24,
+      "hebrewText": "הַשְּׁבִיעִ֖י וּטְהַרְתֶּ֑ם  וְאַחַ֖ר   תָּבֹ֥אוּ אֶל־",
+      "kjvText": "and ye shall be clean, and afterward ye shall come",
+      "highlightedWord": "and afterward"
+    },
+    {
+      "reference": "Numbers 32:11",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 11,
+      "hebrewText": "לֹא־ מִלְא֖וּ  אַחֲרָֽי׃",
+      "kjvText": "because they have not wholly followed me:",
+      "highlightedWord": "followed"
+    },
+    {
+      "reference": "Numbers 32:12",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 12,
+      "hebrewText": "כִּ֥י מִלְא֖וּ  אַחֲרֵ֥י   יְהוָֽה׃",
+      "kjvText": "for they have wholly followed the LORD.",
+      "highlightedWord": "followed"
+    },
+    {
+      "reference": "Numbers 32:15",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 15,
+      "hebrewText": "כִּ֤י תְשׁוּבֻן֙  מֵֽאַחֲרָ֔יו   וְיָסַ֣ף ע֔וֹד",
+      "kjvText": "For if ye turn away from after him, he will yet again",
+      "highlightedWord": "from after"
+    },
+    {
+      "reference": "Numbers 32:22",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 22,
+      "hebrewText": "לִפְנֵ֤י יְהוָה֙  וְאַחַ֣ר   תָּשֻׁ֔בוּ וִהְיִיתֶ֧ם",
+      "kjvText": "the LORD: then afterward ye shall return,",
+      "highlightedWord": "then afterward"
+    },
+    {
+      "reference": "Numbers 35:28",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 28,
+      "hebrewText": "הַכֹּהֵ֣ן הַגָּדֹ֑ל  וְאַחֲרֵ֥י   מוֹת֙ הַכֹּהֵ֣ן",
+      "kjvText": "priest: but after the death",
+      "highlightedWord": "but after"
+    },
+    {
+      "reference": "Deuteronomy 1:4",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "אַחֲרֵ֣י   הַכֹּת֗וֹ אֵ֚ת",
+      "kjvText": "After he had slain Sihon",
+      "highlightedWord": "After"
+    },
+    {
+      "reference": "Deuteronomy 1:8",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "לָהֶ֔ם וּלְזַרְעָ֖ם  אַחֲרֵיהֶֽם׃",
+      "kjvText": "unto them and to their seed after them.",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Deuteronomy 1:36",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 36,
+      "hebrewText": "אֲשֶׁ֥ר מִלֵּ֖א  אַחֲרֵ֥י   יְהוָֽה׃",
+      "kjvText": "because he hath wholly followed the LORD.",
+      "highlightedWord": "followed"
+    },
+    {
+      "reference": "Deuteronomy 4:3",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "אֲשֶׁ֤ר הָלַךְ֙  אַחֲרֵ֣י   בַֽעַל־ פְּע֔וֹר",
+      "kjvText": "their seed after them, and brought thee out",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Deuteronomy 4:37",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 37,
+      "hebrewText": "וַיִּבְחַ֥ר בְּזַרְע֖וֹ  אַחֲרָ֑יו   וַיּוֹצִֽאֲךָ֧ בְּפָנָ֛יו",
+      "kjvText": "their seed after them, and brought thee out",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Deuteronomy 4:40",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 40,
+      "hebrewText": "לְךָ֔ וּלְבָנֶ֖יךָ  אַחֲרֶ֑יךָ   וּלְמַ֨עַן תַּאֲרִ֤יךְ",
+      "kjvText": "with thee, and with thy children after thee, and that thou mayest prolong",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Deuteronomy 6:14",
+      "book": "Deuteronomy",
+      "chapter": 6,
+      "verse": 14,
+      "hebrewText": "לֹ֣א תֵֽלְכ֔וּן  אַחֲרֵ֖י   אֱלֹהִ֣ים אֲחֵרִ֑ים",
+      "kjvText": "Ye shall not go after other gods,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Deuteronomy 7:4",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "אֶת־ בִּנְךָ֙  מֵֽאַחֲרַ֔י   וְעָבְד֖וּ אֱלֹהִ֣ים",
+      "kjvText": "thy son from following me, that they may serve",
+      "highlightedWord": "from following"
+    },
+    {
+      "reference": "Deuteronomy 8:19",
+      "book": "Deuteronomy",
+      "chapter": 8,
+      "verse": 19,
+      "hebrewText": "אֱלֹהֶ֔יךָ וְהָֽלַכְתָּ֗  אַחֲרֵי֙   אֱלֹהִ֣ים אֲחֵרִ֔ים",
+      "kjvText": "thy God, and walk after other gods,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Deuteronomy 10:15",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "וַיִּבְחַ֞ר בְּזַרְעָ֣ם  אַחֲרֵיהֶ֗ם   בָּכֶ֛ם מִכָּל־",
+      "kjvText": "their seed after them, [even] you above all people,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Deuteronomy 11:4",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 4,
+      "hebrewText": "פְּנֵיהֶ֔ם בְּרָדְפָ֖ם  אַחֲרֵיכֶ֑ם   וַיְאַבְּדֵ֣ם יְהוָ֔ה",
+      "kjvText": "as they pursued after you, and [how] the LORD",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Deuteronomy 11:28",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 28,
+      "hebrewText": "הַיּ֑וֹם לָלֶ֗כֶת  אַחֲרֵ֛י   אֱלֹהִ֥ים אֲחֵרִ֖ים",
+      "kjvText": "you this day, to go after other gods,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Deuteronomy 11:30",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 30,
+      "hebrewText": "בְּעֵ֣בֶר הַיַּרְדֵּ֗ן  אַֽחֲרֵי֙   דֶּ֚רֶךְ מְב֣וֹא",
+      "kjvText": "Jordan, by the way",
+      "highlightedWord": "by"
+    },
+    {
+      "reference": "Deuteronomy 12:25",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 25,
+      "hebrewText": "לְךָ֙ וּלְבָנֶ֣יךָ  אַחֲרֶ֔יךָ   כִּֽי־ תַעֲשֶׂ֥ה",
+      "kjvText": "with thee, and with thy children after thee, when thou shalt do",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Deuteronomy 12:28",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 28,
+      "hebrewText": "לְךָ֜ וּלְבָנֶ֤יךָ  אַחֲרֶ֙יךָ֙   עַד־ עוֹלָ֔ם",
+      "kjvText": "with thee, and with thy children after thee for",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Deuteronomy 12:30",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 30,
+      "hebrewText": "פֶּן־ תִּנָּקֵשׁ֙  אַחֲרֵיהֶ֔ם   אַחֲרֵ֖י הִשָּׁמְדָ֣ם",
+      "kjvText": "to thyself that thou be not snared by following them, after",
+      "highlightedWord": "by following"
+    },
+    {
+      "reference": "Deuteronomy 12:30",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 30,
+      "hebrewText": "תִּנָּקֵשׁ֙ אַחֲרֵיהֶ֔ם  אַחֲרֵ֖י   הִשָּׁמְדָ֣ם מִפָּנֶ֑יךָ",
+      "kjvText": "by following them, after that they be destroyed",
+      "highlightedWord": "them, after"
+    },
+    {
+      "reference": "Deuteronomy 13:2",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "לֵאמֹ֑ר נֵֽלְכָ֞ה  אַחֲרֵ֨י   אֱלֹהִ֧ים אֲחֵרִ֛ים",
+      "kjvText": "Let us go after other",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Deuteronomy 13:4",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "אַחֲרֵ֨י   יְהוָ֧ה אֱלֹהֵיכֶ֛ם",
+      "kjvText": "Ye shall walk after the LORD your God,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Deuteronomy 19:6",
+      "book": "Deuteronomy",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "גֹּאֵ֨ל הַדָּ֜ם  אַחֲרֵ֣י   הָרֹצֵ֗חַ כִּי־",
+      "kjvText": "month: and after that thou shalt go",
+      "highlightedWord": "and after"
+    },
+    {
+      "reference": "Deuteronomy 21:13",
+      "book": "Deuteronomy",
+      "chapter": 21,
+      "verse": 13,
+      "hebrewText": "יֶ֣רַח יָמִ֑ים  וְאַ֨חַר   כֵּ֜ן תָּב֤וֹא",
+      "kjvText": "month: and after that thou shalt go",
+      "highlightedWord": "and after"
+    },
+    {
+      "reference": "Deuteronomy 23:14",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 14,
+      "hebrewText": "דָּבָ֔ר וְשָׁ֖ב  מֵאַחֲרֶֽיךָ׃   ס",
+      "kjvText": "in thee, and turn away from thee.",
+      "highlightedWord": "from thee."
+    },
+    {
+      "reference": "Deuteronomy 24:4",
+      "book": "Deuteronomy",
+      "chapter": 24,
+      "verse": 4,
+      "hebrewText": "ל֣וֹ לְאִשָּׁ֗ה  אַחֲרֵי֙   אֲשֶׁ֣ר הֻטַּמָּ֔אָה",
+      "kjvText": "to be his wife, after that she is defiled;",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Deuteronomy 24:20",
+      "book": "Deuteronomy",
+      "chapter": 24,
+      "verse": 20,
+      "hebrewText": "לֹ֥א תְפָאֵ֖ר  אַחֲרֶ֑יךָ   לַגֵּ֛ר לַיָּת֥וֹם",
+      "kjvText": "thou shalt not go over the boughs again: it shall be for the stranger,",
+      "highlightedWord": "again:"
+    },
+    {
+      "reference": "Deuteronomy 24:21",
+      "book": "Deuteronomy",
+      "chapter": 24,
+      "verse": 21,
+      "hebrewText": "לֹ֥א תְעוֹלֵ֖ל  אַחֲרֶ֑יךָ   לַגֵּ֛ר לַיָּת֥וֹם",
+      "kjvText": "thou shalt not glean [it] afterward: it shall be for the stranger,",
+      "highlightedWord": "[it] afterward:"
+    },
+    {
+      "reference": "Deuteronomy 25:18",
+      "book": "Deuteronomy",
+      "chapter": 25,
+      "verse": 18,
+      "hebrewText": "כָּל־ הַנֶּחֱשָׁלִ֣ים  אַֽחַרֶ֔יךָ   וְאַתָּ֖ה עָיֵ֣ף",
+      "kjvText": "of thee, [even] all [that were] feeble behind thee, when thou [wast] faint",
+      "highlightedWord": "behind"
+    },
+    {
+      "reference": "Deuteronomy 28:14",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 14,
+      "hebrewText": "וּשְׂמֹ֑אול לָלֶ֗כֶת  אַחֲרֵ֛י   אֱלֹהִ֥ים אֲחֵרִ֖ים",
+      "kjvText": "to go after other",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Deuteronomy 29:22",
+      "book": "Deuteronomy",
+      "chapter": 29,
+      "verse": 22,
+      "hebrewText": "אֲשֶׁ֤ר יָק֙וּמוּ֙  מֵאַ֣חֲרֵיכֶ֔ם   וְהַ֨נָּכְרִ֔י אֲשֶׁ֥ר",
+      "kjvText": "that shall rise up after you, and the stranger",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Deuteronomy 31:16",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 16,
+      "hebrewText": "הַזֶּ֜ה וְזָנָ֣ה ׀  אַחֲרֵ֣י ׀   אֱלֹהֵ֣י נֵֽכַר־",
+      "kjvText": "and go a whoring after the gods",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Deuteronomy 31:27",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 27,
+      "hebrewText": "וְאַ֖ף כִּי־  אַחֲרֵ֥י   מוֹתִֽי׃",
+      "kjvText": "against the LORD; and how much more after my death?",
+      "highlightedWord": "and how much more after"
+    },
+    {
+      "reference": "Deuteronomy 31:29",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 29,
+      "hebrewText": "כִּ֣י יָדַ֗עְתִּי  אַחֲרֵ֤י   מוֹתִי֙ כִּֽי־",
+      "kjvText": "For I know that after my death",
+      "highlightedWord": "that after"
+    },
+    {
+      "reference": "Joshua 1:1",
+      "book": "Joshua",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "וַיְהִ֗י  אַחֲרֵ֛י   מ֥וֹת מֹשֶׁ֖ה",
+      "kjvText": "Now after the death of Moses",
+      "highlightedWord": "Now after"
+    },
+    {
+      "reference": "Joshua 2:5",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "רִדְפ֥וּ מַהֵ֛ר  אַחֲרֵיהֶ֖ם   כִּ֥י תַשִּׂיגֽוּם׃",
+      "kjvText": "not: pursue after them quickly;",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Joshua 2:7",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "וְהָאֲנָשִׁ֗ים רָדְפ֤וּ  אַֽחֲרֵיהֶם֙   דֶּ֣רֶךְ הַיַּרְדֵּ֔ן",
+      "kjvText": "pursued after them the way",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Joshua 2:7",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "וְהַשַּׁ֣עַר סָגָ֔רוּ  אַחֲרֵ֕י   כַּאֲשֶׁ֛ר יָצְא֥וּ",
+      "kjvText": "and as soon as they which pursued after them were gone out,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Joshua 2:7",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "יָצְא֥וּ הָרֹדְפִ֖ים  אַחֲרֵיהֶֽם׃",
+      "kjvText": "be returned: and afterward may ye go",
+      "highlightedWord": "and afterward"
+    },
+    {
+      "reference": "Joshua 2:16",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "שׁ֣וֹב הָרֹֽדְפִ֔ים  וְאַחַ֖ר   תֵּלְכ֥וּ לְדַרְכְּכֶֽם׃",
+      "kjvText": "be returned: and afterward may ye go",
+      "highlightedWord": "and afterward"
+    },
+    {
+      "reference": "Joshua 3:3",
+      "book": "Joshua",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "מִמְּק֣וֹמְכֶ֔ם וַהֲלַכְתֶּ֖ם  אַחֲרָֽיו׃",
+      "kjvText": "from your place, and go after it.",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Joshua 6:8",
+      "book": "Joshua",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "יְהוָ֔ה הֹלֵ֖ךְ  אַחֲרֵיהֶֽם׃",
+      "kjvText": "of the LORD followed them.",
+      "highlightedWord": "them."
+    },
+    {
+      "reference": "Joshua 6:9",
+      "book": "Joshua",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "וְהַֽמְאַסֵּ֗ף הֹלֵךְ֙  אַחֲרֵ֣י   הָאָר֔וֹן הָל֖וֹךְ",
+      "kjvText": "came after the ark,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Joshua 6:13",
+      "book": "Joshua",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "וְהַֽמְאַסֵּ֗ף הֹלֵךְ֙  אַֽחֲרֵי֙   אֲר֣וֹן יְהוָ֔ה",
+      "kjvText": "came after the ark",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Joshua 7:8",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "מָ֣ה אֹמַ֔ר  אַ֠חֲרֵי   אֲשֶׁ֨ר הָפַ֧ךְ",
+      "kjvText": "what shall I say, when Israel",
+      "highlightedWord": "when"
+    },
+    {
+      "reference": "Joshua 8:2",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "אֹרֵ֛ב לָעִ֖יר  מֵאַחֲרֶֽיהָ׃",
+      "kjvText": "thee an ambush for the city behind it.",
+      "highlightedWord": "behind"
+    },
+    {
+      "reference": "Joshua 8:4",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 4,
+      "hebrewText": "אֹרְבִ֤ים לָעִיר֙  מֵאַחֲרֵ֣י   הָעִ֔יר אַל־",
+      "kjvText": "against the city, [even] behind the city:",
+      "highlightedWord": "[even] behind"
+    },
+    {
+      "reference": "Joshua 8:6",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "וְיָצְא֣וּ  אַחֲרֵ֗ינוּ   עַ֣ד הַתִּיקֵ֤נוּ",
+      "kjvText": "(For they will come out after us) till we have drawn",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Joshua 8:14",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "אֹרֵ֥ב ל֖וֹ  מֵאַחֲרֵ֥י   הָעִֽיר׃",
+      "kjvText": "not that [there were] liers in ambush against him behind the city.",
+      "highlightedWord": "against him behind"
+    },
+    {
+      "reference": "Joshua 8:16",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "ק) לִרְדֹּ֖ף  אַחֲרֵיהֶ֑ם   וַֽיִּרְדְּפוּ֙ אַחֲרֵ֣י",
+      "kjvText": "together to pursue after them: and they pursued",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Joshua 8:16",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "אַחֲרֵיהֶ֑ם וַֽיִּרְדְּפוּ֙  אַחֲרֵ֣י   יְהוֹשֻׁ֔עַ וַיִּנָּתְק֖וּ",
+      "kjvText": "them: and they pursued after Joshua,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Joshua 8:17",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "לֹֽא־ יָצְא֖וּ  אַחֲרֵ֣י   יִשְׂרָאֵ֑ל וַיַּעַזְב֤וּ",
+      "kjvText": "that went not out after Israel:",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Joshua 8:17",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "פְּתוּחָ֔ה וַֽיִּרְדְּפ֖וּ  אַחֲרֵ֥י   יִשְׂרָאֵֽל׃ פ",
+      "kjvText": "looked behind them, they saw,",
+      "highlightedWord": "behind"
+    },
+    {
+      "reference": "Joshua 8:20",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 20,
+      "hebrewText": "אַנְשֵׁי֩ הָעַ֨י  אַחֲרֵיהֶ֜ם   וַיִּרְא֗וּ וְהִנֵּ֨ה",
+      "kjvText": "looked behind them, they saw,",
+      "highlightedWord": "behind"
+    },
+    {
+      "reference": "Joshua 8:34",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 34,
+      "hebrewText": "וְאַֽחֲרֵי־   כֵ֗ן קָרָא֙",
+      "kjvText": "And afterward he read all the words",
+      "highlightedWord": "And afterward"
+    },
+    {
+      "reference": "Joshua 9:16",
+      "book": "Joshua",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "שְׁלֹ֣שֶׁת יָמִ֔ים  אַחֲרֵ֕י   אֲשֶׁר־ כָּרְת֥וּ",
+      "kjvText": "days after they had made",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Joshua 10:14",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "הַהוּא֙ לְפָנָ֣יו  וְאַחֲרָ֔יו   לִשְׁמֹ֥עַ יְהוָ֖ה",
+      "kjvText": "like that before it or after it, that the LORD",
+      "highlightedWord": "it or after"
+    },
+    {
+      "reference": "Joshua 10:19",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 19,
+      "hebrewText": "תַּעֲמֹ֔דוּ רִדְפוּ֙  אַחֲרֵ֣י   אֹֽיְבֵיכֶ֔ם וְזִנַּבְתֶּ֖ם",
+      "kjvText": "ye not, [but] pursue after your enemies,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Joshua 10:26",
+      "book": "Joshua",
+      "chapter": 10,
+      "verse": 26,
+      "hebrewText": "וַיַּכֵּ֨ם יְהוֹשֻׁ֤עַ  אַֽחֲרֵי־   כֵן֙ וַיְמִיתֵ֔ם",
+      "kjvText": "And afterward Joshua smote",
+      "highlightedWord": "And afterward"
+    },
+    {
+      "reference": "Joshua 14:8",
+      "book": "Joshua",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "וְאָנֹכִ֣י מִלֵּ֔אתִי  אַחֲרֵ֖י   יְהוָ֥ה אֱלֹהָֽי׃",
+      "kjvText": "but I wholly followed the LORD",
+      "highlightedWord": "followed"
+    },
+    {
+      "reference": "Joshua 14:9",
+      "book": "Joshua",
+      "chapter": 14,
+      "verse": 9,
+      "hebrewText": "כִּ֣י מִלֵּ֔אתָ  אַחֲרֵ֖י   יְהוָ֥ה אֱלֹהָֽי׃",
+      "kjvText": "because thou hast wholly followed the LORD",
+      "highlightedWord": "followed"
+    },
+    {
+      "reference": "Joshua 14:14",
+      "book": "Joshua",
+      "chapter": 14,
+      "verse": 14,
+      "hebrewText": "אֲשֶׁ֣ר מִלֵּ֔א  אַחֲרֵ֕י   יְהוָ֖ה אֱלֹהֵ֥י",
+      "kjvText": "because that he wholly followed the LORD",
+      "highlightedWord": "followed"
+    },
+    {
+      "reference": "Joshua 20:5",
+      "book": "Joshua",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "גֹּאֵ֤ל הַדָּם֙  אַֽחֲרָ֔יו   וְלֹֽא־ יַסְגִּ֥רוּ",
+      "kjvText": "pursue after him, then they shall not deliver",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Joshua 22:16",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 16,
+      "hebrewText": "לָשׁ֣וּב הַיּ֔וֹם  מֵאַחֲרֵ֖י   יְהוָ֑ה בִּבְנֽוֹתְכֶ֤ם",
+      "kjvText": "this day from following the LORD,",
+      "highlightedWord": "from following"
+    },
+    {
+      "reference": "Joshua 22:18",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 18,
+      "hebrewText": "תָּשֻׁ֣בוּ הַיּ֔וֹם  מֵאַחֲרֵ֖י   יְהוָ֑ה וְהָיָ֗ה",
+      "kjvText": "this day from following the LORD?",
+      "highlightedWord": "from following"
+    },
+    {
+      "reference": "Joshua 22:23",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 23,
+      "hebrewText": "מִזְבֵּ֔חַ לָשׁ֖וּב  מֵאַחֲרֵ֣י   יְהוָ֑ה וְאִם־",
+      "kjvText": "to turn from following the LORD,",
+      "highlightedWord": "from following"
+    },
+    {
+      "reference": "Joshua 22:27",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 27,
+      "hebrewText": "וּבֵ֣ין דֹּרוֹתֵינוּ֮  אַחֲרֵינוּ֒   לַעֲבֹ֞ד אֶת־",
+      "kjvText": "between us, and you, and our generations after us, that we might do",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Joshua 22:29",
+      "book": "Joshua",
+      "chapter": 22,
+      "verse": 29,
+      "hebrewText": "וְלָשׁ֤וּב הַיּוֹם֙  מֵאַחֲרֵ֣י   יְהוָ֔ה לִבְנ֣וֹת",
+      "kjvText": "this day from following the LORD,",
+      "highlightedWord": "from following"
+    },
+    {
+      "reference": "Joshua 23:1",
+      "book": "Joshua",
+      "chapter": 23,
+      "verse": 1,
+      "hebrewText": "מִיָּמִ֣ים רַבִּ֔ים  אַ֠חֲרֵי   אֲשֶׁר־ הֵנִ֨יחַ",
+      "kjvText": "time after that the LORD",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Joshua 24:5",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 5,
+      "hebrewText": "עָשִׂ֖יתִי בְּקִרְבּ֑וֹ  וְאַחַ֖ר   הוֹצֵ֥אתִי אֶתְכֶֽם׃",
+      "kjvText": "among them: and afterward I brought you out.",
+      "highlightedWord": "them: and afterward"
+    },
+    {
+      "reference": "Joshua 24:6",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "וַיִּרְדְּפ֨וּ מִצְרַ֜יִם  אַחֲרֵ֧י   אֲבוֹתֵיכֶ֛ם בְּרֶ֥כֶב",
+      "kjvText": "pursued after your fathers",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Joshua 24:20",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 20,
+      "hebrewText": "וְכִלָּ֣ה אֶתְכֶ֔ם  אַחֲרֵ֖י   אֲשֶׁר־ הֵיטִ֥יב",
+      "kjvText": "and consume you, after that he hath done you good.",
+      "highlightedWord": "you, after"
+    },
+    {
+      "reference": "Joshua 24:29",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 29,
+      "hebrewText": "וַיְהִ֗י  אַֽחֲרֵי֙   הַדְּבָרִ֣ים הָאֵ֔לֶּה",
+      "kjvText": "And it came to pass after these things,",
+      "highlightedWord": "And it came to pass after"
+    },
+    {
+      "reference": "Joshua 24:31",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 31,
+      "hebrewText": "הֶאֱרִ֤יכוּ יָמִים֙  אַחֲרֵ֣י   יְהוֹשֻׁ֔עַ וַאֲשֶׁ֣ר",
+      "kjvText": "Now after the death of Joshua",
+      "highlightedWord": "Now after"
+    },
+    {
+      "reference": "Judges 1:1",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "וַיְהִ֗י  אַחֲרֵי֙   מ֣וֹת יְהוֹשֻׁ֔עַ",
+      "kjvText": "Now after the death of Joshua",
+      "highlightedWord": "Now after"
+    },
+    {
+      "reference": "Judges 1:6",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "בֶ֔זֶק וַֽיִּרְדְּפ֖וּ  אַחֲרָ֑יו   וַיֹּאחֲז֣וּ אֹת֔וֹ",
+      "kjvText": "and they pursued after him, and caught",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 1:9",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "וְאַחַ֗ר   יָֽרְדוּ֙ בְּנֵ֣י",
+      "kjvText": "And afterward the children of Judah",
+      "highlightedWord": "And afterward"
+    },
+    {
+      "reference": "Judges 2:7",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "הֶאֱרִ֤יכוּ יָמִים֙  אַחֲרֵ֣י   יְהוֹשׁ֔וּעַ אֲשֶׁ֣ר",
+      "kjvText": "generation after them, which knew",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 2:10",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 10,
+      "hebrewText": "דּ֨וֹר אַחֵ֜ר  אַחֲרֵיהֶ֗ם   אֲשֶׁ֤ר לֹא־",
+      "kjvText": "generation after them, which knew",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 2:12",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "מִצְרַיִם֒ וַיֵּלְכ֞וּ  אַחֲרֵ֣י ׀   אֱלֹהִ֣ים אֲחֵרִ֗ים",
+      "kjvText": "but they went a whoring after other",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 2:17",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "כִּ֣י זָנ֗וּ  אַֽחֲרֵי֙   אֱלֹהִ֣ים אֲחֵרִ֔ים",
+      "kjvText": "but they went a whoring after other",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 2:19",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "מֵֽאֲבוֹתָ֔ם לָלֶ֗כֶת  אַֽחֲרֵי֙   אֱלֹהִ֣ים אֲחֵרִ֔ים",
+      "kjvText": "also went in after the blade;",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 3:22",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 22,
+      "hebrewText": "גַֽם־ הַנִּצָּ֜ב  אַחַ֣ר   הַלַּ֗הַב וַיִּסְגֹּ֤ר",
+      "kjvText": "also went in after the blade;",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 3:28",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 28,
+      "hebrewText": "אֲלֵהֶם֙ רִדְפ֣וּ  אַחֲרַ֔י   כִּֽי־ נָתַ֨ן",
+      "kjvText": "unto them, Follow after me: for the LORD",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 3:28",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 28,
+      "hebrewText": "בְּיֶדְכֶ֑ם וַיֵּרְד֣וּ  אַחֲרָ֗יו   וַֽיִּלְכְּד֞וּ אֶת־",
+      "kjvText": "And they went down after him, and took",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 3:31",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 31,
+      "hebrewText": "וְאַחֲרָ֤יו   הָיָה֙ שַׁמְגַּ֣ר",
+      "kjvText": "And after him was Shamgar the son",
+      "highlightedWord": "And after"
+    },
+    {
+      "reference": "Judges 4:14",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "אֲלָפִ֛ים אִ֖ישׁ  אַחֲרָֽיו׃",
+      "kjvText": "thousand men after him.",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 4:16",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "וּבָרָ֗ק רָדַ֞ף  אַחֲרֵ֤י   הָרֶ֙כֶב֙ וְאַחֲרֵ֣י",
+      "kjvText": "pursued after the chariots,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 4:16",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "אַחֲרֵ֤י הָרֶ֙כֶב֙  וְאַחֲרֵ֣י   הַֽמַּחֲנֶ֔ה עַ֖ד",
+      "kjvText": "of them against Amalek; after thee, Benjamin,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 5:14",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "שָׁרְשָׁם֙ בַּעֲמָלֵ֔ק  אַחֲרֶ֥יךָ   בִנְיָמִ֖ין בַּֽעֲמָמֶ֑יךָ",
+      "kjvText": "of them against Amalek; after thee, Benjamin,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 6:34",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 34,
+      "hebrewText": "וַיִּזָּעֵ֥ק אֲבִיעֶ֖זֶר  אַחֲרָֽיו׃",
+      "kjvText": "and Abiezer was gathered after him.",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 6:35",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 35,
+      "hebrewText": "גַּם־ ה֖וּא  אַחֲרָ֑יו   וּמַלְאָכִ֣ים שָׁלַ֗ח",
+      "kjvText": "who also was gathered after him: and he sent",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 7:11",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "מַה־ יְדַבֵּ֔רוּ  וְאַחַר֙   תֶּחֱזַ֣קְנָה יָדֶ֔יךָ",
+      "kjvText": "what they say; and afterward shall thine hands",
+      "highlightedWord": "and afterward"
+    },
+    {
+      "reference": "Judges 7:23",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 23,
+      "hebrewText": "מְנַשֶּׁ֑ה וַֽיִּרְדְּפ֖וּ  אַחֲרֵ֥י   מִדְיָֽן׃",
+      "kjvText": "and pursued after the Midianites.",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 8:5",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "וְאָנֹכִ֗י רֹדֵ֛ף  אַחֲרֵ֛י   זֶ֥בַח וְצַלְמֻנָּ֖ע",
+      "kjvText": "and I am pursuing after Zebah",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 8:12",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "וְצַלְמֻנָּ֔ע וַיִּרְדֹּ֖ף  אַחֲרֵיהֶ֑ם   וַיִּלְכֹּ֞ד אֶת־",
+      "kjvText": "he pursued after them, and took",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 8:27",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 27,
+      "hebrewText": "כָֽל־ יִשְׂרָאֵ֛ל  אַחֲרָ֖יו   שָׁ֑ם וַיְהִ֛י",
+      "kjvText": "went thither a whoring after it: which thing became a snare",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 8:33",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 33,
+      "hebrewText": "יִשְׂרָאֵ֔ל וַיִּזְנ֖וּ  אַחֲרֵ֣י   הַבְּעָלִ֑ים וַיָּשִׂ֧ימוּ",
+      "kjvText": "and went a whoring after Baalim,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 9:3",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "וַיֵּ֤ט לִבָּם֙  אַחֲרֵ֣י   אֲבִימֶ֔לֶךְ כִּ֥י",
+      "kjvText": "inclined to follow Abimelech;",
+      "highlightedWord": "to follow"
+    },
+    {
+      "reference": "Judges 9:4",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "וּפֹ֣חֲזִ֔ים וַיֵּלְכ֖וּ  אַחֲרָֽיו׃",
+      "kjvText": "persons, which followed him.",
+      "highlightedWord": "him."
+    },
+    {
+      "reference": "Judges 9:49",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 49,
+      "hebrewText": "שׂוֹכֹ֗ה וַיֵּ֨לְכ֜וּ  אַחֲרֵ֤י   אֲבִימֶ֙לֶךְ֙ וַיָּשִׂ֣ימוּ",
+      "kjvText": "And after Abimelech there arose",
+      "highlightedWord": "And after"
+    },
+    {
+      "reference": "Judges 10:1",
+      "book": "Judges",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "וַיָּקָם֩  אַחֲרֵ֨י   אֲבִימֶ֜לֶךְ לְהוֹשִׁ֣יעַ",
+      "kjvText": "And after Abimelech there arose",
+      "highlightedWord": "And after"
+    },
+    {
+      "reference": "Judges 10:3",
+      "book": "Judges",
+      "chapter": 10,
+      "verse": 3,
+      "hebrewText": "וַיָּ֣קָם  אַחֲרָ֔יו   יָאִ֖יר הַגִּלְעָדִ֑י",
+      "kjvText": "And after him arose Jair,",
+      "highlightedWord": "And after"
+    },
+    {
+      "reference": "Judges 11:36",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 36,
+      "hebrewText": "יָצָ֣א מִפִּ֑יךָ  אַחֲרֵ֡י   אֲשֶׁ֣ר עָשָׂה֩",
+      "kjvText": "out of thy mouth; forasmuch as the LORD",
+      "highlightedWord": "forasmuch"
+    },
+    {
+      "reference": "Judges 12:8",
+      "book": "Judges",
+      "chapter": 12,
+      "verse": 8,
+      "hebrewText": "וַיִּשְׁפֹּ֤ט  אַֽחֲרָיו֙   אֶת־ יִשְׂרָאֵ֔ל",
+      "kjvText": "And after him Ibzan of Bethlehem",
+      "highlightedWord": "And after"
+    },
+    {
+      "reference": "Judges 12:11",
+      "book": "Judges",
+      "chapter": 12,
+      "verse": 11,
+      "hebrewText": "וַיִּשְׁפֹּ֤ט  אַֽחֲרָיו֙   אֶת־ יִשְׂרָאֵ֔ל",
+      "kjvText": "And after him Elon, a Zebulonite,",
+      "highlightedWord": "And after"
+    },
+    {
+      "reference": "Judges 12:13",
+      "book": "Judges",
+      "chapter": 12,
+      "verse": 13,
+      "hebrewText": "וַיִּשְׁפֹּ֥ט  אַחֲרָ֖יו   אֶת־ יִשְׂרָאֵ֑ל",
+      "kjvText": "And after him Abdon the son",
+      "highlightedWord": "And after"
+    },
+    {
+      "reference": "Judges 13:11",
+      "book": "Judges",
+      "chapter": 13,
+      "verse": 11,
+      "hebrewText": "וַיֵּ֥לֶךְ מָנ֖וֹחַ  אַחֲרֵ֣י   אִשְׁתּ֑וֹ וַיָּבֹא֙",
+      "kjvText": "and went after his wife,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 15:7",
+      "book": "Judges",
+      "chapter": 15,
+      "verse": 7,
+      "hebrewText": "נִקַּ֥מְתִּי בָכֶ֖ם  וְאַחַ֥ר   אֶחְדָּֽל׃",
+      "kjvText": "yet will I be avenged of you, and after that I will cease.",
+      "highlightedWord": "of you, and after"
+    },
+    {
+      "reference": "Judges 16:4",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "וַֽיְהִי֙  אַחֲרֵי־   כֵ֔ן וַיֶּאֱהַ֥ב",
+      "kjvText": "And it came to pass afterward, that he loved",
+      "highlightedWord": "And it came to pass afterward,"
+    },
+    {
+      "reference": "Judges 18:12",
+      "book": "Judges",
+      "chapter": 18,
+      "verse": 12,
+      "hebrewText": "הַזֶּ֔ה הִנֵּ֕ה  אַחֲרֵ֖י   קִרְיַ֥ת יְעָרִֽים׃",
+      "kjvText": "unto this day: behold, [it is] behind Kirjathjearim.",
+      "highlightedWord": "behold, [it is] behind"
+    },
+    {
+      "reference": "Judges 19:3",
+      "book": "Judges",
+      "chapter": 19,
+      "verse": 3,
+      "hebrewText": "אִישָׁ֜הּ וַיֵּ֣לֶךְ  אַחֲרֶ֗יהָ   לְדַבֵּ֤ר עַל־",
+      "kjvText": "and went after her, to speak",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Judges 19:5",
+      "book": "Judges",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "פַּת־ לֶ֖חֶם  וְאַחַ֥ר   תֵּלֵֽכוּ׃",
+      "kjvText": "of bread, and afterward go your way.",
+      "highlightedWord": "and afterward"
+    },
+    {
+      "reference": "Judges 19:23",
+      "book": "Judges",
+      "chapter": 19,
+      "verse": 23,
+      "hebrewText": "תָּרֵ֣עוּ נָ֑א  אַ֠חֲרֵי   אֲשֶׁר־ בָּ֞א",
+      "kjvText": "[nay], I pray you, do not [so] wickedly; seeing that this man",
+      "highlightedWord": "seeing"
+    },
+    {
+      "reference": "Judges 20:40",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 40,
+      "hebrewText": "וַיִּ֤פֶן בִּנְיָמִן֙  אַחֲרָ֔יו   וְהִנֵּ֛ה עָלָ֥ה",
+      "kjvText": "looked behind them, and, behold, the flame",
+      "highlightedWord": "behind"
+    },
+    {
+      "reference": "Judges 20:45",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 45,
+      "hebrewText": "אִ֑ישׁ וַיַּדְבִּ֤יקוּ  אַחֲרָיו֙   עַד־ גִּדְעֹ֔ם",
+      "kjvText": "and pursued hard after them unto Gidom,",
+      "highlightedWord": "hard after"
+    },
+    {
+      "reference": "Ruth 1:15",
+      "book": "Ruth",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "אֱלֹהֶ֑יהָ שׁ֖וּבִי  אַחֲרֵ֥י   יְבִמְתֵּֽךְ׃",
+      "kjvText": "return thou after thy sister in law.",
+      "highlightedWord": "thou after"
+    },
+    {
+      "reference": "Ruth 1:16",
+      "book": "Ruth",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "לְעָזְבֵ֖ךְ לָשׁ֣וּב  מֵאַחֲרָ֑יִךְ   כִּ֠י אֶל־",
+      "kjvText": "thee, [or] to return from following after thee: for whither thou goest,",
+      "highlightedWord": "from following after"
+    },
+    {
+      "reference": "Ruth 2:2",
+      "book": "Ruth",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "וַאֲלַקֳטָ֣ה בַשִּׁבֳּלִ֔ים  אַחַ֕ר   אֲשֶׁ֥ר אֶמְצָא־",
+      "kjvText": "ears of corn after [him] in whose sight",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Ruth 2:3",
+      "book": "Ruth",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "וַתְּלַקֵּ֣ט בַּשָּׂדֶ֔ה  אַחֲרֵ֖י   הַקֹּצְרִ֑ים וַיִּ֣קֶר",
+      "kjvText": "in the field after the reapers:",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Ruth 2:7",
+      "book": "Ruth",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "וְאָסַפְתִּ֣י בָֽעֳמָרִ֔ים  אַחֲרֵ֖י   הַקּוֹצְרִ֑ים וַתָּב֣וֹא",
+      "kjvText": "and gather after the reapers",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "Ruth 2:9",
+      "book": "Ruth",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "יִקְצֹרוּן֙ וְהָלַ֣כְתְּ  אַחֲרֵיהֶ֔ן   הֲל֥וֹא צִוִּ֛יתִי",
+      "kjvText": "and go thou after them: have I not charged",
+      "highlightedWord": "thou after"
+    },
+    {
+      "reference": "Ruth 2:11",
+      "book": "Ruth",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "אֶת־ חֲמוֹתֵ֔ךְ  אַחֲרֵ֖י   מ֣וֹת אִישֵׁ֑ךְ",
+      "kjvText": "unto thy mother in law since the death",
+      "highlightedWord": "since"
+    },
+    {
+      "reference": "Ruth 3:10",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "לְבִלְתִּי־ לֶ֗כֶת  אַחֲרֵי֙   הַבַּ֣חוּרִ֔ים אִם־",
+      "kjvText": "[it] beside thee; and I [am] after thee. And he said,",
+      "highlightedWord": "thee; and I [am] after"
+    },
+    {
+      "reference": "Ruth 4:4",
+      "book": "Ruth",
+      "chapter": 4,
+      "verse": 4,
+      "hebrewText": "לִגְא֔וֹל וְאָנֹכִ֖י  אַחֲרֶ֑יךָ   וַיֹּ֖אמֶר אָנֹכִ֥י",
+      "kjvText": "[it] beside thee; and I [am] after thee. And he said,",
+      "highlightedWord": "thee; and I [am] after"
+    },
+    {
+      "reference": "1 Samuel 1:9",
+      "book": "1 Samuel",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "וַתָּ֣קָם חַנָּ֔ה  אַחֲרֵ֛י   אָכְלָ֥ה בְשִׁלֹ֖ה",
+      "kjvText": "rose up after they had eaten",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "1 Samuel 1:9",
+      "book": "1 Samuel",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "אָכְלָ֥ה בְשִׁלֹ֖ה  וְאַחֲרֵ֣י   שָׁתֹ֑ה וְעֵלִ֣י",
+      "kjvText": "in Shiloh, and after they had drunk.",
+      "highlightedWord": "and after"
+    },
+    {
+      "reference": "1 Samuel 5:9",
+      "book": "1 Samuel",
+      "chapter": 5,
+      "verse": 9,
+      "hebrewText": "וַיְהִ֞י  אַחֲרֵ֣י ׀   הֵסַ֣בּוּ אֹת֗וֹ",
+      "kjvText": "And it was [so], that, after they had carried it about,",
+      "highlightedWord": "And it was [so], that, after"
+    },
+    {
+      "reference": "1 Samuel 6:7",
+      "book": "1 Samuel",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "וַהֲשֵׁיבֹתֶ֧ם בְּנֵיהֶ֛ם  מֵאַחֲרֵיהֶ֖ם   הַבָּֽיְתָה׃",
+      "kjvText": "their calves home from them:",
+      "highlightedWord": "from them:"
+    },
+    {
+      "reference": "1 Samuel 6:12",
+      "book": "1 Samuel",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "פְלִשְׁתִּים֙ הֹלְכִ֣ים  אַחֲרֵיהֶ֔ם   עַד־ גְּב֖וּל",
+      "kjvText": "went after them unto the border",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "1 Samuel 7:2",
+      "book": "1 Samuel",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "בֵּ֥ית יִשְׂרָאֵ֖ל  אַחֲרֵ֥י   יְהוָֽה׃ ס",
+      "kjvText": "of Israel lamented after the LORD.",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "1 Samuel 8:3",
+      "book": "1 Samuel",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "ק) וַיִּטּ֖וּ  אַחֲרֵ֣י   הַבָּ֑צַע וַיִּ֨קְחוּ־",
+      "kjvText": "but turned aside after lucre,",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "1 Samuel 9:13",
+      "book": "1 Samuel",
+      "chapter": 9,
+      "verse": 13,
+      "hebrewText": "יְבָרֵ֣ךְ הַזֶּ֔בַח  אַחֲרֵי־   כֵ֖ן יֹאכְל֣וּ",
+      "kjvText": "After that thou shalt come to the hill",
+      "highlightedWord": "After"
+    },
+    {
+      "reference": "1 Samuel 10:5",
+      "book": "1 Samuel",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "אַ֣חַר   כֵּ֗ן תָּבוֹא֙",
+      "kjvText": "After that thou shalt come to the hill",
+      "highlightedWord": "After"
+    },
+    {
+      "reference": "1 Samuel 11:5",
+      "book": "1 Samuel",
+      "chapter": 11,
+      "verse": 5,
+      "hebrewText": "שָׁא֗וּל בָּ֣א  אַחֲרֵ֤י   הַבָּקָר֙ מִן־",
+      "kjvText": "came after the herd",
+      "highlightedWord": "after"
+    },
+    {
+      "reference": "1 Samuel 11:7",
+      "book": "1 Samuel",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "אֵינֶ֨נּוּ יֹצֵ֜א  אַחֲרֵ֤י   שָׁאוּל֙ וְאַחַ֣ר",
+      "kjvText": "Whosoever cometh not forth after Saul",
+      "highlightedWord": "after"
+    }
+  ]
+}

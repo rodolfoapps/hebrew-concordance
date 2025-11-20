@@ -1,0 +1,26 @@
+{
+  "number": "H2591",
+  "lemma": "חִנְטִין",
+  "translit": "chinta'",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:9",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 9,
+      "hebrewText": "לֶאֱלָ֪הּ שְׁמַיָּ֟א  חִנְטִ֞ין   מְלַ֣ח ׀ חֲמַ֣ר",
+      "kjvText": "of heaven, wheat, salt,",
+      "highlightedWord": "wheat,"
+    },
+    {
+      "reference": "Ezra 7:22",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 22,
+      "hebrewText": "מְאָה֒ וְעַד־  חִנְטִין֙   כֹּרִ֣ין מְאָ֔ה",
+      "kjvText": "measures of wheat, and to an hundred",
+      "highlightedWord": "of wheat,"
+    }
+  ]
+}

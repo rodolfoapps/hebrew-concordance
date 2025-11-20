@@ -1,0 +1,26 @@
+{
+  "number": "H7763",
+  "lemma": "שׁוֹמֵר",
+  "translit": "Shomer or Shomer",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Kings 12:21",
+      "book": "2 Kings",
+      "chapter": 12,
+      "verse": 21,
+      "hebrewText": "וִיהוֹזָבָ֨ד בֶּן־  שֹׁמֵ֤ר ׀   עֲבָדָיו֙ הִכֻּ֣הוּ",
+      "kjvText": "the son of Shomer, his servants,",
+      "highlightedWord": "of Shomer,"
+    },
+    {
+      "reference": "1 Chronicles 7:32",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 32,
+      "hebrewText": "יַפְלֵ֔ט וְאֶת־  שׁוֹמֵ֖ר   וְאֶת־ חוֹתָ֑ם",
+      "kjvText": "Japhlet, and Shomer, and Hotham,",
+      "highlightedWord": "and Shomer,"
+    }
+  ]
+}

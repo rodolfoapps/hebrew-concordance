@@ -1,0 +1,44 @@
+{
+  "number": "H1682",
+  "lemma": "דְּבוֹרִים",
+  "translit": "deborah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 1:44",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 44,
+      "hebrewText": "כַּאֲשֶׁ֥ר תַּעֲשֶׂ֖ינָה  הַדְּבֹרִ֑ים   וַֽיַּכְּת֥וּ אֶתְכֶ֛ם",
+      "kjvText": "you, and chased you, as bees do,",
+      "highlightedWord": "you, as bees"
+    },
+    {
+      "reference": "Judges 14:8",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "וְהִנֵּ֨ה עֲדַ֧ת  דְּבוֹרִ֛ים   בִּגְוִיַּ֥ת הָאַרְיֵ֖ה",
+      "kjvText": "and, behold, [there was] a swarm of bees and honey",
+      "highlightedWord": "of bees"
+    },
+    {
+      "reference": "Psalm 118:12",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 12,
+      "hebrewText": "סַבּ֤וּנִי  כִדְבוֹרִ֗ים   דֹּ֭עֲכוּ כְּאֵ֣שׁ",
+      "kjvText": "They compassed me about like bees; they are quenched",
+      "highlightedWord": "like bees;"
+    },
+    {
+      "reference": "Isaiah 7:18",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 18,
+      "hebrewText": "יְאֹרֵ֣י מִצְרָ֑יִם  וְלַ֨דְּבוֹרָ֔ה   אֲשֶׁ֖ר בְּאֶ֥רֶץ",
+      "kjvText": "of Egypt, and for the bee that [is] in the land",
+      "highlightedWord": "and for the bee"
+    }
+  ]
+}

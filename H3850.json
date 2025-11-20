@@ -1,0 +1,44 @@
+{
+  "number": "H3850",
+  "lemma": "לֹד",
+  "translit": "Lod",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 8:12",
+      "book": "1 Chronicles",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "אוֹנ֔וֹ וְאֶת־  לֹ֖ד   וּבְנֹתֶֽיהָ׃",
+      "kjvText": "Ono, and Lod, with the towns",
+      "highlightedWord": "and Lod,"
+    },
+    {
+      "reference": "Ezra 2:33",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 33,
+      "hebrewText": "בְּנֵי־  לֹד֙   חָדִ֣יד וְאוֹנ֔וֹ",
+      "kjvText": "The children of Lod, Hadid, and Ono,",
+      "highlightedWord": "of Lod,"
+    },
+    {
+      "reference": "Nehemiah 7:37",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 37,
+      "hebrewText": "בְּנֵי־  לֹד֙   חָדִ֣יד וְאוֹנ֔וֹ",
+      "kjvText": "The children of Lod, Hadid, and Ono,",
+      "highlightedWord": "of Lod,"
+    },
+    {
+      "reference": "Nehemiah 11:35",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 35,
+      "hebrewText": "לֹ֥ד   וְאוֹנ֖וֹ גֵּ֥י",
+      "kjvText": "Lod, and Ono, the valley",
+      "highlightedWord": "Lod,"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "H4571",
+  "lemma": "מָעַד",
+  "translit": "maad",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 22:37",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 37,
+      "hebrewText": "תַּחְתֵּ֑נִי וְלֹ֥א  מָעֲד֖וּ   קַרְסֻלָּֽי׃",
+      "kjvText": "under me; so that my feet did not slip.",
+      "highlightedWord": "did not slip."
+    },
+    {
+      "reference": "Job 12:5",
+      "book": "Job",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "שַׁאֲנָ֑ן נָ֝כ֗וֹן  לְמ֣וֹעֲדֵי   רָֽגֶל׃",
+      "kjvText": "He that is ready to slip with [his] feet",
+      "highlightedWord": "to slip"
+    },
+    {
+      "reference": "Psalm 18:36",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 36,
+      "hebrewText": "תַחְתָּ֑י וְלֹ֥א  מָ֝עֲד֗וּ   קַרְסֻלָּֽי׃",
+      "kjvText": "under me, that my feet did not slip.",
+      "highlightedWord": "did not slip."
+    },
+    {
+      "reference": "Psalm 26:1",
+      "book": "Psalm",
+      "chapter": 26,
+      "verse": 1,
+      "hebrewText": "בָּ֝טַ֗חְתִּי לֹ֣א  אֶמְעָֽד׃",
+      "kjvText": "also in the LORD; [therefore] I shall not slide.",
+      "highlightedWord": "[therefore] I shall not slide."
+    },
+    {
+      "reference": "Psalm 37:31",
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 31,
+      "hebrewText": "בְּלִבּ֑וֹ לֹ֖א  תִמְעַ֣ד   אֲשֻׁרָֽיו׃",
+      "kjvText": "none of his steps shall slide.",
+      "highlightedWord": "shall slide."
+    },
+    {
+      "reference": "Psalm 69:23",
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 23,
+      "hebrewText": "וּ֝מָתְנֵ֗יהֶם תָּמִ֥יד  הַמְעַֽד׃",
+      "kjvText": "continually to shake.",
+      "highlightedWord": "to shake."
+    }
+  ]
+}

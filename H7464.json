@@ -1,0 +1,26 @@
+{
+  "number": "H7464",
+  "lemma": "רֵעוֹת",
+  "translit": "reah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 11:38",
+      "book": "Judges",
+      "chapter": 11,
+      "verse": 38,
+      "hebrewText": "וַתֵּ֤לֶךְ הִיא֙  וְרֵ֣עוֹתֶ֔יהָ   וַתֵּ֥בְךְּ עַל־",
+      "kjvText": "and she went with her companions, and bewailed",
+      "highlightedWord": "with her companions,"
+    },
+    {
+      "reference": "Psalm 45:14",
+      "book": "Psalm",
+      "chapter": 45,
+      "verse": 14,
+      "hebrewText": "בְּתוּל֣וֹת אַ֭חֲרֶיהָ  רֵעוֹתֶ֑יהָ   מ֖וּבָא֣וֹת לָֽךְ׃",
+      "kjvText": "the virgins her companions that follow",
+      "highlightedWord": "her companions"
+    }
+  ]
+}

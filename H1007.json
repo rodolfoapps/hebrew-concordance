@@ -1,0 +1,71 @@
+{
+  "number": "H1007",
+  "lemma": "בֵּית",
+  "translit": "Beyth 'Aven",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Joshua 7:2",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "עִם־ בֵּ֥ית  אָ֙וֶן֙   מִקֶּ֣דֶם לְבֵֽית־",
+      "kjvText": "which [is] beside Bethaven, on the east side",
+      "highlightedWord": "Bethaven,"
+    },
+    {
+      "reference": "Joshua 18:12",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 12,
+      "hebrewText": "מִדְבַּ֖רָה בֵּ֥ית  אָֽוֶן׃",
+      "kjvText": "thereof were at the wilderness of Bethaven.",
+      "highlightedWord": "of Bethaven."
+    },
+    {
+      "reference": "1 Samuel 13:5",
+      "book": "1 Samuel",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "קִדְמַ֖ת בֵּ֥ית  אָֽוֶן׃",
+      "kjvText": "in Michmash, eastward from Bethaven.",
+      "highlightedWord": "from Bethaven."
+    },
+    {
+      "reference": "1 Samuel 14:23",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 23,
+      "hebrewText": "אֶת־ בֵּ֥ית  אָֽוֶן׃",
+      "kjvText": "passed over unto Bethaven.",
+      "highlightedWord": "unto Bethaven."
+    },
+    {
+      "reference": "Hosea 4:15",
+      "book": "Hosea",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "תַּעֲלוּ֙ בֵּ֣ית  אָ֔וֶן   וְאַל־ תִּשָּׁבְע֖וּ",
+      "kjvText": "neither go ye up to Bethaven, nor swear,",
+      "highlightedWord": "to Bethaven,"
+    },
+    {
+      "reference": "Hosea 5:8",
+      "book": "Hosea",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "הָרִ֙יעוּ֙ בֵּ֣ית  אָ֔וֶן   אַחֲרֶ֖יךָ בִּנְיָמִֽין׃",
+      "kjvText": "cry aloud [at] Bethaven, after",
+      "highlightedWord": "[at] Bethaven,"
+    },
+    {
+      "reference": "Hosea 10:5",
+      "book": "Hosea",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "לְעֶגְלוֹת֙ בֵּ֣ית  אָ֔וֶן   יָג֖וּרוּ שְׁכַ֣ן",
+      "kjvText": "because of the calves of Bethaven: for the people",
+      "highlightedWord": "of Bethaven:"
+    }
+  ]
+}

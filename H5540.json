@@ -1,0 +1,26 @@
+{
+  "number": "H5540",
+  "lemma": "סֶ֫לֶד",
+  "translit": "Seled",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 2:30",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 30,
+      "hebrewText": "וּבְנֵ֥י נָדָ֖ב  סֶ֣לֶד   וְאַפָּ֑יִם וַיָּ֥מָת",
+      "kjvText": "of Nadab; Seled, and Appaim:",
+      "highlightedWord": "Seled,"
+    },
+    {
+      "reference": "1 Chronicles 2:30",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 30,
+      "hebrewText": "וְאַפָּ֑יִם וַיָּ֥מָת  סֶ֖לֶד   לֹ֥א בָנִֽים׃",
+      "kjvText": "and Appaim: but Seled died",
+      "highlightedWord": "but Seled"
+    }
+  ]
+}

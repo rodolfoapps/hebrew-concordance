@@ -1,0 +1,35 @@
+{
+  "number": "H5812",
+  "lemma": "עֲזַזְיָ֫הוּ",
+  "translit": "Azazyahu",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 15:21",
+      "book": "1 Chronicles",
+      "chapter": 15,
+      "verse": 21,
+      "hebrewText": "אֱדֹ֔ם וִֽיעִיאֵ֖ל  וַעֲזַזְיָ֑הוּ   בְּכִנֹּר֥וֹת עַל־",
+      "kjvText": "and Jeiel, and Azaziah, with harps",
+      "highlightedWord": "and Azaziah,"
+    },
+    {
+      "reference": "1 Chronicles 27:20",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 20,
+      "hebrewText": "הוֹשֵׁ֖עַ בֶּן־  עֲזַזְיָ֑הוּ   לַחֲצִי֙ שֵׁ֣בֶט",
+      "kjvText": "the son of Azaziah: of the half",
+      "highlightedWord": "of Azaziah:"
+    },
+    {
+      "reference": "2 Chronicles 31:13",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 13,
+      "hebrewText": "וִֽיחִיאֵ֡ל  וַ֠עֲזַזְיָהוּ   וְנַ֨חַת וַעֲשָׂהאֵ֜ל",
+      "kjvText": "And Jehiel, and Azaziah, and Nahath,",
+      "highlightedWord": "and Azaziah,"
+    }
+  ]
+}

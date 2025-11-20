@@ -1,0 +1,44 @@
+{
+  "number": "H0502",
+  "lemma": "אָלַף",
+  "translit": "alaph",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Job 15:5",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "כִּ֤י  יְאַלֵּ֣ף   עֲוֹנְךָ֣ פִ֑יךָ",
+      "kjvText": "For thy mouth uttereth thine iniquity,",
+      "highlightedWord": "uttereth"
+    },
+    {
+      "reference": "Job 33:33",
+      "book": "Job",
+      "chapter": 33,
+      "verse": 33,
+      "hebrewText": "לִ֑י הַ֝חֲרֵ֗שׁ  וַאֲאַלֶּפְךָ֥   חָכְמָֽה׃ ס",
+      "kjvText": "unto me: hold thy peace, and I shall teach thee wisdom.",
+      "highlightedWord": "and I shall teach"
+    },
+    {
+      "reference": "Job 35:11",
+      "book": "Job",
+      "chapter": 35,
+      "verse": 11,
+      "hebrewText": "מַ֭לְּפֵנוּ   מִבַּהֲמ֣וֹת אָ֑רֶץ",
+      "kjvText": "Who teacheth us more than the beasts",
+      "highlightedWord": "Who teacheth"
+    },
+    {
+      "reference": "Proverbs 22:25",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 25,
+      "hebrewText": "פֶּן־  תֶּאֱלַ֥ף   [אָרְחָתֹו כ]",
+      "kjvText": "Lest thou learn his ways, and get",
+      "highlightedWord": "Lest thou learn"
+    }
+  ]
+}

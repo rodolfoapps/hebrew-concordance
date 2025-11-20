@@ -1,0 +1,26 @@
+{
+  "number": "H5264",
+  "lemma": "נָסַס",
+  "translit": "nasas",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 10:18",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 18,
+      "hebrewText": "וְהָיָ֖ה כִּמְסֹ֥ס  נֹסֵֽס׃",
+      "kjvText": "of a crown, lifted up as an ensign upon his land.",
+      "highlightedWord": "lifted up as an ensign"
+    },
+    {
+      "reference": "Zechariah 9:16",
+      "book": "Zechariah",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "אַבְנֵי־ נֵ֔זֶר  מִֽתְנוֹסְס֖וֹת   עַל־ אַדְמָתֽוֹ׃",
+      "kjvText": "of a crown, lifted up as an ensign upon his land.",
+      "highlightedWord": "lifted up as an ensign"
+    }
+  ]
+}

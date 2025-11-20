@@ -1,0 +1,26 @@
+{
+  "number": "H4721",
+  "lemma": "מַקְהֵלִים",
+  "translit": "maqhel or maqhelah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 26:12",
+      "book": "Psalm",
+      "chapter": 26,
+      "verse": 12,
+      "hebrewText": "עָֽמְדָ֣ה בְמִישׁ֑וֹר  בְּ֝מַקְהֵלִ֗ים   אֲבָרֵ֥ךְ יְהוָֽה׃",
+      "kjvText": "in an even place: in the congregations will I bless",
+      "highlightedWord": "in the congregations"
+    },
+    {
+      "reference": "Psalm 68:26",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 26,
+      "hebrewText": "בְּֽ֭מַקְהֵלוֹת   בָּרְכ֣וּ אֱלֹהִ֑ים",
+      "kjvText": "ye God in the congregations, [even] the Lord,",
+      "highlightedWord": "in the congregations,"
+    }
+  ]
+}

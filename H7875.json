@@ -1,0 +1,26 @@
+{
+  "number": "H7875",
+  "lemma": "שִׂיד",
+  "translit": "sid",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 33:12",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 12,
+      "hebrewText": "עַמִּ֖ים מִשְׂרְפ֣וֹת  שִׂ֑יד   קוֹצִ֥ים כְּסוּחִ֖ים",
+      "kjvText": "shall be [as] the burnings of lime: [as] thorns",
+      "highlightedWord": "of lime:"
+    },
+    {
+      "reference": "Amos 2:1",
+      "book": "Amos",
+      "chapter": 2,
+      "verse": 1,
+      "hebrewText": "מֶֽלֶךְ־ אֱד֖וֹם  לַשִּֽׂיד׃",
+      "kjvText": "of the king of Edom into lime:",
+      "highlightedWord": "into lime:"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H2431",
+  "lemma": "חֵילָם",
+  "translit": "Chelam",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 10:16",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "הַנָּהָ֔ר וַיָּבֹ֖אוּ  חֵילָ֑ם   וְשׁוֹבַ֛ךְ שַׂר־",
+      "kjvText": "and they came to Helam; and Shobach",
+      "highlightedWord": "to Helam;"
+    },
+    {
+      "reference": "2 Samuel 10:17",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 17,
+      "hebrewText": "הַיַּרְדֵּ֔ן וַיָּבֹ֖א  חֵלָ֑אמָה   וַיַּעַרְכ֤וּ אֲרָם֙",
+      "kjvText": "and came to Helam. And the Syrians",
+      "highlightedWord": "to Helam."
+    }
+  ]
+}

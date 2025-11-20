@@ -1,0 +1,53 @@
+{
+  "number": "H1700",
+  "lemma": "דִּבְרַת",
+  "translit": "dibrah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Job 5:8",
+      "book": "Job",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "אֱ֝לֹהִ֗ים אָשִׂ֥ים  דִּבְרָתִֽי׃",
+      "kjvText": "and unto God would I commit my cause:",
+      "highlightedWord": "my cause:"
+    },
+    {
+      "reference": "Psalm 110:4",
+      "book": "Psalm",
+      "chapter": 110,
+      "verse": 4,
+      "hebrewText": "לְעוֹלָ֑ם עַל־  דִּ֝בְרָתִ֗י   מַלְכִּי־ צֶֽדֶק׃",
+      "kjvText": "for ever after the order of Melchizedek.",
+      "highlightedWord": "after the order"
+    },
+    {
+      "reference": "Ecclesiastes 3:18",
+      "book": "Ecclesiastes",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "בְּלִבִּ֔י עַל־  דִּבְרַת֙   בְּנֵ֣י הָאָדָ֔ם",
+      "kjvText": "in mine heart concerning the estate of the sons",
+      "highlightedWord": "concerning the estate"
+    },
+    {
+      "reference": "Ecclesiastes 7:14",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 14,
+      "hebrewText": "הָֽאֱלֹהִ֔ים עַל־  דִּבְרַ֗ת   שֶׁלֹּ֨א יִמְצָ֧א",
+      "kjvText": "the one over against the other, to the end that man",
+      "highlightedWord": "the other, to the end"
+    },
+    {
+      "reference": "Ecclesiastes 8:2",
+      "book": "Ecclesiastes",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "שְׁמ֔וֹר וְעַ֕ל  דִּבְרַ֖ת   שְׁבוּעַ֥ת אֱלֹהִֽים׃",
+      "kjvText": "commandment, and [that] in regard of the oath",
+      "highlightedWord": "and [that] in regard"
+    }
+  ]
+}

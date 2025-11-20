@@ -1,0 +1,35 @@
+{
+  "number": "H1886",
+  "lemma": "דֹּתָן",
+  "translit": "Dothan",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 37:17",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 17,
+      "hebrewText": "אֹֽמְרִ֔ים נֵלְכָ֖ה  דֹּתָ֑יְנָה   וַיֵּ֤לֶךְ יוֹסֵף֙",
+      "kjvText": "Let us go to Dothan. And Joseph",
+      "highlightedWord": "to Dothan."
+    },
+    {
+      "reference": "Genesis 37:17",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 17,
+      "hebrewText": "אֶחָ֔יו וַיִּמְצָאֵ֖ם  בְּדֹתָֽן׃",
+      "kjvText": "and found them in Dothan.",
+      "highlightedWord": "them in Dothan."
+    },
+    {
+      "reference": "2 Kings 6:13",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "לֵאמֹ֖ר הִנֵּ֥ה  בְדֹתָֽן׃",
+      "kjvText": "him, saying, Behold, [he is] in Dothan.",
+      "highlightedWord": "Behold, [he is] in Dothan."
+    }
+  ]
+}

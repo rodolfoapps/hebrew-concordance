@@ -1,0 +1,2708 @@
+{
+  "number": "H5030",
+  "lemma": "נָבִיא",
+  "translit": "nabi",
+  "totalOccurrences": 316,
+  "occurrences": [
+    {
+      "reference": "Genesis 20:7",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 7,
+      "hebrewText": "הָאִישׁ֙ כִּֽי־  נָבִ֣יא   ה֔וּא וְיִתְפַּלֵּ֥ל",
+      "kjvText": "[his] wife; for he [is] a prophet, and he shall pray",
+      "highlightedWord": "for he [is] a prophet,"
+    },
+    {
+      "reference": "Exodus 7:1",
+      "book": "Exodus",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "אָחִ֖יךָ יִהְיֶ֥ה  נְבִיאֶֽךָ׃",
+      "kjvText": "thy brother shall be thy prophet.",
+      "highlightedWord": "shall be thy prophet."
+    },
+    {
+      "reference": "Numbers 11:29",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 29,
+      "hebrewText": "עַ֤ם יְהוָה֙  נְבִיאִ֔ים   כִּי־ יִתֵּ֧ן",
+      "kjvText": "people were prophets, [and] that the LORD",
+      "highlightedWord": "were prophets,"
+    },
+    {
+      "reference": "Numbers 12:6",
+      "book": "Numbers",
+      "chapter": 12,
+      "verse": 6,
+      "hebrewText": "אִם־ יִֽהְיֶה֙  נְבִ֣יאֲכֶ֔ם   יְהוָ֗ה בַּמַּרְאָה֙",
+      "kjvText": "now my words: If there be a prophet among you, [I] the LORD",
+      "highlightedWord": "If there be a prophet"
+    },
+    {
+      "reference": "Deuteronomy 13:1",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 1,
+      "hebrewText": "יָק֤וּם בְּקִרְבְּךָ֙  נָבִ֔יא   א֖וֹ חֹלֵ֣ם",
+      "kjvText": "among you a prophet, or a dreamer",
+      "highlightedWord": "you a prophet,"
+    },
+    {
+      "reference": "Deuteronomy 13:3",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "אֶל־ דִּבְרֵי֙  הַנָּבִ֣יא   הַה֔וּא א֛וֹ",
+      "kjvText": "unto the words of that prophet, or that dreamer",
+      "highlightedWord": "of that prophet,"
+    },
+    {
+      "reference": "Deuteronomy 13:5",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "וְהַנָּבִ֣יא   הַה֡וּא א֣וֹ",
+      "kjvText": "And that prophet, or that dreamer",
+      "highlightedWord": "And that prophet,"
+    },
+    {
+      "reference": "Deuteronomy 18:15",
+      "book": "Deuteronomy",
+      "chapter": 18,
+      "verse": 15,
+      "hebrewText": "נָבִ֨יא   מִקִּרְבְּךָ֤ מֵאַחֶ֙יךָ֙",
+      "kjvText": "will raise up unto thee a Prophet from the midst",
+      "highlightedWord": "unto thee a Prophet"
+    },
+    {
+      "reference": "Deuteronomy 18:18",
+      "book": "Deuteronomy",
+      "chapter": 18,
+      "verse": 18,
+      "hebrewText": "נָבִ֨יא   אָקִ֥ים לָהֶ֛ם",
+      "kjvText": "I will raise them up a Prophet from among",
+      "highlightedWord": "a Prophet"
+    },
+    {
+      "reference": "Deuteronomy 18:20",
+      "book": "Deuteronomy",
+      "chapter": 18,
+      "verse": 20,
+      "hebrewText": "אַ֣ךְ  הַנָּבִ֡יא   אֲשֶׁ֣ר יָזִיד֩",
+      "kjvText": "But the prophet, which shall presume",
+      "highlightedWord": "But the prophet,"
+    },
+    {
+      "reference": "Deuteronomy 18:20",
+      "book": "Deuteronomy",
+      "chapter": 18,
+      "verse": 20,
+      "hebrewText": "אֲחֵרִ֑ים וּמֵ֖ת  הַנָּבִ֥יא   הַהֽוּא׃",
+      "kjvText": "gods, even that prophet shall die.",
+      "highlightedWord": "even that prophet"
+    },
+    {
+      "reference": "Deuteronomy 18:22",
+      "book": "Deuteronomy",
+      "chapter": 18,
+      "verse": 22,
+      "hebrewText": "אֲשֶׁר֩ יְדַבֵּ֨ר  הַנָּבִ֜יא   בְּשֵׁ֣ם יְהוָ֗ה",
+      "kjvText": "When a prophet speaketh in the name",
+      "highlightedWord": "When a prophet"
+    },
+    {
+      "reference": "Deuteronomy 18:22",
+      "book": "Deuteronomy",
+      "chapter": 18,
+      "verse": 22,
+      "hebrewText": "בְּזָדוֹן֙ דִּבְּר֣וֹ  הַנָּבִ֔יא   לֹ֥א תָג֖וּר",
+      "kjvText": "hath not spoken, [but] the prophet hath spoken",
+      "highlightedWord": "[but] the prophet"
+    },
+    {
+      "reference": "Deuteronomy 34:10",
+      "book": "Deuteronomy",
+      "chapter": 34,
+      "verse": 10,
+      "hebrewText": "וְלֹֽא־ קָ֨ם  נָבִ֥יא   ע֛וֹד בְּיִשְׂרָאֵ֖ל",
+      "kjvText": "And there arose not a prophet since",
+      "highlightedWord": "not a prophet"
+    },
+    {
+      "reference": "Judges 6:8",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "יְהוָ֛ה אִ֥ישׁ  נָבִ֖יא   אֶל־ בְּנֵ֣י",
+      "kjvText": "[was] established [to be] a prophet of the LORD.",
+      "highlightedWord": "[to be] a prophet"
+    },
+    {
+      "reference": "1 Samuel 3:20",
+      "book": "1 Samuel",
+      "chapter": 3,
+      "verse": 20,
+      "hebrewText": "נֶאֱמָ֣ן שְׁמוּאֵ֔ל  לְנָבִ֖יא   לַיהוָֽה׃",
+      "kjvText": "[was] established [to be] a prophet of the LORD.",
+      "highlightedWord": "[to be] a prophet"
+    },
+    {
+      "reference": "1 Samuel 9:9",
+      "book": "1 Samuel",
+      "chapter": 9,
+      "verse": 9,
+      "hebrewText": "הָרֹאֶ֑ה כִּ֤י  לַנָּבִיא֙   הַיּ֔וֹם יִקָּרֵ֥א",
+      "kjvText": "for [he that is] now [called] a Prophet was beforetime",
+      "highlightedWord": "[called] a Prophet"
+    },
+    {
+      "reference": "1 Samuel 10:5",
+      "book": "1 Samuel",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "וּפָגַעְתָּ֞ חֶ֤בֶל  נְבִיאִים֙   יֹרְדִ֣ים מֵֽהַבָּמָ֔ה",
+      "kjvText": "a company of prophets coming down",
+      "highlightedWord": "of prophets"
+    },
+    {
+      "reference": "1 Samuel 10:10",
+      "book": "1 Samuel",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "וְהִנֵּ֥ה חֶֽבֶל־  נְבִאִ֖ים   לִקְרָאת֑וֹ וַתִּצְלַ֤ח",
+      "kjvText": "behold, a company of prophets met",
+      "highlightedWord": "of prophets"
+    },
+    {
+      "reference": "1 Samuel 10:11",
+      "book": "1 Samuel",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "וְהִנֵּ֥ה עִם־  נְבִאִ֖ים   נִבָּ֑א וַיֹּ֨אמֶר",
+      "kjvText": "that, behold, he prophesied among the prophets, then the people",
+      "highlightedWord": "among the prophets,"
+    },
+    {
+      "reference": "1 Samuel 10:11",
+      "book": "1 Samuel",
+      "chapter": 10,
+      "verse": 11,
+      "hebrewText": "הֲגַ֥ם שָׁא֖וּל  בַּנְּבִיאִֽים׃",
+      "kjvText": "[Is] Saul also among the prophets?",
+      "highlightedWord": "also among the prophets?"
+    },
+    {
+      "reference": "1 Samuel 10:12",
+      "book": "1 Samuel",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "הֲגַ֥ם שָׁא֖וּל  בַּנְּבִאִֽים׃",
+      "kjvText": "[Is] Saul also among the prophets?",
+      "highlightedWord": "also among the prophets?"
+    },
+    {
+      "reference": "1 Samuel 19:20",
+      "book": "1 Samuel",
+      "chapter": 19,
+      "verse": 20,
+      "hebrewText": "אֶֽת־ לַהֲקַ֤ת  הַנְּבִיאִים֙   נִבְּאִ֔ים וּשְׁמוּאֵ֕ל",
+      "kjvText": "the company of the prophets prophesying,",
+      "highlightedWord": "of the prophets"
+    },
+    {
+      "reference": "1 Samuel 19:24",
+      "book": "1 Samuel",
+      "chapter": 19,
+      "verse": 24,
+      "hebrewText": "הֲגַ֥ם שָׁא֖וּל  בַּנְּבִיאִֽם׃   פ",
+      "kjvText": "[Is] Saul also among the prophets?",
+      "highlightedWord": "also among the prophets?"
+    },
+    {
+      "reference": "1 Samuel 22:5",
+      "book": "1 Samuel",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "וַיֹּאמֶר֩ גָּ֨ד  הַנָּבִ֜יא   אֶל־ דָּוִ֗ד",
+      "kjvText": "And the prophet Gad said",
+      "highlightedWord": "And the prophet"
+    },
+    {
+      "reference": "1 Samuel 28:6",
+      "book": "1 Samuel",
+      "chapter": 28,
+      "verse": 6,
+      "hebrewText": "בָּאוּרִ֖ים גַּ֥ם  בַּנְּבִיאִֽם׃",
+      "kjvText": "nor by Urim, nor by prophets.",
+      "highlightedWord": "nor by prophets."
+    },
+    {
+      "reference": "1 Samuel 28:15",
+      "book": "1 Samuel",
+      "chapter": 28,
+      "verse": 15,
+      "hebrewText": "גַּ֤ם בְּיַֽד־  הַנְּבִיאִם֙   גַּם־ בַּ֣חֲלֹמ֔וֹת",
+      "kjvText": "me no more, neither by prophets, nor by dreams:",
+      "highlightedWord": "prophets,"
+    },
+    {
+      "reference": "2 Samuel 7:2",
+      "book": "2 Samuel",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "אֶל־ נָתָ֣ן  הַנָּבִ֔יא   רְאֵ֣ה נָ֔א",
+      "kjvText": "unto Nathan the prophet, See",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "2 Samuel 12:25",
+      "book": "2 Samuel",
+      "chapter": 12,
+      "verse": 25,
+      "hebrewText": "בְּיַד֙ נָתָ֣ן  הַנָּבִ֔יא   וַיִּקְרָ֥א אֶת־",
+      "kjvText": "of Nathan the prophet; and he called",
+      "highlightedWord": "the prophet;"
+    },
+    {
+      "reference": "2 Samuel 24:11",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 11,
+      "hebrewText": "אֶל־ גָּ֣ד  הַנָּבִ֔יא   חֹזֵ֥ה דָוִ֖ד",
+      "kjvText": "of the LORD came unto the prophet Gad,",
+      "highlightedWord": "came unto the prophet"
+    },
+    {
+      "reference": "1 Kings 1:8",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "יְהוֹיָדָ֜ע וְנָתָ֤ן  הַנָּבִיא֙   וְשִׁמְעִ֣י וְרֵעִ֔י",
+      "kjvText": "and Nathan the prophet, and Shimei,",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "1 Kings 1:10",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "וְֽאֶת־ נָתָן֩  הַנָּבִ֨יא   וּבְנָיָ֜הוּ וְאֶת־",
+      "kjvText": "But Nathan the prophet, and Benaiah,",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "1 Kings 1:22",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 22,
+      "hebrewText": "הַמֶּ֑לֶךְ וְנָתָ֥ן  הַנָּבִ֖יא   בָּֽא׃",
+      "kjvText": "Nathan the prophet also came in.",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "1 Kings 1:23",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 23,
+      "hebrewText": "הִנֵּ֖ה נָתָ֣ן  הַנָּבִ֑יא   וַיָּבֹא֙ לִפְנֵ֣י",
+      "kjvText": "Behold Nathan the prophet. And when he was come in",
+      "highlightedWord": "the prophet."
+    },
+    {
+      "reference": "1 Kings 1:32",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 32,
+      "hebrewText": "הַכֹּהֵן֙ וּלְנָתָ֣ן  הַנָּבִ֔יא   וְלִבְנָיָ֖הוּ בֶּן־",
+      "kjvText": "and Nathan the prophet, and Benaiah",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "1 Kings 1:34",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 34,
+      "hebrewText": "הַכֹּהֵ֜ן וְנָתָ֧ן  הַנָּבִ֛יא   לְמֶ֖לֶךְ עַל־",
+      "kjvText": "and Nathan the prophet anoint",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "1 Kings 1:38",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 38,
+      "hebrewText": "הַ֠כֹּהֵן וְנָתָ֨ן  הַנָּבִ֜יא   וּבְנָיָ֣הוּ בֶן־",
+      "kjvText": "and Nathan the prophet, and Benaiah",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "1 Kings 1:44",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 44,
+      "hebrewText": "וְאֶת־ נָתָ֣ן  הַנָּבִ֗יא   וּבְנָיָ֙הוּ֙ בֶּן־",
+      "kjvText": "and Nathan the prophet, and Benaiah",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "1 Kings 1:45",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 45,
+      "hebrewText": "הַכֹּהֵ֣ן וְנָתָן֩  הַנָּבִ֨יא   לְמֶ֜לֶךְ בְּגִח֗וֹן",
+      "kjvText": "and Nathan the prophet have anointed",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "1 Kings 11:29",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 29,
+      "hebrewText": "אֲחִיָּה֩ הַשִּׁילֹנִ֨י  הַנָּבִ֜יא   בַּדֶּ֗רֶךְ וְה֤וּא",
+      "kjvText": "of Jerusalem, that the prophet Ahijah",
+      "highlightedWord": "that the prophet"
+    },
+    {
+      "reference": "1 Kings 13:11",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 11,
+      "hebrewText": "וְנָבִ֤יא   אֶחָד֙ זָקֵ֔ן",
+      "kjvText": "an old prophet in Bethel; and his sons",
+      "highlightedWord": "prophet"
+    },
+    {
+      "reference": "1 Kings 13:18",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 18,
+      "hebrewText": "גַּם־ אֲנִ֣י  נָבִיא֮   כָּמוֹךָ֒ וּמַלְאָ֡ךְ",
+      "kjvText": "He said unto him, I [am] a prophet also as thou [art]; and an angel",
+      "highlightedWord": "unto him, I [am] a prophet"
+    },
+    {
+      "reference": "1 Kings 13:20",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 20,
+      "hebrewText": "יְהוָ֔ה אֶל־  הַנָּבִ֖יא   אֲשֶׁ֥ר הֱשִׁיבֽוֹ׃",
+      "kjvText": "of the LORD came unto the prophet that brought him back:",
+      "highlightedWord": "came unto the prophet"
+    },
+    {
+      "reference": "1 Kings 13:23",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 23,
+      "hebrewText": "ל֣וֹ הַחֲמ֔וֹר  לַנָּבִ֖יא   אֲשֶׁ֥ר הֱשִׁיבֽוֹ׃",
+      "kjvText": "for him the ass, [to wit], for the prophet whom he had brought back.",
+      "highlightedWord": "[to wit], for the prophet"
+    },
+    {
+      "reference": "1 Kings 13:25",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 25,
+      "hebrewText": "בָעִ֔יר אֲשֶׁ֛ר  הַנָּבִ֥יא   הַזָּקֵ֖ן יֹשֵׁ֥ב",
+      "kjvText": "where the old prophet dwelt.",
+      "highlightedWord": "prophet"
+    },
+    {
+      "reference": "1 Kings 13:26",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 26,
+      "hebrewText": "וַיִּשְׁמַ֣ע  הַנָּבִיא֮   אֲשֶׁ֣ר הֱשִׁיב֣וֹ",
+      "kjvText": "And when the prophet that brought him back",
+      "highlightedWord": "And when the prophet"
+    },
+    {
+      "reference": "1 Kings 13:29",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 29,
+      "hebrewText": "וַיִּשָּׂ֨א  הַנָּבִ֜יא   אֶת־ נִבְלַ֧ת",
+      "kjvText": "And the prophet took up the carcase",
+      "highlightedWord": "And the prophet"
+    },
+    {
+      "reference": "1 Kings 13:29",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 29,
+      "hebrewText": "אֶל־ עִיר֙  הַנָּבִ֣יא   הַזָּקֵ֔ן לִסְפֹּ֖ד",
+      "kjvText": "and the old prophet came",
+      "highlightedWord": "prophet"
+    },
+    {
+      "reference": "1 Kings 14:2",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 2,
+      "hebrewText": "שָׁם֙ אֲחִיָּ֣ה  הַנָּבִ֔יא   הֽוּא־ דִבֶּ֥ר",
+      "kjvText": "behold, there [is] Ahijah the prophet, which told",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "1 Kings 14:18",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 18,
+      "hebrewText": "עַבְדּ֖וֹ אֲחִיָּ֥הוּ  הַנָּבִֽיא׃",
+      "kjvText": "of his servant Ahijah the prophet.",
+      "highlightedWord": "the prophet."
+    },
+    {
+      "reference": "1 Kings 16:7",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "בֶן־ חֲנָ֜נִי  הַנָּבִ֗יא   דְּבַר־ יְהוָ֡ה",
+      "kjvText": "And also by the hand of the prophet Jehu",
+      "highlightedWord": "of the prophet"
+    },
+    {
+      "reference": "1 Kings 16:12",
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 12,
+      "hebrewText": "בְּיַ֖ד יֵה֥וּא  הַנָּבִֽיא׃",
+      "kjvText": "by Jehu the prophet,",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "1 Kings 18:4",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 4,
+      "hebrewText": "אִיזֶ֔בֶל אֵ֖ת  נְבִיאֵ֣י   יְהוָ֑ה וַיִּקַּ֨ח",
+      "kjvText": "cut off the prophets of the LORD,",
+      "highlightedWord": "the prophets"
+    },
+    {
+      "reference": "1 Kings 18:4",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 4,
+      "hebrewText": "עֹבַדְיָ֜הוּ מֵאָ֣ה  נְבִאִ֗ים   וַֽיַּחְבִּיאֵ֞ם חֲמִשִּׁ֥ים",
+      "kjvText": "an hundred prophets, and hid",
+      "highlightedWord": "prophets,"
+    },
+    {
+      "reference": "1 Kings 18:13",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 13,
+      "hebrewText": "אִיזֶ֔בֶל אֵ֖ת  נְבִיאֵ֣י   יְהוָ֑ה וָאַחְבִּא֩",
+      "kjvText": "slew the prophets of the LORD,",
+      "highlightedWord": "the prophets"
+    },
+    {
+      "reference": "1 Kings 18:13",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 13,
+      "hebrewText": "יְהוָ֑ה וָאַחְבִּא֩  מִנְּבִיאֵ֨י   יְהוָ֜ה מֵ֣אָה",
+      "kjvText": "of the LORD'S prophets by fifty",
+      "highlightedWord": "prophets"
+    },
+    {
+      "reference": "1 Kings 18:19",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 19,
+      "hebrewText": "הַכַּרְמֶ֑ל וְאֶת־  נְבִיאֵ֨י   הַבַּ֜עַל אַרְבַּ֧ע",
+      "kjvText": "Carmel, and the prophets of Baal",
+      "highlightedWord": "and the prophets"
+    },
+    {
+      "reference": "1 Kings 18:19",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 19,
+      "hebrewText": "מֵא֣וֹת וַחֲמִשִּׁ֗ים  וּנְבִיאֵ֤י   הָֽאֲשֵׁרָה֙ אַרְבַּ֣ע",
+      "kjvText": "and fifty, and the prophets of the groves",
+      "highlightedWord": "and the prophets"
+    },
+    {
+      "reference": "1 Kings 18:20",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 20,
+      "hebrewText": "וַיִּקְבֹּ֥ץ אֶת־  הַנְּבִיאִ֖ים   אֶל־ הַ֥ר",
+      "kjvText": "and gathered the prophets together",
+      "highlightedWord": "the prophets"
+    },
+    {
+      "reference": "1 Kings 18:22",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 22,
+      "hebrewText": "אֲנִ֞י נוֹתַ֧רְתִּי  נָבִ֛יא   לַיהוָ֖ה לְבַדִּ֑י",
+      "kjvText": "I, [even] I only, remain a prophet of the LORD;",
+      "highlightedWord": "a prophet"
+    },
+    {
+      "reference": "1 Kings 18:22",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 22,
+      "hebrewText": "לַיהוָ֖ה לְבַדִּ֑י  וּנְבִיאֵ֣י   הַבַּ֔עַל אַרְבַּע־",
+      "kjvText": "but Baal's prophets [are] four",
+      "highlightedWord": "prophets"
+    },
+    {
+      "reference": "1 Kings 18:25",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 25,
+      "hebrewText": "וַיֹּ֨אמֶר אֵלִיָּ֜הוּ  לִנְבִיאֵ֣י   הַבַּ֗עַל בַּחֲר֨וּ",
+      "kjvText": "said unto the prophets of Baal,",
+      "highlightedWord": "unto the prophets"
+    },
+    {
+      "reference": "1 Kings 18:36",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 36,
+      "hebrewText": "וַיִּגַּ֞שׁ אֵלִיָּ֣הוּ  הַנָּבִיא֮   וַיֹּאמַר֒ יְהוָ֗ה",
+      "kjvText": "that Elijah the prophet came near,",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "1 Kings 18:40",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 40,
+      "hebrewText": "תִּפְשׂ֣וּ ׀ אֶת־  נְבִיאֵ֣י   הַבַּ֗עַל אִ֛ישׁ",
+      "kjvText": "unto them, Take the prophets of Baal;",
+      "highlightedWord": "the prophets"
+    },
+    {
+      "reference": "1 Kings 19:1",
+      "book": "1 Kings",
+      "chapter": 19,
+      "verse": 1,
+      "hebrewText": "אֶת־ כָּל־  הַנְּבִיאִ֖ים   בֶּחָֽרֶב׃",
+      "kjvText": "and withal how he had slain all the prophets with the sword.",
+      "highlightedWord": "all the prophets"
+    },
+    {
+      "reference": "1 Kings 19:10",
+      "book": "1 Kings",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "הָרָ֔סוּ וְאֶת־  נְבִיאֶ֖יךָ   הָרְג֣וּ בֶחָ֑רֶב",
+      "kjvText": "and slain thy prophets with the sword;",
+      "highlightedWord": "thy prophets"
+    },
+    {
+      "reference": "1 Kings 19:14",
+      "book": "1 Kings",
+      "chapter": 19,
+      "verse": 14,
+      "hebrewText": "הָרָ֔סוּ וְאֶת־  נְבִיאֶ֖יךָ   הָרְג֣וּ בֶחָ֑רֶב",
+      "kjvText": "and slain thy prophets with the sword;",
+      "highlightedWord": "thy prophets"
+    },
+    {
+      "reference": "1 Kings 19:16",
+      "book": "1 Kings",
+      "chapter": 19,
+      "verse": 16,
+      "hebrewText": "מְחוֹלָ֔ה תִּמְשַׁ֥ח  לְנָבִ֖יא   תַּחְתֶּֽיךָ׃",
+      "kjvText": "shalt thou anoint [to be] prophet in thy room.",
+      "highlightedWord": "[to be] prophet"
+    },
+    {
+      "reference": "1 Kings 20:13",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 13,
+      "hebrewText": "וְהִנֵּ֣ה ׀  נָבִ֣יא   אֶחָ֗ד נִגַּשׁ֮",
+      "kjvText": "a prophet unto Ahab",
+      "highlightedWord": "prophet"
+    },
+    {
+      "reference": "1 Kings 20:22",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 22,
+      "hebrewText": "וַיִּגַּ֤שׁ  הַנָּבִיא֙   אֶל־ מֶ֣לֶךְ",
+      "kjvText": "And the prophet came to the king",
+      "highlightedWord": "And the prophet"
+    },
+    {
+      "reference": "1 Kings 20:35",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 35,
+      "hebrewText": "אֶחָ֜ד מִבְּנֵ֣י  הַנְּבִיאִ֗ים   אָמַ֧ר אֶל־",
+      "kjvText": "of the sons of the prophets said",
+      "highlightedWord": "of the prophets"
+    },
+    {
+      "reference": "1 Kings 20:38",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 38,
+      "hebrewText": "וַיֵּ֙לֶךְ֙  הַנָּבִ֔יא   וַיַּעֲמֹ֥ד לַמֶּ֖לֶךְ",
+      "kjvText": "So the prophet departed, and waited",
+      "highlightedWord": "So the prophet"
+    },
+    {
+      "reference": "1 Kings 20:41",
+      "book": "1 Kings",
+      "chapter": 20,
+      "verse": 41,
+      "hebrewText": "יִשְׂרָאֵ֔ל כִּ֥י  מֵֽהַנְּבִאִ֖ים   הֽוּא׃",
+      "kjvText": "discerned him that he [was] of the prophets.",
+      "highlightedWord": "him that he [was] of the prophets."
+    },
+    {
+      "reference": "1 Kings 22:6",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 6,
+      "hebrewText": "יִשְׂרָאֵ֥ל אֶֽת־  הַנְּבִיאִים֮   כְּאַרְבַּ֣ע מֵא֣וֹת",
+      "kjvText": "gathered the prophets together,",
+      "highlightedWord": "the prophets"
+    },
+    {
+      "reference": "1 Kings 22:7",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 7,
+      "hebrewText": "הַאֵ֨ין פֹּ֥ה  נָבִ֛יא   לַיהוָ֖ה ע֑וֹד",
+      "kjvText": "said, [Is there] not here a prophet of the LORD",
+      "highlightedWord": "[Is there] not here a prophet"
+    },
+    {
+      "reference": "1 Kings 22:10",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 10,
+      "hebrewText": "שֹׁמְר֑וֹן וְכָ֨ל־  הַנְּבִיאִ֔ים   מִֽתְנַבְּאִ֖ים לִפְנֵיהֶֽם׃",
+      "kjvText": "of Samaria; and all the prophets prophesied",
+      "highlightedWord": "and all the prophets"
+    },
+    {
+      "reference": "1 Kings 22:12",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 12,
+      "hebrewText": "וְכָל־  הַנְּבִאִ֔ים   נִבְּאִ֥ים כֵּ֖ן",
+      "kjvText": "And all the prophets prophesied",
+      "highlightedWord": "And all the prophets"
+    },
+    {
+      "reference": "1 Kings 22:13",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 13,
+      "hebrewText": "נָ֞א דִּבְרֵ֧י  הַנְּבִיאִ֛ים   פֶּֽה־ אֶחָ֥ד",
+      "kjvText": "Behold now, the words of the prophets [declare] good",
+      "highlightedWord": "of the prophets"
+    },
+    {
+      "reference": "1 Kings 22:22",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 22,
+      "hebrewText": "בְּפִ֖י כָּל־  נְבִיאָ֑יו   וַיֹּ֗אמֶר תְּפַתֶּה֙",
+      "kjvText": "in the mouth of all his prophets. And he said,",
+      "highlightedWord": "of all his prophets."
+    },
+    {
+      "reference": "1 Kings 22:23",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 23,
+      "hebrewText": "בְּפִ֖י כָּל־  נְבִיאֶ֣יךָ   אֵ֑לֶּה וַֽיהוָ֔ה",
+      "kjvText": "in the mouth of all these thy prophets, and the LORD",
+      "highlightedWord": "of all these thy prophets,"
+    },
+    {
+      "reference": "2 Kings 2:3",
+      "book": "2 Kings",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "וַיֵּצְא֨וּ בְנֵֽי־  הַנְּבִיאִ֥ים   אֲשֶׁר־ בֵּֽית־",
+      "kjvText": "And the sons of the prophets that [were] at Bethel",
+      "highlightedWord": "of the prophets"
+    },
+    {
+      "reference": "2 Kings 2:5",
+      "book": "2 Kings",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "וַיִּגְּשׁ֨וּ בְנֵֽי־  הַנְּבִיאִ֥ים   אֲשֶׁר־ בִּֽירִיחוֹ֮",
+      "kjvText": "And the sons of the prophets that [were] at Jericho",
+      "highlightedWord": "of the prophets"
+    },
+    {
+      "reference": "2 Kings 2:7",
+      "book": "2 Kings",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "אִ֜ישׁ מִבְּנֵ֤י  הַנְּבִיאִים֙   הָֽלְכ֔וּ וַיַּעַמְד֥וּ",
+      "kjvText": "of the sons of the prophets went,",
+      "highlightedWord": "of the prophets"
+    },
+    {
+      "reference": "2 Kings 2:15",
+      "book": "2 Kings",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "וַיִּרְאֻ֨הוּ בְנֵֽי־  הַנְּבִיאִ֤ים   אֲשֶׁר־ בִּֽירִיחוֹ֙",
+      "kjvText": "And when the sons of the prophets which [were] to view at Jericho",
+      "highlightedWord": "of the prophets"
+    },
+    {
+      "reference": "2 Kings 3:11",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "הַאֵ֨ין פֹּ֤ה  נָבִיא֙   לַֽיהוָ֔ה וְנִדְרְשָׁ֥ה",
+      "kjvText": "said, [Is there] not here a prophet of the LORD,",
+      "highlightedWord": "[Is there] not here a prophet"
+    },
+    {
+      "reference": "2 Kings 3:13",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "לֵ֚ךְ אֶל־  נְבִיאֵ֣י   אָבִ֔יךָ וְאֶל־",
+      "kjvText": "What have I to do with thee? get thee to the prophets of thy father,",
+      "highlightedWord": "thee to the prophets"
+    },
+    {
+      "reference": "2 Kings 3:13",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 13,
+      "hebrewText": "אָבִ֔יךָ וְאֶל־  נְבִיאֵ֖י   אִמֶּ֑ךָ וַיֹּ֤אמֶר",
+      "kjvText": "of thy father, and to the prophets of thy mother.",
+      "highlightedWord": "and to the prophets"
+    },
+    {
+      "reference": "2 Kings 4:1",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "מִנְּשֵׁ֣י בְנֵֽי־  הַ֠נְּבִיאִים   צָעֲקָ֨ה אֶל־",
+      "kjvText": "of the sons of the prophets unto Elisha,",
+      "highlightedWord": "of the prophets"
+    },
+    {
+      "reference": "2 Kings 4:38",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 38,
+      "hebrewText": "בָּאָ֔רֶץ וּבְנֵי֙  הַנְּבִיאִ֔ים   יֹשְׁבִ֖ים לְפָנָ֑יו",
+      "kjvText": "and the sons of the prophets [were] sitting",
+      "highlightedWord": "of the prophets"
+    },
+    {
+      "reference": "2 Kings 4:38",
+      "book": "2 Kings",
+      "chapter": 4,
+      "verse": 38,
+      "hebrewText": "נָזִ֖יד לִבְנֵ֥י  הַנְּבִיאִֽים׃",
+      "kjvText": "pottage for the sons of the prophets.",
+      "highlightedWord": "of the prophets."
+    },
+    {
+      "reference": "2 Kings 5:3",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "אֲדֹנִ֔י לִפְנֵ֥י  הַנָּבִ֖יא   אֲשֶׁ֣ר בְּשֹׁמְר֑וֹן",
+      "kjvText": "[were] with the prophet that [is] in Samaria!",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "2 Kings 5:8",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "כִּ֛י יֵ֥שׁ  נָבִ֖יא   בְּיִשְׂרָאֵֽל׃",
+      "kjvText": "that there is a prophet in Israel.",
+      "highlightedWord": "a prophet"
+    },
+    {
+      "reference": "2 Kings 5:13",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "דָּבָ֣ר גָּד֗וֹל  הַנָּבִ֛יא   דִּבֶּ֥ר אֵלֶ֖יךָ",
+      "kjvText": "My father, [if] the prophet had bid",
+      "highlightedWord": "[if] the prophet"
+    },
+    {
+      "reference": "2 Kings 5:22",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 22,
+      "hebrewText": "אֶפְרַ֖יִם מִבְּנֵ֣י  הַנְּבִיאִ֑ים   תְּנָה־ נָּ֤א",
+      "kjvText": "of the sons of the prophets: give",
+      "highlightedWord": "of the prophets:"
+    },
+    {
+      "reference": "2 Kings 6:1",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "וַיֹּאמְר֥וּ בְנֵֽי־  הַנְּבִיאִ֖ים   אֶל־ אֱלִישָׁ֑ע",
+      "kjvText": "And the sons of the prophets said unto",
+      "highlightedWord": "of the prophets"
+    },
+    {
+      "reference": "2 Kings 6:12",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "כִּֽי־ אֱלִישָׁ֤ע  הַנָּבִיא֙   אֲשֶׁ֣ר בְּיִשְׂרָאֵ֔ל",
+      "kjvText": "but Elisha, the prophet that [is] in Israel,",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "2 Kings 9:1",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "וֶאֱלִישָׁע֙  הַנָּבִ֔יא   קָרָ֕א לְאַחַ֖ד",
+      "kjvText": "And Elisha the prophet called one",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "2 Kings 9:1",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "לְאַחַ֖ד מִבְּנֵ֣י  הַנְּבִיאִ֑ים   וַיֹּ֨אמֶר ל֜וֹ",
+      "kjvText": "of the children of the prophets, and said",
+      "highlightedWord": "of the prophets,"
+    },
+    {
+      "reference": "2 Kings 9:4",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "הַנַּ֛עַר הַנַּ֥עַר  הַנָּבִ֖יא   רָמֹ֥ת גִּלְעָֽד׃",
+      "kjvText": "[even] the young man the prophet, went",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "2 Kings 9:7",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "דְּמֵ֣י ׀ עֲבָדַ֣י  הַנְּבִיאִ֗ים   וּדְמֵ֛י כָּל־",
+      "kjvText": "of my servants the prophets, and the blood",
+      "highlightedWord": "the prophets,"
+    },
+    {
+      "reference": "2 Kings 10:19",
+      "book": "2 Kings",
+      "chapter": 10,
+      "verse": 19,
+      "hebrewText": "וְעַתָּ֣ה כָל־  נְבִיאֵ֣י   הַבַּ֡עַל כָּל־",
+      "kjvText": "Now therefore call unto me all the prophets of Baal,",
+      "highlightedWord": "unto me all the prophets"
+    },
+    {
+      "reference": "2 Kings 14:25",
+      "book": "2 Kings",
+      "chapter": 14,
+      "verse": 25,
+      "hebrewText": "בֶן־ אֲמִתַּי֙  הַנָּבִ֔יא   אֲשֶׁ֖ר מִגַּ֥ת",
+      "kjvText": "of Amittai, the prophet, which [was] of Gathhepher.",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "2 Kings 17:13",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 13,
+      "hebrewText": "[נְבִיאֹו כ]  (נְבִיאֵ֨י   ק) כָל־",
+      "kjvText": "to you by my servants the prophets.",
+      "highlightedWord": "the prophets."
+    },
+    {
+      "reference": "2 Kings 17:13",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 13,
+      "hebrewText": "בְּיַ֖ד עֲבָדַ֥י  הַנְּבִיאִֽים׃",
+      "kjvText": "by all the prophets, [and by] all the seers,",
+      "highlightedWord": "all the prophets,"
+    },
+    {
+      "reference": "2 Kings 17:23",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 23,
+      "hebrewText": "כָּל־ עֲבָדָ֣יו  הַנְּבִיאִ֑ים   וַיִּ֨גֶל יִשְׂרָאֵ֜ל",
+      "kjvText": "all his servants the prophets. So was Israel",
+      "highlightedWord": "the prophets."
+    },
+    {
+      "reference": "2 Kings 19:2",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 2,
+      "hebrewText": "אֶל־ יְשַֽׁעְיָ֥הוּ  הַנָּבִ֖יא   בֶּן־ אָמֽוֹץ׃",
+      "kjvText": "to Isaiah the prophet the son",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "2 Kings 20:1",
+      "book": "2 Kings",
+      "chapter": 20,
+      "verse": 1,
+      "hebrewText": "בֶן־ אָמ֜וֹץ  הַנָּבִ֗יא   וַיֹּ֨אמֶר אֵלָ֜יו",
+      "kjvText": "unto death. And the prophet Isaiah",
+      "highlightedWord": "And the prophet"
+    },
+    {
+      "reference": "2 Kings 20:11",
+      "book": "2 Kings",
+      "chapter": 20,
+      "verse": 11,
+      "hebrewText": "וַיִּקְרָ֛א יְשַׁעְיָ֥הוּ  הַנָּבִ֖יא   אֶל־ יְהוָ֑ה",
+      "kjvText": "And Isaiah the prophet cried",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "2 Kings 20:14",
+      "book": "2 Kings",
+      "chapter": 20,
+      "verse": 14,
+      "hebrewText": "וַיָּבֹא֙ יְשַֽׁעְיָ֣הוּ  הַנָּבִ֔יא   אֶל־ הַמֶּ֖לֶךְ",
+      "kjvText": "Isaiah the prophet unto king",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "2 Kings 21:10",
+      "book": "2 Kings",
+      "chapter": 21,
+      "verse": 10,
+      "hebrewText": "בְּיַד־ עֲבָדָ֥יו  הַנְּבִיאִ֖ים   לֵאמֹֽר׃",
+      "kjvText": "by his servants the prophets, saying,",
+      "highlightedWord": "the prophets,"
+    },
+    {
+      "reference": "2 Kings 23:2",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 2,
+      "hebrewText": "אִתּ֗וֹ וְהַכֹּֽהֲנִים֙  וְהַנְּבִיאִ֔ים   וְכָל־ הָעָ֖ם",
+      "kjvText": "with him, and the priests, and the prophets, and all the people,",
+      "highlightedWord": "and the prophets,"
+    },
+    {
+      "reference": "2 Kings 23:18",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 18,
+      "hebrewText": "אֵ֚ת עַצְמ֣וֹת  הַנָּבִ֔יא   אֲשֶׁר־ בָּ֖א",
+      "kjvText": "with the bones of the prophet that came out",
+      "highlightedWord": "of the prophet"
+    },
+    {
+      "reference": "2 Kings 24:2",
+      "book": "2 Kings",
+      "chapter": 24,
+      "verse": 2,
+      "hebrewText": "בְּיַ֖ד עֲבָדָ֥יו  הַנְּבִיאִֽים׃",
+      "kjvText": "by his servants the prophets.",
+      "highlightedWord": "the prophets."
+    },
+    {
+      "reference": "1 Chronicles 16:22",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 22,
+      "hebrewText": "תִּגְּעוּ֙ בִּמְשִׁיחָ֔י  וּבִנְבִיאַ֖י   אַל־ תָּרֵֽעוּ׃",
+      "kjvText": "not mine anointed, and do my prophets no harm.",
+      "highlightedWord": "and do my prophets"
+    },
+    {
+      "reference": "1 Chronicles 17:1",
+      "book": "1 Chronicles",
+      "chapter": 17,
+      "verse": 1,
+      "hebrewText": "אֶל־ נָתָ֣ן  הַנָּבִ֗יא   הִנֵּ֨ה אָנֹכִ֤י",
+      "kjvText": "to Nathan the prophet, Lo, I dwell",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "1 Chronicles 25:1",
+      "book": "1 Chronicles",
+      "chapter": 25,
+      "verse": 1,
+      "hebrewText": "[הַנְּבִּיאִים כ]  (הַֽנִּבְּאִ֛ים   ק) בְּכִנֹּר֥וֹת",
+      "kjvText": "of Nathan the prophet, and in the book",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "1 Chronicles 29:29",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 29,
+      "hebrewText": "דִּבְרֵי֙ נָתָ֣ן  הַנָּבִ֔יא   וְעַל־ דִּבְרֵ֖י",
+      "kjvText": "of Nathan the prophet, and in the book",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "2 Chronicles 9:29",
+      "book": "2 Chronicles",
+      "chapter": 9,
+      "verse": 29,
+      "hebrewText": "דִּבְרֵי֙ נָתָ֣ן  הַנָּבִ֔יא   וְעַל־ נְבוּאַ֞ת",
+      "kjvText": "of Nathan the prophet, and in the prophecy",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "2 Chronicles 12:5",
+      "book": "2 Chronicles",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "וּֽשְׁמַֽעְיָ֤ה  הַנָּבִיא֙   בָּ֣א אֶל־",
+      "kjvText": "Shemaiah the prophet to Rehoboam,",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "2 Chronicles 12:15",
+      "book": "2 Chronicles",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "בְּדִבְרֵ֨י שְׁמַֽעְיָ֧ה  הַנָּבִ֛יא   וְעִדּ֥וֹ הַחֹזֶ֖ה",
+      "kjvText": "of Shemaiah the prophet, and of Iddo",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "2 Chronicles 13:22",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 22,
+      "hebrewText": "כְּתוּבִ֕ים בְּמִדְרַ֖שׁ  הַנָּבִ֥יא   עִדּֽוֹ׃",
+      "kjvText": "in the story of the prophet Iddo.",
+      "highlightedWord": "of the prophet"
+    },
+    {
+      "reference": "2 Chronicles 15:8",
+      "book": "2 Chronicles",
+      "chapter": 15,
+      "verse": 8,
+      "hebrewText": "וְהַנְּבוּאָה֮ עֹדֵ֣ד  הַנָּבִיא֒   הִתְחַזַּ֗ק וַיַּעֲבֵ֤ר",
+      "kjvText": "of Oded the prophet, he took courage,",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "2 Chronicles 18:5",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 5,
+      "hebrewText": "יִשְׂרָאֵ֥ל אֶֽת־  הַנְּבִאִים֮   אַרְבַּ֣ע מֵא֣וֹת",
+      "kjvText": "gathered together of prophets four",
+      "highlightedWord": "of prophets"
+    },
+    {
+      "reference": "2 Chronicles 18:6",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 6,
+      "hebrewText": "הַאֵ֨ין פֹּ֥ה  נָבִ֛יא   לַיהוָ֖ה ע֑וֹד",
+      "kjvText": "said, [Is there] not here a prophet of the LORD",
+      "highlightedWord": "[Is there] not here a prophet"
+    },
+    {
+      "reference": "2 Chronicles 18:9",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 9,
+      "hebrewText": "שֹׁמְר֑וֹן וְכָל־  הַ֨נְּבִיאִ֔ים   מִֽתְנַבְּאִ֖ים לִפְנֵיהֶֽם׃",
+      "kjvText": "of Samaria; and all the prophets prophesied",
+      "highlightedWord": "and all the prophets"
+    },
+    {
+      "reference": "2 Chronicles 18:11",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "וְכָל־  הַ֨נְּבִאִ֔ים   נִבְּאִ֥ים כֵּ֖ן",
+      "kjvText": "And all the prophets prophesied",
+      "highlightedWord": "And all the prophets"
+    },
+    {
+      "reference": "2 Chronicles 18:12",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 12,
+      "hebrewText": "הִנֵּ֞ה דִּבְרֵ֧י  הַנְּבִאִ֛ים   פֶּֽה־ אֶחָ֥ד",
+      "kjvText": "Behold, the words of the prophets [declare] good",
+      "highlightedWord": "of the prophets"
+    },
+    {
+      "reference": "2 Chronicles 18:21",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 21,
+      "hebrewText": "בְּפִ֖י כָּל־  נְבִיאָ֑יו   וַיֹּ֗אמֶר תְּפַתֶּה֙",
+      "kjvText": "in the mouth of all his prophets. And [the LORD] said,",
+      "highlightedWord": "of all his prophets."
+    },
+    {
+      "reference": "2 Chronicles 18:22",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 22,
+      "hebrewText": "שֶׁ֔קֶר בְּפִ֖י  נְבִיאֶ֣יךָ   אֵ֑לֶּה וַֽיהוָ֔ה",
+      "kjvText": "in the mouth of these thy prophets, and the LORD",
+      "highlightedWord": "of these thy prophets,"
+    },
+    {
+      "reference": "2 Chronicles 20:20",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 20,
+      "hebrewText": "וְתֵ֣אָמֵ֔נוּ הַאֲמִ֥ינוּ  בִנְבִיאָ֖יו   וְהַצְלִֽיחוּ׃",
+      "kjvText": "believe his prophets, so shall ye prosper.",
+      "highlightedWord": "his prophets,"
+    },
+    {
+      "reference": "2 Chronicles 21:12",
+      "book": "2 Chronicles",
+      "chapter": 21,
+      "verse": 12,
+      "hebrewText": "מִכְתָּ֔ב מֵֽאֵלִיָּ֥הוּ  הַנָּבִ֖יא   לֵאמֹ֑ר כֹּ֣ה ׀",
+      "kjvText": "to him from Elijah the prophet, saying,",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "2 Chronicles 24:19",
+      "book": "2 Chronicles",
+      "chapter": 24,
+      "verse": 19,
+      "hebrewText": "וַיִּשְׁלַ֤ח בָּהֶם֙  נְבִאִ֔ים   לַהֲשִׁיבָ֖ם אֶל־",
+      "kjvText": "Yet he sent prophets to them, to bring them again",
+      "highlightedWord": "prophets"
+    },
+    {
+      "reference": "2 Chronicles 25:15",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 15,
+      "hebrewText": "וַיִּשְׁלַ֤ח אֵלָיו֙  נָבִ֔יא   וַיֹּ֣אמֶר ל֗וֹ",
+      "kjvText": "and he sent unto him a prophet, which said",
+      "highlightedWord": "unto him a prophet,"
+    },
+    {
+      "reference": "2 Chronicles 25:16",
+      "book": "2 Chronicles",
+      "chapter": 25,
+      "verse": 16,
+      "hebrewText": "יַכּ֑וּךָ וַיֶּחְדַּ֣ל  הַנָּבִ֗יא   וַיֹּ֙אמֶר֙ יָדַ֗עְתִּי",
+      "kjvText": "why shouldest thou be smitten? Then the prophet forbare,",
+      "highlightedWord": "Then the prophet"
+    },
+    {
+      "reference": "2 Chronicles 26:22",
+      "book": "2 Chronicles",
+      "chapter": 26,
+      "verse": 22,
+      "hebrewText": "בֶן־ אָמ֖וֹץ  הַנָּבִֽיא׃",
+      "kjvText": "did Isaiah the prophet, the son",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "2 Chronicles 28:9",
+      "book": "2 Chronicles",
+      "chapter": 28,
+      "verse": 9,
+      "hebrewText": "וְ֠שָׁם הָיָ֨ה  נָבִ֥יא   לַֽיהוָה֮ עֹדֵ֣ד",
+      "kjvText": "But a prophet of the LORD",
+      "highlightedWord": "But a prophet"
+    },
+    {
+      "reference": "2 Chronicles 29:25",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 25,
+      "hebrewText": "הַמֶּ֖לֶךְ וְנָתָ֣ן  הַנָּבִ֑יא   כִּ֧י בְיַד־",
+      "kjvText": "and Nathan the prophet: for [so was] the commandment",
+      "highlightedWord": "the prophet:"
+    },
+    {
+      "reference": "2 Chronicles 29:25",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 25,
+      "hebrewText": "הַמִּצְוָ֖ה בְּיַד־  נְבִיאָֽיו׃   ס",
+      "kjvText": "the LORD by his prophets.",
+      "highlightedWord": "his prophets."
+    },
+    {
+      "reference": "2 Chronicles 32:20",
+      "book": "2 Chronicles",
+      "chapter": 32,
+      "verse": 20,
+      "hebrewText": "בֶן־ אָמ֛וֹץ  הַנָּבִ֖יא   עַל־ זֹ֑את",
+      "kjvText": "the king, and the prophet Isaiah",
+      "highlightedWord": "and the prophet"
+    },
+    {
+      "reference": "2 Chronicles 32:32",
+      "book": "2 Chronicles",
+      "chapter": 32,
+      "verse": 32,
+      "hebrewText": "בֶן־ אָמוֹץ֙  הַנָּבִ֔יא   עַל־ סֵ֥פֶר",
+      "kjvText": "of Isaiah the prophet, the son",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "2 Chronicles 35:18",
+      "book": "2 Chronicles",
+      "chapter": 35,
+      "verse": 18,
+      "hebrewText": "מִימֵ֖י שְׁמוּאֵ֣ל  הַנָּבִ֑יא   וְכָל־ מַלְכֵ֣י",
+      "kjvText": "of Samuel the prophet; neither did",
+      "highlightedWord": "the prophet;"
+    },
+    {
+      "reference": "2 Chronicles 36:12",
+      "book": "2 Chronicles",
+      "chapter": 36,
+      "verse": 12,
+      "hebrewText": "מִלִּפְנֵ֛י יִרְמְיָ֥הוּ  הַנָּבִ֖יא   מִפִּ֥י יְהוָֽה׃",
+      "kjvText": "Jeremiah the prophet [speaking] from the mouth",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "2 Chronicles 36:16",
+      "book": "2 Chronicles",
+      "chapter": 36,
+      "verse": 16,
+      "hebrewText": "דְּבָרָ֔יו וּמִֽתַּעְתְּעִ֖ים  בִּנְבִאָ֑יו   עַ֠ד עֲל֧וֹת",
+      "kjvText": "and misused his prophets, until the wrath",
+      "highlightedWord": "his prophets,"
+    },
+    {
+      "reference": "Ezra 9:11",
+      "book": "Ezra",
+      "chapter": 9,
+      "verse": 11,
+      "hebrewText": "בְּיַ֨ד עֲבָדֶ֣יךָ  הַנְּבִיאִים֮   לֵאמֹר֒ הָאָ֗רֶץ",
+      "kjvText": "thy servants the prophets, saying,",
+      "highlightedWord": "the prophets,"
+    },
+    {
+      "reference": "Nehemiah 6:7",
+      "book": "Nehemiah",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "וְגַם־  נְבִיאִ֡ים   הֶעֱמַ֣דְתָּ לִקְרֹא֩",
+      "kjvText": "And thou hast also appointed prophets to preach",
+      "highlightedWord": "prophets"
+    },
+    {
+      "reference": "Nehemiah 6:14",
+      "book": "Nehemiah",
+      "chapter": 6,
+      "verse": 14,
+      "hebrewText": "הַנְּבִיאָה֙ וּלְיֶ֣תֶר  הַנְּבִיאִ֔ים   אֲשֶׁ֥ר הָי֖וּ",
+      "kjvText": "and the rest of the prophets, that would have put me in fear.",
+      "highlightedWord": "of the prophets,"
+    },
+    {
+      "reference": "Nehemiah 9:26",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 26,
+      "hebrewText": "גַוָּ֔ם וְאֶת־  נְבִיאֶ֣יךָ   הָרָ֔גוּ אֲשֶׁר־",
+      "kjvText": "and slew thy prophets which testified",
+      "highlightedWord": "thy prophets"
+    },
+    {
+      "reference": "Nehemiah 9:30",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 30,
+      "hebrewText": "בְּרוּחֲךָ֛ בְּיַד־  נְבִיאֶ֖יךָ   וְלֹ֣א הֶאֱזִ֑ינוּ",
+      "kjvText": "in thy prophets: yet would they not give ear:",
+      "highlightedWord": "thy prophets:"
+    },
+    {
+      "reference": "Nehemiah 9:32",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 32,
+      "hebrewText": "לְשָׂרֵ֧ינוּ וּלְכֹהֲנֵ֛ינוּ  וְלִנְבִיאֵ֥נוּ   וְלַאֲבֹתֵ֖ינוּ וּלְכָל־",
+      "kjvText": "and on our priests, and on our prophets, and on our fathers,",
+      "highlightedWord": "and on our prophets,"
+    },
+    {
+      "reference": "Psalm 51:1",
+      "book": "Psalm",
+      "chapter": 51,
+      "verse": 1,
+      "hebrewText": "אֵ֭לָיו נָתָ֣ן  הַנָּבִ֑יא   כַּֽאֲשֶׁר־ בָּ֝֗א",
+      "kjvText": "when Nathan the prophet came",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Psalm 74:9",
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 9,
+      "hebrewText": "אֵֽין־ ע֥וֹד  נָבִ֑יא   וְלֹֽא־ אִ֝תָּ֗נוּ",
+      "kjvText": "not our signs: [there is] no more any prophet: neither [is there] among us any that knoweth",
+      "highlightedWord": "[there is] no more any prophet:"
+    },
+    {
+      "reference": "Psalm 105:15",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 15,
+      "hebrewText": "תִּגְּע֥וּ בִמְשִׁיחָ֑י  וְ֝לִנְבִיאַי   אַל־ תָּרֵֽעוּ׃",
+      "kjvText": "not mine anointed, and do my prophets no harm.",
+      "highlightedWord": "and do my prophets"
+    },
+    {
+      "reference": "Isaiah 3:2",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "מִלְחָמָ֑ה שׁוֹפֵ֥ט  וְנָבִ֖יא   וְקֹסֵ֥ם וְזָקֵֽן׃",
+      "kjvText": "the judge, and the prophet, and the prudent,",
+      "highlightedWord": "and the prophet,"
+    },
+    {
+      "reference": "Isaiah 9:15",
+      "book": "Isaiah",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "ה֣וּא הָרֹ֑אשׁ  וְנָבִ֥יא   מֽוֹרֶה־ שֶּׁ֖קֶר",
+      "kjvText": "[is] the head; and the prophet that teacheth",
+      "highlightedWord": "and the prophet"
+    },
+    {
+      "reference": "Isaiah 28:7",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 7,
+      "hebrewText": "תָּע֑וּ כֹּהֵ֣ן  וְנָבִיא֩   שָׁג֨וּ בַשֵּׁכָ֜ר",
+      "kjvText": "the priest and the prophet have erred",
+      "highlightedWord": "and the prophet"
+    },
+    {
+      "reference": "Isaiah 29:10",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 10,
+      "hebrewText": "עֵֽינֵיכֶ֑ם אֶת־  הַנְּבִיאִ֛ים   וְאֶת־ רָאשֵׁיכֶ֥ם",
+      "kjvText": "your eyes: the prophets and your rulers,",
+      "highlightedWord": "the prophets"
+    },
+    {
+      "reference": "Isaiah 37:2",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 2,
+      "hebrewText": "בֶן־ אָמ֖וֹץ  הַנָּבִֽיא׃",
+      "kjvText": "unto Isaiah the prophet the son",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Isaiah 38:1",
+      "book": "Isaiah",
+      "chapter": 38,
+      "verse": 1,
+      "hebrewText": "בֶן־ אָמ֜וֹץ  הַנָּבִ֗יא   וַיֹּ֨אמֶר אֵלָ֜יו",
+      "kjvText": "And Isaiah the prophet the son",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Isaiah 39:3",
+      "book": "Isaiah",
+      "chapter": 39,
+      "verse": 3,
+      "hebrewText": "וַיָּבֹא֙ יְשַׁעְיָ֣הוּ  הַנָּבִ֔יא   אֶל־ הַמֶּ֖לֶךְ",
+      "kjvText": "Isaiah the prophet unto king",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Jeremiah 1:5",
+      "book": "Jeremiah",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "מֵרֶ֖חֶם הִקְדַּשְׁתִּ֑יךָ  נָבִ֥יא   לַגּוֹיִ֖ם נְתַתִּֽיךָ׃",
+      "kjvText": "thee, [and] I ordained thee a prophet unto the nations.",
+      "highlightedWord": "thee a prophet"
+    },
+    {
+      "reference": "Jeremiah 2:8",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "פָּ֣שְׁעוּ בִ֑י  וְהַנְּבִיאִים֙   נִבְּא֣וּ בַבַּ֔עַל",
+      "kjvText": "also transgressed against me, and the prophets prophesied",
+      "highlightedWord": "against me, and the prophets"
+    },
+    {
+      "reference": "Jeremiah 2:26",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 26,
+      "hebrewText": "שָֽׂרֵיהֶ֔ם וְכֹהֲנֵיהֶ֖ם  וּנְבִיאֵיהֶֽם׃",
+      "kjvText": "and their priests, and their prophets,",
+      "highlightedWord": "and their prophets,"
+    },
+    {
+      "reference": "Jeremiah 2:30",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 30,
+      "hebrewText": "אָכְלָ֧ה חַרְבְּכֶ֛ם  נְבִֽיאֵיכֶ֖ם   כְּאַרְיֵ֥ה מַשְׁחִֽית׃",
+      "kjvText": "hath devoured your prophets, like a destroying",
+      "highlightedWord": "your prophets,"
+    },
+    {
+      "reference": "Jeremiah 4:9",
+      "book": "Jeremiah",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "וְנָשַׁ֙מּוּ֙ הַכֹּ֣הֲנִ֔ים  וְהַנְּבִיאִ֖ים   יִתְמָֽהוּ׃",
+      "kjvText": "shall be astonished, and the prophets shall wonder.",
+      "highlightedWord": "and the prophets"
+    },
+    {
+      "reference": "Jeremiah 5:13",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "וְהַנְּבִיאִים֙   יִֽהְי֣וּ לְר֔וּחַ",
+      "kjvText": "And the prophets shall become wind,",
+      "highlightedWord": "And the prophets"
+    },
+    {
+      "reference": "Jeremiah 5:31",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "verse": 31,
+      "hebrewText": "הַנְּבִיאִ֞ים   נִבְּא֣וּ־ בַשֶּׁ֗קֶר",
+      "kjvText": "The prophets prophesy falsely,",
+      "highlightedWord": "The prophets"
+    },
+    {
+      "reference": "Jeremiah 6:13",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "בּוֹצֵ֣עַ בָּ֑צַע  וּמִנָּבִיא֙   וְעַד־ כֹּהֵ֔ן",
+      "kjvText": "to covetousness; and from the prophet even unto the priest",
+      "highlightedWord": "and from the prophet"
+    },
+    {
+      "reference": "Jeremiah 7:25",
+      "book": "Jeremiah",
+      "chapter": 7,
+      "verse": 25,
+      "hebrewText": "כָּל־ עֲבָדַ֣י  הַנְּבִיאִ֔ים   י֖וֹם הַשְׁכֵּ֥ם",
+      "kjvText": "unto you all my servants the prophets, daily",
+      "highlightedWord": "the prophets,"
+    },
+    {
+      "reference": "Jeremiah 8:1",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 1,
+      "hebrewText": "וְאֵ֣ת ׀ עַצְמ֣וֹת  הַנְּבִיאִ֗ים   וְאֵ֛ת עַצְמ֥וֹת",
+      "kjvText": "and the bones of the prophets, and the bones",
+      "highlightedWord": "of the prophets,"
+    },
+    {
+      "reference": "Jeremiah 8:10",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "בֹּצֵ֣עַ בָּ֑צַע  מִנָּבִיא֙   וְעַד־ כֹּהֵ֔ן",
+      "kjvText": "to covetousness, from the prophet even unto the priest",
+      "highlightedWord": "from the prophet"
+    },
+    {
+      "reference": "Jeremiah 13:13",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 13,
+      "hebrewText": "הַכֹּהֲנִ֣ים וְאֶת־  הַנְּבִיאִ֗ים   וְאֵ֛ת כָּל־",
+      "kjvText": "and the priests, and the prophets, and all the inhabitants",
+      "highlightedWord": "and the prophets,"
+    },
+    {
+      "reference": "Jeremiah 14:13",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "יְהוִ֗ה הִנֵּ֨ה  הַנְּבִאִ֜ים   אֹמְרִ֤ים לָהֶם֙",
+      "kjvText": "GOD! behold, the prophets say",
+      "highlightedWord": "behold, the prophets"
+    },
+    {
+      "reference": "Jeremiah 14:14",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 14,
+      "hebrewText": "אֵלַ֗י שֶׁ֚קֶר  הַנְּבִאִים֙   נִבְּאִ֣ים בִּשְׁמִ֔י",
+      "kjvText": "said unto me, The prophets prophesy",
+      "highlightedWord": "unto me, The prophets"
+    },
+    {
+      "reference": "Jeremiah 14:15",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 15,
+      "hebrewText": "יְהוָ֗ה עַֽל־  הַנְּבִאִ֞ים   הַנִּבְּאִ֣ים בִּשְׁמִי֮",
+      "kjvText": "the LORD concerning the prophets that prophesy",
+      "highlightedWord": "concerning the prophets"
+    },
+    {
+      "reference": "Jeremiah 14:15",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 15,
+      "hebrewText": "וּבָֽרָעָב֙ יִתַּ֔מּוּ  הַנְּבִאִ֖ים   הָהֵֽמָּה׃",
+      "kjvText": "and famine shall those prophets be consumed.",
+      "highlightedWord": "shall those prophets"
+    },
+    {
+      "reference": "Jeremiah 14:18",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "verse": 18,
+      "hebrewText": "כִּֽי־ גַם־  נָבִ֧יא   גַם־ כֹּהֵ֛ן",
+      "kjvText": "with famine! yea, both the prophet and the priest",
+      "highlightedWord": "yea, both the prophet"
+    },
+    {
+      "reference": "Jeremiah 18:18",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "verse": 18,
+      "hebrewText": "מֵֽחָכָ֔ם וְדָבָ֖ר  מִנָּבִ֑יא   לְכוּ֙ וְנַכֵּ֣הוּ",
+      "kjvText": "nor the word from the prophet. Come,",
+      "highlightedWord": "from the prophet."
+    },
+    {
+      "reference": "Jeremiah 20:2",
+      "book": "Jeremiah",
+      "chapter": 20,
+      "verse": 2,
+      "hebrewText": "אֵ֖ת יִרְמְיָ֣הוּ  הַנָּבִ֑יא   וַיִּתֵּ֨ן אֹת֜וֹ",
+      "kjvText": "Jeremiah the prophet, and put",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "Jeremiah 23:9",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 9,
+      "hebrewText": "לַנְּבִאִ֞ים   נִשְׁבַּ֧ר לִבִּ֣י",
+      "kjvText": "me is broken because of the prophets; all my bones",
+      "highlightedWord": "because of the prophets;"
+    },
+    {
+      "reference": "Jeremiah 23:11",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 11,
+      "hebrewText": "נָבִ֥יא   גַם־ כֹּהֵ֖ן",
+      "kjvText": "For both prophet and priest",
+      "highlightedWord": "For both prophet"
+    },
+    {
+      "reference": "Jeremiah 23:13",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "וּבִנְבִיאֵ֥י   שֹׁמְר֖וֹן רָאִ֣יתִי",
+      "kjvText": "folly in the prophets of Samaria;",
+      "highlightedWord": "in the prophets"
+    },
+    {
+      "reference": "Jeremiah 23:14",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 14,
+      "hebrewText": "וּבִנְבִאֵ֨י   יְרוּשָׁלִַ֜ם רָאִ֣יתִי",
+      "kjvText": "I have seen also in the prophets of Jerusalem",
+      "highlightedWord": "also in the prophets"
+    },
+    {
+      "reference": "Jeremiah 23:15",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "צְבָאוֹת֙ עַל־  הַנְּבִאִ֔ים   הִנְנִ֨י מַאֲכִ֤יל",
+      "kjvText": "of hosts concerning the prophets; Behold, I will feed",
+      "highlightedWord": "concerning the prophets;"
+    },
+    {
+      "reference": "Jeremiah 23:15",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "כִּ֗י מֵאֵת֙  נְבִיאֵ֣י   יְרוּשָׁלִַ֔ם יָצְאָ֥ה",
+      "kjvText": "of gall: for from the prophets of Jerusalem",
+      "highlightedWord": "for from the prophets"
+    },
+    {
+      "reference": "Jeremiah 23:16",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 16,
+      "hebrewText": "עַל־ דִּבְרֵ֤י  הַנְּבִאִים֙   הַנִּבְּאִ֣ים לָכֶ֔ם",
+      "kjvText": "not unto the words of the prophets that prophesy",
+      "highlightedWord": "of the prophets"
+    },
+    {
+      "reference": "Jeremiah 23:21",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 21,
+      "hebrewText": "שָׁלַ֥חְתִּי אֶת־  הַנְּבִאִ֖ים   וְהֵ֣ם רָ֑צוּ",
+      "kjvText": "I have not sent these prophets, yet they ran:",
+      "highlightedWord": "these prophets,"
+    },
+    {
+      "reference": "Jeremiah 23:25",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 25,
+      "hebrewText": "אֲשֶׁר־ אָֽמְרוּ֙  הַנְּבִאִ֔ים   הַֽנִּבְּאִ֥ים בִּשְׁמִ֛י",
+      "kjvText": "I have heard what the prophets said,",
+      "highlightedWord": "what the prophets"
+    },
+    {
+      "reference": "Jeremiah 23:26",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 26,
+      "hebrewText": "הֲיֵ֛שׁ בְּלֵ֥ב  הַנְּבִאִ֖ים   נִבְּאֵ֣י הַשָּׁ֑קֶר",
+      "kjvText": "in the heart of the prophets that prophesy",
+      "highlightedWord": "of the prophets"
+    },
+    {
+      "reference": "Jeremiah 23:26",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 26,
+      "hebrewText": "נִבְּאֵ֣י הַשָּׁ֑קֶר  וּנְבִיאֵ֖י   תַּרְמִ֥ת לִבָּֽם׃",
+      "kjvText": "lies? yea, [they are] prophets of the deceit",
+      "highlightedWord": "yea, [they are] prophets"
+    },
+    {
+      "reference": "Jeremiah 23:28",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 28,
+      "hebrewText": "הַנָּבִ֞יא   אֲשֶׁר־ אִתּ֤וֹ",
+      "kjvText": "The prophet that hath a dream,",
+      "highlightedWord": "The prophet"
+    },
+    {
+      "reference": "Jeremiah 23:30",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 30,
+      "hebrewText": "הִנְנִ֥י עַל־  הַנְּבִאִ֖ים   נְאֻם־ יְהוָ֑ה",
+      "kjvText": "Therefore, behold, I [am] against the prophets, saith",
+      "highlightedWord": "Therefore, behold, I [am] against the prophets,"
+    },
+    {
+      "reference": "Jeremiah 23:31",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 31,
+      "hebrewText": "הִנְנִ֥י עַל־  הַנְּבִיאִ֖ם   נְאֻם־ יְהוָ֑ה",
+      "kjvText": "Behold, I [am] against the prophets, saith",
+      "highlightedWord": "Behold, I [am] against the prophets,"
+    },
+    {
+      "reference": "Jeremiah 23:33",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 33,
+      "hebrewText": "הַזֶּ֜ה אֽוֹ־  הַנָּבִ֤יא   אֽוֹ־ כֹהֵן֙",
+      "kjvText": "And when this people, or the prophet, or a priest,",
+      "highlightedWord": "or the prophet,"
+    },
+    {
+      "reference": "Jeremiah 23:34",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 34,
+      "hebrewText": "וְהַנָּבִ֤יא   וְהַכֹּהֵן֙ וְהָעָ֔ם",
+      "kjvText": "And [as for] the prophet, and the priest,",
+      "highlightedWord": "And [as for] the prophet,"
+    },
+    {
+      "reference": "Jeremiah 23:37",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 37,
+      "hebrewText": "תֹאמַ֖ר אֶל־  הַנָּבִ֑יא   מֶה־ עָנָ֣ךְ",
+      "kjvText": "Thus shalt thou say to the prophet, What hath the LORD",
+      "highlightedWord": "to the prophet,"
+    },
+    {
+      "reference": "Jeremiah 25:2",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 2,
+      "hebrewText": "דִּבֶּ֜ר יִרְמְיָ֤הוּ  הַנָּבִיא֙   עַל־ כָּל־",
+      "kjvText": "The which Jeremiah the prophet spake",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Jeremiah 25:4",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 4,
+      "hebrewText": "כָּל־ עֲבָדָ֧יו  הַנְּבִאִ֛ים   הַשְׁכֵּ֥ם וְשָׁלֹ֖חַ",
+      "kjvText": "unto you all his servants the prophets, rising early",
+      "highlightedWord": "the prophets,"
+    },
+    {
+      "reference": "Jeremiah 26:5",
+      "book": "Jeremiah",
+      "chapter": 26,
+      "verse": 5,
+      "hebrewText": "דִּבְרֵ֨י עֲבָדַ֣י  הַנְּבִאִ֔ים   אֲשֶׁ֥ר אָנֹכִ֖י",
+      "kjvText": "of my servants the prophets, whom I sent",
+      "highlightedWord": "the prophets,"
+    },
+    {
+      "reference": "Jeremiah 26:7",
+      "book": "Jeremiah",
+      "chapter": 26,
+      "verse": 7,
+      "hebrewText": "וַֽיִּשְׁמְע֛וּ הַכֹּהֲנִ֥ים  וְהַנְּבִאִ֖ים   וְכָל־ הָעָ֑ם",
+      "kjvText": "So the priests and the prophets and all the people",
+      "highlightedWord": "and the prophets"
+    },
+    {
+      "reference": "Jeremiah 26:8",
+      "book": "Jeremiah",
+      "chapter": 26,
+      "verse": 8,
+      "hebrewText": "אֹת֜וֹ הַכֹּהֲנִ֧ים  וְהַנְּבִאִ֛ים   וְכָל־ הָעָ֥ם",
+      "kjvText": "that the priests and the prophets and all the people",
+      "highlightedWord": "and the prophets"
+    },
+    {
+      "reference": "Jeremiah 26:11",
+      "book": "Jeremiah",
+      "chapter": 26,
+      "verse": 11,
+      "hebrewText": "וַיֹּ֨אמְר֜וּ הַכֹּהֲנִ֤ים  וְהַנְּבִאִים֙   אֶל־ הַשָּׂרִ֔ים",
+      "kjvText": "the priests and the prophets unto the princes",
+      "highlightedWord": "and the prophets"
+    },
+    {
+      "reference": "Jeremiah 26:16",
+      "book": "Jeremiah",
+      "chapter": 26,
+      "verse": 16,
+      "hebrewText": "הַכֹּהֲנִ֖ים וְאֶל־  הַנְּבִיאִ֑ים   אֵין־ לָאִ֤ישׁ",
+      "kjvText": "unto the priests and to the prophets; This man",
+      "highlightedWord": "and to the prophets;"
+    },
+    {
+      "reference": "Jeremiah 27:9",
+      "book": "Jeremiah",
+      "chapter": 27,
+      "verse": 9,
+      "hebrewText": "תִּשְׁמְע֨וּ אֶל־  נְבִיאֵיכֶ֜ם   וְאֶל־ קֹֽסְמֵיכֶ֗ם",
+      "kjvText": "Therefore hearken not ye to your prophets, nor to your diviners,",
+      "highlightedWord": "not ye to your prophets,"
+    },
+    {
+      "reference": "Jeremiah 27:14",
+      "book": "Jeremiah",
+      "chapter": 27,
+      "verse": 14,
+      "hebrewText": "אֶל־ דִּבְרֵ֣י  הַנְּבִאִ֗ים   הָאֹמְרִ֤ים אֲלֵיכֶם֙",
+      "kjvText": "not unto the words of the prophets that speak",
+      "highlightedWord": "of the prophets"
+    },
+    {
+      "reference": "Jeremiah 27:15",
+      "book": "Jeremiah",
+      "chapter": 27,
+      "verse": 15,
+      "hebrewText": "וַאֲבַדְתֶּ֔ם אַתֶּ֕ם  וְהַנְּבִאִ֖ים   הַֽנִּבְּאִ֥ים לָכֶֽם׃",
+      "kjvText": "and that ye might perish, ye, and the prophets that prophesy",
+      "highlightedWord": "ye, and the prophets"
+    },
+    {
+      "reference": "Jeremiah 27:16",
+      "book": "Jeremiah",
+      "chapter": 27,
+      "verse": 16,
+      "hebrewText": "אֶל־ דִּבְרֵ֣י  נְבִֽיאֵיכֶ֗ם   הַֽנִּבְּאִ֤ים לָכֶם֙",
+      "kjvText": "not to the words of your prophets that prophesy",
+      "highlightedWord": "of your prophets"
+    },
+    {
+      "reference": "Jeremiah 27:18",
+      "book": "Jeremiah",
+      "chapter": 27,
+      "verse": 18,
+      "hebrewText": "וְאִם־  נְבִאִ֣ים   הֵ֔ם וְאִם־",
+      "kjvText": "But if they [be] prophets, and if the word",
+      "highlightedWord": "But if they [be] prophets,"
+    },
+    {
+      "reference": "Jeremiah 28:1",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 1,
+      "hebrewText": "בֶן־ עַזּ֨וּר  הַנָּבִ֜יא   אֲשֶׁ֤ר מִגִּבְעוֹן֙",
+      "kjvText": "of Azur the prophet, which [was] of Gibeon,",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "Jeremiah 28:5",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 5,
+      "hebrewText": "וַיֹּ֙אמֶר֙ יִרְמְיָ֣ה  הַנָּבִ֔יא   אֶל־ חֲנַנְיָ֖ה",
+      "kjvText": "Then the prophet Jeremiah said",
+      "highlightedWord": "Then the prophet"
+    },
+    {
+      "reference": "Jeremiah 28:5",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 5,
+      "hebrewText": "אֶל־ חֲנַנְיָ֖ה  הַנָּבִ֑יא   לְעֵינֵ֤י הַכֹּֽהֲנִים֙",
+      "kjvText": "said unto the prophet Hananiah",
+      "highlightedWord": "unto the prophet"
+    },
+    {
+      "reference": "Jeremiah 28:6",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 6,
+      "hebrewText": "וַיֹּ֙אמֶר֙ יִרְמְיָ֣ה  הַנָּבִ֔יא   אָמֵ֕ן כֵּ֖ן",
+      "kjvText": "Even the prophet Jeremiah said,",
+      "highlightedWord": "Even the prophet"
+    },
+    {
+      "reference": "Jeremiah 28:8",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 8,
+      "hebrewText": "הַנְּבִיאִ֗ים   אֲשֶׁ֨ר הָי֧וּ",
+      "kjvText": "The prophets that have been before",
+      "highlightedWord": "The prophets"
+    },
+    {
+      "reference": "Jeremiah 28:9",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 9,
+      "hebrewText": "הַנָּבִ֕יא   אֲשֶׁ֥ר יִנָּבֵ֖א",
+      "kjvText": "The prophet which prophesieth",
+      "highlightedWord": "The prophet"
+    },
+    {
+      "reference": "Jeremiah 28:9",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 9,
+      "hebrewText": "בְּבֹא֙ דְּבַ֣ר  הַנָּבִ֗יא   יִוָּדַע֙ הַנָּבִ֔יא",
+      "kjvText": "when the word of the prophet shall come to pass,",
+      "highlightedWord": "of the prophet"
+    },
+    {
+      "reference": "Jeremiah 28:9",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 9,
+      "hebrewText": "הַנָּבִ֗יא יִוָּדַע֙  הַנָּבִ֔יא   אֲשֶׁר־ שְׁלָח֥וֹ",
+      "kjvText": "[then] shall the prophet be known,",
+      "highlightedWord": "shall the prophet"
+    },
+    {
+      "reference": "Jeremiah 28:10",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 10,
+      "hebrewText": "וַיִּקַּ֞ח חֲנַנְיָ֤ה  הַנָּבִיא֙   אֶת־ הַמּוֹטָ֔ה",
+      "kjvText": "Then Hananiah the prophet took",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Jeremiah 28:10",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 10,
+      "hebrewText": "צַוַּ֖אר יִרְמְיָ֣ה  הַנָּבִ֑יא   וַֽיִּשְׁבְּרֵֽהוּ׃",
+      "kjvText": "the yoke from off the prophet Jeremiah's",
+      "highlightedWord": "from off the prophet"
+    },
+    {
+      "reference": "Jeremiah 28:11",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 11,
+      "hebrewText": "וַיֵּ֛לֶךְ יִרְמְיָ֥ה  הַנָּבִ֖יא   לְדַרְכּֽוֹ׃ פ",
+      "kjvText": "years. And the prophet Jeremiah",
+      "highlightedWord": "And the prophet"
+    },
+    {
+      "reference": "Jeremiah 28:12",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 12,
+      "hebrewText": "שְׁב֞וֹר חֲנַנְיָ֤ה  הַנָּבִיא֙   אֶת־ הַמּוֹטָ֔ה",
+      "kjvText": "that Hananiah the prophet had broken",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Jeremiah 28:12",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 12,
+      "hebrewText": "צַוַּ֛אר יִרְמְיָ֥ה  הַנָּבִ֖יא   לֵאמֹֽר׃",
+      "kjvText": "from off the neck of the prophet Jeremiah,",
+      "highlightedWord": "of the prophet"
+    },
+    {
+      "reference": "Jeremiah 28:15",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 15,
+      "hebrewText": "וַיֹּ֨אמֶר יִרְמְיָ֧ה  הַנָּבִ֛יא   אֶל־ חֲנַנְיָ֥ה",
+      "kjvText": "Then said the prophet Jeremiah",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Jeremiah 28:15",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 15,
+      "hebrewText": "אֶל־ חֲנַנְיָ֥ה  הַנָּבִ֖יא   שְׁמַֽע־ נָ֣א",
+      "kjvText": "unto Hananiah the prophet, Hear",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "Jeremiah 28:17",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 17,
+      "hebrewText": "וַיָּ֛מָת חֲנַנְיָ֥ה  הַנָּבִ֖יא   בַּשָּׁנָ֣ה הַהִ֑יא",
+      "kjvText": "So Hananiah the prophet died",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Jeremiah 29:1",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 1,
+      "hebrewText": "שָׁלַ֛ח יִרְמְיָ֥ה  הַנָּבִ֖יא   מִירוּשָׁלִָ֑ם אֶל־",
+      "kjvText": "that Jeremiah the prophet sent",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Jeremiah 29:1",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 1,
+      "hebrewText": "הַכֹּהֲנִ֤ים וְאֶל־  הַנְּבִיאִים֙   וְאֶל־ כָּל־",
+      "kjvText": "and to the priests, and to the prophets, and to all the people",
+      "highlightedWord": "and to the prophets,"
+    },
+    {
+      "reference": "Jeremiah 29:8",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 8,
+      "hebrewText": "יַשִּׁ֧יאוּ לָכֶ֛ם  נְבִֽיאֵיכֶ֥ם   אֲשֶׁר־ בְּקִרְבְּכֶ֖ם",
+      "kjvText": "of Israel; Let not your prophets and your diviners,",
+      "highlightedWord": "Let not your prophets"
+    },
+    {
+      "reference": "Jeremiah 29:15",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 15,
+      "hebrewText": "לָ֧נוּ יְהוָ֛ה  נְבִאִ֖ים   בָּבֶֽלָה׃ ס",
+      "kjvText": "hath raised us up prophets in Babylon;",
+      "highlightedWord": "prophets"
+    },
+    {
+      "reference": "Jeremiah 29:19",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 19,
+      "hebrewText": "אֶת־ עֲבָדַ֤י  הַנְּבִאִים֙   הַשְׁכֵּ֣ם וְשָׁלֹ֔חַ",
+      "kjvText": "unto them by my servants the prophets, rising up early",
+      "highlightedWord": "the prophets,"
+    },
+    {
+      "reference": "Jeremiah 29:29",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 29,
+      "hebrewText": "בְּאָזְנֵ֖י יִרְמְיָ֥הוּ  הַנָּבִֽיא׃   פ",
+      "kjvText": "in the ears of Jeremiah the prophet.",
+      "highlightedWord": "the prophet."
+    },
+    {
+      "reference": "Jeremiah 32:2",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 2,
+      "hebrewText": "יְרוּשָׁלִָ֑ם וְיִרְמְיָ֣הוּ  הַנָּבִ֗יא   הָיָ֤ה כָלוּא֙",
+      "kjvText": "and Jeremiah the prophet was shut up",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Jeremiah 32:32",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 32,
+      "hebrewText": "שָֽׂרֵיהֶ֔ם כֹּהֲנֵיהֶ֖ם  וּנְבִֽיאֵיהֶ֑ם   וְאִ֣ישׁ יְהוּדָ֔ה",
+      "kjvText": "their priests, and their prophets, and the men",
+      "highlightedWord": "and their prophets,"
+    },
+    {
+      "reference": "Jeremiah 34:6",
+      "book": "Jeremiah",
+      "chapter": 34,
+      "verse": 6,
+      "hebrewText": "וַיְדַבֵּר֙ יִרְמְיָ֣הוּ  הַנָּבִ֔יא   אֶל־ צִדְקִיָּ֖הוּ",
+      "kjvText": "Then Jeremiah the prophet spake",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Jeremiah 35:15",
+      "book": "Jeremiah",
+      "chapter": 35,
+      "verse": 15,
+      "hebrewText": "כָּל־ עֲבָדַ֣י  הַנְּבִאִ֣ים ׀   הַשְׁכֵּ֣ים וְשָׁלֹ֣חַ ׀",
+      "kjvText": "also unto you all my servants the prophets, rising up early",
+      "highlightedWord": "the prophets,"
+    },
+    {
+      "reference": "Jeremiah 36:8",
+      "book": "Jeremiah",
+      "chapter": 36,
+      "verse": 8,
+      "hebrewText": "צִוָּ֖הוּ יִרְמְיָ֣הוּ  הַנָּבִ֑יא   לִקְרֹ֥א בַסֵּ֛פֶר",
+      "kjvText": "according to all that Jeremiah the prophet commanded",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Jeremiah 36:26",
+      "book": "Jeremiah",
+      "chapter": 36,
+      "verse": 26,
+      "hebrewText": "וְאֵ֖ת יִרְמְיָ֣הוּ  הַנָּבִ֑יא   וַיַּסְתִּרֵ֖ם יְהוָֽה׃",
+      "kjvText": "and Jeremiah the prophet: but the LORD",
+      "highlightedWord": "the prophet:"
+    },
+    {
+      "reference": "Jeremiah 37:2",
+      "book": "Jeremiah",
+      "chapter": 37,
+      "verse": 2,
+      "hebrewText": "בְּיַ֖ד יִרְמְיָ֥הוּ  הַנָּבִֽיא׃",
+      "kjvText": "by the prophet Jeremiah.",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Jeremiah 37:3",
+      "book": "Jeremiah",
+      "chapter": 37,
+      "verse": 3,
+      "hebrewText": "אֶל־ יִרְמְיָ֥הוּ  הַנָּבִ֖יא   לֵאמֹ֑ר הִתְפַּלֶּל־",
+      "kjvText": "the priest to the prophet Jeremiah,",
+      "highlightedWord": "to the prophet"
+    },
+    {
+      "reference": "Jeremiah 37:6",
+      "book": "Jeremiah",
+      "chapter": 37,
+      "verse": 6,
+      "hebrewText": "אֶל־ יִרְמְיָ֥הוּ  הַנָּבִ֖יא   לֵאמֹֽר׃",
+      "kjvText": "of the LORD unto the prophet Jeremiah,",
+      "highlightedWord": "unto the prophet"
+    },
+    {
+      "reference": "Jeremiah 37:13",
+      "book": "Jeremiah",
+      "chapter": 37,
+      "verse": 13,
+      "hebrewText": "אֶֽת־ יִרְמְיָ֤הוּ  הַנָּבִיא֙   לֵאמֹ֔ר אֶל־",
+      "kjvText": "Jeremiah the prophet, saying,",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "Jeremiah 37:19",
+      "book": "Jeremiah",
+      "chapter": 37,
+      "verse": 19,
+      "hebrewText": "(וְאַיֵּה֙ ק)  נְבִ֣יאֵיכֶ֔ם   אֲשֶׁר־ נִבְּא֥וּ",
+      "kjvText": "Where [are] now your prophets which prophesied",
+      "highlightedWord": "your prophets"
+    },
+    {
+      "reference": "Jeremiah 38:9",
+      "book": "Jeremiah",
+      "chapter": 38,
+      "verse": 9,
+      "hebrewText": "עָשׂוּ֙ לְיִרְמְיָ֣הוּ  הַנָּבִ֔יא   אֵ֥ת אֲשֶׁר־",
+      "kjvText": "to Jeremiah the prophet, whom they have cast",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "Jeremiah 38:10",
+      "book": "Jeremiah",
+      "chapter": 38,
+      "verse": 10,
+      "hebrewText": "אֶֽת־ יִרְמְיָ֧הוּ  הַנָּבִ֛יא   מִן־ הַבּ֖וֹר",
+      "kjvText": "Jeremiah the prophet out of the dungeon,",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Jeremiah 38:14",
+      "book": "Jeremiah",
+      "chapter": 38,
+      "verse": 14,
+      "hebrewText": "אֶֽת־ יִרְמְיָ֤הוּ  הַנָּבִיא֙   אֵלָ֔יו אֶל־",
+      "kjvText": "Jeremiah the prophet unto him into the third",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Jeremiah 42:2",
+      "book": "Jeremiah",
+      "chapter": 42,
+      "verse": 2,
+      "hebrewText": "אֶֽל־ יִרְמְיָ֣הוּ  הַנָּבִ֗יא   תִּפָּל־ נָ֤א",
+      "kjvText": "unto Jeremiah the prophet, Let, we beseech thee, our supplication",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "Jeremiah 42:4",
+      "book": "Jeremiah",
+      "chapter": 42,
+      "verse": 4,
+      "hebrewText": "אֲלֵיהֶ֜ם יִרְמְיָ֤הוּ  הַנָּבִיא֙   שָׁמַ֔עְתִּי הִנְנִ֧י",
+      "kjvText": "Then Jeremiah the prophet said",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Jeremiah 43:6",
+      "book": "Jeremiah",
+      "chapter": 43,
+      "verse": 6,
+      "hebrewText": "וְאֵת֙ יִרְמְיָ֣הוּ  הַנָּבִ֔יא   וְאֶת־ בָּר֖וּךְ",
+      "kjvText": "and Jeremiah the prophet, and Baruch",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "Jeremiah 44:4",
+      "book": "Jeremiah",
+      "chapter": 44,
+      "verse": 4,
+      "hebrewText": "כָּל־ עֲבָדַ֣י  הַנְּבִיאִ֔ים   הַשְׁכֵּ֥ים וְשָׁלֹ֖חַ",
+      "kjvText": "unto you all my servants the prophets, rising early",
+      "highlightedWord": "the prophets,"
+    },
+    {
+      "reference": "Jeremiah 45:1",
+      "book": "Jeremiah",
+      "chapter": 45,
+      "verse": 1,
+      "hebrewText": "דִּבֶּר֙ יִרְמְיָ֣הוּ  הַנָּבִ֔יא   אֶל־ בָּר֖וּךְ",
+      "kjvText": "that Jeremiah the prophet spake",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Jeremiah 46:1",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 1,
+      "hebrewText": "אֶל־ יִרְמְיָ֥הוּ  הַנָּבִ֖יא   עַל־ הַגּוֹיִֽם׃",
+      "kjvText": "which came to Jeremiah the prophet against the Gentiles;",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Jeremiah 46:13",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 13,
+      "hebrewText": "אֶֽל־ יִרְמְיָ֖הוּ  הַנָּבִ֑יא   לָב֗וֹא נְבֽוּכַדְרֶאצַּר֙",
+      "kjvText": "to Jeremiah the prophet, how Nebuchadrezzar",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "Jeremiah 47:1",
+      "book": "Jeremiah",
+      "chapter": 47,
+      "verse": 1,
+      "hebrewText": "אֶל־ יִרְמְיָ֥הוּ  הַנָּבִ֖יא   אֶל־ פְּלִשְׁתִּ֑ים",
+      "kjvText": "that came to Jeremiah the prophet against the Philistines,",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Jeremiah 49:34",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 34,
+      "hebrewText": "אֶל־ יִרְמְיָ֥הוּ  הַנָּבִ֖יא   אֶל־ עֵילָ֑ם",
+      "kjvText": "that came to Jeremiah the prophet against Elam",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Jeremiah 50:1",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 1,
+      "hebrewText": "בְּיַ֖ד יִרְמְיָ֥הוּ  הַנָּבִֽיא׃",
+      "kjvText": "by Jeremiah the prophet.",
+      "highlightedWord": "the prophet."
+    },
+    {
+      "reference": "Jeremiah 51:59",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 59,
+      "hebrewText": "צִוָּ֣ה ׀ יִרְמְיָ֣הוּ  הַנָּבִ֗יא   אֶת־ שְׂרָיָ֣ה",
+      "kjvText": "which Jeremiah the prophet commanded",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Lamentations 2:9",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "תּוֹרָ֔ה גַּם־  נְבִיאֶ֕יהָ   לֹא־ מָצְא֥וּ",
+      "kjvText": "the law [is] no [more]; her prophets also find",
+      "highlightedWord": "[is] no [more]; her prophets"
+    },
+    {
+      "reference": "Lamentations 2:14",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "נְבִיאַ֗יִךְ   חָ֤זוּ לָךְ֙",
+      "kjvText": "Thy prophets have seen vain",
+      "highlightedWord": "Thy prophets"
+    },
+    {
+      "reference": "Lamentations 2:20",
+      "book": "Lamentations",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "אֲדֹנָ֖י כֹּהֵ֥ן  וְנָבִֽיא׃   ס",
+      "kjvText": "shall the priest and the prophet be slain",
+      "highlightedWord": "and the prophet"
+    },
+    {
+      "reference": "Lamentations 4:13",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "מֵֽחַטֹּ֣את  נְבִיאֶ֔יהָ   עֲוֹנ֖וֹת כֹּהֲנֶ֑יהָ",
+      "kjvText": "For the sins of her prophets, [and] the iniquities",
+      "highlightedWord": "of her prophets,"
+    },
+    {
+      "reference": "Ezekiel 2:5",
+      "book": "Ezekiel",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "וְיָ֣דְע֔וּ כִּ֥י  נָבִ֖יא   הָיָ֥ה בְתוֹכָֽם׃",
+      "kjvText": "yet shall know that there hath been a prophet among",
+      "highlightedWord": "that there hath been a prophet"
+    },
+    {
+      "reference": "Ezekiel 7:26",
+      "book": "Ezekiel",
+      "chapter": 7,
+      "verse": 26,
+      "hebrewText": "וּבִקְשׁ֤וּ חָזוֹן֙  מִנָּבִ֔יא   וְתוֹרָה֙ תֹּאבַ֣ד",
+      "kjvText": "a vision of the prophet; but the law",
+      "highlightedWord": "of the prophet;"
+    },
+    {
+      "reference": "Ezekiel 13:2",
+      "book": "Ezekiel",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "הִנָּבֵ֛א אֶל־  נְבִיאֵ֥י   יִשְׂרָאֵ֖ל הַנִּבָּאִ֑ים",
+      "kjvText": "prophesy against the prophets of Israel",
+      "highlightedWord": "against the prophets"
+    },
+    {
+      "reference": "Ezekiel 13:2",
+      "book": "Ezekiel",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "הַנִּבָּאִ֑ים וְאָֽמַרְתָּ֙  לִנְבִיאֵ֣י   מִלִּבָּ֔ם שִׁמְע֖וּ",
+      "kjvText": "and say thou unto them that prophesy out of their own hearts,",
+      "highlightedWord": "thou unto them that prophesy"
+    },
+    {
+      "reference": "Ezekiel 13:3",
+      "book": "Ezekiel",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "ה֖וֹי עַל־  הַנְּבִיאִ֣ים   הַנְּבָלִ֑ים אֲשֶׁ֥ר",
+      "kjvText": "unto the foolish prophets, that follow",
+      "highlightedWord": "prophets,"
+    },
+    {
+      "reference": "Ezekiel 13:4",
+      "book": "Ezekiel",
+      "chapter": 13,
+      "verse": 4,
+      "hebrewText": "כְּשֻׁעָלִ֖ים בָּחֳרָב֑וֹת  נְבִיאֶ֥יךָ   יִשְׂרָאֵ֖ל הָיֽוּ׃",
+      "kjvText": "O Israel, thy prophets are like the foxes",
+      "highlightedWord": "thy prophets"
+    },
+    {
+      "reference": "Ezekiel 13:9",
+      "book": "Ezekiel",
+      "chapter": 13,
+      "verse": 9,
+      "hebrewText": "יָדִ֗י אֶֽל־  הַנְּבִיאִ֞ים   הַחֹזִ֣ים שָׁוְא֮",
+      "kjvText": "And mine hand shall be upon the prophets that see",
+      "highlightedWord": "shall be upon the prophets"
+    },
+    {
+      "reference": "Ezekiel 13:16",
+      "book": "Ezekiel",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "נְבִיאֵ֣י   יִשְׂרָאֵ֗ל הַֽנִבְּאִים֙",
+      "kjvText": "[To wit], the prophets of Israel",
+      "highlightedWord": "[To wit], the prophets"
+    },
+    {
+      "reference": "Ezekiel 14:4",
+      "book": "Ezekiel",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "וּבָ֖א אֶל־  הַנָּבִ֑יא   אֲנִ֣י יְהוָ֗ה",
+      "kjvText": "and cometh to the prophet; I the LORD",
+      "highlightedWord": "to the prophet;"
+    },
+    {
+      "reference": "Ezekiel 14:7",
+      "book": "Ezekiel",
+      "chapter": 14,
+      "verse": 7,
+      "hebrewText": "וּבָ֤א אֶל־  הַנָּבִיא֙   לִדְרָשׁ־ ל֣וֹ",
+      "kjvText": "and cometh to a prophet to enquire",
+      "highlightedWord": "to a prophet"
+    },
+    {
+      "reference": "Ezekiel 14:9",
+      "book": "Ezekiel",
+      "chapter": 14,
+      "verse": 9,
+      "hebrewText": "וְהַנָּבִ֤יא   כִֽי־ יְפֻתֶּה֙",
+      "kjvText": "And if the prophet be deceived",
+      "highlightedWord": "And if the prophet"
+    },
+    {
+      "reference": "Ezekiel 14:9",
+      "book": "Ezekiel",
+      "chapter": 14,
+      "verse": 9,
+      "hebrewText": "פִּתֵּ֔יתִי אֵ֖ת  הַנָּבִ֣יא   הַה֑וּא וְנָטִ֤יתִי",
+      "kjvText": "have deceived that prophet, and I will stretch out",
+      "highlightedWord": "that prophet,"
+    },
+    {
+      "reference": "Ezekiel 14:10",
+      "book": "Ezekiel",
+      "chapter": 14,
+      "verse": 10,
+      "hebrewText": "הַדֹּרֵ֔שׁ כַּעֲוֹ֥ן  הַנָּבִ֖יא   יִֽהְיֶֽה׃",
+      "kjvText": "the punishment of the prophet shall be even as the punishment",
+      "highlightedWord": "of the prophet"
+    },
+    {
+      "reference": "Ezekiel 22:25",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 25,
+      "hebrewText": "קֶ֤שֶׁר  נְבִיאֶ֙יהָ֙   בְּתוֹכָ֔הּ כַּאֲרִ֥י",
+      "kjvText": "[There is] a conspiracy of her prophets in the midst",
+      "highlightedWord": "of her prophets"
+    },
+    {
+      "reference": "Ezekiel 22:28",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 28,
+      "hebrewText": "וּנְבִיאֶ֗יהָ   טָח֤וּ לָהֶם֙",
+      "kjvText": "And her prophets have daubed",
+      "highlightedWord": "And her prophets"
+    },
+    {
+      "reference": "Ezekiel 33:33",
+      "book": "Ezekiel",
+      "chapter": 33,
+      "verse": 33,
+      "hebrewText": "וְיָ֣דְע֔וּ כִּ֥י  נָבִ֖יא   הָיָ֥ה בְתוֹכָֽם׃",
+      "kjvText": "then shall they know that a prophet hath been among",
+      "highlightedWord": "that a prophet"
+    },
+    {
+      "reference": "Ezekiel 38:17",
+      "book": "Ezekiel",
+      "chapter": 38,
+      "verse": 17,
+      "hebrewText": "בְּיַד֙ עֲבָדַי֙  נְבִיאֵ֣י   יִשְׂרָאֵ֔ל הַֽנִּבְּאִ֛ים",
+      "kjvText": "my servants the prophets of Israel,",
+      "highlightedWord": "the prophets"
+    },
+    {
+      "reference": "Daniel 9:2",
+      "book": "Daniel",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "אֶל־ יִרְמִיָ֣ה  הַנָּבִ֔יא   לְמַלֹּ֛אות לְחָרְב֥וֹת",
+      "kjvText": "came to Jeremiah the prophet, that he would accomplish",
+      "highlightedWord": "the prophet,"
+    },
+    {
+      "reference": "Daniel 9:6",
+      "book": "Daniel",
+      "chapter": 9,
+      "verse": 6,
+      "hebrewText": "אֶל־ עֲבָדֶ֣יךָ  הַנְּבִיאִ֔ים   אֲשֶׁ֤ר דִּבְּרוּ֙",
+      "kjvText": "unto thy servants the prophets, which spake",
+      "highlightedWord": "the prophets,"
+    },
+    {
+      "reference": "Daniel 9:10",
+      "book": "Daniel",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "בְּיַ֖ד עֲבָדָ֥יו  הַנְּבִיאִֽים׃",
+      "kjvText": "us by his servants the prophets.",
+      "highlightedWord": "the prophets."
+    },
+    {
+      "reference": "Daniel 9:24",
+      "book": "Daniel",
+      "chapter": 9,
+      "verse": 24,
+      "hebrewText": "וְלַחְתֹּם֙ חָז֣וֹן  וְנָבִ֔יא   וְלִמְשֹׁ֖חַ קֹ֥דֶשׁ",
+      "kjvText": "the vision and prophecy, and to anoint",
+      "highlightedWord": "and prophecy,"
+    },
+    {
+      "reference": "Hosea 4:5",
+      "book": "Hosea",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "וְכָשַׁ֧ל גַּם־  נָבִ֛יא   עִמְּךָ֖ לָ֑יְלָה",
+      "kjvText": "in the day, and the prophet also shall fall",
+      "highlightedWord": "and the prophet"
+    },
+    {
+      "reference": "Hosea 6:5",
+      "book": "Hosea",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "כֵּ֗ן חָצַ֙בְתִּי֙  בַּנְּבִיאִ֔ים   הֲרַגְתִּ֖ים בְּאִמְרֵי־",
+      "kjvText": "Therefore have I hewed [them] by the prophets; I have slain",
+      "highlightedWord": "[them] by the prophets;"
+    },
+    {
+      "reference": "Hosea 9:7",
+      "book": "Hosea",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "יִשְׂרָאֵ֑ל אֱוִ֣יל  הַנָּבִ֗יא   מְשֻׁגָּע֙ אִ֣ישׁ",
+      "kjvText": "shall know [it]: the prophet [is] a fool,",
+      "highlightedWord": "[it]: the prophet"
+    },
+    {
+      "reference": "Hosea 9:8",
+      "book": "Hosea",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "עִם־ אֱלֹהָ֑י  נָבִ֞יא   פַּ֤ח יָקוֹשׁ֙",
+      "kjvText": "[was] with my God: [but] the prophet [is] a snare",
+      "highlightedWord": "[but] the prophet"
+    },
+    {
+      "reference": "Hosea 12:10",
+      "book": "Hosea",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "וְדִבַּ֙רְתִּי֙ עַל־  הַנְּבִיאִ֔ים   וְאָנֹכִ֖י חָז֣וֹן",
+      "kjvText": "I have also spoken by the prophets, and I have multiplied",
+      "highlightedWord": "by the prophets,"
+    },
+    {
+      "reference": "Hosea 12:10",
+      "book": "Hosea",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "הִרְבֵּ֑יתִי וּבְיַ֥ד  הַנְּבִיאִ֖ים   אֲדַמֶּֽה׃",
+      "kjvText": "by the ministry of the prophets.",
+      "highlightedWord": "of the prophets."
+    },
+    {
+      "reference": "Hosea 12:13",
+      "book": "Hosea",
+      "chapter": 12,
+      "verse": 13,
+      "hebrewText": "וּבְנָבִ֕יא   הֶעֱלָ֧ה יְהוָ֛ה",
+      "kjvText": "And by a prophet the LORD brought",
+      "highlightedWord": "And by a prophet"
+    },
+    {
+      "reference": "Hosea 12:13",
+      "book": "Hosea",
+      "chapter": 12,
+      "verse": 13,
+      "hebrewText": "יִשְׂרָאֵ֖ל מִמִּצְרָ֑יִם  וּבְנָבִ֖יא   נִשְׁמָֽר׃",
+      "kjvText": "out of Egypt, and by a prophet was he preserved.",
+      "highlightedWord": "and by a prophet"
+    },
+    {
+      "reference": "Amos 2:11",
+      "book": "Amos",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "וָאָקִ֤ים מִבְּנֵיכֶם֙  לִנְבִיאִ֔ים   וּמִבַּחוּרֵיכֶ֖ם לִנְזִרִ֑ים",
+      "kjvText": "of your sons for prophets, and of your young men",
+      "highlightedWord": "for prophets,"
+    },
+    {
+      "reference": "Amos 2:12",
+      "book": "Amos",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "יָ֑יִן וְעַל־  הַנְּבִיאִים֙   צִוִּיתֶ֣ם לֵאמֹ֔ר",
+      "kjvText": "and commanded the prophets, saying,",
+      "highlightedWord": "the prophets,"
+    },
+    {
+      "reference": "Amos 3:7",
+      "book": "Amos",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "אֶל־ עֲבָדָ֖יו  הַנְּבִיאִֽים׃",
+      "kjvText": "unto his servants the prophets.",
+      "highlightedWord": "the prophets."
+    },
+    {
+      "reference": "Amos 7:14",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 14,
+      "hebrewText": "אֲמַצְיָ֔ה לֹא־  נָבִ֣יא   אָנֹ֔כִי וְלֹ֥א",
+      "kjvText": "to Amaziah, I [was] no prophet, neither [was] I a prophet's",
+      "highlightedWord": "I [was] no prophet,"
+    },
+    {
+      "reference": "Amos 7:14",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 14,
+      "hebrewText": "וְלֹ֥א בֶן־  נָבִ֖יא   אָנֹ֑כִי כִּֽי־",
+      "kjvText": "I [was] no prophet, neither [was] I a prophet's son;",
+      "highlightedWord": "neither [was] I a prophet's"
+    },
+    {
+      "reference": "Micah 3:5",
+      "book": "Micah",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "יְהוָ֔ה עַל־  הַנְּבִיאִ֖ים   הַמַּתְעִ֣ים אֶת־",
+      "kjvText": "the LORD concerning the prophets that make my people",
+      "highlightedWord": "concerning the prophets"
+    },
+    {
+      "reference": "Micah 3:6",
+      "book": "Micah",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "הַשֶּׁ֙מֶשׁ֙ עַל־  הַנְּבִיאִ֔ים   וְקָדַ֥ר עֲלֵיהֶ֖ם",
+      "kjvText": "shall go down over the prophets, and the day",
+      "highlightedWord": "over the prophets,"
+    },
+    {
+      "reference": "Micah 3:11",
+      "book": "Micah",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "בִּמְחִ֣יר יוֹר֔וּ  וּנְבִיאֶ֖יהָ   בְּכֶ֣סֶף יִקְסֹ֑מוּ",
+      "kjvText": "for hire, and the prophets thereof divine",
+      "highlightedWord": "and the prophets"
+    },
+    {
+      "reference": "Habakkuk 1:1",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "חָזָ֔ה חֲבַקּ֖וּק  הַנָּבִֽיא׃",
+      "kjvText": "which Habakkuk the prophet did see.",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Habakkuk 3:1",
+      "book": "Habakkuk",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "תְּפִלָּ֖ה לַחֲבַקּ֣וּק  הַנָּבִ֑יא   עַ֖ל שִׁגְיֹנֽוֹת׃",
+      "kjvText": "of Habakkuk the prophet upon Shigionoth.",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Zephaniah 3:4",
+      "book": "Zephaniah",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "נְבִיאֶ֙יהָ֙   פֹּֽחֲזִ֔ים אַנְשֵׁ֖י",
+      "kjvText": "Her prophets [are] light",
+      "highlightedWord": "Her prophets"
+    },
+    {
+      "reference": "Haggai 1:1",
+      "book": "Haggai",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "בְּיַד־ חַגַּ֣י  הַנָּבִ֗יא   אֶל־ זְרֻבָּבֶ֤ל",
+      "kjvText": "Haggai the prophet unto Zerubbabel",
+      "highlightedWord": "the prophet"
+    },
+    {
+      "reference": "Haggai 1:3",
+      "book": "Haggai",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "בְּיַד־ חַגַּ֥י  הַנָּבִ֖יא   לֵאמֹֽר׃",
+      "kjvText": "by Haggai the prophet, saying,",
+      "highlightedWord": "the prophet,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H2415",
+  "lemma": "חֹ֫טֶר",
+  "translit": "choter",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 14:3",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 3,
+      "hebrewText": "בְּֽפִי־ אֱ֭וִיל  חֹ֣טֶר   גַּאֲוָ֑ה וְשִׂפְתֵ֥י",
+      "kjvText": "of the foolish [is] a rod of pride:",
+      "highlightedWord": "[is] a rod"
+    },
+    {
+      "reference": "Isaiah 11:1",
+      "book": "Isaiah",
+      "chapter": 11,
+      "verse": 1,
+      "hebrewText": "וְיָצָ֥א  חֹ֖טֶר   מִגֵּ֣זַע יִשָׁ֑י",
+      "kjvText": "And there shall come forth a rod out of the stem",
+      "highlightedWord": "a rod"
+    }
+  ]
+}

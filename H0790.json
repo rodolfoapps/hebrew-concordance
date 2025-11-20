@@ -1,0 +1,26 @@
+{
+  "number": "H0790",
+  "lemma": "אֶשְׁבָּן",
+  "translit": "Eshban",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 36:26",
+      "book": "Genesis",
+      "chapter": 36,
+      "verse": 26,
+      "hebrewText": "דִישָׁ֑ן חֶמְדָּ֥ן  וְאֶשְׁבָּ֖ן   וְיִתְרָ֥ן וּכְרָֽן׃",
+      "kjvText": "Hemdan, and Eshban, and Ithran,",
+      "highlightedWord": "and Eshban,"
+    },
+    {
+      "reference": "1 Chronicles 1:41",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 41,
+      "hebrewText": "דִישׁ֔וֹן חַמְרָ֥ן  וְאֶשְׁבָּ֖ן   וְיִתְרָ֥ן וּכְרָֽן׃",
+      "kjvText": "Amram, and Eshban, and Ithran,",
+      "highlightedWord": "and Eshban,"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H8001",
+  "lemma": "שְׁלָם",
+  "translit": "shelam",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:17",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "עֲבַֽר־ נַהֲרָ֛ה  שְׁלָ֖ם   וּכְעֶֽת׃ ס",
+      "kjvText": "the river, Peace, and at such a time.",
+      "highlightedWord": "Peace,"
+    },
+    {
+      "reference": "Ezra 5:7",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "לְדָרְיָ֥וֶשׁ מַלְכָּ֖א  שְׁלָמָ֥א   כֹֽלָּא׃ ס",
+      "kjvText": "the king, all peace.",
+      "highlightedWord": "peace."
+    },
+    {
+      "reference": "Daniel 4:1",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "בְּכָל־ אַרְעָ֖א  שְׁלָמְכ֥וֹן   יִשְׂגֵּֽא׃",
+      "kjvText": "the earth; Peace be multiplied",
+      "highlightedWord": "Peace"
+    },
+    {
+      "reference": "Daniel 6:25",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 25,
+      "hebrewText": "בְּכָל־ אַרְעָ֖א  שְׁלָמְכ֥וֹן   יִשְׂגֵּֽא׃",
+      "kjvText": "the earth; Peace be multiplied",
+      "highlightedWord": "Peace"
+    }
+  ]
+}

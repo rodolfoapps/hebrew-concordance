@@ -1,0 +1,26 @@
+{
+  "number": "H3894",
+  "lemma": "לְחוּם",
+  "translit": "lechum",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 20:23",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 23,
+      "hebrewText": "וְיַמְטֵ֥ר עָ֝לֵ֗ימוֹ  בִּלְחוּמֽוֹ׃",
+      "kjvText": "upon him, and shall rain [it] upon him while he is eating.",
+      "highlightedWord": "[it] upon him while he is eating."
+    },
+    {
+      "reference": "Zephaniah 1:17",
+      "book": "Zephaniah",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "דָּמָם֙ כֶּֽעָפָ֔ר  וּלְחֻמָ֖ם   כַּגְּלָלִֽים׃",
+      "kjvText": "as dust, and their flesh as the dung.",
+      "highlightedWord": "and their flesh"
+    }
+  ]
+}

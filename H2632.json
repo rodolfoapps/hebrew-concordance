@@ -1,0 +1,26 @@
+{
+  "number": "H2632",
+  "lemma": "חִסְנָא",
+  "translit": "chesen",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:37",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 37,
+      "hebrewText": "שְׁמַיָּ֔א מַלְכוּתָ֥א  חִסְנָ֛א   וְתָקְפָּ֥א וִֽיקָרָ֖א",
+      "kjvText": "thee a kingdom, power, and strength,",
+      "highlightedWord": "power,"
+    },
+    {
+      "reference": "Daniel 4:30",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 30,
+      "hebrewText": "מַלְכ֔וּ בִּתְקַ֥ף  חִסְנִ֖י   וְלִיקָ֥ר הַדְרִֽי׃",
+      "kjvText": "by the might of my power, and for the honour",
+      "highlightedWord": "of my power,"
+    }
+  ]
+}

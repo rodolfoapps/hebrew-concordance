@@ -1,0 +1,53 @@
+{
+  "number": "H5007",
+  "lemma": "נְאָצָה",
+  "translit": "n'atsah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "2 Kings 19:3",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 3,
+      "hebrewText": "צָרָ֧ה וְתוֹכֵחָ֛ה  וּנְאָצָ֖ה   הַיּ֣וֹם הַזֶּ֑ה",
+      "kjvText": "and of rebuke, and blasphemy: for the children",
+      "highlightedWord": "and blasphemy:"
+    },
+    {
+      "reference": "Nehemiah 9:18",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 18,
+      "hebrewText": "מִמִּצְרָ֑יִם וַֽיַּעֲשׂ֔וּ  נֶאָצ֖וֹת   גְּדֹלֽוֹת׃",
+      "kjvText": "and had wrought great provocations;",
+      "highlightedWord": "provocations;"
+    },
+    {
+      "reference": "Nehemiah 9:26",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 26,
+      "hebrewText": "אֵלֶ֑יךָ וַֽיַּעֲשׂ֔וּ  נֶאָצ֖וֹת   גְּדוֹלֹֽת׃",
+      "kjvText": "great provocations.",
+      "highlightedWord": "provocations."
+    },
+    {
+      "reference": "Isaiah 37:3",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 3,
+      "hebrewText": "צָרָ֧ה וְתוֹכֵחָ֛ה  וּנְאָצָ֖ה   הַיּ֣וֹם הַזֶּ֑ה",
+      "kjvText": "and of rebuke, and of blasphemy: for the children",
+      "highlightedWord": "and of blasphemy:"
+    },
+    {
+      "reference": "Ezekiel 35:12",
+      "book": "Ezekiel",
+      "chapter": 35,
+      "verse": 12,
+      "hebrewText": "אֶת־ כָּל־  נָאָֽצוֹתֶ֗יךָ   אֲשֶׁ֥ר אָמַ֛רְתָּ",
+      "kjvText": "[and that] I have heard all thy blasphemies which thou hast spoken",
+      "highlightedWord": "all thy blasphemies"
+    }
+  ]
+}

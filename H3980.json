@@ -1,0 +1,26 @@
+{
+  "number": "H3980",
+  "lemma": "מַאֲכֹ֫לֶת",
+  "translit": "maakoleth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 9:5",
+      "book": "Isaiah",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "וְהָיְתָ֥ה לִשְׂרֵפָ֖ה  מַאֲכֹ֥לֶת   אֵֽשׁ׃",
+      "kjvText": "but [this] shall be with burning [and] fuel of fire.",
+      "highlightedWord": "[and] fuel"
+    },
+    {
+      "reference": "Isaiah 9:19",
+      "book": "Isaiah",
+      "chapter": 9,
+      "verse": 19,
+      "hebrewText": "וַיְהִ֤י הָעָם֙  כְּמַאֲכֹ֣לֶת   אֵ֔שׁ אִ֥ישׁ",
+      "kjvText": "and the people shall be as the fuel of the fire:",
+      "highlightedWord": "shall be as the fuel"
+    }
+  ]
+}

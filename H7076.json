@@ -1,0 +1,35 @@
+{
+  "number": "H7076",
+  "lemma": "קִנָּמוֹן",
+  "translit": "qinnamon",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 30:23",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 23,
+      "hebrewText": "חֲמֵ֣שׁ מֵא֔וֹת  וְקִנְּמָן־   בֶּ֥שֶׂם מַחֲצִית֖וֹ",
+      "kjvText": "[shekels], and of sweet cinnamon half",
+      "highlightedWord": "cinnamon"
+    },
+    {
+      "reference": "Proverbs 7:17",
+      "book": "Proverbs",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "מֹ֥ר אֲ֝הָלִ֗ים  וְקִנָּמֽוֹן׃",
+      "kjvText": "with myrrh, aloes, and cinnamon.",
+      "highlightedWord": "and cinnamon."
+    },
+    {
+      "reference": "Songs 4:14",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "וְכַרְכֹּ֗ם קָנֶה֙  וְקִנָּמ֔וֹן   עִ֖ם כָּל־",
+      "kjvText": "calamus and cinnamon, with all trees",
+      "highlightedWord": "and cinnamon,"
+    }
+  ]
+}

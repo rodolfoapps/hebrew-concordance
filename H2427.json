@@ -1,0 +1,71 @@
+{
+  "number": "H2427",
+  "lemma": "חִיל",
+  "translit": "chil",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Exodus 15:14",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 14,
+      "hebrewText": "עַמִּ֖ים יִרְגָּז֑וּן  חִ֣יל   אָחַ֔ז יֹשְׁבֵ֖י",
+      "kjvText": "[and] be afraid: sorrow shall take hold",
+      "highlightedWord": "sorrow"
+    },
+    {
+      "reference": "Job 6:10",
+      "book": "Job",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "נֶ֘חָ֤מָתִ֗י וַאֲסַלְּדָ֣ה  בְ֭חִילָה   לֹ֣א יַחְמ֑וֹל",
+      "kjvText": "yea, I would harden myself in sorrow: let him not spare;",
+      "highlightedWord": "myself in sorrow:"
+    },
+    {
+      "reference": "Psalm 48:6",
+      "book": "Psalm",
+      "chapter": 48,
+      "verse": 6,
+      "hebrewText": "אֲחָזָ֣תַם שָׁ֑ם  חִ֝֗יל   כַּיּוֹלֵֽדָה׃",
+      "kjvText": "took hold upon them there, [and] pain, as of a woman in travail.",
+      "highlightedWord": "upon them there, [and] pain,"
+    },
+    {
+      "reference": "Jeremiah 6:24",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 24,
+      "hebrewText": "צָרָה֙ הֶחֱזִיקַ֔תְנוּ  חִ֖יל   כַּיּוֹלֵדָֽה׃",
+      "kjvText": "hath taken hold of us, [and] pain, as of a woman in travail.",
+      "highlightedWord": "of us, [and] pain,"
+    },
+    {
+      "reference": "Jeremiah 22:23",
+      "book": "Jeremiah",
+      "chapter": 22,
+      "verse": 23,
+      "hebrewText": "לָ֣ךְ חֲבָלִ֔ים  חִ֖יל   כַּיֹּלֵדָֽה׃",
+      "kjvText": "come upon thee, the pain as of a woman in travail!",
+      "highlightedWord": "upon thee, the pain"
+    },
+    {
+      "reference": "Jeremiah 50:43",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 43,
+      "hebrewText": "צָרָה֙ הֶחֱזִיקַ֔תְהוּ  חִ֖יל   כַּיּוֹלֵדָֽה׃",
+      "kjvText": "took hold of him, [and] pangs as of a woman in travail.",
+      "highlightedWord": "of him, [and] pangs"
+    },
+    {
+      "reference": "Micah 4:9",
+      "book": "Micah",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "כִּֽי־ הֶחֱזִיקֵ֥ךְ  חִ֖יל   כַּיּוֹלֵדָֽה׃",
+      "kjvText": "perished? for pangs have taken",
+      "highlightedWord": "for pangs"
+    }
+  ]
+}

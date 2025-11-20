@@ -1,0 +1,44 @@
+{
+  "number": "H6209",
+  "lemma": "עָרַר",
+  "translit": "arar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Isaiah 23:13",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "(בַחוּנָ֗יו ק)  עֹרְרוּ֙   אַרְמְנוֹתֶ֔יהָ שָׂמָ֖הּ",
+      "kjvText": "the towers thereof, they raised up the palaces",
+      "highlightedWord": "thereof, they raised up"
+    },
+    {
+      "reference": "Isaiah 32:11",
+      "book": "Isaiah",
+      "chapter": 32,
+      "verse": 11,
+      "hebrewText": "בֹּֽטְח֑וֹת פְּשֹׁ֣טָֽה  וְעֹ֔רָה   וַחֲג֖וֹרָה עַל־",
+      "kjvText": "strip you, and make you bare, and gird",
+      "highlightedWord": "you, and make you bare,"
+    },
+    {
+      "reference": "Jeremiah 51:58",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 58,
+      "hebrewText": "בָּבֶ֤ל הָֽרְחָבָה֙  עַרְעֵ֣ר   תִּתְעַרְעָ֔ר וּשְׁעָרֶ֥יהָ",
+      "kjvText": "of Babylon shall be utterly broken,",
+      "highlightedWord": "shall be utterly"
+    },
+    {
+      "reference": "Jeremiah 51:58",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 58,
+      "hebrewText": "הָֽרְחָבָה֙ עַרְעֵ֣ר  תִּתְעַרְעָ֔ר   וּשְׁעָרֶ֥יהָ הַגְּבֹהִ֖ים",
+      "kjvText": "shall be utterly broken, and her high",
+      "highlightedWord": "broken,"
+    }
+  ]
+}

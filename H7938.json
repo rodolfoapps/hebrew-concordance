@@ -1,0 +1,26 @@
+{
+  "number": "H7938",
+  "lemma": "שֶׂ֫כֶר",
+  "translit": "seker",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 11:18",
+      "book": "Proverbs",
+      "chapter": 11,
+      "verse": 18,
+      "hebrewText": "וְזֹרֵ֥עַ צְ֝דָקָ֗ה  שֶׂ֣כֶר   אֱמֶֽת׃",
+      "kjvText": "[shall be] a sure reward.",
+      "highlightedWord": "reward."
+    },
+    {
+      "reference": "Isaiah 19:10",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "כָּל־ עֹ֥שֵׂי  שֶׂ֖כֶר   אַגְמֵי־ נָֽפֶשׁ׃",
+      "kjvText": "thereof, all that make sluices [and] ponds",
+      "highlightedWord": "sluices"
+    }
+  ]
+}

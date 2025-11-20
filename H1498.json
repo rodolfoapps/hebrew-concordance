@@ -1,0 +1,44 @@
+{
+  "number": "H1498",
+  "lemma": "גָּזֵל",
+  "translit": "gazel",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Leviticus 6:2",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "יָד֙ א֣וֹ  בְגָזֵ֔ל   א֖וֹ עָשַׁ֥ק",
+      "kjvText": "him to keep, or in fellowship, or in a thing taken away by violence, or hath deceived",
+      "highlightedWord": "or in a thing taken away by violence,"
+    },
+    {
+      "reference": "Psalm 62:10",
+      "book": "Psalm",
+      "chapter": 62,
+      "verse": 10,
+      "hebrewText": "תִּבְטְח֣וּ בְעֹשֶׁק֮  וּבְגָזֵ֪ל   אַל־ תֶּ֫הְבָּ֥לוּ",
+      "kjvText": "and become not vain in robbery: if riches",
+      "highlightedWord": "in robbery:"
+    },
+    {
+      "reference": "Isaiah 61:8",
+      "book": "Isaiah",
+      "chapter": 61,
+      "verse": 8,
+      "hebrewText": "מִשְׁפָּ֔ט שֹׂנֵ֥א  גָזֵ֖ל   בְּעוֹלָ֑ה וְנָתַתִּ֤י",
+      "kjvText": "I hate robbery for burnt offering;",
+      "highlightedWord": "robbery"
+    },
+    {
+      "reference": "Ezekiel 22:29",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 29,
+      "hebrewText": "עֹ֔שֶׁק וְגָזְל֖וּ  גָּזֵ֑ל   וְעָנִ֤י וְאֶבְיוֹן֙",
+      "kjvText": "and exercised robbery, and have vexed",
+      "highlightedWord": "robbery,"
+    }
+  ]
+}

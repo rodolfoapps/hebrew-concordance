@@ -1,0 +1,26 @@
+{
+  "number": "H4618",
+  "lemma": "מַעֲנוֹת",
+  "translit": "maanah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 14:14",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 14,
+      "hebrewText": "אִ֑ישׁ כְּבַחֲצִ֥י  מַעֲנָ֖ה   צֶ֥מֶד שָׂדֶֽה׃",
+      "kjvText": "within as it were an half acre of land,",
+      "highlightedWord": "acre"
+    },
+    {
+      "reference": "Psalm 129:3",
+      "book": "Psalm",
+      "chapter": 129,
+      "verse": 3,
+      "hebrewText": "[לְמַעֲנֹותָם כ]  (לְמַעֲנִיתָֽם׃   ק)",
+      "kjvText": "they made long their furrows.",
+      "highlightedWord": "their furrows."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H8485",
+  "lemma": "תֵּימָא",
+  "translit": "Tema",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 25:15",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 15,
+      "hebrewText": "חֲדַ֣ד  וְתֵימָ֔א   יְט֥וּר נָפִ֖ישׁ",
+      "kjvText": "Hadar, and Tema, Jetur, Naphish,",
+      "highlightedWord": "and Tema,"
+    },
+    {
+      "reference": "1 Chronicles 1:30",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 30,
+      "hebrewText": "מַשָּׂ֖א חֲדַ֥ד  וְתֵימָֽא׃",
+      "kjvText": "Massa, Hadad, and Tema,",
+      "highlightedWord": "and Tema,"
+    },
+    {
+      "reference": "Job 6:19",
+      "book": "Job",
+      "chapter": 6,
+      "verse": 19,
+      "hebrewText": "הִ֭בִּיטוּ אָרְח֣וֹת  תֵּמָ֑א   הֲלִיכֹ֥ת שְׁ֝בָ֗א",
+      "kjvText": "The troops of Tema looked,",
+      "highlightedWord": "of Tema"
+    },
+    {
+      "reference": "Isaiah 21:14",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 14,
+      "hebrewText": "יֹשְׁבֵי֙ אֶ֣רֶץ  תֵּימָ֔א   בְּלַחְמ֖וֹ קִדְּמ֥וּ",
+      "kjvText": "of the land of Tema brought",
+      "highlightedWord": "of Tema"
+    },
+    {
+      "reference": "Jeremiah 25:23",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 23,
+      "hebrewText": "דְּדָ֤ן וְאֶת־  תֵּימָא֙   וְאֶת־ בּ֔וּז",
+      "kjvText": "Dedan, and Tema, and Buz,",
+      "highlightedWord": "and Tema,"
+    }
+  ]
+}

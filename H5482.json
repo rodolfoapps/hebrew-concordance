@@ -1,0 +1,26 @@
+{
+  "number": "H5482",
+  "lemma": "סְוֵנֵה",
+  "translit": "Cveneh",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 29:10",
+      "book": "Ezekiel",
+      "chapter": 29,
+      "verse": 10,
+      "hebrewText": "שְׁמָמָ֔ה מִמִּגְדֹּ֥ל  סְוֵנֵ֖ה   וְעַד־ גְּב֥וּל",
+      "kjvText": "from the tower of Syene even unto the border",
+      "highlightedWord": "of Syene"
+    },
+    {
+      "reference": "Ezekiel 30:6",
+      "book": "Ezekiel",
+      "chapter": 30,
+      "verse": 6,
+      "hebrewText": "עֻזָּ֑הּ מִמִּגְדֹּ֣ל  סְוֵנֵ֗ה   בַּחֶ֙רֶב֙ יִפְּלוּ־",
+      "kjvText": "from the tower of Syene shall they fall",
+      "highlightedWord": "of Syene"
+    }
+  ]
+}

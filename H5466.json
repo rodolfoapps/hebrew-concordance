@@ -1,0 +1,44 @@
+{
+  "number": "H5466",
+  "lemma": "סָדִין",
+  "translit": "sadin",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Judges 14:12",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 12,
+      "hebrewText": "לָכֶם֙ שְׁלֹשִׁ֣ים  סְדִינִ֔ים   וּשְׁלֹשִׁ֖ים חֲלִפֹ֥ת",
+      "kjvText": "you thirty sheets and thirty",
+      "highlightedWord": "sheets"
+    },
+    {
+      "reference": "Judges 14:13",
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "לִי֙ שְׁלֹשִׁ֣ים  סְדִינִ֔ים   וּשְׁלֹשִׁ֖ים חֲלִיפ֣וֹת",
+      "kjvText": "me thirty sheets and thirty",
+      "highlightedWord": "sheets"
+    },
+    {
+      "reference": "Proverbs 31:24",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 24,
+      "hebrewText": "סָדִ֣ין   עָ֭שְׂתָה וַתִּמְכֹּ֑ר",
+      "kjvText": "She maketh fine linen, and selleth",
+      "highlightedWord": "fine linen,"
+    },
+    {
+      "reference": "Isaiah 3:23",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 23,
+      "hebrewText": "וְהַגִּלְיֹנִים֙  וְהַסְּדִינִ֔ים   וְהַצְּנִיפ֖וֹת וְהָרְדִידִֽים׃",
+      "kjvText": "The glasses, and the fine linen, and the hoods,",
+      "highlightedWord": "and the fine linen,"
+    }
+  ]
+}

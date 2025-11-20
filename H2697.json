@@ -1,0 +1,26 @@
+{
+  "number": "H2697",
+  "lemma": "חֶצְרוֹנִי",
+  "translit": "Chetsroni",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 26:6",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 6,
+      "hebrewText": "לְחֶצְרֹ֕ן מִשְׁפַּ֖חַת  הַֽחֶצְרוֹנִ֑י   לְכַרְמִ֕י מִשְׁפַּ֖חַת",
+      "kjvText": "the family of the Hezronites: of Carmi,",
+      "highlightedWord": "of the Hezronites:"
+    },
+    {
+      "reference": "Numbers 26:21",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 21,
+      "hebrewText": "לְחֶצְרֹ֕ן מִשְׁפַּ֖חַת  הַֽחֶצְרֹנִ֑י   לְחָמ֕וּל מִשְׁפַּ֖חַת",
+      "kjvText": "the family of the Hezronites: of Hamul,",
+      "highlightedWord": "of the Hezronites:"
+    }
+  ]
+}

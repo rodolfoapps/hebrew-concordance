@@ -1,0 +1,26 @@
+{
+  "number": "H7187",
+  "lemma": "קְשֹׁט",
+  "translit": "qeshot or qeshot",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:47",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 47,
+      "hebrewText": "וְאָמַ֗ר מִן־  קְשֹׁט֙   דִּ֣י אֱלָהֲכ֗וֹן",
+      "kjvText": "Of a truth [it is], that",
+      "highlightedWord": "a truth"
+    },
+    {
+      "reference": "Daniel 4:37",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 37,
+      "hebrewText": "כָל־ מַעֲבָד֙וֹהִי֙  קְשֹׁ֔ט   וְאֹרְחָתֵ֖הּ דִּ֑ין",
+      "kjvText": "whose works [are] truth, and his ways",
+      "highlightedWord": "[are] truth,"
+    }
+  ]
+}

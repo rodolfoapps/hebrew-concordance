@@ -1,0 +1,53 @@
+{
+  "number": "H0636",
+  "lemma": "אָע",
+  "translit": "a",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:8",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "אֶ֣בֶן גְּלָ֔ל  וְאָ֖ע   מִתְּשָׂ֣ם בְּכֻתְלַיָּ֑א",
+      "kjvText": "stones, and timber is laid",
+      "highlightedWord": "and timber"
+    },
+    {
+      "reference": "Ezra 6:4",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "וְנִדְבָּ֖ךְ דִּי־  אָ֣ע   חֲדַ֑ת וְנִ֨פְקְתָ֔א",
+      "kjvText": "of new timber: and let the expenses",
+      "highlightedWord": "timber:"
+    },
+    {
+      "reference": "Ezra 6:11",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "דְנָ֔ה יִתְנְסַ֥ח  אָע֙   מִן־ בַּיְתֵ֔הּ",
+      "kjvText": "word, let timber be pulled down",
+      "highlightedWord": "let timber"
+    },
+    {
+      "reference": "Daniel 5:4",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "נְחָשָׁ֥א פַרְזְלָ֖א  אָעָ֥א   וְאַבְנָֽא׃",
+      "kjvText": "of iron, of wood, and of stone.",
+      "highlightedWord": "of wood,"
+    },
+    {
+      "reference": "Daniel 5:23",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 23,
+      "hebrewText": "נְחָשָׁ֨א פַרְזְלָ֜א  אָעָ֣א   וְאַבְנָ֗א דִּ֠י",
+      "kjvText": "iron, wood, and stone,",
+      "highlightedWord": "wood,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H7809",
+  "lemma": "שָׁחַד",
+  "translit": "shachad",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 6:22",
+      "book": "Job",
+      "chapter": 6,
+      "verse": 22,
+      "hebrewText": "לִ֑י וּ֝מִכֹּחֲכֶ֗ם  שִׁחֲד֥וּ   בַעֲדִֽי׃",
+      "kjvText": "Bring unto me? or, Give a reward for me of your substance?",
+      "highlightedWord": "unto me? or, Give a reward"
+    },
+    {
+      "reference": "Ezekiel 16:33",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 33,
+      "hebrewText": "לְכָל־ מְאַֽהֲבַ֔יִךְ  וַתִּשְׁחֳדִ֣י   אוֹתָ֗ם לָב֥וֹא",
+      "kjvText": "to all thy lovers, and hirest them, that they may come",
+      "highlightedWord": "and hirest"
+    }
+  ]
+}

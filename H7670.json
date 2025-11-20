@@ -1,0 +1,26 @@
+{
+  "number": "H7670",
+  "lemma": "שִׁבָּרוֹן",
+  "translit": "shibbaron",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 17:18",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 18,
+      "hebrewText": "רָעָ֔ה וּמִשְׁנֶ֥ה  שִׁבָּר֖וֹן   שָׁבְרֵֽם׃ ס",
+      "kjvText": "them with double destruction.",
+      "highlightedWord": "destruction."
+    },
+    {
+      "reference": "Ezekiel 21:6",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 6,
+      "hebrewText": "אָדָ֖ם הֵֽאָנַ֑ח  בְּשִׁבְר֤וֹן   מָתְנַ֙יִם֙ וּבִמְרִיר֔וּת",
+      "kjvText": "of man, with the breaking of [thy] loins;",
+      "highlightedWord": "with the breaking"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "H5182",
+  "lemma": "נְחַת",
+  "translit": "necheth",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:15",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "שֵׂ֚א אֵֽזֶל־  אֲחֵ֣ת   הִמּ֔וֹ בְּהֵיכְלָ֖א",
+      "kjvText": "go, carry them",
+      "highlightedWord": "carry"
+    },
+    {
+      "reference": "Ezra 6:1",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "דִּ֧י גִנְזַיָּ֛א  מְהַחֲתִ֥ין   תַּמָּ֖ה בְּבָבֶֽל׃",
+      "kjvText": "the treasures were laid up in Babylon.",
+      "highlightedWord": "were laid up"
+    },
+    {
+      "reference": "Ezra 6:5",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "בִירֽוּשְׁלֶם֙ לְאַתְרֵ֔הּ  וְתַחֵ֖ת   בְּבֵ֥ית אֱלָהָֽא׃",
+      "kjvText": "[every one] to his place, and place [them] in the house",
+      "highlightedWord": "and place"
+    },
+    {
+      "reference": "Daniel 4:13",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "מִן־ שְׁמַיָּ֖א  נָחִֽת׃",
+      "kjvText": "and an holy one came down from",
+      "highlightedWord": "came down"
+    },
+    {
+      "reference": "Daniel 4:23",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "עִ֣יר וְקַדִּ֣ישׁ  נָחִ֣ת ׀   מִן־ שְׁמַיָּ֡א",
+      "kjvText": "and an holy one coming down from",
+      "highlightedWord": "coming down"
+    },
+    {
+      "reference": "Daniel 5:20",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 20,
+      "hebrewText": "תִּֽקְפַ֣ת לַהֲזָדָ֑ה  הָנְחַת֙   מִן־ כָּרְסֵ֣א",
+      "kjvText": "in pride, he was deposed from",
+      "highlightedWord": "he was deposed"
+    }
+  ]
+}

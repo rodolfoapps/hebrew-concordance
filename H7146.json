@@ -1,0 +1,44 @@
+{
+  "number": "H7146",
+  "lemma": "קָרַ֫חַת",
+  "translit": "qarachath",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Leviticus 13:42",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 42,
+      "hebrewText": "וְכִֽי־ יִהְיֶ֤ה  בַקָּרַ֙חַת֙   א֣וֹ בַגַּבַּ֔חַת",
+      "kjvText": "And if there be in the bald head, or bald forehead,",
+      "highlightedWord": "And if there be in the bald head,"
+    },
+    {
+      "reference": "Leviticus 13:42",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 42,
+      "hebrewText": "פֹּרַ֙חַת֙ הִ֔וא  בְּקָרַחְתּ֖וֹ   א֥וֹ בְגַבַּחְתּֽוֹ׃",
+      "kjvText": "sprung up in his bald head, or his bald forehead.",
+      "highlightedWord": "up in his bald head,"
+    },
+    {
+      "reference": "Leviticus 13:43",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 43,
+      "hebrewText": "לְבָנָ֣ה אֲדַמְדֶּ֔מֶת  בְּקָרַחְתּ֖וֹ   א֣וֹ בְגַבַּחְתּ֑וֹ",
+      "kjvText": "reddish in his bald head, or in his bald forehead,",
+      "highlightedWord": "in his bald head,"
+    },
+    {
+      "reference": "Leviticus 13:55",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 55,
+      "hebrewText": "פְּחֶ֣תֶת הִ֔וא  בְּקָרַחְתּ֖וֹ   א֥וֹ בְגַבַּחְתּֽוֹ׃",
+      "kjvText": "it [is] fret inward, [whether] it [be] bare within or without.",
+      "highlightedWord": "inward, [whether] it [be] bare within"
+    }
+  ]
+}

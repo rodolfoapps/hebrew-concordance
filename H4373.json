@@ -1,0 +1,26 @@
+{
+  "number": "H4373",
+  "lemma": "מִכְסַת",
+  "translit": "miksah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 12:4",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "אֶל־ בֵּית֖וֹ  בְּמִכְסַ֣ת   נְפָשֹׁ֑ת אִ֚ישׁ",
+      "kjvText": "take [it] according to the number of the souls;",
+      "highlightedWord": "[it] according to the number"
+    },
+    {
+      "reference": "Leviticus 27:23",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 23,
+      "hebrewText": "הַכֹּהֵ֗ן אֵ֚ת  מִכְסַ֣ת   הָֽעֶרְכְּךָ֔ עַ֖ד",
+      "kjvText": "shall reckon unto him the worth of thy estimation,",
+      "highlightedWord": "unto him the worth"
+    }
+  ]
+}

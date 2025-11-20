@@ -1,0 +1,26 @@
+{
+  "number": "H4224",
+  "lemma": "מַחֲבֵא",
+  "translit": "machabe'",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 23:23",
+      "book": "1 Samuel",
+      "chapter": 23,
+      "verse": 23,
+      "hebrewText": "וּדְע֗וּ מִכֹּ֤ל  הַמַּֽחֲבֹאִים֙   אֲשֶׁ֣ר יִתְחַבֵּ֣א",
+      "kjvText": "therefore, and take knowledge of all the lurking places where he hideth",
+      "highlightedWord": "of all the lurking places"
+    },
+    {
+      "reference": "Isaiah 32:2",
+      "book": "Isaiah",
+      "chapter": 32,
+      "verse": 2,
+      "hebrewText": "וְהָיָה־ אִ֥ישׁ  כְּמַֽחֲבֵא־   ר֖וּחַ וְסֵ֣תֶר",
+      "kjvText": "And a man shall be as an hiding place from the wind,",
+      "highlightedWord": "shall be as an hiding place"
+    }
+  ]
+}

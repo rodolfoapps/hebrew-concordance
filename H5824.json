@@ -1,0 +1,26 @@
+{
+  "number": "H5824",
+  "lemma": "עִזְקַת",
+  "translit": "izqah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 6:17",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 17,
+      "hebrewText": "וְחַתְמַ֨הּ מַלְכָּ֜א  בְּעִזְקְתֵ֗הּ   וּבְעִזְקָת֙ רַבְרְבָנ֔וֹהִי",
+      "kjvText": "sealed it with his own signet, and with the signet",
+      "highlightedWord": "it with his own signet,"
+    },
+    {
+      "reference": "Daniel 6:17",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 17,
+      "hebrewText": "מַלְכָּ֜א בְּעִזְקְתֵ֗הּ  וּבְעִזְקָת֙   רַבְרְבָנ֔וֹהִי דִּ֛י",
+      "kjvText": "it with his own signet, and with the signet of his lords;",
+      "highlightedWord": "and with the signet"
+    }
+  ]
+}

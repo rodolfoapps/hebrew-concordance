@@ -1,0 +1,44 @@
+{
+  "number": "H0638",
+  "lemma": "אַף",
+  "translit": "aph",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:10",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "וְאַ֧ף   שְׁמָהָתְהֹ֛ם שְׁאֵ֥לְנָא",
+      "kjvText": "their names also, to certify",
+      "highlightedWord": "also,"
+    },
+    {
+      "reference": "Ezra 5:14",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 14,
+      "hebrewText": "וְ֠אַף   מָאנַיָּ֣א דִֽי־",
+      "kjvText": "And the vessels also of gold",
+      "highlightedWord": "also"
+    },
+    {
+      "reference": "Ezra 6:5",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "וְ֠אַף   מָאנֵ֣י בֵית־",
+      "kjvText": "And also let the golden and silver",
+      "highlightedWord": "And also"
+    },
+    {
+      "reference": "Daniel 6:22",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 22,
+      "hebrewText": "הִשְׁתְּכַ֣חַת לִ֔י  וְאַ֤ף   [קָדָמַיִךְ כ]",
+      "kjvText": "was found in me; and also before",
+      "highlightedWord": "in me; and also"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H3575",
+  "lemma": "כּוּת",
+  "translit": "Kuth or Kuthah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Kings 17:24",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 24,
+      "hebrewText": "אַשּׁ֡וּר מִבָּבֶ֡ל  וּ֠מִ֠כּוּתָה   וּמֵעַוָּ֤א וּמֵֽחֲמָת֙",
+      "kjvText": "[men] from Babylon, and from Cuthah, and from Ava,",
+      "highlightedWord": "and from Cuthah,"
+    },
+    {
+      "reference": "2 Kings 17:30",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 30,
+      "hebrewText": "בְּנ֔וֹת וְאַנְשֵׁי־  כ֔וּת   עָשׂ֖וּ אֶת־",
+      "kjvText": "and the men of Cuth made",
+      "highlightedWord": "of Cuth"
+    }
+  ]
+}

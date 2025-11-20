@@ -1,0 +1,35 @@
+{
+  "number": "H0979",
+  "lemma": "בְּחֻרִים",
+  "translit": "bechurim or bechuroth or bechuroth",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Numbers 11:28",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 28,
+      "hebrewText": "מְשָׁרֵ֥ת מֹשֶׁ֛ה  מִבְּחֻרָ֖יו   וַיֹּאמַ֑ר אֲדֹנִ֥י",
+      "kjvText": "of Moses, [one] of his young men, answered",
+      "highlightedWord": "[one] of his young men,"
+    },
+    {
+      "reference": "Ecclesiastes 11:9",
+      "book": "Ecclesiastes",
+      "chapter": 11,
+      "verse": 9,
+      "hebrewText": "לִבְּךָ֙ בִּימֵ֣י  בְחוּרוֹתֶ֔ךָ   וְהַלֵּךְ֙ בְּדַרְכֵ֣י",
+      "kjvText": "thee in the days of thy youth, and walk",
+      "highlightedWord": "of thy youth,"
+    },
+    {
+      "reference": "Ecclesiastes 12:1",
+      "book": "Ecclesiastes",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "בּ֣וֹרְאֶ֔יךָ בִּימֵ֖י  בְּחוּרֹתֶ֑יךָ   עַ֣ד אֲשֶׁ֤ר",
+      "kjvText": "in the days of thy youth, while the evil",
+      "highlightedWord": "of thy youth,"
+    }
+  ]
+}

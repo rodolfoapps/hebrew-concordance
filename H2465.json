@@ -1,0 +1,53 @@
+{
+  "number": "H2465",
+  "lemma": "חֶ֫לֶד",
+  "translit": "cheled",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Job 11:17",
+      "book": "Job",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "וּֽ֭מִצָּהֳרַיִם יָק֣וּם  חָ֑לֶד   תָּ֝עֻ֗פָה כַּבֹּ֥קֶר",
+      "kjvText": "And [thine] age shall be clearer",
+      "highlightedWord": "And [thine] age"
+    },
+    {
+      "reference": "Psalm 17:14",
+      "book": "Psalm",
+      "chapter": 17,
+      "verse": 14,
+      "hebrewText": "יְהוָ֡ה מִֽמְתִ֬ים  מֵחֶ֗לֶד   חֶלְקָ֥ם בַּֽחַיִּים֮",
+      "kjvText": "from men of the world, [which have] their portion",
+      "highlightedWord": "of the world,"
+    },
+    {
+      "reference": "Psalm 39:5",
+      "book": "Psalm",
+      "chapter": 39,
+      "verse": 5,
+      "hebrewText": "נָ֘תַ֤תָּה יָמַ֗י  וְחֶלְדִּ֣י   כְאַ֣יִן נֶגְדֶּ֑ךָ",
+      "kjvText": "[as] an handbreadth; and mine age [is] as nothing before thee: verily every",
+      "highlightedWord": "and mine age"
+    },
+    {
+      "reference": "Psalm 49:1",
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 1,
+      "hebrewText": "כָּל־ יֹ֥שְׁבֵי  חָֽלֶד׃",
+      "kjvText": "all [ye] inhabitants of the world:",
+      "highlightedWord": "of the world:"
+    },
+    {
+      "reference": "Psalm 89:47",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 47,
+      "hebrewText": "אֲנִ֥י מֶה־  חָ֑לֶד   עַל־ מַה־",
+      "kjvText": "Remember how short my time is: wherefore hast thou made",
+      "highlightedWord": "how short"
+    }
+  ]
+}

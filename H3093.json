@@ -1,0 +1,26 @@
+{
+  "number": "H3093",
+  "lemma": "יָהִיר",
+  "translit": "yahir",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 21:24",
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 24,
+      "hebrewText": "זֵ֣ד  יָ֭הִיר   לֵ֣ץ שְׁמ֑וֹ",
+      "kjvText": "Proud [and] haughty scorner",
+      "highlightedWord": "[and] haughty"
+    },
+    {
+      "reference": "Habakkuk 2:5",
+      "book": "Habakkuk",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "בּוֹגֵ֔ד גֶּ֥בֶר  יָהִ֖יר   וְלֹ֣א יִנְוֶ֑ה",
+      "kjvText": "by wine, [he is] a proud man,",
+      "highlightedWord": "[he is] a proud"
+    }
+  ]
+}

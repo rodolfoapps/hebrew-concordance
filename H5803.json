@@ -1,0 +1,44 @@
+{
+  "number": "H5803",
+  "lemma": "עַזְגָּד",
+  "translit": "Azgad",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:12",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "בְּנֵ֣י  עַזְגָּ֔ד   אֶ֕לֶף מָאתַ֖יִם",
+      "kjvText": "The children of Azgad, a thousand two",
+      "highlightedWord": "of Azgad,"
+    },
+    {
+      "reference": "Ezra 8:12",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 12,
+      "hebrewText": "וּמִבְּנֵ֣י  עַזְגָּ֔ד   יוֹחָנָ֖ן בֶּן־",
+      "kjvText": "And of the sons of Azgad; Johanan",
+      "highlightedWord": "of Azgad;"
+    },
+    {
+      "reference": "Nehemiah 7:17",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "בְּנֵ֣י  עַזְגָּ֔ד   אַלְפַּ֕יִם שְׁלֹ֥שׁ",
+      "kjvText": "The children of Azgad, two thousand",
+      "highlightedWord": "of Azgad,"
+    },
+    {
+      "reference": "Nehemiah 10:15",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "בֻּנִּ֥י  עַזְגָּ֖ד   בֵּבָֽי׃",
+      "kjvText": "Bunni, Azgad, Bebai,",
+      "highlightedWord": "Azgad,"
+    }
+  ]
+}

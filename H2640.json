@@ -1,0 +1,35 @@
+{
+  "number": "H2640",
+  "lemma": "חֹ֫סֶר",
+  "translit": "choser",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 28:48",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 48,
+      "hebrewText": "וּבְצָמָ֛א וּבְעֵירֹ֖ם  וּבְחֹ֣סֶר   כֹּ֑ל וְנָתַ֞ן",
+      "kjvText": "and in nakedness, and in want of all [things]: and he shall put",
+      "highlightedWord": "and in want"
+    },
+    {
+      "reference": "Deuteronomy 28:57",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 57,
+      "hebrewText": "כִּֽי־ תֹאכְלֵ֥ם  בְּחֹֽסֶר־   כֹּ֖ל בַּסָּ֑תֶר",
+      "kjvText": "for she shall eat them for want of all [things] secretly",
+      "highlightedWord": "them for want"
+    },
+    {
+      "reference": "Amos 4:6",
+      "book": "Amos",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "בְּכָל־ עָ֣רֵיכֶ֔ם  וְחֹ֣סֶר   לֶ֔חֶם בְּכֹ֖ל",
+      "kjvText": "in all your cities, and want of bread",
+      "highlightedWord": "and want"
+    }
+  ]
+}

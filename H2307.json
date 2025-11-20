@@ -1,0 +1,35 @@
+{
+  "number": "H2307",
+  "lemma": "חָדִיד",
+  "translit": "Chadid",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:33",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 33,
+      "hebrewText": "בְּנֵי־ לֹד֙  חָדִ֣יד   וְאוֹנ֔וֹ שְׁבַ֥ע",
+      "kjvText": "of Lod, Hadid, and Ono,",
+      "highlightedWord": "Hadid,"
+    },
+    {
+      "reference": "Nehemiah 7:37",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 37,
+      "hebrewText": "בְּנֵי־ לֹד֙  חָדִ֣יד   וְאוֹנ֔וֹ שְׁבַ֥ע",
+      "kjvText": "of Lod, Hadid, and Ono,",
+      "highlightedWord": "Hadid,"
+    },
+    {
+      "reference": "Nehemiah 11:34",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 34,
+      "hebrewText": "חָדִ֥יד   צְבֹעִ֖ים נְבַלָּֽט׃",
+      "kjvText": "Hadid, Zeboim, Neballat,",
+      "highlightedWord": "Hadid,"
+    }
+  ]
+}

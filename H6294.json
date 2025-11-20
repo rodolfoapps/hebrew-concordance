@@ -1,0 +1,26 @@
+{
+  "number": "H6294",
+  "lemma": "פֶּ֫גַע",
+  "translit": "pega",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 5:4",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "שָׂטָ֔ן וְאֵ֖ין  פֶּ֥גַע   רָֽע׃",
+      "kjvText": "nor evil occurrent.",
+      "highlightedWord": "occurrent."
+    },
+    {
+      "reference": "Ecclesiastes 9:11",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 11,
+      "hebrewText": "כִּי־ עֵ֥ת  וָפֶ֖גַע   יִקְרֶ֥ה אֶת־",
+      "kjvText": "but time and chance happeneth",
+      "highlightedWord": "and chance"
+    }
+  ]
+}

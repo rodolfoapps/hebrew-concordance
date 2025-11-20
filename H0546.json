@@ -1,0 +1,26 @@
+{
+  "number": "H0546",
+  "lemma": "אָמְנָה",
+  "translit": "omnah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 20:12",
+      "book": "Genesis",
+      "chapter": 20,
+      "verse": 12,
+      "hebrewText": "וְגַם־  אָמְנָ֗ה   אֲחֹתִ֤י בַת־",
+      "kjvText": "And yet indeed [she is] my sister;",
+      "highlightedWord": "And yet indeed"
+    },
+    {
+      "reference": "Joshua 7:20",
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "יְהוֹשֻׁ֖עַ וַיֹּאמַ֑ר  אָמְנָ֗ה   אָנֹכִ֤י חָטָ֙אתִי֙",
+      "kjvText": "and said, Indeed I have sinned",
+      "highlightedWord": "Indeed"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H7862",
+  "lemma": "שָׁי",
+  "translit": "shay",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 68:29",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 29,
+      "hebrewText": "יוֹבִ֖ילוּ מְלָכִ֣ים  שָֽׁי׃",
+      "kjvText": "shall kings bring presents unto thee.",
+      "highlightedWord": "presents"
+    },
+    {
+      "reference": "Psalm 76:11",
+      "book": "Psalm",
+      "chapter": 76,
+      "verse": 11,
+      "hebrewText": "סְבִיבָ֑יו יוֹבִ֥ילוּ  שַׁ֝֗י   לַמּוֹרָֽא׃",
+      "kjvText": "him bring presents unto him that ought to be feared.",
+      "highlightedWord": "presents"
+    },
+    {
+      "reference": "Isaiah 18:7",
+      "book": "Isaiah",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "הַהִ֨יא יֽוּבַל־  שַׁ֜י   לַיהוָ֣ה צְבָא֗וֹת",
+      "kjvText": "In that time shall the present be brought",
+      "highlightedWord": "shall the present"
+    }
+  ]
+}

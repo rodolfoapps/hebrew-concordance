@@ -1,0 +1,26 @@
+{
+  "number": "H6368",
+  "lemma": "פִּ֫יחַ",
+  "translit": "piach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 9:8",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 8,
+      "hebrewText": "מְלֹ֣א חָפְנֵיכֶ֔ם  פִּ֖יחַ   כִּבְשָׁ֑ן וּזְרָק֥וֹ",
+      "kjvText": "to you handfuls of ashes of the furnace,",
+      "highlightedWord": "of ashes"
+    },
+    {
+      "reference": "Exodus 9:10",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "וַיִּקְח֞וּ אֶת־  פִּ֣יחַ   הַכִּבְשָׁ֗ן וַיַּֽעַמְדוּ֙",
+      "kjvText": "And they took ashes of the furnace,",
+      "highlightedWord": "ashes"
+    }
+  ]
+}

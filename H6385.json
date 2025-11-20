@@ -1,0 +1,44 @@
+{
+  "number": "H6385",
+  "lemma": "פָּלַג",
+  "translit": "palag",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:25",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 25,
+      "hebrewText": "כִּ֤י בְיָמָיו֙  נִפְלְגָ֣ה   הָאָ֔רֶץ וְשֵׁ֥ם",
+      "kjvText": "was the earth divided; and his brother's",
+      "highlightedWord": "divided;"
+    },
+    {
+      "reference": "1 Chronicles 1:19",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 19,
+      "hebrewText": "כִּ֤י בְיָמָיו֙  נִפְלְגָ֣ה   הָאָ֔רֶץ וְשֵׁ֥ם",
+      "kjvText": "the earth was divided: and his brother's",
+      "highlightedWord": "was divided:"
+    },
+    {
+      "reference": "Job 38:25",
+      "book": "Job",
+      "chapter": 38,
+      "verse": 25,
+      "hebrewText": "מִֽי־  פִלַּ֣ג   לַשֶּׁ֣טֶף תְּעָלָ֑ה",
+      "kjvText": "Who hath divided a watercourse",
+      "highlightedWord": "Who hath divided"
+    },
+    {
+      "reference": "Psalm 55:9",
+      "book": "Psalm",
+      "chapter": 55,
+      "verse": 9,
+      "hebrewText": "בַּלַּ֣ע אֲ֭דֹנָי  פַּלַּ֣ג   לְשׁוֹנָ֑ם כִּֽי־",
+      "kjvText": "O Lord, [and] divide their tongues:",
+      "highlightedWord": "[and] divide"
+    }
+  ]
+}

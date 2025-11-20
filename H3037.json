@@ -1,0 +1,35 @@
+{
+  "number": "H3037",
+  "lemma": "יַדּ֫וּעַ",
+  "translit": "Yaddua",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 10:21",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 21,
+      "hebrewText": "מְשֵׁיזַבְאֵ֥ל צָד֖וֹק  יַדּֽוּעַ׃",
+      "kjvText": "Meshezabeel, Zadok, Jaddua,",
+      "highlightedWord": "Jaddua,"
+    },
+    {
+      "reference": "Nehemiah 12:11",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 11,
+      "hebrewText": "הוֹלִ֥יד אֶת־  יַדּֽוּעַ׃",
+      "kjvText": "and Jonathan begat Jaddua.",
+      "highlightedWord": "Jaddua."
+    },
+    {
+      "reference": "Nehemiah 12:22",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 22,
+      "hebrewText": "יוֹיָדָ֤ע וְיוֹחָנָן֙  וְיַדּ֔וּעַ   כְּתוּבִ֖ים רָאשֵׁ֣י",
+      "kjvText": "and Johanan, and Jaddua, [were] recorded",
+      "highlightedWord": "and Jaddua,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H3934",
+  "lemma": "לַעֲגֵי",
+  "translit": "laeg",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 35:16",
+      "book": "Psalm",
+      "chapter": 35,
+      "verse": 16,
+      "hebrewText": "בְּ֭חַנְפֵי  לַעֲגֵ֣י   מָע֑וֹג חָרֹ֖ק",
+      "kjvText": "With hypocritical mockers in feasts,",
+      "highlightedWord": "mockers"
+    },
+    {
+      "reference": "Isaiah 28:11",
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 11,
+      "hebrewText": "כִּ֚י  בְּלַעֲגֵ֣י   שָׂפָ֔ה וּבְלָשׁ֖וֹן",
+      "kjvText": "For with stammering lips and another",
+      "highlightedWord": "For with stammering"
+    }
+  ]
+}

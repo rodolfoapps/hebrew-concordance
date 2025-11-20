@@ -1,0 +1,26 @@
+{
+  "number": "H2446",
+  "lemma": "חֲכַלְיָה",
+  "translit": "Chakalyah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 1:1",
+      "book": "Nehemiah",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "נְחֶמְיָ֖ה בֶּן־  חֲכַלְיָ֑ה   וַיְהִ֤י בְחֹֽדֶשׁ־",
+      "kjvText": "the son of Hachaliah. And it came to pass in the month",
+      "highlightedWord": "of Hachaliah."
+    },
+    {
+      "reference": "Nehemiah 10:1",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "הַתִּרְשָׁ֛תָא בֶּן־  חֲכַלְיָ֖ה   וְצִדְקִיָּֽה׃",
+      "kjvText": "the son of Hachaliah, and Zidkijah,",
+      "highlightedWord": "of Hachaliah,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H0210",
+  "lemma": "אוּפָז",
+  "translit": "Uphaz",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 10:9",
+      "book": "Jeremiah",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "יוּבָ֗א וְזָהָב֙  מֵֽאוּפָ֔ז   מַעֲשֵׂ֥ה חָרָ֖שׁ",
+      "kjvText": "and gold from Uphaz, the work",
+      "highlightedWord": "from Uphaz,"
+    },
+    {
+      "reference": "Daniel 10:5",
+      "book": "Daniel",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "חֲגֻרִ֖ים בְּכֶ֥תֶם  אוּפָֽז׃",
+      "kjvText": "[were] girded with fine gold of Uphaz:",
+      "highlightedWord": "of Uphaz:"
+    }
+  ]
+}

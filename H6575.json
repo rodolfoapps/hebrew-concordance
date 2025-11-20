@@ -1,0 +1,26 @@
+{
+  "number": "H6575",
+  "lemma": "פָּרָשַׁת",
+  "translit": "parashah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Esther 4:7",
+      "book": "Esther",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "קָרָ֑הוּ וְאֵ֣ת ׀  פָּרָשַׁ֣ת   הַכֶּ֗סֶף אֲשֶׁ֨ר",
+      "kjvText": "him of all that had happened unto him, and of the sum of the money",
+      "highlightedWord": "unto him, and of the sum"
+    },
+    {
+      "reference": "Esther 10:2",
+      "book": "Esther",
+      "chapter": 10,
+      "verse": 2,
+      "hebrewText": "תָקְפּוֹ֙ וּגְב֣וּרָת֔וֹ  וּפָרָשַׁת֙   גְּדֻלַּ֣ת מָרְדֳּכַ֔י",
+      "kjvText": "and of his might, and the declaration of the greatness",
+      "highlightedWord": "and the declaration"
+    }
+  ]
+}

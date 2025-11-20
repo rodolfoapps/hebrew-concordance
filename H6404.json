@@ -1,0 +1,26 @@
+{
+  "number": "H6404",
+  "lemma": "פָּ֫לֶט",
+  "translit": "Pelet",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 2:47",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 47,
+      "hebrewText": "וְיוֹתָ֛ם וְגֵישָׁ֥ן  וָפֶ֖לֶט   וְעֵיפָ֥ה וָשָֽׁעַף׃",
+      "kjvText": "and Geshan, and Pelet, and Ephah,",
+      "highlightedWord": "and Pelet,"
+    },
+    {
+      "reference": "1 Chronicles 12:3",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "(וִיזִיאֵ֥ל ק)  וָפֶ֖לֶט   בְּנֵ֣י עַזְמָ֑וֶת",
+      "kjvText": "and Jeziel, and Pelet, the sons",
+      "highlightedWord": "and Pelet,"
+    }
+  ]
+}

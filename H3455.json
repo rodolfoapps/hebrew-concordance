@@ -1,0 +1,26 @@
+{
+  "number": "H3455",
+  "lemma": "יָשַׂם",
+  "translit": "yasam",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 24:33",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 33,
+      "hebrewText": "[וַיִּישֶׂם כ]  (וַיּוּשַׂ֤ם   ק) לְפָנָיו֙",
+      "kjvText": "and they embalmed him, and he was put in a coffin",
+      "highlightedWord": "him, and he was put"
+    },
+    {
+      "reference": "Genesis 50:26",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 26,
+      "hebrewText": "וַיַּחַנְט֣וּ אֹת֔וֹ  וַיִּ֥ישֶׂם   בָּאָר֖וֹן בְּמִצְרָֽיִם׃",
+      "kjvText": "and they embalmed him, and he was put in a coffin",
+      "highlightedWord": "him, and he was put"
+    }
+  ]
+}

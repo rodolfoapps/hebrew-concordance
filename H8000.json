@@ -1,0 +1,35 @@
+{
+  "number": "H8000",
+  "lemma": "שְׁלַם",
+  "translit": "shelem",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:16",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "מִתְבְּנֵ֖א וְלָ֥א  שְׁלִֽם׃",
+      "kjvText": "and [yet] it is not finished.",
+      "highlightedWord": "finished."
+    },
+    {
+      "reference": "Ezra 7:19",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "בֵּ֣ית אֱלָהָ֑ךְ  הַשְׁלֵ֕ם   קֳדָ֖ם אֱלָ֥הּ",
+      "kjvText": "of thy God, [those] deliver thou before",
+      "highlightedWord": "[those] deliver"
+    },
+    {
+      "reference": "Daniel 5:26",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 26,
+      "hebrewText": "אֱלָהָ֥א מַלְכוּתָ֖ךְ  וְהַשְׁלְמַֽהּ׃",
+      "kjvText": "thy kingdom, and finished it.",
+      "highlightedWord": "and finished"
+    }
+  ]
+}

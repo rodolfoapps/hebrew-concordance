@@ -1,0 +1,35 @@
+{
+  "number": "H5931",
+  "lemma": "עִלָּא",
+  "translit": "illah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 6:4",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "הֲו֨וֹ בָעַ֧יִן  עִלָּ֛ה   לְהַשְׁכָּחָ֥ה לְדָנִיֵּ֖אל",
+      "kjvText": "to find occasion against Daniel",
+      "highlightedWord": "occasion"
+    },
+    {
+      "reference": "Daniel 6:4",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "מַלְכוּתָ֑א וְכָל־  עִלָּ֨ה   וּשְׁחִיתָ֜ה לָא־",
+      "kjvText": "find none occasion nor fault;",
+      "highlightedWord": "occasion"
+    },
+    {
+      "reference": "Daniel 6:5",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "דְּנָ֖ה כָּל־  עִלָּ֑א   לָהֵ֕ן הַשְׁכַּ֥חְנָֽה",
+      "kjvText": "find any occasion against this",
+      "highlightedWord": "occasion"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H2334",
+  "lemma": "חַוֹּת",
+  "translit": "Chavvoth Yair",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Numbers 32:41",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 41,
+      "hebrewText": "אֶתְהֶ֖ן חַוֹּ֥ת  יָאִֽיר׃",
+      "kjvText": "thereof, and called them Havothjair.",
+      "highlightedWord": "them Havothjair."
+    },
+    {
+      "reference": "Deuteronomy 3:14",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "הַבָּשָׁן֙ חַוֹּ֣ת  יָאִ֔יר   עַ֖ד הַיּ֥וֹם",
+      "kjvText": "which are called Havothjair unto this day,",
+      "highlightedWord": "Havothjair"
+    },
+    {
+      "reference": "Judges 10:4",
+      "book": "Judges",
+      "chapter": 10,
+      "verse": 4,
+      "hebrewText": "יִקְרְא֣וּ ׀ חַוֹּ֣ת  יָאִ֗יר   עַ֚ד הַיּ֣וֹם",
+      "kjvText": "which are called Havothjair unto this day,",
+      "highlightedWord": "Havothjair"
+    }
+  ]
+}

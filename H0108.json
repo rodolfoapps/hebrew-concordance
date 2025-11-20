@@ -1,0 +1,26 @@
+{
+  "number": "H0108",
+  "lemma": "אֵד",
+  "translit": "ed",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 2:6",
+      "book": "Genesis",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "וְאֵ֖ד   יַֽעֲלֶ֣ה מִן־",
+      "kjvText": "But there went up a mist from",
+      "highlightedWord": "a mist"
+    },
+    {
+      "reference": "Job 36:27",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 27,
+      "hebrewText": "יָזֹ֖קּוּ מָטָ֣ר  לְאֵדֽוֹ׃",
+      "kjvText": "rain according to the vapour thereof:",
+      "highlightedWord": "according to the vapour"
+    }
+  ]
+}

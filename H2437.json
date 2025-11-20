@@ -1,0 +1,26 @@
+{
+  "number": "H2437",
+  "lemma": "חִירָה",
+  "translit": "Chirah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 38:1",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 1,
+      "hebrewText": "עֲדֻלָּמִ֖י וּשְׁמ֥וֹ  חִירָֽה׃",
+      "kjvText": "Adullamite, whose name [was] Hirah.",
+      "highlightedWord": "[was] Hirah."
+    },
+    {
+      "reference": "Genesis 38:12",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 12,
+      "hebrewText": "צֹאנוֹ֙ ה֗וּא  וְחִירָ֛ה   רֵעֵ֥הוּ הָעֲדֻלָּמִ֖י",
+      "kjvText": "he and his friend Hirah the Adullamite.",
+      "highlightedWord": "Hirah"
+    }
+  ]
+}

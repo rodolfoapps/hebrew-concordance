@@ -1,0 +1,62 @@
+{
+  "number": "H4800",
+  "lemma": "מֶרְחָב",
+  "translit": "merchab",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 22:20",
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 20,
+      "hebrewText": "וַיֹּצֵ֥א  לַמֶּרְחָ֖ב   אֹתִ֑י יְחַלְּצֵ֖נִי",
+      "kjvText": "He brought me forth also into a large place: he delivered",
+      "highlightedWord": "also into a large place:"
+    },
+    {
+      "reference": "Psalm 18:19",
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 19,
+      "hebrewText": "וַיּוֹצִיאֵ֥נִי  לַמֶּרְחָ֑ב   יְ֝חַלְּצֵ֗נִי כִּ֘י",
+      "kjvText": "He brought me forth also into a large place; he delivered",
+      "highlightedWord": "also into a large place;"
+    },
+    {
+      "reference": "Psalm 31:8",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 8,
+      "hebrewText": "אוֹיֵ֑ב הֶֽעֱמַ֖דְתָּ  בַמֶּרְחָ֣ב   רַגְלָֽי׃",
+      "kjvText": "thou hast set my feet in a large room.",
+      "highlightedWord": "in a large room."
+    },
+    {
+      "reference": "Psalm 118:5",
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 5,
+      "hebrewText": "יָּ֑הּ עָנָ֖נִי  בַמֶּרְחָ֣ב   יָֽהּ׃",
+      "kjvText": "answered me, [and set me] in a large place.",
+      "highlightedWord": "me, [and set me] in a large place."
+    },
+    {
+      "reference": "Hosea 4:16",
+      "book": "Hosea",
+      "chapter": 4,
+      "verse": 16,
+      "hebrewText": "יְהוָ֔ה כְּכֶ֖בֶשׂ  בַּמֶּרְחָֽב׃",
+      "kjvText": "them as a lamb in a large place.",
+      "highlightedWord": "in a large place."
+    },
+    {
+      "reference": "Habakkuk 1:6",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "וְהַנִּמְהָ֑ר הַֽהוֹלֵךְ֙  לְמֶרְחֲבֵי־   אֶ֔רֶץ לָרֶ֖שֶׁת",
+      "kjvText": "which shall march through the breadth of the land,",
+      "highlightedWord": "through the breadth"
+    }
+  ]
+}

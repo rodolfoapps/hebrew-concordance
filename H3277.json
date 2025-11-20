@@ -1,0 +1,35 @@
+{
+  "number": "H3277",
+  "lemma": "יָעֵל",
+  "translit": "yael",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 24:2",
+      "book": "1 Samuel",
+      "chapter": 24,
+      "verse": 2,
+      "hebrewText": "פְּנֵ֖י צוּרֵ֥י  הַיְּעֵלִֽים׃",
+      "kjvText": "upon the rocks of the wild goats.",
+      "highlightedWord": "of the wild goats."
+    },
+    {
+      "reference": "Job 39:1",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 1,
+      "hebrewText": "עֵ֭ת לֶ֣דֶת  יַעֲלֵי־   סָ֑לַע חֹלֵ֖ל",
+      "kjvText": "thou the time when the wild goats of the rock",
+      "highlightedWord": "when the wild goats"
+    },
+    {
+      "reference": "Psalm 104:18",
+      "book": "Psalm",
+      "chapter": 104,
+      "verse": 18,
+      "hebrewText": "הָרִ֣ים הַ֭גְּבֹהִים  לַיְּעֵלִ֑ים   סְ֝לָעִ֗ים מַחְסֶ֥ה",
+      "kjvText": "[are] a refuge for the wild goats; [and] the rocks",
+      "highlightedWord": "for the wild goats;"
+    }
+  ]
+}

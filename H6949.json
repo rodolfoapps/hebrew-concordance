@@ -1,0 +1,44 @@
+{
+  "number": "H6949",
+  "lemma": "קָהָה",
+  "translit": "qahah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ecclesiastes 10:10",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "אִם־  קֵהָ֣ה   הַבַּרְזֶ֗ל וְהוּא֙",
+      "kjvText": "If the iron be blunt, and he do not whet",
+      "highlightedWord": "be blunt,"
+    },
+    {
+      "reference": "Jeremiah 31:29",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 29,
+      "hebrewText": "וְשִׁנֵּ֥י בָנִ֖ים  תִּקְהֶֽינָה׃",
+      "kjvText": "teeth are set on edge.",
+      "highlightedWord": "are set on edge."
+    },
+    {
+      "reference": "Jeremiah 31:30",
+      "book": "Jeremiah",
+      "chapter": 31,
+      "verse": 30,
+      "hebrewText": "הָאֹכֵ֥ל הַבֹּ֖סֶר  תִּקְהֶ֥ינָה   שִׁנָּֽיו׃ ס",
+      "kjvText": "his teeth shall be set on edge.",
+      "highlightedWord": "shall be set on edge."
+    },
+    {
+      "reference": "Ezekiel 18:2",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "וְשִׁנֵּ֥י הַבָּנִ֖ים  תִּקְהֶֽינָה׃",
+      "kjvText": "teeth are set on edge?",
+      "highlightedWord": "are set on edge?"
+    }
+  ]
+}

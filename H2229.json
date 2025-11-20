@@ -1,0 +1,26 @@
+{
+  "number": "H2229",
+  "lemma": "זָרַם",
+  "translit": "zaram",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 77:17",
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 17,
+      "hebrewText": "זֹ֤רְמוּ   מַ֨יִם ׀ עָב֗וֹת",
+      "kjvText": "The clouds poured out water: the skies",
+      "highlightedWord": "poured out"
+    },
+    {
+      "reference": "Psalm 90:5",
+      "book": "Psalm",
+      "chapter": 90,
+      "verse": 5,
+      "hebrewText": "זְ֭רַמְתָּם   שֵׁנָ֣ה יִהְי֑וּ",
+      "kjvText": "Thou carriest them away as with a flood; they are [as] a sleep:",
+      "highlightedWord": "Thou carriest them away as with a flood;"
+    }
+  ]
+}

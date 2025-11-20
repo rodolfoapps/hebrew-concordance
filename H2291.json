@@ -1,0 +1,35 @@
+{
+  "number": "H2291",
+  "lemma": "חַגִּי",
+  "translit": "Chaggi",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:16",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 16,
+      "hebrewText": "גָ֔ד צִפְי֥וֹן  וְחַגִּ֖י   שׁוּנִ֣י וְאֶצְבֹּ֑ן",
+      "kjvText": "Ziphion, and Haggi, Shuni,",
+      "highlightedWord": "and Haggi,"
+    },
+    {
+      "reference": "Numbers 26:15",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 15,
+      "hebrewText": "מִשְׁפַּ֙חַת֙ הַצְּפוֹנִ֔י  לְחַגִּ֕י   מִשְׁפַּ֖חַת הַֽחַגִּ֑י",
+      "kjvText": "of the Zephonites: of Haggi, the family",
+      "highlightedWord": "of Haggi,"
+    },
+    {
+      "reference": "Numbers 26:15",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 15,
+      "hebrewText": "לְחַגִּ֕י מִשְׁפַּ֖חַת  הַֽחַגִּ֑י   לְשׁוּנִ֕י מִשְׁפַּ֖חַת",
+      "kjvText": "the family of the Haggites: of Shuni,",
+      "highlightedWord": "of the Haggites:"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H5214",
+  "lemma": "נִיר",
+  "translit": "nir",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 4:3",
+      "book": "Jeremiah",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "יְהוּדָה֙ וְלִיר֣וּשָׁלִַ֔ם  נִ֥ירוּ   לָכֶ֖ם נִ֑יר",
+      "kjvText": "and Jerusalem, Break up your fallow ground,",
+      "highlightedWord": "Break up"
+    },
+    {
+      "reference": "Hosea 10:12",
+      "book": "Hosea",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "לְפִי־ חֶ֔סֶד  נִ֥ירוּ   לָכֶ֖ם נִ֑יר",
+      "kjvText": "mercy; break up your fallow ground:",
+      "highlightedWord": "break up"
+    }
+  ]
+}

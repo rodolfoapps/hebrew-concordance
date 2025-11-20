@@ -1,0 +1,26 @@
+{
+  "number": "H3703",
+  "lemma": "כָּסִפְיָא",
+  "translit": "Kasiphya",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 8:17",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "אִדּ֣וֹ הָרֹ֔אשׁ  בְּכָסִפְיָ֖א   הַמָּק֑וֹם וָאָשִׂימָה֩",
+      "kjvText": "at the place Casiphia, and I told",
+      "highlightedWord": "Casiphia,"
+    },
+    {
+      "reference": "Ezra 8:17",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 17,
+      "hebrewText": "(הַנְּתִינִים֙ ק)  בְּכָסִפְיָ֣א   הַמָּק֔וֹם לְהָֽבִיא־",
+      "kjvText": "at the place Casiphia, that they should bring",
+      "highlightedWord": "Casiphia,"
+    }
+  ]
+}

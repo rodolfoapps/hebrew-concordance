@@ -1,0 +1,53 @@
+{
+  "number": "H0342",
+  "lemma": "אֵיבָה",
+  "translit": "ebah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 3:15",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "וְאֵיבָ֣ה ׀   אָשִׁ֗ית בֵּֽינְךָ֙",
+      "kjvText": "And I will put enmity between thee and the woman,",
+      "highlightedWord": "enmity"
+    },
+    {
+      "reference": "Numbers 35:21",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 21,
+      "hebrewText": "א֣וֹ  בְאֵיבָ֞ה   הִכָּ֤הוּ בְיָדוֹ֙",
+      "kjvText": "Or in enmity smite him with his hand,",
+      "highlightedWord": "Or in enmity"
+    },
+    {
+      "reference": "Numbers 35:22",
+      "book": "Numbers",
+      "chapter": 35,
+      "verse": 22,
+      "hebrewText": "בְּפֶ֥תַע בְּלֹא־  אֵיבָ֖ה   הֲדָפ֑וֹ אוֹ־",
+      "kjvText": "without enmity, or have cast",
+      "highlightedWord": "enmity,"
+    },
+    {
+      "reference": "Ezekiel 25:15",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 15,
+      "hebrewText": "בְּנֶ֔פֶשׁ לְמַשְׁחִ֖ית  אֵיבַ֥ת   עוֹלָֽם׃",
+      "kjvText": "to destroy [it] for the old hatred;",
+      "highlightedWord": "hatred;"
+    },
+    {
+      "reference": "Ezekiel 35:5",
+      "book": "Ezekiel",
+      "chapter": 35,
+      "verse": 5,
+      "hebrewText": "הֱי֤וֹת לְךָ֙  אֵיבַ֣ת   עוֹלָ֔ם וַתַּגֵּ֥ר",
+      "kjvText": "Because thou hast had a perpetual hatred, and hast shed",
+      "highlightedWord": "hatred,"
+    }
+  ]
+}

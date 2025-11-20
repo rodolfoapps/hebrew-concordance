@@ -1,0 +1,44 @@
+{
+  "number": "H4863",
+  "lemma": "מִשְׁאַרְתּוֹ",
+  "translit": "mishereth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 8:3",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "וּבְעַמֶּ֔ךָ וּבְתַנּוּרֶ֖יךָ  וּבְמִשְׁאֲרוֹתֶֽיךָ׃",
+      "kjvText": "and into thine ovens, and into thy kneadingtroughs:",
+      "highlightedWord": "and into thy kneadingtroughs:"
+    },
+    {
+      "reference": "Exodus 12:34",
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 34,
+      "hebrewText": "טֶ֣רֶם יֶחְמָ֑ץ  מִשְׁאֲרֹתָ֛ם   צְרֻרֹ֥ת בְּשִׂמְלֹתָ֖ם",
+      "kjvText": "before it was leavened, their kneadingtroughs being bound up",
+      "highlightedWord": "their kneadingtroughs"
+    },
+    {
+      "reference": "Deuteronomy 28:5",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 5,
+      "hebrewText": "בָּר֥וּךְ טַנְאֲךָ֖  וּמִשְׁאַרְתֶּֽךָ׃",
+      "kjvText": "[shall be] thy basket and thy store.",
+      "highlightedWord": "and thy store."
+    },
+    {
+      "reference": "Deuteronomy 28:17",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 17,
+      "hebrewText": "אָר֥וּר טַנְאֲךָ֖  וּמִשְׁאַרְתֶּֽךָ׃",
+      "kjvText": "[shall be] thy basket and thy store.",
+      "highlightedWord": "and thy store."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H1510",
+  "lemma": "גְּזֵרַת",
+  "translit": "gezerah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:17",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "בִּגְזֵרַ֤ת   עִירִין֙ פִּתְגָמָ֔א",
+      "kjvText": "This matter [is] by the decree of the watchers,",
+      "highlightedWord": "[is] by the decree"
+    },
+    {
+      "reference": "Daniel 4:24",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 24,
+      "hebrewText": "פִשְׁרָ֖א מַלְכָּ֑א  וּגְזֵרַ֤ת   [עִלָּיָא כ]",
+      "kjvText": "and this [is] the decree of the most High,",
+      "highlightedWord": "[is] the decree"
+    }
+  ]
+}

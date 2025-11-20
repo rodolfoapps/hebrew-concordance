@@ -1,0 +1,26 @@
+{
+  "number": "H6628",
+  "lemma": "צֶאֱלִים",
+  "translit": "tseelim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 40:21",
+      "book": "Job",
+      "chapter": 40,
+      "verse": 21,
+      "hebrewText": "תַּֽחַת־  צֶאֱלִ֥ים   יִשְׁכָּ֑ב בְּסֵ֖תֶר",
+      "kjvText": "He lieth under the shady trees, in the covert",
+      "highlightedWord": "under the shady trees,"
+    },
+    {
+      "reference": "Job 40:22",
+      "book": "Job",
+      "chapter": 40,
+      "verse": 22,
+      "hebrewText": "יְסֻכֻּ֣הוּ  צֶאֱלִ֣ים   צִֽלֲל֑וֹ יְ֝סֻבּ֗וּהוּ",
+      "kjvText": "The shady trees cover",
+      "highlightedWord": "The shady trees"
+    }
+  ]
+}

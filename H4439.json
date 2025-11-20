@@ -1,0 +1,35 @@
+{
+  "number": "H4439",
+  "lemma": "מַלְכִּיאֵל",
+  "translit": "Malkiel",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 46:17",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 17,
+      "hebrewText": "בְרִיעָ֔ה חֶ֖בֶר  וּמַלְכִּיאֵֽל׃",
+      "kjvText": "of Beriah; Heber, and Malchiel.",
+      "highlightedWord": "and Malchiel."
+    },
+    {
+      "reference": "Numbers 26:45",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 45,
+      "hebrewText": "מִשְׁפַּ֖חַת הַֽחֶבְרִ֑י  לְמַ֨לְכִּיאֵ֔ל   מִשְׁפַּ֖חַת הַמַּלְכִּיאֵלִֽי׃",
+      "kjvText": "of the Heberites: of Malchiel, the family",
+      "highlightedWord": "of Malchiel,"
+    },
+    {
+      "reference": "1 Chronicles 7:31",
+      "book": "1 Chronicles",
+      "chapter": 7,
+      "verse": 31,
+      "hebrewText": "בְרִיעָ֔ה חֶ֖בֶר  וּמַלְכִּיאֵ֑ל   ה֖וּא אֲבִ֥י",
+      "kjvText": "Heber, and Malchiel, who [is] the father",
+      "highlightedWord": "and Malchiel,"
+    }
+  ]
+}

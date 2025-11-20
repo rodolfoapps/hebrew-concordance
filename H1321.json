@@ -1,0 +1,35 @@
+{
+  "number": "H1321",
+  "lemma": "בְּשַׂר",
+  "translit": "besar",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:11",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "מְדָ֣רְה֔וֹן עִם־  בִּשְׂרָ֖א   לָ֥א אִיתֽוֹהִי׃",
+      "kjvText": "not with flesh.",
+      "highlightedWord": "flesh."
+    },
+    {
+      "reference": "Daniel 4:12",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "יִתְּזִ֥ין כָּל־  בִּשְׂרָֽא׃",
+      "kjvText": "thereof, and all flesh was fed",
+      "highlightedWord": "flesh"
+    },
+    {
+      "reference": "Daniel 7:5",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "ק֥וּמִֽי אֲכֻ֖לִי  בְּשַׂ֥ר   שַׂגִּֽיא׃",
+      "kjvText": "devour much flesh.",
+      "highlightedWord": "flesh."
+    }
+  ]
+}

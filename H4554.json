@@ -1,0 +1,53 @@
+{
+  "number": "H4554",
+  "lemma": "מִסְפּוֹא",
+  "translit": "mispo",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 24:25",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 25,
+      "hebrewText": "תֶּ֥בֶן גַּם־  מִסְפּ֖וֹא   רַ֣ב עִמָּ֑נוּ",
+      "kjvText": "straw and provender enough,",
+      "highlightedWord": "and provender"
+    },
+    {
+      "reference": "Genesis 24:32",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 32,
+      "hebrewText": "וַיִּתֵּ֨ן תֶּ֤בֶן  וּמִסְפּוֹא֙   לַגְּמַלִּ֔ים וּמַ֙יִם֙",
+      "kjvText": "straw and provender for the camels,",
+      "highlightedWord": "and provender"
+    },
+    {
+      "reference": "Genesis 42:27",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 27,
+      "hebrewText": "שַׂקּ֗וֹ לָתֵ֥ת  מִסְפּ֛וֹא   לַחֲמֹר֖וֹ בַּמָּל֑וֹן",
+      "kjvText": "his ass provender in the inn,",
+      "highlightedWord": "provender"
+    },
+    {
+      "reference": "Genesis 43:24",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 24,
+      "hebrewText": "רַגְלֵיהֶ֔ם וַיִּתֵּ֥ן  מִסְפּ֖וֹא   לַחֲמֹֽרֵיהֶֽם׃",
+      "kjvText": "and he gave their asses provender.",
+      "highlightedWord": "provender."
+    },
+    {
+      "reference": "Judges 19:19",
+      "book": "Judges",
+      "chapter": 19,
+      "verse": 19,
+      "hebrewText": "תֶּ֤בֶן גַּם־  מִסְפּוֹא֙   יֵ֣שׁ לַחֲמוֹרֵ֔ינוּ",
+      "kjvText": "both straw and provender for our asses;",
+      "highlightedWord": "and provender"
+    }
+  ]
+}

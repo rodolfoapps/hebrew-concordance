@@ -1,0 +1,26 @@
+{
+  "number": "H4388",
+  "lemma": "מַכְתֵּשׁ",
+  "translit": "maktesh",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 15:19",
+      "book": "Judges",
+      "chapter": 15,
+      "verse": 19,
+      "hebrewText": "אֱלֹהִ֜ים אֶת־  הַמַּכְתֵּ֣שׁ   אֲשֶׁר־ בַּלֶּ֗חִי",
+      "kjvText": "clave an hollow place that [was] in the jaw,",
+      "highlightedWord": "an hollow place"
+    },
+    {
+      "reference": "Proverbs 27:22",
+      "book": "Proverbs",
+      "chapter": 27,
+      "verse": 22,
+      "hebrewText": "אֶת־ הָאֱוִ֨יל ׀  בַּֽמַּכְתֵּ֡שׁ   בְּת֣וֹךְ הָ֭רִיפוֹת",
+      "kjvText": "a fool in a mortar among",
+      "highlightedWord": "in a mortar"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "H6531",
+  "lemma": "פָּ֫רֶך",
+  "translit": "perek",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 1:13",
+      "book": "Exodus",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "בְּנֵ֥י יִשְׂרָאֵ֖ל  בְּפָֽרֶךְ׃",
+      "kjvText": "of Israel to serve with rigour:",
+      "highlightedWord": "with rigour:"
+    },
+    {
+      "reference": "Exodus 1:14",
+      "book": "Exodus",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "עָבְד֥וּ בָהֶ֖ם  בְּפָֽרֶךְ׃",
+      "kjvText": "wherein they made them serve, [was] with rigour.",
+      "highlightedWord": "[was] with rigour."
+    },
+    {
+      "reference": "Leviticus 25:43",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 43,
+      "hebrewText": "תִרְדֶּ֥ה ב֖וֹ  בְּפָ֑רֶךְ   וְיָרֵ֖אתָ מֵאֱלֹהֶֽיךָ׃",
+      "kjvText": "Thou shalt not rule over him with rigour; but shalt fear",
+      "highlightedWord": "over him with rigour;"
+    },
+    {
+      "reference": "Leviticus 25:46",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 46,
+      "hebrewText": "תִרְדֶּ֥ה ב֖וֹ  בְּפָֽרֶךְ׃   ס",
+      "kjvText": "one over another with rigour.",
+      "highlightedWord": "with rigour."
+    },
+    {
+      "reference": "Leviticus 25:53",
+      "book": "Leviticus",
+      "chapter": 25,
+      "verse": 53,
+      "hebrewText": "לֹֽא־ יִרְדֶּ֥נּֽוּ  בְּפֶ֖רֶךְ   לְעֵינֶֽיךָ׃",
+      "kjvText": "shall he be with him: [and the other] shall not rule with rigour over him in thy sight.",
+      "highlightedWord": "with rigour"
+    },
+    {
+      "reference": "Ezekiel 34:4",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 4,
+      "hebrewText": "רְדִיתֶ֥ם אֹתָ֖ם  וּבְפָֽרֶךְ׃",
+      "kjvText": "but with force and with cruelty have ye ruled",
+      "highlightedWord": "and with cruelty"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "number": "H0504",
+  "lemma": "אֲלָפִים",
+  "translit": "eleph",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 7:13",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "וְיִצְהָרֶ֗ךָ שְׁגַר־  אֲלָפֶ֙יךָ֙   וְעַשְׁתְּרֹ֣ת צֹאנֶ֔ךָ",
+      "kjvText": "the increase of thy kine, and the flocks",
+      "highlightedWord": "of thy kine,"
+    },
+    {
+      "reference": "Deuteronomy 28:4",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 4,
+      "hebrewText": "בְהֶמְתֶּ֑ךָ שְׁגַ֥ר  אֲלָפֶ֖יךָ   וְעַשְׁתְּר֥וֹת צֹאנֶֽךָ׃",
+      "kjvText": "the increase of thy kine, and the flocks",
+      "highlightedWord": "of thy kine,"
+    },
+    {
+      "reference": "Deuteronomy 28:18",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 18,
+      "hebrewText": "אַדְמָתֶ֑ךָ שְׁגַ֥ר  אֲלָפֶ֖יךָ   וְעַשְׁתְּר֥וֹת צֹאנֶֽךָ׃",
+      "kjvText": "the increase of thy kine, and the flocks",
+      "highlightedWord": "of thy kine,"
+    },
+    {
+      "reference": "Deuteronomy 28:51",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 51,
+      "hebrewText": "וְיִצְהָ֔ר שְׁגַ֥ר  אֲלָפֶ֖יךָ   וְעַשְׁתְּרֹ֣ת צֹאנֶ֑ךָ",
+      "kjvText": "[or] the increase of thy kine, or flocks",
+      "highlightedWord": "of thy kine,"
+    },
+    {
+      "reference": "Judges 6:15",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "יִשְׂרָאֵ֑ל הִנֵּ֤ה  אַלְפִּי֙   הַדַּ֣ל בִּמְנַשֶּׁ֔ה",
+      "kjvText": "Israel? behold, my family [is] poor",
+      "highlightedWord": "behold, my family"
+    },
+    {
+      "reference": "Psalm 8:7",
+      "book": "Psalm",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "צֹנֶ֣ה  וַאֲלָפִ֣ים   כֻּלָּ֑ם וְ֝גַ֗ם",
+      "kjvText": "All sheep and oxen, yea, and the beasts",
+      "highlightedWord": "and oxen,"
+    },
+    {
+      "reference": "Proverbs 14:4",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "בְּאֵ֣ין  אֲ֭לָפִים   אֵב֣וּס בָּ֑ר",
+      "kjvText": "Where no oxen [are], the crib",
+      "highlightedWord": "Where no oxen"
+    },
+    {
+      "reference": "Isaiah 30:24",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 24,
+      "hebrewText": "וְהָאֲלָפִ֣ים   וְהָעֲיָרִ֗ים עֹֽבְדֵי֙",
+      "kjvText": "The oxen likewise and the young asses",
+      "highlightedWord": "The oxen"
+    }
+  ]
+}

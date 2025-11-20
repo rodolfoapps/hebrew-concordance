@@ -1,0 +1,26 @@
+{
+  "number": "H7334",
+  "lemma": "רָזִי",
+  "translit": "razi",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 24:16",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 16,
+      "hebrewText": "לַצַּדִּ֔יק וָאֹמַ֛ר  רָזִי־   לִ֥י רָֽזִי־",
+      "kjvText": "But I said, My leanness, my leanness,",
+      "highlightedWord": "My leanness,"
+    },
+    {
+      "reference": "Isaiah 24:16",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 16,
+      "hebrewText": "רָזִי־ לִ֥י  רָֽזִי־   לִ֖י א֣וֹי",
+      "kjvText": "My leanness, my leanness, woe",
+      "highlightedWord": "my leanness,"
+    }
+  ]
+}

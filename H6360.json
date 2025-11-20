@@ -1,0 +1,35 @@
+{
+  "number": "H6360",
+  "lemma": "פַּטִּישׁ",
+  "translit": "pattish",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 41:7",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 7,
+      "hebrewText": "צֹרֵ֔ף מַחֲלִ֥יק  פַּטִּ֖ישׁ   אֶת־ ה֣וֹלֶם",
+      "kjvText": "[and] he that smootheth [with] the hammer him that smote",
+      "highlightedWord": "[with] the hammer"
+    },
+    {
+      "reference": "Jeremiah 23:29",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 29,
+      "hebrewText": "נְאֻם־ יְהוָ֑ה  וּכְפַטִּ֖ישׁ   יְפֹ֥צֵֽץ סָֽלַע׃",
+      "kjvText": "the LORD; and like a hammer [that] breaketh",
+      "highlightedWord": "and like a hammer"
+    },
+    {
+      "reference": "Jeremiah 50:23",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 23,
+      "hebrewText": "נִגְדַּע֙ וַיִּשָּׁבֵ֔ר  פַּטִּ֖ישׁ   כָּל־ הָאָ֑רֶץ",
+      "kjvText": "How is the hammer of the whole earth",
+      "highlightedWord": "How is the hammer"
+    }
+  ]
+}

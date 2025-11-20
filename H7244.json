@@ -1,0 +1,62 @@
+{
+  "number": "H7244",
+  "lemma": "רְבִיעָיָא",
+  "translit": "rebii",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:40",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 40,
+      "hebrewText": "[רְבִיעָיָה כ]  (רְבִ֣יעָאָ֔ה   ק) תֶּהֱוֵ֥א",
+      "kjvText": "And the fourth kingdom shall be",
+      "highlightedWord": "And the fourth"
+    },
+    {
+      "reference": "Daniel 3:25",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 25,
+      "hebrewText": "[רְבִיעָיָא כ]  (רְֽבִיעָאָ֔ה   ק) דָּמֵ֖ה",
+      "kjvText": "and the form of the fourth is like",
+      "highlightedWord": "of the fourth"
+    },
+    {
+      "reference": "Daniel 7:7",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 7,
+      "hebrewText": "[רְבִיעָיָה כ]  (רְֽבִיעָאָ֡ה   ק) דְּחִילָה֩",
+      "kjvText": "and behold a fourth beast,",
+      "highlightedWord": "a fourth"
+    },
+    {
+      "reference": "Daniel 7:19",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "עַל־ חֵֽיוְתָא֙  רְבִיעָ֣יְתָ֔א   דִּֽי־ הֲוָ֥ת",
+      "kjvText": "of the fourth beast,",
+      "highlightedWord": "the fourth"
+    },
+    {
+      "reference": "Daniel 7:23",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 23,
+      "hebrewText": "אֲמַר֒ חֵֽיוְתָא֙  רְבִיעָ֣יְתָ֔א   מַלְכ֤וּ [רְבִיעָיָא",
+      "kjvText": "he said, The fourth beast",
+      "highlightedWord": "The fourth"
+    },
+    {
+      "reference": "Daniel 7:23",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 23,
+      "hebrewText": "[רְבִיעָיָא כ]  (רְבִיעָאָה֙   ק) תֶּהֱוֵ֣א",
+      "kjvText": "shall be the fourth kingdom",
+      "highlightedWord": "the fourth"
+    }
+  ]
+}

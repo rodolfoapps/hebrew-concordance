@@ -1,0 +1,53 @@
+{
+  "number": "H1231",
+  "lemma": "בֻּקִּי",
+  "translit": "Buqqi",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Numbers 34:22",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 22,
+      "hebrewText": "דָ֖ן נָשִׂ֑יא  בֻּקִּ֖י   בֶּן־ יָגְלִֽי׃",
+      "kjvText": "of Dan, Bukki the son",
+      "highlightedWord": "Bukki"
+    },
+    {
+      "reference": "1 Chronicles 6:5",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "הוֹלִ֣יד אֶת־  בֻּקִּ֔י   וּבֻקִּ֖י הוֹלִ֥יד",
+      "kjvText": "begat Bukki, and Bukki",
+      "highlightedWord": "Bukki,"
+    },
+    {
+      "reference": "1 Chronicles 6:5",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "אֶת־ בֻּקִּ֔י  וּבֻקִּ֖י   הוֹלִ֥יד אֶת־",
+      "kjvText": "begat Bukki, and Bukki begat Uzzi,",
+      "highlightedWord": "and Bukki"
+    },
+    {
+      "reference": "1 Chronicles 6:51",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 51,
+      "hebrewText": "בֻּקִּ֥י   בְנ֛וֹ עֻזִּ֥י",
+      "kjvText": "Bukki his son, Uzzi",
+      "highlightedWord": "Bukki"
+    },
+    {
+      "reference": "Ezra 7:4",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "עֻזִּ֖י בֶּן־  בֻּקִּֽי׃",
+      "kjvText": "of Uzzi, the son of Bukki,",
+      "highlightedWord": "of Bukki,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H2387",
+  "lemma": "חֵזִיר",
+  "translit": "Chezir",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 24:15",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 15,
+      "hebrewText": "לְחֵזִיר֙   שִׁבְעָ֣ה עָשָׂ֔ר",
+      "kjvText": "The seventeenth to Hezir, the eighteenth",
+      "highlightedWord": "to Hezir,"
+    },
+    {
+      "reference": "Nehemiah 10:20",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 20,
+      "hebrewText": "מַגְפִּיעָ֥שׁ מְשֻׁלָּ֖ם  חֵזִֽיר׃",
+      "kjvText": "Magpiash, Meshullam, Hezir,",
+      "highlightedWord": "Hezir,"
+    }
+  ]
+}

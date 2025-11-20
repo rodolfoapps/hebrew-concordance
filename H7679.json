@@ -1,0 +1,26 @@
+{
+  "number": "H7679",
+  "lemma": "שָׂגָא",
+  "translit": "saga",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 12:23",
+      "book": "Job",
+      "chapter": 12,
+      "verse": 23,
+      "hebrewText": "מַשְׂגִּ֣יא   לַ֭גּוֹיִם וַֽיְאַבְּדֵ֑ם",
+      "kjvText": "He increaseth the nations,",
+      "highlightedWord": "He increaseth"
+    },
+    {
+      "reference": "Job 36:24",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 24,
+      "hebrewText": "זְ֭כֹר כִּֽי־  תַשְׂגִּ֣יא   פָעֳל֑וֹ אֲשֶׁ֖ר",
+      "kjvText": "Remember that thou magnify his work,",
+      "highlightedWord": "that thou magnify"
+    }
+  ]
+}

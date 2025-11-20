@@ -1,0 +1,44 @@
+{
+  "number": "H2957",
+  "lemma": "טְרַד",
+  "translit": "terad",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:25",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 25,
+      "hebrewText": "וְלָ֣ךְ  טָֽרְדִ֣ין   מִן־ אֲנָשָׁ֡א",
+      "kjvText": "That they shall drive thee from men,",
+      "highlightedWord": "That they shall drive"
+    },
+    {
+      "reference": "Daniel 4:32",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 32,
+      "hebrewText": "אֲנָשָׁא֩ לָ֨ךְ  טָֽרְדִ֜ין   וְֽעִם־ חֵיוַ֧ת",
+      "kjvText": "And they shall drive thee from men,",
+      "highlightedWord": "And they shall drive"
+    },
+    {
+      "reference": "Daniel 4:33",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 33,
+      "hebrewText": "וּמִן־ אֲנָשָׁ֣א  טְרִ֔יד   וְעִשְׂבָּ֤א כְתוֹרִין֙",
+      "kjvText": "Nebuchadnezzar: and he was driven from",
+      "highlightedWord": "and he was driven"
+    },
+    {
+      "reference": "Daniel 5:21",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 21,
+      "hebrewText": "בְּנֵי֩ אֲנָשָׁ֨א  טְרִ֜יד   וְלִבְבֵ֣הּ ׀ עִם־",
+      "kjvText": "And he was driven from the sons",
+      "highlightedWord": "And he was driven"
+    }
+  ]
+}

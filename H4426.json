@@ -1,0 +1,26 @@
+{
+  "number": "H4426",
+  "lemma": "מְלִיצָה",
+  "translit": "melitsah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 1:6",
+      "book": "Proverbs",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "לְהָבִ֣ין מָ֭שָׁל  וּמְלִיצָ֑ה   דִּבְרֵ֥י חֲ֝כָמִ֗ים",
+      "kjvText": "a proverb, and the interpretation; the words",
+      "highlightedWord": "and the interpretation;"
+    },
+    {
+      "reference": "Habakkuk 2:6",
+      "book": "Habakkuk",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "מָשָׁ֣ל יִשָּׂ֔אוּ  וּמְלִיצָ֖ה   חִיד֣וֹת ל֑וֹ",
+      "kjvText": "a parable against him, and a taunting proverb",
+      "highlightedWord": "against him, and a taunting"
+    }
+  ]
+}

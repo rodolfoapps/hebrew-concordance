@@ -1,0 +1,35 @@
+{
+  "number": "H2119",
+  "lemma": "זָחַל",
+  "translit": "zachal",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 32:24",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 24,
+      "hebrewText": "עִם־ חֲמַ֖ת  זֹחֲלֵ֥י   עָפָֽר׃",
+      "kjvText": "upon them, with the poison of serpents of the dust.",
+      "highlightedWord": "of serpents"
+    },
+    {
+      "reference": "Job 32:6",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 6,
+      "hebrewText": "עַל־ כֵּ֖ן  זָחַ֥לְתִּי   וָֽאִירָ֓א ׀ מֵחַוֹּ֖ת",
+      "kjvText": "and ye [are] very old; wherefore I was afraid, and durst",
+      "highlightedWord": "wherefore I was afraid,"
+    },
+    {
+      "reference": "Micah 7:17",
+      "book": "Micah",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "עָפָר֙ כַּנָּחָ֔שׁ  כְּזֹחֲלֵ֣י   אֶ֔רֶץ יִרְגְּז֖וּ",
+      "kjvText": "out of their holes like worms of the earth:",
+      "highlightedWord": "like worms"
+    }
+  ]
+}

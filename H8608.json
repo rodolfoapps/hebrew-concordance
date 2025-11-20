@@ -1,0 +1,26 @@
+{
+  "number": "H8608",
+  "lemma": "תָּפַף",
+  "translit": "taphaph",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 68:25",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 25,
+      "hebrewText": "בְּת֥וֹךְ עֲ֝לָמ֗וֹת  תּוֹפֵפֽוֹת׃",
+      "kjvText": "[them were] the damsels playing with timbrels.",
+      "highlightedWord": "playing with timbrels."
+    },
+    {
+      "reference": "Nahum 2:7",
+      "book": "Nahum",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "כְּק֣וֹל יוֹנִ֔ים  מְתֹפְפֹ֖ת   עַל־ לִבְבֵהֶֽן׃",
+      "kjvText": "of doves, tabering upon their breasts.",
+      "highlightedWord": "tabering"
+    }
+  ]
+}

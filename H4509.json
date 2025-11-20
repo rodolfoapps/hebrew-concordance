@@ -1,0 +1,35 @@
+{
+  "number": "H4509",
+  "lemma": "מִנְיָמִין",
+  "translit": "Minyamin",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 31:15",
+      "book": "2 Chronicles",
+      "chapter": 31,
+      "verse": 15,
+      "hebrewText": "יָד֡וֹ עֵ֣דֶן  וּ֠מִנְיָמִן   וְיֵשׁ֨וּעַ וּֽשְׁמַֽעְיָ֜הוּ",
+      "kjvText": "And next him [were] Eden, and Miniamin, and Jeshua,",
+      "highlightedWord": "and Miniamin,"
+    },
+    {
+      "reference": "Nehemiah 12:17",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 17,
+      "hebrewText": "לַאֲבִיָּ֖ה זִכְרִ֑י  לְמִ֨נְיָמִ֔ין   לְמוֹעַדְיָ֖ה פִּלְטָֽי׃",
+      "kjvText": "Zichri; of Miniamin, of Moadiah,",
+      "highlightedWord": "of Miniamin,"
+    },
+    {
+      "reference": "Nehemiah 12:41",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 41,
+      "hebrewText": "אֶלְיָקִ֡ים מַעֲשֵׂיָ֡ה  מִ֠נְיָמִין   מִיכָיָ֧ה אֶלְיוֹעֵינַ֛י",
+      "kjvText": "Maaseiah, Miniamin, Michaiah,",
+      "highlightedWord": "Miniamin,"
+    }
+  ]
+}

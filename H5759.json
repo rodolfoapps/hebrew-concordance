@@ -1,0 +1,26 @@
+{
+  "number": "H5759",
+  "lemma": "עֲוִילִים",
+  "translit": "avil",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 19:18",
+      "book": "Job",
+      "chapter": 19,
+      "verse": 18,
+      "hebrewText": "גַּם־  עֲ֭וִילִים   מָ֣אֲסוּ בִ֑י",
+      "kjvText": "Yea, young children despised",
+      "highlightedWord": "Yea, young children"
+    },
+    {
+      "reference": "Job 21:11",
+      "book": "Job",
+      "chapter": 21,
+      "verse": 11,
+      "hebrewText": "יְשַׁלְּח֣וּ כַ֭צֹּאן  עֲוִילֵיהֶ֑ם   וְ֝יַלְדֵיהֶ֗ם יְרַקֵּדֽוּן׃",
+      "kjvText": "They send forth their little ones like a flock,",
+      "highlightedWord": "their little ones"
+    }
+  ]
+}

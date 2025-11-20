@@ -1,0 +1,26 @@
+{
+  "number": "H4666",
+  "lemma": "מִפְרָשׂ",
+  "translit": "miphras",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 36:29",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 29,
+      "hebrewText": "אִם־ יָ֭בִין  מִפְרְשֵׂי־   עָ֑ב תְּ֝שֻׁא֗וֹת",
+      "kjvText": "Also can [any] understand the spreadings of the clouds,",
+      "highlightedWord": "the spreadings"
+    },
+    {
+      "reference": "Ezekiel 27:7",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 7,
+      "hebrewText": "מִמִּצְרַ֙יִם֙ הָיָ֣ה  מִפְרָשֵׂ֔ךְ   לִהְי֥וֹת לָ֖ךְ",
+      "kjvText": "from Egypt was that which thou spreadest forth to be thy sail;",
+      "highlightedWord": "was that which thou spreadest forth"
+    }
+  ]
+}

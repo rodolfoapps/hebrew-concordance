@@ -1,0 +1,35 @@
+{
+  "number": "H1209",
+  "lemma": "בֵּצָי",
+  "translit": "Betsay",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:17",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "בְּנֵ֣י  בֵצָ֔י   שְׁלֹ֥שׁ מֵא֖וֹת",
+      "kjvText": "The children of Bezai, three hundred",
+      "highlightedWord": "of Bezai,"
+    },
+    {
+      "reference": "Nehemiah 7:23",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 23,
+      "hebrewText": "בְּנֵ֣י  בֵצָ֔י   שְׁלֹ֥שׁ מֵא֖וֹת",
+      "kjvText": "The children of Bezai, three hundred",
+      "highlightedWord": "of Bezai,"
+    },
+    {
+      "reference": "Nehemiah 10:18",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 18,
+      "hebrewText": "הוֹדִיָּ֥ה חָשֻׁ֖ם  בֵּצָֽי׃",
+      "kjvText": "Hodijah, Hashum, Bezai,",
+      "highlightedWord": "Bezai,"
+    }
+  ]
+}

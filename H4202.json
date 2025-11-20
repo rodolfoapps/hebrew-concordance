@@ -1,0 +1,26 @@
+{
+  "number": "H4202",
+  "lemma": "מָזוֹן",
+  "translit": "mazon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 45:23",
+      "book": "Genesis",
+      "chapter": 45,
+      "verse": 23,
+      "hebrewText": "בָּ֣ר וָלֶ֧חֶם  וּמָז֛וֹן   לְאָבִ֖יו לַדָּֽרֶךְ׃",
+      "kjvText": "and bread and meat for his father",
+      "highlightedWord": "and meat"
+    },
+    {
+      "reference": "2 Chronicles 11:23",
+      "book": "2 Chronicles",
+      "chapter": 11,
+      "verse": 23,
+      "hebrewText": "וַיִּתֵּ֥ן לָהֶ֛ם  הַמָּז֖וֹן   לָרֹ֑ב וַיִּשְׁאַ֖ל",
+      "kjvText": "and he gave them victual in abundance.",
+      "highlightedWord": "them victual"
+    }
+  ]
+}

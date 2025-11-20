@@ -1,0 +1,53 @@
+{
+  "number": "H4705",
+  "lemma": "מִצְעָר",
+  "translit": "mitsar",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 19:20",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 20,
+      "hebrewText": "שָׁ֖מָּה וְהִ֣יא  מִצְעָ֑ר   אִמָּלְטָ֨ה נָּ֜א",
+      "kjvText": "unto, and it [is] a little one: Oh, let me escape",
+      "highlightedWord": "[is] a little one:"
+    },
+    {
+      "reference": "Genesis 19:20",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 20,
+      "hebrewText": "שָׁ֗מָּה הֲלֹ֥א  מִצְעָ֛ר   הִ֖וא וּתְחִ֥י",
+      "kjvText": "Oh, let me escape thither, ([is] it not a little one?) and my soul",
+      "highlightedWord": "thither, ([is] it not a little one?)"
+    },
+    {
+      "reference": "2 Chronicles 24:24",
+      "book": "2 Chronicles",
+      "chapter": 24,
+      "verse": 24,
+      "hebrewText": "כִּי֩  בְמִצְעַ֨ר   אֲנָשִׁ֜ים בָּ֣אוּ ׀",
+      "kjvText": "came with a small company of men,",
+      "highlightedWord": "with a small"
+    },
+    {
+      "reference": "Job 8:7",
+      "book": "Job",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "וְהָיָ֣ה רֵאשִׁיתְךָ֣  מִצְעָ֑ר   וְ֝אַחֲרִיתְךָ֗ יִשְׂגֶּ֥ה",
+      "kjvText": "Though thy beginning was small, yet thy latter end",
+      "highlightedWord": "was small,"
+    },
+    {
+      "reference": "Isaiah 63:18",
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 18,
+      "hebrewText": "לַמִּצְעָ֕ר   יָרְשׁ֖וּ עַם־",
+      "kjvText": "have possessed [it] but a little while: our adversaries",
+      "highlightedWord": "[it] but a little while:"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H3279",
+  "lemma": "יַעֲלָה",
+  "translit": "Yaala or Yaalah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:56",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 56,
+      "hebrewText": "בְּנֵי־  יַעְלָ֥ה   בְנֵי־ דַרְק֖וֹן",
+      "kjvText": "The children of Jaalah, the children",
+      "highlightedWord": "of Jaalah,"
+    },
+    {
+      "reference": "Nehemiah 7:58",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 58,
+      "hebrewText": "בְּנֵי־  יַעְלָ֥א   בְנֵי־ דַרְק֖וֹן",
+      "kjvText": "The children of Jaala, the children",
+      "highlightedWord": "of Jaala,"
+    }
+  ]
+}

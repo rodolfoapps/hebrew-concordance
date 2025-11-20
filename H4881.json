@@ -1,0 +1,26 @@
+{
+  "number": "H4881",
+  "lemma": "מְשׂוּכָה",
+  "translit": "mesukah or mesukah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Proverbs 15:19",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 19,
+      "hebrewText": "דֶּ֣רֶךְ עָ֭צֵל  כִּמְשֻׂ֣כַת   חָ֑דֶק וְאֹ֖רַח",
+      "kjvText": "of the slothful [man is] as an hedge of thorns:",
+      "highlightedWord": "[man is] as an hedge"
+    },
+    {
+      "reference": "Isaiah 5:5",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "לְכַרְמִ֑י הָסֵ֤ר  מְשׂוּכָּתוֹ֙   וְהָיָ֣ה לְבָעֵ֔ר",
+      "kjvText": "I will take away the hedge thereof, and it shall be eaten up;",
+      "highlightedWord": "the hedge"
+    }
+  ]
+}

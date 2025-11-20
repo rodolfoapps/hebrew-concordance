@@ -1,0 +1,35 @@
+{
+  "number": "H3161",
+  "lemma": "יָחַד",
+  "translit": "yachad",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 49:6",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 6,
+      "hebrewText": "בִּקְהָלָ֖ם אַל־  תֵּחַ֣ד   כְּבֹדִ֑י כִּ֤י",
+      "kjvText": "mine honour, be not thou united: for in their anger",
+      "highlightedWord": "be not thou united:"
+    },
+    {
+      "reference": "Psalm 86:11",
+      "book": "Psalm",
+      "chapter": 86,
+      "verse": 11,
+      "hebrewText": "אֲהַלֵּ֥ךְ בַּאֲמִתֶּ֑ךָ  יַחֵ֥ד   לְ֝בָבִ֗י לְיִרְאָ֥ה",
+      "kjvText": "in thy truth: unite my heart",
+      "highlightedWord": "unite"
+    },
+    {
+      "reference": "Isaiah 14:20",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 20,
+      "hebrewText": "לֹֽא־  תֵחַ֤ד   אִתָּם֙ בִּקְבוּרָ֔ה",
+      "kjvText": "Thou shalt not be joined with them in burial,",
+      "highlightedWord": "Thou shalt not be joined"
+    }
+  ]
+}

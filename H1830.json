@@ -1,0 +1,26 @@
+{
+  "number": "H1830",
+  "lemma": "דָּמַע",
+  "translit": "dama",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 13:17",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "מִפְּנֵ֣י גֵוָ֑ה  וְדָמֹ֨עַ   תִּדְמַ֜ע וְתֵרַ֤ד",
+      "kjvText": "and mine eye shall weep sore,",
+      "highlightedWord": "shall weep"
+    },
+    {
+      "reference": "Jeremiah 13:17",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 17,
+      "hebrewText": "גֵוָ֑ה וְדָמֹ֨עַ  תִּדְמַ֜ע   וְתֵרַ֤ד עֵינִי֙",
+      "kjvText": "shall weep sore, and run down",
+      "highlightedWord": "sore,"
+    }
+  ]
+}

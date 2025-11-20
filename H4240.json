@@ -1,0 +1,26 @@
+{
+  "number": "H4240",
+  "lemma": "מְחִידָא",
+  "translit": "Mechida",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:52",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 52,
+      "hebrewText": "בַצְל֥וּת בְּנֵי־  מְחִידָ֖א   בְּנֵ֥י חַרְשָֽׁא׃",
+      "kjvText": "the children of Mehida, the children",
+      "highlightedWord": "of Mehida,"
+    },
+    {
+      "reference": "Nehemiah 7:54",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 54,
+      "hebrewText": "בַצְלִ֥ית בְּנֵֽי־  מְחִידָ֖א   בְּנֵ֥י חַרְשָֽׁא׃",
+      "kjvText": "the children of Mehida, the children",
+      "highlightedWord": "of Mehida,"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H7966",
+  "lemma": "שִׁלּוּם",
+  "translit": "shillum or shillum",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 34:8",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 8,
+      "hebrewText": "לַֽיהוָ֑ה שְׁנַ֥ת  שִׁלּוּמִ֖ים   לְרִ֥יב צִיּֽוֹן׃",
+      "kjvText": "[and] the year of recompences for the controversy",
+      "highlightedWord": "of recompences"
+    },
+    {
+      "reference": "Hosea 9:7",
+      "book": "Hosea",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "בָּ֚אוּ יְמֵ֣י  הַשִׁלֻּ֔ם   יֵדְע֖וּ יִשְׂרָאֵ֑ל",
+      "kjvText": "the days of recompence are come;",
+      "highlightedWord": "of recompence"
+    },
+    {
+      "reference": "Micah 7:3",
+      "book": "Micah",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "שֹׁאֵ֔ל וְהַשֹּׁפֵ֖ט  בַּשִּׁלּ֑וּם   וְהַגָּד֗וֹל דֹּבֵ֨ר",
+      "kjvText": "and the judge [asketh] for a reward; and the great",
+      "highlightedWord": "[asketh] for a reward;"
+    }
+  ]
+}

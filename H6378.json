@@ -1,0 +1,35 @@
+{
+  "number": "H6378",
+  "lemma": "פַּך",
+  "translit": "pak",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 10:1",
+      "book": "1 Samuel",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "שְׁמוּאֵ֜ל אֶת־  פַּ֥ךְ   הַשֶּׁ֛מֶן וַיִּצֹ֥ק",
+      "kjvText": "took a vial of oil,",
+      "highlightedWord": "a vial"
+    },
+    {
+      "reference": "2 Kings 9:1",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "מָתְנֶ֗יךָ וְ֠קַח  פַּ֣ךְ   הַשֶּׁ֤מֶן הַזֶּה֙",
+      "kjvText": "and take this box of oil",
+      "highlightedWord": "this box"
+    },
+    {
+      "reference": "2 Kings 9:3",
+      "book": "2 Kings",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "וְלָקַחְתָּ֤  פַךְ־   הַשֶּׁ֙מֶן֙ וְיָצַקְתָּ֣",
+      "kjvText": "Then take the box of oil, and pour",
+      "highlightedWord": "the box"
+    }
+  ]
+}

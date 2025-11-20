@@ -1,0 +1,44 @@
+{
+  "number": "H2138",
+  "lemma": "זְכוּר",
+  "translit": "zakur",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 23:17",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 17,
+      "hebrewText": "יֵרָאֶה֙ כָּל־  זְכ֣וּרְךָ֔   אֶל־ פְּנֵ֖י",
+      "kjvText": "in the year all thy males shall appear",
+      "highlightedWord": "all thy males"
+    },
+    {
+      "reference": "Exodus 34:23",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 23,
+      "hebrewText": "יֵרָאֶה֙ כָּל־  זְכ֣וּרְךָ֔   אֶת־ פְּנֵ֛י",
+      "kjvText": "in the year shall all your men children appear",
+      "highlightedWord": "shall all your men children"
+    },
+    {
+      "reference": "Deuteronomy 16:16",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 16,
+      "hebrewText": "יֵרָאֶ֨ה כָל־  זְכוּרְךָ֜   אֶת־ פְּנֵ֣י ׀",
+      "kjvText": "in a year shall all thy males appear",
+      "highlightedWord": "shall all thy males"
+    },
+    {
+      "reference": "Deuteronomy 20:13",
+      "book": "Deuteronomy",
+      "chapter": 20,
+      "verse": 13,
+      "hebrewText": "אֶת־ כָּל־  זְכוּרָ֖הּ   לְפִי־ חָֽרֶב׃",
+      "kjvText": "thou shalt smite every male thereof with the edge",
+      "highlightedWord": "every male"
+    }
+  ]
+}

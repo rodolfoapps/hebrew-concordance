@@ -1,0 +1,26 @@
+{
+  "number": "H1974",
+  "lemma": "הִלּוּלִים",
+  "translit": "hillul",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 19:24",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 24,
+      "hebrewText": "פִּרְי֑וֹ קֹ֥דֶשׁ  הִלּוּלִ֖ים   לַיהוָֽה׃",
+      "kjvText": "thereof shall be holy to praise the LORD",
+      "highlightedWord": "to praise"
+    },
+    {
+      "reference": "Judges 9:27",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 27,
+      "hebrewText": "וַֽיִּדְרְכ֔וּ וַֽיַּעֲשׂ֖וּ  הִלּוּלִ֑ים   וַיָּבֹ֙אוּ֙ בֵּ֣ית",
+      "kjvText": "[the grapes], and made merry, and went",
+      "highlightedWord": "merry,"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "number": "H2100",
+  "lemma": "זוּב",
+  "translit": "zub",
+  "totalOccurrences": 42,
+  "occurrences": [
+    {
+      "reference": "Exodus 3:8",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "אֶל־ אֶ֛רֶץ  זָבַ֥ת   חָלָ֖ב וּדְבָ֑שׁ",
+      "kjvText": "unto a land flowing with milk",
+      "highlightedWord": "flowing"
+    },
+    {
+      "reference": "Exodus 3:17",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 17,
+      "hebrewText": "אֶל־ אֶ֛רֶץ  זָבַ֥ת   חָלָ֖ב וּדְבָֽשׁ׃",
+      "kjvText": "unto a land flowing with milk",
+      "highlightedWord": "flowing"
+    },
+    {
+      "reference": "Exodus 13:5",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "לָ֔ךְ אֶ֛רֶץ  זָבַ֥ת   חָלָ֖ב וּדְבָ֑שׁ",
+      "kjvText": "thee, a land flowing with milk",
+      "highlightedWord": "flowing"
+    },
+    {
+      "reference": "Exodus 33:3",
+      "book": "Exodus",
+      "chapter": 33,
+      "verse": 3,
+      "hebrewText": "אֶל־ אֶ֛רֶץ  זָבַ֥ת   חָלָ֖ב וּדְבָ֑שׁ",
+      "kjvText": "Unto a land flowing with milk",
+      "highlightedWord": "flowing"
+    },
+    {
+      "reference": "Leviticus 15:2",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "כִּ֤י יִהְיֶה֙  זָ֣ב   מִבְּשָׂר֔וֹ זוֹב֖וֹ",
+      "kjvText": "man hath a running issue out of his flesh,",
+      "highlightedWord": "hath a running issue"
+    },
+    {
+      "reference": "Leviticus 15:4",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 4,
+      "hebrewText": "יִשְׁכַּ֥ב עָלָ֛יו  הַזָּ֖ב   יִטְמָ֑א וְכָֽל־",
+      "kjvText": "whereon he lieth that hath the issue, is unclean:",
+      "highlightedWord": "that hath the issue,"
+    },
+    {
+      "reference": "Leviticus 15:6",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 6,
+      "hebrewText": "יֵשֵׁ֥ב עָלָ֖יו  הַזָּ֑ב   יְכַבֵּ֧ס בְּגָדָ֛יו",
+      "kjvText": "whereon he sat that hath the issue shall wash",
+      "highlightedWord": "that hath the issue"
+    },
+    {
+      "reference": "Leviticus 15:7",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 7,
+      "hebrewText": "וְהַנֹּגֵ֖עַ בִּבְשַׂ֣ר  הַזָּ֑ב   יְכַבֵּ֧ס בְּגָדָ֛יו",
+      "kjvText": "the flesh of him that hath the issue shall wash",
+      "highlightedWord": "of him that hath the issue"
+    },
+    {
+      "reference": "Leviticus 15:8",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 8,
+      "hebrewText": "וְכִֽי־ יָרֹ֛ק  הַזָּ֖ב   בַּטָּה֑וֹר וְכִבֶּ֧ס",
+      "kjvText": "And if he that hath the issue spit",
+      "highlightedWord": "And if he that hath the issue"
+    },
+    {
+      "reference": "Leviticus 15:9",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 9,
+      "hebrewText": "יִרְכַּ֥ב עָלָ֛יו  הַזָּ֖ב   יִטְמָֽא׃",
+      "kjvText": "soever he rideth upon that hath the issue shall be unclean.",
+      "highlightedWord": "upon that hath the issue"
+    },
+    {
+      "reference": "Leviticus 15:11",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 11,
+      "hebrewText": "יִגַּע־ בּוֹ֙  הַזָּ֔ב   וְיָדָ֖יו לֹא־",
+      "kjvText": "And whomsoever he toucheth that hath the issue, and hath not rinsed",
+      "highlightedWord": "that hath the issue,"
+    },
+    {
+      "reference": "Leviticus 15:12",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 12,
+      "hebrewText": "יִגַּע־ בּ֥וֹ  הַזָּ֖ב   יִשָּׁבֵ֑ר וְכָל־",
+      "kjvText": "that he toucheth which hath the issue, shall be broken:",
+      "highlightedWord": "which hath the issue,"
+    },
+    {
+      "reference": "Leviticus 15:13",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 13,
+      "hebrewText": "וְכִֽי־ יִטְהַ֤ר  הַזָּב֙   מִזּוֹב֔וֹ וְסָ֨פַר",
+      "kjvText": "And when he that hath an issue is cleansed",
+      "highlightedWord": "And when he that hath an issue"
+    },
+    {
+      "reference": "Leviticus 15:19",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 19,
+      "hebrewText": "דָּ֛ם יִהְיֶ֥ה  זֹבָ֖הּ   בִּבְשָׂרָ֑הּ שִׁבְעַ֤ת",
+      "kjvText": "And if a woman have an issue, [and] her issue",
+      "highlightedWord": "have an issue,"
+    },
+    {
+      "reference": "Leviticus 15:25",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 25,
+      "hebrewText": "וְאִשָּׁ֡ה כִּֽי־  יָזוּב֩   ז֨וֹב דָּמָ֜הּ",
+      "kjvText": "And if a woman have an issue",
+      "highlightedWord": "have"
+    },
+    {
+      "reference": "Leviticus 15:25",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 25,
+      "hebrewText": "א֥וֹ כִֽי־  תָז֖וּב   עַל־ נִדָּתָ֑הּ",
+      "kjvText": "of her separation, or if it run beyond the time",
+      "highlightedWord": "or if it run"
+    },
+    {
+      "reference": "Leviticus 15:32",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 32,
+      "hebrewText": "זֹ֥את תּוֹרַ֖ת  הַזָּ֑ב   וַאֲשֶׁ֨ר תֵּצֵ֥א",
+      "kjvText": "This [is] the law of him that hath an issue, and [of him] whose seed",
+      "highlightedWord": "of him that hath an issue,"
+    },
+    {
+      "reference": "Leviticus 15:33",
+      "book": "Leviticus",
+      "chapter": 15,
+      "verse": 33,
+      "hebrewText": "וְהַדָּוָה֙ בְּנִדָּתָ֔הּ  וְהַזָּב֙   אֶת־ זוֹב֔וֹ",
+      "kjvText": "of her flowers, and of him that hath an issue,",
+      "highlightedWord": "and of him that hath"
+    },
+    {
+      "reference": "Leviticus 20:24",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 24,
+      "hebrewText": "אֹתָ֔הּ אֶ֛רֶץ  זָבַ֥ת   חָלָ֖ב וּדְבָ֑שׁ",
+      "kjvText": "it, a land that floweth with milk",
+      "highlightedWord": "that floweth"
+    },
+    {
+      "reference": "Leviticus 22:4",
+      "book": "Leviticus",
+      "chapter": 22,
+      "verse": 4,
+      "hebrewText": "צָר֙וּעַ֙ א֣וֹ  זָ֔ב   בַּקֳּדָשִׁים֙ לֹ֣א",
+      "kjvText": "[is] a leper, or hath a running issue; he shall not eat",
+      "highlightedWord": "or hath a running issue;"
+    },
+    {
+      "reference": "Numbers 5:2",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "צָר֖וּעַ וְכָל־  זָ֑ב   וְכֹ֖ל טָמֵ֥א",
+      "kjvText": "every leper, and every one that hath an issue, and whosoever is defiled",
+      "highlightedWord": "and every one that hath an issue,"
+    },
+    {
+      "reference": "Numbers 13:27",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 27,
+      "hebrewText": "שְׁלַחְתָּ֑נוּ וְ֠גַם  זָבַ֨ת   חָלָ֥ב וּדְבַ֛שׁ",
+      "kjvText": "whither thou sentest us, and surely it floweth with milk",
+      "highlightedWord": "us, and surely it floweth"
+    },
+    {
+      "reference": "Numbers 14:8",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "אֲשֶׁר־ הִ֛וא  זָבַ֥ת   חָלָ֖ב וּדְבָֽשׁ׃",
+      "kjvText": "it us; a land which floweth with milk",
+      "highlightedWord": "which floweth"
+    },
+    {
+      "reference": "Numbers 16:13",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 13,
+      "hebrewText": "הֶֽעֱלִיתָ֙נוּ֙ מֵאֶ֨רֶץ  זָבַ֤ת   חָלָב֙ וּדְבַ֔שׁ",
+      "kjvText": "out of a land that floweth with milk",
+      "highlightedWord": "that floweth"
+    },
+    {
+      "reference": "Numbers 16:14",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 14,
+      "hebrewText": "אֶל־ אֶרֶץ֩  זָבַ֨ת   חָלָ֤ב וּדְבַשׁ֙",
+      "kjvText": "us into a land that floweth with milk",
+      "highlightedWord": "that floweth"
+    },
+    {
+      "reference": "Deuteronomy 6:3",
+      "book": "Deuteronomy",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "לָ֔ךְ אֶ֛רֶץ  זָבַ֥ת   חָלָ֖ב וּדְבָֽשׁ׃",
+      "kjvText": "thee, in the land that floweth with milk",
+      "highlightedWord": "that floweth"
+    },
+    {
+      "reference": "Deuteronomy 11:9",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 9,
+      "hebrewText": "וּלְזַרְעָ֑ם אֶ֛רֶץ  זָבַ֥ת   חָלָ֖ב וּדְבָֽשׁ׃",
+      "kjvText": "a land that floweth with milk",
+      "highlightedWord": "that floweth"
+    },
+    {
+      "reference": "Deuteronomy 26:9",
+      "book": "Deuteronomy",
+      "chapter": 26,
+      "verse": 9,
+      "hebrewText": "הַזֹּ֔את אֶ֛רֶץ  זָבַ֥ת   חָלָ֖ב וּדְבָֽשׁ׃",
+      "kjvText": "[even] a land that floweth with milk",
+      "highlightedWord": "that floweth"
+    },
+    {
+      "reference": "Deuteronomy 26:15",
+      "book": "Deuteronomy",
+      "chapter": 26,
+      "verse": 15,
+      "hebrewText": "לַאֲבֹתֵ֔ינוּ אֶ֛רֶץ  זָבַ֥ת   חָלָ֖ב וּדְבָֽשׁ׃",
+      "kjvText": "a land that floweth with milk",
+      "highlightedWord": "that floweth"
+    },
+    {
+      "reference": "Deuteronomy 27:3",
+      "book": "Deuteronomy",
+      "chapter": 27,
+      "verse": 3,
+      "hebrewText": "לְךָ֗ אֶ֣רֶץ  זָבַ֤ת   חָלָב֙ וּדְבַ֔שׁ",
+      "kjvText": "thee, a land that floweth with milk",
+      "highlightedWord": "that floweth"
+    },
+    {
+      "reference": "Deuteronomy 31:20",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 20,
+      "hebrewText": "נִשְׁבַּ֣עְתִּי לַאֲבֹתָ֗יו  זָבַ֤ת   חָלָב֙ וּדְבַ֔שׁ",
+      "kjvText": "unto their fathers, that floweth with milk",
+      "highlightedWord": "that floweth"
+    },
+    {
+      "reference": "Joshua 5:6",
+      "book": "Joshua",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "לָ֔נוּ אֶ֛רֶץ  זָבַ֥ת   חָלָ֖ב וּדְבָֽשׁ׃",
+      "kjvText": "us, a land that floweth with milk",
+      "highlightedWord": "that floweth"
+    },
+    {
+      "reference": "2 Samuel 3:29",
+      "book": "2 Samuel",
+      "chapter": 3,
+      "verse": 29,
+      "hebrewText": "מִבֵּ֣ית יוֹאָ֡ב  זָ֠ב   וּמְצֹרָ֞ע וּמַחֲזִ֥יק",
+      "kjvText": "of Joab one that hath an issue, or that is a leper,",
+      "highlightedWord": "one that hath an issue,"
+    },
+    {
+      "reference": "Psalm 78:20",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 20,
+      "hebrewText": "הִכָּה־ צ֨וּר ׀  וַיָּז֣וּבוּ   מַיִם֮ וּנְחָלִ֪ים",
+      "kjvText": "that the waters gushed out, and the streams",
+      "highlightedWord": "gushed out,"
+    },
+    {
+      "reference": "Psalm 105:41",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 41,
+      "hebrewText": "פָּ֣תַח צ֭וּר  וַיָּז֣וּבוּ   מָ֑יִם הָ֝לְכ֗וּ",
+      "kjvText": "and the waters gushed out; they ran",
+      "highlightedWord": "gushed out;"
+    },
+    {
+      "reference": "Isaiah 48:21",
+      "book": "Isaiah",
+      "chapter": 48,
+      "verse": 21,
+      "hebrewText": "וַיִּ֨בְקַע־ צ֔וּר  וַיָּזֻ֖בוּ   מָֽיִם׃",
+      "kjvText": "also, and the waters gushed out.",
+      "highlightedWord": "gushed out."
+    },
+    {
+      "reference": "Jeremiah 11:5",
+      "book": "Jeremiah",
+      "chapter": 11,
+      "verse": 5,
+      "hebrewText": "לָהֶם֙ אֶ֣רֶץ  זָבַ֥ת   חָלָ֛ב וּדְבַ֖שׁ",
+      "kjvText": "them a land flowing with milk",
+      "highlightedWord": "flowing"
+    },
+    {
+      "reference": "Jeremiah 32:22",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "verse": 22,
+      "hebrewText": "לָהֶ֑ם אֶ֛רֶץ  זָבַ֥ת   חָלָ֖ב וּדְבָֽשׁ׃",
+      "kjvText": "them, a land flowing with milk",
+      "highlightedWord": "flowing"
+    },
+    {
+      "reference": "Jeremiah 49:4",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 4,
+      "hebrewText": "תִּתְהַֽלְלִי֙ בָּֽעֲמָקִ֔ים  זָ֣ב   עִמְקֵ֔ךְ הַבַּ֖ת",
+      "kjvText": "thou in the valleys, thy flowing valley,",
+      "highlightedWord": "thy flowing"
+    },
+    {
+      "reference": "Lamentations 4:9",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "רָעָ֑ב שֶׁ֣הֵ֤ם  יָז֙וּבוּ֙   מְדֻקָּרִ֔ים מִתְּנוּבֹ֖ת",
+      "kjvText": "for these pine away, stricken",
+      "highlightedWord": "pine away,"
+    },
+    {
+      "reference": "Ezekiel 20:6",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 6,
+      "hebrewText": "תַּ֣רְתִּי לָהֶ֗ם  זָבַ֤ת   חָלָב֙ וּדְבַ֔שׁ",
+      "kjvText": "that I had espied for them, flowing with milk",
+      "highlightedWord": "for them, flowing"
+    },
+    {
+      "reference": "Ezekiel 20:15",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 15,
+      "hebrewText": "אֲשֶׁר־ נָתַ֗תִּי  זָבַ֤ת   חָלָב֙ וּדְבַ֔שׁ",
+      "kjvText": "which I had given [them], flowing with milk",
+      "highlightedWord": "[them], flowing"
+    }
+  ]
+}

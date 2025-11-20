@@ -1,0 +1,71 @@
+{
+  "number": "H5415",
+  "lemma": "נְתַן",
+  "translit": "nethan",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:13",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "וַהֲלָךְ֙ לָ֣א  יִנְתְּנ֔וּן   וְאַפְּתֹ֥ם מַלְכִ֖ים",
+      "kjvText": "[again, then] will they not pay toll,",
+      "highlightedWord": "pay"
+    },
+    {
+      "reference": "Ezra 7:20",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "יִפֶּל־ לָ֖ךְ  לְמִנְתַּ֑ן   תִּנְתֵּ֕ן מִן־",
+      "kjvText": "which thou shalt have occasion to bestow, bestow",
+      "highlightedWord": "to bestow,"
+    },
+    {
+      "reference": "Ezra 7:20",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "לָ֖ךְ לְמִנְתַּ֑ן  תִּנְתֵּ֕ן   מִן־ בֵּ֖ית",
+      "kjvText": "to bestow, bestow [it] out of",
+      "highlightedWord": "bestow"
+    },
+    {
+      "reference": "Daniel 2:16",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 16,
+      "hebrewText": "דִּ֚י זְמָ֣ן  יִנְתֵּן־   לֵ֔הּ וּפִשְׁרָ֖א",
+      "kjvText": "the king that he would give him time,",
+      "highlightedWord": "that he would give"
+    },
+    {
+      "reference": "Daniel 4:17",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "דִּ֤י יִצְבֵּא֙  יִתְּנִנַּ֔הּ   וּשְׁפַ֥ל אֲנָשִׁ֖ים",
+      "kjvText": "of men, and giveth it to whomsoever",
+      "highlightedWord": "and giveth"
+    },
+    {
+      "reference": "Daniel 4:25",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 25,
+      "hebrewText": "דִּ֥י יִצְבֵּ֖א  יִתְּנִנַּֽהּ׃",
+      "kjvText": "of men, and giveth it to whomsoever",
+      "highlightedWord": "and giveth"
+    },
+    {
+      "reference": "Daniel 4:32",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 32,
+      "hebrewText": "דִּ֥י יִצְבֵּ֖א  יִתְּנִנַּֽהּ׃",
+      "kjvText": "of men, and giveth it to whomsoever",
+      "highlightedWord": "and giveth"
+    }
+  ]
+}

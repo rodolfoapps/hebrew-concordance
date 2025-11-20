@@ -1,0 +1,35 @@
+{
+  "number": "H0409",
+  "lemma": "אַל",
+  "translit": "al",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:24",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 24,
+      "hebrewText": "לְחַכִּימֵ֤י בָבֶל֙  אַל־   תְּהוֹבֵ֔ד הַעֵ֙לְנִי֙",
+      "kjvText": "unto him; Destroy not the wise",
+      "highlightedWord": "not"
+    },
+    {
+      "reference": "Daniel 4:19",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 19,
+      "hebrewText": "חֶלְמָ֤א וּפִשְׁרֵא֙  אַֽל־   יְבַהֲלָ֔ךְ עָנֵ֤ה",
+      "kjvText": "Belteshazzar, let not the dream,",
+      "highlightedWord": "let not"
+    },
+    {
+      "reference": "Daniel 5:10",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "לְעָלְמִ֣ין חֱיִ֔י  אַֽל־   יְבַהֲלוּךְ֙ רַעְיוֹנָ֔ךְ",
+      "kjvText": "for ever: let not thy thoughts",
+      "highlightedWord": "let not"
+    }
+  ]
+}

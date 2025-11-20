@@ -1,0 +1,1376 @@
+{
+  "number": "H0977",
+  "lemma": "בָּחַר",
+  "translit": "bachar",
+  "totalOccurrences": 152,
+  "occurrences": [
+    {
+      "reference": "Genesis 6:2",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 2,
+      "hebrewText": "מִכֹּ֖ל אֲשֶׁ֥ר  בָּחָֽרוּ׃",
+      "kjvText": "them wives of all which they chose.",
+      "highlightedWord": "of all which they chose."
+    },
+    {
+      "reference": "Genesis 13:11",
+      "book": "Genesis",
+      "chapter": 13,
+      "verse": 11,
+      "hebrewText": "וַיִּבְחַר־   ל֣וֹ ל֗וֹט",
+      "kjvText": "Then Lot chose him all the plain",
+      "highlightedWord": "chose"
+    },
+    {
+      "reference": "Exodus 17:9",
+      "book": "Exodus",
+      "chapter": 17,
+      "verse": 9,
+      "hebrewText": "אֶל־ יְהוֹשֻׁ֙עַ֙  בְּחַר־   לָ֣נוּ אֲנָשִׁ֔ים",
+      "kjvText": "unto Joshua, Choose us out men,",
+      "highlightedWord": "Choose us out"
+    },
+    {
+      "reference": "Exodus 18:25",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 25,
+      "hebrewText": "וַיִּבְחַ֨ר   מֹשֶׁ֤ה אַנְשֵׁי־",
+      "kjvText": "And Moses chose able men",
+      "highlightedWord": "chose"
+    },
+    {
+      "reference": "Numbers 16:5",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "וְאֵ֛ת אֲשֶׁ֥ר  יִבְחַר־   בּ֖וֹ יַקְרִ֥יב",
+      "kjvText": "and will cause [him] to come near unto him: even [him] whom he hath chosen will he cause to come near",
+      "highlightedWord": "unto him: even [him] whom he hath chosen"
+    },
+    {
+      "reference": "Numbers 16:7",
+      "book": "Numbers",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "הָאִ֛ישׁ אֲשֶׁר־  יִבְחַ֥ר   יְהוָ֖ה ה֣וּא",
+      "kjvText": "whom the LORD doth choose, he [shall be] holy:",
+      "highlightedWord": "doth choose,"
+    },
+    {
+      "reference": "Numbers 17:5",
+      "book": "Numbers",
+      "chapter": 17,
+      "verse": 5,
+      "hebrewText": "הָאִ֛ישׁ אֲשֶׁ֥ר  אֶבְחַר־   בּ֖וֹ מַטֵּ֣הוּ",
+      "kjvText": "rod, whom I shall choose, shall blossom:",
+      "highlightedWord": "whom I shall choose,"
+    },
+    {
+      "reference": "Deuteronomy 4:37",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 37,
+      "hebrewText": "אֶת־ אֲבֹתֶ֔יךָ  וַיִּבְחַ֥ר   בְּזַרְע֖וֹ אַחֲרָ֑יו",
+      "kjvText": "thy fathers, therefore he chose their seed",
+      "highlightedWord": "therefore he chose"
+    },
+    {
+      "reference": "Deuteronomy 7:6",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "אֱלֹהֶ֑יךָ בְּךָ֞  בָּחַ֣ר ׀   יְהוָ֣ה אֱלֹהֶ֗יךָ",
+      "kjvText": "thy God hath chosen thee to be a special",
+      "highlightedWord": "hath chosen"
+    },
+    {
+      "reference": "Deuteronomy 7:7",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 7,
+      "hebrewText": "יְהוָ֛ה בָּכֶ֖ם  וַיִּבְחַ֣ר   בָּכֶ֑ם כִּֽי־",
+      "kjvText": "did not set his love upon you, nor choose you, because ye were more",
+      "highlightedWord": "upon you, nor choose"
+    },
+    {
+      "reference": "Deuteronomy 10:15",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 15,
+      "hebrewText": "לְאַהֲבָ֣ה אוֹתָ֑ם  וַיִּבְחַ֞ר   בְּזַרְעָ֣ם אַחֲרֵיהֶ֗ם",
+      "kjvText": "to love them, and he chose their seed",
+      "highlightedWord": "them, and he chose"
+    },
+    {
+      "reference": "Deuteronomy 12:5",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 5,
+      "hebrewText": "הַמָּק֞וֹם אֲשֶׁר־  יִבְחַ֨ר   יְהוָ֤ה אֱלֹֽהֵיכֶם֙",
+      "kjvText": "your God shall choose out of all your tribes",
+      "highlightedWord": "shall choose"
+    },
+    {
+      "reference": "Deuteronomy 12:11",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 11,
+      "hebrewText": "הַמָּק֗וֹם אֲשֶׁר־  יִבְחַר֩   יְהוָ֨ה אֱלֹהֵיכֶ֥ם",
+      "kjvText": "your God shall choose to cause his name",
+      "highlightedWord": "shall choose"
+    },
+    {
+      "reference": "Deuteronomy 12:14",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 14,
+      "hebrewText": "בַּמָּק֞וֹם אֲשֶׁר־  יִבְחַ֤ר   יְהוָה֙ בְּאַחַ֣ד",
+      "kjvText": "which the LORD shall choose in one",
+      "highlightedWord": "shall choose"
+    },
+    {
+      "reference": "Deuteronomy 12:18",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 18,
+      "hebrewText": "בַּמָּקוֹם֙ אֲשֶׁ֨ר  יִבְחַ֜ר   יְהוָ֣ה אֱלֹהֶיךָ֮",
+      "kjvText": "thy God shall choose, thou, and thy son,",
+      "highlightedWord": "shall choose,"
+    },
+    {
+      "reference": "Deuteronomy 12:21",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 21,
+      "hebrewText": "הַמָּק֗וֹם אֲשֶׁ֨ר  יִבְחַ֜ר   יְהוָ֣ה אֱלֹהֶיךָ֮",
+      "kjvText": "thy God hath chosen to put",
+      "highlightedWord": "hath chosen"
+    },
+    {
+      "reference": "Deuteronomy 12:26",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 26,
+      "hebrewText": "הַמָּק֖וֹם אֲשֶׁר־  יִבְחַ֥ר   יְהוָֽה׃",
+      "kjvText": "which the LORD shall choose:",
+      "highlightedWord": "shall choose:"
+    },
+    {
+      "reference": "Deuteronomy 14:2",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 2,
+      "hebrewText": "אֱלֹהֶ֑יךָ וּבְךָ֞  בָּחַ֣ר   יְהוָ֗ה לִֽהְי֥וֹת",
+      "kjvText": "and the LORD hath chosen thee to be a peculiar",
+      "highlightedWord": "hath chosen"
+    },
+    {
+      "reference": "Deuteronomy 14:23",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 23,
+      "hebrewText": "בַּמָּק֣וֹם אֲשֶׁר־  יִבְחַר֮   לְשַׁכֵּ֣ן שְׁמ֣וֹ",
+      "kjvText": "in the place which he shall choose to place",
+      "highlightedWord": "which he shall choose"
+    },
+    {
+      "reference": "Deuteronomy 14:24",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 24,
+      "hebrewText": "הַמָּק֔וֹם אֲשֶׁ֤ר  יִבְחַר֙   יְהוָ֣ה אֱלֹהֶ֔יךָ",
+      "kjvText": "thy God shall choose to set",
+      "highlightedWord": "shall choose"
+    },
+    {
+      "reference": "Deuteronomy 14:25",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 25,
+      "hebrewText": "הַמָּק֔וֹם אֲשֶׁ֥ר  יִבְחַ֛ר   יְהוָ֥ה אֱלֹהֶ֖יךָ",
+      "kjvText": "which the LORD thy God shall choose:",
+      "highlightedWord": "shall choose:"
+    },
+    {
+      "reference": "Deuteronomy 15:20",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 20,
+      "hebrewText": "בַּמָּק֖וֹם אֲשֶׁר־  יִבְחַ֣ר   יְהוָ֑ה אַתָּ֖ה",
+      "kjvText": "which the LORD shall choose, thou and thy household.",
+      "highlightedWord": "shall choose,"
+    },
+    {
+      "reference": "Deuteronomy 16:2",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 2,
+      "hebrewText": "בַּמָּקוֹם֙ אֲשֶׁר־  יִבְחַ֣ר   יְהוָ֔ה לְשַׁכֵּ֥ן",
+      "kjvText": "which the LORD shall choose to place",
+      "highlightedWord": "shall choose"
+    },
+    {
+      "reference": "Deuteronomy 16:6",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 6,
+      "hebrewText": "הַמָּק֞וֹם אֲשֶׁר־  יִבְחַ֨ר   יְהוָ֤ה אֱלֹהֶ֙יךָ֙",
+      "kjvText": "thy God shall choose to place",
+      "highlightedWord": "shall choose"
+    },
+    {
+      "reference": "Deuteronomy 16:7",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "בַּמָּק֕וֹם אֲשֶׁ֥ר  יִבְחַ֛ר   יְהוָ֥ה אֱלֹהֶ֖יךָ",
+      "kjvText": "thy God shall choose: and thou shalt turn",
+      "highlightedWord": "shall choose:"
+    },
+    {
+      "reference": "Deuteronomy 16:11",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 11,
+      "hebrewText": "בַּמָּק֗וֹם אֲשֶׁ֤ר  יִבְחַר֙   יְהוָ֣ה אֱלֹהֶ֔יךָ",
+      "kjvText": "thy God hath chosen to place",
+      "highlightedWord": "hath chosen"
+    },
+    {
+      "reference": "Deuteronomy 16:15",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 15,
+      "hebrewText": "בַּמָּק֖וֹם אֲשֶׁר־  יִבְחַ֣ר   יְהוָ֑ה כִּ֣י",
+      "kjvText": "which the LORD shall choose: because the LORD",
+      "highlightedWord": "shall choose:"
+    },
+    {
+      "reference": "Deuteronomy 16:16",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 16,
+      "hebrewText": "בַּמָּקוֹם֙ אֲשֶׁ֣ר  יִבְחָ֔ר   בְּחַ֧ג הַמַּצּ֛וֹת",
+      "kjvText": "in the place which he shall choose; in the feast",
+      "highlightedWord": "which he shall choose;"
+    },
+    {
+      "reference": "Deuteronomy 17:8",
+      "book": "Deuteronomy",
+      "chapter": 17,
+      "verse": 8,
+      "hebrewText": "הַמָּק֔וֹם אֲשֶׁ֥ר  יִבְחַ֛ר   יְהוָ֥ה אֱלֹהֶ֖יךָ",
+      "kjvText": "which the LORD thy God shall choose;",
+      "highlightedWord": "shall choose;"
+    },
+    {
+      "reference": "Deuteronomy 17:10",
+      "book": "Deuteronomy",
+      "chapter": 17,
+      "verse": 10,
+      "hebrewText": "הַה֔וּא אֲשֶׁ֖ר  יִבְחַ֣ר   יְהוָ֑ה וְשָׁמַרְתָּ֣",
+      "kjvText": "which the LORD shall choose shall shew",
+      "highlightedWord": "shall choose"
+    },
+    {
+      "reference": "Deuteronomy 17:15",
+      "book": "Deuteronomy",
+      "chapter": 17,
+      "verse": 15,
+      "hebrewText": "מֶ֔לֶךְ אֲשֶׁ֥ר  יִבְחַ֛ר   יְהוָ֥ה אֱלֹהֶ֖יךָ",
+      "kjvText": "thy God shall choose: [one] from among",
+      "highlightedWord": "shall choose:"
+    },
+    {
+      "reference": "Deuteronomy 18:5",
+      "book": "Deuteronomy",
+      "chapter": 18,
+      "verse": 5,
+      "hebrewText": "כִּ֣י ב֗וֹ  בָּחַ֛ר   יְהוָ֥ה אֱלֹהֶ֖יךָ",
+      "kjvText": "thy God hath chosen him out of all thy tribes,",
+      "highlightedWord": "hath chosen"
+    },
+    {
+      "reference": "Deuteronomy 18:6",
+      "book": "Deuteronomy",
+      "chapter": 18,
+      "verse": 6,
+      "hebrewText": "הַמָּק֖וֹם אֲשֶׁר־  יִבְחַ֥ר   יְהוָֽה׃",
+      "kjvText": "which the LORD shall choose;",
+      "highlightedWord": "shall choose;"
+    },
+    {
+      "reference": "Deuteronomy 21:5",
+      "book": "Deuteronomy",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "כִּ֣י בָ֗ם  בָּחַ֞ר   יְהוָ֤ה אֱלֹהֶ֙יךָ֙",
+      "kjvText": "thy God hath chosen to minister",
+      "highlightedWord": "hath chosen"
+    },
+    {
+      "reference": "Deuteronomy 23:16",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 16,
+      "hebrewText": "בַּמָּק֧וֹם אֲשֶׁר־  יִבְחַ֛ר   בְּאַחַ֥ד שְׁעָרֶ֖יךָ",
+      "kjvText": "you, in that place which he shall choose in one",
+      "highlightedWord": "which he shall choose"
+    },
+    {
+      "reference": "Deuteronomy 26:2",
+      "book": "Deuteronomy",
+      "chapter": 26,
+      "verse": 2,
+      "hebrewText": "הַמָּק֔וֹם אֲשֶׁ֤ר  יִבְחַר֙   יְהוָ֣ה אֱלֹהֶ֔יךָ",
+      "kjvText": "thy God shall choose to place",
+      "highlightedWord": "shall choose"
+    },
+    {
+      "reference": "Deuteronomy 30:19",
+      "book": "Deuteronomy",
+      "chapter": 30,
+      "verse": 19,
+      "hebrewText": "הַבְּרָכָ֖ה וְהַקְּלָלָ֑ה  וּבָֽחַרְתָּ֙   בַּֽחַיִּ֔ים לְמַ֥עַן",
+      "kjvText": "and cursing: therefore choose life,",
+      "highlightedWord": "therefore choose"
+    },
+    {
+      "reference": "Deuteronomy 31:11",
+      "book": "Deuteronomy",
+      "chapter": 31,
+      "verse": 11,
+      "hebrewText": "בַּמָּק֖וֹם אֲשֶׁ֣ר  יִבְחָ֑ר   תִּקְרָ֞א אֶת־",
+      "kjvText": "in the place which he shall choose, thou shalt read",
+      "highlightedWord": "which he shall choose,"
+    },
+    {
+      "reference": "Joshua 8:3",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "לַעֲל֣וֹת הָעָ֑י  וַיִּבְחַ֣ר   יְ֠הוֹשֻׁעַ שְׁלֹשִׁ֨ים",
+      "kjvText": "and Joshua chose out thirty",
+      "highlightedWord": "chose out"
+    },
+    {
+      "reference": "Joshua 9:27",
+      "book": "Joshua",
+      "chapter": 9,
+      "verse": 27,
+      "hebrewText": "הַמָּק֖וֹם אֲשֶׁ֥ר  יִבְחָֽר׃   פ",
+      "kjvText": "in the place which he should choose.",
+      "highlightedWord": "which he should choose."
+    },
+    {
+      "reference": "Joshua 24:15",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 15,
+      "hebrewText": "אֶת־ יְהוָ֗ה  בַּחֲר֨וּ   לָכֶ֣ם הַיּוֹם֮",
+      "kjvText": "the LORD, choose you this day",
+      "highlightedWord": "choose"
+    },
+    {
+      "reference": "Joshua 24:22",
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 22,
+      "hebrewText": "כִּֽי־ אַתֶּ֞ם  בְּחַרְתֶּ֥ם   לָכֶ֛ם אֶת־",
+      "kjvText": "Ye [are] witnesses against yourselves that ye have chosen you the LORD,",
+      "highlightedWord": "against yourselves that ye have chosen"
+    },
+    {
+      "reference": "Judges 5:8",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "יִבְחַר֙   אֱלֹהִ֣ים חֲדָשִׁ֔ים",
+      "kjvText": "They chose new gods;",
+      "highlightedWord": "They chose"
+    },
+    {
+      "reference": "Judges 10:14",
+      "book": "Judges",
+      "chapter": 10,
+      "verse": 14,
+      "hebrewText": "הָ֣אֱלֹהִ֔ים אֲשֶׁ֥ר  בְּחַרְתֶּ֖ם   בָּ֑ם הֵ֛מָּה",
+      "kjvText": "unto the gods which ye have chosen; let them",
+      "highlightedWord": "which ye have chosen;"
+    },
+    {
+      "reference": "1 Samuel 2:28",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 28,
+      "hebrewText": "וּבָחֹ֣ר   אֹ֠תוֹ מִכָּל־",
+      "kjvText": "And did I choose him out of all the tribes",
+      "highlightedWord": "And did I choose"
+    },
+    {
+      "reference": "1 Samuel 8:18",
+      "book": "1 Samuel",
+      "chapter": 8,
+      "verse": 18,
+      "hebrewText": "מַלְכְּכֶ֔ם אֲשֶׁ֥ר  בְּחַרְתֶּ֖ם   לָכֶ֑ם וְלֹֽא־",
+      "kjvText": "of your king which ye shall have chosen you; and the LORD",
+      "highlightedWord": "which ye shall have chosen"
+    },
+    {
+      "reference": "1 Samuel 10:24",
+      "book": "1 Samuel",
+      "chapter": 10,
+      "verse": 24,
+      "hebrewText": "הַרְּאִיתֶם֙ אֲשֶׁ֣ר  בָּֽחַר־   בּ֣וֹ יְהוָ֔ה",
+      "kjvText": "ye him whom the LORD hath chosen, that [there is] none like him among all the people?",
+      "highlightedWord": "hath chosen,"
+    },
+    {
+      "reference": "1 Samuel 12:13",
+      "book": "1 Samuel",
+      "chapter": 12,
+      "verse": 13,
+      "hebrewText": "הַמֶּ֛לֶךְ אֲשֶׁ֥ר  בְּחַרְתֶּ֖ם   אֲשֶׁ֣ר שְׁאֶלְתֶּ֑ם",
+      "kjvText": "Now therefore behold the king whom ye have chosen, [and] whom ye have desired!",
+      "highlightedWord": "whom ye have chosen,"
+    },
+    {
+      "reference": "1 Samuel 13:2",
+      "book": "1 Samuel",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "וַיִּבְחַר־   ל֨וֹ שָׁא֜וּל",
+      "kjvText": "Saul chose him three thousand",
+      "highlightedWord": "chose"
+    },
+    {
+      "reference": "1 Samuel 16:8",
+      "book": "1 Samuel",
+      "chapter": 16,
+      "verse": 8,
+      "hebrewText": "בָּזֶ֖ה לֹֽא־  בָחַ֥ר   יְהוָֽה׃",
+      "kjvText": "Neither hath the LORD chosen this.",
+      "highlightedWord": "chosen"
+    },
+    {
+      "reference": "1 Samuel 16:9",
+      "book": "1 Samuel",
+      "chapter": 16,
+      "verse": 9,
+      "hebrewText": "בָּזֶ֖ה לֹא־  בָחַ֥ר   יְהוָֽה׃",
+      "kjvText": "Neither hath the LORD chosen this.",
+      "highlightedWord": "chosen"
+    },
+    {
+      "reference": "1 Samuel 16:10",
+      "book": "1 Samuel",
+      "chapter": 16,
+      "verse": 10,
+      "hebrewText": "יִשַׁ֔י לֹא־  בָחַ֥ר   יְהוָ֖ה בָּאֵֽלֶּה׃",
+      "kjvText": "The LORD hath not chosen these.",
+      "highlightedWord": "hath not chosen"
+    },
+    {
+      "reference": "1 Samuel 17:40",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 40,
+      "hebrewText": "מַקְל֜וֹ בְּיָד֗וֹ  וַיִּבְחַר־   ל֣וֹ חֲמִשָּׁ֣ה",
+      "kjvText": "in his hand, and chose him five",
+      "highlightedWord": "and chose"
+    },
+    {
+      "reference": "1 Samuel 20:30",
+      "book": "1 Samuel",
+      "chapter": 20,
+      "verse": 30,
+      "hebrewText": "יָדַ֗עְתִּי כִּֽי־  בֹחֵ֤ר   אַתָּה֙ לְבֶן־",
+      "kjvText": "[woman], do not I know that thou hast chosen the son",
+      "highlightedWord": "that thou hast chosen"
+    },
+    {
+      "reference": "2 Samuel 6:21",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 21,
+      "hebrewText": "יְהוָ֗ה אֲשֶׁ֨ר  בָּֽחַר־   בִּ֤י מֵֽאָבִיךְ֙",
+      "kjvText": "the LORD, which chose me before thy father,",
+      "highlightedWord": "which chose"
+    },
+    {
+      "reference": "2 Samuel 10:9",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "מִפָּנִ֖ים וּמֵֽאָח֑וֹר  וַיִּבְחַ֗ר   מִכֹּל֙ בְּחוּרֵ֣י",
+      "kjvText": "and behind, he chose of all the choice",
+      "highlightedWord": "he chose"
+    },
+    {
+      "reference": "2 Samuel 15:15",
+      "book": "2 Samuel",
+      "chapter": 15,
+      "verse": 15,
+      "hebrewText": "כְּכֹ֧ל אֲשֶׁר־  יִבְחַ֛ר   אֲדֹנִ֥י הַמֶּ֖לֶךְ",
+      "kjvText": "the king shall appoint.",
+      "highlightedWord": "shall appoint."
+    },
+    {
+      "reference": "2 Samuel 16:18",
+      "book": "2 Samuel",
+      "chapter": 16,
+      "verse": 18,
+      "hebrewText": "כִּי֩ אֲשֶׁ֨ר  בָּחַ֧ר   יְהוָ֛ה וְהָעָ֥ם",
+      "kjvText": "of Israel, choose, his will I be, and with him will I abide.",
+      "highlightedWord": "choose,"
+    },
+    {
+      "reference": "2 Samuel 17:1",
+      "book": "2 Samuel",
+      "chapter": 17,
+      "verse": 1,
+      "hebrewText": "אֶל־ אַבְשָׁלֹ֑ם  אֶבְחֲרָ֣ה   נָּ֗א שְׁנֵים־",
+      "kjvText": "unto Absalom, Let me now choose out twelve",
+      "highlightedWord": "Let me now choose out"
+    },
+    {
+      "reference": "2 Samuel 19:38",
+      "book": "2 Samuel",
+      "chapter": 19,
+      "verse": 38,
+      "hebrewText": "וְכֹ֛ל אֲשֶׁר־  תִּבְחַ֥ר   עָלַ֖י אֶֽעֱשֶׂה־",
+      "kjvText": "to him that which shall seem good unto thee: and whatsoever thou shalt require of me, [that] will I do",
+      "highlightedWord": "unto thee: and whatsoever thou shalt require"
+    },
+    {
+      "reference": "2 Samuel 24:12",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 12,
+      "hebrewText": "נוֹטֵ֣ל עָלֶ֑יךָ  בְּחַר־   לְךָ֥ אַֽחַת־",
+      "kjvText": "thee three [things]; choose thee one",
+      "highlightedWord": "[things]; choose"
+    },
+    {
+      "reference": "1 Kings 3:8",
+      "book": "1 Kings",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "עַמְּךָ֖ אֲשֶׁ֣ר  בָּחָ֑רְתָּ   עַם־ רָ֕ב",
+      "kjvText": "of thy people which thou hast chosen, a great",
+      "highlightedWord": "which thou hast chosen,"
+    },
+    {
+      "reference": "1 Kings 8:16",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "מִמִּצְרַיִם֒ לֹֽא־  בָחַ֣רְתִּי   בְעִ֗יר מִכֹּל֙",
+      "kjvText": "out of Egypt, I chose no city",
+      "highlightedWord": "I chose"
+    },
+    {
+      "reference": "1 Kings 8:16",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "שְׁמִ֖י שָׁ֑ם  וָאֶבְחַ֣ר   בְּדָוִ֔ד לִֽהְי֖וֹת",
+      "kjvText": "that my name might be therein; but I chose David",
+      "highlightedWord": "might be therein; but I chose"
+    },
+    {
+      "reference": "1 Kings 8:44",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 44,
+      "hebrewText": "הָעִיר֙ אֲשֶׁ֣ר  בָּחַ֣רְתָּ   בָּ֔הּ וְהַבַּ֖יִת",
+      "kjvText": "the city which thou hast chosen, and [toward] the house",
+      "highlightedWord": "which thou hast chosen,"
+    },
+    {
+      "reference": "1 Kings 8:48",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 48,
+      "hebrewText": "הָעִיר֙ אֲשֶׁ֣ר  בָּחַ֔רְתָּ   וְהַבַּ֖יִת אֲשֶׁר־",
+      "kjvText": "the city which thou hast chosen, and the house",
+      "highlightedWord": "which thou hast chosen,"
+    },
+    {
+      "reference": "1 Kings 11:13",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 13,
+      "hebrewText": "יְרוּשָׁלִַ֖ם אֲשֶׁ֥ר  בָּחָֽרְתִּי׃",
+      "kjvText": "sake, and for Jerusalem's sake which I have chosen.",
+      "highlightedWord": "sake which I have chosen."
+    },
+    {
+      "reference": "1 Kings 11:32",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 32,
+      "hebrewText": "הָעִיר֙ אֲשֶׁ֣ר  בָּחַ֣רְתִּי   בָ֔הּ מִכֹּ֖ל",
+      "kjvText": "sake, the city which I have chosen out of all the tribes",
+      "highlightedWord": "which I have chosen"
+    },
+    {
+      "reference": "1 Kings 11:34",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 34,
+      "hebrewText": "עַבְדִּי֙ אֲשֶׁ֣ר  בָּחַ֣רְתִּי   אֹת֔וֹ אֲשֶׁ֥ר",
+      "kjvText": "my servant's sake, whom I chose, because he kept",
+      "highlightedWord": "sake, whom I chose,"
+    },
+    {
+      "reference": "1 Kings 11:36",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 36,
+      "hebrewText": "הָעִיר֙ אֲשֶׁ֣ר  בָּחַ֣רְתִּי   לִ֔י לָשׂ֥וּם",
+      "kjvText": "the city which I have chosen me to put",
+      "highlightedWord": "which I have chosen"
+    },
+    {
+      "reference": "1 Kings 14:21",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 21,
+      "hebrewText": "הָ֠עִיר אֲשֶׁר־  בָּחַ֨ר   יְהוָ֜ה לָשׂ֨וּם",
+      "kjvText": "which the LORD did choose out of all the tribes",
+      "highlightedWord": "did choose"
+    },
+    {
+      "reference": "1 Kings 18:23",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 23,
+      "hebrewText": "שְׁנַ֣יִם פָּרִ֗ים  וְיִבְחֲר֣וּ   לָהֶם֩ הַפָּ֨ר",
+      "kjvText": "bullocks; and let them choose one",
+      "highlightedWord": "and let them choose"
+    },
+    {
+      "reference": "1 Kings 18:25",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 25,
+      "hebrewText": "לִנְבִיאֵ֣י הַבַּ֗עַל  בַּחֲר֨וּ   לָכֶ֜ם הַפָּ֤ר",
+      "kjvText": "of Baal, Choose you one",
+      "highlightedWord": "Choose"
+    },
+    {
+      "reference": "2 Kings 21:7",
+      "book": "2 Kings",
+      "chapter": 21,
+      "verse": 7,
+      "hebrewText": "וּבִירוּשָׁלִַ֗ם אֲשֶׁ֤ר  בָּחַ֙רְתִּי֙   מִכֹּל֙ שִׁבְטֵ֣י",
+      "kjvText": "and in Jerusalem, which I have chosen out of all tribes",
+      "highlightedWord": "which I have chosen"
+    },
+    {
+      "reference": "2 Kings 23:27",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 27,
+      "hebrewText": "הַזֹּ֤את אֲשֶׁר־  בָּחַ֙רְתִּי֙   אֶת־ יְר֣וּשָׁלִַ֔ם",
+      "kjvText": "Jerusalem which I have chosen, and the house",
+      "highlightedWord": "which I have chosen,"
+    },
+    {
+      "reference": "1 Chronicles 15:2",
+      "book": "1 Chronicles",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "כִּי־ בָ֣ם ׀  בָּחַ֣ר   יְהוָ֗ה לָשֵׂ֞את",
+      "kjvText": "for them hath the LORD chosen to carry",
+      "highlightedWord": "chosen"
+    },
+    {
+      "reference": "1 Chronicles 19:10",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "פָּנִ֣ים וְאָח֑וֹר  וַיִּבְחַ֗ר   מִכָּל־ בָּחוּר֙",
+      "kjvText": "and behind, he chose out of all the choice",
+      "highlightedWord": "he chose out"
+    },
+    {
+      "reference": "1 Chronicles 21:10",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 10,
+      "hebrewText": "נֹטֶ֣ה עָלֶ֑יךָ  בְּחַר־   לְךָ֛ אַחַ֥ת",
+      "kjvText": "thee three [things]: choose thee one",
+      "highlightedWord": "[things]: choose"
+    },
+    {
+      "reference": "1 Chronicles 28:4",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 4,
+      "hebrewText": "וַיִּבְחַ֡ר   יְהוָ֣ה אֱלֹהֵי֩",
+      "kjvText": "of Israel chose me before all the house",
+      "highlightedWord": "chose"
+    },
+    {
+      "reference": "1 Chronicles 28:4",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 4,
+      "hebrewText": "כִּ֤י בִֽיהוּדָה֙  בָּחַ֣ר   לְנָגִ֔יד וּבְבֵ֥ית",
+      "kjvText": "for ever: for he hath chosen Judah",
+      "highlightedWord": "for he hath chosen"
+    },
+    {
+      "reference": "1 Chronicles 28:5",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 5,
+      "hebrewText": "לִ֖י יְהוָ֑ה  וַיִּבְחַר֙   בִּשְׁלֹמֹ֣ה בְנִ֔י",
+      "kjvText": "sons,) he hath chosen Solomon",
+      "highlightedWord": "he hath chosen"
+    },
+    {
+      "reference": "1 Chronicles 28:6",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 6,
+      "hebrewText": "וַחֲצֵרוֹתָ֑י כִּי־  בָחַ֨רְתִּי   ב֥וֹ לִי֙",
+      "kjvText": "and my courts: for I have chosen him [to be] my son,",
+      "highlightedWord": "for I have chosen"
+    },
+    {
+      "reference": "1 Chronicles 28:10",
+      "book": "1 Chronicles",
+      "chapter": 28,
+      "verse": 10,
+      "hebrewText": "כִּֽי־ יְהוָ֛ה  בָּ֧חַר   בְּךָ֛ לִבְנֽוֹת־",
+      "kjvText": "now; for the LORD hath chosen thee to build",
+      "highlightedWord": "hath chosen"
+    },
+    {
+      "reference": "1 Chronicles 29:1",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 1,
+      "hebrewText": "בְנִ֥י אֶחָ֛ד  בָּֽחַר־   בּ֥וֹ אֱלֹהִ֖ים",
+      "kjvText": "God hath chosen, [is yet] young",
+      "highlightedWord": "hath chosen,"
+    },
+    {
+      "reference": "2 Chronicles 6:5",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "מִצְרַיִם֒ לֹא־  בָחַ֣רְתִּֽי   בְעִ֗יר מִכֹּל֙",
+      "kjvText": "of Egypt I chose no city",
+      "highlightedWord": "I chose"
+    },
+    {
+      "reference": "2 Chronicles 6:5",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 5,
+      "hebrewText": "שָׁ֑ם וְלֹא־  בָחַ֣רְתִּֽי   בְאִ֔ישׁ לִהְי֥וֹת",
+      "kjvText": "in, that my name might be there; neither chose I any man",
+      "highlightedWord": "might be there; neither chose"
+    },
+    {
+      "reference": "2 Chronicles 6:6",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "וָאֶבְחַר֙   בִּיר֣וּשָׁלִַ֔ם לִהְי֥וֹת",
+      "kjvText": "But I have chosen Jerusalem,",
+      "highlightedWord": "But I have chosen"
+    },
+    {
+      "reference": "2 Chronicles 6:6",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "שְׁמִ֖י שָׁ֑ם  וָאֶבְחַ֣ר   בְּדָוִ֔יד לִהְי֖וֹת",
+      "kjvText": "that my name might be there; and have chosen David",
+      "highlightedWord": "might be there; and have chosen"
+    },
+    {
+      "reference": "2 Chronicles 6:34",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 34,
+      "hebrewText": "הַזֹּאת֙ אֲשֶׁ֣ר  בָּחַ֣רְתָּ   בָּ֔הּ וְהַבַּ֖יִת",
+      "kjvText": "this city which thou hast chosen, and the house",
+      "highlightedWord": "which thou hast chosen,"
+    },
+    {
+      "reference": "2 Chronicles 6:38",
+      "book": "2 Chronicles",
+      "chapter": 6,
+      "verse": 38,
+      "hebrewText": "וְהָעִיר֙ אֲשֶׁ֣ר  בָּחַ֔רְתָּ   וְלַבַּ֖יִת אֲשֶׁר־",
+      "kjvText": "and [toward] the city which thou hast chosen, and toward the house",
+      "highlightedWord": "which thou hast chosen,"
+    },
+    {
+      "reference": "2 Chronicles 7:12",
+      "book": "2 Chronicles",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "אֶת־ תְּפִלָּתֶ֔ךָ  וּבָחַ֜רְתִּי   בַּמָּק֥וֹם הַזֶּ֛ה",
+      "kjvText": "thy prayer, and have chosen this place",
+      "highlightedWord": "and have chosen"
+    },
+    {
+      "reference": "2 Chronicles 7:16",
+      "book": "2 Chronicles",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "וְעַתָּ֗ה  בָּחַ֤רְתִּי   וְהִקְדַּ֙שְׁתִּי֙ אֶת־",
+      "kjvText": "For now have I chosen and sanctified",
+      "highlightedWord": "For now have I chosen"
+    },
+    {
+      "reference": "2 Chronicles 12:13",
+      "book": "2 Chronicles",
+      "chapter": 12,
+      "verse": 13,
+      "hebrewText": "הָ֠עִיר אֲשֶׁר־  בָּחַ֨ר   יְהוָ֜ה לָשׂ֨וּם",
+      "kjvText": "which the LORD had chosen out of all the tribes",
+      "highlightedWord": "had chosen"
+    },
+    {
+      "reference": "Nehemiah 1:9",
+      "book": "Nehemiah",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "הַמָּק֔וֹם אֲשֶׁ֣ר  בָּחַ֔רְתִּי   לְשַׁכֵּ֥ן אֶת־",
+      "kjvText": "them unto the place that I have chosen to set",
+      "highlightedWord": "that I have chosen"
+    },
+    {
+      "reference": "Nehemiah 9:7",
+      "book": "Nehemiah",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "הָאֱלֹהִ֔ים אֲשֶׁ֤ר  בָּחַ֙רְתָּ֙   בְּאַבְרָ֔ם וְהוֹצֵאת֖וֹ",
+      "kjvText": "the God, who didst choose Abram,",
+      "highlightedWord": "who didst choose"
+    },
+    {
+      "reference": "Job 7:15",
+      "book": "Job",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "וַתִּבְחַ֣ר   מַחֲנָ֣ק נַפְשִׁ֑י",
+      "kjvText": "So that my soul chooseth strangling,",
+      "highlightedWord": "chooseth"
+    },
+    {
+      "reference": "Job 9:14",
+      "book": "Job",
+      "chapter": 9,
+      "verse": 14,
+      "hebrewText": "אָנֹכִ֣י אֶֽעֱנֶ֑נּוּ  אֶבְחֲרָ֖ה   דְבָרַ֣י עִמּֽוֹ׃",
+      "kjvText": "How much less shall I answer him, [and] choose out my words",
+      "highlightedWord": "him, [and] choose out"
+    },
+    {
+      "reference": "Job 15:5",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "עֲוֹנְךָ֣ פִ֑יךָ  וְ֝תִבְחַ֗ר   לְשׁ֣וֹן עֲרוּמִֽים׃",
+      "kjvText": "thine iniquity, and thou choosest the tongue",
+      "highlightedWord": "and thou choosest"
+    },
+    {
+      "reference": "Job 29:25",
+      "book": "Job",
+      "chapter": 29,
+      "verse": 25,
+      "hebrewText": "אֶֽבֲחַ֣ר   דַּרְכָּם֮ וְאֵשֵׁ֪ב",
+      "kjvText": "I chose out their way, and sat",
+      "highlightedWord": "I chose"
+    },
+    {
+      "reference": "Job 34:4",
+      "book": "Job",
+      "chapter": 34,
+      "verse": 4,
+      "hebrewText": "מִשְׁפָּ֥ט  נִבְחֲרָה־   לָּ֑נוּ נֵדְעָ֖ה",
+      "kjvText": "Let us choose to us judgment:",
+      "highlightedWord": "Let us choose"
+    },
+    {
+      "reference": "Job 34:33",
+      "book": "Job",
+      "chapter": 34,
+      "verse": 33,
+      "hebrewText": "כִּי־ אַתָּ֣ה  תִבְחַ֣ר   וְלֹא־ אָ֑נִי",
+      "kjvText": "it, whether thou refuse, or whether thou choose; and not I: therefore speak",
+      "highlightedWord": "or whether thou choose;"
+    },
+    {
+      "reference": "Job 36:21",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 21,
+      "hebrewText": "עַל־ זֶ֝֗ה  בָּחַ֥רְתָּ   מֵעֹֽנִי׃",
+      "kjvText": "not iniquity: for this hast thou chosen rather than affliction.",
+      "highlightedWord": "for this hast thou chosen"
+    },
+    {
+      "reference": "Psalm 25:12",
+      "book": "Psalm",
+      "chapter": 25,
+      "verse": 12,
+      "hebrewText": "י֝וֹרֶ֗נּוּ בְּדֶ֣רֶךְ  יִבְחָֽר׃",
+      "kjvText": "in the way [that] he shall choose.",
+      "highlightedWord": "[that] he shall choose."
+    },
+    {
+      "reference": "Psalm 33:12",
+      "book": "Psalm",
+      "chapter": 33,
+      "verse": 12,
+      "hebrewText": "אֱלֹהָ֑יו הָעָ֓ם ׀  בָּחַ֖ר   לְנַחֲלָ֣ה לֽוֹ׃",
+      "kjvText": "[and] the people [whom] he hath chosen for his own inheritance.",
+      "highlightedWord": "[whom] he hath chosen"
+    },
+    {
+      "reference": "Psalm 47:4",
+      "book": "Psalm",
+      "chapter": 47,
+      "verse": 4,
+      "hebrewText": "יִבְחַר־   לָ֥נוּ אֶת־",
+      "kjvText": "He shall choose our inheritance",
+      "highlightedWord": "He shall choose"
+    },
+    {
+      "reference": "Psalm 65:4",
+      "book": "Psalm",
+      "chapter": 65,
+      "verse": 4,
+      "hebrewText": "אַשְׁרֵ֤י ׀  תִּֽבְחַ֣ר   וּתְקָרֵב֮ יִשְׁכֹּ֪ן",
+      "kjvText": "Blessed [is the man whom] thou choosest, and causest to approach",
+      "highlightedWord": "[is the man whom] thou choosest,"
+    },
+    {
+      "reference": "Psalm 78:67",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 67,
+      "hebrewText": "אֶ֝פְרַ֗יִם לֹ֣א  בָחָֽר׃",
+      "kjvText": "of Joseph, and chose not the tribe",
+      "highlightedWord": "and chose"
+    },
+    {
+      "reference": "Psalm 78:68",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 68,
+      "hebrewText": "וַ֭יִּבְחַר   אֶת־ שֵׁ֣בֶט",
+      "kjvText": "But chose the tribe of Judah,",
+      "highlightedWord": "But chose"
+    },
+    {
+      "reference": "Psalm 78:70",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 70,
+      "hebrewText": "וַ֭יִּבְחַר   בְּדָוִ֣ד עַבְדּ֑וֹ",
+      "kjvText": "He chose David also his servant,",
+      "highlightedWord": "He chose"
+    },
+    {
+      "reference": "Psalm 84:10",
+      "book": "Psalm",
+      "chapter": 84,
+      "verse": 10,
+      "hebrewText": "בַּחֲצֵרֶ֗יךָ מֵ֫אָ֥לֶף  בָּחַ֗רְתִּי   הִ֭סְתּוֹפֵף בְּבֵ֣ית",
+      "kjvText": "than a thousand. I had rather be a doorkeeper",
+      "highlightedWord": "I had rather"
+    },
+    {
+      "reference": "Psalm 105:26",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 26,
+      "hebrewText": "אַ֝הֲרֹ֗ן אֲשֶׁ֣ר  בָּֽחַר־   בּֽוֹ׃",
+      "kjvText": "[and] Aaron whom he had chosen.",
+      "highlightedWord": "whom he had chosen."
+    },
+    {
+      "reference": "Psalm 119:30",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 30,
+      "hebrewText": "דֶּֽרֶךְ־ אֱמוּנָ֥ה  בָחָ֑רְתִּי   מִשְׁפָּטֶ֥יךָ שִׁוִּֽיתִי׃",
+      "kjvText": "I have chosen the way of truth:",
+      "highlightedWord": "I have chosen"
+    },
+    {
+      "reference": "Psalm 119:173",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 173,
+      "hebrewText": "כִּ֖י פִקּוּדֶ֣יךָ  בָחָֽרְתִּי׃",
+      "kjvText": "help me; for I have chosen thy precepts.",
+      "highlightedWord": "me; for I have chosen"
+    },
+    {
+      "reference": "Psalm 132:13",
+      "book": "Psalm",
+      "chapter": 132,
+      "verse": 13,
+      "hebrewText": "כִּֽי־  בָחַ֣ר   יְהוָ֣ה בְּצִיּ֑וֹן",
+      "kjvText": "For the LORD hath chosen Zion;",
+      "highlightedWord": "hath chosen"
+    },
+    {
+      "reference": "Psalm 135:4",
+      "book": "Psalm",
+      "chapter": 135,
+      "verse": 4,
+      "hebrewText": "כִּֽי־ יַעֲקֹ֗ב  בָּחַ֣ר   ל֣וֹ יָ֑הּ",
+      "kjvText": "For the LORD hath chosen Jacob",
+      "highlightedWord": "hath chosen"
+    },
+    {
+      "reference": "Proverbs 1:29",
+      "book": "Proverbs",
+      "chapter": 1,
+      "verse": 29,
+      "hebrewText": "יְ֝הֹוָ֗ה לֹ֣א  בָחָֽרוּ׃",
+      "kjvText": "knowledge, and did not choose the fear",
+      "highlightedWord": "and did not choose"
+    },
+    {
+      "reference": "Proverbs 3:31",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 31,
+      "hebrewText": "חָמָ֑ס וְאַל־  תִּ֝בְחַ֗ר   בְּכָל־ דְּרָכָֽיו׃",
+      "kjvText": "thou not the oppressor, and choose none of his ways.",
+      "highlightedWord": "and choose"
+    },
+    {
+      "reference": "Proverbs 8:10",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 10,
+      "hebrewText": "וְ֝דַ֗עַת מֵחָר֥וּץ  נִבְחָֽר׃",
+      "kjvText": "and knowledge rather than choice gold.",
+      "highlightedWord": "rather than choice"
+    },
+    {
+      "reference": "Proverbs 8:19",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 19,
+      "hebrewText": "וּ֝תְבוּאָתִ֗י מִכֶּ֥סֶף  נִבְחָֽר׃",
+      "kjvText": "and my revenue than choice silver.",
+      "highlightedWord": "than choice"
+    },
+    {
+      "reference": "Proverbs 10:20",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 20,
+      "hebrewText": "כֶּ֣סֶף  נִ֭בְחָר   לְשׁ֣וֹן צַדִּ֑יק",
+      "kjvText": "of the just [is as] choice silver:",
+      "highlightedWord": "[is as] choice"
+    },
+    {
+      "reference": "Proverbs 16:16",
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 16,
+      "hebrewText": "וּקְנ֥וֹת בִּ֝ינָ֗ה  נִבְחָ֥ר   מִכָּֽסֶף׃",
+      "kjvText": "understanding rather to be chosen than silver!",
+      "highlightedWord": "rather to be chosen"
+    },
+    {
+      "reference": "Proverbs 21:3",
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 3,
+      "hebrewText": "צְדָקָ֣ה וּמִשְׁפָּ֑ט  נִבְחָ֖ר   לַיהוָ֣ה מִזָּֽבַח׃",
+      "kjvText": "and judgment [is] more acceptable to the LORD",
+      "highlightedWord": "[is] more acceptable"
+    },
+    {
+      "reference": "Proverbs 22:1",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 1,
+      "hebrewText": "נִבְחָ֣ר   שֵׁ֭ם מֵעֹ֣שֶׁר",
+      "kjvText": "A [good] name [is] rather to be chosen than great",
+      "highlightedWord": "[is] rather to be chosen"
+    },
+    {
+      "reference": "Ecclesiastes 9:4",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "[יִבָּחֵר כ]  (יְחֻבַּ֔ר   ק) אֶ֥ל",
+      "kjvText": "[is] as Lebanon, excellent as the cedars.",
+      "highlightedWord": "excellent"
+    },
+    {
+      "reference": "Songs 5:15",
+      "book": "Songs",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "מַרְאֵ֙הוּ֙ כַּלְּבָנ֔וֹן  בָּח֖וּר   כָּאֲרָזִֽים׃",
+      "kjvText": "[is] as Lebanon, excellent as the cedars.",
+      "highlightedWord": "excellent"
+    },
+    {
+      "reference": "Isaiah 1:29",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 29,
+      "hebrewText": "מֵהַגַּנּ֖וֹת אֲשֶׁ֥ר  בְּחַרְתֶּֽם׃",
+      "kjvText": "for the gardens that ye have chosen.",
+      "highlightedWord": "that ye have chosen."
+    },
+    {
+      "reference": "Isaiah 7:15",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 15,
+      "hebrewText": "מָא֥וֹס בָּרָ֖ע  וּבָח֥וֹר   בַּטּֽוֹב׃",
+      "kjvText": "the evil, and choose the good.",
+      "highlightedWord": "and choose"
+    },
+    {
+      "reference": "Isaiah 7:16",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "מָאֹ֥ס בָּרָ֖ע  וּבָחֹ֣ר   בַּטּ֑וֹב תֵּעָזֵ֤ב",
+      "kjvText": "the evil, and choose the good,",
+      "highlightedWord": "and choose"
+    },
+    {
+      "reference": "Isaiah 14:1",
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 1,
+      "hebrewText": "אֶֽת־ יַעֲקֹ֗ב  וּבָחַ֥ר   עוֹד֙ בְּיִשְׂרָאֵ֔ל",
+      "kjvText": "on Jacob, and will yet choose Israel,",
+      "highlightedWord": "and will yet choose"
+    },
+    {
+      "reference": "Isaiah 40:20",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 20,
+      "hebrewText": "לֹֽא־ יִרְקַ֖ב  יִבְחָ֑ר   חָרָ֤שׁ חָכָם֙",
+      "kjvText": "that he hath no oblation chooseth a tree",
+      "highlightedWord": "chooseth"
+    },
+    {
+      "reference": "Isaiah 41:8",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 8,
+      "hebrewText": "יַעֲקֹ֖ב אֲשֶׁ֣ר  בְּחַרְתִּ֑יךָ   זֶ֖רַע אַבְרָהָ֥ם",
+      "kjvText": "Jacob whom I have chosen, the seed",
+      "highlightedWord": "whom I have chosen,"
+    },
+    {
+      "reference": "Isaiah 41:9",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 9,
+      "hebrewText": "עַבְדִּי־ אַ֔תָּה  בְּחַרְתִּ֖יךָ   וְלֹ֥א מְאַסְתִּֽיךָ׃",
+      "kjvText": "unto thee, Thou [art] my servant; I have chosen thee, and not cast thee away.",
+      "highlightedWord": "I have chosen"
+    },
+    {
+      "reference": "Isaiah 41:24",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 24,
+      "hebrewText": "מֵאָ֑פַע תּוֹעֵבָ֖ה  יִבְחַ֥ר   בָּכֶֽם׃",
+      "kjvText": "an abomination [is he that] chooseth you.",
+      "highlightedWord": "[is he that] chooseth"
+    },
+    {
+      "reference": "Isaiah 43:10",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 10,
+      "hebrewText": "וְעַבְדִּ֖י אֲשֶׁ֣ר  בָּחָ֑רְתִּי   לְמַ֣עַן תֵּ֠דְעוּ",
+      "kjvText": "and my servant whom I have chosen: that ye may know",
+      "highlightedWord": "whom I have chosen:"
+    },
+    {
+      "reference": "Isaiah 44:1",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 1,
+      "hebrewText": "עַבְדִּ֑י וְיִשְׂרָאֵ֖ל  בָּחַ֥רְתִּי   בֽוֹ׃",
+      "kjvText": "and Israel, whom I have chosen:",
+      "highlightedWord": "whom I have chosen:"
+    },
+    {
+      "reference": "Isaiah 44:2",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 2,
+      "hebrewText": "יַֽעֲקֹ֔ב וִישֻׁר֖וּן  בָּחַ֥רְתִּי   בֽוֹ׃",
+      "kjvText": "and thou, Jesurun, whom I have chosen.",
+      "highlightedWord": "whom I have chosen."
+    },
+    {
+      "reference": "Isaiah 48:10",
+      "book": "Isaiah",
+      "chapter": 48,
+      "verse": 10,
+      "hebrewText": "וְלֹ֣א בְכָ֑סֶף  בְּחַרְתִּ֖יךָ   בְּכ֥וּר עֹֽנִי׃",
+      "kjvText": "thee, but not with silver; I have chosen thee in the furnace",
+      "highlightedWord": "I have chosen"
+    },
+    {
+      "reference": "Isaiah 49:7",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 7,
+      "hebrewText": "קְדֹ֥שׁ יִשְׂרָאֵ֖ל  וַיִּבְחָרֶֽךָּ׃",
+      "kjvText": "of Israel, and he shall choose thee.",
+      "highlightedWord": "and he shall choose"
+    },
+    {
+      "reference": "Isaiah 56:4",
+      "book": "Isaiah",
+      "chapter": 56,
+      "verse": 4,
+      "hebrewText": "אֶת־ שַׁבְּתוֹתַ֔י  וּבָֽחֲר֖וּ   בַּאֲשֶׁ֣ר חָפָ֑צְתִּי",
+      "kjvText": "my sabbaths, and choose [the things] that please",
+      "highlightedWord": "and choose"
+    },
+    {
+      "reference": "Isaiah 58:5",
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 5,
+      "hebrewText": "יִֽהְיֶה֙ צ֣וֹם  אֶבְחָרֵ֔הוּ   י֛וֹם עַנּ֥וֹת",
+      "kjvText": "Is it such a fast that I have chosen? a day",
+      "highlightedWord": "that I have chosen?"
+    },
+    {
+      "reference": "Isaiah 58:6",
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 6,
+      "hebrewText": "זֶה֮ צ֣וֹם  אֶבְחָרֵהוּ֒   פַּתֵּ֙חַ֙ חַרְצֻבּ֣וֹת",
+      "kjvText": "[Is] not this the fast that I have chosen? to loose",
+      "highlightedWord": "that I have chosen?"
+    },
+    {
+      "reference": "Isaiah 65:12",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 12,
+      "hebrewText": "לֹֽא־ חָפַ֖צְתִּי  בְּחַרְתֶּֽם׃   פ",
+      "kjvText": "before mine eyes, and did choose [that] wherein I delighted",
+      "highlightedWord": "and did choose"
+    },
+    {
+      "reference": "Isaiah 66:3",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 3,
+      "hebrewText": "גַּם־ הֵ֗מָּה  בָּֽחֲרוּ֙   בְּדַרְכֵיהֶ֔ם וּבְשִׁקּוּצֵיהֶ֖ם",
+      "kjvText": "an idol. Yea, they have chosen their own ways,",
+      "highlightedWord": "Yea, they have chosen"
+    },
+    {
+      "reference": "Isaiah 66:4",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 4,
+      "hebrewText": "גַּם־ אֲנִ֞י  אֶבְחַ֣ר   בְּתַעֲלֻלֵיהֶ֗ם וּמְגֽוּרֹתָם֙",
+      "kjvText": "I also will choose their delusions,",
+      "highlightedWord": "I also will choose"
+    },
+    {
+      "reference": "Isaiah 66:4",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 4,
+      "hebrewText": "לֹֽא־ חָפַ֖צְתִּי  בָּחָֽרוּ׃   ס",
+      "kjvText": "before mine eyes, and chose [that] in which I delighted",
+      "highlightedWord": "and chose"
+    },
+    {
+      "reference": "Jeremiah 8:3",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "וְנִבְחַ֥ר   מָ֙וֶת֙ מֵֽחַיִּ֔ים",
+      "kjvText": "And death shall be chosen rather than life",
+      "highlightedWord": "shall be chosen"
+    },
+    {
+      "reference": "Jeremiah 33:24",
+      "book": "Jeremiah",
+      "chapter": 33,
+      "verse": 24,
+      "hebrewText": "הַמִּשְׁפָּח֗וֹת אֲשֶׁ֨ר  בָּחַ֧ר   יְהוָ֛ה בָּהֶ֖ם",
+      "kjvText": "which the LORD hath chosen, he hath even cast them off?",
+      "highlightedWord": "hath chosen,"
+    },
+    {
+      "reference": "Ezekiel 20:5",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 5,
+      "hebrewText": "יְהוִה֒ בְּיוֹם֙  בָּחֳרִ֣י   בְיִשְׂרָאֵ֔ל וָאֶשָּׂ֣א",
+      "kjvText": "In the day when I chose Israel,",
+      "highlightedWord": "when I chose"
+    },
+    {
+      "reference": "Haggai 2:23",
+      "book": "Haggai",
+      "chapter": 2,
+      "verse": 23,
+      "hebrewText": "כִּֽי־ בְךָ֣  בָחַ֔רְתִּי   נְאֻ֖ם יְהוָ֥ה",
+      "kjvText": "thee as a signet: for I have chosen thee, saith",
+      "highlightedWord": "for I have chosen"
+    },
+    {
+      "reference": "Zechariah 1:17",
+      "book": "Zechariah",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "אֶת־ צִיּ֔וֹן  וּבָחַ֥ר   ע֖וֹד בִּירוּשָׁלִָֽם׃",
+      "kjvText": "Zion, and shall yet choose Jerusalem.",
+      "highlightedWord": "and shall yet choose"
+    },
+    {
+      "reference": "Zechariah 2:12",
+      "book": "Zechariah",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "אַדְמַ֣ת הַקֹּ֑דֶשׁ  וּבָחַ֥ר   ע֖וֹד בִּירוּשָׁלִָֽם׃",
+      "kjvText": "land, and shall choose Jerusalem",
+      "highlightedWord": "and shall choose"
+    },
+    {
+      "reference": "Zechariah 3:2",
+      "book": "Zechariah",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "יְהוָה֙ בְּךָ֔  הַבֹּחֵ֖ר   בִּירֽוּשָׁלִָ֑ם הֲל֧וֹא",
+      "kjvText": "even the LORD that hath chosen Jerusalem",
+      "highlightedWord": "that hath chosen"
+    }
+  ]
+}

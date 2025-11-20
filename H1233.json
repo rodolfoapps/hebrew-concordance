@@ -1,0 +1,26 @@
+{
+  "number": "H1233",
+  "lemma": "בְּקִעִים",
+  "translit": "beqia or baqia",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 22:9",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "וְאֵ֨ת  בְּקִיעֵ֧י   עִיר־ דָּוִ֛ד",
+      "kjvText": "Ye have seen also the breaches of the city",
+      "highlightedWord": "also the breaches"
+    },
+    {
+      "reference": "Amos 6:11",
+      "book": "Amos",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "וְהַבַּ֥יִת הַקָּטֹ֖ן  בְּקִעִֽים׃",
+      "kjvText": "and the little house with clefts.",
+      "highlightedWord": "with clefts."
+    }
+  ]
+}

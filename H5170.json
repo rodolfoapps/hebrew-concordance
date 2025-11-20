@@ -1,0 +1,26 @@
+{
+  "number": "H5170",
+  "lemma": "נַ֫חַר",
+  "translit": "nachar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 39:20",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 20,
+      "hebrewText": "כָּאַרְבֶּ֑ה ה֖וֹד  נַחְר֣וֹ   אֵימָֽה׃",
+      "kjvText": "the glory of his nostrils [is] terrible.",
+      "highlightedWord": "of his nostrils"
+    },
+    {
+      "reference": "Jeremiah 8:16",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "מִדָּ֤ן נִשְׁמַע֙  נַחְרַ֣ת   סוּסָ֗יו מִקּוֹל֙",
+      "kjvText": "The snorting of his horses was heard",
+      "highlightedWord": "The snorting"
+    }
+  ]
+}

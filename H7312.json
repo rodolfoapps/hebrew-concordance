@@ -1,0 +1,53 @@
+{
+  "number": "H7312",
+  "lemma": "רוּם",
+  "translit": "rum or rum",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Proverbs 25:3",
+      "book": "Proverbs",
+      "chapter": 25,
+      "verse": 3,
+      "hebrewText": "שָׁמַ֣יִם  לָ֭רוּם   וָאָ֣רֶץ לָעֹ֑מֶק",
+      "kjvText": "The heaven for height, and the earth",
+      "highlightedWord": "for height,"
+    },
+    {
+      "reference": "Isaiah 2:11",
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "שָׁפֵ֔ל וְשַׁ֖ח  ר֣וּם   אֲנָשִׁ֑ים וְנִשְׂגַּ֧ב",
+      "kjvText": "shall be humbled, and the haughtiness of men",
+      "highlightedWord": "and the haughtiness"
+    },
+    {
+      "reference": "Isaiah 2:17",
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 17,
+      "hebrewText": "הָאָדָ֔ם וְשָׁפֵ֖ל  ר֣וּם   אֲנָשִׁ֑ים וְנִשְׂגַּ֧ב",
+      "kjvText": "shall be bowed down, and the haughtiness of men",
+      "highlightedWord": "and the haughtiness"
+    },
+    {
+      "reference": "Isaiah 10:12",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "וְעַל־ תִּפְאֶ֖רֶת  ר֥וּם   עֵינָֽיו׃",
+      "kjvText": "and the glory of his high looks.",
+      "highlightedWord": "of his high"
+    },
+    {
+      "reference": "Jeremiah 48:29",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 29,
+      "hebrewText": "וּגְאוֹנ֛וֹ וְגַאֲוָת֖וֹ  וְרֻ֥ם   לִבּֽוֹ׃",
+      "kjvText": "and his pride, and the haughtiness of his heart.",
+      "highlightedWord": "and the haughtiness"
+    }
+  ]
+}

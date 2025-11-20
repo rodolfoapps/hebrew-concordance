@@ -1,0 +1,53 @@
+{
+  "number": "H0100",
+  "lemma": "אַגְמוֹן",
+  "translit": "agmon",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Job 41:2",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 2,
+      "hebrewText": "הֲתָשִׂ֣ים  אַגְמ֣וֹן   בְּאַפּ֑וֹ וּ֝בְח֗וֹחַ",
+      "kjvText": "Canst thou put an hook into his nose?",
+      "highlightedWord": "an hook"
+    },
+    {
+      "reference": "Job 41:20",
+      "book": "Job",
+      "chapter": 41,
+      "verse": 20,
+      "hebrewText": "כְּד֖וּד נָפ֣וּחַ  וְאַגְמֹֽן׃",
+      "kjvText": "as [out] of a seething pot or caldron.",
+      "highlightedWord": "or caldron."
+    },
+    {
+      "reference": "Isaiah 9:14",
+      "book": "Isaiah",
+      "chapter": 9,
+      "verse": 14,
+      "hebrewText": "וְזָנָ֛ב כִּפָּ֥ה  וְאַגְמ֖וֹן   י֥וֹם אֶחָֽד׃",
+      "kjvText": "and tail, branch and rush, in one day.",
+      "highlightedWord": "and rush,"
+    },
+    {
+      "reference": "Isaiah 19:15",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 15,
+      "hebrewText": "וְזָנָ֖ב כִּפָּ֥ה  וְאַגְמֽוֹן׃   ס",
+      "kjvText": "or tail, branch or rush, may do.",
+      "highlightedWord": "or rush,"
+    },
+    {
+      "reference": "Isaiah 58:5",
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 5,
+      "hebrewText": "נַפְשׁ֑וֹ הֲלָכֹ֨ף  כְּאַגְמֹ֜ן   רֹאשׁ֗וֹ וְשַׂ֤ק",
+      "kjvText": "his head as a bulrush, and to spread",
+      "highlightedWord": "as a bulrush,"
+    }
+  ]
+}

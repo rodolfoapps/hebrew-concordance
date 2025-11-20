@@ -1,0 +1,26 @@
+{
+  "number": "H6856",
+  "lemma": "צִפֹּ֫רֶן",
+  "translit": "tsipporen",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 21:12",
+      "book": "Deuteronomy",
+      "chapter": 21,
+      "verse": 12,
+      "hebrewText": "וְעָשְׂתָ֖ה אֶת־  צִפָּרְנֶֽיהָ׃",
+      "kjvText": "her head, and pare her nails;",
+      "highlightedWord": "her nails;"
+    },
+    {
+      "reference": "Jeremiah 17:1",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "verse": 1,
+      "hebrewText": "בְּעֵ֥ט בַּרְזֶ֖ל  בְּצִפֹּ֣רֶן   שָׁמִ֑יר חֲרוּשָׁה֙",
+      "kjvText": "of iron, [and] with the point of a diamond:",
+      "highlightedWord": "[and] with the point"
+    }
+  ]
+}

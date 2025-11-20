@@ -1,0 +1,35 @@
+{
+  "number": "H1043",
+  "lemma": "בֵּית",
+  "translit": "Beth-anath",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Joshua 19:38",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 38,
+      "hebrewText": "חֳרֵ֥ם וּבֵית־  עֲנָ֖ת   וּבֵ֣ית שָׁ֑מֶשׁ",
+      "kjvText": "Horem, and Bethanath, and Bethshemesh;",
+      "highlightedWord": "and Bethanath,"
+    },
+    {
+      "reference": "Judges 1:33",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 33,
+      "hebrewText": "יֹשְׁבֵ֣י בֵית־  עֲנָ֔ת   וַיֵּ֕שֶׁב בְּקֶ֥רֶב",
+      "kjvText": "nor the inhabitants of Bethanath; but he dwelt",
+      "highlightedWord": "of Bethanath;"
+    },
+    {
+      "reference": "Judges 1:33",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 33,
+      "hebrewText": "שֶׁ֙מֶשׁ֙ וּבֵ֣ית  עֲנָ֔ת   הָי֥וּ לָהֶ֖ם",
+      "kjvText": "of Bethshemesh and of Bethanath became tributaries",
+      "highlightedWord": "and of Bethanath"
+    }
+  ]
+}

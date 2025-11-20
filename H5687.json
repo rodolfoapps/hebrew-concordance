@@ -1,0 +1,44 @@
+{
+  "number": "H5687",
+  "lemma": "עָבֹת",
+  "translit": "aboth or aboth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Leviticus 23:40",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 40,
+      "hebrewText": "וַעֲנַ֥ף עֵץ־  עָבֹ֖ת   וְעַרְבֵי־ נָ֑חַל",
+      "kjvText": "trees, and the boughs of thick trees,",
+      "highlightedWord": "of thick"
+    },
+    {
+      "reference": "Nehemiah 8:15",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 15,
+      "hebrewText": "וַעֲלֵ֖י עֵ֣ץ  עָבֹ֑ת   לַעֲשֹׂ֥ת סֻכֹּ֖ת",
+      "kjvText": "and branches of thick trees,",
+      "highlightedWord": "of thick"
+    },
+    {
+      "reference": "Ezekiel 6:13",
+      "book": "Ezekiel",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "כָּל־ אֵלָ֣ה  עֲבֻתָּ֔ה   מְק֗וֹם אֲשֶׁ֤ר",
+      "kjvText": "tree, and under every thick oak,",
+      "highlightedWord": "and under every thick"
+    },
+    {
+      "reference": "Ezekiel 20:28",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 28,
+      "hebrewText": "וְכָל־ עֵ֣ץ  עָבֹ֗ת   וַיִּזְבְּחוּ־ שָׁ֤ם",
+      "kjvText": "hill, and all the thick trees,",
+      "highlightedWord": "and all the thick"
+    }
+  ]
+}

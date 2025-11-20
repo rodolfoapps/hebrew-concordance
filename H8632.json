@@ -1,0 +1,26 @@
+{
+  "number": "H8632",
+  "lemma": "תְּקַף",
+  "translit": "tqoph",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:37",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 37,
+      "hebrewText": "מַלְכוּתָ֥א חִסְנָ֛א  וְתָקְפָּ֥א   וִֽיקָרָ֖א יְהַב־",
+      "kjvText": "power, and strength, and glory.",
+      "highlightedWord": "and strength,"
+    },
+    {
+      "reference": "Daniel 4:30",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 30,
+      "hebrewText": "לְבֵ֣ית מַלְכ֔וּ  בִּתְקַ֥ף   חִסְנִ֖י וְלִיקָ֥ר",
+      "kjvText": "of the kingdom by the might of my power,",
+      "highlightedWord": "by the might"
+    }
+  ]
+}

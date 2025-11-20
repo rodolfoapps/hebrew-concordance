@@ -1,0 +1,35 @@
+{
+  "number": "H8650",
+  "lemma": "תֹּ֫רֶן",
+  "translit": "toren",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 30:17",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 17,
+      "hebrewText": "אִם־ נוֹתַרְתֶּ֗ם  כַּתֹּ֙רֶן֙   עַל־ רֹ֣אשׁ",
+      "kjvText": "till ye be left as a beacon upon the top",
+      "highlightedWord": "as a beacon"
+    },
+    {
+      "reference": "Isaiah 33:23",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 23,
+      "hebrewText": "יְחַזְּק֤וּ כֵן־  תָּרְנָם֙   בַּל־ פָּ֣רְשׂוּ",
+      "kjvText": "strengthen their mast, they could not spread",
+      "highlightedWord": "their mast,"
+    },
+    {
+      "reference": "Ezekiel 27:5",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "verse": 5,
+      "hebrewText": "לָקָ֔חוּ לַעֲשׂ֥וֹת  תֹּ֖רֶן   עָלָֽיִךְ׃",
+      "kjvText": "from Lebanon to make masts for thee.",
+      "highlightedWord": "masts"
+    }
+  ]
+}

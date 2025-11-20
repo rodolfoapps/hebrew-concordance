@@ -1,0 +1,44 @@
+{
+  "number": "H4685",
+  "lemma": "מְצוֹד",
+  "translit": "matsowd",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Proverbs 12:12",
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 12,
+      "hebrewText": "חָמַ֣ד רָ֭שָׁע  מְצ֣וֹד   רָעִ֑ים וְשֹׁ֖רֶשׁ",
+      "kjvText": "desireth the net of evil",
+      "highlightedWord": "the net"
+    },
+    {
+      "reference": "Ecclesiastes 7:26",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 26,
+      "hebrewText": "אֲשֶׁר־ הִ֨יא  מְצוֹדִ֧ים   וַחֲרָמִ֛ים לִבָּ֖הּ",
+      "kjvText": "whose heart [is] snares and nets,",
+      "highlightedWord": "[is] snares"
+    },
+    {
+      "reference": "Ecclesiastes 9:14",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 14,
+      "hebrewText": "וּבָנָ֥ה עָלֶ֖יהָ  מְצוֹדִ֥ים   גְּדֹלִֽים׃",
+      "kjvText": "great bulwarks against it:",
+      "highlightedWord": "bulwarks"
+    },
+    {
+      "reference": "Isaiah 29:7",
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 7,
+      "hebrewText": "וְכָל־ צֹבֶ֙יהָ֙  וּמְצֹ֣דָתָ֔הּ   וְהַמְּצִיקִ֖ים לָֽהּ׃",
+      "kjvText": "even all that fight against her and her munition, and that distress",
+      "highlightedWord": "against her and her munition,"
+    }
+  ]
+}

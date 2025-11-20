@@ -1,0 +1,35 @@
+{
+  "number": "H6414",
+  "lemma": "פְּלִילִים",
+  "translit": "palil",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 21:22",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 22,
+      "hebrewText": "הָֽאִשָּׁ֔ה וְנָתַ֖ן  בִּפְלִלִֽים׃",
+      "kjvText": "upon him; and he shall pay as the judges [determine].",
+      "highlightedWord": "as the judges"
+    },
+    {
+      "reference": "Deuteronomy 32:31",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 31,
+      "hebrewText": "צוּרָ֑ם וְאֹיְבֵ֖ינוּ  פְּלִילִֽים׃",
+      "kjvText": "even our enemies themselves [being] judges.",
+      "highlightedWord": "themselves [being] judges."
+    },
+    {
+      "reference": "Job 31:11",
+      "book": "Job",
+      "chapter": 31,
+      "verse": 11,
+      "hebrewText": "ק) עָוֹ֥ן  פְּלִילִֽים׃",
+      "kjvText": "yea, it [is] an iniquity [to be punished by] the judges.",
+      "highlightedWord": "[to be punished by] the judges."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "H7981",
+  "lemma": "שְׁלֵט",
+  "translit": "shelet",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:38",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 38,
+      "hebrewText": "יְהַ֣ב בִּידָ֔ךְ  וְהַשְׁלְטָ֖ךְ   בְּכָלְּה֑וֹן [אַנְתָּה",
+      "kjvText": "into thine hand, and hath made thee ruler over them all.",
+      "highlightedWord": "and hath made thee ruler"
+    },
+    {
+      "reference": "Daniel 2:39",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 39,
+      "hebrewText": "נְחָשָׁ֔א דִּ֥י  תִשְׁלַ֖ט   בְּכָל־ אַרְעָֽא׃",
+      "kjvText": "of brass, which shall bear rule over all",
+      "highlightedWord": "which shall bear rule"
+    },
+    {
+      "reference": "Daniel 2:48",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 48,
+      "hebrewText": "יְהַב־ לֵ֔הּ  וְהַ֨שְׁלְטֵ֔הּ   עַ֖ל כָּל־",
+      "kjvText": "gifts, and made him ruler over",
+      "highlightedWord": "and made him ruler"
+    },
+    {
+      "reference": "Daniel 3:27",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 27,
+      "hebrewText": "דִּי֩ לָֽא־  שְׁלֵ֨ט   נוּרָ֜א בְּגֶשְׁמְה֗וֹן",
+      "kjvText": "the fire had no power, nor was an hair",
+      "highlightedWord": "power,"
+    },
+    {
+      "reference": "Daniel 5:7",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "וְתַלְתִּ֥י בְמַלְכוּתָ֖א  יִשְׁלַֽט׃   ס",
+      "kjvText": "and shall be the third ruler in the kingdom.",
+      "highlightedWord": "ruler"
+    },
+    {
+      "reference": "Daniel 5:16",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "וְתַלְתָּ֥א בְמַלְכוּתָ֖א  תִּשְׁלַֽט׃   פ",
+      "kjvText": "and shalt be the third ruler in the kingdom.",
+      "highlightedWord": "ruler"
+    }
+  ]
+}

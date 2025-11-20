@@ -1,0 +1,26 @@
+{
+  "number": "H1666",
+  "lemma": "גֶּ֫תֶר",
+  "translit": "Gether",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:23",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 23,
+      "hebrewText": "ע֥וּץ וְח֖וּל  וְגֶ֥תֶר   וָמַֽשׁ׃",
+      "kjvText": "Uz, and Hul, and Gether, and Mash.",
+      "highlightedWord": "and Gether,"
+    },
+    {
+      "reference": "1 Chronicles 1:17",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 17,
+      "hebrewText": "וְע֥וּץ וְח֖וּל  וְגֶ֥תֶר   וָמֶֽשֶׁךְ׃ ס",
+      "kjvText": "and Hul, and Gether, and Meshech.",
+      "highlightedWord": "and Gether,"
+    }
+  ]
+}

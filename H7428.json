@@ -1,0 +1,26 @@
+{
+  "number": "H7428",
+  "lemma": "רִמֹּן",
+  "translit": "Rimmon Parets",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 33:19",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 19,
+      "hebrewText": "וַֽיַּחֲנ֖וּ בְּרִמֹּ֥ן  פָּֽרֶץ׃",
+      "kjvText": "and pitched at Rimmonparez.",
+      "highlightedWord": "at Rimmonparez."
+    },
+    {
+      "reference": "Numbers 33:20",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 20,
+      "hebrewText": "וַיִּסְע֖וּ מֵרִמֹּ֣ן  פָּ֑רֶץ   וַֽיַּחֲנ֖וּ בְּלִבְנָֽה׃",
+      "kjvText": "And they departed from Rimmonparez, and pitched",
+      "highlightedWord": "from Rimmonparez,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H7454",
+  "lemma": "רֵ֫עַ",
+  "translit": "rea",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 139:2",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 2,
+      "hebrewText": "וְקוּמִ֑י בַּ֥נְתָּה  לְ֝רֵעִ֗י   מֵרָחֽוֹק׃",
+      "kjvText": "thou understandest my thought afar off.",
+      "highlightedWord": "my thought"
+    },
+    {
+      "reference": "Psalm 139:17",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 17,
+      "hebrewText": "מַה־ יָּקְר֣וּ  רֵעֶ֣יךָ   אֵ֑ל מֶ֥ה",
+      "kjvText": "How precious also are thy thoughts unto me, O God!",
+      "highlightedWord": "also are thy thoughts"
+    }
+  ]
+}

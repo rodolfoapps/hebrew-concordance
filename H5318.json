@@ -1,0 +1,26 @@
+{
+  "number": "H5318",
+  "lemma": "נֶפְתּ֫וֹחַ",
+  "translit": "Nephtoach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:9",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 9,
+      "hebrewText": "מַעְיַן֙ מֵ֣י  נֶפְתּ֔וֹחַ   וְיָצָ֖א אֶל־",
+      "kjvText": "of the water of Nephtoah, and went out",
+      "highlightedWord": "of Nephtoah,"
+    },
+    {
+      "reference": "Joshua 18:15",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 15,
+      "hebrewText": "מַעְיַ֖ן מֵ֥י  נֶפְתּֽוֹחַ׃",
+      "kjvText": "to the well of waters of Nephtoah:",
+      "highlightedWord": "of Nephtoah:"
+    }
+  ]
+}

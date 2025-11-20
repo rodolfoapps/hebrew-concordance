@@ -1,0 +1,35 @@
+{
+  "number": "H5350",
+  "lemma": "נִקֻּדִים",
+  "translit": "niqqud or niqqud",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Joshua 9:5",
+      "book": "Joshua",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "יָבֵ֖שׁ הָיָ֥ה  נִקֻּדִֽים׃",
+      "kjvText": "was dry [and] mouldy.",
+      "highlightedWord": "[and] mouldy."
+    },
+    {
+      "reference": "Joshua 9:12",
+      "book": "Joshua",
+      "chapter": 9,
+      "verse": 12,
+      "hebrewText": "יָבֵ֔שׁ וְהָיָ֖ה  נִקֻּדִֽים׃",
+      "kjvText": "unto you; but now, behold, it is dry, and it is mouldy:",
+      "highlightedWord": "and it is mouldy:"
+    },
+    {
+      "reference": "1 Kings 14:3",
+      "book": "1 Kings",
+      "chapter": 14,
+      "verse": 3,
+      "hebrewText": "עֲשָׂרָ֨ה לֶ֧חֶם  וְנִקֻּדִ֛ים   וּבַקְבֻּ֥ק דְּבַ֖שׁ",
+      "kjvText": "loaves, and cracknels, and a cruse",
+      "highlightedWord": "and cracknels,"
+    }
+  ]
+}

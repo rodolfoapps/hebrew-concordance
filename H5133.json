@@ -1,0 +1,44 @@
+{
+  "number": "H5133",
+  "lemma": "נוֹצָה",
+  "translit": "notsah or notsah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Leviticus 1:16",
+      "book": "Leviticus",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "אֶת־ מֻרְאָת֖וֹ  בְּנֹצָתָ֑הּ   וְהִשְׁלִ֨יךְ אֹתָ֜הּ",
+      "kjvText": "his crop with his feathers, and cast",
+      "highlightedWord": "with his feathers,"
+    },
+    {
+      "reference": "Job 39:13",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 13,
+      "hebrewText": "אֶ֝בְרָ֗ה חֲסִידָ֥ה  וְנֹצָֽה׃",
+      "kjvText": "and feathers unto the ostrich?",
+      "highlightedWord": "unto the ostrich?"
+    },
+    {
+      "reference": "Ezekiel 17:3",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 3,
+      "hebrewText": "הָאֵ֔בֶר מָלֵא֙  הַנּוֹצָ֔ה   אֲשֶׁר־ ל֖וֹ",
+      "kjvText": "full of feathers, which had divers colours,",
+      "highlightedWord": "of feathers,"
+    },
+    {
+      "reference": "Ezekiel 17:7",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "כְּנָפַ֖יִם וְרַב־  נוֹצָ֑ה   וְהִנֵּה֩ הַגֶּ֨פֶן",
+      "kjvText": "and many feathers: and, behold, this vine",
+      "highlightedWord": "feathers:"
+    }
+  ]
+}

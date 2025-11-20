@@ -1,0 +1,44 @@
+{
+  "number": "H2597",
+  "lemma": "חֲנֻכַּת",
+  "translit": "chanukkah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:16",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 16,
+      "hebrewText": "בְּנֵי־ גָלוּתָ֗א  חֲנֻכַּ֛ת   בֵּית־ אֱלָהָ֥א",
+      "kjvText": "kept the dedication of this",
+      "highlightedWord": "the dedication"
+    },
+    {
+      "reference": "Ezra 6:17",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 17,
+      "hebrewText": "וְהַקְרִ֗בוּ  לַחֲנֻכַּת֮   בֵּית־ אֱלָהָ֣א",
+      "kjvText": "And offered at the dedication of this",
+      "highlightedWord": "at the dedication"
+    },
+    {
+      "reference": "Daniel 3:2",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "מְדִֽינָתָ֑א לְמֵתֵא֙  לַחֲנֻכַּ֣ת   צַלְמָ֔א דִּ֥י",
+      "kjvText": "to come to the dedication of the image",
+      "highlightedWord": "to the dedication"
+    },
+    {
+      "reference": "Daniel 3:3",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "שִׁלְטֹנֵ֣י מְדִֽינָתָ֔א  לַחֲנֻכַּ֣ת   צַלְמָ֔א דִּ֥י",
+      "kjvText": "were gathered together unto the dedication of the image",
+      "highlightedWord": "unto the dedication"
+    }
+  ]
+}

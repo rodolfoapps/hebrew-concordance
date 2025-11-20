@@ -1,0 +1,26 @@
+{
+  "number": "H6724",
+  "lemma": "צָיוֹן",
+  "translit": "tsayon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 25:5",
+      "book": "Isaiah",
+      "chapter": 25,
+      "verse": 5,
+      "hebrewText": "כְּחֹ֣רֶב  בְּצָי֔וֹן   שְׁא֥וֹן זָרִ֖ים",
+      "kjvText": "as the heat in a dry place; [even] the heat",
+      "highlightedWord": "in a dry place;"
+    },
+    {
+      "reference": "Isaiah 32:2",
+      "book": "Isaiah",
+      "chapter": 32,
+      "verse": 2,
+      "hebrewText": "כְּפַלְגֵי־ מַ֣יִם  בְּצָי֔וֹן   כְּצֵ֥ל סֶֽלַע־",
+      "kjvText": "of water in a dry place, as the shadow",
+      "highlightedWord": "in a dry place,"
+    }
+  ]
+}

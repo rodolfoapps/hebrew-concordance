@@ -1,0 +1,26 @@
+{
+  "number": "H7825",
+  "lemma": "שְׁחִיתוֹת",
+  "translit": "shechith",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 107:20",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 20,
+      "hebrewText": "וְיִרְפָּאֵ֑ם וִֽ֝ימַלֵּ֗ט  מִשְּׁחִיתוֹתָֽם׃   ׆",
+      "kjvText": "them, and delivered [them] from their destructions.",
+      "highlightedWord": "[them] from their destructions."
+    },
+    {
+      "reference": "Lamentations 4:20",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 20,
+      "hebrewText": "יְהוָ֔ה נִלְכַּ֖ד  בִּשְׁחִיתוֹתָ֑ם   אֲשֶׁ֣ר אָמַ֔רְנוּ",
+      "kjvText": "was taken in their pits, of whom we said,",
+      "highlightedWord": "in their pits,"
+    }
+  ]
+}

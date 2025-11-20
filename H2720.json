@@ -1,0 +1,80 @@
+{
+  "number": "H2720",
+  "lemma": "חָרֵב",
+  "translit": "chareb",
+  "totalOccurrences": 8,
+  "occurrences": [
+    {
+      "reference": "Leviticus 7:10",
+      "book": "Leviticus",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "בְלוּלָֽה־ בַשֶּׁ֖מֶן  וַחֲרֵבָ֑ה   לְכָל־ בְּנֵ֧י",
+      "kjvText": "with oil, and dry, shall all the sons",
+      "highlightedWord": "and dry,"
+    },
+    {
+      "reference": "Proverbs 17:1",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 1,
+      "hebrewText": "ט֤וֹב פַּ֣ת  חֲ֭רֵבָה   וְשַׁלְוָה־ בָ֑הּ",
+      "kjvText": "Better [is] a dry morsel,",
+      "highlightedWord": "[is] a dry"
+    },
+    {
+      "reference": "Jeremiah 33:10",
+      "book": "Jeremiah",
+      "chapter": 33,
+      "verse": 10,
+      "hebrewText": "אַתֶּ֣ם אֹֽמְרִ֔ים  חָרֵ֣ב   ה֔וּא מֵאֵ֥ין",
+      "kjvText": "which ye say [shall be] desolate without man",
+      "highlightedWord": "[shall be] desolate"
+    },
+    {
+      "reference": "Jeremiah 33:12",
+      "book": "Jeremiah",
+      "chapter": 33,
+      "verse": 12,
+      "hebrewText": "בַּמָּק֣וֹם הַזֶּ֗ה  הֶחָרֵ֛ב   מֵֽאֵין־ אָדָ֥ם",
+      "kjvText": "Again in this place, which is desolate without man",
+      "highlightedWord": "which is desolate"
+    },
+    {
+      "reference": "Ezekiel 36:35",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 35,
+      "hebrewText": "עֵ֑דֶן וְהֶעָרִ֧ים  הֶחֳרֵב֛וֹת   וְהַֽנְשַׁמּ֥וֹת וְהַנֶּהֱרָס֖וֹת",
+      "kjvText": "of Eden; and the waste and desolate",
+      "highlightedWord": "and the waste"
+    },
+    {
+      "reference": "Ezekiel 36:38",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 38,
+      "hebrewText": "תִּהְיֶ֙ינָה֙ הֶעָרִ֣ים  הֶחֳרֵב֔וֹת   מְלֵא֖וֹת צֹ֣אן",
+      "kjvText": "in her solemn feasts; so shall the waste cities",
+      "highlightedWord": "so shall the waste"
+    },
+    {
+      "reference": "Haggai 1:4",
+      "book": "Haggai",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "וְהַבַּ֥יִת הַזֶּ֖ה  חָרֵֽב׃",
+      "kjvText": "houses, and this house [lie] waste?",
+      "highlightedWord": "[lie] waste?"
+    },
+    {
+      "reference": "Haggai 1:9",
+      "book": "Haggai",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "אֲשֶׁר־ ה֣וּא  חָרֵ֔ב   וְאַתֶּ֥ם רָצִ֖ים",
+      "kjvText": "of mine house that [is] waste, and ye run",
+      "highlightedWord": "that [is] waste,"
+    }
+  ]
+}

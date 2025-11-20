@@ -1,0 +1,35 @@
+{
+  "number": "H3787",
+  "lemma": "כָּשֵׁר",
+  "translit": "kasher",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Esther 8:5",
+      "book": "Esther",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "חֵ֣ן לְפָנָ֗יו  וְכָשֵׁ֤ר   הַדָּבָר֙ לִפְנֵ֣י",
+      "kjvText": "and the thing [seem] right before",
+      "highlightedWord": "[seem] right"
+    },
+    {
+      "reference": "Ecclesiastes 10:10",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "יְגַבֵּ֑ר וְיִתְר֥וֹן  הַכְשֵׁ֖יר   חָכְמָֽה׃",
+      "kjvText": "but wisdom [is] profitable to direct.",
+      "highlightedWord": "to direct."
+    },
+    {
+      "reference": "Ecclesiastes 11:6",
+      "book": "Ecclesiastes",
+      "chapter": 11,
+      "verse": 6,
+      "hebrewText": "אֵ֣י זֶ֤ה  יִכְשָׁר֙   הֲזֶ֣ה אוֹ־",
+      "kjvText": "not whether shall prosper, either this or that, or whether they both",
+      "highlightedWord": "shall prosper,"
+    }
+  ]
+}

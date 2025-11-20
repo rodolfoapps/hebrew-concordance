@@ -1,0 +1,26 @@
+{
+  "number": "H4893",
+  "lemma": "מִשְׁחַת",
+  "translit": "mishchath",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 22:25",
+      "book": "Leviticus",
+      "chapter": 22,
+      "verse": 25,
+      "hebrewText": "אֵ֑לֶּה כִּ֣י  מָשְׁחָתָ֤ם   בָּהֶם֙ מ֣וּם",
+      "kjvText": "of your God of any of these; because their corruption [is] in them, [and] blemishes",
+      "highlightedWord": "of any of these; because their corruption"
+    },
+    {
+      "reference": "Isaiah 52:14",
+      "book": "Isaiah",
+      "chapter": 52,
+      "verse": 14,
+      "hebrewText": "רַבִּ֔ים כֵּן־  מִשְׁחַ֥ת   מֵאִ֖ישׁ מַרְאֵ֑הוּ",
+      "kjvText": "at thee; his visage was so marred more than any man,",
+      "highlightedWord": "was so marred"
+    }
+  ]
+}

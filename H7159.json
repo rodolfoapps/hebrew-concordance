@@ -1,0 +1,26 @@
+{
+  "number": "H7159",
+  "lemma": "קָרַם",
+  "translit": "qaram",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 37:6",
+      "book": "Ezekiel",
+      "chapter": 37,
+      "verse": 6,
+      "hebrewText": "עֲלֵיכֶ֣ם בָּשָׂ֗ר  וְקָרַמְתִּ֤י   עֲלֵיכֶם֙ ע֔וֹר",
+      "kjvText": "flesh upon you, and cover you with skin,",
+      "highlightedWord": "upon you, and cover"
+    },
+    {
+      "reference": "Ezekiel 37:8",
+      "book": "Ezekiel",
+      "chapter": 37,
+      "verse": 8,
+      "hebrewText": "וּבָשָׂ֣ר עָלָ֔ה  וַיִּקְרַ֧ם   עֲלֵיהֶ֛ם ע֖וֹר",
+      "kjvText": "upon them, and the skin covered them above:",
+      "highlightedWord": "covered"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H1047",
+  "lemma": "בֵּית",
+  "translit": "Beth Peor",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 3:29",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 29,
+      "hebrewText": "מ֖וּל בֵּ֥ית  פְּעֽוֹר׃   פ",
+      "kjvText": "in the valley over against Bethpeor.",
+      "highlightedWord": "Bethpeor."
+    },
+    {
+      "reference": "Deuteronomy 4:46",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 46,
+      "hebrewText": "מ֚וּל בֵּ֣ית  פְּע֔וֹר   בְּאֶ֗רֶץ סִיחֹן֙",
+      "kjvText": "over against Bethpeor, in the land",
+      "highlightedWord": "Bethpeor,"
+    },
+    {
+      "reference": "Deuteronomy 34:6",
+      "book": "Deuteronomy",
+      "chapter": 34,
+      "verse": 6,
+      "hebrewText": "מ֖וּל בֵּ֣ית  פְּע֑וֹר   וְלֹֽא־ יָדַ֥ע",
+      "kjvText": "over against Bethpeor: but no man",
+      "highlightedWord": "Bethpeor:"
+    },
+    {
+      "reference": "Joshua 13:20",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 20,
+      "hebrewText": "וּבֵ֥ית  פְּע֛וֹר   וְאַשְׁדּ֥וֹת הַפִּסְגָּ֖ה",
+      "kjvText": "And Bethpeor, and Ashdothpisgah,",
+      "highlightedWord": "And Bethpeor,"
+    }
+  ]
+}

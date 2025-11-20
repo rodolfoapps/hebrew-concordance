@@ -1,0 +1,35 @@
+{
+  "number": "H3359",
+  "lemma": "יְקַמְיָה",
+  "translit": "Yeqamyah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 2:41",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 41,
+      "hebrewText": "הוֹלִ֣יד אֶת־  יְקַמְיָ֔ה   וִֽיקַמְיָ֖ה הֹלִ֥יד",
+      "kjvText": "begat Jekamiah, and Jekamiah",
+      "highlightedWord": "Jekamiah,"
+    },
+    {
+      "reference": "1 Chronicles 2:41",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 41,
+      "hebrewText": "אֶת־ יְקַמְיָ֔ה  וִֽיקַמְיָ֖ה   הֹלִ֥יד אֶת־",
+      "kjvText": "Jekamiah, and Jekamiah begat",
+      "highlightedWord": "and Jekamiah"
+    },
+    {
+      "reference": "1 Chronicles 3:18",
+      "book": "1 Chronicles",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "וּפְדָיָ֖ה וְשֶׁנְאַצַּ֑ר  יְקַמְיָ֥ה   הוֹשָׁמָ֖ע וּנְדַבְיָֽה׃",
+      "kjvText": "and Shenazar, Jecamiah, Hoshama,",
+      "highlightedWord": "Jecamiah,"
+    }
+  ]
+}

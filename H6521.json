@@ -1,0 +1,35 @@
+{
+  "number": "H6521",
+  "lemma": "פְּרָזִי",
+  "translit": "perazi",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 3:5",
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 5,
+      "hebrewText": "לְבַ֛ד מֵעָרֵ֥י  הַפְּרָזִ֖י   הַרְבֵּ֥ה מְאֹֽד׃",
+      "kjvText": "and bars; beside unwalled towns",
+      "highlightedWord": "beside unwalled"
+    },
+    {
+      "reference": "1 Samuel 6:18",
+      "book": "1 Samuel",
+      "chapter": 6,
+      "verse": 18,
+      "hebrewText": "וְעַ֖ד כֹּ֣פֶר  הַפְּרָזִ֑י   וְעַ֣ד ׀ אָבֵ֣ל",
+      "kjvText": "cities, and of country villages,",
+      "highlightedWord": "and of country"
+    },
+    {
+      "reference": "Esther 9:19",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 19,
+      "hebrewText": "[הַפְּרֹוזִים כ]  (הַפְּרָזִ֗ים   ק) הַיֹּשְׁבִים֮",
+      "kjvText": "Therefore the Jews of the villages, that dwelt",
+      "highlightedWord": "of the villages,"
+    }
+  ]
+}

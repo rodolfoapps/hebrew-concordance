@@ -1,0 +1,26 @@
+{
+  "number": "H8022",
+  "lemma": "שַׁלְמַנְאֶ֫סֶר",
+  "translit": "Shalmaneser",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Kings 17:3",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 3,
+      "hebrewText": "עָלָ֣יו עָלָ֔ה  שַׁלְמַנְאֶ֖סֶר   מֶ֣לֶךְ אַשּׁ֑וּר",
+      "kjvText": "Against him came up Shalmaneser king",
+      "highlightedWord": "Shalmaneser"
+    },
+    {
+      "reference": "2 Kings 18:9",
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 9,
+      "hebrewText": "יִשְׂרָאֵ֑ל עָלָ֞ה  שַׁלְמַנְאֶ֧סֶר   מֶֽלֶךְ־ אַשּׁ֛וּר",
+      "kjvText": "of Israel, [that] Shalmaneser king",
+      "highlightedWord": "[that] Shalmaneser"
+    }
+  ]
+}

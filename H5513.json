@@ -1,0 +1,26 @@
+{
+  "number": "H5513",
+  "lemma": "סִינִי",
+  "translit": "Sini",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 10:17",
+      "book": "Genesis",
+      "chapter": 10,
+      "verse": 17,
+      "hebrewText": "הַֽעַרְקִ֖י וְאֶת־  הַסִּינִֽי׃",
+      "kjvText": "and the Arkite, and the Sinite,",
+      "highlightedWord": "and the Sinite,"
+    },
+    {
+      "reference": "1 Chronicles 1:15",
+      "book": "1 Chronicles",
+      "chapter": 1,
+      "verse": 15,
+      "hebrewText": "הַֽעַרְקִ֖י וְאֶת־  הַסִּינִֽי׃",
+      "kjvText": "and the Arkite, and the Sinite,",
+      "highlightedWord": "and the Sinite,"
+    }
+  ]
+}

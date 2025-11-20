@@ -1,0 +1,35 @@
+{
+  "number": "H4982",
+  "lemma": "מַתְּנַי",
+  "translit": "Mattenay",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 10:33",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 33,
+      "hebrewText": "מִבְּנֵ֖י חָשֻׁ֑ם  מַתְּנַ֤י   מַתַּתָּה֙ זָבָ֣ד",
+      "kjvText": "of Hashum; Mattenai, Mattathah,",
+      "highlightedWord": "Mattenai,"
+    },
+    {
+      "reference": "Ezra 10:37",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 37,
+      "hebrewText": "מַתַּנְיָ֥ה  מַתְּנַ֖י   [וְיַעֲשֹׂו כ]",
+      "kjvText": "Mattaniah, Mattenai, and Jaasau,",
+      "highlightedWord": "Mattenai,"
+    },
+    {
+      "reference": "Nehemiah 12:19",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 19,
+      "hebrewText": "וּלְיוֹיָרִ֣יב  מַתְּנַ֔י   לִֽידַֽעְיָ֖ה עֻזִּֽי׃",
+      "kjvText": "And of Joiarib, Mattenai; of Jedaiah,",
+      "highlightedWord": "Mattenai;"
+    }
+  ]
+}

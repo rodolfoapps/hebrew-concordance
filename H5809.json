@@ -1,0 +1,35 @@
+{
+  "number": "H5809",
+  "lemma": "עַזּוּר",
+  "translit": "Azzur or Azzur",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 10:17",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 17,
+      "hebrewText": "אָטֵ֥ר חִזְקִיָּ֖ה  עַזּֽוּר׃",
+      "kjvText": "Ater, Hizkijah, Azzur,",
+      "highlightedWord": "Azzur,"
+    },
+    {
+      "reference": "Jeremiah 28:1",
+      "book": "Jeremiah",
+      "chapter": 28,
+      "verse": 1,
+      "hebrewText": "חֲנַנְיָה֩ בֶן־  עַזּ֨וּר   הַנָּבִ֜יא אֲשֶׁ֤ר",
+      "kjvText": "the son of Azur the prophet,",
+      "highlightedWord": "of Azur"
+    },
+    {
+      "reference": "Ezekiel 11:1",
+      "book": "Ezekiel",
+      "chapter": 11,
+      "verse": 1,
+      "hebrewText": "יַאֲזַנְיָ֧ה בֶן־  עַזֻּ֛ר   וְאֶת־ פְּלַטְיָ֥הוּ",
+      "kjvText": "the son of Azur, and Pelatiah",
+      "highlightedWord": "of Azur,"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H7095",
+  "lemma": "קֶ֫צֶב",
+  "translit": "qetseb",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 6:25",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 25,
+      "hebrewText": "מִדָּ֥ה אַחַ֛ת  וְקֶ֥צֶב   אֶחָ֖ד לִשְׁנֵ֥י",
+      "kjvText": "measure and one size.",
+      "highlightedWord": "size."
+    },
+    {
+      "reference": "1 Kings 7:37",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 37,
+      "hebrewText": "מִדָּ֥ה אַחַ֛ת  קֶ֥צֶב   אֶחָ֖ד לְכֻלָּֽהְנָה׃",
+      "kjvText": "measure, [and] one size.",
+      "highlightedWord": "size."
+    },
+    {
+      "reference": "Jonah 2:6",
+      "book": "Jonah",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "לְקִצְבֵ֤י   הָרִים֙ יָרַ֔דְתִּי",
+      "kjvText": "I went down to the bottoms of the mountains;",
+      "highlightedWord": "to the bottoms"
+    }
+  ]
+}

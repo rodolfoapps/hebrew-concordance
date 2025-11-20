@@ -1,0 +1,44 @@
+{
+  "number": "H1859",
+  "lemma": "דָּר",
+  "translit": "dar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:3",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "וְשָׁלְטָנֵ֖הּ עִם־  דָּ֥ר   וְדָֽר׃",
+      "kjvText": "[is] from generation to generation.",
+      "highlightedWord": "generation"
+    },
+    {
+      "reference": "Daniel 4:3",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "עִם־ דָּ֥ר  וְדָֽר׃",
+      "kjvText": "[is] from generation to generation.",
+      "highlightedWord": "to generation."
+    },
+    {
+      "reference": "Daniel 4:34",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 34,
+      "hebrewText": "וּמַלְכוּתֵ֖הּ עִם־  דָּ֥ר   וְדָֽר׃",
+      "kjvText": "[is] from generation to generation:",
+      "highlightedWord": "generation"
+    },
+    {
+      "reference": "Daniel 4:34",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 34,
+      "hebrewText": "עִם־ דָּ֥ר  וְדָֽר׃",
+      "kjvText": "[is] from generation to generation:",
+      "highlightedWord": "to generation:"
+    }
+  ]
+}

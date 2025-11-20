@@ -1,0 +1,35 @@
+{
+  "number": "H6648",
+  "lemma": "צֶ֫בַע",
+  "translit": "tseba",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Judges 5:30",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 30,
+      "hebrewText": "גֶּ֔בֶר שְׁלַ֤ל  צְבָעִים֙   לְסִ֣יסְרָ֔א שְׁלַ֥ל",
+      "kjvText": "a prey of divers colours, a prey",
+      "highlightedWord": "of divers colours,"
+    },
+    {
+      "reference": "Judges 5:30",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 30,
+      "hebrewText": "לְסִ֣יסְרָ֔א שְׁלַ֥ל  צְבָעִ֖ים   רִקְמָ֑ה צֶ֥בַע",
+      "kjvText": "a prey of divers colours of needlework,",
+      "highlightedWord": "of divers colours"
+    },
+    {
+      "reference": "Judges 5:30",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 30,
+      "hebrewText": "צְבָעִ֖ים רִקְמָ֑ה  צֶ֥בַע   רִקְמָתַ֖יִם לְצַוְּארֵ֥י",
+      "kjvText": "of needlework, of divers colours of needlework on both sides,",
+      "highlightedWord": "of divers colours"
+    }
+  ]
+}

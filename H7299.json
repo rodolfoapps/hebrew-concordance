@@ -1,0 +1,26 @@
+{
+  "number": "H7299",
+  "lemma": "רֵו",
+  "translit": "rev",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:31",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 31,
+      "hebrewText": "קָאֵ֣ם לְקָבְלָ֑ךְ  וְרֵוֵ֖הּ   דְּחִֽיל׃",
+      "kjvText": "before thee; and the form thereof [was] terrible.",
+      "highlightedWord": "thee; and the form"
+    },
+    {
+      "reference": "Daniel 3:25",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 25,
+      "hebrewText": "אִיתַ֣י בְּה֑וֹן  וְרֵוֵהּ֙   דִּ֣י [רְבִיעָיָא",
+      "kjvText": "hurt; and the form of the fourth",
+      "highlightedWord": "and the form"
+    }
+  ]
+}

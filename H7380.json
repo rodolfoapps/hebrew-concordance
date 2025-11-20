@@ -1,0 +1,26 @@
+{
+  "number": "H7380",
+  "lemma": "רִיבַי",
+  "translit": "Ribay",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 23:29",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 29,
+      "hebrewText": "אִתַּי֙ בֶּן־  רִיבַ֔י   מִגִּבְעַ֖ת בְּנֵ֥י",
+      "kjvText": "the son of Ribai out of Gibeah",
+      "highlightedWord": "of Ribai"
+    },
+    {
+      "reference": "1 Chronicles 11:31",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 31,
+      "hebrewText": "אִיתַ֣י בֶּן־  רִיבַ֗י   מִגִּבְעַת֙ בְּנֵ֣י",
+      "kjvText": "the son of Ribai of Gibeah,",
+      "highlightedWord": "of Ribai"
+    }
+  ]
+}

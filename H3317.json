@@ -1,0 +1,26 @@
+{
+  "number": "H3317",
+  "lemma": "יִפְתַּח־אֵל",
+  "translit": "Yiphtach-el",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 19:14",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 14,
+      "hebrewText": "גֵּ֖י יִפְתַּח־  אֵֽל׃",
+      "kjvText": "thereof are in the valley of Jiphthahel:",
+      "highlightedWord": "of Jiphthahel:"
+    },
+    {
+      "reference": "Joshua 19:27",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 27,
+      "hebrewText": "וּבְגֵ֨י יִפְתַּח־  אֵ֥ל   צָפ֛וֹנָה בֵּ֥ית",
+      "kjvText": "and to the valley of Jiphthahel toward the north side",
+      "highlightedWord": "of Jiphthahel"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H2982",
+  "lemma": "יְבוּס",
+  "translit": "Yebus",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Judges 19:10",
+      "book": "Judges",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "עַד־ נֹ֣כַח  יְב֔וּס   הִ֖יא יְרוּשָׁלִָ֑ם",
+      "kjvText": "over against Jebus, which [is] Jerusalem;",
+      "highlightedWord": "Jebus,"
+    },
+    {
+      "reference": "Judges 19:11",
+      "book": "Judges",
+      "chapter": 19,
+      "verse": 11,
+      "hebrewText": "הֵ֣ם עִם־  יְב֔וּס   וְהַיּ֖וֹם רַ֣ד",
+      "kjvText": "[And] when they [were] by Jebus, the day",
+      "highlightedWord": "[And] when they [were] by Jebus,"
+    },
+    {
+      "reference": "1 Chronicles 11:4",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 4,
+      "hebrewText": "יְרוּשָׁלִַ֖ם הִ֣יא  יְב֑וּס   וְשָׁם֙ הַיְבוּסִ֔י",
+      "kjvText": "to Jerusalem, which [is] Jebus; where the Jebusites",
+      "highlightedWord": "which [is] Jebus;"
+    },
+    {
+      "reference": "1 Chronicles 11:5",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 5,
+      "hebrewText": "וַיֹּ֨אמְר֜וּ יֹשְׁבֵ֤י  יְבוּס֙   לְדָוִ֔יד לֹ֥א",
+      "kjvText": "And the inhabitants of Jebus said",
+      "highlightedWord": "of Jebus"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H3681",
+  "lemma": "כְּסוּי",
+  "translit": "kasuy",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 4:6",
+      "book": "Numbers",
+      "chapter": 4,
+      "verse": 6,
+      "hebrewText": "וְנָתְנ֣וּ עָלָ֗יו  כְּסוּי֙   ע֣וֹר תַּ֔חַשׁ",
+      "kjvText": "And shall put thereon the covering of badgers'",
+      "highlightedWord": "thereon the covering"
+    },
+    {
+      "reference": "Numbers 4:14",
+      "book": "Numbers",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "וּפָרְשׂ֣וּ עָלָ֗יו  כְּס֛וּי   ע֥וֹר תַּ֖חַשׁ",
+      "kjvText": "and they shall spread upon it a covering of badgers'",
+      "highlightedWord": "upon it a covering"
+    }
+  ]
+}

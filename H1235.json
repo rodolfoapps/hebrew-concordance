@@ -1,0 +1,26 @@
+{
+  "number": "H1235",
+  "lemma": "בֶּ֫קַע",
+  "translit": "beqa",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 24:22",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 22,
+      "hebrewText": "נֶ֣זֶם זָהָ֔ב  בֶּ֖קַע   מִשְׁקָל֑וֹ וּשְׁנֵ֤י",
+      "kjvText": "earring of half a shekel weight,",
+      "highlightedWord": "of half a shekel"
+    },
+    {
+      "reference": "Exodus 38:26",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 26,
+      "hebrewText": "בֶּ֚קַע   לַגֻּלְגֹּ֔לֶת מַחֲצִ֥ית",
+      "kjvText": "A bekah for every man, [that is], half",
+      "highlightedWord": "A bekah"
+    }
+  ]
+}

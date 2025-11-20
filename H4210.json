@@ -1,0 +1,521 @@
+{
+  "number": "H4210",
+  "lemma": "מִזְמוֹר",
+  "translit": "mizmor",
+  "totalOccurrences": 57,
+  "occurrences": [
+    {
+      "reference": "Psalm 3:1",
+      "book": "Psalm",
+      "chapter": 3,
+      "verse": 1,
+      "hebrewText": "מִזְמ֥וֹר   לְדָוִ֑ד בְּ֝בָרְח֗וֹ",
+      "kjvText": "< of David, when he fled",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 4:1",
+      "book": "Psalm",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֥חַ בִּנְגִינ֗וֹת  מִזְמ֥וֹר   לְדָוִֽד׃ בְּקָרְאִ֡י",
+      "kjvText": "on Neginoth, A Psalm of David.>>",
+      "highlightedWord": "A Psalm"
+    },
+    {
+      "reference": "Psalm 5:1",
+      "book": "Psalm",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "אֶֽל־ הַנְּחִיל֗וֹת  מִזְמ֥וֹר   לְדָוִֽד׃ אֲמָרַ֖י",
+      "kjvText": "upon Nehiloth, A Psalm of David.>>",
+      "highlightedWord": "A Psalm"
+    },
+    {
+      "reference": "Psalm 6:1",
+      "book": "Psalm",
+      "chapter": 6,
+      "verse": 1,
+      "hebrewText": "עַֽל־ הַשְּׁמִינִ֗ית  מִזְמ֥וֹר   לְדָוִֽד׃ יְֽהוָ֗ה",
+      "kjvText": "upon Sheminith, A Psalm of David.>>",
+      "highlightedWord": "A Psalm"
+    },
+    {
+      "reference": "Psalm 8:1",
+      "book": "Psalm",
+      "chapter": 8,
+      "verse": 1,
+      "hebrewText": "עַֽל־ הַגִּתִּ֗ית  מִזְמ֥וֹר   לְדָוִֽד׃ יְהוָ֤ה",
+      "kjvText": "upon Gittith, A Psalm of David.>>",
+      "highlightedWord": "A Psalm"
+    },
+    {
+      "reference": "Psalm 9:1",
+      "book": "Psalm",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "עַלְמ֥וּת לַבֵּ֗ן  מִזְמ֥וֹר   לְדָוִֽד׃ אוֹדֶ֣ה",
+      "kjvText": "upon Muthlabben, A Psalm of David.>>",
+      "highlightedWord": "A Psalm"
+    },
+    {
+      "reference": "Psalm 12:1",
+      "book": "Psalm",
+      "chapter": 12,
+      "verse": 1,
+      "hebrewText": "עַֽל־ הַשְּׁמִינִ֗ית  מִזְמ֥וֹר   לְדָוִֽד׃ הוֹשִׁ֣יעָה",
+      "kjvText": "upon Sheminith, A Psalm of David.>>",
+      "highlightedWord": "A Psalm"
+    },
+    {
+      "reference": "Psalm 13:1",
+      "book": "Psalm",
+      "chapter": 13,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֗חַ  מִזְמ֥וֹר   לְדָוִֽד׃ עַד־",
+      "kjvText": "<A Psalm",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 15:1",
+      "book": "Psalm",
+      "chapter": 15,
+      "verse": 1,
+      "hebrewText": "מִזְמ֗וֹר   לְדָ֫וִ֥ד יְ֭הֹוָה",
+      "kjvText": "< of David.>>",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 19:1",
+      "book": "Psalm",
+      "chapter": 19,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֗חַ  מִזְמ֥וֹר   לְדָוִֽד׃ הַשָּׁמַ֗יִם",
+      "kjvText": "<A Psalm",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 20:1",
+      "book": "Psalm",
+      "chapter": 20,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֗חַ  מִזְמ֥וֹר   לְדָוִֽד׃ יַֽעַנְךָ֣",
+      "kjvText": "<A Psalm of David.>>",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 21:1",
+      "book": "Psalm",
+      "chapter": 21,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֗חַ  מִזְמ֥וֹר   לְדָוִֽד׃ יְֽהוָ֗ה",
+      "kjvText": "<A Psalm of David.>>",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 22:1",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 1,
+      "hebrewText": "אַיֶּ֥לֶת הַשַּׁ֗חַר  מִזְמ֥וֹר   לְדָוִֽד׃ אֵלִ֣י",
+      "kjvText": "Shahar, A Psalm of David.>>",
+      "highlightedWord": "A Psalm"
+    },
+    {
+      "reference": "Psalm 23:1",
+      "book": "Psalm",
+      "chapter": 23,
+      "verse": 1,
+      "hebrewText": "מִזְמ֥וֹר   לְדָוִ֑ד יְהוָ֥ה",
+      "kjvText": "< of David.>>",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 24:1",
+      "book": "Psalm",
+      "chapter": 24,
+      "verse": 1,
+      "hebrewText": "לְדָוִ֗ד  מִ֫זְמ֥וֹר   לַֽ֭יהוָה הָאָ֣רֶץ",
+      "kjvText": "< of David.>>",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 29:1",
+      "book": "Psalm",
+      "chapter": 29,
+      "verse": 1,
+      "hebrewText": "מִזְמ֗וֹר   לְדָ֫וִ֥ד הָב֣וּ",
+      "kjvText": "< of David.>>",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 30:1",
+      "book": "Psalm",
+      "chapter": 30,
+      "verse": 1,
+      "hebrewText": "מִזְמ֡וֹר   שִׁיר־ חֲנֻכַּ֖ת",
+      "kjvText": "< [and] Song",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 31:1",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֗חַ  מִזְמ֥וֹר   לְדָוִֽד׃ בְּךָ֖",
+      "kjvText": "<A Psalm",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 38:1",
+      "book": "Psalm",
+      "chapter": 38,
+      "verse": 1,
+      "hebrewText": "מִזְמ֖וֹר   לְדָוִ֣ד לְהַזְכִּֽיר׃",
+      "kjvText": "< of David,",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 39:1",
+      "book": "Psalm",
+      "chapter": 39,
+      "verse": 1,
+      "hebrewText": "(לִֽידוּת֗וּן ק)  מִזְמ֥וֹר   לְדָוִֽד׃ אָמַ֗רְתִּי",
+      "kjvText": "[even] to Jeduthun, A Psalm of David.>>",
+      "highlightedWord": "A Psalm"
+    },
+    {
+      "reference": "Psalm 40:1",
+      "book": "Psalm",
+      "chapter": 40,
+      "verse": 1,
+      "hebrewText": "לַ֝מְנַצֵּ֗חַ לְדָוִ֥ד  מִזְמֽוֹר׃   קַוֹּ֣ה קִוִּ֣יתִי",
+      "kjvText": "<A Psalm",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 41:1",
+      "book": "Psalm",
+      "chapter": 41,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֗חַ  מִזְמ֥וֹר   לְדָוִֽד׃ אַ֭שְׁרֵי",
+      "kjvText": "<A Psalm",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 47:1",
+      "book": "Psalm",
+      "chapter": 47,
+      "verse": 1,
+      "hebrewText": "לִבְנֵי־ קֹ֬רַח  מִזְמֽוֹר׃   כָּֽל־ הָ֭עַמִּים",
+      "kjvText": "<A Psalm",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 48:1",
+      "book": "Psalm",
+      "chapter": 48,
+      "verse": 1,
+      "hebrewText": "שִׁ֥יר  מִ֝זְמוֹר   לִבְנֵי־ קֹֽרַח׃",
+      "kjvText": "<[and] Psalm",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 49:1",
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 1,
+      "hebrewText": "לִבְנֵי־ קֹ֬רַח  מִזְמֽוֹר׃   שִׁמְעוּ־ זֹ֭את",
+      "kjvText": "<A Psalm for the sons",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 50:1",
+      "book": "Psalm",
+      "chapter": 50,
+      "verse": 1,
+      "hebrewText": "מִזְמ֗וֹר   לְאָ֫סָ֥ף אֵ֤ל ׀",
+      "kjvText": "< of Asaph.>>",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 51:1",
+      "book": "Psalm",
+      "chapter": 51,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֗חַ  מִזְמ֥וֹר   לְדָוִֽד׃ בְּֽבוֹא־",
+      "kjvText": "<A Psalm",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 62:1",
+      "book": "Psalm",
+      "chapter": 62,
+      "verse": 1,
+      "hebrewText": "עַֽל־ יְדוּת֗וּן  מִזְמ֥וֹר   לְדָוִֽד׃ אַ֣ךְ",
+      "kjvText": "to Jeduthun, A Psalm of David.>>",
+      "highlightedWord": "A Psalm"
+    },
+    {
+      "reference": "Psalm 63:1",
+      "book": "Psalm",
+      "chapter": 63,
+      "verse": 1,
+      "hebrewText": "מִזְמ֥וֹר   לְדָוִ֑ד בִּ֝הְיוֹת֗וֹ",
+      "kjvText": "< of David,",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 64:1",
+      "book": "Psalm",
+      "chapter": 64,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֗חַ  מִזְמ֥וֹר   לְדָוִֽד׃ שְׁמַע־",
+      "kjvText": "<A Psalm",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 65:1",
+      "book": "Psalm",
+      "chapter": 65,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֥חַ  מִזְמ֗וֹר   לְדָוִ֥ד שִֽׁיר׃",
+      "kjvText": "<A Psalm [and] Song",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 66:1",
+      "book": "Psalm",
+      "chapter": 66,
+      "verse": 1,
+      "hebrewText": "לַ֭מְנַצֵּחַ שִׁ֣יר  מִזְמ֑וֹר   הָרִ֥יעוּ לֵ֝אלֹהִים",
+      "kjvText": "A Song [or] Psalm.>>",
+      "highlightedWord": "[or] Psalm.&gt;&gt;"
+    },
+    {
+      "reference": "Psalm 67:1",
+      "book": "Psalm",
+      "chapter": 67,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֥ח בִּנְגִינֹ֗ת  מִזְמ֥וֹר   שִֽׁיר׃ אֱלֹהִ֗ים",
+      "kjvText": "on Neginoth, A Psalm [or] Song.>>",
+      "highlightedWord": "A Psalm"
+    },
+    {
+      "reference": "Psalm 68:1",
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֥חַ לְדָוִ֗ד  מִזְמ֥וֹר   שִֽׁיר׃ יָק֣וּם",
+      "kjvText": "<A Psalm [or] Song",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 73:1",
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 1,
+      "hebrewText": "מִזְמ֗וֹר   לְאָ֫סָ֥ף אַ֤ךְ",
+      "kjvText": "< of Asaph.>>",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 75:1",
+      "book": "Psalm",
+      "chapter": 75,
+      "verse": 1,
+      "hebrewText": "אַל־ תַּשְׁחֵ֑ת  מִזְמ֖וֹר   לְאָסָ֣ף שִֽׁיר׃",
+      "kjvText": "Altaschith, A Psalm [or] Song",
+      "highlightedWord": "A Psalm"
+    },
+    {
+      "reference": "Psalm 76:1",
+      "book": "Psalm",
+      "chapter": 76,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֥חַ בִּנְגִינֹ֑ת  מִזְמ֖וֹר   לְאָסָ֣ף שִֽׁיר׃",
+      "kjvText": "on Neginoth, A Psalm [or] Song",
+      "highlightedWord": "A Psalm"
+    },
+    {
+      "reference": "Psalm 77:1",
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 1,
+      "hebrewText": "ק) לְאָסָ֥ף  מִזְמֽוֹר׃   קוֹלִ֣י אֶל־",
+      "kjvText": "to Jeduthun, A Psalm of Asaph.>>",
+      "highlightedWord": "A Psalm"
+    },
+    {
+      "reference": "Psalm 79:1",
+      "book": "Psalm",
+      "chapter": 79,
+      "verse": 1,
+      "hebrewText": "מִזְמ֗וֹר   לְאָ֫סָ֥ף אֱ‍ֽלֹהִ֡ים",
+      "kjvText": "< of Asaph.>>",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 80:1",
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 1,
+      "hebrewText": "עֵד֖וּת לְאָסָ֣ף  מִזְמֽוֹר׃   רֹ֘עֵ֤ה יִשְׂרָאֵ֨ל ׀",
+      "kjvText": "upon Shoshannimeduth, A Psalm of Asaph.>>",
+      "highlightedWord": "A Psalm"
+    },
+    {
+      "reference": "Psalm 82:1",
+      "book": "Psalm",
+      "chapter": 82,
+      "verse": 1,
+      "hebrewText": "מִזְמ֗וֹר   לְאָ֫סָ֥ף אֱ‍ֽלֹהִ֗ים",
+      "kjvText": "< of Asaph.>>",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 83:1",
+      "book": "Psalm",
+      "chapter": 83,
+      "verse": 1,
+      "hebrewText": "שִׁ֖יר  מִזְמ֣וֹר   לְאָסָֽף׃ אֱלֹהִ֥ים",
+      "kjvText": "<[or] Psalm",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 84:1",
+      "book": "Psalm",
+      "chapter": 84,
+      "verse": 1,
+      "hebrewText": "לִבְנֵי־ קֹ֥רַח  מִזְמֽוֹר׃   מַה־ יְּדִיד֥וֹת",
+      "kjvText": "upon Gittith, A Psalm for the sons",
+      "highlightedWord": "A Psalm"
+    },
+    {
+      "reference": "Psalm 85:1",
+      "book": "Psalm",
+      "chapter": 85,
+      "verse": 1,
+      "hebrewText": "לִבְנֵי־ קֹ֬רַח  מִזְמֽוֹר׃   רָצִ֣יתָ יְהוָ֣ה",
+      "kjvText": "<A Psalm",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 87:1",
+      "book": "Psalm",
+      "chapter": 87,
+      "verse": 1,
+      "hebrewText": "לִבְנֵי־ קֹ֭רַח  מִזְמ֣וֹר   שִׁ֑יר יְ֝סוּדָת֗וֹ",
+      "kjvText": "< [or] Song for the sons",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 88:1",
+      "book": "Psalm",
+      "chapter": 88,
+      "verse": 1,
+      "hebrewText": "שִׁ֥יר  מִזְמ֗וֹר   לִבְנֵ֫י קֹ֥רַח",
+      "kjvText": "<[or] Psalm",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 92:1",
+      "book": "Psalm",
+      "chapter": 92,
+      "verse": 1,
+      "hebrewText": "מִזְמ֥וֹר   שִׁ֗יר לְי֣וֹם",
+      "kjvText": "< [or] Song for the sabbath",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 98:1",
+      "book": "Psalm",
+      "chapter": 98,
+      "verse": 1,
+      "hebrewText": "מִזְמ֡וֹר   שִׁ֤ירוּ לַֽיהוָ֨ה ׀",
+      "kjvText": "<>",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 100:1",
+      "book": "Psalm",
+      "chapter": 100,
+      "verse": 1,
+      "hebrewText": "מִזְמ֥וֹר   לְתוֹדָ֑ה הָרִ֥יעוּ",
+      "kjvText": "< of praise.>>",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 101:1",
+      "book": "Psalm",
+      "chapter": 101,
+      "verse": 1,
+      "hebrewText": "לְדָוִ֗ד  מִ֫זְמ֥וֹר   חֶֽסֶד־ וּמִשְׁפָּ֥ט",
+      "kjvText": "< of David.>>",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 108:1",
+      "book": "Psalm",
+      "chapter": 108,
+      "verse": 1,
+      "hebrewText": "שִׁ֖יר  מִזְמ֣וֹר   לְדָוִֽד׃ נָכ֣וֹן",
+      "kjvText": "<[or] Psalm",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 109:1",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 1,
+      "hebrewText": "לַ֭מְנַצֵּחַ לְדָוִ֣ד  מִזְמ֑וֹר   אֱלֹהֵ֥י תְ֝הִלָּתִ֗י",
+      "kjvText": "<A Psalm",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 110:1",
+      "book": "Psalm",
+      "chapter": 110,
+      "verse": 1,
+      "hebrewText": "לְדָוִ֗ד  מִ֫זְמ֥וֹר   נְאֻ֤ם יְהוָ֨ה ׀",
+      "kjvText": "< of David.>>",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 139:1",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 1,
+      "hebrewText": "לַ֭מְנַצֵּחַ לְדָוִ֣ד  מִזְמ֑וֹר   יְהוָ֥ה חֲ֝קַרְתַּ֗נִי",
+      "kjvText": "<A Psalm",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 140:1",
+      "book": "Psalm",
+      "chapter": 140,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֗חַ  מִזְמ֥וֹר   לְדָוִֽד׃ חַלְּצֵ֣נִי",
+      "kjvText": "<A Psalm",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 141:1",
+      "book": "Psalm",
+      "chapter": 141,
+      "verse": 1,
+      "hebrewText": "מִזְמ֗וֹר   לְדָ֫וִ֥ד יְהוָ֣ה",
+      "kjvText": "< of David.>>",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 143:1",
+      "book": "Psalm",
+      "chapter": 143,
+      "verse": 1,
+      "hebrewText": "מִזְמ֗וֹר   לְדָ֫וִ֥ד יְהוָ֤ה ׀",
+      "kjvText": "< of David.>>",
+      "highlightedWord": ""
+    }
+  ]
+}

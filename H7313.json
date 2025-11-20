@@ -1,0 +1,44 @@
+{
+  "number": "H7313",
+  "lemma": "רוּם",
+  "translit": "rum",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:37",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 37,
+      "hebrewText": "נְבוּכַדְנֶצַּ֗ר מְשַׁבַּ֨ח  וּמְרוֹמֵ֤ם   וּמְהַדַּר֙ לְמֶ֣לֶךְ",
+      "kjvText": "praise and extol and honour",
+      "highlightedWord": "and extol"
+    },
+    {
+      "reference": "Daniel 5:19",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 19,
+      "hebrewText": "צָבֵא֙ הֲוָ֣ה  מָרִ֔ים   וְדִֽי־ הֲוָ֥ה",
+      "kjvText": "But when his heart was lifted up, and his mind",
+      "highlightedWord": "was lifted up,"
+    },
+    {
+      "reference": "Daniel 5:20",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 20,
+      "hebrewText": "וּכְדִי֙  רִ֣ם   לִבְבֵ֔הּ וְרוּחֵ֖הּ",
+      "kjvText": "But when his heart was lifted up, and his mind",
+      "highlightedWord": "was lifted up,"
+    },
+    {
+      "reference": "Daniel 5:23",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 23,
+      "hebrewText": "מָרֵֽא־ שְׁמַיָּ֣א ׀  הִתְרוֹמַ֡מְתָּ   וּלְמָֽאנַיָּ֨א דִֽי־",
+      "kjvText": "But hast lifted up thyself against",
+      "highlightedWord": "But hast lifted up"
+    }
+  ]
+}

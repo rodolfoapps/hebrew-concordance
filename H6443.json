@@ -1,0 +1,62 @@
+{
+  "number": "H6443",
+  "lemma": "פְּנִינִים",
+  "translit": "peninim",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Job 28:18",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 18,
+      "hebrewText": "וּמֶ֥שֶׁךְ חָ֝כְמָ֗ה  מִפְּנִינִֽים׃",
+      "kjvText": "of wisdom [is] above rubies.",
+      "highlightedWord": "[is] above rubies."
+    },
+    {
+      "reference": "Proverbs 3:15",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "[מִפְּנִיִּים כ]  (מִפְּנִינִ֑ים   ק) וְכָל־",
+      "kjvText": "She [is] more precious than rubies: and all the things thou canst desire",
+      "highlightedWord": "than rubies:"
+    },
+    {
+      "reference": "Proverbs 8:11",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "טוֹבָ֣ה חָ֭כְמָה  מִפְּנִינִ֑ים   וְכָל־ חֲ֝פָצִ֗ים",
+      "kjvText": "[is] better than rubies; and all the things that may be desired",
+      "highlightedWord": "than rubies;"
+    },
+    {
+      "reference": "Proverbs 20:15",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 15,
+      "hebrewText": "זָ֭הָב וְרָב־  פְּנִינִ֑ים   וּכְלִ֥י יְ֝קָ֗ר",
+      "kjvText": "and a multitude of rubies: but the lips",
+      "highlightedWord": "of rubies:"
+    },
+    {
+      "reference": "Proverbs 31:10",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 10,
+      "hebrewText": "יִמְצָ֑א וְרָחֹ֖ק  מִפְּנִינִ֣ים   מִכְרָֽהּ׃",
+      "kjvText": "for her price [is] far above rubies.",
+      "highlightedWord": "above rubies."
+    },
+    {
+      "reference": "Lamentations 4:7",
+      "book": "Lamentations",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "אָ֤דְמוּ עֶ֙צֶם֙  מִפְּנִינִ֔ים   סַפִּ֖יר גִּזְרָתָֽם׃",
+      "kjvText": "in body than rubies, their polishing",
+      "highlightedWord": "than rubies,"
+    }
+  ]
+}

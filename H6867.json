@@ -1,0 +1,35 @@
+{
+  "number": "H6867",
+  "lemma": "צָרָ֫בֶת",
+  "translit": "tsarebeth",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Leviticus 13:23",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 23,
+      "hebrewText": "לֹ֣א פָשָׂ֔תָה  צָרֶ֥בֶת   הַשְּׁחִ֖ין הִ֑וא",
+      "kjvText": "in his place, [and] spread not, it [is] a burning boil;",
+      "highlightedWord": "not, it [is] a burning"
+    },
+    {
+      "reference": "Leviticus 13:28",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 28,
+      "hebrewText": "הַכֹּהֵ֔ן כִּֽי־  צָרֶ֥בֶת   הַמִּכְוָ֖ה הִֽוא׃",
+      "kjvText": "shall pronounce him clean: for it [is] an inflammation of the burning.",
+      "highlightedWord": "for it [is] an inflammation"
+    },
+    {
+      "reference": "Proverbs 16:27",
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 27,
+      "hebrewText": "ק) כְּאֵ֣שׁ  צָרָֽבֶת׃",
+      "kjvText": "and in his lips [there is] as a burning fire.",
+      "highlightedWord": "[there is] as a burning"
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "number": "H0734",
+  "lemma": "אֹ֫רַח",
+  "translit": "orach",
+  "totalOccurrences": 59,
+  "occurrences": [
+    {
+      "reference": "Genesis 18:11",
+      "book": "Genesis",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "לִהְי֣וֹת לְשָׂרָ֔ה  אֹ֖רַח   כַּנָּשִֽׁים׃",
+      "kjvText": "to be with Sarah after the manner of women.",
+      "highlightedWord": "after the manner"
+    },
+    {
+      "reference": "Genesis 49:17",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 17,
+      "hebrewText": "שְׁפִיפֹ֖ן עֲלֵי־  אֹ֑רַח   הַנֹּשֵׁךְ֙ עִקְּבֵי־",
+      "kjvText": "an adder in the path, that biteth",
+      "highlightedWord": "in the path,"
+    },
+    {
+      "reference": "Judges 5:6",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "יָעֵ֔ל חָדְל֖וּ  אֳרָח֑וֹת   וְהֹלְכֵ֣י נְתִיב֔וֹת",
+      "kjvText": "of Jael, the highways were unoccupied,",
+      "highlightedWord": "the highways"
+    },
+    {
+      "reference": "Judges 5:6",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "נְתִיב֔וֹת יֵלְכ֕וּ  אֳרָח֖וֹת   עֲקַלְקַלּֽוֹת׃",
+      "kjvText": "The paths of their way",
+      "highlightedWord": "The paths"
+    },
+    {
+      "reference": "Job 6:18",
+      "book": "Job",
+      "chapter": 6,
+      "verse": 18,
+      "hebrewText": "יִ֭לָּ֣פְתוּ  אָרְח֣וֹת   דַּרְכָּ֑ם יַעֲל֖וּ",
+      "kjvText": "The paths of their way",
+      "highlightedWord": "The paths"
+    },
+    {
+      "reference": "Job 6:19",
+      "book": "Job",
+      "chapter": 6,
+      "verse": 19,
+      "hebrewText": "הִ֭בִּיטוּ  אָרְח֣וֹת   תֵּמָ֑א הֲלִיכֹ֥ת",
+      "kjvText": "The troops of Tema looked,",
+      "highlightedWord": "The troops"
+    },
+    {
+      "reference": "Job 8:13",
+      "book": "Job",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "כֵּ֗ן  אָ֭רְחוֹת   כָּל־ שֹׁ֣כְחֵי",
+      "kjvText": "So [are] the paths of all that forget",
+      "highlightedWord": "So [are] the paths"
+    },
+    {
+      "reference": "Job 13:27",
+      "book": "Job",
+      "chapter": 13,
+      "verse": 27,
+      "hebrewText": "וְתִשְׁמ֥וֹר כָּל־  אָרְחוֹתָ֑י   עַל־ שָׁרְשֵׁ֥י",
+      "kjvText": "and lookest narrowly unto all my paths; thou settest a print",
+      "highlightedWord": "unto all my paths;"
+    },
+    {
+      "reference": "Job 16:22",
+      "book": "Job",
+      "chapter": 16,
+      "verse": 22,
+      "hebrewText": "מִסְפָּ֣ר יֶאֱתָ֑יוּ  וְאֹ֖רַח   לֹא־ אָשׁ֣וּב",
+      "kjvText": "then I shall go the way [whence] I shall not return.",
+      "highlightedWord": "the way"
+    },
+    {
+      "reference": "Job 19:8",
+      "book": "Job",
+      "chapter": 19,
+      "verse": 8,
+      "hebrewText": "אָרְחִ֣י   גָ֭דַר וְלֹ֣א",
+      "kjvText": "He hath fenced up my way that I cannot pass,",
+      "highlightedWord": "my way"
+    },
+    {
+      "reference": "Job 22:15",
+      "book": "Job",
+      "chapter": 22,
+      "verse": 15,
+      "hebrewText": "הַאֹ֣רַח   עוֹלָ֣ם תִּשְׁמֹ֑ר",
+      "kjvText": "the old way which wicked",
+      "highlightedWord": "way"
+    },
+    {
+      "reference": "Job 30:12",
+      "book": "Job",
+      "chapter": 30,
+      "verse": 12,
+      "hebrewText": "וַיָּסֹ֥לּוּ עָ֝לַ֗י  אָרְח֥וֹת   אֵידָֽם׃",
+      "kjvText": "and they raise up against me the ways of their destruction.",
+      "highlightedWord": "against me the ways"
+    },
+    {
+      "reference": "Job 31:32",
+      "book": "Job",
+      "chapter": 31,
+      "verse": 32,
+      "hebrewText": "גֵּ֑ר דְּ֝לָתַ֗י  לָאֹ֥רַח   אֶפְתָּֽח׃",
+      "kjvText": "my doors to the traveller.",
+      "highlightedWord": "to the traveller."
+    },
+    {
+      "reference": "Job 33:11",
+      "book": "Job",
+      "chapter": 33,
+      "verse": 11,
+      "hebrewText": "יִ֝שְׁמֹ֗ר כָּל־  אָרְחֹתָֽי׃",
+      "kjvText": "he marketh all my paths.",
+      "highlightedWord": "all my paths."
+    },
+    {
+      "reference": "Job 34:11",
+      "book": "Job",
+      "chapter": 34,
+      "verse": 11,
+      "hebrewText": "יְשַׁלֶּם־ ל֑וֹ  וּֽכְאֹ֥רַח   אִ֝֗ישׁ יַמְצִאֶֽנּוּ׃",
+      "kjvText": "to find according to [his] ways.",
+      "highlightedWord": "according to [his] ways."
+    },
+    {
+      "reference": "Psalm 8:8",
+      "book": "Psalm",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "הַיָּ֑ם עֹ֝בֵ֗ר  אָרְח֥וֹת   יַמִּֽים׃",
+      "kjvText": "[and whatsoever] passeth through the paths of the seas.",
+      "highlightedWord": "the paths"
+    },
+    {
+      "reference": "Psalm 16:11",
+      "book": "Psalm",
+      "chapter": 16,
+      "verse": 11,
+      "hebrewText": "תּֽוֹדִיעֵנִי֮  אֹ֤רַח   חַ֫יִּ֥ים שֹׂ֣בַע",
+      "kjvText": "Thou wilt shew me the path of life:",
+      "highlightedWord": "me the path"
+    },
+    {
+      "reference": "Psalm 17:4",
+      "book": "Psalm",
+      "chapter": 17,
+      "verse": 4,
+      "hebrewText": "אֲנִ֥י שָׁ֝מַ֗רְתִּי  אָרְח֥וֹת   פָּרִֽיץ׃",
+      "kjvText": "I have kept [me from] the paths of the destroyer.",
+      "highlightedWord": "[me from] the paths"
+    },
+    {
+      "reference": "Psalm 19:5",
+      "book": "Psalm",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "כְּ֝גִבּ֗וֹר לָר֥וּץ  אֹֽרַח׃",
+      "kjvText": "as a strong man to run a race.",
+      "highlightedWord": "a race."
+    },
+    {
+      "reference": "Psalm 25:4",
+      "book": "Psalm",
+      "chapter": 25,
+      "verse": 4,
+      "hebrewText": "יְ֭הוָה הוֹדִיעֵ֑נִי  אֹ֖רְחוֹתֶ֣יךָ   לַמְּדֵֽנִי׃",
+      "kjvText": "O LORD; teach me thy paths.",
+      "highlightedWord": "me thy paths."
+    },
+    {
+      "reference": "Psalm 25:10",
+      "book": "Psalm",
+      "chapter": 25,
+      "verse": 10,
+      "hebrewText": "כָּל־  אָרְח֣וֹת   יְ֭הוָה חֶ֣סֶד",
+      "kjvText": "All the paths of the LORD [are] mercy",
+      "highlightedWord": "All the paths"
+    },
+    {
+      "reference": "Psalm 27:11",
+      "book": "Psalm",
+      "chapter": 27,
+      "verse": 11,
+      "hebrewText": "דַּ֫רְכֶּ֥ךָ וּ֭נְחֵנִי  בְּאֹ֣רַח   מִישׁ֑וֹר לְ֝מַ֗עַן",
+      "kjvText": "me in a plain path, because of mine enemies.",
+      "highlightedWord": "path,"
+    },
+    {
+      "reference": "Psalm 44:18",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 18,
+      "hebrewText": "אֲשֻׁרֵ֗ינוּ מִנִּ֥י  אָרְחֶֽךָ׃",
+      "kjvText": "declined from thy way;",
+      "highlightedWord": "from thy way;"
+    },
+    {
+      "reference": "Psalm 119:9",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 9,
+      "hebrewText": "נַּ֭עַר אֶת־  אָרְח֑וֹ   לִ֝שְׁמֹ֗ר כִּדְבָרֶֽךָ׃",
+      "kjvText": "cleanse his way? by taking heed",
+      "highlightedWord": "his way?"
+    },
+    {
+      "reference": "Psalm 119:15",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 15,
+      "hebrewText": "אָשִׂ֑יחָה וְ֝אַבִּ֗יטָה  אֹרְחֹתֶֽיךָ׃",
+      "kjvText": "and have respect unto thy ways.",
+      "highlightedWord": "unto thy ways."
+    },
+    {
+      "reference": "Psalm 119:101",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 101,
+      "hebrewText": "מִכָּל־  אֹ֣רַח   רָ֭ע כָּלִ֣אתִי",
+      "kjvText": "from every evil way, that I might keep",
+      "highlightedWord": "way,"
+    },
+    {
+      "reference": "Psalm 119:104",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 104,
+      "hebrewText": "שָׂנֵ֤אתִי ׀ כָּל־  אֹ֬רַח   שָֽׁקֶר׃",
+      "kjvText": "therefore I hate every false way.",
+      "highlightedWord": "way."
+    },
+    {
+      "reference": "Psalm 119:128",
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 128,
+      "hebrewText": "יִשָּׁ֑רְתִּי כָּל־  אֹ֖רַח   שֶׁ֣קֶר שָׂנֵֽאתִי׃",
+      "kjvText": "[and] I hate every false way.",
+      "highlightedWord": "way."
+    },
+    {
+      "reference": "Psalm 139:3",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 3,
+      "hebrewText": "אָרְחִ֣י   וְרִבְעִ֣י זֵרִ֑יתָ",
+      "kjvText": "Thou compassest my path and my lying down,",
+      "highlightedWord": "my path"
+    },
+    {
+      "reference": "Psalm 142:3",
+      "book": "Psalm",
+      "chapter": 142,
+      "verse": 3,
+      "hebrewText": "יָדַ֪עְתָּ נְֽתִיבָ֫תִ֥י  בְּאֹֽרַח־   ז֥וּ אֲהַלֵּ֑ךְ",
+      "kjvText": "my path. In the way wherein",
+      "highlightedWord": "In the way"
+    },
+    {
+      "reference": "Proverbs 1:19",
+      "book": "Proverbs",
+      "chapter": 1,
+      "verse": 19,
+      "hebrewText": "כֵּ֗ן  אָ֭רְחוֹת   כָּל־ בֹּ֣צֵֽעַ",
+      "kjvText": "So [are] the ways of every one that is greedy",
+      "highlightedWord": "So [are] the ways"
+    },
+    {
+      "reference": "Proverbs 2:8",
+      "book": "Proverbs",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "לִ֭נְצֹר  אָרְח֣וֹת   מִשְׁפָּ֑ט וְדֶ֖רֶךְ",
+      "kjvText": "He keepeth the paths of judgment,",
+      "highlightedWord": "the paths"
+    },
+    {
+      "reference": "Proverbs 2:13",
+      "book": "Proverbs",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "הַ֭עֹ֣זְבִים  אָרְח֣וֹת   יֹ֑שֶׁר לָ֝לֶ֗כֶת",
+      "kjvText": "Who leave the paths of uprightness,",
+      "highlightedWord": "the paths"
+    },
+    {
+      "reference": "Proverbs 2:15",
+      "book": "Proverbs",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "אֲשֶׁ֣ר  אָרְחֹתֵיהֶ֣ם   עִקְּשִׁ֑ים וּ֝נְלוֹזִ֗ים",
+      "kjvText": "Whose ways [are] crooked,",
+      "highlightedWord": "Whose ways"
+    },
+    {
+      "reference": "Proverbs 2:19",
+      "book": "Proverbs",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "וְלֹֽא־ יַ֝שִּׂ֗יגוּ  אָרְח֥וֹת   חַיִּֽים׃",
+      "kjvText": "neither take they hold of the paths of life.",
+      "highlightedWord": "of the paths"
+    },
+    {
+      "reference": "Proverbs 2:20",
+      "book": "Proverbs",
+      "chapter": 2,
+      "verse": 20,
+      "hebrewText": "בְּדֶ֣רֶךְ טוֹבִ֑ים  וְאָרְח֖וֹת   צַדִּיקִ֣ים תִּשְׁמֹֽר׃",
+      "kjvText": "[men], and keep the paths of the righteous.",
+      "highlightedWord": "the paths"
+    },
+    {
+      "reference": "Proverbs 3:6",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "וְ֝ה֗וּא יְיַשֵּׁ֥ר  אֹֽרְחֹתֶֽיךָ׃",
+      "kjvText": "him, and he shall direct thy paths.",
+      "highlightedWord": "thy paths."
+    },
+    {
+      "reference": "Proverbs 4:14",
+      "book": "Proverbs",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "בְּאֹ֣רַח   רְ֭שָׁעִים אַל־",
+      "kjvText": "Enter not into the path of the wicked,",
+      "highlightedWord": "not into the path"
+    },
+    {
+      "reference": "Proverbs 4:18",
+      "book": "Proverbs",
+      "chapter": 4,
+      "verse": 18,
+      "hebrewText": "וְאֹ֣רַח   צַ֭דִּיקִים כְּא֣וֹר",
+      "kjvText": "But the path of the just",
+      "highlightedWord": "But the path"
+    },
+    {
+      "reference": "Proverbs 5:6",
+      "book": "Proverbs",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "אֹ֣רַח   חַ֭יִּים פֶּן־",
+      "kjvText": "Lest thou shouldest ponder the path of life,",
+      "highlightedWord": "the path"
+    },
+    {
+      "reference": "Proverbs 8:20",
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 20,
+      "hebrewText": "בְּאֹֽרַח־   צְדָקָ֥ה אֲהַלֵּ֑ך",
+      "kjvText": "I lead in the way of righteousness,",
+      "highlightedWord": "in the way"
+    },
+    {
+      "reference": "Proverbs 9:15",
+      "book": "Proverbs",
+      "chapter": 9,
+      "verse": 15,
+      "hebrewText": "דָ֑רֶךְ הַֽ֝מְיַשְּׁרִ֗ים  אֹֽרְחוֹתָֽם׃",
+      "kjvText": "passengers who go right on their ways:",
+      "highlightedWord": "on their ways:"
+    },
+    {
+      "reference": "Proverbs 10:17",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 17,
+      "hebrewText": "אֹ֣רַח   לְ֭חַיִּים שׁוֹמֵ֣ר",
+      "kjvText": "He [is in] the way of life",
+      "highlightedWord": "He [is in] the way"
+    },
+    {
+      "reference": "Proverbs 12:28",
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 28,
+      "hebrewText": "בְּאֹֽרַח־   צְדָקָ֥ה חַיִּ֑ים",
+      "kjvText": "In the way of righteousness [is] life;",
+      "highlightedWord": "In the way"
+    },
+    {
+      "reference": "Proverbs 15:10",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 10,
+      "hebrewText": "רָ֭ע לְעֹזֵ֣ב  אֹ֑רַח   שׂוֹנֵ֖א תוֹכַ֣חַת",
+      "kjvText": "unto him that forsaketh the way: [and] he that hateth",
+      "highlightedWord": "the way:"
+    },
+    {
+      "reference": "Proverbs 15:19",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 19,
+      "hebrewText": "כִּמְשֻׂ֣כַת חָ֑דֶק  וְאֹ֖רַח   יְשָׁרִ֣ים סְלֻלָֽה׃",
+      "kjvText": "of thorns: but the way of the righteous",
+      "highlightedWord": "but the way"
+    },
+    {
+      "reference": "Proverbs 15:24",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 24,
+      "hebrewText": "אֹ֣רַח   חַ֭יִּים לְמַ֣עְלָה",
+      "kjvText": "The way of life [is] above",
+      "highlightedWord": "The way"
+    },
+    {
+      "reference": "Proverbs 17:23",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 23,
+      "hebrewText": "יִקָּ֑ח לְ֝הַטּ֗וֹת  אָרְח֥וֹת   מִשְׁפָּֽט׃",
+      "kjvText": "to pervert the ways of judgment.",
+      "highlightedWord": "the ways"
+    },
+    {
+      "reference": "Proverbs 22:25",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 25,
+      "hebrewText": "[אָרְחָתֹו כ]  (אֹֽרְחֹתָ֑יו   ק) וְלָקַחְתָּ֖",
+      "kjvText": "Lest thou learn his ways, and get",
+      "highlightedWord": "his ways,"
+    },
+    {
+      "reference": "Isaiah 2:3",
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "מִדְּרָכָ֔יו וְנֵלְכָ֖ה  בְּאֹרְחֹתָ֑יו   כִּ֤י מִצִּיּוֹן֙",
+      "kjvText": "and we will walk in his paths: for out of Zion",
+      "highlightedWord": "in his paths:"
+    },
+    {
+      "reference": "Isaiah 3:12",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 12,
+      "hebrewText": "מַתְעִ֔ים וְדֶ֥רֶךְ  אֹֽרְחֹתֶ֖יךָ   בִּלֵּֽעוּ׃ ס",
+      "kjvText": "and destroy the way of thy paths.",
+      "highlightedWord": "of thy paths."
+    },
+    {
+      "reference": "Isaiah 26:7",
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 7,
+      "hebrewText": "אֹ֥רַח   לַצַּדִּ֖יק מֵֽישָׁרִ֑ים",
+      "kjvText": "The way of the just [is] uprightness:",
+      "highlightedWord": "The way"
+    },
+    {
+      "reference": "Isaiah 26:8",
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 8,
+      "hebrewText": "אַ֣ף  אֹ֧רַח   מִשְׁפָּטֶ֛יךָ יְהוָ֖ה",
+      "kjvText": "Yea, in the way of thy judgments,",
+      "highlightedWord": "Yea, in the way"
+    },
+    {
+      "reference": "Isaiah 30:11",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 11,
+      "hebrewText": "הַטּ֖וּ מִנֵּי־  אֹ֑רַח   הַשְׁבִּ֥יתוּ מִפָּנֵ֖ינוּ",
+      "kjvText": "turn aside out of the path, cause the Holy One",
+      "highlightedWord": "out of the path,"
+    },
+    {
+      "reference": "Isaiah 33:8",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 8,
+      "hebrewText": "שָׁבַ֖ת עֹבֵ֣ר  אֹ֑רַח   הֵפֵ֤ר בְּרִית֙",
+      "kjvText": "him, and taught him in the path of judgment,",
+      "highlightedWord": "him in the path"
+    },
+    {
+      "reference": "Isaiah 40:14",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 14,
+      "hebrewText": "וַיְבִינֵ֔הוּ וַֽיְלַמְּדֵ֖הוּ  בְּאֹ֣רַח   מִשְׁפָּ֑ט וַיְלַמְּדֵ֣הוּ",
+      "kjvText": "him, and taught him in the path of judgment,",
+      "highlightedWord": "him in the path"
+    },
+    {
+      "reference": "Isaiah 41:3",
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 3,
+      "hebrewText": "יַעֲב֣וֹר שָׁל֑וֹם  אֹ֥רַח   בְּרַגְלָ֖יו לֹ֥א",
+      "kjvText": "safely; [even] by the way [that] he had not gone",
+      "highlightedWord": "[even] by the way"
+    },
+    {
+      "reference": "Joel 2:7",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "וְלֹ֥א יְעַבְּט֖וּן  אֹרְחוֹתָֽם׃",
+      "kjvText": "and they shall not break their ranks:",
+      "highlightedWord": "their ranks:"
+    },
+    {
+      "reference": "Micah 4:2",
+      "book": "Micah",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "מִדְּרָכָ֔יו וְנֵלְכָ֖ה  בְּאֹֽרְחֹתָ֑יו   כִּ֤י מִצִּיּוֹן֙",
+      "kjvText": "and we will walk in his paths: for the law",
+      "highlightedWord": "in his paths:"
+    }
+  ]
+}

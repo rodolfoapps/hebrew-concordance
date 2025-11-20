@@ -1,0 +1,53 @@
+{
+  "number": "H6094",
+  "lemma": "עַצְּבַת",
+  "translit": "atstsebeth",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Job 9:28",
+      "book": "Job",
+      "chapter": 9,
+      "verse": 28,
+      "hebrewText": "יָגֹ֥רְתִּי כָל־  עַצְּבֹתָ֑י   יָ֝דַ֗עְתִּי כִּי־",
+      "kjvText": "I am afraid of all my sorrows, I know",
+      "highlightedWord": "of all my sorrows,"
+    },
+    {
+      "reference": "Psalm 16:4",
+      "book": "Psalm",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "יִרְבּ֥וּ  עַצְּבוֹתָם֮   אַחֵ֪ר מָ֫הָ֥רוּ",
+      "kjvText": "Their sorrows shall be multiplied",
+      "highlightedWord": "Their sorrows"
+    },
+    {
+      "reference": "Psalm 147:3",
+      "book": "Psalm",
+      "chapter": 147,
+      "verse": 3,
+      "hebrewText": "לֵ֑ב וּ֝מְחַבֵּ֗שׁ  לְעַצְּבוֹתָֽם׃",
+      "kjvText": "in heart, and bindeth up their wounds.",
+      "highlightedWord": "their wounds."
+    },
+    {
+      "reference": "Proverbs 10:10",
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "עַ֭יִן יִתֵּ֣ן  עַצָּ֑בֶת   וֶאֱוִ֥יל שְׂ֝פָתַ֗יִם",
+      "kjvText": "causeth sorrow: but a prating",
+      "highlightedWord": "sorrow:"
+    },
+    {
+      "reference": "Proverbs 15:13",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 13,
+      "hebrewText": "יֵיטִ֣ב פָּנִ֑ים  וּבְעַצְּבַת־   לֵ֝ב ר֣וּחַ",
+      "kjvText": "countenance: but by sorrow of the heart",
+      "highlightedWord": "but by sorrow"
+    }
+  ]
+}

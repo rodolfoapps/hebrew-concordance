@@ -1,0 +1,71 @@
+{
+  "number": "H4525",
+  "lemma": "מַסְגֵּר",
+  "translit": "masger",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "2 Kings 24:14",
+      "book": "2 Kings",
+      "chapter": 24,
+      "verse": 14,
+      "hebrewText": "וְכָל־ הֶחָרָ֖שׁ  וְהַמַּסְגֵּ֑ר   לֹ֣א נִשְׁאַ֔ר",
+      "kjvText": "and all the craftsmen and smiths: none remained,",
+      "highlightedWord": "and smiths:"
+    },
+    {
+      "reference": "2 Kings 24:16",
+      "book": "2 Kings",
+      "chapter": 24,
+      "verse": 16,
+      "hebrewText": "אֲלָפִ֗ים וְהֶחָרָ֤שׁ  וְהַמַּסְגֵּר֙   אֶ֔לֶף הַכֹּ֕ל",
+      "kjvText": "and craftsmen and smiths a thousand,",
+      "highlightedWord": "and smiths"
+    },
+    {
+      "reference": "Psalm 142:7",
+      "book": "Psalm",
+      "chapter": 142,
+      "verse": 7,
+      "hebrewText": "ה֘וֹצִ֤יאָה  מִמַּסְגֵּ֨ר ׀   נַפְשִׁי֮ לְהוֹד֪וֹת",
+      "kjvText": "my soul out of prison, that I may praise",
+      "highlightedWord": "out of prison,"
+    },
+    {
+      "reference": "Isaiah 24:22",
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 22,
+      "hebrewText": "וְסֻגְּר֖וּ עַל־  מַסְגֵּ֑ר   וּמֵרֹ֥ב יָמִ֖ים",
+      "kjvText": "and shall be shut up in the prison, and after many",
+      "highlightedWord": "in the prison,"
+    },
+    {
+      "reference": "Isaiah 42:7",
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 7,
+      "hebrewText": "עִוְר֑וֹת לְהוֹצִ֤יא  מִמַּסְגֵּר֙   אַסִּ֔יר מִבֵּ֥ית",
+      "kjvText": "the prisoners from the prison, [and] them that sit",
+      "highlightedWord": "from the prison,"
+    },
+    {
+      "reference": "Jeremiah 24:1",
+      "book": "Jeremiah",
+      "chapter": 24,
+      "verse": 1,
+      "hebrewText": "הֶחָרָ֤שׁ וְאֶת־  הַמַּסְגֵּר֙   מִיר֣וּשָׁלִַ֔ם וַיְבִאֵ֖ם",
+      "kjvText": "with the carpenters and smiths, from Jerusalem,",
+      "highlightedWord": "and smiths,"
+    },
+    {
+      "reference": "Jeremiah 29:2",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 2,
+      "hebrewText": "וִירוּשָׁלִַ֛ם וְהֶחָרָ֥שׁ  וְהַמַּסְגֵּ֖ר   מִירוּשָׁלִָֽם׃",
+      "kjvText": "and the carpenters, and the smiths, were departed",
+      "highlightedWord": "and the smiths,"
+    }
+  ]
+}

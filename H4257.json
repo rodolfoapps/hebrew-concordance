@@ -1,0 +1,26 @@
+{
+  "number": "H4257",
+  "lemma": "מָחֲלַת",
+  "translit": "Machalath",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 53:1",
+      "book": "Psalm",
+      "chapter": 53,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֥חַ עַֽל־  מָחֲלַ֗ת   מַשְׂכִּ֥יל לְדָוִֽד׃",
+      "kjvText": "<upon Mahalath, Maschil,",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 88:1",
+      "book": "Psalm",
+      "chapter": 88,
+      "verse": 1,
+      "hebrewText": "לַמְנַצֵּ֣חַ עַל־  מָחֲלַ֣ת   לְעַנּ֑וֹת מַ֝שְׂכִּ֗יל",
+      "kjvText": "to the chief Musician upon Mahalath Leannoth,",
+      "highlightedWord": "upon Mahalath"
+    }
+  ]
+}

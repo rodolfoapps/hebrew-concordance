@@ -1,0 +1,35 @@
+{
+  "number": "H6506",
+  "lemma": "פִּרְדָּה",
+  "translit": "pirdah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 1:33",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 33,
+      "hebrewText": "בְנִ֔י עַל־  הַפִּרְדָּ֖ה   אֲשֶׁר־ לִ֑י",
+      "kjvText": "to ride upon mine own mule, and bring him down",
+      "highlightedWord": "upon mine own mule,"
+    },
+    {
+      "reference": "1 Kings 1:38",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 38,
+      "hebrewText": "שְׁלֹמֹ֔ה עַל־  פִּרְדַּ֖ת   הַמֶּ֣לֶךְ דָּוִ֑ד",
+      "kjvText": "David's mule, and brought",
+      "highlightedWord": "mule,"
+    },
+    {
+      "reference": "1 Kings 1:44",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 44,
+      "hebrewText": "אֹת֔וֹ עַ֖ל  פִּרְדַּ֥ת   הַמֶּֽלֶךְ׃",
+      "kjvText": "upon the king's mule:",
+      "highlightedWord": "mule:"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H5173",
+  "lemma": "נַ֫חַשׁ",
+  "translit": "nachash",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 23:23",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 23,
+      "hebrewText": "כִּ֤י לֹא־  נַ֙חַשׁ֙   בְּיַעֲקֹ֔ב וְלֹא־",
+      "kjvText": "Surely [there is] no enchantment against Jacob,",
+      "highlightedWord": "Surely [there is] no enchantment"
+    },
+    {
+      "reference": "Numbers 24:1",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 1,
+      "hebrewText": "בְּפַ֖עַם לִקְרַ֣את  נְחָשִׁ֑ים   וַיָּ֥שֶׁת אֶל־",
+      "kjvText": "to seek for enchantments, but he set",
+      "highlightedWord": "for enchantments,"
+    }
+  ]
+}

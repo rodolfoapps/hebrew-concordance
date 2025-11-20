@@ -1,0 +1,26 @@
+{
+  "number": "H3360",
+  "lemma": "יְקַמְעָם",
+  "translit": "Yeqamam",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 23:19",
+      "book": "1 Chronicles",
+      "chapter": 23,
+      "verse": 19,
+      "hebrewText": "יַחֲזִיאֵל֙ הַשְּׁלִישִׁ֔י  וִֽיקַמְעָ֖ם   הָרְבִיעִֽי׃",
+      "kjvText": "the third, and Jekameam the fourth.",
+      "highlightedWord": "and Jekameam"
+    },
+    {
+      "reference": "1 Chronicles 24:23",
+      "book": "1 Chronicles",
+      "chapter": 24,
+      "verse": 23,
+      "hebrewText": "יַחֲזִיאֵל֙ הַשְּׁלִישִׁ֔י  יְקַמְעָ֖ם   הָרְבִיעִֽי׃",
+      "kjvText": "the third, Jekameam the fourth.",
+      "highlightedWord": "Jekameam"
+    }
+  ]
+}

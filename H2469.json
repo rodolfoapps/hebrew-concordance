@@ -1,0 +1,26 @@
+{
+  "number": "H2469",
+  "lemma": "חֶלְדַּי",
+  "translit": "Chelday",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 27:15",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 15,
+      "hebrewText": "עָשָׂ֣ר הַחֹ֔דֶשׁ  חֶלְדַּ֥י   הַנְּטוֹפָתִ֖י לְעָתְנִיאֵ֑ל",
+      "kjvText": "month [was] Heldai the Netophathite,",
+      "highlightedWord": "[was] Heldai"
+    },
+    {
+      "reference": "Zechariah 6:10",
+      "book": "Zechariah",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "מֵאֵ֣ת הַגּוֹלָ֔ה  מֵחֶלְדַּ֕י   וּמֵאֵ֥ת טוֹבִיָּ֖ה",
+      "kjvText": "of [them of] the captivity, [even] of Heldai, of Tobijah,",
+      "highlightedWord": "[even] of Heldai,"
+    }
+  ]
+}

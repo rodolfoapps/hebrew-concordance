@@ -1,0 +1,35 @@
+{
+  "number": "H6151",
+  "lemma": "עֲרַב",
+  "translit": "arab",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:41",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 41,
+      "hebrewText": "חֲזַ֔יְתָה פַּ֨רְזְלָ֔א  מְעָרַ֖ב   בַּחֲסַ֥ף טִינָֽא׃",
+      "kjvText": "the iron mixed with miry",
+      "highlightedWord": "mixed"
+    },
+    {
+      "reference": "Daniel 2:43",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 43,
+      "hebrewText": "חֲזַ֗יְתָ פַּרְזְלָא֙  מְעָרַב֙   בַּחֲסַ֣ף טִינָ֔א",
+      "kjvText": "thou sawest iron mixed with miry clay,",
+      "highlightedWord": "mixed"
+    },
+    {
+      "reference": "Daniel 2:43",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 43,
+      "hebrewText": "בַּחֲסַ֣ף טִינָ֔א  מִתְעָרְבִ֤ין   לֶהֱוֹן֙ בִּזְרַ֣ע",
+      "kjvText": "as iron is not mixed with clay.",
+      "highlightedWord": "mixed"
+    }
+  ]
+}

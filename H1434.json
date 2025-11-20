@@ -1,0 +1,26 @@
+{
+  "number": "H1434",
+  "lemma": "גְּדִלִים",
+  "translit": "gedil",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 22:12",
+      "book": "Deuteronomy",
+      "chapter": 22,
+      "verse": 12,
+      "hebrewText": "גְּדִלִ֖ים   תַּעֲשֶׂה־ לָּ֑ךְ",
+      "kjvText": "Thou shalt make thee fringes upon the four",
+      "highlightedWord": "thee fringes"
+    },
+    {
+      "reference": "1 Kings 7:17",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "מַעֲשֵׂ֣ה שְׂבָכָ֗ה  גְּדִלִים֙   מַעֲשֵׂ֣ה שַׁרְשְׁר֔וֹת",
+      "kjvText": "work, and wreaths of chain",
+      "highlightedWord": "and wreaths"
+    }
+  ]
+}

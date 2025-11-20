@@ -1,0 +1,35 @@
+{
+  "number": "H0338",
+  "lemma": "אּיִּים",
+  "translit": "i",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 13:22",
+      "book": "Isaiah",
+      "chapter": 13,
+      "verse": 22,
+      "hebrewText": "וְעָנָ֤ה  אִיִּים֙   בְּאַלְמנוֹתָ֔יו וְתַנִּ֖ים",
+      "kjvText": "And the wild beasts of the islands shall cry",
+      "highlightedWord": "And the wild beasts of the islands"
+    },
+    {
+      "reference": "Isaiah 34:14",
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 14,
+      "hebrewText": "צִיִּים֙ אֶת־  אִיִּ֔ים   וְשָׂעִ֖יר עַל־",
+      "kjvText": "shall also meet with the wild beasts of the island, and the satyr",
+      "highlightedWord": "with the wild beasts of the island,"
+    },
+    {
+      "reference": "Jeremiah 50:39",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 39,
+      "hebrewText": "צִיִּים֙ אֶת־  אִיִּ֔ים   וְיָ֥שְׁבוּ בָ֖הּ",
+      "kjvText": "Therefore the wild beasts of the desert with the wild beasts of the islands shall dwell",
+      "highlightedWord": "with the wild beasts of the islands"
+    }
+  ]
+}

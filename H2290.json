@@ -1,0 +1,71 @@
+{
+  "number": "H2290",
+  "lemma": "חֲגוֹר",
+  "translit": "chagowr",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Genesis 3:7",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "וַיַּעֲשׂ֥וּ לָהֶ֖ם  חֲגֹרֹֽת׃",
+      "kjvText": "together, and made themselves aprons.",
+      "highlightedWord": "aprons."
+    },
+    {
+      "reference": "1 Samuel 18:4",
+      "book": "1 Samuel",
+      "chapter": 18,
+      "verse": 4,
+      "hebrewText": "קַשְׁתּ֖וֹ וְעַד־  חֲגֹרֽוֹ׃",
+      "kjvText": "[shekels] of silver, and a girdle.",
+      "highlightedWord": "girdle."
+    },
+    {
+      "reference": "2 Samuel 18:11",
+      "book": "2 Samuel",
+      "chapter": 18,
+      "verse": 11,
+      "hebrewText": "עֲשָׂ֣רָה כֶ֔סֶף  וַחֲגֹרָ֖ה   אֶחָֽת׃",
+      "kjvText": "[shekels] of silver, and a girdle.",
+      "highlightedWord": "girdle."
+    },
+    {
+      "reference": "2 Samuel 20:8",
+      "book": "2 Samuel",
+      "chapter": 20,
+      "verse": 8,
+      "hebrewText": "(וְעָלָ֞יו ק)  חֲג֥וֹר   חֶ֙רֶב֙ מְצֻמֶּ֤דֶת",
+      "kjvText": "of war upon his girdle that [was] about his loins,",
+      "highlightedWord": "upon his girdle"
+    },
+    {
+      "reference": "1 Kings 2:5",
+      "book": "1 Kings",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "דְּמֵ֣י מִלְחָמָ֗ה  בַּחֲגֹֽרָתוֹ֙   אֲשֶׁ֣ר בְּמָתְנָ֔יו",
+      "kjvText": "of war upon his girdle that [was] about his loins,",
+      "highlightedWord": "upon his girdle"
+    },
+    {
+      "reference": "2 Kings 3:21",
+      "book": "2 Kings",
+      "chapter": 3,
+      "verse": 21,
+      "hebrewText": "מִכֹּ֨ל חֹגֵ֤ר  חֲגֹרָה֙   וָמַ֔עְלָה וַיַּעַמְד֖וּ",
+      "kjvText": "all that were able to put on armour, and upward,",
+      "highlightedWord": "on armour,"
+    },
+    {
+      "reference": "Isaiah 3:24",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 24,
+      "hebrewText": "יִֽהְיֶ֗ה וְתַ֨חַת  חֲגוֹרָ֤ה   נִקְפָּה֙ וְתַ֨חַת",
+      "kjvText": "there shall be stink; and instead of a girdle a rent;",
+      "highlightedWord": "and instead of a girdle"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H3111",
+  "lemma": "יוֹיָדָע",
+  "translit": "Yoyada",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 3:6",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 6,
+      "hebrewText": "הַיְשָׁנָ֜ה הֶחֱזִ֗יקוּ  יֽוֹיָדָע֙   בֶּן־ פָּסֵ֔חַ",
+      "kjvText": "repaired Jehoiada the son",
+      "highlightedWord": "Jehoiada"
+    },
+    {
+      "reference": "Nehemiah 12:10",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 10,
+      "hebrewText": "וְאֶלְיָשִׁ֖יב אֶת־  יוֹיָדָֽע׃",
+      "kjvText": "and Eliashib begat Joiada,",
+      "highlightedWord": "Joiada,"
+    },
+    {
+      "reference": "Nehemiah 12:11",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 11,
+      "hebrewText": "וְיוֹיָדָע֙   הוֹלִ֣יד אֶת־",
+      "kjvText": "And Joiada begat Jonathan,",
+      "highlightedWord": "And Joiada"
+    },
+    {
+      "reference": "Nehemiah 12:22",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 22,
+      "hebrewText": "בִּימֵ֨י אֶלְיָשִׁ֜יב  יוֹיָדָ֤ע   וְיוֹחָנָן֙ וְיַדּ֔וּעַ",
+      "kjvText": "of Eliashib, Joiada, and Johanan,",
+      "highlightedWord": "Joiada,"
+    },
+    {
+      "reference": "Nehemiah 13:28",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 28,
+      "hebrewText": "וּמִבְּנֵ֨י  יוֹיָדָ֤ע   בֶּן־ אֶלְיָשִׁיב֙",
+      "kjvText": "And [one] of the sons of Joiada, the son",
+      "highlightedWord": "of Joiada,"
+    }
+  ]
+}

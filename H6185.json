@@ -1,0 +1,44 @@
+{
+  "number": "H6185",
+  "lemma": "עֲרִירִי",
+  "translit": "ariri",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 15:2",
+      "book": "Genesis",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "וְאָנֹכִ֖י הוֹלֵ֣ךְ  עֲרִירִ֑י   וּבֶן־ מֶ֣שֶׁק",
+      "kjvText": "me, seeing I go childless, and the steward",
+      "highlightedWord": "childless,"
+    },
+    {
+      "reference": "Leviticus 20:20",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 20,
+      "hebrewText": "חֶטְאָ֥ם יִשָּׂ֖אוּ  עֲרִירִ֥ים   יָמֻֽתוּ׃",
+      "kjvText": "their sin; they shall die childless.",
+      "highlightedWord": "childless."
+    },
+    {
+      "reference": "Leviticus 20:21",
+      "book": "Leviticus",
+      "chapter": 20,
+      "verse": 21,
+      "hebrewText": "אָחִ֛יו גִּלָּ֖ה  עֲרִירִ֥ים   יִהְיֽוּ׃",
+      "kjvText": "nakedness; they shall be childless.",
+      "highlightedWord": "they shall be childless."
+    },
+    {
+      "reference": "Jeremiah 22:30",
+      "book": "Jeremiah",
+      "chapter": 22,
+      "verse": 30,
+      "hebrewText": "הָאִ֤ישׁ הַזֶּה֙  עֲרִירִ֔י   גֶּ֖בֶר לֹא־",
+      "kjvText": "ye this man childless, a man",
+      "highlightedWord": "childless,"
+    }
+  ]
+}

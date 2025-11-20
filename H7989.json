@@ -1,0 +1,44 @@
+{
+  "number": "H7989",
+  "lemma": "שַׁלִּיט",
+  "translit": "shallit",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 42:6",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 6,
+      "hebrewText": "וְיוֹסֵ֗ף ה֚וּא  הַשַּׁלִּ֣יט   עַל־ הָאָ֔רֶץ",
+      "kjvText": "And Joseph [was] the governor over the land,",
+      "highlightedWord": "[was] the governor"
+    },
+    {
+      "reference": "Ecclesiastes 7:19",
+      "book": "Ecclesiastes",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "לֶחָכָ֑ם מֵֽעֲשָׂרָה֙  שַׁלִּיטִ֔ים   אֲשֶׁ֥ר הָי֖וּ",
+      "kjvText": "more than ten mighty [men] which are in the city.",
+      "highlightedWord": "mighty"
+    },
+    {
+      "reference": "Ecclesiastes 8:8",
+      "book": "Ecclesiastes",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "אֵ֣ין אָדָ֞ם  שַׁלִּ֤יט   בָּר֙וּחַ֙ לִכְל֣וֹא",
+      "kjvText": "[There is] no man that hath power over the spirit",
+      "highlightedWord": "that hath power"
+    },
+    {
+      "reference": "Ecclesiastes 10:5",
+      "book": "Ecclesiastes",
+      "chapter": 10,
+      "verse": 5,
+      "hebrewText": "שֶׁיֹּצָ֖א מִלִּפְנֵ֥י  הַשַּׁלִּֽיט׃",
+      "kjvText": "[which] proceedeth from the ruler:",
+      "highlightedWord": "the ruler:"
+    }
+  ]
+}

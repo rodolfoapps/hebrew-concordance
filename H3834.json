@@ -1,0 +1,35 @@
+{
+  "number": "H3834",
+  "lemma": "לְבִבוֹת",
+  "translit": "labibah or lebibah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Samuel 13:6",
+      "book": "2 Samuel",
+      "chapter": 13,
+      "verse": 6,
+      "hebrewText": "לְעֵינַי֙ שְׁתֵּ֣י  לְבִב֔וֹת   וְאֶבְרֶ֖ה מִיָּדָֽהּ׃",
+      "kjvText": "me a couple of cakes in my sight,",
+      "highlightedWord": "of cakes"
+    },
+    {
+      "reference": "2 Samuel 13:8",
+      "book": "2 Samuel",
+      "chapter": 13,
+      "verse": 8,
+      "hebrewText": "וַתְּבַשֵּׁ֖ל אֶת־  הַלְּבִבֽוֹת׃",
+      "kjvText": "in his sight, and did bake the cakes.",
+      "highlightedWord": "the cakes."
+    },
+    {
+      "reference": "2 Samuel 13:10",
+      "book": "2 Samuel",
+      "chapter": 13,
+      "verse": 10,
+      "hebrewText": "תָּמָ֗ר אֶת־  הַלְּבִבוֹת֙   אֲשֶׁ֣ר עָשָׂ֔תָה",
+      "kjvText": "took the cakes which she had made,",
+      "highlightedWord": "the cakes"
+    }
+  ]
+}

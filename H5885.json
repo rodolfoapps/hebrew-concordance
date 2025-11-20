@@ -1,0 +1,26 @@
+{
+  "number": "H5885",
+  "lemma": "עֵין",
+  "translit": "En Shemesh",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:7",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 7,
+      "hebrewText": "מֵי־ עֵ֣ין  שֶׁ֔מֶשׁ   וְהָי֥וּ תֹצְאֹתָ֖יו",
+      "kjvText": "toward the waters of Enshemesh, and the goings out",
+      "highlightedWord": "of Enshemesh,"
+    },
+    {
+      "reference": "Joshua 18:17",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 17,
+      "hebrewText": "וְיָצָא֙ עֵ֣ין  שֶׁ֔מֶשׁ   וְיָצָא֙ אֶל־",
+      "kjvText": "and went forth to Enshemesh, and went forth",
+      "highlightedWord": "to Enshemesh,"
+    }
+  ]
+}

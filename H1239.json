@@ -1,0 +1,71 @@
+{
+  "number": "H1239",
+  "lemma": "בָּקַר",
+  "translit": "baqar",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Leviticus 13:36",
+      "book": "Leviticus",
+      "chapter": 13,
+      "verse": 36,
+      "hebrewText": "בָּע֑וֹר לֹֽא־  יְבַקֵּ֧ר   הַכֹּהֵ֛ן לַשֵּׂעָ֥ר",
+      "kjvText": "the priest shall not seek for yellow",
+      "highlightedWord": "shall not seek"
+    },
+    {
+      "reference": "Leviticus 27:33",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 33,
+      "hebrewText": "לֹ֧א  יְבַקֵּ֛ר   בֵּֽין־ ט֥וֹב",
+      "kjvText": "He shall not search whether it be good",
+      "highlightedWord": "He shall not search"
+    },
+    {
+      "reference": "2 Kings 16:15",
+      "book": "2 Kings",
+      "chapter": 16,
+      "verse": 15,
+      "hebrewText": "יִֽהְיֶה־ לִּ֖י  לְבַקֵּֽר׃",
+      "kjvText": "altar shall be for me to enquire [by].",
+      "highlightedWord": "shall be for me to enquire"
+    },
+    {
+      "reference": "Psalm 27:4",
+      "book": "Psalm",
+      "chapter": 27,
+      "verse": 4,
+      "hebrewText": "בְּנֹֽעַם־ יְ֝הוָ֗ה  וּלְבַקֵּ֥ר   בְּהֵיכָלֽוֹ׃",
+      "kjvText": "of the LORD, and to enquire in his temple.",
+      "highlightedWord": "and to enquire"
+    },
+    {
+      "reference": "Proverbs 20:25",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 25,
+      "hebrewText": "וְאַחַ֖ר נְדָרִ֣ים  לְבַקֵּֽר׃",
+      "kjvText": "and after vows to make enquiry.",
+      "highlightedWord": "to make enquiry."
+    },
+    {
+      "reference": "Ezekiel 34:11",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 11,
+      "hebrewText": "אֶת־ צֹאנִ֖י  וּבִקַּרְתִּֽים׃",
+      "kjvText": "my sheep, and seek them out.",
+      "highlightedWord": "and seek them out."
+    },
+    {
+      "reference": "Ezekiel 34:12",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 12,
+      "hebrewText": "נִפְרָשׁ֔וֹת כֵּ֖ן  אֲבַקֵּ֣ר   אֶת־ צֹאנִ֑י",
+      "kjvText": "[that are] scattered; so will I seek out my sheep,",
+      "highlightedWord": "so will I seek out"
+    }
+  ]
+}

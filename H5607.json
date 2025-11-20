@@ -1,0 +1,26 @@
+{
+  "number": "H5607",
+  "lemma": "סָ֫פֶק",
+  "translit": "sepheq or sepheq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Job 20:22",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 22,
+      "hebrewText": "בִּמְלֹ֣אות  שִׂ֭פְקוֹ   יֵ֣צֶר ל֑וֹ",
+      "kjvText": "In the fulness of his sufficiency he shall be in straits:",
+      "highlightedWord": "of his sufficiency"
+    },
+    {
+      "reference": "Job 36:18",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 18,
+      "hebrewText": "פֶּן־ יְסִֽיתְךָ֣  בְסָ֑פֶק   וְרָב־ כֹּ֝֗פֶר",
+      "kjvText": "[beware] lest he take thee away with [his] stroke: then a great",
+      "highlightedWord": "with [his] stroke:"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H1797",
+  "lemma": "דִּכֵּן",
+  "translit": "dikken",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:31",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 31,
+      "hebrewText": "שַׂגִּ֔יא צַלְמָ֨א  דִּכֵּ֥ן   רַ֛ב וְזִיוֵ֥הּ",
+      "kjvText": "a great image. This great image,",
+      "highlightedWord": "This"
+    },
+    {
+      "reference": "Daniel 7:20",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "תְּלָ֑ת וְקַרְנָ֨א  דִכֵּ֜ן   וְעַיְנִ֣ין לַ֗הּ",
+      "kjvText": "even [of] that horn that had eyes,",
+      "highlightedWord": "that"
+    },
+    {
+      "reference": "Daniel 7:21",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 21,
+      "hebrewText": "הֲוֵ֔ית וְקַרְנָ֣א  דִכֵּ֔ן   עָבְדָ֥ה קְרָ֖ב",
+      "kjvText": "I beheld, and the same horn made",
+      "highlightedWord": "and the same"
+    }
+  ]
+}

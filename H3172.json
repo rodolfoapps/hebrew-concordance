@@ -1,0 +1,26 @@
+{
+  "number": "H3172",
+  "lemma": "יְחִיאֵלִי",
+  "translit": "Yechieli",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 26:21",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 21,
+      "hebrewText": "לְלַעְדָּ֥ן הַגֵּרְשֻׁנִּ֖י  יְחִיאֵלִֽי׃",
+      "kjvText": "the Gershonite, [were] Jehieli.",
+      "highlightedWord": "[were] Jehieli."
+    },
+    {
+      "reference": "1 Chronicles 26:22",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 22,
+      "hebrewText": "בְּנֵ֖י  יְחִֽיאֵלִ֑י   זֵתָם֙ וְיוֹאֵ֣ל",
+      "kjvText": "The sons of Jehieli; Zetham, and Joel",
+      "highlightedWord": "of Jehieli;"
+    }
+  ]
+}

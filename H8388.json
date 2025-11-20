@@ -1,0 +1,71 @@
+{
+  "number": "H8388",
+  "lemma": "תָּאַר",
+  "translit": "ta'ar",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Joshua 15:9",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 9,
+      "hebrewText": "וְתָאַ֨ר   הַגְּב֜וּל מֵרֹ֣אשׁ",
+      "kjvText": "And the border was drawn from the top",
+      "highlightedWord": "was drawn"
+    },
+    {
+      "reference": "Joshua 15:9",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 9,
+      "hebrewText": "הַר־ עֶפְר֑וֹן  וְתָאַ֤ר   הַגְּבוּל֙ בַּעֲלָ֔ה",
+      "kjvText": "and the border was drawn to Baalah,",
+      "highlightedWord": "was drawn"
+    },
+    {
+      "reference": "Joshua 15:11",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 11,
+      "hebrewText": "עֶקְרוֹן֮ צָפוֹנָה֒  וְתָאַ֤ר   הַגְּבוּל֙ שִׁכְּר֔וֹנָה",
+      "kjvText": "and the border was drawn to Shicron,",
+      "highlightedWord": "was drawn"
+    },
+    {
+      "reference": "Joshua 18:14",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 14,
+      "hebrewText": "וְתָאַ֣ר   הַגְּבוּל֩ וְנָסַ֨ב",
+      "kjvText": "And the border was drawn [thence], and compassed",
+      "highlightedWord": "was drawn"
+    },
+    {
+      "reference": "Joshua 18:17",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 17,
+      "hebrewText": "וְתָאַ֣ר   מִצָּפ֗וֹן וְיָצָא֙",
+      "kjvText": "And was drawn from the north,",
+      "highlightedWord": "And was drawn"
+    },
+    {
+      "reference": "Isaiah 44:13",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 13,
+      "hebrewText": "נָ֣טָה קָו֒  יְתָאֲרֵ֣הוּ   בַשֶּׂ֔רֶד יַעֲשֵׂ֙הוּ֙",
+      "kjvText": "[his] rule; he marketh it out with a line;",
+      "highlightedWord": "he marketh it out"
+    },
+    {
+      "reference": "Isaiah 44:13",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 13,
+      "hebrewText": "בַּמַּקְצֻע֔וֹת וּבַמְּחוּגָ֖ה  יְתָאֳרֵ֑הוּ   וַֽיַּעֲשֵׂ֙הוּ֙ כְּתַבְנִ֣ית",
+      "kjvText": "it with planes, and he marketh it out with the compass,",
+      "highlightedWord": "and he marketh it out"
+    }
+  ]
+}

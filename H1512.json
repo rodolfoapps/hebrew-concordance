@@ -1,0 +1,26 @@
+{
+  "number": "H1512",
+  "lemma": "גָּחוֹן",
+  "translit": "gachon",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 3:14",
+      "book": "Genesis",
+      "chapter": 3,
+      "verse": 14,
+      "hebrewText": "הַשָּׂדֶ֑ה עַל־  גְּחֹנְךָ֣   תֵלֵ֔ךְ וְעָפָ֥ר",
+      "kjvText": "of the field; upon thy belly shalt thou go,",
+      "highlightedWord": "upon thy belly"
+    },
+    {
+      "reference": "Leviticus 11:42",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 42,
+      "hebrewText": "הוֹלֵ֨ךְ עַל־  גָּח֜ seg type='large'>וֹ seg>ן   וְכֹ֣ל ׀ הוֹלֵ֣ךְ",
+      "kjvText": "Whatsoever goeth upon the belly, and whatsoever goeth",
+      "highlightedWord": "upon the belly,"
+    }
+  ]
+}

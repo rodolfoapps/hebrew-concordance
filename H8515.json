@@ -1,0 +1,26 @@
+{
+  "number": "H8515",
+  "lemma": "תְּלַאשָּׂר",
+  "translit": "Telassar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Kings 19:12",
+      "book": "2 Kings",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "עֶ֖דֶן אֲשֶׁ֥ר  בִּתְלַאשָּֽׂר׃",
+      "kjvText": "of Eden which [were] in Thelasar?",
+      "highlightedWord": "which [were] in Thelasar?"
+    },
+    {
+      "reference": "Isaiah 37:12",
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 12,
+      "hebrewText": "עֶ֖דֶן אֲשֶׁ֥ר  בִּתְלַשָּֽׂר׃",
+      "kjvText": "of Eden which [were] in Telassar?",
+      "highlightedWord": "which [were] in Telassar?"
+    }
+  ]
+}

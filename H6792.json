@@ -1,0 +1,26 @@
+{
+  "number": "H6792",
+  "lemma": "צֹנֶה",
+  "translit": "tsoneh or tsone",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 32:24",
+      "book": "Numbers",
+      "chapter": 32,
+      "verse": 24,
+      "hebrewText": "לְטַפְּכֶ֔ם וּגְדֵרֹ֖ת  לְצֹנַאֲכֶ֑ם   וְהַיֹּצֵ֥א מִפִּיכֶ֖ם",
+      "kjvText": "and folds for your sheep; and do",
+      "highlightedWord": "for your sheep;"
+    },
+    {
+      "reference": "Psalm 8:7",
+      "book": "Psalm",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "צֹנֶ֣ה   וַאֲלָפִ֣ים כֻּלָּ֑ם",
+      "kjvText": "All sheep and oxen,",
+      "highlightedWord": "All sheep"
+    }
+  ]
+}

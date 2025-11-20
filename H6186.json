@@ -1,0 +1,692 @@
+{
+  "number": "H6186",
+  "lemma": "עָרַך",
+  "translit": "arak",
+  "totalOccurrences": 76,
+  "occurrences": [
+    {
+      "reference": "Genesis 14:8",
+      "book": "Genesis",
+      "chapter": 14,
+      "verse": 8,
+      "hebrewText": "הִוא־ צֹ֑עַר  וַיַּֽעַרְכ֤וּ   אִתָּם֙ מִלְחָמָ֔ה",
+      "kjvText": "[is] Zoar;) and they joined battle",
+      "highlightedWord": "and they joined"
+    },
+    {
+      "reference": "Genesis 22:9",
+      "book": "Genesis",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "אֶת־ הַמִּזְבֵּ֔חַ  וַֽיַּעֲרֹ֖ךְ   אֶת־ הָעֵצִ֑ים",
+      "kjvText": "the wood in order, and bound",
+      "highlightedWord": "in order,"
+    },
+    {
+      "reference": "Exodus 27:21",
+      "book": "Exodus",
+      "chapter": 27,
+      "verse": 21,
+      "hebrewText": "עַל־ הָעֵדֻ֗ת  יַעֲרֹךְ֩   אֹת֨וֹ אַהֲרֹ֧ן",
+      "kjvText": "and his sons shall order it from evening",
+      "highlightedWord": "shall order"
+    },
+    {
+      "reference": "Exodus 40:4",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 4,
+      "hebrewText": "אֶת־ הַשֻּׁלְחָ֔ן  וְעָרַכְתָּ֖   אֶת־ עֶרְכּ֑וֹ",
+      "kjvText": "in the table, and set in order the things that are to be set in order",
+      "highlightedWord": "and set in order"
+    },
+    {
+      "reference": "Exodus 40:23",
+      "book": "Exodus",
+      "chapter": 40,
+      "verse": 23,
+      "hebrewText": "וַיַּעֲרֹ֥ךְ   עָלָ֛יו עֵ֥רֶךְ",
+      "kjvText": "the bread in order upon it before",
+      "highlightedWord": "in order"
+    },
+    {
+      "reference": "Leviticus 1:7",
+      "book": "Leviticus",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "עַל־ הַמִּזְבֵּ֑חַ  וְעָרְכ֥וּ   עֵצִ֖ים עַל־",
+      "kjvText": "and lay the wood in order upon the fire:",
+      "highlightedWord": "in order"
+    },
+    {
+      "reference": "Leviticus 1:8",
+      "book": "Leviticus",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "וְעָרְכ֗וּ   בְּנֵ֤י אַהֲרֹן֙",
+      "kjvText": "and the fat, in order upon the wood",
+      "highlightedWord": "in order"
+    },
+    {
+      "reference": "Leviticus 1:12",
+      "book": "Leviticus",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "וְאֶת־ פִּדְר֑וֹ  וְעָרַ֤ךְ   הַכֹּהֵן֙ אֹתָ֔ם",
+      "kjvText": "and the priest shall lay them in order on the wood",
+      "highlightedWord": "shall lay them in order"
+    },
+    {
+      "reference": "Leviticus 6:12",
+      "book": "Leviticus",
+      "chapter": 6,
+      "verse": 12,
+      "hebrewText": "בַּבֹּ֣קֶר בַּבֹּ֑קֶר  וְעָרַ֤ךְ   עָלֶ֙יהָ֙ הָֽעֹלָ֔ה",
+      "kjvText": "and lay the burnt offering in order upon it; and he shall burn",
+      "highlightedWord": "in order"
+    },
+    {
+      "reference": "Leviticus 24:3",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 3,
+      "hebrewText": "בְּאֹ֣הֶל מוֹעֵ֗ד  יַעֲרֹךְ֩   אֹת֨וֹ אַהֲרֹ֜ן",
+      "kjvText": "shall Aaron order it from the evening",
+      "highlightedWord": "order"
+    },
+    {
+      "reference": "Leviticus 24:4",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 4,
+      "hebrewText": "הַמְּנֹרָ֣ה הַטְּהֹרָ֔ה  יַעֲרֹ֖ךְ   אֶת־ הַנֵּר֑וֹת",
+      "kjvText": "He shall order the lamps upon the pure",
+      "highlightedWord": "He shall order"
+    },
+    {
+      "reference": "Leviticus 24:8",
+      "book": "Leviticus",
+      "chapter": 24,
+      "verse": 8,
+      "hebrewText": "בְּי֣וֹם הַשַּׁבָּ֗ת  יַֽעַרְכֶ֛נּוּ   לִפְנֵ֥י יְהוָ֖ה",
+      "kjvText": "he shall set it in order before",
+      "highlightedWord": "in order"
+    },
+    {
+      "reference": "Leviticus 27:8",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 8,
+      "hebrewText": "לִפְנֵ֣י הַכֹּהֵ֔ן  וְהֶעֱרִ֥יךְ   אֹת֖וֹ הַכֹּהֵ֑ן",
+      "kjvText": "and the priest shall value him; according to",
+      "highlightedWord": "shall value"
+    },
+    {
+      "reference": "Leviticus 27:8",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 8,
+      "hebrewText": "יַ֣ד הַנֹּדֵ֔ר  יַעֲרִיכֶ֖נּוּ   הַכֹּהֵֽן׃ ס",
+      "kjvText": "that vowed shall the priest value him.",
+      "highlightedWord": "value"
+    },
+    {
+      "reference": "Leviticus 27:12",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 12,
+      "hebrewText": "וְהֶעֱרִ֤יךְ   הַכֹּהֵן֙ אֹתָ֔הּ",
+      "kjvText": "And the priest shall value it, whether",
+      "highlightedWord": "shall value"
+    },
+    {
+      "reference": "Leviticus 27:14",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 14,
+      "hebrewText": "קֹ֙דֶשׁ֙ לַֽיהוָ֔ה  וְהֶעֱרִיכוֹ֙   הַכֹּהֵ֔ן בֵּ֥ין",
+      "kjvText": "then the priest shall estimate it, whether it be good",
+      "highlightedWord": "shall estimate"
+    },
+    {
+      "reference": "Leviticus 27:14",
+      "book": "Leviticus",
+      "chapter": 27,
+      "verse": 14,
+      "hebrewText": "רָ֑ע כַּאֲשֶׁ֨ר  יַעֲרִ֥יךְ   אֹת֛וֹ הַכֹּהֵ֖ן",
+      "kjvText": "as the priest shall estimate it, so shall it stand.",
+      "highlightedWord": "shall estimate"
+    },
+    {
+      "reference": "Numbers 23:4",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 4,
+      "hebrewText": "שִׁבְעַ֤ת הַֽמִּזְבְּחֹת֙  עָרַ֔כְתִּי   וָאַ֛עַל פָּ֥ר",
+      "kjvText": "and he said unto him, I have prepared seven",
+      "highlightedWord": "unto him, I have prepared"
+    },
+    {
+      "reference": "Joshua 2:6",
+      "book": "Joshua",
+      "chapter": 2,
+      "verse": 6,
+      "hebrewText": "בְּפִשְׁתֵּ֣י הָעֵ֔ץ  הָעֲרֻכ֥וֹת   לָ֖הּ עַל־",
+      "kjvText": "of flax, which she had laid in order upon the roof.",
+      "highlightedWord": "which she had laid in order"
+    },
+    {
+      "reference": "Judges 20:20",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 20,
+      "hebrewText": "עִם־ בִּנְיָמִ֑ן  וַיַּעַרְכ֨וּ   אִתָּ֧ם אִֽישׁ־",
+      "kjvText": "of Israel put themselves in array to fight",
+      "highlightedWord": "put themselves in array"
+    },
+    {
+      "reference": "Judges 20:22",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 22,
+      "hebrewText": "יִשְׂרָאֵ֑ל וַיֹּסִ֙פוּ֙  לַעֲרֹ֣ךְ   מִלְחָמָ֔ה בַּמָּק֕וֹם",
+      "kjvText": "again in array in the place",
+      "highlightedWord": "in array"
+    },
+    {
+      "reference": "Judges 20:22",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 22,
+      "hebrewText": "בַּמָּק֕וֹם אֲשֶׁר־  עָ֥רְכוּ   שָׁ֖ם בַּיּ֥וֹם",
+      "kjvText": "in the place where they put themselves in array the first",
+      "highlightedWord": "where they put themselves in array"
+    },
+    {
+      "reference": "Judges 20:30",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 30,
+      "hebrewText": "בַּיּ֣וֹם הַשְּׁלִישִׁ֑י  וַיַּעַרְכ֥וּ   אֶל־ הַגִּבְעָ֖ה",
+      "kjvText": "day, and put themselves in array against Gibeah,",
+      "highlightedWord": "and put themselves in array"
+    },
+    {
+      "reference": "Judges 20:33",
+      "book": "Judges",
+      "chapter": 20,
+      "verse": 33,
+      "hebrewText": "קָ֚מוּ מִמְּקוֹמ֔וֹ  וַיַּעַרְכ֖וּ   בְּבַ֣עַל תָּמָ֑ר",
+      "kjvText": "out of their place, and put themselves in array at Baaltamar:",
+      "highlightedWord": "and put themselves in array"
+    },
+    {
+      "reference": "1 Samuel 4:2",
+      "book": "1 Samuel",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "וַיַּעַרְכ֨וּ   פְלִשְׁתִּ֜ים לִקְרַ֣את",
+      "kjvText": "And the Philistines put themselves in array against",
+      "highlightedWord": "put themselves in array"
+    },
+    {
+      "reference": "1 Samuel 17:2",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 2,
+      "hebrewText": "בְּעֵ֣מֶק הָאֵלָ֑ה  וַיַּעַרְכ֥וּ   מִלְחָמָ֖ה לִקְרַ֥את",
+      "kjvText": "and set the battle in array against",
+      "highlightedWord": "in array"
+    },
+    {
+      "reference": "1 Samuel 17:8",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 8,
+      "hebrewText": "לָ֥מָּה תֵצְא֖וּ  לַעֲרֹ֣ךְ   מִלְחָמָ֑ה הֲל֧וֹא",
+      "kjvText": "to set [your] battle in array? [am] not I a Philistine,",
+      "highlightedWord": "in array?"
+    },
+    {
+      "reference": "1 Samuel 17:21",
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 21,
+      "hebrewText": "וַתַּעֲרֹ֤ךְ   יִשְׂרָאֵל֙ וּפְלִשְׁתִּ֔ים",
+      "kjvText": "and the Philistines had put the battle in array, army",
+      "highlightedWord": "had put the battle in array,"
+    },
+    {
+      "reference": "2 Samuel 10:8",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "בְּנֵ֣י עַמּ֔וֹן  וַיַּעַרְכ֥וּ   מִלְחָמָ֖ה פֶּ֣תַח",
+      "kjvText": "and put the battle in array at the entering in",
+      "highlightedWord": "in array"
+    },
+    {
+      "reference": "2 Samuel 10:9",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "(יִשְׂרָאֵ֔ל ק)  וַֽיַּעֲרֹ֖ךְ   לִקְרַ֥את אֲרָֽם׃",
+      "kjvText": "[men] of Israel, and put [them] in array against",
+      "highlightedWord": "and put [them] in array"
+    },
+    {
+      "reference": "2 Samuel 10:10",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "אַבְשַׁ֣י אָחִ֑יו  וַֽיַּעֲרֹ֕ךְ   לִקְרַ֖את בְּנֵ֥י",
+      "kjvText": "his brother, that he might put [them] in array against",
+      "highlightedWord": "that he might put [them] in array"
+    },
+    {
+      "reference": "2 Samuel 10:17",
+      "book": "2 Samuel",
+      "chapter": 10,
+      "verse": 17,
+      "hebrewText": "וַיָּבֹ֖א חֵלָ֑אמָה  וַיַּעַרְכ֤וּ   אֲרָם֙ לִקְרַ֣את",
+      "kjvText": "And the Syrians set themselves in array against",
+      "highlightedWord": "set themselves in array"
+    },
+    {
+      "reference": "2 Samuel 23:5",
+      "book": "2 Samuel",
+      "chapter": 23,
+      "verse": 5,
+      "hebrewText": "שָׂ֣ם לִ֗י  עֲרוּכָ֤ה   בַכֹּל֙ וּשְׁמֻרָ֔ה",
+      "kjvText": "covenant, ordered in all [things], and sure:",
+      "highlightedWord": "ordered"
+    },
+    {
+      "reference": "1 Kings 18:33",
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 33,
+      "hebrewText": "וַֽיַּעֲרֹ֖ךְ   אֶת־ הָֽעֵצִ֑ים",
+      "kjvText": "the wood in order, and cut",
+      "highlightedWord": "in order,"
+    },
+    {
+      "reference": "2 Kings 23:35",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 35,
+      "hebrewText": "לְפַרְעֹ֔ה אַ֚ךְ  הֶעֱרִ֣יךְ   אֶת־ הָאָ֔רֶץ",
+      "kjvText": "to Pharaoh; but he taxed the land",
+      "highlightedWord": "but he taxed"
+    },
+    {
+      "reference": "1 Chronicles 12:9",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "צָבָא֙ לַמִּלְחָמָ֔ה  עֹרְכֵ֥י   צִנָּ֖ה וָרֹ֑מַח",
+      "kjvText": "to battle, expert in war,",
+      "highlightedWord": "expert"
+    },
+    {
+      "reference": "1 Chronicles 12:34",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 34,
+      "hebrewText": "יוֹצְאֵ֣י צָבָ֗א  עֹרְכֵ֧י   מִלְחָמָ֛ה בְּכָל־",
+      "kjvText": "to battle, expert in war,",
+      "highlightedWord": "expert"
+    },
+    {
+      "reference": "1 Chronicles 12:36",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 36,
+      "hebrewText": "וּמִן־ הַדָּנִי֙  עֹרְכֵ֣י   מִלְחָמָ֔ה עֶשְׂרִֽים־",
+      "kjvText": "to battle, expert in war,",
+      "highlightedWord": "expert"
+    },
+    {
+      "reference": "1 Chronicles 12:37",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 37,
+      "hebrewText": "יוֹצְאֵ֥י צָבָ֛א  לַעֲרֹ֥ךְ   מִלְחָמָ֖ה אַרְבָּעִ֥ים",
+      "kjvText": "and put the battle in array before the gate",
+      "highlightedWord": "in array"
+    },
+    {
+      "reference": "1 Chronicles 12:39",
+      "book": "1 Chronicles",
+      "chapter": 12,
+      "verse": 39,
+      "hebrewText": "אַנְשֵׁ֣י מִלְחָמָה֮  עֹדְרֵ֣י   מַעֲרָכָה֒ בְּלֵבָ֤ב",
+      "kjvText": "and put the battle in array before the gate",
+      "highlightedWord": "in array"
+    },
+    {
+      "reference": "1 Chronicles 19:9",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 9,
+      "hebrewText": "בְּנֵ֣י עַמּ֔וֹן  וַיַּֽעַרְכ֥וּ   מִלְחָמָ֖ה פֶּ֣תַח",
+      "kjvText": "and put the battle in array before the gate",
+      "highlightedWord": "in array"
+    },
+    {
+      "reference": "1 Chronicles 19:10",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "בָּחוּר֙ בְּיִשְׂרָאֵ֔ל  וַֽיַּעֲרֹ֖ךְ   לִקְרַ֥את אֲרָֽם׃",
+      "kjvText": "of Israel, and put [them] in array against",
+      "highlightedWord": "and put [them] in array"
+    },
+    {
+      "reference": "1 Chronicles 19:11",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 11,
+      "hebrewText": "אַבְשַׁ֣י אָחִ֑יו  וַיַּ֣עַרְכ֔וּ   לִקְרַ֖את בְּנֵ֥י",
+      "kjvText": "his brother, and they set [themselves] in array against",
+      "highlightedWord": "and they set [themselves] in array"
+    },
+    {
+      "reference": "1 Chronicles 19:17",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 17,
+      "hebrewText": "וַיָּבֹ֣א אֲלֵהֶ֔ם  וַֽיַּעֲרֹ֖ךְ   אֲלֵהֶ֑ם וַיַּעֲרֹ֨ךְ",
+      "kjvText": "and came upon them, and set [the battle] in array against them. So when David",
+      "highlightedWord": "upon them, and set [the battle] in array"
+    },
+    {
+      "reference": "1 Chronicles 19:17",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 17,
+      "hebrewText": "וַֽיַּעֲרֹ֖ךְ אֲלֵהֶ֑ם  וַיַּעֲרֹ֨ךְ   דָּוִ֜יד לִקְרַ֤את",
+      "kjvText": "had put the battle in array against",
+      "highlightedWord": "in array"
+    },
+    {
+      "reference": "2 Chronicles 13:3",
+      "book": "2 Chronicles",
+      "chapter": 13,
+      "verse": 3,
+      "hebrewText": "ס וְיָרָבְעָ֗ם  עָרַ֤ךְ   עִמּוֹ֙ מִלְחָמָ֔ה",
+      "kjvText": "also set the battle in array against him with eight",
+      "highlightedWord": "in array"
+    },
+    {
+      "reference": "2 Chronicles 14:10",
+      "book": "2 Chronicles",
+      "chapter": 14,
+      "verse": 10,
+      "hebrewText": "אָסָ֖א לְפָנָ֑יו  וַיַּֽעַרְכוּ֙   מִלְחָמָ֔ה בְּגֵ֥יא",
+      "kjvText": "him, and they set the battle in array in the valley",
+      "highlightedWord": "in array"
+    },
+    {
+      "reference": "Job 6:4",
+      "book": "Job",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "בִּעוּתֵ֖י אֱל֣וֹהַּ  יַֽעַרְכֽוּנִי׃",
+      "kjvText": "of God do set themselves in array against me.",
+      "highlightedWord": "do set themselves in array"
+    },
+    {
+      "reference": "Job 13:18",
+      "book": "Job",
+      "chapter": 13,
+      "verse": 18,
+      "hebrewText": "הִנֵּה־ נָ֭א  עָרַ֣כְתִּי   מִשְׁפָּ֑ט יָ֝דַ֗עְתִּי",
+      "kjvText": "Behold now, I have ordered [my] cause;",
+      "highlightedWord": "Behold now, I have ordered"
+    },
+    {
+      "reference": "Job 23:4",
+      "book": "Job",
+      "chapter": 23,
+      "verse": 4,
+      "hebrewText": "אֶעֶרְכָ֣ה   לְפָנָ֣יו מִשְׁפָּ֑ט",
+      "kjvText": "I would order [my] cause before",
+      "highlightedWord": "I would order"
+    },
+    {
+      "reference": "Job 28:17",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 17,
+      "hebrewText": "לֹא־  יַעַרְכֶ֣נָּה   זָ֭הָב וּזְכוֹכִ֑ית",
+      "kjvText": "and the crystal cannot equal it: and the exchange",
+      "highlightedWord": "cannot equal"
+    },
+    {
+      "reference": "Job 28:19",
+      "book": "Job",
+      "chapter": 28,
+      "verse": 19,
+      "hebrewText": "לֹֽא־  יַ֭עַרְכֶנָּה   פִּטְדַת־ כּ֑וּשׁ",
+      "kjvText": "of Ethiopia shall not equal it, neither shall it be valued",
+      "highlightedWord": "shall not equal"
+    },
+    {
+      "reference": "Job 32:14",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 14,
+      "hebrewText": "וְלֹא־  עָרַ֣ךְ   אֵלַ֣י מִלִּ֑ין",
+      "kjvText": "Now he hath not directed [his] words",
+      "highlightedWord": "Now he hath not directed"
+    },
+    {
+      "reference": "Job 33:5",
+      "book": "Job",
+      "chapter": 33,
+      "verse": 5,
+      "hebrewText": "תּוּכַ֥ל הֲשִׁיבֵ֑נִי  עֶרְכָ֥ה   לְ֝פָנַ֗י הִתְיַצָּֽבָה׃",
+      "kjvText": "answer me, set [thy words] in order before",
+      "highlightedWord": "me, set [thy words] in order"
+    },
+    {
+      "reference": "Job 36:19",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 19,
+      "hebrewText": "הֲיַעֲרֹ֣ךְ   שׁ֭וּעֲךָ לֹ֣א",
+      "kjvText": "Will he esteem thy riches?",
+      "highlightedWord": "Will he esteem"
+    },
+    {
+      "reference": "Job 37:19",
+      "book": "Job",
+      "chapter": 37,
+      "verse": 19,
+      "hebrewText": "ל֑וֹ לֹ֥א־  נַ֝עֲרֹ֗ךְ   מִפְּנֵי־ חֹֽשֶׁךְ׃",
+      "kjvText": "us what we shall say unto him; [for] we cannot order [our speech] by reason",
+      "highlightedWord": "unto him; [for] we cannot order"
+    },
+    {
+      "reference": "Psalm 5:3",
+      "book": "Psalm",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "קוֹלִ֑י בֹּ֥קֶר  אֶֽעֱרָךְ־   לְ֝ךָ֗ וַאֲצַפֶּֽה׃",
+      "kjvText": "in the morning will I direct [my prayer] unto thee, and will look up.",
+      "highlightedWord": "will I direct"
+    },
+    {
+      "reference": "Psalm 23:5",
+      "book": "Psalm",
+      "chapter": 23,
+      "verse": 5,
+      "hebrewText": "תַּעֲרֹ֬ךְ   לְפָנַ֨י ׀ שֻׁלְחָ֗ן",
+      "kjvText": "Thou preparest a table before",
+      "highlightedWord": "Thou preparest"
+    },
+    {
+      "reference": "Psalm 40:5",
+      "book": "Psalm",
+      "chapter": 40,
+      "verse": 5,
+      "hebrewText": "אֵ֫לֵ֥ינוּ אֵ֤ין ׀  עֲרֹ֬ךְ   אֵלֶ֗יךָ אַגִּ֥ידָה",
+      "kjvText": "and thy thoughts [which are] to us-ward: they cannot be reckoned up in order unto thee: [if] I would declare",
+      "highlightedWord": "[which are] to us-ward: they cannot be reckoned up in order"
+    },
+    {
+      "reference": "Psalm 50:21",
+      "book": "Psalm",
+      "chapter": 50,
+      "verse": 21,
+      "hebrewText": "כָמ֑וֹךָ אוֹכִיחֲךָ֖  וְאֶֽעֶרְכָ֣ה   לְעֵינֶֽיךָ׃",
+      "kjvText": "[such an one] as thyself: [but] I will reprove thee, and set [them] in order before thine eyes.",
+      "highlightedWord": "thee, and set [them] in order"
+    },
+    {
+      "reference": "Psalm 78:19",
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 19,
+      "hebrewText": "הֲי֣וּכַל אֵ֑ל  לַעֲרֹ֥ךְ   שֻׁ֝לְחָ֗ן בַּמִּדְבָּֽר׃",
+      "kjvText": "God furnish a table",
+      "highlightedWord": "furnish"
+    },
+    {
+      "reference": "Psalm 89:6",
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 6,
+      "hebrewText": "מִ֣י בַ֭שַּׁחַק  יַעֲרֹ֣ךְ   לַיהוָ֑ה יִדְמֶ֥ה",
+      "kjvText": "For who in the heaven can be compared unto the LORD?",
+      "highlightedWord": "can be compared"
+    },
+    {
+      "reference": "Psalm 132:17",
+      "book": "Psalm",
+      "chapter": 132,
+      "verse": 17,
+      "hebrewText": "קֶ֣רֶן לְדָוִ֑ד  עָרַ֥כְתִּי   נֵ֝֗ר לִמְשִׁיחִֽי׃",
+      "kjvText": "to bud: I have ordained a lamp",
+      "highlightedWord": "I have ordained"
+    },
+    {
+      "reference": "Proverbs 9:2",
+      "book": "Proverbs",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "יֵינָ֑הּ אַ֝֗ף  עָֽרְכָ֥ה   שֻׁלְחָנָֽהּ׃",
+      "kjvText": "her wine; she hath also furnished her table.",
+      "highlightedWord": "she hath also furnished"
+    },
+    {
+      "reference": "Isaiah 21:5",
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "עָרֹ֧ךְ   הַשֻּׁלְחָ֛ן צָפֹ֥ה",
+      "kjvText": "Prepare the table, watch",
+      "highlightedWord": "Prepare"
+    },
+    {
+      "reference": "Isaiah 30:33",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 33,
+      "hebrewText": "כִּֽי־  עָר֤וּךְ   מֵֽאֶתְמוּל֙ תָּפְתֶּ֔ה",
+      "kjvText": "For Tophet [is] ordained of old;",
+      "highlightedWord": "[is] ordained"
+    },
+    {
+      "reference": "Isaiah 40:18",
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 18,
+      "hebrewText": "וּמַה־ דְּמ֖וּת  תַּ֥עַרְכוּ   לֽוֹ׃",
+      "kjvText": "or what likeness will ye compare unto him?",
+      "highlightedWord": "will ye compare"
+    },
+    {
+      "reference": "Isaiah 44:7",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 7,
+      "hebrewText": "יִקְרָ֗א וְיַגִּידֶ֤הָ  וְיַעְרְכֶ֙הָ֙   לִ֔י מִשּׂוּמִ֖י",
+      "kjvText": "and shall declare it, and set it in order for me, since I appointed",
+      "highlightedWord": "it, and set it in order"
+    },
+    {
+      "reference": "Isaiah 65:11",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 11,
+      "hebrewText": "הַ֣ר קָדְשִׁ֑י  הַֽעֹרְכִ֤ים   לַגַּד֙ שֻׁלְחָ֔ן",
+      "kjvText": "mountain, that prepare a table",
+      "highlightedWord": "that prepare"
+    },
+    {
+      "reference": "Jeremiah 6:23",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 23,
+      "hebrewText": "סוּסִ֖ים יִרְכָּ֑בוּ  עָר֗וּךְ   כְּאִישׁ֙ לַמִּלְחָמָ֔ה",
+      "kjvText": "upon horses, set in array as men",
+      "highlightedWord": "set in array"
+    },
+    {
+      "reference": "Jeremiah 46:3",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 3,
+      "hebrewText": "עִרְכ֤וּ   מָגֵן֙ וְצִנָּ֔ה",
+      "kjvText": "Order ye the buckler and shield,",
+      "highlightedWord": "Order"
+    },
+    {
+      "reference": "Jeremiah 50:9",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 9,
+      "hebrewText": "מֵאֶ֣רֶץ צָפ֔וֹן  וְעָ֣רְכוּ   לָ֔הּ מִשָּׁ֖ם",
+      "kjvText": "country: and they shall set themselves in array against her; from thence she shall be taken:",
+      "highlightedWord": "and they shall set themselves in array"
+    },
+    {
+      "reference": "Jeremiah 50:14",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 14,
+      "hebrewText": "עִרְכ֨וּ   עַל־ בָּבֶ֤ל ׀",
+      "kjvText": "Put yourselves in array against Babylon",
+      "highlightedWord": "Put yourselves in array"
+    },
+    {
+      "reference": "Jeremiah 50:42",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "verse": 42,
+      "hebrewText": "סוּסִ֖ים יִרְכָּ֑בוּ  עָר֗וּךְ   כְּאִישׁ֙ לַמִּלְחָמָ֔ה",
+      "kjvText": "upon horses, [every one] put in array, like a man",
+      "highlightedWord": "[every one] put in array,"
+    },
+    {
+      "reference": "Ezekiel 23:41",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 41,
+      "hebrewText": "כְבוּדָּ֔ה וְשֻׁלְחָ֥ן  עָר֖וּךְ   לְפָנֶ֑יהָ וּקְטָרְתִּ֥י",
+      "kjvText": "and a table prepared before",
+      "highlightedWord": "prepared"
+    },
+    {
+      "reference": "Joel 2:5",
+      "book": "Joel",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "כְּעַ֣ם עָצ֔וּם  עֱר֖וּךְ   מִלְחָמָֽה׃",
+      "kjvText": "people set in battle array.",
+      "highlightedWord": "array."
+    }
+  ]
+}

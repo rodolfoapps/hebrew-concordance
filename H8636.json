@@ -1,0 +1,53 @@
+{
+  "number": "H8636",
+  "lemma": "תַּרְבִּית",
+  "translit": "tarbith",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Proverbs 28:8",
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 8,
+      "hebrewText": "[וּבְתַרְבִּית כ]  (וְתַרְבִּ֑ית   ק) לְחוֹנֵ֖ן",
+      "kjvText": "He that by usury and unjust gain increaseth",
+      "highlightedWord": "and unjust gain"
+    },
+    {
+      "reference": "Ezekiel 18:8",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "verse": 8,
+      "hebrewText": "לֹֽא־ יִתֵּ֗ן  וְתַרְבִּית֙   לֹ֣א יִקָּ֔ח",
+      "kjvText": "neither hath taken any increase, [that] hath withdrawn",
+      "highlightedWord": "any increase,"
+    },
+    {
+      "reference": "Ezekiel 18:13",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "verse": 13,
+      "hebrewText": "בַּנֶּ֧שֶׁךְ נָתַ֛ן  וְתַרְבִּ֥ית   לָקַ֖ח וָחָ֑י",
+      "kjvText": "and hath taken increase: shall he then live?",
+      "highlightedWord": "increase:"
+    },
+    {
+      "reference": "Ezekiel 18:17",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "verse": 17,
+      "hebrewText": "יָד֗וֹ נֶ֤שֶׁךְ  וְתַרְבִּית֙   לֹ֣א לָקָ֔ח",
+      "kjvText": "usury nor increase, hath executed",
+      "highlightedWord": "nor increase,"
+    },
+    {
+      "reference": "Ezekiel 22:12",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "verse": 12,
+      "hebrewText": "דָּ֑ם נֶ֧שֶׁךְ  וְתַרְבִּ֣ית   לָקַ֗חַתְּ וַתְּבַצְּעִ֤י",
+      "kjvText": "usury and increase, and thou hast greedily gained",
+      "highlightedWord": "and increase,"
+    }
+  ]
+}

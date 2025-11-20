@@ -1,0 +1,35 @@
+{
+  "number": "H0818",
+  "lemma": "אָשֵׁם",
+  "translit": "ashem",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 42:21",
+      "book": "Genesis",
+      "chapter": 42,
+      "verse": 21,
+      "hebrewText": "אָחִ֗יו אֲבָל֮  אֲשֵׁמִ֣ים ׀   אֲנַחְנוּ֮ עַל־",
+      "kjvText": "We [are] verily guilty concerning our brother,",
+      "highlightedWord": "guilty"
+    },
+    {
+      "reference": "2 Samuel 14:13",
+      "book": "2 Samuel",
+      "chapter": 14,
+      "verse": 13,
+      "hebrewText": "הַדָּבָ֤ר הַזֶּה֙  כְּאָשֵׁ֔ם   לְבִלְתִּ֛י הָשִׁ֥יב",
+      "kjvText": "this thing as one which is faulty, in that the king",
+      "highlightedWord": "as one which is faulty,"
+    },
+    {
+      "reference": "Ezra 10:19",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 19,
+      "hebrewText": "לְהוֹצִ֣יא נְשֵׁיהֶ֑ם  וַאֲשֵׁמִ֥ים   אֵֽיל־ צֹ֖אן",
+      "kjvText": "their wives; and [being] guilty, [they offered] a ram",
+      "highlightedWord": "and [being] guilty,"
+    }
+  ]
+}

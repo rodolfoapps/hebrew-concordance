@@ -1,0 +1,44 @@
+{
+  "number": "H7020",
+  "lemma": "קִיצוֹנָה",
+  "translit": "qitson",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 26:4",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 4,
+      "hebrewText": "בִּשְׂפַ֣ת הַיְרִיעָ֔ה  הַקִּ֣יצוֹנָ֔ה   בַּמַּחְבֶּ֖רֶת הַשֵּׁנִֽית׃",
+      "kjvText": "and likewise shalt thou make in the uttermost edge",
+      "highlightedWord": "in the uttermost"
+    },
+    {
+      "reference": "Exodus 26:10",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 10,
+      "hebrewText": "הַיְרִיעָה֙ הָֽאֶחָ֔ת  הַקִּיצֹנָ֖ה   בַּחֹבָ֑רֶת וַחֲמִשִּׁ֣ים",
+      "kjvText": "curtain [that is] outmost in the coupling,",
+      "highlightedWord": "[that is] outmost"
+    },
+    {
+      "reference": "Exodus 36:11",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 11,
+      "hebrewText": "בִּשְׂפַ֣ת הַיְרִיעָ֔ה  הַקִּ֣יצוֹנָ֔ה   בַּמַּחְבֶּ֖רֶת הַשֵּׁנִֽית׃",
+      "kjvText": "likewise he made in the uttermost side",
+      "highlightedWord": "in the uttermost"
+    },
+    {
+      "reference": "Exodus 36:17",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 17,
+      "hebrewText": "שְׂפַ֣ת הַיְרִיעָ֔ה  הַקִּיצֹנָ֖ה   בַּמַּחְבָּ֑רֶת וַחֲמִשִּׁ֣ים",
+      "kjvText": "loops upon the uttermost edge",
+      "highlightedWord": "upon the uttermost"
+    }
+  ]
+}

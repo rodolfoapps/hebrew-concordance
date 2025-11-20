@@ -1,0 +1,26 @@
+{
+  "number": "H0997",
+  "lemma": "בֵּין",
+  "translit": "ben",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 7:5",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "עִלְעִ֛ין בְּפֻמַּ֖הּ  בֵּ֣ין   [שִׁנַּיַּהּ כ]",
+      "kjvText": "in the mouth of it between the teeth",
+      "highlightedWord": "of it between"
+    },
+    {
+      "reference": "Daniel 7:8",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "[בֵּינֵיהֹון כ]  (בֵּֽינֵיהֵ֔ן   ק) וּתְלָ֗ת",
+      "kjvText": "there came up among them another",
+      "highlightedWord": "among"
+    }
+  ]
+}

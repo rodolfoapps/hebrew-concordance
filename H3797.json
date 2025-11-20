@@ -1,0 +1,26 @@
+{
+  "number": "H3797",
+  "lemma": "כְּתַל",
+  "translit": "kethal",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:8",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "וְאָ֖ע מִתְּשָׂ֣ם  בְּכֻתְלַיָּ֑א   וַעֲבִ֥ידְתָּא דָ֛ךְ",
+      "kjvText": "is laid in the walls, and this",
+      "highlightedWord": "in the walls,"
+    },
+    {
+      "reference": "Daniel 5:5",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "גִּירָ֕א דִּֽי־  כְתַ֥ל   הֵיכְלָ֖א דִּ֣י",
+      "kjvText": "the plaister of the wall of the king's",
+      "highlightedWord": "of the wall"
+    }
+  ]
+}

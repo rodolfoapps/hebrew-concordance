@@ -1,0 +1,26 @@
+{
+  "number": "H7360",
+  "lemma": "רָחָם",
+  "translit": "racham or rachamah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:18",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 18,
+      "hebrewText": "הַקָּאָ֖ת וְאֶת־  הָרָחָֽם׃",
+      "kjvText": "and the pelican, and the gier eagle,",
+      "highlightedWord": "and the gier eagle,"
+    },
+    {
+      "reference": "Deuteronomy 14:17",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 17,
+      "hebrewText": "וְהַקָּאָ֥ת וְאֶֽת־  הָרָחָ֖מָה   וְאֶת־ הַשָּׁלָֽךְ׃",
+      "kjvText": "And the pelican, and the gier eagle, and the cormorant,",
+      "highlightedWord": "and the gier eagle,"
+    }
+  ]
+}

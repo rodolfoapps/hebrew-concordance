@@ -1,0 +1,872 @@
+{
+  "number": "H7097",
+  "lemma": "קָצֶה",
+  "translit": "qatseh",
+  "totalOccurrences": 97,
+  "occurrences": [
+    {
+      "reference": "Genesis 8:3",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "וַיַּחְסְר֣וּ הַמַּ֔יִם  מִקְצֵ֕ה   חֲמִשִּׁ֥ים וּמְאַ֖ת",
+      "kjvText": "continually: and after the end of the hundred",
+      "highlightedWord": "and after the end"
+    },
+    {
+      "reference": "Genesis 19:4",
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 4,
+      "hebrewText": "כָּל־ הָעָ֖ם  מִקָּצֶֽה׃",
+      "kjvText": "all the people from every quarter:",
+      "highlightedWord": "from every quarter:"
+    },
+    {
+      "reference": "Genesis 23:9",
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 9,
+      "hebrewText": "ל֔וֹ אֲשֶׁ֖ר  בִּקְצֵ֣ה   שָׂדֵ֑הוּ בְּכֶ֨סֶף",
+      "kjvText": "of Machpelah, which he hath, which [is] in the end of his field;",
+      "highlightedWord": "which he hath, which [is] in the end"
+    },
+    {
+      "reference": "Genesis 47:2",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 2,
+      "hebrewText": "וּמִקְצֵ֣ה   אֶחָ֔יו לָקַ֖ח",
+      "kjvText": "And he took some of his brethren,",
+      "highlightedWord": "some"
+    },
+    {
+      "reference": "Genesis 47:21",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 21,
+      "hebrewText": "אֹת֖וֹ לֶעָרִ֑ים  מִקְצֵ֥ה   גְבוּל־ מִצְרַ֖יִם",
+      "kjvText": "them to cities from [one] end of the borders",
+      "highlightedWord": "from [one] end"
+    },
+    {
+      "reference": "Genesis 47:21",
+      "book": "Genesis",
+      "chapter": 47,
+      "verse": 21,
+      "hebrewText": "מִצְרַ֖יִם וְעַד־  קָצֵֽהוּ׃",
+      "kjvText": "of Egypt even to the [other] end thereof.",
+      "highlightedWord": "even to the [other] end"
+    },
+    {
+      "reference": "Exodus 13:20",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 20,
+      "hebrewText": "וַיַּחֲנ֣וּ בְאֵתָ֔ם  בִּקְצֵ֖ה   הַמִּדְבָּֽר׃",
+      "kjvText": "in Etham, in the edge of the wilderness.",
+      "highlightedWord": "in the edge"
+    },
+    {
+      "reference": "Exodus 16:35",
+      "book": "Exodus",
+      "chapter": 16,
+      "verse": 35,
+      "hebrewText": "בֹּאָ֕ם אֶל־  קְצֵ֖ה   אֶ֥רֶץ כְּנָֽעַן׃",
+      "kjvText": "until they came unto the borders of the land",
+      "highlightedWord": "unto the borders"
+    },
+    {
+      "reference": "Exodus 19:12",
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 12,
+      "hebrewText": "בָּהָ֖ר וּנְגֹ֣עַ  בְּקָצֵ֑הוּ   כָּל־ הַנֹּגֵ֥עַ",
+      "kjvText": "or touch the border of it: whosoever toucheth",
+      "highlightedWord": "the border"
+    },
+    {
+      "reference": "Exodus 26:5",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 5,
+      "hebrewText": "לֻֽלָאֹ֗ת תַּעֲשֶׂה֙  בִּקְצֵ֣ה   הַיְרִיעָ֔ה אֲשֶׁ֖ר",
+      "kjvText": "shalt thou make in the edge of the curtain",
+      "highlightedWord": "in the edge"
+    },
+    {
+      "reference": "Exodus 26:28",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 28,
+      "hebrewText": "מַבְרִ֕חַ מִן־  הַקָּצֶ֖ה   אֶל־ הַקָּצֶֽה׃",
+      "kjvText": "shall reach from end to end.",
+      "highlightedWord": "from end"
+    },
+    {
+      "reference": "Exodus 26:28",
+      "book": "Exodus",
+      "chapter": 26,
+      "verse": 28,
+      "hebrewText": "הַקָּצֶ֖ה אֶל־  הַקָּצֶֽה׃",
+      "kjvText": "shall reach from end to end.",
+      "highlightedWord": "to end."
+    },
+    {
+      "reference": "Exodus 36:12",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 12,
+      "hebrewText": "לֻלָאֹ֗ת עָשָׂה֙  בִּקְצֵ֣ה   הַיְרִיעָ֔ה אֲשֶׁ֖ר",
+      "kjvText": "made he in the edge of the curtain",
+      "highlightedWord": "he in the edge"
+    },
+    {
+      "reference": "Exodus 36:33",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 33,
+      "hebrewText": "הַקְּרָשִׁ֔ים מִן־  הַקָּצֶ֖ה   אֶל־ הַקָּצֶֽה׃",
+      "kjvText": "the boards from the one end to the other.",
+      "highlightedWord": "from the one end"
+    },
+    {
+      "reference": "Exodus 36:33",
+      "book": "Exodus",
+      "chapter": 36,
+      "verse": 33,
+      "hebrewText": "הַקָּצֶ֖ה אֶל־  הַקָּצֶֽה׃",
+      "kjvText": "from the one end to the other.",
+      "highlightedWord": "to the other."
+    },
+    {
+      "reference": "Numbers 11:1",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 1,
+      "hebrewText": "יְהוָ֔ה וַתֹּ֖אכַל  בִּקְצֵ֥ה   הַֽמַּחֲנֶֽה׃",
+      "kjvText": "among them, and consumed [them that were] in the uttermost parts of the camp.",
+      "highlightedWord": "[them that were] in the uttermost parts"
+    },
+    {
+      "reference": "Numbers 20:16",
+      "book": "Numbers",
+      "chapter": 20,
+      "verse": 16,
+      "hebrewText": "בְקָדֵ֔שׁ עִ֖יר  קְצֵ֥ה   גְבוּלֶֽךָ׃",
+      "kjvText": "a city in the uttermost of thy border:",
+      "highlightedWord": "in the uttermost"
+    },
+    {
+      "reference": "Numbers 22:36",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 36,
+      "hebrewText": "אַרְנֹ֔ן אֲשֶׁ֖ר  בִּקְצֵ֥ה   הַגְּבֽוּל׃",
+      "kjvText": "of Arnon, which [is] in the utmost coast.",
+      "highlightedWord": "which [is] in the utmost"
+    },
+    {
+      "reference": "Numbers 22:41",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 41,
+      "hebrewText": "וַיַּ֥רְא מִשָּׁ֖ם  קְצֵ֥ה   הָעָֽם׃",
+      "kjvText": "that thence he might see the utmost [part] of the people.",
+      "highlightedWord": "the utmost"
+    },
+    {
+      "reference": "Numbers 23:13",
+      "book": "Numbers",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "מִשָּׁ֔ם אֶ֚פֶס  קָצֵ֣הוּ   תִרְאֶ֔ה וְכֻלּ֖וֹ",
+      "kjvText": "but the utmost part of them, and shalt not see",
+      "highlightedWord": "the utmost"
+    },
+    {
+      "reference": "Numbers 33:6",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 6,
+      "hebrewText": "בְאֵתָ֔ם אֲשֶׁ֖ר  בִּקְצֵ֥ה   הַמִּדְבָּֽר׃",
+      "kjvText": "in Etham, which [is] in the edge of the wilderness.",
+      "highlightedWord": "which [is] in the edge"
+    },
+    {
+      "reference": "Numbers 33:37",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 37,
+      "hebrewText": "בְּהֹ֣ר הָהָ֔ר  בִּקְצֵ֖ה   אֶ֥רֶץ אֱדֽוֹם׃",
+      "kjvText": "Hor, in the edge of the land",
+      "highlightedWord": "in the edge"
+    },
+    {
+      "reference": "Numbers 34:3",
+      "book": "Numbers",
+      "chapter": 34,
+      "verse": 3,
+      "hebrewText": "גְּב֣וּל נֶ֔גֶב  מִקְצֵ֥ה   יָם־ הַמֶּ֖לַח",
+      "kjvText": "border shall be the outmost coast of the salt",
+      "highlightedWord": "shall be the outmost coast"
+    },
+    {
+      "reference": "Deuteronomy 4:32",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 32,
+      "hebrewText": "עַל־ הָאָ֔רֶץ  וּלְמִקְצֵ֥ה   הַשָּׁמַ֖יִם וְעַד־",
+      "kjvText": "upon the earth, and [ask] from the one side of heaven",
+      "highlightedWord": "and [ask] from the one side"
+    },
+    {
+      "reference": "Deuteronomy 4:32",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 32,
+      "hebrewText": "הַשָּׁמַ֖יִם וְעַד־  קְצֵ֣ה   הַשָּׁמָ֑יִם הֲנִֽהְיָ֗ה",
+      "kjvText": "unto thee, or far off from thee, from the [one] end of the earth",
+      "highlightedWord": "from thee, from the [one] end"
+    },
+    {
+      "reference": "Deuteronomy 13:7",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 7,
+      "hebrewText": "הָרְחֹקִ֣ים מִמֶּ֑ךָּ  מִקְצֵ֥ה   הָאָ֖רֶץ וְעַד־",
+      "kjvText": "unto thee, or far off from thee, from the [one] end of the earth",
+      "highlightedWord": "from thee, from the [one] end"
+    },
+    {
+      "reference": "Deuteronomy 13:7",
+      "book": "Deuteronomy",
+      "chapter": 13,
+      "verse": 7,
+      "hebrewText": "הָאָ֖רֶץ וְעַד־  קְצֵ֥ה   הָאָֽרֶץ׃",
+      "kjvText": "of the earth even unto the [other] end of the earth;",
+      "highlightedWord": "even unto the [other] end"
+    },
+    {
+      "reference": "Deuteronomy 14:28",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 28,
+      "hebrewText": "מִקְצֵ֣ה ׀   שָׁלֹ֣שׁ שָׁנִ֗ים",
+      "kjvText": "At the end of three years",
+      "highlightedWord": "At the end"
+    },
+    {
+      "reference": "Deuteronomy 28:49",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 49,
+      "hebrewText": "גּ֤וֹי מֵרָחוֹק֙  מִקְצֵ֣ה   הָאָ֔רֶץ כַּאֲשֶׁ֥ר",
+      "kjvText": "against thee from far, from the end of the earth,",
+      "highlightedWord": "from the end"
+    },
+    {
+      "reference": "Deuteronomy 28:64",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 64,
+      "hebrewText": "בְּכָל־ הָ֣עַמִּ֔ים  מִקְצֵ֥ה   הָאָ֖רֶץ וְעַד־",
+      "kjvText": "thee among all people, from the one end of the earth",
+      "highlightedWord": "from the one end"
+    },
+    {
+      "reference": "Deuteronomy 28:64",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 64,
+      "hebrewText": "הָאָ֖רֶץ וְעַד־  קְצֵ֣ה   הָאָ֑רֶץ וְעָבַ֨דְתָּ",
+      "kjvText": "of the earth even unto the other; and there thou shalt serve",
+      "highlightedWord": "even unto the other;"
+    },
+    {
+      "reference": "Deuteronomy 30:4",
+      "book": "Deuteronomy",
+      "chapter": 30,
+      "verse": 4,
+      "hebrewText": "יִהְיֶ֥ה נִֽדַּחֲךָ֖  בִּקְצֵ֣ה   הַשָּׁמָ֑יִם מִשָּׁ֗ם",
+      "kjvText": "If [any] of thine be driven out unto the outmost [parts] of heaven,",
+      "highlightedWord": "unto the outmost"
+    },
+    {
+      "reference": "Joshua 3:2",
+      "book": "Joshua",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "וַיְהִ֕י  מִקְצֵ֖ה   שְׁלֹ֣שֶׁת יָמִ֑ים",
+      "kjvText": "And it came to pass after three days,",
+      "highlightedWord": "And it came to pass after"
+    },
+    {
+      "reference": "Joshua 3:8",
+      "book": "Joshua",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "כְּבֹאֲכֶ֗ם עַד־  קְצֵה֙   מֵ֣י הַיַּרְדֵּ֔ן",
+      "kjvText": "When ye are come to the brink of the water",
+      "highlightedWord": "to the brink"
+    },
+    {
+      "reference": "Joshua 3:15",
+      "book": "Joshua",
+      "chapter": 3,
+      "verse": 15,
+      "hebrewText": "הָֽאָר֔וֹן נִטְבְּל֖וּ  בִּקְצֵ֣ה   הַמָּ֑יִם וְהַיַּרְדֵּ֗ן",
+      "kjvText": "were dipped in the brim of the water,",
+      "highlightedWord": "in the brim"
+    },
+    {
+      "reference": "Joshua 4:19",
+      "book": "Joshua",
+      "chapter": 4,
+      "verse": 19,
+      "hebrewText": "וַֽיַּחֲנוּ֙ בַּגִּלְגָּ֔ל  בִּקְצֵ֖ה   מִזְרַ֥ח יְרִיחֽוֹ׃",
+      "kjvText": "in the east border of Jericho.",
+      "highlightedWord": "border"
+    },
+    {
+      "reference": "Joshua 9:16",
+      "book": "Joshua",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "וַיְהִ֗י  מִקְצֵה֙   שְׁלֹ֣שֶׁת יָמִ֔ים",
+      "kjvText": "And it came to pass at the end of three",
+      "highlightedWord": "And it came to pass at the end"
+    },
+    {
+      "reference": "Joshua 13:27",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 27,
+      "hebrewText": "וּגְבֻ֑ל עַד־  קְצֵה֙   יָם־ כִּנֶּ֔רֶת",
+      "kjvText": "and [his] border, [even] unto the edge of the sea",
+      "highlightedWord": "[even] unto the edge"
+    },
+    {
+      "reference": "Joshua 15:1",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 1,
+      "hebrewText": "צִ֛ן נֶ֖גְבָּה  מִקְצֵ֥ה   תֵימָֽן׃",
+      "kjvText": "southward [was] the uttermost part of the south coast.",
+      "highlightedWord": "[was] the uttermost part"
+    },
+    {
+      "reference": "Joshua 15:2",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "גְּב֣וּל נֶ֔גֶב  מִקְצֵ֖ה   יָ֣ם הַמֶּ֑לַח",
+      "kjvText": "border was from the shore of the salt",
+      "highlightedWord": "was from the shore"
+    },
+    {
+      "reference": "Joshua 15:5",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "הַמֶּ֔לַח עַד־  קְצֵ֖ה   הַיַּרְדֵּ֑ן וּגְב֞וּל",
+      "kjvText": "sea, [even] unto the end of Jordan.",
+      "highlightedWord": "[even] unto the end"
+    },
+    {
+      "reference": "Joshua 15:5",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 5,
+      "hebrewText": "מִלְּשׁ֣וֹן הַיָּ֔ם  מִקְצֵ֖ה   הַיַּרְדֵּֽן׃",
+      "kjvText": "of the sea at the uttermost part of Jordan:",
+      "highlightedWord": "at the uttermost part"
+    },
+    {
+      "reference": "Joshua 15:8",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 8,
+      "hebrewText": "יָ֔מָּה אֲשֶׁ֛ר  בִּקְצֵ֥ה   עֵֽמֶק־ רְפָאִ֖ים",
+      "kjvText": "westward, which [is] at the end of the valley",
+      "highlightedWord": "which [is] at the end"
+    },
+    {
+      "reference": "Joshua 15:21",
+      "book": "Joshua",
+      "chapter": 15,
+      "verse": 21,
+      "hebrewText": "וַיִּֽהְי֣וּ הֶעָרִ֗ים  מִקְצֵה֙   לְמַטֵּ֣ה בְנֵֽי־",
+      "kjvText": "And the uttermost cities of the tribe",
+      "highlightedWord": "And the uttermost"
+    },
+    {
+      "reference": "Joshua 18:15",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 15,
+      "hebrewText": "וּפְאַת־ נֶ֕גְבָּה  מִקְצֵ֖ה   קִרְיַ֣ת יְעָרִ֑ים",
+      "kjvText": "quarter [was] from the end of Kirjathjearim,",
+      "highlightedWord": "[was] from the end"
+    },
+    {
+      "reference": "Joshua 18:16",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 16,
+      "hebrewText": "הַגְּב֜וּל אֶל־  קְצֵ֣ה   הָהָ֗ר אֲשֶׁר֙",
+      "kjvText": "came down to the end of the mountain",
+      "highlightedWord": "to the end"
+    },
+    {
+      "reference": "Joshua 18:19",
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 19,
+      "hebrewText": "צָפ֔וֹנָה אֶל־  קְצֵ֥ה   הַיַּרְדֵּ֖ן נֶ֑גְבָּה",
+      "kjvText": "at the south end of Jordan:",
+      "highlightedWord": "end"
+    },
+    {
+      "reference": "Judges 6:21",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 21,
+      "hebrewText": "יְהוָ֗ה אֶת־  קְצֵ֤ה   הַמִּשְׁעֶ֙נֶת֙ אֲשֶׁ֣ר",
+      "kjvText": "put forth the end of the staff",
+      "highlightedWord": "the end"
+    },
+    {
+      "reference": "Judges 7:11",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 11,
+      "hebrewText": "נַעֲר֔וֹ אֶל־  קְצֵ֥ה   הַחֲמֻשִׁ֖ים אֲשֶׁ֥ר",
+      "kjvText": "his servant unto the outside of the armed men",
+      "highlightedWord": "unto the outside"
+    },
+    {
+      "reference": "Judges 7:17",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 17,
+      "hebrewText": "אָנֹכִ֥י בָא֙  בִּקְצֵ֣ה   הַֽמַּחֲנֶ֔ה וְהָיָ֥ה",
+      "kjvText": "likewise: and, behold, when I come to the outside of the camp,",
+      "highlightedWord": "to the outside"
+    },
+    {
+      "reference": "Judges 7:19",
+      "book": "Judges",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "אֲשֶׁר־ אִתּ֜וֹ  בִּקְצֵ֣ה   הַֽמַּחֲנֶ֗ה רֹ֚אשׁ",
+      "kjvText": "that [were] with him, came unto the outside of the camp",
+      "highlightedWord": "unto the outside"
+    },
+    {
+      "reference": "Ruth 3:7",
+      "book": "Ruth",
+      "chapter": 3,
+      "verse": 7,
+      "hebrewText": "וַיָּבֹ֕א לִשְׁכַּ֖ב  בִּקְצֵ֣ה   הָעֲרֵמָ֑ה וַתָּבֹ֣א",
+      "kjvText": "to lie down at the end of the heap of corn:",
+      "highlightedWord": "at the end"
+    },
+    {
+      "reference": "1 Samuel 9:27",
+      "book": "1 Samuel",
+      "chapter": 9,
+      "verse": 27,
+      "hebrewText": "הֵ֗מָּה יֽוֹרְדִים֙  בִּקְצֵ֣ה   הָעִ֔יר וּשְׁמוּאֵ֞ל",
+      "kjvText": "[And] as they were going down to the end of the city,",
+      "highlightedWord": "to the end"
+    },
+    {
+      "reference": "1 Samuel 14:2",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 2,
+      "hebrewText": "וְשָׁא֗וּל יוֹשֵׁב֙  בִּקְצֵ֣ה   הַגִּבְעָ֔ה תַּ֥חַת",
+      "kjvText": "tarried in the uttermost part of Gibeah",
+      "highlightedWord": "in the uttermost"
+    },
+    {
+      "reference": "1 Samuel 14:27",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 27,
+      "hebrewText": "וַיִּשְׁלַ֗ח אֶת־  קְצֵ֤ה   הַמַּטֶּה֙ אֲשֶׁ֣ר",
+      "kjvText": "wherefore he put forth the end of the rod",
+      "highlightedWord": "the end"
+    },
+    {
+      "reference": "1 Samuel 14:43",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 43,
+      "hebrewText": "טָעֹ֨ם טָעַ֜מְתִּי  בִּקְצֵ֨ה   הַמַּטֶּ֧ה אֲשֶׁר־",
+      "kjvText": "honey with the end of the rod",
+      "highlightedWord": "with the end"
+    },
+    {
+      "reference": "2 Samuel 24:8",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 8,
+      "hebrewText": "הָאָ֑רֶץ וַיָּבֹ֜אוּ  מִקְצֵ֨ה   תִשְׁעָ֧ה חֳדָשִׁ֛ים",
+      "kjvText": "to Jerusalem at the end of nine",
+      "highlightedWord": "at the end"
+    },
+    {
+      "reference": "1 Kings 9:10",
+      "book": "1 Kings",
+      "chapter": 9,
+      "verse": 10,
+      "hebrewText": "וַיְהִ֗י  מִקְצֵה֙   עֶשְׂרִ֣ים שָׁנָ֔ה",
+      "kjvText": "And it came to pass at the end of twenty",
+      "highlightedWord": "And it came to pass at the end"
+    },
+    {
+      "reference": "2 Kings 7:5",
+      "book": "2 Kings",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "וַיָּבֹ֗אוּ עַד־  קְצֵה֙   מַחֲנֵ֣ה אֲרָ֔ם",
+      "kjvText": "and when they were come to the uttermost part of the camp",
+      "highlightedWord": "to the uttermost part"
+    },
+    {
+      "reference": "2 Kings 7:8",
+      "book": "2 Kings",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "הָאֵ֜לֶּה עַד־  קְצֵ֣ה   הַֽמַּחֲנֶ֗ה וַיָּבֹ֜אוּ",
+      "kjvText": "came to the uttermost part of the camp,",
+      "highlightedWord": "to the uttermost part"
+    },
+    {
+      "reference": "2 Kings 8:3",
+      "book": "2 Kings",
+      "chapter": 8,
+      "verse": 3,
+      "hebrewText": "וַיְהִ֗י  מִקְצֵה֙   שֶׁ֣בַע שָׁנִ֔ים",
+      "kjvText": "years' end, that the woman",
+      "highlightedWord": "end,"
+    },
+    {
+      "reference": "2 Kings 18:10",
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 10,
+      "hebrewText": "וַֽיִּלְכְּדֻ֗הָ  מִקְצֵה֙   שָׁלֹ֣שׁ שָׁנִ֔ים",
+      "kjvText": "And at the end of three years",
+      "highlightedWord": "And at the end"
+    },
+    {
+      "reference": "Nehemiah 1:9",
+      "book": "Nehemiah",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "יִהְיֶ֨ה נִֽדַּחֲכֶ֜ם  בִּקְצֵ֤ה   הַשָּׁמַ֙יִם֙ מִשָּׁ֣ם",
+      "kjvText": "them; though there were of you cast out unto the uttermost part of the heaven,",
+      "highlightedWord": "unto the uttermost part"
+    },
+    {
+      "reference": "Psalm 19:4",
+      "book": "Psalm",
+      "chapter": 19,
+      "verse": 4,
+      "hebrewText": "יָ֘צָ֤א קַוָּ֗ם  וּבִקְצֵ֣ה   תֵ֭בֵל מִלֵּיהֶ֑ם",
+      "kjvText": "and their words to the end of the world.",
+      "highlightedWord": "to the end"
+    },
+    {
+      "reference": "Psalm 19:6",
+      "book": "Psalm",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "מִקְצֵ֤ה   הַשָּׁמַ֨יִם ׀ מֽוֹצָא֗וֹ",
+      "kjvText": "His going forth [is] from the end of the heaven,",
+      "highlightedWord": "[is] from the end"
+    },
+    {
+      "reference": "Psalm 46:9",
+      "book": "Psalm",
+      "chapter": 46,
+      "verse": 9,
+      "hebrewText": "מִלְחָמוֹת֮ עַד־  קְצֵ֪ה   הָ֫אָ֥רֶץ קֶ֣שֶׁת",
+      "kjvText": "to cease unto the end of the earth;",
+      "highlightedWord": "unto the end"
+    },
+    {
+      "reference": "Psalm 61:2",
+      "book": "Psalm",
+      "chapter": 61,
+      "verse": 2,
+      "hebrewText": "מִקְצֵ֤ה   הָאָ֨רֶץ ׀ אֵלֶ֣יךָ",
+      "kjvText": "From the end of the earth will I cry",
+      "highlightedWord": "From the end"
+    },
+    {
+      "reference": "Psalm 135:7",
+      "book": "Psalm",
+      "chapter": 135,
+      "verse": 7,
+      "hebrewText": "מַֽעֲלֶ֣ה נְשִׂאִים֮  מִקְצֵ֪ה   הָ֫אָ֥רֶץ בְּרָקִ֣ים",
+      "kjvText": "to ascend from the ends of the earth;",
+      "highlightedWord": "from the ends"
+    },
+    {
+      "reference": "Proverbs 17:24",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 24,
+      "hebrewText": "וְעֵינֵ֥י כְ֝סִ֗יל  בִּקְצֵה־   אָֽרֶץ׃",
+      "kjvText": "of a fool [are] in the ends of the earth.",
+      "highlightedWord": "[are] in the ends"
+    },
+    {
+      "reference": "Isaiah 2:7",
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "וְזָהָ֔ב וְאֵ֥ין  קֵ֖צֶה   לְאֹצְרֹתָ֑יו וַתִּמָּלֵ֤א",
+      "kjvText": "and gold, neither [is there any] end of their treasures;",
+      "highlightedWord": "neither [is there any] end"
+    },
+    {
+      "reference": "Isaiah 2:7",
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 7,
+      "hebrewText": "סוּסִ֔ים וְאֵ֥ין  קֵ֖צֶה   לְמַרְכְּבֹתָֽיו׃",
+      "kjvText": "of horses, neither [is there any] end of their chariots:",
+      "highlightedWord": "neither [is there any] end"
+    },
+    {
+      "reference": "Isaiah 5:26",
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 26,
+      "hebrewText": "וְשָׁ֥רַק ל֖וֹ  מִקְצֵ֣ה   הָאָ֑רֶץ וְהִנֵּ֥ה",
+      "kjvText": "and will hiss unto them from the end of the earth:",
+      "highlightedWord": "unto them from the end"
+    },
+    {
+      "reference": "Isaiah 7:3",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 3,
+      "hebrewText": "בְּנֶ֑ךָ אֶל־  קְצֵ֗ה   תְּעָלַת֙ הַבְּרֵכָ֣ה",
+      "kjvText": "thy son, at the end of the conduit",
+      "highlightedWord": "at the end"
+    },
+    {
+      "reference": "Isaiah 7:18",
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 18,
+      "hebrewText": "לַזְּב֔וּב אֲשֶׁ֥ר  בִּקְצֵ֖ה   יְאֹרֵ֣י מִצְרָ֑יִם",
+      "kjvText": "for the fly that [is] in the uttermost part of the rivers",
+      "highlightedWord": "that [is] in the uttermost part"
+    },
+    {
+      "reference": "Isaiah 13:5",
+      "book": "Isaiah",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "מֵאֶ֥רֶץ מֶרְחָ֖ק  מִקְצֵ֣ה   הַשָּׁמָ֑יִם יְהוָה֙",
+      "kjvText": "country, from the end of heaven,",
+      "highlightedWord": "from the end"
+    },
+    {
+      "reference": "Isaiah 42:10",
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 10,
+      "hebrewText": "חָדָ֔שׁ תְּהִלָּת֖וֹ  מִקְצֵ֣ה   הָאָ֑רֶץ יוֹרְדֵ֤י",
+      "kjvText": "[and] his praise from the end of the earth,",
+      "highlightedWord": "from the end"
+    },
+    {
+      "reference": "Isaiah 43:6",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 6,
+      "hebrewText": "מֵרָח֔וֹק וּבְנוֹתַ֖י  מִקְצֵ֥ה   הָאָֽרֶץ׃",
+      "kjvText": "and my daughters from the ends of the earth;",
+      "highlightedWord": "from the ends"
+    },
+    {
+      "reference": "Isaiah 48:20",
+      "book": "Isaiah",
+      "chapter": 48,
+      "verse": 20,
+      "hebrewText": "הוֹצִיא֖וּהָ עַד־  קְצֵ֣ה   הָאָ֑רֶץ אִמְר֕וּ",
+      "kjvText": "this, utter it [even] to the end of the earth;",
+      "highlightedWord": "it [even] to the end"
+    },
+    {
+      "reference": "Isaiah 49:6",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 6,
+      "hebrewText": "יְשׁוּעָתִ֖י עַד־  קְצֵ֥ה   הָאָֽרֶץ׃ ס",
+      "kjvText": "that thou mayest be my salvation unto the end of the earth.",
+      "highlightedWord": "unto the end"
+    },
+    {
+      "reference": "Isaiah 56:11",
+      "book": "Isaiah",
+      "chapter": 56,
+      "verse": 11,
+      "hebrewText": "אִ֥ישׁ לְבִצְע֖וֹ  מִקָּצֵֽהוּ׃",
+      "kjvText": "for his gain, from his quarter.",
+      "highlightedWord": "from his quarter."
+    },
+    {
+      "reference": "Isaiah 62:11",
+      "book": "Isaiah",
+      "chapter": 62,
+      "verse": 11,
+      "hebrewText": "הִשְׁמִ֙יעַ֙ אֶל־  קְצֵ֣ה   הָאָ֔רֶץ אִמְרוּ֙",
+      "kjvText": "hath proclaimed unto the end of the world,",
+      "highlightedWord": "unto the end"
+    },
+    {
+      "reference": "Jeremiah 10:13",
+      "book": "Jeremiah",
+      "chapter": 10,
+      "verse": 13,
+      "hebrewText": "וַיַּעֲלֶ֥ה נְשִׂאִ֖ים  מִקְצֵ֣ה   [אֶרֶץ כ]",
+      "kjvText": "to ascend from the ends of the earth;",
+      "highlightedWord": "from the ends"
+    },
+    {
+      "reference": "Jeremiah 12:12",
+      "book": "Jeremiah",
+      "chapter": 12,
+      "verse": 12,
+      "hebrewText": "לַֽיהוָה֙ אֹֽכְלָ֔ה  מִקְצֵה־   אֶ֖רֶץ וְעַד־",
+      "kjvText": "shall devour from the [one] end of the land",
+      "highlightedWord": "from the [one] end"
+    },
+    {
+      "reference": "Jeremiah 12:12",
+      "book": "Jeremiah",
+      "chapter": 12,
+      "verse": 12,
+      "hebrewText": "אֶ֖רֶץ וְעַד־  קְצֵ֣ה   הָאָ֑רֶץ אֵ֥ין",
+      "kjvText": "of the land even to the [other] end of the land:",
+      "highlightedWord": "even to the [other] end"
+    },
+    {
+      "reference": "Jeremiah 25:31",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 31,
+      "hebrewText": "שָׁאוֹן֙ עַד־  קְצֵ֣ה   הָאָ֔רֶץ כִּ֣י",
+      "kjvText": "shall come [even] to the ends of the earth;",
+      "highlightedWord": "[even] to the ends"
+    },
+    {
+      "reference": "Jeremiah 25:33",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 33,
+      "hebrewText": "בַּיּ֣וֹם הַה֔וּא  מִקְצֵ֥ה   הָאָ֖רֶץ וְעַד־",
+      "kjvText": "shall be at that day from [one] end of the earth",
+      "highlightedWord": "from [one] end"
+    },
+    {
+      "reference": "Jeremiah 25:33",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 33,
+      "hebrewText": "הָאָ֖רֶץ וְעַד־  קְצֵ֣ה   הָאָ֑רֶץ לֹ֣א",
+      "kjvText": "of the earth even unto the [other] end of the earth:",
+      "highlightedWord": "even unto the [other] end"
+    },
+    {
+      "reference": "Jeremiah 51:16",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 16,
+      "hebrewText": "וַיַּ֥עַל נְשִׂאִ֖ים  מִקְצֵה־   אָ֑רֶץ בְּרָקִ֤ים",
+      "kjvText": "to ascend from the ends of the earth:",
+      "highlightedWord": "from the ends"
+    },
+    {
+      "reference": "Jeremiah 51:31",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "verse": 31,
+      "hebrewText": "נִלְכְּדָ֥ה עִיר֖וֹ  מִקָּצֶֽה׃",
+      "kjvText": "that his city is taken at [one] end,",
+      "highlightedWord": "at [one] end,"
+    },
+    {
+      "reference": "Ezekiel 3:16",
+      "book": "Ezekiel",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "וַיְהִ֕י  מִקְצֵ֖ה   שִׁבְעַ֣ת יָמִ֑ים",
+      "kjvText": "And it came to pass at the end of seven",
+      "highlightedWord": "And it came to pass at the end"
+    },
+    {
+      "reference": "Ezekiel 25:9",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 9,
+      "hebrewText": "מֵהֶ֣עָרִ֔ים מֵֽעָרָ֖יו  מִקָּצֵ֑הוּ   צְבִ֗י אֶ֚רֶץ",
+      "kjvText": "from his cities [which are] on his frontiers, the glory",
+      "highlightedWord": "[which are] on his frontiers,"
+    },
+    {
+      "reference": "Ezekiel 33:2",
+      "book": "Ezekiel",
+      "chapter": 33,
+      "verse": 2,
+      "hebrewText": "אִ֤ישׁ אֶחָד֙  מִקְצֵיהֶ֔ם   וְנָתְנ֥וּ אֹת֛וֹ",
+      "kjvText": "man of their coasts, and set",
+      "highlightedWord": "of their coasts,"
+    },
+    {
+      "reference": "Ezekiel 39:14",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 14,
+      "hebrewText": "הָאָ֖רֶץ לְטַֽהֲרָ֑הּ  מִקְצֵ֥ה   שִׁבְעָֽה־ חֳדָשִׁ֖ים",
+      "kjvText": "to cleanse it: after the end of seven",
+      "highlightedWord": "it: after the end"
+    },
+    {
+      "reference": "Ezekiel 48:1",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "verse": 1,
+      "hebrewText": "שְׁמ֣וֹת הַשְּׁבָטִ֑ים  מִקְצֵ֣ה   צָפ֡וֹנָה אֶל־",
+      "kjvText": "From the north end to the coast",
+      "highlightedWord": "end"
+    },
+    {
+      "reference": "Nahum 2:9",
+      "book": "Nahum",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "זָהָ֑ב וְאֵ֥ין  קֵ֙צֶה֙   לַתְּכוּנָ֔ה כָּבֹ֕ד",
+      "kjvText": "of gold: for [there is] none end of the store",
+      "highlightedWord": "for [there is] none end"
+    },
+    {
+      "reference": "Nahum 3:3",
+      "book": "Nahum",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "פָּ֑גֶר וְאֵ֥ין  קֵ֙צֶה֙   לַגְּוִיָּ֔ה [יִכְשְׁלוּ",
+      "kjvText": "number of carcases; and [there is] none end of [their] corpses;",
+      "highlightedWord": "and [there is] none end"
+    }
+  ]
+}

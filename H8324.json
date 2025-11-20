@@ -1,0 +1,53 @@
+{
+  "number": "H8324",
+  "lemma": "שֹׁרְרֵי",
+  "translit": "sharar",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Psalm 5:8",
+      "book": "Psalm",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "בְצִדְקָתֶ֗ךָ לְמַ֥עַן  שׁוֹרְרָ֑י   [הֹושַׁר כ]",
+      "kjvText": "in thy righteousness because of mine enemies; make thy way",
+      "highlightedWord": "because of mine enemies;"
+    },
+    {
+      "reference": "Psalm 27:11",
+      "book": "Psalm",
+      "chapter": 27,
+      "verse": 11,
+      "hebrewText": "מִישׁ֑וֹר לְ֝מַ֗עַן  שׁוֹרְרָֽי׃",
+      "kjvText": "path, because of mine enemies.",
+      "highlightedWord": "because of mine enemies."
+    },
+    {
+      "reference": "Psalm 54:5",
+      "book": "Psalm",
+      "chapter": 54,
+      "verse": 5,
+      "hebrewText": "ק) הָ֭רַע  לְשֹׁרְרָ֑י   בַּ֝אֲמִתְּךָ֗ הַצְמִיתֵֽם׃",
+      "kjvText": "evil unto mine enemies: cut them off",
+      "highlightedWord": "unto mine enemies:"
+    },
+    {
+      "reference": "Psalm 56:2",
+      "book": "Psalm",
+      "chapter": 56,
+      "verse": 2,
+      "hebrewText": "שָׁאֲפ֣וּ  שׁ֭וֹרְרַי   כָּל־ הַיּ֑וֹם",
+      "kjvText": "Mine enemies would daily swallow",
+      "highlightedWord": "Mine enemies"
+    },
+    {
+      "reference": "Psalm 59:10",
+      "book": "Psalm",
+      "chapter": 59,
+      "verse": 10,
+      "hebrewText": "אֱ֝לֹהִ֗ים יַרְאֵ֥נִי  בְשֹׁרְרָֽי׃",
+      "kjvText": "shall let me see [my desire] upon mine enemies.",
+      "highlightedWord": "[my desire] upon mine enemies."
+    }
+  ]
+}

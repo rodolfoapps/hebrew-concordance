@@ -1,0 +1,44 @@
+{
+  "number": "H8007",
+  "lemma": "שַׂלְמָא",
+  "translit": "Salma",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 2:11",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "הוֹלִ֣יד אֶת־  שַׂלְמָ֔א   וְשַׂלְמָ֖א הוֹלִ֥יד",
+      "kjvText": "begat Salma, and Salma",
+      "highlightedWord": "Salma,"
+    },
+    {
+      "reference": "1 Chronicles 2:11",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 11,
+      "hebrewText": "אֶת־ שַׂלְמָ֔א  וְשַׂלְמָ֖א   הוֹלִ֥יד אֶת־",
+      "kjvText": "begat Salma, and Salma begat Boaz,",
+      "highlightedWord": "and Salma"
+    },
+    {
+      "reference": "1 Chronicles 2:51",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 51,
+      "hebrewText": "שַׂלְמָא֙   אֲבִ֣י בֵֽית־",
+      "kjvText": "Salma the father of Bethlehem,",
+      "highlightedWord": "Salma"
+    },
+    {
+      "reference": "1 Chronicles 2:54",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 54,
+      "hebrewText": "בְּנֵ֣י  שַׂלְמָ֗א   בֵּ֥ית לֶ֙חֶם֙",
+      "kjvText": "The sons of Salma; Bethlehem,",
+      "highlightedWord": "of Salma;"
+    }
+  ]
+}

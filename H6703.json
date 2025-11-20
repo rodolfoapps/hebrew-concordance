@@ -1,0 +1,44 @@
+{
+  "number": "H6703",
+  "lemma": "צַח",
+  "translit": "tsach",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Songs 5:10",
+      "book": "Songs",
+      "chapter": 5,
+      "verse": 10,
+      "hebrewText": "דּוֹדִ֥י  צַח֙   וְאָד֔וֹם דָּג֖וּל",
+      "kjvText": "My beloved [is] white and ruddy,",
+      "highlightedWord": "[is] white"
+    },
+    {
+      "reference": "Isaiah 18:4",
+      "book": "Isaiah",
+      "chapter": 18,
+      "verse": 4,
+      "hebrewText": "בִמְכוֹנִ֑י כְּחֹ֥ם  צַח֙   עֲלֵי־ א֔וֹר",
+      "kjvText": "in my dwelling place like a clear heat",
+      "highlightedWord": "like a clear"
+    },
+    {
+      "reference": "Isaiah 32:4",
+      "book": "Isaiah",
+      "chapter": 32,
+      "verse": 4,
+      "hebrewText": "תְּמַהֵ֖ר לְדַבֵּ֥ר  צָחֽוֹת׃",
+      "kjvText": "shall be ready to speak plainly.",
+      "highlightedWord": "plainly."
+    },
+    {
+      "reference": "Jeremiah 4:11",
+      "book": "Jeremiah",
+      "chapter": 4,
+      "verse": 11,
+      "hebrewText": "וְלִיר֣וּשָׁלִַ֔ם ר֣וּחַ  צַ֤ח   שְׁפָיִים֙ בַּמִּדְבָּ֔ר",
+      "kjvText": "and to Jerusalem, A dry wind",
+      "highlightedWord": "A dry"
+    }
+  ]
+}

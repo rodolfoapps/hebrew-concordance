@@ -1,0 +1,44 @@
+{
+  "number": "H6594",
+  "lemma": "פִּשְׁתָּה",
+  "translit": "pishtah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 9:31",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 31,
+      "hebrewText": "וְהַפִּשְׁתָּ֥ה   וְהַשְּׂעֹרָ֖ה נֻכָּ֑תָה",
+      "kjvText": "And the flax and the barley",
+      "highlightedWord": "And the flax"
+    },
+    {
+      "reference": "Exodus 9:31",
+      "book": "Exodus",
+      "chapter": 9,
+      "verse": 31,
+      "hebrewText": "הַשְּׂעֹרָה֙ אָבִ֔יב  וְהַפִּשְׁתָּ֖ה   גִּבְעֹֽל׃",
+      "kjvText": "[was] in the ear, and the flax [was] bolled.",
+      "highlightedWord": "and the flax"
+    },
+    {
+      "reference": "Isaiah 42:3",
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 3,
+      "hebrewText": "לֹ֣א יִשְׁבּ֔וֹר  וּפִשְׁתָּ֥ה   כֵהָ֖ה לֹ֣א",
+      "kjvText": "and the smoking flax shall he not quench:",
+      "highlightedWord": "flax"
+    },
+    {
+      "reference": "Isaiah 43:17",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 17,
+      "hebrewText": "יָק֔וּמוּ דָּעֲכ֖וּ  כַּפִּשְׁתָּ֥ה   כָבֽוּ׃",
+      "kjvText": "they are quenched as tow.",
+      "highlightedWord": "as tow."
+    }
+  ]
+}

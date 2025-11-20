@@ -1,0 +1,53 @@
+{
+  "number": "H3215",
+  "lemma": "יְלָלָה",
+  "translit": "yelalah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Isaiah 15:8",
+      "book": "Isaiah",
+      "chapter": 15,
+      "verse": 8,
+      "hebrewText": "עַד־ אֶגְלַ֙יִם֙  יִלְלָתָ֔הּ   וּבְאֵ֥ר אֵילִ֖ים",
+      "kjvText": "of Moab; the howling thereof unto Eglaim,",
+      "highlightedWord": "the howling"
+    },
+    {
+      "reference": "Isaiah 15:8",
+      "book": "Isaiah",
+      "chapter": 15,
+      "verse": 8,
+      "hebrewText": "וּבְאֵ֥ר אֵילִ֖ים  יִלְלָתָֽהּ׃",
+      "kjvText": "thereof unto Eglaim, and the howling thereof unto Beerelim.",
+      "highlightedWord": "and the howling"
+    },
+    {
+      "reference": "Jeremiah 25:36",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 36,
+      "hebrewText": "צַעֲקַ֣ת הָֽרֹעִ֔ים  וִֽילְלַ֖ת   אַדִּירֵ֣י הַצֹּ֑אן",
+      "kjvText": "of the shepherds, and an howling of the principal",
+      "highlightedWord": "and an howling"
+    },
+    {
+      "reference": "Zephaniah 1:10",
+      "book": "Zephaniah",
+      "chapter": 1,
+      "verse": 10,
+      "hebrewText": "מִשַּׁ֣עַר הַדָּגִ֔ים  וִֽילָלָ֖ה   מִן־ הַמִּשְׁנֶ֑ה",
+      "kjvText": "gate, and an howling from the second,",
+      "highlightedWord": "and an howling"
+    },
+    {
+      "reference": "Zechariah 11:3",
+      "book": "Zechariah",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "ק֚וֹל  יִֽלְלַ֣ת   הָרֹעִ֔ים כִּ֥י",
+      "kjvText": "[There is] a voice of the howling of the shepherds;",
+      "highlightedWord": "of the howling"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H0137",
+  "lemma": "אֲדֹנִי־בֶּ֫זֶק",
+  "translit": "Adoni-bezeq",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Judges 1:5",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "אֶת־ אֲדֹנִ֥י  בֶ֙זֶק֙   בְּבֶ֔זֶק וַיִּֽלָּחֲמ֖וּ",
+      "kjvText": "And they found Adonibezek in Bezek:",
+      "highlightedWord": "Adonibezek"
+    },
+    {
+      "reference": "Judges 1:6",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "וַיָּ֙נָס֙ אֲדֹ֣נִי  בֶ֔זֶק   וַֽיִּרְדְּפ֖וּ אַחֲרָ֑יו",
+      "kjvText": "But Adonibezek fled; and they pursued",
+      "highlightedWord": "But Adonibezek"
+    },
+    {
+      "reference": "Judges 1:7",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "וַיֹּ֣אמֶר אֲדֹֽנִי־  בֶ֗זֶק   שִׁבְעִ֣ים ׀ מְלָכִ֡ים",
+      "kjvText": "And Adonibezek said,",
+      "highlightedWord": "And Adonibezek"
+    }
+  ]
+}

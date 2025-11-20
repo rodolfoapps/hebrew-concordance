@@ -1,0 +1,44 @@
+{
+  "number": "H5215",
+  "lemma": "נִיר",
+  "translit": "niyr",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Proverbs 13:23",
+      "book": "Proverbs",
+      "chapter": 13,
+      "verse": 23,
+      "hebrewText": "רָב־ אֹ֭כֶל  נִ֣יר   רָאשִׁ֑ים וְיֵ֥שׁ",
+      "kjvText": "food [is in] the tillage of the poor:",
+      "highlightedWord": "[is in] the tillage"
+    },
+    {
+      "reference": "Proverbs 21:4",
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 4,
+      "hebrewText": "וּרְחַב־ לֵ֑ב  נִ֖ר   רְשָׁעִ֣ים חַטָּֽאת׃",
+      "kjvText": "heart, [and] the plowing of the wicked,",
+      "highlightedWord": "[and] the plowing"
+    },
+    {
+      "reference": "Jeremiah 4:3",
+      "book": "Jeremiah",
+      "chapter": 4,
+      "verse": 3,
+      "hebrewText": "נִ֥ירוּ לָכֶ֖ם  נִ֑יר   וְאַֽל־ תִּזְרְע֖וּ",
+      "kjvText": "Break up your fallow ground, and sow",
+      "highlightedWord": "your fallow ground,"
+    },
+    {
+      "reference": "Hosea 10:12",
+      "book": "Hosea",
+      "chapter": 10,
+      "verse": 12,
+      "hebrewText": "נִ֥ירוּ לָכֶ֖ם  נִ֑יר   וְעֵת֙ לִדְר֣וֹשׁ",
+      "kjvText": "break up your fallow ground: for [it is] time",
+      "highlightedWord": "your fallow ground:"
+    }
+  ]
+}

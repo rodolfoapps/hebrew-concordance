@@ -1,0 +1,35 @@
+{
+  "number": "H1633",
+  "lemma": "גָּרַם",
+  "translit": "garam",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Numbers 24:8",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 8,
+      "hebrewText": "צָרָ֗יו וְעַצְמֹתֵיהֶ֛ם  יְגָרֵ֖ם   וְחִצָּ֥יו יִמְחָֽץ׃",
+      "kjvText": "his enemies, and shall break their bones,",
+      "highlightedWord": "and shall break"
+    },
+    {
+      "reference": "Ezekiel 23:34",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "verse": 34,
+      "hebrewText": "וְאֶת־ חֲרָשֶׂ֛יהָ  תְּגָרֵ֖מִי   וְשָׁדַ֣יִךְ תְּנַתֵּ֑קִי",
+      "kjvText": "it and suck [it] out, and thou shalt break the sherds",
+      "highlightedWord": "and thou shalt break"
+    },
+    {
+      "reference": "Zephaniah 3:3",
+      "book": "Zephaniah",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "עֶ֔רֶב לֹ֥א  גָרְמ֖וּ   לַבֹּֽקֶר׃",
+      "kjvText": "wolves; they gnaw not the bones till the morrow.",
+      "highlightedWord": "they gnaw not the bones"
+    }
+  ]
+}

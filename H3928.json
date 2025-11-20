@@ -1,0 +1,62 @@
+{
+  "number": "H3928",
+  "lemma": "לִמֻּד",
+  "translit": "limmud or limmud",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Isaiah 8:16",
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 16,
+      "hebrewText": "חֲת֥וֹם תּוֹרָ֖ה  בְּלִמֻּדָֽי׃",
+      "kjvText": "seal the law among my disciples.",
+      "highlightedWord": "among my disciples."
+    },
+    {
+      "reference": "Isaiah 50:4",
+      "book": "Isaiah",
+      "chapter": 50,
+      "verse": 4,
+      "hebrewText": "לִי֙ לְשׁ֣וֹן  לִמּוּדִ֔ים   לָדַ֛עַת לָע֥וּת",
+      "kjvText": "me the tongue of the learned, that I should know",
+      "highlightedWord": "of the learned,"
+    },
+    {
+      "reference": "Isaiah 50:4",
+      "book": "Isaiah",
+      "chapter": 50,
+      "verse": 4,
+      "hebrewText": "אֹ֔זֶן לִשְׁמֹ֖עַ  כַּלִּמּוּדִֽים׃",
+      "kjvText": "mine ear to hear as the learned.",
+      "highlightedWord": "as the learned."
+    },
+    {
+      "reference": "Isaiah 54:13",
+      "book": "Isaiah",
+      "chapter": 54,
+      "verse": 13,
+      "hebrewText": "וְכָל־ בָּנַ֖יִךְ  לִמּוּדֵ֣י   יְהוָ֑ה וְרַ֖ב",
+      "kjvText": "And all thy children [shall be] taught of the LORD;",
+      "highlightedWord": "[shall be] taught"
+    },
+    {
+      "reference": "Jeremiah 2:24",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "verse": 24,
+      "hebrewText": "פֶּ֣רֶה ׀  לִמֻּ֣ד   מִדְבָּ֗ר בְּאַוַּ֤ת",
+      "kjvText": "A wild ass used to the wilderness,",
+      "highlightedWord": "used"
+    },
+    {
+      "reference": "Jeremiah 13:23",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "verse": 23,
+      "hebrewText": "תּוּכְל֣וּ לְהֵיטִ֔יב  לִמֻּדֵ֖י   הָרֵֽעַ׃",
+      "kjvText": "ye also do good, that are accustomed to do evil.",
+      "highlightedWord": "that are accustomed"
+    }
+  ]
+}

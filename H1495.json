@@ -1,0 +1,26 @@
+{
+  "number": "H1495",
+  "lemma": "גָּזֵז",
+  "translit": "Gazez",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 2:46",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 46,
+      "hebrewText": "מוֹצָ֖א וְאֶת־  גָּזֵ֑ז   וְחָרָ֖ן הֹלִ֥יד",
+      "kjvText": "and Moza, and Gazez: and Haran",
+      "highlightedWord": "and Gazez:"
+    },
+    {
+      "reference": "1 Chronicles 2:46",
+      "book": "1 Chronicles",
+      "chapter": 2,
+      "verse": 46,
+      "hebrewText": "הֹלִ֥יד אֶת־  גָּזֵֽז׃   ס",
+      "kjvText": "and Haran begat Gazez.",
+      "highlightedWord": "Gazez."
+    }
+  ]
+}

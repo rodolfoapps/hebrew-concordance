@@ -1,0 +1,26 @@
+{
+  "number": "H4690",
+  "lemma": "מָצוּק",
+  "translit": "matsuq or matsuq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 2:8",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 8,
+      "hebrewText": "כִּ֤י לַֽיהוָה֙  מְצֻ֣קֵי   אֶ֔רֶץ וַיָּ֥שֶׁת",
+      "kjvText": "of glory: for the pillars of the earth",
+      "highlightedWord": "for the pillars"
+    },
+    {
+      "reference": "1 Samuel 14:5",
+      "book": "1 Samuel",
+      "chapter": 14,
+      "verse": 5,
+      "hebrewText": "הַשֵּׁ֧ן הָאֶחָ֛ד  מָצ֥וּק   מִצָּפ֖וֹן מ֣וּל",
+      "kjvText": "of the one [was] situate northward",
+      "highlightedWord": "[was] situate"
+    }
+  ]
+}

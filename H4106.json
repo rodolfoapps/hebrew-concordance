@@ -1,0 +1,44 @@
+{
+  "number": "H4106",
+  "lemma": "מָהִיר",
+  "translit": "mahir or mahir",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 7:6",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "וְהֽוּא־ סֹפֵ֤ר  מָהִיר֙   בְּתוֹרַ֣ת מֹשֶׁ֔ה",
+      "kjvText": "from Babylon; and he [was] a ready scribe",
+      "highlightedWord": "and he [was] a ready"
+    },
+    {
+      "reference": "Psalm 45:1",
+      "book": "Psalm",
+      "chapter": 45,
+      "verse": 1,
+      "hebrewText": "עֵ֤ט ׀ סוֹפֵ֬ר  מָהִֽיר׃",
+      "kjvText": "[is] the pen of a ready writer.",
+      "highlightedWord": "of a ready"
+    },
+    {
+      "reference": "Proverbs 22:29",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 29,
+      "hebrewText": "חָזִ֡יתָ אִ֤ישׁ ׀  מָ֘הִ֤יר   בִּמְלַאכְתּ֗וֹ לִֽפְנֵֽי־",
+      "kjvText": "thou a man diligent in his business?",
+      "highlightedWord": "diligent"
+    },
+    {
+      "reference": "Isaiah 16:5",
+      "book": "Isaiah",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "וְדֹרֵ֥שׁ מִשְׁפָּ֖ט  וּמְהִ֥ר   צֶֽדֶק׃",
+      "kjvText": "judgment, and hasting righteousness.",
+      "highlightedWord": "and hasting"
+    }
+  ]
+}

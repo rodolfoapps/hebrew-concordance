@@ -1,0 +1,26 @@
+{
+  "number": "H2096",
+  "lemma": "זֹ֫הַר",
+  "translit": "zohar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 8:2",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "וּלְמַ֔עְלָה כְּמַרְאֵה־  זֹ֖הַר   כְּעֵ֥ין הַחַשְׁמַֽלָה׃",
+      "kjvText": "as the appearance of brightness, as the colour",
+      "highlightedWord": "of brightness,"
+    },
+    {
+      "reference": "Daniel 12:3",
+      "book": "Daniel",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "וְהַ֨מַּשְׂכִּלִ֔ים יַזְהִ֖רוּ  כְּזֹ֣הַר   הָרָקִ֑יעַ וּמַצְדִּיקֵי֙",
+      "kjvText": "shall shine as the brightness of the firmament;",
+      "highlightedWord": "as the brightness"
+    }
+  ]
+}

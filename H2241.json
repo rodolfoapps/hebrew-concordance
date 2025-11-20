@@ -1,0 +1,26 @@
+{
+  "number": "H2241",
+  "lemma": "זֵתָם",
+  "translit": "Zetham",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 23:8",
+      "book": "1 Chronicles",
+      "chapter": 23,
+      "verse": 8,
+      "hebrewText": "הָרֹ֧אשׁ יְחִיאֵ֛ל  וְזֵתָ֥ם   וְיוֹאֵ֖ל שְׁלֹשָֽׁה׃",
+      "kjvText": "[was] Jehiel, and Zetham, and Joel,",
+      "highlightedWord": "and Zetham,"
+    },
+    {
+      "reference": "1 Chronicles 26:22",
+      "book": "1 Chronicles",
+      "chapter": 26,
+      "verse": 22,
+      "hebrewText": "בְּנֵ֖י יְחִֽיאֵלִ֑י  זֵתָם֙   וְיוֹאֵ֣ל אָחִ֔יו",
+      "kjvText": "of Jehieli; Zetham, and Joel",
+      "highlightedWord": "Zetham,"
+    }
+  ]
+}

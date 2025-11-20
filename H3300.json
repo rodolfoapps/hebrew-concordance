@@ -1,0 +1,26 @@
+{
+  "number": "H3300",
+  "lemma": "יַעֲשִׂיאֵל",
+  "translit": "Yaasiel",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 11:47",
+      "book": "1 Chronicles",
+      "chapter": 11,
+      "verse": 47,
+      "hebrewText": "אֱלִיאֵ֣ל וְעוֹבֵ֔ד  וְיַעֲשִׂיאֵ֖ל   הַמְּצֹבָיָֽה׃ פ",
+      "kjvText": "and Obed, and Jasiel the Mesobaite.",
+      "highlightedWord": "and Jasiel"
+    },
+    {
+      "reference": "1 Chronicles 27:21",
+      "book": "1 Chronicles",
+      "chapter": 27,
+      "verse": 21,
+      "hebrewText": "ס לְבִנְיָמִ֔ן  יַעֲשִׂיאֵ֖ל   בֶּן־ אַבְנֵֽר׃",
+      "kjvText": "of Benjamin, Jaasiel the son",
+      "highlightedWord": "Jaasiel"
+    }
+  ]
+}

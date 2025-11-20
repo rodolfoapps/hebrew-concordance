@@ -1,0 +1,62 @@
+{
+  "number": "H4132",
+  "lemma": "מוֹט",
+  "translit": "mot",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Numbers 4:10",
+      "book": "Numbers",
+      "chapter": 4,
+      "verse": 10,
+      "hebrewText": "וְנָתְנ֖וּ עַל־  הַמּֽוֹט׃",
+      "kjvText": "skins, and shall put [it] upon a bar.",
+      "highlightedWord": "[it] upon a bar."
+    },
+    {
+      "reference": "Numbers 4:12",
+      "book": "Numbers",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "וְנָתְנ֖וּ עַל־  הַמּֽוֹט׃",
+      "kjvText": "skins, and shall put [them] on a bar:",
+      "highlightedWord": "[them] on a bar:"
+    },
+    {
+      "reference": "Numbers 13:23",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 23,
+      "hebrewText": "אֶחָ֔ד וַיִּשָּׂאֻ֥הוּ  בַמּ֖וֹט   בִּשְׁנָ֑יִם וּמִן־",
+      "kjvText": "it between two upon a staff; and [they brought] of the pomegranates,",
+      "highlightedWord": "upon a staff;"
+    },
+    {
+      "reference": "Psalm 66:9",
+      "book": "Psalm",
+      "chapter": 66,
+      "verse": 9,
+      "hebrewText": "וְלֹֽא־ נָתַ֖ן  לַמּ֣וֹט   רַגְלֵֽנוּ׃",
+      "kjvText": "not our feet to be moved.",
+      "highlightedWord": "to be moved."
+    },
+    {
+      "reference": "Psalm 121:3",
+      "book": "Psalm",
+      "chapter": 121,
+      "verse": 3,
+      "hebrewText": "אַל־ יִתֵּ֣ן  לַמּ֣וֹט   רַגְלֶ֑ךָ אַל־",
+      "kjvText": "thy foot to be moved: he that keepeth",
+      "highlightedWord": "to be moved:"
+    },
+    {
+      "reference": "Nahum 1:13",
+      "book": "Nahum",
+      "chapter": 1,
+      "verse": 13,
+      "hebrewText": "וְעַתָּ֕ה אֶשְׁבֹּ֥ר  מֹטֵ֖הוּ   מֵֽעָלָ֑יִךְ וּמוֹסְרֹתַ֖יִךְ",
+      "kjvText": "For now will I break his yoke from off thee, and will burst",
+      "highlightedWord": "his yoke"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H4351",
+  "lemma": "מְכוּרַת",
+  "translit": "mekurah or mekorah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 16:3",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 3,
+      "hebrewText": "יְהוִה֙ לִיר֣וּשָׁלִַ֔ם  מְכֹרֹתַ֙יִךְ֙   וּמֹ֣לְדֹתַ֔יִךְ מֵאֶ֖רֶץ",
+      "kjvText": "unto Jerusalem; Thy birth and thy nativity",
+      "highlightedWord": "Thy birth"
+    },
+    {
+      "reference": "Ezekiel 21:30",
+      "book": "Ezekiel",
+      "chapter": 21,
+      "verse": 30,
+      "hebrewText": "נִבְרֵ֛את בְּאֶ֥רֶץ  מְכֻרוֹתַ֖יִךְ   אֶשְׁפֹּ֥ט אֹתָֽךְ׃",
+      "kjvText": "in the land of thy nativity.",
+      "highlightedWord": "of thy nativity."
+    },
+    {
+      "reference": "Ezekiel 29:14",
+      "book": "Ezekiel",
+      "chapter": 29,
+      "verse": 14,
+      "hebrewText": "עַל־ אֶ֖רֶץ  מְכֽוּרָתָ֑ם   וְהָ֥יוּ שָׁ֖ם",
+      "kjvText": "into the land of their habitation; and they shall be there a base",
+      "highlightedWord": "of their habitation;"
+    }
+  ]
+}

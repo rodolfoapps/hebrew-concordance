@@ -1,0 +1,35 @@
+{
+  "number": "H1898",
+  "lemma": "הָגָה",
+  "translit": "hagah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Proverbs 25:4",
+      "book": "Proverbs",
+      "chapter": 25,
+      "verse": 4,
+      "hebrewText": "הָג֣וֹ   סִיגִ֣ים מִכָּ֑סֶף",
+      "kjvText": "Take away the dross from the silver,",
+      "highlightedWord": "Take away"
+    },
+    {
+      "reference": "Proverbs 25:5",
+      "book": "Proverbs",
+      "chapter": 25,
+      "verse": 5,
+      "hebrewText": "הָג֣וֹ   רָ֭שָׁע לִפְנֵי־",
+      "kjvText": "Take away the wicked [from] before",
+      "highlightedWord": "Take away"
+    },
+    {
+      "reference": "Isaiah 27:8",
+      "book": "Isaiah",
+      "chapter": 27,
+      "verse": 8,
+      "hebrewText": "בְּשַׁלְחָ֣הּ תְּרִיבֶ֑נָּה  הָגָ֛ה   בְּרוּח֥וֹ הַקָּשָׁ֖ה",
+      "kjvText": "thou wilt debate with it: he stayeth his rough",
+      "highlightedWord": "with it: he stayeth"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H0763",
+  "lemma": "אֲרַם",
+  "translit": "Aram Naharayim",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Genesis 24:10",
+      "book": "Genesis",
+      "chapter": 24,
+      "verse": 10,
+      "hebrewText": "אֶל־ אֲרַ֥ם  נַֽהֲרַ֖יִם   אֶל־ עִ֥יר",
+      "kjvText": "and went to Mesopotamia, unto the city",
+      "highlightedWord": "to Mesopotamia,"
+    },
+    {
+      "reference": "Deuteronomy 23:4",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 4,
+      "hebrewText": "מִפְּת֛וֹר אֲרַ֥ם  נַהֲרַ֖יִם   לְקַֽלְלֶֽךָּ׃",
+      "kjvText": "of Pethor of Mesopotamia, to curse",
+      "highlightedWord": "of Mesopotamia,"
+    },
+    {
+      "reference": "Judges 3:8",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 8,
+      "hebrewText": "מֶ֖לֶךְ אֲרַ֣ם  נַהֲרָ֑יִם   וַיַּעַבְד֧וּ בְנֵֽי־",
+      "kjvText": "king of Mesopotamia: and the children",
+      "highlightedWord": "of Mesopotamia:"
+    },
+    {
+      "reference": "1 Chronicles 19:6",
+      "book": "1 Chronicles",
+      "chapter": 19,
+      "verse": 6,
+      "hebrewText": "מִן־ אֲרַ֨ם  נַהֲרַ֜יִם   וּמִן־ אֲרַ֤ם",
+      "kjvText": "and horsemen out of Mesopotamia, and out of Syriamaachah,",
+      "highlightedWord": "out of Mesopotamia,"
+    }
+  ]
+}

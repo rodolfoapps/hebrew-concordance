@@ -1,0 +1,26 @@
+{
+  "number": "H4738",
+  "lemma": "מִקְסַם",
+  "translit": "miqsam",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 12:24",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "verse": 24,
+      "hebrewText": "חֲז֥וֹן שָׁ֖וְא  וּמִקְסַ֣ם   חָלָ֑ק בְּת֖וֹךְ",
+      "kjvText": "nor flattering divination within",
+      "highlightedWord": "divination"
+    },
+    {
+      "reference": "Ezekiel 13:7",
+      "book": "Ezekiel",
+      "chapter": 13,
+      "verse": 7,
+      "hebrewText": "שָׁוְא֙ חֲזִיתֶ֔ם  וּמִקְסַ֥ם   כָּזָ֖ב אֲמַרְתֶּ֑ם",
+      "kjvText": "a lying divination, whereas ye say,",
+      "highlightedWord": "divination,"
+    }
+  ]
+}

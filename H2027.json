@@ -1,0 +1,53 @@
+{
+  "number": "H2027",
+  "lemma": "הֶ֫רֶג",
+  "translit": "hereg",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Esther 9:5",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "מַכַּת־ חֶ֥רֶב  וְהֶ֖רֶג   וְאַבְדָ֑ן וַיַּֽעֲשׂ֥וּ",
+      "kjvText": "of the sword, and slaughter, and destruction,",
+      "highlightedWord": "and slaughter,"
+    },
+    {
+      "reference": "Proverbs 24:11",
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 11,
+      "hebrewText": "לַמָּ֑וֶת וּמָטִ֥ים  לַ֝הֶ֗רֶג   אִם־ תַּחְשֽׂוֹךְ׃",
+      "kjvText": "and [those that are] ready to be slain;",
+      "highlightedWord": "to be slain;"
+    },
+    {
+      "reference": "Isaiah 27:7",
+      "book": "Isaiah",
+      "chapter": 27,
+      "verse": 7,
+      "hebrewText": "הִכָּ֑הוּ אִם־  כְּהֶ֥רֶג   הֲרֻגָ֖יו הֹרָֽג׃",
+      "kjvText": "him? [or] is he slain according to the slaughter of them that are slain",
+      "highlightedWord": "according to the slaughter"
+    },
+    {
+      "reference": "Isaiah 30:25",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 25,
+      "hebrewText": "מָ֑יִם בְּיוֹם֙  הֶ֣רֶג   רָ֔ב בִּנְפֹ֖ל",
+      "kjvText": "of the great slaughter, when the towers",
+      "highlightedWord": "slaughter,"
+    },
+    {
+      "reference": "Ezekiel 26:15",
+      "book": "Ezekiel",
+      "chapter": 26,
+      "verse": 15,
+      "hebrewText": "חָלָ֜ל בֵּהָ֤רֵֽג  הֶ֙רֶג֙   בְּתוֹכֵ֔ךְ יִרְעֲשׁ֖וּ",
+      "kjvText": "cry, when the slaughter is made",
+      "highlightedWord": "when the slaughter"
+    }
+  ]
+}

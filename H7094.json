@@ -1,0 +1,26 @@
+{
+  "number": "H7094",
+  "lemma": "קָצַב",
+  "translit": "qatsab",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Kings 6:6",
+      "book": "2 Kings",
+      "chapter": 6,
+      "verse": 6,
+      "hebrewText": "אֶת־ הַמָּק֔וֹם  וַיִּקְצָב־   עֵץ֙ וַיַּשְׁלֶךְ־",
+      "kjvText": "him the place. And he cut down a stick,",
+      "highlightedWord": "And he cut down"
+    },
+    {
+      "reference": "Songs 4:2",
+      "book": "Songs",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "שִׁנַּ֙יִךְ֙ כְּעֵ֣דֶר  הַקְּצוּב֔וֹת   שֶׁעָל֖וּ מִן־",
+      "kjvText": "[are] like a flock [of sheep that are even] shorn, which came up",
+      "highlightedWord": "[of sheep that are even] shorn,"
+    }
+  ]
+}

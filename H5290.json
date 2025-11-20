@@ -1,0 +1,44 @@
+{
+  "number": "H5290",
+  "lemma": "נֹ֫עַר",
+  "translit": "noar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Job 33:25",
+      "book": "Job",
+      "chapter": 33,
+      "verse": 25,
+      "hebrewText": "רֻֽטֲפַ֣שׁ בְּשָׂר֣וֹ  מִנֹּ֑עַר   יָ֝שׁ֗וּב לִימֵ֥י",
+      "kjvText": "shall be fresher than a child's: he shall return",
+      "highlightedWord": "than a child's:"
+    },
+    {
+      "reference": "Job 36:14",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 14,
+      "hebrewText": "תָּמֹ֣ת  בַּנֹּ֣עַר   נַפְשָׁ֑ם וְ֝חַיָּתָ֗ם",
+      "kjvText": "die in youth, and their life",
+      "highlightedWord": "in youth,"
+    },
+    {
+      "reference": "Psalm 88:15",
+      "book": "Psalm",
+      "chapter": 88,
+      "verse": 15,
+      "hebrewText": "אֲנִ֣י וְגֹוֵ֣עַ  מִנֹּ֑עַר   נָשָׂ֖אתִי אֵמֶ֣יךָ",
+      "kjvText": "and ready to die from [my] youth up: [while] I suffer",
+      "highlightedWord": "from [my] youth"
+    },
+    {
+      "reference": "Proverbs 29:21",
+      "book": "Proverbs",
+      "chapter": 29,
+      "verse": 21,
+      "hebrewText": "מְפַנֵּ֣ק  מִנֹּ֣עַר   עַבְדּ֑וֹ וְ֝אַחֲרִית֗וֹ",
+      "kjvText": "his servant from a child shall have him become [his] son",
+      "highlightedWord": "from a child"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H1232",
+  "lemma": "בֻּקִּיָּ֫הוּ",
+  "translit": "Buqqiyyahu",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 25:4",
+      "book": "1 Chronicles",
+      "chapter": 25,
+      "verse": 4,
+      "hebrewText": "בְּנֵ֣י הֵימָ֡ן  בֻּקִּיָּ֡הוּ   מַתַּנְיָ֡הוּ עֻ֠זִּיאֵל",
+      "kjvText": "of Heman; Bukkiah, Mattaniah,",
+      "highlightedWord": "Bukkiah,"
+    },
+    {
+      "reference": "1 Chronicles 25:13",
+      "book": "1 Chronicles",
+      "chapter": 25,
+      "verse": 13,
+      "hebrewText": "הַשִּׁשִּׁ֣י  בֻקִּיָּ֔הוּ   בָּנָ֥יו וְאֶחָ֖יו",
+      "kjvText": "The sixth to Bukkiah, [he], his sons,",
+      "highlightedWord": "to Bukkiah,"
+    }
+  ]
+}

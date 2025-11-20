@@ -1,0 +1,53 @@
+{
+  "number": "H2457",
+  "lemma": "חֶלְאַת",
+  "translit": "chelah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 24:6",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "סִ֚יר אֲשֶׁ֣ר  חֶלְאָתָ֣ה   בָ֔הּ וְחֶ֨לְאָתָ֔הּ",
+      "kjvText": "to the pot whose scum [is] therein, and whose scum",
+      "highlightedWord": "whose scum"
+    },
+    {
+      "reference": "Ezekiel 24:6",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 6,
+      "hebrewText": "חֶלְאָתָ֣ה בָ֔הּ  וְחֶ֨לְאָתָ֔הּ   לֹ֥א יָצְאָ֖ה",
+      "kjvText": "whose scum [is] therein, and whose scum is not gone out",
+      "highlightedWord": "[is] therein, and whose scum"
+    },
+    {
+      "reference": "Ezekiel 24:11",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 11,
+      "hebrewText": "טֻמְאָתָ֔הּ תִּתֻּ֖ם  חֶלְאָתָֽהּ׃",
+      "kjvText": "in it, [that] the scum of it may be consumed.",
+      "highlightedWord": "[that] the scum"
+    },
+    {
+      "reference": "Ezekiel 24:12",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 12,
+      "hebrewText": "מִמֶּ֙נָּה֙ רַבַּ֣ת  חֶלְאָתָ֔הּ   בְּאֵ֖שׁ חֶלְאָתָֽהּ׃",
+      "kjvText": "and her great scum went not forth",
+      "highlightedWord": "scum"
+    },
+    {
+      "reference": "Ezekiel 24:12",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "verse": 12,
+      "hebrewText": "חֶלְאָתָ֔הּ בְּאֵ֖שׁ  חֶלְאָתָֽהּ׃",
+      "kjvText": "went not forth out of her: her scum [shall be] in the fire.",
+      "highlightedWord": "out of her: her scum"
+    }
+  ]
+}

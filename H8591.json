@@ -1,0 +1,26 @@
+{
+  "number": "H8591",
+  "lemma": "תָּעַע",
+  "translit": "ta'a'",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 27:12",
+      "book": "Genesis",
+      "chapter": 27,
+      "verse": 12,
+      "hebrewText": "וְהָיִ֥יתִי בְעֵינָ֖יו  כִּמְתַעְתֵּ֑עַ   וְהֵבֵאתִ֥י עָלַ֛י",
+      "kjvText": "me, and I shall seem to him as a deceiver; and I shall bring",
+      "highlightedWord": "to him as a deceiver;"
+    },
+    {
+      "reference": "2 Chronicles 36:16",
+      "book": "2 Chronicles",
+      "chapter": 36,
+      "verse": 16,
+      "hebrewText": "וּבוֹזִ֣ים דְּבָרָ֔יו  וּמִֽתַּעְתְּעִ֖ים   בִּנְבִאָ֑יו עַ֠ד",
+      "kjvText": "his words, and misused his prophets,",
+      "highlightedWord": "and misused"
+    }
+  ]
+}

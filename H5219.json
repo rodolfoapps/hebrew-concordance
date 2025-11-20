@@ -1,0 +1,26 @@
+{
+  "number": "H5219",
+  "lemma": "נְכֹאת",
+  "translit": "nekoth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 37:25",
+      "book": "Genesis",
+      "chapter": 37,
+      "verse": 25,
+      "hebrewText": "וּגְמַלֵּיהֶ֣ם נֹֽשְׂאִ֗ים  נְכֹאת֙   וּצְרִ֣י וָלֹ֔ט",
+      "kjvText": "bearing spicery and balm",
+      "highlightedWord": "spicery"
+    },
+    {
+      "reference": "Genesis 43:11",
+      "book": "Genesis",
+      "chapter": 43,
+      "verse": 11,
+      "hebrewText": "וּמְעַ֣ט דְּבַ֔שׁ  נְכֹ֣את   וָלֹ֔ט בָּטְנִ֖ים",
+      "kjvText": "honey, spices, and myrrh,",
+      "highlightedWord": "spices,"
+    }
+  ]
+}

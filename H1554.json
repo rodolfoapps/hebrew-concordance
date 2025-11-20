@@ -1,0 +1,26 @@
+{
+  "number": "H1554",
+  "lemma": "גַּלִּים",
+  "translit": "Gallim",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 25:44",
+      "book": "1 Samuel",
+      "chapter": 25,
+      "verse": 44,
+      "hebrewText": "לַ֖יִשׁ אֲשֶׁ֥ר  מִגַּלִּֽים׃",
+      "kjvText": "of Laish, which [was] of Gallim.",
+      "highlightedWord": "which [was] of Gallim."
+    },
+    {
+      "reference": "Isaiah 10:30",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 30,
+      "hebrewText": "קוֹלֵ֖ךְ בַּת־  גַּלִּ֑ים   הַקְשִׁ֥יבִי לַ֖יְשָׁה",
+      "kjvText": "of Gallim: cause it to be heard",
+      "highlightedWord": "Gallim:"
+    }
+  ]
+}

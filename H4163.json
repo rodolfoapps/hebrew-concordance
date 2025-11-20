@@ -1,0 +1,26 @@
+{
+  "number": "H4163",
+  "lemma": "מוֹצָאֹת",
+  "translit": "motsaah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Kings 10:27",
+      "book": "2 Kings",
+      "chapter": 10,
+      "verse": 27,
+      "hebrewText": "[לְמַחֲרָאֹות כ]  (לְמֹֽוצָאֹ֖ות   ק) עַד־",
+      "kjvText": "and made it a draught house unto this day.",
+      "highlightedWord": "it a draught house"
+    },
+    {
+      "reference": "Micah 5:2",
+      "book": "Micah",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "מוֹשֵׁ֖ל בְּיִשְׂרָאֵ֑ל  וּמוֹצָאֹתָ֥יו   מִקֶּ֖דֶם מִימֵ֥י",
+      "kjvText": "in Israel; whose goings forth [have been] from of old,",
+      "highlightedWord": "whose goings forth"
+    }
+  ]
+}

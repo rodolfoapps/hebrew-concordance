@@ -1,0 +1,26 @@
+{
+  "number": "H6868",
+  "lemma": "צְרֵדָה",
+  "translit": "Tsredah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 11:26",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 26,
+      "hebrewText": "אֶפְרָתִ֜י מִן־  הַצְּרֵדָ֗ה   וְשֵׁ֤ם אִמּוֹ֙",
+      "kjvText": "an Ephrathite of Zereda, Solomon's",
+      "highlightedWord": "of Zereda,"
+    },
+    {
+      "reference": "2 Chronicles 4:17",
+      "book": "2 Chronicles",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "סֻכּ֖וֹת וּבֵ֥ין  צְרֵדָֽתָה׃",
+      "kjvText": "ground between Succoth and Zeredathah.",
+      "highlightedWord": "and Zeredathah."
+    }
+  ]
+}

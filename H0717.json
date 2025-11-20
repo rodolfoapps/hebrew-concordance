@@ -1,0 +1,26 @@
+{
+  "number": "H0717",
+  "lemma": "אָרָה",
+  "translit": "arah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 80:12",
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 12,
+      "hebrewText": "פָּרַ֣צְתָּ גְדֵרֶ֑יהָ  וְ֝אָר֗וּהָ   כָּל־ עֹ֥בְרֵי",
+      "kjvText": "by the way do pluck her?",
+      "highlightedWord": "do pluck"
+    },
+    {
+      "reference": "Songs 5:1",
+      "book": "Songs",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "אֲחֹתִ֣י כַלָּה֒  אָרִ֤יתִי   מוֹרִי֙ עִם־",
+      "kjvText": "[my] spouse: I have gathered my myrrh",
+      "highlightedWord": "I have gathered"
+    }
+  ]
+}

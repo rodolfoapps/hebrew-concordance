@@ -1,0 +1,62 @@
+{
+  "number": "H0579",
+  "lemma": "אָנָה",
+  "translit": "anah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Exodus 21:13",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 13,
+      "hebrewText": "צָדָ֔ה וְהָאֱלֹהִ֖ים  אִנָּ֣ה   לְיָד֑וֹ וְשַׂמְתִּ֤י",
+      "kjvText": "but God deliver [him] into his hand;",
+      "highlightedWord": "deliver"
+    },
+    {
+      "reference": "Numbers 14:11",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "מֹשֶׁ֔ה עַד־  אָ֥נָה   יְנַאֲצֻ֖נִי הָעָ֣ם",
+      "kjvText": "I pray you, and see how he seeketh a quarrel against me.",
+      "highlightedWord": "how he seeketh a quarrel"
+    },
+    {
+      "reference": "Numbers 14:11",
+      "book": "Numbers",
+      "chapter": 14,
+      "verse": 11,
+      "hebrewText": "הַזֶּ֑ה וְעַד־  אָ֙נָה֙   לֹא־ יַאֲמִ֣ינוּ",
+      "kjvText": "I pray you, and see how he seeketh a quarrel against me.",
+      "highlightedWord": "how he seeketh a quarrel"
+    },
+    {
+      "reference": "2 Kings 5:7",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 7,
+      "hebrewText": "וּרְא֔וּ כִּֽי־  מִתְאַנֶּ֥ה   ה֖וּא לִֽי׃",
+      "kjvText": "I pray you, and see how he seeketh a quarrel against me.",
+      "highlightedWord": "how he seeketh a quarrel"
+    },
+    {
+      "reference": "Psalm 91:10",
+      "book": "Psalm",
+      "chapter": 91,
+      "verse": 10,
+      "hebrewText": "לֹֽא־  תְאֻנֶּ֣ה   אֵלֶ֣יךָ רָעָ֑ה",
+      "kjvText": "There shall no evil befall thee, neither shall any plague",
+      "highlightedWord": "befall"
+    },
+    {
+      "reference": "Proverbs 12:21",
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 21,
+      "hebrewText": "לֹא־  יְאֻנֶּ֣ה   לַצַּדִּ֣יק כָּל־",
+      "kjvText": "There shall no evil happen to the just:",
+      "highlightedWord": "happen"
+    }
+  ]
+}

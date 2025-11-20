@@ -1,0 +1,26 @@
+{
+  "number": "H4990",
+  "lemma": "מִתְרְדָת",
+  "translit": "Mithredath",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 1:8",
+      "book": "Ezra",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "עַל־ יַ֖ד  מִתְרְדָ֣ת   הַגִּזְבָּ֑ר וַֽיִּסְפְּרֵם֙",
+      "kjvText": "by the hand of Mithredath the treasurer,",
+      "highlightedWord": "of Mithredath"
+    },
+    {
+      "reference": "Ezra 4:7",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 7,
+      "hebrewText": "כָּתַ֨ב בִּשְׁלָ֜ם  מִתְרְדָ֤ת   טָֽבְאֵל֙ וּשְׁאָ֣ר",
+      "kjvText": "Bishlam, Mithredath, Tabeel,",
+      "highlightedWord": "Mithredath,"
+    }
+  ]
+}

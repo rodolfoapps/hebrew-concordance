@@ -1,0 +1,71 @@
+{
+  "number": "H2348",
+  "lemma": "חוֹף",
+  "translit": "choph",
+  "totalOccurrences": 7,
+  "occurrences": [
+    {
+      "reference": "Genesis 49:13",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 13,
+      "hebrewText": "זְבוּלֻ֕ן  לְח֥וֹף   יַמִּ֖ים יִשְׁכֹּ֑ן",
+      "kjvText": "shall dwell at the haven of the sea;",
+      "highlightedWord": "at the haven"
+    },
+    {
+      "reference": "Genesis 49:13",
+      "book": "Genesis",
+      "chapter": 49,
+      "verse": 13,
+      "hebrewText": "יִשְׁכֹּ֑ן וְהוּא֙  לְח֣וֹף   אֳנִיּ֔וֹת וְיַרְכָת֖וֹ",
+      "kjvText": "of the sea; and he [shall be] for an haven of ships;",
+      "highlightedWord": "and he [shall be] for an haven"
+    },
+    {
+      "reference": "Deuteronomy 1:7",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "וּבַשְּׁפֵלָ֥ה וּבַנֶּ֖גֶב  וּבְח֣וֹף   הַיָּ֑ם אֶ֤רֶץ",
+      "kjvText": "and by the sea side, to the land",
+      "highlightedWord": "side,"
+    },
+    {
+      "reference": "Joshua 9:1",
+      "book": "Joshua",
+      "chapter": 9,
+      "verse": 1,
+      "hebrewText": "וּבַשְּׁפֵלָ֗ה וּבְכֹל֙  ח֚וֹף   הַיָּ֣ם הַגָּד֔וֹל",
+      "kjvText": "and in the valleys, and in all the coasts of the great",
+      "highlightedWord": "and in all the coasts"
+    },
+    {
+      "reference": "Judges 5:17",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "אָשֵׁ֗ר יָשַׁב֙  לְח֣וֹף   יַמִּ֔ים וְעַ֥ל",
+      "kjvText": "on the sea shore, and abode",
+      "highlightedWord": "shore,"
+    },
+    {
+      "reference": "Jeremiah 47:7",
+      "book": "Jeremiah",
+      "chapter": 47,
+      "verse": 7,
+      "hebrewText": "אַשְׁקְל֛וֹן וְאֶל־  ח֥וֹף   הַיָּ֖ם שָׁ֥ם",
+      "kjvText": "and against the sea shore? there hath he appointed",
+      "highlightedWord": "shore?"
+    },
+    {
+      "reference": "Ezekiel 25:16",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 16,
+      "hebrewText": "אֶת־ שְׁאֵרִ֖ית  ח֥וֹף   הַיָּֽם׃",
+      "kjvText": "the remnant of the sea coast.",
+      "highlightedWord": "coast."
+    }
+  ]
+}

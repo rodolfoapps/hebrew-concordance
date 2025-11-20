@@ -1,0 +1,44 @@
+{
+  "number": "H2519",
+  "lemma": "חֲלַקְלַקּוֹת",
+  "translit": "chalaqlaqqoth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 35:6",
+      "book": "Psalm",
+      "chapter": 35,
+      "verse": 6,
+      "hebrewText": "דַרְכָּ֗ם חֹ֥שֶׁךְ  וַחֲלַקְלַקּ֑וֹת   וּמַלְאַ֥ךְ יְ֝הוָ֗ה",
+      "kjvText": "be dark and slippery: and let the angel",
+      "highlightedWord": "and slippery:"
+    },
+    {
+      "reference": "Jeremiah 23:12",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "verse": 12,
+      "hebrewText": "דַרְכָּ֜ם לָהֶ֗ם  כַּחֲלַקְלַקּוֹת֙   בָּֽאֲפֵלָ֔ה יִדַּ֖חוּ",
+      "kjvText": "Wherefore their way shall be unto them as slippery [ways] in the darkness:",
+      "highlightedWord": "shall be unto them as slippery"
+    },
+    {
+      "reference": "Daniel 11:21",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 21,
+      "hebrewText": "וְהֶחֱזִ֥יק מַלְכ֖וּת  בַּחֲלַקְלַקּֽוֹת׃",
+      "kjvText": "and obtain the kingdom by flatteries.",
+      "highlightedWord": "by flatteries."
+    },
+    {
+      "reference": "Daniel 11:34",
+      "book": "Daniel",
+      "chapter": 11,
+      "verse": 34,
+      "hebrewText": "עֲלֵיהֶ֛ם רַבִּ֖ים  בַּחֲלַקְלַקּֽוֹת׃",
+      "kjvText": "shall cleave to them with flatteries.",
+      "highlightedWord": "to them with flatteries."
+    }
+  ]
+}

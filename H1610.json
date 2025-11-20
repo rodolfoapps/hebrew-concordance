@@ -1,0 +1,44 @@
+{
+  "number": "H1610",
+  "lemma": "גַּף",
+  "translit": "gaph",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 21:3",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 3,
+      "hebrewText": "אִם־  בְּגַפּ֥וֹ   יָבֹ֖א בְּגַפּ֣וֹ",
+      "kjvText": "If he came in by himself, he shall go out",
+      "highlightedWord": "by himself,"
+    },
+    {
+      "reference": "Exodus 21:3",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 3,
+      "hebrewText": "בְּגַפּ֥וֹ יָבֹ֖א  בְּגַפּ֣וֹ   יֵצֵ֑א אִם־",
+      "kjvText": "he shall go out by himself: if he were married,",
+      "highlightedWord": "by himself:"
+    },
+    {
+      "reference": "Exodus 21:4",
+      "book": "Exodus",
+      "chapter": 21,
+      "verse": 4,
+      "hebrewText": "וְה֖וּא יֵצֵ֥א  בְגַפּֽוֹ׃",
+      "kjvText": "and he shall go out by himself.",
+      "highlightedWord": "by himself."
+    },
+    {
+      "reference": "Proverbs 9:3",
+      "book": "Proverbs",
+      "chapter": 9,
+      "verse": 3,
+      "hebrewText": "תִקְרָ֑א עַל־  גַּ֝פֵּ֗י   מְרֹ֣מֵי קָֽרֶת׃",
+      "kjvText": "she crieth upon the highest places",
+      "highlightedWord": "upon"
+    }
+  ]
+}

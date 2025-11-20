@@ -1,0 +1,35 @@
+{
+  "number": "H1229",
+  "lemma": "בַּקְבֻּקְיָה",
+  "translit": "Baqbuqyah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 11:17",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "יְהוֹדֶ֣ה לַתְּפִלָּ֔ה  וּבַקְבֻּקְיָ֖ה   מִשְׁנֶ֣ה מֵאֶחָ֑יו",
+      "kjvText": "in prayer: and Bakbukiah the second",
+      "highlightedWord": "and Bakbukiah"
+    },
+    {
+      "reference": "Nehemiah 12:9",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 9,
+      "hebrewText": "וּבַקְבֻּֽקְיָ֨ה   [וְעֻנֹּו כ]",
+      "kjvText": "Also Bakbukiah and Unni,",
+      "highlightedWord": "Also Bakbukiah"
+    },
+    {
+      "reference": "Nehemiah 12:25",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 25,
+      "hebrewText": "מַתַּנְיָ֧ה  וּבַקְבֻּֽקְיָ֛ה   עֹבַדְיָ֥ה מְשֻׁלָּ֖ם",
+      "kjvText": "Mattaniah, and Bakbukiah, Obadiah,",
+      "highlightedWord": "and Bakbukiah,"
+    }
+  ]
+}

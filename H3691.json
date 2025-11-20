@@ -1,0 +1,26 @@
+{
+  "number": "H3691",
+  "lemma": "כִּסְלֵו",
+  "translit": "Kislev",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 1:1",
+      "book": "Nehemiah",
+      "chapter": 1,
+      "verse": 1,
+      "hebrewText": "[כִּסְלֵו כ]  (כִּסְלֵיו֙   ק) שְׁנַ֣ת",
+      "kjvText": "And it came to pass in the month Chisleu, in the twentieth",
+      "highlightedWord": "Chisleu,"
+    },
+    {
+      "reference": "Zechariah 7:1",
+      "book": "Zechariah",
+      "chapter": 7,
+      "verse": 1,
+      "hebrewText": "לַחֹ֥דֶשׁ הַתְּשִׁעִ֖י  בְּכִסְלֵֽו׃",
+      "kjvText": "month, [even] in Chisleu;",
+      "highlightedWord": "[even] in Chisleu;"
+    }
+  ]
+}

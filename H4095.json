@@ -1,0 +1,26 @@
+{
+  "number": "H4095",
+  "lemma": "מַדְרֵגָה",
+  "translit": "madregah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Songs 2:14",
+      "book": "Songs",
+      "chapter": 2,
+      "verse": 14,
+      "hebrewText": "הַסֶּ֗לַע בְּסֵ֙תֶר֙  הַמַּדְרֵגָ֔ה   הַרְאִ֙ינִי֙ אֶת־",
+      "kjvText": "in the secret [places] of the stairs, let me see",
+      "highlightedWord": "[places] of the stairs,"
+    },
+    {
+      "reference": "Ezekiel 38:20",
+      "book": "Ezekiel",
+      "chapter": 38,
+      "verse": 20,
+      "hebrewText": "הֶהָרִ֗ים וְנָֽפְלוּ֙  הַמַּדְרֵג֔וֹת   וְכָל־ חוֹמָ֖ה",
+      "kjvText": "shall be thrown down, and the steep places shall fall,",
+      "highlightedWord": "and the steep places"
+    }
+  ]
+}

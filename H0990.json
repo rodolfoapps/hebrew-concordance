@@ -1,0 +1,656 @@
+{
+  "number": "H0990",
+  "lemma": "בָּ֫טֶן",
+  "translit": "beten",
+  "totalOccurrences": 72,
+  "occurrences": [
+    {
+      "reference": "Genesis 25:23",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 23,
+      "hebrewText": "(גֹויִם֙ ק)  בְּבִטְנֵ֔ךְ   וּשְׁנֵ֣י לְאֻמִּ֔ים",
+      "kjvText": "nations [are] in thy womb, and two manner",
+      "highlightedWord": "[are] in thy womb,"
+    },
+    {
+      "reference": "Genesis 25:24",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 24,
+      "hebrewText": "וְהִנֵּ֥ה תוֹמִ֖ם  בְּבִטְנָֽהּ׃",
+      "kjvText": "behold, [there were] twins in her womb.",
+      "highlightedWord": "in her womb."
+    },
+    {
+      "reference": "Genesis 30:2",
+      "book": "Genesis",
+      "chapter": 30,
+      "verse": 2,
+      "hebrewText": "מִמֵּ֖ךְ פְּרִי־  בָֽטֶן׃",
+      "kjvText": "from thee the fruit of the womb?",
+      "highlightedWord": "of the womb?"
+    },
+    {
+      "reference": "Genesis 38:27",
+      "book": "Genesis",
+      "chapter": 38,
+      "verse": 27,
+      "hebrewText": "וְהִנֵּ֥ה תְאוֹמִ֖ים  בְּבִטְנָֽהּ׃",
+      "kjvText": "that, behold, twins [were] in her womb.",
+      "highlightedWord": "[were] in her womb."
+    },
+    {
+      "reference": "Numbers 5:21",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 21,
+      "hebrewText": "נֹפֶ֔לֶת וְאֶת־  בִּטְנֵ֖ךְ   צָבָֽה׃",
+      "kjvText": "to rot, and thy belly to swell;",
+      "highlightedWord": "and thy belly"
+    },
+    {
+      "reference": "Numbers 5:22",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 22,
+      "hebrewText": "בְּֽמֵעַ֔יִךְ לַצְבּ֥וֹת  בֶּ֖טֶן   וְלַנְפִּ֣ל יָרֵ֑ךְ",
+      "kjvText": "into thy bowels, to make [thy] belly to swell,",
+      "highlightedWord": "to make [thy] belly"
+    },
+    {
+      "reference": "Numbers 5:27",
+      "book": "Numbers",
+      "chapter": 5,
+      "verse": 27,
+      "hebrewText": "לְמָרִ֔ים וְצָבְתָ֣ה  בִטְנָ֔הּ   וְנָפְלָ֖ה יְרֵכָ֑הּ",
+      "kjvText": "into her, [and become] bitter, and her belly shall swell,",
+      "highlightedWord": "and her belly"
+    },
+    {
+      "reference": "Deuteronomy 7:13",
+      "book": "Deuteronomy",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "וּבֵרַ֣ךְ פְּרִֽי־  בִטְנְךָ֣   וּפְרִֽי־ אַ֠דְמָתֶךָ",
+      "kjvText": "the fruit of thy womb, and the fruit",
+      "highlightedWord": "of thy womb,"
+    },
+    {
+      "reference": "Deuteronomy 28:4",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 4,
+      "hebrewText": "בָּר֧וּךְ פְּרִֽי־  בִטְנְךָ֛   וּפְרִ֥י אַדְמָתְךָ֖",
+      "kjvText": "[shall be] the fruit of thy body, and the fruit",
+      "highlightedWord": "of thy body,"
+    },
+    {
+      "reference": "Deuteronomy 28:11",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 11,
+      "hebrewText": "לְטוֹבָ֔ה בִּפְרִ֧י  בִטְנְךָ֛   וּבִפְרִ֥י בְהַמְתְּךָ֖",
+      "kjvText": "in the fruit of thy body, and in the fruit",
+      "highlightedWord": "of thy body,"
+    },
+    {
+      "reference": "Deuteronomy 28:18",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 18,
+      "hebrewText": "אָר֥וּר פְּרִֽי־  בִטְנְךָ֖   וּפְרִ֣י אַדְמָתֶ֑ךָ",
+      "kjvText": "[shall be] the fruit of thy body, and the fruit",
+      "highlightedWord": "of thy body,"
+    },
+    {
+      "reference": "Deuteronomy 28:53",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 53,
+      "hebrewText": "וְאָכַלְתָּ֣ פְרִֽי־  בִטְנְךָ֗   בְּשַׂ֤ר בָּנֶ֙יךָ֙",
+      "kjvText": "the fruit of thine own body, the flesh",
+      "highlightedWord": "of thine own body,"
+    },
+    {
+      "reference": "Deuteronomy 30:9",
+      "book": "Deuteronomy",
+      "chapter": 30,
+      "verse": 9,
+      "hebrewText": "יָדֶ֗ךָ בִּפְרִ֨י  בִטְנְךָ֜   וּבִפְרִ֧י בְהֶמְתְּךָ֛",
+      "kjvText": "in the fruit of thy body, and in the fruit",
+      "highlightedWord": "of thy body,"
+    },
+    {
+      "reference": "Judges 3:21",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 21,
+      "hebrewText": "יְמִינ֑וֹ וַיִּתְקָעֶ֖הָ  בְּבִטְנֽוֹ׃",
+      "kjvText": "thigh, and thrust it into his belly:",
+      "highlightedWord": "it into his belly:"
+    },
+    {
+      "reference": "Judges 3:22",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 22,
+      "hebrewText": "שָׁלַ֛ף הַחֶ֖רֶב  מִבִּטְנ֑וֹ   וַיֵּצֵ֖א הַֽפַּרְשְׁדֹֽנָה׃",
+      "kjvText": "the dagger out of his belly; and the dirt",
+      "highlightedWord": "out of his belly;"
+    },
+    {
+      "reference": "Judges 13:5",
+      "book": "Judges",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "הַנַּ֖עַר מִן־  הַבָּ֑טֶן   וְה֗וּא יָחֵ֛ל",
+      "kjvText": "unto God from the womb: and he shall begin",
+      "highlightedWord": "from the womb:"
+    },
+    {
+      "reference": "Judges 13:7",
+      "book": "Judges",
+      "chapter": 13,
+      "verse": 7,
+      "hebrewText": "הַנַּ֔עַר מִן־  הַבֶּ֖טֶן   עַד־ י֥וֹם",
+      "kjvText": "to God from the womb to the day",
+      "highlightedWord": "from the womb"
+    },
+    {
+      "reference": "Judges 16:17",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 17,
+      "hebrewText": "אֱלֹהִ֛ים אֲנִ֖י  מִבֶּ֣טֶן   אִמִּ֑י אִם־",
+      "kjvText": "from my mother's womb: if I be shaven,",
+      "highlightedWord": "womb:"
+    },
+    {
+      "reference": "1 Kings 7:20",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "מִמַּ֙עַל֙ מִלְּעֻמַּ֣ת  הַבֶּ֔טֶן   אֲשֶׁ֖ר לְעֵ֣בֶר",
+      "kjvText": "over against the belly which [was] by",
+      "highlightedWord": "the belly"
+    },
+    {
+      "reference": "Job 1:21",
+      "book": "Job",
+      "chapter": 1,
+      "verse": 21,
+      "hebrewText": "(יָצָ֜אתִי ק)  מִבֶּ֣טֶן   אִמִּ֗י וְעָרֹם֙",
+      "kjvText": "of my mother's womb, and naked",
+      "highlightedWord": "womb,"
+    },
+    {
+      "reference": "Job 3:10",
+      "book": "Job",
+      "chapter": 3,
+      "verse": 10,
+      "hebrewText": "סָ֭גַר דַּלְתֵ֣י  בִטְנִ֑י   וַיַּסְתֵּ֥ר עָ֝מָ֗ל",
+      "kjvText": "the doors of my [mother's] womb, nor hid",
+      "highlightedWord": "of my [mother's] womb,"
+    },
+    {
+      "reference": "Job 3:11",
+      "book": "Job",
+      "chapter": 3,
+      "verse": 11,
+      "hebrewText": "מֵרֶ֣חֶם אָמ֑וּת  מִבֶּ֖טֶן   יָצָ֣אתִי וְאֶגְוָֽע׃",
+      "kjvText": "when I came out of the belly?",
+      "highlightedWord": "of the belly?"
+    },
+    {
+      "reference": "Job 10:19",
+      "book": "Job",
+      "chapter": 10,
+      "verse": 19,
+      "hebrewText": "הָיִ֣יתִי אֶהְיֶ֑ה  מִ֝בֶּ֗טֶן   לַקֶּ֥בֶר אוּבָֽל׃",
+      "kjvText": "I should have been as though I had not been; I should have been carried from the womb to the grave.",
+      "highlightedWord": "from the womb"
+    },
+    {
+      "reference": "Job 15:2",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 2,
+      "hebrewText": "וִֽימַלֵּ֖א קָדִ֣ים  בִּטְנֽוֹ׃",
+      "kjvText": "and fill his belly with the east wind?",
+      "highlightedWord": "his belly"
+    },
+    {
+      "reference": "Job 15:35",
+      "book": "Job",
+      "chapter": 15,
+      "verse": 35,
+      "hebrewText": "וְיָ֣לֹד אָ֑וֶן  וּ֝בִטְנָ֗ם   תָּכִ֥ין מִרְמָֽה׃",
+      "kjvText": "vanity, and their belly prepareth",
+      "highlightedWord": "and their belly"
+    },
+    {
+      "reference": "Job 19:17",
+      "book": "Job",
+      "chapter": 19,
+      "verse": 17,
+      "hebrewText": "וְ֝חַנֹּתִ֗י לִבְנֵ֥י  בִטְנִֽי׃",
+      "kjvText": "for the children's [sake] of mine own body.",
+      "highlightedWord": "[sake] of mine own body."
+    },
+    {
+      "reference": "Job 20:15",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 15,
+      "hebrewText": "בָּ֭לַע וַיְקִאֶ֑נּוּ  מִ֝בִּטְנ֗וֹ   יֽוֹרִשֶׁ֥נּוּ אֵֽל׃",
+      "kjvText": "God shall cast them out of his belly.",
+      "highlightedWord": "of his belly."
+    },
+    {
+      "reference": "Job 20:20",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 20,
+      "hebrewText": "יָדַ֣ע שָׁלֵ֣ו  בְּבִטְנ֑וֹ   בַּ֝חֲמוּד֗וֹ לֹ֣א",
+      "kjvText": "quietness in his belly, he shall not save",
+      "highlightedWord": "in his belly,"
+    },
+    {
+      "reference": "Job 20:23",
+      "book": "Job",
+      "chapter": 20,
+      "verse": 23,
+      "hebrewText": "יְהִ֤י ׀ לְמַלֵּ֬א  בִטְנ֗וֹ   יְֽשַׁלַּח־ בּ֭וֹ",
+      "kjvText": "[When] he is about to fill his belly, [God] shall cast",
+      "highlightedWord": "his belly,"
+    },
+    {
+      "reference": "Job 31:15",
+      "book": "Job",
+      "chapter": 31,
+      "verse": 15,
+      "hebrewText": "הֲ‍ֽ֝לֹא־  בַ֭בֶּטֶן   עֹשֵׂ֣נִי עָשָׂ֑הוּ",
+      "kjvText": "Did not he that made me in the womb make",
+      "highlightedWord": "me in the womb"
+    },
+    {
+      "reference": "Job 31:18",
+      "book": "Job",
+      "chapter": 31,
+      "verse": 18,
+      "hebrewText": "גְּדֵלַ֣נִי כְאָ֑ב  וּמִבֶּ֖טֶן   אִמִּ֣י אַנְחֶֽנָּה׃",
+      "kjvText": "her from my mother's womb;)",
+      "highlightedWord": "womb;)"
+    },
+    {
+      "reference": "Job 32:18",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 18,
+      "hebrewText": "הֱ֝צִיקַ֗תְנִי ר֣וּחַ  בִּטְנִֽי׃",
+      "kjvText": "the spirit within me constraineth",
+      "highlightedWord": "within"
+    },
+    {
+      "reference": "Job 32:19",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 19,
+      "hebrewText": "הִנֵּֽה־  בִטְנִ֗י   כְּיַ֥יִן לֹא־",
+      "kjvText": "Behold, my belly [is] as wine",
+      "highlightedWord": "Behold, my belly"
+    },
+    {
+      "reference": "Job 38:29",
+      "book": "Job",
+      "chapter": 38,
+      "verse": 29,
+      "hebrewText": "מִבֶּ֣טֶן   מִ֭י יָצָ֣א",
+      "kjvText": "Out of whose womb came the ice?",
+      "highlightedWord": "Out of whose womb"
+    },
+    {
+      "reference": "Job 40:16",
+      "book": "Job",
+      "chapter": 40,
+      "verse": 16,
+      "hebrewText": "וְ֝אֹנ֗וֹ בִּשְׁרִירֵ֥י  בִטְנֽוֹ׃",
+      "kjvText": "[is] in the navel of his belly.",
+      "highlightedWord": "of his belly."
+    },
+    {
+      "reference": "Psalm 17:14",
+      "book": "Psalm",
+      "chapter": 17,
+      "verse": 14,
+      "hebrewText": "ק) תְּמַלֵּ֪א  בִ֫טְנָ֥ם   יִשְׂבְּע֥וּ בָנִ֑ים",
+      "kjvText": "in [this] life, and whose belly thou fillest",
+      "highlightedWord": "and whose belly"
+    },
+    {
+      "reference": "Psalm 22:9",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 9,
+      "hebrewText": "אַתָּ֣ה גֹחִ֣י  מִבָּ֑טֶן   מַ֝בְטִיחִ֗י עַל־",
+      "kjvText": "But thou [art] he that took me out of the womb: thou didst make me hope",
+      "highlightedWord": "me out of the womb:"
+    },
+    {
+      "reference": "Psalm 22:10",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 10,
+      "hebrewText": "הָשְׁלַ֣כְתִּי מֵרָ֑חֶם  מִבֶּ֥טֶן   אִ֝מִּ֗י אֵ֣לִי",
+      "kjvText": "from my mother's belly.",
+      "highlightedWord": "belly."
+    },
+    {
+      "reference": "Psalm 31:9",
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 9,
+      "hebrewText": "עֵינִ֗י נַפְשִׁ֥י  וּבִטְנִֽי׃",
+      "kjvText": "[yea], my soul and my belly.",
+      "highlightedWord": "and my belly."
+    },
+    {
+      "reference": "Psalm 44:25",
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 25,
+      "hebrewText": "דָּבְקָ֖ה לָאָ֣רֶץ  בִּטְנֵֽנוּ׃",
+      "kjvText": "to the dust: our belly cleaveth",
+      "highlightedWord": "our belly"
+    },
+    {
+      "reference": "Psalm 58:3",
+      "book": "Psalm",
+      "chapter": 58,
+      "verse": 3,
+      "hebrewText": "מֵרָ֑חֶם תָּע֥וּ  מִ֝בֶּ֗טֶן   דֹּבְרֵ֥י כָזָֽב׃",
+      "kjvText": "they go astray as soon as they be born, speaking",
+      "highlightedWord": "as soon as they be born,"
+    },
+    {
+      "reference": "Psalm 71:6",
+      "book": "Psalm",
+      "chapter": 71,
+      "verse": 6,
+      "hebrewText": "עָלֶ֤יךָ ׀ נִסְמַ֬כְתִּי  מִבֶּ֗טֶן   מִמְּעֵ֣י אִ֭מִּי",
+      "kjvText": "By thee have I been holden up from the womb: thou art he that took",
+      "highlightedWord": "from the womb:"
+    },
+    {
+      "reference": "Psalm 127:3",
+      "book": "Psalm",
+      "chapter": 127,
+      "verse": 3,
+      "hebrewText": "שָׂ֝כָ֗ר פְּרִ֣י  הַבָּֽטֶן׃",
+      "kjvText": "[and] the fruit of the womb [is his] reward.",
+      "highlightedWord": "of the womb"
+    },
+    {
+      "reference": "Psalm 132:11",
+      "book": "Psalm",
+      "chapter": 132,
+      "verse": 11,
+      "hebrewText": "מִ֫מֶּ֥נָּה מִפְּרִ֥י  בִטְנְךָ֑   אָ֝שִׁ֗ית לְכִסֵּא־",
+      "kjvText": "from it; Of the fruit of thy body will I set",
+      "highlightedWord": "of thy body"
+    },
+    {
+      "reference": "Psalm 139:13",
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 13,
+      "hebrewText": "כִלְיֹתָ֑י תְּ֝סֻכֵּ֗נִי  בְּבֶ֣טֶן   אִמִּֽי׃",
+      "kjvText": "me in my mother's womb.",
+      "highlightedWord": "womb."
+    },
+    {
+      "reference": "Proverbs 13:25",
+      "book": "Proverbs",
+      "chapter": 13,
+      "verse": 25,
+      "hebrewText": "לְשֹׂ֣בַע נַפְשׁ֑וֹ  וּבֶ֖טֶן   רְשָׁעִ֣ים תֶּחְסָֽר׃",
+      "kjvText": "of his soul: but the belly of the wicked",
+      "highlightedWord": "but the belly"
+    },
+    {
+      "reference": "Proverbs 18:8",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 8,
+      "hebrewText": "יָרְד֥וּ חַדְרֵי־  בָֽטֶן׃",
+      "kjvText": "into the innermost parts of the belly.",
+      "highlightedWord": "of the belly."
+    },
+    {
+      "reference": "Proverbs 18:20",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 20,
+      "hebrewText": "אִ֭ישׁ תִּשְׂבַּ֣ע  בִּטְנ֑וֹ   תְּבוּאַ֖ת שְׂפָתָ֣יו",
+      "kjvText": "A man's belly shall be satisfied",
+      "highlightedWord": "belly"
+    },
+    {
+      "reference": "Proverbs 20:27",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 27,
+      "hebrewText": "כָּל־ חַדְרֵי־  בָֽטֶן׃",
+      "kjvText": "all the inward parts of the belly.",
+      "highlightedWord": "of the belly."
+    },
+    {
+      "reference": "Proverbs 20:30",
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 30,
+      "hebrewText": "וּ֝מַכּ֗וֹת חַדְרֵי־  בָֽטֶן׃",
+      "kjvText": "the inward parts of the belly.",
+      "highlightedWord": "of the belly."
+    },
+    {
+      "reference": "Proverbs 22:18",
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 18,
+      "hebrewText": "כִּֽי־ תִשְׁמְרֵ֣ם  בְּבִטְנֶ֑ךָ   יִכֹּ֥נוּ יַ֝חְדָּ֗ו",
+      "kjvText": "if thou keep them within thee; they shall withal",
+      "highlightedWord": "them within"
+    },
+    {
+      "reference": "Proverbs 26:22",
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 22,
+      "hebrewText": "יָרְד֥וּ חַדְרֵי־  בָֽטֶן׃",
+      "kjvText": "into the innermost parts of the belly.",
+      "highlightedWord": "of the belly."
+    },
+    {
+      "reference": "Proverbs 31:2",
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 2,
+      "hebrewText": "וּמַֽה־ בַּר־  בִּטְנִ֑י   וּ֝מֶה בַּר־",
+      "kjvText": "and what, the son of my womb? and what, the son",
+      "highlightedWord": "of my womb?"
+    },
+    {
+      "reference": "Ecclesiastes 5:15",
+      "book": "Ecclesiastes",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "כַּאֲשֶׁ֤ר יָצָא֙  מִבֶּ֣טֶן   אִמּ֔וֹ עָר֛וֹם",
+      "kjvText": "of his mother's womb, naked",
+      "highlightedWord": "womb,"
+    },
+    {
+      "reference": "Ecclesiastes 11:5",
+      "book": "Ecclesiastes",
+      "chapter": 11,
+      "verse": 5,
+      "hebrewText": "הָר֔וּחַ כַּעֲצָמִ֖ים  בְּבֶ֣טֶן   הַמְּלֵאָ֑ה כָּ֗כָה",
+      "kjvText": "[nor] how the bones [do grow] in the womb of her that is with child:",
+      "highlightedWord": "[do grow] in the womb"
+    },
+    {
+      "reference": "Songs 7:2",
+      "book": "Songs",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "יֶחְסַ֖ר הַמָּ֑זֶג  בִּטְנֵךְ֙   עֲרֵמַ֣ת חִטִּ֔ים",
+      "kjvText": "not liquor: thy belly [is like] an heap",
+      "highlightedWord": "thy belly"
+    },
+    {
+      "reference": "Isaiah 13:18",
+      "book": "Isaiah",
+      "chapter": 13,
+      "verse": 18,
+      "hebrewText": "תְּרַטַּ֑שְׁנָה וּפְרִי־  בֶ֙טֶן֙   לֹ֣א יְרַחֵ֔מוּ",
+      "kjvText": "on the fruit of the womb; their eye",
+      "highlightedWord": "of the womb;"
+    },
+    {
+      "reference": "Isaiah 44:2",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 2,
+      "hebrewText": "עֹשֶׂ֛ךָ וְיֹצֶרְךָ֥  מִבֶּ֖טֶן   יַעְזְרֶ֑ךָּ אַל־",
+      "kjvText": "thee, and formed thee from the womb, [which] will help",
+      "highlightedWord": "thee from the womb,"
+    },
+    {
+      "reference": "Isaiah 44:24",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 24,
+      "hebrewText": "גֹּאֲלֶ֔ךָ וְיֹצֶרְךָ֖  מִבָּ֑טֶן   אָנֹכִ֤י יְהוָה֙",
+      "kjvText": "and he that formed thee from the womb, I [am] the LORD",
+      "highlightedWord": "thee from the womb,"
+    },
+    {
+      "reference": "Isaiah 46:3",
+      "book": "Isaiah",
+      "chapter": 46,
+      "verse": 3,
+      "hebrewText": "הַֽעֲמֻסִים֙ מִנִּי־  בֶ֔טֶן   הַנְּשֻׂאִ֖ים מִנִּי־",
+      "kjvText": "which are borne [by me] from the belly, which are carried",
+      "highlightedWord": "[by me] from the belly,"
+    },
+    {
+      "reference": "Isaiah 48:8",
+      "book": "Isaiah",
+      "chapter": 48,
+      "verse": 8,
+      "hebrewText": "תִּבְגּ֔וֹד וּפֹשֵׁ֥עַ  מִבֶּ֖טֶן   קֹ֥רָא לָֽךְ׃",
+      "kjvText": "a transgressor from the womb.",
+      "highlightedWord": "from the womb."
+    },
+    {
+      "reference": "Isaiah 49:1",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 1,
+      "hebrewText": "מֵרָח֑וֹק יְהוָה֙  מִבֶּ֣טֶן   קְרָאָ֔נִי מִמְּעֵ֥י",
+      "kjvText": "hath called me from the womb; from the bowels",
+      "highlightedWord": "me from the womb;"
+    },
+    {
+      "reference": "Isaiah 49:5",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 5,
+      "hebrewText": "יְהוָ֗ה יֹצְרִ֤י  מִבֶּ֙טֶן֙   לְעֶ֣בֶד ל֔וֹ",
+      "kjvText": "that formed me from the womb [to be] his servant,",
+      "highlightedWord": "me from the womb"
+    },
+    {
+      "reference": "Isaiah 49:15",
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 15,
+      "hebrewText": "מֵרַחֵ֖ם בֶּן־  בִּטְנָ֑הּ   גַּם־ אֵ֣לֶּה",
+      "kjvText": "on the son of her womb? yea, they may forget,",
+      "highlightedWord": "of her womb?"
+    },
+    {
+      "reference": "Jeremiah 1:5",
+      "book": "Jeremiah",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "(אֶצָּרְךָ֤ ק)  בַבֶּ֙טֶן֙   יְדַעְתִּ֔יךָ וּבְטֶ֛רֶם",
+      "kjvText": "I formed thee in the belly I knew",
+      "highlightedWord": "thee in the belly"
+    },
+    {
+      "reference": "Ezekiel 3:3",
+      "book": "Ezekiel",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "בֶּן־ אָדָם֙  בִּטְנְךָ֤   תַֽאֲכֵל֙ וּמֵעֶ֣יךָ",
+      "kjvText": "of man, cause thy belly to eat,",
+      "highlightedWord": "cause thy belly"
+    },
+    {
+      "reference": "Hosea 9:11",
+      "book": "Hosea",
+      "chapter": 9,
+      "verse": 11,
+      "hebrewText": "כְּבוֹדָ֑ם מִלֵּדָ֥ה  וּמִבֶּ֖טֶן   וּמֵהֵרָיֽוֹן׃",
+      "kjvText": "from the birth, and from the womb, and from the conception.",
+      "highlightedWord": "and from the womb,"
+    },
+    {
+      "reference": "Hosea 9:16",
+      "book": "Hosea",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "וְהֵמַתִּ֖י מַחֲמַדֵּ֥י  בִטְנָֽם׃   ס",
+      "kjvText": "[even] the beloved [fruit] of their womb.",
+      "highlightedWord": "[fruit] of their womb."
+    },
+    {
+      "reference": "Hosea 12:3",
+      "book": "Hosea",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "בַּבֶּ֖טֶן   עָקַ֣ב אֶת־",
+      "kjvText": "by the heel in the womb, and by his strength",
+      "highlightedWord": "in the womb,"
+    },
+    {
+      "reference": "Jonah 2:2",
+      "book": "Jonah",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "יְהוָ֖ה וַֽיַּעֲנֵ֑נִי  מִבֶּ֧טֶן   שְׁא֛וֹל שִׁוַּ֖עְתִּי",
+      "kjvText": "and he heard me; out of the belly of hell",
+      "highlightedWord": "me; out of the belly"
+    },
+    {
+      "reference": "Micah 6:7",
+      "book": "Micah",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "פִּשְׁעִ֔י פְּרִ֥י  בִטְנִ֖י   חַטַּ֥את נַפְשִֽׁי׃",
+      "kjvText": "the fruit of my body [for] the sin",
+      "highlightedWord": "of my body"
+    },
+    {
+      "reference": "Habakkuk 3:16",
+      "book": "Habakkuk",
+      "chapter": 3,
+      "verse": 16,
+      "hebrewText": "שָׁמַ֣עְתִּי ׀ וַתִּרְגַּ֣ז  בִּטְנִ֗י   לְקוֹל֙ צָלֲל֣וּ",
+      "kjvText": "When I heard, my belly trembled;",
+      "highlightedWord": "my belly"
+    }
+  ]
+}

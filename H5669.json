@@ -1,0 +1,26 @@
+{
+  "number": "H5669",
+  "lemma": "עֲבוּר",
+  "translit": "abur",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 5:11",
+      "book": "Joshua",
+      "chapter": 5,
+      "verse": 11,
+      "hebrewText": "וַיֹּ֨אכְל֜וּ  מֵעֲב֥וּר   הָאָ֛רֶץ מִמָּֽחֳרַ֥ת",
+      "kjvText": "And they did eat of the old corn of the land",
+      "highlightedWord": "of the old corn"
+    },
+    {
+      "reference": "Joshua 5:12",
+      "book": "Joshua",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "מִֽמָּחֳרָ֗ת בְּאָכְלָם֙  מֵעֲב֣וּר   הָאָ֔רֶץ וְלֹא־",
+      "kjvText": "after they had eaten of the old corn of the land;",
+      "highlightedWord": "of the old corn"
+    }
+  ]
+}

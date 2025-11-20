@@ -1,0 +1,35 @@
+{
+  "number": "H1611",
+  "lemma": "גַּפִּין",
+  "translit": "gaph",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 7:4",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "קַדְמָיְתָ֣א כְאַרְיֵ֔ה  וְגַפִּ֥ין   דִּֽי־ נְשַׁ֖ר",
+      "kjvText": "and had eagle's wings: I beheld",
+      "highlightedWord": "wings:"
+    },
+    {
+      "reference": "Daniel 7:4",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "דִּי־ מְּרִ֨יטוּ  גַפַּ֜יהּ   וּנְטִ֣ילַת מִן־",
+      "kjvText": "till the wings thereof were plucked,",
+      "highlightedWord": "the wings"
+    },
+    {
+      "reference": "Daniel 7:6",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 6,
+      "hebrewText": "כִּנְמַ֔ר וְלַ֨הּ  גַּפִּ֥ין   אַרְבַּ֛ע דִּי־",
+      "kjvText": "of it four wings of a fowl;",
+      "highlightedWord": "wings"
+    }
+  ]
+}

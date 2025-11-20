@@ -1,0 +1,26 @@
+{
+  "number": "H4418",
+  "lemma": "מְלָחִים",
+  "translit": "malach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 38:11",
+      "book": "Jeremiah",
+      "chapter": 38,
+      "verse": 11,
+      "hebrewText": "ק) וּבְלוֹיֵ֖  מְלָחִ֑ים   וַיְשַׁלְּחֵ֧ם אֶֽל־",
+      "kjvText": "and old rotten rags, and let them down",
+      "highlightedWord": "rotten rags,"
+    },
+    {
+      "reference": "Jeremiah 38:12",
+      "book": "Jeremiah",
+      "chapter": 38,
+      "verse": 12,
+      "hebrewText": "בְּלוֹאֵ֨י הַסְּחָב֤וֹת  וְהַמְּלָחִים֙   תַּ֚חַת אַצִּל֣וֹת",
+      "kjvText": "cast clouts and rotten rags under thine armholes",
+      "highlightedWord": "and rotten rags"
+    }
+  ]
+}

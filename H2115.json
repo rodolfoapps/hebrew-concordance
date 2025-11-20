@@ -1,0 +1,35 @@
+{
+  "number": "H2115",
+  "lemma": "זוּר",
+  "translit": "zur",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Judges 6:38",
+      "book": "Judges",
+      "chapter": 6,
+      "verse": 38,
+      "hebrewText": "וַיַּשְׁכֵּם֙ מִֽמָּחֳרָ֔ת  וַיָּ֖זַר   אֶת־ הַגִּזָּ֑ה",
+      "kjvText": "the fleece together, and wringed",
+      "highlightedWord": "together,"
+    },
+    {
+      "reference": "Job 39:15",
+      "book": "Job",
+      "chapter": 39,
+      "verse": 15,
+      "hebrewText": "כִּי־ רֶ֣גֶל  תְּזוּרֶ֑הָ   וְחַיַּ֖ת הַשָּׂדֶ֣ה",
+      "kjvText": "that the foot may crush them, or that the wild",
+      "highlightedWord": "may crush"
+    },
+    {
+      "reference": "Isaiah 1:6",
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 6,
+      "hebrewText": "טְרִיָּ֑ה לֹא־  זֹ֙רוּ֙   וְלֹ֣א חֻבָּ֔שׁוּ",
+      "kjvText": "sores: they have not been closed, neither bound up,",
+      "highlightedWord": "they have not been closed,"
+    }
+  ]
+}

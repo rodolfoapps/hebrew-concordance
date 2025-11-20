@@ -1,0 +1,53 @@
+{
+  "number": "H7868",
+  "lemma": "שִׂיב",
+  "translit": "sib",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:5",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 5,
+      "hebrewText": "הֲוָת֙ עַל־  שָׂבֵ֣י   יְהוּדָיֵ֔א וְלָא־",
+      "kjvText": "upon the elders of the Jews,",
+      "highlightedWord": "the elders"
+    },
+    {
+      "reference": "Ezra 5:9",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 9,
+      "hebrewText": "אֱדַ֗יִן שְׁאֵ֙לְנָא֙  לְשָׂבַיָּ֣א   אִלֵּ֔ךְ כְּנֵ֖מָא",
+      "kjvText": "we those elders, [and] said",
+      "highlightedWord": "elders,"
+    },
+    {
+      "reference": "Ezra 6:7",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 7,
+      "hebrewText": "פַּחַ֤ת יְהוּדָיֵא֙  וּלְשָׂבֵ֣י   יְהוּדָיֵ֔א בֵּית־",
+      "kjvText": "of the Jews and the elders of the Jews",
+      "highlightedWord": "and the elders"
+    },
+    {
+      "reference": "Ezra 6:8",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "תַֽעַבְד֗וּן עִם־  שָׂבֵ֤י   יְהוּדָיֵא֙ אִלֵּ֔ךְ",
+      "kjvText": "to the elders of these",
+      "highlightedWord": "the elders"
+    },
+    {
+      "reference": "Ezra 6:14",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 14,
+      "hebrewText": "וְשָׂבֵ֤י   יְהוּדָיֵא֙ בָּנַ֣יִן",
+      "kjvText": "And the elders of the Jews builded,",
+      "highlightedWord": "And the elders"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H1630",
+  "lemma": "גְּרִזִים",
+  "translit": "Gerizim",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 11:29",
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 29,
+      "hebrewText": "עַל־ הַ֣ר  גְּרִזִ֔ים   וְאֶת־ הַקְּלָלָ֖ה",
+      "kjvText": "upon mount Gerizim, and the curse",
+      "highlightedWord": "Gerizim,"
+    },
+    {
+      "reference": "Deuteronomy 27:12",
+      "book": "Deuteronomy",
+      "chapter": 27,
+      "verse": 12,
+      "hebrewText": "עַל־ הַ֣ר  גְּרִזִ֔ים   בְּעָבְרְכֶ֖ם אֶת־",
+      "kjvText": "upon mount Gerizim to bless",
+      "highlightedWord": "Gerizim"
+    },
+    {
+      "reference": "Joshua 8:33",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 33,
+      "hebrewText": "מ֣וּל הַר־  גְּרִזִ֔ים   וְהַֽחֶצְי֖וֹ אֶל־",
+      "kjvText": "mount Gerizim, and half",
+      "highlightedWord": "Gerizim,"
+    },
+    {
+      "reference": "Judges 9:7",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 7,
+      "hebrewText": "בְּרֹ֣אשׁ הַר־  גְּרִזִ֔ים   וַיִּשָּׂ֥א קוֹל֖וֹ",
+      "kjvText": "of mount Gerizim, and lifted up",
+      "highlightedWord": "Gerizim,"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H3964",
+  "lemma": "מָא",
+  "translit": "ma",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 22:21",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 21,
+      "hebrewText": "יְהוָ֛ה אֵלָ֖יו  בַּמָּֽה׃",
+      "kjvText": "make a decree what ye shall do to",
+      "highlightedWord": "what"
+    },
+    {
+      "reference": "Ezra 6:8",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 8,
+      "hebrewText": "שִׂ֣ים טְעֵם֒  לְמָ֣א   דִֽי־ תַֽעַבְד֗וּן",
+      "kjvText": "make a decree what ye shall do to",
+      "highlightedWord": "what"
+    }
+  ]
+}

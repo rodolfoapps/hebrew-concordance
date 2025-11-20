@@ -1,0 +1,26 @@
+{
+  "number": "H2914",
+  "lemma": "טְחֹרִים",
+  "translit": "techor",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 6:11",
+      "book": "1 Samuel",
+      "chapter": 6,
+      "verse": 11,
+      "hebrewText": "וְאֵ֖ת צַלְמֵ֥י  טְחֹרֵיהֶֽם׃",
+      "kjvText": "and the images of their emerods.",
+      "highlightedWord": "of their emerods."
+    },
+    {
+      "reference": "1 Samuel 6:17",
+      "book": "1 Samuel",
+      "chapter": 6,
+      "verse": 17,
+      "hebrewText": "וְאֵ֙לֶּה֙  טְחֹרֵ֣י   הַזָּהָ֔ב אֲשֶׁ֨ר",
+      "kjvText": "And these [are] the golden emerods which the Philistines",
+      "highlightedWord": "emerods"
+    }
+  ]
+}

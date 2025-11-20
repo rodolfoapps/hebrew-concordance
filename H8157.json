@@ -1,0 +1,44 @@
+{
+  "number": "H8157",
+  "lemma": "שֶׁ֫סַע",
+  "translit": "shesa",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:3",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 3,
+      "hebrewText": "פַּרְסָ֗ה וְשֹׁסַ֤עַת  שֶׁ֙סַע֙   פְּרָסֹ֔ת מַעֲלַ֥ת",
+      "kjvText": "the hoof, and cleaveth the cleft",
+      "highlightedWord": "and cleaveth"
+    },
+    {
+      "reference": "Leviticus 11:7",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 7,
+      "hebrewText": "ה֗וּא וְשֹׁסַ֥ע  שֶׁ֙סַע֙   פַּרְסָ֔ה וְה֖וּא",
+      "kjvText": "the hoof, and cleaveth the cleft",
+      "highlightedWord": "and cleaveth"
+    },
+    {
+      "reference": "Leviticus 11:26",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 26,
+      "hebrewText": "וְשֶׁ֣סַע ׀ אֵינֶ֣נָּה  שֹׁסַ֗עַת   וְגֵרָה֙ אֵינֶ֣נָּה",
+      "kjvText": "the hoof, and cleaveth the cleft",
+      "highlightedWord": "and cleaveth"
+    },
+    {
+      "reference": "Deuteronomy 14:6",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 6,
+      "hebrewText": "פַּרְסָ֗ה וְשֹׁסַ֤עַת  שֶׁ֙סַע֙   שְׁתֵּ֣י פְרָס֔וֹת",
+      "kjvText": "the hoof, and cleaveth the cleft",
+      "highlightedWord": "and cleaveth"
+    }
+  ]
+}

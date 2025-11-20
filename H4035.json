@@ -1,0 +1,35 @@
+{
+  "number": "H4035",
+  "lemma": "מְגוּרָה",
+  "translit": "megurah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 34:4",
+      "book": "Psalm",
+      "chapter": 34,
+      "verse": 4,
+      "hebrewText": "וְעָנָ֑נִי וּמִכָּל־  מְ֝גוּרוֹתַ֗י   הִצִּילָֽנִי׃",
+      "kjvText": "me, and delivered me from all my fears.",
+      "highlightedWord": "me from all my fears."
+    },
+    {
+      "reference": "Isaiah 66:4",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 4,
+      "hebrewText": "אֶבְחַ֣ר בְּתַעֲלֻלֵיהֶ֗ם  וּמְגֽוּרֹתָם֙   אָבִ֣יא לָהֶ֔ם",
+      "kjvText": "and will bring their fears upon them; because when I called,",
+      "highlightedWord": "their fears"
+    },
+    {
+      "reference": "Haggai 2:19",
+      "book": "Haggai",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "הַע֤וֹד הַזֶּ֙רַע֙  בַּמְּגוּרָ֔ה   וְעַד־ הַגֶּ֨פֶן",
+      "kjvText": "Is the seed yet in the barn? yea, as yet the vine,",
+      "highlightedWord": "yet in the barn?"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H4320",
+  "lemma": "מִיכָיָה",
+  "translit": "Mikayah",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "2 Kings 22:12",
+      "book": "2 Kings",
+      "chapter": 22,
+      "verse": 12,
+      "hebrewText": "עַכְבּ֨וֹר בֶּן־  מִיכָיָ֜ה   וְאֵ֣ת ׀ שָׁפָ֣ן",
+      "kjvText": "the son of Michaiah, and Shaphan",
+      "highlightedWord": "of Michaiah,"
+    },
+    {
+      "reference": "Nehemiah 12:35",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 35,
+      "hebrewText": "מַתַּנְיָה֙ בֶּן־  מִ֣יכָיָ֔ה   בֶּן־ זַכּ֖וּר",
+      "kjvText": "the son of Michaiah, the son",
+      "highlightedWord": "of Michaiah,"
+    },
+    {
+      "reference": "Nehemiah 12:41",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 41,
+      "hebrewText": "מַעֲשֵׂיָ֡ה מִ֠נְיָמִין  מִיכָיָ֧ה   אֶלְיוֹעֵינַ֛י זְכַרְיָ֥ה",
+      "kjvText": "Miniamin, Michaiah, Elioenai,",
+      "highlightedWord": "Michaiah,"
+    },
+    {
+      "reference": "Jeremiah 26:18",
+      "book": "Jeremiah",
+      "chapter": 26,
+      "verse": 18,
+      "hebrewText": "[מִיכָיָהּ כ]  (מִיכָה֙   ק) הַמּ֣וֹרַשְׁתִּ֔י",
+      "kjvText": "Micah the Morasthite prophesied",
+      "highlightedWord": "Micah"
+    }
+  ]
+}

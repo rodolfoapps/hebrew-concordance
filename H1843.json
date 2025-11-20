@@ -1,0 +1,53 @@
+{
+  "number": "H1843",
+  "lemma": "דֵּעִי",
+  "translit": "dea",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Job 32:6",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 6,
+      "hebrewText": "וָֽאִירָ֓א ׀ מֵחַוֹּ֖ת  דֵּעִ֣י   אֶתְכֶֽם׃",
+      "kjvText": "and durst not shew you mine opinion.",
+      "highlightedWord": "you mine opinion."
+    },
+    {
+      "reference": "Job 32:10",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 10,
+      "hebrewText": "לִּ֑י אֲחַוֶּ֖ה  דֵּעִ֣י   אַף־ אָֽנִי׃",
+      "kjvText": "to me; I also will shew mine opinion.",
+      "highlightedWord": "mine opinion."
+    },
+    {
+      "reference": "Job 32:17",
+      "book": "Job",
+      "chapter": 32,
+      "verse": 17,
+      "hebrewText": "חֶלְקִ֑י אֲחַוֶּ֖ה  דֵעִ֣י   אַף־ אָֽנִי׃",
+      "kjvText": "I also will shew mine opinion.",
+      "highlightedWord": "mine opinion."
+    },
+    {
+      "reference": "Job 36:3",
+      "book": "Job",
+      "chapter": 36,
+      "verse": 3,
+      "hebrewText": "אֶשָּׂ֣א  דֵ֭עִי   לְמֵרָח֑וֹק וּ֝לְפֹעֲלִ֗י",
+      "kjvText": "I will fetch my knowledge from afar,",
+      "highlightedWord": "my knowledge"
+    },
+    {
+      "reference": "Job 37:16",
+      "book": "Job",
+      "chapter": 37,
+      "verse": 16,
+      "hebrewText": "מִ֝פְלְא֗וֹת תְּמִ֣ים  דֵּעִֽים׃",
+      "kjvText": "of him which is perfect in knowledge?",
+      "highlightedWord": "in knowledge?"
+    }
+  ]
+}

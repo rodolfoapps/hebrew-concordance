@@ -1,0 +1,35 @@
+{
+  "number": "H0787",
+  "lemma": "אֻשַּׁיָּא",
+  "translit": "osh",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:12",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "(שַׁכְלִ֔לוּ ק)  וְאֻשַּׁיָּ֖א   יַחִֽיטוּ׃",
+      "kjvText": "[thereof], and joined the foundations.",
+      "highlightedWord": "the foundations."
+    },
+    {
+      "reference": "Ezra 5:16",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 16,
+      "hebrewText": "אֲתָ֗א יְהַ֧ב  אֻשַּׁיָּ֛א   דִּי־ בֵ֥ית",
+      "kjvText": "[and] laid the foundation of the house",
+      "highlightedWord": "the foundation"
+    },
+    {
+      "reference": "Ezra 6:3",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 3,
+      "hebrewText": "דָבְחִ֣ין דִּבְחִ֔ין  וְאֻשּׁ֖וֹהִי   מְסֽוֹבְלִ֑ין רוּמֵהּ֙",
+      "kjvText": "sacrifices, and let the foundations thereof be strongly laid;",
+      "highlightedWord": "and let the foundations"
+    }
+  ]
+}

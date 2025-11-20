@@ -1,0 +1,53 @@
+{
+  "number": "H1927",
+  "lemma": "הַדְרַת",
+  "translit": "hadarah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "1 Chronicles 16:29",
+      "book": "1 Chronicles",
+      "chapter": 16,
+      "verse": 29,
+      "hebrewText": "הִשְׁתַּחֲו֥וּ לַיהוָ֖ה  בְּהַדְרַת־   קֹֽדֶשׁ׃",
+      "kjvText": "the LORD in the beauty of holiness.",
+      "highlightedWord": "in the beauty"
+    },
+    {
+      "reference": "2 Chronicles 20:21",
+      "book": "2 Chronicles",
+      "chapter": 20,
+      "verse": 21,
+      "hebrewText": "לַיהוָ֔ה וּֽמְהַֽלְלִ֖ים  לְהַדְרַת־   קֹ֑דֶשׁ בְּצֵאת֙",
+      "kjvText": "and that should praise the beauty of holiness,",
+      "highlightedWord": "the beauty"
+    },
+    {
+      "reference": "Psalm 29:2",
+      "book": "Psalm",
+      "chapter": 29,
+      "verse": 2,
+      "hebrewText": "הִשְׁתַּחֲו֥וּ לַ֝יהוָ֗ה  בְּהַדְרַת־   קֹֽדֶשׁ׃",
+      "kjvText": "the LORD in the beauty of holiness.",
+      "highlightedWord": "in the beauty"
+    },
+    {
+      "reference": "Psalm 96:9",
+      "book": "Psalm",
+      "chapter": 96,
+      "verse": 9,
+      "hebrewText": "הִשְׁתַּחֲו֣וּ לַ֭יהוָה  בְּהַדְרַת־   קֹ֑דֶשׁ חִ֥ילוּ",
+      "kjvText": "the LORD in the beauty of holiness:",
+      "highlightedWord": "in the beauty"
+    },
+    {
+      "reference": "Proverbs 14:28",
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 28,
+      "hebrewText": "בְּרָב־ עָ֥ם  הַדְרַת־   מֶ֑לֶךְ וּבְאֶ֥פֶס",
+      "kjvText": "[is] the king's honour: but in the want",
+      "highlightedWord": "honour:"
+    }
+  ]
+}

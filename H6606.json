@@ -1,0 +1,26 @@
+{
+  "number": "H6606",
+  "lemma": "פְּתַח",
+  "translit": "pethach",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 6:10",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 10,
+      "hebrewText": "לְבַיְתֵ֔הּ וְכַוִּ֨ין  פְּתִיחָ֥ן   לֵהּ֙ בְּעִלִּיתֵ֔הּ",
+      "kjvText": "and his windows being open in his chamber",
+      "highlightedWord": "being open"
+    },
+    {
+      "reference": "Daniel 7:10",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 10,
+      "hebrewText": "יְתִ֖ב וְסִפְרִ֥ין  פְּתִֽיחוּ׃",
+      "kjvText": "was set, and the books were opened.",
+      "highlightedWord": "were opened."
+    }
+  ]
+}

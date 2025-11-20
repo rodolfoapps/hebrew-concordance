@@ -1,0 +1,35 @@
+{
+  "number": "H4001",
+  "lemma": "מְבוּסָה",
+  "translit": "mebusah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Isaiah 18:2",
+      "book": "Isaiah",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "קַו־ קָ֣ו  וּמְבוּסָ֔ה   אֲשֶׁר־ בָּזְא֥וּ",
+      "kjvText": "meted out and trodden down, whose land",
+      "highlightedWord": "and trodden down,"
+    },
+    {
+      "reference": "Isaiah 18:7",
+      "book": "Isaiah",
+      "chapter": 18,
+      "verse": 7,
+      "hebrewText": "קַו־ קָ֣ו  וּמְבוּסָ֗ה   אֲשֶׁ֨ר בָּזְא֤וּ",
+      "kjvText": "meted out and trodden under foot, whose land",
+      "highlightedWord": "and trodden under foot,"
+    },
+    {
+      "reference": "Isaiah 22:5",
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 5,
+      "hebrewText": "יוֹם֩ מְהוּמָ֨ה  וּמְבוּסָ֜ה   וּמְבוּכָ֗ה לַֽאדֹנָ֧י",
+      "kjvText": "of trouble, and of treading down, and of perplexity",
+      "highlightedWord": "and of treading down,"
+    }
+  ]
+}

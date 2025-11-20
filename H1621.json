@@ -1,0 +1,44 @@
+{
+  "number": "H1621",
+  "lemma": "גַּרְגְּרוֹת",
+  "translit": "gargeroth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Proverbs 1:9",
+      "book": "Proverbs",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "לְרֹאשֶׁ֑ךָ וַ֝עֲנָקִ֗ים  לְגַרְגְּרֹתֶֽיךָ׃",
+      "kjvText": "and chains about thy neck.",
+      "highlightedWord": "about thy neck."
+    },
+    {
+      "reference": "Proverbs 3:3",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "קָשְׁרֵ֥ם עַל־  גַּרְגְּרוֹתֶ֑יךָ   כָּ֝תְבֵ֗ם עַל־",
+      "kjvText": "thee: bind them about thy neck; write",
+      "highlightedWord": "them about thy neck;"
+    },
+    {
+      "reference": "Proverbs 3:22",
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 22,
+      "hebrewText": "לְנַפְשֶׁ֑ךָ וְ֝חֵ֗ן  לְגַרְגְּרֹתֶֽיךָ׃",
+      "kjvText": "unto thy soul, and grace to thy neck.",
+      "highlightedWord": "to thy neck."
+    },
+    {
+      "reference": "Proverbs 6:21",
+      "book": "Proverbs",
+      "chapter": 6,
+      "verse": 21,
+      "hebrewText": "עָ֝נְדֵ֗ם עַל־  גַּרְגְּרֹתֶֽךָ׃",
+      "kjvText": "[and] tie them about thy neck.",
+      "highlightedWord": "them about thy neck."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H6538",
+  "lemma": "פֶּ֫רֶס",
+  "translit": "peres",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:13",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 13,
+      "hebrewText": "הַנֶּ֙שֶׁר֙ וְאֶת־  הַפֶּ֔רֶס   וְאֵ֖ת הָעָזְנִיָּֽה׃",
+      "kjvText": "the eagle, and the ossifrage, and the ospray,",
+      "highlightedWord": "and the ossifrage,"
+    },
+    {
+      "reference": "Deuteronomy 14:12",
+      "book": "Deuteronomy",
+      "chapter": 14,
+      "verse": 12,
+      "hebrewText": "מֵהֶ֑ם הַנֶּ֥שֶׁר  וְהַפֶּ֖רֶס   וְהָֽעָזְנִיָּֽה׃",
+      "kjvText": "the eagle, and the ossifrage, and the ospray,",
+      "highlightedWord": "and the ossifrage,"
+    }
+  ]
+}

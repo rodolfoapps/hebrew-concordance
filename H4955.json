@@ -1,0 +1,26 @@
+{
+  "number": "H4955",
+  "lemma": "מִשְׂרְפוֹת",
+  "translit": "misraphah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 33:12",
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 12,
+      "hebrewText": "וְהָי֥וּ עַמִּ֖ים  מִשְׂרְפ֣וֹת   שִׂ֑יד קוֹצִ֥ים",
+      "kjvText": "And the people shall be [as] the burnings of lime:",
+      "highlightedWord": "shall be [as] the burnings"
+    },
+    {
+      "reference": "Jeremiah 34:5",
+      "book": "Jeremiah",
+      "chapter": 34,
+      "verse": 5,
+      "hebrewText": "בְּשָׁל֣וֹם תָּמ֗וּת  וּֽכְמִשְׂרְפ֣וֹת   אֲ֠בוֹתֶיךָ הַמְּלָכִ֨ים",
+      "kjvText": "in peace: and with the burnings of thy fathers,",
+      "highlightedWord": "and with the burnings"
+    }
+  ]
+}

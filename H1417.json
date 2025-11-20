@@ -1,0 +1,26 @@
+{
+  "number": "H1417",
+  "lemma": "גְּדוּדֵי",
+  "translit": "gedud or gedudah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 65:10",
+      "book": "Psalm",
+      "chapter": 65,
+      "verse": 10,
+      "hebrewText": "רַ֭וֵּה נַחֵ֣ת  גְּדוּדֶ֑יהָ   בִּרְבִיבִ֥ים תְּ֝מֹגְגֶ֗נָּה",
+      "kjvText": "thou settlest the furrows thereof: thou makest it soft",
+      "highlightedWord": "the furrows"
+    },
+    {
+      "reference": "Jeremiah 48:37",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "verse": 37,
+      "hebrewText": "כָּל־ יָדַ֙יִם֙  גְּדֻדֹ֔ת   וְעַל־ מָתְנַ֖יִם",
+      "kjvText": "upon all the hands [shall be] cuttings, and upon the loins",
+      "highlightedWord": "[shall be] cuttings,"
+    }
+  ]
+}

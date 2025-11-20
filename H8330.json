@@ -1,0 +1,35 @@
+{
+  "number": "H8330",
+  "lemma": "שֹׁ֫רֶשׁ",
+  "translit": "shoresh",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:15",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "בְּרַ֨ם עִקַּ֤ר  שָׁרְשׁ֙וֹהִי֙   בְּאַרְעָ֣א שְׁבֻ֔קוּ",
+      "kjvText": "the stump of his roots in the earth,",
+      "highlightedWord": "of his roots"
+    },
+    {
+      "reference": "Daniel 4:23",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "בְּרַ֨ם עִקַּ֤ר  שָׁרְשׁ֙וֹהִי֙   בְּאַרְעָ֣א שְׁבֻ֔קוּ",
+      "kjvText": "the stump of the roots thereof in the earth,",
+      "highlightedWord": "of the roots"
+    },
+    {
+      "reference": "Daniel 4:26",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 26,
+      "hebrewText": "לְמִשְׁבַּ֞ק עִקַּ֤ר  שָׁרְשׁ֙וֹהִי֙   דִּ֣י אִֽילָנָ֔א",
+      "kjvText": "of the tree roots; thy kingdom",
+      "highlightedWord": "roots;"
+    }
+  ]
+}

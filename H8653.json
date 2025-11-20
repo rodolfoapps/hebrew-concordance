@@ -1,0 +1,35 @@
+{
+  "number": "H8653",
+  "lemma": "תַּרְעֵלָה",
+  "translit": "tarelah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Psalm 60:3",
+      "book": "Psalm",
+      "chapter": 60,
+      "verse": 3,
+      "hebrewText": "הִ֝שְׁקִיתָ֗נוּ יַ֣יִן  תַּרְעֵלָֽה׃",
+      "kjvText": "the wine of astonishment.",
+      "highlightedWord": "of astonishment."
+    },
+    {
+      "reference": "Isaiah 51:17",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 17,
+      "hebrewText": "קֻבַּ֜עַת כּ֧וֹס  הַתַּרְעֵלָ֛ה   שָׁתִ֖ית מָצִֽית׃",
+      "kjvText": "of the cup of trembling, [and] wrung [them] out.",
+      "highlightedWord": "of trembling,"
+    },
+    {
+      "reference": "Isaiah 51:22",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 22,
+      "hebrewText": "אֶת־ כּ֣וֹס  הַתַּרְעֵלָ֑ה   אֶת־ קֻבַּ֙עַת֙",
+      "kjvText": "the cup of trembling, [even] the dregs",
+      "highlightedWord": "of trembling,"
+    }
+  ]
+}

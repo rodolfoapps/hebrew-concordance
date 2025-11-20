@@ -1,0 +1,26 @@
+{
+  "number": "H2869",
+  "lemma": "טָב",
+  "translit": "tab",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:17",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "עַל־ מַלְכָּ֣א  טָ֗ב   יִ֠תְבַּקַּר בְּבֵ֨ית",
+      "kjvText": "therefore, if [it seem] good to",
+      "highlightedWord": "[it seem] good"
+    },
+    {
+      "reference": "Daniel 2:32",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 32,
+      "hebrewText": "דִּֽי־ דְהַ֣ב  טָ֔ב   חֲד֥וֹהִי וּדְרָע֖וֹהִי",
+      "kjvText": "head [was] of fine gold,",
+      "highlightedWord": "[was] of fine"
+    }
+  ]
+}

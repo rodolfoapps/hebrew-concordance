@@ -1,0 +1,35 @@
+{
+  "number": "H0072",
+  "lemma": "אֶ֫בֶן",
+  "translit": "Eben Haezer",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 4:1",
+      "book": "1 Samuel",
+      "chapter": 4,
+      "verse": 1,
+      "hebrewText": "עַל־ הָאֶ֣בֶן  הָעֵ֔זֶר   וּפְלִשְׁתִּ֖ים חָנ֥וּ",
+      "kjvText": "and pitched beside Ebenezer: and the Philistines",
+      "highlightedWord": "beside Ebenezer:"
+    },
+    {
+      "reference": "1 Samuel 5:1",
+      "book": "1 Samuel",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "וַיְבִאֻ֛הוּ מֵאֶ֥בֶן  הָעֵ֖זֶר   אַשְׁדּֽוֹדָה׃",
+      "kjvText": "and brought it from Ebenezer unto Ashdod.",
+      "highlightedWord": "it from Ebenezer"
+    },
+    {
+      "reference": "1 Samuel 7:12",
+      "book": "1 Samuel",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "שְׁמָ֖הּ אֶ֣בֶן  הָעָ֑זֶר   וַיֹּאמַ֕ר עַד־",
+      "kjvText": "the name of it Ebenezer, saying,",
+      "highlightedWord": "of it Ebenezer,"
+    }
+  ]
+}

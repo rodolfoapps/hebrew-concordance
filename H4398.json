@@ -1,0 +1,26 @@
+{
+  "number": "H4398",
+  "lemma": "מַלְאַך",
+  "translit": "malak",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 3:28",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 28,
+      "hebrewText": "דִּֽי־ שְׁלַ֤ח  מַלְאֲכֵהּ֙   וְשֵׁיזִ֣ב לְעַבְד֔וֹהִי",
+      "kjvText": "who hath sent his angel, and delivered",
+      "highlightedWord": "his angel,"
+    },
+    {
+      "reference": "Daniel 6:22",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 22,
+      "hebrewText": "אֱלָהִ֞י שְׁלַ֣ח  מַלְאֲכֵ֗הּ   וּֽסֲגַ֛ר פֻּ֥ם",
+      "kjvText": "hath sent his angel, and hath shut",
+      "highlightedWord": "his angel,"
+    }
+  ]
+}

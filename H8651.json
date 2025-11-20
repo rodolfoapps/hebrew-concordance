@@ -1,0 +1,26 @@
+{
+  "number": "H8651",
+  "lemma": "תְּרַע",
+  "translit": "tera",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:49",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 49,
+      "hebrewText": "נְג֑וֹ וְדָנִיֵּ֖אל  בִּתְרַ֥ע   מַלְכָּֽא׃ פ",
+      "kjvText": "but Daniel [sat] in the gate of the king.",
+      "highlightedWord": "[sat] in the gate"
+    },
+    {
+      "reference": "Daniel 3:26",
+      "book": "Daniel",
+      "chapter": 3,
+      "verse": 26,
+      "hebrewText": "קְרֵ֣ב נְבוּכַדְנֶצַּ֗ר  לִתְרַע֮   אַתּ֣וּן נוּרָ֣א",
+      "kjvText": "came near to the mouth of the burning",
+      "highlightedWord": "to the mouth"
+    }
+  ]
+}

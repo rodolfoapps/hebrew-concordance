@@ -1,0 +1,53 @@
+{
+  "number": "H8355",
+  "lemma": "שְׁתָה",
+  "translit": "shethah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Daniel 5:1",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 1,
+      "hebrewText": "אַלְפָּ֖א חַמְרָ֥א  שָׁתֵֽה׃",
+      "kjvText": "of his lords, and drank wine",
+      "highlightedWord": "and drank"
+    },
+    {
+      "reference": "Daniel 5:2",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 2,
+      "hebrewText": "דִּ֣י בִירוּשְׁלֶ֑ם  וְיִשְׁתּ֣וֹן   בְּה֗וֹן מַלְכָּא֙",
+      "kjvText": "and his concubines, might drink therein.",
+      "highlightedWord": "might drink"
+    },
+    {
+      "reference": "Daniel 5:3",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "דִּ֣י בִירֽוּשְׁלֶ֑ם  וְאִשְׁתִּ֣יו   בְּה֗וֹן מַלְכָּא֙",
+      "kjvText": "and his concubines, drank in them.",
+      "highlightedWord": "drank"
+    },
+    {
+      "reference": "Daniel 5:4",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 4,
+      "hebrewText": "אִשְׁתִּ֖יו   חַמְרָ֑א וְ֠שַׁבַּחוּ",
+      "kjvText": "They drank wine, and praised",
+      "highlightedWord": "They drank"
+    },
+    {
+      "reference": "Daniel 5:23",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 23,
+      "hebrewText": "וּלְחֵנָתָךְ֮ חַמְרָא֮  שָׁתַ֣יִן   בְּהוֹן֒ וְלֵֽאלָהֵ֣י",
+      "kjvText": "and thy concubines, have drunk wine",
+      "highlightedWord": "have drunk"
+    }
+  ]
+}

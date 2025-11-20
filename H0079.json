@@ -1,0 +1,26 @@
+{
+  "number": "H0079",
+  "lemma": "אָבַק",
+  "translit": "abaq",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Genesis 32:24",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 24,
+      "hebrewText": "יַעֲקֹ֖ב לְבַדּ֑וֹ  וַיֵּאָבֵ֥ק   אִישׁ֙ עִמּ֔וֹ",
+      "kjvText": "was left alone; and there wrestled a man",
+      "highlightedWord": "alone; and there wrestled"
+    },
+    {
+      "reference": "Genesis 32:25",
+      "book": "Genesis",
+      "chapter": 32,
+      "verse": 25,
+      "hebrewText": "יֶ֣רֶךְ יַעֲקֹ֔ב  בְּהֵֽאָבְק֖וֹ   עִמּֽוֹ׃",
+      "kjvText": "was out of joint, as he wrestled with him.",
+      "highlightedWord": "as he wrestled"
+    }
+  ]
+}

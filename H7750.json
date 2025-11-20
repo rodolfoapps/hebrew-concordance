@@ -1,0 +1,26 @@
+{
+  "number": "H7750",
+  "lemma": "סוּט",
+  "translit": "sut",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 40:4",
+      "book": "Psalm",
+      "chapter": 40,
+      "verse": 4,
+      "hebrewText": "אֶל־ רְ֝הָבִ֗ים  וְשָׂטֵ֥י   כָזָֽב׃",
+      "kjvText": "not the proud, nor such as turn aside to lies.",
+      "highlightedWord": "nor such as turn aside"
+    },
+    {
+      "reference": "Psalm 101:3",
+      "book": "Psalm",
+      "chapter": 101,
+      "verse": 3,
+      "hebrewText": "בְּלִ֫יָּ֥עַל עֲשֹֽׂה־  סֵטִ֥ים   שָׂנֵ֑אתִי לֹ֖א",
+      "kjvText": "the work of them that turn aside; [it] shall not cleave",
+      "highlightedWord": "of them that turn aside;"
+    }
+  ]
+}

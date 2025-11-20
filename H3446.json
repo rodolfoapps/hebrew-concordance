@@ -1,0 +1,44 @@
+{
+  "number": "H3446",
+  "lemma": "יִשְׂחָק",
+  "translit": "Yischaq",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Psalm 105:9",
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 9,
+      "hebrewText": "אַבְרָהָ֑ם וּשְׁב֖וּעָת֣וֹ  לְיִשְׂחָֽק׃",
+      "kjvText": "with Abraham, and his oath unto Isaac;",
+      "highlightedWord": "unto Isaac;"
+    },
+    {
+      "reference": "Jeremiah 33:26",
+      "book": "Jeremiah",
+      "chapter": 33,
+      "verse": 26,
+      "hebrewText": "זֶ֥רַע אַבְרָהָ֖ם  יִשְׂחָ֣ק   וְיַעֲקֹ֑ב כִּֽי־",
+      "kjvText": "of Abraham, Isaac, and Jacob:",
+      "highlightedWord": "Isaac,"
+    },
+    {
+      "reference": "Amos 7:9",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "וְנָשַׁ֙מּוּ֙ בָּמ֣וֹת  יִשְׂחָ֔ק   וּמִקְדְּשֵׁ֥י יִשְׂרָאֵ֖ל",
+      "kjvText": "And the high places of Isaac shall be desolate,",
+      "highlightedWord": "of Isaac"
+    },
+    {
+      "reference": "Amos 7:16",
+      "book": "Amos",
+      "chapter": 7,
+      "verse": 16,
+      "hebrewText": "עַל־ בֵּ֥ית  יִשְׂחָֽק׃",
+      "kjvText": "not [thy word] against the house of Isaac.",
+      "highlightedWord": "of Isaac."
+    }
+  ]
+}

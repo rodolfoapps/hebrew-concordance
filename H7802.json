@@ -1,0 +1,26 @@
+{
+  "number": "H7802",
+  "lemma": "שׁוּשַׁן",
+  "translit": "Shushan Eduth or Shoshannim Eduth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 60:1",
+      "book": "Psalm",
+      "chapter": 60,
+      "verse": 1,
+      "hebrewText": "עַל־ שׁוּשַׁ֣ן  עֵד֑וּת   מִכְתָּ֖ם לְדָוִ֣ד",
+      "kjvText": "<upon Shushaneduth, Michtam",
+      "highlightedWord": ""
+    },
+    {
+      "reference": "Psalm 80:1",
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 1,
+      "hebrewText": "אֶל־ שֹׁשַׁנִּ֑ים  עֵד֖וּת   לְאָסָ֣ף מִזְמֽוֹר׃",
+      "kjvText": "<upon Shoshannimeduth, A Psalm",
+      "highlightedWord": ""
+    }
+  ]
+}

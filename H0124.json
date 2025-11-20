@@ -1,0 +1,35 @@
+{
+  "number": "H0124",
+  "lemma": "אֹ֫דֶם",
+  "translit": "odem",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 28:17",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 17,
+      "hebrewText": "אָ֑בֶן ט֗וּר  אֹ֤דֶם   פִּטְדָה֙ וּבָרֶ֔קֶת",
+      "kjvText": "[the first] row [shall be] a sardius, a topaz,",
+      "highlightedWord": "[shall be] a sardius,"
+    },
+    {
+      "reference": "Exodus 39:10",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 10,
+      "hebrewText": "אָ֑בֶן ט֗וּר  אֹ֤דֶם   פִּטְדָה֙ וּבָרֶ֔קֶת",
+      "kjvText": "[the first] row [was] a sardius, a topaz,",
+      "highlightedWord": "[was] a sardius,"
+    },
+    {
+      "reference": "Ezekiel 28:13",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "verse": 13,
+      "hebrewText": "יְקָרָ֤ה מְסֻכָתֶ֙ךָ֙  אֹ֣דֶם   פִּטְדָ֞ה וְיָהֲלֹ֗ם",
+      "kjvText": "[was] thy covering, the sardius, topaz,",
+      "highlightedWord": "the sardius,"
+    }
+  ]
+}

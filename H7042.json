@@ -1,0 +1,35 @@
+{
+  "number": "H7042",
+  "lemma": "קְלִיטָא",
+  "translit": "Qelita",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezra 10:23",
+      "book": "Ezra",
+      "chapter": 10,
+      "verse": 23,
+      "hebrewText": "וְקֵֽלָיָה֙ ה֣וּא  קְלִיטָ֔א   פְּתַֽחְיָ֥ה יְהוּדָ֖ה",
+      "kjvText": "and Kelaiah, (the same [is] Kelita,) Pethahiah,",
+      "highlightedWord": "(the same [is] Kelita,)"
+    },
+    {
+      "reference": "Nehemiah 8:7",
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "הֽוֹדִיָּ֡ה מַעֲשֵׂיָ֡ה  קְלִיטָ֣א   עֲזַרְיָה֩ יוֹזָבָ֨ד",
+      "kjvText": "Maaseiah, Kelita, Azariah,",
+      "highlightedWord": "Kelita,"
+    },
+    {
+      "reference": "Nehemiah 10:10",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 10,
+      "hebrewText": "שְׁבַנְיָ֧ה הֽוֹדִיָּ֛ה  קְלִיטָ֖א   פְּלָאיָ֥ה חָנָֽן׃",
+      "kjvText": "Hodijah, Kelita, Pelaiah,",
+      "highlightedWord": "Kelita,"
+    }
+  ]
+}

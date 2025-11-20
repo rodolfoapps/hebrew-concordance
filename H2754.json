@@ -1,0 +1,26 @@
+{
+  "number": "H2754",
+  "lemma": "חֲרִיטִים",
+  "translit": "charit",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "2 Kings 5:23",
+      "book": "2 Kings",
+      "chapter": 5,
+      "verse": 23,
+      "hebrewText": "כֶּ֜סֶף בִּשְׁנֵ֣י  חֲרִטִ֗ים   וּשְׁתֵּי֙ חֲלִפ֣וֹת",
+      "kjvText": "in two bags, with two",
+      "highlightedWord": "bags,"
+    },
+    {
+      "reference": "Isaiah 3:22",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 22,
+      "hebrewText": "וְהַמַּ֣עֲטָפ֔וֹת וְהַמִּטְפָּח֖וֹת  וְהָחֲרִיטִֽים׃",
+      "kjvText": "and the wimples, and the crisping pins,",
+      "highlightedWord": "and the crisping pins,"
+    }
+  ]
+}

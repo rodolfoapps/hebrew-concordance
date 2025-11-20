@@ -1,0 +1,53 @@
+{
+  "number": "H6155",
+  "lemma": "עֲרָבִים",
+  "translit": "arab or arabah",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Leviticus 23:40",
+      "book": "Leviticus",
+      "chapter": 23,
+      "verse": 40,
+      "hebrewText": "עֵץ־ עָבֹ֖ת  וְעַרְבֵי־   נָ֑חַל וּשְׂמַחְתֶּ֗ם",
+      "kjvText": "trees, and willows of the brook;",
+      "highlightedWord": "and willows"
+    },
+    {
+      "reference": "Job 40:22",
+      "book": "Job",
+      "chapter": 40,
+      "verse": 22,
+      "hebrewText": "צִֽלֲל֑וֹ יְ֝סֻבּ֗וּהוּ  עַרְבֵי־   נָֽחַל׃",
+      "kjvText": "him [with] their shadow; the willows of the brook",
+      "highlightedWord": "the willows"
+    },
+    {
+      "reference": "Psalm 137:2",
+      "book": "Psalm",
+      "chapter": 137,
+      "verse": 2,
+      "hebrewText": "עַֽל־  עֲרָבִ֥ים   בְּתוֹכָ֑הּ תָּ֝לִ֗ינוּ",
+      "kjvText": "our harps upon the willows in the midst",
+      "highlightedWord": "upon the willows"
+    },
+    {
+      "reference": "Isaiah 15:7",
+      "book": "Isaiah",
+      "chapter": 15,
+      "verse": 7,
+      "hebrewText": "עַ֛ל נַ֥חַל  הָעֲרָבִ֖ים   יִשָּׂאֽוּם׃",
+      "kjvText": "to the brook of the willows.",
+      "highlightedWord": "of the willows."
+    },
+    {
+      "reference": "Isaiah 44:4",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 4,
+      "hebrewText": "בְּבֵ֣ין חָצִ֑יר  כַּעֲרָבִ֖ים   עַל־ יִבְלֵי־",
+      "kjvText": "the grass, as willows by the water",
+      "highlightedWord": "as willows"
+    }
+  ]
+}

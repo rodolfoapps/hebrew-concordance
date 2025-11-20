@@ -1,0 +1,35 @@
+{
+  "number": "H3773",
+  "lemma": "כְּרֻתוֹת",
+  "translit": "karuthah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "1 Kings 6:36",
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 36,
+      "hebrewText": "גָזִ֑ית וְט֖וּר  כְּרֻתֹ֥ת   אֲרָזִֽים׃",
+      "kjvText": "and a row of cedar beams.",
+      "highlightedWord": "beams."
+    },
+    {
+      "reference": "1 Kings 7:2",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "עַמּוּדֵ֣י אֲרָזִ֔ים  וּכְרֻת֥וֹת   אֲרָזִ֖ים עַל־",
+      "kjvText": "with cedar beams upon the pillars.",
+      "highlightedWord": "beams"
+    },
+    {
+      "reference": "1 Kings 7:12",
+      "book": "1 Kings",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "גָּזִ֔ית וְט֖וּר  כְּרֻתֹ֣ת   אֲרָזִ֑ים וְלַחֲצַ֧ר",
+      "kjvText": "of cedar beams, both for the inner",
+      "highlightedWord": "beams,"
+    }
+  ]
+}

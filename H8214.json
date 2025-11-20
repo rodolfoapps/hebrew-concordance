@@ -1,0 +1,44 @@
+{
+  "number": "H8214",
+  "lemma": "שְׁפַל",
+  "translit": "shephel",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:37",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 37,
+      "hebrewText": "בְּגֵוָ֔ה יָכִ֖ל  לְהַשְׁפָּלָֽה׃   פ",
+      "kjvText": "in pride he is able to abase.",
+      "highlightedWord": "to abase."
+    },
+    {
+      "reference": "Daniel 5:19",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 19,
+      "hebrewText": "צָבֵ֖א הֲוָ֥ה  מַשְׁפִּֽיל׃",
+      "kjvText": "hast not humbled thine heart,",
+      "highlightedWord": "humbled"
+    },
+    {
+      "reference": "Daniel 5:22",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 22,
+      "hebrewText": "בֵּלְשַׁאצַּ֔ר לָ֥א  הַשְׁפֵּ֖לְתְּ   לִבְבָ֑ךְ כָּל־",
+      "kjvText": "hast not humbled thine heart,",
+      "highlightedWord": "humbled"
+    },
+    {
+      "reference": "Daniel 7:24",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 24,
+      "hebrewText": "וּתְלָתָ֥ה מַלְכִ֖ין  יְהַשְׁפִּֽל׃",
+      "kjvText": "the first, and he shall subdue three",
+      "highlightedWord": "and he shall subdue"
+    }
+  ]
+}

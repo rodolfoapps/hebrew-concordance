@@ -1,0 +1,62 @@
+{
+  "number": "H6433",
+  "lemma": "פֻּם",
+  "translit": "pum",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Daniel 4:31",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 31,
+      "hebrewText": "ע֗וֹד מִלְּתָא֙  בְּפֻ֣ם   מַלְכָּ֔א קָ֖ל",
+      "kjvText": "[was] in the king's mouth, there fell",
+      "highlightedWord": "mouth,"
+    },
+    {
+      "reference": "Daniel 6:17",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 17,
+      "hebrewText": "וְשֻׂמַ֖ת עַל־  פֻּ֣ם   גֻּבָּ֑א וְחַתְמַ֨הּ",
+      "kjvText": "upon the mouth of the den;",
+      "highlightedWord": "the mouth"
+    },
+    {
+      "reference": "Daniel 6:22",
+      "book": "Daniel",
+      "chapter": 6,
+      "verse": 22,
+      "hebrewText": "מַלְאֲכֵ֗הּ וּֽסֲגַ֛ר  פֻּ֥ם   אַרְיָוָתָ֖א וְלָ֣א",
+      "kjvText": "the lions' mouths, that they have not",
+      "highlightedWord": "mouths,"
+    },
+    {
+      "reference": "Daniel 7:5",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "וּתְלָ֥ת עִלְעִ֛ין  בְּפֻמַּ֖הּ   בֵּ֣ין [שִׁנַּיַּהּ",
+      "kjvText": "ribs in the mouth of it between",
+      "highlightedWord": "in the mouth"
+    },
+    {
+      "reference": "Daniel 7:8",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "בְּקַרְנָא־ דָ֔א  וּפֻ֖ם   מְמַלִּ֥ל רַבְרְבָֽן׃",
+      "kjvText": "of man, and a mouth speaking",
+      "highlightedWord": "and a mouth"
+    },
+    {
+      "reference": "Daniel 7:20",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "וְעַיְנִ֣ין לַ֗הּ  וְפֻם֙   מְמַלִּ֣ל רַבְרְבָ֔ן",
+      "kjvText": "had eyes, and a mouth that spake",
+      "highlightedWord": "and a mouth"
+    }
+  ]
+}

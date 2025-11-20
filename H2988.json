@@ -1,0 +1,26 @@
+{
+  "number": "H2988",
+  "lemma": "יִבְלֵי",
+  "translit": "yabal",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 30:25",
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 25,
+      "hebrewText": "נִשָּׂאָ֔ה פְּלָגִ֖ים  יִבְלֵי־   מָ֑יִם בְּיוֹם֙",
+      "kjvText": "rivers [and] streams of waters",
+      "highlightedWord": "[and] streams"
+    },
+    {
+      "reference": "Isaiah 44:4",
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 4,
+      "hebrewText": "כַּעֲרָבִ֖ים עַל־  יִבְלֵי־   מָֽיִם׃",
+      "kjvText": "as willows by the water courses.",
+      "highlightedWord": "courses."
+    }
+  ]
+}

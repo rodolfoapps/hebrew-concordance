@@ -1,0 +1,26 @@
+{
+  "number": "H3959",
+  "lemma": "לֶ֫שֶׁם",
+  "translit": "Leshem",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Joshua 19:47",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 47,
+      "hebrewText": "וַיִּלָּחֲמ֨וּ עִם־  לֶ֜שֶׁם   וַיִּלְכְּד֥וּ אוֹתָ֣הּ ׀",
+      "kjvText": "to fight against Leshem, and took",
+      "highlightedWord": "against Leshem,"
+    },
+    {
+      "reference": "Joshua 19:47",
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 47,
+      "hebrewText": "בָ֔הּ וַיִּקְרְא֤וּ  לְלֶ֙שֶׁם֙   דָּ֔ן כְּשֵׁ֖ם",
+      "kjvText": "therein, and called Leshem, Dan,",
+      "highlightedWord": "Leshem,"
+    }
+  ]
+}

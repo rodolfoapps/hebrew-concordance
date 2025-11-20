@@ -1,0 +1,26 @@
+{
+  "number": "H7310",
+  "lemma": "רְוָיָה",
+  "translit": "revayah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Psalm 23:5",
+      "book": "Psalm",
+      "chapter": 23,
+      "verse": 5,
+      "hebrewText": "רֹ֝אשִׁ֗י כּוֹסִ֥י  רְוָיָֽה׃",
+      "kjvText": "with oil; my cup runneth over.",
+      "highlightedWord": "runneth over."
+    },
+    {
+      "reference": "Psalm 66:12",
+      "book": "Psalm",
+      "chapter": 66,
+      "verse": 12,
+      "hebrewText": "וּבַמַּ֑יִם וַ֝תּוֹצִיאֵ֗נוּ  לָֽרְוָיָֽה׃",
+      "kjvText": "but thou broughtest us out into a wealthy [place].",
+      "highlightedWord": "into a wealthy"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H8089",
+  "lemma": "שֹׁ֫מַע",
+  "translit": "shoma",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Joshua 6:27",
+      "book": "Joshua",
+      "chapter": 6,
+      "verse": 27,
+      "hebrewText": "יְהוֹשֻׁ֑עַ וַיְהִ֥י  שָׁמְע֖וֹ   בְּכָל־ הָאָֽרֶץ׃",
+      "kjvText": "was with Joshua; and his fame was [noised] throughout all the country.",
+      "highlightedWord": "and his fame"
+    },
+    {
+      "reference": "Joshua 9:9",
+      "book": "Joshua",
+      "chapter": 9,
+      "verse": 9,
+      "hebrewText": "כִּֽי־ שָׁמַ֣עְנוּ  שָׁמְע֔וֹ   וְאֵ֛ת כָּל־",
+      "kjvText": "for we have heard the fame of him, and all that he did",
+      "highlightedWord": "the fame"
+    },
+    {
+      "reference": "Esther 9:4",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "בְּבֵ֣ית הַמֶּ֔לֶךְ  וְשָׁמְע֖וֹ   הוֹלֵ֣ךְ בְּכָל־",
+      "kjvText": "house, and his fame went out",
+      "highlightedWord": "and his fame"
+    },
+    {
+      "reference": "Jeremiah 6:24",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 24,
+      "hebrewText": "שָׁמַ֥עְנוּ אֶת־  שָׁמְע֖וֹ   רָפ֣וּ יָדֵ֑ינוּ",
+      "kjvText": "We have heard the fame thereof: our hands",
+      "highlightedWord": "the fame"
+    }
+  ]
+}

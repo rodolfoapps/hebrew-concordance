@@ -1,0 +1,26 @@
+{
+  "number": "H4117",
+  "lemma": "מָהַר",
+  "translit": "mahar",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 22:16",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 16,
+      "hebrewText": "וְשָׁכַ֣ב עִמָּ֑הּ  מָהֹ֛ר   יִמְהָרֶ֥נָּה לּ֖וֹ",
+      "kjvText": "and lie with her, he shall surely endow",
+      "highlightedWord": "with her, he shall surely"
+    },
+    {
+      "reference": "Exodus 22:16",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 16,
+      "hebrewText": "עִמָּ֑הּ מָהֹ֛ר  יִמְהָרֶ֥נָּה   לּ֖וֹ לְאִשָּֽׁה׃",
+      "kjvText": "with her, he shall surely endow her to be his wife.",
+      "highlightedWord": "endow"
+    }
+  ]
+}

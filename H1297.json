@@ -1,0 +1,53 @@
+{
+  "number": "H1297",
+  "lemma": "בְּרַם",
+  "translit": "beram",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Ezra 5:13",
+      "book": "Ezra",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "בְּרַם֙   בִּשְׁנַ֣ת חֲדָ֔ה",
+      "kjvText": "But in the first year",
+      "highlightedWord": "But"
+    },
+    {
+      "reference": "Daniel 2:28",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 28,
+      "hebrewText": "בְּרַ֡ם   אִיתַ֞י אֱלָ֤הּ",
+      "kjvText": "But there is a God",
+      "highlightedWord": "But"
+    },
+    {
+      "reference": "Daniel 4:15",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 15,
+      "hebrewText": "בְּרַ֨ם   עִקַּ֤ר שָׁרְשׁ֙וֹהִי֙",
+      "kjvText": "Nevertheless leave the stump",
+      "highlightedWord": "Nevertheless"
+    },
+    {
+      "reference": "Daniel 4:23",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "אִֽילָנָ֜א וְחַבְּל֗וּהִי  בְּרַ֨ם   עִקַּ֤ר שָׁרְשׁ֙וֹהִי֙",
+      "kjvText": "and destroy it; yet leave",
+      "highlightedWord": "it; yet"
+    },
+    {
+      "reference": "Daniel 5:17",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "לְאָחֳרָ֣ן הַ֑ב  בְּרַ֗ם   כְּתָבָא֙ אֶקְרֵ֣א",
+      "kjvText": "to another; yet I will read",
+      "highlightedWord": "yet"
+    }
+  ]
+}

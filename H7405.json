@@ -1,0 +1,26 @@
+{
+  "number": "H7405",
+  "lemma": "רָכַס",
+  "translit": "rakas",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Exodus 28:28",
+      "book": "Exodus",
+      "chapter": 28,
+      "verse": 28,
+      "hebrewText": "וְיִרְכְּס֣וּ   אֶת־ הַ֠חֹשֶׁן",
+      "kjvText": "And they shall bind the breastplate",
+      "highlightedWord": "And they shall bind"
+    },
+    {
+      "reference": "Exodus 39:21",
+      "book": "Exodus",
+      "chapter": 39,
+      "verse": 21,
+      "hebrewText": "וַיִּרְכְּס֣וּ   אֶת־ הַחֹ֡שֶׁן",
+      "kjvText": "And they did bind the breastplate",
+      "highlightedWord": "And they did bind"
+    }
+  ]
+}

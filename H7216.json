@@ -1,0 +1,44 @@
+{
+  "number": "H7216",
+  "lemma": "רָאמוֹת",
+  "translit": "Ramoth or Ramoth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 4:43",
+      "book": "Deuteronomy",
+      "chapter": 4,
+      "verse": 43,
+      "hebrewText": "לָרֻֽאוּבֵנִ֑י וְאֶת־  רָאמֹ֤ת   בַּגִּלְעָד֙ לַגָּדִ֔י",
+      "kjvText": "of the Reubenites; and Ramoth in Gilead,",
+      "highlightedWord": "and Ramoth"
+    },
+    {
+      "reference": "Joshua 20:8",
+      "book": "Joshua",
+      "chapter": 20,
+      "verse": 8,
+      "hebrewText": "רְאוּבֵ֑ן וְאֶת־  רָאמֹ֤ת   בַּגִּלְעָד֙ מִמַּטֵּה־",
+      "kjvText": "of Reuben, and Ramoth in Gilead",
+      "highlightedWord": "and Ramoth"
+    },
+    {
+      "reference": "1 Chronicles 6:73",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 73,
+      "hebrewText": "וְאֶת־  רָאמוֹת֙   וְאֶת־ מִגְרָשֶׁ֔יהָ",
+      "kjvText": "And Ramoth with her suburbs, and Anem",
+      "highlightedWord": "And Ramoth"
+    },
+    {
+      "reference": "1 Chronicles 6:80",
+      "book": "1 Chronicles",
+      "chapter": 6,
+      "verse": 80,
+      "hebrewText": "גָ֔ד אֶת־  רָאמ֥וֹת   בַּגִּלְעָ֖ד וְאֶת־",
+      "kjvText": "of Gad; Ramoth in Gilead",
+      "highlightedWord": "Ramoth"
+    }
+  ]
+}

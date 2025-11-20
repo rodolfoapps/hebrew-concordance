@@ -1,0 +1,62 @@
+{
+  "number": "H6236",
+  "lemma": "עֲשַׂר",
+  "translit": "asar or asrah",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Ezra 6:17",
+      "book": "Ezra",
+      "chapter": 6,
+      "verse": 17,
+      "hebrewText": "יִשְׂרָאֵל֙ תְּרֵֽי־  עֲשַׂ֔ר   לְמִנְיָ֖ן שִׁבְטֵ֥י",
+      "kjvText": "that [were] before it; and it had ten horns.",
+      "highlightedWord": "it; and it had ten"
+    },
+    {
+      "reference": "Daniel 4:29",
+      "book": "Daniel",
+      "chapter": 4,
+      "verse": 29,
+      "hebrewText": "יַרְחִ֖ין תְּרֵֽי־  עֲשַׂ֑ר   עַל־ הֵיכַ֧ל",
+      "kjvText": "that [were] before it; and it had ten horns.",
+      "highlightedWord": "it; and it had ten"
+    },
+    {
+      "reference": "Daniel 7:7",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 7,
+      "hebrewText": "קָֽדָמַ֔יהּ וְקַרְנַ֥יִן  עֲשַׂ֖ר   לַֽהּ׃",
+      "kjvText": "that [were] before it; and it had ten horns.",
+      "highlightedWord": "it; and it had ten"
+    },
+    {
+      "reference": "Daniel 7:20",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "וְעַל־ קַרְנַיָּ֤א  עֲשַׂר֙   דִּ֣י בְרֵאשַׁ֔הּ",
+      "kjvText": "And of the ten horns",
+      "highlightedWord": "the ten"
+    },
+    {
+      "reference": "Daniel 7:24",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 24,
+      "hebrewText": "וְקַרְנַיָּ֣א  עֲשַׂ֔ר   מִנַּהּ֙ מַלְכוּתָ֔ה",
+      "kjvText": "And the ten horns out of",
+      "highlightedWord": "And the ten"
+    },
+    {
+      "reference": "Daniel 7:24",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 24,
+      "hebrewText": "מִנַּהּ֙ מַלְכוּתָ֔ה  עַשְׂרָ֥ה   מַלְכִ֖ין יְקֻמ֑וּן",
+      "kjvText": "this kingdom [are] ten kings",
+      "highlightedWord": "[are] ten"
+    }
+  ]
+}

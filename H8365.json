@@ -1,0 +1,26 @@
+{
+  "number": "H8365",
+  "lemma": "שָׁתַם",
+  "translit": "shatham",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Numbers 24:3",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 3,
+      "hebrewText": "וּנְאֻ֥ם הַגֶּ֖בֶר  שְׁתֻ֥ם   הָעָֽיִן׃",
+      "kjvText": "whose eyes are open hath said:",
+      "highlightedWord": "are open"
+    },
+    {
+      "reference": "Numbers 24:15",
+      "book": "Numbers",
+      "chapter": 24,
+      "verse": 15,
+      "hebrewText": "וּנְאֻ֥ם הַגֶּ֖בֶר  שְׁתֻ֥ם   הָעָֽיִן׃",
+      "kjvText": "whose eyes are open hath said:",
+      "highlightedWord": "are open"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H6067",
+  "lemma": "עֲנָת",
+  "translit": "Anath",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 3:31",
+      "book": "Judges",
+      "chapter": 3,
+      "verse": 31,
+      "hebrewText": "שַׁמְגַּ֣ר בֶּן־  עֲנָ֔ת   וַיַּ֤ךְ אֶת־",
+      "kjvText": "the son of Anath, which slew",
+      "highlightedWord": "of Anath,"
+    },
+    {
+      "reference": "Judges 5:6",
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "שַׁמְגַּ֤ר בֶּן־  עֲנָת֙   בִּימֵ֣י יָעֵ֔ל",
+      "kjvText": "the son of Anath, in the days",
+      "highlightedWord": "of Anath,"
+    }
+  ]
+}

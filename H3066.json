@@ -1,0 +1,62 @@
+{
+  "number": "H3066",
+  "lemma": "יְהוּדִית",
+  "translit": "Yehudith",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "2 Kings 18:26",
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 26,
+      "hebrewText": "תְּדַבֵּ֤ר עִמָּ֙נוּ֙  יְהוּדִ֔ית   בְּאָזְנֵ֣י הָעָ֔ם",
+      "kjvText": "[it]: and talk not with us in the Jews' language in the ears",
+      "highlightedWord": "not with us in the Jews' language"
+    },
+    {
+      "reference": "2 Kings 18:28",
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 28,
+      "hebrewText": "בְקוֹל־ גָּד֖וֹל  יְהוּדִ֑ית   וַיְדַבֵּ֣ר וַיֹּ֔אמֶר",
+      "kjvText": "voice in the Jews' language, and spake,",
+      "highlightedWord": "in the Jews' language,"
+    },
+    {
+      "reference": "2 Chronicles 32:18",
+      "book": "2 Chronicles",
+      "chapter": 32,
+      "verse": 18,
+      "hebrewText": "בְקוֹל־ גָּד֜וֹל  יְהוּדִ֗ית   עַל־ עַ֤ם",
+      "kjvText": "voice in the Jews' speech unto the people",
+      "highlightedWord": "in the Jews' speech"
+    },
+    {
+      "reference": "Nehemiah 13:24",
+      "book": "Nehemiah",
+      "chapter": 13,
+      "verse": 24,
+      "hebrewText": "מַכִּירִ֖ים לְדַבֵּ֣ר  יְהוּדִ֑ית   וְכִלְשׁ֖וֹן עַ֥ם",
+      "kjvText": "not speak in the Jews' language, but according to the language",
+      "highlightedWord": "in the Jews' language,"
+    },
+    {
+      "reference": "Isaiah 36:11",
+      "book": "Isaiah",
+      "chapter": 36,
+      "verse": 11,
+      "hebrewText": "תְּדַבֵּ֤ר אֵלֵ֙ינוּ֙  יְהוּדִ֔ית   בְּאָזְנֵ֣י הָעָ֔ם",
+      "kjvText": "[it]: and speak not to us in the Jews' language, in the ears",
+      "highlightedWord": "not to us in the Jews' language,"
+    },
+    {
+      "reference": "Isaiah 36:13",
+      "book": "Isaiah",
+      "chapter": 36,
+      "verse": 13,
+      "hebrewText": "בְקוֹל־ גָּד֖וֹל  יְהוּדִ֑ית   וַיֹּ֕אמֶר שִׁמְע֗וּ",
+      "kjvText": "voice in the Jews' language, and said,",
+      "highlightedWord": "in the Jews' language,"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H5303",
+  "lemma": "נְפִילִים",
+  "translit": "Nephilim or Nephilim",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 6:4",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse": 4,
+      "hebrewText": "הַנְּפִלִ֞ים   הָי֣וּ בָאָרֶץ֮",
+      "kjvText": "There were giants in the earth",
+      "highlightedWord": "There were giants"
+    },
+    {
+      "reference": "Numbers 13:33",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 33,
+      "hebrewText": "רָאִ֗ינוּ אֶת־  הַנְּפִילִ֛ים   בְּנֵ֥י עֲנָ֖ק",
+      "kjvText": "And there we saw the giants, the sons",
+      "highlightedWord": "the giants,"
+    },
+    {
+      "reference": "Numbers 13:33",
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 33,
+      "hebrewText": "עֲנָ֖ק מִן־  הַנְּפִלִ֑ים   וַנְּהִ֤י בְעֵינֵ֙ינוּ֙",
+      "kjvText": "of Anak, [which come] of the giants: and we were in our own sight",
+      "highlightedWord": "[which come] of the giants:"
+    }
+  ]
+}

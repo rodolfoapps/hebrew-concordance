@@ -1,0 +1,35 @@
+{
+  "number": "H7693",
+  "lemma": "שָׁגַל",
+  "translit": "shagel",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 28:30",
+      "book": "Deuteronomy",
+      "chapter": 28,
+      "verse": 30,
+      "hebrewText": "[יִשְׁגָּלֶנָּה כ]  (יִשְׁכָּבֶ֔נָּה   ק) בַּ֥יִת",
+      "kjvText": "where thou hast not been lien with. In the ways",
+      "highlightedWord": "thou hast not been lien"
+    },
+    {
+      "reference": "Isaiah 13:16",
+      "book": "Isaiah",
+      "chapter": 13,
+      "verse": 16,
+      "hebrewText": "[תִּשָּׁגַלְנָה כ]  (תִּשָּׁכַֽבְנָה׃   ק)",
+      "kjvText": "where thou hast not been lien with. In the ways",
+      "highlightedWord": "thou hast not been lien"
+    },
+    {
+      "reference": "Jeremiah 3:2",
+      "book": "Jeremiah",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "[שֻׁגַּלְתְּ כ]  (שֻׁכַּ֔בְּתְּ   ק) עַל־",
+      "kjvText": "where thou hast not been lien with. In the ways",
+      "highlightedWord": "thou hast not been lien"
+    }
+  ]
+}

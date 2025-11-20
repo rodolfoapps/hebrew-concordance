@@ -1,0 +1,53 @@
+{
+  "number": "H5218",
+  "lemma": "נְכָאּים",
+  "translit": "nake'",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Psalm 109:16",
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 16,
+      "hebrewText": "עָנִ֣י וְ֭אֶבְיוֹן  וְנִכְאֵ֨ה   לֵבָ֬ב לְמוֹתֵֽת׃",
+      "kjvText": "of the heart the spirit is broken.",
+      "highlightedWord": "is broken."
+    },
+    {
+      "reference": "Proverbs 15:13",
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 13,
+      "hebrewText": "לֵ֝ב ר֣וּחַ  נְכֵאָֽה׃",
+      "kjvText": "of the heart the spirit is broken.",
+      "highlightedWord": "is broken."
+    },
+    {
+      "reference": "Proverbs 17:22",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 22,
+      "hebrewText": "גֵּהָ֑ה וְר֥וּחַ  נְ֝כֵאָ֗ה   תְּיַבֶּשׁ־ גָּֽרֶם׃",
+      "kjvText": "[like] a medicine: but a broken spirit",
+      "highlightedWord": "but a broken"
+    },
+    {
+      "reference": "Proverbs 18:14",
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 14,
+      "hebrewText": "מַחֲלֵ֑הוּ וְר֥וּחַ  נְ֝כֵאָ֗ה   מִ֣י יִשָּׂאֶֽנָּה׃",
+      "kjvText": "his infirmity; but a wounded spirit",
+      "highlightedWord": "but a wounded"
+    },
+    {
+      "reference": "Isaiah 16:7",
+      "book": "Isaiah",
+      "chapter": 16,
+      "verse": 7,
+      "hebrewText": "תֶּהְגּ֖וּ אַךְ־  נְכָאִֽים׃",
+      "kjvText": "shall ye mourn; surely [they are] stricken.",
+      "highlightedWord": "surely [they are] stricken."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "H3916",
+  "lemma": "לֵילְיָא",
+  "translit": "lela",
+  "totalOccurrences": 5,
+  "occurrences": [
+    {
+      "reference": "Daniel 2:19",
+      "book": "Daniel",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "בְּחֶזְוָ֥א דִֽי־  לֵילְיָ֖א   רָזָ֣ה גֲלִ֑י",
+      "kjvText": "unto Daniel in a night vision.",
+      "highlightedWord": "in a night"
+    },
+    {
+      "reference": "Daniel 5:30",
+      "book": "Daniel",
+      "chapter": 5,
+      "verse": 30,
+      "hebrewText": "בֵּ֚הּ  בְּלֵ֣ילְיָ֔א   קְטִ֕יל בֵּלְאשַׁצַּ֖ר",
+      "kjvText": "In that night was Belshazzar the king",
+      "highlightedWord": "In that night"
+    },
+    {
+      "reference": "Daniel 7:2",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 2,
+      "hebrewText": "בְּחֶזְוִ֖י עִם־  לֵֽילְיָ֑א   וַאֲר֗וּ אַרְבַּע֙",
+      "kjvText": "by night, and, behold,",
+      "highlightedWord": "night,"
+    },
+    {
+      "reference": "Daniel 7:7",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 7,
+      "hebrewText": "הֲוֵ֜ית בְּחֶזְוֵ֣י  לֵֽילְיָ֗א   וַאֲר֣וּ חֵיוָ֣ה",
+      "kjvText": "I saw in the night visions,",
+      "highlightedWord": "in the night"
+    },
+    {
+      "reference": "Daniel 7:13",
+      "book": "Daniel",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "הֲוֵית֙ בְּחֶזְוֵ֣י  לֵֽילְיָ֔א   וַאֲרוּ֙ עִם־",
+      "kjvText": "I saw in the night visions,",
+      "highlightedWord": "in the night"
+    }
+  ]
+}

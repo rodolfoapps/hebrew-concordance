@@ -1,0 +1,35 @@
+{
+  "number": "H4894",
+  "lemma": "מִשְׁט֫וֹחַ",
+  "translit": "mishtowach",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 26:5",
+      "book": "Ezekiel",
+      "chapter": 26,
+      "verse": 5,
+      "hebrewText": "מִשְׁטַ֨ח   חֲרָמִ֤ים תִּֽהְיֶה֙",
+      "kjvText": "It shall be [a place for] the spreading of nets",
+      "highlightedWord": "It shall be [a place for] the spreading"
+    },
+    {
+      "reference": "Ezekiel 26:14",
+      "book": "Ezekiel",
+      "chapter": 26,
+      "verse": 14,
+      "hebrewText": "לִצְחִ֣יחַ סֶ֗לַע  מִשְׁטַ֤ח   חֲרָמִים֙ תִּֽהְיֶ֔ה",
+      "kjvText": "nets upon; thou shalt be built",
+      "highlightedWord": "upon;"
+    },
+    {
+      "reference": "Ezekiel 47:10",
+      "book": "Ezekiel",
+      "chapter": 47,
+      "verse": 10,
+      "hebrewText": "עֵ֣ין עֶגְלַ֔יִם  מִשְׁט֥וֹחַ   לַֽחֲרָמִ֖ים יִהְי֑וּ",
+      "kjvText": "even unto Eneglaim; they shall be a [place] to spread forth nets;",
+      "highlightedWord": "they shall be a [place] to spread forth"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H7589",
+  "lemma": "שְׁאָט",
+  "translit": "sheat",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Ezekiel 25:6",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 6,
+      "hebrewText": "וַתִּשְׂמַ֤ח בְּכָל־  שָֽׁאטְךָ֙   בְּנֶ֔פֶשׁ אֶל־",
+      "kjvText": "in heart with all thy despite against the land",
+      "highlightedWord": "with all thy despite"
+    },
+    {
+      "reference": "Ezekiel 25:15",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "verse": 15,
+      "hebrewText": "וַיִּנָּקְמ֤וּ נָקָם֙  בִּשְׁאָ֣ט   בְּנֶ֔פֶשׁ לְמַשְׁחִ֖ית",
+      "kjvText": "vengeance with a despiteful heart,",
+      "highlightedWord": "with a despiteful"
+    },
+    {
+      "reference": "Ezekiel 36:5",
+      "book": "Ezekiel",
+      "chapter": 36,
+      "verse": 5,
+      "hebrewText": "כָּל־ לֵבָב֙  בִּשְׁאָ֣ט   נֶ֔פֶשׁ לְמַ֥עַן",
+      "kjvText": "of all [their] heart, with despiteful minds,",
+      "highlightedWord": "with despiteful"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": "H4909",
+  "lemma": "מַשְׂכֹּ֫רֶת",
+  "translit": "maskoreth",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Genesis 29:15",
+      "book": "Genesis",
+      "chapter": 29,
+      "verse": 15,
+      "hebrewText": "לִּ֖י מַה־  מַּשְׂכֻּרְתֶּֽךָ׃",
+      "kjvText": "tell me, what [shall] thy wages [be]?",
+      "highlightedWord": "me, what [shall] thy wages"
+    },
+    {
+      "reference": "Genesis 31:7",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 7,
+      "hebrewText": "וְהֶחֱלִ֥ף אֶת־  מַשְׂכֻּרְתִּ֖י   עֲשֶׂ֣רֶת מֹנִ֑ים",
+      "kjvText": "me, and changed my wages ten",
+      "highlightedWord": "my wages"
+    },
+    {
+      "reference": "Genesis 31:41",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 41,
+      "hebrewText": "וַתַּחֲלֵ֥ף אֶת־  מַשְׂכֻּרְתִּ֖י   עֲשֶׂ֥רֶת מֹנִֽים׃",
+      "kjvText": "and thou hast changed my wages ten",
+      "highlightedWord": "my wages"
+    },
+    {
+      "reference": "Ruth 2:12",
+      "book": "Ruth",
+      "chapter": 2,
+      "verse": 12,
+      "hebrewText": "פָּעֳלֵ֑ךְ וּתְהִ֨י  מַשְׂכֻּרְתֵּ֜ךְ   שְׁלֵמָ֗ה מֵעִ֤ם",
+      "kjvText": "and a full reward be given thee of the LORD",
+      "highlightedWord": "reward"
+    }
+  ]
+}

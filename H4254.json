@@ -1,0 +1,26 @@
+{
+  "number": "H4254",
+  "lemma": "מַחֲלָצוֹת",
+  "translit": "machalatsah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Isaiah 3:22",
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 22,
+      "hebrewText": "הַמַּֽחֲלָצוֹת֙   וְהַמַּ֣עֲטָפ֔וֹת וְהַמִּטְפָּח֖וֹת",
+      "kjvText": "The changeable suits of apparel, and the mantles,",
+      "highlightedWord": "The changeable suits of apparel,"
+    },
+    {
+      "reference": "Zechariah 3:4",
+      "book": "Zechariah",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "וְהַלְבֵּ֥שׁ אֹתְךָ֖  מַחֲלָצֽוֹת׃",
+      "kjvText": "from thee, and I will clothe thee with change of raiment.",
+      "highlightedWord": "thee with change of raiment."
+    }
+  ]
+}

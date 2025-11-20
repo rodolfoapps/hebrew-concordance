@@ -1,0 +1,26 @@
+{
+  "number": "H0062",
+  "lemma": "אָבֵל",
+  "translit": "Abel Beth-maakah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "1 Kings 15:20",
+      "book": "1 Kings",
+      "chapter": 15,
+      "verse": 20,
+      "hebrewText": "אָבֵ֣ל בֵּֽית־  מַעֲכָ֑ה   וְאֵת֙ כָּל־",
+      "kjvText": "and Dan, and Abelbethmaachah, and all Cinneroth,",
+      "highlightedWord": "and Abelbethmaachah,"
+    },
+    {
+      "reference": "2 Kings 15:29",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 29,
+      "hebrewText": "אָבֵ֣ל בֵּֽית־  מַעֲכָ֡ה   וְאֶת־ יָ֠נוֹחַ",
+      "kjvText": "Ijon, and Abelbethmaachah, and Janoah,",
+      "highlightedWord": "and Abelbethmaachah,"
+    }
+  ]
+}

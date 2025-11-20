@@ -1,0 +1,26 @@
+{
+  "number": "H4718",
+  "lemma": "מַקֶּ֫בֶת",
+  "translit": "maqqebeth",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Judges 4:21",
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 21,
+      "hebrewText": "וַתָּ֧שֶׂם אֶת־  הַמַּקֶּ֣בֶת   בְּיָדָ֗הּ וַתָּב֤וֹא",
+      "kjvText": "and took an hammer in her hand,",
+      "highlightedWord": "an hammer"
+    },
+    {
+      "reference": "Isaiah 51:1",
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 1,
+      "hebrewText": "חֻצַּבְתֶּ֔ם וְאֶל־  מַקֶּ֥בֶת   בּ֖וֹר נֻקַּרְתֶּֽם׃",
+      "kjvText": "[whence] ye are hewn, and to the hole of the pit",
+      "highlightedWord": "and to the hole"
+    }
+  ]
+}

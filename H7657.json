@@ -1,0 +1,827 @@
+{
+  "number": "H7657",
+  "lemma": "שִׁבְעִים",
+  "translit": "shibim",
+  "totalOccurrences": 91,
+  "occurrences": [
+    {
+      "reference": "Genesis 4:24",
+      "book": "Genesis",
+      "chapter": 4,
+      "verse": 24,
+      "hebrewText": "קָ֑יִן וְלֶ֖מֶךְ  שִׁבְעִ֥ים   וְשִׁבְעָֽה׃",
+      "kjvText": "truly Lamech seventy and sevenfold.",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Genesis 5:12",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 12,
+      "hebrewText": "וַֽיְחִ֥י קֵינָ֖ן  שִׁבְעִ֣ים   שָׁנָ֑ה וַיּ֖וֹלֶד",
+      "kjvText": "lived seventy years,",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Genesis 5:31",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse": 31,
+      "hebrewText": "לֶ֔מֶךְ שֶׁ֤בַע  וְשִׁבְעִים֙   שָׁנָ֔ה וּשְׁבַ֥ע",
+      "kjvText": "hundred seventy and seven",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Genesis 11:26",
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 26,
+      "hebrewText": "וַֽיְחִי־ תֶ֖רַח  שִׁבְעִ֣ים   שָׁנָ֑ה וַיּ֙וֹלֶד֙",
+      "kjvText": "lived seventy years,",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Genesis 12:4",
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 4,
+      "hebrewText": "חָמֵ֤שׁ שָׁנִים֙  וְשִׁבְעִ֣ים   שָׁנָ֔ה בְּצֵאת֖וֹ",
+      "kjvText": "into Egypt, [were] threescore and ten.",
+      "highlightedWord": "[were] threescore and ten."
+    },
+    {
+      "reference": "Genesis 25:7",
+      "book": "Genesis",
+      "chapter": 25,
+      "verse": 7,
+      "hebrewText": "מְאַ֥ת שָׁנָ֛ה  וְשִׁבְעִ֥ים   שָׁנָ֖ה וְחָמֵ֥שׁ",
+      "kjvText": "into Egypt, [were] threescore and ten.",
+      "highlightedWord": "[were] threescore and ten."
+    },
+    {
+      "reference": "Genesis 46:27",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 27,
+      "hebrewText": "הַבָּ֥אָה מִצְרַ֖יְמָה  שִׁבְעִֽים׃   פ",
+      "kjvText": "into Egypt, [were] threescore and ten.",
+      "highlightedWord": "[were] threescore and ten."
+    },
+    {
+      "reference": "Genesis 50:3",
+      "book": "Genesis",
+      "chapter": 50,
+      "verse": 3,
+      "hebrewText": "אֹת֛וֹ מִצְרַ֖יִם  שִׁבְעִ֥ים   יֽוֹם׃",
+      "kjvText": "mourned for him threescore and ten days.",
+      "highlightedWord": "for him threescore and ten"
+    },
+    {
+      "reference": "Exodus 1:5",
+      "book": "Exodus",
+      "chapter": 1,
+      "verse": 5,
+      "hebrewText": "יֶֽרֶךְ־ יַעֲקֹ֖ב  שִׁבְעִ֣ים   נָ֑פֶשׁ וְיוֹסֵ֖ף",
+      "kjvText": "of Jacob were seventy souls:",
+      "highlightedWord": "were seventy"
+    },
+    {
+      "reference": "Exodus 15:27",
+      "book": "Exodus",
+      "chapter": 15,
+      "verse": 27,
+      "hebrewText": "עֵינֹ֥ת מַ֖יִם  וְשִׁבְעִ֣ים   תְּמָרִ֑ים וַיַּחֲנוּ־",
+      "kjvText": "of water, and threescore and ten palm trees:",
+      "highlightedWord": "and threescore and ten"
+    },
+    {
+      "reference": "Exodus 24:1",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 1,
+      "hebrewText": "נָדָ֣ב וַאֲבִיה֔וּא  וְשִׁבְעִ֖ים   מִזִּקְנֵ֣י יִשְׂרָאֵ֑ל",
+      "kjvText": "and Abihu, and seventy of the elders",
+      "highlightedWord": "and seventy"
+    },
+    {
+      "reference": "Exodus 24:9",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 9,
+      "hebrewText": "נָדָב֙ וַאֲבִיה֔וּא  וְשִׁבְעִ֖ים   מִזִּקְנֵ֥י יִשְׂרָאֵֽל׃",
+      "kjvText": "and Abihu, and seventy of the elders",
+      "highlightedWord": "and seventy"
+    },
+    {
+      "reference": "Exodus 38:25",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 25,
+      "hebrewText": "מֵא֜וֹת וַחֲמִשָּׁ֧ה  וְשִׁבְעִ֛ים   שֶׁ֖קֶל בְּשֶׁ֥קֶל",
+      "kjvText": "hundred seventy and five",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Exodus 38:28",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 28,
+      "hebrewText": "הַמֵּאוֹת֙ וַחֲמִשָּׁ֣ה  וְשִׁבְעִ֔ים   עָשָׂ֥ה וָוִ֖ים",
+      "kjvText": "hundred seventy and five",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Exodus 38:29",
+      "book": "Exodus",
+      "chapter": 38,
+      "verse": 29,
+      "hebrewText": "וּנְחֹ֥שֶׁת הַתְּנוּפָ֖ה  שִׁבְעִ֣ים   כִּכָּ֑ר וְאַלְפַּ֥יִם",
+      "kjvText": "of the offering [was] seventy talents,",
+      "highlightedWord": "[was] seventy"
+    },
+    {
+      "reference": "Numbers 1:27",
+      "book": "Numbers",
+      "chapter": 1,
+      "verse": 27,
+      "hebrewText": "יְהוּדָ֑ה אַרְבָּעָ֧ה  וְשִׁבְעִ֛ים   אֶ֖לֶף וְשֵׁ֥שׁ",
+      "kjvText": "bowl of seventy shekels,",
+      "highlightedWord": "of seventy"
+    },
+    {
+      "reference": "Numbers 2:4",
+      "book": "Numbers",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "וּפְקֻדֵיהֶ֑ם אַרְבָּעָ֧ה  וְשִׁבְעִ֛ים   אֶ֖לֶף וְשֵׁ֥שׁ",
+      "kjvText": "bowl of seventy shekels,",
+      "highlightedWord": "of seventy"
+    },
+    {
+      "reference": "Numbers 3:43",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 43,
+      "hebrewText": "אֶ֔לֶף שְׁלֹשָׁ֥ה  וְשִׁבְעִ֖ים   וּמָאתָֽיִם׃ פ",
+      "kjvText": "bowl of seventy shekels,",
+      "highlightedWord": "of seventy"
+    },
+    {
+      "reference": "Numbers 3:46",
+      "book": "Numbers",
+      "chapter": 3,
+      "verse": 46,
+      "hebrewText": "פְּדוּיֵ֣י הַשְּׁלֹשָׁ֔ה  וְהַשִּׁבְעִ֖ים   וְהַמָּאתָ֑יִם הָעֹֽדְפִים֙",
+      "kjvText": "bowl of seventy shekels,",
+      "highlightedWord": "of seventy"
+    },
+    {
+      "reference": "Numbers 7:13",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 13,
+      "hebrewText": "אֶחָד֙ כֶּ֔סֶף  שִׁבְעִ֥ים   שֶׁ֖קֶל בְּשֶׁ֣קֶל",
+      "kjvText": "bowl of seventy shekels,",
+      "highlightedWord": "of seventy"
+    },
+    {
+      "reference": "Numbers 7:19",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 19,
+      "hebrewText": "אֶחָד֙ כֶּ֔סֶף  שִׁבְעִ֥ים   שֶׁ֖קֶל בְּשֶׁ֣קֶל",
+      "kjvText": "bowl of seventy shekels,",
+      "highlightedWord": "of seventy"
+    },
+    {
+      "reference": "Numbers 7:25",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 25,
+      "hebrewText": "אֶחָד֙ כֶּ֔סֶף  שִׁבְעִ֥ים   שֶׁ֖קֶל בְּשֶׁ֣קֶל",
+      "kjvText": "bowl of seventy shekels,",
+      "highlightedWord": "of seventy"
+    },
+    {
+      "reference": "Numbers 7:31",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 31,
+      "hebrewText": "אֶחָד֙ כֶּ֔סֶף  שִׁבְעִ֥ים   שֶׁ֖קֶל בְּשֶׁ֣קֶל",
+      "kjvText": "bowl of seventy shekels,",
+      "highlightedWord": "of seventy"
+    },
+    {
+      "reference": "Numbers 7:37",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 37,
+      "hebrewText": "אֶחָד֙ כֶּ֔סֶף  שִׁבְעִ֥ים   שֶׁ֖קֶל בְּשֶׁ֣קֶל",
+      "kjvText": "bowl of seventy shekels,",
+      "highlightedWord": "of seventy"
+    },
+    {
+      "reference": "Numbers 7:43",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 43,
+      "hebrewText": "אֶחָד֙ כֶּ֔סֶף  שִׁבְעִ֥ים   שֶׁ֖קֶל בְּשֶׁ֣קֶל",
+      "kjvText": "bowl of seventy shekels,",
+      "highlightedWord": "of seventy"
+    },
+    {
+      "reference": "Numbers 7:49",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 49,
+      "hebrewText": "אֶחָד֙ כֶּ֔סֶף  שִׁבְעִ֥ים   שֶׁ֖קֶל בְּשֶׁ֣קֶל",
+      "kjvText": "bowl of seventy shekels,",
+      "highlightedWord": "of seventy"
+    },
+    {
+      "reference": "Numbers 7:55",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 55,
+      "hebrewText": "אֶחָד֙ כֶּ֔סֶף  שִׁבְעִ֥ים   שֶׁ֖קֶל בְּשֶׁ֣קֶל",
+      "kjvText": "bowl of seventy shekels,",
+      "highlightedWord": "of seventy"
+    },
+    {
+      "reference": "Numbers 7:61",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 61,
+      "hebrewText": "אֶחָד֙ כֶּ֔סֶף  שִׁבְעִ֥ים   שֶׁ֖קֶל בְּשֶׁ֣קֶל",
+      "kjvText": "bowl of seventy shekels,",
+      "highlightedWord": "of seventy"
+    },
+    {
+      "reference": "Numbers 7:67",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 67,
+      "hebrewText": "אֶחָד֙ כֶּ֔סֶף  שִׁבְעִ֥ים   שֶׁ֖קֶל בְּשֶׁ֣קֶל",
+      "kjvText": "bowl of seventy shekels,",
+      "highlightedWord": "of seventy"
+    },
+    {
+      "reference": "Numbers 7:73",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 73,
+      "hebrewText": "אֶחָד֙ כֶּ֔סֶף  שִׁבְעִ֥ים   שֶׁ֖קֶל בְּשֶׁ֣קֶל",
+      "kjvText": "bowl of seventy shekels,",
+      "highlightedWord": "of seventy"
+    },
+    {
+      "reference": "Numbers 7:79",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 79,
+      "hebrewText": "אֶחָד֙ כֶּ֔סֶף  שִׁבְעִ֥ים   שֶׁ֖קֶל בְּשֶׁ֣קֶל",
+      "kjvText": "bowl of seventy shekels,",
+      "highlightedWord": "of seventy"
+    },
+    {
+      "reference": "Numbers 7:85",
+      "book": "Numbers",
+      "chapter": 7,
+      "verse": 85,
+      "hebrewText": "הָֽאַחַת֙ כֶּ֔סֶף  וְשִׁבְעִ֖ים   הַמִּזְרָ֣ק הָאֶחָ֑ד",
+      "kjvText": "bowl seventy: all the silver",
+      "highlightedWord": "seventy:"
+    },
+    {
+      "reference": "Numbers 11:16",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 16,
+      "hebrewText": "אֶסְפָה־ לִּ֞י  שִׁבְעִ֣ים   אִישׁ֮ מִזִּקְנֵ֣י",
+      "kjvText": "Gather unto me seventy men",
+      "highlightedWord": "unto me seventy"
+    },
+    {
+      "reference": "Numbers 11:24",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 24,
+      "hebrewText": "יְהוָ֑ה וַיֶּאֱסֹ֞ף  שִׁבְעִ֥ים   אִישׁ֙ מִזִּקְנֵ֣י",
+      "kjvText": "and gathered the seventy men",
+      "highlightedWord": "the seventy"
+    },
+    {
+      "reference": "Numbers 11:25",
+      "book": "Numbers",
+      "chapter": 11,
+      "verse": 25,
+      "hebrewText": "וַיִּתֵּ֕ן עַל־  שִׁבְעִ֥ים   אִ֖ישׁ הַזְּקֵנִ֑ים",
+      "kjvText": "that [was] upon him, and gave [it] unto the seventy elders:",
+      "highlightedWord": "[it] unto the seventy"
+    },
+    {
+      "reference": "Numbers 26:22",
+      "book": "Numbers",
+      "chapter": 26,
+      "verse": 22,
+      "hebrewText": "לִפְקֻדֵיהֶ֑ם שִׁשָּׁ֧ה  וְשִׁבְעִ֛ים   אֶ֖לֶף וַחֲמֵ֥שׁ",
+      "kjvText": "thousand and seventy thousand",
+      "highlightedWord": "and seventy"
+    },
+    {
+      "reference": "Numbers 31:32",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 32,
+      "hebrewText": "מֵא֥וֹת אֶ֛לֶף  וְשִׁבְעִ֥ים   אֶ֖לֶף וַחֲמֵֽשֶׁת־",
+      "kjvText": "thousand and seventy thousand",
+      "highlightedWord": "and seventy"
+    },
+    {
+      "reference": "Numbers 31:33",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 33,
+      "hebrewText": "וּבָקָ֕ר שְׁנַ֥יִם  וְשִׁבְעִ֖ים   אָֽלֶף׃",
+      "kjvText": "of water, and threescore and ten palm trees;",
+      "highlightedWord": "and threescore and ten"
+    },
+    {
+      "reference": "Numbers 31:37",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 37,
+      "hebrewText": "מֵא֖וֹת חָמֵ֥שׁ  וְשִׁבְעִֽים׃",
+      "kjvText": "of water, and threescore and ten palm trees;",
+      "highlightedWord": "and threescore and ten"
+    },
+    {
+      "reference": "Numbers 31:38",
+      "book": "Numbers",
+      "chapter": 31,
+      "verse": 38,
+      "hebrewText": "לַיהוָ֖ה שְׁנַ֥יִם  וְשִׁבְעִֽים׃",
+      "kjvText": "of water, and threescore and ten palm trees;",
+      "highlightedWord": "and threescore and ten"
+    },
+    {
+      "reference": "Numbers 33:9",
+      "book": "Numbers",
+      "chapter": 33,
+      "verse": 9,
+      "hebrewText": "עֵינֹ֥ת מַ֛יִם  וְשִׁבְעִ֥ים   תְּמָרִ֖ים וַיַּחֲנוּ־",
+      "kjvText": "of water, and threescore and ten palm trees;",
+      "highlightedWord": "and threescore and ten"
+    },
+    {
+      "reference": "Deuteronomy 10:22",
+      "book": "Deuteronomy",
+      "chapter": 10,
+      "verse": 22,
+      "hebrewText": "בְּשִׁבְעִ֣ים   נֶ֔פֶשׁ יָרְד֥וּ",
+      "kjvText": "into Egypt with threescore and ten persons;",
+      "highlightedWord": "with threescore and ten"
+    },
+    {
+      "reference": "Judges 1:7",
+      "book": "Judges",
+      "chapter": 1,
+      "verse": 7,
+      "hebrewText": "אֲדֹֽנִי־ בֶ֗זֶק  שִׁבְעִ֣ים ׀   מְלָכִ֡ים בְּֽהֹנוֹת֩",
+      "kjvText": "said, Threescore and ten kings,",
+      "highlightedWord": "Threescore and ten"
+    },
+    {
+      "reference": "Judges 8:14",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "וְאֶת־ זְקֵנֶ֔יהָ  שִׁבְעִ֥ים   וְשִׁבְעָ֖ה אִֽישׁ׃",
+      "kjvText": "And Gideon had threescore and ten sons",
+      "highlightedWord": "had threescore and ten"
+    },
+    {
+      "reference": "Judges 8:30",
+      "book": "Judges",
+      "chapter": 8,
+      "verse": 30,
+      "hebrewText": "וּלְגִדְע֗וֹן הָיוּ֙  שִׁבְעִ֣ים   בָּנִ֔ים יֹצְאֵ֖י",
+      "kjvText": "And Gideon had threescore and ten sons",
+      "highlightedWord": "had threescore and ten"
+    },
+    {
+      "reference": "Judges 9:2",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "הַמְשֹׁ֨ל בָּכֶ֜ם  שִׁבְעִ֣ים   אִ֗ישׁ כֹּ֚ל",
+      "kjvText": "of Jerubbaal, [which are] threescore and ten persons,",
+      "highlightedWord": "[which are] threescore and ten"
+    },
+    {
+      "reference": "Judges 9:4",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "וַיִּתְּנוּ־ לוֹ֙  שִׁבְעִ֣ים   כֶּ֔סֶף מִבֵּ֖ית",
+      "kjvText": "And they gave him threescore and ten [pieces] of silver",
+      "highlightedWord": "him threescore and ten"
+    },
+    {
+      "reference": "Judges 9:5",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 5,
+      "hebrewText": "בְּנֵֽי־ יְרֻבַּ֛עַל  שִׁבְעִ֥ים   אִ֖ישׁ עַל־",
+      "kjvText": "of Jerubbaal, [being] threescore and ten persons,",
+      "highlightedWord": "[being] threescore and ten"
+    },
+    {
+      "reference": "Judges 9:18",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 18,
+      "hebrewText": "אֶת־ בָּנָ֛יו  שִׁבְעִ֥ים   אִ֖ישׁ עַל־",
+      "kjvText": "his sons, threescore and ten persons,",
+      "highlightedWord": "threescore and ten"
+    },
+    {
+      "reference": "Judges 9:24",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 24,
+      "hebrewText": "לָב֕וֹא חֲמַ֖ס  שִׁבְעִ֣ים   בְּנֵֽי־ יְרֻבָּ֑עַל",
+      "kjvText": "That the cruelty [done] to the threescore and ten sons",
+      "highlightedWord": "[done] to the threescore and ten"
+    },
+    {
+      "reference": "Judges 9:56",
+      "book": "Judges",
+      "chapter": 9,
+      "verse": 56,
+      "hebrewText": "לַהֲרֹ֖ג אֶת־  שִׁבְעִ֥ים   אֶחָֽיו׃",
+      "kjvText": "in slaying his seventy brethren:",
+      "highlightedWord": "his seventy"
+    },
+    {
+      "reference": "Judges 12:14",
+      "book": "Judges",
+      "chapter": 12,
+      "verse": 14,
+      "hebrewText": "רֹכְבִ֖ים עַל־  שִׁבְעִ֣ים   עֲיָרִ֑ם וַיִּשְׁפֹּ֥ט",
+      "kjvText": "that rode on threescore and ten ass colts:",
+      "highlightedWord": "on threescore and ten"
+    },
+    {
+      "reference": "1 Samuel 6:19",
+      "book": "1 Samuel",
+      "chapter": 6,
+      "verse": 19,
+      "hebrewText": "וַיַּ֤ךְ בָּעָם֙  שִׁבְעִ֣ים   אִ֔ישׁ חֲמִשִּׁ֥ים",
+      "kjvText": "thousand and threescore and ten men:",
+      "highlightedWord": "and threescore and ten"
+    },
+    {
+      "reference": "2 Samuel 24:15",
+      "book": "2 Samuel",
+      "chapter": 24,
+      "verse": 15,
+      "hebrewText": "בְּאֵ֣ר שֶׁ֔בַע  שִׁבְעִ֥ים   אֶ֖לֶף אִֽישׁ׃",
+      "kjvText": "even to Beersheba seventy thousand",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "1 Kings 5:15",
+      "book": "1 Kings",
+      "chapter": 5,
+      "verse": 15,
+      "hebrewText": "וַיְהִ֧י לִשְׁלֹמֹ֛ה  שִׁבְעִ֥ים   אֶ֖לֶף נֹשֵׂ֣א",
+      "kjvText": "And Solomon had threescore and ten thousand",
+      "highlightedWord": "had threescore and ten"
+    },
+    {
+      "reference": "2 Kings 10:1",
+      "book": "2 Kings",
+      "chapter": 10,
+      "verse": 1,
+      "hebrewText": "וּלְאַחְאָ֛ב  שִׁבְעִ֥ים   בָּנִ֖ים בְּשֹׁמְר֑וֹן",
+      "kjvText": "And Ahab had seventy sons in Samaria.",
+      "highlightedWord": "had seventy"
+    },
+    {
+      "reference": "2 Kings 10:6",
+      "book": "2 Kings",
+      "chapter": 10,
+      "verse": 6,
+      "hebrewText": "וּבְנֵ֤י הַמֶּ֙לֶךְ֙  שִׁבְעִ֣ים   אִ֔ישׁ אֶת־",
+      "kjvText": "sons, [being] seventy persons,",
+      "highlightedWord": "[being] seventy"
+    },
+    {
+      "reference": "2 Kings 10:7",
+      "book": "2 Kings",
+      "chapter": 10,
+      "verse": 7,
+      "hebrewText": "הַמֶּ֔לֶךְ וַֽיִּשְׁחֲט֖וּ  שִׁבְעִ֣ים   אִ֑ישׁ וַיָּשִׂ֤ימוּ",
+      "kjvText": "and slew seventy persons,",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "1 Chronicles 21:5",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 5,
+      "hebrewText": "אַרְבַּע֩ מֵא֨וֹת  וְשִׁבְעִ֥ים   אֶ֛לֶף אִ֖ישׁ",
+      "kjvText": "hundred threescore and ten thousand",
+      "highlightedWord": "threescore and ten"
+    },
+    {
+      "reference": "1 Chronicles 21:14",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 14,
+      "hebrewText": "וַיִּפֹּל֙ מִיִּשְׂרָאֵ֔ל  שִׁבְעִ֥ים   אֶ֖לֶף אִֽישׁ׃",
+      "kjvText": "of Israel seventy thousand",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "2 Chronicles 2:2",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 2,
+      "hebrewText": "וַיִּסְפֹּ֨ר שְׁלֹמֹ֜ה  שִׁבְעִ֥ים   אֶ֙לֶף֙ אִ֣ישׁ",
+      "kjvText": "told out threescore and ten thousand",
+      "highlightedWord": "threescore and ten"
+    },
+    {
+      "reference": "2 Chronicles 2:18",
+      "book": "2 Chronicles",
+      "chapter": 2,
+      "verse": 18,
+      "hebrewText": "וַיַּ֨עַשׂ מֵהֶ֜ם  שִׁבְעִ֥ים   אֶ֙לֶף֙ סַבָּ֔ל",
+      "kjvText": "And he set threescore and ten thousand",
+      "highlightedWord": "threescore and ten"
+    },
+    {
+      "reference": "2 Chronicles 29:32",
+      "book": "2 Chronicles",
+      "chapter": 29,
+      "verse": 32,
+      "hebrewText": "הַקָּהָל֒ בָּקָ֣ר  שִׁבְעִ֔ים   אֵילִ֥ים מֵאָ֖ה",
+      "kjvText": "brought, was threescore and ten bullocks,",
+      "highlightedWord": "was threescore and ten"
+    },
+    {
+      "reference": "2 Chronicles 36:21",
+      "book": "2 Chronicles",
+      "chapter": 36,
+      "verse": 21,
+      "hebrewText": "שָׁבָ֔תָה לְמַלֹּ֖אות  שִׁבְעִ֥ים   שָׁנָֽה׃ פ",
+      "kjvText": "to fulfil threescore and ten years.",
+      "highlightedWord": "threescore and ten"
+    },
+    {
+      "reference": "Ezra 2:3",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 3,
+      "hebrewText": "אַלְפַּ֕יִם מֵאָ֖ה  שִׁבְעִ֥ים   וּשְׁנָֽיִם׃ ס",
+      "kjvText": "an hundred seventy and two.",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Ezra 2:4",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 4,
+      "hebrewText": "שְׁלֹ֥שׁ מֵא֖וֹת  שִׁבְעִ֥ים   וּשְׁנָֽיִם׃ ס",
+      "kjvText": "three hundred seventy and two.",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Ezra 2:5",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "מֵא֖וֹת חֲמִשָּׁ֥ה  וְשִׁבְעִֽים׃   ס",
+      "kjvText": "seven hundred seventy and five.",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Ezra 2:36",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 36,
+      "hebrewText": "תְּשַׁ֥ע מֵא֖וֹת  שִׁבְעִ֥ים   וּשְׁלֹשָֽׁה׃ ס",
+      "kjvText": "nine hundred seventy and three.",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Ezra 2:40",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 40,
+      "hebrewText": "לִבְנֵ֥י הוֹדַוְיָ֖ה  שִׁבְעִ֥ים   וְאַרְבָּעָֽה׃ ס",
+      "kjvText": "of Hodaviah, seventy and four.",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Ezra 8:7",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 7,
+      "hebrewText": "עֲתַלְיָ֑ה וְעִמּ֖וֹ  שִׁבְעִ֥ים   הַזְּכָרִֽים׃ ס",
+      "kjvText": "of Athaliah, and with him seventy males.",
+      "highlightedWord": "and with him seventy"
+    },
+    {
+      "reference": "Ezra 8:14",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 14,
+      "hebrewText": "ק) וְעִמּ֖וֹ  שִׁבְעִ֥ים   הַזְּכָרִֽים׃ פ",
+      "kjvText": "and Zabbud, and with them seventy males.",
+      "highlightedWord": "and with them seventy"
+    },
+    {
+      "reference": "Ezra 8:35",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 35,
+      "hebrewText": "וְשִׁשָּׁ֗ה כְּבָשִׂים֙  שִׁבְעִ֣ים   וְשִׁבְעָ֔ה צְפִירֵ֥י",
+      "kjvText": "and six rams, seventy and seven lambs,",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Nehemiah 7:8",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 8,
+      "hebrewText": "אַלְפַּ֕יִם מֵאָ֖ה  וְשִׁבְעִ֥ים   וּשְׁנָֽיִם׃ ס",
+      "kjvText": "thousand an hundred seventy and two.",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Nehemiah 7:9",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 9,
+      "hebrewText": "שְׁלֹ֥שׁ מֵא֖וֹת  שִׁבְעִ֥ים   וּשְׁנָֽיִם׃ ס",
+      "kjvText": "three hundred seventy and two.",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Nehemiah 7:39",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 39,
+      "hebrewText": "תְּשַׁ֥ע מֵא֖וֹת  שִׁבְעִ֥ים   וּשְׁלֹשָֽׁה׃ ס",
+      "kjvText": "nine hundred seventy and three.",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Nehemiah 7:43",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 43,
+      "hebrewText": "לִבְנֵ֥י לְהוֹדְוָ֖ה  שִׁבְעִ֥ים   וְאַרְבָּעָֽה׃ ס",
+      "kjvText": "of Hodevah, seventy and four.",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Nehemiah 11:19",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 19,
+      "hebrewText": "בַּשְּׁעָרִ֑ים מֵאָ֖ה  שִׁבְעִ֥ים   וּשְׁנָֽיִם׃",
+      "kjvText": "[were] an hundred seventy and two.",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Esther 9:16",
+      "book": "Esther",
+      "chapter": 9,
+      "verse": 16,
+      "hebrewText": "בְּשֹׂ֣נְאֵיהֶ֔ם חֲמִשָּׁ֥ה  וְשִׁבְעִ֖ים   אָ֑לֶף וּבַ֨בִּזָּ֔ה",
+      "kjvText": "of their foes seventy and five",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Psalm 90:10",
+      "book": "Psalm",
+      "chapter": 90,
+      "verse": 10,
+      "hebrewText": "שְׁנוֹתֵ֨ינוּ בָהֶ֥ם  שִׁבְעִ֪ים   שָׁנָ֡ה וְאִ֤ם",
+      "kjvText": "years and ten; and if by reason of strength",
+      "highlightedWord": "and ten;"
+    },
+    {
+      "reference": "Isaiah 23:15",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "וְנִשְׁכַּ֤חַת צֹר֙  שִׁבְעִ֣ים   שָׁנָ֔ה כִּימֵ֖י",
+      "kjvText": "shall be forgotten seventy years,",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Isaiah 23:15",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 15,
+      "hebrewText": "אֶחָ֑ד מִקֵּ֞ץ  שִׁבְעִ֤ים   שָׁנָה֙ יִהְיֶ֣ה",
+      "kjvText": "after the end of seventy years",
+      "highlightedWord": "of seventy"
+    },
+    {
+      "reference": "Isaiah 23:17",
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 17,
+      "hebrewText": "וְהָיָ֞ה מִקֵּ֣ץ ׀  שִׁבְעִ֣ים   שָׁנָ֗ה יִפְקֹ֤ד",
+      "kjvText": "And it shall come to pass after the end of seventy years,",
+      "highlightedWord": "of seventy"
+    },
+    {
+      "reference": "Jeremiah 25:11",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 11,
+      "hebrewText": "מֶ֥לֶךְ בָּבֶ֖ל  שִׁבְעִ֥ים   שָׁנָֽה׃",
+      "kjvText": "the king of Babylon seventy years.",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Jeremiah 25:12",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "verse": 12,
+      "hebrewText": "וְהָיָ֣ה כִמְלֹ֣אות  שִׁבְעִ֣ים   שָׁנָ֡ה אֶפְקֹ֣ד",
+      "kjvText": "And it shall come to pass, when seventy years",
+      "highlightedWord": "And it shall come to pass, when seventy"
+    },
+    {
+      "reference": "Jeremiah 29:10",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 10,
+      "hebrewText": "מְלֹ֧את לְבָבֶ֛ל  שִׁבְעִ֥ים   שָׁנָ֖ה אֶפְקֹ֣ד",
+      "kjvText": "That after seventy years",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Ezekiel 8:11",
+      "book": "Ezekiel",
+      "chapter": 8,
+      "verse": 11,
+      "hebrewText": "וְשִׁבְעִ֣ים   אִ֣ישׁ מִזִּקְנֵ֣י",
+      "kjvText": "before them seventy men",
+      "highlightedWord": "them seventy"
+    },
+    {
+      "reference": "Ezekiel 41:12",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "verse": 12,
+      "hebrewText": "הַיָּ֗ם רֹ֚חַב  שִׁבְעִ֣ים   אַמָּ֔ה וְקִ֧יר",
+      "kjvText": "the west [was] seventy cubits",
+      "highlightedWord": "[was] seventy"
+    },
+    {
+      "reference": "Daniel 9:2",
+      "book": "Daniel",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "לְחָרְב֥וֹת יְרוּשָׁלִַ֖ם  שִׁבְעִ֥ים   שָׁנָֽה׃",
+      "kjvText": "that he would accomplish seventy years",
+      "highlightedWord": "seventy"
+    },
+    {
+      "reference": "Daniel 9:24",
+      "book": "Daniel",
+      "chapter": 9,
+      "verse": 24,
+      "hebrewText": "שָׁבֻעִ֨ים  שִׁבְעִ֜ים   נֶחְתַּ֥ךְ עַֽל־",
+      "kjvText": "Seventy weeks are determined",
+      "highlightedWord": "Seventy"
+    },
+    {
+      "reference": "Zechariah 1:12",
+      "book": "Zechariah",
+      "chapter": 1,
+      "verse": 12,
+      "hebrewText": "זָעַ֔מְתָּה זֶ֖ה  שִׁבְעִ֥ים   שָׁנָֽה׃",
+      "kjvText": "against which thou hast had indignation these threescore and ten years?",
+      "highlightedWord": "these threescore and ten"
+    },
+    {
+      "reference": "Zechariah 7:5",
+      "book": "Zechariah",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "וּבַשְּׁבִיעִ֗י וְזֶה֙  שִׁבְעִ֣ים   שָׁנָ֔ה הֲצ֥וֹם",
+      "kjvText": "and seventh [month], even those seventy years,",
+      "highlightedWord": "[month], even those seventy"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "number": "H1502",
+  "lemma": "גַּזָּם",
+  "translit": "Gazzam",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:48",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 48,
+      "hebrewText": "נְקוֹדָ֖א בְּנֵ֥י  גַזָּֽם׃",
+      "kjvText": "of Nekoda, the children of Gazzam,",
+      "highlightedWord": "of Gazzam,"
+    },
+    {
+      "reference": "Nehemiah 7:51",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 51,
+      "hebrewText": "בְּנֵי־  גַזָּ֥ם   בְּנֵי־ עֻזָּ֖א",
+      "kjvText": "The children of Gazzam, the children",
+      "highlightedWord": "of Gazzam,"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H3751",
+  "lemma": "כַּרְכְּמִישׁ",
+  "translit": "Karkemish",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "2 Chronicles 35:20",
+      "book": "2 Chronicles",
+      "chapter": 35,
+      "verse": 20,
+      "hebrewText": "מִצְרַ֛יִם לְהִלָּחֵ֥ם  בְּכַרְכְּמִ֖ישׁ   עַל־ פְּרָ֑ת",
+      "kjvText": "to fight against Carchemish by Euphrates:",
+      "highlightedWord": "against Carchemish"
+    },
+    {
+      "reference": "Isaiah 10:9",
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 9,
+      "hebrewText": "הֲלֹ֥א  כְּכַרְכְּמִ֖ישׁ   כַּלְנ֑וֹ אִם־",
+      "kjvText": "[Is] not Calno as Carchemish? [is] not Hamath",
+      "highlightedWord": "as Carchemish?"
+    },
+    {
+      "reference": "Jeremiah 46:2",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "verse": 2,
+      "hebrewText": "נְהַר־ פְּרָ֖ת  בְּכַרְכְּמִ֑שׁ   אֲשֶׁ֣ר הִכָּ֗ה",
+      "kjvText": "Euphrates in Carchemish, which Nebuchadrezzar",
+      "highlightedWord": "in Carchemish,"
+    }
+  ]
+}

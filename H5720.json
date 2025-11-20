@@ -1,0 +1,44 @@
+{
+  "number": "H5720",
+  "lemma": "עָדִין",
+  "translit": "Adin",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Ezra 2:15",
+      "book": "Ezra",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "בְּנֵ֣י  עָדִ֔ין   אַרְבַּ֥ע מֵא֖וֹת",
+      "kjvText": "The children of Adin, four hundred",
+      "highlightedWord": "of Adin,"
+    },
+    {
+      "reference": "Ezra 8:6",
+      "book": "Ezra",
+      "chapter": 8,
+      "verse": 6,
+      "hebrewText": "וּמִבְּנֵ֣י  עָדִ֔ין   עֶ֖בֶד בֶּן־",
+      "kjvText": "Of the sons also of Adin; Ebed the son",
+      "highlightedWord": "also of Adin;"
+    },
+    {
+      "reference": "Nehemiah 7:20",
+      "book": "Nehemiah",
+      "chapter": 7,
+      "verse": 20,
+      "hebrewText": "בְּנֵ֣י  עָדִ֔ין   שֵׁ֥שׁ מֵא֖וֹת",
+      "kjvText": "The children of Adin, six hundred",
+      "highlightedWord": "of Adin,"
+    },
+    {
+      "reference": "Nehemiah 10:16",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 16,
+      "hebrewText": "אֲדֹנִיָּ֥ה בִגְוַ֖י  עָדִֽין׃",
+      "kjvText": "Adonijah, Bigvai, Adin,",
+      "highlightedWord": "Adin,"
+    }
+  ]
+}

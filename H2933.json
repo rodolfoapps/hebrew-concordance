@@ -1,0 +1,26 @@
+{
+  "number": "H2933",
+  "lemma": "טָמָה",
+  "translit": "tamah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Leviticus 11:43",
+      "book": "Leviticus",
+      "chapter": 11,
+      "verse": 43,
+      "hebrewText": "תִֽטַּמְּאוּ֙ בָּהֶ֔ם  וְנִטְמֵתֶ֖ם   בָּֽם׃",
+      "kjvText": "that creepeth, neither shall ye make yourselves unclean with them, that ye should be defiled",
+      "highlightedWord": "neither shall ye make yourselves unclean"
+    },
+    {
+      "reference": "Job 18:3",
+      "book": "Job",
+      "chapter": 18,
+      "verse": 3,
+      "hebrewText": "נֶחְשַׁ֣בְנוּ כַבְּהֵמָ֑ה  נִ֝טְמִ֗ינוּ   בְּעֵינֵיכֶֽם׃",
+      "kjvText": "as beasts, [and] reputed vile in your sight?",
+      "highlightedWord": "[and] reputed vile"
+    }
+  ]
+}

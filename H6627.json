@@ -1,0 +1,26 @@
+{
+  "number": "H6627",
+  "lemma": "צֵאַת",
+  "translit": "tseah",
+  "totalOccurrences": 2,
+  "occurrences": [
+    {
+      "reference": "Deuteronomy 23:13",
+      "book": "Deuteronomy",
+      "chapter": 23,
+      "verse": 13,
+      "hebrewText": "וְכִסִּ֥יתָ אֶת־  צֵאָתֶֽךָ׃",
+      "kjvText": "and cover that which cometh from thee:",
+      "highlightedWord": "that which cometh"
+    },
+    {
+      "reference": "Ezekiel 4:12",
+      "book": "Ezekiel",
+      "chapter": 4,
+      "verse": 12,
+      "hebrewText": "וְהִ֗יא בְּגֶֽלְלֵי֙  צֵאַ֣ת   הָֽאָדָ֔ם תְּעֻגֶ֖נָה",
+      "kjvText": "it with dung that cometh out of man,",
+      "highlightedWord": "that cometh out"
+    }
+  ]
+}

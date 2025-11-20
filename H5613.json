@@ -1,0 +1,62 @@
+{
+  "number": "H5613",
+  "lemma": "סָפַר",
+  "translit": "capher",
+  "totalOccurrences": 6,
+  "occurrences": [
+    {
+      "reference": "Ezra 4:8",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 8,
+      "hebrewText": "טְעֵ֗ם וְשִׁמְשַׁי֙  סָֽפְרָ֔א   כְּתַ֛בוּ אִגְּרָ֥ה",
+      "kjvText": "and Shimshai the scribe wrote",
+      "highlightedWord": "the scribe"
+    },
+    {
+      "reference": "Ezra 4:9",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 9,
+      "hebrewText": "טְעֵ֗ם וְשִׁמְשַׁי֙  סָֽפְרָ֔א   וּשְׁאָ֖ר כְּנָוָתְה֑וֹן",
+      "kjvText": "and Shimshai the scribe, and the rest",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "Ezra 4:17",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 17,
+      "hebrewText": "טְעֵם֙ וְשִׁמְשַׁ֣י  סָֽפְרָ֔א   וּשְׁאָר֙ כְּנָוָ֣תְה֔וֹן",
+      "kjvText": "and [to] Shimshai the scribe, and [to] the rest",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "Ezra 4:23",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 23,
+      "hebrewText": "רְח֛וּם וְשִׁמְשַׁ֥י  סָפְרָ֖א   וּכְנָוָתְה֑וֹן אֲזַ֨לוּ",
+      "kjvText": "and Shimshai the scribe, and their companions,",
+      "highlightedWord": "the scribe,"
+    },
+    {
+      "reference": "Ezra 7:12",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 12,
+      "hebrewText": "לְעֶזְרָ֣א כָ֠הֲנָא  סָפַ֨ר   דָּתָ֜א דִּֽי־",
+      "kjvText": "the priest, a scribe of the law",
+      "highlightedWord": "a scribe"
+    },
+    {
+      "reference": "Ezra 7:21",
+      "book": "Ezra",
+      "chapter": 7,
+      "verse": 21,
+      "hebrewText": "עֶזְרָ֨א כָהֲנָ֜ה  סָפַ֤ר   דָּתָא֙ דִּֽי־",
+      "kjvText": "the priest, the scribe of the law",
+      "highlightedWord": "the scribe"
+    }
+  ]
+}

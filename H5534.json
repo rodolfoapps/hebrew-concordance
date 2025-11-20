@@ -1,0 +1,35 @@
+{
+  "number": "H5534",
+  "lemma": "סָכַר",
+  "translit": "caker",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Genesis 8:2",
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 2,
+      "hebrewText": "וַיִּסָּֽכְרוּ֙   מַעְיְנֹ֣ת תְּה֔וֹם",
+      "kjvText": "of heaven were stopped, and the rain",
+      "highlightedWord": "were stopped,"
+    },
+    {
+      "reference": "Psalm 63:11",
+      "book": "Psalm",
+      "chapter": 63,
+      "verse": 11,
+      "hebrewText": "בּ֑וֹ כִּ֥י  יִ֝סָּכֵ֗ר   פִּ֣י דֽוֹבְרֵי־",
+      "kjvText": "lies shall be stopped.",
+      "highlightedWord": "shall be stopped."
+    },
+    {
+      "reference": "Isaiah 19:4",
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 4,
+      "hebrewText": "וְסִכַּרְתִּי֙   אֶת־ מִצְרַ֔יִם",
+      "kjvText": "the Egyptians will I give over into the hand",
+      "highlightedWord": "will I give over"
+    }
+  ]
+}

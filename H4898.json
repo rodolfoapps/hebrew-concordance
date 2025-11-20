@@ -1,0 +1,35 @@
+{
+  "number": "H4898",
+  "lemma": "מְשֵׁיזַבְאֵל",
+  "translit": "Meshezabel",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Nehemiah 3:4",
+      "book": "Nehemiah",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "בֶּרֶכְיָ֖ה בֶּן־  מְשֵׁיזַבְאֵ֑ל   ס וְעַל־",
+      "kjvText": "the son of Meshezabeel. And next unto them",
+      "highlightedWord": "of Meshezabeel."
+    },
+    {
+      "reference": "Nehemiah 10:21",
+      "book": "Nehemiah",
+      "chapter": 10,
+      "verse": 21,
+      "hebrewText": "מְשֵׁיזַבְאֵ֥ל   צָד֖וֹק יַדּֽוּעַ׃",
+      "kjvText": "Meshezabeel, Zadok, Jaddua,",
+      "highlightedWord": "Meshezabeel,"
+    },
+    {
+      "reference": "Nehemiah 11:24",
+      "book": "Nehemiah",
+      "chapter": 11,
+      "verse": 24,
+      "hebrewText": "וּפְתַֽחְיָ֨ה בֶּן־  מְשֵֽׁיזַבְאֵ֜ל   מִבְּנֵי־ זֶ֤רַח",
+      "kjvText": "the son of Meshezabeel, of the children",
+      "highlightedWord": "of Meshezabeel,"
+    }
+  ]
+}

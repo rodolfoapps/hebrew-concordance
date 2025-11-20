@@ -1,0 +1,35 @@
+{
+  "number": "H4205",
+  "lemma": "מָזוֹר",
+  "translit": "mazor or mazor",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Jeremiah 30:13",
+      "book": "Jeremiah",
+      "chapter": 30,
+      "verse": 13,
+      "hebrewText": "דָּ֥ן דִּינֵ֖ךְ  לְמָז֑וֹר   רְפֻא֥וֹת תְּעָלָ֖ה",
+      "kjvText": "thy cause, that thou mayest be bound up: thou hast no healing",
+      "highlightedWord": "that thou mayest be bound up:"
+    },
+    {
+      "reference": "Hosea 5:13",
+      "book": "Hosea",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "וִֽיהוּדָה֙ אֶת־  מְזֹר֔וֹ   וַיֵּ֤לֶךְ אֶפְרַ֙יִם֙",
+      "kjvText": "and Judah [saw] his wound, then went",
+      "highlightedWord": "[saw] his wound,"
+    },
+    {
+      "reference": "Hosea 5:13",
+      "book": "Hosea",
+      "chapter": 5,
+      "verse": 13,
+      "hebrewText": "יִגְהֶ֥ה מִכֶּ֖ם  מָזֽוֹר׃",
+      "kjvText": "you, nor cure you of your wound.",
+      "highlightedWord": "you of your wound."
+    }
+  ]
+}

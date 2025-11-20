@@ -1,0 +1,44 @@
+{
+  "number": "H6362",
+  "lemma": "פָּטַר",
+  "translit": "patar",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "1 Samuel 19:10",
+      "book": "1 Samuel",
+      "chapter": 19,
+      "verse": 10,
+      "hebrewText": "בְּדָוִ֣ד וּבַקִּ֔יר  וַיִּפְטַר֙   מִפְּנֵ֣י שָׁא֔וּל",
+      "kjvText": "with the javelin; but he slipped away out of Saul's",
+      "highlightedWord": "but he slipped away"
+    },
+    {
+      "reference": "2 Chronicles 23:8",
+      "book": "2 Chronicles",
+      "chapter": 23,
+      "verse": 8,
+      "hebrewText": "כִּ֣י לֹ֥א  פָטַ֛ר   יְהוֹיָדָ֥ע הַכֹּהֵ֖ן",
+      "kjvText": "of strife [is as] when one letteth out water:",
+      "highlightedWord": "[is as] when one letteth out"
+    },
+    {
+      "reference": "Psalm 22:7",
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 7,
+      "hebrewText": "יַלְעִ֣גוּ לִ֑י  יַפְטִ֥ירוּ   בְ֝שָׂפָ֗ה יָנִ֥יעוּ",
+      "kjvText": "of strife [is as] when one letteth out water:",
+      "highlightedWord": "[is as] when one letteth out"
+    },
+    {
+      "reference": "Proverbs 17:14",
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 14,
+      "hebrewText": "פּ֣וֹטֵֽר   מַ֭יִם רֵאשִׁ֣ית",
+      "kjvText": "of strife [is as] when one letteth out water:",
+      "highlightedWord": "[is as] when one letteth out"
+    }
+  ]
+}

@@ -1,0 +1,1214 @@
+{
+  "number": "H2076",
+  "lemma": "זָבַח",
+  "translit": "zabach",
+  "totalOccurrences": 134,
+  "occurrences": [
+    {
+      "reference": "Genesis 31:54",
+      "book": "Genesis",
+      "chapter": 31,
+      "verse": 54,
+      "hebrewText": "וַיִּזְבַּ֨ח   יַעֲקֹ֥ב זֶ֙בַח֙",
+      "kjvText": "Then Jacob offered sacrifice",
+      "highlightedWord": "offered"
+    },
+    {
+      "reference": "Genesis 46:1",
+      "book": "Genesis",
+      "chapter": 46,
+      "verse": 1,
+      "hebrewText": "בְּאֵ֣רָה שָּׁ֑בַע  וַיִּזְבַּ֣ח   זְבָחִ֔ים לֵאלֹהֵ֖י",
+      "kjvText": "to Beersheba, and offered sacrifices",
+      "highlightedWord": "and offered"
+    },
+    {
+      "reference": "Exodus 3:18",
+      "book": "Exodus",
+      "chapter": 3,
+      "verse": 18,
+      "hebrewText": "יָמִים֙ בַּמִּדְבָּ֔ר  וְנִזְבְּחָ֖ה   לַֽיהוָ֥ה אֱלֹהֵֽינוּ׃",
+      "kjvText": "into the wilderness, that we may sacrifice to the LORD",
+      "highlightedWord": "that we may sacrifice"
+    },
+    {
+      "reference": "Exodus 5:3",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 3,
+      "hebrewText": "יָמִ֜ים בַּמִּדְבָּ֗ר  וְנִזְבְּחָה֙   לַֽיהוָ֣ה אֱלֹהֵ֔ינוּ",
+      "kjvText": "into the desert, and sacrifice unto the LORD",
+      "highlightedWord": "and sacrifice"
+    },
+    {
+      "reference": "Exodus 5:8",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 8,
+      "hebrewText": "לֵאמֹ֔ר נֵלְכָ֖ה  נִזְבְּחָ֥ה   לֵאלֹהֵֽינוּ׃",
+      "kjvText": "Let us go [and] sacrifice to our God.",
+      "highlightedWord": "[and] sacrifice"
+    },
+    {
+      "reference": "Exodus 5:17",
+      "book": "Exodus",
+      "chapter": 5,
+      "verse": 17,
+      "hebrewText": "אֹֽמְרִ֔ים נֵלְכָ֖ה  נִזְבְּחָ֥ה   לַֽיהוָֽה׃",
+      "kjvText": "Let us go [and] do sacrifice to the LORD.",
+      "highlightedWord": "[and] do sacrifice"
+    },
+    {
+      "reference": "Exodus 8:8",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 8,
+      "hebrewText": "אֶת־ הָעָ֔ם  וְיִזְבְּח֖וּ   לַיהוָֽה׃",
+      "kjvText": "go, that they may do sacrifice unto the LORD.",
+      "highlightedWord": "that they may do sacrifice"
+    },
+    {
+      "reference": "Exodus 8:25",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 25,
+      "hebrewText": "וַיֹּ֗אמֶר לְכ֛וּ  זִבְח֥וּ   לֵֽאלֹהֵיכֶ֖ם בָּאָֽרֶץ׃",
+      "kjvText": "Go ye, sacrifice to your God",
+      "highlightedWord": "ye, sacrifice"
+    },
+    {
+      "reference": "Exodus 8:26",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 26,
+      "hebrewText": "תּוֹעֲבַ֣ת מִצְרַ֔יִם  נִזְבַּ֖ח   לַיהוָ֣ה אֱלֹהֵ֑ינוּ",
+      "kjvText": "for we shall sacrifice the abomination",
+      "highlightedWord": "we shall sacrifice"
+    },
+    {
+      "reference": "Exodus 8:26",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 26,
+      "hebrewText": "אֱלֹהֵ֑ינוּ הֵ֣ן  נִזְבַּ֞ח   אֶת־ תּוֹעֲבַ֥ת",
+      "kjvText": "our God: lo, shall we sacrifice the abomination",
+      "highlightedWord": "lo, shall we sacrifice"
+    },
+    {
+      "reference": "Exodus 8:27",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 27,
+      "hebrewText": "נֵלֵ֖ךְ בַּמִּדְבָּ֑ר  וְזָבַ֙חְנוּ֙   לַֽיהוָ֣ה אֱלֹהֵ֔ינוּ",
+      "kjvText": "into the wilderness, and sacrifice to the LORD",
+      "highlightedWord": "and sacrifice"
+    },
+    {
+      "reference": "Exodus 8:28",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 28,
+      "hebrewText": "אֲשַׁלַּ֤ח אֶתְכֶם֙  וּזְבַחְתֶּ֞ם   לַיהוָ֤ה אֱלֹֽהֵיכֶם֙",
+      "kjvText": "I will let you go, that ye may sacrifice to the LORD",
+      "highlightedWord": "that ye may sacrifice"
+    },
+    {
+      "reference": "Exodus 8:29",
+      "book": "Exodus",
+      "chapter": 8,
+      "verse": 29,
+      "hebrewText": "אֶת־ הָעָ֔ם  לִזְבֹּ֖חַ   לַֽיהוָֽה׃",
+      "kjvText": "go to sacrifice to the LORD.",
+      "highlightedWord": "to sacrifice"
+    },
+    {
+      "reference": "Exodus 13:15",
+      "book": "Exodus",
+      "chapter": 13,
+      "verse": 15,
+      "hebrewText": "כֵּן֩ אֲנִ֨י  זֹבֵ֜חַ   לַֽיהוָ֗ה כָּל־",
+      "kjvText": "of beast: therefore I sacrifice to the LORD",
+      "highlightedWord": "therefore I sacrifice"
+    },
+    {
+      "reference": "Exodus 20:24",
+      "book": "Exodus",
+      "chapter": 20,
+      "verse": 24,
+      "hebrewText": "תַּעֲשֶׂה־ לִּי֒  וְזָבַחְתָּ֣   עָלָ֗יו אֶת־",
+      "kjvText": "thou shalt make unto me, and shalt sacrifice thereon thy burnt offerings,",
+      "highlightedWord": "unto me, and shalt sacrifice"
+    },
+    {
+      "reference": "Exodus 22:20",
+      "book": "Exodus",
+      "chapter": 22,
+      "verse": 20,
+      "hebrewText": "זֹבֵ֥חַ   לָאֱלֹהִ֖ים יָֽחֳרָ֑ם",
+      "kjvText": "He that sacrificeth unto [any] god,",
+      "highlightedWord": "He that sacrificeth"
+    },
+    {
+      "reference": "Exodus 23:18",
+      "book": "Exodus",
+      "chapter": 23,
+      "verse": 18,
+      "hebrewText": "לֹֽא־  תִזְבַּ֥ח   עַל־ חָמֵ֖ץ",
+      "kjvText": "Thou shalt not offer the blood",
+      "highlightedWord": "Thou shalt not offer"
+    },
+    {
+      "reference": "Exodus 24:5",
+      "book": "Exodus",
+      "chapter": 24,
+      "verse": 5,
+      "hebrewText": "וַיַּֽעֲל֖וּ עֹלֹ֑ת  וַֽיִּזְבְּח֞וּ   זְבָחִ֧ים שְׁלָמִ֛ים",
+      "kjvText": "burnt offerings, and sacrificed peace",
+      "highlightedWord": "and sacrificed"
+    },
+    {
+      "reference": "Exodus 32:8",
+      "book": "Exodus",
+      "chapter": 32,
+      "verse": 8,
+      "hebrewText": "וַיִּשְׁתַּֽחֲווּ־ לוֹ֙  וַיִּזְבְּחוּ־   ל֔וֹ וַיֹּ֣אמְר֔וּ",
+      "kjvText": "and have worshipped it, and have sacrificed thereunto, and said,",
+      "highlightedWord": "it, and have sacrificed"
+    },
+    {
+      "reference": "Exodus 34:15",
+      "book": "Exodus",
+      "chapter": 34,
+      "verse": 15,
+      "hebrewText": "אַחֲרֵ֣י אֱלֹֽהֵיהֶ֗ם  וְזָבְחוּ֙   לֵאלֹ֣הֵיהֶ֔ם וְקָרָ֣א",
+      "kjvText": "their gods, and do sacrifice unto their gods,",
+      "highlightedWord": "and do sacrifice"
+    },
+    {
+      "reference": "Leviticus 9:4",
+      "book": "Leviticus",
+      "chapter": 9,
+      "verse": 4,
+      "hebrewText": "וָאַ֜יִל לִשְׁלָמִ֗ים  לִזְבֹּ֙חַ֙   לִפְנֵ֣י יְהוָ֔ה",
+      "kjvText": "for peace offerings, to sacrifice before",
+      "highlightedWord": "to sacrifice"
+    },
+    {
+      "reference": "Leviticus 17:5",
+      "book": "Leviticus",
+      "chapter": 17,
+      "verse": 5,
+      "hebrewText": "אֲשֶׁ֣ר הֵ֣ם  זֹבְחִים֮   עַל־ פְּנֵ֣י",
+      "kjvText": "their sacrifices, which they offer in the open",
+      "highlightedWord": "which they offer"
+    },
+    {
+      "reference": "Leviticus 17:5",
+      "book": "Leviticus",
+      "chapter": 17,
+      "verse": 5,
+      "hebrewText": "אֶל־ הַכֹּהֵ֑ן  וְזָ֨בְח֜וּ   זִבְחֵ֧י שְׁלָמִ֛ים",
+      "kjvText": "unto the priest, and offer them [for] peace",
+      "highlightedWord": "and offer"
+    },
+    {
+      "reference": "Leviticus 17:7",
+      "book": "Leviticus",
+      "chapter": 17,
+      "verse": 7,
+      "hebrewText": "וְלֹא־  יִזְבְּח֥וּ   עוֹד֙ אֶת־",
+      "kjvText": "And they shall no more offer their sacrifices",
+      "highlightedWord": "And they shall no more offer"
+    },
+    {
+      "reference": "Leviticus 19:5",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "וְכִ֧י  תִזְבְּח֛וּ   זֶ֥בַח שְׁלָמִ֖ים",
+      "kjvText": "And if ye offer a sacrifice",
+      "highlightedWord": "And if ye offer"
+    },
+    {
+      "reference": "Leviticus 19:5",
+      "book": "Leviticus",
+      "chapter": 19,
+      "verse": 5,
+      "hebrewText": "לַיהוָ֑ה לִֽרְצֹנְכֶ֖ם  תִּזְבָּחֻֽהוּ׃",
+      "kjvText": "unto the LORD, ye shall offer it at your own will.",
+      "highlightedWord": "ye shall offer"
+    },
+    {
+      "reference": "Leviticus 22:29",
+      "book": "Leviticus",
+      "chapter": 22,
+      "verse": 29,
+      "hebrewText": "וְכִֽי־  תִזְבְּח֥וּ   זֶֽבַח־ תּוֹדָ֖ה",
+      "kjvText": "And when ye will offer a sacrifice",
+      "highlightedWord": "And when ye will offer"
+    },
+    {
+      "reference": "Leviticus 22:29",
+      "book": "Leviticus",
+      "chapter": 22,
+      "verse": 29,
+      "hebrewText": "לַיהוָ֑ה לִֽרְצֹנְכֶ֖ם  תִּזְבָּֽחוּ׃",
+      "kjvText": "unto the LORD, offer [it] at your own will.",
+      "highlightedWord": "offer"
+    },
+    {
+      "reference": "Numbers 22:40",
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 40,
+      "hebrewText": "וַיִּזְבַּ֥ח   בָּלָ֖ק בָּקָ֣ר",
+      "kjvText": "And Balak offered oxen and sheep,",
+      "highlightedWord": "offered"
+    },
+    {
+      "reference": "Deuteronomy 12:15",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 15,
+      "hebrewText": "אַוַּ֨ת נַפְשְׁךָ֜  תִּזְבַּ֣ח ׀   וְאָכַלְתָּ֣ בָשָׂ֗ר",
+      "kjvText": "Notwithstanding thou mayest kill and eat",
+      "highlightedWord": "Notwithstanding thou mayest kill"
+    },
+    {
+      "reference": "Deuteronomy 12:21",
+      "book": "Deuteronomy",
+      "chapter": 12,
+      "verse": 21,
+      "hebrewText": "שְׁמ֣וֹ שָׁם֒  וְזָבַחְתָּ֞   מִבְּקָרְךָ֣ וּמִצֹּֽאנְךָ֗",
+      "kjvText": "there be too far from thee, then thou shalt kill of thy herd",
+      "highlightedWord": "from thee, then thou shalt kill"
+    },
+    {
+      "reference": "Deuteronomy 15:21",
+      "book": "Deuteronomy",
+      "chapter": 15,
+      "verse": 21,
+      "hebrewText": "רָ֑ע לֹ֣א  תִזְבָּחֶ֔נּוּ   לַיהוָ֖ה אֱלֹהֶֽיךָ׃",
+      "kjvText": "blemish, thou shalt not sacrifice it unto the LORD",
+      "highlightedWord": "thou shalt not sacrifice"
+    },
+    {
+      "reference": "Deuteronomy 16:2",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 2,
+      "hebrewText": "וְזָבַ֥חְתָּ   פֶּ֛סַח לַיהוָ֥ה",
+      "kjvText": "Thou shalt therefore sacrifice the passover",
+      "highlightedWord": "Thou shalt therefore sacrifice"
+    },
+    {
+      "reference": "Deuteronomy 16:4",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "הַבָּשָׂ֗ר אֲשֶׁ֨ר  תִּזְבַּ֥ח   בָּעֶ֛רֶב בַּיּ֥וֹם",
+      "kjvText": "neither shall there [any thing] of the flesh, which thou sacrificedst the first",
+      "highlightedWord": "which thou sacrificedst"
+    },
+    {
+      "reference": "Deuteronomy 16:5",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "לֹ֥א תוּכַ֖ל  לִזְבֹּ֣חַ   אֶת־ הַפָּ֑סַח",
+      "kjvText": "Thou mayest not sacrifice the passover",
+      "highlightedWord": "not sacrifice"
+    },
+    {
+      "reference": "Deuteronomy 16:6",
+      "book": "Deuteronomy",
+      "chapter": 16,
+      "verse": 6,
+      "hebrewText": "שְׁמ֔וֹ שָׁ֛ם  תִּזְבַּ֥ח   אֶת־ הַפֶּ֖סַח",
+      "kjvText": "his name in, there thou shalt sacrifice the passover",
+      "highlightedWord": "in, there thou shalt sacrifice"
+    },
+    {
+      "reference": "Deuteronomy 17:1",
+      "book": "Deuteronomy",
+      "chapter": 17,
+      "verse": 1,
+      "hebrewText": "לֹא־  תִזְבַּח֩   לַיהוָ֨ה אֱלֹהֶ֜יךָ",
+      "kjvText": "Thou shalt not sacrifice unto the LORD",
+      "highlightedWord": "Thou shalt not sacrifice"
+    },
+    {
+      "reference": "Deuteronomy 18:3",
+      "book": "Deuteronomy",
+      "chapter": 18,
+      "verse": 3,
+      "hebrewText": "הָעָ֗ם מֵאֵ֛ת  זֹבְחֵ֥י   הַזֶּ֖בַח אִם־",
+      "kjvText": "from the people, from them that offer a sacrifice,",
+      "highlightedWord": "from them that offer"
+    },
+    {
+      "reference": "Deuteronomy 27:7",
+      "book": "Deuteronomy",
+      "chapter": 27,
+      "verse": 7,
+      "hebrewText": "וְזָבַחְתָּ֥   שְׁלָמִ֖ים וְאָכַ֣לְתָּ",
+      "kjvText": "And thou shalt offer peace offerings,",
+      "highlightedWord": "And thou shalt offer"
+    },
+    {
+      "reference": "Deuteronomy 32:17",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "verse": 17,
+      "hebrewText": "יִזְבְּח֗וּ   לַשֵּׁדִים֙ לֹ֣א",
+      "kjvText": "They sacrificed unto devils,",
+      "highlightedWord": "They sacrificed"
+    },
+    {
+      "reference": "Deuteronomy 33:19",
+      "book": "Deuteronomy",
+      "chapter": 33,
+      "verse": 19,
+      "hebrewText": "יִקְרָ֔אוּ שָׁ֖ם  יִזְבְּח֣וּ   זִבְחֵי־ צֶ֑דֶק",
+      "kjvText": "unto the mountain; there they shall offer sacrifices",
+      "highlightedWord": "there they shall offer"
+    },
+    {
+      "reference": "Joshua 8:31",
+      "book": "Joshua",
+      "chapter": 8,
+      "verse": 31,
+      "hebrewText": "עֹלוֹת֙ לַֽיהוָ֔ה  וַֽיִּזְבְּח֖וּ   שְׁלָמִֽים׃",
+      "kjvText": "unto the LORD, and sacrificed peace offerings.",
+      "highlightedWord": "and sacrificed"
+    },
+    {
+      "reference": "Judges 2:5",
+      "book": "Judges",
+      "chapter": 2,
+      "verse": 5,
+      "hebrewText": "הַה֖וּא בֹּכִ֑ים  וַיִּזְבְּחוּ־   שָׁ֖ם לַֽיהוָֽה׃",
+      "kjvText": "Bochim: and they sacrificed there unto the LORD.",
+      "highlightedWord": "and they sacrificed"
+    },
+    {
+      "reference": "Judges 16:23",
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 23,
+      "hebrewText": "פְלִשְׁתִּ֗ים נֶֽאֱסְפוּ֙  לִזְבֹּ֧חַ   זֶֽבַח־ גָּד֛וֹל",
+      "kjvText": "gathered them together for to offer a great",
+      "highlightedWord": "for to offer"
+    },
+    {
+      "reference": "1 Samuel 1:3",
+      "book": "1 Samuel",
+      "chapter": 1,
+      "verse": 3,
+      "hebrewText": "יָמִ֔ימָה לְהִֽשְׁתַּחֲוֹ֧ת  וְלִזְבֹּ֛חַ   לַיהוָ֥ה צְבָא֖וֹת",
+      "kjvText": "to worship and to sacrifice unto the LORD",
+      "highlightedWord": "and to sacrifice"
+    },
+    {
+      "reference": "1 Samuel 1:4",
+      "book": "1 Samuel",
+      "chapter": 1,
+      "verse": 4,
+      "hebrewText": "וַיְהִ֣י הַיּ֔וֹם  וַיִּזְבַּ֖ח   אֶלְקָנָ֑ה וְנָתַ֞ן",
+      "kjvText": "was that Elkanah offered, he gave",
+      "highlightedWord": "offered,"
+    },
+    {
+      "reference": "1 Samuel 1:21",
+      "book": "1 Samuel",
+      "chapter": 1,
+      "verse": 21,
+      "hebrewText": "וְכָל־ בֵּית֑וֹ  לִזְבֹּ֧חַ   לַֽיהוָ֛ה אֶת־",
+      "kjvText": "went up to offer unto the LORD",
+      "highlightedWord": "to offer"
+    },
+    {
+      "reference": "1 Samuel 2:13",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 13,
+      "hebrewText": "כָּל־ אִ֞ישׁ  זֹבֵ֣חַ   זֶ֗בַח וּבָ֨א",
+      "kjvText": "[was, that], when any man offered sacrifice,",
+      "highlightedWord": "offered"
+    },
+    {
+      "reference": "1 Samuel 2:15",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 15,
+      "hebrewText": "וְאָמַר֙ לָאִ֣ישׁ  הַזֹּבֵ֔חַ   תְּנָ֣ה בָשָׂ֔ר",
+      "kjvText": "to the man that sacrificed, Give",
+      "highlightedWord": "that sacrificed,"
+    },
+    {
+      "reference": "1 Samuel 2:19",
+      "book": "1 Samuel",
+      "chapter": 2,
+      "verse": 19,
+      "hebrewText": "אֶת־ אִישָׁ֔הּ  לִזְבֹּ֖חַ   אֶת־ זֶ֥בַח",
+      "kjvText": "with her husband to offer the yearly",
+      "highlightedWord": "to offer"
+    },
+    {
+      "reference": "1 Samuel 6:15",
+      "book": "1 Samuel",
+      "chapter": 6,
+      "verse": 15,
+      "hebrewText": "הֶעֱל֨וּ עֹל֜וֹת  וַֽיִּזְבְּח֧וּ   זְבָחִ֛ים בַּיּ֥וֹם",
+      "kjvText": "burnt offerings and sacrificed sacrifices",
+      "highlightedWord": "and sacrificed"
+    },
+    {
+      "reference": "1 Samuel 10:8",
+      "book": "1 Samuel",
+      "chapter": 10,
+      "verse": 8,
+      "hebrewText": "לְהַעֲל֣וֹת עֹל֔וֹת  לִזְבֹּ֖חַ   זִבְחֵ֣י שְׁלָמִ֑ים",
+      "kjvText": "burnt offerings, [and] to sacrifice sacrifices",
+      "highlightedWord": "[and] to sacrifice"
+    },
+    {
+      "reference": "1 Samuel 11:15",
+      "book": "1 Samuel",
+      "chapter": 11,
+      "verse": 15,
+      "hebrewText": "יְהוָה֙ בַּגִּלְגָּ֔ל  וַיִּזְבְּחוּ־   שָׁ֛ם זְבָחִ֥ים",
+      "kjvText": "in Gilgal; and there they sacrificed sacrifices",
+      "highlightedWord": "and there they sacrificed"
+    },
+    {
+      "reference": "1 Samuel 15:15",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 15,
+      "hebrewText": "וְהַבָּקָ֔ר לְמַ֥עַן  זְבֹ֖חַ   לַיהוָ֣ה אֱלֹהֶ֑יךָ",
+      "kjvText": "and of the oxen, to sacrifice unto the LORD",
+      "highlightedWord": "to sacrifice"
+    },
+    {
+      "reference": "1 Samuel 15:21",
+      "book": "1 Samuel",
+      "chapter": 15,
+      "verse": 21,
+      "hebrewText": "רֵאשִׁ֣ית הַחֵ֑רֶם  לִזְבֹּ֛חַ   לַֽיהוָ֥ה אֱלֹהֶ֖יךָ",
+      "kjvText": "of the things which should have been utterly destroyed, to sacrifice unto the LORD",
+      "highlightedWord": "to sacrifice"
+    },
+    {
+      "reference": "1 Samuel 16:2",
+      "book": "1 Samuel",
+      "chapter": 16,
+      "verse": 2,
+      "hebrewText": "בְּיָדֶ֔ךָ וְאָ֣מַרְתָּ֔  לִזְבֹּ֥חַ   לַֽיהוָ֖ה בָּֽאתִי׃",
+      "kjvText": "I am come to sacrifice to the LORD.",
+      "highlightedWord": "to sacrifice"
+    },
+    {
+      "reference": "1 Samuel 16:5",
+      "book": "1 Samuel",
+      "chapter": 16,
+      "verse": 5,
+      "hebrewText": "וַיֹּ֣אמֶר ׀ שָׁל֗וֹם  לִזְבֹּ֤חַ   לַֽיהוָה֙ בָּ֔אתִי",
+      "kjvText": "I am come to sacrifice unto the LORD:",
+      "highlightedWord": "to sacrifice"
+    },
+    {
+      "reference": "1 Samuel 28:24",
+      "book": "1 Samuel",
+      "chapter": 28,
+      "verse": 24,
+      "hebrewText": "בַּבַּ֔יִת וַתְּמַהֵ֖ר  וַתִּזְבָּחֵ֑הוּ   וַתִּקַּח־ קֶ֣מַח",
+      "kjvText": "and she hasted, and killed it, and took",
+      "highlightedWord": "and killed"
+    },
+    {
+      "reference": "2 Samuel 6:13",
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 13,
+      "hebrewText": "שִׁשָּׁ֣ה צְעָדִ֑ים  וַיִּזְבַּ֥ח   שׁ֖וֹר וּמְרִֽיא׃",
+      "kjvText": "paces, he sacrificed oxen",
+      "highlightedWord": "he sacrificed"
+    },
+    {
+      "reference": "2 Samuel 15:12",
+      "book": "2 Samuel",
+      "chapter": 15,
+      "verse": 12,
+      "hebrewText": "מֵֽעִירוֹ֙ מִגִּלֹ֔ה  בְּזָבְח֖וֹ   אֶת־ הַזְּבָחִ֑ים",
+      "kjvText": "[even] from Giloh, while he offered sacrifices.",
+      "highlightedWord": "while he offered"
+    },
+    {
+      "reference": "1 Kings 1:9",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 9,
+      "hebrewText": "וַיִּזְבַּ֣ח   אֲדֹנִיָּ֗הוּ צֹ֤אן",
+      "kjvText": "And Adonijah slew sheep and oxen",
+      "highlightedWord": "slew"
+    },
+    {
+      "reference": "1 Kings 1:19",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 19,
+      "hebrewText": "וַ֠יִּזְבַּח   שׁ֥וֹר וּֽמְרִיא־",
+      "kjvText": "And he hath slain oxen and fat cattle",
+      "highlightedWord": "And he hath slain"
+    },
+    {
+      "reference": "1 Kings 1:25",
+      "book": "1 Kings",
+      "chapter": 1,
+      "verse": 25,
+      "hebrewText": "יָרַ֣ד הַיּ֗וֹם  וַ֠יִּזְבַּח   שׁ֥וֹר וּֽמְרִיא־",
+      "kjvText": "this day, and hath slain oxen",
+      "highlightedWord": "and hath slain"
+    },
+    {
+      "reference": "1 Kings 3:2",
+      "book": "1 Kings",
+      "chapter": 3,
+      "verse": 2,
+      "hebrewText": "רַ֣ק הָעָ֔ם  מְזַבְּחִ֖ים   בַּבָּמ֑וֹת כִּ֠י",
+      "kjvText": "Only the people sacrificed in high places,",
+      "highlightedWord": "sacrificed"
+    },
+    {
+      "reference": "1 Kings 3:3",
+      "book": "1 Kings",
+      "chapter": 3,
+      "verse": 3,
+      "hebrewText": "בַּבָּמ֔וֹת ה֥וּא  מְזַבֵּ֖חַ   וּמַקְטִֽיר׃",
+      "kjvText": "his father: only he sacrificed and burnt incense",
+      "highlightedWord": "only he sacrificed"
+    },
+    {
+      "reference": "1 Kings 3:4",
+      "book": "1 Kings",
+      "chapter": 3,
+      "verse": 4,
+      "hebrewText": "הַמֶּ֤לֶךְ גִּבְעֹ֙נָה֙  לִזְבֹּ֣חַ   שָׁ֔ם כִּ֥י",
+      "kjvText": "to Gibeon to sacrifice there; for that",
+      "highlightedWord": "to sacrifice"
+    },
+    {
+      "reference": "1 Kings 8:5",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 5,
+      "hebrewText": "לִפְנֵ֣י הָֽאָר֑וֹן  מְזַבְּחִים֙   צֹ֣אן וּבָקָ֔ר",
+      "kjvText": "the ark, sacrificing sheep",
+      "highlightedWord": "sacrificing"
+    },
+    {
+      "reference": "1 Kings 8:62",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 62,
+      "hebrewText": "יִשְׂרָאֵ֖ל עִמּ֑וֹ  זֹבְחִ֥ים   זֶ֖בַח לִפְנֵ֥י",
+      "kjvText": "and all Israel with him, offered sacrifice",
+      "highlightedWord": "with him, offered"
+    },
+    {
+      "reference": "1 Kings 8:63",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 63,
+      "hebrewText": "וַיִּזְבַּ֣ח   שְׁלֹמֹ֗ה אֵ֣ת",
+      "kjvText": "And Solomon offered a sacrifice",
+      "highlightedWord": "offered"
+    },
+    {
+      "reference": "1 Kings 8:63",
+      "book": "1 Kings",
+      "chapter": 8,
+      "verse": 63,
+      "hebrewText": "הַשְּׁלָמִים֮ אֲשֶׁ֣ר  זָבַ֣ח   לַיהוָה֒ בָּקָ֗ר",
+      "kjvText": "of peace offerings, which he offered unto the LORD,",
+      "highlightedWord": "which he offered"
+    },
+    {
+      "reference": "1 Kings 11:8",
+      "book": "1 Kings",
+      "chapter": 11,
+      "verse": 8,
+      "hebrewText": "הַנָּכְרִיּ֑וֹת מַקְטִיר֥וֹת  וּֽמְזַבְּח֖וֹת   לֵאלֹהֵיהֶֽן׃",
+      "kjvText": "which burnt incense and sacrificed unto their gods.",
+      "highlightedWord": "and sacrificed"
+    },
+    {
+      "reference": "1 Kings 12:32",
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 32,
+      "hebrewText": "בְּבֵֽית־ אֵ֔ל  לְזַבֵּ֖חַ   לָעֲגָלִ֣ים אֲשֶׁר־",
+      "kjvText": "he in Bethel, sacrificing unto the calves",
+      "highlightedWord": "sacrificing"
+    },
+    {
+      "reference": "1 Kings 13:2",
+      "book": "1 Kings",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "יֹאשִׁיָּ֣הוּ שְׁמ֔וֹ  וְזָבַ֣ח   עָלֶ֗יךָ אֶת־",
+      "kjvText": "by name; and upon thee shall he offer the priests",
+      "highlightedWord": "and upon thee shall he offer"
+    },
+    {
+      "reference": "1 Kings 19:21",
+      "book": "1 Kings",
+      "chapter": 19,
+      "verse": 21,
+      "hebrewText": "צֶ֧מֶד הַבָּקָ֣ר  וַיִּזְבָּחֵ֗הוּ   וּבִכְלִ֤י הַבָּקָר֙",
+      "kjvText": "of oxen, and slew them, and boiled",
+      "highlightedWord": "and slew"
+    },
+    {
+      "reference": "1 Kings 22:43",
+      "book": "1 Kings",
+      "chapter": 22,
+      "verse": 43,
+      "hebrewText": "ע֥וֹד הָעָ֛ם  מְזַבְּחִ֥ים   וּֽמְקַטְּרִ֖ים בַּבָּמֽוֹת׃",
+      "kjvText": "[for] the people offered and burnt incense",
+      "highlightedWord": "offered"
+    },
+    {
+      "reference": "2 Kings 12:3",
+      "book": "2 Kings",
+      "chapter": 12,
+      "verse": 3,
+      "hebrewText": "ע֥וֹד הָעָ֛ם  מְזַבְּחִ֥ים   וּֽמְקַטְּרִ֖ים בַּבָּמֽוֹת׃",
+      "kjvText": "the people still sacrificed and burnt incense",
+      "highlightedWord": "still sacrificed"
+    },
+    {
+      "reference": "2 Kings 14:4",
+      "book": "2 Kings",
+      "chapter": 14,
+      "verse": 4,
+      "hebrewText": "ע֥וֹד הָעָ֛ם  מְזַבְּחִ֥ים   וּֽמְקַטְּרִ֖ים בַּבָּמֽוֹת׃",
+      "kjvText": "the people did sacrifice and burnt incense",
+      "highlightedWord": "did sacrifice"
+    },
+    {
+      "reference": "2 Kings 15:4",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 4,
+      "hebrewText": "ע֥וֹד הָעָ֛ם  מְזַבְּחִ֥ים   וּֽמְקַטְּרִ֖ים בַּבָּמֽוֹת׃",
+      "kjvText": "the people sacrificed and burnt incense",
+      "highlightedWord": "sacrificed"
+    },
+    {
+      "reference": "2 Kings 15:35",
+      "book": "2 Kings",
+      "chapter": 15,
+      "verse": 35,
+      "hebrewText": "ע֗וֹד הָעָ֛ם  מְזַבְּחִ֥ים   וּֽמְקַטְּרִ֖ים בַּבָּמ֑וֹת",
+      "kjvText": "the people sacrificed and burned incense",
+      "highlightedWord": "sacrificed"
+    },
+    {
+      "reference": "2 Kings 16:4",
+      "book": "2 Kings",
+      "chapter": 16,
+      "verse": 4,
+      "hebrewText": "וַיְזַבֵּ֧חַ   וַיְקַטֵּ֛ר בַּבָּמ֖וֹת",
+      "kjvText": "And he sacrificed and burnt incense",
+      "highlightedWord": "And he sacrificed"
+    },
+    {
+      "reference": "2 Kings 17:35",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 35,
+      "hebrewText": "תַעַבְד֔וּם וְלֹ֥א  תִזְבְּח֖וּ   לָהֶֽם׃",
+      "kjvText": "yourselves to them, nor serve them, nor sacrifice to them:",
+      "highlightedWord": "them, nor sacrifice"
+    },
+    {
+      "reference": "2 Kings 17:36",
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 36,
+      "hebrewText": "תִֽשְׁתַּחֲו֖וּ וְל֥וֹ  תִזְבָּֽחוּ׃",
+      "kjvText": "and him shall ye worship, and to him shall ye do sacrifice.",
+      "highlightedWord": "and to him shall ye do sacrifice."
+    },
+    {
+      "reference": "2 Kings 23:20",
+      "book": "2 Kings",
+      "chapter": 23,
+      "verse": 20,
+      "hebrewText": "וַ֠יִּזְבַּח   אֶת־ כָּל־",
+      "kjvText": "And he slew all the priests",
+      "highlightedWord": "And he slew"
+    },
+    {
+      "reference": "1 Chronicles 15:26",
+      "book": "1 Chronicles",
+      "chapter": 15,
+      "verse": 26,
+      "hebrewText": "בְּרִית־ יְהוָ֑ה  וַיִּזְבְּח֥וּ   שִׁבְעָֽה־ פָרִ֖ים",
+      "kjvText": "of the LORD, that they offered seven",
+      "highlightedWord": "that they offered"
+    },
+    {
+      "reference": "1 Chronicles 21:28",
+      "book": "1 Chronicles",
+      "chapter": 21,
+      "verse": 28,
+      "hebrewText": "אָרְנָ֣ן הַיְבוּסִ֑י  וַיִּזְבַּ֖ח   שָֽׁם׃",
+      "kjvText": "the Jebusite, then he sacrificed there.",
+      "highlightedWord": "then he sacrificed"
+    },
+    {
+      "reference": "1 Chronicles 29:21",
+      "book": "1 Chronicles",
+      "chapter": 29,
+      "verse": 21,
+      "hebrewText": "וַיִּזְבְּח֣וּ   לַיהוָ֣ה ׀ זְ֠בָחִים",
+      "kjvText": "And they sacrificed sacrifices",
+      "highlightedWord": "And they sacrificed"
+    },
+    {
+      "reference": "2 Chronicles 5:6",
+      "book": "2 Chronicles",
+      "chapter": 5,
+      "verse": 6,
+      "hebrewText": "לִפְנֵ֣י הָאָר֑וֹן  מְזַבְּחִים֙   צֹ֣אן וּבָקָ֔ר",
+      "kjvText": "the ark, sacrificed sheep",
+      "highlightedWord": "sacrificed"
+    },
+    {
+      "reference": "2 Chronicles 7:4",
+      "book": "2 Chronicles",
+      "chapter": 7,
+      "verse": 4,
+      "hebrewText": "וְכָל־ הָעָ֑ם  זֹבְחִ֥ים   זֶ֖בַח לִפְנֵ֥י",
+      "kjvText": "and all the people offered sacrifices",
+      "highlightedWord": "offered"
+    },
+    {
+      "reference": "2 Chronicles 7:5",
+      "book": "2 Chronicles",
+      "chapter": 7,
+      "verse": 5,
+      "hebrewText": "וַיִּזְבַּ֞ח   הַמֶּ֣לֶךְ שְׁלֹמֹה֮",
+      "kjvText": "Solomon offered a sacrifice",
+      "highlightedWord": "offered"
+    },
+    {
+      "reference": "2 Chronicles 11:16",
+      "book": "2 Chronicles",
+      "chapter": 11,
+      "verse": 16,
+      "hebrewText": "בָּ֚אוּ יְר֣וּשָׁלִַ֔ם  לִזְבּ֕וֹחַ   לַיהוָ֖ה אֱלֹהֵ֥י",
+      "kjvText": "to Jerusalem, to sacrifice unto the LORD",
+      "highlightedWord": "to sacrifice"
+    },
+    {
+      "reference": "2 Chronicles 15:11",
+      "book": "2 Chronicles",
+      "chapter": 15,
+      "verse": 11,
+      "hebrewText": "וַיִּזְבְּח֤וּ   לַיהוָה֙ בַּיּ֣וֹם",
+      "kjvText": "And they offered unto the LORD",
+      "highlightedWord": "And they offered"
+    },
+    {
+      "reference": "2 Chronicles 18:2",
+      "book": "2 Chronicles",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "אַחְאָב֙ לְשֹׁ֣מְר֔וֹן  וַיִּֽזְבַּֽח־   ל֨וֹ אַחְאָ֜ב",
+      "kjvText": "And Ahab killed sheep",
+      "highlightedWord": "killed"
+    },
+    {
+      "reference": "2 Chronicles 28:4",
+      "book": "2 Chronicles",
+      "chapter": 28,
+      "verse": 4,
+      "hebrewText": "וַיְזַבֵּ֧חַ   וַיְקַטֵּ֛ר בַּבָּמ֖וֹת",
+      "kjvText": "He sacrificed also and burnt incense",
+      "highlightedWord": "He sacrificed"
+    },
+    {
+      "reference": "2 Chronicles 28:23",
+      "book": "2 Chronicles",
+      "chapter": 28,
+      "verse": 23,
+      "hebrewText": "וַיִּזְבַּ֗ח   לֵֽאלֹהֵ֣י דַרְמֶשֶׂק֮",
+      "kjvText": "For he sacrificed unto the gods",
+      "highlightedWord": "For he sacrificed"
+    },
+    {
+      "reference": "2 Chronicles 28:23",
+      "book": "2 Chronicles",
+      "chapter": 28,
+      "verse": 23,
+      "hebrewText": "אוֹתָ֔ם לָהֶ֥ם  אֲזַבֵּ֖חַ   וְיַעְזְר֑וּנִי וְהֵ֛ם",
+      "kjvText": "help them, [therefore] will I sacrifice to them, that they may help",
+      "highlightedWord": "them, [therefore] will I sacrifice"
+    },
+    {
+      "reference": "2 Chronicles 30:22",
+      "book": "2 Chronicles",
+      "chapter": 30,
+      "verse": 22,
+      "hebrewText": "שִׁבְעַ֣ת הַיָּמִ֔ים  מְזַבְּחִים֙   זִבְחֵ֣י שְׁלָמִ֔ים",
+      "kjvText": "seven days, offering peace offerings,",
+      "highlightedWord": "offering"
+    },
+    {
+      "reference": "2 Chronicles 33:16",
+      "book": "2 Chronicles",
+      "chapter": 33,
+      "verse": 16,
+      "hebrewText": "מִזְבַּ֣ח יְהוָ֔ה  וַיִּזְבַּ֣ח   עָלָ֔יו זִבְחֵ֥י",
+      "kjvText": "of the LORD, and sacrificed thereon peace",
+      "highlightedWord": "and sacrificed"
+    },
+    {
+      "reference": "2 Chronicles 33:17",
+      "book": "2 Chronicles",
+      "chapter": 33,
+      "verse": 17,
+      "hebrewText": "ע֣וֹד הָעָ֔ם  זֹבְחִ֖ים   בַּבָּמ֑וֹת רַ֖ק",
+      "kjvText": "the people did sacrifice still in the high places,",
+      "highlightedWord": "did sacrifice"
+    },
+    {
+      "reference": "2 Chronicles 33:22",
+      "book": "2 Chronicles",
+      "chapter": 33,
+      "verse": 22,
+      "hebrewText": "מְנַשֶּׁ֣ה אָבִ֔יו  זִבַּ֥ח   אָמ֖וֹן וַיַּֽעַבְדֵֽם׃",
+      "kjvText": "for Amon sacrificed unto all the carved images",
+      "highlightedWord": "sacrificed"
+    },
+    {
+      "reference": "2 Chronicles 34:4",
+      "book": "2 Chronicles",
+      "chapter": 34,
+      "verse": 4,
+      "hebrewText": "פְּנֵ֣י הַקְּבָרִ֔ים  הַזֹּבְחִ֖ים   לָהֶֽם׃",
+      "kjvText": "the graves of them that had sacrificed unto them.",
+      "highlightedWord": "of them that had sacrificed"
+    },
+    {
+      "reference": "Ezra 4:2",
+      "book": "Ezra",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "ק) אֲנַ֣חְנוּ  זֹבְחִ֗ים   מִימֵי֙ אֵסַ֤ר",
+      "kjvText": "your God, as ye [do]; and we do sacrifice unto him since the days",
+      "highlightedWord": "as ye [do]; and we do sacrifice"
+    },
+    {
+      "reference": "Nehemiah 4:2",
+      "book": "Nehemiah",
+      "chapter": 4,
+      "verse": 2,
+      "hebrewText": "הֲיַעַזְב֨וּ לָהֶ֤ם  הֲיִזְבָּ֙חוּ֙   הַיְכַלּ֣וּ בַיּ֔וֹם",
+      "kjvText": "will they fortify themselves? will they sacrifice? will they make an end",
+      "highlightedWord": "themselves? will they sacrifice?"
+    },
+    {
+      "reference": "Nehemiah 12:43",
+      "book": "Nehemiah",
+      "chapter": 12,
+      "verse": 43,
+      "hebrewText": "וַיִּזְבְּח֣וּ   בַיּוֹם־ הַ֠הוּא",
+      "kjvText": "Also that day they offered great",
+      "highlightedWord": "they offered"
+    },
+    {
+      "reference": "Psalm 4:5",
+      "book": "Psalm",
+      "chapter": 4,
+      "verse": 5,
+      "hebrewText": "זִבְח֥וּ   זִבְחֵי־ צֶ֑דֶק",
+      "kjvText": "Offer the sacrifices of righteousness,",
+      "highlightedWord": "Offer"
+    },
+    {
+      "reference": "Psalm 27:6",
+      "book": "Psalm",
+      "chapter": 27,
+      "verse": 6,
+      "hebrewText": "אֹֽיְבַ֬י סְֽבִיבוֹתַ֗י  וְאֶזְבְּחָ֣ה   בְ֭אָהֳלוֹ זִבְחֵ֣י",
+      "kjvText": "round about me: therefore will I offer in his tabernacle",
+      "highlightedWord": "me: therefore will I offer"
+    },
+    {
+      "reference": "Psalm 50:14",
+      "book": "Psalm",
+      "chapter": 50,
+      "verse": 14,
+      "hebrewText": "זְבַ֣ח   לֵאלֹהִ֣ים תּוֹדָ֑ה",
+      "kjvText": "Offer unto God thanksgiving;",
+      "highlightedWord": "Offer"
+    },
+    {
+      "reference": "Psalm 50:23",
+      "book": "Psalm",
+      "chapter": 50,
+      "verse": 23,
+      "hebrewText": "זֹבֵ֥חַ   תּוֹדָ֗ה יְֽכַ֫בְּדָ֥נְנִי",
+      "kjvText": "Whoso offereth praise glorifieth",
+      "highlightedWord": "Whoso offereth"
+    },
+    {
+      "reference": "Psalm 54:6",
+      "book": "Psalm",
+      "chapter": 54,
+      "verse": 6,
+      "hebrewText": "בִּנְדָבָ֥ה  אֶזְבְּחָה־   לָּ֑ךְ א֤וֹדֶה",
+      "kjvText": "I will freely sacrifice unto thee: I will praise",
+      "highlightedWord": "sacrifice"
+    },
+    {
+      "reference": "Psalm 106:37",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 37,
+      "hebrewText": "וַיִּזְבְּח֣וּ   אֶת־ בְּ֭נֵיהֶם",
+      "kjvText": "Yea, they sacrificed their sons",
+      "highlightedWord": "Yea, they sacrificed"
+    },
+    {
+      "reference": "Psalm 106:38",
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 38,
+      "hebrewText": "וּֽבְנוֹתֵיהֶ֗ם אֲשֶׁ֣ר  זִ֭בְּחוּ   לַעֲצַבֵּ֣י כְנָ֑עַן",
+      "kjvText": "and of their daughters, whom they sacrificed unto the idols",
+      "highlightedWord": "whom they sacrificed"
+    },
+    {
+      "reference": "Psalm 107:22",
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 22,
+      "hebrewText": "וְ֭יִזְבְּחוּ   זִבְחֵ֣י תוֹדָ֑ה",
+      "kjvText": "And let them sacrifice the sacrifices",
+      "highlightedWord": "And let them sacrifice"
+    },
+    {
+      "reference": "Psalm 116:17",
+      "book": "Psalm",
+      "chapter": 116,
+      "verse": 17,
+      "hebrewText": "לְֽךָ־  אֶ֭זְבַּח   זֶ֣בַח תּוֹדָ֑ה",
+      "kjvText": "I will offer to thee the sacrifice",
+      "highlightedWord": "I will offer"
+    },
+    {
+      "reference": "Ecclesiastes 9:2",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "וְלַטָּה֣וֹר וְלַטָּמֵ֔א  וְלַזֹּבֵ֔חַ   וְלַאֲשֶׁ֖ר אֵינֶ֣נּוּ",
+      "kjvText": "and to the unclean; to him that sacrificeth, and to him that",
+      "highlightedWord": "to him that sacrificeth,"
+    },
+    {
+      "reference": "Ecclesiastes 9:2",
+      "book": "Ecclesiastes",
+      "chapter": 9,
+      "verse": 2,
+      "hebrewText": "וְלַאֲשֶׁ֖ר אֵינֶ֣נּוּ  זֹבֵ֑חַ   כַּטּוֹב֙ כַּֽחֹטֶ֔א",
+      "kjvText": "and to him that sacrificeth not: as [is] the good,",
+      "highlightedWord": "sacrificeth"
+    },
+    {
+      "reference": "Isaiah 57:7",
+      "book": "Isaiah",
+      "chapter": 57,
+      "verse": 7,
+      "hebrewText": "שָׁ֥ם עָלִ֖ית  לִזְבֹּ֥חַ   זָֽבַח׃",
+      "kjvText": "even thither wentest thou up to offer sacrifice.",
+      "highlightedWord": "to offer"
+    },
+    {
+      "reference": "Isaiah 65:3",
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 3,
+      "hebrewText": "פָּנַ֖י תָּמִ֑יד  זֹֽבְחִים֙   בַּגַּנּ֔וֹת וּֽמְקַטְּרִ֖ים",
+      "kjvText": "to my face; that sacrificeth in gardens,",
+      "highlightedWord": "that sacrificeth"
+    },
+    {
+      "reference": "Isaiah 66:3",
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 3,
+      "hebrewText": "מַכֵּה־ אִ֗ישׁ  זוֹבֵ֤חַ   הַשֶּׂה֙ עֹ֣רֵֽף",
+      "kjvText": "a man; he that sacrificeth a lamb,",
+      "highlightedWord": "he that sacrificeth"
+    },
+    {
+      "reference": "Ezekiel 16:20",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "verse": 20,
+      "hebrewText": "יָלַ֣דְתְּ לִ֔י  וַתִּזְבָּחִ֥ים   לָהֶ֖ם לֶאֱכ֑וֹל",
+      "kjvText": "whom thou hast borne unto me, and these hast thou sacrificed unto them to be devoured.",
+      "highlightedWord": "unto me, and these hast thou sacrificed"
+    },
+    {
+      "reference": "Ezekiel 20:28",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "verse": 28,
+      "hebrewText": "עֵ֣ץ עָבֹ֗ת  וַיִּזְבְּחוּ־   שָׁ֤ם אֶת־",
+      "kjvText": "trees, and they offered there their sacrifices,",
+      "highlightedWord": "and they offered"
+    },
+    {
+      "reference": "Ezekiel 34:3",
+      "book": "Ezekiel",
+      "chapter": 34,
+      "verse": 3,
+      "hebrewText": "תִּלְבָּ֔שׁוּ הַבְּרִיאָ֖ה  תִּזְבָּ֑חוּ   הַצֹּ֖אן לֹ֥א",
+      "kjvText": "you with the wool, ye kill them that are fed:",
+      "highlightedWord": "ye kill"
+    },
+    {
+      "reference": "Ezekiel 39:17",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 17,
+      "hebrewText": "אֲשֶׁ֨ר אֲנִ֜י  זֹבֵ֤חַ   לָכֶם֙ זֶ֣בַח",
+      "kjvText": "to my sacrifice that I do sacrifice for you, [even] a great",
+      "highlightedWord": "that I do sacrifice"
+    },
+    {
+      "reference": "Ezekiel 39:19",
+      "book": "Ezekiel",
+      "chapter": 39,
+      "verse": 19,
+      "hebrewText": "מִזִּבְחִ֖י אֲשֶׁר־  זָבַ֥חְתִּי   לָכֶֽם׃",
+      "kjvText": "of my sacrifice which I have sacrificed for you.",
+      "highlightedWord": "which I have sacrificed"
+    },
+    {
+      "reference": "Hosea 4:13",
+      "book": "Hosea",
+      "chapter": 4,
+      "verse": 13,
+      "hebrewText": "רָאשֵׁ֨י הֶהָרִ֜ים  יְזַבֵּ֗חוּ   וְעַל־ הַגְּבָעוֹת֙",
+      "kjvText": "They sacrifice upon the tops",
+      "highlightedWord": "They sacrifice"
+    },
+    {
+      "reference": "Hosea 4:14",
+      "book": "Hosea",
+      "chapter": 4,
+      "verse": 14,
+      "hebrewText": "וְעִם־ הַקְּדֵשׁ֖וֹת  יְזַבֵּ֑חוּ   וְעָ֥ם לֹֽא־",
+      "kjvText": "with whores, and they sacrifice with harlots:",
+      "highlightedWord": "and they sacrifice"
+    },
+    {
+      "reference": "Hosea 8:13",
+      "book": "Hosea",
+      "chapter": 8,
+      "verse": 13,
+      "hebrewText": "זִבְחֵ֣י הַבְהָבַ֗י  יִזְבְּח֤וּ   בָשָׂר֙ וַיֹּאכֵ֔לוּ",
+      "kjvText": "They sacrifice flesh",
+      "highlightedWord": "They sacrifice"
+    },
+    {
+      "reference": "Hosea 11:2",
+      "book": "Hosea",
+      "chapter": 11,
+      "verse": 2,
+      "hebrewText": "מִפְּנֵיהֶ֔ם לַבְּעָלִ֣ים  יְזַבֵּ֔חוּ   וְלַפְּסִלִ֖ים יְקַטֵּרֽוּן׃",
+      "kjvText": "from them: they sacrificed unto Baalim,",
+      "highlightedWord": "they sacrificed"
+    },
+    {
+      "reference": "Hosea 12:11",
+      "book": "Hosea",
+      "chapter": 12,
+      "verse": 11,
+      "hebrewText": "בַּגִּלְגָּ֖ל שְׁוָרִ֣ים  זִבֵּ֑חוּ   גַּ֤ם מִזְבְּחוֹתָם֙",
+      "kjvText": "surely they are vanity: they sacrifice bullocks",
+      "highlightedWord": "they sacrifice"
+    },
+    {
+      "reference": "Hosea 13:2",
+      "book": "Hosea",
+      "chapter": 13,
+      "verse": 2,
+      "hebrewText": "הֵ֣ם אֹמְרִ֔ים  זֹבְחֵ֣י   אָדָ֔ם עֲגָלִ֖ים",
+      "kjvText": "of them, Let the men that sacrifice kiss",
+      "highlightedWord": "that sacrifice"
+    },
+    {
+      "reference": "Jonah 1:16",
+      "book": "Jonah",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "אֶת־ יְהוָ֑ה  וַיִּֽזְבְּחוּ־   זֶ֙בַח֙ לַֽיהוָ֔ה",
+      "kjvText": "exceedingly, and offered a sacrifice",
+      "highlightedWord": "and offered"
+    },
+    {
+      "reference": "Jonah 2:9",
+      "book": "Jonah",
+      "chapter": 2,
+      "verse": 9,
+      "hebrewText": "בְּק֤וֹל תּוֹדָה֙  אֶזְבְּחָה־   לָּ֔ךְ אֲשֶׁ֥ר",
+      "kjvText": "But I will sacrifice unto thee with the voice",
+      "highlightedWord": "But I will sacrifice"
+    },
+    {
+      "reference": "Habakkuk 1:16",
+      "book": "Habakkuk",
+      "chapter": 1,
+      "verse": 16,
+      "hebrewText": "עַל־ כֵּן֙  יְזַבֵּ֣חַ   לְחֶרְמ֔וֹ וִֽיקַטֵּ֖ר",
+      "kjvText": "Therefore they sacrifice unto their net,",
+      "highlightedWord": "Therefore they sacrifice"
+    },
+    {
+      "reference": "Zechariah 14:21",
+      "book": "Zechariah",
+      "chapter": 14,
+      "verse": 21,
+      "hebrewText": "וּבָ֙אוּ֙ כָּל־  הַזֹּ֣בְחִ֔ים   וְלָקְח֥וּ מֵהֶ֖ם",
+      "kjvText": "of hosts: and all they that sacrifice shall come",
+      "highlightedWord": "and all they that sacrifice"
+    },
+    {
+      "reference": "Malachi 1:8",
+      "book": "Malachi",
+      "chapter": 1,
+      "verse": 8,
+      "hebrewText": "תַגִּשׁ֨וּן עִוֵּ֤ר  לִזְבֹּ֙חַ֙   אֵ֣ין רָ֔ע",
+      "kjvText": "the blind for sacrifice, [is it] not evil?",
+      "highlightedWord": "for sacrifice,"
+    },
+    {
+      "reference": "Malachi 1:14",
+      "book": "Malachi",
+      "chapter": 1,
+      "verse": 14,
+      "hebrewText": "זָכָ֔ר וְנֹדֵ֛ר  וְזֹבֵ֥חַ   מָשְׁחָ֖ת לַֽאדֹנָ֑י",
+      "kjvText": "and voweth, and sacrificeth unto the Lord",
+      "highlightedWord": "and sacrificeth"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": "H4842",
+  "lemma": "מִרְקַ֫חַת",
+  "translit": "mirqachath",
+  "totalOccurrences": 4,
+  "occurrences": [
+    {
+      "reference": "Exodus 30:25",
+      "book": "Exodus",
+      "chapter": 30,
+      "verse": 25,
+      "hebrewText": "קֹ֔דֶשׁ רֹ֥קַח  מִרְקַ֖חַת   מַעֲשֵׂ֣ה רֹקֵ֑חַ",
+      "kjvText": "an ointment compound after the art",
+      "highlightedWord": "compound"
+    },
+    {
+      "reference": "1 Chronicles 9:30",
+      "book": "1 Chronicles",
+      "chapter": 9,
+      "verse": 30,
+      "hebrewText": "הַכֹּ֣הֲנִ֔ים רֹקְחֵ֥י  הַמִּרְקַ֖חַת   לַבְּשָׂמִֽים׃",
+      "kjvText": "made the ointment of the spices.",
+      "highlightedWord": "the ointment"
+    },
+    {
+      "reference": "2 Chronicles 16:14",
+      "book": "2 Chronicles",
+      "chapter": 16,
+      "verse": 14,
+      "hebrewText": "בְּשָׂמִ֣ים וּזְנִ֔ים  מְרֻקָּחִ֖ים   בְּמִרְקַ֣חַת מַעֲשֶׂ֑ה",
+      "kjvText": "[of spices] prepared by the apothecaries' art:",
+      "highlightedWord": "by the apothecaries'"
+    }
+  ]
+}

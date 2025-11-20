@@ -1,0 +1,35 @@
+{
+  "number": "H1281",
+  "lemma": "בָּרִ֫יחַ",
+  "translit": "bariach",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Job 26:13",
+      "book": "Job",
+      "chapter": 26,
+      "verse": 13,
+      "hebrewText": "יָ֝ד֗וֹ נָחָ֥שׁ  בָּרִֽיחַ׃",
+      "kjvText": "hath formed the crooked serpent.",
+      "highlightedWord": "the crooked"
+    },
+    {
+      "reference": "Isaiah 27:1",
+      "book": "Isaiah",
+      "chapter": 27,
+      "verse": 1,
+      "hebrewText": "לִוְיָתָן֙ נָחָ֣שׁ  בָּרִ֔חַ   וְעַל֙ לִוְיָתָ֔ן",
+      "kjvText": "leviathan the piercing serpent,",
+      "highlightedWord": "the piercing"
+    },
+    {
+      "reference": "Isaiah 43:14",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 14,
+      "hebrewText": "בָבֶ֗לָה וְהוֹרַדְתִּ֤י  בָֽרִיחִים֙   כֻּלָּ֔ם וְכַשְׂדִּ֖ים",
+      "kjvText": "and have brought down all their nobles, and the Chaldeans,",
+      "highlightedWord": "all their nobles,"
+    }
+  ]
+}

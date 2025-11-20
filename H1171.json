@@ -1,0 +1,35 @@
+{
+  "number": "H1171",
+  "lemma": "בַּ֫עַל",
+  "translit": "Baal Gad",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Joshua 11:17",
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 17,
+      "hebrewText": "וְעַד־ בַּ֤עַל  גָּד֙   בְּבִקְעַ֣ת הַלְּבָנ֔וֹן",
+      "kjvText": "to Seir, even unto Baalgad in the valley",
+      "highlightedWord": "even unto Baalgad"
+    },
+    {
+      "reference": "Joshua 12:7",
+      "book": "Joshua",
+      "chapter": 12,
+      "verse": 7,
+      "hebrewText": "יָ֔מָּה מִבַּ֤עַל  גָּד֙   בְּבִקְעַ֣ת הַלְּבָנ֔וֹן",
+      "kjvText": "on the west, from Baalgad in the valley",
+      "highlightedWord": "from Baalgad"
+    },
+    {
+      "reference": "Joshua 13:5",
+      "book": "Joshua",
+      "chapter": 13,
+      "verse": 5,
+      "hebrewText": "הַשֶּׁ֔מֶשׁ מִבַּ֣עַל  גָּ֔ד   תַּ֖חַת הַר־",
+      "kjvText": "toward the sunrising, from Baalgad under mount",
+      "highlightedWord": "from Baalgad"
+    }
+  ]
+}

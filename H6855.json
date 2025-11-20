@@ -1,0 +1,35 @@
+{
+  "number": "H6855",
+  "lemma": "צִפֹּרָה",
+  "translit": "Tsipporah",
+  "totalOccurrences": 3,
+  "occurrences": [
+    {
+      "reference": "Exodus 2:21",
+      "book": "Exodus",
+      "chapter": 2,
+      "verse": 21,
+      "hebrewText": "וַיִּתֵּ֛ן אֶת־  צִפֹּרָ֥ה   בִתּ֖וֹ לְמֹשֶֽׁה׃",
+      "kjvText": "Moses Zipporah his daughter.",
+      "highlightedWord": "Zipporah"
+    },
+    {
+      "reference": "Exodus 4:25",
+      "book": "Exodus",
+      "chapter": 4,
+      "verse": 25,
+      "hebrewText": "וַתִּקַּ֨ח  צִפֹּרָ֜ה   צֹ֗ר וַתִּכְרֹת֙",
+      "kjvText": "Then Zipporah took a sharp stone,",
+      "highlightedWord": "Then Zipporah"
+    },
+    {
+      "reference": "Exodus 18:2",
+      "book": "Exodus",
+      "chapter": 18,
+      "verse": 2,
+      "hebrewText": "מֹשֶׁ֔ה אֶת־  צִפֹּרָ֖ה   אֵ֣שֶׁת מֹשֶׁ֑ה",
+      "kjvText": "took Zipporah, Moses'",
+      "highlightedWord": "Zipporah,"
+    }
+  ]
+}
